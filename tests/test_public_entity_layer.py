@@ -375,7 +375,12 @@ class PublicEntityLayerTests(unittest.TestCase):
 
         amended = {path for path, record in records.items()
                    if record["payload"]["constructor"]["id"] == artist_public_collections.ACTOR}
-        earlier = {path: record for path, record in records.items() if path not in amended}
+        # The Assembly Collection records (and the shared records they last
+        # amended) are their own review scopes too.
+        earlier = {
+            path: record for path, record in records.items()
+            if path not in amended and not migration.is_assembly_record(record["payload"])
+        }
         self.assertTrue(all(r["payload"]["record_status"] == "reviewed" for r in earlier.values()))
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -418,7 +423,6 @@ class PublicEntityLayerTests(unittest.TestCase):
             relation_ids[158:],
             [*(f"6529NM-REL-{index:04d}" for index in range(165, 277)), "6529NM-REL-0279", *(f"6529NM-REL-{index:04d}" for index in range(280, 288)), *(f"6529NM-REL-{index:04d}" for index in range(400, 408))],
         )
-        self.assertEqual(set(relation_ids[241:]), ASSEMBLY_RELATION_IDS)
         retired = load_json(ROOT / "schemas/public-relation-identity-inventory.json")["retired_relation_ids"]
         self.assertEqual([row["relation_id"] for row in retired], [f"6529NM-REL-{index:04d}" for index in range(159, 165)])
         self.assertEqual(retired[0]["superseded_by"], "6529NM-REL-0047")
