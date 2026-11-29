@@ -19,7 +19,7 @@ from __future__ import annotations
 
 LOT = "6529NM.2026.007"
 STUDY_ROOT = f"records/accessions/{LOT}/public/artists"
-CONSTRUCTED_AT = "2026-11-29T16:18:00Z"
+CONSTRUCTED_AT = "2026-11-29T16:19:00Z"
 WEB_AT = "2026-11-29T15:20:00Z"
 AUTHORITY_AT = "2026-11-29T14:40:00Z"
 

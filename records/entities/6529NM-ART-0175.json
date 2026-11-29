@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5ef5ff90b536accb072201d7eceb75f1996809565c60c607d9cd2d18f5ab98fa"
+      "digest": "0x8d5fa2abf0e949af5a8b18773c808989d778253f5886ca553af5b047b5fda163"
     },
-    "effectiveAt": 1795966020,
+    "effectiveAt": 1795969140,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,19 +22,19 @@
     "canonical_route": "/museum/network/artists/mia-forrest",
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T15:27:00Z",
+      "observed_at": "2026-11-29T16:19:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T15:27:00Z",
-    "effective_at": "2026-11-29T15:27:00Z",
+    "created_at": "2026-11-29T16:19:00Z",
+    "effective_at": "2026-11-29T16:19:00Z",
     "entity_id": "6529NM-ART-0175",
     "entity_status": "review_pending",
     "entity_type": "ARTIST",
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Mia Forrest artist-practice study",
-        "observed_at": "2026-11-29T15:27:00Z",
+        "label": "6529 Network Museum, “Mia Forrest: Time Cut into the Image”",
+        "observed_at": "2026-11-29T16:19:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md"
       },
       {
@@ -56,9 +56,9 @@
         "uri": "https://web.archive.org/web/20220201104936/http://www.mia-forrest.com/"
       }
     ],
-    "observed_at": "2026-11-29T15:27:00Z",
+    "observed_at": "2026-11-29T16:19:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c1b856bc246e6f470620e7064506fe9741cf7c731b3e127badc5962e516c6e00",
+    "payload_sha256": "sha256:6a2af01c34be17499c780148462ce3cd77469010ff8517a49af2af33befd0173",
     "preferred_label": "Mia Forrest",
     "profile": {
       "authority": {
@@ -69,8 +69,8 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Mia Forrest artist-practice study",
-            "observed_at": "2026-11-29T15:27:00Z",
+            "label": "6529 Network Museum, “Mia Forrest: Time Cut into the Image”",
+            "observed_at": "2026-11-29T16:19:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md"
           },
           {
@@ -138,8 +138,8 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Mia Forrest artist-practice study",
-            "observed_at": "2026-11-29T15:27:00Z",
+            "label": "6529 Network Museum, “Mia Forrest: Time Cut into the Image”",
+            "observed_at": "2026-11-29T16:19:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md"
           },
           {
@@ -167,7 +167,7 @@
             "uri": "https://www.mia-forrest.com/seasons"
           }
         ],
-        "summary": "Mia Forrest, an Australian artist trained in music and film, cuts and stretches time in her images, from slit-scan studies of flowers to works patterned by the electrical rhythms of plants. The Museum holds her WHO WE ARE portrait of URTH (2022), a studio sitting cut into bands taken at different moments."
+        "summary": "Mia Forrest, an Australian artist trained in music and film, cuts and stretches time in her images, from slit-scan studies of flowers to works patterned by the electrical rhythms of plants. The Museum holds WHO WE ARE #41 (2022), a studio portrait of a sitter its caption names as URTH, cut into bands taken at different moments."
       },
       "profile_type": "ARTIST"
     },
@@ -191,8 +191,8 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Mia Forrest artist-practice study",
-          "observed_at": "2026-11-29T15:27:00Z",
+          "label": "6529 Network Museum, “Mia Forrest: Time Cut into the Image”",
+          "observed_at": "2026-11-29T16:19:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md"
         },
         {
@@ -214,7 +214,7 @@
           "uri": "https://web.archive.org/web/20220201104936/http://www.mia-forrest.com/"
         }
       ],
-      "observed_at": "2026-11-29T15:27:00Z",
+      "observed_at": "2026-11-29T16:19:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0175",

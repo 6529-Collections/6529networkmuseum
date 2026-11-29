@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5be6d82636f39899be11e1a8109abd523892fccdb7e562d17943b8e5be605c0e"
+      "digest": "0xde6db163ae4f66f6616136e1661fb4ae115e26ed335467aa024adf8fc7c00e05"
     },
-    "effectiveAt": 1795966020,
+    "effectiveAt": 1795969140,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,19 +22,19 @@
     "canonical_route": "/museum/network/artists/grayson-lauffenburger",
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T15:27:00Z",
+      "observed_at": "2026-11-29T16:19:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T15:27:00Z",
-    "effective_at": "2026-11-29T15:27:00Z",
+    "created_at": "2026-11-29T16:19:00Z",
+    "effective_at": "2026-11-29T16:19:00Z",
     "entity_id": "6529NM-ART-0171",
     "entity_status": "review_pending",
     "entity_type": "ARTIST",
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Grayson Lauffenburger artist-practice study",
-        "observed_at": "2026-11-29T15:27:00Z",
+        "label": "6529 Network Museum, “Grayson Lauffenburger: The Bare Portrait”",
+        "observed_at": "2026-11-29T16:19:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md"
       },
       {
@@ -68,9 +68,9 @@
         "uri": "https://www.graysonlauffenburger.com/sk876"
       }
     ],
-    "observed_at": "2026-11-29T15:27:00Z",
+    "observed_at": "2026-11-29T16:19:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:a829ebad0923e4ac2ceb473127232629ae394b01d30ada7670cd267324c68f39",
+    "payload_sha256": "sha256:5c68655987a2d1f5f0428a0b0c3832e069bc56e28e50ab1bb35a5661b5ba17c5",
     "preferred_label": "Grayson Lauffenburger",
     "profile": {
       "authority": {
@@ -81,8 +81,8 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Grayson Lauffenburger artist-practice study",
-            "observed_at": "2026-11-29T15:27:00Z",
+            "label": "6529 Network Museum, “Grayson Lauffenburger: The Bare Portrait”",
+            "observed_at": "2026-11-29T16:19:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md"
           },
           {
@@ -167,8 +167,8 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Grayson Lauffenburger artist-practice study",
-            "observed_at": "2026-11-29T15:27:00Z",
+            "label": "6529 Network Museum, “Grayson Lauffenburger: The Bare Portrait”",
+            "observed_at": "2026-11-29T16:19:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md"
           },
           {
@@ -214,8 +214,8 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Grayson Lauffenburger artist-practice study",
-          "observed_at": "2026-11-29T15:27:00Z",
+          "label": "6529 Network Museum, “Grayson Lauffenburger: The Bare Portrait”",
+          "observed_at": "2026-11-29T16:19:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md"
         },
         {
@@ -249,7 +249,7 @@
           "uri": "https://www.graysonlauffenburger.com/sk876"
         }
       ],
-      "observed_at": "2026-11-29T15:27:00Z",
+      "observed_at": "2026-11-29T16:19:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0171",
