@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd2d04cddd9d1efdd876891832edb637a8369b41eabaade7a9048f66417f7dbc4"
+      "digest": "0x185178ff0c0ee965fcff56507b649a9339adb7197a3cf858b78807fa068fca35"
     },
     "effectiveAt": 1795962360,
     "recordType": "RIGHTS_STATEMENT",
@@ -105,7 +105,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "print": {
-        "basis": "The token terms grant no print right; prints belong to the copyright holder.",
+        "basis": "No print right is granted; print rights stay with the copyright holder.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.027",
         "grant_status": "denied",
         "observed_at": "2026-11-29T14:26:00Z"
@@ -125,7 +125,7 @@
     },
     "object_id": "6529NM.2026.007.027",
     "observed_at": "2026-11-29T14:26:00Z",
-    "payload_sha256": "sha256:8aa594b45f7a248fa0bc01eea395823a1195fc44beb18bb659e6e6746dfb9121",
+    "payload_sha256": "sha256:3f1ef614471ab63506cff39dc63e01c2ded859f40d3db82492787b3c14c9972a",
     "record_id": "6529NM.2026.007.RIGHTS.027",
     "record_status": "review_pending",
     "record_type": "RIGHTS_STATEMENT",

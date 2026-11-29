@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x12d6943dc12f0ba248d5351f9defb44be135328c013fafe2ed243a18b92b7754"
+      "digest": "0xa8c209f19a77b62342151af041c9a46a504d8deddd060770c27226fa09a596c1"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -51,7 +51,7 @@
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "Medallions of the Virgin of Guadalupe hang on layered chains across an open white shirt, five of them at different lengths, catching the sun against the skin. Amanda Lopez made the self-portrait with a Contax T3 camera on black-and-white film for Guadalupe, a personal project on what Mexico's patron saint has meant in her life. She issued the image in an edition of sixty. Each medal repeats the same image at a different size, and the title, Pasado, Presente, Futuro, gives the chains a span of time.",
-      "technical_observation": "A black-and-white close-up of layered chains with Virgin of Guadalupe medallions over an open white shirt (from OpenSea's stored copy). The JPEG file decodes in full at 500 × 500 pixels. The token's own metadata is unavailable at its Arweave address; the work is checked against OpenSea's stored copy."
+      "technical_observation": "A black-and-white close-up of layered chains with Virgin of Guadalupe medallions over an open white shirt (from OpenSea's stored copy). The JPEG file decodes in full at 2,183 × 3,000 pixels. The token's own metadata is unavailable at its Arweave address; the work is checked against OpenSea's stored copy."
     },
     "condition": {
       "behavior": "not_applicable",
@@ -59,7 +59,7 @@
       "documentation": "amber",
       "metadata": "red",
       "method": "Read the Assembly harvest of 29 November 2026 (token URIs, metadata and media fetched once through IPFS, Arweave and HTTP gateways), re-hashed every retained file, decoded each image in full with Pillow, read MP4 duration and frame size from the container, and played both videos in a browser media element.",
-      "narrative": "A black-and-white close-up of layered chains with Virgin of Guadalupe medallions over an open white shirt (from OpenSea's stored copy). The JPEG file decodes in full at 500 × 500 pixels. The token's own metadata is unavailable at its Arweave address; the work is checked against OpenSea's stored copy.",
+      "narrative": "A black-and-white close-up of layered chains with Virgin of Guadalupe medallions over an open white shirt (from OpenSea's stored copy). The JPEG file decodes in full at 2,183 × 3,000 pixels. The token's own metadata is unavailable at its Arweave address; the work is checked against OpenSea's stored copy.",
       "observed_at": "2026-11-29T14:26:00Z",
       "protocol_state": "ERC-1155 token 1 on contract 0x159af9a06273e6fc8f9d16e45bc2ddb4980ca709 (Amanda Lopez - Guadalupe Edition 1), an EIP-1967 proxy (implementation 0x6bf5ed59de0e19999d264746843ff931c0133090). Token URI https://arweave.net/6-xCC3gq4Tj-CNKPIxHHAhs-dlFL9gLFolP14VE0SLE; metadata on Arweave, content-addressed. Media: JPEG, 2,183 × 3,000 pixels (OpenSea's stored copy). The Arweave data for the token URI returned 404 on 29 November 2026; metadata and image come from OpenSea's cache.",
       "rendering": "amber",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white film photograph; JPEG, 2,183 × 3,000 pixels (OpenSea's stored copy); Ethereum ERC-1155 token",
     "object_id": "6529NM.2026.007.107",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:1061939a726f2eb024f34552aa66c09b0b85a0802f4714eec31b5ea4b112f2ba",
+    "payload_sha256": "sha256:e06ed14828d0c4c124747b46aae302a4a676ff522a713875db5ea5d824e43f8c",
     "preservation": {
       "fixity_sha256": "sha256:86f2c67c5b90c86a0c003c3da15d8d8030329d85d4746d2071fb56d81cedfc1d",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -170,7 +170,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "print": {
-        "basis": "The token terms grant no print right; prints belong to the copyright holder.",
+        "basis": "No print right is granted; print rights stay with the copyright holder.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.107",
         "grant_status": "denied",
         "observed_at": "2026-11-29T14:26:00Z"

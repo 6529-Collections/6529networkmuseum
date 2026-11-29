@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x55510b0db7718624caf71214773333fff989189741687b34afd4267017051c92"
+      "digest": "0xb22006e8324ddecf436c1617b36add659759d8f86d86122f9afecb7fcd464f21"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white photograph through a microscope; PNG, 1,920 × 1,441 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.066",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:4408909c134fbeab05999332753facfd37049a3904c5d37a6870f5a3bb952d5a",
+    "payload_sha256": "sha256:cc5ce83e8d1803028ea98c8135347489aa264c28dcdc268d779305aad5fa8c63",
     "preservation": {
       "fixity_sha256": "sha256:605c5198f2fa8052c6d2146ce7a20f716ac437c17fe0b0242fff690e4393b996",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -170,7 +170,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "print": {
-        "basis": "The token terms grant no print right; prints belong to the copyright holder.",
+        "basis": "No print right is granted; print rights stay with the copyright holder.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.066",
         "grant_status": "denied",
         "observed_at": "2026-11-29T14:26:00Z"

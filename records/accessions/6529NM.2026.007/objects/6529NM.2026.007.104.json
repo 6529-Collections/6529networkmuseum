@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x293a89ed08d2b172b8f03d922f446faaa984246970364dab205b089780abdb56"
+      "digest": "0x80e39736add422d374c5d77558a96e1ad524dbecf03dec7702d3e3c5af520454"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -116,7 +116,7 @@
     "medium": "Interactive photobook in HTML, with 635 linked image and video files; HTML page; cover image JPEG, 4,000 × 2,964 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.104",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:57c2e6d36c79c8d0aa3f910d2d780843e12b120b3038db935d8dd41f7dd58445",
+    "payload_sha256": "sha256:60aeb7be415ee71fe9b423a85b4611a06c39b702892be783ad7d2e20a1fb0743",
     "preservation": {
       "fixity_sha256": "sha256:a013642490c5708886bb030e6a72a0b10f7c2d4ebb36b1ec4e54b1e3897b90bf",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -177,7 +177,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "print": {
-        "basis": "The token terms grant no print right; prints belong to the copyright holder.",
+        "basis": "No print right is granted; print rights stay with the copyright holder.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.104",
         "grant_status": "denied",
         "observed_at": "2026-11-29T14:26:00Z"

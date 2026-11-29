@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdc46e62bb649e42208614251efc589936b0f21075a3cb992644f73a6e825c118"
+      "digest": "0x5b3f067530ebbabcb4eea1b8097d9f64c9c85f722953913d78a0cf182efbc623"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white looping 360° video portrait; MP4 video, 2,880 × 2,160 pixels, 32 seconds; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.106",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:40bd85dab4771b8d4c29fce75aef8b14bd072f853e96e4dca86eb9ff73b27424",
+    "payload_sha256": "sha256:a41367ffb9f8f22eadccbfafa33b33de22078341eee68ae87738aed3136d3db6",
     "preservation": {
       "fixity_sha256": "sha256:4c464f1b9800a2bd48ff176239e68f1be6678d9e39e8b36d547c130f79f114fa",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -170,7 +170,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "print": {
-        "basis": "The token terms grant no print right; prints belong to the copyright holder.",
+        "basis": "No print right is granted; print rights stay with the copyright holder.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.106",
         "grant_status": "denied",
         "observed_at": "2026-11-29T14:26:00Z"

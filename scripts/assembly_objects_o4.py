@@ -189,6 +189,8 @@ def primary_media(source: dict[str, Any]) -> dict[str, Any]:
 
 
 def image_media(source: dict[str, Any]) -> dict[str, Any] | None:
+    if source["schedule_number"] == 107:
+        return primary_media(source)
     for row in source["media"]:
         if row["content_type"].startswith("image/") and "decode" in row:
             return row
@@ -509,7 +511,7 @@ def rights_grants(n: int, source: dict[str, Any], observed_at: str, rights_id: s
         "print": grant(
             "denied",
             ("The token metadata states that the NFT cannot be printed or copied in any physical medium."
-             if no_physical_copy else "The token terms grant no print right; prints belong to the copyright holder."),
+             if no_physical_copy else "No print right is granted; print rights stay with the copyright holder."),
         ),
         "derivative_use": grant("denied", "No derivative right is granted; copyright stays with the rights holder."),
         "ai_training": grant("denied", "No training or dataset use is granted."),

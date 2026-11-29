@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xea02a24a99f6a43f5dbf653d8a209b2824b2a196427e7b2236f4c63b856f1a30"
+      "digest": "0xfeaa63464051ede99492ef77ec6135da8cb548532b85a16533f32a2700dfc663"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Digital collage: an AI-generated image laid over a 1949 magazine page; JPEG, 2,857 × 4,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.007",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:4be70a4561bba0fbecb3d99d1130d8ebfc48141d1ea48dfcbac8073289deef45",
+    "payload_sha256": "sha256:198dab28a9ae59cf0bfec30be580bcef594679a264f09b3558512e1db3a3e60a",
     "preservation": {
       "fixity_sha256": "sha256:7acd28f413fe93da994a659e74571e25a76c6acf312fe921cf7c4028261a2598",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -170,7 +170,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "print": {
-        "basis": "The token terms grant no print right; prints belong to the copyright holder.",
+        "basis": "No print right is granted; print rights stay with the copyright holder.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.007",
         "grant_status": "denied",
         "observed_at": "2026-11-29T14:26:00Z"

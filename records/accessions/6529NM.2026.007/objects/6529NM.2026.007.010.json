@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x360ae959d8c993ea42134a369d6f0d8545a678faac9bfeac1902df9673ec8ec1"
+      "digest": "0xa124dba0faf33ff9ef47e2e796093b8d246642d46bb341eebe5ddf533ea06bd9"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 4,504 × 2,910 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.010",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:b0a29590e734d9414274f7af7ccd4b2e2f2b556653f269ab02df723b212f5838",
+    "payload_sha256": "sha256:f810d579b25f7a9863a07772f832c2539112791ecef505fa44b23027ea4aca74",
     "preservation": {
       "fixity_sha256": "sha256:e7c8ecc5346284960562d33086c52ceb23a1d215fb9e00425f48ec2dad802c9c",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -170,7 +170,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "print": {
-        "basis": "The token terms grant no print right; prints belong to the copyright holder.",
+        "basis": "No print right is granted; print rights stay with the copyright holder.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.010",
         "grant_status": "denied",
         "observed_at": "2026-11-29T14:26:00Z"
