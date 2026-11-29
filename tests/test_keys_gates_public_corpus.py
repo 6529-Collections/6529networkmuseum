@@ -448,7 +448,7 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
     def test_public_mint_language_is_non_committal(self) -> None:
         public_root = REPO_ROOT / "records/programs/6529NM-AP-01/public"
         expected = "Not yet minted; minting route under consideration"
-        for relative_path in ("README.md", "publication-integration.md"):
+        for relative_path in ("publication-integration.md",):
             text = (public_root / relative_path).read_text(encoding="utf-8")
             self.assertIn(expected, text, relative_path)
             self.assertNotIn("Mint pending", text, relative_path)
@@ -456,6 +456,12 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
         acquisition = (public_root / "curated-acquisition.md").read_text(encoding="utf-8")
         self.assertIn("None of the photographs is minted yet.", acquisition)
         self.assertNotIn("Mint pending", acquisition)
+        # The corpus README carries the visitor status word and states the
+        # mint plainly, without committing to a mint route.
+        readme = (public_root / "README.md").read_text(encoding="utf-8")
+        self.assertIn("Status: **Coming**", readme)
+        self.assertIn("not yet minted", readme)
+        self.assertNotIn("Mint pending", readme)
 
     def test_sina_title_and_sitter_boundary_is_explicit(self) -> None:
         text = (

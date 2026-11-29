@@ -550,6 +550,40 @@ policy text. The decision record `6529NM-GOV-1282091` carries the same review
 binding. Merge, frontend binding, and deployment remain open. The other
 follow-ups listed in the previous entry are unchanged.
 
+## 2026-10-18 — MAX PAIN #4188/7394, a community-funded purchase
+
+Museum Wave proposal serial `1336667` ("Proposal: MAX PAIN by XCOPY") is
+`WINNER` with decision time `2026-08-27T18:30:18.491Z`. It authorized one
+original *MAX PAIN* bought with equal shares from the affirmative voters. The
+organizer's acquisition wallet bought edition 4188/7394 through Seaport 1.6 on
+2 September 2026 and transferred it to `networkmuseum.6529.eth` 28 minutes
+later. At the owner's direction the Museum accepted the token on 18 October
+2026 as object `6529NM.2026.004.01` in accession `6529NM.2026.004`, the first
+purchase accession.
+
+The repository now models purchases: `ACQUISITION_AUTHORIZATION`
+(`6529NM.<year>.<seq>.AQA-<NN>`), the `institutional_purchase_title_declaration`
+title instrument, purchase register lots, the proposed-acquisition family
+(`6529NM-PA-<year>-<NNN>`), and a seller recorded by role, with its address
+only in the lot's provenance schedule. Media schema v3 admits an animated GIF
+source with first-frame WebP posters and a token-linked animation reference
+whose machine-readable display constraints rest on a retained flash analysis
+of all eight loop steps: poster first, no autoplay, play on request after a
+flashing warning, a visible keyboard-operable stop, only the poster (no play
+control) under reduced motion, only SHA-256-verified bytes, at most
+`min(512px, 100%)` so that 200 percent zoom stays within 1,024 pixels, and
+never enlarged or full screen. The accession publication table replaces
+per-accession path literals in the inventory and catalog.
+
+Open decisions and follow-ups: independent review of candidate A and the
+reviewed B and catalog C sequence after the governance policy PR's own B and C;
+the independent flash review; the organizer's and contributor's review of the
+revised essay; and the organizer's answer on the 0.068496911687069084 ETH
+residual. The Museum has received the funds but has not accepted them
+(`notes/wip/2026-10-18-max-pain-residual-funding.md`). Also open: re-reading
+the cited X posts on x.com; the upload of the three posters to the Museum
+CDN; and review of `6529NM-GOV-1336667` after the catalog. The ledger is
+`notes/wip/2026-10-18-max-pain-4188-accession-and-release.md`.
 ## 2026-11-29 — Museum Wave decisions after the 1 August register
 
 A public drops-API readback at `2026-11-29T12:52:58.143Z` reported Museum Wave
@@ -677,3 +711,27 @@ acquisition and work state tracks with their evidence, the mapping to 6529 Prove
 and the website's navigation, page addresses, structured data and language gate. Order: bring the record
 current, publish release 3 from the mapping, rebuild the site on the ten kinds within the 6529.io release
 windows, then enforce the state model in the validator.
+
+## 2026-11-29 — Program records: Keys and Gates payment, Permanent Pepe, Terraforms
+
+Keys and Gates (`6529NM-AP-01`): selection is complete, fifteen of the sixteen
+payments are tied to the artists, and minting is pending. An append-only amendment records the funding card (The Memes #493),
+the 8.128605 ETH receipt of 9 May 2026, and the sixteen 0.5 ETH payments the
+Museum Safe made on 16 September 2026. Fifteen payees match the artists' 6529
+profile wallets. The place 10 payee is on no artist's profile, has no ENS name
+or 6529 profile, and is not named in the Wave; the Museum cannot tie it to
+Minalisa and does not record *Checkpoint* as paid. The outcomes stay
+`selected_unminted` until the 6529Stream mint.
+
+Permanent Pepe (`6529NM-AP-02`) and Terraforms (`6529NM-AP-03`) are new
+review-pending `ACCESSION_PROGRAM` envelope records. Permanent Pepe received
+7.63893 ETH on 23 September; twenty-one Rare Pepe vaults were bought from 2 to
+28 November and are held at a purchasing address, not the Museum Safe.
+Terraforms is authorized by decision 1661405 with five named parcels; its
+funding card has not been decided.
+
+Open: second-person review of both new records; public entities AP-ENT-0003
+and AP-ENT-0004 (reserved in the identifier blocks) for the visitor site; the
+transfer of the Rare Pepe vaults to the Museum Safe; a selection authority for
+each Rare Pepe card; confirmation of the Keys and Gates place 10 payee.
+
