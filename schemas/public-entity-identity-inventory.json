@@ -283,7 +283,13 @@
       {"source_key": "6529NM.2026.007:artist:fernando-gallegos", "entity_id": "6529NM-AGT-0183"},
       {"source_key": "6529NM.2026.007:artist:michelle-viljoen", "entity_id": "6529NM-AGT-0184"},
       {"source_key": "6529NM.2026.007:artist:omar-z-robles", "entity_id": "6529NM-AGT-0185"},
-      {"source_key": "6529NM.2026.007:artist:ryan-struck", "entity_id": "6529NM-AGT-0186"}
+      {"source_key": "6529NM.2026.007:artist:ryan-struck", "entity_id": "6529NM-AGT-0186"},
+      {"source_key": "6529NM.2026.007:artist:robin-friend", "entity_id": "6529NM-AGT-0190"},
+      {"source_key": "6529NM.2026.007:artist:shane-lavalette", "entity_id": "6529NM-AGT-0191"},
+      {"source_key": "6529NM.2026.007:artist:chadwick-tyler", "entity_id": "6529NM-AGT-0192"},
+      {"source_key": "6529NM.2026.007:artist:ahmet-sel", "entity_id": "6529NM-AGT-0193"},
+      {"source_key": "6529NM.2026.007:artist:eman-ali", "entity_id": "6529NM-AGT-0195"},
+      {"source_key": "6529NM.2026.007:artist:yener-torun", "entity_id": "6529NM-AGT-0196"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -372,7 +378,13 @@
       {"source_key": "6529NM.2026.007:artist:fernando-gallegos", "entity_id": "6529NM-ART-0183"},
       {"source_key": "6529NM.2026.007:artist:michelle-viljoen", "entity_id": "6529NM-ART-0184"},
       {"source_key": "6529NM.2026.007:artist:omar-z-robles", "entity_id": "6529NM-ART-0185"},
-      {"source_key": "6529NM.2026.007:artist:ryan-struck", "entity_id": "6529NM-ART-0186"}
+      {"source_key": "6529NM.2026.007:artist:ryan-struck", "entity_id": "6529NM-ART-0186"},
+      {"source_key": "6529NM.2026.007:artist:robin-friend", "entity_id": "6529NM-ART-0190"},
+      {"source_key": "6529NM.2026.007:artist:shane-lavalette", "entity_id": "6529NM-ART-0191"},
+      {"source_key": "6529NM.2026.007:artist:chadwick-tyler", "entity_id": "6529NM-ART-0192"},
+      {"source_key": "6529NM.2026.007:artist:ahmet-sel", "entity_id": "6529NM-ART-0193"},
+      {"source_key": "6529NM.2026.007:artist:eman-ali", "entity_id": "6529NM-ART-0195"},
+      {"source_key": "6529NM.2026.007:artist:yener-torun", "entity_id": "6529NM-ART-0196"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -671,6 +683,12 @@
     {"entity_id": "6529NM-ART-0183", "entity_type": "ARTIST", "preferred_label": "Fernando Gallegos", "public_slug": "fernando-gallegos", "canonical_route": "/museum/network/artists/fernando-gallegos"},
     {"entity_id": "6529NM-ART-0184", "entity_type": "ARTIST", "preferred_label": "Michelle Viljoen", "public_slug": "michelle-viljoen", "canonical_route": "/museum/network/artists/michelle-viljoen"},
     {"entity_id": "6529NM-ART-0185", "entity_type": "ARTIST", "preferred_label": "Omar Z. Robles", "public_slug": "omar-z-robles", "canonical_route": "/museum/network/artists/omar-z-robles"},
-    {"entity_id": "6529NM-ART-0186", "entity_type": "ARTIST", "preferred_label": "Ryan Struck", "public_slug": "ryan-struck", "canonical_route": "/museum/network/artists/ryan-struck"}
+    {"entity_id": "6529NM-ART-0186", "entity_type": "ARTIST", "preferred_label": "Ryan Struck", "public_slug": "ryan-struck", "canonical_route": "/museum/network/artists/ryan-struck"},
+    {"entity_id": "6529NM-ART-0190", "entity_type": "ARTIST", "preferred_label": "Robin Friend", "public_slug": "robin-friend", "canonical_route": "/museum/network/artists/robin-friend"},
+    {"entity_id": "6529NM-ART-0191", "entity_type": "ARTIST", "preferred_label": "Shane Lavalette", "public_slug": "shane-lavalette", "canonical_route": "/museum/network/artists/shane-lavalette"},
+    {"entity_id": "6529NM-ART-0192", "entity_type": "ARTIST", "preferred_label": "Chadwick Tyler", "public_slug": "chadwick-tyler", "canonical_route": "/museum/network/artists/chadwick-tyler"},
+    {"entity_id": "6529NM-ART-0193", "entity_type": "ARTIST", "preferred_label": "Ahmet Sel", "public_slug": "ahmet-sel", "canonical_route": "/museum/network/artists/ahmet-sel"},
+    {"entity_id": "6529NM-ART-0195", "entity_type": "ARTIST", "preferred_label": "Eman Ali", "public_slug": "eman-ali", "canonical_route": "/museum/network/artists/eman-ali"},
+    {"entity_id": "6529NM-ART-0196", "entity_type": "ARTIST", "preferred_label": "Yener Torun", "public_slug": "yener-torun", "canonical_route": "/museum/network/artists/yener-torun"}
   ]
 }
