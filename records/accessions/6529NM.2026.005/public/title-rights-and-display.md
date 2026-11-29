@@ -22,9 +22,8 @@ transfer. Before the deed was signed, the Museum's title rested on a public
 gift record built from the donor's confirmation, the approved proposal and the
 completed delivery.
 
-The six tokens arrived on 13 September 2026 at 20:15 UTC in one Ethereum
-transaction,
-[`0xd1c9986c…fc3808`](https://etherscan.io/tx/0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808).
+The six tokens arrived on 13 September 2026 at 20:15 UTC in
+[one Ethereum transaction](https://etherscan.io/tx/0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808).
 Its six transfer records name the donor's address, the exact tokens and the
 Museum's address.
 

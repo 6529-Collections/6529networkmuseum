@@ -14,7 +14,7 @@ the International Coffee Organization before turning to photography in 1973.
 He worked with Sygma, Gamma and Magnum Photos. In 1994 he and Lélia Wanick
 Salgado established Amazonas Images.[^1]
 
-He came to photography from economics, and his early series follow how
+His early series follow how
 people work and where they are forced to move. *Other Americas* and *Sahel*, both
 published in 1986, were followed by *Workers* in 1993 and *Migrations* in 2000.
 Writing in 1999, Lisa Hostetler identified the series as essential to the
@@ -46,7 +46,7 @@ forest in Brazil's Atlantic Forest region.[^1]
 Salgado died in Paris on 23 May 2025. The Museum holds six works from
 the digital edition issued during his lifetime in 2022.[^1][^6]
 
-**In the collection:** [Amazônia](/museum/network/projects/amazonia) · [Six-photograph acquisition](/museum/network/acquisitions/forest-water-and-community)
+**In the collection:** [Amazônia](/museum/network/projects/amazonia) · [*Amazônia: Forest, Water, and Community*](/museum/network/acquisitions/forest-water-and-community)
 
 ## Notes
 

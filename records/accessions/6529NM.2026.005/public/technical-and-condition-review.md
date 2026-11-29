@@ -14,15 +14,15 @@ JPEG checks used the files retained in August.
 
 ## Identity and custody
 
-The six tokens arrived on 13 September 2026 at 20:15 UTC in one transaction,
-[`0xd1c9986c…fc3808`](https://etherscan.io/tx/0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808),
+The six tokens arrived on 13 September 2026 at 20:15 UTC in
+[one transaction](https://etherscan.io/tx/0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808),
 in block 25,970,845. Its transfer records send tokens 226, 1117, 2059, 2216,
 2768 and 4697 from the donor's address to the Museum. At finalized block
 25,971,024 the contract reported the Museum as owner of all six, with no
 approvals on any of them, and the Museum's ENS name pointed to the same
 address. The block was checked again after these reads.
 
-The ownership history rests on 25 successful transactions, each checked
+The ownership history rests on twenty-five successful transactions, each checked
 against its receipt. For every token the transfers run without a gap from mint
 to the Museum. The history comes from an indexer read to its last page; legal
 title at earlier steps lies outside it.
@@ -59,6 +59,6 @@ examined, and an AI reviewer checked each image against its description. No
 check compared the files with camera originals, prints or every pixel.
 
 The six files are fit for display. Both archive copies were restored and all
-18 display copies rebuilt byte for byte
+eighteen display copies rebuilt byte for byte
 ([preservation record](display-and-preservation.md)). The Museum continues to
 watch who can change the metadata and where the files are served from.

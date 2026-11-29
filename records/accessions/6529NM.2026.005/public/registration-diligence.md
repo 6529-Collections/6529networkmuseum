@@ -1,6 +1,6 @@
 # Registration diligence
 
-**Scope:** Six Amazônia photographs, lot 6529NM.2026.005.\
+**Scope:** Six *Amazônia* photographs, lot 6529NM.2026.005.\
 **Prepared:** 13 September 2026.
 
 The donor's Deed of Gift of 29 November 2026, the approved proposal and the

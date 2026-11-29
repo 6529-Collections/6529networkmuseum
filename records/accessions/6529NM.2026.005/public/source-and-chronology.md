@@ -45,10 +45,9 @@ finished. The Museum's acceptance is dated separately.
 | [Science Museum, “Introducing Amazônia by Sebastião Salgado”](https://blog.sciencemuseum.org.uk/introducing-amazonia/) | Exhibition design, suspended landscapes, portrait spaces and films with Indigenous leaders | Institutional account dated 13 October 2021; consulted 14 September 2026 |
 | [Praemium Imperiale, Sebastião Salgado](https://www.praemiumimperiale.org/en/laureate/salgado/) | Biographical chronology | Award-era profile with later chronology updates |
 | [ICP, 2022 award page](https://www.icp.org/content/2022) | Artist history and serial practice | Lisa Hostetler's credited text dates to 1999 |
-| [Emily Bierman, Sotheby's interview, 2022](https://www.sothebys.com/en/articles/photography-is-the-memory-of-our-society-a-conversation-with-sebastiao-salgado) | Artist account of working methods | Project-level testimony |
+| [Emily Bierman, Sotheby's interview, 2022](https://www.sothebys.com/en/articles/photography-is-the-memory-of-our-society-a-conversation-with-sebastiao-salgado) | Artist account of working methods | The artist's own account |
 | [Sotheby's digital catalogue](https://www.sothebys.com/en/digital-catalogues/sebastiao-salgado) | Digital-edition announcement | Separate photographic edition and *Tree of Life* film |
 | [Susan Sontag, “Looking at War,” 2002](https://www.newyorker.com/magazine/2002/12/09/looking-at-war) | Historical critical position | Predates *Amazônia* |
 | [Chris Wiley, “Sebastião Salgado's View of Humanity,” 2025](https://www.newyorker.com/culture/photo-booth/sebastiao-salgados-view-of-humanity) | Later critical position | Retrospective of his work |
 
-The list gives the sources the current texts cite. The book is cited through
-its publisher's account.
+The book is cited through its publisher's account.

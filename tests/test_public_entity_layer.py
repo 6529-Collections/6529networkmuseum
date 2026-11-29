@@ -15,6 +15,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import artist_public_collections  # noqa: E402
 import migrate_public_entities as migration  # noqa: E402
 from migrate_public_entities import (  # noqa: E402
     GENERATED_AT,
@@ -286,7 +287,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         self.assertTrue(all(payload["record_status"] == "review_pending" for payload in pending))
         self.assertTrue(all(payload["reviewer"] is None for payload in pending))
         self.assertNotIn("6529NM-RP-0004", self.entities())
-        self.assertEqual(self.entities()["6529NM-CA-2026-005"]["profile"]["public_credit"], "Gift of punk6529")
+        self.assertEqual(self.entities()["6529NM-CA-2026-005"]["profile"]["public_credit"], "Gift of punk6529, 2026")
 
     def test_explicit_salgado_review_promotes_and_replays_one_binding(self) -> None:
         records = build_records(
@@ -297,14 +298,21 @@ class PublicEntityLayerTests(unittest.TestCase):
             reviewed_manifest_sha256=TEST_REVIEWED_MANIFEST_SHA256,
             reviewed_manifest_keccak=TEST_REVIEWED_MANIFEST_KECCAK,
         )
-        self.assertTrue(all(r["payload"]["record_status"] == "reviewed" for r in records.values()))
+        # The public-collection ARTIST amendment is its own review scope and
+        # stays pending unless that scope is reviewed.
+        import artist_public_collections
+
+        amended = {path for path, record in records.items()
+                   if record["payload"]["constructor"]["id"] == artist_public_collections.ACTOR}
+        earlier = {path: record for path, record in records.items() if path not in amended}
+        self.assertTrue(all(r["payload"]["record_status"] == "reviewed" for r in earlier.values()))
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             for relative, record in records.items():
                 destination = root / relative
                 destination.parent.mkdir(parents=True, exist_ok=True)
                 destination.write_text(json.dumps(record), encoding="utf8")
-            arguments = infer_existing_review_arguments(records, root=root)
+            arguments = infer_existing_review_arguments(earlier, root=root)
             self.assertTrue(arguments["review_salgado"])
             self.assertEqual(build_records(**arguments), records)
             changed = root / "records/entities/6529NM-W-0030.json"
@@ -312,7 +320,7 @@ class PublicEntityLayerTests(unittest.TestCase):
             value["payload"]["reviewer"]["reviewed_commit"] = "d" * 40
             changed.write_text(json.dumps(value), encoding="utf8")
             with self.assertRaises(ValueError):
-                infer_existing_review_arguments(records, root=root)
+                infer_existing_review_arguments(earlier, root=root)
 
     def test_keys_and_gates_research_publication_is_governed_and_explicitly_bound(self) -> None:
         entities = self.entities()
@@ -578,8 +586,14 @@ class PublicEntityLayerTests(unittest.TestCase):
         ]
         proposal_uri = migration.WINNER_SOURCE_URL
         for profile in magnum_profiles:
-            self.assertEqual(profile["observed_at"], migration.MAGNUM_PUBLICATION_AT)
-            self.assertEqual(profile["effective_at"], migration.MAGNUM_PUBLICATION_AT)
+            # Records amended with public-collection holdings take the amendment time.
+            expected_at = (
+                artist_public_collections.CONSTRUCTED_AT
+                if profile["entity_id"] in artist_public_collections.HOLDINGS
+                else migration.MAGNUM_PUBLICATION_AT
+            )
+            self.assertEqual(profile["observed_at"], expected_at)
+            self.assertEqual(profile["effective_at"], expected_at)
             labels = {item["label"] for item in profile["evidence_refs"]}
             self.assertTrue(
                 any(

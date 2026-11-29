@@ -12,7 +12,7 @@ All six come from Salgado's 2022 *Amazônia* digital edition.
 - [Six photographs from *Amazônia*](forest-water-and-community.md)
 - [Sebastião Salgado](sebastiao-salgado.md)
 - [*Amazônia* and its 2022 edition](amazonia-project.md)
-- [A gift of six Amazônia photographs](acquisition-narrative.md)
+- [A gift of six *Amazônia* photographs](acquisition-narrative.md)
 
 | Object | Photograph | Token |
 | --- | --- | ---: |
@@ -29,11 +29,11 @@ All six come from Salgado's 2022 *Amazônia* digital edition.
 - [Technical and condition review](technical-and-condition-review.md)
 - [Display and preservation](display-and-preservation.md)
 - [Registration diligence](registration-diligence.md)
-- [Title and display determination](title-rights-and-display.md)
-- [Web presentation authority](web-presentation-authority.md)
-- [Responsive image manifest](presentation-manifest.json)
-- [Gift acceptance authorization](../gift-acceptance-authorization.json)
-- [Accession processing record](../accession-statement.json)
+- [Title and display](title-rights-and-display.md)
+- [Display of the six photographs](web-presentation-authority.md)
+- [Image sizes and sources](presentation-manifest.json)
+- [Gift acceptance](../gift-acceptance-authorization.json)
+- [Accession record](../accession-statement.json)
 
 Six object records, six rights statements and six condition reports document
 the transfer, custody, files and provenance of each photograph. The
@@ -41,6 +41,6 @@ the transfer, custody, files and provenance of each photograph. The
 made after an AI reviewer appointed by punk6529 approved the catalogue and
 gift records; gift acceptance, title, custody and accession each have a dated
 entry. Both archive copies of the source files were restored on 13 September
-2026: 341 files checked, and all 18 display images rebuilt byte for byte from
+2026: 341 files checked, and all eighteen display images rebuilt byte for byte from
 each. The [accession statement](accession.md) describes the accession and the
 care that follows.

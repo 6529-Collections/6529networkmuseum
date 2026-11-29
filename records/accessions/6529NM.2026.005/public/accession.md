@@ -1,9 +1,10 @@
-# Accession of six Amazônia photographs
+# Accession of six *Amazônia* photographs
 
 On 13 September 2026 the 6529 Network Museum accessioned six photographs by
 Sebastião Salgado, given by punk6529 at no cost and with no conditions, as
-**6529NM.2026.005**, objects **.01–.06**. The Museum grouped and titled them
-*Amazônia: Forest, Water, and Community*, and may show them apart.
+**6529NM.2026.005**, objects **.01–.06**. punk6529 proposed the group and its
+title, *Amazônia: Forest, Water, and Community*, with the gift; the Museum may
+show the six apart.
 
 The six are ERC-721 tokens 226, 1117, 2059, 2216, 2768 and 4697 of the
 *Amazônia* contract on Ethereum. They arrived at 20:15 UTC on 13 September

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4f7076b5f5932f7e7121bbfd253328f6e85c576b10152958ec3d0fd27076f355"
+      "digest": "0xf206e24cf126d0ef7dbb7a3e6b276cd596092e359b0ae4cb5e0e16034418854a"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "Collection essay",
         "observed_at": "2026-11-05T09:08:50Z",
-        "sha256": "sha256:da5c4efb11e33442810d47e1d592be01ff456870296a4a243719b317f2e6a754",
+        "sha256": "sha256:1dfd490bbcf81c346551596cd06b80506bf16cb982dba09924f3f0bfc1e50bba",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/forest-water-and-community.md"
       },
       {
@@ -46,14 +46,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Unrestricted gift acceptance",
+        "label": "Gift acceptance",
         "observed_at": "2026-09-13T22:41:23.205Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
       }
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:4d384779ca3f800b9e7af66dcea348dfb26f71c7edb54758aacc8356d66932cb",
+    "payload_sha256": "sha256:53eedd79e4505fad96adbc1a4b259ad9ce58ee4f772440a7444d41ac0426f7d8",
     "preferred_label": "Amazônia: Forest, Water, and Community",
     "profile": {
       "acquisition_method": "donation",
@@ -63,7 +63,7 @@
           "evidence_class": "E",
           "label": "Collection essay",
           "observed_at": "2026-11-05T09:08:50Z",
-          "sha256": "sha256:da5c4efb11e33442810d47e1d592be01ff456870296a4a243719b317f2e6a754",
+          "sha256": "sha256:1dfd490bbcf81c346551596cd06b80506bf16cb982dba09924f3f0bfc1e50bba",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/forest-water-and-community.md"
         },
         {
@@ -74,7 +74,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Unrestricted gift acceptance",
+          "label": "Gift acceptance",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
         }
@@ -85,13 +85,13 @@
           "evidence_refs": [
             {
               "evidence_class": "A",
-              "label": "Finalized custody",
+              "label": "Ownership check",
               "observed_at": "2026-09-13T22:41:23.205Z",
               "sha256": "sha256:826bf7d1a8722554e86cc1c9b7f3d0ca2c76e5c51691402bb2a3666b3817c43d",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-custody/summary.json"
             }
           ],
-          "notes": "The six tokens were verified at finalized Ethereum block 25971024.",
+          "notes": "The Museum held all six at Ethereum block 25971024.",
           "status": "verified"
         },
         "display": {
@@ -99,9 +99,9 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Museum display and rights determination",
+              "label": "Title and display record",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:5224ce0eca53559efb328016810c9f2cb5610217639aefcc4e63389074ad96c9",
+              "sha256": "sha256:9277191b6dc21395f30821403ccc14e41ff9a00acda9a0244b2cff85284a0eeb",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
             }
           ],
@@ -127,7 +127,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Unrestricted gift acceptance",
+              "label": "Gift acceptance",
               "observed_at": "2026-09-13T22:41:23.205Z",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
             }
@@ -140,7 +140,7 @@
           "evidence_refs": [
             {
               "evidence_class": "C",
-              "label": "Two regional source-package restoration tests",
+              "label": "Archive restoration tests",
               "observed_at": "2026-09-13T22:41:23.205Z",
               "sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
@@ -154,9 +154,9 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Museum display and rights determination",
+              "label": "Title and display record",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:5224ce0eca53559efb328016810c9f2cb5610217639aefcc4e63389074ad96c9",
+              "sha256": "sha256:9277191b6dc21395f30821403ccc14e41ff9a00acda9a0244b2cff85284a0eeb",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
             }
           ],
@@ -294,7 +294,7 @@
           "evidence_class": "E",
           "label": "Collection essay",
           "observed_at": "2026-11-05T09:08:50Z",
-          "sha256": "sha256:da5c4efb11e33442810d47e1d592be01ff456870296a4a243719b317f2e6a754",
+          "sha256": "sha256:1dfd490bbcf81c346551596cd06b80506bf16cb982dba09924f3f0bfc1e50bba",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/forest-water-and-community.md"
         },
         {
@@ -305,7 +305,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Unrestricted gift acceptance",
+          "label": "Gift acceptance",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
         }

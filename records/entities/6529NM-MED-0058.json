@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xfad9388cf30f1276679e4bd05a923ccb2b1b56b2054c024440159a7d3c6b49af"
+      "digest": "0xee048d9ca26638b280db56f114c797d769e773b1fd76b7733d22ad7082d07497"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -40,16 +40,16 @@
       },
       {
         "evidence_class": "C",
-        "label": "Two regional source-package restoration tests",
+        "label": "Archive restoration tests",
         "observed_at": "2026-09-13T22:41:23.205Z",
         "sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
       },
       {
         "evidence_class": "B",
-        "label": "Museum display and rights determination",
+        "label": "Title and display record",
         "observed_at": "2026-09-13T22:41:23.205Z",
-        "sha256": "sha256:5224ce0eca53559efb328016810c9f2cb5610217639aefcc4e63389074ad96c9",
+        "sha256": "sha256:9277191b6dc21395f30821403ccc14e41ff9a00acda9a0244b2cff85284a0eeb",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
       },
       {
@@ -68,16 +68,16 @@
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:2ec397485343d98438fd2aad570bf6e1f30a2cd0f01fa8e94ca8bef373fd82e7",
+    "payload_sha256": "sha256:4b41d1124fb9d22c94435b746067d3de6c8c3ae9e7621afbe69145d19f71720a",
     "preferred_label": "River through forest, Roraima",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Individual object entry",
+            "label": "Catalogue entry",
             "observed_at": "2026-11-05T09:08:50Z",
-            "sha256": "sha256:a405a83d02a36c39d1669d0e9d83fb2259cce316d2ab9b2504da59ebef4f5dea",
+            "sha256": "sha256:9756e9906f5651666c10699a916a8d6cba7bcc82ba53f6dfb5a25e0c0d252b50",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/6529NM.2026.005.05.md"
           },
           {
@@ -118,9 +118,9 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Museum display and rights determination",
+              "label": "Title and display record",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:5224ce0eca53559efb328016810c9f2cb5610217639aefcc4e63389074ad96c9",
+              "sha256": "sha256:9277191b6dc21395f30821403ccc14e41ff9a00acda9a0244b2cff85284a0eeb",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
             },
             {
@@ -131,7 +131,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
             }
           ],
-          "notes": "Source rights label: Credited Museum display. Rights state is projected from the cited source and is not inferred from media availability.",
+          "notes": "Credited Museum display.",
           "observed_at": "2026-11-05T09:08:50Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"
@@ -152,7 +152,7 @@
             },
             {
               "evidence_class": "C",
-              "label": "Two regional source-package restoration tests",
+              "label": "Archive restoration tests",
               "observed_at": "2026-09-13T22:41:23.205Z",
               "sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
@@ -164,7 +164,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/presentation-manifest.json"
             }
           ],
-          "notes": "Source observation and mutable-host boundary remain separate from preservation status.",
+          "notes": "The source files are kept; the metadata address can change.",
           "observed_at": "2026-11-05T09:08:50Z",
           "status": "retrieved"
         },
@@ -224,16 +224,16 @@
         },
         {
           "evidence_class": "C",
-          "label": "Two regional source-package restoration tests",
+          "label": "Archive restoration tests",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
         },
         {
           "evidence_class": "B",
-          "label": "Museum display and rights determination",
+          "label": "Title and display record",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "sha256": "sha256:5224ce0eca53559efb328016810c9f2cb5610217639aefcc4e63389074ad96c9",
+          "sha256": "sha256:9277191b6dc21395f30821403ccc14e41ff9a00acda9a0244b2cff85284a0eeb",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
         },
         {

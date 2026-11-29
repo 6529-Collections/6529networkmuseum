@@ -37,11 +37,11 @@ together as *Amazônia: Forest, Water, and Community*.[^6]
 
 ## The Museum's files
 
-The Museum keeps the image files, the issuer's metadata and the ownership
+The Museum keeps the image files, the edition's metadata and the ownership
 records for all six tokens; together they identify the exact files acquired.
 Five photographs are horizontal and one, the portrait, is vertical.[^7]
 
-**Related:** [Sebastião Salgado](/museum/network/artists/sebastiao-salgado) · [Six-photograph acquisition](/museum/network/acquisitions/forest-water-and-community)
+**Related:** [Sebastião Salgado](/museum/network/artists/sebastiao-salgado) · [*Amazônia: Forest, Water, and Community*](/museum/network/acquisitions/forest-water-and-community)
 
 ## Notes
 

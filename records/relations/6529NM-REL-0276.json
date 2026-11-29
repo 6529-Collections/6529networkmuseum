@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0df53b27a8766c61f48a5a602244994613f834e48353ce79e68989492efafb13"
+      "digest": "0x55f56bc618c566512e20de571ab581dede8767a2255fac0cc4dddcd8eaab63a4"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_RELATION",
@@ -30,13 +30,13 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Unrestricted gift acceptance",
+        "label": "Gift acceptance",
         "observed_at": "2026-09-13T22:41:23.205Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
       }
     ],
     "observed_at": "2026-11-05T09:08:50Z",
-    "payload_sha256": "sha256:382435b142185cdc6f777fd040d67179a65952ebf915c20f2279b3345dedad63",
+    "payload_sha256": "sha256:f187892e9e04693b80fd436a908c88b7afa67b37d4dc5b3ad62dd96dcc58c078",
     "qualifier": {},
     "record_id": "6529NM-REL-0276",
     "record_status": "review_pending",
