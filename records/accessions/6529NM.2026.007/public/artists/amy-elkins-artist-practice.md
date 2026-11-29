@@ -1,6 +1,6 @@
 # Amy Elkins: The Daily Self-Portrait
 
-Amy Elkins has twice made portraits under conditions that prevented contact. From 2009 she made portraits of men serving life and death sentences whom she knew only by letter; in 2020, alone in lockdown, she made one of herself every day for 377 days and printed each as a cyanotype, by sunlight on cotton.[^1][^2] In *2021_0113* she stands against a pale wall, turned three-quarters away. A bunched length of dark cloth hides half her face and rises above her head, one hand arches over her hair, and a trailing stem of round leaves hangs across her shoulder.[^2]
+Amy Elkins has made portraits under conditions that prevented contact. From 2009 she made portraits of men serving life and death sentences whom she knew only by letter; in 2020, alone in lockdown, she made one of herself every day for 377 days and printed each as a cyanotype, by sunlight on cotton.[^1][^2] In *2021_0113* she stands against a pale wall, turned three-quarters away. A bunched length of dark cloth hides half her face and rises above her head, one hand arches over her hair, and a trailing stem of round leaves hangs across her shoulder.[^2]
 
 ## Formation
 
@@ -30,7 +30,7 @@ In *2021_0113* the cloth works as a mask. It hides half the face, while the rais
 
 *2021_0221* uses no props. She stands in profile, long dark hair falling over her face, in a robe printed with flowers, her hands held low in front of her. The pattern of the robe and the curtain of hair do the work the props did, and the light falls on the wall beside her.
 
-Both date from the project's last three months, which Elkins associates with the fatigue of indefinite isolation.[^2] In each she keeps her face from the camera she is operating.
+Both date from the project's last three months, which Elkins associates with the fatigue of indefinite isolation.[^2] Her face, in both, is turned from the camera she is operating.
 
 ## Notes
 

@@ -26,7 +26,7 @@ The darkroom work continued in *Kings Road* (Steidl, 2021). Kuhn photographed th
 
 The two photographs came to the Museum in 2026 with The Assembly Collection, gift of punk6529.[^14] Quantum Art, a platform for photography and generative art, released *Bushes and Succulents* on Ethereum on 9 December 2021, numbering the *Bushes* and the *Succulents* separately; the gift holds number 32 of each.[^15] In the text published with the series Kuhn writes: "It was crucial for me to collaborate with women of various ages, ethnic backgrounds and body shapes."[^3]
 
-*Succulents #32* looks straight down into a single rosette. Narrow grey-green leaves radiate from a dense centre of pale curling tendrils, and fine hairs catch the light along each blade. In *Bushes #32* the solarized line that traces the woman's contour plays the part the leaf edges play in the plant. Each picture holds a dense centre inside a bright edge.
+*Succulents #32* looks straight down into a single rosette. Narrow grey-green leaves radiate from a dense centre of pale curling tendrils, and fine hairs catch the light along each blade. In *Bushes #32* the solarized line that traces the woman's contour plays the part the leaf edges play in the plant. The leaf edges in one picture and the solarized contour in the other are drawn by the same bright line around a dense centre.
 
 ## Notes
 
@@ -59,4 +59,4 @@ The two photographs came to the Museum in 2026 with The Assembly Collection, gif
 
 Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
-Suggested citation: 6529 Network Museum, "Mona Kuhn: The Nude and the Latent Image", 29 November 2026.
+Suggested citation: 6529 Network Museum, "Mona Kuhn: The Nude Among Friends", 29 November 2026.

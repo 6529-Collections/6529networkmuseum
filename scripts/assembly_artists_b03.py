@@ -126,7 +126,7 @@ ARTISTS: list[dict[str, Any]] = [
             _web("Wikidata Q28856401, American photographer, official website amyelkins.com", "https://www.wikidata.org/wiki/Q28856401", "D"),
         ],
         "variants": [],
-        "summary": "Amy Elkins has twice made portraits under conditions that prevented contact: of men serving life and death sentences, whom she knew only by letter, and of herself, every day for a year in lockdown. Anxious Pleasures (2020–21) is a sequence of 377 self-portraits printed as cyanotypes, by sunlight on cotton.",
+        "summary": "Amy Elkins has made portraits under conditions that prevented contact: of men serving life and death sentences, whom she knew only by letter, and of herself, every day for a year in lockdown. Anxious Pleasures (2020–21) is a sequence of 377 self-portraits printed as cyanotypes, by sunlight on cotton.",
         "areas": ["portraiture", "cyanotype"],
         "study": "amy-elkins-artist-practice.md",
         "study_title": "Amy Elkins: The Daily Self-Portrait",
