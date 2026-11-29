@@ -793,3 +793,30 @@ comes from the seller, the payment moves no token and may follow the receipt, an
 through the executing agent. Entities use the 29 November blocks (W/ART/PRJ-0060, MED-0070/0071,
 ACC-ENT-0007, CA-2026-008, REL-0400–0407). Independent review and a rendering from on-chain sources in a second
 environment remain open. The ledger is `notes/wip/2026-11-29-chromie-squiggle-6529-accession.md`.
+
+## 2026-11-29 — Live decision times for the June decisions
+
+The governance register records the seven June proposals as they stood at its
+1 August snapshot, with their creation times on 2 June and no decision time.
+A keyless public drops-API readback completed at `2026-11-29T17:57:51.849Z`
+gives each one its live status. Six are `WINNER`, decided on 4 and 5 June, and
+each now has a review-pending `6529NM-GOV-<serial>-ADOPTION` record effective at
+its decision time. The Complaint Cards (not) by 6529 (`1052714`) is still
+`PARTICIPATORY`; `6529NM-GOV-1052714-STATUS` records it as not adopted at the
+observation time. Each record's `decision_id` is the register row, so the
+snapshot stays unchanged, and each proposal-text digest equals the register's
+`proposal_content_hash`.
+
+| Record | Decision time (UTC) |
+|---|---|
+| `6529NM-GOV-1052437-ADOPTION`, original CryptoPunks | 2026-06-04 11:50:19 |
+| `6529NM-GOV-1052401-ADOPTION`, original Rare Pepes | 2026-06-04 15:44:15 |
+| `6529NM-GOV-1052148-ADOPTION`, Autoglyphs | 2026-06-05 02:10:15 |
+| `6529NM-GOV-1052604-ADOPTION`, General NFT Collecting Scope | 2026-06-05 02:46:14 |
+| `6529NM-GOV-1052812-ADOPTION`, Donation Acceptance Policy | 2026-06-05 03:56:15 |
+| `6529NM-GOV-1052156-ADOPTION`, Art Blocks | 2026-06-05 05:25:15 |
+| `6529NM-GOV-1052714-STATUS`, The Complaint Cards (not) by 6529 | not adopted; observed 2026-11-29 17:57 |
+
+The evidence package is
+`evidence/waves/museum-wave-governance-2026-11-29-june-decisions/`. Release 3
+can date the six adoptions from these records instead of the creation times.

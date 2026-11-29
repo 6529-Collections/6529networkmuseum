@@ -1,0 +1,77 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x5a2a846b389a78d9b0f9a794f91abc6c3260d68b7026c737369781cec662b899"
+    },
+    "effectiveAt": 1780587855,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x7638eac9f4d5a4a3adf8695fd78bc1604db3ac348587d02fe1313b912bf5c13d",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1052401-ADOPTION.json"
+  },
+  "payload": {
+    "authority_effect": "On 4 June 2026 the 6529 Network voted to bring the original Rare Pepe collection within the Collection's scope. The Museum may accept gifts of original Rare Pepe cards without a further vote on the collection; each gift still goes through the Museum's usual checks and any review of the work that Museum policy requires. Since 10 August 2026 each gift also needs its own vote under the Museum Gifts, Acquisition Programs, and Funding Assets Policy. The decision covers no Pepe derivative, meme coin, later derivative project or meme-based NFT collection; those may be reviewed separately. Acquisition programs involving original Rare Pepe cards may be pursued once they are approved, funded and carried out through the Museum's usual governance.",
+    "constructor": {
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T17:59:50Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:59:50Z",
+    "decision_id": "6529NM-GOV-1052401",
+    "decision_status": "adopted",
+    "effective_at": "2026-06-04T15:44:15.789Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Vote result from the Museum's Wave, read from the 6529 API on 29 November 2026; profiles and wallet addresses removed",
+        "notes": "22 voters; decided 4 June 2026 at 15:44 UTC. The Museum's register, a snapshot of 1 August 2026, records the proposal as adopted and keeps that entry as recorded.",
+        "observed_at": "2026-11-29T17:57:49.099Z",
+        "sha256": "sha256:1e7c7c0c391fab5ac752cded5afd63303b70c49392ccec02ed98fc5ce59d2ef8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-june-decisions/projections/drop-457056cf-3090-4332-ba37-196b10f5f5d2.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Proposal text, exactly as the 6529 API returned it on 29 November 2026",
+        "observed_at": "2026-11-29T17:57:49.099Z",
+        "sha256": "sha256:5f2bb1751ae975e629b21b360eb52db575f1b7f1bc474a03b1aa86a55b947063",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-june-decisions/parts/drop-457056cf-3090-4332-ba37-196b10f5f5d2-part-1.txt",
+        "notes": "Its SHA-256 matches the one the governance register holds for this proposal."
+      }
+    ],
+    "observed_at": "2026-11-29T17:57:49.099Z",
+    "payload_sha256": "sha256:a79717a495aa1846a63c7c5b11de535f0fffb3b1294194e482ccf24ff75f163c",
+    "proposal_text_sha256": "sha256:5f2bb1751ae975e629b21b360eb52db575f1b7f1bc474a03b1aa86a55b947063",
+    "record_id": "6529NM-GOV-1052401-ADOPTION",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1052604",
+      "6529NM-GOV-1052812",
+      "6529NM-GOV-1282091"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "457056cf-3090-4332-ba37-196b10f5f5d2",
+      "status": "WINNER",
+      "status_evidence_uri": "https://api.6529.io/api/drops/457056cf-3090-4332-ba37-196b10f5f5d2",
+      "status_observed_at": "2026-11-29T17:57:49.099Z",
+      "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=457056cf-3090-4332-ba37-196b10f5f5d2",
+      "wave_serial": "1052401"
+    },
+    "subject_id": "6529NM-GOV-1052401-ADOPTION",
+    "title": "Preapproval of gifts of original Rare Pepe cards",
+    "visibility": "public"
+  }
+}

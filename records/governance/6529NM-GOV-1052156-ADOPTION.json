@@ -1,0 +1,77 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x07ffb170519646d686b6f512fc810a89f08e1e3c76e7bc38cac0659503b6d1b2"
+    },
+    "effectiveAt": 1780637115,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xfb28b01faeb5013fb66f7e7db4eaace76fa3de872bb9410ec5d3c31176785eff",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1052156-ADOPTION.json"
+  },
+  "payload": {
+    "authority_effect": "On 5 June 2026 the 6529 Network voted to bring Art Blocks collections within the Collection's scope. The Museum may accept gifts of works from Art Blocks collections without a further vote on the collection; each gift still goes through the Museum's usual checks. Since 10 August 2026 each gift also needs its own vote under the Museum Gifts, Acquisition Programs, and Funding Assets Policy. Acquisition programs involving Art Blocks works may be pursued once they are approved, funded and carried out through the Museum's usual governance. Other on-chain generative art remains open to review through the Museum's ordinary processes.",
+    "constructor": {
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T17:59:50Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:59:50Z",
+    "decision_id": "6529NM-GOV-1052156",
+    "decision_status": "adopted",
+    "effective_at": "2026-06-05T05:25:15.304Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Vote result from the Museum's Wave, read from the 6529 API on 29 November 2026; profiles and wallet addresses removed",
+        "notes": "21 voters; decided 5 June 2026 at 05:25 UTC. The Museum's register, a snapshot of 1 August 2026, records the proposal as adopted and keeps that entry as recorded.",
+        "observed_at": "2026-11-29T17:57:48.411Z",
+        "sha256": "sha256:9936411fd18dd19997d1c71fcd293330f4eec892f9c8763e23430ab929794488",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-june-decisions/projections/drop-2e88273f-013c-4fdd-bea3-7de5451098e8.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Proposal text, exactly as the 6529 API returned it on 29 November 2026",
+        "observed_at": "2026-11-29T17:57:48.411Z",
+        "sha256": "sha256:44aa47ce4d4dfd3e4bd0e25db6d3855cd7fda743f7da8b789116678807efbb9e",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-june-decisions/parts/drop-2e88273f-013c-4fdd-bea3-7de5451098e8-part-1.txt",
+        "notes": "Its SHA-256 matches the one the governance register holds for this proposal."
+      }
+    ],
+    "observed_at": "2026-11-29T17:57:48.411Z",
+    "payload_sha256": "sha256:927dd052278028d227b6146b8e7ee0990aefcb87b332f354f7bb5b0b9f77a8f1",
+    "proposal_text_sha256": "sha256:44aa47ce4d4dfd3e4bd0e25db6d3855cd7fda743f7da8b789116678807efbb9e",
+    "record_id": "6529NM-GOV-1052156-ADOPTION",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1052604",
+      "6529NM-GOV-1052812",
+      "6529NM-GOV-1282091"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "2e88273f-013c-4fdd-bea3-7de5451098e8",
+      "status": "WINNER",
+      "status_evidence_uri": "https://api.6529.io/api/drops/2e88273f-013c-4fdd-bea3-7de5451098e8",
+      "status_observed_at": "2026-11-29T17:57:48.411Z",
+      "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=2e88273f-013c-4fdd-bea3-7de5451098e8",
+      "wave_serial": "1052156"
+    },
+    "subject_id": "6529NM-GOV-1052156-ADOPTION",
+    "title": "Preapproval of gifts from Art Blocks collections",
+    "visibility": "public"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "canonicalization": "Hash the payload object only as UTF-8 JSON with recursively lexicographically sorted object keys, source-order arrays, compact separators, preserved Unicode, and no trailing newline.",
+  "evidence_type": "WAVE_DROP_PUBLIC_SAFE_PROJECTION",
+  "exclusion_note": "Public-safe projection of a live drops-API read. The retained payload keeps only the allowlisted drop identity, Wave, status, rating, decision-time, and per-part digest and media fields. It excludes the author and rater profiles, mentioned users, reactions, boosts, viewer context, wallet addresses, and all other fields. The exact part text is retained separately under parts/. The raw response bytes are not retained; raw_response records their SHA-256 and size.",
+  "observed_at": "2026-11-29T17:57:51.156Z",
+  "package_id": "museum-wave-governance-2026-11-29-june-decisions",
+  "payload": {
+    "created_at": "2026-06-02T15:21:49.459Z",
+    "created_at_api_value": 1780413709459,
+    "drop_id": "d91dc46f-68f3-4879-bb78-bf369ae52046",
+    "drop_type": "PARTICIPATORY",
+    "is_signed": true,
+    "parts": [
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-d91dc46f-68f3-4879-bb78-bf369ae52046-part-1.txt",
+        "content_sha256": "sha256:32f702895b306f063186b117197d6e633438f3b6561a89865ffbfb889580bacb",
+        "content_utf16_code_units": 3198,
+        "content_utf8_bytes": 3202,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_2b92399c-790c-4be9-90f8-efdd565d98fe/9d5be2ca-3ce8-4a3c-a36c-1bb9c4447194/karen-pepe-by-arsonic.jpeg"
+          },
+          {
+            "media_status": "ready",
+            "mime_type": "image/gif",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_2b92399c-790c-4be9-90f8-efdd565d98fe/8abd189d-d752-478a-8fc8-77e634d491e8/rust-PEPEDGAF.gif"
+          },
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_2b92399c-790c-4be9-90f8-efdd565d98fe/1296298d-3574-48f7-9135-2665caedc116/CanDevs-Arsonic.jpeg"
+          },
+          {
+            "media_status": "ready",
+            "mime_type": "image/gif",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_2b92399c-790c-4be9-90f8-efdd565d98fe/b23b3265-0140-4d3d-825b-ae27523ffabd/Madame-Freude.gif"
+          },
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_2b92399c-790c-4be9-90f8-efdd565d98fe/46626352-b04d-4689-8c4c-ea93baedff92/REALTASK.jpeg"
+          }
+        ],
+        "part_id": 1
+      }
+    ],
+    "parts_count": 1,
+    "raters_count": 20,
+    "rating": 2866125,
+    "realtime_rating": 2866125,
+    "serial_no": 1052714,
+    "title": null,
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+    "wave_name": "6529 Network Museum",
+    "winning_context": null
+  },
+  "payload_sha256": "sha256:602469fd03655d2c3276c383472fe083f2c0198ca8eeccbf3b6ddb889a4c1b16",
+  "raw_response": {
+    "http_status": 200,
+    "media_type": "application/json",
+    "reason": "The response contains profile objects with wallet addresses.",
+    "retention": "not_retained",
+    "sha256": "sha256:be9aab00bf69f6b546cd49307bddb01046277c1ed9ec6eb1aad8cd6b073051d3",
+    "size": 11347
+  },
+  "source_url": "https://api.6529.io/api/drops/d91dc46f-68f3-4879-bb78-bf369ae52046"
+}
