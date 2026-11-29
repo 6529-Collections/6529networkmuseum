@@ -269,7 +269,14 @@
       {"source_key": "6529NM.2026.007:artist:devendra-banhart", "entity_id": "6529NM-AGT-0163"},
       {"source_key": "6529NM.2026.007:artist:reuben-wu", "entity_id": "6529NM-AGT-0164"},
       {"source_key": "6529NM.2026.007:artist:akosua-viktoria-adu-sanyah", "entity_id": "6529NM-AGT-0165"},
-      {"source_key": "6529NM.2026.007:artist:ella-barnes", "entity_id": "6529NM-AGT-0166"}
+      {"source_key": "6529NM.2026.007:artist:ella-barnes", "entity_id": "6529NM-AGT-0166"},
+      {"source_key": "6529NM.2026.007:artist:josip-artukovic", "entity_id": "6529NM-AGT-0170"},
+      {"source_key": "6529NM.2026.007:artist:grayson-lauffenburger", "entity_id": "6529NM-AGT-0171"},
+      {"source_key": "6529NM.2026.007:artist:mike-palmowski", "entity_id": "6529NM-AGT-0172"},
+      {"source_key": "6529NM.2026.007:artist:mehdi-nazeri", "entity_id": "6529NM-AGT-0173"},
+      {"source_key": "6529NM.2026.007:artist:wim-van-cappellen", "entity_id": "6529NM-AGT-0174"},
+      {"source_key": "6529NM.2026.007:artist:mia-forrest", "entity_id": "6529NM-AGT-0175"},
+      {"source_key": "6529NM.2026.007:artist:livia-elektra", "entity_id": "6529NM-AGT-0176"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -344,7 +351,14 @@
       {"source_key": "6529NM.2026.007:artist:devendra-banhart", "entity_id": "6529NM-ART-0163"},
       {"source_key": "6529NM.2026.007:artist:reuben-wu", "entity_id": "6529NM-ART-0164"},
       {"source_key": "6529NM.2026.007:artist:akosua-viktoria-adu-sanyah", "entity_id": "6529NM-ART-0165"},
-      {"source_key": "6529NM.2026.007:artist:ella-barnes", "entity_id": "6529NM-ART-0166"}
+      {"source_key": "6529NM.2026.007:artist:ella-barnes", "entity_id": "6529NM-ART-0166"},
+      {"source_key": "6529NM.2026.007:artist:josip-artukovic", "entity_id": "6529NM-ART-0170"},
+      {"source_key": "6529NM.2026.007:artist:grayson-lauffenburger", "entity_id": "6529NM-ART-0171"},
+      {"source_key": "6529NM.2026.007:artist:mike-palmowski", "entity_id": "6529NM-ART-0172"},
+      {"source_key": "6529NM.2026.007:artist:mehdi-nazeri", "entity_id": "6529NM-ART-0173"},
+      {"source_key": "6529NM.2026.007:artist:wim-van-cappellen", "entity_id": "6529NM-ART-0174"},
+      {"source_key": "6529NM.2026.007:artist:mia-forrest", "entity_id": "6529NM-ART-0175"},
+      {"source_key": "6529NM.2026.007:artist:livia-elektra", "entity_id": "6529NM-ART-0176"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -629,6 +643,13 @@
     {"entity_id": "6529NM-ART-0163", "entity_type": "ARTIST", "preferred_label": "Devendra Banhart", "public_slug": "devendra-banhart", "canonical_route": "/museum/network/artists/devendra-banhart"},
     {"entity_id": "6529NM-ART-0164", "entity_type": "ARTIST", "preferred_label": "Reuben Wu", "public_slug": "reuben-wu", "canonical_route": "/museum/network/artists/reuben-wu"},
     {"entity_id": "6529NM-ART-0165", "entity_type": "ARTIST", "preferred_label": "Akosua Viktoria Adu-Sanyah", "public_slug": "akosua-viktoria-adu-sanyah", "canonical_route": "/museum/network/artists/akosua-viktoria-adu-sanyah"},
-    {"entity_id": "6529NM-ART-0166", "entity_type": "ARTIST", "preferred_label": "Ella Barnes", "public_slug": "ella-barnes", "canonical_route": "/museum/network/artists/ella-barnes"}
+    {"entity_id": "6529NM-ART-0166", "entity_type": "ARTIST", "preferred_label": "Ella Barnes", "public_slug": "ella-barnes", "canonical_route": "/museum/network/artists/ella-barnes"},
+    {"entity_id": "6529NM-ART-0170", "entity_type": "ARTIST", "preferred_label": "Josip Artuković", "public_slug": "josip-artukovic", "canonical_route": "/museum/network/artists/josip-artukovic"},
+    {"entity_id": "6529NM-ART-0171", "entity_type": "ARTIST", "preferred_label": "Grayson Lauffenburger", "public_slug": "grayson-lauffenburger", "canonical_route": "/museum/network/artists/grayson-lauffenburger"},
+    {"entity_id": "6529NM-ART-0172", "entity_type": "ARTIST", "preferred_label": "Mike Palmowski", "public_slug": "mike-palmowski", "canonical_route": "/museum/network/artists/mike-palmowski"},
+    {"entity_id": "6529NM-ART-0173", "entity_type": "ARTIST", "preferred_label": "Mehdi Nazeri", "public_slug": "mehdi-nazeri", "canonical_route": "/museum/network/artists/mehdi-nazeri"},
+    {"entity_id": "6529NM-ART-0174", "entity_type": "ARTIST", "preferred_label": "Wim Van Cappellen", "public_slug": "wim-van-cappellen", "canonical_route": "/museum/network/artists/wim-van-cappellen"},
+    {"entity_id": "6529NM-ART-0175", "entity_type": "ARTIST", "preferred_label": "Mia Forrest", "public_slug": "mia-forrest", "canonical_route": "/museum/network/artists/mia-forrest"},
+    {"entity_id": "6529NM-ART-0176", "entity_type": "ARTIST", "preferred_label": "Livia Elektra", "public_slug": "livia-elektra", "canonical_route": "/museum/network/artists/livia-elektra"}
   ]
 }

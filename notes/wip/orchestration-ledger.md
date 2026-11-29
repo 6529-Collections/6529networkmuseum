@@ -4510,3 +4510,25 @@ Reuben Wu, Akosua Viktoria Adu-Sanyah (Ava Silvery) and Ella Barnes. The generat
 review scope (`SCOPED_EXTENSIONS`), and `--preserve-existing-review-state` regenerates without changing any
 reviewed record. Work relations come from the lot's object records. Details and open items:
 `notes/wip/2026-11-29-assembly-artists-b07.md`.
+
+### 2026-11-29 - Assembly artist batch B08: the WHO WE ARE photographers
+
+Seven artists from lot `6529NM.2026.007` received AGENT and ARTIST records
+(`AGT-0170`–`0176`, `ART-0170`–`0176`) and artist-practice studies: Josip
+Artuković, Grayson Lauffenburger, Mike Palmowski, Mehdi Nazeri, Wim Van
+Cappellen, Mia Forrest and Livia Elektra. The records come from
+`scripts/assembly_artists/b08.py` through the shared Assembly artist hook in
+`scripts/migrate_public_entities.py`. Nazeri, Van Cappellen and Livia Elektra
+are `established` through Wikidata; the other four are `provisional`. No
+public collection holding was found. Details, authority basis and the
+repeated-token-name cautions are in
+`notes/wip/2026-11-29-assembly-artists-b08.md`.
+
+The Assembly artist records form their own review scope in the generator, as
+the public-collection amendments of #85 do: they are review-pending, and every
+earlier record keeps its review binding. `--check-existing-review-state`
+replays the earlier, public-collection and Assembly scopes separately.
+
+Open: the fourteen new records need the independent review and catalog
+activation that the rest of the lot needs. They cite lot `6529NM.2026.007`,
+which resolves once the lot-shell records are on `main`.

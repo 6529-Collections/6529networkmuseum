@@ -93,12 +93,12 @@ that need the whole repository or need to compare values:
   pending or reviewed state already committed. This replay does not grant
   approval; publication activation separately verifies the exact candidate-A
   parent, reviewer binding, and review-only A-to-B delta. The command verifies
-  the Stream-shaped public projection: 143 `PUBLIC_ENTITY` records, 241 closed
+  the Stream-shaped public projection: 157 `PUBLIC_ENTITY` records, 241 closed
   `PUBLIC_RELATION` records, and one append-only `WAVE_STATUS_OBSERVATION`
-  (385 generated records in total). Six withdrawn draft relation assertions
+  (399 generated records in total). Six withdrawn draft relation assertions
   retain append-only identity tombstones and their identifiers cannot be
   reused.
-  The graph gate covers 24 Artist entities, 2 Organization entities, 8
+  The graph gate covers 31 Artist entities, 2 Organization entities, 8
   Project/Series entities, 30 acquisition-independent Work entities, two
   Acquisition Programs, exact slug/route families, typed Artist
   creator relations, 14 permanent Collection memberships across the Casey,

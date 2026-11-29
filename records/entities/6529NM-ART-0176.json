@@ -1,0 +1,271 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x723fa30abfaf8c112d63ca8249ab42a17f2688c0b9d09db0e60d6ae898571bd0"
+    },
+    "effectiveAt": 1795970280,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x87611f4272b6b18d7d38fffa3c48d1596f49094fbf5a0cb4b9e93f86d110dc57",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0176.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/livia-elektra",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b08-2026-11-29",
+      "observed_at": "2026-11-29T16:38:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T16:38:00Z",
+    "effective_at": "2026-11-29T16:38:00Z",
+    "entity_id": "6529NM-ART-0176",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Livia Elektra: The Singer's Portraits”",
+        "observed_at": "2026-11-29T16:38:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/livia-elektra-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, WHO WE ARE #29",
+        "observed_at": "2026-11-29T13:17:52Z",
+        "uri": "https://arweave.net/c1GCKAPE8aWR8DTnCA9u2l42ljSSKUloBRv7G_4TRoM"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Livia Elektra, WHO WE ARE #79 self-portrait and statement",
+        "observed_at": "2026-11-29T15:20:00Z",
+        "uri": "https://eth.blockscout.com/api/v2/tokens/0x8f793086437a5aa2204ea18c9afeb9d7023ad839/instances/137"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Forbes Brasil, De discos a NFTs (25 May 2022)",
+        "observed_at": "2026-11-29T15:20:00Z",
+        "uri": "https://forbes.com.br/forbes-tech/2022/05/de-discos-a-nfts-a-fotografa-brasileira-que-aposta-na-tokenizacao/"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q111838327",
+        "observed_at": "2026-11-29T14:40:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q111838327"
+      }
+    ],
+    "observed_at": "2026-11-29T16:38:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:d6e4073a79cc4d6412cb894e7bb9f0d08575f90129ef4a14f6980aedcea8c6aa",
+    "preferred_label": "Livia Elektra",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0176"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Livia Elektra: The Singer's Portraits”",
+            "observed_at": "2026-11-29T16:38:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/livia-elektra-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, WHO WE ARE #29",
+            "observed_at": "2026-11-29T13:17:52Z",
+            "uri": "https://arweave.net/c1GCKAPE8aWR8DTnCA9u2l42ljSSKUloBRv7G_4TRoM"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Livia Elektra, WHO WE ARE #79 self-portrait and statement",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://eth.blockscout.com/api/v2/tokens/0x8f793086437a5aa2204ea18c9afeb9d7023ad839/instances/137"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Forbes Brasil, De discos a NFTs (25 May 2022)",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://forbes.com.br/forbes-tech/2022/05/de-discos-a-nfts-a-fotografa-brasileira-que-aposta-na-tokenizacao/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q111838327",
+            "observed_at": "2026-11-29T14:40:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q111838327"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #29",
+              "observed_at": "2026-11-29T13:17:52Z",
+              "uri": "https://arweave.net/c1GCKAPE8aWR8DTnCA9u2l42ljSSKUloBRv7G_4TRoM"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Forbes Brasil, De discos a NFTs (25 May 2022)",
+              "observed_at": "2026-11-29T15:20:00Z",
+              "uri": "https://forbes.com.br/forbes-tech/2022/05/de-discos-a-nfts-a-fotografa-brasileira-que-aposta-na-tokenizacao/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Livia Elektra",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #29",
+              "observed_at": "2026-11-29T13:17:52Z",
+              "uri": "https://arweave.net/c1GCKAPE8aWR8DTnCA9u2l42ljSSKUloBRv7G_4TRoM"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Livia Elektra",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Olhar Digital, Artistas brasileiros se rendem de vez aos NFTs (27 October 2022)",
+              "observed_at": "2026-11-29T15:20:00Z",
+              "uri": "https://olhardigital.com.br/2022/10/27/colunistas/artistas-brasileiros-se-rendem-de-vez-aos-nfts/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Lívia Elektra",
+          "variant_role": "alternate"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Livia Elektra, WHO WE ARE #153",
+              "observed_at": "2026-11-29T15:20:00Z",
+              "uri": "https://eth.blockscout.com/api/v2/tokens/0x8f793086437a5aa2204ea18c9afeb9d7023ad839/instances/48"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Livia Elektra, WHO WE ARE #79 self-portrait and statement",
+              "observed_at": "2026-11-29T15:20:00Z",
+              "uri": "https://eth.blockscout.com/api/v2/tokens/0x8f793086437a5aa2204ea18c9afeb9d7023ad839/instances/137"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Elektra",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "portrait photography",
+          "music photography",
+          "songwriting"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Livia Elektra: The Singer's Portraits”",
+            "observed_at": "2026-11-29T16:38:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/livia-elektra-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Livia Elektra, WHO WE ARE #79 self-portrait and statement",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://eth.blockscout.com/api/v2/tokens/0x8f793086437a5aa2204ea18c9afeb9d7023ad839/instances/137"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Forbes Brasil, De discos a NFTs (25 May 2022)",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://forbes.com.br/forbes-tech/2022/05/de-discos-a-nfts-a-fotografa-brasileira-que-aposta-na-tokenizacao/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Olhar Digital, Artistas brasileiros se rendem de vez aos NFTs (27 October 2022)",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://olhardigital.com.br/2022/10/27/colunistas/artistas-brasileiros-se-rendem-de-vez-aos-nfts/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "SuperRare, Livia Elektra",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://superrare.com/elektra"
+          }
+        ],
+        "summary": "Livia Elektra, a Brazilian photographer and musician, sang with the bands Fake Number and VENVS and makes photographs for single and album covers and music videos. The Museum holds WHO WE ARE #29 (2022), her portrait of Myllena Dalla in São Paulo, a face half lit in amber behind blurred shapes of the same colour."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "livia-elektra",
+    "record_id": "6529NM-ART-0176",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0176",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0176",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Livia Elektra: The Singer's Portraits”",
+          "observed_at": "2026-11-29T16:38:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/livia-elektra-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, WHO WE ARE #29",
+          "observed_at": "2026-11-29T13:17:52Z",
+          "uri": "https://arweave.net/c1GCKAPE8aWR8DTnCA9u2l42ljSSKUloBRv7G_4TRoM"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Livia Elektra, WHO WE ARE #79 self-portrait and statement",
+          "observed_at": "2026-11-29T15:20:00Z",
+          "uri": "https://eth.blockscout.com/api/v2/tokens/0x8f793086437a5aa2204ea18c9afeb9d7023ad839/instances/137"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Forbes Brasil, De discos a NFTs (25 May 2022)",
+          "observed_at": "2026-11-29T15:20:00Z",
+          "uri": "https://forbes.com.br/forbes-tech/2022/05/de-discos-a-nfts-a-fotografa-brasileira-que-aposta-na-tokenizacao/"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q111838327",
+          "observed_at": "2026-11-29T14:40:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q111838327"
+        }
+      ],
+      "observed_at": "2026-11-29T16:38:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0176",
+    "visibility": "public"
+  }
+}
