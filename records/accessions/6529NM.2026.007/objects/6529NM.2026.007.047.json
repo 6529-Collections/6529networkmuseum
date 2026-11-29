@@ -5,7 +5,7 @@
     "subjectId": "0xc618a3456c0e69564e16e9ba61c3e8ebb9b018faa4e4fe4f6c06cdc0e03d30e0",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xbd114cc81109a5b51990cd192ca81984a3fbc167cf775fb55f3326a017b8d16c",
+      "digest": "0x9aea75c371d0a97251b7ef405e5f0f93770d3b789635cee877a87aa4dfe73aff",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.047.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:16f2a1655c4d7a133a2bddfd7abd1cdadc56382fd647a498b2ff34efc0fdb55e",
+    "payload_sha256": "sha256:7e9cc155915a8d6755fc791ade80f2343525828026ca0b4b14ad72114cf4f837",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.047",
     "title": "[House] 8 x 10 Contact Print [No. 2]",
     "creator": "Gregory Crewdson",
-    "medium": "8 × 10 colour contact print; digital file, JPEG, 4,000 × 3,221 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Gregory Crewdson, [House] 8 x 10 Contact Print [No. 2], 2002. © Gregory Crewdson 2022 All Rights Reserved",
+    "medium": "Colour contact print from an 8 × 10 in. negative, digitized; JPEG, 4,000 × 3,221 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -242,7 +242,7 @@
       "artist_statement": "The token description presents Dream House as staged scenes of domestic American life made with film actors, including Philip Seymour Hoffman, Tilda Swinton and Gwyneth Paltrow.",
       "documented_fact": "The token metadata names the work \"Dream House, 2002, [House] 8 x 10 Contact Print [No. 2]\". Minted on 5 August 2022 to 0x562829508ad81a45bf621be99c130807906d626c in transaction 0xda0d55ee0b44625ca219fb3e9cb152d9a714a482d8c3d6b87d3d0218844ec3ad (block 15,283,633, log 107); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-08-05 minted to 0x562829508ad81a45bf621be99c130807906d626c; 2022-08-10 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Dream House, Year 2002.",
       "evidence_class": "B",
-      "museum_interpretation": "A colour contact print shows the house at twilight in a cold cyan light, its windows glowing above a blue lawn and road. The film edge carries the stock name Kodak 400NC, and at the right edge someone has written 4 and D by hand. With its darker pair, Contact Print No. 1, and the two Polaroids, it belongs to the set of five for Crewdson's Untitled, 2002. The sheet keeps the full frame with its rebate and notations; the finished photograph crops the view to a wider, shallower frame.",
+      "museum_interpretation": "A colour contact print shows the house at twilight in a cold cyan light, its windows glowing above a blue lawn and road. The film edge carries the stock name Kodak 400NC, and at the right edge someone has written 4 and D by hand. With its darker pair, *Contact Print No. 1*, and the two Polaroids, it belongs to the set of five for Crewdson's *Untitled*, 2002. The sheet keeps the full frame with its rebate and notations; the finished photograph crops the view to a wider, shallower frame.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 3,221 px JPEG (RGB, 6,486,751 bytes, sha256:98c2ab53884c1d604de17cc6fd8f24cecf8933149bac5219b229fae18959a0f8). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Gregory Crewdson, [House] 8 x 10 Contact Print [No. 2], 2002. © Gregory Crewdson 2022 All Rights Reserved",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Gregory Crewdson",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

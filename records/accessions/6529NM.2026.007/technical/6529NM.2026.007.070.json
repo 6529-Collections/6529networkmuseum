@@ -5,7 +5,7 @@
     "subjectId": "0x67af7ed15d006bb64f176cfe0f2da2803c7f200d8c8d34ebf4e15a014ab2c2ad",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xc6b954e4833b76e14cbacada49e8b5ff2572da6f506d897007653eb980c4d991",
+      "digest": "0x0dd07002ec642195d96945d9fade22fdb1a0ca99949ca7477836a4b74bc3fb96",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.070.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:518680afded94563285637d78af38a4666376dd25ab2fed35de3ea78847027c1",
+    "payload_sha256": "sha256:e802832c397d226881ded50c663f18a849355d7c48f89e43d0266d19718a3f6b",
     "source": {
       "source_record_ids": [
         "6529NM-ACC-2026-007",
@@ -98,7 +98,7 @@
       "documentation": "green"
     },
     "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Portrait of a bearded man in a black turban and scarf and a white shirt with blue patterns, against a weathered pink wall.",
+    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Colour photograph of a bearded man in a black turban and scarf and a white shirt with blue patterns, against a weathered pink wall.",
     "events": [
       {
         "event_id": "6529NM.2026.007.COND.070.EVENT.condition_assessment.26521411",

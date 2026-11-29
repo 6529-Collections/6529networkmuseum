@@ -5,7 +5,7 @@
     "subjectId": "0x88a9d320afabba28fc79a24023e17b9cc8051ffdfc6eef5c1b1a87885fe3d2cd",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x335d830c1d40eae0d6c7b07ad79dd1ebd7a51360622d9309c1dec947018f29dd",
+      "digest": "0x2bcf50468f2b0db14d679adf1821a1bc39a3b8d80c51d2efdd83ea50ff78585f",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.003.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:46047a0f7fe4c2e70163430c6bd6df7d1c877b25d97bb661c0af7fa3256d4492",
+    "payload_sha256": "sha256:53fe9d55f35e1c9dbd5274f389f3bf984ffeeea79feba90a7c8b2e539a251aa3",
     "source": {
       "source_record_ids": [
         "6529NM-ACC-2026-007",
@@ -98,7 +98,7 @@
       "documentation": "green"
     },
     "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Morning light on sand and rock formations under a blue sky; three tangled white light trails swirl above a tall capped rock pillar.",
+    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Colour photograph of morning light on sand and rock formations under a blue sky; three tangled white light trails swirl above a tall capped rock pillar.",
     "events": [
       {
         "event_id": "6529NM.2026.007.COND.003.EVENT.condition_assessment.26521411",

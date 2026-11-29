@@ -1,0 +1,268 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x7ed11a9fe7b6b703652848f3dc2ef07a2d8c576af26d4bcf9180f99f634585a4"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xb55b0014f0c88af2f8d2a1521a32a8f74e11c8d5fce29e9c8b833a491cfdf50b",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0157.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/unidentified-photographer",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o3-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "effective_at": "2026-11-29T14:15:00.000Z",
+    "entity_id": "6529NM-ART-0157",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Carousel Curated slide notes, 6529NM.2026.007.083: Original Artist: Unknown",
+        "observed_at": "2026-11-29T14:22:45.307Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-16ff9004244fb1cd1dabc733411ff88e6eb4b3931d74c78d5a2382d66890ad44.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Carousel Curated slide notes, 6529NM.2026.007.084: Original Artist: Unknown",
+        "observed_at": "2026-11-29T14:22:49.014Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Carousel Curated slide notes, 6529NM.2026.007.086: Original Artist: Unknown",
+        "observed_at": "2026-11-29T14:22:56.129Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-d6a30e63f3779ca20c097841dadc7e236cc5f625c1bfaf8a72b165c52a59f544.json"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Object entry",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.083.md"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Object entry",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.084.md"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Object entry",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.086.md"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:81a026aa338b27504ba3c7693bd76e364f0748d52de8d538b10532d625fe4ca2",
+    "preferred_label": "Unidentified photographer",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0157"
+        ],
+        "authority_status": "unavailable",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.083: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:45.307Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-16ff9004244fb1cd1dabc733411ff88e6eb4b3931d74c78d5a2382d66890ad44.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.084: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:49.014Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.086: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:56.129Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-d6a30e63f3779ca20c097841dadc7e236cc5f625c1bfaf8a72b165c52a59f544.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "E",
+              "label": "Object entry",
+              "observed_at": "2026-11-29T14:30:00.000Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.083.md"
+            },
+            {
+              "evidence_class": "E",
+              "label": "Object entry",
+              "observed_at": "2026-11-29T14:30:00.000Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.084.md"
+            },
+            {
+              "evidence_class": "E",
+              "label": "Object entry",
+              "observed_at": "2026-11-29T14:30:00.000Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.086.md"
+            }
+          ],
+          "source_kind": "museum_record",
+          "value": "Unidentified photographer",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Carousel Curated slide notes, 6529NM.2026.007.083: Original Artist: Unknown",
+              "observed_at": "2026-11-29T14:22:45.307Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-16ff9004244fb1cd1dabc733411ff88e6eb4b3931d74c78d5a2382d66890ad44.json"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Carousel Curated slide notes, 6529NM.2026.007.084: Original Artist: Unknown",
+              "observed_at": "2026-11-29T14:22:49.014Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c.json"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Carousel Curated slide notes, 6529NM.2026.007.086: Original Artist: Unknown",
+              "observed_at": "2026-11-29T14:22:56.129Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-d6a30e63f3779ca20c097841dadc7e236cc5f625c1bfaf8a72b165c52a59f544.json"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Unknown",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "photography",
+          "colour slides"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.083: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:45.307Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-16ff9004244fb1cd1dabc733411ff88e6eb4b3931d74c78d5a2382d66890ad44.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.084: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:49.014Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.086: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:56.129Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-d6a30e63f3779ca20c097841dadc7e236cc5f625c1bfaf8a72b165c52a59f544.json"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Object entry",
+            "observed_at": "2026-11-29T14:30:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.083.md"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Object entry",
+            "observed_at": "2026-11-29T14:30:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.084.md"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Object entry",
+            "observed_at": "2026-11-29T14:30:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.086.md"
+          }
+        ],
+        "summary": "Photographers whose names did not travel with their pictures. In the Assembly Collection they made three colour slides issued in Carousel Curated, each with the note \"Original Artist: Unknown\"."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "unidentified-photographer",
+    "record_id": "6529NM-ART-0157",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0157",
+      "6529NM.2026.007",
+      "6529NM.2026.007.083",
+      "6529NM.2026.007.084",
+      "6529NM.2026.007.086"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0157",
+      "6529NM.2026.007",
+      "6529NM.2026.007.083",
+      "6529NM.2026.007.084",
+      "6529NM.2026.007.086"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Carousel Curated slide notes, 6529NM.2026.007.083: Original Artist: Unknown",
+          "observed_at": "2026-11-29T14:22:45.307Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-16ff9004244fb1cd1dabc733411ff88e6eb4b3931d74c78d5a2382d66890ad44.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Carousel Curated slide notes, 6529NM.2026.007.084: Original Artist: Unknown",
+          "observed_at": "2026-11-29T14:22:49.014Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Carousel Curated slide notes, 6529NM.2026.007.086: Original Artist: Unknown",
+          "observed_at": "2026-11-29T14:22:56.129Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-d6a30e63f3779ca20c097841dadc7e236cc5f625c1bfaf8a72b165c52a59f544.json"
+        },
+        {
+          "evidence_class": "E",
+          "label": "Object entry",
+          "observed_at": "2026-11-29T14:30:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.083.md"
+        },
+        {
+          "evidence_class": "E",
+          "label": "Object entry",
+          "observed_at": "2026-11-29T14:30:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.084.md"
+        },
+        {
+          "evidence_class": "E",
+          "label": "Object entry",
+          "observed_at": "2026-11-29T14:30:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.086.md"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0157",
+    "visibility": "public"
+  }
+}

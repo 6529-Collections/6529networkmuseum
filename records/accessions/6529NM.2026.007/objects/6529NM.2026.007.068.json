@@ -5,7 +5,7 @@
     "subjectId": "0xf9c1054f672dd86cf425af776b77da8ac30ca34d934c1f74e9e8ead9e2a9526b",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x335883ff0159611ec26a23fa95f670db725e74c16ad9225cf9c0eb1a0bb78e89",
+      "digest": "0xda780c9461c8996128fda4e885b007ba05b755d5ec8918f722c7c0c666f3a9dc",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.068.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:c80fbf6a61609641071626bfb43a9a49153a7704513803350885a18a711aa2d7",
+    "payload_sha256": "sha256:90d6094bac000f940310721e78a18f192858020b1d95e4faf51398867cc33604",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.068",
     "title": "WHO WE ARE #95",
     "creator": "Grayson Lauffenburger",
-    "medium": "Photograph; digital file, JPEG, 2,880 × 2,160 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Grayson Lauffenburger, WHO WE ARE #95.",
+    "medium": "Colour digital photograph; JPEG, 2,880 × 2,160 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -242,7 +242,7 @@
       "artist_statement": "The token text names the sitter, Ben Boama, the photographer, Grayson Lauffenburger, and the place, Berlin.",
       "documented_fact": "The token metadata names the work \"WHO WE ARE #95\". Minted on 26 December 2021 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x513c4da1f52f614861a614027a678c586afb07fcc85dfd71c5e7750430e7baba (block 13,883,636, log 340); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2021-12-26 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-01-03 to 0xcda72070e455bb31c7690a170224ce43623d0b6f; 2022-02-25 to 0xc4f970e0dcc290fe1ff56b24a86c973b524a7c43; 2022-03-09 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The token metadata gives no date; the token was minted on 26 December 2021.",
       "evidence_class": "B",
-      "museum_interpretation": "Ben Boama is seen in strict profile against a grey backdrop. A narrow light from the right picks out his cheek, lips and the edge of his hair, and the rest of the frame falls into shadow. Grayson Lauffenburger photographed him in Berlin for WHO WE ARE. Boama describes himself as \"a long time investor, who believes in DeFi protocols.\" Lauffenburger also made WHO WE ARE #34 in the Collection; here the portrait keeps the face half hidden and lets the line of the profile carry it.",
+      "museum_interpretation": "Ben Boama is seen in strict profile against a grey backdrop. A narrow light from the right picks out his cheek, lips and the edge of his hair, and the rest of the frame falls into shadow. Grayson Lauffenburger photographed him in Berlin for *WHO WE ARE*. Boama describes himself as \"a long time investor, who believes in DeFi protocols.\" Lauffenburger also made *WHO WE ARE #34* in the Collection; here the portrait keeps the face half hidden and lets the line of the profile carry it.",
       "technical_observation": "1 media file named by the metadata, retrieved from IPFS on 29 November 2026 and decoded in full: 2,880 × 2,160 px JPEG (RGB, 3,021,740 bytes, sha256:ea06a5e6315ee721748d7dc2e32d549be646b3143101c4c4ecb1ad07bf7f3d27)."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Grayson Lauffenburger, WHO WE ARE #95.",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Grayson Lauffenburger",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

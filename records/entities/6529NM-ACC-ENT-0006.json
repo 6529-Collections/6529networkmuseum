@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf6c1da19eb81e803b5a1522ab4f57a1c6b58afe0c2a63e36107bbf401f631faa"
+      "digest": "0x3e8c885319b1375c08dec0e49d4b76436372f02f3f870d524478da98b53673bf"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -33,15 +33,15 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Accession certificate 6529NM-ACC-2026-007",
+        "label": "Accession certificate",
         "observed_at": "2026-11-29T14:15:00.000Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:8667885124d057858aa5049dfc90233a9cac1ee889afa81789dcedef0935d451",
-    "preferred_label": "The Assembly Collection, accession 6529NM.2026.007",
+    "payload_sha256": "sha256:453d67e431ea113d459a5997049a7ba4ca2567e9e5723d395152af195583600a",
+    "preferred_label": "The Assembly Collection, Gift of punk6529, 2026",
     "profile": {
       "accession_number": "6529NM.2026.007",
       "accession_status": "complete",
@@ -68,7 +68,10 @@
         "6529NM-W-0167",
         "6529NM-W-0168",
         "6529NM-W-0169",
+        "6529NM-W-0182",
+        "6529NM-W-0183",
         "6529NM-W-0184",
+        "6529NM-W-0185",
         "6529NM-W-0186",
         "6529NM-W-0187",
         "6529NM-W-0188",
@@ -84,7 +87,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Accession certificate 6529NM-ACC-2026-007",
+          "label": "Accession certificate",
           "observed_at": "2026-11-29T14:15:00.000Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         }
@@ -121,7 +124,10 @@
       "6529NM-W-0167",
       "6529NM-W-0168",
       "6529NM-W-0169",
+      "6529NM-W-0182",
+      "6529NM-W-0183",
       "6529NM-W-0184",
+      "6529NM-W-0185",
       "6529NM-W-0186",
       "6529NM-W-0187",
       "6529NM-W-0188",
@@ -163,7 +169,10 @@
       "6529NM-W-0167",
       "6529NM-W-0168",
       "6529NM-W-0169",
+      "6529NM-W-0182",
+      "6529NM-W-0183",
       "6529NM-W-0184",
+      "6529NM-W-0185",
       "6529NM-W-0186",
       "6529NM-W-0187",
       "6529NM-W-0188",
@@ -182,7 +191,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Accession certificate 6529NM-ACC-2026-007",
+          "label": "Accession certificate",
           "observed_at": "2026-11-29T14:15:00.000Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         }

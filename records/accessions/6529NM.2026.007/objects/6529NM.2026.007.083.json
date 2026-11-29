@@ -5,7 +5,7 @@
     "subjectId": "0x06f4e09cf6a83b7f453cde7bc40a09e1c323f4cd7ba999c6498e2994cb74b29f",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x57e8e70e23b76e82709fb3bcaac10fc554e19bad1c4b5b669504d41844dd6f33",
+      "digest": "0x609bde04ed67e60c99a3626a77b7a0d632d39a5ad0009bec4e644cbc12f0f7a1",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.083.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:06dda04bffc9723ac509ff661658b0ae1cf065b2e3c7f140372c1402bd27bb72",
+    "payload_sha256": "sha256:566f34fa0f8f222b35e1b889d8b876374f21dc5f91bda8117270bf7cb8350008",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -127,13 +127,13 @@
     "accession_lot_id": "6529NM.2026.007",
     "object_id": "6529NM.2026.007.083",
     "title": "Carousel Curated #60",
-    "creator": "Unknown photographer",
-    "medium": "Found colour slide; digital file, JPEG, 1,600 × 1,132 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Unknown photographer, Carousel Curated #60.",
+    "creator": "Unidentified photographer",
+    "medium": "Colour slide, digitized; JPEG, 1,600 × 1,132 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
-      "preferred_name": "Unknown photographer",
+      "preferred_name": "Unidentified photographer",
       "source_refs": [
         "6529NM-PG-2026-004",
         "https://arweave.net/N1jch-C-204T7_O3HKdPfmyAn4NA4o06rZ76DF1X3FY"
@@ -242,7 +242,7 @@
       "artist_statement": "Slide notes: \"A group plays volleyball in Krimml, Salzburg, Austria.\" Original artist: unknown.",
       "documented_fact": "The token metadata names the work \"Carousel Curated #60\". Minted on 22 March 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xad918ce60035555b4ae668300568da0527e157cf51dbc8b9b8071ec591b41634 (block 14,437,111, log 351); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-03-22 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-05-03 to 0xeee71619e1cfed4d2c502adf4f66f05320e88fd0; 2022-05-03 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Slide notes in the token metadata: processed 29 January 1989.",
       "evidence_class": "B",
-      "museum_interpretation": "Young people play volleyball on a grass pitch high in an Alpine valley, with a football goal and a wire fence behind them and an electricity pylon and a range of mountains beyond under summer cloud. The slide notes read: \"A group plays volleyball in Krimml, Salzburg, Austria.\" The slide was processed on 29 January 1989, so the summer scene was photographed before then; the photographer is unknown. Carousel Curated, issued on Obscura, gathers colour slides recovered from attics and flea markets and records who submitted each one and when it was processed. Nyimas Laula submitted this one.",
+      "museum_interpretation": "Young people play volleyball on a grass pitch high in an Alpine valley, with a football goal and a wire fence behind them and an electricity pylon and a range of mountains beyond under summer cloud. The slide notes read: \"A group plays volleyball in Krimml, Salzburg, Austria.\" The slide was processed on 29 January 1989, so the summer scene was photographed before then; the photographer is unknown. *Carousel Curated*, issued on Obscura, gathers colour slides recovered from attics and flea markets and records who submitted each one and when it was processed. Nyimas Laula submitted this one.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,600 × 1,132 px JPEG (RGB, 690,992 bytes, sha256:5f34264b932789e73a78680b7ef01fada1db07c55a962a223df6745b9176023c). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Unknown photographer, Carousel Curated #60.",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026.",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

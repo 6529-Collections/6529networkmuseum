@@ -5,7 +5,7 @@
     "subjectId": "0x6c84c1b7b035aa28037e955dc6f05676688a205ea953b8937d6906ea68ef8aeb",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xecae9b00f49dd0bdf03790d2beac941ea2cab7150a8e49ef3916aa01dc0ccb47",
+      "digest": "0x2405a4ecc6ce48fe06c7f825b16ae77f21d14632d1c4de6889cc00d0bc3134e9",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.049.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:80b7b33d1a8c3d616c4185ea2ec0f7a7831f63925d11046bf6dad726af755fa2",
+    "payload_sha256": "sha256:a9d0330c0345493113efeadfdfd535c2b828c6c1fa72e16702a73b5dba72e904",
     "source": {
       "source_record_ids": [
         "6529NM-ACC-2026-007",
@@ -98,7 +98,7 @@
       "documentation": "green"
     },
     "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: A long ranch house with dark wooden siding at the top of a green lawn at dusk, every window lit, under a heavy grey sky.",
+    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Colour photograph of a long ranch house with dark wooden siding at the top of a green lawn at dusk, every window lit, under a heavy grey sky.",
     "events": [
       {
         "event_id": "6529NM.2026.007.COND.049.EVENT.condition_assessment.26521411",

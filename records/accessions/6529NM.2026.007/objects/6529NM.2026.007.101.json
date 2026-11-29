@@ -5,7 +5,7 @@
     "subjectId": "0xb0526d5107af8ae16018848e96ecee75cf599f67dacc63b41d295bdda42b80c3",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x5870503ccc28c05534d277e32c816a3e788d90cedd8d592c8619c79fc526cb68",
+      "digest": "0x50ef3a7cc12b1c2f9d974fd3094979273a0423363cf72fc45de2bef37ec1be97",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.101.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:1b984de75d0ce1732d892653f5120e6f25621df0ecb7d0f6c424a6a81c805a6a",
+    "payload_sha256": "sha256:7eaf8016955471f43b9c2c0750a6fffca97e85ed6c88e4405f8925219509c1d6",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.101",
     "title": "Istanbul, Turkey",
     "creator": "Ara Güler",
-    "medium": "Photograph; digital file, JPEG, 4,600 × 3,067 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Ara Güler, Istanbul, Turkey, 1986. © Ara Güler Doğuş Sanat ve Müzecilik A.Ş/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/",
+    "medium": "Black-and-white photograph; JPEG, 4,600 × 3,067 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -242,7 +242,7 @@
       "artist_statement": "Magnum archive caption: Whirling Dervishes.",
       "documented_fact": "The token metadata names the work \"Magnum 75 #29 by Ara Güler. Istanbul, Turkey. 1986\". Minted on 28 June 2022 to 0xd8d005f66296068a2efc240f7e5910af52a86ee1 in transaction 0x8f39a14fcdc547a60b791958e05888ac03f3a14191dae8473402558b3557bdae (block 15,037,283, log 572); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-06-28 minted to 0xd8d005f66296068a2efc240f7e5910af52a86ee1; 2022-07-04 to 0xcda72070e455bb31c7690a170224ce43623d0b6f; 2022-07-13 to 0xf4b5de229cd3eb934860170b9a9ada4c5e5c456e; 2022-07-13 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Magnum archive caption in the token metadata. Magnum caption: Whirling Dervishes.",
       "evidence_class": "B",
-      "museum_interpretation": "Seen from above, dervishes turn on a wooden floor beneath a crystal chandelier, their white skirts flared into bells and their tall felt hats upright. Each dancer stands in a pool of shadow, and the edges of the room fall into black. Magnum's caption reads: \"Whirling Dervishes.\" Ara Güler made the photograph in Istanbul in 1986. It is the earliest of the five Magnum 75 photographs in the Assembly gift, and the high viewpoint turns the ceremony into a pattern of circles.",
+      "museum_interpretation": "Seen from above, dervishes turn on a wooden floor beneath a crystal chandelier, their white skirts flared into bells and their tall felt hats upright. Each dancer stands in a pool of shadow, and the edges of the room fall into black. Magnum's caption reads: \"Whirling Dervishes.\" Ara Güler made the photograph in Istanbul in 1986. It is the earliest of the five *Magnum Photos 75* photographs in the Assembly gift, and the high viewpoint turns the ceremony into a pattern of circles.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,600 × 3,067 px JPEG (L, 2,088,905 bytes, sha256:274f379deaa3174d4fa0e407fa4738f660266b6d2bc2634856919eeb8cb13519). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Ara Güler, Istanbul, Turkey, 1986. © Ara Güler Doğuş Sanat ve Müzecilik A.Ş/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Ara Güler Doğuş Sanat ve Müzecilik A.Ş/Magnum Photos",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

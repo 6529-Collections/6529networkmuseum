@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe69603eb6f667ee71a46bf5746afdfb13291af557ccb374999e994343b2a75fc"
+      "digest": "0x5dbbaa9ff0f6c6e8446152363cc3d90a6dd4dd380c8525f0866b8c8d46fd01d7"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -45,20 +45,20 @@
       },
       {
         "evidence_class": "B",
-        "label": "Accession certificate 6529NM-ACC-2026-007",
+        "label": "Accession certificate",
         "observed_at": "2026-11-29T14:15:00.000Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
       },
       {
         "evidence_class": "C",
-        "label": "Technical and provenance evidence, object batch O3",
+        "label": "Condition report and provenance, 29 November 2026",
         "observed_at": "2026-11-29T14:23:32.751Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:9b0e5cb44e9c412c2f7596b313816a113cd82a2a0776d3a2143142ee754c4f35",
+    "payload_sha256": "sha256:4000bb3d1adc29881b774af638c46f19d33a46725612928a33cc14c32f006f17",
     "preferred_label": "Hanami Blocks #14",
     "profile": {
       "accession_entity_ids": [
@@ -73,7 +73,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Accession certificate 6529NM-ACC-2026-007",
+            "label": "Accession certificate",
             "observed_at": "2026-11-29T14:15:00.000Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
           }
@@ -126,7 +126,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Accession certificate 6529NM-ACC-2026-007",
+            "label": "Accession certificate",
             "observed_at": "2026-11-29T14:15:00.000Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
           }
@@ -149,29 +149,29 @@
         },
         {
           "evidence_class": "B",
-          "label": "Accession certificate 6529NM-ACC-2026-007",
+          "label": "Accession certificate",
           "observed_at": "2026-11-29T14:15:00.000Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         },
         {
           "evidence_class": "C",
-          "label": "Technical and provenance evidence, object batch O3",
+          "label": "Condition report and provenance, 29 November 2026",
           "observed_at": "2026-11-29T14:23:32.751Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
         }
       ],
-      "identity_boundary": "The image, the token, the Museum's title to it, the copyright and the accession are separate records.",
+      "identity_boundary": "ERC-721 token 100039 on Ethereum, Obscura Foundry, minted 11 April 2022",
       "lifecycle_observations": [
         {
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Accession certificate 6529NM-ACC-2026-007",
+              "label": "Accession certificate",
               "observed_at": "2026-11-29T14:15:00.000Z",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
             }
           ],
-          "notes": "Accessioned into the permanent Collection under certificate 6529NM-ACC-2026-007.",
+          "notes": "Given by punk6529 and accessioned on 29 November 2026.",
           "observation_id": "6529NM-W-OBS-0152",
           "observed_at": "2026-11-29T14:15:00.000Z",
           "source_record_ids": [
@@ -188,7 +188,7 @@
           "evidence_refs": [
             {
               "evidence_class": "C",
-              "label": "Technical and provenance evidence, object batch O3",
+              "label": "Condition report and provenance, 29 November 2026",
               "observed_at": "2026-11-29T14:23:32.751Z",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
             }
@@ -202,18 +202,18 @@
           "target_type": "ERC721_TOKEN_MANIFESTATION"
         }
       ],
-      "medium": "Digital image made from stock photographs; digital file, JPEG, 3,200 × 4,000 px; Ethereum ERC-721 token",
+      "medium": "Digital image from stock photographs; JPEG, 3,200 × 4,000 pixels; ERC-721 token on Ethereum",
       "mint_fact": {
         "as_of": "2026-11-29T14:23:32.751Z",
         "evidence_refs": [
           {
             "evidence_class": "C",
-            "label": "Technical and provenance evidence, object batch O3",
+            "label": "Condition report and provenance, 29 November 2026",
             "observed_at": "2026-11-29T14:23:32.751Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
           }
         ],
-        "notes": "Minted 2022-04-11 in transaction 0x9ff063d8e62c96e7b33d84ff0badbc609b1ed3fb655bb3b6c567f181cf5cb250, block 14561448; the receipt was re-read over JSON-RPC.",
+        "notes": "Minted on 11 April 2022.",
         "status": "verified"
       },
       "profile_type": "WORK",
@@ -268,13 +268,13 @@
         },
         {
           "evidence_class": "B",
-          "label": "Accession certificate 6529NM-ACC-2026-007",
+          "label": "Accession certificate",
           "observed_at": "2026-11-29T14:15:00.000Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         },
         {
           "evidence_class": "C",
-          "label": "Technical and provenance evidence, object batch O3",
+          "label": "Condition report and provenance, 29 November 2026",
           "observed_at": "2026-11-29T14:23:32.751Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
         }

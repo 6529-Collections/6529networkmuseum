@@ -5,7 +5,7 @@
     "subjectId": "0x399a7dcccb5e8dd40910fc9c9f57027d7c361833e983ce87cd243c8f11936773",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x8ff2533b318a9a1d67c0272e6f142fe8cfad60e117be93b30f7afd3f044e8072",
+      "digest": "0xbf51e8ddacc73cbb72ffbb8df4276ff5cfe4a7e9be3025b83bb601296e90a71c",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.056.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:21d8057adbd82b586e95a5ff56f1789faaf1abc5c0fce85f23c8945da70c21bd",
+    "payload_sha256": "sha256:6caea339bbd1b591ebf3a97a681481635dc0e627dd19ac9c8b82fdbe763b7926",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.056",
     "title": "The Parade",
     "creator": "Cristina de Middel",
-    "medium": "Photograph; digital files, JPEG, 2,500 × 1,742 px master with display and preview copies; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Cristina de Middel, The Parade, 2012.",
+    "medium": "Monochrome photograph, blue-toned; JPEG, 2,500 × 1,742 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -240,9 +240,9 @@
     },
     "claims": {
       "artist_statement": "De Middel writes that she built the series in 2012 from Edward Makuka Nkoloso's 1964 plan to send a Zambian crew to the moon, to question how photography constructs history and stereotype.",
-      "documented_fact": "The token metadata names the work \"THE PARADE from the series THE AFRONAUTS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0x0aa89521db8c2f98d27e22b3f43b35a6b5084b782f172a54b69a9cb9fdbda0f1 (block 13,489,174, log 161); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2021-10-25 minted to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8; 2021-10-29 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The artist's text in the token metadata: she built the series in 2012.",
+      "documented_fact": "The token metadata names the work \"THE PARADE from the series THE AFRONAUTS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0x0aa89521db8c2f98d27e22b3f43b35a6b5084b782f172a54b69a9cb9fdbda0f1 (block 13,489,174, log 161); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2021-10-25 minted to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8; 2021-10-29 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The artist dates the series to 2012 in the token metadata; the camera data of .057 to .059 record March and May 2011.",
       "evidence_class": "B",
-      "museum_interpretation": "Five figures in padded white suits and boxy helmets with slot visors walk in single file toward the camera, past conical thatched houses. Children watch from the shade at the left, and banana leaves hang at the right. The grain and tone recall a news photograph from the 1960s. In de Middel's account, Nkoloso founded the Zambian National Academy of Science, Space Research and Astronomical Research twenty miles from Lusaka. After ten years as a photojournalist, she made The Afronauts to ask how readily viewers accept the images put in front of them.",
+      "museum_interpretation": "Five figures in padded white suits and boxy helmets with slot visors walk in single file toward the camera, past conical thatched houses. Children watch from the shade at the left, and banana leaves hang at the right. The grain and tone recall a news photograph from the 1960s. In de Middel's account, Nkoloso founded the Zambian National Academy of Science, Space Research and Astronomical Research twenty miles from Lusaka. After ten years as a photojournalist, she made *The Afronauts* to ask how readily viewers accept the images put in front of them.",
       "technical_observation": "3 media files named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,033 × 720 px JPEG (RGB, 589,502 bytes, sha256:31fa2685288e5970b461ebadafe8de5d09df49fb864eece396157f5697b7ff84); 2,500 × 1,742 px JPEG (CMYK, 6,040,058 bytes, sha256:5a646fc559979fec48aa8e303c2a1bb5f2e83cc6934a853203a2504df791e420); 517 × 360 px JPEG (RGB, 156,615 bytes, sha256:b05aedc718d8630043c45f7cab62073f5c50e57101868a1de62240e9d4e168ea). The metadata declares the image's SHA-256 (properties.raw_media_signature), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,11 +297,12 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Cristina de Middel, The Parade, 2012.",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Cristina de Middel",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",
     "uncertainties": [
+      "Date: The artist dates the series to 2012 in the token metadata; the camera data of .057 to .059 record March and May 2011.",
       "The contract lets its owner or registry change the token URI; the retained metadata bytes and their hash record the document at accession."
     ],
     "source_refs": [

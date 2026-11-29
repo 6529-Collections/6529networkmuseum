@@ -5,7 +5,7 @@
     "subjectId": "0x0dd60a1b251d959abbcd0e8915db4b0fc442edcd10899e7968f59f61f8f78a77",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x4a15ee58135c6ba39e75d49112d86645e23882d51762ad3e9d281d91b7325e01",
+      "digest": "0x7fa378f4c650ceb08ac61f8433d9ddf11f39bb71ff2ce18c82c4cabcaee4fd98",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.089.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:eedb1ec24b5ea955c90ece9cafa60877138a4dacbc45987bfd2201cb30ad8a28",
+    "payload_sha256": "sha256:e0e576f48a689a7e45adf25d078e9750f2e6640be8d6dcdea6b11e5def5c8044",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.089",
     "title": "WHO WE ARE #34",
     "creator": "Grayson Lauffenburger",
-    "medium": "Photograph; digital file, JPEG, 2,160 × 2,880 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Grayson Lauffenburger, WHO WE ARE #34, 2022.",
+    "medium": "Colour digital photograph; JPEG, 2,160 × 2,880 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -235,14 +235,14 @@
       "documentation": "green",
       "protocol_state": "ERC-721 token 34 on WHO WE ARE (WHO WE ARE, WWA), EIP-1967 proxy, 798 bytes of runtime code. Metadata: https://arweave.net/WxaBWNN7taZVr9cHTJuxum-MYXQusQIoiENY1VcrtbM (Arweave), 1013 bytes, sha256:24838f5252bedaf5718e7877f846ff16757fc1717f2dc325897a771e5b44e9e7. Manifold creator contract: an EIP-1967 proxy fixed to ERC721CreatorImplementation 0xe4e4…9e5a. The proxy has no upgrade function and its EIP-1967 admin slot is empty; the owner 0x175e…4307 and any admins can reset token URIs (setTokenURI, setBaseTokenURI, setTokenURIPrefix). The Arweave documents themselves cannot change. Static JPEG media; no script and no runtime dependency.",
       "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: An old wooden window of patterned and clouded glass panes; in the lowest right pane a person's eyes and hair rise into view.",
+      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Colour photograph of an old wooden window of patterned and clouded glass panes; in the lowest right pane a person's eyes and hair rise into view.",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "claims": {
       "artist_statement": "The token text names the sitter, Francesco Vincenti, the photographer, Grayson Lauffenburger, and the place, Prague.",
       "documented_fact": "The token metadata names the work \"WHO WE ARE #34\". Minted on 27 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x0b3246339a91c4dc148c3e8eb5c75b0c5fd2da4804cb4a0804a1d9083245ec86 (block 14,084,405, log 327); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-01-27 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-02-25 to 0xc4f970e0dcc290fe1ff56b24a86c973b524a7c43; 2022-03-09 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Year 2022; the token was minted on 27 January 2022.",
       "evidence_class": "B",
-      "museum_interpretation": "Most of the frame is an old window, six panes of patterned and clouded glass in a brown wooden frame. In the lowest right pane a face rises into view as far as the eyes, looking aside, as if over a sill. Grayson Lauffenburger photographed Francesco Vincenti in Prague for WHO WE ARE. Vincenti works in business development at Somnium Space, a virtual-reality platform built on blockchain. The portrait gives its sitter one pane of six and gives the glass the rest.",
+      "museum_interpretation": "Most of the frame is an old window, six panes of patterned and clouded glass in a brown wooden frame. In the lowest right pane a face rises into view as far as the eyes, looking aside, as if over a sill. Grayson Lauffenburger photographed Francesco Vincenti in Prague for *WHO WE ARE*. Vincenti works in business development at Somnium Space, a virtual-reality platform built on blockchain. The portrait gives its sitter one pane of six and gives the glass the rest.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 2,160 × 2,880 px JPEG (RGB, 3,285,746 bytes, sha256:2c27b0e04a1b52b96526431ee367ef80a82cfff0b616c07aa8f94a72c980d7c4). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Grayson Lauffenburger, WHO WE ARE #34, 2022.",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Grayson Lauffenburger",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

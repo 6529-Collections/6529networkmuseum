@@ -26,6 +26,13 @@ ACCESSION = "6529NM-ACC-ENT-0006"
 COLLECTION = "6529NM-C-0001"
 INSTITUTION = "6529NM-I-0001"
 GIFT_PROGRAM = "6529NM-AP-ENT-0001"
+# The maker of a slide recorded as "Original Artist: Unknown".  The pair uses
+# the first spare IDs of the B06 block (announced on #88); any Assembly batch
+# with an unidentified photographer can name it as creator.
+UNIDENTIFIED_ARTIST = "6529NM-ART-0157"
+UNIDENTIFIED_AGENT = "6529NM-AGT-0157"
+UNIDENTIFIED_KEY = "6529NM.2026.007:artist:unidentified-photographer"
+UNIDENTIFIED_SLUG = "unidentified-photographer"
 EVIDENCE = "evidence/assembly-collection-objects-o3/summary.json"
 # Construction time of this projection; the accession itself is dated by its certificate.
 CONSTRUCTED_AT = "2026-11-29T14:30:00.000Z"
@@ -47,21 +54,19 @@ WORKS = {
     52: ("6529NM-ART-0151", "2022", "established", "2022-01-01", "2022-04-11"),
     53: ("6529NM-ART-0182", "2022", "established", "2022-01-01", "2022-04-11"),
     54: ("6529NM-ART-0181", "2022", "established", "2022-01-01", "2022-04-11"),
-    55: ("6529NM-ART-0140", "2012", "established", "2012-01-01", "2012-12-31"),
-    56: ("6529NM-ART-0140", "2012", "established", "2012-01-01", "2012-12-31"),
-    57: ("6529NM-ART-0140", "2012", "established", "2012-01-01", "2012-12-31"),
-    58: ("6529NM-ART-0140", "2012", "established", "2012-01-01", "2012-12-31"),
-    59: ("6529NM-ART-0140", "2012", "established", "2012-01-01", "2012-12-31"),
-    67: ("6529NM-ART-0170", "Not recorded", "not_established", None, "2022-01-01"),
-    68: ("6529NM-ART-0171", "Not recorded", "not_established", None, "2021-12-26"),
-    69: ("6529NM-ART-0172", "Not recorded", "not_established", None, "2021-12-24"),
-    70: ("6529NM-ART-0173", "Not recorded", "not_established", None, "2021-12-16"),
-    # .083, .084 and .086 record their photographer as unknown. No creator
-    # entity exists for an unknown maker yet, so their Works wait for one.
-    83: (None, "Before 29 January 1989", "approximate", None, "1989-01-29"),
-    84: (None, "Unknown", "not_established", None, None),
+    55: ("6529NM-ART-0140", "2011–12", "approximate", "2011-01-01", "2012-12-31"),
+    56: ("6529NM-ART-0140", "2011–12", "approximate", "2011-01-01", "2012-12-31"),
+    57: ("6529NM-ART-0140", "2011–12", "approximate", "2011-01-01", "2012-12-31"),
+    58: ("6529NM-ART-0140", "2011–12", "approximate", "2011-01-01", "2012-12-31"),
+    59: ("6529NM-ART-0140", "2011–12", "approximate", "2011-01-01", "2012-12-31"),
+    67: ("6529NM-ART-0170", "n.d.", "not_established", None, "2022-01-01"),
+    68: ("6529NM-ART-0171", "n.d.", "not_established", None, "2021-12-26"),
+    69: ("6529NM-ART-0172", "n.d.", "not_established", None, "2021-12-24"),
+    70: ("6529NM-ART-0173", "n.d.", "not_established", None, "2021-12-16"),
+    83: (UNIDENTIFIED_ARTIST, "before 29 January 1989", "approximate", None, "1989-01-29"),
+    84: (UNIDENTIFIED_ARTIST, "n.d.", "not_established", None, None),
     85: ("6529NM-ART-0152", "1975", "established", "1975-01-01", "1975-12-24"),
-    86: (None, "Unknown", "not_established", None, None),
+    86: (UNIDENTIFIED_ARTIST, "n.d.", "not_established", None, None),
     87: ("6529NM-ART-0174", "2022", "established", "2022-01-01", "2022-01-27"),
     88: ("6529NM-ART-0175", "2022", "established", "2022-01-01", "2022-01-27"),
     89: ("6529NM-ART-0171", "2022", "established", "2022-01-01", "2022-01-27"),
@@ -75,7 +80,13 @@ WORKS = {
     102: ("6529NM-ART-0133", "2004", "established", "2004-01-01", "2004-12-31"),
 }
 SCHEDULE = sorted(WORKS)
-BUILT = [number for number in SCHEDULE if WORKS[number][0] is not None]
+BUILT = list(SCHEDULE)
+
+
+def human_date(iso: str) -> str:
+    year, month, day = iso[:10].split("-")
+    months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    return f"{int(day)} {months[int(month) - 1]} {year}"
 
 
 def object_id(number: int) -> str:
@@ -114,7 +125,7 @@ def relation_bindings() -> list[dict[str, str]]:
 
 
 RELATION_IDS = [row["relation_id"] for row in relation_bindings()]
-CONSTRUCTED_RECORD_IDS = {*WORK_IDS, *RELATION_IDS}
+CONSTRUCTED_RECORD_IDS = {*WORK_IDS, *RELATION_IDS, UNIDENTIFIED_ARTIST, UNIDENTIFIED_AGENT}
 
 
 def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: dict[str, str], used_relation_keys: set[str], identity_inventory: dict[str, Any], review_arguments: dict[str, Any] | None = None) -> None:
@@ -125,8 +136,8 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: di
     evidence_summary = m.load_json(m.ROOT / EVIDENCE)
     readings = {item["object_id"]: item for item in evidence_summary["objects"]}
     certificate_path = BASE + "/accession-certificate.json"
-    ce = m.evidence("Accession certificate 6529NM-ACC-2026-007", certificate_path, ACCESSIONED_AT, "B")
-    se = m.evidence("Technical and provenance evidence, object batch O3", EVIDENCE, evidence_summary["observed_at"], "C")
+    ce = m.evidence("Accession certificate", certificate_path, ACCESSIONED_AT, "B")
+    se = m.evidence("Condition report and provenance, 29 November 2026", EVIDENCE, evidence_summary["observed_at"], "C")
 
     def finish(relative: str, payload: dict[str, Any]) -> None:
         if relative in records:
@@ -144,6 +155,35 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: di
         used_relation_keys.add(key)
         relative, payload = m.relation(relation_indexes[key], kind, source, target, qualifier, ACCESSIONED_AT, refs, evidence)
         finish(relative, payload)
+
+    if bindings["ARTIST"].get(UNIDENTIFIED_KEY) != UNIDENTIFIED_ARTIST or bindings["AGENT"].get(UNIDENTIFIED_KEY) != UNIDENTIFIED_AGENT:
+        raise ValueError("identity bindings for the unidentified photographer must be ART-0157 and AGT-0157")
+    slides = [number for number in SCHEDULE if WORKS[number][0] == UNIDENTIFIED_ARTIST]
+    slide_refs = [m.evidence(f"Carousel Curated slide notes, {object_id(number)}: Original Artist: Unknown", "evidence/assembly-collection-objects-o3/" + readings[object_id(number)]["metadata"]["raw"], readings[object_id(number)]["metadata"]["observed_at"], "B") for number in slides]
+    entry_refs = [m.evidence("Object entry", f"{BASE}/public/{object_id(number)}.md", CONSTRUCTED_AT, "E") for number in slides]
+    names = [
+        {"value": "Unidentified photographer", "variant_role": "preferred", "source_kind": "museum_record", "evidence_refs": entry_refs},
+        {"value": "Unknown", "variant_role": "source_label", "source_kind": "published_source", "evidence_refs": slide_refs},
+    ]
+    relative, payload = m.entity(UNIDENTIFIED_AGENT, "AGENT", "Unidentified photographer", None, None, ACCESSIONED_AT, {
+        "profile_type": "AGENT",
+        "agent_kind": "PERSON",
+        "authority": {"authority_status": "unavailable", "authority_record_ids": [], "evidence_refs": slide_refs},
+        "name_variants": names,
+        "role_contexts": ["photographer"],
+    }, [LOT, *(object_id(number) for number in slides)], slide_refs, reviewed=args.get("reviewed", False))
+    finish(relative, payload)
+    relative, payload = m.entity(UNIDENTIFIED_ARTIST, "ARTIST", "Unidentified photographer", UNIDENTIFIED_SLUG, "/museum/network/artists/" + UNIDENTIFIED_SLUG, ACCESSIONED_AT, {
+        "profile_type": "ARTIST",
+        "authority": {"authority_status": "unavailable", "authority_record_ids": [UNIDENTIFIED_AGENT], "evidence_refs": slide_refs},
+        "practice": {
+            "summary": "Photographers whose names did not travel with their pictures. In the Assembly Collection they made three colour slides issued in Carousel Curated, each with the note \"Original Artist: Unknown\".",
+            "areas": ["photography", "colour slides"],
+            "evidence_refs": [*slide_refs, *entry_refs],
+        },
+        "name_variants": names,
+    }, [UNIDENTIFIED_AGENT, LOT, *(object_id(number) for number in slides)], [*slide_refs, *entry_refs], reviewed=args.get("reviewed", False))
+    finish(relative, payload)
 
     for number in BUILT:
         artist, display, status, earliest, latest = WORKS[number]
@@ -172,17 +212,17 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: di
                 "status": "verified",
                 "as_of": evidence_summary["observed_at"],
                 "evidence_refs": [se],
-                "notes": f"Minted {mint['block_time'][:10]} in transaction {mint['transaction_hash']}, block {mint['block_number']}; the receipt was re-read over JSON-RPC.",
+                "notes": f"Minted on {human_date(mint['block_time'])}.",
             },
             "collection_membership": {"status": "permanent_collection", "collection_entity_id": COLLECTION, "accession_entity_ids": [ACCESSION], "source_record_ids": [LOT, CERT, oid], "evidence_refs": [ce]},
             "project_or_series_entity_ids": [],
             "acquisition_entity_ids": [],
             "program_entity_ids": [GIFT_PROGRAM],
             "accession_entity_ids": [ACCESSION],
-            "lifecycle_observations": [m.lifecycle_observation(observation_id, "accessioned", "accessioned", ACCESSIONED_AT, [CERT, oid], "Accessioned into the permanent Collection under certificate 6529NM-ACC-2026-007.", [ce])],
+            "lifecycle_observations": [m.lifecycle_observation(observation_id, "accessioned", "accessioned", ACCESSIONED_AT, [CERT, oid], "Given by punk6529 and accessioned on 29 November 2026.", [ce])],
             "component_references": [m.authoritative_typed_reference("component", oid, "WORK_DESCRIPTION", [oev], source_status="verified")],
             "manifestation_references": [m.governed_typed_reference(identity_inventory, "manifestation", oid + ".TOKEN", oid, [se], source_status="verified")],
-            "identity_boundary": "The image, the token, the Museum's title to it, the copyright and the accession are separate records.",
+            "identity_boundary": f"ERC-721 token {reading['token_id']} on Ethereum, {reading['contract_label']}, minted {human_date(mint['block_time'])}",
             "evidence_refs": [oe, oev, ce, se],
         }
         relative, payload = m.entity(wid, "WORK", obj["title"], wid, "/museum/network/works/" + wid, ACCESSIONED_AT, profile, refs, [oe, oev, ce, se], reviewed=args.get("reviewed", False))
@@ -204,7 +244,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: di
         records[accession_path] = m.finalize(payload, accession_path, **args)
     else:
         relative, payload = m.entity(
-            ACCESSION, "ACCESSION", "The Assembly Collection, accession " + LOT, None, None, ACCESSIONED_AT,
+            ACCESSION, "ACCESSION", "The Assembly Collection, Gift of punk6529, 2026", None, None, ACCESSIONED_AT,
             {"profile_type": "ACCESSION", "accession_number": LOT, "accession_status": "complete", "admitted_work_entity_ids": WORK_IDS, "source_accession_record_id": LOT, "evidence_refs": [ce]},
             [LOT, CERT, GAA, *WORK_IDS], [ce], reviewed=args.get("reviewed", False))
         finish(relative, payload)

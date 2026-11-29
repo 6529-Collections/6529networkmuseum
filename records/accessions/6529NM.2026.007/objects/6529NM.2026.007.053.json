@@ -5,7 +5,7 @@
     "subjectId": "0x5e4b94a103bebcaeb9130d3cf992ba40d03c3c6a22d0f8d58cc25d8f00afd84a",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xeb629e38d53c73e4f2b43cdea0e679ed03ab66aea37f9cbcec61268b9e97ee7d",
+      "digest": "0x43df3db4be130d728243aee06543f64b25ec8b1761271d834ee5d056bc8e23ec",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.053.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:7e1b2c8dc8dae9dcb19df9a15f3a8cb37ed9e8bdfe887a7d940e55de119e5642",
+    "payload_sha256": "sha256:188501f923ea3b1c40e07083517a9749886acac081cad060367a4daa9308730d",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.053",
     "title": "Hanami Blocks #14",
     "creator": "Gregory Eddi Jones",
-    "medium": "Digital image made from stock photographs; digital file, JPEG, 3,200 × 4,000 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Gregory Eddi Jones, Hanami Blocks #14, 2022. © Gregory Eddi Jones 2022 All Rights Reserved",
+    "medium": "Digital image from stock photographs; JPEG, 3,200 × 4,000 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -235,7 +235,7 @@
       "documentation": "green",
       "protocol_state": "ERC-721 token 100039 on Obscura Foundry (Obscura Foundry, OF), contract with its own code, 16221 bytes of runtime code. Metadata: https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/2/14 (Arweave), 1857 bytes, sha256:b7e26d5f6953b2c661453b13b8ed11531646312983f7bb43d285472658afc2ab. Obscura's own contract builds tokenURI as https://arweave.net/ plus a token or project CID; holders of its roles can set those CIDs (setTokenCID, setProjectCID). The Arweave documents themselves cannot change. Static JPEG media; no script and no runtime dependency.",
       "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Nested pale grey and blue rectangles over a soft image of pink cherry blossom and blue sky, with a grey block in the centre.",
+      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Digital image of nested pale grey and blue rectangles over a soft photograph of pink cherry blossom and blue sky, with a grey block in the centre.",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "claims": {
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Gregory Eddi Jones, Hanami Blocks #14, 2022. © Gregory Eddi Jones 2022 All Rights Reserved",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Gregory Eddi Jones",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

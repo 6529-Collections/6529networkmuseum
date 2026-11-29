@@ -5,7 +5,7 @@
     "subjectId": "0x4b52bcab891131677998b573f9606e6b6867dcad0d10478e89e1e0e13cbe88e5",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xb9e05dbdfe7cfd2b364cb09977b67c7f87fef2f90f6ae880b63bdab9768fc7ef",
+      "digest": "0xf5e2358786c21b60510b2cf255aabbc6cc653b4bb0886f5cab42e3dcbee023f2",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.084.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:ebf01d2a3b08c178a5db77593e221168d70f095565e64bc3c24218f1dcf2280f",
+    "payload_sha256": "sha256:33ffa08b603fdbeeebde02b3d81ded614043bdce409cf4bf820316251297a897",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -127,13 +127,13 @@
     "accession_lot_id": "6529NM.2026.007",
     "object_id": "6529NM.2026.007.084",
     "title": "Carousel Curated #23",
-    "creator": "Unknown photographer",
-    "medium": "Found Kodachrome slide; digital file, JPEG, 7,320 × 4,799 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Unknown photographer, Carousel Curated #23.",
+    "creator": "Unidentified photographer",
+    "medium": "Kodachrome slide, digitized; JPEG, 7,320 × 4,799 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
-      "preferred_name": "Unknown photographer",
+      "preferred_name": "Unidentified photographer",
       "source_refs": [
         "6529NM-PG-2026-004",
         "https://arweave.net/k_XzuhkM-WP2-PIc-HaUDEfVUS0U7uiWijI_7l8y380"
@@ -242,7 +242,7 @@
       "artist_statement": "Slide notes: none. Date processed, location and original artist: unknown.",
       "documented_fact": "The token metadata names the work \"Carousel Curated #23\". Minted on 22 March 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xc98cccb49b4d10782ff7133f26c90464145e017fbec1ae38d6b8a4d390e79fe0 (block 14,433,847, log 250); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-03-22 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-05-03 to 0xeee71619e1cfed4d2c502adf4f66f05320e88fd0; 2022-05-03 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Slide notes in the token metadata: date processed unknown.",
       "evidence_class": "B",
-      "museum_interpretation": "A man in a tan overcoat and a woman in a navy dress kiss on the pavement beside a red fire engine. Behind them, firemen drag hoses across the street, and at the left edge a hand holds a small camera. Palms and low houses line the road. The slide is a red-border Kodachrome. Its maker is unknown, as are its date and place, and nothing survives to say what brought the couple and the fire crew into one frame. Matthew Reamer submitted it to Carousel Curated.",
+      "museum_interpretation": "A man in a tan overcoat and a woman in a navy dress kiss on the pavement beside a red fire engine. Behind them, firemen drag hoses across the street, and at the left edge a hand holds a small camera. Palms and low houses line the road. The slide is a red-border Kodachrome. Its maker is unknown, as are its date and place, and nothing survives to say what brought the couple and the fire crew into one frame. Matthew Reamer submitted it to *Carousel Curated*.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 7,320 × 4,799 px JPEG (RGB, 16,992,897 bytes, sha256:39e221913ac4c09c98324e18dc4cf4fd9a10932509f45dde5f1016947fbd5afc). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Unknown photographer, Carousel Curated #23.",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026.",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

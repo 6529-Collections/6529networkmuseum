@@ -5,7 +5,7 @@
     "subjectId": "0x81f31bf6737e400e6d2c981b239eced90a5296f808135c96547ccdfdb292ca92",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x840b3509a9416d61edfad8b9af614ab67b59dd97e3bc2105a4cd7c89d391fd9d",
+      "digest": "0xfb2a95ed23d557337454b83ff0c431878fe9205eb2708d871d3da9263c49e17c",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.100.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:5689bc3bbdf746d7276f430563a8d0598ff805a18d0b5b47672e0be07024326e",
+    "payload_sha256": "sha256:016129bd91dcfaac1cf6c94fa558dc4246b4f02421d4f72ec3c5bc57b96bee57",
     "source": {
       "source_record_ids": [
         "6529NM-ACC-2026-007",
@@ -98,7 +98,7 @@
       "documentation": "green"
     },
     "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: A young woman with slicked-back hair on an escalator holds open a pale fur coat, a cross tattooed on her chest, passengers behind.",
+    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Colour photograph of a young woman with slicked-back hair on an escalator, holding open a pale fur coat, a cross tattooed on her chest, passengers behind.",
     "events": [
       {
         "event_id": "6529NM.2026.007.COND.100.EVENT.condition_assessment.26521411",

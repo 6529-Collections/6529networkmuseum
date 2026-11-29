@@ -135,7 +135,10 @@
     {"alias": "6529NM.2026.007.068", "canonical_entity_id": "6529NM-W-0167", "alias_kind": "accession_object"},
     {"alias": "6529NM.2026.007.069", "canonical_entity_id": "6529NM-W-0168", "alias_kind": "accession_object"},
     {"alias": "6529NM.2026.007.070", "canonical_entity_id": "6529NM-W-0169", "alias_kind": "accession_object"},
+    {"alias": "6529NM.2026.007.083", "canonical_entity_id": "6529NM-W-0182", "alias_kind": "accession_object"},
+    {"alias": "6529NM.2026.007.084", "canonical_entity_id": "6529NM-W-0183", "alias_kind": "accession_object"},
     {"alias": "6529NM.2026.007.085", "canonical_entity_id": "6529NM-W-0184", "alias_kind": "accession_object"},
+    {"alias": "6529NM.2026.007.086", "canonical_entity_id": "6529NM-W-0185", "alias_kind": "accession_object"},
     {"alias": "6529NM.2026.007.087", "canonical_entity_id": "6529NM-W-0186", "alias_kind": "accession_object"},
     {"alias": "6529NM.2026.007.088", "canonical_entity_id": "6529NM-W-0187", "alias_kind": "accession_object"},
     {"alias": "6529NM.2026.007.089", "canonical_entity_id": "6529NM-W-0188", "alias_kind": "accession_object"},
@@ -225,7 +228,10 @@
     {"registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1", "target_id": "6529NM.2026.007.068.TOKEN", "reference_type": "manifestation", "target_type": "ERC721_TOKEN_MANIFESTATION", "authoritative_record_id": "6529NM.2026.007.068", "authoritative_record_type": "WORK_DESCRIPTION", "caip19": "eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839/121"},
     {"registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1", "target_id": "6529NM.2026.007.069.TOKEN", "reference_type": "manifestation", "target_type": "ERC721_TOKEN_MANIFESTATION", "authoritative_record_id": "6529NM.2026.007.069", "authoritative_record_type": "WORK_DESCRIPTION", "caip19": "eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839/108"},
     {"registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1", "target_id": "6529NM.2026.007.070.TOKEN", "reference_type": "manifestation", "target_type": "ERC721_TOKEN_MANIFESTATION", "authoritative_record_id": "6529NM.2026.007.070", "authoritative_record_type": "WORK_DESCRIPTION", "caip19": "eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839/22"},
+    {"registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1", "target_id": "6529NM.2026.007.083.TOKEN", "reference_type": "manifestation", "target_type": "ERC721_TOKEN_MANIFESTATION", "authoritative_record_id": "6529NM.2026.007.083", "authoritative_record_type": "WORK_DESCRIPTION", "caip19": "eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/60"},
+    {"registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1", "target_id": "6529NM.2026.007.084.TOKEN", "reference_type": "manifestation", "target_type": "ERC721_TOKEN_MANIFESTATION", "authoritative_record_id": "6529NM.2026.007.084", "authoritative_record_type": "WORK_DESCRIPTION", "caip19": "eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/23"},
     {"registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1", "target_id": "6529NM.2026.007.085.TOKEN", "reference_type": "manifestation", "target_type": "ERC721_TOKEN_MANIFESTATION", "authoritative_record_id": "6529NM.2026.007.085", "authoritative_record_type": "WORK_DESCRIPTION", "caip19": "eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"},
+    {"registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1", "target_id": "6529NM.2026.007.086.TOKEN", "reference_type": "manifestation", "target_type": "ERC721_TOKEN_MANIFESTATION", "authoritative_record_id": "6529NM.2026.007.086", "authoritative_record_type": "WORK_DESCRIPTION", "caip19": "eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/1"},
     {"registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1", "target_id": "6529NM.2026.007.087.TOKEN", "reference_type": "manifestation", "target_type": "ERC721_TOKEN_MANIFESTATION", "authoritative_record_id": "6529NM.2026.007.087", "authoritative_record_type": "WORK_DESCRIPTION", "caip19": "eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/49"},
     {"registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1", "target_id": "6529NM.2026.007.088.TOKEN", "reference_type": "manifestation", "target_type": "ERC721_TOKEN_MANIFESTATION", "authoritative_record_id": "6529NM.2026.007.088", "authoritative_record_type": "WORK_DESCRIPTION", "caip19": "eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/41"},
     {"registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1", "target_id": "6529NM.2026.007.089.TOKEN", "reference_type": "manifestation", "target_type": "ERC721_TOKEN_MANIFESTATION", "authoritative_record_id": "6529NM.2026.007.089", "authoritative_record_type": "WORK_DESCRIPTION", "caip19": "eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/34"},
@@ -266,7 +272,8 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-002", "entity_id": "6529NM-AGT-0019"},
       {"source_key": "6529NM-PG-2026-001.OBJ-003", "entity_id": "6529NM-AGT-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-AGT-0021"},
-      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"}
+      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"},
+      {"source_key": "6529NM.2026.007:artist:unidentified-photographer", "entity_id": "6529NM-AGT-0157"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -291,7 +298,8 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-ART-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-ART-0021"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001.Vera-Molnár", "entity_id": "6529NM-ART-0022"},
-      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"}
+      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"},
+      {"source_key": "6529NM.2026.007:artist:unidentified-photographer", "entity_id": "6529NM-ART-0157"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -349,7 +357,10 @@
       {"source_key": "6529NM.2026.007.068", "entity_id": "6529NM-W-0167"},
       {"source_key": "6529NM.2026.007.069", "entity_id": "6529NM-W-0168"},
       {"source_key": "6529NM.2026.007.070", "entity_id": "6529NM-W-0169"},
+      {"source_key": "6529NM.2026.007.083", "entity_id": "6529NM-W-0182"},
+      {"source_key": "6529NM.2026.007.084", "entity_id": "6529NM-W-0183"},
       {"source_key": "6529NM.2026.007.085", "entity_id": "6529NM-W-0184"},
+      {"source_key": "6529NM.2026.007.086", "entity_id": "6529NM-W-0185"},
       {"source_key": "6529NM.2026.007.087", "entity_id": "6529NM-W-0186"},
       {"source_key": "6529NM.2026.007.088", "entity_id": "6529NM-W-0187"},
       {"source_key": "6529NM.2026.007.089", "entity_id": "6529NM-W-0188"},
@@ -496,7 +507,10 @@
       {"source_key": "6529NM-W-0167:accessioned", "entity_id": "6529NM-W-OBS-0167"},
       {"source_key": "6529NM-W-0168:accessioned", "entity_id": "6529NM-W-OBS-0168"},
       {"source_key": "6529NM-W-0169:accessioned", "entity_id": "6529NM-W-OBS-0169"},
+      {"source_key": "6529NM-W-0182:accessioned", "entity_id": "6529NM-W-OBS-0182"},
+      {"source_key": "6529NM-W-0183:accessioned", "entity_id": "6529NM-W-OBS-0183"},
       {"source_key": "6529NM-W-0184:accessioned", "entity_id": "6529NM-W-OBS-0184"},
+      {"source_key": "6529NM-W-0185:accessioned", "entity_id": "6529NM-W-OBS-0185"},
       {"source_key": "6529NM-W-0186:accessioned", "entity_id": "6529NM-W-OBS-0186"},
       {"source_key": "6529NM-W-0187:accessioned", "entity_id": "6529NM-W-OBS-0187"},
       {"source_key": "6529NM-W-0188:accessioned", "entity_id": "6529NM-W-OBS-0188"},
@@ -586,6 +600,7 @@
     {"entity_id": "6529NM-RP-0003", "entity_type": "RESEARCH_PUBLICATION", "preferred_label": "Conflict at Its Edges", "public_slug": "conflict-at-its-edges", "canonical_route": "/museum/network/research/conflict-at-its-edges"},
     {"entity_id": "6529NM-ART-0022", "entity_type": "ARTIST", "preferred_label": "Vera Molnár", "public_slug": "vera-molnar", "canonical_route": "/museum/network/artists/vera-molnar"},
     {"entity_id": "6529NM-ART-0023", "entity_type": "ARTIST", "preferred_label": "Martin Grasser", "public_slug": "martin-grasser", "canonical_route": "/museum/network/artists/martin-grasser"},
-    {"entity_id": "6529NM-PRJ-0007", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Themes and Variations", "public_slug": "themes-and-variations", "canonical_route": "/museum/network/projects/themes-and-variations"}
+    {"entity_id": "6529NM-PRJ-0007", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Themes and Variations", "public_slug": "themes-and-variations", "canonical_route": "/museum/network/projects/themes-and-variations"},
+    {"entity_id": "6529NM-ART-0157", "entity_type": "ARTIST", "preferred_label": "Unidentified photographer", "public_slug": "unidentified-photographer", "canonical_route": "/museum/network/artists/unidentified-photographer"}
   ]
 }

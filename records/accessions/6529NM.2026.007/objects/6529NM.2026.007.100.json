@@ -5,7 +5,7 @@
     "subjectId": "0x6a992d0d0bfa9dddc0be46f04a56fbf771e6e857fb1ffc9f7a78173573259e66",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x5a656abe2a04d02af5c68501ea34e1d97c79f0ab2c2d77fd4c329cb11f1abc11",
+      "digest": "0xc7d1aa69caa9d8206877006c197da7bea4c64427d74c5a959e99f07be07211f5",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.100.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:39cb15e58a7b93eac22a09bf199c4d0e9cacc5296ee9c5ff2608e4ff88a79b2e",
+    "payload_sha256": "sha256:c9271c412801396b2e606c9c189745d7f30f44be1f16feaf6816d9f920b6a70c",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.100",
     "title": "Paris, France",
     "creator": "Bieke Depoorter",
-    "medium": "Photograph; digital file, JPEG, 6,720 × 4,480 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Bieke Depoorter, Paris, France, 2017. © Bieke Depoorter/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/",
+    "medium": "Colour digital photograph; JPEG, 6,720 × 4,480 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -235,14 +235,14 @@
       "documentation": "green",
       "protocol_state": "ERC-721 token 53 on Magnum Photos 75 (Magnum Photos 75, MPA75), EIP-1967 proxy, 807 bytes of runtime code. Metadata: https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA (Arweave), 2409 bytes, sha256:e73151001e5be4534f9f41d519a82549924680cc4ff47615f2feccb1a50600cd. Manifold creator contract: an EIP-1967 proxy fixed to ERC721CreatorImplementation 0xe4e4…9e5a. The proxy has no upgrade function and its EIP-1967 admin slot is empty; the owner 0xd8d0…6ee1 and any admins can reset token URIs (setTokenURI, setBaseTokenURI, setTokenURIPrefix). The Arweave documents themselves cannot change. Static JPEG media; no script and no runtime dependency.",
       "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: A young woman with slicked-back hair on an escalator holds open a pale fur coat, a cross tattooed on her chest, passengers behind.",
+      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Colour photograph of a young woman with slicked-back hair on an escalator, holding open a pale fur coat, a cross tattooed on her chest, passengers behind.",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "claims": {
       "artist_statement": "Magnum archive caption: Portrait of Agata Kay.",
       "documented_fact": "The token metadata names the work \"Magnum 75 #53 by Bieke Depoorter. Paris, France. 2017\". Minted on 28 June 2022 to 0xd8d005f66296068a2efc240f7e5910af52a86ee1 in transaction 0x28fc9e22624c4062811fce1653c8544c944fbb8e860e7948bff5308ad7c0e9ba (block 15,037,695, log 179); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-06-28 minted to 0xd8d005f66296068a2efc240f7e5910af52a86ee1; 2022-07-08 to 0xcda72070e455bb31c7690a170224ce43623d0b6f; 2022-07-13 to 0xf4b5de229cd3eb934860170b9a9ada4c5e5c456e; 2022-07-13 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Magnum archive caption in the token metadata. Magnum caption: Portrait of Agata Kay.",
       "evidence_class": "B",
-      "museum_interpretation": "A young woman with slicked-back hair rides an escalator in a tiled underground passage, holding a pale fur coat open over a grey camisole. A cross and a line of Latin are tattooed on her chest. The passengers around her look elsewhere; she looks into the lens. Magnum's caption reads: \"Portrait of Agata Kay.\" Bieke Depoorter photographs her at close range in a public place, and the indifferent crowd makes the directness of the portrait plain. The photograph was chosen for the first curation of Magnum 75.",
+      "museum_interpretation": "A young woman with slicked-back hair rides an escalator in a tiled underground passage, holding a pale fur coat open over a grey camisole. A cross and a line of Latin are tattooed on her chest. The passengers around her look elsewhere; she looks into the lens. Magnum's caption reads: \"Portrait of Agata Kay.\" Bieke Depoorter photographs her at close range in a public place, and the indifferent crowd makes the directness of the portrait plain. The photograph was chosen for the first curation of *Magnum Photos 75*.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 6,720 × 4,480 px JPEG (RGB, 3,368,070 bytes, sha256:94c48e84d56f16c1e233e29ddf0f71d47214fa376ecd9073ba32ec51540ad3bf). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Bieke Depoorter, Paris, France, 2017. © Bieke Depoorter/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Bieke Depoorter/Magnum Photos",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

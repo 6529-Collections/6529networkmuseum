@@ -5,7 +5,7 @@
     "subjectId": "0x7b743112a3c4a7009c1fde7dd7a58766c50d65e5c196f122292d40a73518e38d",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x1fcfae4fd30eaad2e844034c9de08426de80a56a1598a61aba41cc30b8e8e200",
+      "digest": "0xd317b7614c0a83e92481ef0d6cdc65f6ed54ce93d25d50ae2c8758f7b37944a5",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.092.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:9755e0586424c2bccde4bae6cf8ca1aaae4c990006d8af08fb5dd0067968f3ea",
+    "payload_sha256": "sha256:ab875f7a887bb3ff93fb542351613d9172b6fbd555532bbd33edd3abba8e2303",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.092",
     "title": "WHO WE ARE #7",
     "creator": "Amy Woodward",
-    "medium": "Photograph; digital file, JPEG, 1,224 × 1,500 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Amy Woodward, WHO WE ARE #7, 2022.",
+    "medium": "Colour photograph; JPEG, 1,224 × 1,500 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -235,14 +235,14 @@
       "documentation": "green",
       "protocol_state": "ERC-721 token 7 on WHO WE ARE (WHO WE ARE, WWA), EIP-1967 proxy, 798 bytes of runtime code. Metadata: https://arweave.net/KeXUqVZMwcba_sBHO45boo78C-Pu-tOGtT-guXW7WWw (Arweave), 937 bytes, sha256:8f0911f910b40e4cca456a2c3a20fc87c939b30a1ab2464783486a5cd8175113. Manifold creator contract: an EIP-1967 proxy fixed to ERC721CreatorImplementation 0xe4e4…9e5a. The proxy has no upgrade function and its EIP-1967 admin slot is empty; the owner 0x175e…4307 and any admins can reset token URIs (setTokenURI, setBaseTokenURI, setTokenURIPrefix). The Arweave documents themselves cannot change. Static JPEG media; no script and no runtime dependency.",
       "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: A man in a beekeeper's suit, veiled hat and gloves stands in low sunlight among trees, a hive tool in one hand.",
+      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Colour photograph of a man in a beekeeper's suit, veiled hat and gloves standing in low sunlight among trees, a hive tool in one hand.",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "claims": {
       "artist_statement": "The token text names the sitter, Nathan Laird, the photographer, Amy Woodward, and the place, Queensland.",
       "documented_fact": "The token metadata names the work \"WHO WE ARE #7\". Minted on 26 January 2022 to 0xefa518b2f1487f244337e59f4c7a16f3f256db57 in transaction 0xd3ec0c9c74a3180d05b89d5919d392c05247cc99ef69a06bea60ae39933b5690 (block 14,083,616, log 377); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-01-26 minted to 0xefa518b2f1487f244337e59f4c7a16f3f256db57; 2022-01-26 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-02-25 to 0xc4f970e0dcc290fe1ff56b24a86c973b524a7c43; 2022-03-09 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Year 2022; the token was minted on 26 January 2022.",
       "evidence_class": "B",
-      "museum_interpretation": "Nathan Laird stands in a clearing in a beekeeper's suit and veiled hat, gloves on and a hive tool in his left hand, lit by low sun against dark trees and a glimpse of water. Amy Woodward photographed him in Queensland, Australia, for WHO WE ARE. Laird is a musician, a beekeeper and a crypto enthusiast. Woodward shows him in the work clothes of one of those lives, and the stiff suit gives the portrait the formality of a uniform.",
+      "museum_interpretation": "Nathan Laird stands in a clearing in a beekeeper's suit and veiled hat, gloves on and a hive tool in his left hand, lit by low sun against dark trees and a glimpse of water. Amy Woodward photographed him in Queensland, Australia, for *WHO WE ARE*. Laird is a musician, a beekeeper and a crypto enthusiast. Woodward shows him in the work clothes of one of those lives, and the stiff suit gives the portrait the formality of a uniform.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,224 × 1,500 px JPEG (RGB, 2,113,764 bytes, sha256:d9b318eddb3bec0965ca3047930eba0e4cc96bb12bea2190b896da0733ed91b2). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Amy Woodward, WHO WE ARE #7, 2022.",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Amy Woodward",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

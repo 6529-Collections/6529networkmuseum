@@ -5,7 +5,7 @@
     "subjectId": "0xa209650a233fc8c6e1cb0724931fc9f3b16ebb091e1aeb46ff5d9b220de78985",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x84c91cce80c29bca52fedd59ae58777847a7c6582880b2c019bacd18cd0d8f25",
+      "digest": "0x443dbb6b2bdf04012eb1ebc79f31b9aaf55cd3cd45664ca1f4e2cc26838bdd36",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.050.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:1aeefc3acc6632994fc1e26866bd7e5502757467ead6bc00b82e5e3bb255cfd0",
+    "payload_sha256": "sha256:5f4a7d9fc661af7680b20ce45a20c94ca5f66a18e90d9c7b75ed44e936cd1f5a",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.050",
     "title": "Tea Soaked Madeleines #6",
     "creator": "Josip Artuković",
-    "medium": "Photograph; digital file, JPEG, 3,193 × 4,000 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Josip Artuković, Tea Soaked Madeleines #6, 2022. © Josip Artuković 2022 All Rights Reserved",
+    "medium": "Black-and-white photograph; JPEG, 3,193 × 4,000 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Josip Artuković, Tea Soaked Madeleines #6, 2022. © Josip Artuković 2022 All Rights Reserved",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Josip Artuković",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

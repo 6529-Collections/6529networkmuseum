@@ -5,7 +5,7 @@
     "subjectId": "0x4c82c733855745eda822c9989b2dbc373f19bf2efefddc021a5580bc921aa223",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x7796cf439272f9713e9c9f511f8eb09c746e6eadf7cac4b734c9c2133cd66da6",
+      "digest": "0x085f73fc2a6e96ea19b07265e3761ea868d537a6e885e3be8d8a34263f6c5a58",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.051.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:eb871f7f8cecf501c9549f8ba7a99f5dd51bc2cf571ef47f330f86e06baabf2d",
+    "payload_sha256": "sha256:6ef6fe70ed9341105af06eaafc861dc939e8c119818ea08ad5c5ff7190047758",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.051",
     "title": "POINT OF ENTRY #13",
     "creator": "Fernando Gallegos",
-    "medium": "Photograph; digital file, JPEG, 4,000 × 4,000 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Fernando Gallegos, POINT OF ENTRY #13, 2022. © Fernando Gallegos 2022 All Rights Reserved",
+    "medium": "Black-and-white digital photograph, made with flash at night; JPEG, 4,000 × 4,000 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Fernando Gallegos, POINT OF ENTRY #13, 2022. © Fernando Gallegos 2022 All Rights Reserved",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Fernando Gallegos",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

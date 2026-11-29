@@ -5,7 +5,7 @@
     "subjectId": "0xbd396458602d34afbf951a1f86a82ba8c1d961f5825cc07e4a3af11bf4b463f8",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xed58bdc0b277bd97cf5ab4b0be4fd3e2f6de5dd28634f67f118a20426a841aba",
+      "digest": "0x47e396b9058320f5247ad5eb0e3b474520668ae3d18d7a53cb903dad50b2f3b4",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.085.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:b26d6b0425b4abaf2f1e38bae14c6e7c20470f868d7440cf20c3283fe28f805d",
+    "payload_sha256": "sha256:cb567e291507c926cd31061b2cf6f76e39913cdccba438adab3356f6a8789cb3",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.085",
     "title": "Carousel Curated #16",
     "creator": "Silomar Godinho",
-    "medium": "Found colour slide; digital file, JPEG, 1,600 × 1,067 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Silomar Godinho, Carousel Curated #16, 1975.",
+    "medium": "Colour slide (Photoplast film), digitized; JPEG, 1,600 × 1,067 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -242,7 +242,7 @@
       "artist_statement": "Slide notes by the submitter, Hugo Faz: taken by his father, Silomar Godinho, of his mother during her Christmas visit to Natal, before they married.",
       "documented_fact": "The token metadata names the work \"Carousel Curated #16\". Minted on 22 March 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xc3561893f9f4c8bdfd7f1aca94a16682feef793302d9df9d28454c3c6b53e69d (block 14,433,554, log 364); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-03-22 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-05-03 to 0xeee71619e1cfed4d2c502adf4f66f05320e88fd0; 2022-05-03 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Slide notes in the token metadata: processed 24 December 1975, taken during a Christmas visit to Natal.",
       "evidence_class": "B",
-      "museum_interpretation": "A young woman in a red bikini sits on dark rocks as a wave bursts into spray behind her; the slide's colours have shifted toward purple. Silomar Godinho photographed his future wife during her Christmas visit to Natal, in northeastern Brazil, and the slide was processed on 24 December 1975. Their son, Hugo Faz, submitted it to Carousel Curated with a note: his father, who later developed Alzheimer's disease, recognised several of his pictures when the family projected the scanned slides. It is the one Carousel slide in the Collection with a named photographer.",
+      "museum_interpretation": "A young woman in a red bikini sits on dark rocks as a wave bursts into spray behind her; the slide's colours have shifted toward purple. Silomar Godinho photographed his future wife during her Christmas visit to Natal, in northeastern Brazil, and the slide was processed on 24 December 1975. Their son, Hugo Faz, submitted it to *Carousel Curated* with a note: his father, who later developed Alzheimer's disease, recognised several of his pictures when the family projected the scanned slides. It is the one Carousel slide in the Collection with a named photographer.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,600 × 1,067 px JPEG (RGB, 404,062 bytes, sha256:a0cb4f7886222a917c1b674a9e55d29c2766ba41c3f7b7d0ace61709f5fcb844). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Silomar Godinho, Carousel Curated #16, 1975.",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Silomar Godinho",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

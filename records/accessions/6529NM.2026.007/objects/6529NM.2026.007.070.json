@@ -5,7 +5,7 @@
     "subjectId": "0xf2e24a35036ad3138e6f72346304beec14b835f602c5bc5f639fff08f27fc313",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x31e7a589b5ae8b0f9204140dc7535f97681c3dffd2db99d31cbc4467430f45ee",
+      "digest": "0x30f360892cf6712eb044eaceab03638ff6608b48577fab0f2b02805b4cc6a86a",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.070.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:f9cd53d0344a028606b97ce8d8d14dedaa28f775e5d8ca2b89e51b459bf14e96",
+    "payload_sha256": "sha256:4a1e18e3dc58d48af1b8d9eb46cb77f9dfc9e11107a8db55caa8668a0f10f855",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.070",
     "title": "WHO WE ARE #179",
     "creator": "Mehdi Nazeri",
-    "medium": "Photograph; digital file, JPEG, 2,880 × 1,922 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Mehdi Nazeri, WHO WE ARE #179.",
+    "medium": "Colour digital photograph; JPEG, 2,880 × 1,922 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -235,14 +235,14 @@
       "documentation": "green",
       "protocol_state": "ERC-721 token 22 on WHO WE ARE 200 (WHO WE ARE 200, WHO), EIP-1167 clone, 45 bytes of runtime code. Metadata: ipfs://Qmb5XJFuRooCkUnzjX6TLmS4mDxQrcejPPt3ncjf3zVqQa/metadata.json (IPFS), 413 bytes, sha256:097a00a4f6c75c340669e3e3e834a90c050c3ad4274778e96e874bb743fc50a7. Foundation collection contract: an EIP-1167 clone of CollectionContract 0x331c…4563. Each token's IPFS CID is fixed at mint; the owner 0x175e…4307 can change the base URI placed before it (updateBaseURI). The IPFS documents themselves are content-addressed. Static JPEG media; no script and no runtime dependency.",
       "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Portrait of a bearded man in a black turban and scarf and a white shirt with blue patterns, against a weathered pink wall.",
+      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Colour photograph of a bearded man in a black turban and scarf and a white shirt with blue patterns, against a weathered pink wall.",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "claims": {
       "artist_statement": "The token text names the sitter, Aqil, and the photographer, Mehdi Nazeri.",
       "documented_fact": "The token metadata names the work \"WHO WE ARE #179\". Minted on 16 December 2021 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xd263a0cb0a59a1a44351a24affb237bac1488d001744bc0033766ca3b2cab221 (block 13,818,291, log 121); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2021-12-16 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-01-03 to 0xcda72070e455bb31c7690a170224ce43623d0b6f; 2022-02-25 to 0xc4f970e0dcc290fe1ff56b24a86c973b524a7c43; 2022-03-09 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The token metadata gives no date; the token was minted on 16 December 2021.",
       "evidence_class": "B",
-      "museum_interpretation": "Aqil faces the camera in a black turban and scarf against a weathered pink wall. His white shirt is printed with blue scalloped bands and line drawings. He is a dancer and dress designer from Bandar Abbas, Iran, who lives on the island of Hormuz and had followed Web3 and NFTs for about a year when Mehdi Nazeri photographed him for WHO WE ARE. Nazeri frames him square to the lens, and the colour of the wall fills every edge of the picture.",
+      "museum_interpretation": "Aqil faces the camera in a black turban and scarf against a weathered pink wall. His white shirt is printed with blue scalloped bands and line drawings. He is a dancer and dress designer from Bandar Abbas, Iran, who lives on the island of Hormuz and had followed Web3 and NFTs for about a year when Mehdi Nazeri photographed him for *WHO WE ARE*. Nazeri frames him square to the lens, and the colour of the wall fills every edge of the picture.",
       "technical_observation": "1 media file named by the metadata, retrieved from IPFS on 29 November 2026 and decoded in full: 2,880 × 1,922 px JPEG (RGB, 3,354,685 bytes, sha256:b36cf9fa09f8fc403590de9bbd2507b577d28e9fd3814260f685e726edd7e884)."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Mehdi Nazeri, WHO WE ARE #179.",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Mehdi Nazeri",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

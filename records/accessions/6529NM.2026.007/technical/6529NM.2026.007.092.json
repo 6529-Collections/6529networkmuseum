@@ -5,7 +5,7 @@
     "subjectId": "0x24c68d712c7157f5379729da01174235da9a02f4faf18268ab19dea03399f50b",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x6c34ff627b3445004e3a82aeef43b7abaddde14acd3c8c666bdc00e60a0fa615",
+      "digest": "0x06f34085335966d75a2686a4ef31f5133eeeaf97f277115273f6e014881b1eb7",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.092.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:d0d811568b87d105f48ad4d8d115035ebc5085badb425e568cca609d70d07f48",
+    "payload_sha256": "sha256:aadd63eda98dc73bf61a5cf6f92301278719414a0b0cc70f2d44d6645e357500",
     "source": {
       "source_record_ids": [
         "6529NM-ACC-2026-007",
@@ -98,7 +98,7 @@
       "documentation": "green"
     },
     "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: A man in a beekeeper's suit, veiled hat and gloves stands in low sunlight among trees, a hive tool in one hand.",
+    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Colour photograph of a man in a beekeeper's suit, veiled hat and gloves standing in low sunlight among trees, a hive tool in one hand.",
     "events": [
       {
         "event_id": "6529NM.2026.007.COND.092.EVENT.condition_assessment.26521411",

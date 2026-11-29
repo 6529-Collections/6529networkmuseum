@@ -5,7 +5,7 @@
     "subjectId": "0x8ff31d4ce3396b41a3c628169cfc9ac453bdab5ee8621cde5603f028a6533cbc",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xf737026c6a0972ab2ce9f06571d86eaa6b8af01aa08ecfd35ccc57935362392f",
+      "digest": "0xb7aebf4a413ded20a9004a1794b8dbbdd6c2d381b95995217d1a75f486c69ace",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.059.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:037ad2bc63e86d08d8a757123c4a131f449a9b8391f3d2d352fa09036c7a6d2e",
+    "payload_sha256": "sha256:be3999258612a9804c0741b88b937be34e211048e376eb03e051760ee73201be",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.059",
     "title": "Hamba",
     "creator": "Cristina de Middel",
-    "medium": "Photograph; digital files, JPEG, 1,000 × 1,000 px master with display and preview copies; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Cristina de Middel, Hamba, 2012.",
+    "medium": "Colour digital photograph; JPEG, 1,000 × 1,000 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -240,9 +240,9 @@
     },
     "claims": {
       "artist_statement": "De Middel writes that she built the series in 2012 from Edward Makuka Nkoloso's 1964 plan to send a Zambian crew to the moon, to question how photography constructs history and stereotype.",
-      "documented_fact": "The token metadata names the work \"HAMBA from THE AFRONAUTS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0xd57a2f3d988c5a68f4815bd53d478f17722499c91b9a288d2387bf397d432d1f (block 13,488,385, log 211); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2021-10-25 minted to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8; 2021-10-29 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The artist's text in the token metadata: she built the series in 2012.",
+      "documented_fact": "The token metadata names the work \"HAMBA from THE AFRONAUTS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0xd57a2f3d988c5a68f4815bd53d478f17722499c91b9a288d2387bf397d432d1f (block 13,488,385, log 211); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2021-10-25 minted to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8; 2021-10-29 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The artist dates the series to 2012 in the token metadata; the camera data of .057 to .059 record March and May 2011.",
       "evidence_class": "B",
-      "museum_interpretation": "A figure in a patterned suit and boots, with a woven basket strapped to the back and a helmet on, climbs a bare hillside with one foot raised, set against a pale, cloud-streaked sky. The low viewpoint places the climber at the top of the slope, between earth and sky, and the expedition of the series becomes a walk up a dry hill. De Middel released Hamba as the first of The Afronauts on 25 October 2021, the same day as the other four photographs from the series in the Collection.",
+      "museum_interpretation": "A figure in a patterned suit and boots, with a woven basket strapped to the back and a helmet on, climbs a bare hillside with one foot raised, set against a pale, cloud-streaked sky. The low viewpoint places the climber at the top of the slope, between earth and sky, and the expedition of the series becomes a walk up a dry hill. De Middel released *Hamba* as the first of *The Afronauts* on 25 October 2021, the same day as the other four photographs from the series in the Collection.",
       "technical_observation": "3 media files named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 720 × 720 px JPEG (RGB, 300,085 bytes, sha256:b1de42b7ec10282247f1ff80b30d8ae8159f163fa54f848142ca72c9f7da1e3a); 1,000 × 1,000 px JPEG (RGB, 636,073 bytes, sha256:fd1be93c6e7b5a088589b3731be97d092f5ff81eb194ce14a174c5342dee0341); 360 × 360 px JPEG (RGB, 85,155 bytes, sha256:db79ccaa3361ded3700bcd807b6e1237ca078a314a0ac9d272e3922813a87b71). The metadata declares the image's SHA-256 (properties.raw_media_signature), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,11 +297,12 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Cristina de Middel, Hamba, 2012.",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Cristina de Middel",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",
     "uncertainties": [
+      "Date: The artist dates the series to 2012 in the token metadata; the camera data of .057 to .059 record March and May 2011.",
       "The contract lets its owner or registry change the token URI; the retained metadata bytes and their hash record the document at accession."
     ],
     "source_refs": [

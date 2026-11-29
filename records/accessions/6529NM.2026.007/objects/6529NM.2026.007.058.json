@@ -5,7 +5,7 @@
     "subjectId": "0x1eb5dbe11024ee471969981caaccbe3a2b0d8765bc35b6e5d7dadc2bda625cd9",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x1358cc7f519c23215e491a33d1e9b7ece9df3ac3fd7e34129a0f50bf599190bf",
+      "digest": "0xd7593702c4aacc42d840dba5b76894f73a0ab3a9969bea8eb3c0142023c3d029",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.058.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:ea60505e61941138ad84e61c98c297b5abc390606613b1f55df8c3bfbc67871d",
+    "payload_sha256": "sha256:0fa44b12ec214b788bccfb8752b134a91d9258cc5162a6f1d7a42d9f981387b9",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.058",
     "title": "Yinqaba",
     "creator": "Cristina de Middel",
-    "medium": "Photograph; digital files, JPEG, 2,500 × 2,500 px master with display and preview copies; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Cristina de Middel, Yinqaba, 2012.",
+    "medium": "Colour digital photograph; JPEG, 2,500 × 2,500 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -240,9 +240,9 @@
     },
     "claims": {
       "artist_statement": "De Middel writes that she built the series in 2012 from Edward Makuka Nkoloso's 1964 plan to send a Zambian crew to the moon, to question how photography constructs history and stereotype.",
-      "documented_fact": "The token metadata names the work \"YINQABA from the series THE AFRONAURS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0xb2d432686b446804a2435102ddafd3ed156367d1ccbed556a00996be8036b198 (block 13,489,018, log 315); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2021-10-25 minted to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8; 2021-10-29 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The artist's text in the token metadata: she built the series in 2012.",
+      "documented_fact": "The token metadata names the work \"YINQABA from the series THE AFRONAURS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0xb2d432686b446804a2435102ddafd3ed156367d1ccbed556a00996be8036b198 (block 13,489,018, log 315); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2021-10-25 minted to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8; 2021-10-29 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The artist dates the series to 2012 in the token metadata; the camera data of .057 to .059 record March and May 2011.",
       "evidence_class": "B",
-      "museum_interpretation": "Seen from behind, a figure lifts a clear, scratched globe with gloved hands, and the back of a shaved head shows through the tinted plastic. A robe with a red and white chevron pattern and sleeves of printed wax cloth fill the lower frame; dry branches fill the background. Inside the astronaut's globe the viewer meets the back of a head, enlarged by the curved plastic. The photograph comes from The Afronauts, de Middel's 2012 series on Edward Makuka Nkoloso's plan to send a Zambian crew to the moon.",
+      "museum_interpretation": "Seen from behind, a figure lifts a clear, scratched globe with gloved hands, and the back of a shaved head shows through the tinted plastic. A robe with a red and white chevron pattern and sleeves of printed wax cloth fill the lower frame; dry branches fill the background. Where the helmets of the series usually frame a face, this globe frames the back of a head, enlarged by the curved plastic. The photograph comes from *The Afronauts*, de Middel's 2012 series on Edward Makuka Nkoloso's plan to send a Zambian crew to the moon.",
       "technical_observation": "3 media files named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 720 × 720 px JPEG (RGB, 316,863 bytes, sha256:672bcbfaca2156682c7e883346e35d4a6d856f429e9191b23457cad0096c3b37); 2,500 × 2,500 px JPEG (RGB, 3,116,485 bytes, sha256:f8689f61dd1a6dc47d12a50a3d917da6332295f64bb9901d352fc08e85ab09e3); 360 × 360 px JPEG (RGB, 98,090 bytes, sha256:46ac202bb93f2f6c496c516399738e5f316d3c3c43db52214e02f3c84093ca65). The metadata declares the image's SHA-256 (properties.raw_media_signature), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,11 +297,12 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Cristina de Middel, Yinqaba, 2012.",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Cristina de Middel",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",
     "uncertainties": [
+      "Date: The artist dates the series to 2012 in the token metadata; the camera data of .057 to .059 record March and May 2011.",
       "The token name spells the series THE AFRONAURS; the series title is The Afronauts.",
       "The contract lets its owner or registry change the token URI; the retained metadata bytes and their hash record the document at accession."
     ],

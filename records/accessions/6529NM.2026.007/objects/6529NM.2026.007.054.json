@@ -5,7 +5,7 @@
     "subjectId": "0x7a892fdca3dad424106eb0ba2323410180e01c423da7b4279de71d9d439792b0",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xfb4c80e09aa12622f705ffdc42d5dd5c90915008da50ec18e9e6076979f3e064",
+      "digest": "0x22484fefe33c64bbda86dd3decf94859e9a7692a97e9342482ca9ff2e92b5515",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.054.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:165878e60efdf4a12a907507f9ab461fc3506993e49f77f94817ca940ad9f3be",
+    "payload_sha256": "sha256:f4e1ac2aa8ca537c5f5f99015ef1a518e5a851b0e9227e89a89ec109b2a1c5f9",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.054",
     "title": "In Translation #2",
     "creator": "Claudia Pawlak",
-    "medium": "Cyanotype of a machine-generated botanical; digital file, JPEG, 3,200 × 4,000 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Claudia Pawlak, In Translation #2, 2022. © Claudia Pawlak 2022 All Rights Reserved",
+    "medium": "Cyanotype, digitized; JPEG, 3,200 × 4,000 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -235,7 +235,7 @@
       "documentation": "green",
       "protocol_state": "ERC-721 token 100002 on Obscura Foundry (Obscura Foundry, OF), contract with its own code, 16221 bytes of runtime code. Metadata: https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/1/2 (Arweave), 1716 bytes, sha256:c6e83275ccc62b16b763fe8a0580dddf9a709a40abc560a4be62951df99f504c. Obscura's own contract builds tokenURI as https://arweave.net/ plus a token or project CID; holders of its roles can set those CIDs (setTokenCID, setProjectCID). The Arweave documents themselves cannot change. Static JPEG media; no script and no runtime dependency.",
       "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: White botanical form with a stem, long leaves and a ragged flower head on a deep blue cyanotype ground.",
+      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Cyanotype of a white plant form with a single stem, long leaves and a ragged flower head on a deep blue ground.",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "claims": {
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Claudia Pawlak, In Translation #2, 2022. © Claudia Pawlak 2022 All Rights Reserved",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Claudia Pawlak",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

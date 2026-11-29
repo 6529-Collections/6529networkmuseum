@@ -5,7 +5,7 @@
     "subjectId": "0xe548e8916c8d9b6b0e60dcc19eec4722073313f1c1bc60b4e3728afcff6b855f",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xd196a3acdc4a9da3200400f8cbfab9f75a207c765f79fb29ddfe3bc78d3fd101",
+      "digest": "0x1571765fcdc8f04e0fb7984d50b4584c44fd00d6d185d8828e8be64a913c5700",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.002.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:25f5af46a0cfbcc57e45774e0be5ac62a1117ccd6f22705ae7883b60b6b19ce4",
+    "payload_sha256": "sha256:a5d2833cee3f397162196e1b70c11887404ee52b7ddad09caee4aade6af54286",
     "source": {
       "source_record_ids": [
         "6529NM-ACC-2026-007",
@@ -98,7 +98,7 @@
       "documentation": "green"
     },
     "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Deep blue sky streaked with cloud over pale and red badland rocks; two white light trails cross above a tall capped rock pillar.",
+    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Colour photograph of a deep blue sky streaked with cloud over pale and red badland rocks; two white light trails cross above a tall capped rock pillar.",
     "events": [
       {
         "event_id": "6529NM.2026.007.COND.002.EVENT.condition_assessment.26521411",

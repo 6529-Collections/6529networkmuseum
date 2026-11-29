@@ -5,7 +5,7 @@
     "subjectId": "0x102b80b04a6ee49724c653b4ffe542a91bbef545eb6a24722188d65fa89202bb",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xe7f4307e8e5ffbf4478c3e85e80a5f8e0b5eb1a63172301294e86fa9c437e332",
+      "digest": "0x1d419954e15484f1c2fa03513fb9e606751f0406cd5c857cfd36c911da5127bb",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.046.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:cc4410684d1b39c1e84c357cb22a757c5308331a35f3df6a341cadb42ac0df75",
+    "payload_sha256": "sha256:ab424ba9303c471135bd581da0391f0c6aeea75ce70a1d214163c3a3daa93030",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.046",
     "title": "[House] 8 x 10 Black and White Polaroid Study [No. 1]",
     "creator": "Gregory Crewdson",
-    "medium": "8 × 10 black-and-white Polaroid study; digital file, JPEG, 4,000 × 3,091 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Gregory Crewdson, [House] 8 x 10 Black and White Polaroid Study [No. 1], 2002. © Gregory Crewdson 2022 All Rights Reserved",
+    "medium": "Black-and-white Polaroid print, 8 × 10 in., digitized; JPEG, 4,000 × 3,091 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -242,7 +242,7 @@
       "artist_statement": "The token description presents Dream House as staged scenes of domestic American life made with film actors, including Philip Seymour Hoffman, Tilda Swinton and Gwyneth Paltrow.",
       "documented_fact": "The token metadata names the work \"Dream House, 2002, [House] 8 x 10 Black and White Polaroid Study [No. 1]\". Minted on 5 August 2022 to 0x562829508ad81a45bf621be99c130807906d626c in transaction 0xe54a2888f61ade6ffc6a6fbeb9e4d4d7607fc2bfb8704e6ce4515015418df9ec (block 15,283,670, log 217); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-08-05 minted to 0x562829508ad81a45bf621be99c130807906d626c; 2022-08-10 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Dream House, Year 2002.",
       "evidence_class": "B",
-      "museum_interpretation": "In flat daylight, two people stand on a mown slope and look toward a long ranch house with board-and-batten siding; one wears a white shirt, the other a dark jacket. Clipped shrubs line the front, and the road curves past in the foreground. Neither figure appears in Crewdson's final photograph, where the lawn is empty and the windows are lit at dusk. Dream House, 2002, was a project of staged domestic scenes with film actors, among them Tilda Swinton and Philip Seymour Hoffman. This Polaroid shows the house without any of that staging, as a place.",
+      "museum_interpretation": "In flat daylight, two people stand on a mown slope and look toward a long ranch house with board-and-batten siding; one wears a white shirt, the other a dark jacket. Clipped shrubs line the front, and the road curves past in the foreground. Neither figure appears in Crewdson's final photograph, where the lawn is empty and the windows are lit at dusk. *Dream House*, 2002, staged domestic scenes with film actors, among them Tilda Swinton and Philip Seymour Hoffman; this Polaroid records the outside of the house in plain daylight, without the lamps and the dusk of the finished picture.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 3,091 px JPEG (RGB, 5,583,176 bytes, sha256:aac8256163e335f1e51be4cd14fcb9f764a85fc69bf8b7dab0739cd938292e49). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Gregory Crewdson, [House] 8 x 10 Black and White Polaroid Study [No. 1], 2002. © Gregory Crewdson 2022 All Rights Reserved",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Gregory Crewdson",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

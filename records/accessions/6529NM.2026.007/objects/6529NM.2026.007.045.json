@@ -5,7 +5,7 @@
     "subjectId": "0x3f4f18fda6892158f3b02cdbc972c5176aea78891e8915ee17329737ce4d5da3",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x842748ee59504599dd4637a203a15eb52cf5511ffdfb51efe17dc86e839771a7",
+      "digest": "0x14eeffa4c88de7263264063af142b66c8072d18d3e9313b050d4bd058a7bb6f0",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.045.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:d019cd0d157c68653f5b8bad2e43f70fecf3c6066bb3de716fa7663e2e85f599",
+    "payload_sha256": "sha256:366c5e55d4c2d0c3123ce886ae982c20cf9e5d12867d7e0fad08942fb388db1e",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -128,8 +128,8 @@
     "object_id": "6529NM.2026.007.045",
     "title": "[House] 8 x 10 Black and White Polaroid Study [No. 2]",
     "creator": "Gregory Crewdson",
-    "medium": "8 × 10 black-and-white Polaroid study; digital file, JPEG, 4,000 × 3,096 px; Ethereum ERC-721 token",
-    "credit_line": "Gift of punk6529. Gregory Crewdson, [House] 8 x 10 Black and White Polaroid Study [No. 2], 2002. © Gregory Crewdson 2022 All Rights Reserved",
+    "medium": "Black-and-white Polaroid print, 8 × 10 in., digitized; JPEG, 4,000 × 3,096 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
@@ -242,7 +242,7 @@
       "artist_statement": "The token description presents Dream House as staged scenes of domestic American life made with film actors, including Philip Seymour Hoffman, Tilda Swinton and Gwyneth Paltrow.",
       "documented_fact": "The token metadata names the work \"Dream House, 2002, [House] 8 x 10 Black and White Polaroid Study [No. 2]\". Minted on 5 August 2022 to 0x562829508ad81a45bf621be99c130807906d626c in transaction 0x8d6370066cd80f013853603ff1e121427555726f37e4019c67d9181280ff4b7d (block 15,283,704, log 762); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-08-05 minted to 0x562829508ad81a45bf621be99c130807906d626c; 2022-08-10 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Dream House, Year 2002.",
       "evidence_class": "B",
-      "museum_interpretation": "A black-and-white Polaroid shows a long, low house at dusk. Two windows are lit and the lawn has gone black; a pale road curves across the foreground under two power lines. It is one of four studies released with Gregory Crewdson's Untitled, 2002, the exterior photograph from Dream House, in a set of five: the final image, two contact prints and two Polaroids. Beside the final picture, the study shows the same house at a darker moment, with the power lines that the final frame leaves out.",
+      "museum_interpretation": "A black-and-white Polaroid shows a long, low house at dusk. Two windows are lit and the lawn has gone black; a pale road curves across the foreground under two power lines. It is one of four studies released with Gregory Crewdson's *Untitled*, 2002, the exterior photograph from *Dream House*, in a set of five: the final image, two contact prints and two Polaroids. Beside the final picture, the study shows the same house at a darker moment, with the power lines that the final frame leaves out.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 3,096 px JPEG (RGB, 5,090,875 bytes, sha256:35245d61dd30353b47cba7cce36f55ef5bd8c0fdf0ab3992aedc45306a601c1f). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "Gregory Crewdson, [House] 8 x 10 Black and White Polaroid Study [No. 2], 2002. © Gregory Crewdson 2022 All Rights Reserved",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Gregory Crewdson",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",
