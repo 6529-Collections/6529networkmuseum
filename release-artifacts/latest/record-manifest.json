@@ -1782,8 +1782,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md",
-      "sha256": "sha256:cd9ace1a04d7f81a1954d69675256e9a8894994ee7937789cf140ec5a94e9dc5",
-      "size": 8522
+      "sha256": "sha256:9a9425505a86e91803461fc2e5ba7c86046086e6cd3450b072c85288766bd998",
+      "size": 8520
     },
     {
       "byte_mode": "lf-normalized",
@@ -4850,11 +4850,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x4a887a67e5c25d85e1a7ae0801f0940d77c18d449705c8507ee368e01eb7a213"
+        "digest": "0x40149703e0623f79efbe87926383c385790f85dc437bc507d3045254218b78c5"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:e44c15ef7ea37957779d409122a51f2ea376407f85a39a3a49c2bc0161158f2f",
-      "size": 5278507
+      "sha256": "sha256:8565fc895d086f86ca6914082c3bb226bb6f89f2de77a5bc5ee7d8f959a4fa73",
+      "size": 5278505
     },
     {
       "byte_mode": "lf-normalized",
@@ -9085,9 +9085,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xcb36d388bdb01762ccf1d4ffaf5bd1313278b4a850ac670351e30f3813346a1f"
+    "digest": "0xe51908818653d2e77efb159bc97b49c8f0061eabbf03dd452fe7e3fe2c1abf90"
   },
-  "manifest_sha256": "sha256:6ae8415e2d142fb1e4017d72abe9163b16db634c83ffc8ae6e17bb9cbe6b345b",
+  "manifest_sha256": "sha256:ce80eb31910c806f3f61bd0bb2820cb103f064ba29017087c924235ffc78cd64",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

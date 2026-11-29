@@ -18,9 +18,9 @@ Slit-scan joins the two. In a slit-scan image each strip of the frame is recorde
 
 ## Series
 
-*Bloom* (2021–2024) stretches botanicals into rising, twisting shapes that resolve into a helix. The series sold out soon after release and was among the ten most popular collections of its week on Foundation, and StandardVision licenses its moving images for public screens in the United States. In 2022 *Bloom* received the Emerging Artist Award of the Wollumbin Art Award at the Tweed Regional Gallery and was shown at Art Basel Miami Beach and at Vellum LA. In 2023 it formed her first solo exhibition, at the Northern Rivers Community Gallery in Ballina.
+*Bloom* (2021–2024) stretches botanicals into rising, twisting shapes that resolve into a helix; its moving images play on public screens in the United States and Australia. In 2022 *Bloom* received the Emerging Artist Award of the Wollumbin Art Award at the Tweed Regional Gallery and was shown at Art Basel Miami Beach and at Vellum LA. In 2023 it formed her first solo exhibition, at the Northern Rivers Community Gallery in Ballina.
 
-*Seasons* (2023–2025) records the electrical signals of plants in each of the four seasons and turns them into low sound frequencies. A vibration generator plays the sound beneath paper scattered with dry pigment, and the vibration arranges the pigment into patterns. *Spring* was shown at Unit London in the exhibition *Uncomputer* in October 2023, *Summer* was acquired by Arab Bank Switzerland, and *Winter* entered the Anne and Michael Spalter Digital Art Collection. *Stitching as Storage* (2024–2026) carries the same plant data into hand embroidery, each embroidered line a note in a rhythm recorded from a flower. *Magnolia* was offered by Sotheby's in *Natively Digital: Art on Bitcoin* in May 2024, and *Blue Waterlily*, embroidered in silk on cotton, in *Contemporary Discoveries* in July 2025.
+*Seasons* (2023–2025) records the electrical signals of plants in each of the four seasons and turns them into low sound frequencies. A vibration generator plays the sound beneath paper scattered with dry pigment, and the vibration arranges the pigment into patterns. *Spring* was first shown at Unit London in the exhibition *Uncomputer* in October 2023. *Stitching as Storage* (2024–2026) carries the same plant data into hand embroidery, each embroidered line a note in a rhythm recorded from a flower. *Blue Waterlily* (2025) is 7,360 silk stitches on a grid of cotton cloth, its rhythm taken from a plant's recorded biodata.
 
 *Orchids* (2026), funded by the 2025 Leonardo.ai Imagination Fund, trains a machine-learning model on photographs of wild Australian orchid specimens held in the NSW Herbarium. The model's outputs are engraved on brass plates, which are then used to blind-emboss paper. In 2026 her work was highly commended in the Waterhouse Natural Science Art Prize at the South Australian Museum.
 
@@ -40,7 +40,7 @@ The portrait applies the logic of her slit-scan work to a photograph of a person
 
 ## Record
 
-[*WHO WE ARE #41*](https://arweave.net/sAp3GNvSX9JV43w7xTfKWu8Rf1gKTyueUrvxYFSihfw) belongs to the second part of Obscura's project, begun in January 2022 with fifty portraits shown on billboards across Los Angeles; its published terms name Obscura DAO as licensor. Copyright in the photograph remains with the artist.
+[*WHO WE ARE #41*](https://arweave.net/sAp3GNvSX9JV43w7xTfKWu8Rf1gKTyueUrvxYFSihfw) belongs to the second part of Obscura's project, begun in January 2022 with fifty portraits shown on billboards across Los Angeles; its published terms name Obscura DAO as licensor. Copyright in the photograph remains with the artist. Of Forrest's other works, *Summer* (2024) is in the collection of Arab Bank Switzerland and *Winter* (2025) in the Anne and Michael Spalter Digital Art Collection; Sotheby's offered *Magnolia* in *Natively Digital: Art on Bitcoin* (2024) and *Blue Waterlily* in *Contemporary Discoveries* (2025).
 
 ## Publication details
 
