@@ -1,0 +1,259 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xbb5a457374e134dbe0b1f918e2c9555eff2078b434565655469cb046e5e42f32"
+    },
+    "effectiveAt": 1789339283,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xb07970226d6f1597ede2049f544d109cee9a7389253decd687b84556e355425b",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-MED-0057.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "codex-task:01a087a1-5e64-7280-b5f8-82d0df4ec066",
+      "observed_at": "2026-11-05T09:08:50Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-05T09:08:50Z",
+    "effective_at": "2026-09-13T22:41:23.205Z",
+    "entity_id": "6529NM-MED-0057",
+    "entity_status": "review_pending",
+    "entity_type": "MEDIA_REFERENCE",
+    "evidence_refs": [
+      {
+        "evidence_class": "C",
+        "label": "Source files and metadata",
+        "observed_at": "2026-09-13T22:41:23.205Z",
+        "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Archive restoration tests",
+        "observed_at": "2026-09-13T22:41:23.205Z",
+        "sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Title and display record",
+        "observed_at": "2026-09-13T22:41:23.205Z",
+        "sha256": "sha256:a120b8ee06e97a8a1492d644240bedf4e9bf9b4f580b5f87ddc92ffa29e87823",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Display rule",
+        "observed_at": "2026-11-05T09:08:50Z",
+        "sha256": "sha256:e9ddc66c407e9544675140c9171bf135e1d058b5fabc1944d26aeb8eeb7d48ab",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Image sizes and sources",
+        "observed_at": "2026-11-29T13:24:46Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/presentation-manifest.json"
+      }
+    ],
+    "observed_at": "2026-11-05T09:08:50Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:d27eca73212569558092854d92b0abe5f08a0c2155eeadce97f1b5af21d3c9cc",
+    "preferred_label": "Village of Maronal, Vale do Javari Indigenous Territory, Amazonas",
+    "profile": {
+      "media": {
+        "accessibility_evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Catalogue entry",
+            "observed_at": "2026-11-05T09:08:50Z",
+            "sha256": "sha256:38ce227ba57ffeded5054bacc76a32f0fb0d8f8f82a0203ad7e9af21a586f85e",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/6529NM.2026.005.04.md"
+          },
+          {
+            "evidence_class": "C",
+            "label": "Image sizes and sources",
+            "observed_at": "2026-11-29T13:24:46Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/presentation-manifest.json"
+          }
+        ],
+        "accessibility_publication_entity_id": null,
+        "accessibility_status": "provided",
+        "accessibility_subject_policy": "not_applicable",
+        "accessibility_text": "Black-and-white vertical portrait of a young person looking at the camera, a dark painted band across the eyes, dots on the cheeks and pale strands over the forehead and beside the face, on a dark background.",
+        "allowed_ui_affordances": [
+          "view",
+          "thumbnail",
+          "hero",
+          "alt_text",
+          "copy_citation"
+        ],
+        "credit": "Gift of punk6529, 2026. © Sebastião Salgado",
+        "derived_from_media_entity_id": null,
+        "fixity": {
+          "algorithm": "sha256",
+          "basis": "Rebuilt byte for byte from each archive copy.",
+          "digest": "sha256:581cf037268851c2e6188a671a3819ee4903abba872e7a534d8b769356f39982",
+          "status": "verified",
+          "verified_at": "2026-09-13T22:41:23.205Z"
+        },
+        "height": 1920,
+        "identity_inference_prohibition": null,
+        "media_role": "museum_generated_public_derivative",
+        "media_type": "image/webp",
+        "publication_boundary": "public_derivative",
+        "publication_context_entity_ids": [],
+        "publication_part_number": null,
+        "rights": {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Title and display record",
+              "observed_at": "2026-09-13T22:41:23.205Z",
+              "sha256": "sha256:a120b8ee06e97a8a1492d644240bedf4e9bf9b4f580b5f87ddc92ffa29e87823",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Display rule",
+              "observed_at": "2026-11-05T09:08:50Z",
+              "sha256": "sha256:e9ddc66c407e9544675140c9171bf135e1d058b5fabc1944d26aeb8eeb7d48ab",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
+            }
+          ],
+          "notes": "Credited Museum display.",
+          "observed_at": "2026-11-05T09:08:50Z",
+          "statement_entity_id": null,
+          "status": "cleared_with_conditions"
+        },
+        "source_byte_size": 349428,
+        "source_locator": {
+          "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0033/ba579adb2c267310d2e44ef7bc0c2d41bc77e9cc747f19cbcb75be2f3e642e7e/webp-v2-q82-m6-fixed-icc/1280.webp",
+          "uri": null
+        },
+        "source_observation": {
+          "evidence_refs": [
+            {
+              "evidence_class": "C",
+              "label": "Source files and metadata",
+              "observed_at": "2026-09-13T22:41:23.205Z",
+              "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
+            },
+            {
+              "evidence_class": "C",
+              "label": "Archive restoration tests",
+              "observed_at": "2026-09-13T22:41:23.205Z",
+              "sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
+            },
+            {
+              "evidence_class": "C",
+              "label": "Image sizes and sources",
+              "observed_at": "2026-11-29T13:24:46Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/presentation-manifest.json"
+            }
+          ],
+          "notes": "The source files are kept; the metadata address can change.",
+          "observed_at": "2026-11-05T09:08:50Z",
+          "status": "retrieved"
+        },
+        "source_record_ids": [
+          "6529NM.2026.005.04",
+          "6529NM.2026.005.RIGHTS.04"
+        ],
+        "subject_entity_id": "6529NM-W-0033",
+        "token_source_fixity": {
+          "algorithm": "sha256",
+          "basis": "Matches the source JPEG checked in August 2026.",
+          "digest": "sha256:ba579adb2c267310d2e44ef7bc0c2d41bc77e9cc747f19cbcb75be2f3e642e7e",
+          "status": "verified",
+          "verified_at": "2026-09-13T22:41:23.205Z"
+        },
+        "token_source_locator": {
+          "repository_path": null,
+          "uri": "https://gateway.arweave.net/SW1rfYkuKKj-CnqAk0rWzezdSaULjsrmeFzvIG08QLI"
+        },
+        "transform_profile": "Full-frame Adobe RGB to fixed sRGB; Lanczos resize; WebP quality 82, method 6; EXIF/XMP stripped.",
+        "visual": true,
+        "wave_proposal_context": null,
+        "width": 1280
+      },
+      "profile_type": "MEDIA_REFERENCE"
+    },
+    "public_slug": null,
+    "record_id": "6529NM-MED-0057",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.1.1",
+    "references": [
+      "6529NM-ACC-2026-005",
+      "6529NM-W-0033",
+      "6529NM.2026.005",
+      "6529NM.2026.005.04",
+      "6529NM.2026.005.GAA-01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ACC-2026-005",
+      "6529NM-W-0033",
+      "6529NM.2026.005",
+      "6529NM.2026.005.04",
+      "6529NM.2026.005.GAA-01"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "C",
+          "label": "Source files and metadata",
+          "observed_at": "2026-09-13T22:41:23.205Z",
+          "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
+        },
+        {
+          "evidence_class": "C",
+          "label": "Archive restoration tests",
+          "observed_at": "2026-09-13T22:41:23.205Z",
+          "sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Title and display record",
+          "observed_at": "2026-09-13T22:41:23.205Z",
+          "sha256": "sha256:a120b8ee06e97a8a1492d644240bedf4e9bf9b4f580b5f87ddc92ffa29e87823",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Display rule",
+          "observed_at": "2026-11-05T09:08:50Z",
+          "sha256": "sha256:e9ddc66c407e9544675140c9171bf135e1d058b5fabc1944d26aeb8eeb7d48ab",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
+        },
+        {
+          "evidence_class": "C",
+          "label": "Image sizes and sources",
+          "observed_at": "2026-11-29T13:24:46Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/presentation-manifest.json"
+        }
+      ],
+      "observed_at": "2026-11-05T09:08:50Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-MED-0057",
+    "visibility": "public"
+  }
+}

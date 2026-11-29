@@ -57,10 +57,13 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
             self.assertEqual(payloads[relative]["record_status"], "review_pending")
             self.assertEqual(payloads[relative]["record_version"], collections.RECORD_VERSION)
             self.assertIsNone(payloads[relative]["reviewer"])
+        # The Salgado projection is a separate construction, pending its own review.
+        import salgado_public_entities
+
         bindings = {
             json.dumps(payload["reviewer"], sort_keys=True)
             for relative, payload in payloads.items()
-            if relative not in amended
+            if relative not in amended and Path(relative).stem not in salgado_public_entities.CONSTRUCTED_RECORD_IDS
         }
         # The earlier scope shares one binding: the reviewed one, or none while
         # a later accession (such as 6529NM.2026.004) holds the graph pending.
