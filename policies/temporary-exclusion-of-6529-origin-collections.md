@@ -1,14 +1,8 @@
 # Temporary Exclusion of 6529-Origin Collections from Museum Accession
 
-Record ID: `6529NM-POL-005`
-Governance decision: `6529NM-GOV-1282949`
-Wave serial: `1282949`
-Drop: `b6766ce4-c6c3-4be4-ac13-81784cbfc649`
-Status observed 2026-11-29T12:52:56.762Z: `WINNER`
-Wave decision time: `2026-08-11T09:03:09.156Z`
-Proposal-content SHA-256: `sha256:ee25100f3d3288c7c733fc212997cc65ae336ec62a8419c377853eca81b6f9e6`
+Until 31 December 2027 the 6529 Network Museum does not acquire or accession works from Meme Cards, 6529 Gradients, NextGen collections, Meme Lab or ReMemes. The rule covers gifts, purchases, acquisition programs and transfers, solicited or not. It renews for a further year each 1 January unless an adopted proposal changes or ends it first. Meme Cards can still fund and authorize acquisition programs for work made beyond 6529, and programs already authorized, Keys and Gates among them, continue on their adopted terms.
 
-The following is the adopted proposal text. The heading above is its first line. Only this metadata block has been inserted; every other line is unchanged.
+Adopted on 11 August 2026 by vote in the Museum's Wave.
 
 ## Resolution
 
@@ -51,3 +45,12 @@ This resolution does not alter the use of Meme Cards as a TDH-approved funding o
 ### 6. Relationship to other decisions
 
 This specific, time-limited rule controls over any general Museum collecting scope during its active term. It does not remove any work formally accessioned before adoption. Future inclusion of a covered collection during an active term requires a new explicit adopted decision.
+
+## Record
+
+- Policy 6529NM-POL-005; decision 6529NM-GOV-1282949
+- Museum Wave proposal 1282949, drop b6766ce4-c6c3-4be4-ac13-81784cbfc649
+- Decided 11 August 2026, 09:03 UTC. Status read from the 6529 API on 29 November 2026: adopted.
+- Votes in the Museum's Wave are weighted by TDH, the 6529 Network's governance measure, derived from holdings of 6529 NFTs.
+- SHA-256 of the adopted text: ee25100f3d3288c7c733fc212997cc65ae336ec62a8419c377853eca81b6f9e6
+- The title and everything from "Resolution" to the end of section 6 are the adopted text, unedited.

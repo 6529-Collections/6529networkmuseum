@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd89139211e18815fb64698eb4e9ffd3cbd911fd4a1eabb2764927e61a08189ea"
+      "digest": "0x037bde25a912c752ace61e5a123045385412d3cf4bedb66d5081ec67e9d75dac"
     },
     "effectiveAt": 1786786804,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,13 +19,13 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1296797.json"
   },
   "payload": {
-    "authority_effect": "On 15 August 2026 the 6529 Network voted to select *Themes and Variations* #210, made by Vera Molnár with Martin Grasser in 2023, as a gift from punk6529 to the permanent Collection. The work is token 210 of the Ethereum contract 0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d. Art Blocks works already fell within the Collection's scope; the vote added a curatorial judgment on this one output. The Museum later accepted and accessioned the work. The gift is numbered 6529NM.2026.003.",
+    "authority_effect": "On 15 August 2026 the 6529 Network voted for the gift of Themes and Variations #210, made by Vera Molnár with Martin Grasser in 2023, from punk6529 to the permanent Collection; the Museum accepted it on 23 August 2026, when the work arrived. Art Blocks works already fell within the Collection's scope. The vote added a curatorial judgment on this one output, token 210 on Ethereum.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
-      "observed_at": "2026-11-29T15:29:09Z",
+      "observed_at": "2026-11-29T15:49:57Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T15:29:09Z",
+    "created_at": "2026-11-29T15:49:57Z",
     "decision_id": "6529NM-GOV-1296797",
     "decision_status": "adopted",
     "effective_at": "2026-08-15T09:40:04.359Z",
@@ -40,35 +40,35 @@
       },
       {
         "evidence_class": "B",
-        "label": "Proposal text, part 1 of 4, exactly as the 6529 API returned it",
+        "label": "Proposal text, part 1 of 4, exactly as the 6529 API returned it on 29 November 2026",
         "observed_at": "2026-11-29T15:17:06.522Z",
         "sha256": "sha256:250564222e933601d90b642a8baedabf5f6fe4a9fce206a66aecbc703de2de34",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-1.txt"
       },
       {
         "evidence_class": "B",
-        "label": "Proposal text, part 2 of 4, exactly as the 6529 API returned it",
+        "label": "Proposal text, part 2 of 4, exactly as the 6529 API returned it on 29 November 2026",
         "observed_at": "2026-11-29T15:17:06.522Z",
         "sha256": "sha256:50a8dad7a5c4967694b3e2d6e3912dbb6edbcf24ab9a57ca4bdb52f4f2c763dd",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-2.txt"
       },
       {
         "evidence_class": "B",
-        "label": "Proposal text, part 3 of 4, exactly as the 6529 API returned it",
+        "label": "Proposal text, part 3 of 4, exactly as the 6529 API returned it on 29 November 2026",
         "observed_at": "2026-11-29T15:17:06.522Z",
         "sha256": "sha256:15c8ea7c58a8994b7ad42cde8c703bae52eca34e38c1ae10186d67a0b695f1e4",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-3.txt"
       },
       {
         "evidence_class": "B",
-        "label": "Proposal text, part 4 of 4, exactly as the 6529 API returned it",
+        "label": "Proposal text, part 4 of 4, exactly as the 6529 API returned it on 29 November 2026",
         "observed_at": "2026-11-29T15:17:06.522Z",
         "sha256": "sha256:c26cabaa20706307ea7d2a6176c45ef4dc4ef39884915421e2a146266a8eb8ff",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-4.txt"
       }
     ],
     "observed_at": "2026-11-29T15:17:06.522Z",
-    "payload_sha256": "sha256:6784d02312c51cccc780d10108219b65cc750d7e91ec5ba5ad94219bd9cd27d6",
+    "payload_sha256": "sha256:4385fb4e4cc19c7e908121163a2b6b66d01cbc808bb5cb3a39ed3ac0846d0b75",
     "record_id": "6529NM-GOV-1296797",
     "record_status": "review_pending",
     "record_type": "GOVERNANCE_DECISION",
@@ -76,7 +76,8 @@
     "references": [
       "6529NM-GOV-1052156",
       "6529NM-GOV-1052812",
-      "6529NM-PG-2026-002"
+      "6529NM-PG-2026-002",
+      "6529NM.2026.003"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
@@ -90,7 +91,7 @@
       "wave_serial": "1296797"
     },
     "subject_id": "6529NM-GOV-1296797",
-    "title": "Gift of *Themes and Variations* #210 by Vera Molnár and Martin Grasser",
+    "title": "Gift of Themes and Variations #210 by Vera Molnár and Martin Grasser",
     "visibility": "public"
   }
 }

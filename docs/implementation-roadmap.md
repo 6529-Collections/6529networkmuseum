@@ -669,6 +669,15 @@ The certificates and object records are unchanged. The rule is in the
 [accession standard](accession-standard.md#title-instruments-signed-after-accession).
 The three amendments await independent review. The records for lots `.005`
 and `.007` are to cite the same package rather than keep a second copy.
+## 2026-11-29 — Catalogue model
+
+[`docs/catalogue-model.md`](catalogue-model.md) sets the ten kinds of public thing (Decision, Policy,
+Collection, Acquisition, Series, Exhibition, Work, Artist, Essay, Tool), one home for each text, the decision,
+acquisition and work state tracks with their evidence, the mapping to 6529 Provenance families for release 3,
+and the website's navigation, page addresses, structured data and language gate. Order: bring the record
+current, publish release 3 from the mapping, rebuild the site on the ten kinds within the 6529.io release
+windows, then enforce the state model in the validator.
+
 
 ## 2026-11-29 — Lost Robbies adoption and the selection decisions for lots .002 and .003
 
@@ -698,7 +707,9 @@ selection its decision time and an authority effect. The live ratings and rater
 counts equal those observations. The lot records are unchanged. The evidence
 package is `evidence/waves/museum-wave-governance-2026-11-29-august-decisions/`.
 
-The three records are the first to carry the optional `title` that the
-governance decision schema now admits, so a Decisions page can be headed by
-its subject rather than its ID. Their `authority_effect` opens on the date and
-the vote, as the page text.
+Like `6529NM-GOV-1282949` and `6529NM-GOV-1310268`, the three records carry a
+`title`, so a Decisions page is headed by the decision's subject. Their
+`authority_effect` opens on the date and the vote, as the page text. The
+6529.io frontend still reads decisions from `decisions.json` only, so it shows
+the Lost Robbies row as it stood at the 1 August snapshot until that register
+and the approved collections entry are amended or the site reads these records.

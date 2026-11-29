@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4197ae1c2b9845b736fb696b95c82f818c8c3aa21fd5eac978a699198ade0718"
+      "digest": "0xff23eb02a0b610f7c66fd8013e9dfb06e799ff5f303865588ea0927b925c58c2"
     },
     "effectiveAt": 1786182670,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,13 +19,13 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1276093.json"
   },
   "payload": {
-    "authority_effect": "On 8 August 2026 the 6529 Network voted to select five photographs from Magnum Photos 75 as one gift from punk6529, under the donor's title *Conflict at Its Edges: Five Photographs of Evidence and Aftermath, 1952–2016*. David Seymour, Larry Towell, Micha Bar-Am, Moisés Saman and Lorenzo Meloni made them between 1952 and 2016. They are tokens 127, 145, 97, 44 and 104 of the Magnum Photos 75 contract on Ethereum (0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91). The Museum later accepted and accessioned the group. The gift is numbered 6529NM.2026.002.",
+    "authority_effect": "On 8 August 2026 the 6529 Network voted for the gift of five photographs from Magnum Photos 75 offered by punk6529; the Museum accepted it on 12 August 2026, when the works arrived. The donor titled the group Conflict at Its Edges: Five Photographs of Evidence and Aftermath, 1952–2016. The photographers are David Seymour, Larry Towell, Micha Bar-Am, Moisés Saman and Lorenzo Meloni, and the works are tokens 127, 145, 97, 44 and 104 of the Magnum Photos 75 contract on Ethereum. The vote covered the five as one gift.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
-      "observed_at": "2026-11-29T15:29:09Z",
+      "observed_at": "2026-11-29T15:49:57Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T15:29:09Z",
+    "created_at": "2026-11-29T15:49:57Z",
     "decision_id": "6529NM-GOV-1276093",
     "decision_status": "adopted",
     "effective_at": "2026-08-08T09:51:10.179Z",
@@ -40,56 +40,56 @@
       },
       {
         "evidence_class": "B",
-        "label": "Proposal text, part 1 of 7, exactly as the 6529 API returned it",
+        "label": "Proposal text, part 1 of 7, exactly as the 6529 API returned it on 29 November 2026",
         "observed_at": "2026-11-29T15:17:05.831Z",
         "sha256": "sha256:e735f85395398e97077dad532d14b69fef650f60b05dddd931bd26dfab490a3e",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-1.txt"
       },
       {
         "evidence_class": "B",
-        "label": "Proposal text, part 2 of 7, exactly as the 6529 API returned it",
+        "label": "Proposal text, part 2 of 7, exactly as the 6529 API returned it on 29 November 2026",
         "observed_at": "2026-11-29T15:17:05.831Z",
         "sha256": "sha256:c57190e0f57313153bd2f2817370e3ff259e12ca37b3a10b1e4bc7eca1b0513c",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-2.txt"
       },
       {
         "evidence_class": "B",
-        "label": "Proposal text, part 3 of 7, exactly as the 6529 API returned it",
+        "label": "Proposal text, part 3 of 7, exactly as the 6529 API returned it on 29 November 2026",
         "observed_at": "2026-11-29T15:17:05.831Z",
         "sha256": "sha256:e6440e460470e7a47bd9e2a184398bf0b95ab36db130b3cfc84716ed6aa66f31",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-3.txt"
       },
       {
         "evidence_class": "B",
-        "label": "Proposal text, part 4 of 7, exactly as the 6529 API returned it",
+        "label": "Proposal text, part 4 of 7, exactly as the 6529 API returned it on 29 November 2026",
         "observed_at": "2026-11-29T15:17:05.831Z",
         "sha256": "sha256:edb682412450b6fb22e1ac72853c2930944d3dcfa0fb22fc78ed4026cb8dc094",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-4.txt"
       },
       {
         "evidence_class": "B",
-        "label": "Proposal text, part 5 of 7, exactly as the 6529 API returned it",
+        "label": "Proposal text, part 5 of 7, exactly as the 6529 API returned it on 29 November 2026",
         "observed_at": "2026-11-29T15:17:05.831Z",
         "sha256": "sha256:0d47741f7399e86ff1abf184b6000c978b0b90051abc962863b3f572f4eef886",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-5.txt"
       },
       {
         "evidence_class": "B",
-        "label": "Proposal text, part 6 of 7, exactly as the 6529 API returned it",
+        "label": "Proposal text, part 6 of 7, exactly as the 6529 API returned it on 29 November 2026",
         "observed_at": "2026-11-29T15:17:05.831Z",
         "sha256": "sha256:1a069afa6164389e8482e2d72bd7a49f30d0df355e1a6f5f2c07983705bfa22f",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-6.txt"
       },
       {
         "evidence_class": "B",
-        "label": "Proposal text, part 7 of 7, exactly as the 6529 API returned it",
+        "label": "Proposal text, part 7 of 7, exactly as the 6529 API returned it on 29 November 2026",
         "observed_at": "2026-11-29T15:17:05.831Z",
         "sha256": "sha256:97672880e617004bd7094495b0bf759f5d16bb71f0316c5696c5e9d96e3b38d7",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-7.txt"
       }
     ],
     "observed_at": "2026-11-29T15:17:05.831Z",
-    "payload_sha256": "sha256:6532be680c48e02903bf8a00f4c0d858eb9f5c6450f4f22420b887c6f8ed86d4",
+    "payload_sha256": "sha256:8818509386fefe1f5ba1e7d829ffecd7281082940d8a93a0d800bbb55dafd6f6",
     "record_id": "6529NM-GOV-1276093",
     "record_status": "review_pending",
     "record_type": "GOVERNANCE_DECISION",
@@ -97,7 +97,8 @@
     "references": [
       "6529NM-GOV-1052604",
       "6529NM-GOV-1052812",
-      "6529NM-PG-2026-001"
+      "6529NM-PG-2026-001",
+      "6529NM.2026.002"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
@@ -111,7 +112,7 @@
       "wave_serial": "1276093"
     },
     "subject_id": "6529NM-GOV-1276093",
-    "title": "Gift of *Conflict at Its Edges*, five photographs from Magnum Photos 75",
+    "title": "Gift of Conflict at Its Edges, five photographs from Magnum Photos 75",
     "visibility": "public"
   }
 }

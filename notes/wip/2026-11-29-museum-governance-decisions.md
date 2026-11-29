@@ -81,6 +81,29 @@ Each `WINNER` response carries profile objects. The package retains a
 public-safe projection, the exact part text, and the raw response's SHA-256 and
 size, under a raw-byte manifest. No response body is retained byte-for-byte.
 
+## Visitor text
+
+A language review of pull request #77 graded the visitor-facing text 3 of 10
+against a pass mark of 8. The follow-up change applies its replacements to the
+text #77 added:
+
+- `6529NM-POL-005` opens on the rule and the adoption date. The record
+  identifiers, drop, decision time, readback status, and adopted-text SHA-256
+  move to a Record section at the foot, which also explains TDH. The title and
+  every line from `## Resolution` to the end of section 6 remain the adopted
+  text; their SHA-256 is still
+  `ee25100f3d3288c7c733fc212997cc65ae336ec62a8419c377853eca81b6f9e6`.
+- Both decision records gain a `title`, and their `authority_effect`, evidence
+  labels, and evidence notes are rewritten as page text. The governance
+  decision schema gains an optional `title` string for this; no existing record
+  changes. `contentHash` and `payload_sha256` are recomputed.
+- Record status values stay as the schemas define them. `source.status`
+  `WINNER` with `decision_status` `adopted` is a validator rule, and
+  `record_status` and `review_status` carry the open independent review.
+- `references` holds record identifiers only, so `6529NM-POL-004` and
+  `6529NM-POL-005` are not added there. `6529NM-GOV-1282949` binds the policy by
+  `proposal_text_sha256`, the same digest the policy's Record section states.
+
 ## Addendum, 2026-11-29: serial 1069256 recorded
 
 The adoption of serial `1069256` is recorded as
