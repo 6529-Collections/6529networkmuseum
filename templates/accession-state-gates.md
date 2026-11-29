@@ -50,7 +50,7 @@ Record the current state as an observed fact with evidence, not as an inferred w
 | `catalogued` | `[yes/no/not_applicable]` | `[...]` | `[...]` | `[...]` | `[object record and public/restricted split]` |
 | `technically_verified` | `[yes/no/not_applicable]` | `[...]` | `[...]` | `[...]` | `[technical/condition report reviewed]` |
 | `preservation_complete` | `[yes/no/not_applicable]` | `[...]` | `[...]` | `[...]` | `[fixity, package, storage, recovery evidence]` |
-| `display_ready` | `[yes/no/not_applicable]` | `[...]` | `[...]` | `[...]` | `[manifest/derivative, rights, display test]` |
+| `display_ready` | `[yes/no/not_applicable]` | `[...]` | `[...]` | `[...]` | `[manifest/derivatives, public page, display test]` |
 
 ## Pre-mint program selection gate
 

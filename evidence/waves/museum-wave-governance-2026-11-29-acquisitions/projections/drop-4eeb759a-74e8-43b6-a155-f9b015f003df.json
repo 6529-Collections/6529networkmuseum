@@ -1,0 +1,137 @@
+{
+  "canonicalization": "Hash the payload object only as UTF-8 JSON with recursively lexicographically sorted object keys, source-order arrays, compact separators, preserved Unicode, and no trailing newline.",
+  "evidence_type": "WAVE_DROP_PUBLIC_SAFE_PROJECTION",
+  "exclusion_note": "Public-safe projection of a live drops-API read. The retained payload keeps only the allowlisted drop identity, Wave, status, rating, decision-time, and per-part digest and media fields. It excludes the author and rater profiles, mentioned users, reactions, boosts, viewer context, wallet addresses, and all other fields. The exact part text is retained separately under parts/. The raw response bytes are not retained; raw_response records their SHA-256 and size.",
+  "observed_at": "2026-11-29T13:21:04.414Z",
+  "package_id": "museum-wave-governance-2026-11-29-acquisitions",
+  "payload": {
+    "created_at": "2026-08-25T21:52:23.158Z",
+    "created_at_api_value": 1787694743158,
+    "drop_id": "4eeb759a-74e8-43b6-a155-f9b015f003df",
+    "drop_type": "WINNER",
+    "is_signed": true,
+    "parts": [
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-4eeb759a-74e8-43b6-a155-f9b015f003df-part-1.txt",
+        "content_sha256": "sha256:63db45355dd65e99f5f67a1275c789d0d179e8cd43add75039b64cc9b55fe076",
+        "content_utf16_code_units": 1522,
+        "content_utf8_bytes": 1530,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/f9c90fd2-4e0f-454a-9e2b-4343b354be65/sebastiao-salgado-amazonia-2059-cover.jpg"
+          }
+        ],
+        "part_id": 1
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-4eeb759a-74e8-43b6-a155-f9b015f003df-part-2.txt",
+        "content_sha256": "sha256:fe84877a367f9b041da724294125ab5dca15a00b6303d526a3395dc95af023ae",
+        "content_utf16_code_units": 2104,
+        "content_utf8_bytes": 2116,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 2
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-4eeb759a-74e8-43b6-a155-f9b015f003df-part-3.txt",
+        "content_sha256": "sha256:dbff962aa24010831dc99b44d34fc58ef24a911b49c9a9d69a55ac6b0de1ff41",
+        "content_utf16_code_units": 2063,
+        "content_utf8_bytes": 2069,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 3
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-4eeb759a-74e8-43b6-a155-f9b015f003df-part-4.txt",
+        "content_sha256": "sha256:8c0c2c577ae1d099490a23763f4bf29ebe2a1b3400757d59b37a542cfd9b7127",
+        "content_utf16_code_units": 1087,
+        "content_utf8_bytes": 1089,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/b7ae9842-08f2-45fb-8455-eaeeaffa43da/sebastiao-salgado-amazonia-226.jpg"
+          },
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/6250b460-693f-4c21-822f-6e262e16e4e5/sebastiao-salgado-amazonia-1117.jpg"
+          },
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/1638c44e-6926-4fde-971c-f9f4d1ddfd88/sebastiao-salgado-amazonia-2059.jpg"
+          },
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/ddc38535-59d1-4fe9-8f13-6efc764c899b/sebastiao-salgado-amazonia-2768.jpg"
+          }
+        ],
+        "part_id": 4
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-4eeb759a-74e8-43b6-a155-f9b015f003df-part-5.txt",
+        "content_sha256": "sha256:ad6c314122fc163ff87ef2069680dc5a2ca08c4933da0a2c5d011490d02187ae",
+        "content_utf16_code_units": 1721,
+        "content_utf8_bytes": 1725,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/540f6d12-10d9-46b8-bded-547c7b2b0b45/sebastiao-salgado-amazonia-2216.jpg"
+          },
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/5a8a9c64-251d-4acc-9101-2a2dd2d0b108/sebastiao-salgado-amazonia-4697.jpg"
+          }
+        ],
+        "part_id": 5
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-4eeb759a-74e8-43b6-a155-f9b015f003df-part-6.txt",
+        "content_sha256": "sha256:fbd5fdadb28c31770cf3583a9b399c4a5209238aec2391b9fe54e64d59f256a4",
+        "content_utf16_code_units": 10173,
+        "content_utf8_bytes": 10218,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 6
+      }
+    ],
+    "parts_count": 6,
+    "raters_count": 15,
+    "rating": 73600740,
+    "realtime_rating": 73600740,
+    "serial_no": 1344468,
+    "title": "Proposed gift: Sebastião Salgado, Amazônia",
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+    "wave_name": "6529 Network Museum",
+    "winning_context": {
+      "decision_time": "2026-08-30T14:50:07.040Z",
+      "decision_time_api_value": 1788101407040,
+      "place": 1
+    }
+  },
+  "payload_sha256": "sha256:0ad0535c8e3af762caa30d400cecc6c62bf92dfbbd5b9af8becc503fe1411b1e",
+  "raw_response": {
+    "http_status": 200,
+    "media_type": "application/json",
+    "reason": "The response contains profile objects with wallet addresses.",
+    "retention": "not_retained",
+    "sha256": "sha256:b3b3d2973d45438999dc63c59e2ec44d651d4c88f5556113a3e80259c0349048",
+    "size": 28143
+  },
+  "source_url": "https://api.6529.io/api/drops/4eeb759a-74e8-43b6-a155-f9b015f003df"
+}

@@ -1,0 +1,174 @@
+# The case for selection
+
+## A major photographer through a late, sustained project
+
+Salgado shaped the international language of documentary photography across
+five decades. *Amazônia* brought his mature visual method to a region whose
+ecology and inhabitants were central to his final years. The six works would
+give the Collection a substantial first account of that practice.
+
+## A group with internal structure
+
+Each photograph has a distinct role. The forest and mountain establish two
+scales of land; the aerial views show atmosphere and water acting across it;
+the Marubo and Yawanawá photographs place human presence within the same
+geography. The sequence supports comparison without pretending to summarize a
+5,000-token edition.
+
+## A bridge between photographic and blockchain histories
+
+The works belong to a project established through books and international
+exhibitions, then released as authenticated tokenized photographs. They allow
+the Museum to study how photographic authorship, captions, edition identity,
+rights, provenance, and preservation change when a major documentary archive
+is distributed on Ethereum.
+
+## Strong public and scholarly use
+
+The group can support close-looking displays, an artist profile, a project
+essay, Indigenous-representation research, photography and tokenization
+studies, and a complete public provenance record. Its high-resolution media
+and unusually rich metadata provide a strong starting point for that work.
+
+## No acquisition cost to the Museum
+
+The donor proposes an unrestricted gift without consideration. Acceptance
+would still create real obligations for rights review, respectful captioning,
+technical preservation, storage, scholarship, and continuing care.
+
+# The countercase
+
+## Six works cannot represent *Amazônia*
+
+The edition contains 5,000 photographs and the exhibition more than two
+hundred. This selection omits many communities, river systems, and forms of
+daily life. It could make a vast project appear more complete than it is.
+
+## Salgado's grandeur can overwhelm his subjects
+
+Critics have long argued that Salgado's dramatic black-and-white composition
+turns suffering and political conflict into beautiful spectacle. Debate about
+*Amazônia* has also focused on whether images of Indigenous people can place
+living communities in a timeless or romantic past. Tokens `2216` and `4697`
+bring that question directly into the proposed gift.
+
+## The selection contains two aerial views from Roraima
+
+Tokens `2059` and `2768` share category, state, and metadata date code. A
+different selection might have widened the range with another community or
+subject.
+
+## Rights remain unresolved
+
+The public metadata identifies images and project context but contains no
+explicit display, reproduction, or preservation licence. Ownership of the
+tokens does not transfer copyright. A gift without adequate rights could
+restrict the Museum's ability to display and preserve the works.
+
+## The technical object depends on more than Ethereum
+
+The ERC-721 contract is upgradeable. Current token metadata and JPEG media are
+served from Arweave gateways. The Museum must document contract controls,
+pointer behavior, file fixity, independent retrieval, and lawful preservation.
+The token alone does not guarantee permanent access.
+
+# Response to the countercase
+
+The group should be described precisely as a six-work Museum selection. Its
+limits belong in the label and catalogue.
+
+The criticism of Salgado's beauty is central to the works' study. These six
+address land, weather, portraiture, and community; their monumentality still
+shapes how land and people are seen. Tokens `2216` and `4697` should be displayed with exact
+community context and with scholarship that treats the Marubo and Yawanawá as
+contemporary political communities. The project's documented permission
+process is relevant evidence; it does not end the interpretive question.
+
+The two aerial views are formally distinct. Token `2059` describes rain and
+atmospheric scale; token `2768` follows the river as a material system. Their
+pairing makes the relation between water in the air and water on the ground
+visible.
+
+Rights and technical uncertainty are acceptance gates. The Wave can select
+the proposed gift while requiring the Museum to resolve intended display and
+preservation uses, inspect contract and metadata controls, retain verified
+files, and record any residual limits before formal acceptance.
+
+## Proposed gift terms
+
+The final gift instrument should confirm that the gift:
+
+1. comprises exactly the six scheduled tokens as one group;
+2. is unconditional, irrevocable once delivered and accepted, and without
+   consideration;
+3. carries no permanent-display, naming, promotion, resale,
+   related-acquisition, market-support, or interpretive restriction;
+4. gives the donor no continuing control over custody, scholarship,
+   criticism, display, lending, preservation, deaccession, or future
+   Collection decisions;
+5. transfers every interest the donor has authority to transfer while making
+   no unsupported claim that token title includes copyright; and
+6. authorizes the public donor credit **Gift of punk6529**.
+
+## Final resolution
+
+**Should the 6529 Network Museum select exactly tokens `226`, `1117`, `2059`,
+`2216`, `2768`, and `4697` from Ethereum contract
+`0xf1f036cebb4b64f138e4f57754edbceb64fb80fc`, presented as the non-severable
+group *Amazônia: Forest, Water, and Community*, as a proposed gift for the
+permanent Collection?**
+
+If selected, donor authority, legal title, gift terms, rights, technical
+review, transfer, custody receipt, condition, preservation, formal acceptance,
+and accession will follow. If a required check fails, the gift will not be
+accepted.
+
+## Object, rights, and preservation schedule
+
+| Token | Current media | Metadata | Rights state | Technical and preservation state |
+| --- | --- | --- | --- | --- |
+| `226` | JPEG, 3543 × 2362, Arweave | category `FOREST`; Amazonas; date code `19-03`; Jaú River; Jaú National Park | copyright/display licence not stated in token metadata | owner, approval, URI, metadata, media, size, and SHA-256 observed; independent retained package pending |
+| `1117` | JPEG, 3543 × 2362, Arweave | category `MOUNTAINS`; Amazonas; date code `18-03`; Imeri mountain range | same | same |
+| `2059` | JPEG, 3543 × 2362, Arweave | category `AERIAL VIEWS`; Roraima; date code `18-02` | same | same |
+| `2216` | JPEG, 3543 × 5315, Arweave | category `MARUBO`; Amazonas; date code `18-01`; Valley of Javari Indigenous Territory; Village of Maronal | same; community/image-specific terms require review | same; caption and ethical-context package pending |
+| `2768` | JPEG, 3543 × 2362, Arweave | category `AERIAL VIEWS`; Roraima; date code `18-02` | same | same |
+| `4697` | JPEG, 3543 × 2362, Arweave | category `YAWANAWÁ`; Acre; date code `16-02`; Nova Esperança community, Rio Gregório Yawanawá Indigenous Territory | same; community/image-specific terms require review | same; caption and ethical-context package pending |
+
+The preparation package retains byte-exact metadata and media observations.
+Their SHA-256 values are recorded below. These hashes identify the files
+retrieved during preparation; they do not prove copyright, immutability, or
+future gateway availability.
+
+| Token | Metadata SHA-256 | Media SHA-256 |
+| --- | --- | --- |
+| `226` | `2768b4a20b80a44b17a7990183cb4030ee03065ccdd7714a8588e458bd25d621` | `e0f0424be7d6c837ebf4d649f42ad0bac32c1b20f2f51376d3fb24032bd4f281` |
+| `1117` | `e7c517c2e57815f077b9fecb71a8fb21878a35af861369d79216db1fe333fbeb` | `7b3d738ed098d1622658141782a28d1dc4e23d8e864ed74bbea50b03afdf28be` |
+| `2059` | `b58d06ca924f22467eae0d5289df5751c1d42580db2d48dacc5513765d8cd648` | `29ecd8ee4657f93c2978be0a3e14db813d12efecf606b00c7eda15185870e2f6` |
+| `2216` | `2900995d9113ca9b9b08590a3e06fa4e61b637ee796433750ec1c9f1c5e1531c` | `ba579adb2c267310d2e44ef7bc0c2d41bc77e9cc747f19cbcb75be2f3e642e7e` |
+| `2768` | `46e3fe21ea0921ee1b8f6aceb840a881d6970f1f60bb07f222170e2c253b21e2` | `8f31c3934909f5faf24f4a29c8debf9fa1be79d908fcb8182622117a5a24a7f9` |
+| `4697` | `66ef09dfe5d8bd394e82399cdf69f1d97908c9232256d5f5feff205af26d5e7f` | `b351555579a65ae81aaf4cf72c15ce186d120cea5709a07e34e68ee47d2f207d` |
+
+## Sources
+
+### Artist, project, and exhibition
+
+- [TASCHEN, *Sebastião Salgado. Amazônia*](https://www.taschen.com/en/books/photography/42384/)
+- [MAXXI, *Sebastião Salgado. Amazônia*](https://www.maxxi.art/en/events/sebastiao-salgado/)
+- [UNESCO, *Amazônia: Exhibition by Salgado and Jarre at UNESCO*](https://www.unesco.org/en/articles/amazonia-exhibition-salgado-and-jarre-unesco)
+- [International Center of Photography, Sebastião Salgado](https://www.icp.org/content/2022)
+- [Praemium Imperiale, Sebastião Salgado](https://www.praemiumimperiale.org/en/laureate/salgado/)
+- [Sotheby's, *Sebastião Salgado, Amazônia* digital catalogue](https://www.sothebys.com/en/digital-catalogues/sebastiao-salgado)
+
+### Criticism and interpretation
+
+- [Chris Wiley, “Sebastião Salgado's View of Humanity,” *The New Yorker*, 2025](https://www.newyorker.com/culture/photo-booth/sebastiao-salgados-view-of-humanity)
+- [Ingrid Sischy, “Good Intentions,” *The New Yorker*, 1991](https://www.newyorker.com/magazine/1991/09/09/1991-09-09-089-tny-cards-000145907)
+- [Susan Sontag, “Looking at War,” *The New Yorker*, 2002](https://www.newyorker.com/magazine/2002/12/09/looking-at-war)
+- [Jonathan Jones, “Let Amazonians speak for themselves,” *The Guardian*, 2025](https://www.theguardian.com/artanddesign/2025/jan/17/let-amazonians-speak-for-themselves-trouble-in-paradise-for-sebastiao-salgados-amazonia)
+
+### Object and decision evidence
+
+- [*Amazônia* contract](https://etherscan.io/address/0xf1f036cebb4b64f138e4f57754edbceb64fb80fc)
+- [Donor-acquisition transaction](https://etherscan.io/tx/0xed659a44b94df3f0c6552ceb30a71dea9f79418eec78d6b74b5e836ea232ae8f)
+- [OpenSea collection record](https://opensea.io/collection/amazonia-sebastiao-salgado)
+- [Adopted Museum Gifts, Acquisition Programs, and Funding Assets Policy](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=6387c484-c602-4a2f-8d8b-456395cf077f)

@@ -1,0 +1,55 @@
+{
+  "canonicalization": "Hash the payload object only as UTF-8 JSON with recursively lexicographically sorted object keys, source-order arrays, compact separators, preserved Unicode, and no trailing newline.",
+  "evidence_type": "WAVE_DROP_PUBLIC_SAFE_PROJECTION",
+  "exclusion_note": "Public-safe projection of a live drops-API read. The retained payload keeps only the allowlisted drop identity, Wave, status, rating, decision-time, and per-part digest and media fields. It excludes the author and rater profiles, mentioned users, reactions, boosts, viewer context, wallet addresses, and all other fields. The exact part text is retained separately under parts/. The raw response bytes are not retained; raw_response records their SHA-256 and size.",
+  "observed_at": "2026-11-29T13:21:10.460Z",
+  "package_id": "main-stage-governance-2026-11-29",
+  "payload": {
+    "created_at": "2026-05-02T10:46:09.376Z",
+    "created_at_api_value": 1777718769376,
+    "drop_id": "50a07ae1-6b8c-4e4a-b835-5489428a1595",
+    "drop_type": "WINNER",
+    "is_signed": true,
+    "parts": [
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-50a07ae1-6b8c-4e4a-b835-5489428a1595-part-1.txt",
+        "content_sha256": "sha256:c8a890199571f8f6c05f28f3cd0cea285a8dd9f6aa455632fb88c966681a1d84",
+        "content_utf16_code_units": 500,
+        "content_utf8_bytes": 500,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0f82d54d-87b4-11ee-9d82-029a0e4b6159/30fc94f8-96a7-4a88-be49-2443eb117dbe/Keys-and-Gates.jpg"
+          }
+        ],
+        "part_id": 1
+      }
+    ],
+    "parts_count": 1,
+    "raters_count": 132,
+    "rating": 132542952,
+    "realtime_rating": 132542952,
+    "serial_no": 943899,
+    "title": "Keys and Gates",
+    "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077",
+    "wave_name": "The Memes - Main Stage",
+    "winning_context": {
+      "decision_time": "2026-05-06T16:00:00.000Z",
+      "decision_time_api_value": 1778083200000,
+      "place": 1
+    }
+  },
+  "payload_sha256": "sha256:b6d8a47d3c7caa86d273909eca16072a9a8b983589f8238dfc857088913321ca",
+  "raw_response": {
+    "http_status": 200,
+    "media_type": "application/json",
+    "reason": "The response contains profile objects with wallet addresses.",
+    "retention": "not_retained",
+    "sha256": "sha256:340b1cb737a0403e082ed3dd0dae1c60b843cd3527239599bad2b6177289ae7d",
+    "size": 17081
+  },
+  "source_url": "https://api.6529.io/api/drops/50a07ae1-6b8c-4e4a-b835-5489428a1595"
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xe61c905ba5edc7d6485d56b0a12a077208bd6e46ae111fa0693a229c0fedc31d"
+    },
+    "effectiveAt": 1794851097,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x2a42a061c537bbddc9a09a4095663a5c00962336ef4bdae538ff80b4c6b7d0e6",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1661405.json"
+  },
+  "payload": {
+    "authority_effect": "Adopts the proposal for a Meme Card funded acquisition of Terraforms by Mathcastles, effective at the Wave decision time. The proposal names a complete Binary set (parcels #8910, #5760, and #1627) and two Meadow parcels (#8519 and #2740) whose pricing approach the seller TerraformsOTC agreed in writing, a biome 60 parcel still to be sourced to complete Meadow, and an optional Antenna-on parcel. The proposer dedicates all primary proceeds payable to the proposer from the card, after platform deductions, to the acquisition and documented execution costs; the planning allowance of about 1.25 to 1.35 ETH is not a fixed quote. Sellers transfer acquired parcels directly to the Museum's verified receiving wallet, subject to its acceptance and accession procedures. If proceeds fall short, the acquisition is reduced with complete sets first; any surplus is offered to the Museum as unrestricted funding. The funding card is a separate Main Stage decision. This decision does not itself fund, acquire, accept, or accession any work.",
+    "constructor": {
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T13:33:17Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T13:33:17Z",
+    "decision_id": "6529NM-GOV-1661405",
+    "decision_status": "adopted",
+    "effective_at": "2026-11-16T17:44:57.534Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Public-safe projection of the Wave API readback: WINNER",
+        "notes": "drop_type WINNER; is_signed false as reported by the API (signature not verified); rating 72534451 and realtime_rating 72534451; raters_count 17; winning_context.decision_time 2026-11-16T17:44:57.534Z. The raw response (10779 bytes, sha256:6adddfe2bae6044b06ceaf36be296d3f51d420c23f6f985b460c2841f12dfef8) contains profile objects and is not retained.",
+        "observed_at": "2026-11-29T13:21:05.805Z",
+        "sha256": "sha256:44978cf713e0c3406542765f5011fe0daff0e028f8595a65ae2ac9524115d600",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-acquisitions/projections/drop-9228008e-dee5-4f81-89bd-72016166c6ff.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Exact proposal text: parts[0].content as returned by the API",
+        "notes": "UTF-8 bytes of parts[0].content, 3047 bytes; the file digest is the proposal-content digest.",
+        "observed_at": "2026-11-29T13:21:05.805Z",
+        "sha256": "sha256:6577c854895f11fabae971d100bf956dc36865f6e9964a6f12bd9fd03e313d04",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-acquisitions/parts/drop-9228008e-dee5-4f81-89bd-72016166c6ff-part-1.txt"
+      }
+    ],
+    "observed_at": "2026-11-29T13:21:05.805Z",
+    "payload_sha256": "sha256:a38a30e9845a203785e80273e195cdae94d105fecd6469dbfd943dfe5075dfe5",
+    "proposal_text_sha256": "sha256:6577c854895f11fabae971d100bf956dc36865f6e9964a6f12bd9fd03e313d04",
+    "record_id": "6529NM-GOV-1661405",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1052604"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "9228008e-dee5-4f81-89bd-72016166c6ff",
+      "status": "WINNER",
+      "status_evidence_uri": "https://api.6529.io/api/drops/9228008e-dee5-4f81-89bd-72016166c6ff",
+      "status_observed_at": "2026-11-29T13:21:05.805Z",
+      "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=9228008e-dee5-4f81-89bd-72016166c6ff",
+      "wave_serial": "1661405"
+    },
+    "subject_id": "6529NM-GOV-1661405",
+    "visibility": "public"
+  }
+}
