@@ -1,5 +1,7 @@
 # Mehdi Nazeri: Lives on Iran's Southern Coast
 
+Iranian, born Bandar Abbas, 1988; based in Dubai
+
 Mehdi Nazeri documents the south of Iran at the scale of a single life: a miner on Hormuz, a solitary man and his island, children on a city beach, a family through an illness. He photographs people in their own places and dress, and he stays with each story over time. His portrait of Aqil, a young man who lives on Hormuz, carries that method into WHO WE ARE, Obscura's project of portraits of people in web3.
 
 In the portrait, Aqil faces the camera squarely in front of a rough plaster wall painted a saturated pink. A black turban is wound around his head, and a long black scarf hangs from it over his chest. His white shirt is printed with blue paisley borders and black line drawings. His eyes meet the lens with a level, unhurried look.

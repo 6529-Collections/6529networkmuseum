@@ -1,5 +1,7 @@
 # Livia Elektra: The Singer's Portraits
 
+Brazilian
+
 Livia Elektra photographs the way a singer makes a record cover: one face, one warm source of light, a mood, and words beside the picture that read like lyrics. She learned that form in music, as the singer of two Brazilian bands and the photographer of covers and music videos. She carried it into her NFT work and into her portraits of the people around her as they entered the crypto economy.
 
 Her WHO WE ARE portrait of Myllena Dalla, made in São Paulo, shows a young woman's face coming out of darkness in amber light. Blurred shapes of the same warm colour cross the foreground, as if the picture had been taken through glass or past an object held close to the lens. Only one side of her face is in focus: an eye under a lowered lid, the line of the nose, parted lips, loose hair catching the light.

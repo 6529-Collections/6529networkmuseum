@@ -1,5 +1,7 @@
 # Mia Forrest: Time Cut into the Image
 
+Australian, born 1987; lives in the Northern Rivers
+
 Mia Forrest makes images out of time. A musician and filmmaker by training, she stretches and slices moments in her moving-image work. She has since handed that role to natural processes: the electrical rhythm of a plant, the vibration of sound in pigment. Her WHO WE ARE portrait applies the same cutting of time to a single sitter.
 
 The portrait shows a seated figure smiling from a studio set: tan backdrop paper hung from a steel stand, a blue metal chair, a white floor, a cable running to a wall socket. The picture comes apart. It is cut into horizontal bands and blocks that slide against one another. The sitter wears a black shirt in one strip and a grey T-shirt in the next, shorts in one and long trousers below, and stands on two different pairs of sandals. A raised hand holds a round lens filter in front of one eye, and a second eye looks out from a displaced strip beside it. Forrest made it in Byron Bay in 2022 for WHO WE ARE, Obscura's project of portraits of people in web3.

@@ -1,5 +1,7 @@
 # Josip Artuković: Memory in the Hand
 
+Croatian, born 1993; based in Graz, Austria
+
 Josip Artuković photographs memory as an inheritance that is held and handled. In his family series an ordinary object, offered in a pair of hands, carries a history that his relatives' faces do not tell. In his portraits he removes every setting until only a person's bearing is left. Both kinds of picture are planned before the camera is lifted, and both rest on the textures of black and white.
 
 In one photograph from the family series, two hands rise against a dark sky, cupped together as if to receive something or offer it. In the upper palm lies a teaspoon, its bowl catching the only bright light in the frame. Artuković made it in Slavonia, in eastern Croatia, for *Tea Soaked Madeleines*, twenty-five pictures in which members of his family and the objects of their house stand for the workings of memory.

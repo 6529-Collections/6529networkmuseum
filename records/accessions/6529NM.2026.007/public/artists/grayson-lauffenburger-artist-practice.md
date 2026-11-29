@@ -1,5 +1,7 @@
 # Grayson Lauffenburger: The Bare Portrait
 
+From California; based in Berlin
+
 Grayson Lauffenburger builds a portrait from as little as it can hold: one figure, a plain or geometric frame, and light that gives the body an outline. He holds to that reduction in advertising, sport and documentary work alike. It joins a studio profile in Berlin, a face behind a window grid in Prague and a boy with a skateboard in Kingston.
 
 In his WHO WE ARE portrait of Ben Boama, a man is seen in profile at the right edge of a grey field. His face, hair, beard and high-collared jacket are almost lost in shadow; a thin line of light runs along the brow, the nose, the lips and the beard and gives the head its outline. The rest of the frame, two thirds of it, is empty grey.

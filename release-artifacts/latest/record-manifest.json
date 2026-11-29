@@ -1758,44 +1758,44 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md",
-      "sha256": "sha256:6d329da2876a284c0d3d19785432c8a4dcb0b22650140ebdbc60c47b6621ab55",
-      "size": 8665
+      "sha256": "sha256:3e682ace3ec997c9d3eccdba59d43ecdc125ae57c30a30616d7dfc2505183195",
+      "size": 8699
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/josip-artukovic-artist-practice.md",
-      "sha256": "sha256:5173d844938777e91868486dcc61c22564468bf4d07c09cdf32cfdc0336672c6",
-      "size": 8075
+      "sha256": "sha256:627fc0bd68ace5d46c18b7366dc03659d85313c3bb7c26f1368fcfbb5cefa3e6",
+      "size": 8120
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/livia-elektra-artist-practice.md",
-      "sha256": "sha256:9bd81c1c3bff84808675b2f5bae7089a552b4c22d93f3e114a830213d70eb540",
-      "size": 7224
+      "sha256": "sha256:9f1f0d0f8dd28bd90943a39562e3d31711787a7b83ca53a2599017be40caeee3",
+      "size": 7235
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/mehdi-nazeri-artist-practice.md",
-      "sha256": "sha256:1bb04e27e6b7f32fcff8352c2f9ecfe1613f9123153b006f33d2080e97ad39d6",
-      "size": 7280
+      "sha256": "sha256:6906223a8e921731145fdcdfe165dc5784d55410b73a0799dab5eeb58cbd5392",
+      "size": 7330
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md",
-      "sha256": "sha256:686cdf627f892a7023a5e8974d5162f2eccd9f9c8c6e1069aded8622c10526de",
-      "size": 8469
+      "sha256": "sha256:cd9ace1a04d7f81a1954d69675256e9a8894994ee7937789cf140ec5a94e9dc5",
+      "size": 8522
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/mike-palmowski-artist-practice.md",
-      "sha256": "sha256:7c35a2795cc592faf11c935e1fe0a89b7000708364c7943830b9c0727ad5a74d",
-      "size": 5999
+      "sha256": "sha256:3333ee7161c8f26406d1a822a1b3dc356e29332e7e17ef56d45c8ae049b151b4",
+      "size": 6024
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/wim-van-cappellen-artist-practice.md",
-      "sha256": "sha256:ed684af071c0c6cca17324d9aa194c00e8146a31f9a6a61c073c7fc14dc75cb4",
-      "size": 8750
+      "sha256": "sha256:dfdcece92e86c27efc0886335480702de306db039daadd7b928bd6f3b87e528d",
+      "size": 8939
     },
     {
       "byte_mode": "lf-normalized",
@@ -4850,11 +4850,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x26718fecc7d8b4cc4adc3b5bc40b6477d1b2dbdb4bccf4528eda2c2d95788623"
+        "digest": "0x4a887a67e5c25d85e1a7ae0801f0940d77c18d449705c8507ee368e01eb7a213"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:dec1e7faff7251afe953976d8e5abb152d3ca5cea2a16d056672380411690499",
-      "size": 5278086
+      "sha256": "sha256:e44c15ef7ea37957779d409122a51f2ea376407f85a39a3a49c2bc0161158f2f",
+      "size": 5278507
     },
     {
       "byte_mode": "lf-normalized",
@@ -9085,9 +9085,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x46d4fe3101a52a8f4e8403519bb5c4ec59620157c7ada2bd88ecb2788cac8161"
+    "digest": "0xcb36d388bdb01762ccf1d4ffaf5bd1313278b4a850ac670351e30f3813346a1f"
   },
-  "manifest_sha256": "sha256:898f3666746d712583ab43d087d787bd06fe05c4d8fd66fdc47bbf3cb1822ee0",
+  "manifest_sha256": "sha256:6ae8415e2d142fb1e4017d72abe9163b16db634c83ffc8ae6e17bb9cbe6b345b",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

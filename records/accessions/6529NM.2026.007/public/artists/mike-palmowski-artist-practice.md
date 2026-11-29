@@ -1,5 +1,7 @@
 # Mike Palmowski: Colour on Film
 
+German; based in Berlin
+
 Mike Palmowski makes photographs that stop a scene at a held moment and let colour carry its mood. He works on film, lights his sitters with the coloured sources of the room or the place, and keeps the grain of the negative in the finished picture, in fashion commissions and personal work alike. His aim, in his own words, is to make the viewer pause.
 
 His WHO WE ARE portrait of Jasmin Stock shows the method in one frame. A young woman rests her chin on her folded hands at the edge of a table, looking past the camera to the left. A warm red-orange light falls across her face and fringe; the room behind her is washed in green, with a band of white light along the far wall. The sequins of her sleeves catch both colours. The table surface fills the lower third of the frame, out of focus and tinted by the same light.
