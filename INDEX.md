@@ -18,7 +18,7 @@ Status vocabulary:
 | [`policies/founding-and-operating-principles.md`](policies/founding-and-operating-principles.md) | source transcription | Mission, public-good posture, TDH governance, custody, permanent holding, pathways, documentation, CC0 default |
 | [`policies/general-nft-collecting-scope.md`](policies/general-nft-collecting-scope.md) | adopted | Exact text of winning Wave proposal #1052604 |
 | [`policies/donation-acceptance.md`](policies/donation-acceptance.md) | adopted | Exact text of winning Wave proposal #1052812 |
-| [`policies/museum-gifts-acquisition-programs-and-funding-assets.md`](policies/museum-gifts-acquisition-programs-and-funding-assets.md) | adopted | Exact text of winning Wave proposal #1282091 (`6529NM-POL-004`): exact-gift votes for art gifts, single authorization for acquisition programs, settlement-asset schedule `6529NM-ASA-1`, restricted funding, non-approved assets, and unsolicited transfers |
+| [`policies/museum-gifts-acquisition-programs-and-funding-assets.md`](policies/museum-gifts-acquisition-programs-and-funding-assets.md) | adopted | Exact text of winning Wave proposal #1282091 |
 | [`records/collections/approved-collections.json`](records/collections/approved-collections.json) | canonical reviewed register | Four adopted donation preapprovals and two proposals with no adopted effect at snapshot |
 
 ## Governance and programs
@@ -26,7 +26,7 @@ Status vocabulary:
 | File | Status | Contents |
 |---|---|---|
 | [`records/governance/decisions.json`](records/governance/decisions.json) | canonical reviewed register | Six adopted decisions and two proposals with no adopted effect at snapshot, with source hashes |
-| [`records/governance/6529NM-GOV-1282091.json`](records/governance/6529NM-GOV-1282091.json) | reviewed governance decision | Adoption of Wave proposal #1282091 from a 2026-10-18 `WINNER` readback, effective at Wave decision time 2026-08-10T09:55:07.644Z, with proposal-content hash and authority effect; the `WINNER` response is recorded by a public-safe projection, the exact part text, and the raw response's SHA-256 and size, and only the two HTTP 404 bodies for the withdrawn proposals are retained byte-for-byte |
+| [`records/governance/6529NM-GOV-1282091.json`](records/governance/6529NM-GOV-1282091.json) | reviewed governance decision | Adoption of Wave proposal #1282091 from a 2026-10-18 `WINNER` readback, effective at Wave decision time 2026-08-10T09:55:07.644Z, with proposal-content hash and authority effect |
 | [`governance/github-repository-governance.md`](governance/github-repository-governance.md) | active operating control | Maintainer approval/merge policy, configured team access, and current GitHub Free enforcement limitation |
 | [`governance/pull-request-review-policy.md`](governance/pull-request-review-policy.md) | active operating control | Baseline 6529bot reviews, specialist routing matrix, follow-up procedure, and constructor/reviewer boundary |
 | [`.github/6529bot.yml`](.github/6529bot.yml) | active review policy | Four-kind automatic production baseline plus bounded, maintainer-requested specialists; Stream review uses the documented central head-bound fallback until catalog upgrade |
