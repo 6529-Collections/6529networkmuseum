@@ -6,4 +6,4 @@ Title passes by a Deed of Gift, title instrument `6529NM.2026.007.TITLE-01`. pun
 
 The certificate binds the deed to each work through the transfer that delivered it: 160 title bindings, one per object, each naming the delivery transaction, the donor address and the Museum address `0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c`. The transfers ran from 09:00:35 to 11:10:35 UTC in 48 transactions, and the Museum held all 160 works at finalized block `26,521,091`.
 
-The accession rests on the Museum Wave decision of 6 November 2026 (serial `1623969`) and on Gift Acceptance Authorization `6529NM.2026.007.GAA-01`. Copyright in each work stays with its holder. The object, technical and rights records for the 160 works, their display derivatives and the independent review of the lot are recorded as open in the accession statement.
+The accession rests on the Museum Wave decision of 6 November 2026 (serial `1623969`) and on Gift Acceptance Authorization `6529NM.2026.007.GAA-01`. Copyright in each work stays with its holder.
