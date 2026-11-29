@@ -36,6 +36,13 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
                 self.assertTrue(url.startswith("https://"))
                 self.assertLess(observed_at, collections.CONSTRUCTED_AT)
             self.assertEqual(len({holding[0] for holding in holdings}), len(holdings))
+            elsewhere = [
+                *payload["evidence_refs"],
+                *payload["status_observation"]["evidence_refs"],
+                *payload["profile"]["authority"]["evidence_refs"],
+                *(ref for variant in payload["profile"]["name_variants"] for ref in variant["evidence_refs"]),
+            ]
+            self.assertFalse([ref for ref in elsewhere if ref["label"].startswith("Public collection: ")])
 
     def test_only_amended_artists_leave_the_earlier_review_binding(self) -> None:
         payloads = committed_payloads()

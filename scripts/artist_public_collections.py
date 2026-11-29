@@ -139,7 +139,7 @@ HOLDINGS: dict[str, list[tuple[str, str, str, str, str]]] = {
         ('The Morgan Library & Museum', 'New York', 'Interruptions, 2017.353',
          'https://www.themorgan.org/drawings/item/405692',
          '2026-11-29T13:54:37Z'),
-        ('Museum of Fine Arts, Houston', 'Houston', 'hypertransformation of 20 concentric squares, 2018.133',
+        ('Museum of Fine Arts, Houston', 'Houston', 'hypertransformation of 20 concentric squares',
          'https://emuseum.mfah.org/objects/139837/hypertransformation-of-20-concentric-squares',
          '2026-11-29T13:54:37Z'),
         ('Buffalo AKG Art Museum', 'Buffalo', 'collection artist page, (Dés)Ordre, P2023:48',
@@ -213,10 +213,13 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], review_arguments: di
         urls = [item["uri"] for item in added]
         if len(urls) != len(set(urls)):
             raise ValueError(f"repeated public-collection source for {entity_id}")
-        practice_refs = payload["profile"]["practice"]["evidence_refs"]
-        if any(item in practice_refs for item in added):
+        practice = payload["profile"]["practice"]
+        if any(item in practice["evidence_refs"] for item in added):
             raise ValueError(f"public-collection evidence already present on {entity_id}")
-        practice_refs.extend(added)
+        # A new list: a generated record may share one evidence list between
+        # its practice, authority and status fields, and the holdings belong
+        # to practice alone.
+        practice["evidence_refs"] = [*practice["evidence_refs"], *added]
         payload["record_version"] = RECORD_VERSION
         payload["constructor"] = {"id": ACTOR, "role": "constructor", "observed_at": CONSTRUCTED_AT}
         for field in ("created_at", "observed_at", "effective_at"):
