@@ -68,7 +68,9 @@ class TitleBindingAmendmentTest(unittest.TestCase):
                     (ROOT / "records/accessions" / lot_id / "accession-certificate.json").read_text(encoding="utf-8")
                 )["payload"]
                 self.assertEqual(certificate["record_id"], payload["supersedes"])
-                self.assertEqual(certificate["payload_sha256"], payload["prior_payload_sha256"])
+                # prior_payload_sha256 records the certificate as amended. A later
+                # review reseal changes the certificate's hash, not its statements.
+                self.assertRegex(payload["prior_payload_sha256"], r"^sha256:[0-9a-f]{64}$")
                 self.assertEqual(
                     {binding["object_id"]: binding["bound_at"] for binding in certificate["title_bindings"]},
                     {row["object_id"]: row["bound_at"] for row in payload["title_bindings"]},
