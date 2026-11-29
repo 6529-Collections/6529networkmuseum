@@ -1,0 +1,79 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0107790bc3583548ecad840662ada6db1b2dd19231a0322d8acc5ff115de98f9"
+    },
+    "effectiveAt": 1789574400,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x80744242333742e7eadf43d56fdf37779fd2ed0205449559d93d83235837072c",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1400081.json"
+  },
+  "payload": {
+    "authority_effect": "The Memes Main Stage selected the card Chromie Squiggle Museum Acquisition, submitted by RegularDad, for minting, effective at the Main Stage decision time. The card text commits all ETH to a 6529 Museum acquisition and refers to the card image for details, with the artwork still to be decided. It was minted as The Memes card #550, THE VAULT, by RegularDad and ricardotakamura; the token metadata lists the Boost Fundraiser and the Jewel Chromie Squiggle. The acquisition it funds is Chromie Squiggle #6529, lot 6529NM.2026.006. This decision does not itself acquire, accept, or accession any work.",
+    "constructor": {
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T13:33:17Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T13:33:17Z",
+    "decision_id": "6529NM-GOV-1400081",
+    "decision_status": "adopted",
+    "effective_at": "2026-09-16T16:00:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Public-safe projection of the Main Stage API readback: WINNER",
+        "notes": "drop_type WINNER; is_signed true as reported by the API (signature not verified); rating 60979208 and realtime_rating 60979208; raters_count 81; winning_context.decision_time 2026-09-16T16:00:00.000Z. The raw response (16396 bytes, sha256:2cf60e68b4f9f635faeabed59602406314eaf6ca0da069fd4c6833a671f78ee2) contains profile objects and is not retained.",
+        "observed_at": "2026-11-29T13:21:11.170Z",
+        "sha256": "sha256:2b90dc1caa665b4934041c51a115cd5e0478ea0def666f346709dd8235c30a0f",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/main-stage-governance-2026-11-29/projections/drop-21864547-9df2-46f0-9ef9-c6bf13814b5c.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Exact card text: parts[0].content as returned by the API",
+        "notes": "UTF-8 bytes of parts[0].content, 68 bytes; the file digest is the card-text digest.",
+        "observed_at": "2026-11-29T13:21:11.170Z",
+        "sha256": "sha256:0a53aaa5d63d1b69cc873d5b16a4e0c5fd124f0a8aa074385fec7e264fafde55",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/main-stage-governance-2026-11-29/parts/drop-21864547-9df2-46f0-9ef9-c6bf13814b5c-part-1.txt"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata of The Memes card #550, eip155:1/erc1155:0x33fd426905f149f8376e227d0c9d3340aad17af1/550",
+        "notes": "The Memes contract's uri(550) returned https://arweave.net/yY1uImZypq4pCI_ahS1A0hBgpUPC2kuRHg_udlg56iY in an eth_call on 2026-11-29. The 3004-byte JSON served there lists name THE VAULT; Artist RegularDad & ricardotakamura; Boost Fundraiser; Jewel Chromie Squiggle; Home 6529 Museum; Type - Card 550. The bytes are not retained.",
+        "observed_at": "2026-11-29T13:22:06Z",
+        "sha256": "sha256:6778d53a772c8248a12021358375c4f8dd01bb26d8e2eef2ec6f4c2f0e89c82c",
+        "uri": "https://arweave.net/yY1uImZypq4pCI_ahS1A0hBgpUPC2kuRHg_udlg56iY"
+      }
+    ],
+    "observed_at": "2026-11-29T13:21:11.170Z",
+    "payload_sha256": "sha256:7b3dc7bfc73abe317406cbec0c123eea6943e708ad3cb55fbfa8e75c43a79e13",
+    "proposal_text_sha256": "sha256:0a53aaa5d63d1b69cc873d5b16a4e0c5fd124f0a8aa074385fec7e264fafde55",
+    "record_id": "6529NM-GOV-1400081",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "21864547-9df2-46f0-9ef9-c6bf13814b5c",
+      "status": "WINNER",
+      "status_evidence_uri": "https://api.6529.io/api/drops/21864547-9df2-46f0-9ef9-c6bf13814b5c",
+      "status_observed_at": "2026-11-29T13:21:11.170Z",
+      "uri": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=21864547-9df2-46f0-9ef9-c6bf13814b5c",
+      "wave_serial": "1400081"
+    },
+    "subject_id": "6529NM-GOV-1400081",
+    "visibility": "public"
+  }
+}
