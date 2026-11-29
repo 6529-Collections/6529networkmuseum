@@ -1002,7 +1002,8 @@
     "RESEARCH_PUBLICATION": [
       {"source_key": "the-system-in-seven-states", "entity_id": "6529NM-RP-0001"},
       {"source_key": "access-control-and-exit", "entity_id": "6529NM-RP-0002"},
-      {"source_key": "conflict-at-its-edges", "entity_id": "6529NM-RP-0003"}
+      {"source_key": "conflict-at-its-edges", "entity_id": "6529NM-RP-0003"},
+      {"source_key": "the-collection-in-museum-standards", "entity_id": "6529NM-RP-0005"}
     ],
     "MEDIA_REFERENCE": [
       {"source_key":"casey:retained-manifest","entity_id":"6529NM-MED-0001"},
@@ -1508,6 +1509,7 @@
     {"entity_id": "6529NM-RP-0001", "entity_type": "RESEARCH_PUBLICATION", "preferred_label": "The System in Seven States", "public_slug": "the-system-in-seven-states", "canonical_route": "/museum/network/research/the-system-in-seven-states"},
     {"entity_id": "6529NM-RP-0002", "entity_type": "RESEARCH_PUBLICATION", "preferred_label": "Access, Control, and Exit", "public_slug": "access-control-and-exit", "canonical_route": "/museum/network/research/access-control-and-exit"},
     {"entity_id": "6529NM-RP-0003", "entity_type": "RESEARCH_PUBLICATION", "preferred_label": "Conflict at Its Edges", "public_slug": "conflict-at-its-edges", "canonical_route": "/museum/network/research/conflict-at-its-edges"},
+    {"entity_id": "6529NM-RP-0005", "entity_type": "RESEARCH_PUBLICATION", "preferred_label": "The Collection in Museum Standards", "public_slug": "the-collection-in-museum-standards", "canonical_route": "/museum/network/research/the-collection-in-museum-standards"},
     {"entity_id": "6529NM-ART-0022", "entity_type": "ARTIST", "preferred_label": "Vera Molnár", "public_slug": "vera-molnar", "canonical_route": "/museum/network/artists/vera-molnar"},
     {"entity_id": "6529NM-ART-0023", "entity_type": "ARTIST", "preferred_label": "Martin Grasser", "public_slug": "martin-grasser", "canonical_route": "/museum/network/artists/martin-grasser"},
     {"entity_id": "6529NM-ART-0180", "entity_type": "ARTIST", "preferred_label": "Amy Woodward", "public_slug": "amy-woodward", "canonical_route": "/museum/network/artists/amy-woodward"},

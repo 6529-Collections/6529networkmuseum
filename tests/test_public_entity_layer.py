@@ -322,8 +322,8 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_exact_projection_counts_and_profile_counts(self) -> None:
         counts = Counter(payload["record_type"] for payload in self.payloads())
-        # The earlier graph (166 entities, 287 relations) plus The Assembly Collection.
-        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 706, "PUBLIC_RELATION": 1378, "WAVE_STATUS_OBSERVATION": 1}))
+        # The earlier graph (166 entities, 287 relations), the museum standards essay, and The Assembly Collection.
+        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 707, "PUBLIC_RELATION": 1378, "WAVE_STATUS_OBSERVATION": 1}))
         entities = self.entities()
         self.assertEqual(sum(payload["entity_type"] == "ARTIST" for payload in entities.values()), 95)
         self.assertEqual(sum(payload["entity_type"] == "ORGANIZATION" for payload in entities.values()), 12)
@@ -332,7 +332,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         self.assertEqual(sum(payload["entity_type"] == "AGENT" for payload in entities.values()), 90)
         self.assertEqual(sum(payload["entity_type"] == "MEDIA_REFERENCE" for payload in entities.values()), 216)
         self.assertEqual(sum(payload["entity_type"] == "ACQUISITION_PROGRAM" for payload in entities.values()), 2)
-        self.assertEqual(sum(payload["entity_type"] == "RESEARCH_PUBLICATION" for payload in entities.values()), 3)
+        self.assertEqual(sum(payload["entity_type"] == "RESEARCH_PUBLICATION" for payload in entities.values()), 4)
         self.assertEqual(len(self.relations()), 1378)
         # What the Assembly modules add, by type; they amend six earlier records.
         self.assertEqual(Counter(entities[entity_id]["entity_type"] for entity_id in ASSEMBLY_ENTITY_IDS), ASSEMBLY_ADDED_ENTITY_TYPES)
@@ -397,6 +397,20 @@ class PublicEntityLayerTests(unittest.TestCase):
             changed.write_text(json.dumps(value), encoding="utf8")
             with self.assertRaises(ValueError):
                 infer_existing_review_arguments(earlier, root=root)
+
+    def test_museum_standards_essay_is_its_own_publication(self) -> None:
+        publication = self.entities()["6529NM-RP-0005"]
+        self.assertEqual(publication["preferred_label"], "The Collection in Museum Standards")
+        self.assertEqual(publication["canonical_route"], "/museum/network/research/the-collection-in-museum-standards")
+        self.assertEqual(publication["constructor"]["id"], migration.STANDARDS_ESSAY_CONSTRUCTOR_ID)
+        profile = publication["profile"]
+        self.assertEqual(profile["publication_kind"], "collection_essay")
+        self.assertEqual(profile["author_entity_ids"], ["6529NM-I-0001"])
+        self.assertTrue(profile["publication_document_uri"].endswith("/" + migration.STANDARDS_ESSAY_PATH))
+        self.assertTrue((ROOT / migration.STANDARDS_ESSAY_PATH).is_file())
+        for subject in profile["subject_entity_ids"]:
+            self.assertIn(subject, self.entities())
+        self.assertNotIn("6529NM-RP-0004", self.entities())
 
     def test_keys_and_gates_research_publication_is_governed_and_explicitly_bound(self) -> None:
         entities = self.entities()
@@ -904,7 +918,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         )["payload"]
         corrections = amendment["presentation_corrections"]
 
-        self.assertEqual(len(entities), 706)
+        self.assertEqual(len(entities), 707)
         self.assertEqual(len(relations), 1378)
         self.assertEqual(
             len([entity for entity in entities.values() if entity["entity_type"] == "MEDIA_REFERENCE"]),
@@ -1292,7 +1306,7 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_review_pending_candidate_state_is_not_archived_and_cannot_be_final(self) -> None:
         candidate = build_records()
         candidate_entities = [record["payload"] for record in candidate.values() if record["payload"].get("record_type") == "PUBLIC_ENTITY"]
-        self.assertEqual(len(candidate_entities), 166 + assembly_count())
+        self.assertEqual(len(candidate_entities), 167 + assembly_count())
         self.assertTrue(all(payload["entity_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["record_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["reviewer"] is None for payload in candidate_entities))
@@ -1408,7 +1422,7 @@ class PublicEntityLayerTests(unittest.TestCase):
             "INSTITUTION": {"6529NM-I-0001"},
             "COLLECTION": {"6529NM-C-0001"},
             "ACCESSION": {"6529NM-ACC-ENT-0001", "6529NM-ACC-ENT-0002", "6529NM-ACC-ENT-0003", "6529NM-ACC-ENT-0004", "6529NM-ACC-ENT-0005", "6529NM-ACC-ENT-0007", *(entity_id for entity_id in ASSEMBLY_ENTITY_IDS if entity_id.startswith("6529NM-ACC-ENT-"))},
-            "RESEARCH_PUBLICATION": {"6529NM-RP-0001", "6529NM-RP-0002", "6529NM-RP-0003"},
+            "RESEARCH_PUBLICATION": {"6529NM-RP-0001", "6529NM-RP-0002", "6529NM-RP-0003", "6529NM-RP-0005"},
         }
         indexes = identity_binding_indexes(self.inventory)
         for entity_type, expected_ids in expected_static.items():
