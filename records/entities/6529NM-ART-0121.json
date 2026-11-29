@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0b01b3663f3dfa9082451148df2726f30eeca7094e62fc1e44b194f0ea37deb9"
+      "digest": "0x485ee1af3691d7b2d3f0d2554b68e3943cfb7d4263dc715efddcd0df29e96b10"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d864d46cbfadbfb7a3d5e5ab047ebe38af254147a1830f77af4bf2d0e92c16bb",
+    "payload_sha256": "sha256:7b5306db1fd28a944bb437df5bc6e6c9b62923502ae2d375ae81583908bcf522",
     "preferred_label": "Mona Kuhn",
     "profile": {
       "authority": {
@@ -132,6 +132,13 @@
             "label": "Mona Kuhn: The Nude Among Friends",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mona-kuhn-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The J. Paul Getty Museum, Los Angeles: Realm",
+            "notes": "Public collection holding; 2025.96.1; 13 objects on 29 November 2026, among them Portrait 37 (2013.15)",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.getty.edu/art/collection/object/1V51J5"
           }
         ],
         "summary": "Mona Kuhn photographs the nude in natural light, with friends she has known for years, and publishes her series as books. In Bushes & Succulents (2017–18) she set solarized photographs of women beside colour photographs of succulents; the gift holds one of each."

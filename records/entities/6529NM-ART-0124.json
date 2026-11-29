@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4cadbf2a6f668ca79cffe8b2cc9c67885ab15a1e4a2bfc5599f25c84bd919860"
+      "digest": "0xc354d723963f5658447a7ab53ba3f1b98eedad1d2b523895177368a374a94da0"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:069eb2a55307854524c5fb0c7af720abf6cc2e48b6fa588a957fe22bc2904b4a",
+    "payload_sha256": "sha256:023aac3fbbe85be1777c2113ea3b557852ab2a58f63e134b5e273ce75256d2b9",
     "preferred_label": "Delphine Diallo",
     "profile": {
       "authority": {
@@ -145,6 +145,13 @@
             "label": "Delphine Diallo: Portrait and Collage",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/delphine-diallo-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "FAMM – Femmes Artistes du Musée de Mougins: Highness (Hybrid V)",
+            "notes": "Public collection holding; CL1339; also Shiva Awake (CL1340) and The Appearance of Kali (CL1341)",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://collection.famm.com/en/collection/CL1339?q=diallo&c="
           }
         ],
         "summary": "Delphine Diallo, a French and Senegalese photographer based in Brooklyn, photographs women after long conversations with them and often sets the portraits in collage among masks, carved heads and old studio portraits. The gift holds three works from Divine, made between 2015 and 2021: Samsara, Live and Love No. 2 and Malick Sidibe's Camera."

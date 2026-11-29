@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5098c049f70d311a3dc26009883cf76264236d7887c45969a508d5b996158022"
+      "digest": "0xa00261c48046be9b51c98298080b726d5665e9896d61a89c93e518c10ca535eb"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:bc8ce31af030141116fb2cf0acc042f8b23f6a2ad7d3767a22770e698d7a97f2",
+    "payload_sha256": "sha256:165b964c5020cb5cff5f6799853cf934feb53fb85e34d793a0fc8c2d5b008ebd",
     "preferred_label": "Amanda Lopez",
     "profile": {
       "authority": {
@@ -145,6 +145,13 @@
             "label": "Amanda Lopez: Guadalupe and the Family Portrait",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amanda-lopez-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "National Museum of American History, Smithsonian Institution, Washington: Lowrider Mama",
+            "notes": "Public collection holding; 2022.0040.19; accession 2022.0040 also holds Mi Madre (2022.0040.06) and La Reina, Miss Ashleigh (2022.0040.09)",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://n2t.net/ark:/65665/ng4300b8804-dc71-45e3-9a62-c9b0c17ff4db"
           }
         ],
         "summary": "Amanda Lopez photographs her family, her friends and Chicano culture, from lowriders to the image of Our Lady of Guadalupe on medals, altars and clothing. The gift holds two photographs from her series Guadalupe: Sacred Crown (2019) and the self-portrait Pasado, Presente, Futuro."

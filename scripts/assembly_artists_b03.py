@@ -17,6 +17,8 @@ from __future__ import annotations
 
 from typing import Any
 
+import artist_public_collections as apc
+
 CONSTRUCTOR_ID = "claude-task:assembly-artists-b03-2026-11-29"
 # Construction time of this projection. Research observations of the public
 # web sources below were made earlier the same day.
@@ -207,6 +209,41 @@ ARTISTS: list[dict[str, Any]] = [
     },
 ]
 
+# Public collections holding each artist's work, in the format of
+# docs/public-entity-ontology.md: one class-D practice evidence reference per
+# holding, sourced to the institution's own collection page, labelled with the
+# institution, the city where its name does not give it, and the work's title;
+# the object number or page type goes in the note. Alphabetical by institution.
+HOLDINGS_AT = "2026-11-29T14:00:00Z"
+HOLDINGS: dict[str, list[dict[str, Any]]] = {
+    "guy-bourdin": [
+        apc.holding("The J. Paul Getty Museum", "Los Angeles", "Charles Jourdan advertisement", "2011.67.1",
+                    "https://www.getty.edu/art/collection/object/109HRW", HOLDINGS_AT),
+        apc.holding("Tate", None, "Untitled (Solange Gèze, Artist's Wife)", "collection artist page, 27 works on 29 November 2026",
+                    "https://www.tate.org.uk/art/artists/guy-bourdin-13592", HOLDINGS_AT),
+        apc.holding("Victoria and Albert Museum", "London", "Cracks on a surface", "PH.303-1985",
+                    "https://collections.vam.ac.uk/item/O118900/cracks-on-a-surface-photograph-bourdin-guy/", HOLDINGS_AT),
+    ],
+    "mona-kuhn": [
+        apc.holding("The J. Paul Getty Museum", "Los Angeles", "Realm", "2025.96.1; 13 objects on 29 November 2026, among them Portrait 37 (2013.15)",
+                    "https://www.getty.edu/art/collection/object/1V51J5", HOLDINGS_AT),
+    ],
+    "alberto-rizzo": [
+        apc.holding("The J. Paul Getty Museum", "Los Angeles", "Noir 3", "2019.112.2; also Noir 2 (2019.112.1) and Bonded Head: Fold (2019.112.4)",
+                    "https://data.getty.edu/museum/collection/object/f7140643-858b-4fc1-be63-5dc84b58cbd1", HOLDINGS_AT),
+    ],
+    "amy-elkins": [],
+    "delphine-diallo": [
+        apc.holding("FAMM – Femmes Artistes du Musée de Mougins", None, "Highness (Hybrid V)", "CL1339; also Shiva Awake (CL1340) and The Appearance of Kali (CL1341)",
+                    "https://collection.famm.com/en/collection/CL1339?q=diallo&c=", HOLDINGS_AT),
+    ],
+    "amanda-lopez": [
+        apc.holding("National Museum of American History, Smithsonian Institution", "Washington", "Lowrider Mama", "2022.0040.19; accession 2022.0040 also holds Mi Madre (2022.0040.06) and La Reina, Miss Ashleigh (2022.0040.09)",
+                    "https://n2t.net/ark:/65665/ng4300b8804-dc71-45e3-9a62-c9b0c17ff4db", HOLDINGS_AT),
+    ],
+    "kristin-lee-moolman": [],
+}
+
 CONSTRUCTED_RECORD_IDS = frozenset(
     record_id for row in ARTISTS for record_id in (row["agent"], row["artist"])
 )
@@ -240,6 +277,12 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], identity_inventory: 
         if slug_row is None or slug_row.get("preferred_label") != row["name"]:
             raise ValueError(f"missing or mismatched public slug row for {row['artist']}")
 
+        holdings_rows = HOLDINGS[row["key"]]
+        if holdings_rows != sorted(holdings_rows, key=apc.sort_key):
+            raise ValueError(f"public-collection holdings for {row['artist']} are not in institution order")
+        if len({item["institution"] for item in holdings_rows}) != len(holdings_rows):
+            raise ValueError(f"one public-collection holding per institution for {row['artist']}")
+        holdings = [apc.holding_evidence(item) for item in holdings_rows]
         study_path = f"{STUDY_ROOT}/{row['study']}"
         study = m.evidence(row["study_title"], study_path, CONSTRUCTED_AT, "E")
         authority_refs = [observed(ref) for ref in row["authority_refs"]]
@@ -281,7 +324,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], identity_inventory: 
             {
                 "profile_type": "ARTIST",
                 "authority": {"authority_status": row["authority_status"], "authority_record_ids": [row["agent"]], "evidence_refs": [study, *authority_refs]},
-                "practice": {"summary": row["summary"], "areas": row["areas"], "evidence_refs": [study]},
+                "practice": {"summary": row["summary"], "areas": row["areas"], "evidence_refs": [study, *holdings]},
                 "name_variants": name_variants,
             },
             [row["agent"], GOVERNANCE_ID],

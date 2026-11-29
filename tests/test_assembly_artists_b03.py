@@ -51,6 +51,18 @@ class AssemblyArtistsB03Tests(unittest.TestCase):
                 study_uri = migration.GITHUB + f"{b03.STUDY_ROOT}/{row['study']}"
                 self.assertIn(study_uri, [ref["uri"] for ref in artist["profile"]["practice"]["evidence_refs"]])
 
+    def test_public_collection_holdings(self) -> None:
+        counts = {}
+        for row in b03.ARTISTS:
+            practice = self.payloads[row["artist"]]["profile"]["practice"]["evidence_refs"]
+            holdings = [ref for ref in practice if str(ref.get("notes", "")).startswith("Public collection holding")]
+            self.assertTrue(all(ref["evidence_class"] == "D" for ref in holdings))
+            counts[row["key"]] = len(holdings)
+        self.assertEqual(counts, {
+            "guy-bourdin": 3, "mona-kuhn": 1, "alberto-rizzo": 1, "amy-elkins": 0,
+            "delphine-diallo": 1, "amanda-lopez": 1, "kristin-lee-moolman": 0,
+        })
+
     def test_records_stay_review_pending(self) -> None:
         for record_id in b03.CONSTRUCTED_RECORD_IDS:
             payload = self.payloads[record_id]
@@ -60,7 +72,13 @@ class AssemblyArtistsB03Tests(unittest.TestCase):
             self.assertEqual(payload["constructor"]["id"], b03.CONSTRUCTOR_ID)
 
     def test_replay_keeps_the_addition_pending(self) -> None:
-        arguments = migration.infer_existing_review_arguments(self.records)
+        amended_actor = migration.artist_public_collections.ACTOR
+        earlier = {
+            relative: record
+            for relative, record in self.records.items()
+            if record["payload"]["constructor"]["id"] != amended_actor
+        }
+        arguments = migration.infer_existing_review_arguments(earlier)
         self.assertNotIn("assembly_artists_b03", arguments.get("reviewed_additions", frozenset()))
 
     def test_studies_share_one_structure(self) -> None:
