@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import artist_public_collections as collections  # noqa: E402
-from migrate_public_entities import build_records  # noqa: E402
+from migrate_public_entities import ASSEMBLY_ARTIST_MODULES, build_records  # noqa: E402
 
 
 def committed_payloads() -> dict[str, dict]:
@@ -57,10 +57,17 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
             self.assertEqual(payloads[relative]["record_status"], "review_pending")
             self.assertEqual(payloads[relative]["record_version"], collections.RECORD_VERSION)
             self.assertIsNone(payloads[relative]["reviewer"])
+        # Assembly artist batches add their own pending records; they are a
+        # separate review scope, like the amended artists.
+        assembly_additions = {
+            f"records/entities/{record_id}.json"
+            for module in ASSEMBLY_ARTIST_MODULES
+            for record_id in module.CONSTRUCTED_RECORD_IDS
+        }
         bindings = {
             json.dumps(payload["reviewer"], sort_keys=True)
             for relative, payload in payloads.items()
-            if relative not in amended
+            if relative not in amended and relative not in assembly_additions
         }
         self.assertEqual(len(bindings), 1)
         self.assertNotIn("null", bindings)
