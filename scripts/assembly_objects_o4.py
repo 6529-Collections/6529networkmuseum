@@ -598,7 +598,7 @@ def object_record(n: int, lot: Lot) -> dict[str, Any]:
             "artist_statement": (
                 entry["attribution"] if entry.get("attribution") else f"Attribution to {creator}: {CREDIT_BASIS[n]}"
             ),
-            "documented_fact": f"Date: {entry['date'][0]}. {entry['date'][4]}",
+            "documented_fact": (entry["date"][4] if entry["date"][3] == "not_established" else f"Date: {entry['date'][0]}. {entry['date'][4]}"),
             "evidence_class": "A/B/C/E",
             "museum_interpretation": entry["label"].replace("*", ""),
             "technical_observation": condition_narrative(n, source),

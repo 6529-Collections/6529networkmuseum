@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd662fe57a9e51d5c15ec9391b4e214d0c9def1e8431a7c9d24423ee637e0a3af"
+      "digest": "0xa3ccb255ca05ff8cc23b53f312f6650cab5b1b0d2598140439791c11fe31b318"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -48,7 +48,7 @@
     },
     "claims": {
       "artist_statement": "Attribution to Ryan Struck: The token metadata names the artist; the token description names the artist or is the artist's own statement.",
-      "documented_fact": "Date: n.d.. No date in the token metadata or the cited sources.",
+      "documented_fact": "No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A small white house with red shutters stands behind new timber posts that hold up its porch roof. On the gravel in front sit a tyre and a small old television set, its screen facing the road. Ryan Struck writes that he was driving through Pennsylvania when the tiny screen caught the edge of his vision. It is part of his TV Series. The television is the smallest thing in the frame, and Struck makes it the subject all the same, its screen turned to the road.",
       "technical_observation": "A white house with red shutters behind new timber posts; a tyre and a small television on the gravel in front. The JPEG file decodes in full at 2,560 × 1,697 pixels. The image digest equals the one the token metadata declares."
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; digital image (JPEG), 2,560 × 1,697 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.079",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:87f3fb4d39913af24bb60cddebbf1e22683e46ac9f16c623712aa4dab48fd2fb",
+    "payload_sha256": "sha256:4cec918ddd248dd2e73ad5c63076f6b31413e2fed7582ca722af164ad9796515",
     "preservation": {
       "fixity_sha256": "sha256:dd53e96e059d0761984dac0f91dbe817309433c6111d3e0da4a8870754c92aac",
       "observed_at": "2026-11-29T14:26:00Z",

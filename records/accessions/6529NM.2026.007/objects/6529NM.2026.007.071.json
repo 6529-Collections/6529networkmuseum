@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x40dba45262f63b86e06a388207220d91f73ac182211a9657df57206e9cc2bbd9"
+      "digest": "0x4cdc8dbc5adb6ab7705c5d05012c72bdd51272161322c5ea39d2d61aa4fe5941"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -48,7 +48,7 @@
     },
     "claims": {
       "artist_statement": "Attribution to Robin Friend: The contract owner's ENS name is the artist's; Wave proposal 1623969 names the artist for this work; the same wallet created the artist's other attributed work.",
-      "documented_fact": "Date: n.d.. No date in the token metadata or the cited sources.",
+      "documented_fact": "No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A full moon hangs at the centre of a black sky, ringed by drifting cloud. Apiary #1 is the first picture in Robin Friend's series on Lewes, a small town in southern England known for its frenzied Guy Fawkes Night celebrations. Friend's statement asks whose side the viewer is on, on a night that marks a failed plot of more than four hundred years ago and that, he writes, tests present-day ideas of democracy and belonging. The moon sets the hour for the pictures that follow it.",
       "technical_observation": "A full moon at the centre of a black, clouded sky; square format. The JPEG file decodes in full at 2,000 × 2,000 pixels."
@@ -109,7 +109,7 @@
     "medium": "Black-and-white photograph; digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.071",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:d2bb099a3920e80e649e3cde42056c7b9e6fbfd0c2fc0f31c2935fafa28b6826",
+    "payload_sha256": "sha256:3551b2c13f5b2d573d307faa126ac786bf5865b2793c8b003c6a50daaf2f0c4d",
     "preservation": {
       "fixity_sha256": "sha256:08474d37e5daf7c25ae2c391034fd97a7fb8d9bf5d8fb049e4bea7548cd3e09f",
       "observed_at": "2026-11-29T14:26:00Z",

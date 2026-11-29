@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcd7f3aca6fb6ec5abac4229e0ebc4620f2556e5caacfb987492a203b4bcff429"
+      "digest": "0x51cffd7d144f27b52b797d87bcc560e1b4ee5daff844a09efbfc97a368bd54fc"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -48,7 +48,7 @@
     },
     "claims": {
       "artist_statement": "Attribution to Amanda Lopez: The token metadata names the artist; the contract's name names the artist.",
-      "documented_fact": "Date: n.d.. No date in the token metadata or the cited sources.",
+      "documented_fact": "No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "Medallions of the Virgin of Guadalupe hang on layered chains across an open white shirt, five of them at different lengths, catching the sun against the skin. Amanda Lopez made the self-portrait with a Contax T3 camera on black-and-white film for Guadalupe, a personal project on what Mexico's patron saint has meant in her life. She issued the image in an edition of sixty. Each medal repeats the same image at a different size, and the title, Pasado, Presente, Futuro, gives the chains a span of time.",
       "technical_observation": "A black-and-white close-up of layered chains with Virgin of Guadalupe medallions over an open white shirt (from OpenSea's stored copy). The JPEG file decodes in full at 2,183 × 3,000 pixels. The token's own metadata is unavailable at its Arweave address; the work is checked against OpenSea's stored copy."
@@ -109,7 +109,7 @@
     "medium": "Black-and-white film photograph made with a Contax T3; digital image (JPEG), 2,183 × 3,000 px; ERC-1155 token on Ethereum",
     "object_id": "6529NM.2026.007.107",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:c67fc799dacd1b82635274d00005cc402e9886ae963645bc8f9898da539167fe",
+    "payload_sha256": "sha256:817c870bf52826f9ac2221cc971e15331f0b7b917b1c72ea2044d3a75b104c03",
     "preservation": {
       "fixity_sha256": "sha256:86f2c67c5b90c86a0c003c3da15d8d8030329d85d4746d2071fb56d81cedfc1d",
       "observed_at": "2026-11-29T14:26:00Z",

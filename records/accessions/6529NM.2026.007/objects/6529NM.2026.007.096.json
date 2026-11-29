@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf99a06c1bf8dbe087dc62101c2096940c977bf409b885d3145dae9574e0391a2"
+      "digest": "0xd135bec87243357f493e60d9afb8e3c8fe9a91e8955f1f8d36dce04ff0d6aaa5"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -48,7 +48,7 @@
     },
     "claims": {
       "artist_statement": "Attribution to Guy Bourdin: The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
-      "documented_fact": "Date: n.d.. No date in the token metadata or the cited sources.",
+      "documented_fact": "No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A woman lies on her back in long grass, dressed in mauve, a dark cloche hat on her head and blue heels on her feet; a single red shoe rests on her chest. Behind her a white football goal stands alone in an open field, framing a clump of trees on the horizon. Guy Bourdin built his pictures around improbable arrangements, and here the goalposts become a frame within the frame. The red shoe and the blue heels are the strongest colours against the grass and the pale sky.",
       "technical_observation": "A woman lying in long grass holding a red shoe, a white football goal behind her in an open field under blue sky. The harvested copy of the image is incomplete (15,253,504 of 18,120,825 bytes); a second copy from the same Arweave transaction is complete and matches the digest the metadata declares."
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; digital image (JPEG), 4,000 × 2,962 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.096",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:22f096224d2cb76507776a27ae4a2c306764e7f5f96d440c32d06ff1caf0fc95",
+    "payload_sha256": "sha256:a8461c4f2f53b6abdad3c6e00651469f3b97b5c46eb665cb921289ab53ddbc67",
     "preservation": {
       "fixity_sha256": "sha256:9eb08cd8cd039cca1169edb274c72824f2588563353d837818a5cecbcdbf3e98",
       "observed_at": "2026-11-29T14:26:00Z",

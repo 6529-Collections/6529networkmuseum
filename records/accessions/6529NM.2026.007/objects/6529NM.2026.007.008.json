@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2672e070770fd025ba6e6b2c7a4dd2de514322cf6c4cba994bf2a7da41ce9cbb"
+      "digest": "0xc9abe7def6d93536e608ada5074413f01a04f10c335387f1120d02edfbfce3c3"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -48,7 +48,7 @@
     },
     "claims": {
       "artist_statement": "Attribution to Ella Barnes: The contract owner's ENS name is the artist's; the artist's published project matches the work.",
-      "documented_fact": "Date: n.d.. No date in the token metadata or the cited sources.",
+      "documented_fact": "No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A pale dome rises from the bottom edge of the sheet to a single point, its white fading into Prussian blue. Ella Barnes made Opening as a cyanotype on watercolour paper, shaping the image with shadow and exposing it to sunlight; the token carries a digital image of that print, with the grain of the paper visible across the blue. The work belongs to Soul Shapes, her series of cyanotypes. The token's description mentions stillness and becoming translucent, and the dome's soft edges dissolve into the blue around it.",
       "technical_observation": "A cyanotype: a white pointed dome rising from the lower edge into a blue ground; the paper texture is visible throughout. The JPEG file decodes in full at 3,000 × 4,181 pixels."
@@ -109,7 +109,7 @@
     "medium": "Cyanotype on watercolour paper; digital image (JPEG), 3,000 × 4,181 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.008",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:e9f8a75def76713f82cf7d1e298044b9b4ef262164db5240ff232c09862c6b14",
+    "payload_sha256": "sha256:8ba89920bf7020964a10c037e55851cc0920e7279a7da99cbc02364a710275e6",
     "preservation": {
       "fixity_sha256": "sha256:760911389f093bc5a024887f51a9841e638737d0f0dde25b3627bf2a69ba2c01",
       "observed_at": "2026-11-29T14:26:00Z",
