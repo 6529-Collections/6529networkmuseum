@@ -136,7 +136,7 @@ ORGANIZATIONS: list[dict[str, Any]] = [
                     ("Quantum Art home page, archived 28 November 2021", "https://web.archive.org/web/20211128003334/https://www.quantum.art/", "B"),
                     ("Quantum Art contract", "https://etherscan.io/address/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8", "A")],
         "publishes": ["6529NM-PRJ-0216"], "originates": [],
-        "works": [n for n in range(28, 45) if n != 41], "work_role": "issuing platform",
+        "works": [n for n in range(28, 45) if n != 41], "work_role": "platform",
     },
     {
         "id": "6529NM-ORG-0121", "slug": "obscura", "label": "Obscura", "kind": "platform",
@@ -148,7 +148,7 @@ ORGANIZATIONS: list[dict[str, Any]] = [
                     ("Obscura, Foundry commission", "https://obscura.io/commissions/foundry", "B"),
                     ("Obscura, Community Projects", "https://obscura.io/community-projects", "B")],
         "publishes": ["6529NM-PRJ-0208", "6529NM-PRJ-0217"], "originates": ["6529NM-PRJ-0204"],
-        "works": [50, 51, 52, 53], "work_role": "commissioning platform",
+        "works": [50, 51, 52, 53], "work_role": "platform",
     },
     {
         "id": "6529NM-ORG-0122", "slug": "carousel-curated", "label": "Carousel Curated", "kind": "archive",
@@ -158,7 +158,7 @@ ORGANIZATIONS: list[dict[str, Any]] = [
         "sources": [("Obscura, Community Projects", "https://obscura.io/community-projects", "B"),
                     ("Carousel Curated contract, token instances and transfers", "https://eth.blockscout.com/token/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7", "A")],
         "publishes": [], "originates": [],
-        "works": [83, 84, 85, 86], "work_role": "archive and issuer",
+        "works": [83, 84, 85, 86], "work_role": "publisher",
     },
     {
         "id": "6529NM-ORG-0123", "slug": "foundation", "label": "Foundation", "kind": "platform",
@@ -168,7 +168,7 @@ ORGANIZATIONS: list[dict[str, Any]] = [
         "sources": [("Foundation home page, read 29 November 2026", "https://foundation.app/", "B"),
                     ("Foundation shared contract", "https://etherscan.io/address/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405", "A")],
         "publishes": ["6529NM-PRJ-0209", "6529NM-PRJ-0210", "6529NM-PRJ-0215"], "originates": [],
-        "works": [11, 12, 13, 14, 17, 19, 22, 23, 24], "work_role": "issuing platform",
+        "works": [11, 12, 13, 14, 17, 19, 22, 23, 24], "work_role": "platform",
     },
     {
         "id": "6529NM-ORG-0124", "slug": "opensea", "label": "OpenSea", "kind": "platform",
@@ -179,7 +179,7 @@ ORGANIZATIONS: list[dict[str, Any]] = [
                     ("OpenSea, Creator FAQ", "https://support.opensea.io/en/articles/8867028-creator-faq", "B"),
                     ("OpenSea Shared Storefront, verified contract source", "https://eth.blockscout.com/address/0x495f947276749Ce646f68AC8c248420045cb7b5e?tab=contract", "A")],
         "publishes": ["6529NM-PRJ-0205", "6529NM-PRJ-0207", "6529NM-PRJ-0211", "6529NM-PRJ-0212"], "originates": [],
-        "works": [108, 109, 110, 136, 137, 138, 139, 149, 150, 151, 152, 153, 154, 158, 159], "work_role": "issuing platform",
+        "works": [108, 109, 110, 136, 137, 138, 139, 149, 150, 151, 152, 153, 154, 158, 159], "work_role": "platform",
     },
     {
         "id": "6529NM-ORG-0125", "slug": "nifty-gateway", "label": "Nifty Gateway", "kind": "platform",
@@ -189,7 +189,7 @@ ORGANIZATIONS: list[dict[str, Any]] = [
         "sources": [("Nifty Gateway home page, read 29 November 2026", "https://niftygateway.com/", "B"),
                     ("CoinDesk, Nifty Gateway NFT marketplace guide", "https://www.coindesk.com/learn/nifty-gateway-nft-marketplace-a-beginners-guide", "D")],
         "publishes": [], "originates": [],
-        "works": [80], "work_role": "issuing platform",
+        "works": [80], "work_role": "platform",
     },
     {
         "id": "6529NM-ORG-0126", "slug": "assembly", "label": "Assembly", "kind": "publisher",
@@ -300,8 +300,10 @@ def active_relations(identity_inventory: dict[str, Any]) -> list[tuple[str, str,
 # Inventories
 
 
-def _array_end(text: str, key: str) -> int:
-    cursor = text.index(f'"{key}"')
+def _array_end(text: str, key: str, indent: str) -> int:
+    # Match the key at its own indentation: "source_aliases" is also a field
+    # inside each required_bootstrap_curated_acquisitions row.
+    cursor = text.index("\n" + indent + '"' + key + '":')
     cursor = text.index("[", cursor)
     depth = 0
     in_string = False
@@ -327,12 +329,12 @@ def _array_end(text: str, key: str) -> int:
     raise ValueError(f"unterminated array {key}")
 
 
-def _append(text: str, key: str, blocks: list[str]) -> str:
+def _append(text: str, key: str, blocks: list[str], indent: str = "  ") -> str:
     """Append preformatted elements to a JSON array without reformatting the file."""
 
     if not blocks:
         return text
-    close = _array_end(text, key)
+    close = _array_end(text, key, indent)
     last = text.rindex("}", 0, close) + 1
     return text[:last] + "".join("," + block for block in blocks) + text[last:]
 
@@ -390,11 +392,12 @@ def update_inventories() -> None:
     text = _append(text, "acquisition_aliases", alias_rows)
     text = _append(text, "source_aliases", source_alias_rows)
     text = _append(text, "public_slug_inventory", slug_rows)
-    head, tail = text.split('"identity_bindings"', 1)
-    tail = _append(tail, "ORGANIZATION", organization_rows)
-    tail = _append(tail, "PROJECT_OR_SERIES", project_rows)
-    tail = _append(tail, "CURATED_ACQUISITION", acquisition_rows)
-    text = head + '"identity_bindings"' + tail
+    # The binding types also name the entity_id_patterns keys, so search after identity_bindings.
+    head, tail = text.split('\n  "identity_bindings":', 1)
+    tail = _append(tail, "ORGANIZATION", organization_rows, "    ")
+    tail = _append(tail, "PROJECT_OR_SERIES", project_rows, "    ")
+    tail = _append(tail, "CURATED_ACQUISITION", acquisition_rows, "    ")
+    text = head + '\n  "identity_bindings":' + tail
     json.loads(text)
     identity_path.write_text(text, encoding="utf-8", newline="\n")
 
@@ -409,7 +412,7 @@ def update_inventories() -> None:
                 raise ValueError(f"{relation_id} is bound to {by_id[relation_id]!r}, not {key!r}")
             continue
         rows.append(_row({"relation_id": relation_id, "source_key": key}, "    "))
-    relation_text = _append(relation_text, "relation_bindings", rows)
+    relation_text = _append(relation_text, "relation_bindings", rows, "    ")
     json.loads(relation_text)
     relation_path.write_text(relation_text, encoding="utf-8", newline="\n")
     print(f"Assembly curatorial inventory rows present ({len(rows)} relation rows added)")
