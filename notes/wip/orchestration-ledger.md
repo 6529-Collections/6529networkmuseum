@@ -4732,3 +4732,15 @@ with a browser check to a plain request at 19:01 UTC, and the only Shelby post
 about it in the Museum Wave (reply serial 1719963, 14:31:40 UTC) carries the
 link without the text or the signature. Nothing is recorded for Shelby until
 the exact text and signature are available. RegularDad (.006) has not signed.
+
+### 2026-11-29 - The Collection in Museum Standards
+
+Added the essay `records/essays/public/the-collection-in-museum-standards.md`
+for the site's "In museum standards" sections, published as
+`RESEARCH_PUBLICATION` `6529NM-RP-0005` (`collection_essay`) with the
+Collection, David Seymour's 1952 photograph, *CENTURY #31*, their artists and
+Magnum Photos as subjects. Identifiers come from the release 2 payloads.
+Detail is in `notes/wip/2026-11-29-museum-standards-essay.md`.
+
+Open: independent review of `RP-0005`; release 3 should publish the text as a
+`PRV_DOCUMENT` of kind `essay`.
