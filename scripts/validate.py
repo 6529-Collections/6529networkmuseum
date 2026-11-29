@@ -697,6 +697,25 @@ def validate_gift_acceptance_authorization(payload: dict[str, Any]) -> list[str]
     if not isinstance(assets, list) or not all(isinstance(asset, dict) for asset in assets):
         return ["GIFT_ACCEPTANCE_AUTHORIZATION.assets must be an array of objects"]
     receipt = receipt if isinstance(receipt, dict) else {}
+    # A log index is unique only within one block. When a gift arrives in
+    # several transactions, the receipt log is identified by its transaction
+    # and log index together.
+    transaction_by_object: dict[str, str] = {}
+    if isinstance(receipts, list):
+        for item in receipts:
+            if not isinstance(item, dict):
+                continue
+            for log in item.get("logs", []):
+                if isinstance(log, dict) and isinstance(log.get("object_id"), str):
+                    transaction_by_object[log["object_id"]] = str(item.get("transaction_hash", "")).lower()
+
+    def receipt_log_projection(asset: dict[str, Any]) -> Any:
+        log_index = asset.get("custody_receipt_log")
+        if not isinstance(receipts, list):
+            return log_index
+        object_id = asset.get("object_id")
+        return (transaction_by_object.get(object_id) if isinstance(object_id, str) else None, log_index)
+
     projections: tuple[tuple[str, Any], ...] = (
         ("object_id", lambda asset: asset.get("object_id")),
         ("caip19", lambda asset: asset.get("caip19", "").lower() if isinstance(asset.get("caip19"), str) else None),
@@ -707,7 +726,7 @@ def validate_gift_acceptance_authorization(payload: dict[str, Any]) -> list[str]
                 asset.get("token_id"),
             ),
         ),
-        ("custody_receipt_log", lambda asset: asset.get("custody_receipt_log")),
+        ("custody_receipt_log", receipt_log_projection),
     )
     for label, projection in projections:
         values = [projection(asset) for asset in assets]
@@ -1716,6 +1735,19 @@ def validate_semantics(record: dict[str, Any], vocabularies: dict[str, Any], ide
             issues.append("governance evidence: PARTICIPATORY cannot be recorded as adopted")
     if record_type == "WAVE_STATUS_OBSERVATION":
         expected_observations = {
+            "6529NM-WAVE-OBS-2026-11-29-004": {
+                "proposal_id": "6529NM-PG-2026-004",
+                "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+                "drop_id": "0092c0c3-8e89-467d-b890-5995423b5aac",
+                "serial_no": 1623969,
+                "api_reported_is_signed": True,
+                "drop_type": "WINNER",
+                "source_status": "WINNER",
+                "rating": 160881473,
+                "realtime_rating": 160881473,
+                "rater_count": 45,
+                "selection_effect": "selected_by_museum_wave_acquisition_review_in_progress",
+            },
             "6529NM-WAVE-OBS-2026-08-08-001": {
                 "proposal_id": "6529NM-PG-2026-001",
                 "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
@@ -1756,7 +1788,7 @@ def validate_semantics(record: dict[str, Any], vocabularies: dict[str, Any], ide
             issues.append("WAVE_STATUS_OBSERVATION must retain the earlier PARTICIPATORY proposal observation")
         expected_method = (
             "wave_api_status_readback"
-            if observation_id == "6529NM-WAVE-OBS-2026-08-23-002"
+            if observation_id in {"6529NM-WAVE-OBS-2026-08-23-002", "6529NM-WAVE-OBS-2026-11-29-004"}
             else "signed_drop_api_readback"
         )
         if payload.get("observation_method") != expected_method:
