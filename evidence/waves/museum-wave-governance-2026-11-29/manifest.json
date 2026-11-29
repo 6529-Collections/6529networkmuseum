@@ -1,0 +1,71 @@
+{
+  "byte_mode": "raw",
+  "entries": [
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
+      "path": "parts/drop-21b4ba5d-1015-4853-89a0-71eaf780199e-part-1.txt",
+      "sha256": "681c5b65ebc313105c9c7f22b7d0240aef5086ba33b3d25fd397f5e26ea70914",
+      "size": 2905,
+      "source_id": "drop-21b4ba5d-1015-4853-89a0-71eaf780199e-part-1",
+      "url": "https://api.6529.io/api/drops/21b4ba5d-1015-4853-89a0-71eaf780199e"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
+      "path": "parts/drop-58360d73-7959-4dd9-b672-f77f0c644374-part-1.txt",
+      "sha256": "5bf32284f8519ad7ce10fd20955519b7039238b7087645338557eb7da0d2b24b",
+      "size": 1964,
+      "source_id": "drop-58360d73-7959-4dd9-b672-f77f0c644374-part-1",
+      "url": "https://api.6529.io/api/drops/58360d73-7959-4dd9-b672-f77f0c644374"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
+      "path": "parts/drop-b6766ce4-c6c3-4be4-ac13-81784cbfc649-part-1.txt",
+      "sha256": "ee25100f3d3288c7c733fc212997cc65ae336ec62a8419c377853eca81b6f9e6",
+      "size": 2509,
+      "source_id": "drop-b6766ce4-c6c3-4be4-ac13-81784cbfc649-part-1",
+      "url": "https://api.6529.io/api/drops/b6766ce4-c6c3-4be4-ac13-81784cbfc649"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "projections/drop-21b4ba5d-1015-4853-89a0-71eaf780199e.json",
+      "sha256": "ed4b5c79b228901c3d7b67d50edfa672d361f2b88d25776839d2e4dac5a21a4a",
+      "size": 2353,
+      "source_id": "projection-21b4ba5d-1015-4853-89a0-71eaf780199e",
+      "url": "https://api.6529.io/api/drops/21b4ba5d-1015-4853-89a0-71eaf780199e"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "projections/drop-58360d73-7959-4dd9-b672-f77f0c644374.json",
+      "sha256": "e5a649bd3f97d374ceee19984f9aa3d37ab5b0f377f7e4d877b7324019acafef",
+      "size": 2352,
+      "source_id": "projection-58360d73-7959-4dd9-b672-f77f0c644374",
+      "url": "https://api.6529.io/api/drops/58360d73-7959-4dd9-b672-f77f0c644374"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "projections/drop-b6766ce4-c6c3-4be4-ac13-81784cbfc649.json",
+      "sha256": "6d0e7c571aa08dbde59675cb51eb9fc18f9e3ba150e2c6517f8031ceca56f9f4",
+      "size": 2418,
+      "source_id": "projection-b6766ce4-c6c3-4be4-ac13-81784cbfc649",
+      "url": "https://api.6529.io/api/drops/b6766ce4-c6c3-4be4-ac13-81784cbfc649"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "summary.json",
+      "sha256": "6ef8735976396de5e9e0de4fa953803a50f7dccd800dec233a5f7f58b20213af",
+      "size": 12264,
+      "source_id": "summary"
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "manifest_type": "6529NM_WAVE_GOVERNANCE_EVIDENCE",
+  "manifest_version": "1.0.0",
+  "package_id": "museum-wave-governance-2026-11-29"
+}
