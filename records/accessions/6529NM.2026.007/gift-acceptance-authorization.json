@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x904dde786524d4a9ad169cc6eb752679484260161a17ed7d8b9f7a70fbd008f0"
+      "digest": "0x99e535c593b2d1fa0954bd1be3a7f1fd9cb662acb7566d5b173e6b3fd70f264c"
     },
     "effectiveAt": 1795959000,
     "recordType": "GIFT_ACCEPTANCE_AUTHORIZATION",
@@ -1324,7 +1324,7 @@
       "title_binding": "executed"
     },
     "consideration": {
-      "statement": "The gift carries no acquisition price to the Museum. This record makes no valuation, tax, accounting or legal characterization claim.",
+      "statement": "The Museum paid nothing for the gift.",
       "status": "none"
     },
     "constructor": {
@@ -2556,34 +2556,34 @@
       "limitations": [
         "Token custody is separate from copyright, which stays with each work's rights holder.",
         "Title passes by the donor's signed Deed of Gift, 6529NM.2026.007.TITLE-01, bound to each delivery transfer in accession certificate 6529NM-ACC-2026-007.",
-        "Earlier ownership of each token, before the donor, is recorded in the object records."
+        "Earlier owners of each token, before the donor, are not traced."
       ],
       "source_type": "user_supplied_donor_and_authority_fact",
-      "statement": "punk6529 offered the 160 tokens in the gift schedule of proposal 1623969 as one unrestricted gift with the credit line Gift of punk6529, and delivered them from the donor address to the Museum address in 48 transactions on 29 November 2026."
+      "statement": "punk6529 offered the 160 tokens listed in proposal 1623969 as one unrestricted gift, credited \"Gift of punk6529, 2026\", and delivered them from the donor's address to the Museum's in forty-eight transactions on 29 November 2026."
     },
-    "donor_public_credit": "Gift of punk6529",
+    "donor_public_credit": "Gift of punk6529, 2026",
     "effective_at": "2026-11-29T13:30:00.000Z",
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Public Wave API WINNER readback with the exact text of all five parts",
+        "label": "Result of the vote and the five parts of the proposal, read from the public Wave record on 29 November 2026",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "sha256": "sha256:a8984de7256dcbad42f6a1c19ee7b7624608a14a68b50da0f709b8470cb696d7",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-wave/summary.json"
       },
       {
         "evidence_class": "A",
-        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "label": "Delivery receipts for all 160 tokens, and the Museum's holdings at block 26,521,091",
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
       },
       {
         "evidence_class": "B",
-        "label": "Deed of Gift signed by the donor address, with its EIP-191 signature verification",
-        "observed_at": "2026-11-29T14:08:11.816Z",
-        "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json"
+        "label": "Deed of Gift signed by punk6529, with the check of its signature",
+        "observed_at": "2026-11-29T14:01:59Z",
+        "sha256": "sha256:b7c4046433f0b07db0d886481d8fa53eb7f887fbed7bab7e3f4b555d58f34338",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json"
       }
     ],
     "formal_acceptance_date": "2026-11-29T13:30:00.000Z",
@@ -2614,13 +2614,13 @@
       "publication_semantics": "The Museum formally accepts the gift through this record. Accession certificate 6529NM-ACC-2026-007 binds the donor's signed Deed of Gift, 6529NM.2026.007.TITLE-01, to each delivery transfer."
     },
     "non_claims": [
-      "The gift does not transfer copyright.",
-      "Acceptance and accession do not complete the object, rights, technical, preservation or display records.",
-      "No valuation or tax characterization is made."
+      "Copyright stays with each work's holder.",
+      "Open: object, rights, technical, preservation and display records.",
+      "The Museum gives no valuation of the gift."
     ],
     "observed_at": "2026-11-29T14:15:00.000Z",
     "outcome": "formally_accepted_gift_and_accession_authorization",
-    "payload_sha256": "sha256:3fd92eba6e40d94f0e587d1eee73e30a72b3297cdbe15c0c9ce04088396ffd4d",
+    "payload_sha256": "sha256:46d0dc730424f52cf046cb3379f0e281187179cde4fe0687d7d143335a09a39c",
     "permanent_collection_intent": "The Museum accepts the 160 scheduled tokens for the permanent Collection as one gift, to be catalogued, displayed, studied and preserved as individual works within the Assembly Collection.",
     "record_id": "6529NM.2026.007.GAA-01",
     "record_status": "review_pending",

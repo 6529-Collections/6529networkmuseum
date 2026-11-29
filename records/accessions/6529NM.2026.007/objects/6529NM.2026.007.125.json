@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb883adf45845fe8702decf825debbb80dcb3cb8227f9304ea9d5d7d11f8cb8ce"
+      "digest": "0x8724b66d5d737020b55dfc8143b30a333ccbed7f690dc67109826a5e189a15fa"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -102,7 +102,7 @@
         "evidence_class": "B",
         "label": "Gift acceptance authorization",
         "observed_at": "2026-11-29T13:30:00.000Z",
-        "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560",
+        "sha256": "sha256:3d3e084d65f55dfe8f79521cfbc643d87c805dcaf49715195ed2f7100da1ee99",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.125",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:f327530cca9ad7304cb7eb9f6465bd43f3ddd627c91f42025d3b83851b87664d",
+    "payload_sha256": "sha256:90a750a702094bacee0ee3e187d716235b3b03c8f6e30fb4ddb6fa05db8598aa",
     "preservation": {
       "fixity_sha256": "sha256:5aabf5a9d418bee206ba7804ad0cd29927a8cba49642506ee211f24c0b311d84",
       "observed_at": "2026-11-29T14:14:04Z",
@@ -251,9 +251,9 @@
     "subject_id": "6529NM.2026.007.125",
     "title": "Group of friends #30",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520378,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

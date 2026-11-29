@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xba3de3020ced3129820763d090372409d503c2fd1cb9fbf9b0151e26744f414d"
+      "digest": "0x70f7335f170cba58ac9c3b13811be56bc11739d949bf5c09cc9f4f90bcbd1ba8"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -102,7 +102,7 @@
         "evidence_class": "B",
         "label": "Gift acceptance authorization",
         "observed_at": "2026-11-29T13:30:00.000Z",
-        "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560",
+        "sha256": "sha256:3d3e084d65f55dfe8f79521cfbc643d87c805dcaf49715195ed2f7100da1ee99",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.108",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:051a7a4a5e3395186812c022792227e04cfaf319f51b55772e768b80a7297314",
+    "payload_sha256": "sha256:abf9e2bd03eb96bbb34901f7027778b4bdde4a0013ae6be0bf35a358d7d8e082",
     "preservation": {
       "fixity_sha256": "sha256:0847acafd3a24bdf139bfea5ec4626142696a75798a2444e6a5c0510481c4c56",
       "observed_at": "2026-11-29T14:13:42Z",
@@ -251,9 +251,9 @@
     "subject_id": "6529NM.2026.007.108",
     "title": "The Heights #21",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520500,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

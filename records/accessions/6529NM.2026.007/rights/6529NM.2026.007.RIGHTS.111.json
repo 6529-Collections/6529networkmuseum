@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa5ff1a20ce9d4ed33c89761481e17dc2fa61d54cd90bad8d827d36a0d74a09d0"
+      "digest": "0x44908b5d9bd29a43fe50c2e7881276364aed6e3f3f17fdd6c707e77fc96f2c50"
     },
     "effectiveAt": 1795966200,
     "recordType": "RIGHTS_STATEMENT",
@@ -44,7 +44,7 @@
             "evidence_class": "B",
             "label": "Gift acceptance authorization",
             "observed_at": "2026-11-29T13:30:00.000Z",
-            "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560",
+            "sha256": "sha256:3d3e084d65f55dfe8f79521cfbc643d87c805dcaf49715195ed2f7100da1ee99",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
           }
         ],
@@ -63,7 +63,7 @@
         "evidence_class": "B",
         "label": "Gift acceptance authorization",
         "observed_at": "2026-11-29T13:30:00.000Z",
-        "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560",
+        "sha256": "sha256:3d3e084d65f55dfe8f79521cfbc643d87c805dcaf49715195ed2f7100da1ee99",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
@@ -116,7 +116,7 @@
     },
     "object_id": "6529NM.2026.007.111",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:bc6e9a898407ac638c80549652fe42ee2fa2c5babd185905fde99ed895e7403b",
+    "payload_sha256": "sha256:94c935539948db4de41369af2837e6acafd88e3cbb336c39382fec3bde4373b1",
     "record_id": "6529NM.2026.007.RIGHTS.111",
     "record_status": "review_pending",
     "record_type": "RIGHTS_STATEMENT",

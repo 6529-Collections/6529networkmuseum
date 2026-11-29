@@ -54,11 +54,11 @@ class AssemblyAccessionTests(unittest.TestCase):
         bindings = {binding["object_id"]: binding for binding in certificate["title_bindings"]}
         self.assertEqual(set(deliveries), set(bindings))
         self.assertEqual(set(deliveries), set(certificate["object_ids"]))
-        deed = json.loads((REPO_ROOT / "evidence/deed-of-gift-2026-11-29/summary.json").read_text(encoding="utf-8"))
+        deed = json.loads((REPO_ROOT / "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json").read_text(encoding="utf-8"))
         for object_id, binding in bindings.items():
             self.assertEqual("executed", binding["status"])
             self.assertEqual(deliveries[object_id], binding["transfer_transaction"])
-            self.assertEqual(deed["message"]["sha256"], binding["instrument_sha256"])
+            self.assertEqual(deed["message_sha256"], binding["instrument_sha256"])
             self.assertEqual(deed["signer_address"], binding["from"])
 
 

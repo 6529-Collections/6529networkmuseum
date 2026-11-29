@@ -43,7 +43,9 @@ GAA_ID = f"{LOT_ID}.GAA-01"
 CERTIFICATE_ID = "6529NM-ACC-2026-007"
 TITLE_INSTRUMENT_ID = f"{LOT_ID}.TITLE-01"
 WAVE_SUMMARY = ROOT / "evidence" / "assembly-collection-wave" / "summary.json"
-DEED_SUMMARY = ROOT / "evidence" / "deed-of-gift-2026-11-29" / "summary.json"
+DEED_SUMMARY = ROOT / "evidence" / "title-instruments" / "punk6529-deed-of-gift-2026-11-29" / "signature.json"
+DEED_ID = "6529NM-DEED-2026-11-29-01"
+LIST_OF_WORKS = ROOT / "evidence" / "assembly-collection-catalogue" / "list-of-works.json"
 DEED_PUBLICATION = "https://etherscan.io/verifySig/343925"
 CUSTODY_SUMMARY = ROOT / "evidence" / "assembly-collection-custody" / "summary.json"
 REGISTER = ROOT / "records" / "accessions" / "register.json"
@@ -173,7 +175,7 @@ def wave_observation(wave: dict[str, Any]) -> dict[str, Any]:
             "evidence_refs": [
                 {
                     "evidence_class": "B",
-                    "label": "Public Wave API WINNER readback with the exact text of all five parts",
+                    "label": "Result of the vote and the five parts of the proposal, read from the public Wave record on 29 November 2026",
                     "observed_at": observed_at,
                     "sha256": file_sha256(WAVE_SUMMARY),
                     "uri": blob(WAVE_SUMMARY),
@@ -220,8 +222,8 @@ def deed_ref() -> dict[str, Any]:
     deed = load(DEED_SUMMARY)
     return {
         "evidence_class": "B",
-        "label": "Deed of Gift signed by the donor address, with its EIP-191 signature verification",
-        "observed_at": str(deed["observed_at"]),
+        "label": "Deed of Gift signed by punk6529, with the check of its signature",
+        "observed_at": str(deed["verification"]["verified_at"]),
         "sha256": file_sha256(DEED_SUMMARY),
         "uri": blob(DEED_SUMMARY),
     }
@@ -231,14 +233,14 @@ def evidence_refs(wave: dict[str, Any], custody: dict[str, Any], *, deed: bool =
     refs = [
         {
             "evidence_class": "B",
-            "label": "Public Wave API WINNER readback with the exact text of all five parts",
+            "label": "Result of the vote and the five parts of the proposal, read from the public Wave record on 29 November 2026",
             "observed_at": str(wave["observed_at"]),
             "sha256": file_sha256(WAVE_SUMMARY),
             "uri": blob(WAVE_SUMMARY),
         },
         {
             "evidence_class": "A",
-            "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+            "label": "Delivery receipts for all 160 tokens, and the Museum's holdings at block 26,521,091",
             "observed_at": str(custody["observed_at"]),
             "sha256": file_sha256(CUSTODY_SUMMARY),
             "uri": blob(CUSTODY_SUMMARY),
@@ -303,7 +305,7 @@ def gift_acceptance(wave: dict[str, Any], custody: dict[str, Any]) -> dict[str, 
                 "title_binding": "executed",
             },
             "consideration": {
-                "statement": "The gift carries no acquisition price to the Museum. This record makes no valuation, tax, accounting or legal characterization claim.",
+                "statement": "The Museum paid nothing for the gift.",
                 "status": "none",
             },
             "constructor": constructor(CONSTRUCTED_AT),
@@ -327,12 +329,12 @@ def gift_acceptance(wave: dict[str, Any], custody: dict[str, Any]) -> dict[str, 
                 "limitations": [
                     "Token custody is separate from copyright, which stays with each work's rights holder.",
                     "Title passes by the donor's signed Deed of Gift, 6529NM.2026.007.TITLE-01, bound to each delivery transfer in accession certificate 6529NM-ACC-2026-007.",
-                    "Earlier ownership of each token, before the donor, is recorded in the object records.",
+                    "Earlier owners of each token, before the donor, are not traced.",
                 ],
                 "source_type": "user_supplied_donor_and_authority_fact",
-                "statement": "punk6529 offered the 160 tokens in the gift schedule of proposal 1623969 as one unrestricted gift with the credit line Gift of punk6529, and delivered them from the donor address to the Museum address in 48 transactions on 29 November 2026.",
+                "statement": "punk6529 offered the 160 tokens listed in proposal 1623969 as one unrestricted gift, credited \"Gift of punk6529, 2026\", and delivered them from the donor's address to the Museum's in forty-eight transactions on 29 November 2026.",
             },
-            "donor_public_credit": "Gift of punk6529",
+            "donor_public_credit": "Gift of punk6529, 2026",
             "effective_at": CONSTRUCTED_AT,
             "evidence_refs": evidence_refs(wave, custody, deed=True),
             "formal_acceptance_date": CONSTRUCTED_AT,
@@ -345,9 +347,9 @@ def gift_acceptance(wave: dict[str, Any], custody: dict[str, Any]) -> dict[str, 
                 "publication_semantics": "The Museum formally accepts the gift through this record. Accession certificate 6529NM-ACC-2026-007 binds the donor's signed Deed of Gift, 6529NM.2026.007.TITLE-01, to each delivery transfer.",
             },
             "non_claims": [
-                "The gift does not transfer copyright.",
-                "Acceptance and accession do not complete the object, rights, technical, preservation or display records.",
-                "No valuation or tax characterization is made.",
+                "Copyright stays with each work's holder.",
+                "Open: object, rights, technical, preservation and display records.",
+                "The Museum gives no valuation of the gift.",
             ],
             "observed_at": ACCESSIONED_AT,
             "outcome": "formally_accepted_gift_and_accession_authorization",
@@ -382,9 +384,9 @@ def lot_statement(wave: dict[str, Any], custody: dict[str, Any]) -> dict[str, An
             "governing_references": [*decision_ids(), OBSERVATION_ID, GAA_ID],
             "intake_status": "accessioned",
             "non_claims": [
-                "Accession does not complete the object, rights, technical, preservation or display records.",
-                "The gift does not transfer copyright.",
-                "The schedule titles are the titles published in proposal 1623969; catalogue titles are set in the object records.",
+                "Open: object, rights, technical, preservation and display records.",
+                "Copyright stays with each work's holder.",
+                "The gift acceptance record keeps the titles printed in proposal 1623969; the list of works gives catalogue titles.",
             ],
             "object_ids": [item["object_id"] for item in custody["objects"]],
             "observed_at": ACCESSIONED_AT,
@@ -403,8 +405,8 @@ def lot_statement(wave: dict[str, Any], custody: dict[str, Any]) -> dict[str, An
 
 def accession_certificate(wave: dict[str, Any], custody: dict[str, Any]) -> dict[str, Any]:
     deed = load(DEED_SUMMARY)
-    instrument_sha256 = str(deed["message"]["sha256"])
-    title_bound_at = str(deed["observed_at"])
+    instrument_sha256 = str(deed["message_sha256"])
+    title_bound_at = str(deed["verification"]["verified_at"])
     objects = custody["objects"]
     museum = str(custody["museum_address"])
     donor = str(custody["donor_address"])
@@ -453,7 +455,7 @@ def accession_certificate(wave: dict[str, Any], custody: dict[str, Any]) -> dict
                 {
                     "authority_reference": CERTIFICATE_ID,
                     "event_name": "deed_of_gift_title_binding",
-                    "event_semantics": "The Deed of Gift is dated 29 November 2026. The event time is when the Museum verified the donor address's signature and bound the deed to the 48 delivery transfers.",
+                    "event_semantics": "The Deed of Gift (6529NM-DEED-2026-11-29-01) is dated 29 November 2026. The event time is when its signature was verified against the donor address that made the 48 delivery transfers.",
                     "event_type": "title_passage",
                     "evidence_refs": [deed_ref()],
                     "instrument": {
@@ -511,16 +513,16 @@ def accession_certificate(wave: dict[str, Any], custody: dict[str, Any]) -> dict
             "record_version": "1.0.0",
             "references": [LOT_ID, GAA_ID, *decision_ids()],
             "review_outcomes": {
-                "condition_and_technical": "pending object technical records",
-                "curatorial": "collection statement written; object entries pending",
-                "display": "every work is displayed; derivatives in preparation",
-                "identity_and_custody": f"pass at finalized block {custody['finalized_block']['number']}",
-                "independent_review": "pending",
-                "institutional_authority": f"formally accepted under {GAA_ID}",
-                "preservation": "pending",
-                "provenance": "delivery from the donor verified for all 160 tokens; earlier ownership pending object records",
-                "rights": "pending object rights records",
-                "title": "pass by the donor's signed Deed of Gift, bound to each delivery transfer",
+                "condition_and_technical": "Not examined.",
+                "curatorial": "Collection statement published 29 November 2026. No entries for single works.",
+                "display": "No display images.",
+                "identity_and_custody": f"All 160 tokens held by the Museum at finalized block {custody['finalized_block']['number']:,}.",
+                "independent_review": "Not reviewed.",
+                "institutional_authority": "Formally accepted on 29 November 2026.",
+                "preservation": "No preservation record.",
+                "provenance": "Delivery from the donor confirmed for all 160 tokens. Earlier owners not traced.",
+                "rights": "No rights records.",
+                "title": "Passed by the donor's signed Deed of Gift, tied to each delivery.",
             },
             "schema_id": SCHEMA_IDS["ACCESSION"],
             "source": {
@@ -528,12 +530,13 @@ def accession_certificate(wave: dict[str, Any], custody: dict[str, Any]) -> dict
                 "gift_acceptance_authorization": GAA_ID,
                 "proposal": PROPOSAL_ID,
                 "title_basis": "Deed of Gift signed by the donor address 0x6daa633c23615a29471deafae351727867e7dad1, by punk6529, personally and as authorized signatory of 6529 Holdings LLC and its subsidiaries.",
-                "title_evidence": "evidence/deed-of-gift-2026-11-29/summary.json",
+                "title_evidence": "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json",
+                "title_instrument_deed": DEED_ID,
             },
             "subject_id": LOT_ID,
             "title_bindings": [
                 {
-                    "basis": f"Deed of Gift {TITLE_INSTRUMENT_ID} gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+                    "basis": f"Deed of Gift {DEED_ID}, recorded for this lot as {TITLE_INSTRUMENT_ID}, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
                     "block_number": item["block_number"],
                     "bound_at": title_bound_at,
                     "custodian_reference": CUSTODIAN,
@@ -561,7 +564,7 @@ def register_row(custody: dict[str, Any]) -> dict[str, Any]:
         "accession_status": "accessioned",
         "formal_acceptance_status": "formally_accepted",
         "gift_acceptance_authorization_record": GAA_ID,
-        "donor_public_credit": "Gift of punk6529",
+        "donor_public_credit": "Gift of punk6529, 2026",
         "custody": {
             "ens": "networkmuseum.6529.eth",
             "chain_id": "eip155:1",
@@ -593,7 +596,7 @@ def register_row(custody: dict[str, Any]) -> dict[str, Any]:
             f"records/accessions/{LOT_ID}/accession-statement.json",
             "evidence/assembly-collection-wave/summary.json",
             "evidence/assembly-collection-custody/summary.json",
-            "evidence/deed-of-gift-2026-11-29/summary.json",
+            "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json",
         ],
         "completion_limits": COMPLETION_BLOCKERS,
         "accession_certificate_record": CERTIFICATE_ID,
@@ -646,26 +649,44 @@ def escape_cell(value: str) -> str:
     return value.replace("\\", "\\\\").replace("|", "\\|").replace("*", "\\*").replace("_", "\\_")
 
 
+def cell(value: str) -> str:
+    """Escape a value for a Markdown table cell, keeping its italics."""
+    return value.replace("|", "\\|")
+
+
 def gift_schedule(custody: dict[str, Any]) -> bytes:
+    works = {item["object_id"]: item for item in load(LIST_OF_WORKS)["works"]}
     lines = [
-        "# Gift schedule: The Assembly Collection",
+        "# The Assembly Collection: list of works",
         "",
-        "The gift is the 160 tokens listed in the fifth part of Museum Wave proposal 1623969, one unit of each, in the order the proposal gives them. Each object number follows that order: schedule item 1 is `6529NM.2026.007.001`, item 160 is `6529NM.2026.007.160`. Titles appear as the proposal printed them; the object records set the catalogue title for each work.",
+        "The 160 works are listed in the order of the proposal that the Museum Wave chose on 6 November 2026, and that order sets their numbers, 6529NM.2026.007.001 to 6529NM.2026.007.160. All 160 reached the Museum on 29 November 2026.",
         "",
-        f"Every token reached the Museum address `{MUSEUM_ADDRESS_CHECKSUM}` (networkmuseum.6529.eth) from the donor address `{DONOR_ADDRESS_CHECKSUM}` on 29 November 2026, between blocks `{custody['delivery_window']['first_block']:,}` and `{custody['delivery_window']['last_block']:,}`, in {len(custody['transactions'])} transactions. Each row gives the transaction and the log that delivered the token. At finalized block `{custody['finalized_block']['number']:,}`, hash `{custody['finalized_block']['hash']}`, the Museum held all 160: `ownerOf` returned the Museum address for each of the {custody['counts']['erc721_tokens']} ERC-721 tokens, and the Museum's `balanceOf` was 1 and the donor's 0 for each of the {custody['counts']['erc1155_tokens']} ERC-1155 tokens.",
+        "All works: Gift of punk6529, 2026.",
         "",
-        "| Object | Title in the proposal | Token | Delivery transaction | Block | Log |",
-        "|---|---|---|---|---|---|",
+        "| Object number | Artist | Title | Date | Medium |",
+        "|---|---|---|---|---|",
     ]
     for item in custody["objects"]:
+        work = works[item["object_id"]]
         lines.append(
-            f"| `{item['object_id']}` | {escape_cell(item['schedule_title'])} | `{item['caip19']}` | `{item['transaction_hash']}` | {item['block_number']:,} | {item['log_index']} |"
+            f"| {item['object_id']} | {cell(work['artist'])} | {cell(work['title'])} | {cell(work['date'])} | {cell(work['medium'])} |"
         )
     lines += [
         "",
-        "The receipts, logs and state reads are retained in `evidence/assembly-collection-custody`; its summary lists every response with its SHA-256.",
+        "## Record",
         "",
+        f"Every token came from the donor's address `{DONOR_ADDRESS_CHECKSUM}` to the Museum's address, networkmuseum.6529.eth (`{MUSEUM_ADDRESS_CHECKSUM}`), on 29 November 2026, in forty-eight transactions in Ethereum blocks {custody['delivery_window']['first_block']:,} to {custody['delivery_window']['last_block']:,}. At block {custody['finalized_block']['number']:,} the Museum owned each of the {custody['counts']['erc721_tokens']} ERC-721 tokens and held one unit of each of the fifty-four ERC-1155 tokens. [Receipts, logs and ownership reads](../../../../evidence/assembly-collection-custody/summary.json), each with its SHA-256.",
+        "",
+        "An artist is named where a token field or the contract names the artist, or where two independent facts agree; otherwise the list reads Unidentified. Titles and dates follow the token metadata, and a dash means no date is recorded. [The list's sources](../../../../evidence/assembly-collection-catalogue/list-of-works.json), with the metadata and media checksums for each work.",
+        "",
+        "| Object number | Token | Delivery transaction | Block | Log |",
+        "|---|---|---|---|---|",
     ]
+    for item in custody["objects"]:
+        lines.append(
+            f"| `{item['object_id']}` | `{item['caip19']}` | `{item['transaction_hash']}` | {item['block_number']:,} | {item['log_index']} |"
+        )
+    lines.append("")
     return "\n".join(lines).encode("utf-8")
 
 
