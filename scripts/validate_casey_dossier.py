@@ -991,7 +991,15 @@ def validate(root: Path = ROOT, history_root: Path | None = None) -> list[str]:
             }
             and reviewer is None
         )
-        if not is_nonfinal_public_projection_amendment:
+        # A later title instrument is recorded as its own amendment with its own
+        # review; it never changes the reviewed certificate it supersedes.
+        is_pending_title_binding_amendment = (
+            payload.get("record_type") == "TITLE_BINDING_AMENDMENT"
+            and (payload.get("record_status"), payload.get("review_status"))
+            == ("review_pending", "pending_independent_review")
+            and reviewer is None
+        )
+        if not (is_nonfinal_public_projection_amendment or is_pending_title_binding_amendment):
             if payload.get("record_status") != "reviewed" or payload.get("review_status") != "reviewed" or not isinstance(reviewer, dict):
                 issues.append(f"Casey accession record must be substantively reviewed: {path.relative_to(root)}")
             elif reviewer == payload.get("constructor") or reviewer.get("id") == payload.get("constructor", {}).get("id"):
