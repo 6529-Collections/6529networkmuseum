@@ -110,6 +110,7 @@
       "records/accessions/6529NM.2026.002/public/technical-and-condition-review.md",
       "records/accessions/6529NM.2026.002/public/title-rights-and-accession-review.md",
       "records/accessions/6529NM.2026.002/public/web-presentation-authority.md",
+      "records/accessions/6529NM.2026.002/title-binding-amendment-2026-11-29.json",
       "records/accessions/6529NM.2026.003/accession-certificate.json",
       "records/accessions/6529NM.2026.003/accession-statement.json",
       "records/accessions/6529NM.2026.003/gift-acceptance-authorization.json",
@@ -127,6 +128,7 @@
       "records/accessions/6529NM.2026.003/public/web-presentation-authority.md",
       "records/accessions/6529NM.2026.003/rights/6529NM.2026.003.RIGHTS.01.json",
       "records/accessions/6529NM.2026.003/technical/6529NM.2026.003.01.json",
+      "records/accessions/6529NM.2026.003/title-binding-amendment-2026-11-29.json",
       "records/accessions/6529NM.2026.004/accession-certificate.json",
       "records/accessions/6529NM.2026.004/accession-statement.json",
       "records/accessions/6529NM.2026.004/acquisition-authorization.json",
@@ -691,7 +693,7 @@
   },
   "counts": {
     "approved_public_media": 66,
-    "public_assembly_control_document": 142,
+    "public_assembly_control_document": 144,
     "public_curatorial_manuscript": 144,
     "public_entity_record": 143,
     "public_media_source_manifest": 5,
@@ -1900,6 +1902,13 @@
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
+      "path": "records/accessions/6529NM.2026.002/title-binding-amendment-2026-11-29.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
       "path": "records/accessions/6529NM.2026.003/accession-certificate.json",
       "required_in_catalog": true
     },
@@ -2013,6 +2022,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
       "path": "records/accessions/6529NM.2026.003/technical/6529NM.2026.003.01.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
+      "path": "records/accessions/6529NM.2026.003/title-binding-amendment-2026-11-29.json",
       "required_in_catalog": true
     },
     {
@@ -5895,8 +5911,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0xc7bd07f97b2f00ced9f0640c79462e3447f7b16dfde7ca79dd515f487bcce071",
-    "body_sha256": "sha256:9cae71648e9ea0f376f44110fb091856637ffa714d785a44693ac9adc9ac969e",
+    "body_keccak256": "0x6001cd36b9f56c9021a72d7e12430710b382d5938cbd66495c974c6ebf8f4504",
+    "body_sha256": "sha256:9e6035f9d2710f9d3b1dab5721515cac693e5d20a6ecef8830c1f7fdb4cf21bb",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",

@@ -133,14 +133,42 @@ class TitleBindingAmendmentTest(unittest.TestCase):
         certificate = json.loads(certificate_path.read_text(encoding="utf-8"))
         certificate["payload"]["title_bindings"][0]["basis"] = "Donor-signed deed."
         certificate_path.write_text(json.dumps(certificate), encoding="utf-8")
-        diligence_page = root / "records/accessions/6529NM.2026.001/public/custody-title-and-compliance-diligence.md"
-        diligence_page.write_text(
-            diligence_page.read_text(encoding="utf-8").replace("No donor-signed deed", "A donor-signed deed"),
-            encoding="utf-8",
-        )
+        diligence_path = root / "records/accessions/6529NM.2026.001/post-accession-diligence.json"
+        diligence = json.loads(diligence_path.read_text(encoding="utf-8"))
+        diligence["title_and_authority"]["signed_deed_boundary"] = "A donor-signed deed exists."
+        diligence_path.write_text(json.dumps(diligence), encoding="utf-8")
         issues = validate_title_binding_amendment(load_payload(root, "6529NM.2026.001"), root)
         self.assertTrue(any("superseded statement no longer matches" in issue for issue in issues), issues)
         self.assertTrue(any("preserved statement no longer matches" in issue for issue in issues), issues)
+
+    def test_visitor_pages_must_read_true_today(self) -> None:
+        temporary = tempfile.TemporaryDirectory(prefix="museum-title-amendment-")
+        self.addCleanup(temporary.cleanup)
+        root = Path(temporary.name)
+        for relative in ("records/accessions/6529NM.2026.001", "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29"):
+            shutil.copytree(ROOT / relative, root / relative)
+        payload = load_payload(root, "6529NM.2026.001")
+        revised = next(
+            entry
+            for entry in payload["revised_public_statements"]
+            if entry["path"].endswith("custody-title-and-compliance-diligence.md") and entry["statement"]
+            and entry["statement"].startswith("No donor-signed deed")
+        )
+        page = root / revised["path"]
+        page.write_text(
+            page.read_text(encoding="utf-8").replace(revised["current_statement"], revised["statement"]),
+            encoding="utf-8",
+        )
+        entry_page = root / "records/accessions/6529NM.2026.001/public/6529NM.2026.001.01.md"
+        entry_page.write_text(
+            entry_page.read_text(encoding="utf-8").replace("- **Provenance:** Gift of punk6529, 2026; deed of gift signed 29 November 2026\n", ""),
+            encoding="utf-8",
+        )
+        issues = validate_title_binding_amendment(payload, root)
+        self.assertTrue(any("still carries the earlier statement" in issue for issue in issues), issues)
+        self.assertTrue(
+            any("6529NM.2026.001.01.md must carry the current statement" in issue for issue in issues), issues
+        )
 
 
 if __name__ == "__main__":
