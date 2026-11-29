@@ -16,6 +16,7 @@ from typing import Any
 
 from Crypto.Hash import keccak
 
+import artist_public_collections
 from canonical import canonicalize
 
 import assembly_artists_b07
@@ -836,6 +837,7 @@ def build_records(
     reviewed_commit: str | None = None,
     reviewed_manifest_sha256: str | None = None,
     reviewed_manifest_keccak: str | None = None,
+    public_collections_review_arguments: dict[str, Any] | None = None,
     scoped_review_arguments: dict[str, dict[str, Any]] | None = None,
 ) -> dict[str, dict[str, Any]]:
     vocab = load_json(VOCAB_PATH)
@@ -2030,6 +2032,9 @@ def build_records(
         ]
     )
     records[ca3_relative] = finish(ca3_record["payload"], ca3_relative)
+    # Sourced public-collection holdings amend existing ARTIST records in their
+    # own review scope, leaving every earlier review binding unchanged.
+    artist_public_collections.add_records(sys.modules[__name__], records, public_collections_review_arguments)
 
     if used_relation_keys != set(relation_indexes):
         raise ValueError(f"relation identity inventory mismatch: missing={sorted(set(relation_indexes) - used_relation_keys)}, unused={sorted(used_relation_keys - set(relation_indexes))}")
@@ -2183,6 +2188,13 @@ def infer_scoped_review_arguments(records: dict[str, dict[str, Any]]) -> dict[st
     """Replay the committed review state of the base graph and of each scope."""
 
     remaining = dict(records)
+    amended_scope = {
+        relative: record
+        for relative, record in remaining.items()
+        if record["payload"]["constructor"]["id"] == artist_public_collections.ACTOR
+    }
+    for relative in amended_scope:
+        remaining.pop(relative)
     scoped: dict[str, dict[str, Any]] = {}
     for extension in scoped_extension_modules():
         scope = {
@@ -2194,6 +2206,7 @@ def infer_scoped_review_arguments(records: dict[str, dict[str, Any]]) -> dict[st
             remaining.pop(relative)
         scoped[extension.ACTOR] = infer_existing_review_arguments(scope)
     arguments = infer_existing_review_arguments(remaining)
+    arguments["public_collections_review_arguments"] = infer_existing_review_arguments(amended_scope)
     arguments["scoped_review_arguments"] = scoped
     return arguments
 

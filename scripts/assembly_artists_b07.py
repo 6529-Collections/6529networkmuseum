@@ -17,11 +17,12 @@ DECISION_ID = "6529NM-GOV-1623969"
 DECISION_PATH = f"records/governance/{DECISION_ID}.json"
 STUDY_ROOT = f"records/accessions/{LOT}/public/artists"
 ROLE_CONTEXT = "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+HOLDING_NOTE_PREFIX = "Public collection holding"
 
 # Each artist: reserved IDs, kind, labels, authority, name variants, practice,
 # public-collection holdings and the outside sources behind them. A holding is
 # practice evidence (class D) sourced to the institution's own collection page,
-# labelled "Public collection: <institution>, <city>; <object>". Evidence
+# labelled and noted as docs/public-entity-ontology.md sets out. Evidence
 # classes follow the record model: B for the artist's or issuer's own
 # statement, D for third-party sources, authority files and collection pages,
 # E for the Museum's study, A for chain records.
@@ -106,7 +107,9 @@ ARTISTS: list[dict[str, Any]] = [
             ("Foundation token eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/24006 and the minting wallet's Foundation transfers", "https://eth.blockscout.com/api/v2/addresses/0x27af2b4c00b8db10a0a7025dedbd31d2b83eb813/token-transfers?type=ERC-721&token=0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405", "A"),
         ],
         "holdings": [
-            ("Public collection: San Francisco Museum of Modern Art, San Francisco; Banded King Snake and Thunder Maiden, 2007, 2007.181", "https://www.sfmoma.org/artwork/2007.181/", "D"),
+            # institution (its published form), city where the name does not give it,
+            # work title, object number or page type, collection page, observed at
+            ("San Francisco Museum of Modern Art", None, "Banded King Snake and Thunder Maiden", "2007.181", "https://www.sfmoma.org/artwork/2007.181/", "2026-11-29T13:55:00Z"),
         ],
         "summary": "Devendra Banhart, born in Houston in 1981, has drawn and painted beside his music for more than two decades, borrowing forms from thangka painting and ukiyo-e prints. Crystal Scum (2021), in the Museum, animates a photograph of a mat of algae and sets it to a score.",
         "areas": ["drawing and painting", "poetry", "music", "animated image with sound"],
@@ -175,6 +178,19 @@ ARTISTS: list[dict[str, Any]] = [
 ]
 
 
+def holding_evidence(artist: dict[str, Any]) -> list[dict[str, Any]]:
+    """Public-collection holdings in the format of docs/public-entity-ontology.md."""
+
+    refs = []
+    for institution, city, title, record, uri, observed_at in sorted(
+        artist.get("holdings", []), key=lambda row: (row[0][4:] if row[0].startswith("The ") else row[0]).casefold()
+    ):
+        label = institution + (f", {city}" if city else "") + (f": {title}" if title else "")
+        notes = HOLDING_NOTE_PREFIX + (f"; {record}" if record else "")
+        refs.append({"label": label, "uri": uri, "observed_at": observed_at, "evidence_class": "D", "notes": notes})
+    return refs
+
+
 def study_path(artist: dict[str, Any]) -> str:
     return f"{STUDY_ROOT}/{artist['slug']}-artist-practice.md"
 
@@ -241,7 +257,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
             {
                 "profile_type": "ARTIST",
                 "authority": {"authority_status": artist["authority_status"], "authority_record_ids": [artist["agt"]], "evidence_refs": [study, *authority_evidence]},
-                "practice": {"summary": artist["summary"], "areas": artist["areas"], "evidence_refs": [study, *(ev(label, uri, cls) for label, uri, cls in artist.get("holdings", []))]},
+                "practice": {"summary": artist["summary"], "areas": artist["areas"], "evidence_refs": [study, *holding_evidence(artist)]},
                 "name_variants": variants,
             },
             [*references, artist["agt"]], [study, decision],

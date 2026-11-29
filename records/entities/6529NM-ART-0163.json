@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcf69b8abe5f909fb5b4f332186e2eba1cf0277b08fcaf8bd2c51b7a3d4b6ec92"
+      "digest": "0xdd9d12fae3aeb718ddb499979dadb5c485b2345e707aa0bbbc7f5fc79eecab29"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:da75a9a89501bb0a83cd8aa1c99211d7614105845cb44bbbc48cec42978d6401",
+    "payload_sha256": "sha256:ae1be482672038da4630006d3f01964ddc67d0382b3c2e790aff3bf9c9ac9d38",
     "preferred_label": "Devendra Banhart",
     "profile": {
       "authority": {
@@ -131,8 +131,9 @@
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: San Francisco Museum of Modern Art, San Francisco; Banded King Snake and Thunder Maiden, 2007, 2007.181",
-            "observed_at": "2026-11-29T14:15:00Z",
+            "label": "San Francisco Museum of Modern Art: Banded King Snake and Thunder Maiden",
+            "notes": "Public collection holding; 2007.181",
+            "observed_at": "2026-11-29T13:55:00Z",
             "uri": "https://www.sfmoma.org/artwork/2007.181/"
           }
         ],
