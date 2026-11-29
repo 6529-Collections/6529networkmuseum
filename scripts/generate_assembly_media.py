@@ -391,9 +391,9 @@ def build_evidence(harvest_path: Path, dependencies_path: Path, source_dir: Path
                 "note": note,
             }
             if entry["media_type"].startswith("image/"):
+                # A full decode catches a cut-off file that still has the right hash for its bytes.
                 with Image.open(path) as probe:
                     probe.load()
-            if entry["media_type"].startswith("image/"):
                 entry["pixel_width"], entry["pixel_height"] = image_geometry(path)
             elif entry["media_type"] in {"video/mp4", "video/quicktime"}:
                 facts = video_facts(path)
