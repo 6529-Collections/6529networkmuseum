@@ -967,6 +967,38 @@
                               {
                                   "relation_id":  "6529NM-REL-0287",
                                   "source_key":  "AGENT_PLAYS_ROLE|6529NM-ART-0025|6529NM-PRJ-0009"
+                              },
+                              {
+                                  "relation_id":  "6529NM-REL-0400",
+                                  "source_key":  "ARTIST_CREATES_WORK|6529NM-ART-0060|6529NM-W-0060"
+                              },
+                              {
+                                  "relation_id":  "6529NM-REL-0401",
+                                  "source_key":  "PROJECT_CONTEXTUALIZES_WORK|6529NM-PRJ-0060|6529NM-W-0060"
+                              },
+                              {
+                                  "relation_id":  "6529NM-REL-0402",
+                                  "source_key":  "CURATED_ACQUISITION_BRINGS_TOGETHER_WORK|6529NM-CA-2026-008|6529NM-W-0060"
+                              },
+                              {
+                                  "relation_id":  "6529NM-REL-0403",
+                                  "source_key":  "ACCESSION_ADMITS_WORK|6529NM-ACC-ENT-0007|6529NM-W-0060"
+                              },
+                              {
+                                  "relation_id":  "6529NM-REL-0404",
+                                  "source_key":  "COLLECTION_CONTAINS_WORK|6529NM-C-0001|6529NM-W-0060"
+                              },
+                              {
+                                  "relation_id":  "6529NM-REL-0405",
+                                  "source_key":  "ENTITY_HAS_MEDIA|6529NM-W-0060|6529NM-MED-0070"
+                              },
+                              {
+                                  "relation_id":  "6529NM-REL-0406",
+                                  "source_key":  "ENTITY_HAS_MEDIA|6529NM-W-0060|6529NM-MED-0071"
+                              },
+                              {
+                                  "relation_id":  "6529NM-REL-0407",
+                                  "source_key":  "AGENT_PLAYS_ROLE|6529NM-ART-0060|6529NM-PRJ-0060"
                               }
                           ],
     "retired_relation_ids":  [

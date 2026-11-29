@@ -10,7 +10,7 @@ Calderon has sold ceramic tile since he was 22 and comes, in his words, "from th
 
 ## Art Blocks
 
-Calderon has said that Art Blocks was first meant to help him make his own work, and that he developed it into a platform for other artists when he ran out of time to make work himself.[^1] He designed its interface around a difficulty he saw in generative art: artists and collectors alike find it nearly impossible to choose among outputs, so the platform celebrates everything an algorithm can produce instead of releasing a curated set.[^2]
+Calderon has said that Art Blocks was first meant to help him make his own work, and that he developed it into a platform for other artists when he ran out of time to make work himself.[^1] He designed its interface around a difficulty he saw in generative art: artists and collectors alike find it nearly impossible to choose among outputs, so the platform releases every output an algorithm produces, unselected.[^2]
 
 ## On display and preservation
 
@@ -18,9 +18,9 @@ Calderon favours showing a Squiggle live, so that visitors can find the click th
 
 ## Public collections
 
-- Los Angeles County Museum of Art: [*Chromie Squiggle 9,999*](https://collections.lacma.org/object/278760), gift of Erick Calderon, 2024
-- The Museum of Modern Art, New York: [collection page](https://www.moma.org/collection/works/505095)
-- Toledo Museum of Art: [*Chromie Squiggle #1458*](https://infiniteimages.toledomuseum.org/?p=297), purchased with funds from the Libbey Endowment, 2025
+- Los Angeles County Museum of Art: [*Chromie Squiggle 9,999*](https://collections.lacma.org/object/278760)[^5]
+- The Museum of Modern Art, New York: [*[fact: verify the title MoMA's page shows]*](https://www.moma.org/collection/works/505095)[^5]
+- Toledo Museum of Art: [*Chromie Squiggle #1458*](https://infiniteimages.toledomuseum.org/?p=297)[^5]
 
 ## Works in the Collection
 
@@ -32,6 +32,7 @@ Calderon favours showing a Squiggle live, so that visitors can find the click th
 [^2]: Snowfro, interviewed by Malte Rauch, ["100 Untitled Spaces by Snowfro"](https://www.brightmoments.io/quarterly/snowfro), *Bright Moments Quarterly*, November 2022.
 [^3]: SquiggleDAO, message in the purchase discussion on 6529.io, 21 October 2026.
 [^4]: Los Angeles County Museum of Art, [collection record for *Chromie Squiggle 9,999*](https://collections.lacma.org/object/278760), read 29 November 2026.
+[^5]: Public collection holding. Los Angeles County Museum of Art: gift of Erick Calderon, 2024. The Museum of Modern Art: [fact: verify the credit line and year on MoMA's page]. Toledo Museum of Art: purchased with funds from the Libbey Endowment, gift of Edward Drummond Libbey, by exchange, 2025.
 
 ## Publication details
 

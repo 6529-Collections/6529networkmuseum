@@ -23,7 +23,7 @@ The object page shows the official still of *Chromie Squiggle #6529* first, with
 
 ## Images and files
 
-The still is the official Art Blocks image for the token, a PNG of 2,400 × 1,600 pixels. The site shows it in WebP copies 640, 1,280 and 2,400 pixels wide, resized from the whole image and otherwise unchanged. The work itself is the program: the project script stored on the Art Blocks contract, drawn with this token's hash.
+The still is the official Art Blocks image for the token, a PNG of 2,400 × 1,600 pixels. The site shows it in WebP copies 640, 1,280 and 2,400 pixels wide: the whole image, resized and compressed, with no crop, recolouring or retouching. The work itself is the program: the project script stored on the Art Blocks contract, drawn with this token's hash.
 
 ## Rights
 

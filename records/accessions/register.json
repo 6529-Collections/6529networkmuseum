@@ -1,17 +1,17 @@
 {
   "$schema": "../../schemas/accession-register.schema.json",
   "record_control": {
-    "revision": 6,
+    "revision": 7,
     "record_status": "constructed",
     "constructor": {
-      "actor_id": "claude-code-task:max-pain-4188-accession-2026-10-18",
+      "actor_id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
       "role": "constructor",
-      "constructed_at": "2026-10-18T12:15:00Z"
+      "constructed_at": "2026-11-29T15:00:00Z"
     },
     "review": null
   },
   "register_id": "6529NM-ACCESSION-REGISTER",
-  "snapshot_at": "2026-10-18T12:15:00Z",
+  "snapshot_at": "2026-11-29T15:00:00Z",
   "amendment_history": [
     {
       "revision": 1,
@@ -52,6 +52,14 @@
       "prior_payload_sha256": "sha256:ef5af4a3a10824b30b828a4d4038a6c1dca2d005c6357eaf220896eefebd634d",
       "prior_review_commit": "2545700a6eebecae51af6877e1dfcc82ead6ee7b",
       "reason": "Appended the community-funded purchase accession of XCOPY, MAX PAIN #4188/7394, after the Museum Wave purchase authorization, the executing agent's purchase, Museum receipt, finalized custody evidence, and formal acceptance."
+    },
+    {
+      "revision": 6,
+      "superseded_at": "2026-11-29T15:00:00Z",
+      "supersedes": "sha256:09186091fb4a0c677718d7742a9e8590555da15006798a194a21cd81c6a73696",
+      "prior_payload_sha256": "sha256:09186091fb4a0c677718d7742a9e8590555da15006798a194a21cd81c6a73696",
+      "prior_review_commit": "56a763da4f49e012cd14758796b76ed5837e1195",
+      "reason": "Appended the network-funded purchase accession of Snowfro, Chromie Squiggle #6529, after Main Stage decision 1400081, the holder's direct delivery to the Museum Safe, the payment, finalized custody evidence, and formal acceptance."
     }
   ],
   "lots": [
@@ -302,6 +310,66 @@
         "Retain the token image GIF, metadata, and fixity, and replicate the IPFS objects outside the Nifty Gateway CDN.",
         "Show the animation only under the display authority's limits: poster first, no larger than min(512px, 100%), never enlarged or full screen, and only the poster under reduced motion.",
         "Keep the residual funds received on 2026-09-14 outside this accession until the organizer's answer and any required decision are recorded."
+      ]
+    },
+    {
+      "accession_lot_id": "6529NM.2026.006",
+      "preferred_title": "Snowfro, Chromie Squiggle #6529",
+      "object_count": 1,
+      "acquisition_method": "purchase",
+      "acquisition_status": "formally_accepted",
+      "accession_status": "accessioned",
+      "formal_acceptance_status": "formally_accepted",
+      "acquisition_authorization_record": "6529NM.2026.006.AQA-01",
+      "accession_certificate_record": "6529NM-ACC-2026-006",
+      "public_credit": "Purchased with the proceeds of Meme Card #550, proposed by RegularDad, and a contribution from MadaCollects, 2026",
+      "funding_basis_summary": "The artist proceeds of Meme Card #550, dedicated to a Museum purchase of a Chromie Squiggle by Main Stage decision 1400081 (2.513665 ETH, received in the Museum Safe and sent to the coordinator's purchase wallet), and a supplementary 0.5 ETH matching MadaCollects's offer; contributors hold no ownership interest.",
+      "consideration_summary": {
+        "asset": "eip155:1/slip44:60",
+        "amount_wei": "3010000000000000000",
+        "payment_transaction": "0x8895c9e85bd2e38f1527d95ddd384a5734ac925631a0a66750909c0159ebb59e",
+        "payer_role": "executing_agent",
+        "evidence_class": "A"
+      },
+      "custody": {
+        "ens": "networkmuseum.6529.eth",
+        "chain_id": "eip155:1",
+        "address": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+        "observed_at": "2026-11-29T13:27:39.859Z",
+        "finalized_block": 26521123,
+        "finalized_block_hash": "0x5ede042b87c443bf1b22d7df378603193d3557752b88b8a4c0cd993a3c22e933",
+        "token_count": 1,
+        "evidence_class": "A"
+      },
+      "receipt_event": {
+        "transaction_hash": "0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6",
+        "block_number": 26227049,
+        "block_time": "2026-10-19T13:54:11Z",
+        "from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+        "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+        "transfer_count": 1,
+        "receipt_status": "0x1",
+        "evidence_class": "A",
+        "token_id": 6529,
+        "log_index": 394
+      },
+      "evidence_refs": [
+        "records/accessions/6529NM.2026.006/accession-certificate.json",
+        "records/accessions/6529NM.2026.006/acquisition-authorization.json",
+        "evidence/chromie-squiggle-6529-custody/summary.json",
+        "evidence/chromie-squiggle-6529-funding/summary.json",
+        "evidence/chromie-squiggle-6529-technical/manifest.json",
+        "evidence/chromie-squiggle-6529-sources/manifest.json",
+        "records/accessions/6529NM.2026.006/public/presentation-manifest.json"
+      ],
+      "completion_limits": [
+        "independent_review",
+        "rendering_from_onchain_sources_in_second_environment"
+      ],
+      "ongoing_stewardship_actions": [
+        "Retain the on-chain project script, token hash, metadata and official still with their fixity.",
+        "Show the still and the live generator, uncropped and unaltered, under the Chromie Squiggles NFT License.",
+        "Render the work from on-chain sources in a second environment and record the result."
       ]
     }
   ]

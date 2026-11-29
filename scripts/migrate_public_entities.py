@@ -167,6 +167,63 @@ MAX_PAIN_PUBLIC_CREDIT = (
     "Purchase organized by Shelby, with funds raised from members of the 6529 Network, 2026"
 )
 
+SQUIGGLE_CONSTRUCTOR_ID = "claude-code-task:chromie-squiggle-6529-accession-2026-11-29"
+SQUIGGLE_AT = "2026-11-29T15:00:00Z"
+SQUIGGLE_CONSTRUCTED_RECORD_IDS = {
+    "6529NM-ACC-ENT-0007",
+    "6529NM-ART-0060",
+    "6529NM-CA-2026-008",
+    "6529NM-MED-0070",
+    "6529NM-MED-0071",
+    "6529NM-PRJ-0060",
+    "6529NM-W-0060",
+    *(f"6529NM-REL-{index:04d}" for index in range(400, 408)),
+}
+SQUIGGLE_GOVERNANCE_ID = "6529NM-GOV-1400081"
+SQUIGGLE_GOVERNANCE_PATH = f"records/governance/{SQUIGGLE_GOVERNANCE_ID}.json"
+SQUIGGLE_ACCESSION_LOT = "6529NM.2026.006"
+SQUIGGLE_ACCESSION_CERTIFICATE_ID = "6529NM-ACC-2026-006"
+SQUIGGLE_AQA_ID = "6529NM.2026.006.AQA-01"
+SQUIGGLE_OBJECT_ID = "6529NM.2026.006.01"
+SQUIGGLE_RIGHTS_ID = "6529NM.2026.006.RIGHTS.01"
+SQUIGGLE_CONDITION_ID = "6529NM.2026.006.COND.01"
+SQUIGGLE_ACCESSION_ROOT = "records/accessions/6529NM.2026.006"
+SQUIGGLE_ACCESSION_STATEMENT_PATH = f"{SQUIGGLE_ACCESSION_ROOT}/accession-statement.json"
+SQUIGGLE_ACCESSION_CERTIFICATE_PATH = f"{SQUIGGLE_ACCESSION_ROOT}/accession-certificate.json"
+SQUIGGLE_AQA_PATH = f"{SQUIGGLE_ACCESSION_ROOT}/acquisition-authorization.json"
+SQUIGGLE_OBJECT_PATH = f"{SQUIGGLE_ACCESSION_ROOT}/objects/{SQUIGGLE_OBJECT_ID}.json"
+SQUIGGLE_RIGHTS_PATH = f"{SQUIGGLE_ACCESSION_ROOT}/rights/{SQUIGGLE_RIGHTS_ID}.json"
+SQUIGGLE_TECHNICAL_PATH = f"{SQUIGGLE_ACCESSION_ROOT}/technical/{SQUIGGLE_OBJECT_ID}.json"
+SQUIGGLE_PUBLIC_ROOT = f"{SQUIGGLE_ACCESSION_ROOT}/public"
+SQUIGGLE_PRESENTATION_AUTHORITY_PATH = f"{SQUIGGLE_PUBLIC_ROOT}/web-presentation-authority.md"
+SQUIGGLE_PRESENTATION_MANIFEST_PATH = f"{SQUIGGLE_PUBLIC_ROOT}/presentation-manifest.json"
+SQUIGGLE_CUSTODY_EVIDENCE_PATH = "evidence/chromie-squiggle-6529-custody/summary.json"
+SQUIGGLE_FUNDING_EVIDENCE_PATH = "evidence/chromie-squiggle-6529-funding/summary.json"
+SQUIGGLE_TECHNICAL_MANIFEST_PATH = "evidence/chromie-squiggle-6529-technical/manifest.json"
+SQUIGGLE_TECHNICAL_SUMMARY_PATH = "evidence/chromie-squiggle-6529-technical/summary.json"
+SQUIGGLE_OFFICIAL_STILL_PATH = "evidence/chromie-squiggle-6529-technical/raw/http/preview.png"
+SQUIGGLE_METADATA_PATH = "evidence/chromie-squiggle-6529-technical/raw/http/token-metadata.json"
+SQUIGGLE_SCRIPT_PATH = "evidence/chromie-squiggle-6529-technical/derived/scripts/project-0-script-00.js.txt"
+SQUIGGLE_LICENCE_PATH = "evidence/chromie-squiggle-6529-sources/derived/chromie-squiggles-nft-license-transcript.txt"
+SQUIGGLE_GENERATOR_URL = "https://generator.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529"
+SQUIGGLE_PREVIEW_URL = "https://media-proxy.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529.png"
+SQUIGGLE_TOKEN_URI = "https://token.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529"
+SQUIGGLE_CAIP19 = "eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529"
+SQUIGGLE_CREDIT = (
+    "Snowfro (Erick Calderon), Chromie Squiggle #6529, 2021. Purchased with the proceeds of Meme Card #550, "
+    "proposed by RegularDad, and a contribution from MadaCollects, 2026"
+)
+SQUIGGLE_PUBLIC_CREDIT = "Purchased with the proceeds of Meme Card #550, proposed by RegularDad, and a contribution from MadaCollects, 2026"
+SQUIGGLE_RIGHTS_LABEL = "Chromie Squiggles NFT License; artist holds the intellectual property"
+SQUIGGLE_STILL_ALT = (
+    "Generative drawing: a thick grey line loops across a white field to a violet dot at upper right, with thin green and "
+    "blue arcs inside the grey."
+)
+SQUIGGLE_LIVE_ALT = (
+    "Interactive generative drawing: a thick grey line loops across a white field to a violet dot at upper right, with "
+    "thin coloured arcs inside it."
+)
+
 # Per-accession data used by source resolution and record construction. A new
 # accession adds rows here; it never adds lot literals to the resolver code.
 #
@@ -177,6 +234,7 @@ PUBLIC_GRAPH_ACCESSION_LOT_IDS: tuple[str, ...] = (
     "6529NM.2026.002",
     "6529NM.2026.003",
     MAX_PAIN_ACCESSION_LOT,
+    SQUIGGLE_ACCESSION_LOT,
 )
 # Exact accession-level record IDs (lot statement, certificate, authorization,
 # Wave status observation, and lot-specific evidence records) -> repository path.
@@ -195,12 +253,16 @@ ACCESSION_SOURCE_RECORD_PATHS: dict[str, str] = {
     MAX_PAIN_ACCESSION_LOT: MAX_PAIN_ACCESSION_STATEMENT_PATH,
     MAX_PAIN_ACCESSION_CERTIFICATE_ID: MAX_PAIN_ACCESSION_CERTIFICATE_PATH,
     MAX_PAIN_AQA_ID: MAX_PAIN_AQA_PATH,
+    SQUIGGLE_ACCESSION_LOT: SQUIGGLE_ACCESSION_STATEMENT_PATH,
+    SQUIGGLE_ACCESSION_CERTIFICATE_ID: SQUIGGLE_ACCESSION_CERTIFICATE_PATH,
+    SQUIGGLE_AQA_ID: SQUIGGLE_AQA_PATH,
 }
 # Standalone GOVERNANCE_DECISION envelope records. Decisions without a row
 # resolve to the governed snapshot register records/governance/decisions.json.
 GOVERNANCE_RECORD_PATHS: dict[str, str] = {
     MAX_PAIN_POLICY_GOVERNANCE_ID: MAX_PAIN_POLICY_GOVERNANCE_PATH,
     MAX_PAIN_GOVERNANCE_ID: MAX_PAIN_GOVERNANCE_PATH,
+    SQUIGGLE_GOVERNANCE_ID: SQUIGGLE_GOVERNANCE_PATH,
 }
 # Proposal ID prefixes -> proposal source record, checked in order.
 PROPOSAL_SOURCE_PATHS: tuple[tuple[str, str], ...] = (
@@ -214,6 +276,7 @@ PROPOSAL_SOURCE_PATHS: tuple[tuple[str, str], ...] = (
 ACCESSION_CONSTRUCTION_SCOPES: tuple[tuple[str, str, frozenset[str]], ...] = (
     (VERA_CONSTRUCTOR_ID, VERA_AT, frozenset(VERA_CONSTRUCTED_RECORD_IDS)),
     (MAX_PAIN_CONSTRUCTOR_ID, MAX_PAIN_AT, frozenset(MAX_PAIN_CONSTRUCTED_RECORD_IDS)),
+    (SQUIGGLE_CONSTRUCTOR_ID, SQUIGGLE_AT, frozenset(SQUIGGLE_CONSTRUCTED_RECORD_IDS)),
 )
 MAGNUM_WORK_PUBLICATION_PATHS = {
     "6529NM-PG-2026-001.OBJ-001": f"{MAGNUM_SCHOLARSHIP_ROOT}/works/01-david-seymour-127.md",
@@ -1041,6 +1104,13 @@ def build_records(
     max_pain_accession = fixed_id("ACCESSION", MAX_PAIN_ACCESSION_LOT)
     max_pain_animation_media = fixed_id("MEDIA_REFERENCE", "xcopy:6529NM.2026.004.01:token-image-gif")
     max_pain_poster_media = fixed_id("MEDIA_REFERENCE", "xcopy:6529NM.2026.004.01:first-frame-poster")
+    squiggle_artist = fixed_id("ARTIST", "snowfro")
+    squiggle_work = fixed_id("WORK", SQUIGGLE_OBJECT_ID)
+    squiggle_project = fixed_id("PROJECT_OR_SERIES", "snowfro:chromie-squiggle")
+    squiggle_acquisition = fixed_id("CURATED_ACQUISITION", "a-network-funded-purchase-of-chromie-squiggle-6529")
+    squiggle_accession = fixed_id("ACCESSION", SQUIGGLE_ACCESSION_LOT)
+    squiggle_still_media = fixed_id("MEDIA_REFERENCE", "snowfro:6529NM.2026.006.01:official-still")
+    squiggle_live_media = fixed_id("MEDIA_REFERENCE", "snowfro:6529NM.2026.006.01:live-generator")
 
     object_paths = sorted((ROOT / "records/accessions/6529NM.2026.001/objects").glob("*.json"))
     casey_objects = [load_json(path)["payload"] for path in object_paths]
@@ -1074,7 +1144,7 @@ def build_records(
         "name_variants": names("6529 Network Museum", "museum_record", institution_refs), "collection_entity_id": collection,
     }, institution_refs, [source_evidence("Museum governance source", "6529NM-GOV-1052156", CASEY_AT)])
     add_entity(collection, "COLLECTION", "6529 Network Museum permanent Collection", None, "/museum/network/collection", CASEY_AT, {
-        "profile_type": "COLLECTION", "collection_kind": "permanent_collection", "institution_entity_id": institution, "membership_rule": "accession_only", "admitted_work_entity_ids": [*casey_work_ids, "6529NM-W-0024", "6529NM-W-0025", "6529NM-W-0026", "6529NM-W-0027", "6529NM-W-0028", vera_work, max_pain_work],
+        "profile_type": "COLLECTION", "collection_kind": "permanent_collection", "institution_entity_id": institution, "membership_rule": "accession_only", "admitted_work_entity_ids": [*casey_work_ids, "6529NM-W-0024", "6529NM-W-0025", "6529NM-W-0026", "6529NM-W-0027", "6529NM-W-0028", vera_work, max_pain_work, squiggle_work],
         "evidence_refs": [source_evidence("Casey accession register", "6529NM.2026.001", CASEY_AT), source_evidence("Magnum accession certificate", MAGNUM_ACCESSION_CERTIFICATE_ID, MAGNUM_CHAIN_AT)],
     }, [institution, *accession_refs], [source_evidence("Accession-only membership rule", "6529NM.2026.001", CASEY_AT), source_evidence("Magnum accession certificate", MAGNUM_ACCESSION_CERTIFICATE_ID, MAGNUM_CHAIN_AT)])
     add_entity(casey_agent, "AGENT", "Casey REAS", "casey-reas-agent", "/museum/network/agents/casey-reas-agent", CASEY_AT, {
@@ -1522,6 +1592,136 @@ def build_records(
         source_observation_evidence_refs=[max_pain_evidence("Web presentation authority", MAX_PAIN_PRESENTATION_AUTHORITY_PATH, "B"), max_pain_evidence("Retained token GIF", MAX_PAIN_SOURCE_GIF_PATH, "A")],
         accessibility_evidence_refs=[max_pain_evidence("Accession alt text", max_pain_paths["alt_text"], "B")],
     ), [MAX_PAIN_OBJECT_ID, MAX_PAIN_RIGHTS_ID, max_pain_work], [max_pain_evidence("Poster derivative", max_pain_poster_relative, "C"), max_pain_evidence("Web presentation authority", MAX_PAIN_PRESENTATION_AUTHORITY_PATH, "B")])
+
+
+    def squiggle_evidence(label: str, source: str, evidence_class: str = "B") -> dict[str, Any]:
+        return evidence(label, source, SQUIGGLE_AT, evidence_class)
+
+    squiggle_paths = {
+        "object_entry": f"{SQUIGGLE_PUBLIC_ROOT}/6529NM.2026.006.01.md",
+        "artist": f"{SQUIGGLE_PUBLIC_ROOT}/snowfro-artist-practice.md",
+        "project": f"{SQUIGGLE_PUBLIC_ROOT}/chromie-squiggle-project.md",
+        "acquisition": f"{SQUIGGLE_PUBLIC_ROOT}/community-funded-acquisition.md",
+        "chronology": f"{SQUIGGLE_PUBLIC_ROOT}/source-and-chronology.md",
+        "alt_text": f"{SQUIGGLE_PUBLIC_ROOT}/alt-text.md",
+    }
+    squiggle_technical_manifest = load_json(ROOT / SQUIGGLE_TECHNICAL_MANIFEST_PATH)
+    squiggle_still_entry = next(entry for entry in squiggle_technical_manifest["entries"] if entry.get("path") == "raw/http/preview.png")
+    squiggle_source_records = [
+        SQUIGGLE_GOVERNANCE_ID,
+        SQUIGGLE_ACCESSION_LOT,
+        SQUIGGLE_AQA_ID,
+        SQUIGGLE_ACCESSION_CERTIFICATE_ID,
+        SQUIGGLE_OBJECT_ID,
+        SQUIGGLE_RIGHTS_ID,
+        SQUIGGLE_CONDITION_ID,
+    ]
+    squiggle_artist_evidence = [
+        squiggle_evidence("Snowfro artist profile", squiggle_paths["artist"], "E"),
+        squiggle_evidence("On-chain project details", SQUIGGLE_TECHNICAL_SUMMARY_PATH, "A"),
+    ]
+    # Public collections holding Snowfro's work, in the form of
+    # artist_public_collections: class D, the label a visitor reads, the
+    # holder's number and page type in a note opening "Public collection holding".
+    squiggle_artist_holdings = [
+        artist_public_collections.holding_evidence(item)
+        for item in (
+            artist_public_collections.holding("Los Angeles County Museum of Art", None, "Chromie Squiggle 9,999", "M.2024.109",
+                                              "https://collections.lacma.org/object/278760", "2026-11-29T13:55:25Z"),
+            artist_public_collections.holding("The Museum of Modern Art", "New York", None, "collection object page",
+                                              "https://www.moma.org/collection/works/505095", "2026-11-29T13:55:25Z"),
+            artist_public_collections.holding("Toledo Museum of Art", None, "Chromie Squiggle #1458", "2025.18; page of the exhibition Infinite Images: The Art of Algorithms",
+                                              "https://infiniteimages.toledomuseum.org/?p=297", "2026-11-29T13:55:25Z"),
+        )
+    ]
+    squiggle_project_evidence = [
+        squiggle_evidence("Chromie Squiggle project study", squiggle_paths["project"], "E"),
+        squiggle_evidence("On-chain project script", SQUIGGLE_SCRIPT_PATH, "A"),
+        squiggle_evidence("On-chain project and token state", SQUIGGLE_TECHNICAL_SUMMARY_PATH, "A"),
+    ]
+    squiggle_work_evidence = [
+        squiggle_evidence("Chromie Squiggle #6529 object entry", squiggle_paths["object_entry"], "E"),
+        squiggle_evidence("Accession object record", SQUIGGLE_OBJECT_PATH, "B"),
+        squiggle_evidence("Finalized custody summary", SQUIGGLE_CUSTODY_EVIDENCE_PATH, "A"),
+        squiggle_evidence("On-chain technical evidence", SQUIGGLE_TECHNICAL_SUMMARY_PATH, "A"),
+    ]
+    squiggle_acquisition_evidence = [
+        squiggle_evidence("Acquisition narrative", squiggle_paths["acquisition"], "E"),
+        squiggle_evidence("Acquisition authorization", SQUIGGLE_AQA_PATH, "B"),
+        squiggle_evidence("Accession certificate", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B"),
+    ]
+
+    add_entity(squiggle_artist, "ARTIST", "Snowfro", "snowfro", "/museum/network/artists/snowfro", SQUIGGLE_AT, {
+        "profile_type": "ARTIST",
+        "authority": {"authority_status": "established", "authority_record_ids": [], "evidence_refs": squiggle_artist_evidence},
+        "practice": {
+            "summary": "Snowfro, the artist Erick Calderon, born in Mexico City in 1981 and working in Houston, wrote Chromie Squiggle, a short p5.js program that draws a coloured line from a token's hash, and built Art Blocks, the platform on which it was released as project 0 in November 2020 and on which a collector's mint supplies the hash. Squiggles are in the collections of the Los Angeles County Museum of Art, the Museum of Modern Art and the Toledo Museum of Art.",
+            "areas": ["generative art", "creative coding", "on-chain software", "platform building"],
+            "evidence_refs": [*squiggle_artist_evidence, *squiggle_artist_holdings],
+        },
+        "name_variants": names("Snowfro", "museum_record", [SQUIGGLE_OBJECT_ID], SQUIGGLE_AT) + names("Erick Calderon", "museum_record", [SQUIGGLE_OBJECT_ID], SQUIGGLE_AT),
+    }, [SQUIGGLE_OBJECT_ID], squiggle_artist_evidence)
+    add_entity(squiggle_project, "PROJECT_OR_SERIES", "Chromie Squiggle", "chromie-squiggle", "/museum/network/projects/chromie-squiggle", SQUIGGLE_AT, {
+        "profile_type": "PROJECT_OR_SERIES",
+        "project_type": "project",
+        "project_relation_basis": "source_project_record",
+        "scope_statement": "Chromie Squiggle is Art Blocks project 0, released on 27 November 2020: one p5.js script, stored and locked on the original Art Blocks contract, that draws each of its 10,000 outputs from a token hash. Minting is paused and every output exists.",
+        "agent_entity_ids": [squiggle_artist],
+        "work_entity_ids": [squiggle_work],
+        "ownership_boundary": "The project is the artist's release on the Art Blocks platform. The Museum holds one of its tokens through a separate purchase accession.",
+        "source_record_ids": [SQUIGGLE_OBJECT_ID, SQUIGGLE_CONDITION_ID],
+        "evidence_refs": squiggle_project_evidence,
+    }, [squiggle_artist, squiggle_work, SQUIGGLE_OBJECT_ID, SQUIGGLE_CONDITION_ID], squiggle_project_evidence)
+    squiggle_acquisition_facts = {
+        "mint": fact("verified", SQUIGGLE_AT, [SQUIGGLE_CONDITION_ID], "The token was minted on 15 January 2021 to the address that sent it to the Museum in 2026; mint and purchase are separate facts.", evidence_refs=[squiggle_evidence("Finalized custody summary", SQUIGGLE_CUSTODY_EVIDENCE_PATH, "A")]),
+        "payment": fact("verified", SQUIGGLE_AT, [SQUIGGLE_AQA_ID], "The coordinator's purchase wallet paid the agreed 3.01 ETH to the seller's named address after the token's receipt, from the Meme Card #550 proceeds and a 0.5 ETH contribution; the authorization makes no valuation or tax claim.", evidence_refs=[squiggle_evidence("Acquisition authorization", SQUIGGLE_AQA_PATH, "B"), squiggle_evidence("Funding evidence summary", SQUIGGLE_FUNDING_EVIDENCE_PATH, "A")]),
+        "title": fact("verified", SQUIGGLE_AT, [SQUIGGLE_ACCESSION_CERTIFICATE_ID], "The accession certificate's purchase title declaration passes the holder's transferable token interest to the Museum; copyright is a separate matter.", evidence_refs=[squiggle_evidence("Accession certificate", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B")]),
+        "custody": fact("verified", SQUIGGLE_AT, [SQUIGGLE_CUSTODY_EVIDENCE_PATH], "Finalized Ethereum evidence records the token in the Museum custody address.", evidence_refs=[squiggle_evidence("Finalized custody summary", SQUIGGLE_CUSTODY_EVIDENCE_PATH, "A")]),
+        "rights": fact("verified_with_conditions", SQUIGGLE_AT, [SQUIGGLE_RIGHTS_ID], "The artist owns the intellectual property; the Museum holds the token owner's licence under the Chromie Squiggles NFT License and shows the work non-commercially, uncropped and unaltered.", evidence_refs=[squiggle_evidence("Rights statement", SQUIGGLE_RIGHTS_PATH, "B")]),
+        "technical": fact("verified_with_conditions", SQUIGGLE_AT, [SQUIGGLE_CONDITION_ID], "The contract, token hash, locked project script and project state were recorded at the finalized block; the p5.js library, metadata and live generator are service dependencies.", evidence_refs=[squiggle_evidence("Technical and condition record", SQUIGGLE_TECHNICAL_PATH, "B"), squiggle_evidence("On-chain technical evidence", SQUIGGLE_TECHNICAL_SUMMARY_PATH, "A")]),
+        "preservation": fact("in_progress", SQUIGGLE_AT, [SQUIGGLE_OBJECT_ID, SQUIGGLE_CONDITION_ID], "The Museum retains the script, hash, metadata and still; a rendering from on-chain sources in a second environment remains to be recorded.", evidence_refs=[squiggle_evidence("Technical evidence manifest", SQUIGGLE_TECHNICAL_MANIFEST_PATH, "A")]),
+        "display": fact("verified", SQUIGGLE_AT, [SQUIGGLE_OBJECT_ID, SQUIGGLE_RIGHTS_ID], "The Museum shows the official still and the live generator, uncropped and unaltered, with credit.", evidence_refs=[squiggle_evidence("Web presentation authority", SQUIGGLE_PRESENTATION_AUTHORITY_PATH, "B"), squiggle_evidence("Rights statement", SQUIGGLE_RIGHTS_PATH, "B")]),
+    }
+    add_entity(squiggle_work, "WORK", "Snowfro, Chromie Squiggle #6529", "6529NM-W-0060", "/museum/network/works/6529NM-W-0060", SQUIGGLE_AT, {
+        "profile_type": "WORK",
+        "creator_entity_ids": [squiggle_artist],
+        "title": "Chromie Squiggle #6529",
+        "creation_date": {"display": "2021", "status": "established", "earliest": "2021-01-15", "latest": "2021-01-15", "evidence_refs": [squiggle_evidence("Mint transaction", SQUIGGLE_CUSTODY_EVIDENCE_PATH, "A")]},
+        "medium": "Interactive generative script (JavaScript with p5.js 1.0.0) and token hash, stored on Ethereum and drawn live in a browser; ERC-721 token",
+        "work_lifecycle_status": "accessioned",
+        "current_museum_relation": {"museum_entity_id": institution, "relation_status": "permanent_collection", "as_of": SQUIGGLE_AT, "evidence_refs": [squiggle_evidence("Accession certificate", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B")]},
+        "mint_fact": squiggle_acquisition_facts["mint"],
+        "collection_membership": {"status": "permanent_collection", "collection_entity_id": collection, "accession_entity_ids": [squiggle_accession], "source_record_ids": [SQUIGGLE_ACCESSION_LOT, SQUIGGLE_ACCESSION_CERTIFICATE_ID], "evidence_refs": [squiggle_evidence("Accession certificate", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B")]},
+        "project_or_series_entity_ids": [squiggle_project],
+        "acquisition_entity_ids": [squiggle_acquisition],
+        "program_entity_ids": [],
+        "accession_entity_ids": [squiggle_accession],
+        "lifecycle_observations": [lifecycle_observation(fixed_observation_id(squiggle_work, "accessioned"), "accessioned_into_permanent_collection", "accessioned", SQUIGGLE_AT, [SQUIGGLE_ACCESSION_CERTIFICATE_ID, SQUIGGLE_OBJECT_ID], "The exact token was bought with the proceeds of Meme Card #550 and a contribution, sent by its holder to the Museum, formally accepted, and accessioned into the permanent Collection.", [squiggle_evidence("Accession certificate", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B")])],
+        "component_references": [authoritative_typed_reference("component", SQUIGGLE_OBJECT_ID, "WORK_DESCRIPTION", [squiggle_evidence("Accession object record", SQUIGGLE_OBJECT_PATH, "B")])],
+        "manifestation_references": [governed_typed_reference(identity_inventory, "manifestation", "6529NM.2026.006.01.TOKEN", SQUIGGLE_OBJECT_ID, [squiggle_evidence("Token manifestation", SQUIGGLE_OBJECT_PATH, "A")], source_status="verified")],
+        "identity_boundary": "This Work is token 6529 of Art Blocks project 0. Its token, hash, custody, title, rights, retained still, live generator, and Museum accession are recorded as separate facts.",
+        "evidence_refs": squiggle_work_evidence,
+    }, squiggle_source_records + [squiggle_project, squiggle_acquisition, squiggle_accession], squiggle_work_evidence, media_entity_ids=[squiggle_still_media, squiggle_live_media])
+    add_entity(squiggle_accession, "ACCESSION", "Snowfro accession 6529NM.2026.006", None, None, SQUIGGLE_AT, {
+        "profile_type": "ACCESSION", "accession_number": SQUIGGLE_ACCESSION_LOT, "accession_status": "complete", "admitted_work_entity_ids": [squiggle_work], "source_accession_record_id": SQUIGGLE_ACCESSION_LOT, "evidence_refs": [squiggle_evidence("Accession statement", SQUIGGLE_ACCESSION_STATEMENT_PATH, "B"), squiggle_evidence("Accession certificate", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B"), squiggle_evidence("Finalized custody summary", SQUIGGLE_CUSTODY_EVIDENCE_PATH, "A")],
+    }, [SQUIGGLE_ACCESSION_LOT, SQUIGGLE_ACCESSION_CERTIFICATE_ID, SQUIGGLE_AQA_ID, squiggle_work], [squiggle_evidence("Accession statement", SQUIGGLE_ACCESSION_STATEMENT_PATH, "B"), squiggle_evidence("Accession certificate", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B"), squiggle_evidence("Finalized custody summary", SQUIGGLE_CUSTODY_EVIDENCE_PATH, "A")])
+    add_entity(squiggle_acquisition, "CURATED_ACQUISITION", "A Network-Funded Purchase of Chromie Squiggle #6529", "a-network-funded-purchase-of-chromie-squiggle-6529", "/museum/network/acquisitions/a-network-funded-purchase-of-chromie-squiggle-6529", SQUIGGLE_AT, {
+        "profile_type": "CURATED_ACQUISITION", "title": "A Network-Funded Purchase of Chromie Squiggle #6529", "thesis": "A Meme Card proposed for the purpose raised the money, a Wave searched for a Squiggle within budget, and SquiggleDAO found a holder willing to sell #6529, a Ribbed Squiggle held by its minter since January 2021. The holder sent it straight to the Museum before payment, which kept its provenance to two transfers.", "acquisition_method": "purchase", "program_or_pathway": {"kind": "museum_wave_proposal", "entity_ids": [], "source_record_ids": [SQUIGGLE_GOVERNANCE_ID]}, "work_entity_ids": [squiggle_work], "source_work_record_ids": [SQUIGGLE_OBJECT_ID], "lifecycle": {"status": "accessioned_into_permanent_collection", "as_of": SQUIGGLE_AT, "evidence_refs": [squiggle_evidence("Accession certificate", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B"), squiggle_evidence("Acquisition authorization", SQUIGGLE_AQA_PATH, "B")]}, "lifecycle_observations": [lifecycle_observation("6529NM-CA-OBS-0008", "accessioned_into_permanent_collection", "accessioned", SQUIGGLE_AT, [SQUIGGLE_ACCESSION_CERTIFICATE_ID, SQUIGGLE_AQA_ID], "The purchase authorized by Main Stage decision 1400081 was received, paid for, formally accepted, and accessioned into the permanent Collection.", [squiggle_evidence("Acquisition authorization", SQUIGGLE_AQA_PATH, "B"), squiggle_evidence("Accession certificate", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B")])], "collection_effect": "permanent_collection", "independent_acquisition_facts": squiggle_acquisition_facts, "public_credit": SQUIGGLE_PUBLIC_CREDIT, "evidence_refs": squiggle_acquisition_evidence,
+    }, [squiggle_accession, squiggle_work, SQUIGGLE_GOVERNANCE_ID, SQUIGGLE_AQA_ID, SQUIGGLE_ACCESSION_CERTIFICATE_ID], squiggle_acquisition_evidence)
+    add_entity(squiggle_still_media, "MEDIA_REFERENCE", "Official still: Chromie Squiggle #6529", None, None, SQUIGGLE_AT, media_profile(
+        "token_linked_source_media", SQUIGGLE_PREVIEW_URL, SQUIGGLE_OFFICIAL_STILL_PATH, "image/png", True, 2400, 1600,
+        SQUIGGLE_STILL_ALT, "provided", squiggle_work,
+        SQUIGGLE_CREDIT, "cleared_with_conditions", "retrieved", [SQUIGGLE_OBJECT_ID, SQUIGGLE_RIGHTS_ID], SQUIGGLE_AT,
+        {"status": "verified", "algorithm": "sha256", "digest": sha256_file(ROOT / SQUIGGLE_OFFICIAL_STILL_PATH), "verified_at": SQUIGGLE_AT, "basis": "Official Art Blocks still retained in the Museum technical evidence package."},
+        ["view", "thumbnail", "hero", "alt_text", "zoom", "fullscreen", "open_token_source", "copy_citation"], source_byte_size=squiggle_still_entry["size"], rights_label=SQUIGGLE_RIGHTS_LABEL, rights_evidence_refs=[squiggle_evidence("Rights statement", SQUIGGLE_RIGHTS_PATH, "B"), squiggle_evidence("Licence transcript", SQUIGGLE_LICENCE_PATH, "B")], source_observation_evidence_refs=[squiggle_evidence("Official still fixity", SQUIGGLE_OFFICIAL_STILL_PATH, "A"), squiggle_evidence("Technical evidence manifest", SQUIGGLE_TECHNICAL_MANIFEST_PATH, "A")], accessibility_evidence_refs=[squiggle_evidence("Accession alt text", squiggle_paths["alt_text"], "B")]
+    ), [SQUIGGLE_OBJECT_ID, SQUIGGLE_RIGHTS_ID, squiggle_work], [squiggle_evidence("Official still", SQUIGGLE_OFFICIAL_STILL_PATH, "A"), squiggle_evidence("Technical evidence manifest", SQUIGGLE_TECHNICAL_MANIFEST_PATH, "A")])
+    add_entity(squiggle_live_media, "MEDIA_REFERENCE", "Live generator: Chromie Squiggle #6529", None, None, SQUIGGLE_AT, media_profile(
+        "token_linked_source_media", SQUIGGLE_GENERATOR_URL, None, "text/html", True, 2400, 1600,
+        SQUIGGLE_LIVE_ALT, "provided", squiggle_work,
+        SQUIGGLE_CREDIT, "cleared_with_conditions", "mutable_external", [SQUIGGLE_OBJECT_ID, SQUIGGLE_CONDITION_ID, SQUIGGLE_RIGHTS_ID], SQUIGGLE_AT,
+        {"status": "unverified_not_retrieved", "algorithm": None, "digest": None, "verified_at": None, "basis": "The live generator is mutable external HTML; the Museum retains the on-chain script and token hash it renders, not the generator response."},
+        ["interact_sandboxed", "fullscreen", "open_token_source", "copy_citation"], token_source_locator={"uri": SQUIGGLE_TOKEN_URI, "repository_path": SQUIGGLE_METADATA_PATH}, token_source_fixity={"status": "verified", "algorithm": "sha256", "digest": sha256_file(ROOT / SQUIGGLE_METADATA_PATH), "verified_at": SQUIGGLE_AT, "basis": "The Art Blocks token metadata is retained in the Museum technical evidence package; its token_hash equals the on-chain hash."}, rights_label=SQUIGGLE_RIGHTS_LABEL, rights_evidence_refs=[squiggle_evidence("Rights statement", SQUIGGLE_RIGHTS_PATH, "B")], source_observation_evidence_refs=[squiggle_evidence("Token metadata observation", SQUIGGLE_METADATA_PATH, "A"), squiggle_evidence("On-chain project script", SQUIGGLE_SCRIPT_PATH, "A")], accessibility_evidence_refs=[squiggle_evidence("Accession alt text", squiggle_paths["alt_text"], "B")]
+    ), [SQUIGGLE_OBJECT_ID, SQUIGGLE_CONDITION_ID, SQUIGGLE_RIGHTS_ID, squiggle_work], [squiggle_evidence("Token metadata observation", SQUIGGLE_METADATA_PATH, "A"), squiggle_evidence("On-chain project script", SQUIGGLE_SCRIPT_PATH, "A")])
 
 
     acquisition_facts_casey = {"mint": fact("verified", CASEY_AT, ["6529NM-ACC-2026-001"], "Existing accession records contain the token identity and receipt evidence."), "payment": fact("not_applicable", CASEY_AT, ["6529NM.2026.001"], "The completed gift is recorded as a donation."), "title": fact("verified", CASEY_AT, ["6529NM-ACC-2026-001"], "Title binding is recorded separately and is not copyright."), "custody": fact("verified", CASEY_AT, ["6529NM-ACC-2026-001"], "Custody receipt is recorded separately."), "rights": fact("verified_with_conditions", CASEY_AT, ["6529NM.2026.001.RIGHTS.01"], "Rights are recorded per object with attribution and noncommercial conditions."), "technical": fact("verified_with_conditions", CASEY_AT, ["6529NM.2026.001.COND.01"], "Technical and condition review passed with conditions."), "preservation": fact("in_progress", CASEY_AT, ["6529NM.2026.001.DILIGENCE-01"], "Autonomous generator preservation remains active stewardship."), "display": fact("verified_with_conditions", CASEY_AT, ["6529NM.2026.001.COND.01"], "Display is ready with conditions where the object record says so.")}
@@ -2126,6 +2326,24 @@ def build_records(
     relation_number += 1
     add_relation(f"6529NM-REL-{relation_number:04d}", "AGENT_PLAYS_ROLE", max_pain_artist, max_pain_project, {"role": "creator"}, MAX_PAIN_AT, [MAX_PAIN_OBJECT_ID], [max_pain_evidence("XCOPY project credit", max_pain_paths["project"], "E")])
     relation_number += 1
+    squiggle_relation_resume = relation_number
+    relation_number = 400
+    add_relation(f"6529NM-REL-{relation_number:04d}", "ARTIST_CREATES_WORK", squiggle_artist, squiggle_work, {"role": "creator"}, SQUIGGLE_AT, [SQUIGGLE_OBJECT_ID], [squiggle_evidence("Snowfro creator credit", squiggle_paths["object_entry"], "E")])
+    relation_number += 1
+    add_relation(f"6529NM-REL-{relation_number:04d}", "PROJECT_CONTEXTUALIZES_WORK", squiggle_project, squiggle_work, {"scope": "source_project"}, SQUIGGLE_AT, [SQUIGGLE_OBJECT_ID, SQUIGGLE_CONDITION_ID], [squiggle_evidence("Chromie Squiggle project context", squiggle_paths["project"], "E"), squiggle_evidence("On-chain project and token state", SQUIGGLE_TECHNICAL_SUMMARY_PATH, "A")])
+    relation_number += 1
+    add_relation(f"6529NM-REL-{relation_number:04d}", "CURATED_ACQUISITION_BRINGS_TOGETHER_WORK", squiggle_acquisition, squiggle_work, {"display_order": 1, "selection_status": "selected", "scope": "museum_curatorial_grouping"}, SQUIGGLE_AT, [SQUIGGLE_ACCESSION_CERTIFICATE_ID, SQUIGGLE_OBJECT_ID], [squiggle_evidence("Acquisition narrative", squiggle_paths["acquisition"], "E"), squiggle_evidence("Accession certificate", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B")])
+    relation_number += 1
+    add_relation(f"6529NM-REL-{relation_number:04d}", "ACCESSION_ADMITS_WORK", squiggle_accession, squiggle_work, {"accession_object_id": SQUIGGLE_OBJECT_ID}, SQUIGGLE_AT, [SQUIGGLE_ACCESSION_CERTIFICATE_ID, SQUIGGLE_OBJECT_ID], [squiggle_evidence("Accession certificate", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B"), squiggle_evidence("Finalized custody summary", SQUIGGLE_CUSTODY_EVIDENCE_PATH, "A")])
+    relation_number += 1
+    add_relation(f"6529NM-REL-{relation_number:04d}", "COLLECTION_CONTAINS_WORK", collection, squiggle_work, {"collection_membership_status": "permanent_collection"}, SQUIGGLE_AT, [SQUIGGLE_ACCESSION_CERTIFICATE_ID, SQUIGGLE_OBJECT_ID], [squiggle_evidence("Permanent Collection accession relation", SQUIGGLE_ACCESSION_CERTIFICATE_PATH, "B")])
+    relation_number += 1
+    add_relation(f"6529NM-REL-{relation_number:04d}", "ENTITY_HAS_MEDIA", squiggle_work, squiggle_still_media, {"media_context": "primary", "display_order": 1}, SQUIGGLE_AT, [SQUIGGLE_OBJECT_ID, SQUIGGLE_RIGHTS_ID], [squiggle_evidence("Official still relation", SQUIGGLE_PRESENTATION_AUTHORITY_PATH, "B"), squiggle_evidence("Official still", SQUIGGLE_OFFICIAL_STILL_PATH, "A")])
+    relation_number += 1
+    add_relation(f"6529NM-REL-{relation_number:04d}", "ENTITY_HAS_MEDIA", squiggle_work, squiggle_live_media, {"media_context": "source", "display_order": 2}, SQUIGGLE_AT, [SQUIGGLE_OBJECT_ID, SQUIGGLE_CONDITION_ID, SQUIGGLE_RIGHTS_ID], [squiggle_evidence("Live generator relation", SQUIGGLE_PRESENTATION_AUTHORITY_PATH, "B"), squiggle_evidence("On-chain project script", SQUIGGLE_SCRIPT_PATH, "A")])
+    relation_number += 1
+    add_relation(f"6529NM-REL-{relation_number:04d}", "AGENT_PLAYS_ROLE", squiggle_artist, squiggle_project, {"role": "creator"}, SQUIGGLE_AT, [SQUIGGLE_OBJECT_ID], [squiggle_evidence("Snowfro project credit", squiggle_paths["project"], "E")])
+    relation_number = squiggle_relation_resume
     for target in ["6529NM-CA-2026-001", *projects.values(), *casey_work_ids]:
         add_relation(f"6529NM-REL-{relation_number:04d}", "PUBLICATION_INTERPRETS_ENTITY", publication, target, {"role": "subject"}, CASEY_AT, ["6529NM.2026.001"], [source_evidence("The System in Seven States", "records/accessions/6529NM.2026.001/public/casey-reas-collection-essay.md", CASEY_AT)])
         relation_number += 1

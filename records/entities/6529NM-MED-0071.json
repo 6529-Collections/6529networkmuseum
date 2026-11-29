@@ -1,0 +1,190 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x3bea16205272641ebdd1fff3767bfc52591ff89067a4ea6880feecac4175b054"
+    },
+    "effectiveAt": 1795964400,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x401d8a41c073591cd8e7bc764c959e124705eb0474f291c3e5566257d405c1c1",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-MED-0071.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
+      "observed_at": "2026-11-29T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
+    "entity_id": "6529NM-MED-0071",
+    "entity_status": "review_pending",
+    "entity_type": "MEDIA_REFERENCE",
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "Token metadata observation",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/raw/http/token-metadata.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "On-chain project script",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/derived/scripts/project-0-script-00.js.txt"
+      }
+    ],
+    "observed_at": "2026-11-29T15:00:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:eb26128feb12638faab165db37e69f5ab85a222aed24848434126d55f1f8f806",
+    "preferred_label": "Live generator: Chromie Squiggle #6529",
+    "profile": {
+      "media": {
+        "accessibility_evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Accession alt text",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/alt-text.md"
+          }
+        ],
+        "accessibility_publication_entity_id": null,
+        "accessibility_status": "provided",
+        "accessibility_subject_policy": "not_applicable",
+        "accessibility_text": "Interactive generative drawing: a thick grey line loops across a white field to a violet dot at upper right, with thin coloured arcs inside it.",
+        "allowed_ui_affordances": [
+          "interact_sandboxed",
+          "fullscreen",
+          "open_token_source",
+          "copy_citation"
+        ],
+        "credit": "Snowfro (Erick Calderon), Chromie Squiggle #6529, 2021. Purchased with the proceeds of Meme Card #550, proposed by RegularDad, and a contribution from MadaCollects, 2026",
+        "derived_from_media_entity_id": null,
+        "fixity": {
+          "algorithm": null,
+          "basis": "The live generator is mutable external HTML; the Museum retains the on-chain script and token hash it renders, not the generator response.",
+          "digest": null,
+          "status": "unverified_not_retrieved",
+          "verified_at": null
+        },
+        "height": 1600,
+        "identity_inference_prohibition": null,
+        "media_role": "token_linked_source_media",
+        "media_type": "text/html",
+        "publication_boundary": "token_source",
+        "publication_context_entity_ids": [],
+        "publication_part_number": null,
+        "rights": {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Rights statement",
+              "observed_at": "2026-11-29T15:00:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/rights/6529NM.2026.006.RIGHTS.01.json"
+            }
+          ],
+          "notes": "Source rights label: Chromie Squiggles NFT License; artist holds the intellectual property. Rights state is projected from the cited source and is not inferred from media availability.",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "statement_entity_id": null,
+          "status": "cleared_with_conditions"
+        },
+        "source_byte_size": null,
+        "source_locator": {
+          "repository_path": null,
+          "uri": "https://generator.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529"
+        },
+        "source_observation": {
+          "evidence_refs": [
+            {
+              "evidence_class": "A",
+              "label": "Token metadata observation",
+              "observed_at": "2026-11-29T15:00:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/raw/http/token-metadata.json"
+            },
+            {
+              "evidence_class": "A",
+              "label": "On-chain project script",
+              "observed_at": "2026-11-29T15:00:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/derived/scripts/project-0-script-00.js.txt"
+            }
+          ],
+          "notes": "Source observation and mutable-host boundary remain separate from preservation status.",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "status": "mutable_external"
+        },
+        "source_record_ids": [
+          "6529NM.2026.006.01",
+          "6529NM.2026.006.COND.01",
+          "6529NM.2026.006.RIGHTS.01"
+        ],
+        "subject_entity_id": "6529NM-W-0060",
+        "token_source_fixity": {
+          "algorithm": "sha256",
+          "basis": "The Art Blocks token metadata is retained in the Museum technical evidence package; its token_hash equals the on-chain hash.",
+          "digest": "sha256:3119af011b109b502d1fb1f7d5976110ad2dab3f66c6255cda5c5a866ed04e3e",
+          "status": "verified",
+          "verified_at": "2026-11-29T15:00:00Z"
+        },
+        "token_source_locator": {
+          "repository_path": "evidence/chromie-squiggle-6529-technical/raw/http/token-metadata.json",
+          "uri": "https://token.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529"
+        },
+        "transform_profile": null,
+        "visual": true,
+        "wave_proposal_context": null,
+        "width": 2400
+      },
+      "profile_type": "MEDIA_REFERENCE"
+    },
+    "public_slug": null,
+    "record_id": "6529NM-MED-0071",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-W-0060",
+      "6529NM.2026.006.01",
+      "6529NM.2026.006.COND.01",
+      "6529NM.2026.006.RIGHTS.01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-W-0060",
+      "6529NM.2026.006.01",
+      "6529NM.2026.006.COND.01",
+      "6529NM.2026.006.RIGHTS.01"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "A",
+          "label": "Token metadata observation",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/raw/http/token-metadata.json"
+        },
+        {
+          "evidence_class": "A",
+          "label": "On-chain project script",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/derived/scripts/project-0-script-00.js.txt"
+        }
+      ],
+      "observed_at": "2026-11-29T15:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-MED-0071",
+    "visibility": "public"
+  }
+}

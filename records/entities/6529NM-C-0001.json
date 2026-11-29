@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdb6ffd5d2a6e038be26b09daf2bb045dc40b99c8e042c35d63b2a063b12b89e1"
+      "digest": "0x88902ca90fe7837fd7be014601210bc4cacd2482bbd3303a06123c6caadde929"
     },
     "effectiveAt": 1785652200,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-08-02T06:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:da08a995b4c9a9974560a356f73c8fd861cf5b19b57d0b6ca1eb78b6f820b837",
+    "payload_sha256": "sha256:e3d15e768c500dde6577b906201bdded27e22642d1380e85008b5c540a6a9144",
     "preferred_label": "6529 Network Museum permanent Collection",
     "profile": {
       "admitted_work_entity_ids": [
@@ -63,7 +63,8 @@
         "6529NM-W-0027",
         "6529NM-W-0028",
         "6529NM-W-0029",
-        "6529NM-W-0036"
+        "6529NM-W-0036",
+        "6529NM-W-0060"
       ],
       "collection_kind": "permanent_collection",
       "evidence_refs": [

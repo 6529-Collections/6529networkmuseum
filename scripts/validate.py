@@ -983,9 +983,16 @@ def validate_acquisition_authorization(payload: dict[str, Any]) -> list[str]:
         issues.append(f"{label}.consideration.payment_transaction.value_wei must equal consideration.amount_wei for a native ETH payment")
     if consideration.get("payer_role") == "executing_agent" and _lower_address(payment.get("from")) != agent_address:
         issues.append(f"{label}.consideration.payment_transaction.from must equal executing_agent.address")
+    # seller_direct_delivery: the seller sends the token straight to Museum
+    # custody and the agent pays in a transaction that moves no token, so the
+    # receipt comes from the seller and may precede the payment.
+    direct_delivery = payload.get("delivery_path") == "seller_direct_delivery"
     transfer_logs = payment.get("transfer_logs") if isinstance(payment.get("transfer_logs"), list) else []
     transfer_logs = [log for log in transfer_logs if isinstance(log, dict)]
-    if sorted(frozen_projection(log.get("object_id")) for log in transfer_logs) != object_ids:
+    if direct_delivery:
+        if transfer_logs:
+            issues.append(f"{label}.consideration.payment_transaction.transfer_logs must be absent for seller_direct_delivery")
+    elif sorted(frozen_projection(log.get("object_id")) for log in transfer_logs) != object_ids:
         issues.append(f"{label}.consideration.payment_transaction.transfer_logs must cover every asset exactly once")
     for index, log in enumerate(transfer_logs):
         if log.get("from_party") != "seller":
@@ -1005,13 +1012,23 @@ def validate_acquisition_authorization(payload: dict[str, Any]) -> list[str]:
     payment_hash = _lower_address(payment.get("transaction_hash"))
     payment_block = payment.get("block_number")
     for index, receipt in enumerate(receipts):
-        if _lower_address(receipt.get("from")) != agent_address:
+        if direct_delivery:
+            if _lower_address(receipt.get("from")) in {agent_address, None}:
+                issues.append(f"{label}.custody_receipts[{index}].from must be the seller, not the executing agent, for seller_direct_delivery")
+        elif _lower_address(receipt.get("from")) != agent_address:
             issues.append(f"{label}.custody_receipts[{index}].from must equal executing_agent.address")
         if _lower_address(receipt.get("to")) == agent_address:
             issues.append(f"{label}.custody_receipts[{index}].to must be the Museum custody address, not the agent")
+        if direct_delivery and _lower_address(payment.get("to")) == _lower_address(receipt.get("to")):
+            issues.append(f"{label}.consideration.payment_transaction.to must be the seller's payee, not Museum custody")
         if payment_hash is not None and _lower_address(receipt.get("transaction_hash")) == payment_hash:
             issues.append(f"{label}: payment and Museum receipt must be separate transactions")
-        if isinstance(payment_block, int) and isinstance(receipt.get("block_number"), int) and receipt["block_number"] < payment_block:
+        if (
+            not direct_delivery
+            and isinstance(payment_block, int)
+            and isinstance(receipt.get("block_number"), int)
+            and receipt["block_number"] < payment_block
+        ):
             issues.append(f"{label}.custody_receipts[{index}]: custody receipt must not precede the payment")
 
     governing = payload.get("governing_basis")
@@ -1130,6 +1147,18 @@ def validate_purchase_provenance_joins(payloads: Iterable[tuple[str, dict[str, A
                     issues.append(f"{relative}: the provenance schedule must record the Museum receipt of {object_id} exactly once")
                     continue
                 position, event = matches[0]
+                if payload.get("delivery_path") == "seller_direct_delivery":
+                    sender = _lower_address(event.get("from"))
+                    if (
+                        sender is None
+                        or sender in {agent_address, zero_address, custody_address}
+                        or sender != _lower_address(receipt.get("from"))
+                        or _lower_address(event.get("to")) != _lower_address(receipt.get("to"))
+                    ):
+                        issues.append(f"{relative}: the provenance schedule's Museum receipt of {object_id} must run from the seller to Museum custody")
+                    if any(agent_address in {_lower_address(item.get("from")), _lower_address(item.get("to"))} for item in events_by_object.get(object_id, [])):
+                        issues.append(f"{relative}: under seller_direct_delivery the token of {object_id} must never pass through the executing agent")
+                    continue
                 if _lower_address(event.get("from")) != agent_address or _lower_address(event.get("to")) != _lower_address(receipt.get("to")):
                     issues.append(f"{relative}: the provenance schedule's Museum receipt of {object_id} must run from the executing agent to Museum custody")
                 if object_id in purchase_positions and position <= purchase_positions[object_id]:

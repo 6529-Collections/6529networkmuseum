@@ -56,6 +56,12 @@
       "preferred_label": "A Community-Funded Acquisition of MAX PAIN #4188/7394",
       "public_slug": "a-community-funded-acquisition-of-max-pain-4188",
       "source_aliases": ["6529NM-PA-2026-001", "87e1fc3a-deef-4d1d-bf36-b2a44507f17b", "6529NM.2026.004", "6529NM-ACC-2026-004"]
+    },
+    {
+      "entity_id": "6529NM-CA-2026-008",
+      "preferred_label": "A Network-Funded Purchase of Chromie Squiggle #6529",
+      "public_slug": "a-network-funded-purchase-of-chromie-squiggle-6529",
+      "source_aliases": ["6529NM-GOV-1400081", "21864547-9df2-46f0-9ef9-c6bf13814b5c", "6529NM.2026.006", "6529NM-ACC-2026-006"]
     }
   ],
   "acquisition_aliases": [
@@ -71,7 +77,10 @@
     {"alias": "6529NM-ACC-2026-003", "canonical_entity_id": "6529NM-CA-2026-004", "alias_kind": "accession_record"},
     {"alias": "6529NM-PA-2026-001", "canonical_entity_id": "6529NM-CA-2026-006", "alias_kind": "proposal"},
     {"alias": "6529NM.2026.004", "canonical_entity_id": "6529NM-CA-2026-006", "alias_kind": "accession_lot"},
-    {"alias": "6529NM-ACC-2026-004", "canonical_entity_id": "6529NM-CA-2026-006", "alias_kind": "accession_record"}
+    {"alias": "6529NM-ACC-2026-004", "canonical_entity_id": "6529NM-CA-2026-006", "alias_kind": "accession_record"},
+    {"alias": "6529NM-GOV-1400081", "canonical_entity_id": "6529NM-CA-2026-008", "alias_kind": "proposal"},
+    {"alias": "6529NM.2026.006", "canonical_entity_id": "6529NM-CA-2026-008", "alias_kind": "accession_lot"},
+    {"alias": "6529NM-ACC-2026-006", "canonical_entity_id": "6529NM-CA-2026-008", "alias_kind": "accession_record"}
   ],
   "source_aliases": [
     {"alias": "6529NM-AP-GIFT-01", "alias_type": "program_route_key", "canonical_entity_id": "6529NM-AP-ENT-0001", "route_target": true},
@@ -87,7 +96,10 @@
     {"alias": "6529NM-ACC-2026-003", "alias_type": "accession_record", "canonical_entity_id": "6529NM-CA-2026-004", "route_target": false},
     {"alias": "6529NM-PA-2026-001", "alias_type": "proposal", "canonical_entity_id": "6529NM-CA-2026-006", "route_target": true},
     {"alias": "6529NM.2026.004", "alias_type": "accession_lot", "canonical_entity_id": "6529NM-CA-2026-006", "route_target": true},
-    {"alias": "6529NM-ACC-2026-004", "alias_type": "accession_record", "canonical_entity_id": "6529NM-CA-2026-006", "route_target": false}
+    {"alias": "6529NM-ACC-2026-004", "alias_type": "accession_record", "canonical_entity_id": "6529NM-CA-2026-006", "route_target": false},
+    {"alias": "6529NM-GOV-1400081", "alias_type": "proposal", "canonical_entity_id": "6529NM-CA-2026-008", "route_target": true},
+    {"alias": "6529NM.2026.006", "alias_type": "accession_lot", "canonical_entity_id": "6529NM-CA-2026-008", "route_target": true},
+    {"alias": "6529NM-ACC-2026-006", "alias_type": "accession_record", "canonical_entity_id": "6529NM-CA-2026-008", "route_target": false}
   ],
   "work_aliases": [
     {"alias": "6529NM.2026.001.01", "canonical_entity_id": "6529NM-W-0001", "alias_kind": "accession_object"},
@@ -125,7 +137,8 @@
     {"alias": "6529NM.2026.002.05", "canonical_entity_id": "6529NM-W-0028", "alias_kind": "accession_object"},
     {"alias": "6529NM-PG-2026-002.OBJ-001", "canonical_entity_id": "6529NM-W-0029", "alias_kind": "proposal_candidate_object"},
     {"alias": "6529NM.2026.003.01", "canonical_entity_id": "6529NM-W-0029", "alias_kind": "accession_object"},
-    {"alias": "6529NM.2026.004.01", "canonical_entity_id": "6529NM-W-0036", "alias_kind": "accession_object"}
+    {"alias": "6529NM.2026.004.01", "canonical_entity_id": "6529NM-W-0036", "alias_kind": "accession_object"},
+    {"alias": "6529NM.2026.006.01", "canonical_entity_id": "6529NM-W-0060", "alias_kind": "accession_object"}
   ],
   "typed_reference_registry": [
     {
@@ -190,6 +203,15 @@
       "authoritative_record_id": "6529NM.2026.004.01",
       "authoritative_record_type": "WORK_DESCRIPTION",
       "caip19": "eip155:1/erc721:0xd1169e5349d1cb9941f3dcba135c8a4b9eacfdde/171000104188"
+    },
+    {
+      "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",
+      "target_id": "6529NM.2026.006.01.TOKEN",
+      "reference_type": "manifestation",
+      "target_type": "ERC721_TOKEN_MANIFESTATION",
+      "authoritative_record_id": "6529NM.2026.006.01",
+      "authoritative_record_type": "WORK_DESCRIPTION",
+      "caip19": "eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529"
     }
   ],
   "identity_bindings": {
@@ -246,7 +268,8 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-ART-0021"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001.Vera-Molnár", "entity_id": "6529NM-ART-0022"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"},
-      {"source_key": "xcopy", "entity_id": "6529NM-ART-0025"}
+      {"source_key": "xcopy", "entity_id": "6529NM-ART-0025"},
+      {"source_key": "snowfro", "entity_id": "6529NM-ART-0060"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -282,7 +305,8 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-W-0027"},
       {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-W-0028"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001", "entity_id": "6529NM-W-0029"},
-      {"source_key": "6529NM.2026.004.01", "entity_id": "6529NM-W-0036"}
+      {"source_key": "6529NM.2026.004.01", "entity_id": "6529NM-W-0036"},
+      {"source_key": "6529NM.2026.006.01", "entity_id": "6529NM-W-0060"}
     ],
     "PROJECT_OR_SERIES": [
       {"source_key": "casey-project:CENTURY", "entity_id": "6529NM-PRJ-0001"},
@@ -292,14 +316,16 @@
       {"source_key": "casey-project:Ex Nihilo (Cosmos)", "entity_id": "6529NM-PRJ-0005"},
       {"source_key": "magnum-photos-75", "entity_id": "6529NM-PRJ-0006"},
       {"source_key": "vera-molnar:themes-and-variations", "entity_id": "6529NM-PRJ-0007"},
-      {"source_key": "xcopy:max-pain-and-frens", "entity_id": "6529NM-PRJ-0009"}
+      {"source_key": "xcopy:max-pain-and-frens", "entity_id": "6529NM-PRJ-0009"},
+      {"source_key": "snowfro:chromie-squiggle", "entity_id": "6529NM-PRJ-0060"}
     ],
     "CURATED_ACQUISITION": [
       {"source_key": "the-system-in-seven-states", "entity_id": "6529NM-CA-2026-001"},
       {"source_key": "keys-and-gates", "entity_id": "6529NM-CA-2026-002"},
       {"source_key": "conflict-at-its-edges", "entity_id": "6529NM-CA-2026-003"},
       {"source_key": "a-gift-of-themes-and-variations-210", "entity_id": "6529NM-CA-2026-004"},
-      {"source_key": "a-community-funded-acquisition-of-max-pain-4188", "entity_id": "6529NM-CA-2026-006"}
+      {"source_key": "a-community-funded-acquisition-of-max-pain-4188", "entity_id": "6529NM-CA-2026-006"},
+      {"source_key": "a-network-funded-purchase-of-chromie-squiggle-6529", "entity_id": "6529NM-CA-2026-008"}
     ],
     "ACQUISITION_PROGRAM": [
       {"source_key": "gift-acquisitions", "entity_id": "6529NM-AP-ENT-0001"},
@@ -309,7 +335,8 @@
       {"source_key": "6529NM.2026.001", "entity_id": "6529NM-ACC-ENT-0001"},
       {"source_key": "6529NM.2026.002", "entity_id": "6529NM-ACC-ENT-0002"},
       {"source_key": "6529NM.2026.003", "entity_id": "6529NM-ACC-ENT-0003"},
-      {"source_key": "6529NM.2026.004", "entity_id": "6529NM-ACC-ENT-0005"}
+      {"source_key": "6529NM.2026.004", "entity_id": "6529NM-ACC-ENT-0005"},
+      {"source_key": "6529NM.2026.006", "entity_id": "6529NM-ACC-ENT-0007"}
     ],
     "RESEARCH_PUBLICATION": [
       {"source_key": "the-system-in-seven-states", "entity_id": "6529NM-RP-0001"},
@@ -358,7 +385,9 @@
       {"source_key":"vera-molnar:6529NM.2026.003.01:official-preview","entity_id":"6529NM-MED-0052"},
       {"source_key":"vera-molnar:6529NM.2026.003.01:live-generator","entity_id":"6529NM-MED-0053"},
       {"source_key":"xcopy:6529NM.2026.004.01:token-image-gif","entity_id":"6529NM-MED-0060"},
-      {"source_key":"xcopy:6529NM.2026.004.01:first-frame-poster","entity_id":"6529NM-MED-0061"}
+      {"source_key":"xcopy:6529NM.2026.004.01:first-frame-poster","entity_id":"6529NM-MED-0061"},
+      {"source_key":"snowfro:6529NM.2026.006.01:official-still","entity_id":"6529NM-MED-0070"},
+      {"source_key":"snowfro:6529NM.2026.006.01:live-generator","entity_id":"6529NM-MED-0071"}
     ],
     "WORK_LIFECYCLE_OBSERVATION": [
       {"source_key":"6529NM-W-0001:accessioned","entity_id":"6529NM-W-OBS-0001"},
@@ -400,7 +429,8 @@
       {"source_key":"6529NM-W-0027:accessioned","entity_id":"6529NM-W-OBS-0037"},
       {"source_key":"6529NM-W-0028:accessioned","entity_id":"6529NM-W-OBS-0038"},
       {"source_key":"6529NM-W-0029:accessioned","entity_id":"6529NM-W-OBS-0039"},
-      {"source_key":"6529NM-W-0036:accessioned","entity_id":"6529NM-W-OBS-0046"}
+      {"source_key":"6529NM-W-0036:accessioned","entity_id":"6529NM-W-OBS-0046"},
+      {"source_key":"6529NM-W-0060:accessioned","entity_id":"6529NM-W-OBS-0060"}
     ]
   },
   "route_aliases": [
@@ -441,7 +471,8 @@
     {"legacy_route": "/museum/network/works/6529NM.2026.003.01", "canonical_route": "/museum/network/works/6529NM-W-0029", "canonical_entity_id": "6529NM-W-0029"},
     {"legacy_route": "/museum/network/works/6529NM.2026.004.01", "canonical_route": "/museum/network/works/6529NM-W-0036", "canonical_entity_id": "6529NM-W-0036"},
     {"legacy_route": "/museum/network/acquisition-programs/6529NM-AP-01", "canonical_route": "/museum/network/acquisition-programs/keys-and-gates", "canonical_entity_id": "6529NM-AP-ENT-0002"},
-    {"legacy_route": "/museum/network/programs/6529NM-AP-01", "canonical_route": "/museum/network/acquisition-programs/keys-and-gates", "canonical_entity_id": "6529NM-AP-ENT-0002"}
+    {"legacy_route": "/museum/network/programs/6529NM-AP-01", "canonical_route": "/museum/network/acquisition-programs/keys-and-gates", "canonical_entity_id": "6529NM-AP-ENT-0002"},
+    {"legacy_route": "/museum/network/works/6529NM.2026.006.01", "canonical_route": "/museum/network/works/6529NM-W-0060", "canonical_entity_id": "6529NM-W-0060"}
   ],
   "public_slug_inventory": [
     {"entity_id": "6529NM-ART-0001", "entity_type": "ARTIST", "preferred_label": "Casey Reas", "public_slug": "casey-reas", "canonical_route": "/museum/network/artists/casey-reas"},
@@ -482,6 +513,8 @@
     {"entity_id": "6529NM-ART-0023", "entity_type": "ARTIST", "preferred_label": "Martin Grasser", "public_slug": "martin-grasser", "canonical_route": "/museum/network/artists/martin-grasser"},
     {"entity_id": "6529NM-PRJ-0007", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Themes and Variations", "public_slug": "themes-and-variations", "canonical_route": "/museum/network/projects/themes-and-variations"},
     {"entity_id": "6529NM-ART-0025", "entity_type": "ARTIST", "preferred_label": "XCOPY", "public_slug": "xcopy", "canonical_route": "/museum/network/artists/xcopy"},
-    {"entity_id": "6529NM-PRJ-0009", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "MAX PAIN AND FRENS", "public_slug": "max-pain-and-frens", "canonical_route": "/museum/network/projects/max-pain-and-frens"}
+    {"entity_id": "6529NM-PRJ-0009", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "MAX PAIN AND FRENS", "public_slug": "max-pain-and-frens", "canonical_route": "/museum/network/projects/max-pain-and-frens"},
+    {"entity_id": "6529NM-ART-0060", "entity_type": "ARTIST", "preferred_label": "Snowfro", "public_slug": "snowfro", "canonical_route": "/museum/network/artists/snowfro"},
+    {"entity_id": "6529NM-PRJ-0060", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Chromie Squiggle", "public_slug": "chromie-squiggle", "canonical_route": "/museum/network/projects/chromie-squiggle"}
   ]
 }

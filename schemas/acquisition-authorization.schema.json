@@ -53,7 +53,7 @@
         "receipt_status": {"const": "0x1"},
         "transfer_logs": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/purchaseTransferLog"}}
       },
-      "required": ["transaction_hash", "block_number", "block_time", "from", "to", "value_wei", "receipt_status", "transfer_logs"],
+      "required": ["transaction_hash", "block_number", "block_time", "from", "to", "value_wei", "receipt_status"],
       "unevaluatedProperties": false
     },
     "consideration": {
@@ -113,6 +113,10 @@
         "review_status": {"enum": ["pending_independent_review", "reviewed", "superseded"]},
         "authorization_id": {"type": "string", "pattern": "^6529NM\\.\\d{4}\\.\\d{3}\\.AQA-\\d{2}$"},
         "authorization_kind": {"const": "wave_authorized_purchase_acquisition"},
+        "delivery_path": {
+          "description": "How the token reached Museum custody. agent_purchase_then_delivery (the default when absent): the executing agent bought the token in the payment transaction and delivered it in a separate one. seller_direct_delivery: the seller sent the token straight to Museum custody and the agent paid the seller in a transaction that moves no token.",
+          "enum": ["agent_purchase_then_delivery", "seller_direct_delivery"]
+        },
         "authorization_status": {"const": "formally_accepted"},
         "outcome": {"const": "formally_accepted_purchase_and_accession_authorization"},
         "formal_acceptance_date": {"type": "string", "format": "date-time"},
@@ -175,5 +179,8 @@
       ]
     }
   ],
+  "if": {"properties": {"delivery_path": {"const": "seller_direct_delivery"}}, "required": ["delivery_path"]},
+  "then": {"properties": {"consideration": {"properties": {"payment_transaction": {"not": {"required": ["transfer_logs"]}}}}}},
+  "else": {"properties": {"consideration": {"properties": {"payment_transaction": {"required": ["transfer_logs"]}}}}},
   "unevaluatedProperties": false
 }
