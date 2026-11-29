@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd921bb83a97be0bea6659de74477c838cd0189016c45496adc29cd4a17040e65"
+      "digest": "0x62759458bd89409e974719c0af57e2d9b0184fd33197b878ee9d4dc5f4090c70"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,13 +33,13 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Stephan Gladieu artist-practice study",
+        "label": "Stephan Gladieu: The Posed Portrait as Document, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+        "label": "Text issued with Pyongyang Sci-Tech Complex I",
         "observed_at": "2026-11-29T13:18:05Z",
         "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
       },
@@ -51,14 +51,14 @@
       },
       {
         "evidence_class": "D",
-        "label": "Wikidata Q109467063",
+        "label": "Wikidata, Q109467063",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://www.wikidata.org/wiki/Q109467063"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:206d1810c137b3fd6e8b9e68ccfd7fe83e7f99f0be266a38c4316b6cc5d95abb",
+    "payload_sha256": "sha256:86132afdeb695919a37e4a107766dc448ca81f885181ece7dfe64b630757eacf",
     "preferred_label": "Stephan Gladieu",
     "profile": {
       "authority": {
@@ -69,13 +69,13 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Stephan Gladieu artist-practice study",
+            "label": "Stephan Gladieu: The Posed Portrait as Document, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+            "label": "Text issued with Pyongyang Sci-Tech Complex I",
             "observed_at": "2026-11-29T13:18:05Z",
             "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
           },
@@ -87,7 +87,7 @@
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q109467063",
+            "label": "Wikidata, Q109467063",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://www.wikidata.org/wiki/Q109467063"
           }
@@ -98,7 +98,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+              "label": "Text issued with Pyongyang Sci-Tech Complex I",
               "observed_at": "2026-11-29T13:18:05Z",
               "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
             },
@@ -117,7 +117,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+              "label": "Text issued with Pyongyang Sci-Tech Complex I",
               "observed_at": "2026-11-29T13:18:05Z",
               "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
             }
@@ -130,7 +130,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Wikidata Q109467063",
+              "label": "Wikidata, Q109467063",
               "observed_at": "2026-11-29T13:45:00Z",
               "uri": "https://www.wikidata.org/wiki/Q109467063"
             }
@@ -149,7 +149,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Stephan Gladieu artist-practice study",
+            "label": "Stephan Gladieu: The Posed Portrait as Document, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
           },
@@ -166,7 +166,7 @@
             "uri": "https://www.stephangladieu.fr/article-08-fr/"
           }
         ],
-        "summary": "Stephan Gladieu is a self-taught French photographer who moved from reportage to posed portraits that present people as members of a collective. His North Korean portraits of 2017 and 2018 place workers and students in the sites where they work and study."
+        "summary": "Stephan Gladieu, a French photographer born in 1969, moved from reportage to posed portraits that present people as members of a group. Pyongyang Sci-Tech Complex I, in the Museum, shows North Korean schoolchildren beside a model fighter jet in 2017."
       },
       "profile_type": "ARTIST"
     },
@@ -190,13 +190,13 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Stephan Gladieu artist-practice study",
+          "label": "Stephan Gladieu: The Posed Portrait as Document, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+          "label": "Text issued with Pyongyang Sci-Tech Complex I",
           "observed_at": "2026-11-29T13:18:05Z",
           "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
         },
@@ -208,7 +208,7 @@
         },
         {
           "evidence_class": "D",
-          "label": "Wikidata Q109467063",
+          "label": "Wikidata, Q109467063",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://www.wikidata.org/wiki/Q109467063"
         }

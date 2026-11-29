@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x28775ddd14860201ca8ebe958018ac6ac0a0974529c8709cd91ce415295d644c"
+      "digest": "0xe330e1899e91972a4272cff4874165fe4c03852b2126413f99aaca438fed304d"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Token metadata, Magnum Photos 75 #55",
+        "label": "Text issued with Magnum 75 #55",
         "observed_at": "2026-11-29T13:17:55Z",
         "uri": "https://arweave.net/Ep0wT8MIVQmBJwpOpgPMmIP_ivJAx-5XN1A9nAgZmJA"
       },
@@ -45,14 +45,14 @@
       },
       {
         "evidence_class": "D",
-        "label": "Wikidata Q98214261",
+        "label": "Wikidata, Q98214261",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://www.wikidata.org/wiki/Q98214261"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:1936f314397b242f1154b518e094087855dfe37d5f6feb6c9929857c9871deea",
+    "payload_sha256": "sha256:b490e631443b3dd81e172ebfa25f67c1b2b69e9877a40263bf7fcc2b87e5bf3b",
     "preferred_label": "Sabiha Çimen",
     "profile": {
       "agent_kind": "PERSON",
@@ -62,7 +62,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Token metadata, Magnum Photos 75 #55",
+            "label": "Text issued with Magnum 75 #55",
             "observed_at": "2026-11-29T13:17:55Z",
             "uri": "https://arweave.net/Ep0wT8MIVQmBJwpOpgPMmIP_ivJAx-5XN1A9nAgZmJA"
           },
@@ -74,7 +74,7 @@
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q98214261",
+            "label": "Wikidata, Q98214261",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://www.wikidata.org/wiki/Q98214261"
           }
@@ -85,7 +85,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #55",
+              "label": "Text issued with Magnum 75 #55",
               "observed_at": "2026-11-29T13:17:55Z",
               "uri": "https://arweave.net/Ep0wT8MIVQmBJwpOpgPMmIP_ivJAx-5XN1A9nAgZmJA"
             },
@@ -104,7 +104,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #55",
+              "label": "Text issued with Magnum 75 #55",
               "observed_at": "2026-11-29T13:17:55Z",
               "uri": "https://arweave.net/Ep0wT8MIVQmBJwpOpgPMmIP_ivJAx-5XN1A9nAgZmJA"
             }
@@ -117,7 +117,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "creator of a work in lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,
@@ -138,7 +138,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Token metadata, Magnum Photos 75 #55",
+          "label": "Text issued with Magnum 75 #55",
           "observed_at": "2026-11-29T13:17:55Z",
           "uri": "https://arweave.net/Ep0wT8MIVQmBJwpOpgPMmIP_ivJAx-5XN1A9nAgZmJA"
         },
@@ -150,7 +150,7 @@
         },
         {
           "evidence_class": "D",
-          "label": "Wikidata Q98214261",
+          "label": "Wikidata, Q98214261",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://www.wikidata.org/wiki/Q98214261"
         }

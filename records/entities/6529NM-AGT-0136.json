@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x718eae9566104ea1b3251ca310babb3972e6338ea9e085f7718fd6b6439e92d4"
+      "digest": "0x5f91472919efaf37c54522276d084710155a419df5903a279c382717b53d5e7c"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+        "label": "Text issued with Pyongyang Sci-Tech Complex I",
         "observed_at": "2026-11-29T13:18:05Z",
         "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
       },
@@ -45,14 +45,14 @@
       },
       {
         "evidence_class": "D",
-        "label": "Wikidata Q109467063",
+        "label": "Wikidata, Q109467063",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://www.wikidata.org/wiki/Q109467063"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:35ef73246150301370f8f949c55f95ec614d408242d8b9e57ab456127bda0f96",
+    "payload_sha256": "sha256:782242421905036951fbeabb6561a063481937d150b06fec520843267ce1acd7",
     "preferred_label": "Stephan Gladieu",
     "profile": {
       "agent_kind": "PERSON",
@@ -62,7 +62,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+            "label": "Text issued with Pyongyang Sci-Tech Complex I",
             "observed_at": "2026-11-29T13:18:05Z",
             "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
           },
@@ -74,7 +74,7 @@
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q109467063",
+            "label": "Wikidata, Q109467063",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://www.wikidata.org/wiki/Q109467063"
           }
@@ -85,7 +85,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+              "label": "Text issued with Pyongyang Sci-Tech Complex I",
               "observed_at": "2026-11-29T13:18:05Z",
               "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
             },
@@ -104,7 +104,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+              "label": "Text issued with Pyongyang Sci-Tech Complex I",
               "observed_at": "2026-11-29T13:18:05Z",
               "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
             }
@@ -117,7 +117,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Wikidata Q109467063",
+              "label": "Wikidata, Q109467063",
               "observed_at": "2026-11-29T13:45:00Z",
               "uri": "https://www.wikidata.org/wiki/Q109467063"
             }
@@ -130,7 +130,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "creator of a work in lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,
@@ -151,7 +151,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+          "label": "Text issued with Pyongyang Sci-Tech Complex I",
           "observed_at": "2026-11-29T13:18:05Z",
           "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
         },
@@ -163,7 +163,7 @@
         },
         {
           "evidence_class": "D",
-          "label": "Wikidata Q109467063",
+          "label": "Wikidata, Q109467063",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://www.wikidata.org/wiki/Q109467063"
         }

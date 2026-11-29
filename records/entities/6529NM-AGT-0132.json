@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe0fc8e22f03e353458d9009eef58b6b731a1ac33d65f73ee6b13d869558213bb"
+      "digest": "0x29a13f02621697d2c1ce7b81e511708790db889a050e8ba544d78927da19df42"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Token metadata, Magnum Photos 75 #53",
+        "label": "Text issued with Magnum 75 #53",
         "observed_at": "2026-11-29T13:17:56Z",
         "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
       },
@@ -45,20 +45,20 @@
       },
       {
         "evidence_class": "D",
-        "label": "Getty ULAN 500698725",
+        "label": "Getty Union List of Artist Names, 500698725",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://vocab.getty.edu/page/ulan/500698725"
       },
       {
         "evidence_class": "D",
-        "label": "Wikidata Q26772601",
+        "label": "Wikidata, Q26772601",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://www.wikidata.org/wiki/Q26772601"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:2b3c88631d307cb5d67099df4f5ce46f04f5a5911121cae0497a3460032ad07c",
+    "payload_sha256": "sha256:4317f2411258f3083704d1c5049c0a6aadaccb145a4db173def19feacf5de1bd",
     "preferred_label": "Bieke Depoorter",
     "profile": {
       "agent_kind": "PERSON",
@@ -68,7 +68,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Token metadata, Magnum Photos 75 #53",
+            "label": "Text issued with Magnum 75 #53",
             "observed_at": "2026-11-29T13:17:56Z",
             "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
           },
@@ -80,13 +80,13 @@
           },
           {
             "evidence_class": "D",
-            "label": "Getty ULAN 500698725",
+            "label": "Getty Union List of Artist Names, 500698725",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500698725"
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q26772601",
+            "label": "Wikidata, Q26772601",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://www.wikidata.org/wiki/Q26772601"
           }
@@ -97,7 +97,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #53",
+              "label": "Text issued with Magnum 75 #53",
               "observed_at": "2026-11-29T13:17:56Z",
               "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
             },
@@ -116,7 +116,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #53",
+              "label": "Text issued with Magnum 75 #53",
               "observed_at": "2026-11-29T13:17:56Z",
               "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
             }
@@ -129,7 +129,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Getty ULAN 500698725",
+              "label": "Getty Union List of Artist Names, 500698725",
               "observed_at": "2026-11-29T13:45:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500698725"
             }
@@ -142,7 +142,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "creator of a work in lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,
@@ -163,7 +163,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Token metadata, Magnum Photos 75 #53",
+          "label": "Text issued with Magnum 75 #53",
           "observed_at": "2026-11-29T13:17:56Z",
           "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
         },
@@ -175,13 +175,13 @@
         },
         {
           "evidence_class": "D",
-          "label": "Getty ULAN 500698725",
+          "label": "Getty Union List of Artist Names, 500698725",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://vocab.getty.edu/page/ulan/500698725"
         },
         {
           "evidence_class": "D",
-          "label": "Wikidata Q26772601",
+          "label": "Wikidata, Q26772601",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://www.wikidata.org/wiki/Q26772601"
         }

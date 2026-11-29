@@ -15,14 +15,16 @@ parallel batches never edit the same lines. A module defines ``BATCH``:
     ``key`` (the public slug; the identity inventory binds
     ``<lot>:artist:<key>`` to the two IDs), ``name``, ``agent_id``,
     ``artist_id``, ``agent_kind``, ``authority_status``, ``study`` (the
-    repository path of the artist-practice study), ``summary``, ``areas``,
+    repository path of the artist-practice study), ``study_title``,
+    ``summary``, ``areas``,
     ``role_contexts``, ``authority_sources`` and ``practice_sources``
     (evidence specifications, see below) and ``name_variants`` (each with
     ``value``, ``variant_role``, ``source_kind`` and ``sources``).
 ``amendments``
     Extensions of records already on main, keyed by entity ID: a new
     ``record_version``, evidence to add (``authority_sources``, and for an
-    ARTIST a ``study``, ``summary``, ``areas`` and ``practice_sources``),
+    ARTIST a ``study``, ``study_title``, ``summary``, ``areas`` and
+    ``practice_sources``),
     and optionally ``authority_status``, ``add_role_contexts``,
     ``add_name_variants`` and ``add_source_record_ids``. The amended record
     takes the batch's constructor and construction time.

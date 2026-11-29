@@ -31,15 +31,15 @@ def study(slug: str) -> str:
 
 
 def magnum_token(number: int, metadata: str, fetched_at: str) -> dict[str, str]:
-    return source(f"Token metadata, Magnum Photos 75 #{number}", f"https://arweave.net/{metadata}", fetched_at, "B")
+    return source(f"Text issued with Magnum 75 #{number}", f"https://arweave.net/{metadata}", fetched_at, "B")
 
 
 def ulan(ulan_id: str) -> dict[str, str]:
-    return source(f"Getty ULAN {ulan_id}", f"https://vocab.getty.edu/page/ulan/{ulan_id}", AUTHORITY_AT, "D")
+    return source(f"Getty Union List of Artist Names, {ulan_id}", f"https://vocab.getty.edu/page/ulan/{ulan_id}", AUTHORITY_AT, "D")
 
 
 def wikidata(qid: str) -> dict[str, str]:
-    return source(f"Wikidata {qid}", f"https://www.wikidata.org/wiki/{qid}", AUTHORITY_AT, "D")
+    return source(f"Wikidata, {qid}", f"https://www.wikidata.org/wiki/{qid}", AUTHORITY_AT, "D")
 
 
 def preferred(value: str, kind: str, *sources: dict[str, str]) -> dict[str, object]:
@@ -57,7 +57,7 @@ def alternate(value: str, kind: str, *sources: dict[str, str]) -> dict[str, obje
 GULER_TOKEN = magnum_token(29, "GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo", "2026-11-29T13:17:56Z")
 GULER_MUSEUM = source("Ara Güler Museum biography", "https://aragulermuzesi.com/tr/ara-guler", WEB_AT, "B")
 GULER_MAGNUM = source("Magnum Photos, Ara Güler, 1928-2018", "https://www.magnumphotos.com/newsroom/ara-guler-1928-2018/", WEB_AT, "B")
-GULER_VAM = source("Victoria and Albert Museum, E.118-2002", "https://collections.vam.ac.uk/item/O233943/", WEB_AT, "D")
+GULER_VAM = source("Victoria and Albert Museum, Coffee House at Kartal, Turkey, 1956", "https://collections.vam.ac.uk/item/O233943/", WEB_AT, "D")
 
 CIMEN_TOKEN = magnum_token(55, "Ep0wT8MIVQmBJwpOpgPMmIP_ivJAx-5XN1A9nAgZmJA", "2026-11-29T13:17:55Z")
 CIMEN_MAGNUM = source("Magnum Photos, Sabiha Çimen profile", "https://www.magnumphotos.com/photographer/sabiha-cimen/", WEB_AT, "B")
@@ -73,16 +73,17 @@ SANGUINETTI_SFMOMA = source("San Francisco Museum of Modern Art, Alessandra Sang
 MELONI_TOKEN = magnum_token(67, "W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo", "2026-11-29T13:17:54Z")
 MELONI_MAGNUM = source("Magnum Photos, Lorenzo Meloni profile", "https://www.magnumphotos.com/photographer/lorenzo-meloni/", WEB_AT, "B")
 
-ROBERTS_TOKEN = source("Token metadata, Polyarnye Nochi #4", "ipfs://QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json", "2026-11-29T13:18:01Z", "B")
+ROBERTS_TOKEN = source("Text issued with Polyarnye Nochi #4", "ipfs://QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json", "2026-11-29T13:18:01Z", "B")
 ROBERTS_SITE = source("Simon Roberts, biography and curriculum vitae", "https://www.simoncroberts.com/information/", WEB_AT, "B")
 ROBERTS_PLATES = source("Simon Roberts, Polyarnye Nochi plate list", "https://www.simoncroberts.com/wp-content/uploads/2018/03/Polyarnye-Nochi-Plates-1.pdf", WEB_AT, "B")
-ROBERTS_VAM = source("Victoria and Albert Museum, E.10-2019", "https://collections.vam.ac.uk/item/O1418641/", WEB_AT, "D")
+ROBERTS_VAM = source("Victoria and Albert Museum, Brighton West Pier, 2011", "https://collections.vam.ac.uk/item/O1418641/", WEB_AT, "D")
 
-GLADIEU_TOKEN = source("Token metadata, Pyongyang Sci-Tech Complex I", "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json", "2026-11-29T13:18:05Z", "B")
+GLADIEU_TOKEN = source("Text issued with Pyongyang Sci-Tech Complex I", "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json", "2026-11-29T13:18:05Z", "B")
 GLADIEU_BIO = source("Stephan Gladieu biography", "https://www.stephangladieu.fr/bio/", WEB_AT, "B")
 GLADIEU_SERIES = source("Stephan Gladieu, North Koreans portraits", "https://www.stephangladieu.fr/article-08-fr/", WEB_AT, "B")
 
-PHOTOGRAPHER_ROLES = ["photographer", f"creator of a work in lot {LOT}"]
+ASSEMBLY_ROLE = "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+PHOTOGRAPHER_ROLES = ["photographer", ASSEMBLY_ROLE]
 
 BATCH = {
     "batch": "B04",
@@ -98,7 +99,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("ara-guler"),
-            "summary": "Ara Güler photographed Istanbul and Anatolia for the Turkish and international press from 1950 and described himself as a visual historian. His photographs of the city's streets, ceremonies, and people, his reportage on ancient sites, and his portraits of artists are kept by the Ara Güler Museum and Archive in Istanbul.",
+            "study_title": "Ara Güler: The City as Record",
+            "summary": "Ara Güler, born in Istanbul in 1928 to Armenian parents, photographed the city and Anatolia for the Turkish and international press from 1950 and called himself a visual historian. Magnum 75 #29, in the Museum, looks down on eight Mevlevi dancers turning in Istanbul in 1986.",
             "areas": ["photojournalism", "Istanbul", "portraiture", "architecture and archaeology"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [GULER_TOKEN, GULER_MUSEUM, GULER_MAGNUM, ulan("500115259"), wikidata("Q623586")],
@@ -118,7 +120,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("sabiha-cimen"),
-            "summary": "Sabiha Çimen is a self-taught photographer from Istanbul whose work centres on women, Islamic culture, and portraiture. Her project Hafız portrays girls in Turkey's Qur'an schools, a world she knew as a student, through portraits made over months of shared life with them.",
+            "study_title": "Sabiha Çimen: Girlhood in the Qur’an School",
+            "summary": "Sabiha Çimen, born in Istanbul in 1986, studied in a Qur'an school for girls and returned to such schools with a camera for Hafız, made between 2017 and 2021. Magnum 75 #55, in the Museum, shows two friends embracing at a school picnic in 2018.",
             "areas": ["documentary photography", "portraiture", "girlhood and religious education"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [CIMEN_TOKEN, CIMEN_MAGNUM, wikidata("Q98214261")],
@@ -136,7 +139,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("bieke-depoorter"),
-            "summary": "Bieke Depoorter builds her work from chance encounters and the relationships that follow, and increasingly shares its authorship with the people she photographs. Agata, made over three years with a woman she met in Paris in 2017, turns that collaboration into the subject of the work.",
+            "study_title": "Bieke Depoorter: The Encounter and Its Terms",
+            "summary": "Bieke Depoorter, born in Belgium in 1986, builds her work from chance encounters and shares its authorship with the people she photographs. Magnum 75 #53, in the Museum, is a portrait of Agata made in Paris in 2017, the year their three-year collaboration began.",
             "areas": ["documentary photography", "portraiture", "collaboration and authorship"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [DEPOORTER_TOKEN, DEPOORTER_MAGNUM, ulan("500698725"), wikidata("Q26772601")],
@@ -155,7 +159,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("alessandra-sanguinetti"),
-            "summary": "Alessandra Sanguinetti works over years and decades with the same people and places, from the countryside south of Buenos Aires to two cousins photographed from childhood into adulthood. Her 2004 photograph at Abu Dis sets the separation wall against two children crossing the cleared ground beneath it.",
+            "study_title": "Alessandra Sanguinetti: The Long Look",
+            "summary": "Alessandra Sanguinetti, born in New York in 1968 and raised in Argentina, follows the same people over decades, among them two cousins photographed from childhood into adulthood. Magnum 75 #27, in the Museum, sets the separation wall at Abu Dis in 2004 against two girls crossing the ground beneath it.",
             "areas": ["documentary photography", "portraiture", "family and time"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [SANGUINETTI_TOKEN, SANGUINETTI_MAGNUM, ulan("500373005"), wikidata("Q17184148")],
@@ -174,7 +179,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("simon-roberts"),
-            "summary": "Simon Roberts photographs landscape as a social fact, usually with a large-format camera and from raised positions, in series on Russia, England, Britain's piers, and its politics. Polyarnye Nochi records the polar night in the industrial towns and harbours of the Kola Peninsula in the winter of 2004 and 2005.",
+            "study_title": "Simon Roberts: Landscape and Its People",
+            "summary": "Simon Roberts, a British photographer born in 1974, photographs landscape as evidence of how people live in it, from the Russian Arctic to the English seaside. Polyarnye Nochi #4, in the Museum, shows an abandoned truck under frost at Kola Bay in January 2005.",
             "areas": ["landscape photography", "documentary photography", "Russia and Britain"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [ROBERTS_PLATES, ROBERTS_SITE, ROBERTS_TOKEN, wikidata("Q7519664")],
@@ -192,7 +198,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("stephan-gladieu"),
-            "summary": "Stephan Gladieu is a self-taught French photographer who moved from reportage to posed portraits that present people as members of a collective. His North Korean portraits of 2017 and 2018 place workers and students in the sites where they work and study.",
+            "study_title": "Stephan Gladieu: The Posed Portrait as Document",
+            "summary": "Stephan Gladieu, a French photographer born in 1969, moved from reportage to posed portraits that present people as members of a group. Pyongyang Sci-Tech Complex I, in the Museum, shows North Korean schoolchildren beside a model fighter jet in 2017.",
             "areas": ["portrait photography", "documentary photography", "collective identity"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [GLADIEU_TOKEN, GLADIEU_BIO, wikidata("Q109467063")],
@@ -209,14 +216,15 @@ BATCH = {
             "record_version": "1.1.0",
             "authority_status": "provisional",
             "authority_sources": [MELONI_TOKEN, MELONI_MAGNUM],
-            "add_role_contexts": [f"creator of a work in lot {LOT}"],
+            "add_role_contexts": [ASSEMBLY_ROLE],
             "add_name_variants": [label("Lorenzo Meloni", MELONI_TOKEN)],
             "add_source_record_ids": [LOT],
         },
         "6529NM-ART-0021": {
             "record_version": "1.1.0",
             "study": study("lorenzo-meloni"),
-            "summary": "Lorenzo Meloni treats conflict as a historical, material, and cultural process, following wars in the Middle East, North Africa, and Asia into their aftermath and the objects that survive them. The Museum holds two of his 2016 photographs: the ruins of Palmyra after the city's recapture, and a hooded protester walking out of a blue haze in Paris on 1 May.",
+            "study_title": "Lorenzo Meloni: Conflict as Material History",
+            "summary": "Lorenzo Meloni, an Italian photographer born in 1983, photographs conflict through what it leaves in places and materials, from the cities of the war against the Islamic State to the objects that survive them. The Museum holds two of his photographs of 2016: a soldier in the ruins of Palmyra, and a protester walking out of a blue haze in Paris on 1 May.",
             "areas": ["documentary photography", "architecture and conflict", "ruins and historical memory", "civic unrest"],
             "authority_sources": [MELONI_TOKEN, MELONI_MAGNUM],
             "practice_sources": [MELONI_MAGNUM],

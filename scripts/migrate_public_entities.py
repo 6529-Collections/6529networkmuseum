@@ -1962,7 +1962,7 @@ def build_records(
             artist_id = fixed_id("ARTIST", source_key)
             if (agent_id, artist_id) != (spec["agent_id"], spec["artist_id"]):
                 raise ValueError(f"assembly artist {spec['key']!r} IDs disagree with the identity inventory")
-            study_evidence = evidence(f"{spec['name']} artist-practice study", spec["study"], constructed_at, "E")
+            study_evidence = evidence(f"{spec['study_title']}, 6529 Network Museum, 2026", spec["study"], constructed_at, "E")
             authority_refs = unique_evidence([assembly_evidence(item) for item in spec["authority_sources"]])
             practice_refs = unique_evidence([study_evidence], [assembly_evidence(item) for item in spec["practice_sources"]])
             add_entity(agent_id, "AGENT", spec["name"], None, None, constructed_at, {
@@ -1992,7 +1992,7 @@ def build_records(
             profile = payload["profile"]
             added_refs = [assembly_evidence(item) for item in amendment["authority_sources"]]
             if "study" in amendment:
-                added_refs.insert(0, evidence(f"{payload['preferred_label']} artist-practice study", amendment["study"], constructed_at, "E"))
+                added_refs.insert(0, evidence(f"{amendment['study_title']}, 6529 Network Museum, 2026", amendment["study"], constructed_at, "E"))
             if "authority_status" in amendment:
                 profile["authority"]["authority_status"] = amendment["authority_status"]
             profile["authority"]["evidence_refs"] = unique_evidence(profile["authority"]["evidence_refs"], added_refs)

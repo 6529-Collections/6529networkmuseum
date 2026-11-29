@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd63e093fcce89e283fd7f76a76de8e92f7db3874f3f5640f842c531f799ab38f"
+      "digest": "0x5e14ac13abc9b760fcb476a796fe11d476659c0843edc53b92ea7438a657b3dc"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,7 +39,7 @@
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata, Magnum Photos 75 #67",
+        "label": "Text issued with Magnum 75 #67",
         "observed_at": "2026-11-29T13:17:54Z",
         "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
       },
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:43680e49a17bb105f086ba33f8a3aed1657b98b8741a635372b15ed41fc071bc",
+    "payload_sha256": "sha256:d9ef90010cb5669d5f4ed8a11f5389fbe77b425a7dfd1dfb1e5ed6afcd99892d",
     "preferred_label": "Lorenzo Meloni",
     "profile": {
       "agent_kind": "PERSON",
@@ -68,7 +68,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Magnum Photos 75 #67",
+            "label": "Text issued with Magnum 75 #67",
             "observed_at": "2026-11-29T13:17:54Z",
             "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
           },
@@ -98,7 +98,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #67",
+              "label": "Text issued with Magnum 75 #67",
               "observed_at": "2026-11-29T13:17:54Z",
               "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
             }
@@ -111,7 +111,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "proposed work creator label",
-        "creator of a work in lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,

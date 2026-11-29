@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xde8c2040e66a61ebeb1081a2ded5674d0da166254b830588105c2029151e97b1"
+      "digest": "0x278a497b909f43723e868971384f01599acf501611283684f68768b7b243a1ab"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,13 +33,13 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Ara Güler artist-practice study",
+        "label": "Ara Güler: The City as Record, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata, Magnum Photos 75 #29",
+        "label": "Text issued with Magnum 75 #29",
         "observed_at": "2026-11-29T13:17:56Z",
         "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
       },
@@ -57,20 +57,20 @@
       },
       {
         "evidence_class": "D",
-        "label": "Getty ULAN 500115259",
+        "label": "Getty Union List of Artist Names, 500115259",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://vocab.getty.edu/page/ulan/500115259"
       },
       {
         "evidence_class": "D",
-        "label": "Wikidata Q623586",
+        "label": "Wikidata, Q623586",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://www.wikidata.org/wiki/Q623586"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:641da0b35cc9d9f8ea7faf86349c1c2d58cbe0647c1ee13d7ffeeb0a7e7f3fc4",
+    "payload_sha256": "sha256:ec6c9db63c8eea4989455c3123f056ce273ce7a7e956f255f230dd74880ae309",
     "preferred_label": "Ara Güler",
     "profile": {
       "authority": {
@@ -81,13 +81,13 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Ara Güler artist-practice study",
+            "label": "Ara Güler: The City as Record, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Magnum Photos 75 #29",
+            "label": "Text issued with Magnum 75 #29",
             "observed_at": "2026-11-29T13:17:56Z",
             "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
           },
@@ -105,13 +105,13 @@
           },
           {
             "evidence_class": "D",
-            "label": "Getty ULAN 500115259",
+            "label": "Getty Union List of Artist Names, 500115259",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500115259"
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q623586",
+            "label": "Wikidata, Q623586",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://www.wikidata.org/wiki/Q623586"
           }
@@ -122,7 +122,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #29",
+              "label": "Text issued with Magnum 75 #29",
               "observed_at": "2026-11-29T13:17:56Z",
               "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
             },
@@ -141,7 +141,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #29",
+              "label": "Text issued with Magnum 75 #29",
               "observed_at": "2026-11-29T13:17:56Z",
               "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
             }
@@ -154,7 +154,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Getty ULAN 500115259",
+              "label": "Getty Union List of Artist Names, 500115259",
               "observed_at": "2026-11-29T13:45:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500115259"
             }
@@ -167,7 +167,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Victoria and Albert Museum, E.118-2002",
+              "label": "Victoria and Albert Museum, Coffee House at Kartal, Turkey, 1956",
               "observed_at": "2026-11-29T13:55:00Z",
               "uri": "https://collections.vam.ac.uk/item/O233943/"
             }
@@ -187,7 +187,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Ara Güler artist-practice study",
+            "label": "Ara Güler: The City as Record, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
           },
@@ -204,7 +204,7 @@
             "uri": "https://www.magnumphotos.com/newsroom/ara-guler-1928-2018/"
           }
         ],
-        "summary": "Ara Güler photographed Istanbul and Anatolia for the Turkish and international press from 1950 and described himself as a visual historian. His photographs of the city's streets, ceremonies, and people, his reportage on ancient sites, and his portraits of artists are kept by the Ara Güler Museum and Archive in Istanbul."
+        "summary": "Ara Güler, born in Istanbul in 1928 to Armenian parents, photographed the city and Anatolia for the Turkish and international press from 1950 and called himself a visual historian. Magnum 75 #29, in the Museum, looks down on eight Mevlevi dancers turning in Istanbul in 1986."
       },
       "profile_type": "ARTIST"
     },
@@ -228,13 +228,13 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Ara Güler artist-practice study",
+          "label": "Ara Güler: The City as Record, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata, Magnum Photos 75 #29",
+          "label": "Text issued with Magnum 75 #29",
           "observed_at": "2026-11-29T13:17:56Z",
           "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
         },
@@ -252,13 +252,13 @@
         },
         {
           "evidence_class": "D",
-          "label": "Getty ULAN 500115259",
+          "label": "Getty Union List of Artist Names, 500115259",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://vocab.getty.edu/page/ulan/500115259"
         },
         {
           "evidence_class": "D",
-          "label": "Wikidata Q623586",
+          "label": "Wikidata, Q623586",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://www.wikidata.org/wiki/Q623586"
         }

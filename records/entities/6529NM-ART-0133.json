@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5943625eb1b4239d1d310d557867b6c894271ab7b761a2f9a7a90de92ee01251"
+      "digest": "0x9d2348377d5aa44928aa81cd5a878c4bc9c2dcaba408a1b378d77978e2ced1ee"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,13 +33,13 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Alessandra Sanguinetti artist-practice study",
+        "label": "Alessandra Sanguinetti: The Long Look, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alessandra-sanguinetti-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata, Magnum Photos 75 #27",
+        "label": "Text issued with Magnum 75 #27",
         "observed_at": "2026-11-29T13:17:57Z",
         "uri": "https://arweave.net/CTdn5DRc2MNO3s-taNkK4pSoRsrNPj7AWBQ0XSkSzvU"
       },
@@ -51,20 +51,20 @@
       },
       {
         "evidence_class": "D",
-        "label": "Getty ULAN 500373005",
+        "label": "Getty Union List of Artist Names, 500373005",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://vocab.getty.edu/page/ulan/500373005"
       },
       {
         "evidence_class": "D",
-        "label": "Wikidata Q17184148",
+        "label": "Wikidata, Q17184148",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://www.wikidata.org/wiki/Q17184148"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:bfe8cd1185d23353df4bca17f41800c37148840a1481d2fcb32303bf3b680683",
+    "payload_sha256": "sha256:ff44803c155b03e4caf2af950acb087bb478f421de3cae4f9aeaeb35ca541b94",
     "preferred_label": "Alessandra Sanguinetti",
     "profile": {
       "authority": {
@@ -75,13 +75,13 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Alessandra Sanguinetti artist-practice study",
+            "label": "Alessandra Sanguinetti: The Long Look, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alessandra-sanguinetti-artist-practice.md"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Magnum Photos 75 #27",
+            "label": "Text issued with Magnum 75 #27",
             "observed_at": "2026-11-29T13:17:57Z",
             "uri": "https://arweave.net/CTdn5DRc2MNO3s-taNkK4pSoRsrNPj7AWBQ0XSkSzvU"
           },
@@ -93,13 +93,13 @@
           },
           {
             "evidence_class": "D",
-            "label": "Getty ULAN 500373005",
+            "label": "Getty Union List of Artist Names, 500373005",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500373005"
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q17184148",
+            "label": "Wikidata, Q17184148",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://www.wikidata.org/wiki/Q17184148"
           }
@@ -110,7 +110,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #27",
+              "label": "Text issued with Magnum 75 #27",
               "observed_at": "2026-11-29T13:17:57Z",
               "uri": "https://arweave.net/CTdn5DRc2MNO3s-taNkK4pSoRsrNPj7AWBQ0XSkSzvU"
             },
@@ -129,7 +129,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #27",
+              "label": "Text issued with Magnum 75 #27",
               "observed_at": "2026-11-29T13:17:57Z",
               "uri": "https://arweave.net/CTdn5DRc2MNO3s-taNkK4pSoRsrNPj7AWBQ0XSkSzvU"
             }
@@ -142,7 +142,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Getty ULAN 500373005",
+              "label": "Getty Union List of Artist Names, 500373005",
               "observed_at": "2026-11-29T13:45:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500373005"
             }
@@ -161,7 +161,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Alessandra Sanguinetti artist-practice study",
+            "label": "Alessandra Sanguinetti: The Long Look, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alessandra-sanguinetti-artist-practice.md"
           },
@@ -178,7 +178,7 @@
             "uri": "https://www.sfmoma.org/artist/Alessandra_Sanguinetti/"
           }
         ],
-        "summary": "Alessandra Sanguinetti works over years and decades with the same people and places, from the countryside south of Buenos Aires to two cousins photographed from childhood into adulthood. Her 2004 photograph at Abu Dis sets the separation wall against two children crossing the cleared ground beneath it."
+        "summary": "Alessandra Sanguinetti, born in New York in 1968 and raised in Argentina, follows the same people over decades, among them two cousins photographed from childhood into adulthood. Magnum 75 #27, in the Museum, sets the separation wall at Abu Dis in 2004 against two girls crossing the ground beneath it."
       },
       "profile_type": "ARTIST"
     },
@@ -202,13 +202,13 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Alessandra Sanguinetti artist-practice study",
+          "label": "Alessandra Sanguinetti: The Long Look, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alessandra-sanguinetti-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata, Magnum Photos 75 #27",
+          "label": "Text issued with Magnum 75 #27",
           "observed_at": "2026-11-29T13:17:57Z",
           "uri": "https://arweave.net/CTdn5DRc2MNO3s-taNkK4pSoRsrNPj7AWBQ0XSkSzvU"
         },
@@ -220,13 +220,13 @@
         },
         {
           "evidence_class": "D",
-          "label": "Getty ULAN 500373005",
+          "label": "Getty Union List of Artist Names, 500373005",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://vocab.getty.edu/page/ulan/500373005"
         },
         {
           "evidence_class": "D",
-          "label": "Wikidata Q17184148",
+          "label": "Wikidata, Q17184148",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://www.wikidata.org/wiki/Q17184148"
         }

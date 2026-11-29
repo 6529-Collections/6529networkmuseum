@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf4ac922bc61839d61b0682d0b46be1f3f5f64416bb448f80b058ea69f8b06f93"
+      "digest": "0xac85995037f5897d613604c281c77ac26f257e6299737702eba05f261e9fa905"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -45,20 +45,20 @@
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata, Polyarnye Nochi #4",
+        "label": "Text issued with Polyarnye Nochi #4",
         "observed_at": "2026-11-29T13:18:01Z",
         "uri": "ipfs://QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json"
       },
       {
         "evidence_class": "D",
-        "label": "Wikidata Q7519664",
+        "label": "Wikidata, Q7519664",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://www.wikidata.org/wiki/Q7519664"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:9dbb16146c85a71d940b1e6cc35dc479c3cfef719752e7107cf076dac5c83789",
+    "payload_sha256": "sha256:cdff8a94bfc7a75e57fb63b6d2beb7ec2a66a5de7bf5bf3d354906afaac837b0",
     "preferred_label": "Simon Roberts",
     "profile": {
       "agent_kind": "PERSON",
@@ -80,13 +80,13 @@
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Polyarnye Nochi #4",
+            "label": "Text issued with Polyarnye Nochi #4",
             "observed_at": "2026-11-29T13:18:01Z",
             "uri": "ipfs://QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json"
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q7519664",
+            "label": "Wikidata, Q7519664",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://www.wikidata.org/wiki/Q7519664"
           }
@@ -116,7 +116,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Victoria and Albert Museum, E.10-2019",
+              "label": "Victoria and Albert Museum, Brighton West Pier, 2011",
               "observed_at": "2026-11-29T13:55:00Z",
               "uri": "https://collections.vam.ac.uk/item/O1418641/"
             }
@@ -129,7 +129,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "creator of a work in lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,
@@ -162,13 +162,13 @@
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata, Polyarnye Nochi #4",
+          "label": "Text issued with Polyarnye Nochi #4",
           "observed_at": "2026-11-29T13:18:01Z",
           "uri": "ipfs://QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json"
         },
         {
           "evidence_class": "D",
-          "label": "Wikidata Q7519664",
+          "label": "Wikidata, Q7519664",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://www.wikidata.org/wiki/Q7519664"
         }

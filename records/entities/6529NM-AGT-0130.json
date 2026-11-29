@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x16b984b15a73337f3bb539257473e06a1af4f65fc59052cd3a890011133efc9f"
+      "digest": "0x2d9b3622fbaed9517b6d7db78ef19a269e5ac9804893c5edab3848a1d5fc7628"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Token metadata, Magnum Photos 75 #29",
+        "label": "Text issued with Magnum 75 #29",
         "observed_at": "2026-11-29T13:17:56Z",
         "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
       },
@@ -51,20 +51,20 @@
       },
       {
         "evidence_class": "D",
-        "label": "Getty ULAN 500115259",
+        "label": "Getty Union List of Artist Names, 500115259",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://vocab.getty.edu/page/ulan/500115259"
       },
       {
         "evidence_class": "D",
-        "label": "Wikidata Q623586",
+        "label": "Wikidata, Q623586",
         "observed_at": "2026-11-29T13:45:00Z",
         "uri": "https://www.wikidata.org/wiki/Q623586"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:2db655ff07c991f9c99b945ff68989bac009a389daa2f4cef9320005076b0db9",
+    "payload_sha256": "sha256:6442bdbce505baf8415bdce333ba3a45c60f3be047f5e01d6030f82ad3494418",
     "preferred_label": "Ara Güler",
     "profile": {
       "agent_kind": "PERSON",
@@ -74,7 +74,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Token metadata, Magnum Photos 75 #29",
+            "label": "Text issued with Magnum 75 #29",
             "observed_at": "2026-11-29T13:17:56Z",
             "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
           },
@@ -92,13 +92,13 @@
           },
           {
             "evidence_class": "D",
-            "label": "Getty ULAN 500115259",
+            "label": "Getty Union List of Artist Names, 500115259",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500115259"
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q623586",
+            "label": "Wikidata, Q623586",
             "observed_at": "2026-11-29T13:45:00Z",
             "uri": "https://www.wikidata.org/wiki/Q623586"
           }
@@ -109,7 +109,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #29",
+              "label": "Text issued with Magnum 75 #29",
               "observed_at": "2026-11-29T13:17:56Z",
               "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
             },
@@ -128,7 +128,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #29",
+              "label": "Text issued with Magnum 75 #29",
               "observed_at": "2026-11-29T13:17:56Z",
               "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
             }
@@ -141,7 +141,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Getty ULAN 500115259",
+              "label": "Getty Union List of Artist Names, 500115259",
               "observed_at": "2026-11-29T13:45:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500115259"
             }
@@ -154,7 +154,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Victoria and Albert Museum, E.118-2002",
+              "label": "Victoria and Albert Museum, Coffee House at Kartal, Turkey, 1956",
               "observed_at": "2026-11-29T13:55:00Z",
               "uri": "https://collections.vam.ac.uk/item/O233943/"
             }
@@ -167,7 +167,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "creator of a work in lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,
@@ -188,7 +188,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Token metadata, Magnum Photos 75 #29",
+          "label": "Text issued with Magnum 75 #29",
           "observed_at": "2026-11-29T13:17:56Z",
           "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
         },
@@ -206,13 +206,13 @@
         },
         {
           "evidence_class": "D",
-          "label": "Getty ULAN 500115259",
+          "label": "Getty Union List of Artist Names, 500115259",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://vocab.getty.edu/page/ulan/500115259"
         },
         {
           "evidence_class": "D",
-          "label": "Wikidata Q623586",
+          "label": "Wikidata, Q623586",
           "observed_at": "2026-11-29T13:45:00Z",
           "uri": "https://www.wikidata.org/wiki/Q623586"
         }

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xaf9aa683adf30e07e02d455eddec1b641c5132e232a73a41ffa23cbce54c8528"
+      "digest": "0x8450b66648e827c2ba76f3f19e9e06cb01cf4d60be43dcf36c15f5afeca7ad53"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -45,13 +45,13 @@
       },
       {
         "evidence_class": "E",
-        "label": "Lorenzo Meloni artist-practice study",
+        "label": "Lorenzo Meloni: Conflict as Material History, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/lorenzo-meloni-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata, Magnum Photos 75 #67",
+        "label": "Text issued with Magnum 75 #67",
         "observed_at": "2026-11-29T13:17:54Z",
         "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
       },
@@ -64,7 +64,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:17ecdd21d83135bd6271f0236c7895c612f12f8c41c0913e3df551bf8f633b9a",
+    "payload_sha256": "sha256:765efde7438c22e0ad3e27bacd7e6c1b0b06a0636661895c3b3c157edb1ed747",
     "preferred_label": "Lorenzo Meloni",
     "profile": {
       "authority": {
@@ -87,13 +87,13 @@
           },
           {
             "evidence_class": "E",
-            "label": "Lorenzo Meloni artist-practice study",
+            "label": "Lorenzo Meloni: Conflict as Material History, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/lorenzo-meloni-artist-practice.md"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Magnum Photos 75 #67",
+            "label": "Text issued with Magnum 75 #67",
             "observed_at": "2026-11-29T13:17:54Z",
             "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
           },
@@ -136,7 +136,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Magnum Photos 75 #67",
+              "label": "Text issued with Magnum 75 #67",
               "observed_at": "2026-11-29T13:17:54Z",
               "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
             }
@@ -162,7 +162,7 @@
           },
           {
             "evidence_class": "E",
-            "label": "Lorenzo Meloni artist-practice study",
+            "label": "Lorenzo Meloni: Conflict as Material History, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/lorenzo-meloni-artist-practice.md"
           },
@@ -173,7 +173,7 @@
             "uri": "https://www.magnumphotos.com/photographer/lorenzo-meloni/"
           }
         ],
-        "summary": "Lorenzo Meloni treats conflict as a historical, material, and cultural process, following wars in the Middle East, North Africa, and Asia into their aftermath and the objects that survive them. The Museum holds two of his 2016 photographs: the ruins of Palmyra after the city's recapture, and a hooded protester walking out of a blue haze in Paris on 1 May."
+        "summary": "Lorenzo Meloni, an Italian photographer born in 1983, photographs conflict through what it leaves in places and materials, from the cities of the war against the Islamic State to the objects that survive them. The Museum holds two of his photographs of 2016: a soldier in the ruins of Palmyra, and a protester walking out of a blue haze in Paris on 1 May."
       },
       "profile_type": "ARTIST"
     },
