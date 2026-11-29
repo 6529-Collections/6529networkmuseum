@@ -4460,8 +4460,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/essays/public/the-collection-in-museum-standards.md",
-      "sha256": "sha256:57f377223b6d0a4b95fc9ac78aabecf52b70fd0a7c07d92e9ac81716c4622ee8",
-      "size": 20573
+      "sha256": "sha256:3e54aa9d03fdae9a6b4a6fdd82e1329c4a80e4a9fd2d54c31f4172d51317c7a5",
+      "size": 20588
     },
     {
       "byte_mode": "lf-normalized",
@@ -6087,11 +6087,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x11b81fcfd2c9ead7f93fc8f20532d4d6d8e305ffdb4d2b8324b7e561ad7b283b"
+        "digest": "0x411e2eddd1893e9f1863896972cfeb28eb0bb187868b92a35d6846e11ade8c2f"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:9832aa1a02e76fa7e275b4d3e45cb8eae620b4c1d56df8a279c758516c92b48b",
-      "size": 6212767
+      "sha256": "sha256:66a6767627b663d494fe7326ca983d8a80ee8f3c5154429e865dde2509e2f15f",
+      "size": 6212782
     },
     {
       "byte_mode": "lf-normalized",
@@ -11153,9 +11153,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xaf15a4745849eaf0c577b8dd3c5231de2f7e1eedc8b0222d18d61028bb2b5e66"
+    "digest": "0x774ea03132390b5e35e591a551098a067592c7afbf612361df42bbd4de1e338f"
   },
-  "manifest_sha256": "sha256:1a2375c7b83602e9a1554b95435c745dc823e25a1be301d598709ca6faa47b19",
+  "manifest_sha256": "sha256:c6ab85f6623af7d9d818f38cf9382ec38235c3cc17ab306ebfbe2ec91f9c0511",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

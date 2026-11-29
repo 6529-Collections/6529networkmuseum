@@ -5,8 +5,8 @@ rocky desert valley. The Museum knows the photograph as object
 6529NM.2026.002.01. Other institutions know it by other numbers. The Getty files
 its maker under one number and its kind of object under another, Wikidata gives
 the man a third, and on Ethereum the work is token 127 of the Magnum Photos 75
-contract. A museum record is worth as much as the number of systems that can
-read it without asking the museum.
+contract. A record that carries all of these numbers can be read by each of
+those systems without asking the Museum.
 
 The 6529 Network Museum therefore writes each record in the standards that
 museums, libraries and archives already share, and names its artists and objects
@@ -147,7 +147,7 @@ University Library, and from two makers of preservation software, Preservica and
 Artefactual Systems.[^premis-committee] Version 3.0 describes four things:
 objects, events, rights and agents.[^premis-3]
 
-The central idea of PREMIS is fixity, checked with a digest: a short code
+Among the things PREMIS records is fixity, checked with a digest: a short code
 computed from a file's exact bytes, which changes if a single byte does. The
 Museum's PREMIS record lists every version of every record and every file a
 release names, each with its digest, and records each publication as an event
@@ -203,7 +203,7 @@ belongs to the chain, and it stays the same whoever holds the token.
 
 The Museum publishes its record to 6529 Provenance, a registry contract that
 runs on Sepolia, Ethereum's public test network. Each record enters as a
-numbered version, and the registry keeps two things for each version: a
+numbered version. Among the fields the registry keeps for each version are a
 fingerprint of the record's exact bytes, its Keccak-256 digest, and the record's
 address on IPFS. A later version leaves the earlier ones in place, so a
 correction appears as a new version beside the statement it corrects, each dated
