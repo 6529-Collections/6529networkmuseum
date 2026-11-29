@@ -1,0 +1,174 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x9797c5da6d9c94644aa7c09197b893427dd838971d5f46ad572169d860405d7e"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xda27b1374c2e0531e82c210af72e00edce439bdded71ce3ecbb51a70e42ace2a",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0161.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/diana-sinclair",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b07-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
+    "entity_id": "6529NM-ART-0161",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Diana Sinclair artist-practice study",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/diana-sinclair-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:15:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:b85a04350ac2d213f8ed6bf2746b46cd2204021367ac22a47b9694e420fccf25",
+    "preferred_label": "Diana Sinclair",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0161"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Diana Sinclair artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/diana-sinclair-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Diana Sinclair, Info",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://dianasinclair.com/info/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Fortune NFTy 50 entry giving her wallet as dianaesinclair.eth",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://fortune.com/nfty-50/2021/diana-sinclair/"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Foundation token eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666, minted to dianaesinclair.eth",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Diana Sinclair, Info",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://dianasinclair.com/info/"
+            },
+            {
+              "evidence_class": "D",
+              "label": "PLATO artist page",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.platogallery.com/diana-sinclair"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Diana Sinclair",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Museum Wave decision 1623969",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+            }
+          ],
+          "source_kind": "wave",
+          "value": "Diana Sinclair",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "photography",
+          "video and generative image",
+          "cyanotype and installation",
+          "Black diaspora histories"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Diana Sinclair artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/diana-sinclair-artist-practice.md"
+          }
+        ],
+        "summary": "Diana Sinclair, born in 2004, has made water her subject since 2020, from her first photographs of a young man standing thigh-deep in it to cyanotypes and a pool-tile sculpture about segregated swimming pools. Reimagining Black Gold (2021), in the Museum, returns to that first series as a short video loop."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "diana-sinclair",
+    "record_id": "6529NM-ART-0161",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0161",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0161",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Diana Sinclair artist-practice study",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/diana-sinclair-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0161",
+    "visibility": "public"
+  }
+}

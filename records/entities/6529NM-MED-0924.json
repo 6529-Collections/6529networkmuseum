@@ -1,0 +1,195 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x84ca92a7a1e6efbc96524208060b9391695d8bbef24bd8703d29927bf8ef741d"
+    },
+    "effectiveAt": 1795970400,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x3504258626d1e5ca8f0cb391c3f7d41ed00ae155c96b8278d7be2588226889c3",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-MED-0924.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-media-007-2026-11-29",
+      "observed_at": "2026-11-29T16:40:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T16:40:00Z",
+    "effective_at": "2026-11-29T16:40:00Z",
+    "entity_id": "6529NM-MED-0924",
+    "entity_status": "review_pending",
+    "entity_type": "MEDIA_REFERENCE",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Lot presentation manifest",
+        "observed_at": "2026-11-29T16:40:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Token media sources, sizes and SHA-256",
+        "observed_at": "2026-11-29T16:40:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-media/sources.json"
+      }
+    ],
+    "observed_at": "2026-11-29T16:40:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:39f23cd3d20be2552d7ded11e3ae3a4986f3fbdf87012ec1ff95083cc5d3b41a",
+    "preferred_label": "Carousel Curated #16: display image",
+    "profile": {
+      "media": {
+        "accessibility_evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Object entry alt text",
+            "observed_at": "2026-11-29T16:40:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.085.md"
+          }
+        ],
+        "accessibility_publication_entity_id": null,
+        "accessibility_status": "provided",
+        "accessibility_subject_policy": "not_applicable",
+        "accessibility_text": "Purple-tinted colour slide: a young woman in a red bikini sits on dark rocks as a wave bursts into spray behind her.",
+        "allowed_ui_affordances": [
+          "view",
+          "thumbnail",
+          "hero",
+          "alt_text",
+          "zoom",
+          "fullscreen",
+          "open_token_source",
+          "copy_citation"
+        ],
+        "credit": "Silomar Godinho, Carousel Curated #16. Gift of punk6529, 2026.",
+        "derived_from_media_entity_id": null,
+        "fixity": {
+          "algorithm": "sha256",
+          "basis": "The Museum display derivative is in the repository and listed in the lot presentation manifest; it is a display copy, not the token's media.",
+          "digest": "sha256:8e06722af8c76d3f8eb44f4aea9a450fb02d00577f1e25caa541e8535055094a",
+          "status": "verified",
+          "verified_at": "2026-11-29T16:40:00Z"
+        },
+        "height": 1067,
+        "identity_inference_prohibition": null,
+        "media_role": "museum_generated_public_derivative",
+        "media_type": "image/webp",
+        "publication_boundary": "public_derivative",
+        "publication_context_entity_ids": [],
+        "publication_part_number": null,
+        "rights": {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Work rights record",
+              "observed_at": "2026-11-29T16:40:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.085.json"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Display of the collection (6529NM-COLLECTION-DISPLAY-01)",
+              "observed_at": "2026-11-29T16:40:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
+            }
+          ],
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
+          "observed_at": "2026-11-29T16:40:00Z",
+          "statement_entity_id": null,
+          "status": "cleared_with_conditions"
+        },
+        "source_byte_size": null,
+        "source_locator": {
+          "repository_path": "media/accessions/6529NM.2026.007/6529NM-W-0184/a0cb4f7886222a917c1b674a9e55d29c2766ba41c3f7b7d0ace61709f5fcb844/webp-v2-q82-m6-fixed-icc/1600.webp",
+          "uri": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.007/6529NM-W-0184/a0cb4f7886222a917c1b674a9e55d29c2766ba41c3f7b7d0ace61709f5fcb844/webp-v2-q82-m6-fixed-icc/1600.webp"
+        },
+        "source_observation": {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Lot presentation manifest",
+              "observed_at": "2026-11-29T16:40:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json"
+            },
+            {
+              "evidence_class": "C",
+              "label": "Token media sources, sizes and SHA-256",
+              "observed_at": "2026-11-29T16:40:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-media/sources.json"
+            }
+          ],
+          "notes": "Source observation and mutable-host boundary remain separate from preservation status.",
+          "observed_at": "2026-11-29T16:40:00Z",
+          "status": "retrieved"
+        },
+        "source_record_ids": [
+          "6529NM.2026.007.085",
+          "6529NM.2026.007.RIGHTS.085"
+        ],
+        "subject_entity_id": "6529NM-W-0184",
+        "token_source_fixity": {
+          "algorithm": "sha256",
+          "basis": "SHA-256 of the token media the Museum read; the bytes are kept in the Museum's media store, not in this repository.",
+          "digest": "sha256:a0cb4f7886222a917c1b674a9e55d29c2766ba41c3f7b7d0ace61709f5fcb844",
+          "status": "verified",
+          "verified_at": "2026-11-29T13:30:03Z"
+        },
+        "token_source_locator": {
+          "repository_path": null,
+          "uri": "https://arweave.net/WmeGjaVaV9JChe5mp-juKIfA8469eF2Hc78u6CEku_A"
+        },
+        "transform_profile": "6529NM_WEB_PRESENTATION_WEBP_V2_Q82_M6_FIXED_ICC",
+        "visual": true,
+        "wave_proposal_context": null,
+        "width": 1600
+      },
+      "profile_type": "MEDIA_REFERENCE"
+    },
+    "public_slug": null,
+    "record_id": "6529NM-MED-0924",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007.085",
+      "6529NM.2026.007.RIGHTS.085"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007.085",
+      "6529NM.2026.007.RIGHTS.085"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Lot presentation manifest",
+          "observed_at": "2026-11-29T16:40:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json"
+        },
+        {
+          "evidence_class": "C",
+          "label": "Token media sources, sizes and SHA-256",
+          "observed_at": "2026-11-29T16:40:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-media/sources.json"
+        }
+      ],
+      "observed_at": "2026-11-29T16:40:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-MED-0924",
+    "visibility": "public"
+  }
+}

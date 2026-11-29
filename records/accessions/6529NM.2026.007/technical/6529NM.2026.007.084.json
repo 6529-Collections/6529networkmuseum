@@ -1,0 +1,148 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "recordType": "CONDITION_REPORT",
+    "subjectId": "0x8d7b75bcda40dcb92c4fde89dc394d75f19a71afd62736e17c059e7f27ec8981",
+    "contentHash": {
+      "algorithm": 1,
+      "digest": "0x23d9ce4439628e02e00c2efc1ebd2b69c80b5426fd63dfd774c0241441a666bc",
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
+    },
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.084.json",
+    "schemaId": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "signatureHash": {
+      "algorithm": 2,
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
+    },
+    "effectiveAt": 1795962600
+  },
+  "payload": {
+    "record_id": "6529NM.2026.007.COND.084",
+    "record_type": "CONDITION_REPORT",
+    "schema_id": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "subject_id": "6529NM.2026.007.COND.084",
+    "visibility": "public",
+    "record_version": "1.0.0",
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "observed_at": "2026-11-29T14:30:00.000Z",
+    "effective_at": "2026-11-29T14:30:00.000Z",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o3-2026-11-29",
+      "role": "constructor",
+      "observed_at": "2026-11-29T14:30:00.000Z"
+    },
+    "reviewer": null,
+    "record_status": "review_pending",
+    "review_status": "pending_independent_review",
+    "payload_sha256": "sha256:93d0b030065be61bd7b81eea049560efb0c11193f7d0407e8e9815f87040ef27",
+    "source": {
+      "source_record_ids": [
+        "6529NM-ACC-2026-007",
+        "6529NM.2026.007.084"
+      ]
+    },
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.084",
+      "6529NM-ACC-2026-007"
+    ],
+    "evidence_refs": [
+      {
+        "label": "Technical and provenance evidence for batch O3 at finalized block 26,521,411",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json",
+        "observed_at": "2026-11-29T14:23:32.751Z",
+        "evidence_class": "C",
+        "sha256": "sha256:c682e98431b2107fb0e3c78efb761275be32016d074ca9b05308675d9bba6491"
+      },
+      {
+        "label": "Token metadata, retained bytes",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c.json",
+        "observed_at": "2026-11-29T14:22:49.014Z",
+        "evidence_class": "B",
+        "sha256": "sha256:9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c"
+      },
+      {
+        "label": "Mint transaction receipt",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/mint-receipt/sha256-c124f9734266d1213dc0bea3d14f5e6f2a121972f52b36ab92eb000bc40c7fab.json",
+        "observed_at": "2026-11-29T14:23:32.751Z",
+        "evidence_class": "A",
+        "sha256": "sha256:c124f9734266d1213dc0bea3d14f5e6f2a121972f52b36ab92eb000bc40c7fab"
+      },
+      {
+        "label": "Delivery transaction receipt",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/raw/receipts/sha256-b63c51d98168d32bb3b4db6f336c1f3817c7dfd5fce38790a20680b10527f8f6.json",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "evidence_class": "A",
+        "sha256": "sha256:b63c51d98168d32bb3b4db6f336c1f3817c7dfd5fce38790a20680b10527f8f6"
+      },
+      {
+        "label": "Delivery receipts and custody of the 160 tokens at finalized block 26,521,091",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "evidence_class": "A",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8"
+      }
+    ],
+    "object_id": "6529NM.2026.007.084",
+    "protocol_state": "ERC-721 token 23 on Carousel Curated (Carousel Curated, OCC), EIP-1967 proxy, 807 bytes of runtime code. Metadata: https://arweave.net/k_XzuhkM-WP2-PIc-HaUDEfVUS0U7uiWijI_7l8y380 (Arweave), 1948 bytes, sha256:9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c. Manifold creator contract: an EIP-1967 proxy fixed to ERC721CreatorImplementation 0xe4e4…9e5a. The proxy has no upgrade function and its EIP-1967 admin slot is empty; the owner 0x175e…4307 and any admins can reset token URIs (setTokenURI, setBaseTokenURI, setTokenURIPrefix). The Arweave documents themselves cannot change. Static JPEG media; no script and no runtime dependency.",
+    "assessments": {
+      "token": "green",
+      "metadata": "amber",
+      "media": "green",
+      "script": "not_applicable",
+      "dependencies": "not_applicable",
+      "rendering": "green",
+      "behavior": "not_applicable",
+      "documentation": "green"
+    },
+    "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
+    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Colour slide: a couple kiss on a pavement beside a red fire engine while firemen handle hoses in the street behind.",
+    "events": [
+      {
+        "event_id": "6529NM.2026.007.COND.084.EVENT.condition_assessment.26521411",
+        "event_type": "condition_assessment",
+        "occurred_at": "2026-11-29T14:30:00.000Z",
+        "authority_reference": "6529NM-ACC-2026-007",
+        "evidence_refs": [
+          {
+            "label": "Technical and provenance evidence for batch O3 at finalized block 26,521,411",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json",
+            "observed_at": "2026-11-29T14:23:32.751Z",
+            "evidence_class": "C",
+            "sha256": "sha256:c682e98431b2107fb0e3c78efb761275be32016d074ca9b05308675d9bba6491"
+          },
+          {
+            "label": "Token metadata, retained bytes",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c.json",
+            "observed_at": "2026-11-29T14:22:49.014Z",
+            "evidence_class": "B",
+            "sha256": "sha256:9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c"
+          },
+          {
+            "label": "Mint transaction receipt",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/mint-receipt/sha256-c124f9734266d1213dc0bea3d14f5e6f2a121972f52b36ab92eb000bc40c7fab.json",
+            "observed_at": "2026-11-29T14:23:32.751Z",
+            "evidence_class": "A",
+            "sha256": "sha256:c124f9734266d1213dc0bea3d14f5e6f2a121972f52b36ab92eb000bc40c7fab"
+          },
+          {
+            "label": "Delivery transaction receipt",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/raw/receipts/sha256-b63c51d98168d32bb3b4db6f336c1f3817c7dfd5fce38790a20680b10527f8f6.json",
+            "observed_at": "2026-11-29T13:23:44.467Z",
+            "evidence_class": "A",
+            "sha256": "sha256:b63c51d98168d32bb3b4db6f336c1f3817c7dfd5fce38790a20680b10527f8f6"
+          },
+          {
+            "label": "Delivery receipts and custody of the 160 tokens at finalized block 26,521,091",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json",
+            "observed_at": "2026-11-29T13:23:44.467Z",
+            "evidence_class": "A",
+            "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8"
+          }
+        ]
+      }
+    ]
+  }
+}

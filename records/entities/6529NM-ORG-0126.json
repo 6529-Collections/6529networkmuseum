@@ -1,0 +1,164 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x22d094902303b7637c4df35f8b6c3feabc09813592a5dd5a786eac68f0866977"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x706dc6028346eecfb7d0493242f6221b0cb03d0fc959a2c5a2861ceab06aba90",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ORG-0126.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/organizations/assembly",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "entity_id": "6529NM-ORG-0126",
+    "entity_status": "review_pending",
+    "entity_type": "ORGANIZATION",
+    "evidence_refs": [
+      {
+        "evidence_class": "D",
+        "label": "Maxwell Rabb, “How Assembly Propels Mid-Career Artists to New Heights,” Artsy, 22 December 2023",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://www.artsy.net/article/artsy-editorial-assembly-propels-mid-career-artists-new-heights"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Artsy, Assembly",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://www.artsy.net/partner/assembly"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Lavalette, studio site",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://www.lavalette.com/"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:519284f32a78f798c93e8d6fd024ac424767454e584c73dd1fd0165579f79ce1",
+    "preferred_label": "Assembly",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "D",
+            "label": "Maxwell Rabb, “How Assembly Propels Mid-Career Artists to New Heights,” Artsy, 22 December 2023",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://www.artsy.net/article/artsy-editorial-assembly-propels-mid-career-artists-new-heights"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Artsy, Assembly",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://www.artsy.net/partner/assembly"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Lavalette, studio site",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://www.lavalette.com/"
+          }
+        ]
+      },
+      "history_summary": "Assembly was a gallery and agency for photography and lens-based art, founded by Ashlyn Davis Burns and Shane Lavalette. It launched online in March 2021 and opened a gallery in Houston in May 2022. Its NFT releases, among them Alec Soth's Dog Days, Bogotá, open with the words “Assembly presents”. Assembly later held the 160 works of the Assembly Collection; punk6529 bought them from it as it was winding down and gave them to the Museum in 2026.",
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Maxwell Rabb, “How Assembly Propels Mid-Career Artists to New Heights,” Artsy, 22 December 2023",
+              "observed_at": "2026-11-29T17:00:00.000Z",
+              "uri": "https://www.artsy.net/article/artsy-editorial-assembly-propels-mid-career-artists-new-heights"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Assembly",
+          "variant_role": "preferred"
+        }
+      ],
+      "organization_kind": "publisher",
+      "profile_type": "ORGANIZATION",
+      "roles": [
+        "gallery and agency for photography",
+        "publisher of NFT releases"
+      ]
+    },
+    "public_slug": "assembly",
+    "record_id": "6529NM-ORG-0126",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007.005",
+      "6529NM.2026.007.006",
+      "6529NM.2026.007.007",
+      "6529NM.2026.007.075",
+      "6529NM.2026.007.076",
+      "6529NM.2026.007.077",
+      "6529NM.2026.007.078",
+      "6529NM.2026.007.136",
+      "6529NM.2026.007.158",
+      "6529NM.2026.007.159"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007.005",
+      "6529NM.2026.007.006",
+      "6529NM.2026.007.007",
+      "6529NM.2026.007.075",
+      "6529NM.2026.007.076",
+      "6529NM.2026.007.077",
+      "6529NM.2026.007.078",
+      "6529NM.2026.007.136",
+      "6529NM.2026.007.158",
+      "6529NM.2026.007.159"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "D",
+          "label": "Maxwell Rabb, “How Assembly Propels Mid-Career Artists to New Heights,” Artsy, 22 December 2023",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://www.artsy.net/article/artsy-editorial-assembly-propels-mid-career-artists-new-heights"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Artsy, Assembly",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://www.artsy.net/partner/assembly"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Lavalette, studio site",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://www.lavalette.com/"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ORG-0126",
+    "visibility": "public"
+  }
+}

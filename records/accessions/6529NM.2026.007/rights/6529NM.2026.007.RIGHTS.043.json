@@ -1,0 +1,132 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x2686492aa118825c4ddfb0d4420392efa67187044d59b65d3084aee3504c4f74"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "RIGHTS_STATEMENT",
+    "schemaId": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x24959233be9bfe5e89569f797b8be5f437ff2e1c90d15194b7cde81c732a2430",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.043.json"
+  },
+  "payload": {
+    "basis": "The token metadata names no licence. The gift transferred the token; the gift acceptance authorization records that it does not transfer copyright. The Museum's display of the work rests on holding it.",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o2-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "effective_at": "2026-11-29T14:30:00.000Z",
+    "events": [
+      {
+        "authority_reference": "6529NM.2026.007.GAA-01",
+        "event_id": "6529NM.2026.007.RIGHTS.043.EVENT.rights_assertion.26521347",
+        "event_type": "rights_assertion",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Token metadata, retained byte for byte (no licence field)",
+            "observed_at": "2026-11-29T14:12:43.145Z",
+            "sha256": "sha256:fbaa9924a71ca5a6b3a8971ce88301aca003feca9d85d02e518d3eab23a8d8fb",
+            "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/322"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Gift acceptance authorization 6529NM.2026.007.GAA-01",
+            "observed_at": "2026-11-29T13:30:00.000Z",
+            "sha256": "sha256:3d3e084d65f55dfe8f79521cfbc643d87c805dcaf49715195ed2f7100da1ee99",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Display of the collection, rule 6529NM-COLLECTION-DISPLAY-01",
+            "observed_at": "2026-11-29T14:30:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
+          }
+        ],
+        "occurred_at": "2026-11-29T14:30:00.000Z"
+      }
+    ],
+    "grants": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible presentation of the work.",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "ai_training": {
+        "basis": "No licence for machine-learning training passes with the token.",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "derivative_use": {
+        "basis": "No licence for derivative works passes with the token.",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01).",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "migration_emulation": {
+        "basis": "Format migration of the Museum's preservation copies for continued display.",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "preservation": {
+        "basis": "Museum preservation copies of the token's metadata and media.",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "print": {
+        "basis": "No print licence passes with the token.",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "publication": {
+        "basis": "The Museum's catalogue, records and public pages for the work.",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "reproduction": {
+        "basis": "No reproduction licence passes with the token; copyright stays with the artist. The token metadata names no licence.",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      }
+    },
+    "object_id": "6529NM.2026.007.043",
+    "observed_at": "2026-11-29T14:30:00.000Z",
+    "payload_sha256": "sha256:abe94d0a24e6be25ee56d8e1aa1734eb4431f7f053da20484e7c5e5edbab0929",
+    "record_id": "6529NM.2026.007.RIGHTS.043",
+    "record_status": "review_pending",
+    "record_type": "RIGHTS_STATEMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.GAA-01",
+      "6529NM.2026.007.043"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights_holder_reference": "Copyright: Amy Elkins.",
+    "schema_id": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.007.GAA-01",
+        "6529NM.2026.007.043"
+      ]
+    },
+    "subject_id": "6529NM.2026.007.RIGHTS.043",
+    "visibility": "public"
+  }
+}

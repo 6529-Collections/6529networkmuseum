@@ -1,0 +1,280 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x525c23780bf2dea97d47d28aa4e05182db1890c585f6ff9caf7e5d608b284e04"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xb57090cb94a56b8e81f585821397f0bd4762b5878452eeecc9b0e05aec5c936e",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0150.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/alejandro-cartagena",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b06-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0150",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Alejandro Cartagena: Two Kinds of Photograph,” 2026",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alejandro-cartagena-artist-practice.md"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q107193024",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q107193024"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Alejandro Cartagena, About",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://alejandrocartagena.com/about"
+      },
+      {
+        "evidence_class": "D",
+        "label": "SFMOMA, Alejandro Cartagena collection record",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.sfmoma.org/artist/Alejandro_Cartagena/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Siblings #14, The Alejandro Cartagena Archive (OpenSea metadata service)",
+        "observed_at": "2026-11-29T13:20:00Z",
+        "uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000001600000000001"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:46ccd5bd138ffb537a2712dd35924856daf57eee7f0450f3c358e75c34b7f42c",
+    "preferred_label": "Alejandro Cartagena",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0150"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Alejandro Cartagena: Two Kinds of Photograph,” 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alejandro-cartagena-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q107193024",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q107193024"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Alejandro Cartagena, About",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://alejandrocartagena.com/about"
+          },
+          {
+            "evidence_class": "D",
+            "label": "SFMOMA, Alejandro Cartagena collection record",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.sfmoma.org/artist/Alejandro_Cartagena/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Siblings #14, The Alejandro Cartagena Archive (OpenSea metadata service)",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000001600000000001"
+          },
+          {
+            "evidence_class": "B",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Alejandro Cartagena, About",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://alejandrocartagena.com/about"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q107193024",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q107193024"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Alejandro Cartagena",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Siblings #14, The Alejandro Cartagena Archive (OpenSea metadata service)",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000001600000000001"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Proposal and gift schedule, The Assembly Collection, 2026",
+              "observed_at": "2026-11-29T13:21:05.128Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Alejandro Cartagena",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "documentary photography",
+          "found and vernacular photographs",
+          "photobooks and publishing",
+          "archive practice"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Alejandro Cartagena: Two Kinds of Photograph,” 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alejandro-cartagena-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Alejandro Cartagena, About",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://alejandrocartagena.com/about"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Aperture, Alejandro Cartagena: Ground Rules",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://store.aperture.org/products/alejandro-cartagena-ground-rules"
+          },
+          {
+            "evidence_class": "D",
+            "label": "National Gallery of Victoria, Melbourne: Carpoolers # 5",
+            "notes": "Public collection holding; 2024.187, Bowness Family Fund for Photography, 2024",
+            "observed_at": "2026-11-29T13:40:00Z",
+            "uri": "https://ngv.vic.gov.au/explore/collection/work/152171"
+          },
+          {
+            "evidence_class": "D",
+            "label": "San Francisco Museum of Modern Art: Grupos Recortados #62, from the series Photographic Structures",
+            "notes": "Public collection holding; 2019.202, Accessions Committee Fund purchase",
+            "observed_at": "2026-11-29T13:50:00Z",
+            "uri": "https://www.sfmoma.org/artwork/2019.202/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "San Francisco Museum of Modern Art: Suburbia Mexicana, Lost Rivers #32 [NFT]",
+            "notes": "Public collection holding; PH23.040.m1, gift of Fellowship; the collection artist page lists prints from Suburbia Mexicana, Carpoolers and Photographic Structures and seven NFT versions",
+            "observed_at": "2026-11-29T13:50:00Z",
+            "uri": "https://www.sfmoma.org/artwork/PH23.040.m1/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Santa Barbara Museum of Art: Car Poolers 20 and Fragmented Cities, Escobedo",
+            "notes": "Public collection holding; collection artist page, 2 works on 29 November 2026",
+            "observed_at": "2026-11-29T13:52:00Z",
+            "uri": "https://collections.sbma.net/people/6835/alejandro-cartagena/objects"
+          }
+        ],
+        "summary": "Alejandro Cartagena, a Mexican photographer born in Santo Domingo in 1977 and based in Monterrey since 1990, photographs the housing estates and highways of the city's expansion, and collects, republishes and cuts apart found Mexican studio and family photographs. The Museum holds twenty-five scans of found prints from his archive, released from August 2021."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "alejandro-cartagena",
+    "record_id": "6529NM-ART-0150",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0150",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0150",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Alejandro Cartagena: Two Kinds of Photograph,” 2026",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alejandro-cartagena-artist-practice.md"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q107193024",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q107193024"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Alejandro Cartagena, About",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://alejandrocartagena.com/about"
+        },
+        {
+          "evidence_class": "D",
+          "label": "SFMOMA, Alejandro Cartagena collection record",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.sfmoma.org/artist/Alejandro_Cartagena/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Siblings #14, The Alejandro Cartagena Archive (OpenSea metadata service)",
+          "observed_at": "2026-11-29T13:20:00Z",
+          "uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000001600000000001"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0150",
+    "visibility": "public"
+  }
+}

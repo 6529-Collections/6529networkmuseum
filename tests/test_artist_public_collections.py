@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import artist_public_collections as collections  # noqa: E402
-from migrate_public_entities import build_records  # noqa: E402
+import assembly_artists_b02  # noqa: E402
+from migrate_public_entities import build_records, is_assembly_record  # noqa: E402
 
 
 def committed_payloads() -> dict[str, dict]:
@@ -57,13 +58,21 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
             self.assertEqual(payloads[relative]["record_status"], "review_pending")
             self.assertEqual(payloads[relative]["record_version"], collections.RECORD_VERSION)
             self.assertIsNone(payloads[relative]["reviewer"])
-        # The Salgado projection is a separate construction, pending its own review.
+        # The Assembly Collection modules (migrate_public_entities.ASSEMBLY_MODULES)
+        # form review-pending scopes of their own, and the Salgado projection is a
+        # separate construction pending its own review; every earlier record keeps
+        # one binding.
         import salgado_public_entities
 
+        assembly = {relative for relative, payload in payloads.items() if is_assembly_record(payload)}
+        for relative in assembly:
+            self.assertEqual(payloads[relative]["record_status"], "review_pending")
+            self.assertIsNone(payloads[relative]["reviewer"])
         bindings = {
             json.dumps(payload["reviewer"], sort_keys=True)
             for relative, payload in payloads.items()
-            if relative not in amended and Path(relative).stem not in salgado_public_entities.CONSTRUCTED_RECORD_IDS
+            if relative not in amended and relative not in assembly
+            and Path(relative).stem not in salgado_public_entities.CONSTRUCTED_RECORD_IDS
         }
         # The earlier scope shares one binding: the reviewed one, or none while
         # a later accession (such as 6529NM.2026.004) holds the graph pending.
@@ -72,6 +81,23 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
             self.assertTrue(
                 all(payload["record_status"] == "review_pending" for relative, payload in payloads.items() if relative not in amended)
             )
+
+    def test_assembly_b02_holdings_use_the_same_format(self) -> None:
+        payloads = committed_payloads()
+        artists = {
+            payload["public_slug"]: payload
+            for payload in payloads.values()
+            if payload.get("entity_type") == "ARTIST" and payload["constructor"]["id"] == assembly_artists_b02.ACTOR
+        }
+        self.assertEqual(len(artists), len(assembly_artists_b02.ARTISTS))
+        for slug, payload in artists.items():
+            holdings = assembly_artists_b02.HOLDINGS.get(slug, [])
+            self.assertEqual(holdings, sorted(holdings, key=collections.sort_key))
+            refs = [ref for ref in payload["profile"]["practice"]["evidence_refs"] if ref.get("notes", "").startswith(collections.NOTE_PREFIX)]
+            self.assertEqual(refs, [collections.holding_evidence(item) for item in holdings])
+            for ref in refs:
+                self.assertEqual(ref["evidence_class"], "D")
+                self.assertNotIn("Public collection", ref["label"])
 
 
 if __name__ == "__main__":

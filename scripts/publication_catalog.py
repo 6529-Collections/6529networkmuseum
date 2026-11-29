@@ -71,6 +71,10 @@ CANONICAL_CATALOG_PATH = re.compile(
 TEXT_EXTENSIONS = {".json", ".json.snapshot", ".md", ".py", ".txt", ".yml", ".yaml", ".svg", ".gitattributes", ".gitignore"}
 BINARY_EXTENSIONS = {".webp", ".png", ".jpg", ".jpeg", ".gif", ".avif", ".pdf", ".woff", ".woff2", ".ttf"}
 MEDIA_ASSET_EXTENSIONS = BINARY_EXTENSIONS | {".svg"}
+# Activation keeps the 6529.io catalog reader's ceiling (MUSEUM_PUBLICATION_BUNDLE_MAX_BYTES,
+# 8,000,000 bytes). The repository bundle may be larger (see
+# generate_public_publication_inventory.MAX_BUNDLE_BYTES); a catalog with a larger
+# bundle activates only after the site's reader accepts it.
 MAX_BUNDLE_BYTES = 8_000_000
 # Per-accession direct records and presentation promotions come from the
 # shared accession publication table, never from accession-specific constants.

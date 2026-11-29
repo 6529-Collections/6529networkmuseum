@@ -1,0 +1,65 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x774ea6702fa37d46977820b19c941c994cb7d9406f09c8cb8a88eeac762858d0"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x2f6d490f3d655526ad558d7b291c7f25f799f18c96d9a09691beb7623809a443",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-2852.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "28 Hats for Lamu, series essay",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/28-hats-for-lamu.md"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "payload_sha256": "sha256:a3f69ed4fea058b8c5ad850ac9b028c2933f1fa1ed97cd4a2e9f51a9ea9f5b3a",
+    "qualifier": {
+      "role": "creator"
+    },
+    "record_id": "6529NM-REL-2852",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0126",
+      "6529NM-PRJ-0241",
+      "6529NM.2026.007.061"
+    ],
+    "relation_id": "6529NM-REL-2852",
+    "relation_type": "AGENT_PLAYS_ROLE",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-ART-0126",
+    "source_record_ids": [
+      "6529NM.2026.007.061"
+    ],
+    "subject_id": "6529NM-REL-2852",
+    "target_entity_id": "6529NM-PRJ-0241",
+    "visibility": "public"
+  }
+}

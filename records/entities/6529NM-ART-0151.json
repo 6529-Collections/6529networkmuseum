@@ -1,0 +1,234 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xa7d556f2804ca57f111c5d2510558fe30227cd3b6ffa76cc05c08cfa223f82d7"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xbf32ee5c207d2eeade99fd3a9b89140eda84feb5af59236a9a3af187fab0656d",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0151.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/mickey-smith",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b06-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0151",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Mickey Smith: The Library Shelf as Record,” 2026",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mickey-smith-artist-practice.md"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q6838790",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q6838790"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Mickey Smith, biography",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.mickeysmith.com/biography"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, TIME & AGAIN #24 by Mickey Smith",
+        "observed_at": "2026-11-29T13:20:00Z",
+        "uri": "https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:4c6691133fc048b187b93706936b395045fa8c4ceee677dd7ec1fa0b640d12cb",
+    "preferred_label": "Mickey Smith",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0151"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Mickey Smith: The Library Shelf as Record,” 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mickey-smith-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q6838790",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q6838790"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mickey Smith, biography",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.mickeysmith.com/biography"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, TIME & AGAIN #24 by Mickey Smith",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074"
+          },
+          {
+            "evidence_class": "B",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Mickey Smith, biography",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.mickeysmith.com/biography"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q6838790",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q6838790"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Mickey Smith",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, TIME & AGAIN #24 by Mickey Smith",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Proposal and gift schedule, The Assembly Collection, 2026",
+              "observed_at": "2026-11-29T13:21:05.128Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Mickey Smith",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "photography",
+          "conceptual art",
+          "libraries and archives",
+          "installation"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Mickey Smith: The Library Shelf as Record,” 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mickey-smith-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mickey Smith, biography",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.mickeysmith.com/biography"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura, Mickey Smith, TIME & AGAIN",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.obscura.io/collections/mickey-smith"
+          }
+        ],
+        "summary": "Mickey Smith, an American artist born in Duluth, Minnesota, in 1972 and living in New Zealand since 2012, photographs bound periodicals and books on library shelves as the last reader left them, without touching or relighting them. The Museum holds two complete triptychs from The Library of Obsolescence, EBONY and LOOK, and TIME & AGAIN #24 from her 2022 Obscura Foundry commission."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "mickey-smith",
+    "record_id": "6529NM-ART-0151",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0151",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0151",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Mickey Smith: The Library Shelf as Record,” 2026",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mickey-smith-artist-practice.md"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q6838790",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q6838790"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Mickey Smith, biography",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.mickeysmith.com/biography"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, TIME & AGAIN #24 by Mickey Smith",
+          "observed_at": "2026-11-29T13:20:00Z",
+          "uri": "https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0151",
+    "visibility": "public"
+  }
+}

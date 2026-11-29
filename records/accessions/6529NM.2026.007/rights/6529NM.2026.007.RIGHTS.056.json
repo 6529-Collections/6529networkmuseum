@@ -1,0 +1,163 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "recordType": "RIGHTS_STATEMENT",
+    "subjectId": "0x2addc25cd1b7c3a57c9338eaeebb617b48e4b5ae7728f404fc00bc5e05392d97",
+    "contentHash": {
+      "algorithm": 1,
+      "digest": "0x2a5839410964413535bbd6331c04dcc16f446bf7aff41e09c66c725b43461d26",
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
+    },
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.056.json",
+    "schemaId": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "signatureHash": {
+      "algorithm": 2,
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
+    },
+    "effectiveAt": 1795962600
+  },
+  "payload": {
+    "record_id": "6529NM.2026.007.RIGHTS.056",
+    "record_type": "RIGHTS_STATEMENT",
+    "schema_id": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "subject_id": "6529NM.2026.007.RIGHTS.056",
+    "visibility": "public",
+    "record_version": "1.0.0",
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "observed_at": "2026-11-29T14:30:00.000Z",
+    "effective_at": "2026-11-29T14:30:00.000Z",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o3-2026-11-29",
+      "role": "constructor",
+      "observed_at": "2026-11-29T14:30:00.000Z"
+    },
+    "reviewer": null,
+    "record_status": "review_pending",
+    "review_status": "pending_independent_review",
+    "payload_sha256": "sha256:c0086b6acb6ddc788702493ba5f3c1c3db6a3d8715b09df4096da73e97993a0e",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.007.GAA-01",
+        "6529NM-ACC-2026-007"
+      ]
+    },
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.056",
+      "6529NM-ACC-2026-007"
+    ],
+    "evidence_refs": [
+      {
+        "label": "Gift acceptance authorization 6529NM.2026.007.GAA-01",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json",
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "evidence_class": "B",
+        "sha256": "sha256:3d3e084d65f55dfe8f79521cfbc643d87c805dcaf49715195ed2f7100da1ee99"
+      },
+      {
+        "label": "Accession certificate 6529NM-ACC-2026-007",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "evidence_class": "B",
+        "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda"
+      },
+      {
+        "label": "Token metadata, retained bytes",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-7d7fd00dfab1e049998892d65dd8b19fa21859d22d6aaa2c3b139469e804b81d.json",
+        "observed_at": "2026-11-29T14:22:22.086Z",
+        "evidence_class": "B",
+        "sha256": "sha256:7d7fd00dfab1e049998892d65dd8b19fa21859d22d6aaa2c3b139469e804b81d"
+      },
+      {
+        "label": "Display of the collection, rule 6529NM-COLLECTION-DISPLAY-01",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_class": "B"
+      }
+    ],
+    "object_id": "6529NM.2026.007.056",
+    "rights_holder_reference": "Cristina de Middel",
+    "basis": "The token metadata gives the Infinite Objects fields allowsPrints true, allowsUnlimited false. The gift transfers the token, and copyright stays with Cristina de Middel. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "grants": {
+      "exhibition": {
+        "grant_status": "granted",
+        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.056"
+      },
+      "publication": {
+        "grant_status": "granted",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.056"
+      },
+      "reproduction": {
+        "grant_status": "granted",
+        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Cristina de Middel.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.056"
+      },
+      "accessibility": {
+        "grant_status": "granted",
+        "basis": "The Museum publishes alt text and a description with the work.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.056"
+      },
+      "print": {
+        "grant_status": "denied",
+        "basis": "Copyright rests with Cristina de Middel. The token metadata carries Infinite Objects print fields (allowsPrints true); the Museum does not make, sell or license prints.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.056"
+      },
+      "derivative_use": {
+        "grant_status": "denied",
+        "basis": "Copyright rests with Cristina de Middel. The Museum makes no adaptations of the work.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.056"
+      },
+      "ai_training": {
+        "grant_status": "denied",
+        "basis": "Copyright rests with Cristina de Middel. The Museum does not license the work for model training.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.056"
+      },
+      "preservation": {
+        "grant_status": "granted",
+        "basis": "The Museum keeps the token's metadata and media files with their SHA-256 hashes.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.056"
+      },
+      "migration_emulation": {
+        "grant_status": "not_applicable",
+        "basis": "A static JPEG needs no migration or emulation to display.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.056"
+      }
+    },
+    "events": [
+      {
+        "event_id": "6529NM.2026.007.RIGHTS.056.EVENT.rights_assertion.26521411",
+        "event_type": "rights_assertion",
+        "occurred_at": "2026-11-29T14:30:00.000Z",
+        "authority_reference": "6529NM-ACC-2026-007",
+        "evidence_refs": [
+          {
+            "label": "Token metadata, retained bytes",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-7d7fd00dfab1e049998892d65dd8b19fa21859d22d6aaa2c3b139469e804b81d.json",
+            "observed_at": "2026-11-29T14:22:22.086Z",
+            "evidence_class": "B",
+            "sha256": "sha256:7d7fd00dfab1e049998892d65dd8b19fa21859d22d6aaa2c3b139469e804b81d"
+          },
+          {
+            "label": "Display of the collection, rule 6529NM-COLLECTION-DISPLAY-01",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md",
+            "observed_at": "2026-11-29T14:30:00.000Z",
+            "evidence_class": "B"
+          }
+        ]
+      }
+    ]
+  }
+}

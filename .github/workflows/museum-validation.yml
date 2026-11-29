@@ -107,7 +107,10 @@ jobs:
     name: Museum validation
     # Pinned: ubuntu-latest moved to 26.04, where setup-python has no 3.12.10.
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    # With The Assembly Collection (2,085 public records) the full unittest
+    # discover step alone takes about nine minutes on this runner, so the job
+    # needs more than the earlier 10-minute limit.
+    timeout-minutes: 25
     steps:
       - name: Check out reviewed revision
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
@@ -180,7 +183,9 @@ jobs:
         run: python scripts/generate_program_media.py --check
 
       - name: Check accession media derivatives
-        run: python scripts/generate_accession_media.py --check
+        run: |
+          python scripts/generate_accession_media.py --check
+          python scripts/generate_assembly_media.py --check
 
       - name: Check MAX PAIN poster derivatives and animation reference
         run: python scripts/generate_max_pain_media.py --check
@@ -284,6 +289,7 @@ jobs:
           python scripts/generate_accession_media.py --check
           python scripts/generate_max_pain_media.py --check
           python scripts/finalize_max_pain_accession.py --check
+          python scripts/generate_assembly_media.py --check
           python scripts/generate_chromie_squiggle_6529_media.py --check
           python scripts/build_chromie_squiggle_6529_accession.py --check
           python scripts/generate_institutional_source_inventory.py --check

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x5b73c10c9690c4793e419a031ed5f354c8b7f382129674380cd9c88c8b44400c"
+    },
+    "effectiveAt": 1795966200,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x437cc2ef188e3b56f8c9bddcc0073431d4c43201f9cf93695355c85448714749",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-1573.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o1-2026-11-29",
+      "observed_at": "2026-11-29T15:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:30:00Z",
+    "effective_at": "2026-11-29T15:30:00Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Object record",
+        "observed_at": "2026-11-29T15:30:00Z",
+        "sha256": "sha256:942de1c5cc261c5c13464ba46d5772da89245fcdd28405fc43234153733f3ab9",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.129.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "OpenSea Shared Storefront contract, token URI, metadata and media readings",
+        "observed_at": "2026-11-29T14:15:07.030Z",
+        "sha256": "sha256:6f5354c6dfd6693938ad2f66a5e3e128463faf55c55ce41c418e877f5e02e23d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
+      }
+    ],
+    "observed_at": "2026-11-29T15:30:00Z",
+    "payload_sha256": "sha256:2a1cd51a239d48493327588bd7ae086fe7af0ca0e38eb3c66636163bcadeed07",
+    "qualifier": {
+      "role": "creator"
+    },
+    "record_id": "6529NM-REL-1573",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0150",
+      "6529NM-W-0228",
+      "6529NM.2026.007.129",
+      "6529NM.2026.007.GAA-01"
+    ],
+    "relation_id": "6529NM-REL-1573",
+    "relation_type": "ARTIST_CREATES_WORK",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-ART-0150",
+    "source_record_ids": [
+      "6529NM.2026.007.129",
+      "6529NM.2026.007.GAA-01"
+    ],
+    "subject_id": "6529NM-REL-1573",
+    "target_entity_id": "6529NM-W-0228",
+    "visibility": "public"
+  }
+}

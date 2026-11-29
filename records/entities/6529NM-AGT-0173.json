@@ -1,0 +1,176 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xadc67ed13e00b7a0013c4aea4c52da0229500e83e3123ac30ec57ff6838a571c"
+    },
+    "effectiveAt": 1795970280,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x7a0f183ab5f4a583d7aa4c207ddfd37950f3de21739df0883a9b012a5a7a4da4",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0173.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b08-2026-11-29",
+      "observed_at": "2026-11-29T16:38:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T16:38:00Z",
+    "effective_at": "2026-11-29T16:38:00Z",
+    "entity_id": "6529NM-AGT-0173",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, WHO WE ARE #179",
+        "observed_at": "2026-11-29T13:17:45Z",
+        "uri": "ipfs://Qmb5XJFuRooCkUnzjX6TLmS4mDxQrcejPPt3ncjf3zVqQa/metadata.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Mehdi Nazeri, About",
+        "observed_at": "2026-11-29T15:20:00Z",
+        "uri": "https://www.mnazeri.com/about.html"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q33060537",
+        "observed_at": "2026-11-29T14:40:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q33060537"
+      }
+    ],
+    "observed_at": "2026-11-29T16:38:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:e35e7421aa493bd4122952b168976e026ed780735ec6cd393c92e14cc7e6fd91",
+    "preferred_label": "Mehdi Nazeri",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, WHO WE ARE #179",
+            "observed_at": "2026-11-29T13:17:45Z",
+            "uri": "ipfs://Qmb5XJFuRooCkUnzjX6TLmS4mDxQrcejPPt3ncjf3zVqQa/metadata.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mehdi Nazeri, About",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://www.mnazeri.com/about.html"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q33060537",
+            "observed_at": "2026-11-29T14:40:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q33060537"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Mehdi Nazeri, About",
+              "observed_at": "2026-11-29T15:20:00Z",
+              "uri": "https://www.mnazeri.com/about.html"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #179",
+              "observed_at": "2026-11-29T13:17:45Z",
+              "uri": "ipfs://Qmb5XJFuRooCkUnzjX6TLmS4mDxQrcejPPt3ncjf3zVqQa/metadata.json"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Mehdi Nazeri",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #179",
+              "observed_at": "2026-11-29T13:17:45Z",
+              "uri": "ipfs://Qmb5XJFuRooCkUnzjX6TLmS4mDxQrcejPPt3ncjf3zVqQa/metadata.json"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Mehdi Nazeri",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q33060537",
+              "observed_at": "2026-11-29T14:40:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q33060537"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "مهدی ناظری",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0173",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, WHO WE ARE #179",
+          "observed_at": "2026-11-29T13:17:45Z",
+          "uri": "ipfs://Qmb5XJFuRooCkUnzjX6TLmS4mDxQrcejPPt3ncjf3zVqQa/metadata.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Mehdi Nazeri, About",
+          "observed_at": "2026-11-29T15:20:00Z",
+          "uri": "https://www.mnazeri.com/about.html"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q33060537",
+          "observed_at": "2026-11-29T14:40:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q33060537"
+        }
+      ],
+      "observed_at": "2026-11-29T16:38:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0173",
+    "visibility": "public"
+  }
+}

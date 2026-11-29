@@ -1,0 +1,175 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x5987ea606ad36fe54a57762cddb5daa01304b110808159bf8799b4667abeb636"
+    },
+    "effectiveAt": 1795963200,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x77bc35d20b194019902ec6793c6839f70fc1c990899bede5ab2ea14f03e211ec",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0195.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/eman-ali",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b10-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00Z",
+    "effective_at": "2026-11-29T14:40:00Z",
+    "entity_id": "6529NM-ART-0195",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Eman Ali: A Portrait Study of Hair",
+        "observed_at": "2026-11-29T14:40:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/eman-ali-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Eman Ali, Info",
+        "observed_at": "2026-11-29T14:28:18Z",
+        "uri": "https://www.emanali.com/Info"
+      }
+    ],
+    "observed_at": "2026-11-29T14:40:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:09f21c2ee9d63ad394f1dc94c590c8f36bef524aee30589b1f64595bccbda2dd",
+    "preferred_label": "Eman Ali",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0195"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Eman Ali: A Portrait Study of Hair",
+            "observed_at": "2026-11-29T14:40:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/eman-ali-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Eman Ali, Info",
+            "observed_at": "2026-11-29T14:28:18Z",
+            "uri": "https://www.emanali.com/Info"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Ethereum record: the address that owns the A Portrait Study of Hair contract",
+            "notes": "Read at finalized block 26521443: owner() returns 0x3ae33a926a69aeb1ca977cec976b9e53fa84fc25. The contract and token metadata carry no artist name.",
+            "observed_at": "2026-11-29T14:29:12Z",
+            "uri": "https://etherscan.io/address/0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Ethereum record: the first work of A Portrait Study of Hair was minted on 18 February 2022",
+            "notes": "Token 1, Anna's curls, minted in transaction 0x87abd6c552d2788841637ee51eaeeaa96253566678525a2fe7782dc91b61ab56, block 14230138, 12:37:32 UTC on 18 February 2022.",
+            "observed_at": "2026-11-29T15:56:55Z",
+            "uri": "https://etherscan.io/tx/0x87abd6c552d2788841637ee51eaeeaa96253566678525a2fe7782dc91b61ab56"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation collection A Portrait Study of Hair",
+            "notes": "Attribution fact 1: Foundation lists the HAIR collection, contract 0x55FD148b0B0df020b5cc49d00BC9B1464aFd85dD, under Eman Ali (EmanAli); the token page of Anna's curls, archived 18 February 2022, names the creator CryptoSultana, the same account.",
+            "observed_at": "2022-09-23T16:43:06Z",
+            "uri": "https://web.archive.org/web/20220923164306/https://foundation.app/collection/hairportraits?sortOrder=DEFAULT"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation profile CryptoSultana (Eman Ali)",
+            "notes": "Attribution fact 2: the profile of the owning wallet carries the name Eman Ali, describes an Omani visual artist and links to www.emanali.com, which is Eman Ali's own website.",
+            "observed_at": "2021-10-20T07:57:16Z",
+            "uri": "https://web.archive.org/web/20211020075716/https://foundation.app/0x3aE33A926a69aeb1Ca977CEC976b9e53FA84fc25"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Eman Ali, Info",
+              "observed_at": "2026-11-29T14:28:18Z",
+              "uri": "https://www.emanali.com/Info"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Eman Ali",
+          "variant_role": "preferred"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "portrait photography",
+          "photobooks",
+          "sculpture and installation",
+          "AI-generated images"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Eman Ali: A Portrait Study of Hair",
+            "observed_at": "2026-11-29T14:40:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/eman-ali-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Eman Ali, Info",
+            "observed_at": "2026-11-29T14:28:18Z",
+            "uri": "https://www.emanali.com/Info"
+          }
+        ],
+        "summary": "Eman Ali, an Omani-Bahraini artist trained in photography at the Royal College of Art, makes portraits of women and photobooks from archives, among them Succession (2019), built from an Omani embassy newsletter her father kept. The Museum holds Luna, from A Portrait Study of Hair: a seated woman, her face in shadow, whose dark hair falls past the seat."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "eman-ali",
+    "record_id": "6529NM-ART-0195",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0195"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0195"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Eman Ali: A Portrait Study of Hair",
+          "observed_at": "2026-11-29T14:40:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/eman-ali-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Eman Ali, Info",
+          "observed_at": "2026-11-29T14:28:18Z",
+          "uri": "https://www.emanali.com/Info"
+        }
+      ],
+      "observed_at": "2026-11-29T14:40:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0195",
+    "visibility": "public"
+  }
+}

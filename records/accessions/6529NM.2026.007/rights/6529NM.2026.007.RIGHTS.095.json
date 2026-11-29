@@ -1,0 +1,150 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x1c873a2a5241230e07439ddb0a449639b90e2c5de2a07b9f78e89d9fa803d579"
+    },
+    "effectiveAt": 1795962360,
+    "recordType": "RIGHTS_STATEMENT",
+    "schemaId": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x66b9a6cd55cb4721134566336a83b334b7bc9b9c4d49b5ad9b284506258229ca",
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.095.json"
+  },
+  "payload": {
+    "basis": "Copyright stays with the rights holder; the gift transfers the token and the donor's interest in it, and no copyright. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). The token metadata states: License: Licensed by Louise Alexander Gallery; © The Guy Bourdin Estate 2022.",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o4-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00.000Z",
+    "effective_at": "2026-11-29T14:26:00Z",
+    "events": [
+      {
+        "authority_reference": "6529NM.2026.007.GAA-01",
+        "event_id": "6529NM.2026.007.RIGHTS.095.EVENT.rights_assertion.26521091",
+        "event_type": "rights_assertion",
+        "evidence_refs": [
+          {
+            "evidence_class": "C",
+            "label": "Token metadata and media, with their digests, 29 November 2026",
+            "observed_at": "2026-11-29T14:26:00Z",
+            "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata",
+            "notes": "SHA-256 of the bytes read: sha256:02bac5d175596da688f95fe19382b96b63750058a7e5c9253caea733505a1bc3",
+            "observed_at": "2026-11-29T13:17:55Z",
+            "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+          }
+        ],
+        "occurred_at": "2026-11-29T14:26:00Z"
+      }
+    ],
+    "evidence_refs": [
+      {
+        "evidence_class": "C",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
+        "observed_at": "2026-11-29T14:26:00Z",
+        "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata",
+        "notes": "SHA-256 of the bytes read: sha256:02bac5d175596da688f95fe19382b96b63750058a7e5c9253caea733505a1bc3",
+        "observed_at": "2026-11-29T13:17:55Z",
+        "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+      }
+    ],
+    "grants": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible display derivatives on the Museum's own pages.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.095",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "ai_training": {
+        "basis": "No training or dataset use is granted.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.095",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "derivative_use": {
+        "basis": "No derivative right is granted; copyright stays with the rights holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.095",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01).",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.095",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "migration_emulation": {
+        "basis": "A still image needs no migration or emulation to be shown.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.095",
+        "grant_status": "not_applicable",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "preservation": {
+        "basis": "Preservation copies of the token's metadata and media, held with their digests for continued display.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.095",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "print": {
+        "basis": "No print right is granted; print rights stay with the copyright holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.095",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "publication": {
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01). The work's page and catalogue entry carry the credit line.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.095",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "reproduction": {
+        "basis": "Limited to the Museum's display derivatives and documentation copies; a derivative gives a visitor no reuse right.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.095",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      }
+    },
+    "object_id": "6529NM.2026.007.095",
+    "observed_at": "2026-11-29T14:26:00Z",
+    "payload_sha256": "sha256:d0b552e3ad817e6f9961fd812cad947d5f7a5086f6dbeafac584958e3948330d",
+    "record_id": "6529NM.2026.007.RIGHTS.095",
+    "record_status": "review_pending",
+    "record_type": "RIGHTS_STATEMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.095"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights_holder_reference": "The Guy Bourdin Estate (token metadata: © The Guy Bourdin Estate 2022; Licensed by Louise Alexander Gallery)",
+    "schema_id": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.007.095",
+        "6529NM.2026.007.GAA-01"
+      ]
+    },
+    "subject_id": "6529NM.2026.007.RIGHTS.095",
+    "visibility": "public"
+  }
+}

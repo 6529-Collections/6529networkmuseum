@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcac99b7fea9b9a63e465432f7f57efcb714526de3dd67ca7ad530c6513e20fa6"
+      "digest": "0x3a4028f578defce2fff697a122ace19f46a6136a86dee72bb470fb46d71502ea"
     },
-    "effectiveAt": 1785596615,
+    "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": null,
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-code-task:assembly-artists-b06-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-01T15:03:35Z",
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
     "entity_id": "6529NM-AGT-0003",
     "entity_status": "review_pending",
     "entity_type": "AGENT",
@@ -42,11 +42,29 @@
         "label": "Keys and Gates outcome",
         "observed_at": "2026-08-01T15:03:35Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-011.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Carousel Curated #16, Submitter: Hugo Faz",
+        "observed_at": "2026-11-29T13:20:00Z",
+        "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
+      },
+      {
+        "evidence_class": "B",
+        "label": "HugoFaz, Keys and Gates submission statement naming Hugo Faz",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-002.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Earlier version of this record (1.0.0)",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/records/entities/6529NM-AGT-0003.json"
       }
     ],
-    "observed_at": "2026-08-01T15:03:35Z",
+    "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:f96612aa8c5b313626087089d3ac1b6e59744af3a7797676e2af3101a0bacbdb",
+    "payload_sha256": "sha256:86322d8daf0ae3abe9e5bacf03579ec7d1a51791f4f50a0bbf5e94874d5b9825",
     "preferred_label": "HugoFaz",
     "profile": {
       "agent_kind": "PERSON",
@@ -59,6 +77,24 @@
             "label": "Keys and Gates outcome",
             "observed_at": "2026-08-01T15:03:35Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-002.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Carousel Curated #16, Submitter: Hugo Faz",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
+          },
+          {
+            "evidence_class": "B",
+            "label": "HugoFaz, Keys and Gates submission statement naming Hugo Faz",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-002.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Earlier version of this record (1.0.0)",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/records/entities/6529NM-AGT-0003.json"
           }
         ]
       },
@@ -81,22 +117,43 @@
           "source_kind": "wave",
           "value": "HugoFaz",
           "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "HugoFaz, Keys and Gates submission statement naming Hugo Faz",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-002.json"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Carousel Curated #16, Submitter: Hugo Faz",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Hugo Faz",
+          "variant_role": "alternate"
         }
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "submitting artist label"
+        "submitting artist label",
+        "Carousel Curated slide submitter"
       ]
     },
     "public_slug": null,
     "record_id": "6529NM-AGT-0003",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-AP-01",
       "6529NM-AP-01-OUT-002",
-      "6529NM-AP-01-OUT-011"
+      "6529NM-AP-01-OUT-011",
+      "6529NM.2026.007"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
@@ -104,7 +161,8 @@
     "source_record_ids": [
       "6529NM-AP-01",
       "6529NM-AP-01-OUT-002",
-      "6529NM-AP-01-OUT-011"
+      "6529NM-AP-01-OUT-011",
+      "6529NM.2026.007"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -121,7 +179,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-011.json"
         }
       ],
-      "observed_at": "2026-08-01T15:03:35Z",
+      "observed_at": "2026-11-29T14:30:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-AGT-0003",

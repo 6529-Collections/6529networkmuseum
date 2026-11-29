@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0a251b16846ccc58d9ecfa7c34eccf5609320079e814e7cc3193e5e5ff4abf20"
+      "digest": "0x4cc0759f0f90b25f7e6d52eb482e61f93fc986ddd85dbb84104a0103c7643c8e"
     },
-    "effectiveAt": 1786233600,
+    "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,32 +21,50 @@
   "payload": {
     "canonical_route": "/museum/network/artists/lorenzo-meloni",
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-task:assembly-artists-b04-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-09T00:00:00Z",
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
     "entity_id": "6529NM-ART-0021",
     "entity_status": "review_pending",
     "entity_type": "ARTIST",
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Proposed gift artist label",
+        "label": "Object label for Palmyra, Syria, 6529.io, 6 August 2026",
         "observed_at": "2026-08-06T13:19:30.726Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
       },
       {
         "evidence_class": "B",
-        "label": "Museum artist research profile",
+        "label": "Lorenzo Meloni, in Conflict at Its Edges, 6529 Network Museum, 9 August 2026",
         "observed_at": "2026-08-09T00:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/lorenzo-meloni.md"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Lorenzo Meloni: Palmyra and Paris, 2016, 6529 Network Museum, 2026",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/lorenzo-meloni-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Text issued with Magnum 75 #67",
+        "observed_at": "2026-11-29T13:17:54Z",
+        "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Magnum Photos, Lorenzo Meloni profile",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.magnumphotos.com/photographer/lorenzo-meloni/"
       }
     ],
-    "observed_at": "2026-08-09T00:00:00Z",
+    "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:14c9ac973eb5a6a2314dbd36be25d3372e67c1adc835ed81775de56fb5058bcf",
+    "payload_sha256": "sha256:c57ac6f317d4bad0365ab7878042b17c1a691fa010af624e5cb251afc4f8d768",
     "preferred_label": "Lorenzo Meloni",
     "profile": {
       "authority": {
@@ -57,15 +75,33 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Proposed gift artist label",
+            "label": "Object label for Palmyra, Syria, 6529.io, 6 August 2026",
             "observed_at": "2026-08-06T13:19:30.726Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
           },
           {
             "evidence_class": "B",
-            "label": "Museum artist research profile",
+            "label": "Lorenzo Meloni, in Conflict at Its Edges, 6529 Network Museum, 9 August 2026",
             "observed_at": "2026-08-09T00:00:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/lorenzo-meloni.md"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Lorenzo Meloni: Palmyra and Paris, 2016, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/lorenzo-meloni-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Text issued with Magnum 75 #67",
+            "observed_at": "2026-11-29T13:17:54Z",
+            "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Magnum Photos, Lorenzo Meloni profile",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.magnumphotos.com/photographer/lorenzo-meloni/"
           }
         ]
       },
@@ -95,23 +131,48 @@
           "source_kind": "proposal",
           "value": "Lorenzo Meloni",
           "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Magnum 75 #67",
+              "observed_at": "2026-11-29T13:17:54Z",
+              "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Lorenzo Meloni",
+          "variant_role": "source_label"
         }
       ],
       "practice": {
         "areas": [
           "documentary photography",
-          "architecture and conflict",
-          "ruins and historical memory"
+          "war photography",
+          "photobooks"
         ],
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Museum artist research profile",
+            "label": "Lorenzo Meloni, in Conflict at Its Edges, 6529 Network Museum, 9 August 2026",
             "observed_at": "2026-08-09T00:00:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/lorenzo-meloni.md"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Lorenzo Meloni: Palmyra and Paris, 2016, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/lorenzo-meloni-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Magnum Photos, Lorenzo Meloni profile",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.magnumphotos.com/photographer/lorenzo-meloni/"
           }
         ],
-        "summary": "Lorenzo Meloni examines the architecture, symbols, and historical afterlives of conflict, frequently allowing built space to carry the weight of absent bodies. The selected 2016 Palmyra photograph studies destruction as both material fact and contested image."
+        "summary": "Lorenzo Meloni, an Italian photographer based in Paris, photographed the wars in Iraq, Syria and Libya from 2013 to 2019 and gathered the work in We Don't Say Goodbye (2022). The Museum holds two of his photographs from 2016: a soldier among the ruins of Palmyra five days after its recapture, and a hooded protester walking out of a blue haze in Paris on 1 May."
       },
       "profile_type": "ARTIST"
     },
@@ -119,11 +180,12 @@
     "record_id": "6529NM-ART-0021",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-AGT-0022",
       "6529NM-PG-2026-001",
-      "6529NM-PG-2026-001.OBJ-005"
+      "6529NM-PG-2026-001.OBJ-005",
+      "6529NM.2026.007"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
@@ -131,24 +193,25 @@
     "source_record_ids": [
       "6529NM-AGT-0022",
       "6529NM-PG-2026-001",
-      "6529NM-PG-2026-001.OBJ-005"
+      "6529NM-PG-2026-001.OBJ-005",
+      "6529NM.2026.007"
     ],
     "status_observation": {
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Proposed gift artist label",
+          "label": "Object label for Palmyra, Syria, 6529.io, 6 August 2026",
           "observed_at": "2026-08-06T13:19:30.726Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
         },
         {
           "evidence_class": "B",
-          "label": "Museum artist research profile",
+          "label": "Lorenzo Meloni, in Conflict at Its Edges, 6529 Network Museum, 9 August 2026",
           "observed_at": "2026-08-09T00:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/lorenzo-meloni.md"
         }
       ],
-      "observed_at": "2026-08-09T00:00:00Z",
+      "observed_at": "2026-11-29T14:30:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0021",

@@ -694,6 +694,8 @@ object batches split the Assembly blocks further.
 Where an Assembly artist or organization already has a record on `main`, that
 record is reused: Lorenzo Meloni is `ART-0021` and `AGT-0022`, and Magnum Photos is
 `ORG-0002`. Keys and Gates keeps `6529NM-AP-01` and its existing identifiers.
+The Assembly curatorial module also uses REL `2800–2944` (reserving up to `2999`), above every
+allocated block; `notes/wip/2026-11-29-assembly-curatorial.md` lists its allocation.
 The lot records, the independent review of the seven decision records, and
 visitor publication remain open; the orchestration ledger tracks them.
 
@@ -768,6 +770,68 @@ by the donor's Deed of Gift (`6529NM.2026.007.TITLE-01`), signed from the delive
 each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
 `notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
 
+## 2026-11-29 — Assembly artist batch B01
+
+The artist records for the B01 batch of lot `6529NM.2026.007` are constructed
+review-pending in their own review scope: seven new AGENT and ARTIST pairs
+(`0100` to `0106`) and seven artist-practice studies. Work records and `ARTIST_CREATES_WORK` relations come
+with the object batches. The construction note is
+`notes/wip/2026-11-29-assembly-artists-b01.md`.
+
+## 2026-11-29 — Assembly artist batch B04
+
+The artist records for the B04 batch of lot `6529NM.2026.007` are constructed
+review-pending: six new AGENT and ARTIST pairs (`0130` to `0133`, `0135`,
+`0136`), the amendment of Lorenzo Meloni's `ART-0021` and `AGT-0022`, and seven
+artist-practice studies. Work records and `ARTIST_CREATES_WORK` relations come
+with the object batches. The construction note is
+`notes/wip/2026-11-29-assembly-artists-b04.md`.
+
+## 2026-11-29 — Assembly artist batch B09
+
+The artist records for the B09 batch of lot `6529NM.2026.007` are constructed
+review-pending in their own review scope: seven new AGENT and ARTIST pairs
+(`0180` to `0186`) and seven artist-practice studies. Work records and
+`ARTIST_CREATES_WORK` relations come with the object batches. The construction
+note is `notes/wip/2026-11-29-assembly-artists-b09.md`.
+
+## 2026-11-29 — Assembly artist batch B10
+
+Batch B10 of the Assembly Collection (`6529NM.2026.007`) adds AGENT and ARTIST
+records and artist-practice studies for Robin Friend, Shane Lavalette, Chadwick
+Tyler, Ahmet Sel, Eman Ali and Yener Torun (`6529NM-AGT/ART-0190` to `0196`;
+`0194` unused). It settles the lot's open attributions: schedule item .010 is
+Ahmet Sel, .060 is Eman Ali, .109 is Yener Torun, and .011, .012 and .017 are
+Amy Woodward, recorded with batch B09. The records stay pending independent
+review. Work records and creator relations follow with the object records.
+Evidence and open items: `notes/wip/2026-11-29-assembly-artists-b10.md`.
+
+## 2026-11-29 — Catalogue model
+
+[`docs/catalogue-model.md`](catalogue-model.md) sets the ten kinds of public thing (Decision, Policy,
+Collection, Acquisition, Series, Exhibition, Work, Artist, Essay, Tool), one home for each text, the decision,
+acquisition and work state tracks with their evidence, the mapping to 6529 Provenance families for release 3,
+and the website's navigation, page addresses, structured data and language gate. Order: bring the record
+current, publish release 3 from the mapping, rebuild the site on the ten kinds within the 6529.io release
+windows, then enforce the state model in the validator.
+Object batch O3 (37 objects: Obscura, Dream House, The Afronauts, WHO WE ARE, Carousel Curated and Magnum Photos 75)
+has its object, technical and rights records, object entries and evidence package
+(`evidence/assembly-collection-objects-o3`), and 37 Works in the public graph. The three Carousel Curated slides
+with unknown photographers (.083, .084, .086) are credited to a shared Unidentified photographer, `6529NM-ART-0157`.
+160 transfers in certificate `6529NM-ACC-2026-007`; the verification is in `evidence/deed-of-gift-2026-11-29`, which
+covers lots `.001`, `.002`, `.003`, `.005` and `.007`. Open gates, in order: object, technical and rights records for
+each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
+`notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
+
+## 2026-11-29 - Assembly objects, batch O4
+
+Forty works of lot `6529NM.2026.007` now have object, technical and condition, and rights records and an object
+entry each: the works on the twenty-six contracts outside the platform groups, among them Alec Soth's four *Dog Days,
+Bogotá* photographs, Joel Meyerowitz's two 1976 Cape Cod photographs, Robin Friend's four *Apiary* works and
+Caitlin Cronenberg's *The Endings 431*. Their Works are accessioned into the Collection under
+`6529NM-ACC-ENT-0006`. The condition check found the harvested copy of .096 incomplete (the source is intact), the
+gateway named by every URL of .104 disabled, and the Arweave data of .107 lost. Details and open items:
+`notes/wip/2026-11-29-assembly-objects-o4.md`.
 
 ## 2026-11-29 — Lost Robbies adoption and the selection decisions for lots .002 and .003
 
@@ -844,3 +908,28 @@ snapshot stays unchanged, and each proposal-text digest equals the register's
 The evidence package is
 `evidence/waves/museum-wave-governance-2026-11-29-june-decisions/`. Release 3
 can date the six adoptions from these records instead of the creation times.
+
+## 2026-11-29 — Signed statements from funders and purchasing agents
+
+The Museum asked the people who acted for the Network on *MAX PAIN* #4188 and
+*Chromie Squiggle #6529* to sign short statements from the wallets that moved
+the work or the money. MadaCollects signed a Statement of Gift on 29 November
+2026 from `0x89900edbf6b88e99ad849ea34d6e3df969631380` (madacollects.eth), the
+address that sent the 0.5 ETH to the Squiggle purchase wallet in transaction
+`0x4deea1ed758fb4f81b534d06d4962bbcd6625b634823388f1ff2a7464193b409`, block
+26,207,180. The signed bytes, the signature and the transaction, receipt and
+block are kept in
+[`evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/`](../evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/manifest.json).
+
+Lot `.006` gains a `SIGNED_STATEMENT_AMENDMENT` that supersedes the funding
+statement of `6529NM.2026.006.AQA-01`, which recorded no paying address. The
+purchase essay credits MadaCollects as donor of the 0.5 ETH and the chronology
+gives the transaction and the signed text. The rule is in the
+[accession standard](accession-standard.md#statements-signed-by-funders-after-accession).
+The amendment awaits independent review.
+
+Open: Shelby answered the request for lot `.004` with a link to Etherscan
+signature 343926. Etherscan answered a plain request with a browser check and
+the Museum Wave holds only the link, so the exact text and signature were not
+read and nothing is recorded for Shelby. RegularDad has not signed the
+statement for lot `.006`.

@@ -1,0 +1,220 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xc5fde082f7e5770ccf9829a1183a7e1d57663dd7091c3f9eae7e48a822df7b9b"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x1c0dac6d193df62a8f8fa2c8ec099de7a8cd958fe1f6ba67a54fa63ffd8d8e98",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ORG-0121.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/organizations/obscura",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "entity_id": "6529NM-ORG-0121",
+    "entity_status": "review_pending",
+    "entity_type": "ORGANIZATION",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Obscura, About",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://obscura.io/about"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Obscura, Curated commission",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://obscura.io/commissions/curated"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Obscura, Foundry commission",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://obscura.io/commissions/foundry"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Obscura, Community Projects",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://obscura.io/community-projects"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:cc913bae6dae4b48b079032a8b02da6485e7bcceb9acafe36b0723becca2046b",
+    "preferred_label": "Obscura",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Obscura, About",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://obscura.io/about"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura, Curated commission",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://obscura.io/commissions/curated"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura, Foundry commission",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://obscura.io/commissions/foundry"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura, Community Projects",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://obscura.io/community-projects"
+          }
+        ]
+      },
+      "history_summary": "Obscura is a platform for photographers working with NFTs, founded in October 2021 by Alejandro Cartagena, Cooper Ray, Tony Herrera and Wim Van Cappellen. It commissioned photographers in seasons, as Obscura Curated and Obscura Foundry, paid 100 photographers through its WHO WE ARE grant, and ran community projects such as Carousel Curated.",
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Obscura, About",
+              "observed_at": "2026-11-29T17:00:00.000Z",
+              "uri": "https://obscura.io/about"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Obscura",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Obscura, About",
+              "observed_at": "2026-11-29T17:00:00.000Z",
+              "uri": "https://obscura.io/about"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Obscura DAO",
+          "variant_role": "alternate"
+        }
+      ],
+      "organization_kind": "platform",
+      "profile_type": "ORGANIZATION",
+      "roles": [
+        "photography NFT platform",
+        "commissioner of Obscura Curated and Obscura Foundry",
+        "commissioner of WHO WE ARE"
+      ]
+    },
+    "public_slug": "obscura",
+    "record_id": "6529NM-ORG-0121",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007.001",
+      "6529NM.2026.007.002",
+      "6529NM.2026.007.003",
+      "6529NM.2026.007.050",
+      "6529NM.2026.007.051",
+      "6529NM.2026.007.052",
+      "6529NM.2026.007.053",
+      "6529NM.2026.007.054",
+      "6529NM.2026.007.067",
+      "6529NM.2026.007.068",
+      "6529NM.2026.007.069",
+      "6529NM.2026.007.070",
+      "6529NM.2026.007.083",
+      "6529NM.2026.007.084",
+      "6529NM.2026.007.085",
+      "6529NM.2026.007.086",
+      "6529NM.2026.007.087",
+      "6529NM.2026.007.088",
+      "6529NM.2026.007.089",
+      "6529NM.2026.007.090",
+      "6529NM.2026.007.091",
+      "6529NM.2026.007.092"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007.001",
+      "6529NM.2026.007.002",
+      "6529NM.2026.007.003",
+      "6529NM.2026.007.050",
+      "6529NM.2026.007.051",
+      "6529NM.2026.007.052",
+      "6529NM.2026.007.053",
+      "6529NM.2026.007.054",
+      "6529NM.2026.007.067",
+      "6529NM.2026.007.068",
+      "6529NM.2026.007.069",
+      "6529NM.2026.007.070",
+      "6529NM.2026.007.083",
+      "6529NM.2026.007.084",
+      "6529NM.2026.007.085",
+      "6529NM.2026.007.086",
+      "6529NM.2026.007.087",
+      "6529NM.2026.007.088",
+      "6529NM.2026.007.089",
+      "6529NM.2026.007.090",
+      "6529NM.2026.007.091",
+      "6529NM.2026.007.092"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Obscura, About",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://obscura.io/about"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Obscura, Curated commission",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://obscura.io/commissions/curated"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Obscura, Foundry commission",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://obscura.io/commissions/foundry"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Obscura, Community Projects",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://obscura.io/community-projects"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ORG-0121",
+    "visibility": "public"
+  }
+}

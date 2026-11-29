@@ -1,0 +1,237 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x7fe23aa8b1ba6833590f1656d77bba850b15201bbefd0a0722e9ee5be0d4dc6d"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "WORK_DESCRIPTION",
+    "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xdc3c110d8b364bc4b7e3a9b71d8b0146f2d7c889acf670142f2b64bec0e5e826",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.023.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.007",
+    "artist": {
+      "claim_type": "onchain_token_creator",
+      "evidence_class": "A",
+      "preferred_name": "Misha de Ridder",
+      "source_refs": [
+        "evidence/assembly-collection-objects-o2/summary.json",
+        "6529NM-PG-2026-004"
+      ]
+    },
+    "chain_identity": {
+      "acquisition_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba",
+      "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877",
+      "chain_id": 1,
+      "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+      "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "custody_block": 26521091,
+      "custody_receipt_block": 26520173,
+      "custody_receipt_log": 338,
+      "custody_receipt_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba",
+      "custody_status": "verified",
+      "custody_verified_at": "2026-11-29T13:23:44.467Z",
+      "metadata_sha256": "sha256:2bb3687fd8712d04679f20a0e8a6d42a13c87703c2f21cd5bb5ea19f7436b83b",
+      "mint_transaction": "0x0520b680ef92b4f5e3a2bc826a7354b4c365c9741e051eccdd44024179392c56",
+      "token_id": "33877",
+      "token_standard": "ERC-721"
+    },
+    "condition": {
+      "behavior": "green",
+      "dependencies": "amber",
+      "documentation": "green",
+      "metadata": "amber",
+      "method": "Condition check 6529NM.2026.007.COND.023.",
+      "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Foundation's site shows a closure notice dated 27 April 2026 (status 200, title \"Foundation is offline\", read 29 November 2026). The contract stays on Ethereum and the metadata and media stay on IPFS, independent of the site.",
+      "observed_at": "2026-11-29T14:12:57.396Z",
+      "protocol_state": "ERC-721 token with IPFS metadata and IPFS media; moving image",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o2-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "creator": "Misha de Ridder",
+    "credit_line": "Gift of punk6529, 2026",
+    "current_state": "accessioned",
+    "display": {
+      "credit_line": "Gift of punk6529, 2026",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "status": "ready"
+    },
+    "effective_at": "2026-11-29T14:30:00.000Z",
+    "evidence_grade": "A/B/C",
+    "medium": "Video, colour, sound, 60 seconds; QuickTime (H.264), 1,920 × 1,080 pixels; ERC-721 token on Ethereum, minted on Foundation, 4 May 2021",
+    "metadata_snapshot": {
+      "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
+      "keccak256": "0xd662c83fa25925e39c0a11c948d5bece0a730088ea8f04be43c463aae044d987",
+      "metadata_token_name": "water makes us wet",
+      "observed_at": "2026-11-29T14:10:40.066Z",
+      "raw_capture_path": "evidence/assembly-collection-objects-o2/raw/metadata/sha256-2bb3687fd8712d04679f20a0e8a6d42a13c87703c2f21cd5bb5ea19f7436b83b.json",
+      "raw_capture_sha256": "sha256:2bb3687fd8712d04679f20a0e8a6d42a13c87703c2f21cd5bb5ea19f7436b83b",
+      "sha256": "sha256:2bb3687fd8712d04679f20a0e8a6d42a13c87703c2f21cd5bb5ea19f7436b83b"
+    },
+    "object_id": "6529NM.2026.007.023",
+    "observed_at": "2026-11-29T14:12:57.396Z",
+    "payload_sha256": "sha256:959b5ade0b5a03123306942523f744624805f56fb5dbfd54064f2e5017f63c50",
+    "preservation": {
+      "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
+      "observed_at": "2026-11-29T14:12:57.396Z",
+      "package_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/manifest.json",
+      "render_environment": "A current web browser plays the MP4 or QuickTime file.",
+      "status": "in_progress"
+    },
+    "record_id": "6529NM.2026.007.023",
+    "record_status": "review_pending",
+    "record_type": "WORK_DESCRIPTION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.GAA-01",
+      "6529NM-ACC-2026-007",
+      "6529NM.2026.007.RIGHTS.023",
+      "6529NM.2026.007.COND.023"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible presentation of the work.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.023",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "ai_training": {
+        "basis": "No licence for machine-learning training passes with the token.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.023",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "derivative_use": {
+        "basis": "No licence for derivative works passes with the token.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.023",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01).",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.023",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "migration_emulation": {
+        "basis": "Format migration of the Museum's preservation copies for continued display.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.023",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "preservation": {
+        "basis": "Museum preservation copies of the token's metadata and media.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.023",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "print": {
+        "basis": "No print licence passes with the token.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.023",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "publication": {
+        "basis": "The Museum's catalogue, records and public pages for the work.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.023",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "reproduction": {
+        "basis": "No reproduction licence passes with the token; copyright stays with the artist. The token metadata names no licence.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.023",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      }
+    },
+    "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "source": {
+      "source_record_ids": [
+        "6529NM-PG-2026-004",
+        "6529NM.2026.007.GAA-01",
+        "6529NM-ACC-2026-007"
+      ]
+    },
+    "source_refs": [
+      "evidence/assembly-collection-objects-o2",
+      "evidence/assembly-collection-custody"
+    ],
+    "state_history": [
+      {
+        "evidence_refs": [
+          "6529NM-PG-2026-004"
+        ],
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "state": "offered"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-WAVE-OBS-2026-11-29-004"
+        ],
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "state": "authorized"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "acquired"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "received_onchain"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-ACC-2026-007"
+        ],
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "state": "accessioned"
+      }
+    ],
+    "state_history_semantics": "Lifecycle observed_at values record when the Museum verified and entered each institutional state. The delivery transfer happened earlier, at 2026-11-29T09:59:59Z in block 26,520,173, and is kept in chain_identity and the custody evidence.",
+    "subject_id": "6529NM.2026.007.023",
+    "title": "water makes us wet",
+    "title_binding": {
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
+      "block_number": 26520173,
+      "bound_at": "2026-11-29T14:01:59Z",
+      "custodian_reference": "networkmuseum.6529.eth",
+      "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "object_id": "6529NM.2026.007.023",
+      "status": "executed",
+      "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "transfer_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba"
+    },
+    "uncertainties": [
+      "The proxy admin can replace the contract's code."
+    ],
+    "visibility": "public"
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x66e36114b343864d83b8faeafa0b73bff75bf8fb8bb0f017c2461408c576524e"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "WORK_DESCRIPTION",
+    "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x74e45d837fc9b74c6004695c4b5155d8c3a5ff47d1ceac253431ddd92fda4af2",
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.106.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.007",
+    "artist": {
+      "claim_type": "source_credit",
+      "evidence_class": "B",
+      "preferred_name": "Yatreda",
+      "source_refs": [
+        "6529NM.2026.007.GAA-01",
+        "6529NM-ART-0160"
+      ]
+    },
+    "chain_identity": {
+      "acquisition_transaction": "0x522873186f60392fd8d7b5e5fa6f1cc79b8e8b4fa4cea800e3499e30bc529ff8",
+      "caip19": "eip155:1/erc721:0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18/89",
+      "chain_id": 1,
+      "contract": "0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18",
+      "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "custody_block": 26521091,
+      "custody_receipt_block": 26520008,
+      "custody_receipt_log": 73,
+      "custody_receipt_transaction": "0x522873186f60392fd8d7b5e5fa6f1cc79b8e8b4fa4cea800e3499e30bc529ff8",
+      "custody_status": "verified",
+      "custody_verified_at": "2026-11-29T13:23:44.467Z",
+      "metadata_sha256": "sha256:7dec3a4229fed38c28c8f710105b0c980380d6150b205c7b0492a320c9430176",
+      "metadata_uri": "https://ipfs.io/ipfs/QmXEGWEuG6apNnst5WC8UKq3Qg1V7aKNeDDozDEtJdxr8a/metadata.json",
+      "token_id": "89",
+      "token_standard": "ERC-721"
+    },
+    "claims": {
+      "artist_statement": "Attribution to Yatreda: The contract's name names the artist; the token description names the artist or is the artist's own statement; Wave proposal 1623969 names the artist for this work.",
+      "documented_fact": "Date: 2022. Yatreda dates Strong Hair to 2022.",
+      "evidence_class": "A/B/C/E",
+      "museum_interpretation": "A seated man rests his chin on his hand while the camera circles him. His hair is braided in tight rows that run back from the forehead and end in small twists at the nape, in the Banna style. Over thirty-two seconds the view turns from his profile to the back of his head and round again. Yatreda made the portrait for Strong Hair, one hundred looping portraits of hairstyles from across Ethiopia, filmed from a camera arm that turns through 360 degrees. The number 089 appears in the title twice, in Arabic and in Ethiopic numerals.",
+      "technical_observation": "A black-and-white video circling a seated man to show his braided hair from profile to back; it loops. The MP4 plays in a browser media element: 2,880 × 2,160 pixels, 31.565 seconds."
+    },
+    "condition": {
+      "behavior": "green",
+      "dependencies": "not_applicable",
+      "documentation": "green",
+      "metadata": "green",
+      "method": "Read the Assembly harvest of 29 November 2026 (token URIs, metadata and media fetched once through IPFS, Arweave and HTTP gateways), re-hashed every retained file, decoded each image in full with Pillow, read MP4 duration and frame size from the container, and played both videos in a browser media element.",
+      "narrative": "A black-and-white video circling a seated man to show his braided hair from profile to back; it loops. The MP4 plays in a browser media element: 2,880 × 2,160 pixels, 31.565 seconds.",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "protocol_state": "ERC-721 token 89 on contract 0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18 (Strong Hair ጠንካራ ፀጉር), an EIP-1167 minimal clone whose implementation cannot change (implementation 0xe38f942db7a1b4213d6213f70c499b59287b01f1). Token URI ipfs://QmXEGWEuG6apNnst5WC8UKq3Qg1V7aKNeDDozDEtJdxr8a/metadata.json; metadata on IPFS, content-addressed. Media: MP4 video, 2,880 × 2,160 pixels, 32 seconds.",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o4-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00.000Z",
+    "creator": "Yatreda",
+    "credit_line": "Gift of punk6529, 2026",
+    "current_state": "accessioned",
+    "display": {
+      "credit_line": "Gift of punk6529, 2026",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "status": "ready"
+    },
+    "effective_at": "2026-11-29T14:15:00.000Z",
+    "evidence_grade": "A/B/C/E",
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "Delivery and custody of the 160 works in the gift",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
+        "observed_at": "2026-11-29T14:26:00Z",
+        "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata",
+        "notes": "SHA-256 of the bytes read: sha256:7dec3a4229fed38c28c8f710105b0c980380d6150b205c7b0492a320c9430176",
+        "observed_at": "2026-11-29T13:18:04Z",
+        "uri": "https://ipfs.io/ipfs/QmXEGWEuG6apNnst5WC8UKq3Qg1V7aKNeDDozDEtJdxr8a/metadata.json"
+      }
+    ],
+    "medium": "Black-and-white video, 32 seconds, looping, filmed from a camera arm turning through 360° (MP4, 2,880 × 2,160 px); ERC-721 token on Ethereum",
+    "object_id": "6529NM.2026.007.106",
+    "observed_at": "2026-11-29T14:40:00.000Z",
+    "payload_sha256": "sha256:3a227f7ff03c10304d75afdbe6cc5a928abbfca3b1cac388697b70e823bfeadc",
+    "preservation": {
+      "fixity_sha256": "sha256:4c464f1b9800a2bd48ff176239e68f1be6678d9e39e8b36d547c130f79f114fa",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "package_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json",
+      "render_environment": "A current web browser playing the MP4 file in a media element.",
+      "status": "in_progress"
+    },
+    "record_id": "6529NM.2026.007.106",
+    "record_status": "review_pending",
+    "record_type": "WORK_DESCRIPTION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-GOV-1623969",
+      "6529NM-WAVE-OBS-2026-11-29-004",
+      "6529NM.2026.007",
+      "6529NM.2026.007.COND.106",
+      "6529NM.2026.007.GAA-01",
+      "6529NM.2026.007.RIGHTS.106"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible display derivatives on the Museum's own pages.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.106",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "ai_training": {
+        "basis": "No training or dataset use is granted.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.106",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "derivative_use": {
+        "basis": "No derivative right is granted; copyright stays with the rights holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.106",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01).",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.106",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "migration_emulation": {
+        "basis": "Migration of the video to current formats for continued playback.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.106",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "preservation": {
+        "basis": "Preservation copies of the token's metadata and media, held with their digests for continued display.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.106",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "print": {
+        "basis": "No print right is granted; print rights stay with the copyright holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.106",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "publication": {
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01). The work's page and catalogue entry carry the credit line.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.106",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "reproduction": {
+        "basis": "Limited to the Museum's display derivatives and documentation copies; a derivative gives a visitor no reuse right.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.106",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      }
+    },
+    "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "source": {
+      "source_record_ids": [
+        "6529NM-ACC-2026-007",
+        "6529NM-PG-2026-004",
+        "6529NM-WAVE-OBS-2026-11-29-004",
+        "6529NM.2026.007.GAA-01"
+      ]
+    },
+    "source_refs": [
+      "evidence/assembly-collection-objects-o4/summary.json",
+      "evidence/assembly-collection-custody/summary.json"
+    ],
+    "state_history": [
+      {
+        "evidence_refs": [
+          "6529NM-PG-2026-004"
+        ],
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "state": "offered"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-GOV-1623969",
+          "6529NM-WAVE-OBS-2026-11-29-004"
+        ],
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "state": "authorized"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "acquired"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "received_onchain"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-ACC-2026-007",
+          "6529NM.2026.007.RIGHTS.106",
+          "6529NM.2026.007.COND.106"
+        ],
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "state": "accessioned"
+      }
+    ],
+    "state_history_semantics": "Lifecycle times record when the Museum entered each state. The delivery transaction and its block, and the custody read at finalized block 26521091, are kept in chain_identity and the custody evidence.",
+    "subject_id": "6529NM.2026.007.106",
+    "title": "STRONG HAIR : 089 : ፹፱",
+    "title_binding": {
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
+      "block_number": 26520008,
+      "bound_at": "2026-11-29T14:01:59Z",
+      "custodian_reference": "networkmuseum.6529.eth",
+      "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "object_id": "6529NM.2026.007.106",
+      "status": "executed",
+      "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "transfer_transaction": "0x522873186f60392fd8d7b5e5fa6f1cc79b8e8b4fa4cea800e3499e30bc529ff8"
+    },
+    "visibility": "public"
+  }
+}

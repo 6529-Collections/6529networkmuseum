@@ -1,0 +1,255 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xd62630604b4aa83a9cbc4df31987f18433e8ce6f473adb240e24f28679746681"
+    },
+    "effectiveAt": 1795963200,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x8a85d124b96029b68dd1cfbf4a0ea45dfe4ee9da1f2b01fffcdd1179574cd31d",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0191.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b10-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00Z",
+    "effective_at": "2026-11-29T14:40:00Z",
+    "entity_id": "6529NM-AGT-0191",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Shane Lavalette, Bio",
+        "observed_at": "2026-11-29T14:28:08Z",
+        "uri": "https://www.shanelavalette.com/bio/"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Ethereum record: shanelavalette.eth owns the One Sun, One Shadow contract",
+        "notes": "Read at finalized block 26521443: owner() returns 0x4ad06a01c14cb8cf20e49fc53c647b882c1628e9 (shanelavalette.eth).",
+        "observed_at": "2026-11-29T14:29:12Z",
+        "uri": "https://etherscan.io/address/0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Foundation, One Sun, One Shadow #28",
+        "notes": "Creator shanelavalette; mint transaction 0xb4ce30d3cfdd2d8c5a8999bb3af61a9911cf9ba81313fdb850949f6fee93bd0a.",
+        "observed_at": "2022-01-11T16:59:29Z",
+        "uri": "https://web.archive.org/web/20220111165929/https://foundation.app/@shanelavalette/osos/34"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Getty ULAN, Lavalette, Shane (500457514)",
+        "notes": "American photographer, born 1987. Matched to Wikidata Q15428870 by birth year and nationality.",
+        "observed_at": "2026-11-29T14:28:15Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500457514"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata, Shane Lavalette (Q15428870)",
+        "notes": "American photographer, born 1987 in Burlington, Vermont; official website shanelavalette.com.",
+        "observed_at": "2026-11-29T14:28:15Z",
+        "uri": "https://www.wikidata.org/wiki/Q15428870"
+      },
+      {
+        "evidence_class": "D",
+        "label": "High Museum of Art, Kaylen Swinging, 2012.27.18",
+        "notes": "Collection record: Shane Lavalette (American, born 1987), 2010, pigmented inkjet print, commissioned for the Picturing the South series. Observed in a browser.",
+        "observed_at": "2026-11-29T14:16:48Z",
+        "uri": "https://high.org/collection/kaylen-swinging/"
+      }
+    ],
+    "observed_at": "2026-11-29T14:40:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:ce60e17bce645b4eb3599f8d932a447488886d9c83f624e5139589cab6e74409",
+    "preferred_label": "Shane Lavalette",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Shane Lavalette, Bio",
+            "observed_at": "2026-11-29T14:28:08Z",
+            "uri": "https://www.shanelavalette.com/bio/"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Ethereum record: shanelavalette.eth owns the One Sun, One Shadow contract",
+            "notes": "Read at finalized block 26521443: owner() returns 0x4ad06a01c14cb8cf20e49fc53c647b882c1628e9 (shanelavalette.eth).",
+            "observed_at": "2026-11-29T14:29:12Z",
+            "uri": "https://etherscan.io/address/0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation, One Sun, One Shadow #28",
+            "notes": "Creator shanelavalette; mint transaction 0xb4ce30d3cfdd2d8c5a8999bb3af61a9911cf9ba81313fdb850949f6fee93bd0a.",
+            "observed_at": "2022-01-11T16:59:29Z",
+            "uri": "https://web.archive.org/web/20220111165929/https://foundation.app/@shanelavalette/osos/34"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN, Lavalette, Shane (500457514)",
+            "notes": "American photographer, born 1987. Matched to Wikidata Q15428870 by birth year and nationality.",
+            "observed_at": "2026-11-29T14:28:15Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500457514"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata, Shane Lavalette (Q15428870)",
+            "notes": "American photographer, born 1987 in Burlington, Vermont; official website shanelavalette.com.",
+            "observed_at": "2026-11-29T14:28:15Z",
+            "uri": "https://www.wikidata.org/wiki/Q15428870"
+          },
+          {
+            "evidence_class": "D",
+            "label": "High Museum of Art, Kaylen Swinging, 2012.27.18",
+            "notes": "Collection record: Shane Lavalette (American, born 1987), 2010, pigmented inkjet print, commissioned for the Picturing the South series. Observed in a browser.",
+            "observed_at": "2026-11-29T14:16:48Z",
+            "uri": "https://high.org/collection/kaylen-swinging/"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Shane Lavalette, Bio",
+              "observed_at": "2026-11-29T14:28:08Z",
+              "uri": "https://www.shanelavalette.com/bio/"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Shane Lavalette",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500457514",
+              "notes": "American photographer, born 1987.",
+              "observed_at": "2026-11-29T14:28:15Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500457514"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Lavalette, Shane",
+          "variant_role": "alternate"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Foundation profile shanelavalette",
+              "notes": "Profile of wallet 0x4ad06a01c14cb8cf20e49fc53c647b882c1628e9, verified by Twitter post https://twitter.com/shanelavalette/status/1381645539557703686; website shanelavalette.com.",
+              "observed_at": "2021-08-05T09:32:23Z",
+              "uri": "https://web.archive.org/web/20210805093223/https://foundation.app/@shanelavalette"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "shanelavalette",
+          "variant_role": "alternate"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "A",
+              "label": "shanelavalette.eth, the Ethereum name of the address that issued the work",
+              "notes": "Reverse resolution of 0x4ad06a01c14cb8cf20e49fc53c647b882c1628e9.",
+              "observed_at": "2026-11-29T14:29:17Z",
+              "uri": "https://app.ens.domains/shanelavalette.eth"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "shanelavalette.eth",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0191",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0191"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0191"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Shane Lavalette, Bio",
+          "observed_at": "2026-11-29T14:28:08Z",
+          "uri": "https://www.shanelavalette.com/bio/"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Ethereum record: shanelavalette.eth owns the One Sun, One Shadow contract",
+          "notes": "Read at finalized block 26521443: owner() returns 0x4ad06a01c14cb8cf20e49fc53c647b882c1628e9 (shanelavalette.eth).",
+          "observed_at": "2026-11-29T14:29:12Z",
+          "uri": "https://etherscan.io/address/0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Foundation, One Sun, One Shadow #28",
+          "notes": "Creator shanelavalette; mint transaction 0xb4ce30d3cfdd2d8c5a8999bb3af61a9911cf9ba81313fdb850949f6fee93bd0a.",
+          "observed_at": "2022-01-11T16:59:29Z",
+          "uri": "https://web.archive.org/web/20220111165929/https://foundation.app/@shanelavalette/osos/34"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Getty ULAN, Lavalette, Shane (500457514)",
+          "notes": "American photographer, born 1987. Matched to Wikidata Q15428870 by birth year and nationality.",
+          "observed_at": "2026-11-29T14:28:15Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500457514"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata, Shane Lavalette (Q15428870)",
+          "notes": "American photographer, born 1987 in Burlington, Vermont; official website shanelavalette.com.",
+          "observed_at": "2026-11-29T14:28:15Z",
+          "uri": "https://www.wikidata.org/wiki/Q15428870"
+        },
+        {
+          "evidence_class": "D",
+          "label": "High Museum of Art, Kaylen Swinging, 2012.27.18",
+          "notes": "Collection record: Shane Lavalette (American, born 1987), 2010, pigmented inkjet print, commissioned for the Picturing the South series. Observed in a browser.",
+          "observed_at": "2026-11-29T14:16:48Z",
+          "uri": "https://high.org/collection/kaylen-swinging/"
+        }
+      ],
+      "observed_at": "2026-11-29T14:40:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0191",
+    "visibility": "public"
+  }
+}

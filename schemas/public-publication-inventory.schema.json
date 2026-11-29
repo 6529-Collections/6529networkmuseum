@@ -115,7 +115,7 @@
         "schema": {"const": "https://6529networkmuseum.org/schemas/public-publication-bundle-v1.json"},
         "required_in_catalog": {"const": true},
         "activation_mode": {"const": "atomic"},
-        "max_serialized_bytes": {"const": 8000000}
+        "max_serialized_bytes": {"const": 32000000}
       },
       "required": ["path", "schema", "required_in_catalog", "activation_mode", "max_serialized_bytes"],
       "unevaluatedProperties": false

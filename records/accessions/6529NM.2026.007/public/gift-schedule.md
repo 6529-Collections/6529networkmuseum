@@ -9,47 +9,47 @@ All works: Gift of punk6529, 2026.
 | 6529NM.2026.007.001 | Reuben Wu | *Aeroglyph Variations #49* | 2021 | Digital image (JPEG), 4,000 × 4,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.002 | Reuben Wu | *Aeroglyph Variations #32* | 2021 | Digital image (JPEG), 4,000 × 4,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.003 | Reuben Wu | *Aeroglyph Variations #28* | 2021 | Digital image (JPEG), 4,000 × 4,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.004 | Pietro Paolini | *Buscando a Bolívar - Bolivia#03* | — | Digital image (JPEG), 3,000 × 2,400 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.005 | Gregory Eddi Jones | *49/23 (#003)* | 1949/2023 | Digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.006 | Gregory Eddi Jones | *49/23 (#002)* | 1949/2023 | Digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.007 | Gregory Eddi Jones | *49/23 (#001)* | 1949/2023 | Digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.004 | Pietro Paolini | *Buscando a Bolívar - Bolivia#03* | 2010 | Digital image (JPEG), 3,000 × 2,400 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.005 | Gregory Eddi Jones | *49/23 (#003)* | 2023 | Digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.006 | Gregory Eddi Jones | *49/23 (#002)* | 2023 | Digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.007 | Gregory Eddi Jones | *49/23 (#001)* | 2023 | Digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.008 | Ella Barnes | *Opening* | — | Digital image (JPEG), 3,000 × 4,181 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.009 | Shane Lavalette | *One Sun, One Shadow #28* | — | Digital image (JPEG), 2,000 × 1,600 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.010 | Unidentified | *Children of the poisoned pond* | — | Digital image (JPEG), 4,504 × 2,910 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.011 | Unidentified | *Nymphaeaceae #1* | — | Digital image (JPEG), 3,000 × 2,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.012 | Unidentified | *J in the shower #2* | — | Digital image (JPEG), 2,832 × 4,256 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.013 | Summer Wagner | *Druid's Prayer #1* | — | Digital image (JPEG), 6,000 × 4,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.014 | Summer Wagner | *Druid's Prayer #2* | — | Digital image (JPEG), 6,000 × 3,243 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.009 | Shane Lavalette | *One Sun, One Shadow #28* | 2010 | Digital image (JPEG), 2,000 × 1,600 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.010 | Ahmet Sel | *Children of the poisoned pond* | — | Digital image (JPEG), 4,504 × 2,910 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.011 | Amy Woodward | *Nymphaeaceae #1* | — | Digital image (JPEG), 3,000 × 2,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.012 | Amy Woodward | *J in the shower #2* | — | Digital image (JPEG), 2,832 × 4,256 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.013 | Summer Wagner | *Druid's Prayer #1* | 2021 | Digital image (JPEG), 6,000 × 4,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.014 | Summer Wagner | *Druid's Prayer #2* | 2021 | Digital image (JPEG), 6,000 × 3,243 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.015 | Chadwick Tyler | *God's People 0075* | 2021 | Digital image (JPEG), 7,162 × 4,736 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.016 | Chadwick Tyler | *God's People 0072* | 2021 | Digital image (JPEG), 3,848 × 4,811 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.017 | Unidentified | *Tani and her daughters* | — | Digital image (JPEG), 4,847 × 6,059 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.017 | Amy Woodward | *Tani and her daughters* | — | Digital image (JPEG), 4,847 × 6,059 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.018 | Chadwick Tyler | *God's People 0067* | 2015 | Digital image (JPEG), 7,360 × 4,906 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.019 | Diana Sinclair | *Reimagining Black Gold* | — | Video (MP4); ERC-721 token on Ethereum |
 | 6529NM.2026.007.020 | Chadwick Tyler | *God's People 0034* | 2018 | Digital image (JPEG), 4,643 × 3,714 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.021 | Robin Friend | *Bastard Countryside #13 Skull* | — | Digital image (JPEG), 2,400 × 3,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.022 | Claudia Pawlak | *Impulse - Self Portrait* | — | Digital image (JPEG), 7,131 × 7,131 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.023 | Misha de Ridder | *water makes us wet* | — | Video (QuickTime); ERC-721 token on Ethereum |
+| 6529NM.2026.007.023 | Misha de Ridder | *water makes us wet* | 2020 | Video (QuickTime); ERC-721 token on Ethereum |
 | 6529NM.2026.007.024 | Devendra Banhart | *Crystal Scum* | — | Video (MP4); ERC-721 token on Ethereum |
-| 6529NM.2026.007.025 | Omar Z. Robles | *Baller* | — | Digital image (JPEG), 4,980 × 3,984 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.026 | Joel Meyerowitz | *Vivian, Provincetown, Massachusetts* | 1976 | Digital image (JPEG), 4,000 × 3,177 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.027 | Joel Meyerowitz | *Truro, Massachusetts* | 1976 | Digital image (JPEG), 4,000 × 3,169 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.028 | Amanda Lopez | *Guadalupe - Sacred Crown* | — | Digital image (JPEG), 3,536 × 4,500 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.025 | Omar Z. Robles | *Baller* | 16 October 2021 | Digital image (JPEG), 4,980 × 3,984 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.026 | Joel Meyerowitz | *Vivian, Provincetown, Massachusetts, 1976* | 3 September 1976 | Digital image (JPEG), 4,000 × 3,177 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.027 | Joel Meyerowitz | *Truro, Massachusetts, 1976* | 12 July 1976 | Digital image (JPEG), 4,000 × 3,169 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.028 | Amanda Lopez | *Sacred Crown*, from *Guadalupe* | 2019 | Digital image (JPEG), 3,536 × 4,500 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.029 | Laurent Chevalier | *Enough #71* | — | Digital image (JPEG), 4,500 × 3,008 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.030 | Delphine Diallo | *Divine - Samsara* | — | Digital image (JPEG), 3,029 × 4,500 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.031 | Delphine Diallo | *Divine - Live and Love No. 2* | — | Digital image (JPEG), 3,000 × 4,500 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.032 | Delphine Diallo | *Divine - Malick Sidibe's Camera* | — | Digital image (JPEG), 4,500 × 3,247 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.030 | Delphine Diallo | *Samsara*, from *Divine* | 2018 | Digital image (JPEG), 3,029 × 4,500 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.031 | Delphine Diallo | *Live and Love No. 2*, from *Divine* | 2021 | Digital image (JPEG), 3,000 × 4,500 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.032 | Delphine Diallo | *Malick Sidibe's Camera*, from *Divine* | 2015 | Digital image (JPEG), 4,500 × 3,247 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.033 | Kiliii Yuyan | *Captive Gyrfalcon, Nome, Alaska*, from *Rumors of Arctic Belonging* | — | Digital image (JPEG), 2,667 × 4,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.034 | Mona Kuhn | *Bushes and Succulents - Succulents #32* | — | Digital image (JPEG), 3,375 × 4,500 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.035 | Mona Kuhn | *Bushes and Succulents - Bushes #32* | — | Digital image (JPEG), 3,375 × 4,500 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.034 | Mona Kuhn | *Succulents #32*, from *Bushes and Succulents* | — | Digital image (JPEG), 3,375 × 4,500 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.035 | Mona Kuhn | *Bushes #32*, from *Bushes and Succulents* | — | Digital image (JPEG), 3,375 × 4,500 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.036 | Richard Renaldi | *Jane, Teressa, Robert, and Thomas*, from *Touching Strangers* | — | Digital image (JPEG), 3,456 × 4,320 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.037 | Julie Blackmon | *Night Windows*, from *Homegrown* | — | Digital image (JPEG), 4,800 × 3,621 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.038 | Julie Blackmon | *Weeds*, from *Homegrown* | — | Digital image (JPEG), 3,000 × 2,316 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.039 | Joey L | *Ahemed at Dallol*, from *Ethiopia* | — | Digital image (JPEG), 3,600 × 2,700 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.040 | Sally Davies | *Charlie Romanofski*, from *New Yorkers* | — | Digital image (JPEG), 5,500 × 3,643 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.041 | Kris Graves | *The Arm of Stonewall Jackson*, from *Privileged Mediocrity* | — | Digital image (JPEG), 3,915 × 3,132 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.042 | Alberto Rizzo | *Rizzo Collection #5* | — | Digital image (JPEG), 3,972 × 5,329 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.043 | Amy Elkins | *2021_0113*, from *Anxious Pleasures* | — | Digital image (JPEG), 2,073 × 2,700 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.044 | Amy Elkins | *2021_0221*, from *Anxious Pleasures* | — | Digital image (JPEG), 2,068 × 2,700 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.040 | Sally Davies | *Charlie Romanofski*, from *New Yorkers* | 15 July 2015 | Digital image (JPEG), 5,500 × 3,643 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.041 | Kris Graves | *The Arm of Stonewall Jackson*, from *Privileged Mediocrity* | 2020 | Digital image (JPEG), 3,915 × 3,132 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.042 | Alberto Rizzo | *Eye Shadow* | — | Digital image (JPEG), 3,972 × 5,329 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.043 | Amy Elkins | *2021_0113*, from *Anxious Pleasures* | 2020–21 | Digital image (JPEG), 2,073 × 2,700 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.044 | Amy Elkins | *2021_0221*, from *Anxious Pleasures* | 2020–21 | Digital image (JPEG), 2,068 × 2,700 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.045 | Gregory Crewdson | *[House] 8 x 10 Black and White Polaroid Study [No. 2]*, study for *Dream House* | 2002 | Black-and-white Polaroid, 8 × 10 in; digital image (JPEG), 4,000 × 3,096 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.046 | Gregory Crewdson | *[House] 8 x 10 Black and White Polaroid Study [No. 1]*, study for *Dream House* | 2002 | Black-and-white Polaroid, 8 × 10 in; digital image (JPEG), 4,000 × 3,091 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.047 | Gregory Crewdson | *[House] 8 x 10 Contact Print [No. 2]*, study for *Dream House* | 2002 | Contact print, 8 × 10 in; digital image (JPEG), 4,000 × 3,221 px; ERC-721 token on Ethereum |
@@ -60,109 +60,109 @@ All works: Gift of punk6529, 2026.
 | 6529NM.2026.007.052 | Mickey Smith | *TIME & AGAIN #24* | 2022 | Digital image (JPEG), 4,000 × 2,667 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.053 | Gregory Eddi Jones | *Hanami Blocks #14* | 2022 | Digital image (JPEG), 3,200 × 4,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.054 | Claudia Pawlak | *In Translation #2* | 2022 | Digital image (JPEG), 3,200 × 4,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.055 | Cristina de Middel | *THE DANCE*, from the series *The Afronauts* | — | Digital image (JPEG), 1,033 × 720 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.056 | Cristina de Middel | *THE PARADE*, from the series *The Afronauts* | — | Digital image (JPEG), 1,033 × 720 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.057 | Cristina de Middel | *JAMBO*, from the series *The Afronauts* | — | Digital image (JPEG), 720 × 720 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.058 | Cristina de Middel | *YINQABA*, from the series *The Afronauts* | — | Digital image (JPEG), 720 × 720 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.059 | Cristina de Middel | *HAMBA*, from the series *The Afronauts* | — | Digital image (JPEG), 720 × 720 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.060 | Unidentified | *Luna* | — | Digital image (JPEG), 3,005 × 4,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.061 | Kristin-Lee Moolman | *Abubakar Ali, Lamu* | 2020 | Digital image (JPEG), 3,000 × 4,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.062 | Kristin-Lee Moolman | *Hassan Mohammed, Lamu* | 2020 | Digital image (JPEG), 3,000 × 4,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.063 | Kristin-Lee Moolman | *Maxwell Kiptoon, Lamu* | 2020 | Digital image (JPEG), 3,000 × 4,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.064 | Ava Silvery (Akosua Viktoria A.) | *oceanographic sensors* | — | Digital image (PNG), 1,842 × 1,227 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.065 | Ava Silvery (Akosua Viktoria A.) | *History* | — | Digital image (PNG), 5,092 × 3,823 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.066 | Ava Silvery (Akosua Viktoria A.) | *mixotroph* | — | Digital image (PNG), 1,920 × 1,441 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.055 | Cristina de Middel | *The Dance*, from the series *The Afronauts* | 2011–12 | Digital image (JPEG), 1,033 × 720 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.056 | Cristina de Middel | *The Parade*, from the series *The Afronauts* | 2011–12 | Digital image (JPEG), 1,033 × 720 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.057 | Cristina de Middel | *Jambo*, from the series *The Afronauts* | 2011–12 | Digital image (JPEG), 720 × 720 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.058 | Cristina de Middel | *Yinqaba*, from the series *The Afronauts* | 2011–12 | Digital image (JPEG), 720 × 720 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.059 | Cristina de Middel | *Hamba*, from the series *The Afronauts* | 2011–12 | Digital image (JPEG), 720 × 720 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.060 | Eman Ali | *Luna* | — | Digital image (JPEG), 3,005 × 4,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.061 | Kristin-Lee Moolman | *Abubakar Ali, Lamu, 2020* | 2020 | Digital image (JPEG), 3,000 × 4,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.062 | Kristin-Lee Moolman | *Hassan Mohammed, Lamu, 2020* | 2020 | Digital image (JPEG), 3,000 × 4,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.063 | Kristin-Lee Moolman | *Maxwell Kiptoon, Lamu, 2020* | 2020 | Digital image (JPEG), 3,000 × 4,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.064 | Akosua Viktoria Adu-Sanyah | *oceanographic sensors* | c. 2020 | Digital image (PNG), 1,842 × 1,227 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.065 | Akosua Viktoria Adu-Sanyah | *History* | c. 2020 | Digital image (PNG), 5,092 × 3,823 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.066 | Akosua Viktoria Adu-Sanyah | *mixotroph* | c. 2020 | Digital image (PNG), 1,920 × 1,441 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.067 | Josip Artuković | *WHO WE ARE #29* | — | Digital image (JPEG), 2,299 × 2,880 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.068 | Grayson Lauffenburger | *WHO WE ARE #95* | — | Digital image (JPEG), 2,880 × 2,160 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.068 | Grayson Lauffenburger | *WHO WE ARE #95* | 2021 | Digital image (JPEG), 2,880 × 2,160 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.069 | Mike Palmowski | *WHO WE ARE #108* | — | Digital image (JPEG), 2,880 × 2,367 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.070 | Mehdi Nazeri | *WHO WE ARE #179* | — | Digital image (JPEG), 2,880 × 1,922 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.070 | Mehdi Nazeri | *WHO WE ARE #179* | 2021 | Digital image (JPEG), 2,880 × 1,922 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.071 | Robin Friend | *Apiary #1* | — | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.072 | Robin Friend | *Apiary #12* | — | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.073 | Robin Friend | *Apiary #24* | — | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.074 | Robin Friend | *Apiary #41* | — | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.075 | Alec Soth | *Dog Days, Bogotá #37* | — | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.076 | Alec Soth | *Dog Days, Bogotá #19* | — | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.077 | Alec Soth | *Dog Days, Bogotá #12* | — | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.078 | Alec Soth | *Dog Days, Bogotá #6* | — | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.075 | Alec Soth | *Dog Days, Bogotá #37* | 2003 | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.076 | Alec Soth | *Dog Days, Bogotá #19* | 2003 | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.077 | Alec Soth | *Dog Days, Bogotá #12* | 2003 | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.078 | Alec Soth | *Dog Days, Bogotá #6* | 2003 | Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.079 | Ryan Struck | *Small Set* | — | Digital image (JPEG), 2,560 × 1,697 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.080 | Yatreda | *Sadéos*, from *Andromeda of Aethiopia* | — | Video (MP4); ERC-721 token on Ethereum; number 36 in an edition of 75 |
+| 6529NM.2026.007.080 | Yatreda | *Sadéos #36/75*, from *Andromeda of Aethiopia* | 2022 | Video (MP4); ERC-721 token on Ethereum; number 36 in an edition of 75 |
 | 6529NM.2026.007.081 | Pelle Cass | *Frog Pond, Summer* | — | Digital image (JPEG), 4,000 × 2,667 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.082 | Trevor Traynor | *Newsstand 068* | — | Digital image (JPEG), 1,800 × 1,800 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.083 | Anonymous photographer | *Carousel Curated #60* | 1989 | Colour slide; digital image (JPEG), 1,600 × 1,132 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.084 | Anonymous photographer | *Carousel Curated #23* | — | Colour slide; digital image (JPEG), 7,320 × 4,799 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.082 | Trevor Traynor | *Newsstand 068* | 2012 | Digital image (JPEG), 1,800 × 1,800 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.083 | Unidentified photographer | *Carousel Curated #60* | before 29 January 1989 | Colour slide; digital image (JPEG), 1,600 × 1,132 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.084 | Unidentified photographer | *Carousel Curated #23* | — | Colour slide; digital image (JPEG), 7,320 × 4,799 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.085 | Silomar Godinho | *Carousel Curated #16* | 1975 | Colour slide; digital image (JPEG), 1,600 × 1,067 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.086 | Anonymous photographer | *Carousel Curated #1* | — | Colour slide; digital image (JPEG), 1,600 × 1,268 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.086 | Unidentified photographer | *Carousel Curated #1* | — | Colour slide; digital image (JPEG), 1,600 × 1,268 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.087 | Wim Van Cappellen | *WHO WE ARE #49* | 2022 | Digital image (JPEG), 1,920 × 2,880 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.088 | Mia Forrest | *WHO WE ARE #41* | 2022 | Digital image (JPEG), 6,311 × 9,466 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.089 | Grayson Lauffenburger | *WHO WE ARE #34* | 2022 | Digital image (JPEG), 2,160 × 2,880 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.090 | Livia Elektra | *WHO WE ARE #29* | 2022 | Digital image (JPEG), 1,920 × 2,880 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.089 | Grayson Lauffenburger | *WHO WE ARE #34* | 2021 | Digital image (JPEG), 2,160 × 2,880 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.090 | Livia Elektra | *WHO WE ARE #29* | 2021 | Digital image (JPEG), 1,920 × 2,880 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.091 | Josip Artuković | *WHO WE ARE #10* | 2022 | Digital image (JPEG), 1,775 × 2,223 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.092 | Amy Woodward | *WHO WE ARE #7* | 2022 | Digital image (JPEG), 1,224 × 1,500 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.093 | Bruce Gilden | *27* | 1986 | Digital image (JPEG), 1,979 × 3,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.093 | Bruce Gilden | *27, 1986* | 1986 | Digital image (JPEG), 1,979 × 3,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.094 | Caitlin Cronenberg | *Slow Burn* | — | Digital image (JPEG), 4,256 × 2,832 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.095 | Guy Bourdin | *Ad Campaign* | 1975 | Digital image (JPEG), 4,000 × 2,672 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.095 | Guy Bourdin | *Ad Campaign, 1975* | 1975 | Digital image (JPEG), 4,000 × 2,672 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.096 | Guy Bourdin | [Woman in a field before an empty goal] | — | Digital image (JPEG), 4,000 × 2,962 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.097 | Ben Zank | *Bethells* | 2015 | Digital image (JPEG), 3,806 × 2,855 px; ERC-721 token on Ethereum; number 56 in an edition of 101 |
+| 6529NM.2026.007.097 | Ben Zank | *Bethells #56/101* | 21 November 2015 | Digital image (JPEG), 3,806 × 2,855 px; ERC-721 token on Ethereum; number 56 in an edition of 101 |
 | 6529NM.2026.007.098 | Lorenzo Meloni | *Paris, France* | 2016 | Digital image (JPEG), 4,000 × 5,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.099 | Sabiha Çimen | *Istanbul, Turkey* | 2018 | Digital image (JPEG), 6,847 × 6,923 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.100 | Bieke Depoorter | *Paris, France* | 2017 | Digital image (JPEG), 6,720 × 4,480 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.101 | Ara Güler | *Istanbul, Turkey* | 1986 | Digital image (JPEG), 4,600 × 3,067 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.102 | Alessandra Sanguinetti | *Abu Dis, West Bank* | 2004 | Digital image (JPEG), 4,500 × 4,500 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.103 | Maria Lax | *Heavenly Fire #11* | — | Digital image (JPEG), 3,000 × 3,000 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.104 | Caitlin Cronenberg | *The Endings 431* | — | Digital image (JPEG), 4,000 × 2,964 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.105 | Simon Roberts | *Polyarnye Nochi #4* | — | Digital image (JPEG), 2,000 × 1,573 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.106 | Yatreda | *STRONG HAIR : 089 : ፹፱* | — | Video (MP4); ERC-721 token on Ethereum |
+| 6529NM.2026.007.104 | Caitlin Cronenberg | *The Endings 431* | 2022 | Digital image (JPEG), 4,000 × 2,964 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.105 | Simon Roberts | *Polyarnye Nochi #4* | January 2005 | Digital image (JPEG), 2,000 × 1,573 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.106 | Yatreda | *STRONG HAIR : 089 : ፹፱* | 2022 | Video (MP4); ERC-721 token on Ethereum |
 | 6529NM.2026.007.107 | Amanda Lopez | *Pasado, Presente, Futuro* | — | Digital image (JPEG), 500 × 500 px; ERC-1155 token on Ethereum |
 | 6529NM.2026.007.108 | Matthew Porter | *The Heights #21* | — | Digital image (JPEG), 2,500 × 2,009 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.109 | Unidentified | *COMMUNICATION BREAKDOWN* | — | Digital image (JPEG), 4,000 × 4,162 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.110 | Ben Zank | *Urban Anomalies #68* | — | Digital image (JPEG), 5,175 × 3,450 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.111 | Alejandro Cartagena | *Siblings #14*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 3,000 × 2,171 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.112 | Alejandro Cartagena | *Group of friends #79*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 3,000 × 2,141 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.113 | Alejandro Cartagena | *Group of friends #61*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 1,902 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.114 | Alejandro Cartagena | *Group of friends #59*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,161 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.115 | Alejandro Cartagena | *Group of friends #58*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 3,000 × 2,146 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.116 | Alejandro Cartagena | *Group of friends #52*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 3,000 × 2,128 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.117 | Alejandro Cartagena | *Portraits of Women #81*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,649 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.118 | Alejandro Cartagena | *Portraits of Women #75*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,385 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.119 | Alejandro Cartagena | *Portraits of Women #68*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 1,643 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.120 | Alejandro Cartagena | *Portraits of Women #56*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,136 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.121 | Alejandro Cartagena | *Portraits of Men #61*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,914 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.122 | Alejandro Cartagena | *Portraits of Men #60*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,320 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.123 | Alejandro Cartagena | *Group of friends #42*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 3,000 × 2,140 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.124 | Alejandro Cartagena | *Group of friends #39*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 5,885 × 4,165 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.125 | Alejandro Cartagena | *Group of friends #30*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 4,704 × 7,478 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.126 | Alejandro Cartagena | *Group of friends #26*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 5,653 × 4,085 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.127 | Alejandro Cartagena | *Group of friends #24*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 6,866 × 5,350 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.128 | Alejandro Cartagena | *Group of friends #22*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 3,990 × 5,436 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.129 | Alejandro Cartagena | *Portraits of Men #34*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 1,856 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.130 | Alejandro Cartagena | *Babies #9*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,030 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.131 | Alejandro Cartagena | *Landscapes #5*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,435 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.132 | Alejandro Cartagena | *Religion #3*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,133 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.133 | Alejandro Cartagena | *Portraits of Women #23*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,601 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.134 | Alejandro Cartagena | *Portraits of Women #44*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,657 × 4,024 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.135 | Alejandro Cartagena | *Portraits of Women #17*, from *20th Century Photographs* | — | Found photograph; digital image (PNG), 2,227 × 3,449 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.136 | Poulomi Basu | *Centralia #7* | — | Digital image (JPEG), 3,000 × 2,399 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.109 | Yener Torun | *COMMUNICATION BREAKDOWN* | — | Digital image (JPEG), 4,000 × 4,162 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.110 | Ben Zank | *Urban Anomalies #68* | 2021 | Digital image (JPEG), 5,175 × 3,450 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.111 | Alejandro Cartagena | *Siblings #14*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 3,000 × 2,171 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.112 | Alejandro Cartagena | *Group of friends #79*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 3,000 × 2,141 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.113 | Alejandro Cartagena | *Group of friends #61*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 1,902 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.114 | Alejandro Cartagena | *Group of friends #59*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,161 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.115 | Alejandro Cartagena | *Group of friends #58*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 3,000 × 2,146 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.116 | Alejandro Cartagena | *Group of friends #52*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 3,000 × 2,128 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.117 | Alejandro Cartagena | *Portraits of Women #81*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,649 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.118 | Alejandro Cartagena | *Portraits of Women #75*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,385 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.119 | Alejandro Cartagena | *Portraits of Women #68*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 1,643 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.120 | Alejandro Cartagena | *Portraits of Women #56*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,136 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.121 | Alejandro Cartagena | *Portraits of Men #61*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,914 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.122 | Alejandro Cartagena | *Portraits of Men #60*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,320 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.123 | Alejandro Cartagena | *Group of friends #42*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 3,000 × 2,140 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.124 | Alejandro Cartagena | *Group of friends #39*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 5,885 × 4,165 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.125 | Alejandro Cartagena | *Group of friends #30*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 4,704 × 7,478 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.126 | Alejandro Cartagena | *Group of friends #26*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 5,653 × 4,085 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.127 | Alejandro Cartagena | *Group of friends #24*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 6,866 × 5,350 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.128 | Alejandro Cartagena | *Group of friends #22*, from *The Alejandro Cartagena Archive* | 1937 | Found photograph; digital image (PNG), 3,990 × 5,436 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.129 | Alejandro Cartagena | *Portraits of Men #34*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 1,856 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.130 | Alejandro Cartagena | *Babies #9*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,030 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.131 | Alejandro Cartagena | *Landscapes #5*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,435 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.132 | Alejandro Cartagena | *Religion #3*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,133 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.133 | Alejandro Cartagena | *Portraits of Women #23*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,601 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.134 | Alejandro Cartagena | *Portraits of Women #44*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,657 × 4,024 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.135 | Alejandro Cartagena | *Portraits of Women #17*, from *The Alejandro Cartagena Archive* | 20th century | Found photograph; digital image (PNG), 2,227 × 3,449 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.136 | Poulomi Basu | *Centralia #7* | 2010–2020 | Digital image (JPEG), 3,000 × 2,399 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
 | 6529NM.2026.007.137 | Grayson Lauffenburger | *SK876_02* | — | Digital image (JPEG), 2,000 × 2,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
 | 6529NM.2026.007.138 | Michelle Viljoen | *From The Other Side #13* | — | Digital image (JPEG), 2,400 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
 | 6529NM.2026.007.139 | Michelle Viljoen | *From The Other Side #12* | — | Digital image (JPEG), 2,400 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.140 | Claudia Pawlak | *Serce Matki #8* | — | Digital image (JPEG), 6,000 × 6,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.141 | Claudia Pawlak | *Serce Matki #5* | — | Digital image (JPEG), 6,000 × 6,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.142 | Claudia Pawlak | *Serce Matki #4* | — | Digital image (JPEG), 6,000 × 6,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.143 | Mickey Smith | *EBONY #1* | — | Digital image (JPEG), 1,333 × 2,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.144 | Mickey Smith | *EBONY #2* | — | Digital image (JPEG), 1,333 × 2,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.145 | Mickey Smith | *EBONY #3* | — | Digital image (JPEG), 1,333 × 2,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.146 | Mickey Smith | *LOOK #1* | — | Digital image (JPEG), 2,000 × 1,333 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.147 | Mickey Smith | *LOOK #2* | — | Digital image (JPEG), 2,000 × 1,333 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.148 | Mickey Smith | *LOOK #3* | — | Digital image (JPEG), 2,000 × 1,333 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.140 | Claudia Pawlak | *Serce Matki #8* | 2019 | Digital image (JPEG), 6,000 × 6,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.141 | Claudia Pawlak | *Serce Matki #5* | 2019 | Digital image (JPEG), 6,000 × 6,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.142 | Claudia Pawlak | *Serce Matki #4* | 2019 | Digital image (JPEG), 6,000 × 6,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.143 | Mickey Smith | *EBONY #1* | 2008 | Digital image (JPEG), 1,333 × 2,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.144 | Mickey Smith | *EBONY #2* | 2008 | Digital image (JPEG), 1,333 × 2,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.145 | Mickey Smith | *EBONY #3* | 2008 | Digital image (JPEG), 1,333 × 2,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.146 | Mickey Smith | *LOOK #1* | 2008 | Digital image (JPEG), 2,000 × 1,333 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.147 | Mickey Smith | *LOOK #2* | 2008 | Digital image (JPEG), 2,000 × 1,333 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.148 | Mickey Smith | *LOOK #3* | 2008 | Digital image (JPEG), 2,000 × 1,333 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
 | 6529NM.2026.007.149 | Michael Christopher Brown | *35* | — | Digital image (JPEG), 4,240 × 2,832 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
 | 6529NM.2026.007.150 | Michael Christopher Brown | *12* | — | Digital image (JPEG), 4,000 × 2,672 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
 | 6529NM.2026.007.151 | Michael Christopher Brown | *19* | — | Digital image (JPEG), 3,000 × 2,004 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.152 | Hans Kemp | *Bikes of Burden #1. Chicken and Ducks* | — | Digital image (JPEG), 2,835 × 1,890 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.152 | Hans Kemp | *Bikes of Burden #1. Chicken and Ducks* | 2003 or 2010–2011 | Digital image (JPEG), 2,835 × 1,890 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
 | 6529NM.2026.007.153 | Luiz Braga | *Amazon Facades #31* | — | Digital image (JPEG), 7,360 × 4,912 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
 | 6529NM.2026.007.154 | Luiz Braga | *Amazon Facades #23* | — | Digital image (JPEG), 7,174 × 4,788 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.155 | Kris Graves | *Southern Horror #139* | — | Digital image (JPEG), 2,700 × 2,160 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.156 | Kris Graves | *Southern Horror #94* | — | Digital image (JPEG), 2,880 × 2,160 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
-| 6529NM.2026.007.157 | Kris Graves | *Southern Horror #78* | — | Digital image (JPEG), 2,700 × 2,160 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.155 | Kris Graves | *Southern Horror #139* | 2020 | Digital image (JPEG), 2,700 × 2,160 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.156 | Kris Graves | *Southern Horror #94* | 2020 | Digital image (JPEG), 2,880 × 2,160 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
+| 6529NM.2026.007.157 | Kris Graves | *Southern Horror #78* | 2020 | Digital image (JPEG), 2,700 × 2,160 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
 | 6529NM.2026.007.158 | Daniel Gordon | *Portrait Studio #28* | — | Digital image (JPEG), 2,500 × 1,983 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
 | 6529NM.2026.007.159 | Daniel Gordon | *Portrait Studio #1* | — | Digital image (JPEG), 1,984 × 2,500 px; ERC-1155 token on OpenSea's shared contract, Ethereum |
 | 6529NM.2026.007.160 | Stephan Gladieu | *Pyongyang Sci-Tech Complex I* | 2017 | Digital image (JPEG), 4,000 × 3,198 px; ERC-1155 token on Ethereum |
@@ -171,7 +171,7 @@ All works: Gift of punk6529, 2026.
 
 Every token came from the donor's address `0x6DAA633C23615a29471dEaFae351727867E7dAD1` to the Museum's address, networkmuseum.6529.eth (`0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c`), on 29 November 2026, in forty-eight transactions in Ethereum blocks 26,519,876 to 26,520,524. At block 26,521,091 the Museum owned each of the 106 ERC-721 tokens and held one unit of each of the fifty-four ERC-1155 tokens. [Receipts, logs and ownership reads](../../../../evidence/assembly-collection-custody/summary.json), each with its SHA-256.
 
-An artist is named where a token field or the contract names the artist, or where two independent facts agree; otherwise the list reads Unidentified. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it; a title in square brackets is the Museum's description of a work whose own title is not recorded. A year at the end of a title is the date; a dash means no date is recorded. [The list's sources](../../../../evidence/assembly-collection-catalogue/list-of-works.json), with the metadata and media checksums for each work.
+An artist is named where a token field or the contract names the artist, or where two independent sources agree; otherwise the list reads Unidentified photographer. Titles and dates are those of the object entries, with the series written after the title where the token, the proposal or the collection statement names it; a title in square brackets is the Museum's description of a work whose own title is not recorded. A dash means no date is recorded. [The list's sources](../../../../evidence/assembly-collection-catalogue/list-of-works.json), with the metadata and media checksums for each work.
 
 | Object number | Token | Delivery transaction | Block | Log |
 |---|---|---|---|---|

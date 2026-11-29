@@ -1,0 +1,272 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb2f7c35c22873967016a82653abb777e66e784d98b04b8cf5430b27c6ca56b45"
+    },
+    "effectiveAt": 1795966200,
+    "recordType": "WORK_DESCRIPTION",
+    "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xaec1bef95bd43f9fa77d419e19511d09fda25c968004e8b0676d74c16e2f8446",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.122.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.007",
+    "artist": {
+      "claim_type": "source_credit",
+      "evidence_class": "B",
+      "preferred_name": "Alejandro Cartagena",
+      "source_refs": [
+        "6529NM.2026.007.GAA-01",
+        "evidence/assembly-collection-opensea-storefront/raw/metadata-contract-uri/sha256-39e551be17dcc92a0bd5f2b206e46fe40857a61881b760b9c18e48c9c8cea82d.json"
+      ]
+    },
+    "chain_identity": {
+      "acquisition_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+      "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487718778064076801",
+      "chain_id": 1,
+      "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+      "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "custody_block": 26521091,
+      "custody_receipt_block": 26520378,
+      "custody_receipt_log": 347,
+      "custody_receipt_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+      "custody_status": "verified",
+      "custody_verified_at": "2026-11-29T13:23:44.467Z",
+      "metadata_sha256": "sha256:39e551be17dcc92a0bd5f2b206e46fe40857a61881b760b9c18e48c9c8cea82d",
+      "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000000f80000000001",
+      "token_id": "85404198489486396724060314394832428214923176451789289033749487718778064076801",
+      "token_standard": "ERC-1155"
+    },
+    "condition": {
+      "behavior": "not_applicable",
+      "dependencies": "amber",
+      "documentation": "amber",
+      "metadata": "amber",
+      "method": "Read uri(id), totalSupply(id), the contract's runtime code and its EIP-1967 implementation slot at finalized block 26,521,091. Fetched the metadata at the contract's URI and compared it byte for byte with the harvest capture. Decoded the Museum's copy of the original image in full, compared its SHA-256 and size with the harvest record, and looked at the whole image.",
+      "narrative": "Token held by the Museum, total supply 1, maximum supply 1 in the token ID. The metadata served at 14:13 UTC matched the 13:18 UTC capture byte for byte (SHA-256 39e551be…a82d); the Museum keeps both captures. Original file: PNG, 2320 × 3000 pixels, RGBA with an Adobe RGB (1998) profile, 5,789,246 bytes, SHA-256 25b37907…7dc4. The print is cut out along its edge, and 6.1 % of the pixels around it are fully transparent. It decodes completely and matches the harvest record. Looked at as a whole and in detail: the file shows no damage of its own. The creases, stains, losses and trimming visible in the image belong to the photographed print and are part of the work as issued.",
+      "observed_at": "2026-11-29T14:13:59Z",
+      "protocol_state": "Static image. ERC-1155 token on the OpenSea Shared Storefront, a contract with its own code and no proxy. uri(id) returns OpenSea's metadata template; no token-specific URI is set, so OpenSea's API serves the metadata and can change it. The image is on OpenSea's image CDN; the metadata names no content-addressed copy.",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o1-2026-11-29",
+      "observed_at": "2026-11-29T15:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:30:00Z",
+    "creator": "Alejandro Cartagena",
+    "credit_line": "Gift of punk6529, 2026",
+    "current_state": "accessioned",
+    "display": {
+      "credit_line": "Gift of punk6529, 2026",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
+      "observed_at": "2026-11-29T14:13:59Z",
+      "status": "ready"
+    },
+    "effective_at": "2026-11-29T15:30:00Z",
+    "evidence_grade": "A/B/C",
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "OpenSea Shared Storefront contract, token URI, metadata and media check",
+        "observed_at": "2026-11-29T14:15:07.030Z",
+        "sha256": "sha256:6f5354c6dfd6693938ad2f66a5e3e128463faf55c55ce41c418e877f5e02e23d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Delivery receipts and custody at one finalized block",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata served at the contract's URI",
+        "observed_at": "2026-11-29T14:13:59.005Z",
+        "sha256": "sha256:39e551be17dcc92a0bd5f2b206e46fe40857a61881b760b9c18e48c9c8cea82d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/raw/metadata-contract-uri/sha256-39e551be17dcc92a0bd5f2b206e46fe40857a61881b760b9c18e48c9c8cea82d.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Gift acceptance authorization",
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "sha256": "sha256:3d3e084d65f55dfe8f79521cfbc643d87c805dcaf49715195ed2f7100da1ee99",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
+      }
+    ],
+    "medium": "Gelatin silver print, found and digitized; digital image (PNG) cut out along the print's edge, 2,320 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
+    "metadata_snapshot": {
+      "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
+      "keccak256": "0x8f82e6f7c26660fb589507b34865ff56f3c54a5cd1141e5db262e2bfd696d4ec",
+      "metadata_token_name": "Portraits of Men #60",
+      "observed_at": "2026-11-29T14:13:59.005Z",
+      "raw_capture_path": "evidence/assembly-collection-opensea-storefront/raw/metadata-contract-uri/sha256-39e551be17dcc92a0bd5f2b206e46fe40857a61881b760b9c18e48c9c8cea82d.json",
+      "raw_capture_sha256": "sha256:39e551be17dcc92a0bd5f2b206e46fe40857a61881b760b9c18e48c9c8cea82d",
+      "sha256": "sha256:39e551be17dcc92a0bd5f2b206e46fe40857a61881b760b9c18e48c9c8cea82d"
+    },
+    "object_id": "6529NM.2026.007.122",
+    "observed_at": "2026-11-29T14:15:07.030Z",
+    "payload_sha256": "sha256:c0418054ea19a11564994d7a0e7dfa8a829323349dcd6f4f01ac366802f3a386",
+    "preservation": {
+      "fixity_sha256": "sha256:25b37907e8adf7770c32d7a980ae35de8d646ebc5fe82c1e36facd1cf3e87dc4",
+      "observed_at": "2026-11-29T14:13:59Z",
+      "package_uri": "https://github.com/6529-Collections/6529networkmuseum/tree/main/evidence/assembly-collection-opensea-storefront",
+      "render_environment": "Static image; any current browser or image viewer displays it.",
+      "status": "in_progress"
+    },
+    "record_id": "6529NM.2026.007.122",
+    "record_status": "review_pending",
+    "record_type": "WORK_DESCRIPTION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-WAVE-OBS-2026-11-29-004",
+      "6529NM.2026.007",
+      "6529NM.2026.007.COND.122",
+      "6529NM.2026.007.GAA-01",
+      "6529NM.2026.007.RIGHTS.122"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible derivatives belong to the Museum's display of the work.",
+        "evidence_ref": "6529NM-COLLECTION-DISPLAY-01",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "ai_training": {
+        "basis": "No licence for AI training is recorded; copyright stays with the artist.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.122",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "derivative_use": {
+        "basis": "No licence for derivative works is recorded; copyright stays with the artist.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.122",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds.",
+        "evidence_ref": "6529NM-COLLECTION-DISPLAY-01",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "migration_emulation": {
+        "basis": "A static image needs no emulation.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.122",
+        "grant_status": "not_applicable",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "preservation": {
+        "basis": "The Museum keeps the original file and makes preservation copies of the works it holds.",
+        "evidence_ref": "6529NM-COLLECTION-DISPLAY-01",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "print": {
+        "basis": "No print licence is recorded; copyright stays with the artist.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.122",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "publication": {
+        "basis": "The Museum publishes the works it holds in its catalogue and on its site, with credit.",
+        "evidence_ref": "6529NM-COLLECTION-DISPLAY-01",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "reproduction": {
+        "basis": "The Museum reproduces the works it holds for display, documentation and its own publications, with credit.",
+        "evidence_ref": "6529NM-COLLECTION-DISPLAY-01",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      }
+    },
+    "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.007.GAA-01",
+        "6529NM-ACC-2026-007",
+        "6529NM-WAVE-OBS-2026-11-29-004",
+        "6529NM-PG-2026-004"
+      ]
+    },
+    "source_refs": [
+      "evidence/assembly-collection-custody/summary.json",
+      "evidence/assembly-collection-opensea-storefront/raw/metadata-contract-uri/sha256-39e551be17dcc92a0bd5f2b206e46fe40857a61881b760b9c18e48c9c8cea82d.json",
+      "evidence/assembly-collection-opensea-storefront/summary.json"
+    ],
+    "state_history": [
+      {
+        "evidence_refs": [
+          "6529NM-PG-2026-004"
+        ],
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "state": "offered"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-WAVE-OBS-2026-11-29-004"
+        ],
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "state": "authorized"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "acquired"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "received_onchain"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-ACC-2026-007"
+        ],
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "state": "accessioned"
+      }
+    ],
+    "state_history_semantics": "Lifecycle observed_at values record when the Museum verified and entered each state. The token reached the Museum earlier, at 2026-11-29T10:41:23Z in transaction 0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6, recorded in chain_identity and the custody evidence.",
+    "subject_id": "6529NM.2026.007.122",
+    "title": "Portraits of Men #60",
+    "title_binding": {
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
+      "block_number": 26520378,
+      "bound_at": "2026-11-29T14:01:59Z",
+      "custodian_reference": "networkmuseum.6529.eth",
+      "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "object_id": "6529NM.2026.007.122",
+      "status": "executed",
+      "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+    },
+    "uncertainties": [
+      "OpenSea's API serves the metadata and can change it; the Museum keeps the captures of 29 November 2026.",
+      "The image file is served from OpenSea's CDN; the Museum keeps a copy identified by its SHA-256.",
+      "Date (20th century): The token describes a found print from Mexico in The Alejandro Cartagena Archive."
+    ],
+    "visibility": "public"
+  }
+}
