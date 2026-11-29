@@ -1919,8 +1919,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/josip-artukovic-artist-practice.md",
-      "sha256": "sha256:0edbec47383f16da765d4864d5b7b9961e920ebe77d5f86f4aca699294828a08",
-      "size": 8126
+      "sha256": "sha256:b934d4888f2864a053a19c37fd299cd3c7e968ae51bb08fd0fad84a7df6aa20c",
+      "size": 8152
     },
     {
       "byte_mode": "lf-normalized",
@@ -1931,20 +1931,20 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/mehdi-nazeri-artist-practice.md",
-      "sha256": "sha256:66a3c2a4acfa5783b6be5d44ebe556afd20f90463fa0a6bafb3db8ce3488cd84",
-      "size": 7281
+      "sha256": "sha256:5d83d58e374c026344d76ce6b85218d04f80e0e9b4fb1e2585d94563b5e14ead",
+      "size": 7245
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md",
-      "sha256": "sha256:9d6c3872b7b7be0959b42c748378b04281a80bc474833c71e8fe0cd9a34c5b9d",
-      "size": 8500
+      "sha256": "sha256:4a2bad58641b580a870ee25d4e6280885a6693ba5c8589422d02cb1b3f047627",
+      "size": 8526
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/mike-palmowski-artist-practice.md",
-      "sha256": "sha256:95e04d5353193d4ae39b2e335642fbc9a0a919b849a27f32010a1fc0763b75db",
-      "size": 6027
+      "sha256": "sha256:5c6ed6332e6396759b41c03a4d82325a45cf748a5584d1d9c9d53522d9a21027",
+      "size": 5979
     },
     {
       "byte_mode": "lf-normalized",
@@ -5105,11 +5105,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xcd5147e0f30a65b178b7e800970eb0237ba58502042fddfb78ad2e9a80f33c3e"
+        "digest": "0xfd6ad8fd0dd27c21ebd1eda3b96a40f1abc62fc4b505812fe9a632f8b8efcfa2"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:c6720926ed81d0f3a3b9bf036ea9e674a319edc4351cf01b44c87d5c1d06560d",
-      "size": 5354252
+      "sha256": "sha256:5bee6440435ab1f349b1e49b531a9829f967da142b4ec9681002c527b317e876",
+      "size": 5354220
     },
     {
       "byte_mode": "lf-normalized",
@@ -9629,9 +9629,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x22627009a75553b6fa76e30e9720bb35fcc85b38504c262b98aa001e21a3bf07"
+    "digest": "0x334956df63416a07da7e32867400fe3541740e97292d1395744f4051563a3b21"
   },
-  "manifest_sha256": "sha256:65017316274c2ea8d0704aa19eeb8f9cb8b3c2868ca594cf36aeb7df6af1a74b",
+  "manifest_sha256": "sha256:48825fb542fd4057853c42d412535e6970c19f46a34dbc3dc4a1527f6402f8f7",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
