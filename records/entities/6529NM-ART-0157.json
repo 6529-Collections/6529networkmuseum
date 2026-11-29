@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7ed11a9fe7b6b703652848f3dc2ef07a2d8c576af26d4bcf9180f99f634585a4"
+      "digest": "0x463efab9160480b75cc71b879395ac9ee01f20313c8867228a911f8d2a180219"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -70,7 +70,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:81a026aa338b27504ba3c7693bd76e364f0748d52de8d538b10532d625fe4ca2",
+    "payload_sha256": "sha256:5481dc74edc08719101c24e9fb49cdf644ad14adfffe17ed31504a85c8016b66",
     "preferred_label": "Unidentified photographer",
     "profile": {
       "authority": {
@@ -194,7 +194,7 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.086.md"
           }
         ],
-        "summary": "Photographers whose names did not travel with their pictures. In the Assembly Collection they made three colour slides issued in Carousel Curated, each with the note \"Original Artist: Unknown\"."
+        "summary": "Three colour slides in the Collection, *Carousel Curated #1*, *#23* and *#60*, are by photographers who have not been identified. The notes issued with each slide give the original artist as \"Unknown\"."
       },
       "profile_type": "ARTIST"
     },

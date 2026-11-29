@@ -5,7 +5,7 @@
     "subjectId": "0x2f05ef9da23f01e862ada1f0a0762557ed8785cccda3fafd8e6ec2a8ed2bacb2",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x82f7b1baf63641bf069ce02238e48ed7b88b977b1b062b23fce456c1185b3509",
+      "digest": "0xc92bf2386b6403397e1d992637416829a07d71189daccc1078dcfea387bf87f2",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.086.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:ab0bd7eafaf70595694b0a7c83535cf25ca380237c5058bc76d82327d0341e7b",
+    "payload_sha256": "sha256:8d028ed8c0a8f497d88eff0659f5607ded6370503c76f6ca7ad4e2b6148128e8",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -297,7 +297,7 @@
     "display": {
       "status": "ready",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
-      "credit_line": "The Assembly Collection, Gift of punk6529, 2026.",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
       "observed_at": "2026-11-29T14:30:00.000Z"
     },
     "evidence_grade": "A/B/C",

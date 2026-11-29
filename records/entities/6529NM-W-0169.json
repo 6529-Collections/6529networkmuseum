@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6a12308b409f908ee469c9fa2d3798e65bd794dd8b8135ecf1e0e5aa255a11f2"
+      "digest": "0xab26b7fb5f707f39cd7ca3518c91844e7fe26a718e21d187263cc168dbccc0e8"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:4e157f18fddcbd3e34c144cd0c139b3a8c62aaa4de007ecbe9ee1df731a191b6",
+    "payload_sha256": "sha256:eff959725caac4c258b27d8ffc3cb2e77b542d3ce22e9fd9604a7e0198ed62c1",
     "preferred_label": "WHO WE ARE #179",
     "profile": {
       "accession_entity_ids": [
@@ -105,8 +105,8 @@
         }
       ],
       "creation_date": {
-        "display": "n.d.",
-        "earliest": null,
+        "display": "2021",
+        "earliest": "2021-12-11",
         "evidence_refs": [
           {
             "evidence_class": "B",
@@ -115,8 +115,8 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.070.json"
           }
         ],
-        "latest": "2021-12-16",
-        "status": "not_established"
+        "latest": "2021-12-11",
+        "status": "established"
       },
       "creator_entity_ids": [
         "6529NM-ART-0173"

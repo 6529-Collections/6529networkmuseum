@@ -5,7 +5,7 @@
     "subjectId": "0x0dd60a1b251d959abbcd0e8915db4b0fc442edcd10899e7968f59f61f8f78a77",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x7fa378f4c650ceb08ac61f8433d9ddf11f39bb71ff2ce18c82c4cabcaee4fd98",
+      "digest": "0xaec45a363a65ac35e5473f5cfeb8706ffb81ae1d5351064b4a3475cc64f8d44d",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.089.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:e0e576f48a689a7e45adf25d078e9750f2e6640be8d6dcdea6b11e5def5c8044",
+    "payload_sha256": "sha256:f5dc4209545ddbcfad451102b917006853a4f8f75205c34746ddb91d22f83a68",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "The token text names the sitter, Francesco Vincenti, the photographer, Grayson Lauffenburger, and the place, Prague.",
-      "documented_fact": "The token metadata names the work \"WHO WE ARE #34\". Minted on 27 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x0b3246339a91c4dc148c3e8eb5c75b0c5fd2da4804cb4a0804a1d9083245ec86 (block 14,084,405, log 327); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-01-27 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-02-25 to 0xc4f970e0dcc290fe1ff56b24a86c973b524a7c43; 2022-03-09 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Year 2022; the token was minted on 27 January 2022.",
+      "documented_fact": "The token metadata names the work \"WHO WE ARE #34\". Minted on 27 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x0b3246339a91c4dc148c3e8eb5c75b0c5fd2da4804cb4a0804a1d9083245ec86 (block 14,084,405, log 327); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-01-27 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-02-25 to 0xc4f970e0dcc290fe1ff56b24a86c973b524a7c43; 2022-03-09 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Camera data in the image file: 19 November 2021; the token metadata gives the year 2022.",
       "evidence_class": "B",
       "museum_interpretation": "Most of the frame is an old window, six panes of patterned and clouded glass in a brown wooden frame. In the lowest right pane a face rises into view as far as the eyes, looking aside, as if over a sill. Grayson Lauffenburger photographed Francesco Vincenti in Prague for *WHO WE ARE*. Vincenti works in business development at Somnium Space, a virtual-reality platform built on blockchain. The portrait gives its sitter one pane of six and gives the glass the rest.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 2,160 × 2,880 px JPEG (RGB, 3,285,746 bytes, sha256:2c27b0e04a1b52b96526431ee367ef80a82cfff0b616c07aa8f94a72c980d7c4). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
