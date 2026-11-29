@@ -5,7 +5,7 @@
     "subjectId": "0xf26f2ac461901af1232d5f47e3b95d696106a5c51d7b6a2d37834f996bf530e1",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x5b3014423fe9ada0e3d09be68da04e43d5c311051b4676a95aa5bdd520c7c8e1",
+      "digest": "0x8cfde0fd3aa7862a9cd96a30639982e8d7bbd64fb8cb02d20cbc539cee09d5fe",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.049.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:4470efb3e028ea56d525c1e3affb3cded9c9d77443adf06bdd79e329c7d1363e",
+    "payload_sha256": "sha256:5030f04e01814ec7574bd0ad05d298f222e9f903a60e218d6a0714ce42ef353f",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -73,28 +73,28 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json",
         "observed_at": "2026-11-29T14:15:00.000Z",
         "evidence_class": "B",
-        "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12"
+        "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda"
       },
       {
         "label": "Gift acceptance authorization 6529NM.2026.007.GAA-01",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json",
         "observed_at": "2026-11-29T13:30:00.000Z",
         "evidence_class": "B",
-        "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560"
+        "sha256": "sha256:3d3e084d65f55dfe8f79521cfbc643d87c805dcaf49715195ed2f7100da1ee99"
       },
       {
         "label": "Museum Wave WINNER readback for proposal 1623969",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-004/wave-status-observation.json",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "evidence_class": "B",
-        "sha256": "sha256:cdbab498def0510d88a5297d8deee4d58e9fb1ec160d00fbee51b1b557758d63"
+        "sha256": "sha256:ce69b665e8a0d0754cd6f51d14caf31a9afa800ee6e36d6ebcb65f94387e6fdd"
       },
       {
-        "label": "Deed of Gift with its signature verification",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json",
-        "observed_at": "2026-11-29T14:08:11.816Z",
+        "label": "Deed of Gift signed by punk6529, with the check of its signature",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json",
+        "observed_at": "2026-11-29T14:01:59Z",
         "evidence_class": "B",
-        "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a"
+        "sha256": "sha256:b7c4046433f0b07db0d886481d8fa53eb7f887fbed7bab7e3f4b555d58f34338"
       },
       {
         "label": "Gift schedule, proposal part 5",
@@ -166,8 +166,8 @@
       "block_number": 26520110,
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
-      "bound_at": "2026-11-29T14:08:11.816Z",
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum."
+      "bound_at": "2026-11-29T14:01:59Z",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum."
     },
     "rights": {
       "exhibition": {

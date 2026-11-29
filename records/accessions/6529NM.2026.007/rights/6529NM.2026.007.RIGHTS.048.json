@@ -5,7 +5,7 @@
     "subjectId": "0xf595425c62f396bc2dc13a8f6eef2d04f1fa223f7d112817842c1c36eb6c818c",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x761d03e52f3883bbd346227b1d75944de1e2665412a14604c4ed98725002ba5d",
+      "digest": "0x1e824e86222dba798c7e3ebaef5117a250c4cf58ab84a599c187bbb7aa7d0c37",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.048.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:a0deefbe94d30f948cc4ceccc31c273a2ce30342276943be0272a6c2660e8285",
+    "payload_sha256": "sha256:cd39862f1694daaf8500536b23d0e0b26b5ee13cddb10df793256f09008a1f50",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -54,14 +54,14 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json",
         "observed_at": "2026-11-29T13:30:00.000Z",
         "evidence_class": "B",
-        "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560"
+        "sha256": "sha256:3d3e084d65f55dfe8f79521cfbc643d87c805dcaf49715195ed2f7100da1ee99"
       },
       {
         "label": "Accession certificate 6529NM-ACC-2026-007",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json",
         "observed_at": "2026-11-29T14:15:00.000Z",
         "evidence_class": "B",
-        "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12"
+        "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda"
       },
       {
         "label": "Token metadata, retained bytes",

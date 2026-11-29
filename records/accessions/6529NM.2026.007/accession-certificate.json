@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe200bcb52b0f9ebc12c6d20bf40580bf5c9175a6d4e2239bc620f5e64315826c"
+      "digest": "0xef5d7bc2e7b3b3498eebb27327f7221137e30f533d6721c8d021981937d63a1e"
     },
     "effectiveAt": 1795961700,
     "recordType": "ACCESSION",
@@ -39,7 +39,7 @@
         "evidence_refs": [
           {
             "evidence_class": "A",
-            "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+            "label": "Delivery receipts for all 160 tokens, and the Museum's holdings at block 26,521,091",
             "observed_at": "2026-11-29T13:23:44.467Z",
             "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
@@ -55,7 +55,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Public Wave API WINNER readback with the exact text of all five parts",
+            "label": "Result of the vote and the five parts of the proposal, read from the public Wave record on 29 November 2026",
             "observed_at": "2026-11-29T13:24:43.051Z",
             "sha256": "sha256:a8984de7256dcbad42f6a1c19ee7b7624608a14a68b50da0f709b8470cb696d7",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-wave/summary.json"
@@ -80,15 +80,15 @@
       {
         "authority_reference": "6529NM-ACC-2026-007",
         "event_name": "deed_of_gift_title_binding",
-        "event_semantics": "The Deed of Gift is dated 29 November 2026. The event time is when the Museum verified the donor address's signature and bound the deed to the 48 delivery transfers.",
+        "event_semantics": "The Deed of Gift (6529NM-DEED-2026-11-29-01) is dated 29 November 2026. The event time is when its signature was verified against the donor address that made the 48 delivery transfers.",
         "event_type": "title_passage",
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Deed of Gift signed by the donor address, with its EIP-191 signature verification",
-            "observed_at": "2026-11-29T14:08:11.816Z",
-            "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a",
-            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json"
+            "label": "Deed of Gift signed by punk6529, with the check of its signature",
+            "observed_at": "2026-11-29T14:01:59Z",
+            "sha256": "sha256:b7c4046433f0b07db0d886481d8fa53eb7f887fbed7bab7e3f4b555d58f34338",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json"
           }
         ],
         "instrument": {
@@ -98,7 +98,7 @@
           "sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
           "uri": "https://etherscan.io/verifySig/343925"
         },
-        "occurred_at": "2026-11-29T14:08:11.816Z"
+        "occurred_at": "2026-11-29T14:01:59Z"
       },
       {
         "authority_reference": "6529NM.2026.007.GAA-01",
@@ -1229,7 +1229,7 @@
         "evidence_refs": [
           {
             "evidence_class": "A",
-            "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+            "label": "Delivery receipts for all 160 tokens, and the Museum's holdings at block 26,521,091",
             "observed_at": "2026-11-29T13:23:44.467Z",
             "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
@@ -1255,24 +1255,24 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Public Wave API WINNER readback with the exact text of all five parts",
+        "label": "Result of the vote and the five parts of the proposal, read from the public Wave record on 29 November 2026",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "sha256": "sha256:a8984de7256dcbad42f6a1c19ee7b7624608a14a68b50da0f709b8470cb696d7",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-wave/summary.json"
       },
       {
         "evidence_class": "A",
-        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "label": "Delivery receipts for all 160 tokens, and the Museum's holdings at block 26,521,091",
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
       },
       {
         "evidence_class": "B",
-        "label": "Deed of Gift signed by the donor address, with its EIP-191 signature verification",
-        "observed_at": "2026-11-29T14:08:11.816Z",
-        "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json"
+        "label": "Deed of Gift signed by punk6529, with the check of its signature",
+        "observed_at": "2026-11-29T14:01:59Z",
+        "sha256": "sha256:b7c4046433f0b07db0d886481d8fa53eb7f887fbed7bab7e3f4b555d58f34338",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json"
       }
     ],
     "object_ids": [
@@ -1444,7 +1444,7 @@
       "publish display derivatives for every work",
       "complete independent review of the lot"
     ],
-    "payload_sha256": "sha256:4f7a44a4f03ccaabef2b9ff28ba70c5f4dabbf5cf9ec3955e92abc01e482f10c",
+    "payload_sha256": "sha256:cc95a65b44ab2605678517718bb37288ee605041a4305a851fe58a080c034581",
     "record_id": "6529NM-ACC-2026-007",
     "record_status": "review_pending",
     "record_type": "ACCESSION",
@@ -1455,16 +1455,16 @@
       "6529NM-GOV-1623969"
     ],
     "review_outcomes": {
-      "condition_and_technical": "pending object technical records",
-      "curatorial": "collection statement written; object entries pending",
-      "display": "every work is displayed; derivatives in preparation",
-      "identity_and_custody": "pass at finalized block 26521091",
-      "independent_review": "pending",
-      "institutional_authority": "formally accepted under 6529NM.2026.007.GAA-01",
-      "preservation": "pending",
-      "provenance": "delivery from the donor verified for all 160 tokens; earlier ownership pending object records",
-      "rights": "pending object rights records",
-      "title": "pass by the donor's signed Deed of Gift, bound to each delivery transfer"
+      "condition_and_technical": "Not examined.",
+      "curatorial": "Collection statement published 29 November 2026. No entries for single works.",
+      "display": "No display images.",
+      "identity_and_custody": "All 160 tokens held by the Museum at finalized block 26,521,091.",
+      "independent_review": "Not reviewed.",
+      "institutional_authority": "Formally accepted on 29 November 2026.",
+      "preservation": "No preservation record.",
+      "provenance": "Delivery from the donor confirmed for all 160 tokens. Earlier owners not traced.",
+      "rights": "No rights records.",
+      "title": "Passed by the donor's signed Deed of Gift, tied to each delivery."
     },
     "review_status": "pending_independent_review",
     "reviewer": null,
@@ -1474,14 +1474,15 @@
       "gift_acceptance_authorization": "6529NM.2026.007.GAA-01",
       "proposal": "6529NM-PG-2026-004",
       "title_basis": "Deed of Gift signed by the donor address 0x6daa633c23615a29471deafae351727867e7dad1, by punk6529, personally and as authorized signatory of 6529 Holdings LLC and its subsidiaries.",
-      "title_evidence": "evidence/deed-of-gift-2026-11-29/summary.json"
+      "title_evidence": "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json",
+      "title_instrument_deed": "6529NM-DEED-2026-11-29-01"
     },
     "subject_id": "6529NM.2026.007",
     "title_bindings": [
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520247,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1491,9 +1492,9 @@
         "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520247,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1503,9 +1504,9 @@
         "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520247,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1515,9 +1516,9 @@
         "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520458,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1527,9 +1528,9 @@
         "transfer_transaction": "0x8b9269a6eb489e36a2916694ea7babd71b3304fbef6d3796c058757c4108317a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520392,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1539,9 +1540,9 @@
         "transfer_transaction": "0x101003e333d31f48065fabd6bf2413356ebaa4e0c1fe36a8be07f6bd8404f55e"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520453,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1551,9 +1552,9 @@
         "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520392,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1563,9 +1564,9 @@
         "transfer_transaction": "0x101003e333d31f48065fabd6bf2413356ebaa4e0c1fe36a8be07f6bd8404f55e"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520519,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1575,9 +1576,9 @@
         "transfer_transaction": "0x99435f01e63151edd7bc202e293be0ffc83bdd3fdef37f8c990586cbe59709e3"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520453,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1587,9 +1588,9 @@
         "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520496,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1599,9 +1600,9 @@
         "transfer_transaction": "0xfaf43afe9930be8513298c25fbca8536e7e00f9a1e6f8f785ec92b6c85cc8dd3"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520201,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1611,9 +1612,9 @@
         "transfer_transaction": "0xc2a92ad25249754b9a3a0fdec4557792c140254969925c79e9923a88aa3524b9"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520121,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1623,9 +1624,9 @@
         "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520121,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1635,9 +1636,9 @@
         "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520173,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1647,9 +1648,9 @@
         "transfer_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520121,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1659,9 +1660,9 @@
         "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520121,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1671,9 +1672,9 @@
         "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520121,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1683,9 +1684,9 @@
         "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520201,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1695,9 +1696,9 @@
         "transfer_transaction": "0xc2a92ad25249754b9a3a0fdec4557792c140254969925c79e9923a88aa3524b9"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520173,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1707,9 +1708,9 @@
         "transfer_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520121,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1719,9 +1720,9 @@
         "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520121,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1731,9 +1732,9 @@
         "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520121,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1743,9 +1744,9 @@
         "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520173,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1755,9 +1756,9 @@
         "transfer_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520173,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1767,9 +1768,9 @@
         "transfer_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520129,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1779,9 +1780,9 @@
         "transfer_transaction": "0xcb5bd6a6456d92edb06c410385ddc7e8ac43c00a92df60ebfe79a7de8e67ec8e"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520067,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1791,9 +1792,9 @@
         "transfer_transaction": "0x4916739c1cd5eacfae1fb4948848705042e2d97983b8622f6098e515a15d3379"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520067,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1803,9 +1804,9 @@
         "transfer_transaction": "0x4916739c1cd5eacfae1fb4948848705042e2d97983b8622f6098e515a15d3379"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520428,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1815,9 +1816,9 @@
         "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520458,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1827,9 +1828,9 @@
         "transfer_transaction": "0x8b9269a6eb489e36a2916694ea7babd71b3304fbef6d3796c058757c4108317a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520399,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1839,9 +1840,9 @@
         "transfer_transaction": "0xa9c63a81dd2bc90683daa0ccbac340dc7d96ce7f4aa58e06382fd72c470ca89c"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520019,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1851,9 +1852,9 @@
         "transfer_transaction": "0x4128f087673785fb687807c8c4748f0ffd22d1f786770d90dd98de61b45b2593"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520399,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1863,9 +1864,9 @@
         "transfer_transaction": "0xa9c63a81dd2bc90683daa0ccbac340dc7d96ce7f4aa58e06382fd72c470ca89c"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520428,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1875,9 +1876,9 @@
         "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520155,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1887,9 +1888,9 @@
         "transfer_transaction": "0x18480e9d3bb3b9bc62d207aa49814638a5f271586d85693e4ddb8bb77b8e7458"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520164,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1899,9 +1900,9 @@
         "transfer_transaction": "0x35b682bef3ddc433cdfa4a3cf7953f4cc6fc8f4085686ce3652da60c9052a8a2"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520428,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1911,9 +1912,9 @@
         "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520500,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1923,9 +1924,9 @@
         "transfer_transaction": "0x5d4e7fc6e7294d6864f59004eb818b55f75d74f27c12c026afeec06cb2f0262e"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26519876,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1935,9 +1936,9 @@
         "transfer_transaction": "0xd6e31804485684b84deb9c50af15d246d393c40acd6fa63e022f040fffaec0a9"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520480,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1947,9 +1948,9 @@
         "transfer_transaction": "0xdd376a7a52d44a92e8b310c5a880a6f8e7a64f28e52f4079cac0130ba7c3d7fa"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520458,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1959,9 +1960,9 @@
         "transfer_transaction": "0x8b9269a6eb489e36a2916694ea7babd71b3304fbef6d3796c058757c4108317a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520164,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1971,9 +1972,9 @@
         "transfer_transaction": "0x35b682bef3ddc433cdfa4a3cf7953f4cc6fc8f4085686ce3652da60c9052a8a2"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520500,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1983,9 +1984,9 @@
         "transfer_transaction": "0x5d4e7fc6e7294d6864f59004eb818b55f75d74f27c12c026afeec06cb2f0262e"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520155,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -1995,9 +1996,9 @@
         "transfer_transaction": "0x18480e9d3bb3b9bc62d207aa49814638a5f271586d85693e4ddb8bb77b8e7458"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520164,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2007,9 +2008,9 @@
         "transfer_transaction": "0x35b682bef3ddc433cdfa4a3cf7953f4cc6fc8f4085686ce3652da60c9052a8a2"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520110,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2019,9 +2020,9 @@
         "transfer_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520110,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2031,9 +2032,9 @@
         "transfer_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520110,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2043,9 +2044,9 @@
         "transfer_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520110,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2055,9 +2056,9 @@
         "transfer_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520110,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2067,9 +2068,9 @@
         "transfer_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520247,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2079,9 +2080,9 @@
         "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520247,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2091,9 +2092,9 @@
         "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520247,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2103,9 +2104,9 @@
         "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520247,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2115,9 +2116,9 @@
         "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520247,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2127,9 +2128,9 @@
         "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520191,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2139,9 +2140,9 @@
         "transfer_transaction": "0x0c53230f853c41ae10cf8d059dd3608da56c2553639d8e17881b2abceddc3ac7"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520191,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2151,9 +2152,9 @@
         "transfer_transaction": "0x0c53230f853c41ae10cf8d059dd3608da56c2553639d8e17881b2abceddc3ac7"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520191,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2163,9 +2164,9 @@
         "transfer_transaction": "0x0c53230f853c41ae10cf8d059dd3608da56c2553639d8e17881b2abceddc3ac7"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520191,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2175,9 +2176,9 @@
         "transfer_transaction": "0x0c53230f853c41ae10cf8d059dd3608da56c2553639d8e17881b2abceddc3ac7"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520191,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2187,9 +2188,9 @@
         "transfer_transaction": "0x0c53230f853c41ae10cf8d059dd3608da56c2553639d8e17881b2abceddc3ac7"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520519,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2199,9 +2200,9 @@
         "transfer_transaction": "0x99435f01e63151edd7bc202e293be0ffc83bdd3fdef37f8c990586cbe59709e3"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520421,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2211,9 +2212,9 @@
         "transfer_transaction": "0xee0c13b71b21fd613a9c6579c37043add9320eab0f1c1a0d075d8c289f931075"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520421,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2223,9 +2224,9 @@
         "transfer_transaction": "0xee0c13b71b21fd613a9c6579c37043add9320eab0f1c1a0d075d8c289f931075"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520421,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2235,9 +2236,9 @@
         "transfer_transaction": "0xee0c13b71b21fd613a9c6579c37043add9320eab0f1c1a0d075d8c289f931075"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520164,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2247,9 +2248,9 @@
         "transfer_transaction": "0x35b682bef3ddc433cdfa4a3cf7953f4cc6fc8f4085686ce3652da60c9052a8a2"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520524,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2259,9 +2260,9 @@
         "transfer_transaction": "0xf5e83afb960edd6ef1b312f5c0d1d7436160851e81e69aa18efd50773ed14a3e"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520453,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2271,9 +2272,9 @@
         "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520232,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2283,9 +2284,9 @@
         "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520232,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2295,9 +2296,9 @@
         "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520232,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2307,9 +2308,9 @@
         "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520232,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2319,9 +2320,9 @@
         "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520164,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2331,9 +2332,9 @@
         "transfer_transaction": "0x35b682bef3ddc433cdfa4a3cf7953f4cc6fc8f4085686ce3652da60c9052a8a2"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520453,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2343,9 +2344,9 @@
         "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520144,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2355,9 +2356,9 @@
         "transfer_transaction": "0xce9b6a79222d03d603241e29439aa1d0d5098d74d81ec53f9e9d8a240123e89f"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520144,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2367,9 +2368,9 @@
         "transfer_transaction": "0xce9b6a79222d03d603241e29439aa1d0d5098d74d81ec53f9e9d8a240123e89f"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520030,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2379,9 +2380,9 @@
         "transfer_transaction": "0x7426702730ef7f862ba7c1bf890471196f05ed8eda6c0000ac1b48492f441546"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520030,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2391,9 +2392,9 @@
         "transfer_transaction": "0x7426702730ef7f862ba7c1bf890471196f05ed8eda6c0000ac1b48492f441546"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520030,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2403,9 +2404,9 @@
         "transfer_transaction": "0x7426702730ef7f862ba7c1bf890471196f05ed8eda6c0000ac1b48492f441546"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520480,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2415,9 +2416,9 @@
         "transfer_transaction": "0xdd376a7a52d44a92e8b310c5a880a6f8e7a64f28e52f4079cac0130ba7c3d7fa"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520468,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2427,9 +2428,9 @@
         "transfer_transaction": "0x105f201b19c8a28eea2d4b1fef7fc01f886fee89dda50b1fdb5b0767c493fd75"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520453,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2439,9 +2440,9 @@
         "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520508,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2451,9 +2452,9 @@
         "transfer_transaction": "0x576e380f3f2c3c112a969ba09c9e136071a0b01e99b85ccef32d85d3178702c1"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520468,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2463,9 +2464,9 @@
         "transfer_transaction": "0x105f201b19c8a28eea2d4b1fef7fc01f886fee89dda50b1fdb5b0767c493fd75"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520217,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2475,9 +2476,9 @@
         "transfer_transaction": "0xf9ac767e6a5af2803a7a56ae33f825b2b5bb7ca565243c2c7b2840360cfc8d56"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520217,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2487,9 +2488,9 @@
         "transfer_transaction": "0xf9ac767e6a5af2803a7a56ae33f825b2b5bb7ca565243c2c7b2840360cfc8d56"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520217,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2499,9 +2500,9 @@
         "transfer_transaction": "0xf9ac767e6a5af2803a7a56ae33f825b2b5bb7ca565243c2c7b2840360cfc8d56"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520217,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2511,9 +2512,9 @@
         "transfer_transaction": "0xf9ac767e6a5af2803a7a56ae33f825b2b5bb7ca565243c2c7b2840360cfc8d56"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520232,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2523,9 +2524,9 @@
         "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520232,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2535,9 +2536,9 @@
         "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520232,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2547,9 +2548,9 @@
         "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520232,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2559,9 +2560,9 @@
         "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520232,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2571,9 +2572,9 @@
         "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520232,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2583,9 +2584,9 @@
         "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520508,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2595,9 +2596,9 @@
         "transfer_transaction": "0x576e380f3f2c3c112a969ba09c9e136071a0b01e99b85ccef32d85d3178702c1"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520257,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2607,9 +2608,9 @@
         "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520395,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2619,9 +2620,9 @@
         "transfer_transaction": "0x44dafdcf39a8304b157a0f81d417e713ef59905d59ec2c5fd19119ad13690e7f"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520058,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2631,9 +2632,9 @@
         "transfer_transaction": "0xb10d4a3ae3259ede8af947dd0a1eafe91d0c64f37f6d9156fd13180c8772ea73"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520484,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2643,9 +2644,9 @@
         "transfer_transaction": "0x0722fbe09c55ce5da152e050b4f6bb18cd1304678b1e388537cc24914904f405"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520449,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2655,9 +2656,9 @@
         "transfer_transaction": "0xc205175534d75827288490007d55f10ba929b4b2735f1a0b7ec38ad95b362e0b"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520446,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2667,9 +2668,9 @@
         "transfer_transaction": "0xd83d518a5a720e3d82be7bb6568caca16af3254e4162ba65ff8c33bd9c189269"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520444,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2679,9 +2680,9 @@
         "transfer_transaction": "0x2051f9123040e022e80cc8c2868e566b9d3fe996ed6579956dff674967b6bfe2"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520441,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2691,9 +2692,9 @@
         "transfer_transaction": "0x798a592992fb7dbbfbaf7610c18fecc18bbc8e81bcd9b64ed478f92d932b9113"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520439,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2703,9 +2704,9 @@
         "transfer_transaction": "0x14b095f3eedddf71061a3b9eeb642a49147b2ec34677425c0230ed768aacfd25"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520428,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2715,9 +2716,9 @@
         "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520519,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2727,9 +2728,9 @@
         "transfer_transaction": "0x99435f01e63151edd7bc202e293be0ffc83bdd3fdef37f8c990586cbe59709e3"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520519,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2739,9 +2740,9 @@
         "transfer_transaction": "0x99435f01e63151edd7bc202e293be0ffc83bdd3fdef37f8c990586cbe59709e3"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520008,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2751,9 +2752,9 @@
         "transfer_transaction": "0x522873186f60392fd8d7b5e5fa6f1cc79b8e8b4fa4cea800e3499e30bc529ff8"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520468,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2763,9 +2764,9 @@
         "transfer_transaction": "0x105f201b19c8a28eea2d4b1fef7fc01f886fee89dda50b1fdb5b0767c493fd75"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520500,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2775,9 +2776,9 @@
         "transfer_transaction": "0x5d4e7fc6e7294d6864f59004eb818b55f75d74f27c12c026afeec06cb2f0262e"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520490,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2787,9 +2788,9 @@
         "transfer_transaction": "0xdc97a44b641d0e2d92c36ba921bc1c8a90e223ceb9a575afa7ea3f48f5acef62"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520384,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2799,9 +2800,9 @@
         "transfer_transaction": "0x7dd16eb744a512d35d8e4e94d702b2c99f5849f0b764d0a6e6e4e6875d2cb993"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2811,9 +2812,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2823,9 +2824,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2835,9 +2836,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2847,9 +2848,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2859,9 +2860,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2871,9 +2872,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2883,9 +2884,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2895,9 +2896,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2907,9 +2908,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2919,9 +2920,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2931,9 +2932,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2943,9 +2944,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2955,9 +2956,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520415,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2967,9 +2968,9 @@
         "transfer_transaction": "0x3dd3551454e8c1417f8933d49112bac2230e5dad52d0ca0dc91f0c143fd4cd3d"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2979,9 +2980,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -2991,9 +2992,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3003,9 +3004,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3015,9 +3016,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3027,9 +3028,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3039,9 +3040,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3051,9 +3052,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3063,9 +3064,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3075,9 +3076,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3087,9 +3088,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520378,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3099,9 +3100,9 @@
         "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520508,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3111,9 +3112,9 @@
         "transfer_transaction": "0x576e380f3f2c3c112a969ba09c9e136071a0b01e99b85ccef32d85d3178702c1"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520468,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3123,9 +3124,9 @@
         "transfer_transaction": "0x105f201b19c8a28eea2d4b1fef7fc01f886fee89dda50b1fdb5b0767c493fd75"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520458,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3135,9 +3136,9 @@
         "transfer_transaction": "0x8b9269a6eb489e36a2916694ea7babd71b3304fbef6d3796c058757c4108317a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520428,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3147,9 +3148,9 @@
         "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520257,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3159,9 +3160,9 @@
         "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520257,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3171,9 +3172,9 @@
         "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520257,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3183,9 +3184,9 @@
         "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520406,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3195,9 +3196,9 @@
         "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520406,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3207,9 +3208,9 @@
         "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520406,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3219,9 +3220,9 @@
         "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520406,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3231,9 +3232,9 @@
         "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520406,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3243,9 +3244,9 @@
         "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520406,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3255,9 +3256,9 @@
         "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520257,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3267,9 +3268,9 @@
         "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520468,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3279,9 +3280,9 @@
         "transfer_transaction": "0x105f201b19c8a28eea2d4b1fef7fc01f886fee89dda50b1fdb5b0767c493fd75"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520257,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3291,9 +3292,9 @@
         "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520074,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3303,9 +3304,9 @@
         "transfer_transaction": "0x44f715edb8dda1892fc7e3b894d71b7c8f285fa61ab6b3d5a23b6101b20db736"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520257,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3315,9 +3316,9 @@
         "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520257,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3327,9 +3328,9 @@
         "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520387,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3339,9 +3340,9 @@
         "transfer_transaction": "0xa2bee70f59c03680263857d0d8de0daa422d9d3652b79441fa05e656be428d85"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520428,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3351,9 +3352,9 @@
         "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520387,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3363,9 +3364,9 @@
         "transfer_transaction": "0xa2bee70f59c03680263857d0d8de0daa422d9d3652b79441fa05e656be428d85"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520475,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3375,9 +3376,9 @@
         "transfer_transaction": "0x4802412bb4891a28fbc0185875beda765ad7e1624a0ea0f9f4723f243fccaebc"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520475,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -3387,9 +3388,9 @@
         "transfer_transaction": "0x4802412bb4891a28fbc0185875beda765ad7e1624a0ea0f9f4723f243fccaebc"
       },
       {
-        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
         "block_number": 26520487,
-        "bound_at": "2026-11-29T14:08:11.816Z",
+        "bound_at": "2026-11-29T14:01:59Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
         "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
