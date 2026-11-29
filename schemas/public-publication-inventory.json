@@ -46,6 +46,8 @@
       "policies/donation-acceptance.md",
       "policies/founding-and-operating-principles.md",
       "policies/general-nft-collecting-scope.md",
+      "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
+      "policies/temporary-exclusion-of-6529-origin-collections.md",
       "records/accessions/6529NM.2026.001/accession-certificate.json",
       "records/accessions/6529NM.2026.001/accession-statement.json",
       "records/accessions/6529NM.2026.001/gift-acceptance-authorization.json",
@@ -93,6 +95,7 @@
       "records/accessions/6529NM.2026.001/technical/6529NM.2026.001.05.json",
       "records/accessions/6529NM.2026.001/technical/6529NM.2026.001.06.json",
       "records/accessions/6529NM.2026.001/technical/6529NM.2026.001.07.json",
+      "records/accessions/6529NM.2026.001/title-binding-amendment-2026-11-29.json",
       "records/accessions/6529NM.2026.001/visual-observation-record.json",
       "records/accessions/6529NM.2026.002/public/6529NM.2026.002.01.md",
       "records/accessions/6529NM.2026.002/public/6529NM.2026.002.02.md",
@@ -660,6 +663,7 @@
       "schemas/publication-catalog.schema.json",
       "schemas/record-envelope.schema.json",
       "schemas/rights-statement.schema.json",
+      "schemas/title-binding-amendment.schema.json",
       "schemas/transaction-provenance.schema.json",
       "schemas/visual-observation.schema.json",
       "schemas/wave-publication-observation.schema.json",
@@ -675,7 +679,7 @@
   },
   "counts": {
     "approved_public_media": 63,
-    "public_assembly_control_document": 131,
+    "public_assembly_control_document": 135,
     "public_curatorial_manuscript": 141,
     "public_entity_record": 150,
     "public_media_source_manifest": 4,
@@ -1415,6 +1419,20 @@
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
+      "path": "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
+      "path": "policies/temporary-exclusion-of-6529-origin-collections.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
       "path": "records/accessions/6529NM.2026.001/accession-certificate.json",
       "required_in_catalog": true
     },
@@ -1738,6 +1756,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
       "path": "records/accessions/6529NM.2026.001/technical/6529NM.2026.001.07.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
+      "path": "records/accessions/6529NM.2026.001/title-binding-amendment-2026-11-29.json",
       "required_in_catalog": true
     },
     {
@@ -5720,6 +5745,13 @@
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
+      "path": "schemas/title-binding-amendment.schema.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
       "path": "schemas/transaction-provenance.schema.json",
       "required_in_catalog": true
     },
@@ -5746,8 +5778,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0xef8997237cd190570b99e0fc4f53c2e9d6ccf4269eceee5eaa3d136741a3653d",
-    "body_sha256": "sha256:8812e8a28e18650a3bf8ad07a313f9ae9b8dbd3fc50f0c3e696c42e5abe9d833",
+    "body_keccak256": "0xa9375b2feacc4a432e09467a67641764e97d1eec9cfc8e6fb17b32b4ac4a1e71",
+    "body_sha256": "sha256:70dba79e39fe9ef53288e17b9209b36b18969216d19ed61d8ae991fa72e5ffd7",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",
@@ -5831,6 +5863,7 @@
       "records/accessions/6529NM.2026.001/technical/6529NM.2026.001.05.json",
       "records/accessions/6529NM.2026.001/technical/6529NM.2026.001.06.json",
       "records/accessions/6529NM.2026.001/technical/6529NM.2026.001.07.json",
+      "records/accessions/6529NM.2026.001/title-binding-amendment-2026-11-29.json",
       "records/accessions/6529NM.2026.001/visual-observation-record.json"
     ],
     "museum_rights_required_paths": [
@@ -5851,7 +5884,9 @@
       "policies/README.md",
       "policies/donation-acceptance.md",
       "policies/founding-and-operating-principles.md",
-      "policies/general-nft-collecting-scope.md"
+      "policies/general-nft-collecting-scope.md",
+      "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
+      "policies/temporary-exclusion-of-6529-origin-collections.md"
     ]
   },
   "scope": "visitor_publication_corpus"
