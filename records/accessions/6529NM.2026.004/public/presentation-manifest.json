@@ -12,7 +12,7 @@
   },
   "record_type": "ACCESSION_MEDIA_PRESENTATION",
   "schema_profile": "6529NM_ACCESSION_MEDIA_PRESENTATION_V3",
-  "accession_lot_id": "6529NM.2026.005",
+  "accession_lot_id": "6529NM.2026.004",
   "generated_at": "2026-10-18T12:15:00Z",
   "transform": {
     "profile": "6529NM_WEB_PRESENTATION_WEBP_V2_Q82_M6_FIXED_ICC",
@@ -34,8 +34,8 @@
   },
   "delivery": {
     "status": "prepared_for_contextual_museum_display_pending_review",
-    "authority_record_id": "6529NM.2026.005.DISPLAY-01",
-    "authority_path": "records/accessions/6529NM.2026.005/public/web-presentation-authority.md",
+    "authority_record_id": "6529NM.2026.004.DISPLAY-01",
+    "authority_path": "records/accessions/6529NM.2026.004/public/web-presentation-authority.md",
     "cdn_base_url": "https://d3lqz0a4bldqgf.cloudfront.net",
     "cache_control": "public, max-age=31536000, immutable",
     "key_profile": "museum/accessions/{accession_lot_id}/{work_entity_id}/{source_sha256}/{transform_profile}/{width}.webp",
@@ -85,8 +85,8 @@
             "mime_type": "image/webp",
             "sha256": "sha256:bfb1ae06ecc52f5c338b967b8eeefb0d7555361a56953bfe80bfe90fba32d0d3",
             "byte_size": 63966,
-            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/640.webp",
-            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/640.webp",
+            "repository_path": "media/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/640.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/640.webp",
             "cache_control": "public, max-age=31536000, immutable"
           },
           {
@@ -95,8 +95,8 @@
             "mime_type": "image/webp",
             "sha256": "sha256:b50c4375fd42103664cb4a7dd57a4d416a5ac87f0f6df3edcb520690b0f2b426",
             "byte_size": 263442,
-            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/1280.webp",
-            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "repository_path": "media/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/1280.webp",
             "cache_control": "public, max-age=31536000, immutable"
           },
           {
@@ -105,8 +105,8 @@
             "mime_type": "image/webp",
             "sha256": "sha256:feee964c4e20584fb5c18583ae9e6d292356e6575239b316d0f23600c0719598",
             "byte_size": 811744,
-            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp",
-            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "repository_path": "media/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp",
             "cache_control": "public, max-age=31536000, immutable"
           }
         ]

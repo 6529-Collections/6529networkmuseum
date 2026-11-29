@@ -8,7 +8,7 @@
   "interpretation_boundary": "contract_redeemed_count is the burn-redeem extension's counter and includes redemptions that were not paid by burning (for example airdrops); redemptions_by_burn counts only burn-redeem calls.",
   "method": "Complete eth_getLogs scan on https://rpc.mevblocker.io of MAX PAIN Transfer logs to the zero address, 10000-block windows from block 14451975 to 26218989; eth_getTransactionByHash for every burn transaction; burnRedeem calldata decoded per call (instance, redemption count, burn tokens) and checked against each transaction's Transfer logs; getBurnRedeem(address,uint256) read for each instance at the target block; instances matched to tokens by their Arweave location and uri(n).",
   "privacy_boundary": "Counts only. No burner, payer or caller address is retained; scan and transaction responses are committed by SHA-256.",
-  "record_id": "6529NM.2026.005.SUPPLEMENTARY-EVIDENCE-01.DAMAGE-CONTROL-REDEMPTIONS",
+  "record_id": "6529NM.2026.004.SUPPLEMENTARY-EVIDENCE-01.DAMAGE-CONTROL-REDEMPTIONS",
   "scan_block_range": [
     14451975,
     26218989

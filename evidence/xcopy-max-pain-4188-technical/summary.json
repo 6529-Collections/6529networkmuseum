@@ -1,8 +1,8 @@
 {
   "manifest": "manifest.json",
-  "manifest_sha256": "sha256:d803c643defb441f274adb9d8532833493525fbad4949e54f98aeadbcb1187cf",
+  "manifest_sha256": "sha256:272b853495644d6458a8ccb2e2f41929c1024e2c8707c68285ae43cfb78cb554",
   "observation": {
-    "accession_id": "6529NM.2026.005",
+    "accession_id": "6529NM.2026.004",
     "assertions": {
       "burn_logs_equal_nonexistent_ids": true,
       "chain_id_is_ethereum_mainnet": true,
@@ -1361,7 +1361,7 @@
       "token_uri": "tokenURI is _baseURI + decimal token id. The verified source lets Nifty Gateway registry-authorized senders replace _baseURI (setBaseURI), so the tokenURI location is administratively mutable."
     },
     "network": "Ethereum mainnet",
-    "object_id": "6529NM.2026.005.01",
+    "object_id": "6529NM.2026.004.01",
     "observed_at": "2026-10-18T08:24:02.181Z",
     "provenance": {
       "continuous_from_mint_to_museum_safe": true,
@@ -5456,7 +5456,7 @@
         }
       }
     ],
-    "record_id": "6529NM.2026.005.TECHNICAL-EVIDENCE-01",
+    "record_id": "6529NM.2026.004.TECHNICAL-EVIDENCE-01",
     "record_type": "XCOPY_MAX_PAIN_4188_ONCHAIN_TECHNICAL_OBSERVATION",
     "rpc_endpoint": "https://eth.drpc.org",
     "runtime_bytecode": {
@@ -8154,5 +8154,5 @@
     }
   },
   "package_content_sha256": "sha256:529cda503ee9ac58fb97e1dfa11aba19ec0f4e0d22be240f73c968bba5d3e5ad",
-  "record_id": "6529NM.2026.005.TECHNICAL-EVIDENCE-01"
+  "record_id": "6529NM.2026.004.TECHNICAL-EVIDENCE-01"
 }

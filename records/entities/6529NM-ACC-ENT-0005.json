@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xef3bcc4696bf0303c013480ab8ff00762f2cd6c03c4362890de610e15f021804"
+      "digest": "0x457c48259c4fd5de7d5eb631a8f56acd33e5fd777ebc60b5771bb70523beec04"
     },
     "effectiveAt": 1792325700,
     "recordType": "PUBLIC_ENTITY",
@@ -35,13 +35,13 @@
         "evidence_class": "B",
         "label": "Accession statement",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-statement.json"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-statement.json"
       },
       {
         "evidence_class": "B",
         "label": "Accession certificate",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
       },
       {
         "evidence_class": "A",
@@ -52,10 +52,10 @@
     ],
     "observed_at": "2026-10-18T12:15:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:369e824983da6ee27b1d62b9fb2f7ed0d1abb538a560909083c6c08daa24c685",
-    "preferred_label": "XCOPY accession 6529NM.2026.005",
+    "payload_sha256": "sha256:206dfb88d2e426da7231e590ac046c97ea3e0aa00937094fba39c5258e26ab3d",
+    "preferred_label": "XCOPY accession 6529NM.2026.004",
     "profile": {
-      "accession_number": "6529NM.2026.005",
+      "accession_number": "6529NM.2026.004",
       "accession_status": "complete",
       "admitted_work_entity_ids": [
         "6529NM-W-0036"
@@ -65,13 +65,13 @@
           "evidence_class": "B",
           "label": "Accession statement",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-statement.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-statement.json"
         },
         {
           "evidence_class": "B",
           "label": "Accession certificate",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
         },
         {
           "evidence_class": "A",
@@ -81,7 +81,7 @@
         }
       ],
       "profile_type": "ACCESSION",
-      "source_accession_record_id": "6529NM.2026.005"
+      "source_accession_record_id": "6529NM.2026.004"
     },
     "public_slug": null,
     "record_id": "6529NM-ACC-ENT-0005",
@@ -89,19 +89,19 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.0.0",
     "references": [
-      "6529NM-ACC-2026-005",
+      "6529NM-ACC-2026-004",
       "6529NM-W-0036",
-      "6529NM.2026.005",
-      "6529NM.2026.005.AQA-01"
+      "6529NM.2026.004",
+      "6529NM.2026.004.AQA-01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-ACC-2026-005",
+      "6529NM-ACC-2026-004",
       "6529NM-W-0036",
-      "6529NM.2026.005",
-      "6529NM.2026.005.AQA-01"
+      "6529NM.2026.004",
+      "6529NM.2026.004.AQA-01"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -109,13 +109,13 @@
           "evidence_class": "B",
           "label": "Accession statement",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-statement.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-statement.json"
         },
         {
           "evidence_class": "B",
           "label": "Accession certificate",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
         },
         {
           "evidence_class": "A",

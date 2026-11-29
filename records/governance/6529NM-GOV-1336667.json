@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x708fa9a9cce1f6f2d0a8f3b3a599b7d070e48c93d58e5dc9c268cd308b15b0d7"
+      "digest": "0x1494d75567ff2731cf551ada21851adc9c481b7ad40bee947f07ce9a85c90e3a"
     },
     "effectiveAt": 1787855418,
     "recordType": "GOVERNANCE_DECISION",
@@ -51,12 +51,12 @@
         "label": "Public-safe projection of the Wave vote log and decision configuration",
         "notes": "Wave decision configuration: APPROVE, winning_threshold 69000000 TDH, 24-hour minimum duration. Vote log: 25 distinct voters, all in favor; the running total first crossed the threshold at 2026-08-26T08:11:13Z; votes cast by the decision time total 101689216 TDH. Projections omit voter identities.",
         "observed_at": "2026-10-18T08:15:44.903Z",
-        "sha256": "sha256:ff761f2f629ea6c71a85fffc4b63e431fb03531e1f2ec7d9b10f60d0368134c0",
+        "sha256": "sha256:e2c9ebd33955af26f934759b5cd62d0ee39afb57a12e35c4ea9bbd526225818d",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-sources/manifest.json"
       }
     ],
     "observed_at": "2026-10-18T09:06:14.742Z",
-    "payload_sha256": "sha256:ee9fd32a06c7a87b641e5962d923571adc2b63af2330a193674134382308749f",
+    "payload_sha256": "sha256:8f03a3453c0b3c9bf039761edc1f0b5d261278d4e91e89ed45af09bc99e55ee1",
     "proposal_text_sha256": "sha256:04b55a28c990f66a14d469fad9a01dcba9bcf1dc8f85c462bc09f1443844e170",
     "record_id": "6529NM-GOV-1336667",
     "record_status": "review_pending",

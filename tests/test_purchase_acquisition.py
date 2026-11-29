@@ -279,8 +279,8 @@ class PurchaseAcquisitionTests(unittest.TestCase):
 
     def test_repository_purchase_lot_agrees_with_its_authorization(self) -> None:
         register = load_json(REPO_ROOT / "records/accessions/register.json")
-        aqa = load_json(REPO_ROOT / "records/accessions/6529NM.2026.005/acquisition-authorization.json")["payload"]
-        lot = load_json(REPO_ROOT / "records/accessions/6529NM.2026.005/accession-statement.json")["payload"]
+        aqa = load_json(REPO_ROOT / "records/accessions/6529NM.2026.004/acquisition-authorization.json")["payload"]
+        lot = load_json(REPO_ROOT / "records/accessions/6529NM.2026.004/accession-statement.json")["payload"]
         self.assertEqual([], validate_register_purchase_lots([("register.json", register)], [("aqa.json", aqa)]))
         self.assertEqual([], validate_purchase_provenance_joins([("aqa.json", aqa), ("lot.json", lot)]))
 
@@ -355,7 +355,7 @@ class PurchaseAcquisitionTests(unittest.TestCase):
         gift_lot = next(lot for lot in register["lots"] if lot["accession_lot_id"] == "6529NM.2026.003")
         self.assertEqual("formally_accepted", gift_lot["donation_status"])
         purchase_lots = [lot for lot in register["lots"] if lot.get("acquisition_method") == "purchase"]
-        self.assertEqual(["6529NM.2026.005"], [lot["accession_lot_id"] for lot in purchase_lots])
+        self.assertEqual(["6529NM.2026.004"], [lot["accession_lot_id"] for lot in purchase_lots])
         invalid_gift = {
             "purchase authorization on gift": {**gift_lot, "acquisition_authorization_record": "6529NM.2026.003.AQA-01"},
             "purchase method on gift": {**gift_lot, "acquisition_method": "purchase"},

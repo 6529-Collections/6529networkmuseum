@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb6f7a7d3639ea190bbb730481513c9cdc37c22a6d6056ceefdd5bc1bee329d71"
+      "digest": "0x0f2662435fb06b500cbc458a2d3964c3f2f2ac404555be9cd18140be1e81ccd8"
     },
     "effectiveAt": 1792325700,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "MAX PAIN AND FRENS project study",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/max-pain-and-frens-project.md"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/max-pain-and-frens-project.md"
       },
       {
         "evidence_class": "B",
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-10-18T12:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:0ac402393d944441498164758d63c9ced8df7833bfb6f7fe16545bb87e71860f",
+    "payload_sha256": "sha256:0e47385ae38ea6e95d932af96f6f8c57de9fb9c7055d72150876c8ee848b6538",
     "preferred_label": "MAX PAIN AND FRENS",
     "profile": {
       "agent_entity_ids": [
@@ -63,7 +63,7 @@
           "evidence_class": "E",
           "label": "MAX PAIN AND FRENS project study",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/max-pain-and-frens-project.md"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/max-pain-and-frens-project.md"
         },
         {
           "evidence_class": "B",
@@ -84,8 +84,8 @@
       "project_type": "project",
       "scope_statement": "MAX PAIN AND FRENS is a 2022 release by XCOPY on Nifty Gateway: the open edition MAX PAIN, sold for ten minutes on 24 March 2022 and minted as 7,394 tokens, beside three variant editions of unique works. Burns for the artist's DAMAGE CONTROL redemptions and later burns by a third-party contract left 4,847 MAX PAIN tokens on 18 October 2026.",
       "source_record_ids": [
-        "6529NM.2026.005.01",
-        "6529NM.2026.005.COND.01"
+        "6529NM.2026.004.01",
+        "6529NM.2026.004.COND.01"
       ],
       "work_entity_ids": [
         "6529NM-W-0036"
@@ -99,8 +99,8 @@
     "references": [
       "6529NM-ART-0025",
       "6529NM-W-0036",
-      "6529NM.2026.005.01",
-      "6529NM.2026.005.COND.01"
+      "6529NM.2026.004.01",
+      "6529NM.2026.004.COND.01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
@@ -108,8 +108,8 @@
     "source_record_ids": [
       "6529NM-ART-0025",
       "6529NM-W-0036",
-      "6529NM.2026.005.01",
-      "6529NM.2026.005.COND.01"
+      "6529NM.2026.004.01",
+      "6529NM.2026.004.COND.01"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -117,7 +117,7 @@
           "evidence_class": "E",
           "label": "MAX PAIN AND FRENS project study",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/max-pain-and-frens-project.md"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/max-pain-and-frens-project.md"
         },
         {
           "evidence_class": "B",

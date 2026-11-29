@@ -34,13 +34,13 @@ On 29 August 2026 the wallet that later sold edition 4188 to the acquisition wal
 
 ## Museum note
 
-The Museum received edition 4188 in its wallet, `networkmuseum.6529.eth`, on 2 September 2026 and accessioned it on 18 October 2026 as object `6529NM.2026.005.01`, recording the acquisition as a community-funded purchase. The organizer announced it as the first XCOPY donated to the Museum.[^announce] No earlier lot in the Museum's accession register, `6529NM.2026.001` to `6529NM.2026.003`, includes a work by XCOPY.[^register] On 14 September the wallet also received 0.0685 ETH left over from the contributions, with the organizer's request that it fund future XCOPY purchases. The Museum has received the funds but has not accepted them, and has asked the organizer how they should be held. The token's metadata points its image to a Nifty Gateway server, and Nifty Gateway closed in April 2026. The Museum keeps the original file, which matches the IPFS hash recorded in the token contract. Shown large, the animation exceeds the WCAG general-flash threshold, so the Museum shows a still image first and plays the animation only on request, at a limited size. The Museum credits all twenty-five contributors by name, the organizer among them; the proposal asked the same share of each.
+The Museum received edition 4188 in its wallet, `networkmuseum.6529.eth`, on 2 September 2026 and accessioned it on 18 October 2026 as object `6529NM.2026.004.01`, recording the acquisition as a community-funded purchase. The organizer announced it as the first XCOPY donated to the Museum.[^announce] No earlier lot in the Museum's accession register, `6529NM.2026.001` to `6529NM.2026.003`, includes a work by XCOPY.[^register] On 14 September the wallet also received 0.0685 ETH left over from the contributions, which the organizer sent "for any future XCOPY purchases." The Museum has received the funds but has not accepted them. The token's metadata points its image to a Nifty Gateway server, and Nifty Gateway closed in April 2026. The Museum keeps the original file, which matches the IPFS hash recorded in the token contract. Shown large, the animation exceeds the WCAG general-flash threshold, so the Museum shows a still image first and plays the animation only on request, at a limited size. The Museum credits all twenty-five contributors by name, the organizer among them; the proposal asked the same share of each.
 
 — 6529 Network Museum
 
 ## Credits
 
-**Organizer:** Shelby
+**Proposal organizer:** Shelby (@ShelbyCollects)
 
 **Community acquisition group (25):** Shelby (@ShelbyCollects), Ruskin (@ruskin1819), johndoe8891 (@Johndoe8891), MadaCollects (@MadaCollects), Thor (@Punk8868), DGMD (@DGMD22), david (@punk8164), gpebbles, EzMonet (@ezmonet_momonet), RegularDad (@aRegularDad), punk6529 (@punk6529), Conviction (@ArtofConviction), chrisroc (@ChrizRoc), Cuttle (@0xCuttlefish), Tharwin (@Tharwiiin), SunRunner (@eksponensiell), AEZY (@eitzisart), pinkapewife (@pinkapewife), arsonic (@Ars0nic), HasanGoktepe (@hasangoktepe3d), meysvm (@Meysvm), calikauai (@Calikauai_eth), hittman (@hittman_), Voojdab (@Voojdab), Benji (@8888Benji).
 
@@ -65,6 +65,6 @@ The Museum received edition 4188 in its wallet, `networkmuseum.6529.eth`, on 2 S
 
 ## Publication details
 
-By SonOfLasG. Edited by the 6529 Network Museum, which wrote the Museum note and checked the notes. Version 1, 18 October 2026. Research cutoff: 18 October 2026. Revised from the contributor's text of 18 September 2026, which the organizer approved on 26 September 2026.
+By SonOfLasG. Edited by the 6529 Network Museum, which wrote the Museum note and checked the notes. Version 1, 18 October 2026. Research cutoff: 18 October 2026. Revised from the contributor's text of 18 September 2026, submitted in pull request #72, which the organizer approved on 26 September 2026.
 
 Suggested citation: SonOfLasG, "*MAX PAIN* #4188/7394: A Community-Funded Acquisition," 6529 Network Museum, version 1, 18 October 2026.

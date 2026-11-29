@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Seal the MAX PAIN #4188/7394 accession records into Stream-compatible envelopes.
 
-Accession ``6529NM.2026.005`` is a community-funded purchase. This script only
+Accession ``6529NM.2026.004`` is a community-funded purchase. This script only
 seals: it never rewrites a record's facts. For every direct record under
-``records/accessions/6529NM.2026.005`` (the presentation manifest excepted) it
+``records/accessions/6529NM.2026.004`` (the presentation manifest excepted) it
 
 * binds every repository evidence reference to the current bytes of the file it
   names: an evidence ``uri`` under the repository blob URL that carries a
@@ -40,7 +40,7 @@ from validate import keccak256
 
 
 ROOT = Path(__file__).resolve().parents[1]
-ACCESSION_ID = "6529NM.2026.005"
+ACCESSION_ID = "6529NM.2026.004"
 ACCESSION = ROOT / "records" / "accessions" / ACCESSION_ID
 AUTHORIZATION_PATH = ACCESSION / "acquisition-authorization.json"
 GOVERNANCE_PATH = ROOT / "records" / "governance" / "6529NM-GOV-1336667.json"

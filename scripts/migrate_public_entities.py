@@ -126,16 +126,16 @@ MAX_PAIN_CONSTRUCTED_RECORD_IDS = {
 MAX_PAIN_PROPOSAL_ID = "6529NM-PA-2026-001"
 MAX_PAIN_GOVERNANCE_ID = "6529NM-GOV-1336667"
 MAX_PAIN_POLICY_GOVERNANCE_ID = "6529NM-GOV-1282091"
-MAX_PAIN_ACCESSION_LOT = "6529NM.2026.005"
-MAX_PAIN_ACCESSION_CERTIFICATE_ID = "6529NM-ACC-2026-005"
-MAX_PAIN_AQA_ID = "6529NM.2026.005.AQA-01"
-MAX_PAIN_OBJECT_ID = "6529NM.2026.005.01"
-MAX_PAIN_RIGHTS_ID = "6529NM.2026.005.RIGHTS.01"
-MAX_PAIN_CONDITION_ID = "6529NM.2026.005.COND.01"
+MAX_PAIN_ACCESSION_LOT = "6529NM.2026.004"
+MAX_PAIN_ACCESSION_CERTIFICATE_ID = "6529NM-ACC-2026-004"
+MAX_PAIN_AQA_ID = "6529NM.2026.004.AQA-01"
+MAX_PAIN_OBJECT_ID = "6529NM.2026.004.01"
+MAX_PAIN_RIGHTS_ID = "6529NM.2026.004.RIGHTS.01"
+MAX_PAIN_CONDITION_ID = "6529NM.2026.004.COND.01"
 MAX_PAIN_PROPOSAL_PATH = f"records/proposed-acquisitions/{MAX_PAIN_PROPOSAL_ID}/proposal.json"
 MAX_PAIN_GOVERNANCE_PATH = f"records/governance/{MAX_PAIN_GOVERNANCE_ID}.json"
 MAX_PAIN_POLICY_GOVERNANCE_PATH = f"records/governance/{MAX_PAIN_POLICY_GOVERNANCE_ID}.json"
-MAX_PAIN_ACCESSION_ROOT = "records/accessions/6529NM.2026.005"
+MAX_PAIN_ACCESSION_ROOT = "records/accessions/6529NM.2026.004"
 MAX_PAIN_ACCESSION_STATEMENT_PATH = f"{MAX_PAIN_ACCESSION_ROOT}/accession-statement.json"
 MAX_PAIN_ACCESSION_CERTIFICATE_PATH = f"{MAX_PAIN_ACCESSION_ROOT}/accession-certificate.json"
 MAX_PAIN_AQA_PATH = f"{MAX_PAIN_ACCESSION_ROOT}/acquisition-authorization.json"
@@ -155,8 +155,8 @@ MAX_PAIN_IMAGE_CID = "QmTcTzTPgCyvF933oeFvB4GkPgaXtF6dKuQgvg32qqLYGF"
 MAX_PAIN_TOKEN_URI = "ipfs://QmT9cJUe8NFwniMTjWHunf6YWgYRdACTyN7uAiZRuXP9ij/171000104188"
 MAX_PAIN_CAIP19 = "eip155:1/erc721:0xd1169e5349d1cb9941f3dcba135c8a4b9eacfdde/171000104188"
 MAX_PAIN_POSTER_WIDTH = 2400
-MAX_PAIN_MEDIA_ROOT = "media/accessions/6529NM.2026.005"
-MAX_PAIN_CDN_BASE = "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005"
+MAX_PAIN_MEDIA_ROOT = "media/accessions/6529NM.2026.004"
+MAX_PAIN_CDN_BASE = "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.004"
 MAX_PAIN_TRANSFORM_PATH = "webp-v2-q82-m6-fixed-icc"
 MAX_PAIN_CREDIT = (
     "XCOPY, MAX PAIN #4188/7394, 2022. Ethereum token "
@@ -1038,8 +1038,8 @@ def build_records(
     max_pain_project = fixed_id("PROJECT_OR_SERIES", "xcopy:max-pain-and-frens")
     max_pain_acquisition = fixed_id("CURATED_ACQUISITION", "a-community-funded-acquisition-of-max-pain-4188")
     max_pain_accession = fixed_id("ACCESSION", MAX_PAIN_ACCESSION_LOT)
-    max_pain_animation_media = fixed_id("MEDIA_REFERENCE", "xcopy:6529NM.2026.005.01:token-image-gif")
-    max_pain_poster_media = fixed_id("MEDIA_REFERENCE", "xcopy:6529NM.2026.005.01:first-frame-poster")
+    max_pain_animation_media = fixed_id("MEDIA_REFERENCE", "xcopy:6529NM.2026.004.01:token-image-gif")
+    max_pain_poster_media = fixed_id("MEDIA_REFERENCE", "xcopy:6529NM.2026.004.01:first-frame-poster")
 
     object_paths = sorted((ROOT / "records/accessions/6529NM.2026.001/objects").glob("*.json"))
     casey_objects = [load_json(path)["payload"] for path in object_paths]
@@ -1396,7 +1396,7 @@ def build_records(
         return evidence(label, source, MAX_PAIN_AT, evidence_class)
 
     max_pain_paths = {
-        "object_entry": f"{MAX_PAIN_PUBLIC_ROOT}/6529NM.2026.005.01.md",
+        "object_entry": f"{MAX_PAIN_PUBLIC_ROOT}/6529NM.2026.004.01.md",
         "artist": f"{MAX_PAIN_PUBLIC_ROOT}/xcopy-artist-practice.md",
         "project": f"{MAX_PAIN_PUBLIC_ROOT}/max-pain-and-frens-project.md",
         "acquisition": f"{MAX_PAIN_PUBLIC_ROOT}/community-funded-acquisition.md",
@@ -1488,11 +1488,11 @@ def build_records(
         "accession_entity_ids": [max_pain_accession],
         "lifecycle_observations": [lifecycle_observation(fixed_observation_id(max_pain_work, "accessioned"), "accessioned_into_permanent_collection", "accessioned", MAX_PAIN_AT, [MAX_PAIN_ACCESSION_CERTIFICATE_ID, MAX_PAIN_OBJECT_ID], "The exact token was bought under the Museum Wave authorization, received, formally accepted, and accessioned into the permanent Collection.", [max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B")])],
         "component_references": [authoritative_typed_reference("component", MAX_PAIN_OBJECT_ID, "WORK_DESCRIPTION", [max_pain_evidence("Accession object record", MAX_PAIN_OBJECT_PATH, "B")])],
-        "manifestation_references": [governed_typed_reference(identity_inventory, "manifestation", "6529NM.2026.005.01.TOKEN", MAX_PAIN_OBJECT_ID, [max_pain_evidence("Token manifestation", MAX_PAIN_OBJECT_PATH, "A")], source_status="verified")],
+        "manifestation_references": [governed_typed_reference(identity_inventory, "manifestation", "6529NM.2026.004.01.TOKEN", MAX_PAIN_OBJECT_ID, [max_pain_evidence("Token manifestation", MAX_PAIN_OBJECT_PATH, "A")], source_status="verified")],
         "identity_boundary": "This Work is one token, edition 4188, of the MAX PAIN open edition. Its token, custody, title, rights, retained GIF, poster derivatives, and Museum accession are recorded as separate facts.",
         "evidence_refs": max_pain_work_evidence,
     }, max_pain_source_records + [max_pain_project, max_pain_acquisition, max_pain_accession], max_pain_work_evidence, media_entity_ids=[max_pain_poster_media, max_pain_animation_media])
-    add_entity(max_pain_accession, "ACCESSION", "XCOPY accession 6529NM.2026.005", None, None, MAX_PAIN_AT, {
+    add_entity(max_pain_accession, "ACCESSION", "XCOPY accession 6529NM.2026.004", None, None, MAX_PAIN_AT, {
         "profile_type": "ACCESSION", "accession_number": MAX_PAIN_ACCESSION_LOT, "accession_status": "complete", "admitted_work_entity_ids": [max_pain_work], "source_accession_record_id": MAX_PAIN_ACCESSION_LOT, "evidence_refs": [max_pain_evidence("Accession statement", MAX_PAIN_ACCESSION_STATEMENT_PATH, "B"), max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B"), max_pain_evidence("Finalized custody summary", MAX_PAIN_CUSTODY_EVIDENCE_PATH, "A")],
     }, [MAX_PAIN_ACCESSION_LOT, MAX_PAIN_ACCESSION_CERTIFICATE_ID, MAX_PAIN_AQA_ID, max_pain_work], [max_pain_evidence("Accession statement", MAX_PAIN_ACCESSION_STATEMENT_PATH, "B"), max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B"), max_pain_evidence("Finalized custody summary", MAX_PAIN_CUSTODY_EVIDENCE_PATH, "A")])
     add_entity(max_pain_acquisition, "CURATED_ACQUISITION", "A Community-Funded Acquisition of MAX PAIN #4188/7394", "a-community-funded-acquisition-of-max-pain-4188", "/museum/network/acquisitions/a-community-funded-acquisition-of-max-pain-4188", MAX_PAIN_AT, {

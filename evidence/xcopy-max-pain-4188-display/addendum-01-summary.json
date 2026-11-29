@@ -1,5 +1,5 @@
 {
-  "accession_id": "6529NM.2026.005",
+  "accession_id": "6529NM.2026.004",
   "addendum_to": {
     "reason": "An independent accessibility review of candidate A found that flash-analysis.json measured the 10-degree field at frame steps 0->1 and 1->2 only, and that the other six loop steps are worse. This addendum measures all eight steps, adds the stricter all-transitions reading and a portrait window, and records the close-looking census the public texts cite.",
     "summary": "summary.json",
@@ -41,9 +41,9 @@
     },
     "windows": "341 x 256 px landscape and 256 x 341 px portrait 10-degree fields on a 1024 x 768 reference screen, one-pixel stride; masks box-resampled to the display size, or to a 2,000 px grid with the window scaled for sizes above 2,048 px"
   },
-  "object_id": "6529NM.2026.005.01",
+  "object_id": "6529NM.2026.004.01",
   "observed_at": "2026-10-18T11:20:37Z",
-  "record_id": "6529NM.2026.005.DISPLAY-EVIDENCE-01.ADDENDUM-01",
+  "record_id": "6529NM.2026.004.DISPLAY-EVIDENCE-01.ADDENDUM-01",
   "record_type": "XCOPY_MAX_PAIN_4188_FLASH_ANALYSIS_ADDENDUM",
   "results": {
     "close_looking_census": {

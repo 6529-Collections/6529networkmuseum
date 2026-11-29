@@ -97,7 +97,7 @@
       "path": "raw/wave/drop-public-safe.json",
       "raw_response_sha256": "3c24f36845ba95d1c7ca3dca7664fe07566a497b0344b3a43d9a1402fa6fb779",
       "raw_response_size": 13949,
-      "sha256": "cd3a477774413a43e6f3a083a658f00b29fa126433dfe4fa1aa341ab87471991",
+      "sha256": "91a89efa815d505c6d56b14b3786b92a125f588714083599ebd5c76b4a7c23a2",
       "size": 6218,
       "source_id": "wave-drop-public-safe-projection",
       "url": "https://api.6529.io/api/drops/87e1fc3a-deef-4d1d-bf36-b2a44507f17b"
@@ -108,7 +108,7 @@
       "path": "raw/wave/wave-public-safe.json",
       "raw_response_sha256": "d8737d2d77ad2f5c2281f120adf8010f08d816e787fe80f7195496e7111a5c73",
       "raw_response_size": 15924,
-      "sha256": "6702b312f494af30a275e1c13a6ced1c9e13947062f155d5685f7e2ce71affb0",
+      "sha256": "a79353ee05127dae19ea5d3d6b5fb19bd3e64f80145d77819b50adc8863f56dd",
       "size": 3051,
       "source_id": "wave-wave-public-safe-projection",
       "url": "https://api.6529.io/api/waves/5f207393-5418-4a75-8738-e40edb44a94d"
@@ -119,7 +119,7 @@
       "path": "raw/wave/votes-public-safe.json",
       "raw_response_sha256": "a7fe401920841efe59711c5702766fd7e0a0846ebe05f90e0855e354f745334a",
       "raw_response_size": 11900,
-      "sha256": "2ae161b31c38953f9a3066c83aab1ce361057fa719741aa765ea83b77c953bc0",
+      "sha256": "b13a2c4801929a8f24f8834f1f4d8144fe20c1cd77e9ad17090fb4bc43d209a2",
       "size": 2036,
       "source_id": "wave-votes-public-safe-projection",
       "url": "https://api.6529.io/api/v2/drops/87e1fc3a-deef-4d1d-bf36-b2a44507f17b/votes?page=1&page_size=50"
@@ -130,7 +130,7 @@
       "path": "raw/wave/vote-log-public-safe.json",
       "raw_response_sha256": "f3b80f553fd6dfa5adfaffbdc906e013282a13aa0f670ba368e78cd428594ae0",
       "raw_response_size": 16484,
-      "sha256": "ec1f7280ddf063c244bb8505ee9d8d68e34a7bc08cfd462c1bb4053886547bb6",
+      "sha256": "0585168f168a85e09a8464752b0ba13214c8b1495a7e4b42430116c7aaad1534",
       "size": 7855,
       "source_id": "wave-vote-log-public-safe-projection",
       "url": "https://api.6529.io/api/v2/drops/87e1fc3a-deef-4d1d-bf36-b2a44507f17b/votes/logs?limit=100"
@@ -220,7 +220,7 @@
       "byte_mode": "raw",
       "media_type": "application/json",
       "path": "summary.json",
-      "sha256": "a2de844d3d6a5dce95fe915b686040062ef30ec0e3ffdfeb15a38857cbad469d",
+      "sha256": "199fd0a916a3a6a7433bb39687981431882e7a00a3280b888fc676b5bc4389f0",
       "size": 58572,
       "source_id": "summary"
     }
@@ -229,6 +229,6 @@
   "manifest_type": "6529NM_XCOPY_MAX_PAIN_4188_SOURCE_EVIDENCE",
   "manifest_version": "1.0.0",
   "observed_at": "2026-10-18T08:15:44.903Z",
-  "record_id": "6529NM.2026.005.SOURCE-EVIDENCE-01",
-  "subject_id": "6529NM.2026.005.01"
+  "record_id": "6529NM.2026.004.SOURCE-EVIDENCE-01",
+  "subject_id": "6529NM.2026.004.01"
 }

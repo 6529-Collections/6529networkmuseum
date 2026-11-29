@@ -1,4 +1,4 @@
-"""Accession 6529NM.2026.005: XCOPY, MAX PAIN #4188/7394, a community-funded purchase."""
+"""Accession 6529NM.2026.004: XCOPY, MAX PAIN #4188/7394, a community-funded purchase."""
 
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from validate import validate_purchase_provenance_joins  # noqa: E402
 
-LOT = "6529NM.2026.005"
+LOT = "6529NM.2026.004"
 ACCESSION_ROOT = ROOT / "records" / "accessions" / LOT
 PUBLIC_ROOT = ACCESSION_ROOT / "public"
 CAIP19 = "eip155:1/erc721:0xd1169e5349d1cb9941f3dcba135c8a4b9eacfdde/171000104188"
@@ -24,7 +24,7 @@ PURCHASE_TX = "0xdf8b07004bfed397920355ac80991a9dd592c896ca77b1fadb5655f8c85aa4d
 RECEIPT_TX = "0xe7511598bbdabd1d4ff1c5bb7e6d1f9157a413fbcf305f0392cc30c92252ea03"
 RESIDUAL_TX = "0x7d7b7733c696858dda93374395a978a4f7cb0cf4b631e2a81ab595f70d5debef"
 RESIDUAL_ETH = "0.068496911687069084"
-RESIDUAL_STATUS = "The Museum has received the funds but has not accepted them, and has asked the organizer how they should be held."
+RESIDUAL_STATUS = "The Museum has received the funds but has not accepted them."
 SUPPLEMENT_CONTRACTS = {
     "0xd1169e5349d1cb9941f3dcba135c8a4b9eacfdde",  # MAX PAIN AND FRENS
     "0x3e34ff1790bf0a13efd7d77e75870cb525687338",  # DAMAGE CONTROL
@@ -40,14 +40,14 @@ DIRECT_RECORDS = (
     "accession-certificate.json",
     "accession-statement.json",
     "acquisition-authorization.json",
-    "objects/6529NM.2026.005.01.json",
-    "rights/6529NM.2026.005.RIGHTS.01.json",
-    "technical/6529NM.2026.005.01.json",
+    "objects/6529NM.2026.004.01.json",
+    "rights/6529NM.2026.004.RIGHTS.01.json",
+    "technical/6529NM.2026.004.01.json",
 )
 # Manuscripts written in the Museum's voice. The contributor's essay is signed
 # and checked separately; its Museum note is checked as Museum voice below.
 MUSEUM_VOICE_MANUSCRIPTS = (
-    "6529NM.2026.005.01.md",
+    "6529NM.2026.004.01.md",
     "accession-certificate.md",
     "acquisition-authorization.md",
     "alt-text.md",
@@ -74,11 +74,11 @@ def sentences(text: str) -> list[str]:
 
 class MaxPainAccessionTest(unittest.TestCase):
     def test_exact_identity_and_finalized_custody(self) -> None:
-        obj = payload("objects/6529NM.2026.005.01.json")
+        obj = payload("objects/6529NM.2026.004.01.json")
         custody = load("evidence/xcopy-max-pain-4188-custody/summary.json")
         chain = obj["chain_identity"]
         self.assertEqual(obj["accession_lot_id"], LOT)
-        self.assertEqual(obj["object_id"], "6529NM.2026.005.01")
+        self.assertEqual(obj["object_id"], "6529NM.2026.004.01")
         self.assertEqual(obj["title"], "MAX PAIN #4188/7394")
         self.assertEqual(obj["creator"], "XCOPY")
         self.assertEqual(chain["caip19"], CAIP19)
@@ -99,7 +99,7 @@ class MaxPainAccessionTest(unittest.TestCase):
 
     def test_authority_and_media_ids(self) -> None:
         aqa = payload("acquisition-authorization.json")
-        self.assertEqual(aqa["authorization_id"], "6529NM.2026.005.AQA-01")
+        self.assertEqual(aqa["authorization_id"], "6529NM.2026.004.AQA-01")
         self.assertEqual(aqa["acquisition_method"], "purchase")
         self.assertEqual(aqa["authorization_status"], "formally_accepted")
         decision = aqa["governing_basis"][0]
@@ -149,19 +149,19 @@ class MaxPainAccessionTest(unittest.TestCase):
         self.assertEqual(item["animation_reference"]["access_urls"], ["https://gateway.pinata.cloud/ipfs/QmTcTzTPgCyvF933oeFvB4GkPgaXtF6dKuQgvg32qqLYGF"])
         self.assertNotIn("niftygateway", json.dumps(item["animation_reference"]))
         authority = (PUBLIC_ROOT / "web-presentation-authority.md").read_text(encoding="utf-8")
-        self.assertTrue(authority.startswith("---\nrecord_id: 6529NM.2026.005.DISPLAY-01\nstatus: active\n"))
+        self.assertTrue(authority.startswith("---\nrecord_id: 6529NM.2026.004.DISPLAY-01\nstatus: active\n"))
         self.assertIn("evidence/xcopy-max-pain-4188-display/", authority)
-        condition = payload("technical/6529NM.2026.005.01.json")
+        condition = payload("technical/6529NM.2026.004.01.json")
         self.assertIn(
             "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-display/manifest.json",
             json.dumps(condition["events"]),
         )
 
     def test_credit_line_and_rights(self) -> None:
-        obj = payload("objects/6529NM.2026.005.01.json")
+        obj = payload("objects/6529NM.2026.004.01.json")
         self.assertEqual(obj["credit_line"], CREDIT)
         self.assertEqual(obj["display"]["credit_line"], CREDIT)
-        rights = payload("rights/6529NM.2026.005.RIGHTS.01.json")
+        rights = payload("rights/6529NM.2026.004.RIGHTS.01.json")
         self.assertEqual(len(rights["grants"]), 9)
         for name, grant in rights["grants"].items():
             self.assertEqual(grant["grant_status"], "granted", name)
@@ -170,7 +170,7 @@ class MaxPainAccessionTest(unittest.TestCase):
         self.assertEqual(obj["rights"]["ai_training"]["grant_status"], "granted")
         self.assertIn("asserts no copyright", rights["rights_holder_reference"])
         registry = load("docs/rights/registry.json")
-        self.assertNotIn("6529NM.2026.005.01", json.dumps(registry.get("object_assignments", [])))
+        self.assertNotIn("6529NM.2026.004.01", json.dumps(registry.get("object_assignments", [])))
         for record in (payload("acquisition-authorization.json"), load("records/entities/6529NM-CA-2026-006.json")["payload"]["profile"]):
             self.assertEqual(
                 record["public_credit"],
@@ -212,9 +212,9 @@ class MaxPainAccessionTest(unittest.TestCase):
             self.assertNotIn("24 payments", text)
             self.assertNotIn("26,217,714", text)
             self.assertNotIn("NFT transfer history", text)
-        entry = (PUBLIC_ROOT / "6529NM.2026.005.01.md").read_text(encoding="utf-8")
-        self.assertIn("6529NM.2026.005.AQA-01", entry)
-        self.assertIn("6529NM-ACC-2026-005", entry)
+        entry = (PUBLIC_ROOT / "6529NM.2026.004.01.md").read_text(encoding="utf-8")
+        self.assertIn("6529NM.2026.004.AQA-01", entry)
+        self.assertIn("6529NM-ACC-2026-004", entry)
         self.assertIn(CREDIT.replace("MAX PAIN #4188/7394", "*MAX PAIN #4188/7394*").replace(CAIP19, f"`{CAIP19}`"), entry)
         for path in sorted(PUBLIC_ROOT.glob("*.md")):
             text = path.read_text(encoding="utf-8")
@@ -262,7 +262,7 @@ class MaxPainAccessionTest(unittest.TestCase):
         aqa = payload("acquisition-authorization.json")
         statement = payload("accession-statement.json")
         certificate = payload("accession-certificate.json")
-        obj = payload("objects/6529NM.2026.005.01.json")
+        obj = payload("objects/6529NM.2026.004.01.json")
         receipt = aqa["custody_receipts"][0]
         payment = aqa["consideration"]["payment_transaction"]
         # The Museum's acquisition transaction is the receipt into custody,

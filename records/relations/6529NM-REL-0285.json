@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3682e0877e0f9e1b128e64365ef99b50f35356ec9566f713a2b9f90dae8cbc00"
+      "digest": "0x0ed99f79d6c068204f444dda73f7a2fd0d1eadfd45b029fcfb312c0d7db0fdaa"
     },
     "effectiveAt": 1792325700,
     "recordType": "PUBLIC_RELATION",
@@ -32,17 +32,17 @@
         "evidence_class": "B",
         "label": "First-frame poster relation",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/web-presentation-authority.md"
       },
       {
         "evidence_class": "C",
         "label": "Poster derivative",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/media/accessions/6529NM.2026.005/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/media/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp"
       }
     ],
     "observed_at": "2026-10-18T12:15:00Z",
-    "payload_sha256": "sha256:5ab6969f2541844310ae691a644086827de942ee7abcd5d0d14be60de18a0743",
+    "payload_sha256": "sha256:bd0370a9d826baab08f6c5158037fd54d9e1267f2a95ec7f95bd57335f495e65",
     "qualifier": {
       "display_order": 1,
       "media_context": "primary"
@@ -54,8 +54,8 @@
     "references": [
       "6529NM-MED-0061",
       "6529NM-W-0036",
-      "6529NM.2026.005.01",
-      "6529NM.2026.005.RIGHTS.01"
+      "6529NM.2026.004.01",
+      "6529NM.2026.004.RIGHTS.01"
     ],
     "relation_id": "6529NM-REL-0285",
     "relation_type": "ENTITY_HAS_MEDIA",
@@ -64,8 +64,8 @@
     "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
     "source_entity_id": "6529NM-W-0036",
     "source_record_ids": [
-      "6529NM.2026.005.01",
-      "6529NM.2026.005.RIGHTS.01"
+      "6529NM.2026.004.01",
+      "6529NM.2026.004.RIGHTS.01"
     ],
     "subject_id": "6529NM-REL-0285",
     "target_entity_id": "6529NM-MED-0061",

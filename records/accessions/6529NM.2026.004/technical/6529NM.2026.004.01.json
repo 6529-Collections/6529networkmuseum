@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1789767d83eadf644fcdd7f74f74d70dba150d722064d39d524af4f840568b66"
+      "digest": "0x5dddf1ab9246e79d5cbb46ca9f61905f514671e79fa1d7f52580407e79ff8f8e"
     },
     "effectiveAt": 1792325700,
     "recordType": "CONDITION_REPORT",
@@ -15,8 +15,8 @@
       "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
     },
     "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
-    "subjectId": "0x82f21d72af589a9c836a9e1d1a50f890977f22349df5e8ce148df3f938ff14a2",
-    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/technical/6529NM.2026.005.01.json"
+    "subjectId": "0x2f8e282e74f5d1e6d3fea71412f904d6faedea7a94490523c3ceffda7713ba25",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/technical/6529NM.2026.004.01.json"
   },
   "payload": {
     "assessments": {
@@ -37,29 +37,29 @@
     "effective_at": "2026-10-18T12:15:00Z",
     "events": [
       {
-        "authority_reference": "6529NM-ACC-2026-005",
-        "event_id": "6529NM.2026.005.COND.01.EVENT.condition_assessment.26218159",
+        "authority_reference": "6529NM-ACC-2026-004",
+        "event_id": "6529NM.2026.004.COND.01.EVENT.condition_assessment.26218159",
         "event_type": "condition_assessment",
         "evidence_refs": [
           {
             "evidence_class": "A",
             "label": "Finalized custody summary",
             "observed_at": "2026-10-18T08:05:44.157Z",
-            "sha256": "sha256:c8f5928ba50475bb1460c4ae1a8f54ba4f1f1ca9aab74c837028d7ee6a49baa3",
+            "sha256": "sha256:7315085b5d1a6f34520aae0e68ca582e5fa7f36679353f3ec94bd5ae8f3252ce",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-custody/summary.json"
           },
           {
             "evidence_class": "A",
             "label": "Source-evidence manifest",
             "observed_at": "2026-10-18T08:15:44.903Z",
-            "sha256": "sha256:ff761f2f629ea6c71a85fffc4b63e431fb03531e1f2ec7d9b10f60d0368134c0",
+            "sha256": "sha256:e2c9ebd33955af26f934759b5cd62d0ee39afb57a12e35c4ea9bbd526225818d",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-sources/manifest.json"
           },
           {
             "evidence_class": "A",
             "label": "On-chain technical, supply, and provenance manifest",
             "observed_at": "2026-10-18T08:24:02.181Z",
-            "sha256": "sha256:d803c643defb441f274adb9d8532833493525fbad4949e54f98aeadbcb1187cf",
+            "sha256": "sha256:272b853495644d6458a8ccb2e2f41929c1024e2c8707c68285ae43cfb78cb554",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-technical/manifest.json"
           },
           {
@@ -67,7 +67,7 @@
             "label": "Flash-analysis evidence manifest",
             "notes": "Manifest version 1.1.0: the base flash analysis observed at 2026-10-18T07:03:26Z, kept unchanged, and addendum 01, the all-step flash analysis and close-looking census computed at 2026-10-18T11:17:40Z and 11:20:37Z in response to the independent reviews of candidate A.",
             "observed_at": "2026-10-18T07:03:26Z",
-            "sha256": "sha256:5a672a9c2186d4da6aa872bd0e11180f37184f36b8f04b8a99a7a42c210f45ce",
+            "sha256": "sha256:09d239f8d0a8bd5a5876347db5e51a472a8af9cf300c2111fd266a8e90f3966a",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-display/manifest.json"
           }
         ],
@@ -75,18 +75,18 @@
       }
     ],
     "method": "Reviewed the exact token, the finalized custody observation, the retained token metadata and IPFS path, the retained GIF and its recomputed IPFS CID, the GIF block structure and frame timing, the contract's runtime state, supply, and burns, the provenance receipts from mint to the Museum Safe, and the Museum flash analysis over all eight loop steps and close-looking census of the decoded frames (display evidence and its addendum 01).",
-    "object_id": "6529NM.2026.005.01",
+    "object_id": "6529NM.2026.004.01",
     "observed_at": "2026-10-18T12:15:00Z",
     "outcome": "Pass with conditions: token identity, finalized custody, the IPFS-bound GIF bytes, and continuous provenance verify. The metadata image field names a mutable Nifty Gateway CDN copy, the contract owner's registry can still replace the token URI base, and the animation flashes: about 5.5 percent of the image flashes more than three times a second at every size, and the largest flashing share of a 10-degree field reaches 24.9 percent at 1,024 px and 33.4 percent at 1,536 px. It is shown only under the display authority's limits: a first-frame poster, play on request after a warning, no larger than min(512px, 100%) so that 200 percent zoom stays within 1,024 px, never enlarged or full screen, and only the poster under reduced motion. The limit is subject to the accession's independent flash review.",
-    "payload_sha256": "sha256:d3993a55ecc55e986c2ac10da86b03154771d0432cea649d0095b6336dc4f54e",
+    "payload_sha256": "sha256:b631c7a82b37cd4fd2cd101c4d7b2459745a458783ce4b0da671f33b922ee572",
     "protocol_state": "ERC-721 static-file token on a non-proxy Nifty Gateway builder contract; IPFS metadata; animated GIF image",
-    "record_id": "6529NM.2026.005.COND.01",
+    "record_id": "6529NM.2026.004.COND.01",
     "record_status": "review_pending",
     "record_type": "CONDITION_REPORT",
     "record_version": "1.0.0",
     "references": [
-      "6529NM.2026.005",
-      "6529NM.2026.005.01"
+      "6529NM.2026.004",
+      "6529NM.2026.004.01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
@@ -94,10 +94,10 @@
     "source": {
       "source_record_ids": [
         "6529NM-PA-2026-001",
-        "6529NM.2026.005.01"
+        "6529NM.2026.004.01"
       ]
     },
-    "subject_id": "6529NM.2026.005.COND.01",
+    "subject_id": "6529NM.2026.004.COND.01",
     "visibility": "public"
   }
 }

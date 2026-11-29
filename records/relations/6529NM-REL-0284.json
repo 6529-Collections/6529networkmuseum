@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa861e7c2bb0c7254ac4d9e6c914c94108a48f57b82a47e21275f3d507cd377ae"
+      "digest": "0x1bd4c564be1507e362b9e7af74e9349564e68bf2a15acef83aa786aada1b6826"
     },
     "effectiveAt": 1792325700,
     "recordType": "PUBLIC_RELATION",
@@ -32,11 +32,11 @@
         "evidence_class": "B",
         "label": "Permanent Collection accession relation",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
       }
     ],
     "observed_at": "2026-10-18T12:15:00Z",
-    "payload_sha256": "sha256:049a864316879cfb20412464b8daee1dad9e43db56623cf45b2a43b14d259221",
+    "payload_sha256": "sha256:f551693b8597d9cfbed7f0941809fedd83eb5351b4b77db3ba52bf6fe668f7ab",
     "qualifier": {
       "collection_membership_status": "permanent_collection"
     },
@@ -45,10 +45,10 @@
     "record_type": "PUBLIC_RELATION",
     "record_version": "1.0.0",
     "references": [
-      "6529NM-ACC-2026-005",
+      "6529NM-ACC-2026-004",
       "6529NM-C-0001",
       "6529NM-W-0036",
-      "6529NM.2026.005.01"
+      "6529NM.2026.004.01"
     ],
     "relation_id": "6529NM-REL-0284",
     "relation_type": "COLLECTION_CONTAINS_WORK",
@@ -57,8 +57,8 @@
     "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
     "source_entity_id": "6529NM-C-0001",
     "source_record_ids": [
-      "6529NM-ACC-2026-005",
-      "6529NM.2026.005.01"
+      "6529NM-ACC-2026-004",
+      "6529NM.2026.004.01"
     ],
     "subject_id": "6529NM-REL-0284",
     "target_entity_id": "6529NM-W-0036",

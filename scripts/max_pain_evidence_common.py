@@ -2,7 +2,7 @@
 """Shared fixed identities and fail-closed helpers for MAX PAIN #4188 evidence.
 
 The custody, source, technical and funding acquisition scripts for accession
-lot ``6529NM.2026.005`` import these constants so that every package binds the
+lot ``6529NM.2026.004`` import these constants so that every package binds the
 same object, transactions and Museum custody address.  Network access goes
 only through ``scripts/safe_fetch.py`` with the HTTP/1.0 connection factory
 used by the Vera and Magnum acquisitions.  Every endpoint is a keyless public
@@ -31,8 +31,8 @@ from safe_fetch import FetchPolicyError, SafeHTTPSFetcher, _PinnedHTTPSConnectio
 
 ROOT = Path(__file__).resolve().parents[1]
 
-ACCESSION_ID = "6529NM.2026.005"
-OBJECT_ID = "6529NM.2026.005.01"
+ACCESSION_ID = "6529NM.2026.004"
+OBJECT_ID = "6529NM.2026.004.01"
 WORK_ENTITY_ID = "6529NM-W-0036"
 ANIMATION_MEDIA_ENTITY_ID = "6529NM-MED-0060"
 POSTER_MEDIA_ENTITY_ID = "6529NM-MED-0061"

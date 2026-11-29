@@ -4176,27 +4176,52 @@ lots, the `records/proposed-acquisitions/` family, and the per-accession
 publication table), and the evidence and media work (GIF raw evidence, the
 custody, source, technical, and funding packages, and media schema v3 with
 first-frame posters and a token-linked animation). It then constructs
-accession `6529NM.2026.005`, object `6529NM.2026.005.01`, Acquisition
-Authorization `6529NM.2026.005.AQA-01`, Accession Certificate
-`6529NM-ACC-2026-005`, governance decision `6529NM-GOV-1336667`, proposal
+accession `6529NM.2026.004`, object `6529NM.2026.004.01`, Acquisition
+Authorization `6529NM.2026.004.AQA-01`, Accession Certificate
+`6529NM-ACC-2026-004`, governance decision `6529NM-GOV-1336667`, proposal
 record `6529NM-PA-2026-001`, the flash-analysis evidence package, the public
 manuscripts, register revision 6, and the Work, Artist, Project, Curated
 Acquisition, Accession, and two Media entities with eight relations. A
 purchase seller is now recorded by role, with its address only in the lot's
 provenance schedule. The 0.068496911687069084 ETH residual is outside the
-accession: the Museum has received the funds but has not accepted them, and
-has asked the organizer how they should be held. Candidate A is the branch's
-final commit; status, open items, and the regeneration sequence are in
+accession: the Museum has received the funds but has not accepted them.
+Candidate A is the branch's final commit; status, open items, and the
+regeneration sequence are in
 `notes/wip/2026-10-18-max-pain-4188-accession-and-release.md`.
 
 ## 2026-10-18 — MAX PAIN contributor submission promoted
 
 The contributor's organizer-approved submission, staged under
 `notes/wip/max-pain-4188-staging/` by the 2026-09-27 entry above, is promoted
-into accession `6529NM.2026.005`: its essay became the signed public essay,
+into accession `6529NM.2026.004`: its essay became the signed public essay,
 revised under the coordinator's v3 text, and its blurb, credits, and
 chronology informed the object entry, the credits list, and the Sources and
 Chronology record. The staging folder is removed from the tree. Its original
-text is preserved unchanged in the contributor's commit, `777ac81c` before
-the rebase and `ea1e4b77f107131b3dfe91b6bded1d60e81c798b` on branch
-`max-pain-4188-accession`; that commit is not altered.
+text is preserved unchanged in the contributor's commit `5d241715` on pull
+request #72 (`777ac81c` before the rebase and
+`ea1e4b77f107131b3dfe91b6bded1d60e81c798b` on branch
+`max-pain-4188-accession`). That commit is not altered.
+
+### 2026-11-29 - MAX PAIN renumbered to lot 6529NM.2026.004
+
+The owner numbered the 2026 lots by arrival in Museum custody: MAX PAIN
+(2 September) is `6529NM.2026.004` and the Salgado gift (13 September) is
+`6529NM.2026.005`. The draft numbered MAX PAIN `.005`. Every lot path, record
+ID, certificate number (`6529NM-ACC-2026-004`), evidence package ID, and text
+now uses `.004`; the evidence packages were rebound to their new bytes, and the
+records, entities, media manifest, publication inventory, bundle, and release
+manifest were regenerated. Entity IDs are unchanged. The readings, their
+observation times, and the media bytes are unchanged.
+
+The residual funds are recorded as received, not accepted, quoting the
+organizer's Wave message of 14 September 2026 ("for any future XCOPY
+purchases"). The earlier wording said the Museum had asked the organizer how
+to hold them; no such request was on record, so the question was put on
+pull request #74 on 29 November 2026. The essay's publication details cite
+pull request #72, and Shelby is credited as proposal organizer. The organizer's
+X post of 7 September 2026 was re-read through X's embed service: it calls the
+token "the first XCOPY piece donated to the museum", and its 23 tagged handles
+and one untagged name match the credits. The record attributes that claim to the organizer and adds
+only what the register shows: no earlier lot includes a work by XCOPY.
+
+The second-person review of the lot stays open.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Retain the public source package for MAX PAIN #4188/7394 (6529NM.2026.005.01).
+"""Retain the public source package for MAX PAIN #4188/7394 (6529NM.2026.004.01).
 
 The package records, with exact hashes and safe-fetch transport observations:
 

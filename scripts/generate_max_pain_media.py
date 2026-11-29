@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate or verify deterministic presentation media for accession 6529NM.2026.005.
+"""Generate or verify deterministic presentation media for accession 6529NM.2026.004.
 
 The source is the token's animated GIF, retained as fixity evidence in
 ``evidence/xcopy-max-pain-4188-sources``.  Presentation follows schema v3
@@ -40,7 +40,7 @@ from gif_structure import GifStructureError, parse_gif
 
 
 ROOT = Path(__file__).resolve().parents[1]
-ACCESSION_ID = "6529NM.2026.005"
+ACCESSION_ID = "6529NM.2026.004"
 ACCESSION_ROOT = ROOT / "records" / "accessions" / ACCESSION_ID
 MANIFEST_PATH = ACCESSION_ROOT / "public" / "presentation-manifest.json"
 MEDIA_ROOT = ROOT / "media" / "accessions" / ACCESSION_ID

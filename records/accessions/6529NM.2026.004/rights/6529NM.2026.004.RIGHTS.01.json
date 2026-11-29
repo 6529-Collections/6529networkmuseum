@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xeec95f6f9deea40481c25fdff97fd26e314cc103b6a6efe2d1c34cf46b0e97b3"
+      "digest": "0x9470d594b34a817f67f2cc5a8665f7542044fb5382366bcf2543b3af70591896"
     },
     "effectiveAt": 1792325700,
     "recordType": "RIGHTS_STATEMENT",
@@ -15,8 +15,8 @@
       "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
     },
     "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
-    "subjectId": "0x7cddff4a2ff8728782f23e931ceabdb156b9a707b047dccd4b748790e71802f4",
-    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.01.json"
+    "subjectId": "0xe36c22402a187fa8943c948115ccd3f04d5bc4a48750e91b6c7d8f9fdad8359e",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json"
   },
   "payload": {
     "basis": "XCOPY's Legal & Privacy page states that XCOPY artworks are released under a CC0 (Creative Commons Zero) dedication and that anyone may use, remix, reproduce, exhibit, or build upon the work without permission; XCOPY applied CC0 to all existing work on 1 August 2022. Condition: the same page states that independent uses imply no affiliation with or endorsement by XCOPY, and Museum use implies none. The token metadata carries no licence; the Museum asserts no copyright.",
@@ -29,8 +29,8 @@
     "effective_at": "2026-10-18T12:15:00Z",
     "events": [
       {
-        "authority_reference": "6529NM.2026.005.AQA-01",
-        "event_id": "6529NM.2026.005.RIGHTS.01.EVENT.rights_assertion.26218064",
+        "authority_reference": "6529NM.2026.004.AQA-01",
+        "event_id": "6529NM.2026.004.RIGHTS.01.EVENT.rights_assertion.26218064",
         "event_type": "rights_assertion",
         "evidence_refs": [
           {
@@ -112,16 +112,16 @@
         "observed_at": "2026-10-18T12:15:00Z"
       }
     },
-    "object_id": "6529NM.2026.005.01",
+    "object_id": "6529NM.2026.004.01",
     "observed_at": "2026-10-18T12:15:00Z",
-    "payload_sha256": "sha256:feee05e94d69e06ff954b582e71aebc43eac66866f6ab9c8543e6a8ff9b5ee62",
-    "record_id": "6529NM.2026.005.RIGHTS.01",
+    "payload_sha256": "sha256:7481f37802fd336fae98cec7fc3b929d2cbaa027f01708e9eb23b6afd3ddfc27",
+    "record_id": "6529NM.2026.004.RIGHTS.01",
     "record_status": "review_pending",
     "record_type": "RIGHTS_STATEMENT",
     "record_version": "1.0.0",
     "references": [
-      "6529NM.2026.005",
-      "6529NM.2026.005.01"
+      "6529NM.2026.004",
+      "6529NM.2026.004.01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
@@ -130,10 +130,10 @@
     "source": {
       "source_record_ids": [
         "6529NM-PA-2026-001",
-        "6529NM.2026.005.AQA-01"
+        "6529NM.2026.004.AQA-01"
       ]
     },
-    "subject_id": "6529NM.2026.005.RIGHTS.01",
+    "subject_id": "6529NM.2026.004.RIGHTS.01",
     "visibility": "public"
   }
 }

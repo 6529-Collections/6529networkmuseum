@@ -72,15 +72,15 @@ ACCESSION_PUBLICATION_UNITS: tuple[AccessionPublicationUnit, ...] = (
         ),
     ),
     AccessionPublicationUnit(
-        accession_lot_id="6529NM.2026.005",
-        presentation_manifest_path=presentation_manifest_path("6529NM.2026.005"),
+        accession_lot_id="6529NM.2026.004",
+        presentation_manifest_path=presentation_manifest_path("6529NM.2026.004"),
         review_bound_record_paths=(
-            "records/accessions/6529NM.2026.005/accession-certificate.json",
-            "records/accessions/6529NM.2026.005/accession-statement.json",
-            "records/accessions/6529NM.2026.005/acquisition-authorization.json",
-            "records/accessions/6529NM.2026.005/objects/6529NM.2026.005.01.json",
-            "records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.01.json",
-            "records/accessions/6529NM.2026.005/technical/6529NM.2026.005.01.json",
+            "records/accessions/6529NM.2026.004/accession-certificate.json",
+            "records/accessions/6529NM.2026.004/accession-statement.json",
+            "records/accessions/6529NM.2026.004/acquisition-authorization.json",
+            "records/accessions/6529NM.2026.004/objects/6529NM.2026.004.01.json",
+            "records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json",
+            "records/accessions/6529NM.2026.004/technical/6529NM.2026.004.01.json",
         ),
         review_bound_presentation=True,
         deterministic_generator_paths=(

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf341727f7103a210b74693c1bf28357a449f9bea89f7a0df32906bc755884cc2"
+      "digest": "0xa121eeffa066fd845d729d023294cc5588aab1bc0b6a44549b21e7179cfc3b12"
     },
     "effectiveAt": 1792325700,
     "recordType": "PUBLIC_RELATION",
@@ -32,7 +32,7 @@
         "evidence_class": "B",
         "label": "Token-linked animation relation",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/web-presentation-authority.md"
       },
       {
         "evidence_class": "A",
@@ -42,7 +42,7 @@
       }
     ],
     "observed_at": "2026-10-18T12:15:00Z",
-    "payload_sha256": "sha256:cb408690a898f3a8890712461a9a1893eaf1bbf56c66bfe985d92f70def188f5",
+    "payload_sha256": "sha256:5b1b193e18c15b9c267ce99c3e84cef79222be692c187cc1b53711aed972552b",
     "qualifier": {
       "display_order": 2,
       "media_context": "source"
@@ -54,9 +54,9 @@
     "references": [
       "6529NM-MED-0060",
       "6529NM-W-0036",
-      "6529NM.2026.005.01",
-      "6529NM.2026.005.COND.01",
-      "6529NM.2026.005.RIGHTS.01"
+      "6529NM.2026.004.01",
+      "6529NM.2026.004.COND.01",
+      "6529NM.2026.004.RIGHTS.01"
     ],
     "relation_id": "6529NM-REL-0286",
     "relation_type": "ENTITY_HAS_MEDIA",
@@ -65,9 +65,9 @@
     "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
     "source_entity_id": "6529NM-W-0036",
     "source_record_ids": [
-      "6529NM.2026.005.01",
-      "6529NM.2026.005.COND.01",
-      "6529NM.2026.005.RIGHTS.01"
+      "6529NM.2026.004.01",
+      "6529NM.2026.004.COND.01",
+      "6529NM.2026.004.RIGHTS.01"
     ],
     "subject_id": "6529NM-REL-0286",
     "target_entity_id": "6529NM-MED-0060",

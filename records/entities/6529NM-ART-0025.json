@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6040e92d1e576c875aa733d2d9359a0ef9152e5dd938792edbdbc5f7a14593e2"
+      "digest": "0x9c71ca2c0b36b3e7df2412bb89e358093f1b3677de8c5c1acb491939cfaab406"
     },
     "effectiveAt": 1792325700,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "XCOPY artist study",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/xcopy-artist-practice.md"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/xcopy-artist-practice.md"
       },
       {
         "evidence_class": "B",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-10-18T12:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:6de737c7f54e51187beee919cfc54f3732263fad26d610682068d33bb3a35c5e",
+    "payload_sha256": "sha256:74aebe0f585c860ec033a1b11fd5107aa678829c2cab9550fb7305a5fcf3256f",
     "preferred_label": "XCOPY",
     "profile": {
       "authority": {
@@ -57,7 +57,7 @@
             "evidence_class": "E",
             "label": "XCOPY artist study",
             "observed_at": "2026-10-18T12:15:00Z",
-            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/xcopy-artist-practice.md"
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/xcopy-artist-practice.md"
           },
           {
             "evidence_class": "B",
@@ -74,7 +74,7 @@
               "evidence_class": "B",
               "label": "Name source",
               "observed_at": "2026-10-18T12:15:00Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/objects/6529NM.2026.005.01.json"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/objects/6529NM.2026.004.01.json"
             },
             {
               "evidence_class": "B",
@@ -101,7 +101,7 @@
             "evidence_class": "E",
             "label": "XCOPY artist study",
             "observed_at": "2026-10-18T12:15:00Z",
-            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/xcopy-artist-practice.md"
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/xcopy-artist-practice.md"
           },
           {
             "evidence_class": "B",
@@ -121,14 +121,14 @@
     "record_version": "1.0.0",
     "references": [
       "6529NM-PA-2026-001",
-      "6529NM.2026.005.01"
+      "6529NM.2026.004.01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-PA-2026-001",
-      "6529NM.2026.005.01"
+      "6529NM.2026.004.01"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -136,7 +136,7 @@
           "evidence_class": "E",
           "label": "XCOPY artist study",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/xcopy-artist-practice.md"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/xcopy-artist-practice.md"
         },
         {
           "evidence_class": "B",

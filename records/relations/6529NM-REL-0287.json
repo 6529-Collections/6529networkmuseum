@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa95511b184cc3a5a295f355b85a03281b7307a2d058e85f7609a8bacdcb1aa06"
+      "digest": "0x4e5e315407e46604541f2ef9ecff82dc26f8e21c550e3a1e43280a43ca7d91d4"
     },
     "effectiveAt": 1792325700,
     "recordType": "PUBLIC_RELATION",
@@ -32,11 +32,11 @@
         "evidence_class": "E",
         "label": "XCOPY project credit",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/max-pain-and-frens-project.md"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/max-pain-and-frens-project.md"
       }
     ],
     "observed_at": "2026-10-18T12:15:00Z",
-    "payload_sha256": "sha256:50956abc3769866e28a7d13900552f0028edad8a59b588129ad9216f3a4f528c",
+    "payload_sha256": "sha256:b26f6712897da267c4623c0ae78ad2944311700a30915f298d59a2fe04b2a525",
     "qualifier": {
       "role": "creator"
     },
@@ -47,7 +47,7 @@
     "references": [
       "6529NM-ART-0025",
       "6529NM-PRJ-0009",
-      "6529NM.2026.005.01"
+      "6529NM.2026.004.01"
     ],
     "relation_id": "6529NM-REL-0287",
     "relation_type": "AGENT_PLAYS_ROLE",
@@ -56,7 +56,7 @@
     "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
     "source_entity_id": "6529NM-ART-0025",
     "source_record_ids": [
-      "6529NM.2026.005.01"
+      "6529NM.2026.004.01"
     ],
     "subject_id": "6529NM-REL-0287",
     "target_entity_id": "6529NM-PRJ-0009",

@@ -10,7 +10,7 @@ Construction and acceptance time (T_C): `2026-10-18T12:15:00Z` (moved from `2026
 
 Accession XCOPY, *MAX PAIN* #4188/7394, bought for the Museum through a
 community-funded purchase authorized by the Museum Wave, as lot
-`6529NM.2026.005`. Combine the contributor's submission (PR #72), the purchase
+`6529NM.2026.004`. Combine the contributor's submission (PR #72), the purchase
 record model, and the evidence and media work; construct every record, entity,
 media manifest, and public text; and finish with a review-pending candidate A.
 Nothing here pushes, opens a pull request, uploads to the CDN, or posts.
@@ -18,8 +18,8 @@ Nothing here pushes, opens a pull request, uploads to the CDN, or posts.
 ## Owner decisions applied
 
 - Identifiers follow the plan's recommended column, leaving room for draft
-  PR #71 (Salgado, `.004`): lot `6529NM.2026.005`, object `.005.01`,
-  certificate `6529NM-ACC-2026-005`, authorization `.AQA-01`, rights
+  PR #71 (Salgado, `.004`): lot `6529NM.2026.004`, object `.005.01`,
+  certificate `6529NM-ACC-2026-004`, authorization `.AQA-01`, rights
   `.RIGHTS.01`, condition `.COND.01`, display authority `.DISPLAY-01`,
   decision `6529NM-GOV-1336667`, proposal `6529NM-PA-2026-001`, Work
   `6529NM-W-0036`, Artist `6529NM-ART-0025`, Project `6529NM-PRJ-0009`, media
@@ -78,8 +78,8 @@ Nothing here pushes, opens a pull request, uploads to the CDN, or posts.
   authorized `2026-08-27T18:30:18.491Z`, acquired `2026-09-02T13:17:35Z`,
   received on chain `2026-09-02T13:45:23Z`, accessioned T_C.
 - Residual: the 0.068496911687069084 ETH is not part of the acquisition. The
-  Museum has received the funds but has not accepted them, and has asked the
-  organizer how they should be held. See
+  Museum has received the funds but has not accepted them. The question of how
+  to hold them went to the organizer on 29 November 2026. See
   `notes/wip/2026-10-18-max-pain-residual-funding.md`.
 
 ## Fixed identity and decision facts
@@ -134,12 +134,12 @@ and a public-safe boundary with no contributor or payer addresses.
 
 | Package | Finalized block | Manifest SHA-256 |
 |---|---|---|
-| `evidence/xcopy-max-pain-4188-custody/` | 26,218,064 | `2cdaaf516ab62a12df4d035f76a415106720b5e089fa43918dba879bcd8f6939` |
-| `evidence/xcopy-max-pain-4188-sources/` | 26,218,096 | `ff761f2f629ea6c71a85fffc4b63e431fb03531e1f2ec7d9b10f60d0368134c0` |
-| `evidence/xcopy-max-pain-4188-technical/` | 26,218,159 | `d803c643defb441f274adb9d8532833493525fbad4949e54f98aeadbcb1187cf` |
-| `evidence/xcopy-max-pain-4188-funding/` | 26,218,159 | `b60acf8412c30ade51a723187a131b6c721b2facb02799ccf72116f45e1d0767` |
+| `evidence/xcopy-max-pain-4188-custody/` | 26,218,064 | `34e529c1748f0d5e78440926cbb44481f55a5a915f0692160546a3e60b1198d0` |
+| `evidence/xcopy-max-pain-4188-sources/` | 26,218,096 | `e2c9ebd33955af26f934759b5cd62d0ee39afb57a12e35c4ea9bbd526225818d` |
+| `evidence/xcopy-max-pain-4188-technical/` | 26,218,159 | `272b853495644d6458a8ccb2e2f41929c1024e2c8707c68285ae43cfb78cb554` |
+| `evidence/xcopy-max-pain-4188-funding/` | 26,218,159 | `151c3e6bc5c55c2badf402dd2dee88a8f38e28f06e9a066c9eb69454410958fc` |
 | `evidence/xcopy-max-pain-4188-display/` | not applicable | `a96565fd2b3180e61400f3a4c5a1b7d0003e05c9a1e5f8ae4aa0424171b2cced` |
-| `evidence/xcopy-max-pain-4188-supplement/` | 26,218,989 | `8a13dcffa87b4781b0a1e131356dd81cb97a1cbd331e4081f319444f0fcf1e5b` |
+| `evidence/xcopy-max-pain-4188-supplement/` | 26,218,989 | `c4d6358bcbae53b4c282444a63718b100554a4981a916a2f8000cfa3fe6c5f5f` |
 | `evidence/waves/museum-wave-governance-2026-10-18-max-pain-4188/` | not applicable | `e47bc89ceb6838ae318d85f694b08d852188a12b7e226f47a86fac16f4db1abc` |
 
 The flash analysis was re-run from the retained GIF and masks on 2026-10-18;
@@ -155,7 +155,8 @@ fixes" below); no reading changed.
 
 Commits after `a6bfc1c6`, in order (hashes after the rebase):
 
-1. `ea1e4b77` contributor submission (author sonoflasg, from `5d241715`).
+1. `ea1e4b77` contributor submission (author sonoflasg, from `5d241715`, the
+   head of pull request #72).
 2. `2bd9660f`, `b291a549`, `e0a9ec21`, `73e57546`, `1f2721dd`: purchase record
    model and publication table (from `c4e22ce9`, `53059563`, `baf20f9a`,
    `ff2306c7`, `7c644f2d`).
@@ -263,17 +264,20 @@ commitments here and in the pull request.
 
 - Before publication: record the contributor's and the organizer's approval
   of the revised essay
-  (`records/accessions/6529NM.2026.005/public/community-funded-acquisition.md`,
+  (`records/accessions/6529NM.2026.004/public/community-funded-acquisition.md`,
   the coordinator's v3 text), and its date, in the essay's publication
   details. The text differs from the version the organizer approved on
   26 September.
 - The organizer's answer on the residual funds, then the owner's choice among
   the options in the residual note.
-- Owner authorization for the CDN upload of the three posters, followed by an
+- Upload of the three posters to the Museum CDN (the owner holds the
+  credentials), followed by an
   HTTP readback (status 200, size, SHA-256, `image/webp`, and
   `public, max-age=31536000, immutable`) recorded after C.
 - Re-read on x.com every X post the manuscripts cite (they were read through
-  public mirrors): the organizer's post of 7 September 2026, XCOPY's posts of
+  public mirrors). The organizer's post of 7 September 2026 was re-read on
+  29 November 2026 through X's own embed service: its text, 23 tagged handles
+  and one untagged name match the essay's credits. Still to re-read: XCOPY's posts of
   1 August 2022 (the *Sunshine* post, its parent, and the CC0 post),
   15 December 2023, 11 February 2024, 21 March 2024, and 28 July 2024, and
   Nifty Gateway's post of 21 March 2022.
@@ -385,7 +389,8 @@ candidate A was regenerated.
 - **Contributor submission.** A dedicated commit promotes the contributor's
   submission into the accession and removes `notes/wip/max-pain-4188-staging/`.
   The submission's original text is preserved unchanged in the contributor's
-  commit, `777ac81c` before the rebase and `ea1e4b77` on this branch.
+  commit, `5d241715` on pull request #72 (`777ac81c` before the rebase and
+  `ea1e4b77` on this branch).
 - **Timing.** The supplementary readings, the display addendum, and the
   technical relabel were made after the first T_C, `2026-10-18T09:30:00Z`.
   T_C therefore moved (see "Construction time" below).

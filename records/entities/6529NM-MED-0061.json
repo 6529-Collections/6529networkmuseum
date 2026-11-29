@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa4d4ef77b68c623a4e62c74f5daf3efd41e60cf751386b748cbe60955e2e388a"
+      "digest": "0x7abbec43e891f14581fe4d5a15e67e179994ce95f7ca4d5470a6d5dfeb08fe90"
     },
     "effectiveAt": 1792325700,
     "recordType": "PUBLIC_ENTITY",
@@ -35,18 +35,18 @@
         "evidence_class": "C",
         "label": "Poster derivative",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/media/accessions/6529NM.2026.005/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/media/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp"
       },
       {
         "evidence_class": "B",
         "label": "Web presentation authority",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/web-presentation-authority.md"
       }
     ],
     "observed_at": "2026-10-18T12:15:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:d4172af87242a5638ca7925038f907624336c52190c230da48748c8947ec548e",
+    "payload_sha256": "sha256:b62474198555d29134a48eb617e3630ba5400163b9798b53d4023daa935b9549",
     "preferred_label": "First-frame poster: MAX PAIN #4188/7394",
     "profile": {
       "media": {
@@ -55,7 +55,7 @@
             "evidence_class": "B",
             "label": "Accession alt text",
             "observed_at": "2026-10-18T12:15:00Z",
-            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/alt-text.md"
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/alt-text.md"
           }
         ],
         "accessibility_publication_entity_id": null,
@@ -93,7 +93,7 @@
               "evidence_class": "B",
               "label": "Rights statement",
               "observed_at": "2026-10-18T12:15:00Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.01.json"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json"
             }
           ],
           "notes": "Source rights label: CC0 1.0. Rights state is projected from the cited source and is not inferred from media availability.",
@@ -103,8 +103,8 @@
         },
         "source_byte_size": 811744,
         "source_locator": {
-          "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp",
-          "uri": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp"
+          "repository_path": "media/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp",
+          "uri": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp"
         },
         "source_observation": {
           "evidence_refs": [
@@ -112,7 +112,7 @@
               "evidence_class": "B",
               "label": "Web presentation authority",
               "observed_at": "2026-10-18T12:15:00Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/web-presentation-authority.md"
             },
             {
               "evidence_class": "A",
@@ -126,8 +126,8 @@
           "status": "retrieved"
         },
         "source_record_ids": [
-          "6529NM.2026.005.01",
-          "6529NM.2026.005.RIGHTS.01"
+          "6529NM.2026.004.01",
+          "6529NM.2026.004.RIGHTS.01"
         ],
         "subject_entity_id": "6529NM-W-0036",
         "token_source_fixity": null,
@@ -146,16 +146,16 @@
     "record_version": "1.0.0",
     "references": [
       "6529NM-W-0036",
-      "6529NM.2026.005.01",
-      "6529NM.2026.005.RIGHTS.01"
+      "6529NM.2026.004.01",
+      "6529NM.2026.004.RIGHTS.01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-W-0036",
-      "6529NM.2026.005.01",
-      "6529NM.2026.005.RIGHTS.01"
+      "6529NM.2026.004.01",
+      "6529NM.2026.004.RIGHTS.01"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -163,13 +163,13 @@
           "evidence_class": "C",
           "label": "Poster derivative",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/media/accessions/6529NM.2026.005/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/media/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/2400.webp"
         },
         {
           "evidence_class": "B",
           "label": "Web presentation authority",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/web-presentation-authority.md"
         }
       ],
       "observed_at": "2026-10-18T12:15:00Z",

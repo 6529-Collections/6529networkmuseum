@@ -1,8 +1,8 @@
 ---
-record_id: 6529NM.2026.005.DISPLAY-01
+record_id: 6529NM.2026.004.DISPLAY-01
 status: active
-accession_number: 6529NM.2026.005
-object_id: 6529NM.2026.005.01
+accession_number: 6529NM.2026.004
+object_id: 6529NM.2026.004.01
 ---
 
 # Web presentation authority: *MAX PAIN* #4188/7394
@@ -63,7 +63,7 @@ The same page states that independent projects, exhibitions, and derivative work
 ## Notes
 
 [^1]: XCOPY's creator profile in the Nifty Gateway drop data, [Wayback Machine snapshot of 5 September 2025](https://web.archive.org/web/20250905032040/https://www.niftygateway.com/marketplace/collection/0xd1169e5349d1cb9941f3dcba135c8a4b9eacfdde/1/) (class B). The phrase is retained with its byte offset in the same captured bytes as the source evidence's drop-page record, in `evidence/xcopy-max-pain-4188-supplement/citations/nifty-gateway-creator-profile.json`. The capture does not show who wrote the profile text or when.
-[^2]: Museum flash analysis of the source GIF at all eight frame steps, 18 October 2026, `evidence/xcopy-max-pain-4188-display/flash-analysis-all-steps.json`, with its method and summary in `evidence/xcopy-max-pain-4188-display/addendum-01-summary.json` (class C); summarized in the condition and technical record `6529NM.2026.005.COND.01`. Flash masks were resampled to each size (to a 2,000-pixel grid, with the window scaled, at full size) and searched with a one-pixel step for 341 × 256 and 256 × 341 pixel windows, the 10-degree field on a 1,024 × 768 reference screen. These figures supersede the Museum's earlier measurement of two of the eight steps, which is retained in the same folder.
-[^3]: Museum source evidence, `evidence/xcopy-max-pain-4188-sources/manifest.json`, and condition and technical record `6529NM.2026.005.COND.01`, 18 October 2026 (class C).
+[^2]: Museum flash analysis of the source GIF at all eight frame steps, 18 October 2026, `evidence/xcopy-max-pain-4188-display/flash-analysis-all-steps.json`, with its method and summary in `evidence/xcopy-max-pain-4188-display/addendum-01-summary.json` (class C); summarized in the condition and technical record `6529NM.2026.004.COND.01`. Flash masks were resampled to each size (to a 2,000-pixel grid, with the window scaled, at full size) and searched with a one-pixel step for 341 × 256 and 256 × 341 pixel windows, the 10-degree field on a 1,024 × 768 reference screen. These figures supersede the Museum's earlier measurement of two of the eight steps, which is retained in the same folder.
+[^3]: Museum source evidence, `evidence/xcopy-max-pain-4188-sources/manifest.json`, and condition and technical record `6529NM.2026.004.COND.01`, 18 October 2026 (class C).
 [^4]: XCOPY (@XCOPYART), [post on X, 1 August 2022](https://x.com/XCOPYART/status/1554112748816109569), read through a public mirror of the post (class B).
 [^5]: XCOPY, [Legal & Privacy](https://xcopy.art/privacy), observed 18 October 2026 (class B). See also XCOPY, [Creative Commons](https://xcopy.art/creative-commons).

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xca516c3680cb5ff18a190de0a2b5326c87193b6d01eef48c07ca683375d5877d"
+      "digest": "0x2bbe090683b53c928d925d73d964897f05132060b01f79b03904bb8009b37fa5"
     },
     "effectiveAt": 1792325700,
     "recordType": "PUBLIC_ENTITY",
@@ -35,24 +35,24 @@
         "evidence_class": "E",
         "label": "Community-funded acquisition essay",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/community-funded-acquisition.md"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/community-funded-acquisition.md"
       },
       {
         "evidence_class": "B",
         "label": "Acquisition authorization",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/acquisition-authorization.json"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/acquisition-authorization.json"
       },
       {
         "evidence_class": "B",
         "label": "Accession certificate",
         "observed_at": "2026-10-18T12:15:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
       }
     ],
     "observed_at": "2026-10-18T12:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:a877927cb43feb7422441e9b93e98104802b7b16a7e4f1981152bb7eaaa22c6d",
+    "payload_sha256": "sha256:700891619e7dc41db86d7e74270ab1906ed5c18101d4c8742b0b99d46057e12b",
     "preferred_label": "A Community-Funded Acquisition of MAX PAIN #4188/7394",
     "profile": {
       "acquisition_method": "purchase",
@@ -62,19 +62,19 @@
           "evidence_class": "E",
           "label": "Community-funded acquisition essay",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/community-funded-acquisition.md"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/community-funded-acquisition.md"
         },
         {
           "evidence_class": "B",
           "label": "Acquisition authorization",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/acquisition-authorization.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/acquisition-authorization.json"
         },
         {
           "evidence_class": "B",
           "label": "Accession certificate",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
         }
       ],
       "independent_acquisition_facts": {
@@ -98,7 +98,7 @@
               "evidence_class": "B",
               "label": "Web presentation authority",
               "observed_at": "2026-10-18T12:15:00Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/web-presentation-authority.md"
             },
             {
               "evidence_class": "C",
@@ -130,7 +130,7 @@
               "evidence_class": "B",
               "label": "Acquisition authorization",
               "observed_at": "2026-10-18T12:15:00Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/acquisition-authorization.json"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/acquisition-authorization.json"
             },
             {
               "evidence_class": "A",
@@ -162,7 +162,7 @@
               "evidence_class": "B",
               "label": "Rights statement",
               "observed_at": "2026-10-18T12:15:00Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.01.json"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json"
             }
           ],
           "notes": "XCOPY's CC0 1.0 dedication covers the work; Museum use implies no affiliation with or endorsement by XCOPY, and the Museum asserts no copyright.",
@@ -175,7 +175,7 @@
               "evidence_class": "B",
               "label": "Technical and condition record",
               "observed_at": "2026-10-18T12:15:00Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/technical/6529NM.2026.005.01.json"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/technical/6529NM.2026.004.01.json"
             },
             {
               "evidence_class": "A",
@@ -194,7 +194,7 @@
               "evidence_class": "B",
               "label": "Accession certificate",
               "observed_at": "2026-10-18T12:15:00Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
             }
           ],
           "notes": "The accession certificate's purchase title declaration passes the executing agent's transferable token interest to the Museum; copyright is a separate matter.",
@@ -208,13 +208,13 @@
             "evidence_class": "B",
             "label": "Accession certificate",
             "observed_at": "2026-10-18T12:15:00Z",
-            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
           },
           {
             "evidence_class": "B",
             "label": "Acquisition authorization",
             "observed_at": "2026-10-18T12:15:00Z",
-            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/acquisition-authorization.json"
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/acquisition-authorization.json"
           }
         ],
         "status": "accessioned_into_permanent_collection"
@@ -226,21 +226,21 @@
               "evidence_class": "B",
               "label": "Acquisition authorization",
               "observed_at": "2026-10-18T12:15:00Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/acquisition-authorization.json"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/acquisition-authorization.json"
             },
             {
               "evidence_class": "B",
               "label": "Accession certificate",
               "observed_at": "2026-10-18T12:15:00Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
             }
           ],
           "notes": "The Wave-authorized purchase was received, formally accepted, and accessioned into the permanent Collection.",
           "observation_id": "6529NM-CA-OBS-0007",
           "observed_at": "2026-10-18T12:15:00Z",
           "source_record_ids": [
-            "6529NM-ACC-2026-005",
-            "6529NM.2026.005.AQA-01"
+            "6529NM-ACC-2026-004",
+            "6529NM.2026.004.AQA-01"
           ],
           "source_status": "accessioned",
           "status": "accessioned_into_permanent_collection"
@@ -257,7 +257,7 @@
       },
       "public_credit": "Acquired through a community-funded purchase organized by Shelby and authorized by the 6529 Network Museum Wave, 2026",
       "source_work_record_ids": [
-        "6529NM.2026.005.01"
+        "6529NM.2026.004.01"
       ],
       "thesis": "Twenty-five members of the network voted to buy one edition of XCOPY's MAX PAIN for the Museum and paid for it in equal shares. The organizer bought edition 4188/7394 and transferred it to the Museum, which accessioned the token and retains the GIF its token names by IPFS hash.",
       "title": "A Community-Funded Acquisition of MAX PAIN #4188/7394",
@@ -271,23 +271,23 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.0.0",
     "references": [
-      "6529NM-ACC-2026-005",
+      "6529NM-ACC-2026-004",
       "6529NM-ACC-ENT-0005",
       "6529NM-GOV-1336667",
       "6529NM-PA-2026-001",
       "6529NM-W-0036",
-      "6529NM.2026.005.AQA-01"
+      "6529NM.2026.004.AQA-01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-ACC-2026-005",
+      "6529NM-ACC-2026-004",
       "6529NM-ACC-ENT-0005",
       "6529NM-GOV-1336667",
       "6529NM-PA-2026-001",
       "6529NM-W-0036",
-      "6529NM.2026.005.AQA-01"
+      "6529NM.2026.004.AQA-01"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -295,19 +295,19 @@
           "evidence_class": "E",
           "label": "Community-funded acquisition essay",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/community-funded-acquisition.md"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/community-funded-acquisition.md"
         },
         {
           "evidence_class": "B",
           "label": "Acquisition authorization",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/acquisition-authorization.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/acquisition-authorization.json"
         },
         {
           "evidence_class": "B",
           "label": "Accession certificate",
           "observed_at": "2026-10-18T12:15:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
         }
       ],
       "observed_at": "2026-10-18T12:15:00Z",

@@ -28,28 +28,28 @@ VERA_DIRECT_RECORD_PATHS = (
     "records/proposed-gifts/6529NM-PG-2026-002/wave-status-observation.json",
 )
 MAX_PAIN_DIRECT_RECORD_PATHS = (
-    "records/accessions/6529NM.2026.005/accession-certificate.json",
-    "records/accessions/6529NM.2026.005/accession-statement.json",
-    "records/accessions/6529NM.2026.005/acquisition-authorization.json",
-    "records/accessions/6529NM.2026.005/objects/6529NM.2026.005.01.json",
-    "records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.01.json",
-    "records/accessions/6529NM.2026.005/technical/6529NM.2026.005.01.json",
+    "records/accessions/6529NM.2026.004/accession-certificate.json",
+    "records/accessions/6529NM.2026.004/accession-statement.json",
+    "records/accessions/6529NM.2026.004/acquisition-authorization.json",
+    "records/accessions/6529NM.2026.004/objects/6529NM.2026.004.01.json",
+    "records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json",
+    "records/accessions/6529NM.2026.004/technical/6529NM.2026.004.01.json",
 )
 
 
 class AccessionPublicationUnitTests(unittest.TestCase):
     def test_units_reproduce_the_published_accession_sets(self) -> None:
-        self.assertEqual(("6529NM.2026.002", "6529NM.2026.003", "6529NM.2026.005"), units.ACCESSION_MEDIA_LOT_IDS)
+        self.assertEqual(("6529NM.2026.002", "6529NM.2026.003", "6529NM.2026.004"), units.ACCESSION_MEDIA_LOT_IDS)
         self.assertEqual(
             (
                 "records/accessions/6529NM.2026.002/public/presentation-manifest.json",
                 "records/accessions/6529NM.2026.003/public/presentation-manifest.json",
-                "records/accessions/6529NM.2026.005/public/presentation-manifest.json",
+                "records/accessions/6529NM.2026.004/public/presentation-manifest.json",
             ),
             units.ACCESSION_PRESENTATION_MANIFEST_PATHS,
         )
         self.assertEqual((*VERA_DIRECT_RECORD_PATHS, *MAX_PAIN_DIRECT_RECORD_PATHS), units.REVIEW_BOUND_ACCESSION_RECORD_PATHS)
-        self.assertEqual(["6529NM.2026.003", "6529NM.2026.005"], [unit.accession_lot_id for unit in units.REVIEW_BOUND_PRESENTATION_UNITS])
+        self.assertEqual(["6529NM.2026.003", "6529NM.2026.004"], [unit.accession_lot_id for unit in units.REVIEW_BOUND_PRESENTATION_UNITS])
         self.assertEqual(
             (
                 "scripts/finalize_vera_accession.py",
@@ -154,8 +154,8 @@ class AccessionPublicationUnitTests(unittest.TestCase):
             units._validate_units((replace(vera, review_bound_record_paths=()),))
 
     def test_public_graph_lot_list_drives_source_resolution(self) -> None:
-        self.assertEqual(("6529NM.2026.001", "6529NM.2026.002", "6529NM.2026.003", "6529NM.2026.005"), migration.PUBLIC_GRAPH_ACCESSION_LOT_IDS)
-        self.assertEqual("records/accessions/6529NM.2026.005/technical/6529NM.2026.005.01.json", migration.source_repository_path("6529NM.2026.005.COND.01"))
+        self.assertEqual(("6529NM.2026.001", "6529NM.2026.002", "6529NM.2026.003", "6529NM.2026.004"), migration.PUBLIC_GRAPH_ACCESSION_LOT_IDS)
+        self.assertEqual("records/accessions/6529NM.2026.004/technical/6529NM.2026.004.01.json", migration.source_repository_path("6529NM.2026.004.COND.01"))
         self.assertEqual("records/accessions/6529NM.2026.003/objects/6529NM.2026.003.01.json", migration.source_repository_path("6529NM.2026.003.01"))
         self.assertEqual("records/accessions/6529NM.2026.002/rights/6529NM.2026.002.RIGHTS.05.json", migration.source_repository_path("6529NM.2026.002.RIGHTS.05"))
         self.assertEqual("records/accessions/6529NM.2026.001/technical/6529NM.2026.001.07.json", migration.source_repository_path("6529NM.2026.001.COND.07"))
@@ -179,7 +179,7 @@ class AccessionPublicationUnitTests(unittest.TestCase):
             self.assertEqual("B", migration.source_record_evidence_class("6529NM-PA-2026-905"))
         self.assertEqual((migration.VERA_CONSTRUCTOR_ID, migration.VERA_AT), migration.construction_scope("6529NM-W-0029"))
         self.assertEqual((migration.MAX_PAIN_CONSTRUCTOR_ID, migration.MAX_PAIN_AT), migration.construction_scope("6529NM-W-0036"))
-        self.assertEqual("records/accessions/6529NM.2026.005/acquisition-authorization.json", migration.source_repository_path("6529NM.2026.005.AQA-01"))
+        self.assertEqual("records/accessions/6529NM.2026.004/acquisition-authorization.json", migration.source_repository_path("6529NM.2026.004.AQA-01"))
         self.assertEqual("records/governance/6529NM-GOV-1336667.json", migration.source_repository_path("6529NM-GOV-1336667"))
         self.assertEqual("records/governance/6529NM-GOV-1282091.json", migration.source_repository_path("6529NM-GOV-1282091"))
         self.assertEqual("records/proposed-acquisitions/6529NM-PA-2026-001/proposal.json", migration.source_repository_path("6529NM-PA-2026-001"))

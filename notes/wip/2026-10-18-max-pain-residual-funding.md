@@ -2,13 +2,13 @@
 
 Status: open question; no acceptance recorded
 Opened: 2026-10-18
-Related accession: `6529NM.2026.005` (XCOPY, *MAX PAIN* #4188/7394)
+Related accession: `6529NM.2026.004` (XCOPY, *MAX PAIN* #4188/7394)
 
 ## Status
 
-The Museum has received the funds but has not accepted them, and has asked the organizer how they should be held.
+The Museum has received the funds but has not accepted them. On 29 November 2026 the Museum asked the organizer, on pull request #74 and through the essay's contributor, how the funds should be held. No answer is recorded yet.
 
-This note records facts and options. It does not accept, restrict, designate, return, or spend the funds, and no Museum record treats them as part of accession `6529NM.2026.005`. Acquisition Authorization `6529NM.2026.005.AQA-01` and the accession statement both state that the transfer is outside the acquisition.
+This note records facts and options. It does not accept, restrict, designate, return, or spend the funds, and no Museum record treats them as part of accession `6529NM.2026.004`. Acquisition Authorization `6529NM.2026.004.AQA-01` and the accession statement both state that the transfer is outside the acquisition.
 
 ## The transfer
 

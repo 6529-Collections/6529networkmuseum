@@ -558,7 +558,7 @@ original *MAX PAIN* bought with equal shares from the affirmative voters. The
 organizer's acquisition wallet bought edition 4188/7394 through Seaport 1.6 on
 2 September 2026 and transferred it to `networkmuseum.6529.eth` 28 minutes
 later. At the owner's direction the Museum accepted the token on 18 October
-2026 as object `6529NM.2026.005.01` in accession `6529NM.2026.005`, the first
+2026 as object `6529NM.2026.004.01` in accession `6529NM.2026.004`, the first
 purchase accession.
 
 The repository now models purchases: `ACQUISITION_AUTHORIZATION`
@@ -579,9 +579,7 @@ Open decisions and follow-ups: independent review of candidate A and the
 reviewed B and catalog C sequence after the governance policy PR's own B and C;
 the independent flash review; the organizer's and contributor's review of the
 revised essay; and the organizer's answer on the 0.068496911687069084 ETH
-residual. The Museum has received the funds but has not accepted them, and has
-asked the organizer how they should be held
+residual. The Museum has received the funds but has not accepted them
 (`notes/wip/2026-10-18-max-pain-residual-funding.md`). Also open: re-reading
-the cited X posts on x.com; owner authorization for the CDN upload of the
-three posters; and review of `6529NM-GOV-1336667` after the catalog. The ledger is
+the cited X posts on x.com; the upload of the three posters to the Museum CDN; and review of `6529NM-GOV-1336667` after the catalog. The ledger is
 `notes/wip/2026-10-18-max-pain-4188-accession-and-release.md`.

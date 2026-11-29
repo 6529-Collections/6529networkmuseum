@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Acquire exact-finalized-block custody evidence for MAX PAIN #4188/7394.
 
-The package binds accession object ``6529NM.2026.005.01`` to one finalized
+The package binds accession object ``6529NM.2026.004.01`` to one finalized
 Ethereum block.  It retains the exact JSON-RPC response bytes for:
 
 * the chain id and the finalized block, read before and after the window;
