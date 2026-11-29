@@ -83,9 +83,11 @@ that need the whole repository or need to compare values:
   pending or reviewed state already committed. This replay does not grant
   approval; publication activation separately verifies the exact candidate-A
   parent, reviewer binding, and review-only A-to-B delta. The command verifies
-  the Stream-shaped public projection: 136 `PUBLIC_ENTITY` records, 233 closed
+  the Stream-shaped public projection: 148 `PUBLIC_ENTITY` records, 233 closed
   `PUBLIC_RELATION` records, and one append-only `WAVE_STATUS_OBSERVATION`
-  (370 generated records in total). Six withdrawn draft relation assertions
+  (382 generated records in total). The twelve AGENT and ARTIST records of
+  Assembly artist batch B10 are later additions that stay pending independent
+  review while the August graph keeps its review binding. Six withdrawn draft relation assertions
   retain append-only identity tombstones and their identifiers cannot be
   reused.
   The graph gate covers 21 Artist entities, 2 Organization entities, 6

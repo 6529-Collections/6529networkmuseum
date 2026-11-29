@@ -1,0 +1,179 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x030752174e1c028b1a6144f958161c45e151f0427c183197d8efbba321bc2d7a"
+    },
+    "effectiveAt": 1795963200,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x719288b06b92cdda5236564d858f22b02cb0bbce2af575bc356803dcd29593aa",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0192.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b10-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00Z",
+    "effective_at": "2026-11-29T14:40:00Z",
+    "entity_id": "6529NM-AGT-0192",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Chadwick Tyler, About",
+        "observed_at": "2024-09-20T07:15:27Z",
+        "uri": "https://web.archive.org/web/20240920071527/https://www.chadwicktyler.com/about"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Foundation tokenCreator of the four God's People works",
+        "notes": "Read at finalized block 26521443: tokenCreator(71439), (72018), (77388) and (78183) on the Foundation contract return 0x3d66c6ba3ce3fdc988654d72ed83a478851fde49 (chadwicktyler.eth).",
+        "observed_at": "2026-11-29T14:29:12Z",
+        "uri": "https://etherscan.io/address/0x3d66c6ba3ce3fdc988654d72ed83a478851fde49"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Foundation, God's People 0067 (2015)",
+        "notes": "Creator chadwicktyler; mint transaction 0xb3214b552263ebfe49c91e5e1a0407586d301172f00cca2fa3f88fc9aa3c6094.",
+        "observed_at": "2021-09-15T01:43:11Z",
+        "uri": "https://web.archive.org/web/20210915014311/https://foundation.app/@chadwicktyler/god-s-people-0067-2015-72018"
+      }
+    ],
+    "observed_at": "2026-11-29T14:40:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:6122f8acf7cd76e017a9dc6e4ae886bb5d6ca1f1ea5479f3838183bcade232a6",
+    "preferred_label": "Chadwick Tyler",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Chadwick Tyler, About",
+            "observed_at": "2024-09-20T07:15:27Z",
+            "uri": "https://web.archive.org/web/20240920071527/https://www.chadwicktyler.com/about"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Foundation tokenCreator of the four God's People works",
+            "notes": "Read at finalized block 26521443: tokenCreator(71439), (72018), (77388) and (78183) on the Foundation contract return 0x3d66c6ba3ce3fdc988654d72ed83a478851fde49 (chadwicktyler.eth).",
+            "observed_at": "2026-11-29T14:29:12Z",
+            "uri": "https://etherscan.io/address/0x3d66c6ba3ce3fdc988654d72ed83a478851fde49"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation, God's People 0067 (2015)",
+            "notes": "Creator chadwicktyler; mint transaction 0xb3214b552263ebfe49c91e5e1a0407586d301172f00cca2fa3f88fc9aa3c6094.",
+            "observed_at": "2021-09-15T01:43:11Z",
+            "uri": "https://web.archive.org/web/20210915014311/https://foundation.app/@chadwicktyler/god-s-people-0067-2015-72018"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Chadwick Tyler, About",
+              "observed_at": "2024-09-20T07:15:27Z",
+              "uri": "https://web.archive.org/web/20240920071527/https://www.chadwicktyler.com/about"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Chadwick Tyler",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Foundation profile chadwicktyler",
+              "notes": "Profile of wallet 0x3d66c6ba3ce3fdc988654d72ed83a478851fde49, verified by Twitter post https://twitter.com/chadwicktyler/status/1382833798824534017; website chadwicktyler.com.",
+              "observed_at": "2021-08-22T01:48:24Z",
+              "uri": "https://web.archive.org/web/20210822014824/https://foundation.app/@chadwicktyler"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "chadwicktyler",
+          "variant_role": "alternate"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "A",
+              "label": "ENS reverse record of the minting wallet",
+              "notes": "Reverse resolution of 0x3d66c6ba3ce3fdc988654d72ed83a478851fde49.",
+              "observed_at": "2026-11-29T14:29:17Z",
+              "uri": "https://app.ens.domains/chadwicktyler.eth"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "chadwicktyler.eth",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer",
+        "creator and minter of works in the Assembly Collection"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0192",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0192"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0192"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Chadwick Tyler, About",
+          "observed_at": "2024-09-20T07:15:27Z",
+          "uri": "https://web.archive.org/web/20240920071527/https://www.chadwicktyler.com/about"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Foundation tokenCreator of the four God's People works",
+          "notes": "Read at finalized block 26521443: tokenCreator(71439), (72018), (77388) and (78183) on the Foundation contract return 0x3d66c6ba3ce3fdc988654d72ed83a478851fde49 (chadwicktyler.eth).",
+          "observed_at": "2026-11-29T14:29:12Z",
+          "uri": "https://etherscan.io/address/0x3d66c6ba3ce3fdc988654d72ed83a478851fde49"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Foundation, God's People 0067 (2015)",
+          "notes": "Creator chadwicktyler; mint transaction 0xb3214b552263ebfe49c91e5e1a0407586d301172f00cca2fa3f88fc9aa3c6094.",
+          "observed_at": "2021-09-15T01:43:11Z",
+          "uri": "https://web.archive.org/web/20210915014311/https://foundation.app/@chadwicktyler/god-s-people-0067-2015-72018"
+        }
+      ],
+      "observed_at": "2026-11-29T14:40:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0192",
+    "visibility": "public"
+  }
+}

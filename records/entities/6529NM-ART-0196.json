@@ -1,0 +1,174 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xe1118c01133c8f3c3dffb11833e734747a95c81cfbf34a46e3b303e27936ce24"
+    },
+    "effectiveAt": 1795963200,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x23843c7913e6edef8a8054b2f27f44a08c6088dedb1e6e0c492088bd67578df7",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0196.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/yener-torun",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b10-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00Z",
+    "effective_at": "2026-11-29T14:40:00Z",
+    "entity_id": "6529NM-ART-0196",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Yener Torun artist-practice study",
+        "observed_at": "2026-11-29T14:40:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/yener-torun-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Yener Torun, About",
+        "observed_at": "2026-11-29T14:28:21Z",
+        "uri": "https://www.yenertorun.com/about"
+      }
+    ],
+    "observed_at": "2026-11-29T14:40:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:11c2e0c13d9f8e667b9433bb02bb6531acfd37f9459cd0c0c6d21d2498581573",
+    "preferred_label": "Yener Torun",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0196"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Yener Torun artist-practice study",
+            "observed_at": "2026-11-29T14:40:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/yener-torun-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Yener Torun, About",
+            "observed_at": "2026-11-29T14:28:21Z",
+            "uri": "https://www.yenertorun.com/about"
+          },
+          {
+            "evidence_class": "A",
+            "label": "OpenSea shared storefront token creator",
+            "notes": "The token identifier 108114342104392653736314500859474189257367411327069604905681252831391247237121 encodes creator 0xef068c931c82ee36a2a13331f204cf758ca1658e (samedixs.eth), index 36, supply 1. The wallet belongs to Samedixs, a project that minted series by several artists; the token carries no artist name.",
+            "observed_at": "2026-11-29T14:29:17Z",
+            "uri": "https://etherscan.io/address/0xef068c931c82ee36a2a13331f204cf758ca1658e"
+          },
+          {
+            "evidence_class": "B",
+            "label": "OpenSea, COMMUNICATION BREAKDOWN in Color Block Party",
+            "notes": "Attribution fact 1: the token sits in the Color Block Party collection, whose description is Yener Torun's first-person statement (born in Turhal in 1982, architecture at Istanbul Technical University, Instagram @cimkedi from 2014) and whose links are www.yenertorun.net and Instagram cimkedi.",
+            "observed_at": "2022-02-19T06:07:57Z",
+            "uri": "https://web.archive.org/web/20220219060757/https://opensea.io/assets/0x495f947276749ce646f68ac8c248420045cb7b5e/108114342104392653736314500859474189257367411327069604905681252831391247237121"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Yener Torun, About",
+            "notes": "Attribution fact 2: the artist's website gives the same biography and names @cimkedi as his Instagram account; www.yenertorun.net redirects to it.",
+            "observed_at": "2026-11-29T14:28:21Z",
+            "uri": "https://www.yenertorun.com/about"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation profile samedixs",
+            "notes": "Samedixs describes itself as an NFT-Photo Combination project that introduces series of photographs and drawings by various artists; wallet 0xef068c931c82ee36a2a13331f204cf758ca1658e.",
+            "observed_at": "2021-10-26T13:35:59Z",
+            "uri": "https://web.archive.org/web/20211026133559/https://foundation.app/@samedixs"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Yener Torun, About",
+              "observed_at": "2026-11-29T14:28:21Z",
+              "uri": "https://www.yenertorun.com/about"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Yener Torun",
+          "variant_role": "preferred"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "architectural photography",
+          "colour photography",
+          "abstraction"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Yener Torun artist-practice study",
+            "observed_at": "2026-11-29T14:40:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/yener-torun-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Yener Torun, About",
+            "observed_at": "2026-11-29T14:28:21Z",
+            "uri": "https://www.yenertorun.com/about"
+          }
+        ],
+        "summary": "Yener Torun is an Istanbul-based photographer, trained as an architect, who isolates buildings and their details as flat fields of line and colour. The practice began in 2014 on his Instagram account @cimkedi and moved into galleries, fairs and museum exhibitions."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "yener-torun",
+    "record_id": "6529NM-ART-0196",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0196"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0196"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Yener Torun artist-practice study",
+          "observed_at": "2026-11-29T14:40:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/yener-torun-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Yener Torun, About",
+          "observed_at": "2026-11-29T14:28:21Z",
+          "uri": "https://www.yenertorun.com/about"
+        }
+      ],
+      "observed_at": "2026-11-29T14:40:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0196",
+    "visibility": "public"
+  }
+}

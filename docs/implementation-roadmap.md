@@ -515,3 +515,14 @@ qualification. It must now receive exact-head independent review, hosted PR
 gates, and merge. A direct reviewed child B and immutable catalog activation C
 must follow before frontend PR #3695 is rebound. No catalog activation is
 inferred here.
+
+## 2026-11-29 — Assembly artist batch B10
+
+Batch B10 of the Assembly Collection (`6529NM.2026.007`) adds AGENT and ARTIST
+records and artist-practice studies for Robin Friend, Shane Lavalette, Chadwick
+Tyler, Ahmet Sel, Eman Ali and Yener Torun (`6529NM-AGT/ART-0190` to `0196`;
+`0194` unused). It settles the lot's open attributions: schedule item .010 is
+Ahmet Sel, .060 is Eman Ali, .109 is Yener Torun, and .011, .012 and .017 are
+Amy Woodward, recorded with batch B09. The records stay pending independent
+review. Work records and creator relations follow with the object records.
+Evidence and open items: `notes/wip/2026-11-29-assembly-artists-b10.md`.
