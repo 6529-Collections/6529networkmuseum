@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7df4bdecf27aa6064c8c837de60a66dcf2c8f6ba5e8e66e54d0e147ce6d273b2"
+      "digest": "0x615794e3be11e17cf7baac912af60b35e0faafd0cc8db233bdbe901b7216250a"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Joel Meyerowitz",
-    "credit_line": "Joel Meyerowitz, Truro, Massachusetts, 1976, 12 July 1976. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Joel Meyerowitz, Truro, Massachusetts, 1976, 12 July 1976. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://arweave.net/_PRAfl2704zbxftfJ4s228i8Nfswh10elS4A4M0_3yo"
       }
     ],
-    "medium": "Colour photograph from an 8 × 10 inch negative; JPEG, 4,000 × 3,169 pixels; Ethereum ERC-721 token",
+    "medium": "Colour photograph from an 8 × 10 inch negative; digital image (JPEG), 4,000 × 3,169 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.027",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:e18541ea522f14ffdd4a32717eb98367265b80c9e7969fd7696be5f1a36a572f",
+    "payload_sha256": "sha256:435678a0d199bb2d736b6ec28301e6d1bb25dd550626ac541485311e28041e1f",
     "preservation": {
       "fixity_sha256": "sha256:5ba9a9fd18f7d533dd13f5534e8e5974db5a9bc6ce85b8012033858daca8bd1e",
       "observed_at": "2026-11-29T14:26:00Z",

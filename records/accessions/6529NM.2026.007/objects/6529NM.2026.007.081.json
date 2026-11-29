@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdedec026035616c993177872b6214956422fcd9354268c39dde99541998753b8"
+      "digest": "0xbea1ee6fd046ffe61758112551d34e011c7ad1e45f47904ab8a0da7c77fcd7f3"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -48,9 +48,9 @@
     },
     "claims": {
       "artist_statement": "Attribution to Pelle Cass: Wave proposal 1623969 names the artist for this work; the contract is named for the artist's series.",
-      "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
+      "documented_fact": "Date: n.d.. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "Children splash across a wide, shallow pool while adults stream along the paths around it, birds wheel through the air and a black dog strains at its lead in the foreground. The crowd is too dense for one moment. Pelle Cass made Frog Pond, Summer for Selected People, composites of a single place photographed over time, in which he keeps or leaves out what passes and changes nothing in the scene. The picture gathers a summer afternoon's worth of people into a single, crowded instant.",
+      "museum_interpretation": "Children splash across a wide, shallow pool while adults stream along the paths around it, birds wheel through the air and a black dog strains at its lead in the foreground. Pelle Cass made Frog Pond, Summer for Selected People, composites of a single place photographed over time, in which he keeps or leaves out what passes and changes nothing in the scene. The picture gathers a summer afternoon's worth of people into a single, crowded instant.",
       "technical_observation": "A dense composite of people at and around a shallow park pool, with birds in flight and a black dog in the foreground. The JPEG file decodes in full at 4,000 × 2,667 pixels."
     },
     "condition": {
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Pelle Cass",
-    "credit_line": "Pelle Cass, Frog Pond, Summer, n.d. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Pelle Cass, Frog Pond, Summer, n.d. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://ipfs.io/ipfs/Qmcv7yTDRayVt8mL6bhmtA5AzRFqaYpemSsLWKHCF7k9ui/metadata.json"
       }
     ],
-    "medium": "Colour composite photograph; JPEG, 4,000 × 2,667 pixels; Ethereum ERC-721 token",
+    "medium": "Composite of colour photographs of one place taken over time; digital image (JPEG), 4,000 × 2,667 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.081",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:630a1a95b00e77be21e8fbe4b459cde11fbf81438841417763e872a0ee3e9c7a",
+    "payload_sha256": "sha256:21588e55efc7b46124619a9f2072111aa0af3b157af067eb335b00b3adbab4a6",
     "preservation": {
       "fixity_sha256": "sha256:4604a9f736c14d23106cc1ce358b40d44168d1ea902c7cfb658998e1aa27fe7e",
       "observed_at": "2026-11-29T14:26:00Z",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcf4401b51f09e149772f39989fe3f44ab7da6e51eaf9d389ec0d9a6a494665fa"
+      "digest": "0xb3308d2980c280d35c18f46976d87d5bf6bf1648ff3af0ee7fafda279f39d978"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -48,9 +48,9 @@
     },
     "claims": {
       "artist_statement": "Attribution to Robin Friend: The contract owner's ENS name is the artist's; Wave proposal 1623969 names the artist for this work; the same wallet created the artist's other attributed work.",
-      "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
+      "documented_fact": "Date: n.d.. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "Sheep run through a cloud of smoke at night, caught by a flash that turns their wool white and their eyes to points of light. The cloud billows above them in a rough dome, and the field below is black. Robin Friend made the photograph for Apiary, his series on Lewes, in southern England, and its Guy Fawkes Night. The flash and the smoke give the running flock the look of a procession, and the picture keeps the night's unease without showing a single person.",
+      "museum_interpretation": "Sheep run through a cloud of smoke at night, caught by a flash that turns their wool white and their eyes to points of light. The cloud billows above them in a rough dome, and the field below is black. Robin Friend made the photograph for Apiary, his series on Lewes, in southern England, and its Guy Fawkes Night. The flash and the smoke give the running flock the look of a procession, and no person appears in the picture.",
       "technical_observation": "Sheep running through smoke at night, lit by flash; square format. The JPEG file decodes in full at 2,000 × 2,000 pixels."
     },
     "condition": {
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Robin Friend",
-    "credit_line": "Robin Friend, Apiary #24, n.d. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Robin Friend, Apiary #24, n.d. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://ipfs.io/ipfs/QmbEeay3excJm5Jv4fZS7APaL2FQ1hxQLJ5fDSPWufXiAB/metadata.json"
       }
     ],
-    "medium": "Black-and-white photograph; JPEG, 2,000 × 2,000 pixels; Ethereum ERC-721 token",
+    "medium": "Black-and-white photograph; digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.073",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:cb0deafbea3d123715ed23e9efbb9f925275de904c2f749b729a0cbebcd7418f",
+    "payload_sha256": "sha256:8cf4726857eedd20e4727bd3ab824b97416641d3f77f35f4a51d85deb9d11868",
     "preservation": {
       "fixity_sha256": "sha256:681014d4db50085e2ffe7199debf548e86ccf2ec7f4470e3e7f6932665b1218a",
       "observed_at": "2026-11-29T14:26:00Z",

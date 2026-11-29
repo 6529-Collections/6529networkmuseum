@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1cedbc736e3d80bec8a9739a1ff3e0271f75156bd3587b019f12a8080906aaea"
+      "digest": "0xfb946d7f7554d9e53291eabb272449788351f291c7c4c8cb3a94c0d48072aed5"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Kristin-Lee Moolman",
-    "credit_line": "Kristin-Lee Moolman, Hassan Mohammed, Lamu, 2020, 2020. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Kristin-Lee Moolman, Hassan Mohammed, Lamu, 2020, 2020. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://ipfs.io/ipfs/QmaT14GGZ5fwdNm4QJcF38oLkzuL64tKX9djR7A8aUdi7D/metadata.json"
       }
     ],
-    "medium": "Colour photograph; JPEG, 3,000 × 4,000 pixels; Ethereum ERC-721 token",
+    "medium": "Colour photograph; digital image (JPEG), 3,000 × 4,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.062",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:a0668c4102f6b4f030a5e6ba4d300c738169b50a532b0b17262cec33f26ddfd2",
+    "payload_sha256": "sha256:f36e360bd8e8c6373fe72679f19d716472287cc477723b0b1bb276ea646e9454",
     "preservation": {
       "fixity_sha256": "sha256:9d778662ebcc0db64686815077aa165a8d260ea0562a9ffac07b2c4a5043edc0",
       "observed_at": "2026-11-29T14:26:00Z",

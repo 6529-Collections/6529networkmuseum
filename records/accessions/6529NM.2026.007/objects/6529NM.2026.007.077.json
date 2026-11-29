@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4e9f454d97f23f54f1996788edcc519e53dd82c96add784236f9c08b64184e18"
+      "digest": "0xa82108871ea593a31a69f6a6b3118e926a8ad571b4e43200c0cf94bb0b76a87d"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -50,7 +50,7 @@
       "artist_statement": "Attribution to Alec Soth: The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
       "documented_fact": "Date: 2003. Alec Soth dates Dog Days, Bogotá to 2003; the Art Institute of Chicago dates a print from the series 2003.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "A young man in the green uniform of the Colombian national police plays the clarinet, his eyes lowered behind thin wire glasses. He sits outdoors against a wall of brick and breeze block, with dark leaves crowding in at the left and red flowers rising at the right. Alec Soth made the portrait in Bogotá in 2003 for Dog Days, Bogotá. Soth photographs the policeman as a musician, and the uniform becomes one fact among others in the frame.",
+      "museum_interpretation": "A young man in the green uniform of the Colombian national police plays the clarinet, his eyes lowered behind thin wire glasses. He sits outdoors against a wall of brick and breeze block, with dark leaves crowding in at the left and red flowers rising at the right. Alec Soth made the portrait in Bogotá in 2003 for Dog Days, Bogotá. Soth shows the policeman playing, his eyes lowered, between the dark leaves and the red flowers.",
       "technical_observation": "A young man in a Colombian police uniform playing a clarinet before a brick wall with plants and red flowers; square format. The JPEG file decodes in full at 2,000 × 2,000 pixels. The image digest equals the one the token metadata declares."
     },
     "condition": {
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Alec Soth",
-    "credit_line": "Alec Soth, Dog Days, Bogotá #12, 2003. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Alec Soth, Dog Days, Bogotá #12, 2003. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://arweave.net/fYiOSZiPOooA94SwREN0UfRyFmRRpHXvkHtS1vGcQk0"
       }
     ],
-    "medium": "Colour photograph; JPEG, 2,000 × 2,000 pixels; Ethereum ERC-721 token",
+    "medium": "Colour photograph; digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.077",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:18b3382d4b95c46c5f8453a712cbc1a958dd459914fe3ccdd5735240a301c365",
+    "payload_sha256": "sha256:85a5d087031bd30851ec74bef58ed40321a4e319b9b81cdaa82e4318d9b4fe01",
     "preservation": {
       "fixity_sha256": "sha256:606e39ce0fea3a651567bac302b3e9d59e838e6342696c18c033c8b64b7667d3",
       "observed_at": "2026-11-29T14:26:00Z",

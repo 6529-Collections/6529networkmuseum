@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6764b1150ee209e893af98d6f0569bce80ad0336a5fe58f8eabaf47cf5668301"
+      "digest": "0x5322f55ca41e09f80df355e5c13b17fcd338f6a83ace776453a133e9cb6b2d6b"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Yatreda",
-    "credit_line": "Yatreda, Sadéos #36/75, 2022. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Yatreda, Sadéos #36/75, 2022. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://ipfs.io/ipfs/Qmcfd6UHV6VBJxo4FqgathBe8UkraKmwA7dvh43p3DaoMQ/461"
       }
     ],
-    "medium": "Black-and-white video portrait with a still image; PNG, 2,160 × 3,840 pixels; MP4 video, 2,160 × 3,840 pixels, 37 seconds; Ethereum ERC-721 token",
+    "medium": "Black-and-white video, 37 seconds (MP4, 2,160 × 3,840 px), with a still image (PNG, 2,160 × 3,840 px); ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.080",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:65cdc581c68e45be660ec31676fb4d5949c31ace56fc4d209c9d989886ec5e5e",
+    "payload_sha256": "sha256:30c1ca1c6211225b956818411aed54e914cff67f89bcb9ebe97cb98865d60abe",
     "preservation": {
       "fixity_sha256": "sha256:51d5be1537339bfb4216365e2caeef373c6e78172308d503ec43490b777bfd63",
       "observed_at": "2026-11-29T14:26:00Z",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9984c0a8b250eeadcd66c5f348fee21eb45afa611cd23cdad1e2cf046bcd25e2"
+      "digest": "0x39693c6cde0f997a2a132d5796080a1dfa6f397c66ffce2887d334c4b067b548"
     },
     "effectiveAt": 1795962360,
     "recordType": "CONDITION_REPORT",
@@ -52,7 +52,7 @@
           },
           {
             "evidence_class": "C",
-            "label": "Metadata and media of the forty works, with their digests",
+            "label": "Token metadata and media, with their digests, 29 November 2026",
             "observed_at": "2026-11-29T14:26:00Z",
             "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -78,7 +78,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -95,7 +95,7 @@
     "object_id": "6529NM.2026.007.065",
     "observed_at": "2026-11-29T14:26:00Z",
     "outcome": "Token, metadata and media verified; the work displays from content-addressed files.",
-    "payload_sha256": "sha256:7b6c030b34de8372b6714cfc71d4b303ba72c6a5c12b38b1efdccf85ebf56d63",
+    "payload_sha256": "sha256:03ff9494ddfded1a17b0f3703d1c3fa58b54b45e080460ff3d6cafed26b1a9e9",
     "protocol_state": "ERC-721 token 18 on contract 0x76501fde1ccb70b2cf4bc25209562b6e4373abb2 (Ava Silvery), a contract with its own runtime code and no proxy (21,060 bytes). Token URI https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs; metadata on Arweave, content-addressed. Media: PNG, 5,092 × 3,823 pixels.",
     "record_id": "6529NM.2026.007.COND.065",
     "record_status": "review_pending",

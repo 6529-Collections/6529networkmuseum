@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5f47748f70cd5563366ab2cf985b2fb9b3da8fc8fc331693df3f4d88f5f6703b"
+      "digest": "0x4230847108578340cdef376e116f53be05602e5ea3634a929e367ed0fcb1ae1f"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -35,14 +35,14 @@
         "evidence_class": "E",
         "label": "Object entry",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:42d154c555f8ac3e6866f614ca4c13b418bd6ef46f1657b446bd2e51af608791",
+        "sha256": "sha256:db6ea777aae24c493605c6a81eb5b402815c70af5f5b22ed94602d7294742eac",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.104.md"
       },
       {
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:515d3e5f5bb4ea9547231dbb110ac42715391fcdc5606b5e0ac606076385568c",
+        "sha256": "sha256:e602ad9842f45e02510f8bb798df9aecdfe3601c1a6e8bdf8593794ddc06fd01",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.104.json"
       },
       {
@@ -54,7 +54,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d9a0de74a6a527b90de0f570b16abe4b3e4aefce6fd4f9a1abacdf7c4b0d84d6",
+    "payload_sha256": "sha256:579fba4d1ad87c009a97f6a4ae8753440fc7d442546fe3e796fc223b418cb369",
     "preferred_label": "The Endings 431",
     "profile": {
       "accession_entity_ids": [
@@ -96,7 +96,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:40:00.000Z",
-              "sha256": "sha256:515d3e5f5bb4ea9547231dbb110ac42715391fcdc5606b5e0ac606076385568c",
+              "sha256": "sha256:e602ad9842f45e02510f8bb798df9aecdfe3601c1a6e8bdf8593794ddc06fd01",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.104.json"
             }
           ],
@@ -109,13 +109,13 @@
         }
       ],
       "creation_date": {
-        "display": "2018 (printed book)",
-        "earliest": "2018-01-01",
+        "display": "2022",
+        "earliest": "2022-08-20",
         "evidence_refs": [
           {
             "evidence_class": "B",
             "label": "Token metadata",
-            "notes": "The token description dates the printed book to 2018 (Chronicle Books).",
+            "notes": "Blockscout's transfer index records the mint of token 431 on 20 August 2022; the printed book appeared in 2018.",
             "observed_at": "2026-11-29T13:18:03Z",
             "uri": "https://theendings.mypinata.cloud/ipfs/QmNbxQnGs8WsgwQQYw75QBGZThLqcRi9wHRE31zGHQkXYn/431"
           },
@@ -124,10 +124,16 @@
             "label": "Library of Congress, The Endings catalogue record",
             "observed_at": "2026-11-29T14:40:00.000Z",
             "uri": "https://www.loc.gov/item/2017055969/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Blockscout, The Endings token 431",
+            "observed_at": "2026-11-29T14:40:00.000Z",
+            "uri": "https://eth.blockscout.com/token/0xea232fa18ec871df1caa0a7068d7b5127942f86e/instance/431"
           }
         ],
-        "latest": null,
-        "status": "approximate"
+        "latest": "2022-08-20",
+        "status": "established"
       },
       "creator_entity_ids": [
         "6529NM-ART-0156"
@@ -151,19 +157,19 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:42d154c555f8ac3e6866f614ca4c13b418bd6ef46f1657b446bd2e51af608791",
+          "sha256": "sha256:db6ea777aae24c493605c6a81eb5b402815c70af5f5b22ed94602d7294742eac",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.104.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:515d3e5f5bb4ea9547231dbb110ac42715391fcdc5606b5e0ac606076385568c",
+          "sha256": "sha256:e602ad9842f45e02510f8bb798df9aecdfe3601c1a6e8bdf8593794ddc06fd01",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.104.json"
         },
         {
           "evidence_class": "C",
-          "label": "Metadata and media of the forty works, with their digests",
+          "label": "Token metadata and media, with their digests, 29 November 2026",
           "observed_at": "2026-11-29T14:26:00Z",
           "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -213,7 +219,7 @@
           "target_type": "ERC721_TOKEN_MANIFESTATION"
         }
       ],
-      "medium": "Interactive photobook in HTML, with 635 linked image and video files",
+      "medium": "Photobook in HTML, one page that loads 635 image and video files (614 JPEG, 13 MP4, 8 PNG); cover image (JPEG), 4,000 × 2,964 px",
       "mint_fact": {
         "as_of": "2026-11-29T13:23:44.467Z",
         "evidence_refs": [
@@ -225,7 +231,7 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
           }
         ],
-        "notes": "The token exists on Ethereum and was held by the Museum at finalized block 26521091; minting preceded the gift.",
+        "notes": "Minted before the gift; held by the Museum since 29 November 2026.",
         "status": "verified"
       },
       "profile_type": "WORK",
@@ -270,14 +276,14 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:42d154c555f8ac3e6866f614ca4c13b418bd6ef46f1657b446bd2e51af608791",
+          "sha256": "sha256:db6ea777aae24c493605c6a81eb5b402815c70af5f5b22ed94602d7294742eac",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.104.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:515d3e5f5bb4ea9547231dbb110ac42715391fcdc5606b5e0ac606076385568c",
+          "sha256": "sha256:e602ad9842f45e02510f8bb798df9aecdfe3601c1a6e8bdf8593794ddc06fd01",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.104.json"
         },
         {
@@ -289,7 +295,7 @@
         },
         {
           "evidence_class": "C",
-          "label": "Metadata and media of the forty works, with their digests",
+          "label": "Token metadata and media, with their digests, 29 November 2026",
           "observed_at": "2026-11-29T14:26:00Z",
           "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"

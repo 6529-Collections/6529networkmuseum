@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xee52a6828cbf89386eea3fe241f761c3b49ee314ed729d90086403b1eddb7c9a"
+      "digest": "0x672bd5ce16f459e9a2cf2c5ebef56183f380d10b298d9a05962030749b4357fe"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -50,7 +50,7 @@
       "artist_statement": "Attribution to Gregory Eddi Jones: The contract's name names the artist; the token metadata names the artist.",
       "documented_fact": "Date: 2023. The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "A jointed robotic hand, white with black hinges, rises against a pale panel that shades from pink to blue. Behind it runs page 5 of a 1949 photography magazine: instructions for washing prints and the start of a chapter on trouble-shooting, with small example pictures captioned by cause and cure. Gregory Eddi Jones generated the hand with AI software and set it over the page for 49/23, his 2023 series of collages on vintage photography magazines, and calls the figure the Hand of God. The page teaches an amateur to find the faults in a print. The hand above it was made without any of the steps the page describes.",
+      "museum_interpretation": "A jointed robotic hand, white with black hinges, rises against a pale panel that shades from pink to blue. Behind it runs page 5 of a 1949 photography magazine: instructions for washing prints and the start of a chapter on trouble-shooting, with small example pictures captioned by cause and cure. Gregory Eddi Jones generated the hand with AI software and set it over the page for 49/23, his 2023 series of collages on vintage photography magazines, and calls the figure the Hand of God.",
       "technical_observation": "A generated robotic hand on a pink-to-blue translucent panel over a 1949 magazine page (page 5) on print washing and trouble-shooting. The JPEG file decodes in full at 2,857 × 4,000 pixels."
     },
     "condition": {
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Gregory Eddi Jones",
-    "credit_line": "Gregory Eddi Jones, 49/23 (#002), 2023. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Gregory Eddi Jones, 49/23 (#002), 2023. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://ipfs.io/ipfs/QmaLywrksz23TvAKmd7KJP9fzCuDPa7o3pHJCixuBjgRp5/1"
       }
     ],
-    "medium": "Digital collage: an AI-generated image laid over a 1949 magazine page; JPEG, 2,857 × 4,000 pixels; Ethereum ERC-721 token",
+    "medium": "Digital collage, an AI-generated image over a page from a 1949 photography magazine; digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.006",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:6169b5d651eef30830ded26749f88bcac386afdfa675faf29c0b7c14d6f8b5b6",
+    "payload_sha256": "sha256:0dd3fccdec663c6ba9461474320f47e3039715ca9c5c6b7ac59747fbcae7d795",
     "preservation": {
       "fixity_sha256": "sha256:e3a8f4895b41a55aab6248f10971cf5383ccfa99a2350ae18cfb9163defba40f",
       "observed_at": "2026-11-29T14:26:00Z",

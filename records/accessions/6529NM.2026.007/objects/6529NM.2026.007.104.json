@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcbebd9040ee7936a6dbd9a77d2644b25d26bd8383a5a1148e85ea323ded5d21d"
+      "digest": "0xaa8d7be157e3576177ffc8aad9df9f9e2a8dbb7ecc3caa415090798244888211"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -48,10 +48,10 @@
     },
     "claims": {
       "artist_statement": "Attribution to Caitlin Cronenberg: The token description names the artist or is the artist's own statement; the contract owner's ENS name is the artist's.",
-      "documented_fact": "Date: 2018 (printed book). The token description dates the printed book to 2018 (Chronicle Books).",
+      "documented_fact": "Date: 2022. Blockscout's transfer index records the mint of token 431 on 20 August 2022; the printed book appeared in 2018.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "The Endings 431 is a photobook that opens in a web browser. Its cover shows a red-haired woman in a black lace dress seated on a bed, her hands pressed to her ears, with the title in gold above her and a gold seal numbered 431/500. A click turns each page. Caitlin Cronenberg and the art director Jessica Ennis made The Endings as staged stories of love and loss, performed by actors and first published by Chronicle Books in 2018. This edition adds behind-the-scenes pages and a linked table of contents, and it assembles the book from 635 pictures, page images and films stored on IPFS.",
-      "technical_observation": "The cover image shows a red-haired woman on a bed under the title THE ENDINGS with a gold seal 431/500; the HTML book names 635 page, image and video files. The JPEG file decodes in full at 4,000 × 2,964 pixels. All 635 files the book loads were retrieved by CID through another IPFS gateway and hashed. The gateway named in the token URI, the page and every file URL, theendings.mypinata.cloud, answered HTTP 403 (account disabled) on 29 November 2026, so the book does not open from its own URLs."
+      "museum_interpretation": "The Endings 431 is a photobook made to be read in a web browser, a page turning at each click. Its cover shows a red-haired woman in a black lace dress seated on a bed, her hands at the back of her head and her head bowed, with the title in gold above her and a gold seal numbered 431/500. Caitlin Cronenberg and the art director Jessica Ennis made The Endings as staged stories of love and loss, performed by actors and first published by Chronicle Books in 2018. This edition adds behind-the-scenes pages and a linked table of contents, and it assembles the book from 635 pictures, page images and films stored on IPFS. The page and every file are addressed through one gateway, which refused requests on 29 November 2026, so the book does not open from its own links. The Museum retrieved all 635 files through another gateway the same day.",
+      "technical_observation": "The cover shows a red-haired woman on a bed, her hands at the back of her head, under the title THE ENDINGS with a gold seal 431/500; the HTML book names 635 page, image and video files. The JPEG file decodes in full at 4,000 × 2,964 pixels. All 635 files the book loads were retrieved by CID through another IPFS gateway and hashed. The gateway named in the token URI, the page and every file URL, theendings.mypinata.cloud, answered HTTP 403 (account disabled) on 29 November 2026, so the book does not open from its own URLs."
     },
     "condition": {
       "behavior": "red",
@@ -59,7 +59,7 @@
       "documentation": "green",
       "metadata": "amber",
       "method": "Read the Assembly harvest of 29 November 2026 (token URIs, metadata and media fetched once through IPFS, Arweave and HTTP gateways), re-hashed every retained file, decoded each image in full with Pillow, read MP4 duration and frame size from the container, and played both videos in a browser media element.",
-      "narrative": "The cover image shows a red-haired woman on a bed under the title THE ENDINGS with a gold seal 431/500; the HTML book names 635 page, image and video files. The JPEG file decodes in full at 4,000 × 2,964 pixels. All 635 files the book loads were retrieved by CID through another IPFS gateway and hashed. The gateway named in the token URI, the page and every file URL, theendings.mypinata.cloud, answered HTTP 403 (account disabled) on 29 November 2026, so the book does not open from its own URLs.",
+      "narrative": "The cover shows a red-haired woman on a bed, her hands at the back of her head, under the title THE ENDINGS with a gold seal 431/500; the HTML book names 635 page, image and video files. The JPEG file decodes in full at 4,000 × 2,964 pixels. All 635 files the book loads were retrieved by CID through another IPFS gateway and hashed. The gateway named in the token URI, the page and every file URL, theendings.mypinata.cloud, answered HTTP 403 (account disabled) on 29 November 2026, so the book does not open from its own URLs.",
       "observed_at": "2026-11-29T14:26:00Z",
       "protocol_state": "ERC-721 token 431 on contract 0xea232fa18ec871df1caa0a7068d7b5127942f86e (The Endings), a contract with its own runtime code and no proxy (11,119 bytes). Token URI https://theendings.mypinata.cloud/ipfs/QmNbxQnGs8WsgwQQYw75QBGZThLqcRi9wHRE31zGHQkXYn/431; metadata at a dedicated Pinata gateway on IPFS, content-addressed by CID. Media: HTML page; cover image JPEG, 4,000 × 2,964 pixels. The HTML book loads 635 files (614 JPEG, 13 MP4, 8 PNG; 1,177,729,855 bytes) from theendings.mypinata.cloud.",
       "rendering": "red",
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Caitlin Cronenberg",
-    "credit_line": "Caitlin Cronenberg, The Endings 431, 2018 (printed book). The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Caitlin Cronenberg, The Endings 431, 2018 (printed book). The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -113,10 +113,10 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/the-endings-431-dependencies.json"
       }
     ],
-    "medium": "Interactive photobook in HTML, with 635 linked image and video files; HTML page; cover image JPEG, 4,000 × 2,964 pixels; Ethereum ERC-721 token",
+    "medium": "Photobook in HTML, one page that loads 635 image and video files (614 JPEG, 13 MP4, 8 PNG); cover image (JPEG), 4,000 × 2,964 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.104",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:03338cf927ae78ce7f9e742445b6417dff227bbb181612f411b17e68c1d58533",
+    "payload_sha256": "sha256:12a2dacfb530739d597d8c667741d328fb6ee76eb3ff3bcf10c4c9006e72dc2d",
     "preservation": {
       "fixity_sha256": "sha256:a013642490c5708886bb030e6a72a0b10f7c2d4ebb36b1ec4e54b1e3897b90bf",
       "observed_at": "2026-11-29T14:26:00Z",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc7b819af9386654e07f3d2bafbdbe454ad7b9610c236c5d02241953a51f48839"
+      "digest": "0xdd72b8869765b3556a1bf29bb3451bd3fceb63206208822022d639482d0f9de2"
     },
     "effectiveAt": 1795962360,
     "recordType": "CONDITION_REPORT",
@@ -52,7 +52,7 @@
           },
           {
             "evidence_class": "C",
-            "label": "Metadata and media of the forty works, with their digests",
+            "label": "Token metadata and media, with their digests, 29 November 2026",
             "observed_at": "2026-11-29T14:26:00Z",
             "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -78,7 +78,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -95,7 +95,7 @@
     "object_id": "6529NM.2026.007.061",
     "observed_at": "2026-11-29T14:26:00Z",
     "outcome": "Token, metadata and media verified; the work displays from content-addressed files.",
-    "payload_sha256": "sha256:367b905409e023f92065b377085aa3216bf7b3efdc5eaaf18dd337b594be7277",
+    "payload_sha256": "sha256:c8746e01559722ce8778bb60071b05792c39e72bd76793a2f24f9f5a3717f7b9",
     "protocol_state": "ERC-721 token 28 on contract 0x63a4dcba940201a0a6f83f72c262b13df227341d (28 Hats For Lamu), an EIP-1167 minimal clone whose implementation cannot change (implementation 0xe38f942db7a1b4213d6213f70c499b59287b01f1). Token URI ipfs://Qmf2qWjR7TLMvydK24goq927iF9D1rRP1qjMtoqay9CMib/metadata.json; metadata on IPFS, content-addressed. Media: JPEG, 3,000 × 4,000 pixels.",
     "record_id": "6529NM.2026.007.COND.061",
     "record_status": "review_pending",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9ecc2efdd137301e0f390a6dcd3fff9d726c90327821212f647b20ce11b39184"
+      "digest": "0x5b70e58eb25f9ced0ba6fd389417a973fe6d45661755ee98a10421aa788ea168"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -48,7 +48,7 @@
     },
     "claims": {
       "artist_statement": "The token names no photographer. Foundation lists the contract's collection under Eman Ali, and the owner's profile links to emanali.com (ARTIST record 6529NM-ART-0195).",
-      "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
+      "documented_fact": "Date: n.d.. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A woman sits on a draped stool, turned from the camera, her face in profile and in shadow. Her dark hair falls in one long wave past her shoulders and the seat, almost to the floor. The low studio light catches the texture of the hair more than any feature of her face, and the grey ground leaves nothing else to look at. Eman Ali issued Luna as part of A Portrait Study of Hair. The length of the hair sets the composition, running the full height of the seated figure.",
       "technical_observation": "A seated woman seen from behind in profile against a grey backdrop, her dark wavy hair falling nearly to the floor. The JPEG file decodes in full at 3,005 × 4,000 pixels."
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Eman Ali",
-    "credit_line": "Eman Ali, Luna, n.d. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Eman Ali, Luna, n.d. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://ipfs.io/ipfs/QmamEN5FPpZDbVV7BSpsCggCLGxMtKNtxT58pvTkwVEDKD/metadata.json"
       }
     ],
-    "medium": "Colour photograph; JPEG, 3,005 × 4,000 pixels; Ethereum ERC-721 token",
+    "medium": "Colour photograph; digital image (JPEG), 3,005 × 4,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.060",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:d7035a1530baa5797e42b757fd29d3b440f83b8753d6d9ca8680014b88319c37",
+    "payload_sha256": "sha256:9b99c7ec52eebd45ec20703c1791cf984bc2b7b4a42dcc16dc552e64ea67a1c1",
     "preservation": {
       "fixity_sha256": "sha256:1d78389d5805e604d033d1272c8cb5dc6a2f9eac10bea3475bdf1456c4de6736",
       "observed_at": "2026-11-29T14:26:00Z",

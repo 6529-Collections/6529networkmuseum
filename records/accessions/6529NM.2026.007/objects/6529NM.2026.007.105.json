@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1d5bd7232a398b92a6de9cc760a489a2148a4e2218e8681e246494db1a6383f8"
+      "digest": "0xf08baf7ca8753bf8763a97b5e980b96bf27bfa474aefbc5602499830af381329"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -50,7 +50,7 @@
       "artist_statement": "Attribution to Simon Roberts: The artist's published project matches the work; the contract's symbol abbreviates the artist and series.",
       "documented_fact": "Date: January 2005. Simon Roberts's plate list for Polyarnye Nochi gives this image as Untitled 10, Kola Bay, Russia, January 2005.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "An abandoned truck stands axle-deep in snow, its grille, headlamps and windscreen furred with frost. Behind it a boxy steel body rises into the fog, and further back the dark hull of a ship fades into the same blue air. Simon Roberts made the photograph at Kola Bay, in Russia's far north-west, in January 2005, during the polar night, when the sun stays below the horizon. Polyarnye Nochi, polar nights, follows the uneasy coexistence of people and nature in that twilight. The truck has become part of the winter that holds it.",
+      "museum_interpretation": "An abandoned truck stands axle-deep in snow, its grille, headlamps and windscreen furred with frost. Behind it a boxy steel body rises into the fog, and further back the dark hull of a ship fades into the same blue air. Simon Roberts made the photograph at Kola Bay, in Russia's far north-west, in January 2005, during the polar night, when the sun stays below the horizon. Polyarnye Nochi, polar nights, photographs the ports and towns of the Kola Peninsula in that twilight. The truck has become part of the winter that holds it.",
       "technical_observation": "A frosted truck in snow before a ship in fog, in blue twilight. The JPEG file decodes in full at 2,000 × 1,573 pixels."
     },
     "condition": {
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Simon Roberts",
-    "credit_line": "Simon Roberts, Polyarnye Nochi #4, January 2005. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Simon Roberts, Polyarnye Nochi #4, January 2005. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://ipfs.io/ipfs/QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json"
       }
     ],
-    "medium": "Colour photograph; JPEG, 2,000 × 1,573 pixels; Ethereum ERC-721 token",
+    "medium": "Colour photograph; digital image (JPEG), 2,000 × 1,573 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.105",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:5b214f8fc40e197ee2114e850d65715ec1b81baa69e740c81827b8c3fb242d6c",
+    "payload_sha256": "sha256:45b28c1a6a965c728fe562b2e32074c7bc8eaaae7133ec1623e879bc97e60b23",
     "preservation": {
       "fixity_sha256": "sha256:91dd7978f0fe9143dfa1600b2285b342b15c549f09991824a5644cfd60e8c88d",
       "observed_at": "2026-11-29T14:26:00Z",

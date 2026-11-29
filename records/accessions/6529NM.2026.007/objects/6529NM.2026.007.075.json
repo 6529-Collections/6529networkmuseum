@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x76e5efa79635c9f229e926aacd99231b99557dcab3acc44b1887a56f6b5acef7"
+      "digest": "0xc6cac27622d284f38bf52752c16ec1b4fc158cb4a78765f7a22e8360f5467c33"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Alec Soth",
-    "credit_line": "Alec Soth, Dog Days, Bogotá #37, 2003. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Alec Soth, Dog Days, Bogotá #37, 2003. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://arweave.net/RgorxpaWbBKonxa5V3hC4zDrxzzvWvquhxlExHxg68g"
       }
     ],
-    "medium": "Colour photograph; JPEG, 2,000 × 2,000 pixels; Ethereum ERC-721 token",
+    "medium": "Colour photograph; digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.075",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:2f688fcb0ad5d2955aac207a4bcd628387888cc83db9a6b7365f3c6ca61389d3",
+    "payload_sha256": "sha256:a618cba2e2fe5a45e6f793b4b7376b0ad335724b44e231a15cf834489495718d",
     "preservation": {
       "fixity_sha256": "sha256:fcf3b65971d45add6072cfe32ed67e73cd524147ce0d178510b6677574c9982a",
       "observed_at": "2026-11-29T14:26:00Z",

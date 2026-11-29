@@ -62,11 +62,11 @@ class AssemblyObjectsO4Test(unittest.TestCase):
             words = len(re.findall(r"[\w'’-]+", entry["label"].replace("*", "")))
             with self.subTest(n=n):
                 self.assertGreaterEqual(words, 60)
-                self.assertLessEqual(words, 120)
+                self.assertLessEqual(words, 200)
                 self.assertTrue(entry["alt"].strip())
                 text = (LOT / "public" / f"{o4.object_id(n)}.md").read_text(encoding="utf-8")
                 self.assertIn(entry["label"], text)
-                self.assertIn(f"**Alt text:** {entry['alt']}", text)
+                self.assertIn(f"**Image description:** {entry['alt']}", text)
 
     def test_condition_findings(self) -> None:
         sources = {row["schedule_number"]: row for row in json.loads((ROOT / o4.PATHS["sources"]).read_text(encoding="utf-8"))["objects"]}

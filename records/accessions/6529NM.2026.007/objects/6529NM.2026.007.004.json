@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb461071d4edf77ed4a655585ccfa57d761fa18a7ff37c3d93823c86413c92cd5"
+      "digest": "0x73c5b8d0f7ab4c5d975e97ca6fe8e6a49874e888e92bcc6489bae3f8214fed3a"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Pietro Paolini",
-    "credit_line": "Pietro Paolini, Buscando a Bolívar - Bolivia#03, 2010. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Pietro Paolini, Buscando a Bolívar - Bolivia#03, 2010. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://ipfs.io/ipfs/QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json"
       }
     ],
-    "medium": "Colour photograph; JPEG, 3,000 × 2,400 pixels; Ethereum ERC-721 token",
+    "medium": "Colour photograph; digital image (JPEG), 3,000 × 2,400 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.004",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:988b4537e316a90efed09ed34cae59f03b4a5e6b2e10b5eb5c9761a368819439",
+    "payload_sha256": "sha256:126562162f551957a32b6aee700d0ec0c40fab4a0814864cce13c5a0b28a86e8",
     "preservation": {
       "fixity_sha256": "sha256:3160fa055ad75b4ba8d9216cfb337b8454cce847cc441c8690db34355f4dc128",
       "observed_at": "2026-11-29T14:26:00Z",

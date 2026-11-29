@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbc25dc88a676174eb87f53883dcb58cf9097e52c40e38bceab29267169f78198"
+      "digest": "0xcaa077fde4ce3f4990a0195d14774f29541fd82ade694de3abb6e77bd816cbbe"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -50,7 +50,7 @@
       "artist_statement": "Attribution to Gregory Eddi Jones: The contract's name names the artist; the token metadata names the artist.",
       "documented_fact": "Date: 2023. The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "A woman in a pale green dress walks along a shore toward the viewer, a stick in her right hand and a crown of yellow and silver on her head. Gregory Eddi Jones generated the figure with AI software and laid it over the contents page of a 1949 issue of Popular Photography, whose masthead and list of articles remain legible behind her. Jones calls her the Fisher Queen, and the page is the first in 49/23. Her face carries the small distortions of a generated image, set against a magazine that taught its readers how to make a correct photograph.",
+      "museum_interpretation": "A woman in a pale green dress walks along a shore toward the front of the picture, a stick in her right hand and a crown of yellow and silver on her head. Gregory Eddi Jones generated the figure with AI software and laid it over the contents page of a 1949 issue of Popular Photography, whose masthead and list of articles remain legible behind her. Jones calls her the Fisher Queen, and the page is the first in 49/23. Her face carries the small distortions of a generated image.",
       "technical_observation": "A generated woman in a green dress and yellow crown on a shore, over the contents page of a 1949 issue of Popular Photography (page 1). The JPEG file decodes in full at 2,857 × 4,000 pixels."
     },
     "condition": {
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Gregory Eddi Jones",
-    "credit_line": "Gregory Eddi Jones, 49/23 (#001), 2023. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Gregory Eddi Jones, 49/23 (#001), 2023. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://ipfs.io/ipfs/QmaLywrksz23TvAKmd7KJP9fzCuDPa7o3pHJCixuBjgRp5/0"
       }
     ],
-    "medium": "Digital collage: an AI-generated image laid over a 1949 magazine page; JPEG, 2,857 × 4,000 pixels; Ethereum ERC-721 token",
+    "medium": "Digital collage, an AI-generated image over a page from a 1949 photography magazine; digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.007",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:1d75cc05d3d8018535fe506769608cb9df39205044cb0e2439c1c1239873e547",
+    "payload_sha256": "sha256:56653eae4318b01de788974aef8092b49314c65df035bb91c0393c1507bb2501",
     "preservation": {
       "fixity_sha256": "sha256:7acd28f413fe93da994a659e74571e25a76c6acf312fe921cf7c4028261a2598",
       "observed_at": "2026-11-29T14:26:00Z",

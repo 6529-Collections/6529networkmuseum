@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x70ae75d1e95f124a09f469f85a45b7f8b99184af870851f6a24e090879d6113f"
+      "digest": "0x9674b916a8211fdf266601d0aae5209bc663407d521c1a91842576621a787013"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_RELATION",
@@ -32,19 +32,19 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:12938a5ce01ba4bd0347b2f926d7ac233bf8360ba269ee6307037ac5eea3d9bc",
+        "sha256": "sha256:7ec2f1f3a72cbd5041a7b9d067debe7213a05f5c514084d2cc10b90ea29a4a65",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.160.json"
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
       }
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:bc1958ade15e940b6282f925905b35e1e1fa81a92ddae2caf345def73ddaa104",
+    "payload_sha256": "sha256:609c3cf3bcd8a8a90e2550565ed3f48d0ec6f8b9b45d62ae1a4af920a12d6708",
     "qualifier": {
       "role": "creator"
     },

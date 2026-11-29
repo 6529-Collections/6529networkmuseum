@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9dce022fbfb01bd352e77e7d3a28dcea2692f6dca3e0f495e5ad55192218c7bd"
+      "digest": "0x17cbbc7ed7ef7c0e1ef0ac243bac4c11fe18f9c760949f3f45afc7272a66ade3"
     },
     "effectiveAt": 1795962360,
     "recordType": "CONDITION_REPORT",
@@ -52,7 +52,7 @@
           },
           {
             "evidence_class": "C",
-            "label": "Metadata and media of the forty works, with their digests",
+            "label": "Token metadata and media, with their digests, 29 November 2026",
             "observed_at": "2026-11-29T14:26:00Z",
             "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -78,7 +78,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -95,7 +95,7 @@
     "object_id": "6529NM.2026.007.081",
     "observed_at": "2026-11-29T14:26:00Z",
     "outcome": "Token, metadata and media verified; the record names each dependency that is outside content-addressed storage.",
-    "payload_sha256": "sha256:41e54e045577f126b931bcfb645ef3d73f06f4c44a512c177eb2b050e05a5c80",
+    "payload_sha256": "sha256:b3a67d77439109a5162718b86ab47abc031da03836a52ceb0ea1a47edde047d7",
     "protocol_state": "ERC-721 token 19 on contract 0xb2f4146e76649ec8f4119117c39b1029e000e4cb (Selected People), an EIP-1167 minimal clone whose implementation cannot change (implementation 0x331c421106619d4217d41c3e073b1e64f4974563). Token URI ipfs://Qmcv7yTDRayVt8mL6bhmtA5AzRFqaYpemSsLWKHCF7k9ui/metadata.json; metadata on IPFS, content-addressed. Media: JPEG, 4,000 × 2,667 pixels.",
     "record_id": "6529NM.2026.007.COND.081",
     "record_status": "review_pending",

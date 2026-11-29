@@ -79,6 +79,7 @@ SCHEMA_IDS = {
     "CONDITION_REPORT": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
 }
 DISPLAY_RULE = "6529NM-COLLECTION-DISPLAY-01"
+CREDIT = "Gift of punk6529, 2026"
 CONTRACT_KIND = {
     "eip1167_clone": "an EIP-1167 minimal clone whose implementation cannot change",
     "eip1967_proxy": "an EIP-1967 proxy",
@@ -234,8 +235,7 @@ def date_label(n: int) -> str:
 
 
 def credit_line(n: int, lot: Lot) -> str:
-    title = title_of(n, lot)
-    return f"{creator_name(n)}, {title}, {date_label(n)}".rstrip(".") + ". The Assembly Collection, gift of punk6529, 2026."
+    return CREDIT
 
 
 def title_of(n: int, lot: Lot) -> str:
@@ -425,7 +425,7 @@ def source_evidence_refs(n: int, lot: Lot) -> list[dict[str, Any]]:
     observed = lot.sources["observed_at"]
     refs = [
         evidence("Delivery and custody of the 160 works in the gift", PATHS["custody"], lot.custody_observed_at, "A"),
-        evidence("Metadata and media of the forty works, with their digests", PATHS["sources"], observed, "C"),
+        evidence("Token metadata and media, with their digests, 29 November 2026", PATHS["sources"], observed, "C"),
         evidence(
             "Token metadata" + (" (OpenSea's cache; the Arweave address returned 404)" if source["metadata"]["secondary_source"] else ""),
             gateway(source["metadata"]["fetched_from"] if source["metadata"]["secondary_source"] else source["metadata"]["token_uri"]),
@@ -590,7 +590,7 @@ def object_record(n: int, lot: Lot) -> dict[str, Any]:
             "preferred_name": creator,
             "source_refs": [GAA_ID, entry["artist_id"]],
         },
-        "medium": f"{entry['medium']}; {media_description(n, source)}; {token_line(source)}",
+        "medium": f"{medium_text(n, source)}; {source['token_standard']} token on Ethereum",
         "credit_line": credit_line(n, lot),
         "chain_identity": chain_identity(n, lot),
         "title_binding": title_binding(n, lot),
@@ -741,8 +741,33 @@ def media_link_label(row: dict[str, Any]) -> str:
     if kind.startswith("video/"):
         return "token video"
     if kind == "text/html":
-        return "token book page"
+        return "book page"
     return "token image"
+
+
+def medium_text(n: int, source: dict[str, Any]) -> str:
+    """The medium line as printed: the work's medium, then the file a visitor sees."""
+
+    entry = WORKS[n]
+    if entry.get("medium_full"):
+        return entry["medium_full"]
+    image = image_media(source)
+    decode = image["decode"]
+    kind = {"image/jpeg": "JPEG", "image/png": "PNG"}[image["content_type"].split(";")[0]]
+    return f"{entry['medium']}; digital image ({kind}), {thousands(decode['width'])} × {thousands(decode['height'])} px"
+
+
+def copyright_line(source: dict[str, Any]) -> str | None:
+    for row in source["metadata"]["rights_statements"]:
+        value = row["value"].strip().rstrip(".")
+        if row["field"] == "attributes.Copyright":
+            value = value if value.startswith("©") else f"© {value}"
+        elif row["field"] == "description" and value.startswith("Copyright:"):
+            value = value.removeprefix("Copyright:").strip()
+        else:
+            continue
+        return value.replace(" All Rights Reserved", ". All rights reserved.")
+    return None
 
 
 def entry_markdown(n: int, lot: Lot) -> str:
@@ -752,52 +777,59 @@ def entry_markdown(n: int, lot: Lot) -> str:
     title = title_of(n, lot)
     media = primary_media(source)
     lines = [f"# {title}", ""]
-    tombstone = [
-        f"**{creator_name(n)}**" + (" (Ava Silvery)" if n in (64, 65, 66) else ""),
-        f"*{title}*, {date_label(n)}",
-    ]
+    artist_line = entry.get("artist_line") or creator_name(n)
+    name, _, rest = artist_line.partition(" (")
+    tombstone = [f"**{name}**" + (f" ({rest}" if rest else ""), f"*{title}*, {date_label(n)}"]
     if entry.get("series") and entry["series"] != title:
         tombstone.append(f"From *{entry['series']}*")
-    tombstone.append(f"{entry['medium']}; {media_description(n, source)}")
+    tombstone.append(medium_text(n, source))
     if entry.get("edition"):
-        tombstone.append(f"Edition: {entry['edition']}")
+        tombstone.append(entry["edition"])
     tombstone.append(f"{source['token_standard']} token {source['token_id']} on Ethereum")
-    tombstone.append("The Assembly Collection, gift of punk6529, 2026")
     tombstone.append(f"Accession number {oid}")
+    tombstone.append(CREDIT)
     lines.append("  \n".join(tombstone))
-    lines += ["", entry["label"], "", f"**Alt text:** {entry['alt']}", ""]
-    notices = []
-    for row in source["metadata"]["rights_statements"]:
-        value = row["value"].strip().rstrip(".")
-        if row["field"] == "attributes.Copyright":
-            notices.append(value if value.startswith("©") else f"© {value}")
-        elif row["field"] == "description" and value.startswith("Copyright:"):
-            notices.append(value.removeprefix("Copyright:").strip())
-    credit = f"{creator_name(n)}, *{title}*, {date_label(n)}".rstrip(".") + "."
-    if notices:
-        credit += " " + ". ".join(notices) + "."
-    credit += " The Assembly Collection, gift of punk6529, 2026."
-    lines.append(f"**Credit:** {credit}")
-    lines.append("")
-    metadata_uri = source["metadata"]["fetched_from"] if source["metadata"]["secondary_source"] else source["metadata"]["token_uri"]
-    media_uri = media["source_uri"]
-    media_url = gateway(media_uri) if media_uri.startswith(("ipfs://", "https://")) else gateway("ipfs://" + media_uri)
+    lines += ["", entry["label"], "", "## Record", ""]
+    record = [f"**Image description:** {entry['alt']}", f"**Acquisition:** The Assembly Collection, {LOT_ID}"]
+    notice = copyright_line(source)
+    if notice:
+        record.append(f"**Copyright:** {notice}")
     etherscan = f"https://etherscan.io/nft/{source['contract']['address']}/{source['token_id']}"
-    links = [f"[token on Etherscan]({etherscan})", f"[token metadata]({gateway(metadata_uri)})", f"[{media_link_label(media)}]({media_url})"]
-    licence = [row["value"] for row in source["metadata"]["rights_statements"] if row["field"] == "properties.licence"]
-    if licence:
-        links.append(f"[licence]({gateway(licence[0])})")
-    lines.append("**Token:** " + ", ".join(links) + "  ")
-    record_links = (
+    links = [f"[token on Etherscan]({etherscan})"]
+    if n == 104:
+        cid_metadata = source["metadata"]["token_uri"].split("/ipfs/", 1)[1]
+        cid_page = media["source_uri"].split("/ipfs/", 1)[1]
+        links += [
+            f"[token metadata](https://ipfs.filebase.io/ipfs/{cid_metadata})",
+            f"[book page](https://ipfs.filebase.io/ipfs/{cid_page})",
+        ]
+        token = ", ".join(links) + ". The token names theendings.mypinata.cloud, which refused requests on 29 November 2026."
+    elif n == 107:
+        links += [
+            f"[token metadata, OpenSea's copy]({source['metadata']['fetched_from']})",
+            f"[token image, OpenSea's stored copy]({media['source_uri']})",
+        ]
+        token = ", ".join(links) + ". The token's own metadata on Arweave returned 404 on 29 November 2026."
+    else:
+        media_uri = media["source_uri"]
+        media_url = gateway(media_uri) if media_uri.startswith(("ipfs://", "https://")) else gateway("ipfs://" + media_uri)
+        links += [f"[token metadata]({gateway(source['metadata']['token_uri'])})", f"[{media_link_label(media)}]({media_url})"]
+        licence = [row["value"] for row in source["metadata"]["rights_statements"] if row["field"] == "properties.licence"]
+        if licence:
+            links.append(f"[licence]({gateway(licence[0])})")
+        token = ", ".join(links)
+    record.append(f"**Token:** {token}")
+    documentation = (
         f"[object record](../objects/{oid}.json), [technical and condition record](../technical/{oid}.json), "
         f"[rights record](../rights/{LOT_ID}.RIGHTS.{n:03d}.json)"
     )
     study = study_link(n)
     if study:
-        record_links += f", [artist study]({study})"
-    lines.append(f"**Documentation:** {record_links}")
+        documentation += f", [artist study]({study})"
+    record.append(f"**Documentation:** {documentation}")
     outside = [f"[{label}]({url})" for label, url, _cls in entry["sources"]]
-    lines += ["", "Sources: token metadata" + ("; " + "; ".join(outside) if outside else "") + "."]
+    record.append("**Sources:** the token metadata" + ("; " + "; ".join(outside) if outside else "") + ".")
+    lines.append("  \n".join(record))
     return "\n".join(lines) + "\n"
 
 
@@ -999,7 +1031,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
     certificate_ref = evidence("Accession certificate", PATHS["certificate"], accessioned_at, "B")
     statement_ref = evidence("Accession statement", f"records/accessions/{LOT_ID}/accession-statement.json", accessioned_at, "B")
     custody_ref = evidence("Delivery and custody of the 160 works in the gift", PATHS["custody"], lot.custody_observed_at, "A")
-    sources_ref = evidence("Metadata and media of the forty works, with their digests", PATHS["sources"], observed, "C")
+    sources_ref = evidence("Token metadata and media, with their digests, 29 November 2026", PATHS["sources"], observed, "C")
 
     def finish(relative: str, payload: dict[str, Any]) -> None:
         if relative in records:
@@ -1051,14 +1083,14 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
             "title": title_of(n, lot),
             "creator_entity_ids": [aid],
             "creation_date": {"display": date_display, "status": status, "earliest": earliest, "latest": latest, "evidence_refs": date_refs},
-            "medium": entry["medium"],
+            "medium": medium_text(n, source),
             "work_lifecycle_status": "accessioned",
             "current_museum_relation": {"museum_entity_id": INSTITUTION, "relation_status": "permanent_collection", "as_of": accessioned_at, "evidence_refs": [certificate_ref]},
             "mint_fact": {
                 "status": "verified",
                 "as_of": lot.custody_observed_at,
                 "evidence_refs": [custody_ref],
-                "notes": f"The token exists on Ethereum and was held by the Museum at finalized block {lot.finalized_block}; minting preceded the gift.",
+                "notes": "Minted before the gift; held by the Museum since 29 November 2026.",
             },
             "collection_membership": {"status": "permanent_collection", "collection_entity_id": COLLECTION, "accession_entity_ids": [ACCESSION_ENTITY], "source_record_ids": [LOT_ID, CERTIFICATE_ID], "evidence_refs": [certificate_ref]},
             "project_or_series_entity_ids": [],
@@ -1101,7 +1133,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
             "source_accession_record_id": LOT_ID,
             "evidence_refs": [statement_ref, certificate_ref, custody_ref],
         }
-        relative, payload = m.entity(ACCESSION_ENTITY, "ACCESSION", f"The Assembly Collection accession {LOT_ID}", None, None, accessioned_at, profile, [CERTIFICATE_ID, LOT_ID, GAA_ID, *works], [statement_ref, certificate_ref, custody_ref])
+        relative, payload = m.entity(ACCESSION_ENTITY, "ACCESSION", "The Assembly Collection, gift of punk6529", None, None, accessioned_at, profile, [CERTIFICATE_ID, LOT_ID, GAA_ID, *works], [statement_ref, certificate_ref, custody_ref])
         finish(relative, payload)
 
     # The Collection lists every Work it contains.

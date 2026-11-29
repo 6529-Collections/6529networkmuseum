@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa46f4a4f15b927b76404b17d39cf3276d6b6c9213bb5601b22ea07a2ee8dfe6b"
+      "digest": "0xc0eda0746a9e43511ed1f50a7c6068e5807fca0311edcbe98f8e55f4b83ed0c2"
     },
     "effectiveAt": 1795962360,
     "recordType": "CONDITION_REPORT",
@@ -52,7 +52,7 @@
           },
           {
             "evidence_class": "C",
-            "label": "Metadata and media of the forty works, with their digests",
+            "label": "Token metadata and media, with their digests, 29 November 2026",
             "observed_at": "2026-11-29T14:26:00Z",
             "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -85,7 +85,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -109,7 +109,7 @@
     "object_id": "6529NM.2026.007.104",
     "observed_at": "2026-11-29T14:26:00Z",
     "outcome": "Token verified and every file held with its digest. The book does not open from its published URLs: the gateway they name is disabled. Display needs the Museum's copies served by CID.",
-    "payload_sha256": "sha256:e8430a1bca40767c7ef31293a50e79f5c0f6999557d6c5dbfda4684e42c25e86",
+    "payload_sha256": "sha256:b21483836aba4ab6a0c2212c76718d330bd1b1cada2182d6c73d46f226b8c0b6",
     "protocol_state": "ERC-721 token 431 on contract 0xea232fa18ec871df1caa0a7068d7b5127942f86e (The Endings), a contract with its own runtime code and no proxy (11,119 bytes). Token URI https://theendings.mypinata.cloud/ipfs/QmNbxQnGs8WsgwQQYw75QBGZThLqcRi9wHRE31zGHQkXYn/431; metadata at a dedicated Pinata gateway on IPFS, content-addressed by CID. Media: HTML page; cover image JPEG, 4,000 × 2,964 pixels. The HTML book loads 635 files (614 JPEG, 13 MP4, 8 PNG; 1,177,729,855 bytes) from theendings.mypinata.cloud.",
     "record_id": "6529NM.2026.007.COND.104",
     "record_status": "review_pending",

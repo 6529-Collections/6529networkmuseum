@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x59b67e737136e6cbb60a5cbf865333081caba41ddbae10a99038c4fba01c8cc7"
+      "digest": "0x32b9fce43a11111b14b5ac3c4a9c5d777d138ae5ec1ec786f96c8efa4d184c2f"
     },
     "effectiveAt": 1795962360,
     "recordType": "CONDITION_REPORT",
@@ -52,7 +52,7 @@
           },
           {
             "evidence_class": "C",
-            "label": "Metadata and media of the forty works, with their digests",
+            "label": "Token metadata and media, with their digests, 29 November 2026",
             "observed_at": "2026-11-29T14:26:00Z",
             "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -78,7 +78,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -95,7 +95,7 @@
     "object_id": "6529NM.2026.007.008",
     "observed_at": "2026-11-29T14:26:00Z",
     "outcome": "Token, metadata and media verified; the record names each dependency that is outside content-addressed storage.",
-    "payload_sha256": "sha256:c40c88dd34c42075635da43da6df1bc7564d06adc049317b3c463b59bd203294",
+    "payload_sha256": "sha256:d1153708956f11c45ff07eaa5f37059c786782483ab645a7ee4334f5a86ad8d3",
     "protocol_state": "ERC-721 token 6 on contract 0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b (Soul Shapes), an EIP-1167 minimal clone whose implementation cannot change (implementation 0x331c421106619d4217d41c3e073b1e64f4974563). Token URI ipfs://QmVZymSqhcnptCtkT9kU1beXyve94wFZQwxNZBhgRLSH8x/metadata.json; metadata on IPFS, content-addressed. Media: JPEG, 3,000 × 4,181 pixels.",
     "record_id": "6529NM.2026.007.COND.008",
     "record_status": "review_pending",

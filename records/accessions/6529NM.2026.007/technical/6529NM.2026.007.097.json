@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa7216be5184509a2d85ebc1bfd16202d3205dc266d584d2c8d7399b99424b8c9"
+      "digest": "0xe5be73f78089a413ec2d0e44e974db1eb8854ce213be03345d6f55f4b6c57a7f"
     },
     "effectiveAt": 1795962360,
     "recordType": "CONDITION_REPORT",
@@ -52,7 +52,7 @@
           },
           {
             "evidence_class": "C",
-            "label": "Metadata and media of the forty works, with their digests",
+            "label": "Token metadata and media, with their digests, 29 November 2026",
             "observed_at": "2026-11-29T14:26:00Z",
             "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -78,7 +78,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -95,7 +95,7 @@
     "object_id": "6529NM.2026.007.097",
     "observed_at": "2026-11-29T14:26:00Z",
     "outcome": "Token, metadata and media verified; the work displays from content-addressed files.",
-    "payload_sha256": "sha256:5b1cb3bdd3775feec2aae462a8d212f8c7628bae516b46fc6f88bd0566553c0f",
+    "payload_sha256": "sha256:90b34b8e66825cef46a6aa595d931535ef95d12ecec77f2e468f6a01af77c67c",
     "protocol_state": "ERC-721 token 56 on contract 0xd7a0921faa9222af1ced7a567c4381a4df8abf9c (BEN ZANK), an EIP-1967 proxy (implementation 0xe4e4003afe3765aca8149a82fc064c0b125b9e5a). Token URI https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56; metadata on Arweave, content-addressed. Media: JPEG, 3,806 × 2,855 pixels.",
     "record_id": "6529NM.2026.007.COND.097",
     "record_status": "review_pending",

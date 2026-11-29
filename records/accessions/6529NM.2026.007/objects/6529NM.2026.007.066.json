@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4179aee842ab11930ddabaa78f6bf58e5115ad32c6bf076a507c5fc4d340e805"
+      "digest": "0x13db6e235f7c9187ab9444c1ece73a211d770a41bebf0fd1dcdc47fd3a9e7992"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -73,10 +73,10 @@
     },
     "created_at": "2026-11-29T14:40:00.000Z",
     "creator": "Akosua Viktoria Adu-Sanyah",
-    "credit_line": "Akosua Viktoria Adu-Sanyah, mixotroph, c. 2020. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Akosua Viktoria Adu-Sanyah, mixotroph, c. 2020. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -93,7 +93,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -106,10 +106,10 @@
         "uri": "https://arweave.net/mgjb2keGbQgS1ntfPsC0ZzeI4kswPXxHtuMIxkfvLVY"
       }
     ],
-    "medium": "Black-and-white photograph through a microscope; PNG, 1,920 × 1,441 pixels; Ethereum ERC-721 token",
+    "medium": "Photomicrograph, black and white; digital image (PNG), 1,920 × 1,441 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.066",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:9c52f4f267c67b851ee9c9f48abdbc795a9a145c0f9e13389099f7b00a2f6f1e",
+    "payload_sha256": "sha256:516099272c9f23f988a16339c1e99f3ce9aa9584164f7a55edbf432e34b4ef60",
     "preservation": {
       "fixity_sha256": "sha256:605c5198f2fa8052c6d2146ce7a20f716ac437c17fe0b0242fff690e4393b996",
       "observed_at": "2026-11-29T14:26:00Z",

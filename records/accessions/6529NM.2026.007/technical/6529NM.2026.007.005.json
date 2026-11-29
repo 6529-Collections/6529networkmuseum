@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x49dcad4347191206af169dd0b1204c6b7d709e3a9330da0809511023f8422d29"
+      "digest": "0x602a914f89dc76a719d4bcd87efec3ed60c90c5c9a5422ad7d8991ce916ac3ac"
     },
     "effectiveAt": 1795962360,
     "recordType": "CONDITION_REPORT",
@@ -52,7 +52,7 @@
           },
           {
             "evidence_class": "C",
-            "label": "Metadata and media of the forty works, with their digests",
+            "label": "Token metadata and media, with their digests, 29 November 2026",
             "observed_at": "2026-11-29T14:26:00Z",
             "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -78,7 +78,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media of the forty works, with their digests",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -95,7 +95,7 @@
     "object_id": "6529NM.2026.007.005",
     "observed_at": "2026-11-29T14:26:00Z",
     "outcome": "Token, metadata and media verified; the work displays from content-addressed files.",
-    "payload_sha256": "sha256:4335566d06c2ee0fccca76556544807ee06e79a1b811cb7fc16c6f849392e210",
+    "payload_sha256": "sha256:f7a760da021ccc287d2887827b81d06c1d2a910cbfc320ec002d320813727735",
     "protocol_state": "ERC-721 token 2 on contract 0x18b9dcf27425da53b83848cfa2c760c9156aaa0b (49/23 by Gregory Eddi Jones), an EIP-1167 minimal clone whose implementation cannot change (implementation 0x288465d323a173949c2eb86f0360b4024b1b50dc). Token URI ipfs://QmaLywrksz23TvAKmd7KJP9fzCuDPa7o3pHJCixuBjgRp5/2; metadata on IPFS, content-addressed. Media: JPEG, 2,857 × 4,000 pixels.",
     "record_id": "6529NM.2026.007.COND.005",
     "record_status": "review_pending",
