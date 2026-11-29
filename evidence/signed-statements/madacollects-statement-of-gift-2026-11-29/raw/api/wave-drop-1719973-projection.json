@@ -1,0 +1,27 @@
+{
+  "observed_at": "2026-11-29T19:08:30.116Z",
+  "projection": {
+    "author_handle": "MadaCollects",
+    "created_at": 1795962924064,
+    "created_at_iso": "2026-11-29T14:35:24.064Z",
+    "drop_type": "CHAT",
+    "id": "6bd16f31-8ac7-5fa4-e795-6b6cff53c925",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "https://etherscan.io/verifySig/343927",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "reply_to_drop_id": null,
+    "serial_no": 1719973,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2758,
+  "response_sha256": "sha256:a93c822a3b1bc8f69677d4ccfdec06ece18b7d40ecdc231ca670d8eee2d5aa0e",
+  "source_url": "https://api.6529.io/api/drops/6bd16f31-8ac7-5fa4-e795-6b6cff53c925"
+}

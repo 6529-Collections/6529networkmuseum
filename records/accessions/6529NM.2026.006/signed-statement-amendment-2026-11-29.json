@@ -1,0 +1,237 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x60828d054377cd2d963d7b70b32605a60443e43e53941534889aa149d971adf5"
+    },
+    "effectiveAt": 1795980000,
+    "recordType": "SIGNED_STATEMENT_AMENDMENT",
+    "schemaId": "0x99e319c6214849ac8fef0c0496f0200f8b86f60a169ff357dabc8a90a96c6c77",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xf2d0a157c8e468f3babce8609187bd53c94e349dee3f4129c494f8369bbbfb62",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/signed-statement-amendment-2026-11-29.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.006",
+    "constructor": {
+      "id": "claude-task:signed-statements-2026-11-29",
+      "observed_at": "2026-11-29T19:20:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T19:20:00Z",
+    "effective_at": "2026-11-29T19:20:00Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Statement of Gift: signed text",
+        "notes": "Repository path evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/signed-message.txt. Signer recovered from these bytes on 2026-11-29 with Foundry cast 1.7.1 (19:08:30Z) and scripts/eip191.py.",
+        "observed_at": "2026-11-29T19:08:30Z",
+        "sha256": "sha256:c29e3c33a22c1a935d1b46e198f45100f55dffc874935c76dfdebfe388e726fb",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/bb197629f7233fa7f5cb90532c356b08405ec961"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Statement of Gift: signature, signer and verification",
+        "notes": "Repository path evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/signature.json.",
+        "observed_at": "2026-11-29T19:08:30Z",
+        "sha256": "sha256:efd6d3ae3d0caa61de6d750aaf1076a08a9fa9717c82ae9e53cb666ec473c3a2",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/526be5627a2f13c1b6e4201dde0e2a7994ca60c1"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Statement of Gift: file list with checksums",
+        "notes": "Repository path evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/manifest.json.",
+        "observed_at": "2026-11-29T19:08:30Z",
+        "sha256": "sha256:2e18728e4986705cb46c5a0e7a6759a74554ef90aaf70e1cbc418afe048f0c49",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/0c16e44b484b8749efabd383b2704d08161324fd"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Etherscan: verified signature",
+        "notes": "Published by the signer, who posted this link in the 6529 Network Museum Wave (serial 1719973). Etherscan answered a plain request with a browser check, so the page itself was not read.",
+        "observed_at": "2026-11-29T19:08:30.116Z",
+        "sha256": "not_available_local",
+        "uri": "https://etherscan.io/verifySig/343927"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Ethereum transaction: the 0.5 ETH",
+        "notes": "eth_getTransactionByHash from https://rpc1.6529.io.",
+        "observed_at": "2026-11-29T19:07:28.174Z",
+        "sha256": "sha256:1598afe3484daf97477325b33845ef3c8e8022642b018a3e4baa1f98654e1266",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/171ccaf0bb4fe3b0ff63343e5f8679f4f45e2255"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Ethereum transaction receipt",
+        "notes": "eth_getTransactionReceipt from https://rpc1.6529.io.",
+        "observed_at": "2026-11-29T19:07:28.277Z",
+        "sha256": "sha256:75fa3d9a2e9b1f4c53abe9e7ab94f107dcdc314e156cf878cb635fa461faa6c8",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/5d007999d2f77041f921e02ac72b094ad05eabc0"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Ethereum block 26,207,180",
+        "notes": "eth_getBlockByNumber from https://rpc1.6529.io; finalized block at the reading: 26,522,817.",
+        "observed_at": "2026-11-29T19:07:28.384Z",
+        "sha256": "sha256:f6fa9e17793683e22cb5ad30c1d9364ed85f002a810ff1902c7f3210eceac115",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/5bbb33b21721475b60da81047c66914c55f3dde8"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave: the statement's text",
+        "notes": "Serial 1719888, 29 November 2026, 14:11:37 UTC; it carries the exact signed text.",
+        "observed_at": "2026-11-29T19:08:36.891Z",
+        "sha256": "sha256:6499abd14b7751506964826e84b088e328119aef75760b59fdd965b14ad64e69",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/d3d1b2d2add0943ea0df3a41f6e8e02a13e510af"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave: MadaCollects's link to the signature",
+        "notes": "Serial 1719973, 29 November 2026, 14:35:24 UTC.",
+        "observed_at": "2026-11-29T19:08:30.116Z",
+        "sha256": "sha256:e9342eef141f02c71f2bee453eb93cda6bf4ccc1c9ab6729483f2de15ad5c7c6",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/c28cb18daddc4e060ca9ff03dc02e369a7ab8d98"
+      },
+      {
+        "evidence_class": "B",
+        "label": "6529 profile MadaCollects: the signing address",
+        "notes": "The profile lists the signing address, madacollects.eth, among its consolidated wallets.",
+        "observed_at": "2026-11-29T19:08:30.346Z",
+        "sha256": "sha256:5e5fdd5d2c54ba7870d564be74ca6c15dc65c9b50914990dc31fb7ac8255bb70",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/1e445704b66ccdc066b7d8affc7cdb47c0b100c5"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Funding evidence summary: card payout, Safe transfer, payment and balance checkpoints",
+        "observed_at": "2026-11-29T13:27:25.242Z",
+        "sha256": "sha256:e7ad15ebcc688dcca64e59f058ceae941ff37039c68fc4b815ff6d2d08d68568",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-funding/summary.json"
+      }
+    ],
+    "non_claims": [
+      "The statement concerns the 0.5 ETH; the Museum's title to the work rests on the holder's transfer and the purchase title declaration, as recorded.",
+      "The Museum ties the signing address to MadaCollects through the statement itself, the ENS name madacollects.eth and the 6529 profile MadaCollects, which lists the address; it has no other record of who controls the address.",
+      "No valuation, tax or accounting claim is made about the gift."
+    ],
+    "observed_at": "2026-11-29T19:08:30Z",
+    "payload_sha256": "sha256:6a78b250f3c876b2eadb3b2330ce42543aef768b2a9c2336928e6219e915d48f",
+    "payment": {
+      "block_number": 26207180,
+      "block_response_path": "evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/raw/rpc/0004-gift-block-response.json",
+      "block_time": "2026-10-16T19:25:47Z",
+      "from": "0x89900edbf6b88e99ad849ea34d6e3df969631380",
+      "receipt_response_path": "evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/raw/rpc/0003-gift-receipt-response.json",
+      "receipt_status": "0x1",
+      "to": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+      "transaction_hash": "0x4deea1ed758fb4f81b534d06d4962bbcd6625b634823388f1ff2a7464193b409",
+      "transaction_response_path": "evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/raw/rpc/0002-gift-transaction-response.json",
+      "value_wei": "500000000000000000"
+    },
+    "preserved_statements": [],
+    "prior_payload_sha256": "sha256:8acd3351dcaf5cf94ee0f81942290802a70aeda1e1382d7207437e952b945a84",
+    "record_effect": [
+      "MadaCollects's statement of gift (SHA-256 c29e3c33a22c1a935d1b46e198f45100f55dffc874935c76dfdebfe388e726fb) is added to the acquisition's funding record.",
+      "The 0.5 ETH that reached the purchase wallet on 16 October 2026 is recorded as a gift from MadaCollects, sent from 0x89900edbf6b88e99ad849ea34d6e3df969631380 in transaction 0x4deea1ed758fb4f81b534d06d4962bbcd6625b634823388f1ff2a7464193b409.",
+      "The acquisition authorization 6529NM.2026.006.AQA-01 keeps its original wording; the wording that now applies is quoted beside the original in this record.",
+      "Each visitor page listed in this record now names the gift; any wording it replaced is quoted beside the new.",
+      "Title, custody, accession date, rights, condition and display records are unchanged."
+    ],
+    "record_id": "6529NM.2026.006.STMT-AMD-01",
+    "record_status": "review_pending",
+    "record_type": "SIGNED_STATEMENT_AMENDMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.006",
+      "6529NM.2026.006.AQA-01",
+      "6529NM-ACC-2026-006"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "revised_public_statements": [
+      {
+        "current_statement": "On 14 October the Museum's wallet had sent the card's 2.513665 ETH to that purchase wallet, and on 16 October MadaCollects sent the same wallet the 0.5 ETH offered the day before.[^10] On 29 November 2026, from the address that sent it, MadaCollects signed a statement that the 0.5 ETH was a gift toward the purchase and that MadaCollects kept no interest in the work.[^16]",
+        "path": "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
+        "statement": "On 14 October the Museum's wallet had sent the card's 2.513665 ETH to that purchase wallet, and on 16 October 0.5 ETH reached it, matching MadaCollects's offer. The address that sent it is unknown.[^10]"
+      },
+      {
+        "current_statement": "- **Donor:** MadaCollects (@MadaCollects), who gave 0.5 ETH toward the price.",
+        "path": "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
+        "statement": "- **Contribution:** MadaCollects (@MadaCollects), 0.5 ETH toward the price."
+      },
+      {
+        "current_statement": "and 14 October 2026 (the Museum's wallet to the purchase wallet), and the transaction of 16 October 2026 that sent MadaCollects's 0.5 ETH to the purchase wallet, read 29 November 2026;",
+        "path": "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
+        "statement": "and 14 October 2026 (the Museum's wallet to the purchase wallet), and the purchase wallet's balance before and after 16 October 2026, read 29 November 2026;"
+      },
+      {
+        "current_statement": "[^16]: MadaCollects, statement of gift, signed with the address that sent the 0.5 ETH (madacollects.eth), [published on Etherscan](https://etherscan.io/verifySig/343927) and posted in the 6529 Network Museum's discussion on 6529.io, 29 November 2026. The signed text is given in [Sources and chronology](source-and-chronology.md).",
+        "path": "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
+        "statement": null
+      },
+      {
+        "current_statement": "Revised by the 6529 Network Museum on 29 November 2026, with the history of the card and the purchase discussion, the payments read from the chain, and MadaCollects's statement of gift.",
+        "path": "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
+        "statement": "Revised by the 6529 Network Museum on 29 November 2026, with the history of the card and the purchase discussion, and the payments read from the chain."
+      },
+      {
+        "current_statement": "| 16 October 2026, 19:25:47 | MadaCollects sends 0.5 ETH to the purchase wallet from `0x89900edbf6b88e99ad849ea34d6e3df969631380` (madacollects.eth); transaction `0x4deea1ed758fb4f81b534d06d4962bbcd6625b634823388f1ff2a7464193b409`, block 26,207,180 | statement of gift package, transaction and receipt (A); funding package, balance checkpoints (A); purchase Wave serials 1528994 and 1533907 (B) |",
+        "path": "records/accessions/6529NM.2026.006/public/source-and-chronology.md",
+        "statement": "| 16 October 2026, 19:25:47 | 0.5 ETH reaches the purchase wallet, block 26,207,180; MadaCollects had offered this amount. The sending address is unknown | funding package, balance checkpoints (A); purchase Wave serials 1528994 and 1533907 (B) |"
+      },
+      {
+        "current_statement": "| 29 November 2026, 14:35:24 | MadaCollects posts the link to a statement of gift, signed from the address that sent the 0.5 ETH and published on Etherscan. The signed text reads: \"I, MadaCollects, sent 0.5 ETH from this address to 0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2 in block 26207180 (16 October 2026), as a gift toward the purchase of Chromie Squiggle #6529 for the 6529 Network Museum. I kept no interest in the work.\" | Museum Wave serial 1719973 (B); [Etherscan](https://etherscan.io/verifySig/343927) (D); statement of gift package, signed text and signature (B) |",
+        "path": "records/accessions/6529NM.2026.006/public/source-and-chronology.md",
+        "statement": null
+      },
+      {
+        "current_statement": "| `evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/` | MadaCollects's statement of gift as signed, its signature and the check of its signer; the transaction that sent the 0.5 ETH, its receipt and its block; the two Museum Wave messages that carried the text and the link; the 6529 profile entry for the signing address |",
+        "path": "records/accessions/6529NM.2026.006/public/source-and-chronology.md",
+        "statement": null
+      },
+      {
+        "current_statement": "Published by the 6529 Network Museum, version 1, 29 November 2026; version 2, of the same day, adds MadaCollects's statement of gift and the transaction that sent the 0.5 ETH. Research to 29 November 2026.",
+        "path": "records/accessions/6529NM.2026.006/public/source-and-chronology.md",
+        "statement": "Published by the 6529 Network Museum, version 1, 29 November 2026. Research to 29 November 2026."
+      }
+    ],
+    "schema_id": "0x99e319c6214849ac8fef0c0496f0200f8b86f60a169ff357dabc8a90a96c6c77",
+    "signed_statement": {
+      "evidence_manifest_path": "evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/manifest.json",
+      "evidence_manifest_sha256": "sha256:2e18728e4986705cb46c5a0e7a6759a74554ef90aaf70e1cbc418afe048f0c49",
+      "kind": "statement_of_gift",
+      "message_path": "evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/signed-message.txt",
+      "message_sha256": "sha256:c29e3c33a22c1a935d1b46e198f45100f55dffc874935c76dfdebfe388e726fb",
+      "message_size": 247,
+      "name": "Statement of Gift",
+      "publication_uri": "https://etherscan.io/verifySig/343927",
+      "reference": "6529NM.2026.006.STMT-01",
+      "signatory": "MadaCollects",
+      "signature": "0x09e11aa42f5f15acaa243ef8d0098707c496012268afaa8067eac9fd1d7550ae2005a7fc893a49f76f50fc5afca2cb0f37d4cf29fa20b5ca1270fc455a9655781b",
+      "signature_scheme": "eip191_personal_sign",
+      "signed_on": "2026-11-29",
+      "signer_address": "0x89900edbf6b88e99ad849ea34d6e3df969631380",
+      "signer_ens": "madacollects.eth"
+    },
+    "subject_id": "6529NM.2026.006",
+    "superseded_statements": [
+      {
+        "current_statement": "The Main Stage submission that became Meme Card #550 states \"All ETH for 6529 Museum acquisition\", and its card image directs all ETH to the Museum to purchase a Chromie Squiggle, with any remainder kept for future Museum purposes. The card's artist proceeds, 2.513665 ETH, reached the Museum Safe on 21 September 2026; the Safe sent the same amount to the coordinator's purchase wallet on 14 October 2026. On 16 October 2026 MadaCollects sent a further 0.5 ETH to that wallet from 0x89900edbf6b88e99ad849ea34d6e3df969631380 (madacollects.eth). On 29 November 2026 MadaCollects signed a statement of gift from that address: the 0.5 ETH was a gift toward the purchase, and MadaCollects kept no interest in the work. Contributors hold no interest in the object.",
+        "path": "records/accessions/6529NM.2026.006/acquisition-authorization.json",
+        "pointer": "/funding_basis/statement",
+        "record_id": "6529NM.2026.006.AQA-01",
+        "statement": "The Main Stage submission that became Meme Card #550 states \"All ETH for 6529 Museum acquisition\", and its card image directs all ETH to the Museum to purchase a Chromie Squiggle, with any remainder kept for future Museum purposes. The card's artist proceeds, 2.513665 ETH, reached the Museum Safe on 21 September 2026; the Safe sent the same amount to the coordinator's purchase wallet on 14 October 2026. A further 0.5 ETH reached that wallet on 16 October 2026; MadaCollects had offered 0.5 ETH and the Wave record acknowledges the contribution, and the Museum records no paying address. Contributors hold no interest in the object."
+      }
+    ],
+    "supersedes": "6529NM.2026.006.AQA-01",
+    "supersession_reason": "On 29 November 2026 MadaCollects signed a statement of gift from the address that sent the 0.5 ETH to the purchase wallet. The statement is added to the acquisition's funding record; the purchase, its payment and the accession stay as recorded.",
+    "visibility": "public"
+  }
+}

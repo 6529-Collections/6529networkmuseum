@@ -177,6 +177,30 @@ and requires it to equal the address each work was transferred from.
 Validation also fails if any quoted statement is changed in its record, or
 if a corrected visitor page no longer carries its current wording.
 
+### Statements signed by funders after accession
+
+A person who sent funds toward a purchase may later sign a statement about
+them, such as a statement that the funds were a gift. The statement does not
+change the acquisition authorization. It is recorded in the lot folder as a
+`SIGNED_STATEMENT_AMENDMENT` that names the acquisition authorization in
+`supersedes`. The amendment:
+
+- cites the statement's exact bytes, the signature, and the transaction,
+  receipt and block of the payment it describes, all retained under
+  `evidence/` and listed in one evidence manifest;
+- quotes each statement of the acquisition authorization it replaces beside
+  its current wording; a statement of gift replaces the funding statement;
+- lists each visitor page corrected so that it reads true today, with the
+  page's earlier wording.
+
+Validation recovers the signer from the retained bytes and requires it to be
+the address that sent the payment. The retained transaction and receipt must
+show that payment, succeeded, into the purchasing wallet the acquisition
+authorization names, with the amount, block and time the amendment records,
+and the signed text must name that wallet and block. Validation also fails if
+any quoted statement is changed in its record, or if a corrected visitor page
+no longer carries its current wording.
+
 ## Individual object record minimum
 
 ### Museum and art-historical identity

@@ -1,0 +1,111 @@
+{
+  "byte_mode": "raw",
+  "entries": [
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/api/profile-madacollects-signer-wallet-projection.json",
+      "sha256": "5e5fdd5d2c54ba7870d564be74ca6c15dc65c9b50914990dc31fb7ac8255bb70",
+      "size": 617
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/api/wave-drop-1719888-projection.json",
+      "sha256": "6499abd14b7751506964826e84b088e328119aef75760b59fdd965b14ad64e69",
+      "size": 4486
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/api/wave-drop-1719973-projection.json",
+      "sha256": "e9342eef141f02c71f2bee453eb93cda6bf4ccc1c9ab6729483f2de15ad5c7c6",
+      "size": 910
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/rpc/0001-chain-id-request.json",
+      "sha256": "1a25b5b295c80a29b39e8379f9ad3250f1a30a1214b77cd7adbdc7c884ac1034",
+      "size": 68
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/rpc/0001-chain-id-response.json",
+      "sha256": "6bd90519b2003a2b4339ca761ea93dcfbbe6b9ddf781b99d59d10bb786e1f2a0",
+      "size": 48
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/rpc/0002-gift-transaction-request.json",
+      "sha256": "a42ba2e89c4bb226f159dd14888f3e4691d19834ec0094437fe3d1e3a9f6796b",
+      "size": 157
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/rpc/0002-gift-transaction-response.json",
+      "sha256": "1598afe3484daf97477325b33845ef3c8e8022642b018a3e4baa1f98654e1266",
+      "size": 771
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/rpc/0003-gift-receipt-request.json",
+      "sha256": "e4f4652bbaea2c45c077e7cfd08da7a331da6d07a192a072dd6902773ce94dfd",
+      "size": 154
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/rpc/0003-gift-receipt-response.json",
+      "sha256": "75fa3d9a2e9b1f4c53abe9e7ab94f107dcdc314e156cf878cb635fa461faa6c8",
+      "size": 1043
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/rpc/0004-gift-block-request.json",
+      "sha256": "ddd5f835cf45f2d7e36e3021477eac8fcc5ee64735003300a5d71d28f5e76b7d",
+      "size": 96
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/rpc/0004-gift-block-response.json",
+      "sha256": "f6fa9e17793683e22cb5ad30c1d9364ed85f002a810ff1902c7f3210eceac115",
+      "size": 28376
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/rpc/0005-finalized-block-request.json",
+      "sha256": "ed1f522d2f966b4969eb6cbacbc6e96a2a53c932961b568a03b486b49c6d578b",
+      "size": 101
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/rpc/0005-finalized-block-response.json",
+      "sha256": "3ceb4142bef05ff0e38eb05a070589b9ed88ddcf6eb5e9798bf5ea2492a5386e",
+      "size": 26313
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "signature.json",
+      "sha256": "efd6d3ae3d0caa61de6d750aaf1076a08a9fa9717c82ae9e53cb666ec473c3a2",
+      "size": 4782
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
+      "path": "signed-message.txt",
+      "sha256": "c29e3c33a22c1a935d1b46e198f45100f55dffc874935c76dfdebfe388e726fb",
+      "size": 247
+    }
+  ],
+  "hash_algorithm": "sha256"
+}

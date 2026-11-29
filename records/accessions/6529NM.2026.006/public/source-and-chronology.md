@@ -44,7 +44,7 @@ Evidence classes: A, read from the Ethereum chain; B, published by the issuer or
 | 16 October 2026 | The art discussion's vote closes; ricardotakamura's *THE VAULT* replaces the card's placeholder | art Wave decision (B) |
 | 16 October 2026, 14:00 | SquiggleDAO: the holder accepted 3.01 ETH; the holder will not sign documents and the DAO will act as intermediary | purchase Wave serials 1531957 and 1531966 (B) |
 | 16 October 2026 | RegularDad proposes that the holder send the token directly to the Museum and be paid by him, to keep the provenance free of an intermediate transfer; SquiggleDAO agrees | purchase Wave serials 1533814, 1533846, 1533870 (B) |
-| 16 October 2026, 19:25:47 | 0.5 ETH reaches the purchase wallet, block 26,207,180; MadaCollects had offered this amount. The sending address is unknown | funding package, balance checkpoints (A); purchase Wave serials 1528994 and 1533907 (B) |
+| 16 October 2026, 19:25:47 | MadaCollects sends 0.5 ETH to the purchase wallet from `0x89900edbf6b88e99ad849ea34d6e3df969631380` (madacollects.eth); transaction `0x4deea1ed758fb4f81b534d06d4962bbcd6625b634823388f1ff2a7464193b409`, block 26,207,180 | statement of gift package, transaction and receipt (A); funding package, balance checkpoints (A); purchase Wave serials 1528994 and 1533907 (B) |
 | 17 October 2026 | SquiggleDAO: the holder may be credited in the provenance as "Anonymous Collector" | purchase Wave serial 1539756 (B) |
 | 19 October 2026, 13:54:11 | The holder sends #6529 to the Museum's wallet, `networkmuseum.6529.eth`, before payment; transaction `0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6`, block 26,227,049, log 394 | custody package (A) |
 | 19 October 2026, 13:55 to 14:53 | SquiggleDAO reports the transfer and gives the payment address | purchase Wave serials 1548463, 1548464, 1548804 (B) |
@@ -52,6 +52,7 @@ Evidence classes: A, read from the Ethereum chain; B, published by the issuer or
 | 21 October 2026 | SquiggleDAO offers context on the project's history | purchase Wave serials 1561884 and 1561887 (B) |
 | 24 October 2026 | punk6529 describes the purchase on X (see below) | X (D) |
 | 29 November 2026, 13:10:47 | The Museum's wallet holds token 6529 at block 26,521,123. The token's transfers recorded by the contract from block 11,658,000 to that block, read in 7,432 windows, are the mint and the transfer to the Museum | custody package (A) |
+| 29 November 2026, 14:35:24 | MadaCollects posts the link to a statement of gift, signed from the address that sent the 0.5 ETH and published on Etherscan. The signed text reads: "I, MadaCollects, sent 0.5 ETH from this address to 0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2 in block 26207180 (16 October 2026), as a gift toward the purchase of Chromie Squiggle #6529 for the 6529 Network Museum. I kept no interest in the work." | Museum Wave serial 1719973 (B); [Etherscan](https://etherscan.io/verifySig/343927) (D); statement of gift package, signed text and signature (B) |
 | 29 November 2026, 15:00 | The Museum accepts and accessions the token as 6529NM.2026.006.01 | Acquisition Authorization 6529NM.2026.006.AQA-01; Accession Certificate 6529NM-ACC-2026-006 |
 
 ## punk6529's account of 24 October 2026
@@ -69,6 +70,7 @@ The 81 voters, the 3.01 ETH price, the 0.5 ETH, the direct transfer before payme
 | `evidence/chromie-squiggle-6529-technical/` | the contract's runtime code hash, project and token calls, the decoded project script, the Art Blocks metadata and the official still |
 | `evidence/chromie-squiggle-6529-sources/` | a transcript of the Chromie Squiggles NFT License page and the digest of the page as fetched |
 | `evidence/waves/chromie-squiggle-6529-procurement/` | selected public fields of the Main Stage submission, its replies, the purchase and art Waves and their decisions, and every Wave message cited above, without profile objects or payment addresses |
+| `evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/` | MadaCollects's statement of gift as signed, its signature and the check of its signer; the transaction that sent the 0.5 ETH, its receipt and its block; the two Museum Wave messages that carried the text and the link; the 6529 profile entry for the signing address |
 
 The purchase wallet received the 2.513665 ETH and the 0.5 ETH and made one transaction, the payment. After the payment and gas, 0.003656 ETH of card proceeds remained in it on 19 October 2026; under the card's terms it is reserved for future Museum purposes.
 
@@ -88,4 +90,4 @@ The holder's identity, the holder's reasons for selling, and any terms between t
 
 ## Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research to 29 November 2026. The chronology extends SonOfLasG's chronology of 6 November 2026 and draws on RegularDad's manuscript of 21 October 2026, adding the Main Stage thread, the purchase and art discussions, the funding transactions and the token's full transfer history.
+Published by the 6529 Network Museum, version 1, 29 November 2026; version 2, of the same day, adds MadaCollects's statement of gift and the transaction that sent the 0.5 ETH. Research to 29 November 2026. The chronology extends SonOfLasG's chronology of 6 November 2026 and draws on RegularDad's manuscript of 21 October 2026, adding the Main Stage thread, the purchase and art discussions, the funding transactions and the token's full transfer history.
