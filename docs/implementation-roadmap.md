@@ -515,3 +515,11 @@ qualification. It must now receive exact-head independent review, hosted PR
 gates, and merge. A direct reviewed child B and immutable catalog activation C
 must follow before frontend PR #3695 is rebound. No catalog activation is
 inferred here.
+
+## 2026-11-29 - The Assembly Collection lot shell
+
+Lot `6529NM.2026.007` holds 160 tokens, received and formally accepted on 29 November 2026. Open gates, in order:
+the donor's execution of title instrument `6529NM.2026.007.TITLE-01` and the accession certificate
+`6529NM-ACC-2026-007`; object, technical and rights records for each work; display derivatives for every work;
+independent review. The record layout and reserved IDs are in
+`notes/wip/2026-11-29-assembly-collection-lot-shell.md`.

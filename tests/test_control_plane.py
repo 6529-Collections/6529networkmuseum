@@ -210,6 +210,29 @@ class ControlPlaneTests(unittest.TestCase):
         self.assertIn("custody_receipt", casey)
         self.assertNotIn("custody_receipts", casey)
 
+    def test_gift_authorization_identifies_receipt_logs_by_transaction(self) -> None:
+        _vocabularies, _envelope, store = load_schemas(REPO_ROOT)
+        schema = json.loads((REPO_ROOT / "schemas/gift-acceptance-authorization.schema.json").read_text(encoding="utf-8"))
+        validator = validator_for(schema, store)
+        assembly = json.loads((REPO_ROOT / "records/accessions/6529NM.2026.007/gift-acceptance-authorization.json").read_text(encoding="utf-8"))["payload"]
+        self.assertEqual([], list(validator.iter_errors(assembly)))
+        self.assertEqual(160, len(assembly["assets"]))
+        self.assertEqual(48, len(assembly["custody_receipts"]))
+        log_indices = [asset["custody_receipt_log"] for asset in assembly["assets"]]
+        self.assertLess(len(set(log_indices)), len(log_indices), "fixture must repeat a log index across transactions")
+        self.assertEqual([], validate_gift_acceptance_authorization(assembly))
+
+        receipt = next(item for item in assembly["custody_receipts"] if len(item["logs"]) >= 2)
+        first, second = receipt["logs"][0], receipt["logs"][1]
+        duplicated = json.loads(json.dumps(assembly))
+        for asset in duplicated["assets"]:
+            if asset["object_id"] == second["object_id"]:
+                asset["custody_receipt_log"] = first["log_index"]
+        for item in duplicated["custody_receipts"]:
+            if item["transaction_hash"] == receipt["transaction_hash"]:
+                item["logs"][1]["log_index"] = first["log_index"]
+        self.assertTrue(any("duplicate custody_receipt_log" in issue for issue in validate_gift_acceptance_authorization(duplicated)))
+
     def test_magnum_rights_separate_museum_display_from_general_reuse(self) -> None:
         for index in range(1, 6):
             rights_id = f"6529NM.2026.002.RIGHTS.{index:02d}"

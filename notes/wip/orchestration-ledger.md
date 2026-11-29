@@ -4129,3 +4129,15 @@ record occurrences. Bootstrap validation (911 JSON files), deterministic
 entity replay (370 records), publication inventory and bundle checks, Vera
 media validation, release-manifest validation, and the complete Museum/Casey
 validator all pass on the correction branch.
+
+### 2026-11-29 13:30 UTC - Assembly Collection lot shell
+
+Lot `6529NM.2026.007`, The Assembly Collection, Gift of punk6529: 160 tokens selected by Wave proposal 1623969
+(decided 6 November 2026) and received in 48 transactions on 29 November 2026. The lot shell records the Wave
+readback (`6529NM-WAVE-OBS-2026-11-29-004`, proposal `6529NM-PG-2026-004`), formal acceptance
+(`6529NM.2026.007.GAA-01`), the lot statement at `received_onchain` / `not_complete`, the register row, custody for all
+160 tokens at finalized block 26,521,091, the gift schedule bound to the delivery transactions, and the collection
+statement, gift narrative, chronology and certificate pages. Title instrument `6529NM.2026.007.TITLE-01` is pending
+owner execution; certificate `6529NM-ACC-2026-007` is not issued; independent review is pending. Object, technical,
+rights, artist and media records follow in their own changes, on the layout in
+`notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
