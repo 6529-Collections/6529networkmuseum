@@ -208,6 +208,7 @@ Status vocabulary:
 | File | Status | Contents |
 |---|---|---|
 | [`notes/wip/2026-11-29-assembly-objects-o4.md`](notes/wip/2026-11-29-assembly-objects-o4.md) | active batch ledger | Assembly object batch O4: record layout, entity conventions shared with O1–O3, condition findings (.096 truncated harvest copy, .104 disabled gateway, .107 lost Arweave data) and open items |
+| [`notes/wip/2026-11-29-assembly-curatorial.md`](notes/wip/2026-11-29-assembly-curatorial.md) | active curatorial ledger | Assembly Collection series decisions, platform organizations, Curated Acquisition `6529NM-CA-2026-007`, relation ID allocation and open items |
 | [`notes/wip/2026-11-29-assembly-collection-lot-shell.md`](notes/wip/2026-11-29-assembly-collection-lot-shell.md) | active accession ledger | Assembly Collection lot shell and accession: evidence runs, the Deed of Gift verification, record choices, open gates, and the layout and ID blocks for the artist, object and media work that follows |
 | [`notes/wip/2026-11-29-assembly-artists-b05.md`](notes/wip/2026-11-29-assembly-artists-b05.md) | active construction notes | Assembly batch B05: seven AGENT and ARTIST records, authority matches, research decisions, public collections and open items |
 | [`notes/wip/2026-11-29-assembly-artists-b07.md`](notes/wip/2026-11-29-assembly-artists-b07.md) | active batch ledger | Assembly artist batch B07: IDs, authority decisions, wallet evidence, authority files, confirmed public collections, and open items |

@@ -4627,3 +4627,11 @@ the token media of every work and the 635 files The Endings 431 loads; the origi
 Endings' HTML book are second media references. The harvest copy of #96 was cut off and was read again in full from
 Arweave. In the entity graph each work has a `museum_generated_public_derivative` media reference with view, zoom and
 full screen; these records follow the rest of the Assembly graph through the reviewed publication flow.
+
+### 2026-11-29 - Assembly series, platforms and Curated Acquisition (PR #99)
+
+Fifteen series essays and a *Magnum Photos 75* addendum for lot `6529NM.2026.007`, and
+`scripts/assembly_curatorial_007.py`, which builds thirteen new series (`PRJ-0200`–`0218`), extends `PRJ-0006`,
+adds eight platform and publisher organizations (`ORG-0120`–`0127`) and the Curated Acquisition
+`6529NM-CA-2026-007` once the Assembly Works are on `main`. Decisions, identifiers and open items:
+`notes/wip/2026-11-29-assembly-curatorial.md`. REL `2800–2944` is used beyond the allocated blocks. Second round (owner, 29 Nov): every release on a platform is a series, so the module now builds 64 series (`PRJ-0200`–`0263`) and ten organizations (`ORG-0120`–`0129`).

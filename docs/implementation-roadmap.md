@@ -670,6 +670,8 @@ object batches split the Assembly blocks further.
 Where an Assembly artist or organization already has a record on `main`, that
 record is reused: Lorenzo Meloni is `ART-0021` and `AGT-0022`, and Magnum Photos is
 `ORG-0002`. Keys and Gates keeps `6529NM-AP-01` and its existing identifiers.
+The Assembly curatorial module also uses REL `2800–2944` (reserving up to `2999`), above every
+allocated block; `notes/wip/2026-11-29-assembly-curatorial.md` lists its allocation.
 The lot records, the independent review of the seven decision records, and
 visitor publication remain open; the orchestration ledger tracks them.
 
