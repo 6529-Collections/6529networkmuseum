@@ -138,8 +138,9 @@ holds a small dark booklet.
 ### 12 — *Rusted* — Teyhu
 
 Through a broken arch, a figure in dark clothes stands in a ruined room in
-Iran, holding keys. The artist describes them as rusted iron keys, and many
-promised paths to freedom as illusions.
+Iran, an open laptop in one hand and keys hanging from a padlock at the neck.
+The artist describes the keys as rusted iron, and many promised paths to
+freedom as illusions.
 
 ### 13 — *Nowhere To Esc.* — arsonic
 
@@ -156,9 +157,9 @@ rises above a set level.
 
 ### 15 — *মুক্তিযুদ্ধ - Fight for Freedom* — shamspranto
 
-Two women look through separate train windows. Below them is a torn poster,
-which the artist identifies as a Liberation War poster. The separate windows
-place the passengers in a shared vehicle with divided sightlines.
+Two women lean from separate windows in the side of a weathered teal train,
+one face shown and one hidden in an orange head covering. Below them is a
+torn poster, which the artist identifies as a Liberation War poster.
 
 ### 16 — *No Access* — Veerendra
 
