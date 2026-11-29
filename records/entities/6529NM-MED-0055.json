@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x526cd49a914a880209a283b670e9db8b1fdca0bcf74a828d986db6bc01d016d3"
+      "digest": "0xe287f90bf88bc808460ca00b8307ac58021a7a10a7f84b663828195a10db6cec"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "C",
-        "label": "Source image and metadata characterization",
+        "label": "Source files and metadata",
         "observed_at": "2026-09-13T22:41:23.205Z",
         "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
@@ -68,8 +68,8 @@
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:53ea4a1b570a92547a4c2d7213fd208181cb79fbccc2a7974c3e5182f1293eff",
-    "preferred_label": "Imeri mountain range, Amazonas — Museum display copy",
+    "payload_sha256": "sha256:3b395eb4a807927cdde5fc617c553731dd602651df923ea1b738845b0b37338c",
+    "preferred_label": "Imeri mountain range, Amazonas",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -77,7 +77,7 @@
             "evidence_class": "E",
             "label": "Individual object entry",
             "observed_at": "2026-11-05T09:08:50Z",
-            "sha256": "sha256:7095ec022f2f33ae3785c5d7d44eeef093a07896f047de92f701af5659ade470",
+            "sha256": "sha256:a67d088ccb9d337aa6cf63b07d033f3dd59b9c9d1a856ce984942e760eaf23c2",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/6529NM.2026.005.02.md"
           },
           {
@@ -145,7 +145,7 @@
           "evidence_refs": [
             {
               "evidence_class": "C",
-              "label": "Source image and metadata characterization",
+              "label": "Source files and metadata",
               "observed_at": "2026-09-13T22:41:23.205Z",
               "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
@@ -217,7 +217,7 @@
       "evidence_refs": [
         {
           "evidence_class": "C",
-          "label": "Source image and metadata characterization",
+          "label": "Source files and metadata",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"

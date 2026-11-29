@@ -25,22 +25,20 @@ file dimensions are recorded in the source manifest.
 
 | Date | Event | Evidence |
 | --- | --- | --- |
-| 25 August 2026 | Exact six-part proposal published; signed readback at 21:56:48.461 UTC reports `PARTICIPATORY` | Retained original publication receipt; public extraction in the Wave evidence package |
-| 30 August 2026, 14:50:07 UTC | Museum Wave decision selects the proposal as `WINNER`, place 1 | Decision time reported by the Wave; [read back](../../../../evidence/salgado-amazonia-decision-2026-11-29/manifest.json) 29 November 2026 |
-| 13 September 2026, 20:15:35 UTC | Six tokens delivered in one successful transaction | Receipt at block 25970845 and six exact Transfer logs |
-| 13 September 2026 | Donor confirms unrestricted gift and ordinary Museum display; authorizes accession work | Direct donor and maintainer instruction, retained in the title record |
-| 13 September 2026, 21:06:04.882 UTC | Custody evidence capture completed at finalized block 25971024 | Raw requests/responses, ownerOf, approval, tokenURI, ENS and block-hash recheck |
-| 13 September 2026, 21:31:09.964 UTC | Mint-to-Museum indexed transfer verification completed | 25 distinct successful receipts with canonical block hashes |
-| 13 September 2026, 21:32:17.667 UTC | Fresh authenticated proposal readback reports `WINNER` | Retained helper output and timed observation descriptor |
-| 13 September 2026, 22:28:02 UTC | Independent intake and catalogue review approved | Exact file receipt, subsequently bound to commit 4939941a |
-| 2026-09-13T22:41:23.205Z | Accession certificate and register admission amendment constructed under the approved gift authority | Certificate 6529NM-ACC-2026-005; final amendment review recorded separately |
-| 29 November 2026 | Lot renumbered from 6529NM.2026.004 to 6529NM.2026.005, in order of custody receipt | Accession register, revision 7 |
-| 29 November 2026 | punk6529 signs a Deed of Gift from the donor address, naming the delivery transaction | [Signed message and EIP-191 signature](../../../../evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json) |
-| 29 November 2026, 13:26:23 UTC | Custody re-observed: all six tokens at the Museum address at finalized block 26521123 | [Raw requests and responses](../../../../evidence/salgado-amazonia-custody-2026-11-29/summary.json) |
+| 25 August 2026 | punk6529 proposes the six-work gift in the Museum Wave, where it is open to voting | Published proposal and the Museum's copy |
+| 30 August 2026, 14:50 UTC | The Museum Wave adopts the proposal | Decision record 6529NM-GOV-1344468; [the Wave's decision time](../../../../evidence/salgado-amazonia-decision-2026-11-29/manifest.json) |
+| 13 September 2026, 20:15 UTC | Six tokens delivered in one transaction | Ethereum block 25970845; six transfer records |
+| 13 September 2026 | punk6529 confirms the gift is unrestricted, asks for ordinary display and authorizes accession | Donor's instruction, kept with the title record |
+| 13 September 2026, 21:06 UTC | Museum confirms it holds all six | Ethereum reads at block 25971024 |
+| 13 September 2026, 21:31 UTC | Ownership history from mint to Museum checked | 25 transactions |
+| 13 September 2026, 22:28 UTC | AI reviewer appointed by punk6529 approves the catalogue and gift records | Review receipt |
+| 13 September 2026, 22:41 UTC | Accession certificate issued | Certificate 6529NM-ACC-2026-005 |
+| 29 November 2026 | Lot renumbered 6529NM.2026.005, in order of custody receipt | Accession register |
+| 29 November 2026 | punk6529 signs a Deed of Gift from the address that sent the six tokens | [Signed message and signature](../../../../evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json) |
+| 29 November 2026, 13:26 UTC | Museum confirms it still holds all six | [Ethereum reads at block 26521123](../../../../evidence/salgado-amazonia-custody-2026-11-29/summary.json) |
 
-The 30 August entry is the decision time the Wave reports. The other readback
-times record observation completion. Receipt time is taken from its block;
-formal acceptance for processing is entered separately by the Museum.
+The delivery time comes from its block; the other times mark when each check
+finished. The Museum's acceptance is dated separately.
 
 ## Bibliographic register
 

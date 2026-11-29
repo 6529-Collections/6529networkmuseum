@@ -59,7 +59,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
     # mutable dependency into the otherwise review-only A-to-B transition.
     ce = m.evidence('Salgado accession certificate', BASE + '/accession-certificate.json', at, 'B')
     ge = m.evidence('Unrestricted gift acceptance', BASE + '/gift-acceptance-authorization.json', at, 'B')
-    se = ev('Source image and metadata characterization', 'evidence/salgado-amazonia-sources/manifest.json', 'C')
+    se = ev('Source files and metadata', 'evidence/salgado-amazonia-sources/manifest.json', 'C')
     pe = ev('Two regional source-package restoration tests', 'evidence/salgado-amazonia-preservation/restoration-summary.json', 'C')
     re = ev('Museum display and rights determination', BASE + '/public/title-rights-and-display.md')
     me = m.evidence('Accession responsive presentation manifest', media_path, media['generated_at'], 'C')
@@ -96,17 +96,17 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
     entity(ARTIST, 'ARTIST', 'Sebastião Salgado', 'sebastiao-salgado', '/museum/network/artists/sebastiao-salgado',
         {'profile_type': 'ARTIST', 'authority': {'authority_status': 'established', 'authority_record_ids': [], 'evidence_refs': [ae, se]},
          'name_variants': [{'value': 'Sebastião Salgado', 'variant_role': 'preferred', 'source_kind': 'published_source', 'evidence_refs': [se]}],
-         'practice': {'summary': 'Salgado developed long photographic projects through travel, repeated visits and the sequencing of black-and-white photographs. Amazônia brings forest landscapes and Indigenous communities into that serial practice.',
+         'practice': {'summary': 'Brazilian photographer, born in Aimorés in 1944, died in Paris in 2025. He worked in long black-and-white series published as books, among them Workers (1993), Migrations (2000), Genesis (2013) and Amazônia (2021).',
                       'areas': ['photography', 'documentary photography', 'landscape'], 'evidence_refs': [ae]}}, references, [ae, se])
     pre = ev('Amazônia project study', BASE + '/public/amazonia-project.md', 'E')
     entity(PROJECT, 'PROJECT_OR_SERIES', 'Amazônia', 'amazonia', '/museum/network/projects/amazonia',
         {'profile_type': 'PROJECT_OR_SERIES', 'project_type': 'project', 'project_relation_basis': 'source_project_record',
          'agent_entity_ids': [ARTIST], 'work_entity_ids': WORKS, 'source_record_ids': references,
-         'scope_statement': 'Amazônia is Salgado’s photographic project on the Amazon forest and its inhabitants. The Museum holds six images in the 2022 token edition, selected as a Museum group.',
-         'ownership_boundary': 'The Museum group is one selection from Amazônia; it does not define the artist’s project or sequence.', 'evidence_refs': [pre, se]}, references + [ARTIST], [pre, se])
+         'scope_statement': 'Amazônia is Sebastião Salgado’s series of photographs of the Amazon forest and its inhabitants, published as a book in 2021 and issued as Ethereum tokens in 2022. The Museum holds six.',
+         'ownership_boundary': 'The Museum chose the six and their order.', 'evidence_refs': [pre, se]}, references + [ARTIST], [pre, se])
     facts = {}
     fact_specs = {
-        'mint': ('verified', 'The tokens were minted in 2022 before this gift.', ev('Mint-to-Museum receipt verification', 'evidence/salgado-amazonia-provenance/summary.json', 'A')),
+        'mint': ('verified', 'Minted in 2022.', ev('Ownership history from mint to Museum', 'evidence/salgado-amazonia-provenance/summary.json', 'A')),
         'payment': ('not_applicable', 'The six works were donated without consideration.', ge),
         'title': ('verified', 'The Museum records the donor’s transferable token interest separately from copyright.', ce),
         'custody': ('verified', 'The six tokens were verified at finalized Ethereum block 25971024.', ev('Finalized custody', 'evidence/salgado-amazonia-custody/summary.json', 'A')),
@@ -132,7 +132,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
              'current_museum_relation': {'museum_entity_id': institution, 'relation_status': 'permanent_collection', 'as_of': at, 'evidence_refs': [ce]},
              'mint_fact': facts['mint'], 'collection_membership': {'status': 'permanent_collection', 'collection_entity_id': collection, 'accession_entity_ids': [ACCESSION], 'source_record_ids': [LOT, CERT], 'evidence_refs': [ce]},
              'project_or_series_entity_ids': [PROJECT], 'acquisition_entity_ids': [GROUP], 'program_entity_ids': [program], 'accession_entity_ids': [ACCESSION],
-             'lifecycle_observations': [m.lifecycle_observation(f'6529NM-W-OBS-{39+i:04d}', 'accessioned_into_permanent_collection', 'accessioned', at, [CERT, oid], 'Admitted through the reviewed six-work unrestricted gift.', [ce])],
+             'lifecycle_observations': [m.lifecycle_observation(f'6529NM-W-OBS-{39+i:04d}', 'accessioned_into_permanent_collection', 'accessioned', at, [CERT, oid], 'Gift of punk6529, 13 September 2026.', [ce])],
              'component_references': [m.authoritative_typed_reference('component', oid, 'WORK_DESCRIPTION', [ce])],
              'manifestation_references': [m.governed_typed_reference(identity_inventory, 'manifestation', oid + '.TOKEN', oid, [se], source_status='verified')],
              'identity_boundary': 'Photographic image, token, Museum title, copyright and accession are distinct records.', 'evidence_refs': [oe, ce, se]},
@@ -152,7 +152,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
             token_source_locator={'uri': source['image']['uri'], 'repository_path': None},
             token_source_fixity={'status': 'verified', 'algorithm': 'sha256', 'digest': source['image']['sha256'], 'verified_at': at, 'basis': 'Retained source JPEG verified against the approved source snapshot; no assertion about future gateway responses.'},
             rights_label='Credited Museum display', rights_evidence_refs=[re, de], source_observation_evidence_refs=[se, pe, me], accessibility_evidence_refs=[oe, me])
-        entity(mid, 'MEDIA_REFERENCE', title + ' — Museum display copy', None, None, profile, references + [wid, oid], [se, pe, re, de, me])
+        entity(mid, 'MEDIA_REFERENCE', title, None, None, profile, references + [wid, oid], [se, pe, re, de, me])
         for predicate, source_id, target in [('ARTIST_CREATES_WORK', ARTIST, wid), ('PROJECT_CONTEXTUALIZES_WORK', PROJECT, wid), ('CURATED_ACQUISITION_BRINGS_TOGETHER_WORK', GROUP, wid), ('ACCESSION_ADMITS_WORK', ACCESSION, wid), ('COLLECTION_CONTAINS_WORK', collection, wid), ('ENTITY_HAS_MEDIA', wid, mid)]:
             qualifier = {'CURATED_ACQUISITION_BRINGS_TOGETHER_WORK': {'display_order': i},
                          'ACCESSION_ADMITS_WORK': {'accession_object_id': oid},
@@ -162,7 +162,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
     entity(ACCESSION, 'ACCESSION', 'Salgado accession ' + LOT, None, None,
         {'profile_type': 'ACCESSION', 'accession_number': LOT, 'accession_status': 'complete', 'admitted_work_entity_ids': WORKS, 'source_accession_record_id': LOT, 'evidence_refs': [ce]}, references + WORKS, [ce])
     entity(GROUP, 'CURATED_ACQUISITION', TITLE, 'forest-water-and-community', '/museum/network/acquisitions/forest-water-and-community',
-        {'profile_type': 'CURATED_ACQUISITION', 'title': TITLE, 'thesis': 'Six photographs bring forest vegetation, ridges, clouds, river courses and Indigenous communities into a Museum selection from Amazônia.',
+        {'profile_type': 'CURATED_ACQUISITION', 'title': TITLE, 'thesis': 'Six photographs by Sebastião Salgado from Amazônia, made between 2016 and 2019 in Amazonas, Roraima and Acre, given by punk6529 in 2026.',
          'acquisition_method': 'donation', 'program_or_pathway': {'kind': 'acquisition_program', 'entity_ids': [program], 'source_record_ids': [GAA]},
          'work_entity_ids': WORKS, 'source_work_record_ids': certificate['object_ids'], 'collection_effect': 'permanent_collection',
          'lifecycle': {'status': 'accessioned_into_permanent_collection', 'as_of': at, 'evidence_refs': [ce]},
@@ -180,7 +180,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
         payload['record_version'] = '1.1.0'
         payload['observed_at'] = at
         payload['effective_at'] = at
-        payload['evidence_refs'] += [ce, {'label': 'Superseded membership projection, preserved integration base',
+        payload['evidence_refs'] += [ce, {'label': 'Earlier collection list',
             'uri': f'https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/{path}',
             'observed_at': at, 'evidence_class': 'B'}]
         payload['references'] = sorted(set(payload['references'] + references))

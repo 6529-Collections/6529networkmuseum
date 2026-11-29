@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2849a61ddc4c5545fe01d8a8e5447e529257d09437bef78f8b9bc0286bc8b1be"
+      "digest": "0x9779b7c3b5028f27bfc1b054243972544d95ea8f2b4c91ed12b5da2c32803bef"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -45,14 +45,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Superseded membership projection, preserved integration base",
+        "label": "Earlier collection list",
         "observed_at": "2026-09-13T22:41:23.205Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/records/entities/6529NM-AP-ENT-0001.json"
       }
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:091d9e65420da501e9401dbe56946cbac7cdc43dd5a6121d1c2fc7e9d3501e3a",
+    "payload_sha256": "sha256:b15a38e7a0a5a5c34ea9003f08e6f1cf9288c79104bab86f5a7dea59a6b33bd2",
     "preferred_label": "Gift Acquisitions",
     "profile": {
       "authority_record_ids": [

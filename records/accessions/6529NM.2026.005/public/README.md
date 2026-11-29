@@ -1,7 +1,7 @@
 # Amazônia: Forest, Water, and Community
 
-Six photographs by Sebastião Salgado. Gift of punk6529. Accession
-`6529NM.2026.005`, objects .01–.06.
+Six photographs by Sebastião Salgado from *Amazônia*, made between 2016 and
+2019. Gift of punk6529, 2026. Object numbers 6529NM.2026.005.01–.06.
 
 Made between 2016 and 2019, the photographs bring together forest, mountains,
 water and weather, a portrait at Maronal and a gathering at Nova Esperança.
@@ -16,12 +16,12 @@ They come from Salgado's 2022 *Amazônia* digital edition.
 
 | Object | Photograph | Token |
 | --- | --- | ---: |
-| .01 | [Forest, Jaú River](6529NM.2026.005.01.md) | 226 |
-| .02 | [Imeri mountain range](6529NM.2026.005.02.md) | 1117 |
-| .03 | [Clouds and rain over forest](6529NM.2026.005.03.md) | 2059 |
-| .04 | [Marubo portrait, Maronal](6529NM.2026.005.04.md) | 2216 |
+| .01 | [Forest, Jaú River, Jaú National Park, Amazonas](6529NM.2026.005.01.md) | 226 |
+| .02 | [Imeri mountain range, Amazonas](6529NM.2026.005.02.md) | 1117 |
+| .03 | [Aerial view, Roraima: clouds and rain](6529NM.2026.005.03.md) | 2059 |
+| .04 | [Village of Maronal, Vale do Javari Indigenous Territory, Amazonas](6529NM.2026.005.04.md) | 2216 |
 | .05 | [River through forest, Roraima](6529NM.2026.005.05.md) | 2768 |
-| .06 | [Nova Esperança community](6529NM.2026.005.06.md) | 4697 |
+| .06 | [Nova Esperança community, Rio Gregório Yawanawá Indigenous Territory, Acre](6529NM.2026.005.06.md) | 4697 |
 
 ## Registration and care
 

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x258f14b44b810d9587c0fa91f316c1fc2f56ebd89475a22de853293a643a6b27"
+      "digest": "0x921221b166a3ce322aa08fcebdc17f263d6dbc930afcc01da838108d6b38d0fd"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -53,7 +53,7 @@
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:e1f264128ee8f9e34539e2897e54e6a692a41a0f94250f4922e953018e9dd2a4",
+    "payload_sha256": "sha256:e0797ae000a9e6e8a03611ab9ed1d589cae3416d00b5e596417e14d3e37430bb",
     "preferred_label": "Amazônia: Forest, Water, and Community",
     "profile": {
       "acquisition_method": "donation",
@@ -113,13 +113,13 @@
           "evidence_refs": [
             {
               "evidence_class": "A",
-              "label": "Mint-to-Museum receipt verification",
+              "label": "Ownership history from mint to Museum",
               "observed_at": "2026-09-13T22:41:23.205Z",
               "sha256": "sha256:42c491b6833adb8cace7acb07cab994b6e1b8f57af6441844afbdb1d9a82619d",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-provenance/summary.json"
             }
           ],
-          "notes": "The tokens were minted in 2022 before this gift.",
+          "notes": "Minted in 2022.",
           "status": "verified"
         },
         "payment": {
@@ -168,7 +168,7 @@
           "evidence_refs": [
             {
               "evidence_class": "C",
-              "label": "Source image and metadata characterization",
+              "label": "Source files and metadata",
               "observed_at": "2026-09-13T22:41:23.205Z",
               "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
@@ -243,7 +243,7 @@
         "6529NM.2026.005.05",
         "6529NM.2026.005.06"
       ],
-      "thesis": "Six photographs bring forest vegetation, ridges, clouds, river courses and Indigenous communities into a Museum selection from Amazônia.",
+      "thesis": "Six photographs by Sebastião Salgado from Amazônia, made between 2016 and 2019 in Amazonas, Roraima and Acre, given by punk6529 in 2026.",
       "title": "Amazônia: Forest, Water, and Community",
       "work_entity_ids": [
         "6529NM-W-0030",

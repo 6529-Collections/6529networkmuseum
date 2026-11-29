@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6870dea905fd3c03b7854c2995daa01d9bb81fe8ddf2a6c6e917cbbaf4f2e0dc"
+      "digest": "0x73d46b8265ccf98160202f577d51ecd8d27b0211dad9ef23e62bb0705cd4f9a9"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -51,14 +51,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Superseded membership projection, preserved integration base",
+        "label": "Earlier collection list",
         "observed_at": "2026-09-13T22:41:23.205Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/records/entities/6529NM-C-0001.json"
       }
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:55079a054342e8505a0248277bb56d77f80d34345c423a09427d5108a5e4ae47",
+    "payload_sha256": "sha256:325f8747bf1e4b07195d5ad2065ed799ef4a0d5dfc3f275dd5d79bbdeac1587d",
     "preferred_label": "6529 Network Museum permanent Collection",
     "profile": {
       "admitted_work_entity_ids": [

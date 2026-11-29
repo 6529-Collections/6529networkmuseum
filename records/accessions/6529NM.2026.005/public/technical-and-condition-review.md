@@ -9,10 +9,9 @@ interaction. The source files all decode successfully. Five measure
 encoding, EXIF orientation 1 and the same embedded Adobe RGB (1998) profile.
 
 The image and metadata hashes agree with the retained August proposal files.
-Fresh metadata retrieval on September 13 returned matching metadata bytes
-for all six. The JPEG checks used retained source files. A fresh image
-retrieval exceeded the guarded fetcher's response-size profile; this is not
-reported as a failed image or as a fresh source download.
+A new download of the metadata on 13 September matched for all six. A new
+download of the images stopped at the download tool's size limit, so the
+JPEG checks used the files retained in August.
 
 ## Identity and custody
 
@@ -67,10 +66,9 @@ the 2022 Photoshop modification fields concern later file processing. The
 issuer date-code suffixes differ from the EXIF months, so the catalogue records
 the corroborated years and retains the codes without expanding them into dates.
 
-Full-frame visual examination found legible images with continuous composition.
-Token 226 was examined through the native source image; the other five were
-examined through 1600-pixel full-frame inspection copies because the image-view
-transport rejected the larger source files. Full JPEG decode is a separate
+Every file decodes in full and shows a legible, continuous image. Token 226
+was examined at full size; the other five through 1,600-pixel copies of the
+whole frame, because the viewing tool would not open the larger files. Full JPEG decode is a separate
 completed check. The examination is not a comparison against camera originals,
 physical prints or every source pixel.
 

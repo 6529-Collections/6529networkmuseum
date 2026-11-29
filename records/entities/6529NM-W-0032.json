@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x842829120bc9c4d5fa5b74a1a00f5ffd90d525f3b390408f4cd9dc5a030a53f4"
+      "digest": "0x2afcf3406c6e3041c0e14afe9167c9b964520b3b60eaa1e353d406d43d3f2f24"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "Individual object entry",
         "observed_at": "2026-11-05T09:08:50Z",
-        "sha256": "sha256:ccf2d949fb8c9c81728e7451466a44866ffc6102bfa64e03502a42a5c11fc911",
+        "sha256": "sha256:c377aaf2ccf4d40265c8f6f9debb1807490c6777c84cca99fd7c44d083c06b5c",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/6529NM.2026.005.03.md"
       },
       {
@@ -46,7 +46,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Source image and metadata characterization",
+        "label": "Source files and metadata",
         "observed_at": "2026-09-13T22:41:23.205Z",
         "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
@@ -57,7 +57,7 @@
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:3e9d9deea6af3c65b4a7762bc23a633c527a06697cb3f5f96b1913c5b93ef984",
+    "payload_sha256": "sha256:c6aca0583bc789925f5b4f1aa6b4d8f5c57a75d36b524c14c59f53666fab9425",
     "preferred_label": "Aerial view, Roraima: clouds and rain",
     "profile": {
       "accession_entity_ids": [
@@ -111,12 +111,12 @@
             "evidence_class": "E",
             "label": "Individual object entry",
             "observed_at": "2026-11-05T09:08:50Z",
-            "sha256": "sha256:ccf2d949fb8c9c81728e7451466a44866ffc6102bfa64e03502a42a5c11fc911",
+            "sha256": "sha256:c377aaf2ccf4d40265c8f6f9debb1807490c6777c84cca99fd7c44d083c06b5c",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/6529NM.2026.005.03.md"
           },
           {
             "evidence_class": "C",
-            "label": "Source image and metadata characterization",
+            "label": "Source files and metadata",
             "observed_at": "2026-09-13T22:41:23.205Z",
             "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
@@ -146,7 +146,7 @@
           "evidence_class": "E",
           "label": "Individual object entry",
           "observed_at": "2026-11-05T09:08:50Z",
-          "sha256": "sha256:ccf2d949fb8c9c81728e7451466a44866ffc6102bfa64e03502a42a5c11fc911",
+          "sha256": "sha256:c377aaf2ccf4d40265c8f6f9debb1807490c6777c84cca99fd7c44d083c06b5c",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/6529NM.2026.005.03.md"
         },
         {
@@ -157,7 +157,7 @@
         },
         {
           "evidence_class": "C",
-          "label": "Source image and metadata characterization",
+          "label": "Source files and metadata",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
@@ -174,7 +174,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
             }
           ],
-          "notes": "Admitted through the reviewed six-work unrestricted gift.",
+          "notes": "Gift of punk6529, 13 September 2026.",
           "observation_id": "6529NM-W-OBS-0042",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "source_record_ids": [
@@ -191,7 +191,7 @@
           "evidence_refs": [
             {
               "evidence_class": "C",
-              "label": "Source image and metadata characterization",
+              "label": "Source files and metadata",
               "observed_at": "2026-09-13T22:41:23.205Z",
               "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
@@ -206,19 +206,19 @@
           "target_type": "ERC721_TOKEN_MANIFESTATION"
         }
       ],
-      "medium": "Black-and-white digital photograph; JPEG associated with an ERC-721 token",
+      "medium": "Black-and-white photograph, digital capture; JPEG, 3543 × 2362 px; ERC-721 token on Ethereum",
       "mint_fact": {
         "as_of": "2026-09-13T22:41:23.205Z",
         "evidence_refs": [
           {
             "evidence_class": "A",
-            "label": "Mint-to-Museum receipt verification",
+            "label": "Ownership history from mint to Museum",
             "observed_at": "2026-09-13T22:41:23.205Z",
             "sha256": "sha256:42c491b6833adb8cace7acb07cab994b6e1b8f57af6441844afbdb1d9a82619d",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-provenance/summary.json"
           }
         ],
-        "notes": "The tokens were minted in 2022 before this gift.",
+        "notes": "Minted in 2022.",
         "status": "verified"
       },
       "profile_type": "WORK",
@@ -265,7 +265,7 @@
           "evidence_class": "E",
           "label": "Individual object entry",
           "observed_at": "2026-11-05T09:08:50Z",
-          "sha256": "sha256:ccf2d949fb8c9c81728e7451466a44866ffc6102bfa64e03502a42a5c11fc911",
+          "sha256": "sha256:c377aaf2ccf4d40265c8f6f9debb1807490c6777c84cca99fd7c44d083c06b5c",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/6529NM.2026.005.03.md"
         },
         {
@@ -276,7 +276,7 @@
         },
         {
           "evidence_class": "C",
-          "label": "Source image and metadata characterization",
+          "label": "Source files and metadata",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"

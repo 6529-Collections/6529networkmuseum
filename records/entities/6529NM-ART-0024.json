@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x285ca791734182b4360c888b82be7bae8805e2543aa097cf1abd3dabd44e1c06"
+      "digest": "0xae76617cabd0a964825f11cd78684587605c370caf9ba67527fb22d57efa685a"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -40,7 +40,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Source image and metadata characterization",
+        "label": "Source files and metadata",
         "observed_at": "2026-09-13T22:41:23.205Z",
         "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
@@ -48,7 +48,7 @@
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:83736b6053422efa8faa000a5d42b416a6be968ae1c953e8085afb1d0d2624ac",
+    "payload_sha256": "sha256:4a1a755f982d7007d8afacd95f32f012ef7025483adac7e56ae17718e2234d0e",
     "preferred_label": "Sebastião Salgado",
     "profile": {
       "authority": {
@@ -64,7 +64,7 @@
           },
           {
             "evidence_class": "C",
-            "label": "Source image and metadata characterization",
+            "label": "Source files and metadata",
             "observed_at": "2026-09-13T22:41:23.205Z",
             "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
@@ -76,7 +76,7 @@
           "evidence_refs": [
             {
               "evidence_class": "C",
-              "label": "Source image and metadata characterization",
+              "label": "Source files and metadata",
               "observed_at": "2026-09-13T22:41:23.205Z",
               "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
@@ -102,7 +102,7 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/sebastiao-salgado.md"
           }
         ],
-        "summary": "Salgado developed long photographic projects through travel, repeated visits and the sequencing of black-and-white photographs. Amazônia brings forest landscapes and Indigenous communities into that serial practice."
+        "summary": "Brazilian photographer, born in Aimorés in 1944, died in Paris in 2025. He worked in long black-and-white series published as books, among them Workers (1993), Migrations (2000), Genesis (2013) and Amazônia (2021)."
       },
       "profile_type": "ARTIST"
     },
@@ -135,7 +135,7 @@
         },
         {
           "evidence_class": "C",
-          "label": "Source image and metadata characterization",
+          "label": "Source files and metadata",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7560306414bc0f73b62599006ca3351e99d80500d68121f7262a12730be6a7c3"
+      "digest": "0xd11536c28799d4c54a2b2d79d884adab452a6995a211b618c76f3f8c64b19522"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -40,7 +40,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Source image and metadata characterization",
+        "label": "Source files and metadata",
         "observed_at": "2026-09-13T22:41:23.205Z",
         "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
@@ -48,7 +48,7 @@
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:998da16c9c862fe695af44ab6fb1d915e6632409e25f00742f6680bc9db261f8",
+    "payload_sha256": "sha256:d5e4879f139b3460ecdb127518cb0b2dd248168c7090af8abbfca9aad108da86",
     "preferred_label": "Amazônia",
     "profile": {
       "agent_entity_ids": [
@@ -64,17 +64,17 @@
         },
         {
           "evidence_class": "C",
-          "label": "Source image and metadata characterization",
+          "label": "Source files and metadata",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
         }
       ],
-      "ownership_boundary": "The Museum group is one selection from Amazônia; it does not define the artist’s project or sequence.",
+      "ownership_boundary": "The Museum chose the six and their order.",
       "profile_type": "PROJECT_OR_SERIES",
       "project_relation_basis": "source_project_record",
       "project_type": "project",
-      "scope_statement": "Amazônia is Salgado’s photographic project on the Amazon forest and its inhabitants. The Museum holds six images in the 2022 token edition, selected as a Museum group.",
+      "scope_statement": "Amazônia is Sebastião Salgado’s series of photographs of the Amazon forest and its inhabitants, published as a book in 2021 and issued as Ethereum tokens in 2022. The Museum holds six.",
       "source_record_ids": [
         "6529NM.2026.005",
         "6529NM-ACC-2026-005",
@@ -120,7 +120,7 @@
         },
         {
           "evidence_class": "C",
-          "label": "Source image and metadata characterization",
+          "label": "Source files and metadata",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
