@@ -1925,8 +1925,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/fernando-gallegos-artist-practice.md",
-      "sha256": "sha256:a0a403395c238e8a15fcbcf8d8a7cb101de6660c7b1d0b7f8f303f9a9628f7d6",
-      "size": 13465
+      "sha256": "sha256:f67ef105d00f65f7b592e664a2a0885d360ccad4c8b095a2224fd3b21c45c63b",
+      "size": 13506
     },
     {
       "byte_mode": "lf-normalized",
@@ -1937,8 +1937,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/michelle-viljoen-artist-practice.md",
-      "sha256": "sha256:4eadb2d63e5f92f3ee3a7320c5eb3957b028e6906419ba40caa86b70ed09bd43",
-      "size": 13703
+      "sha256": "sha256:3fe27d7d2aae5d1c88022fae73120d502df7976ba97cf46fe1b8dd417c2ef746",
+      "size": 13697
     },
     {
       "byte_mode": "lf-normalized",
@@ -5145,11 +5145,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xadff032b5dd52c96707c263528abf555d7e47e6cd09b6a81c10e63bd0b9b768b"
+        "digest": "0xb495f686411eb7809547fc2bb09ee617f501a33766247ae84462394331a5be7a"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:e2fc06df589a7ffeb4ff46ba640499ea9b8f740ab181582deb2ee1ee9c641724",
-      "size": 5414193
+      "sha256": "sha256:318e812a6a2b25055ca6225b4fa60b17bee4516af7772c8555b137d738cbf20e",
+      "size": 5414228
     },
     {
       "byte_mode": "lf-normalized",
@@ -9669,9 +9669,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x5d797ebed25eee1f307c662caff1fcb4c49c14d3d6ad3db7ec337619bceebb10"
+    "digest": "0xc5ae67885d96bcf8decb896b9b04ce9752d838dfe6ce22f9440a3331ed129522"
   },
-  "manifest_sha256": "sha256:e945b19954db38c12168a4031dcd3c81b411c63a84b3918cbd4b7d9346fe1b6f",
+  "manifest_sha256": "sha256:4555c9ce7a8848c841a931d702bc2f45795d799e4ffac5e0ac411118f72e7ef1",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
