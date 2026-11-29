@@ -60,6 +60,8 @@ class VeraMolnarAccessionTest(unittest.TestCase):
             path
             for path in (ROOT / "records/accessions/6529NM.2026.003").rglob("*.json")
             if path.name != "presentation-manifest.json"
+            # Later amendments carry their own review state.
+            and not path.name.startswith("title-binding-amendment-")
         )
         paths.append(
             ROOT
