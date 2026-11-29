@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe69bfed506418ca6ef3d390d9549289e3f79268c88861047eb52b38c07489df3"
+      "digest": "0xdd41a81e04857bcbf911e0169a309b863302c7164130ecc5a7785324aba0c21f"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d28cdada4e3ba96c9e73ff8cba68e5f21ebdb4ee150cb9af6e40983a2415e193",
+    "payload_sha256": "sha256:6edddef361e6905998e42ca81dd94f3566e43287ec1f881cae1e4741ccc18b3e",
     "preferred_label": "Micha Bar-Am",
     "profile": {
       "authority": {
@@ -111,6 +111,12 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/micha-bar-am.md"
           },
           {
+            "evidence_class": "E",
+            "label": "Micha Bar-Am work entry",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/works/03-micha-bar-am-97.md"
+          },
+          {
             "evidence_class": "D",
             "label": "The Cleveland Museum of Art: The Western Wall–Fisheye View, Jerusalem",
             "notes": "Public collection holding; 2025.362",
@@ -132,7 +138,7 @@
             "uri": "https://search.artsmia.org/id/11157"
           }
         ],
-        "summary": "Micha Bar-Am photographed Israel's wars and civic life at close range. First Soldier at the Wall was made in the Six Day War in 1967. The Museum's photograph, Demonstration, Western Wall, Jerusalem, made in 1989, shows a figure moving through smoke as a canister hangs in the air."
+        "summary": "Micha Bar-Am photographed Israel's wars and civic life at close range. His photograph First Soldier at the Wall was made in the Six Day War in 1967. The Museum's photograph, Demonstration, Western Wall, Jerusalem, made in 1989, shows a figure moving through smoke as a canister hangs in the air."
       },
       "profile_type": "ARTIST"
     },

@@ -174,7 +174,8 @@ SUMMARIES: dict[str, str] = {
     "6529NM-ART-0017": (
         "David Seymour photographed the Spanish Civil War in Barcelona about 1936, Greek orphans in 1948 and, in "
         "1951, the first children born at Alma, a settlement of Italian immigrants in Israel. The Museum's "
-        "photograph shows a patrol on the border between the Negev Desert and Jordan in 1952."
+        "photograph, Patrolling the border between the Negev Desert and Jordan, 1952, shows a turned figure with "
+        "a rifle beside a pale shelter, in eroded terrain."
     ),
     "6529NM-ART-0018": (
         "Larry Towell photographs in black and white and returns to the same places over many years. In the 1980s "
@@ -183,16 +184,31 @@ SUMMARIES: dict[str, str] = {
         "rifles inside a church, beneath a large crucifix."
     ),
     "6529NM-ART-0019": (
-        "Micha Bar-Am photographed Israel's wars and civic life at close range. First Soldier at the Wall was made "
-        "in the Six Day War in 1967. The Museum's photograph, Demonstration, Western Wall, Jerusalem, made in 1989, "
+        "Micha Bar-Am photographed Israel's wars and civic life at close range. His photograph First Soldier at the "
+        "Wall was made in the Six Day War in 1967. The Museum's photograph, Demonstration, Western Wall, Jerusalem, made in 1989, "
         "shows a figure moving through smoke as a canister hangs in the air."
     ),
     "6529NM-ART-0022": (
-        "Vera Molnár made geometric drawings by hand, as in Quatre éléments distribués au hasard of 1959, and from "
-        "1968 with a computer and a plotter, as in A la recherche de Paul Klee of 1970. She set a rule, repeated "
-        "it, and let error and chance vary the result. Her titles name the operation, as in Interruptions and "
+        "Vera Molnár made geometric drawings by hand, among them Quatre éléments distribués au hasard of 1959, and "
+        "from 1968 with a computer and a plotter, as in A la recherche de Paul Klee of 1970. She set a rule, "
+        "repeated it, and let error and chance vary the result. Her titles name the operation: Interruptions, "
         "Transformations."
     ),
+}
+
+
+# Museum texts that source a summary fact and were not yet in the record's
+# practice evidence.
+SUMMARY_SOURCES: dict[str, list[tuple[str, str]]] = {
+    "6529NM-ART-0018": [
+        ("Larry Towell work entry", "records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/works/02-larry-towell-145.md"),
+    ],
+    "6529NM-ART-0019": [
+        ("Micha Bar-Am work entry", "records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/works/03-micha-bar-am-97.md"),
+    ],
+    "6529NM-ART-0022": [
+        ("Vera Molnár artist-practice study", "records/accessions/6529NM.2026.003/public/vera-molnar-artist-practice.md"),
+    ],
 }
 
 
@@ -241,7 +257,8 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], review_arguments: di
         # A new list: a generated record may share one evidence list between
         # its practice, authority and status fields, and the holdings belong
         # to practice alone.
-        practice["evidence_refs"] = [*practice["evidence_refs"], *added]
+        sources = [m.evidence(label, path, CONSTRUCTED_AT, "E") for label, path in SUMMARY_SOURCES.get(entity_id, [])]
+        practice["evidence_refs"] = [*practice["evidence_refs"], *sources, *added]
         practice["summary"] = SUMMARIES[entity_id]
         payload["record_version"] = RECORD_VERSION
         payload["constructor"] = {"id": ACTOR, "role": "constructor", "observed_at": CONSTRUCTED_AT}

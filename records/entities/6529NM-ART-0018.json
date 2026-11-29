@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe90b8394e47a767cf562de8024cb75791d01ae50b3f9a1dc6bda68841af8d102"
+      "digest": "0x3da6acc7af3da9938e3bcee25d851a9903048f3dfb00217b8f6c03aa80944467"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:28a87ed1287206d958fbad176a5c24edf4ecb362ebd33fcfbe94ccf790dfea4e",
+    "payload_sha256": "sha256:f603e3d2cdbd850a9e873e06e92789d07f6e968a950a943c85d89583322a4ff6",
     "preferred_label": "Larry Towell",
     "profile": {
       "authority": {
@@ -109,6 +109,12 @@
             "label": "Museum artist research profile",
             "observed_at": "2026-08-09T00:00:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/larry-towell.md"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Larry Towell work entry",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/works/02-larry-towell-145.md"
           },
           {
             "evidence_class": "D",

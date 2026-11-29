@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x83721773216d2436ae54152fc8cd09a8bb5444d4accbfd8a65aaf4bd93196be2"
+      "digest": "0x4c7359d9a26565d485519a69b1d5c065da360ddc20a128c4abdd5e61a52df4a9"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:f4822a788b7a778553489be26cb0aa89bfb3788475d31658b48d9959a36c7e14",
+    "payload_sha256": "sha256:6c733667ed74266194490185ac34ba586814818089ef64718d0d64c3729a05a3",
     "preferred_label": "Vera Molnár",
     "profile": {
       "authority": {
@@ -101,6 +101,12 @@
             "label": "Vera Molnár source and chronology",
             "observed_at": "2026-08-23T09:46:57.326Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-002/public/scholarship/dossiers/source-and-chronology.md"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Vera Molnár artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.003/public/vera-molnar-artist-practice.md"
           },
           {
             "evidence_class": "D",
@@ -250,7 +256,7 @@
             "uri": "https://zkm.de/en/person/vera-molnar"
           }
         ],
-        "summary": "Vera Molnár made geometric drawings by hand, as in Quatre éléments distribués au hasard of 1959, and from 1968 with a computer and a plotter, as in A la recherche de Paul Klee of 1970. She set a rule, repeated it, and let error and chance vary the result. Her titles name the operation, as in Interruptions and Transformations."
+        "summary": "Vera Molnár made geometric drawings by hand, among them Quatre éléments distribués au hasard of 1959, and from 1968 with a computer and a plotter, as in A la recherche de Paul Klee of 1970. She set a rule, repeated it, and let error and chance vary the result. Her titles name the operation: Interruptions, Transformations."
       },
       "profile_type": "ARTIST"
     },
