@@ -10,7 +10,7 @@ The program uses the artist proceeds of one Meme Card to buy original Rare Pepe 
 
 ## Authority
 
-The Main Stage card *Permanent Pepe* by punk6529, drop serial 1430698 ([drop](https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=a5835e6d-ddfa-454b-9ec9-470ec2a91eac)), was decided on 18 September 2026 at 16:00 UTC, with 81,478,471 TDH from 105 voters. It was minted as The Memes #551 on 21 September 2026: 328 cards at 0.06529 ETH. The card names the 6529 Network Museum as its designated payee, at the Museum Safe `0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c`.
+Main Stage is the 6529 Wave where holders vote on Meme Card submissions, weighted by TDH, the voting weight that holding 6529 NFTs earns. The Main Stage card *Permanent Pepe* by punk6529, drop serial 1430698 ([drop](https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=a5835e6d-ddfa-454b-9ec9-470ec2a91eac)), was decided on 18 September 2026 at 16:00 UTC, with 81,478,471 TDH from 105 voters. It was minted as The Memes #551 on 21 September 2026: 328 cards at 0.06529 ETH. The card names the 6529 Network Museum as its designated payee, at the Museum Safe `0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c`.
 
 The card states the program terms:
 

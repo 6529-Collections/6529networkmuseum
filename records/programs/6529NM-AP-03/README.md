@@ -10,7 +10,7 @@ The Museum Wave has authorized the purchase of two collector-defined Terraforms 
 
 ## Authority
 
-SonOfLasG's proposal, Museum Wave drop serial 1661405 ([drop](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?serialNo=1661405)), was created on 12 November 2026. The live API returns it as `WINNER`, place 1, decided on 16 November 2026 at 17:44:57 UTC, with 72,534,451 TDH from 17 voters.
+The Museum Wave is the 6529 Wave where holders vote on the Museum's collecting decisions, weighted by TDH, the voting weight that holding 6529 NFTs earns. SonOfLasG's proposal, Museum Wave drop serial 1661405 ([drop](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?serialNo=1661405)), was created on 12 November 2026. The live API returns it as `WINNER`, place 1, decided on 16 November 2026 at 17:44:57 UTC, with 72,534,451 TDH from 17 voters.
 
 The proposal states why these works:
 

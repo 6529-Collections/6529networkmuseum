@@ -3859,8 +3859,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md",
-      "sha256": "sha256:9a5e4cdef2bd8ca3e63b8321745cf2a3967968ebe831090f9a8aaf83086ba13e",
-      "size": 6331
+      "sha256": "sha256:442174b895837a3af24d8d8217fd5997180290e5969292a0c8ef1d6cbc23c355",
+      "size": 6469
     },
     {
       "byte_mode": "lf-normalized",
@@ -4049,36 +4049,36 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-02/README.md",
-      "sha256": "sha256:cc9b1c6e6b83f128edf372137b07d95b03a54d6bcbf149dcb170e306e2aab13b",
-      "size": 6527
+      "sha256": "sha256:dc75ffb7294b9681b7237fb0ec9dac816f9c5f0e328359f04c7abcbbfb61b145",
+      "size": 6665
     },
     {
       "byte_mode": "lf-normalized",
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x396e69f40d0409207baf086d4410a35233c35dcde659c18f4733d46b0041fdad"
+        "digest": "0x5d95f80559230a5c471d7c6c7e3001d31c3508af52ac30214377dda6afdc8aea"
       },
       "path": "records/programs/6529NM-AP-02/program.json",
-      "sha256": "sha256:37b810ce1b2604b8fcfc5eb9298da760858dfc29c6258af92e0bbb5c3316cdc6",
-      "size": 20853
+      "sha256": "sha256:50e320125346cf41e5ba2426496bffbd2668f787ea23b41f6b1317ebecffefd3",
+      "size": 21017
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-03/README.md",
-      "sha256": "sha256:e0801e1789ab595a73606ff921ef1c2dc85295a684a56e6a4cfc6228a197aa07",
-      "size": 3832
+      "sha256": "sha256:7a29356ad94540ad9f11adb1ccc10cd3534c79fae51b5972c567abc2282dfccc",
+      "size": 3987
     },
     {
       "byte_mode": "lf-normalized",
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xea4d1841656990ec66d218d3b676a9f0aa1ffe512fcb7f1baf6e3232ba01f7c1"
+        "digest": "0xe107f72952d17bc36e0da12078148a5482f3a479c075d20385b425fe137405cc"
       },
       "path": "records/programs/6529NM-AP-03/program.json",
-      "sha256": "sha256:ec772661746262a7ad339c4694bfab430e1f7d2755e4762ff65fe4878a54d9c5",
-      "size": 9624
+      "sha256": "sha256:c2ba4a0bddf5f2f00d9b9147d6fbc31e57282d8aeea112e1e465bf6c9b07238b",
+      "size": 9765
     },
     {
       "byte_mode": "lf-normalized",
@@ -4610,11 +4610,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x0535982b3fa83a9b298ec56ae9a1ce7747b3b4d33fa9fc82b2cb45b641730522"
+        "digest": "0xdf3f442fd6dcf52384dab6416ad3b2c8c5214acc38e02e0142da835fba4042d6"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:eb5a6d3467acd642ef449548c4197144bc34074ac87aa153a512fb53f7383f9a",
-      "size": 5024277
+      "sha256": "sha256:eb3fd37accf45b2470e36e60ff4ade8c0d6016ec5dfdfc39c503dcd4ced981c4",
+      "size": 5024415
     },
     {
       "byte_mode": "lf-normalized",
@@ -8792,9 +8792,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x0a2cfbb4e1b6b832205ddf0ec5e103b0c2654517fa66af2da532fab878b10f76"
+    "digest": "0x2073c3fcdae75ad973e842b2d0ccd17809c8b0be433a2c57c35fb194aab94ceb"
   },
-  "manifest_sha256": "sha256:3f609cafed4faf23f3a21ec3f0af3cca52ca3e10cbc61ac75ad45d03d6708cae",
+  "manifest_sha256": "sha256:68c2fd125b54a6d27b5750a6aa4e1e3e38bab9b0e5bcae31a033db5ae6ca3ab4",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x357e76c9943197d4d6f4718ee6d9cc0738ac186ba3e94b447b0387c57620e102"
+      "digest": "0x60a8a751575566826ec0877f7352091390cfba0007312ddea23cecfe246cda01"
     },
     "effectiveAt": 1795959159,
     "recordType": "ACCESSION_PROGRAM",
@@ -358,21 +358,21 @@
     ],
     "evidence_refs": [
       {
-        "label": "Permanent Pepe program evidence package",
+        "label": "Chain and 6529 API evidence for the program, read on 29 November 2026 at finalized block 26,521,155",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/permanent-pepe-program/summary.json",
         "sha256": "sha256:71e8c0ec95e0f5a397c7d243614163cf714e16670e9799f034d86ce36bb1d6e3",
         "observed_at": "2026-11-29T13:32:39Z",
         "evidence_class": "A"
       },
       {
-        "label": "Main Stage card Permanent Pepe (serial 1430698)",
+        "label": "Card text of Permanent Pepe, Main Stage drop serial 1430698, read from the 6529 API on 29 November 2026",
         "uri": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=a5835e6d-ddfa-454b-9ec9-470ec2a91eac",
         "sha256": "not_available_local",
         "observed_at": "2026-11-29T13:32:39Z",
         "evidence_class": "B"
       },
       {
-        "label": "Rare Pepe selection Wave",
+        "label": "The Rare Pepe selection Wave, read from the 6529 API on 29 November 2026",
         "uri": "https://6529.io/waves/9da0c424-238f-4842-8946-25dad828d4d1",
         "sha256": "not_available_local",
         "observed_at": "2026-11-29T13:32:39Z",
@@ -383,6 +383,6 @@
       "program_text": "records/programs/6529NM-AP-02/README.md",
       "evidence_package": "evidence/permanent-pepe-program/summary.json"
     },
-    "payload_sha256": "sha256:74b12e01c538dcb360d85d4cf0d6aeeaae2bd76fad38e44f3bad2db217508ab2"
+    "payload_sha256": "sha256:c9c15e3a7667314e22a3e55720c2d60dec039887d1f1ecb1b596ee022178530e"
   }
 }

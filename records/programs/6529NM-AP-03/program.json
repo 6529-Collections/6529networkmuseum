@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x23d502f5840af2719c46a6b7b75c93e0e35aca3edf5c96ec62c4c4f19df60b38"
+      "digest": "0xc227978210af1e9cc97e85684df6908c6d106021385d2ec8ebf41b2fa42bb591"
     },
     "effectiveAt": 1795959126,
     "recordType": "ACCESSION_PROGRAM",
@@ -176,14 +176,14 @@
     ],
     "evidence_refs": [
       {
-        "label": "Terraforms authorization evidence package",
+        "label": "Chain and 6529 API evidence for the authorization, read on 29 November 2026 at finalized block 26,521,155",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/terraforms-acquisition-authorization/summary.json",
         "sha256": "sha256:6fc7bddffaa378f9195c1f1f71846b6a1567e64c7da4bb4b8da41ef72630055f",
         "observed_at": "2026-11-29T13:32:06Z",
         "evidence_class": "A"
       },
       {
-        "label": "Museum Wave decision 1661405",
+        "label": "Proposal text of Museum Wave drop serial 1661405, exactly as the 6529 API returned it on 29 November 2026",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?serialNo=1661405",
         "sha256": "sha256:6577c854895f11fabae971d100bf956dc36865f6e9964a6f12bd9fd03e313d04",
         "observed_at": "2026-11-29T13:32:06Z",
@@ -194,6 +194,6 @@
       "program_text": "records/programs/6529NM-AP-03/README.md",
       "evidence_package": "evidence/terraforms-acquisition-authorization/summary.json"
     },
-    "payload_sha256": "sha256:430e9c48bfda1795e8bae3315ed0d8b75f9b04389bfff4e0ff73c5cfc85e61c5"
+    "payload_sha256": "sha256:df4ac9a598ffbd5484ba9b7db504b1b5f79548347b3b8c038aa0a51ad9aafcc4"
   }
 }
