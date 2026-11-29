@@ -10,12 +10,13 @@ The six are ERC-721 tokens 226, 1117, 2059, 2216, 2768 and 4697 of the
 *Amazônia* contract on Ethereum. They arrived at 20:15 UTC on 13 September
 2026; the Museum confirmed it held them and recorded the gift and the title
 at 21:33 UTC. The [certificate](../accession-certificate.json) ties each
-photograph to its transfer and to the donor's Deed of Gift of 29 November 2026.
+photograph to its transfer and to that title record; title now also rests on
+the deed of gift punk6529 signed on 29 November 2026.
 
 The Museum may show, publish and teach with the photographs, describe them
 for visitors who cannot see them, and keep faithful copies for their care.
-Copyright is separate from the gift. Credit: Gift of punk6529, 2026.
-© Sebastião Salgado.
+Copyright is separate from the gift. Credit: Gift of punk6529, 2026; deed of
+gift signed 29 November 2026. © Sebastião Salgado.
 
 The source files decode, and both archive copies have been restored and used
 to rebuild the display images byte for byte. The Museum continues to check the

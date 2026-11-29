@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x52b94f5431146a4c11259b2161c4abb12f8d03f10db79f84afd815ad70043c3d"
+      "digest": "0x3c7d632bebe36b8a5b423a88586292c3931fc971b7970eb2c6db86755dd86be7"
     },
     "effectiveAt": 1789339283,
     "recordType": "ACCESSION",
@@ -78,7 +78,7 @@
       },
       {
         "authority_reference": "6529NM.2026.005.GAA-01",
-        "event_name": "gift_title_passage",
+        "event_name": "institutional_title_registration",
         "event_type": "title_passage",
         "evidence_refs": [
           {
@@ -90,7 +90,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Deed of Gift, 29 November 2026, with its signature",
+            "label": "Deed of gift, 29 November 2026, with its signature",
             "observed_at": "2026-11-29T14:01:59Z",
             "sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signed-message.txt"
@@ -98,10 +98,10 @@
         ],
         "instrument": {
           "custodian_reference": "networkmuseum.6529.eth",
-          "kind": "off_chain_instrument",
-          "reference": "6529NM-DEED-2026-11-29-01",
-          "sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signed-message.txt"
+          "kind": "institutional_gift_title_declaration",
+          "reference": "6529NM.2026.005.GAA-01",
+          "sha256": "sha256:69106efb6c559e941fd79815f854fd27c540599d904c91eb2bd8e2c27b49b3b5",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/4939941ae69d5edf0eec86712186add1666ab410/records/accessions/6529NM.2026.004/public/title-rights-and-display.md"
         },
         "occurred_at": "2026-09-13T21:33:12.534Z"
       },
@@ -233,7 +233,7 @@
       "Check the files and both archive copies.",
       "Show the photographs whole, with credit and alt text; check custody and who can change the metadata."
     ],
-    "payload_sha256": "sha256:0914fc456e469b69e6542555b811808db56b4972198d89c03c3e01d7553c2559",
+    "payload_sha256": "sha256:f3b66f62efe702715bc7cd24780412e003fb59f073882acab7cde03fbf1e6319",
     "record_id": "6529NM-ACC-2026-005",
     "record_status": "reviewed",
     "record_type": "ACCESSION",
@@ -259,7 +259,7 @@
       "preservation": "Both archive copies restored; all 18 display copies rebuilt from each. Later texts are archived separately.",
       "provenance": "Ownership history from mint to Museum, each transfer checked against its receipt (twenty-five transactions).",
       "rights": "Credited display, publication and teaching by the Museum. Rights to make derivative works or to train AI models are not specified.",
-      "title": "Deed of Gift signed by the donor address on 29 November 2026 and bound to the exact six transfer logs; the 13 September Museum title determination preceded it."
+      "title": "Title rests on the Museum's determination of 13 September 2026 and now also on punk6529's deed of gift of 29 November 2026."
     },
     "review_status": "reviewed",
     "reviewer": {
@@ -286,72 +286,72 @@
     "subject_id": "6529NM.2026.005",
     "title_bindings": [
       {
-        "basis": "Deed of Gift signed on 29 November 2026 by the donor address 0x6daa633c23615a29471deafae351727867e7dad1 (EIP-191), naming this transfer; it gives all right, title and interest of punk6529 and 6529 Holdings LLC and its subsidiaries outright and without restriction. Copyright remains separate.",
+        "basis": "The Museum's title determination of 13 September 2026, from the donor's confirmation, the approved proposal and the delivery of this token. Title now also rests on punk6529's deed of gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the address that sent it. Copyright remains separate.",
         "block_number": 25970845,
-        "bound_at": "2026-11-29T14:01:59Z",
+        "bound_at": "2026-09-13T21:33:12.534Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
-        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "instrument_sha256": "sha256:69106efb6c559e941fd79815f854fd27c540599d904c91eb2bd8e2c27b49b3b5",
         "object_id": "6529NM.2026.005.01",
         "status": "executed",
         "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
         "transfer_transaction": "0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808"
       },
       {
-        "basis": "Deed of Gift signed on 29 November 2026 by the donor address 0x6daa633c23615a29471deafae351727867e7dad1 (EIP-191), naming this transfer; it gives all right, title and interest of punk6529 and 6529 Holdings LLC and its subsidiaries outright and without restriction. Copyright remains separate.",
+        "basis": "The Museum's title determination of 13 September 2026, from the donor's confirmation, the approved proposal and the delivery of this token. Title now also rests on punk6529's deed of gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the address that sent it. Copyright remains separate.",
         "block_number": 25970845,
-        "bound_at": "2026-11-29T14:01:59Z",
+        "bound_at": "2026-09-13T21:33:12.534Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
-        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "instrument_sha256": "sha256:69106efb6c559e941fd79815f854fd27c540599d904c91eb2bd8e2c27b49b3b5",
         "object_id": "6529NM.2026.005.02",
         "status": "executed",
         "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
         "transfer_transaction": "0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808"
       },
       {
-        "basis": "Deed of Gift signed on 29 November 2026 by the donor address 0x6daa633c23615a29471deafae351727867e7dad1 (EIP-191), naming this transfer; it gives all right, title and interest of punk6529 and 6529 Holdings LLC and its subsidiaries outright and without restriction. Copyright remains separate.",
+        "basis": "The Museum's title determination of 13 September 2026, from the donor's confirmation, the approved proposal and the delivery of this token. Title now also rests on punk6529's deed of gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the address that sent it. Copyright remains separate.",
         "block_number": 25970845,
-        "bound_at": "2026-11-29T14:01:59Z",
+        "bound_at": "2026-09-13T21:33:12.534Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
-        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "instrument_sha256": "sha256:69106efb6c559e941fd79815f854fd27c540599d904c91eb2bd8e2c27b49b3b5",
         "object_id": "6529NM.2026.005.03",
         "status": "executed",
         "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
         "transfer_transaction": "0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808"
       },
       {
-        "basis": "Deed of Gift signed on 29 November 2026 by the donor address 0x6daa633c23615a29471deafae351727867e7dad1 (EIP-191), naming this transfer; it gives all right, title and interest of punk6529 and 6529 Holdings LLC and its subsidiaries outright and without restriction. Copyright remains separate.",
+        "basis": "The Museum's title determination of 13 September 2026, from the donor's confirmation, the approved proposal and the delivery of this token. Title now also rests on punk6529's deed of gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the address that sent it. Copyright remains separate.",
         "block_number": 25970845,
-        "bound_at": "2026-11-29T14:01:59Z",
+        "bound_at": "2026-09-13T21:33:12.534Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
-        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "instrument_sha256": "sha256:69106efb6c559e941fd79815f854fd27c540599d904c91eb2bd8e2c27b49b3b5",
         "object_id": "6529NM.2026.005.04",
         "status": "executed",
         "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
         "transfer_transaction": "0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808"
       },
       {
-        "basis": "Deed of Gift signed on 29 November 2026 by the donor address 0x6daa633c23615a29471deafae351727867e7dad1 (EIP-191), naming this transfer; it gives all right, title and interest of punk6529 and 6529 Holdings LLC and its subsidiaries outright and without restriction. Copyright remains separate.",
+        "basis": "The Museum's title determination of 13 September 2026, from the donor's confirmation, the approved proposal and the delivery of this token. Title now also rests on punk6529's deed of gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the address that sent it. Copyright remains separate.",
         "block_number": 25970845,
-        "bound_at": "2026-11-29T14:01:59Z",
+        "bound_at": "2026-09-13T21:33:12.534Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
-        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "instrument_sha256": "sha256:69106efb6c559e941fd79815f854fd27c540599d904c91eb2bd8e2c27b49b3b5",
         "object_id": "6529NM.2026.005.05",
         "status": "executed",
         "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
         "transfer_transaction": "0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808"
       },
       {
-        "basis": "Deed of Gift signed on 29 November 2026 by the donor address 0x6daa633c23615a29471deafae351727867e7dad1 (EIP-191), naming this transfer; it gives all right, title and interest of punk6529 and 6529 Holdings LLC and its subsidiaries outright and without restriction. Copyright remains separate.",
+        "basis": "The Museum's title determination of 13 September 2026, from the donor's confirmation, the approved proposal and the delivery of this token. Title now also rests on punk6529's deed of gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the address that sent it. Copyright remains separate.",
         "block_number": 25970845,
-        "bound_at": "2026-11-29T14:01:59Z",
+        "bound_at": "2026-09-13T21:33:12.534Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x6daa633c23615a29471deafae351727867e7dad1",
-        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "instrument_sha256": "sha256:69106efb6c559e941fd79815f854fd27c540599d904c91eb2bd8e2c27b49b3b5",
         "object_id": "6529NM.2026.005.06",
         "status": "executed",
         "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",

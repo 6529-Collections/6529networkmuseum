@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x74533eec77d756d065da57cf1f59bb35c3a27995500ea47d9fe41991bec9207f"
+      "digest": "0x5a40012415d4e6f26de4785fcbcddc1049d6bb8d6c7fdc3549949e2c3b4c015e"
     },
     "effectiveAt": 1789339283,
     "recordType": "WORK_DESCRIPTION",
@@ -144,7 +144,7 @@
     "medium": "Black-and-white photograph, digital capture; JPEG, 3543 × 2362 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.005.03",
     "observed_at": "2026-09-13T22:41:23.205Z",
-    "payload_sha256": "sha256:e900b2b6aa87ccc236fb7d8fe0694b95e57235914e5293efe835dfc143bc6d2b",
+    "payload_sha256": "sha256:4c5aa847f217cc6e3d328321090742e74581b3e5493036da52abb226081574b9",
     "preservation": {
       "fixity_sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
       "observed_at": "2026-09-13T22:12:10.539Z",
@@ -299,12 +299,12 @@
     "subject_id": "6529NM.2026.005.03",
     "title": "Aerial view, Roraima: clouds and rain",
     "title_binding": {
-      "basis": "Deed of Gift signed on 29 November 2026 by the donor address 0x6daa633c23615a29471deafae351727867e7dad1 (EIP-191), naming this transfer; it gives all right, title and interest of punk6529 and 6529 Holdings LLC and its subsidiaries outright and without restriction. Copyright remains separate.",
+      "basis": "The Museum's title determination of 13 September 2026, from the donor's confirmation, the approved proposal and the delivery of this token. Title now also rests on punk6529's deed of gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the address that sent it. Copyright remains separate.",
       "block_number": 25970845,
-      "bound_at": "2026-11-29T14:01:59Z",
+      "bound_at": "2026-09-13T21:33:12.534Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
-      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "instrument_sha256": "sha256:69106efb6c559e941fd79815f854fd27c540599d904c91eb2bd8e2c27b49b3b5",
       "object_id": "6529NM.2026.005.03",
       "status": "executed",
       "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",

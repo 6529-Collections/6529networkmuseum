@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x710b59e763824a1227dad28550f31985cf5b781ea893ea679b5f206de2594b8f"
+      "digest": "0x0eaf95c72fbb97cb51e6624b4f95f727a9471d9d40bf72ae0073c6108b60f111"
     },
     "effectiveAt": 1789339283,
     "recordType": "WORK_DESCRIPTION",
@@ -144,7 +144,7 @@
     "medium": "Black-and-white photograph, digital capture; JPEG, 3543 × 2362 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.005.06",
     "observed_at": "2026-09-13T22:41:23.205Z",
-    "payload_sha256": "sha256:36e2fa27dc32bb7cc0a27c713f9dcc04343510627bd70fa9d0d239f7948811c6",
+    "payload_sha256": "sha256:aee7080d32905eeae8b2aba5c323e8f3c85d8ae6940515ca027ee02bb9a690f4",
     "preservation": {
       "fixity_sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
       "observed_at": "2026-09-13T22:12:10.539Z",
@@ -299,12 +299,12 @@
     "subject_id": "6529NM.2026.005.06",
     "title": "Nova Esperança community, Rio Gregório Yawanawá Indigenous Territory, Acre",
     "title_binding": {
-      "basis": "Deed of Gift signed on 29 November 2026 by the donor address 0x6daa633c23615a29471deafae351727867e7dad1 (EIP-191), naming this transfer; it gives all right, title and interest of punk6529 and 6529 Holdings LLC and its subsidiaries outright and without restriction. Copyright remains separate.",
+      "basis": "The Museum's title determination of 13 September 2026, from the donor's confirmation, the approved proposal and the delivery of this token. Title now also rests on punk6529's deed of gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the address that sent it. Copyright remains separate.",
       "block_number": 25970845,
-      "bound_at": "2026-11-29T14:01:59Z",
+      "bound_at": "2026-09-13T21:33:12.534Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
-      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "instrument_sha256": "sha256:69106efb6c559e941fd79815f854fd27c540599d904c91eb2bd8e2c27b49b3b5",
       "object_id": "6529NM.2026.005.06",
       "status": "executed",
       "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",

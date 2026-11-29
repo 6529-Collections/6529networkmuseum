@@ -3,10 +3,12 @@
 **Scope:** Six *Amazônia* photographs, lot 6529NM.2026.005.\
 **Prepared:** 13 September 2026.
 
-The donor's Deed of Gift of 29 November 2026, the approved proposal and the
-delivery of 13 September establish the Museum's title and its acceptance of
-the gift; the [title record](title-rights-and-display.md) sets them out. The
-gift carries no payment and no continuing condition.
+The Museum's title determination of 13 September 2026, built from the donor's
+confirmation, the approved proposal and the delivery, establishes its title
+and its acceptance of the gift. Title now also rests on the deed of gift
+punk6529 signed on 29 November 2026. The
+[title record](title-rights-and-display.md) sets them out. The gift carries no
+payment and no continuing condition.
 
 ## Ownership and claims
 

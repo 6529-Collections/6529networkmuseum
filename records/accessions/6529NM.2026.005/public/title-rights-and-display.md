@@ -1,8 +1,8 @@
 # Title and display
 
-**Prepared:** 13 September 2026; Deed of Gift added 29 November 2026\
+**Prepared:** 13 September 2026; deed of gift added 29 November 2026\
 **Donor:** punk6529\
-**Credit:** Gift of punk6529, 2026\
+**Credit:** Gift of punk6529, 2026; deed of gift signed 29 November 2026\
 **Object schedule:** *Amazônia* tokens 226, 1117, 2059, 2216, 2768 and 4697
 
 ## Gift and title
@@ -12,15 +12,16 @@ gift to the 6529 Network Museum. The gift carries no payment, display
 requirement, naming condition, promotional obligation or limit on how the
 Museum interprets the works, and the Museum may show the six apart.
 
-On 29 November 2026 punk6529 signed a Deed of Gift, for himself and as
-authorized signatory of 6529 Holdings LLC and its subsidiaries, from the
-address that sent the six tokens. It gives the Museum, outright and without
-restriction, all right, title and interest in the six works, and names the
-transaction that delivered them. The deed is the title instrument for all six;
-the [accession certificate](../accession-certificate.json) binds it to each
-transfer. Before the deed was signed, the Museum's title rested on a public
-gift record built from the donor's confirmation, the approved proposal and the
-completed delivery.
+The Museum recorded its title on 13 September 2026 in a public gift record
+built from the donor's confirmation, the approved proposal and the completed
+delivery. That determination stands as recorded. On 29 November 2026 punk6529
+signed a deed of gift, for himself and as authorized signatory of 6529
+Holdings LLC and its subsidiaries, from the address that sent the six tokens.
+It gives the Museum, outright and without restriction, all right, title and
+interest in the six works, and names the transaction that delivered them. The
+Museum's title now also rests on the deed, which closes the one item that
+awaited the donor's signature. The
+[accession certificate](../accession-certificate.json) records both.
 
 The six tokens arrived on 13 September 2026 at 20:15 UTC in
 [one Ethereum transaction](https://etherscan.io/tx/0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808).
@@ -49,7 +50,7 @@ carries the photographer, caption, date, gift credit and copyright notice.
 - The donor's confirmation and instruction, 13 September 2026.
 - [Museum Wave proposal](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=4eeb759a-74e8-43b6-a155-f9b015f003df),
   serial 1344468, adopted on 30 August 2026 (decision record 6529NM-GOV-1344468).
-- The Deed of Gift of 29 November 2026 and its signature, bound in the
+- The deed of gift of 29 November 2026 and its signature, cited in the
   [accession certificate](../accession-certificate.json).
 - Ethereum records of the delivery and of the Museum's custody.
 - Museum precedent: [Web presentation of Conflict at Its Edges](../../6529NM.2026.002/public/web-presentation-authority.md)

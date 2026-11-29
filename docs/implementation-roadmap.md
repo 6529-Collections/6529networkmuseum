@@ -534,8 +534,9 @@ Explicit approval for the eighteen approved display WebPs is recorded. All eight
 
 The lot is 6529NM.2026.005, in order of custody receipt; MAX PAIN #4188/7394 is
 6529NM.2026.004. Custody was re-observed at finalized block 26521123 and the
-Wave decision time (30 August 2026) read back. The donor's Deed of Gift of
-29 November 2026 is the bound title instrument. Open: second-person review. The eighteen display files need copying to
+Wave decision time (30 August 2026) read back. Title rests on the 13 September
+determination and now also on the donor's deed of gift of 29 November 2026.
+Open: second-person review. The eighteen display files need copying to
 the `6529NM.2026.005` CDN keys before the website reads this edition. See the
 [renumbering record](../notes/wip/2026-11-29-salgado-lot-renumbering.md).
 

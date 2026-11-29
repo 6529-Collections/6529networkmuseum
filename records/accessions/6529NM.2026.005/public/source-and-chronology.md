@@ -30,7 +30,7 @@ Metadata addresses, checksums and file dimensions are in the source manifest.
 | 13 September 2026, 22:28 UTC | AI reviewer appointed by punk6529 approves the catalogue and gift records | Review receipt |
 | 13 September 2026, 22:41 UTC | Accession certificate issued | Certificate 6529NM-ACC-2026-005 |
 | 29 November 2026 | Lot renumbered 6529NM.2026.005, in order of custody receipt | Accession register |
-| 29 November 2026 | punk6529 signs a Deed of Gift from the address that sent the six tokens | Signed deed, bound in the [certificate](../accession-certificate.json) |
+| 29 November 2026 | punk6529 signs a deed of gift from the address that sent the six tokens; the Museum's title now also rests on it | Signed deed, cited in the [certificate](../accession-certificate.json) |
 | 29 November 2026, 13:26 UTC | Museum confirms it still holds all six | Ethereum reads at block 26521123 |
 
 The delivery time comes from its block; the other times mark when each check

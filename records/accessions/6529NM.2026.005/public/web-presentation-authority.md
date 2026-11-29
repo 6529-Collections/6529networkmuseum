@@ -11,7 +11,7 @@ and teaching, as set out in the [title and display record](title-rights-and-disp
 Each is shown uncropped, with its caption and year, the photographer's name and
 the credit:
 
-> Gift of punk6529, 2026. © Sebastião Salgado
+> Gift of punk6529, 2026; deed of gift signed 29 November 2026. © Sebastião Salgado
 
 The Museum may show the six apart. Copyright stays separate from ownership of
 the tokens, and the Museum grants no licence for reuse by others.

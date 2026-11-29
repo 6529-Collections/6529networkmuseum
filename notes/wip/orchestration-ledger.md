@@ -4148,8 +4148,8 @@ The user explicitly approved the exact eighteen approved display WebPs and exist
 
 The owner's 5 November pages are adopted on the accession branch and the lot is
 renumbered 6529NM.2026.005 (register revision 7). Custody and decision
-readbacks are retained as raw bytes, and the donor's signed Deed of Gift is the
-bound title instrument. Completion limit: `independent_review`. The presentation manifest awaits review of
+readbacks are retained as raw bytes. Title rests on the 13 September
+determination and now also on the donor's deed of gift. Completion limit: `independent_review`. The presentation manifest awaits review of
 the identifier change, and the eighteen display files need the
 `6529NM.2026.005` CDN keys. See the
 [renumbering record](2026-11-29-salgado-lot-renumbering.md).
