@@ -1,44 +1,22 @@
 # *মুক্তিযুদ্ধ - Fight for Freedom*
 
+Shams Pranto (shamspranto)  
+*মুক্তিযুদ্ধ - Fight for Freedom*, 2020  
+Photographic collage made in Photoshop, 2800 × 4000 px  
+Chosen fifteenth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
 
-## Object data
-
-**Artist:** [Shams Pranto (shamspranto)](../artists/shamspranto.md)  
-**Title:** *মুক্তিযুদ্ধ - Fight for Freedom*  
-**Selection:** place 15 · serial `993675` · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=8ac2b1b8-64f9-48ef-b41b-04ee3a9ba3ab)  
-**Source alias:** OUT-015
-**Submitted location/date:** Dhaka, Bangladesh · 2020  
-**Medium:** collage photograph made in Photoshop  
-**Submitted dimensions:** 2800 × 4000 pixels · Nikon D7200, 50 mm  
-**Media:** [Media and source record](../media-joins.md#out-015)
-
-## Caption
-
-Two women appear at separate teal train windows: one looks outward, while the other shields part of her face with an orange head covering.
-
-## Close looking
-
-The train window divides each woman from the viewer and from the other passenger. One face meets the outside world; the other is partly hidden by patterned cloth and a lifted arm. Below them, a torn poster enters the frame; its provenance and relation to the Liberation War remain unresolved. The carriage is a vehicle, but the windows make each passenger a separate image.
-
-Colour keeps the collage from becoming solemn: teal paint, orange cloth, and the muted surfaces of the train hold the frame in a precise balance. The women are visible and separated at once. Movement is possible inside the train’s public infrastructure: windows, tracks, and carriage walls place each figure in a shared vehicle with divided sightlines.
-
-## Artist’s account
-
-Pranto’s submission names the work for the Bangladesh Liberation War and describes the window as a threshold between inside and outside, citizenship and freedom. The artist represents that written consent is available. The consent scope and poster source remain to be verified; no consent instrument is retained in the Museum record.
-
-## Curatorial interpretation
-
-The 1971 war supplies historical context; the photograph stages a contemporary scene in which a torn poster carries an attributed memory of liberation. Its provenance and relation to the historical frame remain unresolved. Freedom is pictured through the split windows and the movement of the train, with collage joining memory to passage.
-
-## Context
-
-The Liberation War Museum’s public history supports the title’s 1971 reference. That history is context for the work, not proof of its documentary scene. The collage sources, depicted-person permissions, and preferred public title form require confirmation.
-
-## Status and source note
-
-> **Status:** **Selected; not yet minted or accessioned; not in the permanent Collection.**
-> **Rights/source note:** The written scholarship is within the current text-publication scope; exact-commit review, image display, accessibility, and image-specific consent remain pending under the [current publication boundary](../publication-authority-amendment-2026-08-08-007.md). The submission contains a CC0 declaration and represents written consent for depicted people; consent scope, poster provenance, title spelling confirmation, and image-delivery scope remain to be verified. No consent instrument is retained in the Museum record. See the [rights and source record](../rights-and-consent.md#work-by-work-matrix) and [institutional record](../institutional-record.md#transcription-and-correction-note).
+Two women lean from separate windows in the side of a weathered teal train crossed by yellow stripes. The woman on the left, in a flowered headscarf, looks along the carriage. The woman on the right hides her face in an orange head covering, one hand raised to her head and the other resting on the sill. Below them a torn poster appears on the side of the carriage. Shams Pranto made the image in Dhaka in 2020 and assembled it as a collage in Photoshop. The Bangla word of the title, মুক্তিযুদ্ধ, names the Liberation War of 1971, and the artist identifies the poster as a Liberation War poster. Freedom, the artist writes, “is claimed, daily, at every threshold you dare to lean through.” Each woman meets that threshold in her own way, one face shown and one withheld. In July 2026 the 6529 Network placed it fifteenth of the sixteen photographs chosen in the Keys and Gates open call.
 
 ## Browse
 
-[Curated Acquisition](../curated-acquisition.md) · [Research Publication](../curatorial-essay.md) · [Artist profile](../artists/shamspranto.md) · [Previous: *Morning Glory*](morning-glory.md) · [Next: *The Hostile Gate*](the-hostile-gate.md)
+[Keys and Gates](../curated-acquisition.md) · [Access, Control, and Exit](../curatorial-essay.md) · [shamspranto](../artists/shamspranto.md) · [Previous: *Morning Glory*](morning-glory.md) · [Next: *The Hostile Gate*](the-hostile-gate.md)
+
+## Record
+
+- **Rights:** The artist declared the photograph CC0 and states that the people shown gave written consent; the Museum holds no consent document. The scope of that consent, the source of the poster and the final rights are not yet confirmed.
+- **Title:** spelled as in the artist’s submission; the [transcription and correction note](../institutional-record.md#transcription-and-correction-note) records its history.
+- **As submitted:** Dhaka, Bangladesh, 2020; Nikon D7200 with a 50 mm lens; collage made in Photoshop.
+- **Selection:** place 15 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=8ac2b1b8-64f9-48ef-b41b-04ee3a9ba3ab), serial 993675
+- **Source alias:** OUT-015
+- **Media:** [Media and source record](../media-joins.md#out-015)
+- **Registers:** [Liberation War](../contexts/index.md#bangladesh-liberation-war-out-015) · [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)

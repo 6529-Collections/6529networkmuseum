@@ -84,6 +84,30 @@ CURATORIAL_SEQUENCE = (
 )
 RESTRICTED_WIDTH_IMAGE_ALIASES = {"OUT-004", "OUT-011"}
 ACTIVE_IMAGE_PAGE_ALIASES = RESTRICTED_WIDTH_IMAGE_ALIASES | {"OUT-010"}
+ORDINALS = (
+    "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth",
+    "ninth", "tenth", "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth",
+)
+
+
+def work_page_parts(text: str) -> tuple[list[str], str, str]:
+    """Split a work page into its tombstone lines, its label and its Record section.
+
+    The layout follows the language review of 29 November 2026: title, an
+    optional content note, the tombstone, the label, Browse, then Record.
+    """
+
+    lines = text.split("\n")
+    index = 1
+    while index < len(lines) and (not lines[index].strip() or lines[index].startswith(">")):
+        index += 1
+    tombstone = []
+    while index < len(lines) and lines[index].strip():
+        tombstone.append(lines[index])
+        index += 1
+    label = "\n".join(lines[index:]).split("## Browse", 1)[0].strip()
+    record = text.split("\n## Record\n", 1)[1] if "\n## Record\n" in text else ""
+    return tombstone, label, record
 
 
 def load_json(relative_path: str) -> dict[str, object]:
@@ -301,6 +325,10 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
         self.assertEqual(16, len(selected_ids))
         self.assertEqual(selected_ids, manifest_ids)
 
+        places = {
+            item["record_id"].split(f"{PROGRAM_ID}-", 1)[1]: item["winner_place"] for item in selected["works"]
+        }
+
         alias_pattern = re.compile(r"\*\*Source alias:\*\* (OUT-\d{3})")
         media_pattern = re.compile(r"/6529NM-AP-01-OUT-(\d{3})/")
         image_pattern = re.compile(r"!\[[^\]]*\]\([^\n]+\)")
@@ -316,19 +344,49 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
             self.assertNotIn(alias, aliases)
             self.assertIsNone(image_pattern.search(text), work)
             self.assertIsNone(media_match, work)
-            self.assertIn("**Media:** [Media and source record]", text)
+            # Wording follows the language review of 29 November 2026. The
+            # alias, media link and display limits sit in the Record section
+            # at the foot of the page, not above the label.
+            tombstone, label, record = work_page_parts(text)
+            self.assertIn(f"**Source alias:** {alias}", record, work)
+            self.assertIn("**Media:** [Media and source record]", record, work)
+            self.assertNotIn("OUT-", label, work)
+            self.assertTrue(100 <= len(label.split()) <= 200, (work, len(label.split())))
             if alias in RESTRICTED_WIDTH_IMAGE_ALIASES:
-                self.assertIn("**Image presentation:**", text)
-                self.assertIn("**Visual description:**", text)
+                self.assertIn("**Image presentation:**", record, work)
+                self.assertIn("**Visual description:**", record, work)
                 self.assertNotIn("Image delivery:** Withheld", text)
                 self.assertNotIn("pending independent review", text)
-            self.assertIn(
-                "**Status:** **Selected; not yet minted or accessioned; not in the permanent Collection.**",
-                text,
+            if alias in ACTIVE_IMAGE_PAGE_ALIASES:
+                # Identity and consent cautions are stated once, in the Record.
+                self.assertIn("the Museum holds no copy", record, work)
+                self.assertNotIn("consent", label.lower(), work)
+            # The tombstone gives the place in the vote from selected-works.json;
+            # every line but the last ends in a hard line break, so no two
+            # lines run together.
+            self.assertEqual(4, len(tombstone), work)
+            for line in tombstone[:-1]:
+                self.assertTrue(line.endswith("  "), (work, line))
+            self.assertTrue(tombstone[1].startswith(text.split("\n", 1)[0][2:]), work)
+            self.assertEqual(
+                f"Chosen {ORDINALS[places[alias] - 1]} of sixteen by the 6529 Network "
+                "in the Keys and Gates open call, 2026",
+                tombstone[3],
+                work,
             )
-            self.assertNotIn("**Program state:**", text)
-            self.assertNotIn("**Mint:**", text)
-            self.assertNotIn("selected_unminted", text)
+            # The status word comes from the website. The page prints no
+            # status line, internal status value or Collection claim.
+            for internal in (
+                "**Status:**",
+                "Selected; not yet minted",
+                "permanent Collection",
+                "accessioned into",
+                "**Program state:**",
+                "**Mint:**",
+                "selected_unminted",
+                "WINNER",
+            ):
+                self.assertNotIn(internal, text, (work, internal))
             aliases[alias] = work
         self.assertEqual({f"OUT-{i:03d}" for i in range(1, 17)}, set(aliases))
 
@@ -390,19 +448,30 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
     def test_public_mint_language_is_non_committal(self) -> None:
         public_root = REPO_ROOT / "records/programs/6529NM-AP-01/public"
         expected = "Not yet minted; minting route under consideration"
-        for relative_path in ("README.md", "curated-acquisition.md", "publication-integration.md"):
+        for relative_path in ("README.md", "publication-integration.md"):
             text = (public_root / relative_path).read_text(encoding="utf-8")
             self.assertIn(expected, text, relative_path)
             self.assertNotIn("Mint pending", text, relative_path)
+        # The acquisition text states the mint plainly, without a status line.
+        acquisition = (public_root / "curated-acquisition.md").read_text(encoding="utf-8")
+        self.assertIn("None of the photographs is minted yet.", acquisition)
+        self.assertNotIn("Mint pending", acquisition)
 
     def test_sina_title_and_sitter_boundary_is_explicit(self) -> None:
         text = (
             REPO_ROOT / "records/programs/6529NM-AP-01/public/works/sina-beizavi-in-brazil.md"
         ).read_text(encoding="utf-8")
-        self.assertIn("The title supplies the submitted public name", text)
-        self.assertIn("uses “the sitter”", text)
-        self.assertIn("publishes no additional identity or biographical inference", text)
-        self.assertIn("Consent is recorded separately", text)
+        # Wording follows the language review of 29 November 2026: the label
+        # calls the subject "the sitter", and the identity and consent
+        # boundary is stated once, in the Record section.
+        _, label, record = work_page_parts(text)
+        self.assertTrue(label.startswith("The sitter "), label)
+        self.assertNotIn("Sina", label)
+        self.assertNotIn("consent", label.lower())
+        self.assertIn("The title gives the sitter’s name.", record)
+        self.assertIn("The Museum publishes nothing further about the sitter’s identity or life.", record)
+        self.assertIn("the Museum holds no copy", record)
+        self.assertIn("nothing on it is transcribed", record)
 
     def test_sparse_artist_profiles_have_restrained_initial_profile_markers(self) -> None:
         artist_dir = REPO_ROOT / "records/programs/6529NM-AP-01/public/artists"
@@ -435,10 +504,16 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
         essay = (
             REPO_ROOT / "records/programs/6529NM-AP-01/public/curatorial-essay.md"
         ).read_text(encoding="utf-8")
-        self.assertIn("attributes the association with surveillance", work)
+        # Wording follows the language review of 29 November 2026. The label
+        # gives the fort's sourced construction dates and attributes the
+        # surveillance association to the artist in every sentence that makes it.
+        self.assertIn("The artist ties the fort to a colonial system of defence and surveillance.", work)
         self.assertIn("artist’s account connects that personal movement to surveillance", essay)
-        self.assertIn("documented military history supplies a frame of defence and control", work)
+        self.assertIn("begun by the French in 1779 and completed in 1783", work)
         self.assertNotIn("fort’s history places it beside a structure built to contain and surveil", work)
+        for sentence in re.split(r"(?<=[.;])\s+", work):
+            if "surveil" in sentence:
+                self.assertIn("artist", sentence)
 
     def test_historical_publication_boundary_remains_append_only(self) -> None:
         public_root = REPO_ROOT / "records/programs/6529NM-AP-01/public"

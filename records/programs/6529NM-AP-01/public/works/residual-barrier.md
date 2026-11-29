@@ -1,42 +1,21 @@
 # *Residual Barrier*
 
+IKERTJE (ikertje)  
+*Residual Barrier*, 2011  
+Digital photograph, 3780 × 2452 px  
+Chosen fifth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
 
-## Object data
-
-**Artist:** [IKERTJE (ikertje)](../artists/ikertje.md)  
-**Title:** *Residual Barrier*  
-**Selection:** place 5 · serial `981298` · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=52631c54-fcce-46e7-b88c-5100de46734c)  
-**Source alias:** OUT-005
-**Submitted location/date:** Berlin, Germany · 2011  
-**Medium:** digital photograph, edited in Adobe Photoshop  
-**Submitted dimensions:** 3780 × 2452 pixels · Nikon D60, 55 mm  
-**Media:** [Media and source record](../media-joins.md#out-005)
-
-## Caption
-
-A weathered wall carries graffiti across a rough concrete surface; its old force survives as material and memory.
-
-## Close looking
-
-The wall fills almost the entire frame. Its seams, chips, and dark coping line establish a horizontal barrier before the graffiti pulls the concrete into another register. The pale sky is a narrow remainder. Nothing moves, yet the surface carries the pressure of a structure built to decide who could pass. Personal marks turn the site’s history into an informal archive, while the wall’s scale keeps that memory physically present.
-
-## Artist’s account
-
-IKERTJE describes the wall as a threshold after enforcement ends: movement has been restored, but the material and behavioural effects of separation remain. The artist also identifies Photoshop adjustments to contrast and sharpness and the removal of a small building to keep the wall as the subject.
-
-## Curatorial interpretation
-
-The work studies a wall’s afterlife. Graffiti gives a controlled surface a record of added marks, while the edit keeps the concrete self-contained. Access survives here as material: the gate’s practical function has weakened, and its remains still organize memory.
-
-## Context
-
-The submission places the photograph in Berlin in 2011. Public Berlin Wall history supports the broader context of former division and memorial afterlife, while the exact segment and the identity or permissions of the graffiti makers remain open in the public record.
-
-## Status and source note
-
-> **Status:** **Selected; not yet minted or accessioned; not in the permanent Collection.**
-> **Rights/source note:** The submission contains a CC0/CCO declaration, but the required license wording, visible-mark permissions, edit history, and source publication scope remain unverified. See the [rights and source record](../rights-and-consent.md#work-by-work-matrix) and [institutional record](../institutional-record.md).
+A weathered concrete wall fills the lower two-thirds of the frame under a pale, empty sky. Its dark coping runs straight across, its slabs are chipped and broken in places, and faded graffiti covers the surface in layers. IKERTJE photographed it in Berlin in 2011, then raised the contrast and sharpness in Photoshop and removed a small building so that the wall stands alone. The edit makes the barrier the whole subject. In the artist’s account the wall has outlived its function: built to decide who could pass, it still shapes memory and behaviour after movement has been restored. Later hands have painted over its surface, and the concrete carries their marks along with its old purpose. In July 2026 the 6529 Network placed it fifth of the sixteen photographs chosen in the Keys and Gates open call.
 
 ## Browse
 
-[Curated Acquisition](../curated-acquisition.md) · [Research Publication](../curatorial-essay.md) · [Artist profile](../artists/ikertje.md) · [Previous: *Dichotomy.*](dichotomy.md) · [Next: *Now Is Our Time*](now-is-our-time.md)
+[Keys and Gates](../curated-acquisition.md) · [Access, Control, and Exit](../curatorial-essay.md) · [ikertje](../artists/ikertje.md) · [Previous: *Dichotomy.*](dichotomy.md) · [Next: *Now Is Our Time*](now-is-our-time.md)
+
+## Record
+
+- **Rights:** The artist’s declaration waives copyright “under the CCO license”. The CC0 wording, rights in the graffiti, the exact site and the final rights are not yet confirmed.
+- **As submitted:** Berlin, 2011; Nikon D60 at 55 mm; contrast and sharpness raised in Adobe Photoshop, and a small building removed.
+- **Selection:** place 5 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=52631c54-fcce-46e7-b88c-5100de46734c), serial 981298
+- **Source alias:** OUT-005
+- **Media:** [Media and source record](../media-joins.md#out-005)
+- **Registers:** [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)

@@ -8,7 +8,7 @@ The sequence follows the catalogue’s curatorial order. The first group measure
 
 In GulYildiz’s [*Take the Key!*](works/take-the-key.md), a small figure stands before a tall patterned screen inside a stone interior. Blue geometry breaks daylight into long bands across the floor. The screen has the authority of a wall and the behaviour of a filter: it admits brightness in pieces and keeps the figure at a distance from whatever lies beyond. The artist links the image to knowledge, authority, digital sovereignty, and self-custody. The photograph gives those ideas an optical structure before any claim is resolved.
 
-The two silhouettes in [*No Key, Only Light*](works/no-key-only-light.md) occupy a rough passage at Fort Frederick. Their path narrows through stone and ends in white glare. The artist’s account connects that personal movement to surveillance; public site history independently supports the fort’s documented defence and revolutionary context. Facial detail is absent from the frame. The image records a return; the family and pandemic-travel narrative remains attributed to the artist, while public site history supplies the architectural frame.[^1]
+The two silhouettes in [*No Key, Only Light*](works/no-key-only-light.md) occupy a rough passage at Fort Frederick. Their path narrows through stone and ends in white glare. The artist’s account connects that personal movement to surveillance; public site history independently supports the fort’s documented defence and revolutionary context. Facial detail is absent from the frame.[^1]
 
 Teyhu’s [*Rusted*](works/rusted.md) carries the threshold deeper into a damaged interior. Receding arches establish a corridor of diminishing scale, and the distant figure’s keys appear as a small glint within the ruin. The artist describes rust as a promise worn down by use. The photograph leaves the building unnamed, so its broken plaster and exposed brick stay with the experience of delay; no single authorized history is established.
 
@@ -40,26 +40,29 @@ GIANT’s [*The Hostile Gate*](works/the-hostile-gate.md) brings the gate into a
 
 Minalisa’s [*Checkpoint*](works/checkpoint.md) gives the body a different kind of border. Black fabric folds around a bare torso and removes the face from the scene. Exposure and concealment occupy the same crop, with clothing setting the terms of the viewer’s approach. The submission connects the image to bodily ownership, movement, and the gaze of others; the public treatment keeps that account attributed and the person’s identity open.
 
-In [*Sina Beizavi in Brazil*](works/sina-beizavi-in-brazil.md), HugoFaz places the sitter in an ornate gold chair with bright sandals and a small dark booklet or document. In the historical 640px presentation review, its text was not readable. Gold ornament supplies a theatrical welcome; the object in the sitter’s hand introduces administration into the room. The catalogue uses “the sitter” and leaves personal biography and identifiers outside the public interpretation. The arrangement places ease, display, and proof in the same chair.[^5]
+In [*Sina Beizavi in Brazil*](works/sina-beizavi-in-brazil.md), HugoFaz places the sitter in an ornate gold chair with bright sandals and a small dark booklet or document. Gold ornament supplies a theatrical welcome; the object in the sitter’s hand introduces administration into the room. The arrangement places ease, display, and proof in the same chair.
 
-arsonic’s [*Nowhere To Esc.*](works/nowhere-to-esc.md) reduces the credential to keyboard scale. Black keys spell “NO / WHERE / TO,” while the Esc key sits apart beside a small ant. The separation changes the phrase’s rhythm: the command is readable, and the promised exit remains physically displaced. The ant supplies a vulnerable scale against the hard certainty of the keys. The Esc key names an exit from the far edge of the layout; its separation makes escape legible and physically remote.
+arsonic’s [*Nowhere To Esc.*](works/nowhere-to-esc.md) reduces the credential to keyboard scale. Black keys spell “NO / WHERE / TO,” while the Esc key sits apart beside a small ant. The separation changes the phrase’s rhythm: the command is readable, and the promised exit remains physically displaced. The ant supplies a vulnerable scale against the hard certainty of the keys.
 
 ## A material comparison
 
 Read in curatorial order, the group moves from openings that admit light to routes that choreograph bodies, then to infrastructures whose former controls survive as wall, industrial site, waterwork, and train. The final register brings the question into the body and the interface: a refrigerator door, a concealed torso, a document, and an Esc key.
 
-Across the group, light breaks into bands; traffic and herds set competing tempos; the lake and palm boundary expose access systems beyond the frame; walls, water, and train windows carry histories forward; bodies and objects make proof visible. The comparison rests on those specific forms: broken light, blocked paths, directed bodies, surviving walls, controlled water, train windows, documents, and a displaced Esc key.
+Across the group, light breaks into bands; traffic and herds set competing tempos; the lake and palm boundary expose access systems beyond the frame; walls, water, and train windows carry histories forward; bodies and objects make proof visible.
 
 ## Notes and source record
 
-[^1]: Fort Frederick’s public architectural history and the distinction between site context and the artist’s account are recorded in the [context register](contexts/index.md#fort-frederick-grenada-out-004). The family narrative, date discrepancy, and consent representation remain attributed to the submission.
+[^1]: Fort Frederick: Grenada Tourism Authority, [Fort Frederick](https://www.puregrenada.com/fort-frederick/); UNESCO, [World Heritage tentative list](https://whc.unesco.org/en/tentativelists/1926/). The family account and the consent statement are the artist’s.
 [^2]: Parks Canada, [Visiting Lake Louise and Moraine Lake](https://parks.canada.ca/pn-np/ab/banff/visit/parkbus/louise), accessed 8 August 2026; the [Moraine Lake context entry](contexts/index.md#moraine-lake-access-out-007) keeps the official access policy separate from the artist’s 2024 capture conditions.
 [^3]: The [Berlin Wall context entry](contexts/index.md#berlin-wall-residual-barrier-out-005) and [source register](sources-and-bibliography.md) identify the public historical sources and preserve the unresolved exact location.
 [^4]: The [San Roque context entry](contexts/index.md#san-roque-dam-claim-out-014) cites the Instituto Nacional del Agua publication for the narrow 1944 dam-phase claim. The artist’s component and operating-description remain source-attributed.
-[^5]: The visual description and document-legibility boundary are recorded in the [media join](media-joins.md#out-011), [rights register](rights-and-consent.md#display-specific-ethical-basis), and [current media-delivery amendment](media-delivery-withdrawal-amendment-2026-08-09.md).
 
 ## Revision history
 
+- `1.5` (`supersedes: 1.4`) — 2026-11-29: removed five sentences that
+  repeated an attribution or described the record, cited the public sources
+  for Fort Frederick in note 1, and dropped note 5; no selection, attribution,
+  evidence, rights, or program status changed.
 - `1.4` (`supersedes: 1.3`) — 2026-08-16: replaced three abstract or grammatically awkward
   formulations with direct descriptions of the photographs and their access
   evidence; no selection, attribution, rights, or program status changed.

@@ -1,13 +1,5 @@
 # CENTURY: The Cut That Keeps Happening
 
-**6529 Network Museum — project essay**
-**Version:** 2.4.0
-**Publication status:** Revised publication copy
-**Publication date:** 2026-08-02
-**Institutional authorship:** 6529 Network Museum
-**Research cutoff:** 2026-08-02
-**Museum works discussed:** *CENTURY* #31, #724, and #401 (Casey REAS, 2021), accessioned as 6529NM.2026.001.01–.03
-
 In *CENTURY*, Casey Reas takes one decisive operation of twentieth-century abstraction—the cut—and submits it to an image that can keep changing. The three works in the 6529 Network Museum turn that operation into a small, exact comparative field. #31 makes cutting feel like pressure within a dense circular mass; #724 makes it a device for holding open a nearly vacant ground; #401 makes it a tonal interruption that unsettles shallow, architectural depth. Together they distribute a compositional problem across time, code, and distinct states of attention.
 
 ## The cut is not finished
@@ -30,7 +22,7 @@ The project’s broader modernist coordinates need the same care. Reas places *C
 
 That migration carries a risk. The modernist reference can become a credential, treating the history of abstraction as a reservoir of authoritative forms waiting to be sampled by software. *CENTURY* keeps that history unsettled. Its seams are often too emphatic to be absorbed into an elegant whole; its movement denies the viewer a final composition; and its generated states make seriality an experience of difference rather than an orderly sequence. The project inherits modernism’s concern with clarity but repeatedly lets clarity buckle under an image’s own behavior.
 
-The Museum brings this problem into focus through three exact token states. The group is a Museum-formed comparison rather than an artist-designated triptych or a survey of all 1,000 works. Its force lies in the sharpness of the contrast: density, openness, and tonal opacity are particular ways this system can make an image hold—or withdraw—attention.
+The Museum holds three of the 1,000 works. Side by side, they show three ways the system can hold attention or let it go: density, openness, and tonal opacity.
 
 ## Three states, three kinds of pressure
 
@@ -40,7 +32,7 @@ At first encounter, *CENTURY* #31 is pulled toward a dark, nearly circular cente
 
 Those splices do more than identify the project’s procedure. They alter the visual status of the circle. A circle ordinarily promises containment: one edge describes one body. Here the edge is repeatedly interrupted, so that the disk reads as a provisional assembly. Its cream arcs seem partly buried by the dark field and partly exposed by the cuts, making the image alternate between enclosure and leakage. The diagonals add a different tempo: they pull across the vertical logic of the slices and prevent the field from becoming merely stratified.
 
-The result is a tension between a forceful center and the evidence that the center has been constructed from movable parts. In a live presentation, the work’s motion and available slice/recompose controls extend that tension beyond the captured still; the Museum’s observation establishes that two later viewport states differed, but it does not license a description of the precise sequence of change.[^9] The still already prepares the viewer to expect instability. It is an image of coherence with its joints exposed.
+The result is a tension between a forceful center and the evidence that the center has been constructed from movable parts. In a live presentation, the work’s motion and available slice/recompose controls extend that tension beyond the captured still.[^9] The still already prepares the viewer to expect instability. It is an image of coherence with its joints exposed.
 
 ### #724: interval as the subject
 
@@ -60,7 +52,7 @@ Object #401 makes slicing feel less like a physical cut than a test of planar de
 
 The three-work comparison earns its place through a question more exact than palette: when a generative image is cut and recomposed, where can coherence reside? #31 locates it in a pressured central mass; #724 locates it in intervals among sparse elements; #401 distributes it across unstable planes. The answer changes with each token, but the underlying question remains visible.
 
-## The screen is a condition, not a neutral window
+## The screen
 
 *CENTURY* includes a custom browser program, p5.js runtime, hash-derived token state, screen, moving image, and viewer controls; the ERC-721 token supplies the identity and edition layer of that event.[^12] A saved image shows one state, while the live work adds duration and the possibility of recomposition.
 
@@ -74,15 +66,15 @@ The display question also resists a familiar digital-art shorthand: if code is k
 
 The reception question most relevant to *CENTURY* concerns what viewers are asked to do with computational images. Hoy’s 2011 paper refuses the assumption that Reas must choose between conceptual rigor and pictorial pleasure. That argument remains useful because *CENTURY* is visibly designed: its color and line are the arena in which its algorithm is encountered. Yet an account that celebrates immersion too easily misses the cost of continual change.
 
-Nora N. Khan’s review of Reas’s 2016 *Still Life* exhibition supplies a necessary counter-pressure. Writing about a different body of work, she describes an experience in which a viewer repeatedly loses a grasped pattern as the field changes; she treats strain, agitation, and illegibility as consequences rather than defects to be smoothed away.[^14] *CENTURY* is quieter and more economical than the projected *Still Life* works Khan saw. Its cuts and subtle movements need not deliver a pleasurable lesson in systems thinking. In #31, the field’s seams can feel like a continual refusal of rest; in #401, the lack of settled depth can make the image resistant rather than welcoming. That resistance keeps abstraction from becoming a frictionless style for information culture.
+Nora N. Khan’s review of *There’s No Distance*, Reas’s 2016 exhibition at bitforms gallery where the *Still Life* works were first shown, pushes the other way. Writing about a different body of work, she describes an experience in which a viewer repeatedly loses a grasped pattern as the field changes; she treats strain, agitation, and illegibility as consequences rather than defects to be smoothed away.[^14] *CENTURY* is quieter and more economical than the projected *Still Life* works Khan saw. Its cuts and subtle movements need not deliver a pleasurable lesson in systems thinking. In #31, the field’s seams can feel like a continual refusal of rest; in #401, the lack of settled depth can make the image resistant rather than welcoming. That resistance keeps abstraction from becoming a frictionless style for information culture.
 
 The project is also vulnerable to a historical shortcut: treating the twentieth century as a usable set of visual motifs. Attention to the transformation of operations prevents that reduction. Kelly’s cutting becomes a programmed condition under which an image can be recomposed without exhausting its identity. Rickey’s kinetic reference helps name a temporal relation that software distributes differently. The Museum’s three works are occasions on which a historical procedure becomes a question about a live image’s persistence.
 
-## Why these three works matter here
+## #31, #724, and #401 together
 
 The Museum’s *CENTURY* holdings make a compact proposition about Reas’s art: a system can make a compositional vocabulary increasingly specific. #31, #724, and #401 make the edition’s problem visible through difference. In one, the cut shows up as internal pressure; in another, as open interval; in the third, as a disruption of value and shallow space. Their comparison trains the eye to see algorithmic variation as a difference in how an artwork organizes attention.
 
-That proposition changes the seven-work accession as a whole. *CENTURY* is the group’s most explicit meditation on modernist abstraction and remains part of its larger conversation. The works prepare a visitor to see *Pre-Process* #63 as another answer to how a rule becomes visible. *CENTURY* begins from an image that can be sliced and recomposed; *Pre-Process* begins from elements whose behavior writes the image through their encounters. Seen together, they make Reas’s recurring concern a sustained investigation of the moment an image discovers that it is still in the process of being made.
+That proposition changes the seven-work accession as a whole. *CENTURY* is the group’s most explicit meditation on modernist abstraction and remains part of its larger conversation. The works prepare a visitor to see *Pre-Process* #63 as another answer to how a rule becomes visible. *CENTURY* begins from an image that can be sliced and recomposed; *Pre-Process* begins from elements whose behavior writes the image through their encounters.
 
 ## Notes
 
@@ -102,7 +94,7 @@ That proposition changes the seven-work accession as a whole. *CENTURY* is the g
 
 [^8]: 6529 Network Museum, *CENTURY* #31, 2021, [object record](../../../../../records/accessions/6529NM.2026.001/objects/6529NM.2026.001.01.json), [public record](../../../../../records/accessions/6529NM.2026.001/public/6529NM.2026.001.01.md), and [visual observation record](../../../../../records/accessions/6529NM.2026.001/visual-observation-record.json), accessed 2026-08-02.
 
-[^9]: 6529 Network Museum, [visual observation record](../../../../../records/accessions/6529NM.2026.001/visual-observation-record.json), 2026-08-02. The observation records changed screenshot hashes after a minimum wait; it does not characterize a full motion sequence or an interaction state.
+[^9]: 6529 Network Museum, [visual observation record](../../../../../records/accessions/6529NM.2026.001/visual-observation-record.json), 2 August 2026.
 
 [^10]: 6529 Network Museum, *CENTURY* #724, 2021, [object record](../../../../../records/accessions/6529NM.2026.001/objects/6529NM.2026.001.02.json) and [public record](../../../../../records/accessions/6529NM.2026.001/public/6529NM.2026.001.02.md), accessed 2026-08-02.
 
@@ -142,3 +134,7 @@ That proposition changes the seven-work accession as a whole. *CENTURY* is the g
 - **2.2.0 — 4 August 2026:** Deep copy-edited the public interpretation for curatorial cadence and directness without changing its facts or evidence.
 - **2.1.0 — 3 August 2026:** Copy-edited the published interpretation for directness and cadence without changing its facts or evidence.
 - **2.0.0 — 2 August 2026:** Initial completed project essay. It adds project-level context and does not supersede the accession, title, rights, technical, preservation, or existing short public object records.
+
+---
+
+Published 2 August 2026. Research to 2 August 2026.

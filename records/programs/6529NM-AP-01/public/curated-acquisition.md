@@ -6,9 +6,9 @@ The group begins with gates made of light: a blue patterned screen in a stone ha
 
 The next movement is historical and infrastructural. A weathered wall carries graffiti after its barrier has weakened; an industrial compound carries painted words; water radiates through a fluted structure the artist identifies as a spillway; a train window frames two women against the memory of liberation. The final works place the checkpoint in the body and the interface: a refrigerator, a concealed torso, a small booklet or document held in a theatrical room, and an “Esc” key that promises an exit to a subject too small to use it.
 
-Taken together, the photographs keep freedom open as a live question. They show how an opening can filter, how a road can be open and still rationed, how a document can enable passage while exposing a person, and how a house can remain visible from the wrong side of a gate. Staged images, documentary views, collage, long exposure, and focus stacking make different kinds of access visible. The [research publication](curatorial-essay.md), *Access, Control, and Exit*, follows those formal and historical relations through sustained close readings.
+Taken together, the photographs show an opening that filters and a road that is open and still rationed. A document lets a person pass while exposing them; a house is seen from the wrong side of its gate. Staged images, documentary views, collage, long exposure and focus stacking each show a different kind of access.
 
-The sequence supplies a curatorial order for reading the group. The final acquired quantity may be fewer than sixteen because availability, terms, documentation, minting, purchase, and program quantity remain open. The written scholarship, Work records, visual descriptions, and contextual image presentation form the current accession-publication edition. Fourteen Works are presented at 640, 1280, and 2400 pixels; OUT-004 and OUT-011 are restricted to 640 pixels. OUT-004, OUT-010, and OUT-011 retain their work-specific age, identity, consent, privacy, document-legibility, venue, and sensitive-biography cautions. Those cautions constrain interpretation and reuse; they do not erase the Works from the selected acquisition or consign the Museum's accession work to a future reviewer. The group’s current relationship is summarized below; the [Research and record](institutional-record.md) page keeps the supporting record.
+The photographs are shown in a curatorial order. On 16 September 2026 the Museum Safe sent 0.5 ETH for each of the sixteen. For fifteen of them the payment reached a wallet listed on the artist's 6529 profile; the payment for *Checkpoint* went to an address the Museum cannot tie to Minalisa, so *Checkpoint* is not recorded as paid. None of the photographs is minted yet. Each joins the Collection when it is minted and accessioned.
 
 ## Visual sequence — curatorial order
 
@@ -16,23 +16,20 @@ The sequence supplies a curatorial order for reading the group. The final acquir
 |---|---|---|---|
 | Apertures and exits | [*Take the Key!*](works/take-the-key.md), [*No Key, Only Light*](works/no-key-only-light.md), [*Rusted*](works/rusted.md), [*No Access*](works/no-access.md) | [GulYildiz](artists/gulyildiz.md), [intrepid](artists/intrepid.md), [Teyhu](artists/teyhu.md), [Veerendra](artists/veerendra.md) | What can be seen through an opening before passage is granted? |
 | Managed movement | [*the Artist in the Open Sea*](works/the-artist-in-teh-open-sea.md), [*Managed Freedom*](works/managed-freedom.md), [*the cost of open*](works/the-cost-of-open.md), [*Dichotomy.*](works/dichotomy.md) | [HugoFaz](artists/hugofaz.md), [nasimghanizadeh](artists/nasimghanizadeh.md), [priyanka](artists/priyanka.md), [Rakesh](artists/rakesh.md) | Who sets the speed, route, or altitude of movement? |
-| Residual infrastructures | [*Residual Barrier*](works/residual-barrier.md), [*Now Is Our Time*](works/now-is-our-time.md), [*Morning Glory*](works/morning-glory.md), [*Fight for Freedom*](works/fight-for-freedom.md) | [ikertje](artists/ikertje.md), [pandelic](artists/pandelic.md), [Zoku](artists/zoku.md), [shamspranto](artists/shamspranto.md) | What remains after a barrier changes function? |
+| Residual infrastructures | [*Residual Barrier*](works/residual-barrier.md), [*Now Is Our Time*](works/now-is-our-time.md), [*Morning Glory*](works/morning-glory.md), [*মুক্তিযুদ্ধ - Fight for Freedom*](works/fight-for-freedom.md) | [ikertje](artists/ikertje.md), [pandelic](artists/pandelic.md), [Zoku](artists/zoku.md), [shamspranto](artists/shamspranto.md) | What remains after a barrier changes function? |
 | Bodies and interfaces | [*The Hostile Gate*](works/the-hostile-gate.md), [*Checkpoint*](works/checkpoint.md), [*Sina Beizavi in Brazil*](works/sina-beizavi-in-brazil.md), [*Nowhere To Esc.*](works/nowhere-to-esc.md) | [GIANT](artists/giant.md), [Minalisa](artists/minalisa.md), [HugoFaz](artists/hugofaz.md), [arsonic](artists/arsonic.md) | When does the body or command become the checkpoint? |
 
 ## Artists
 
 [GulYildiz](artists/gulyildiz.md) · [HugoFaz](artists/hugofaz.md) · [nasimghanizadeh](artists/nasimghanizadeh.md) · [intrepid](artists/intrepid.md) · [ikertje](artists/ikertje.md) · [GIANT](artists/giant.md) · [priyanka](artists/priyanka.md) · [Rakesh](artists/rakesh.md) · [pandelic](artists/pandelic.md) · [Minalisa](artists/minalisa.md) · [Teyhu](artists/teyhu.md) · [arsonic](artists/arsonic.md) · [Zoku](artists/zoku.md) · [shamspranto](artists/shamspranto.md) · [Veerendra](artists/veerendra.md)
 
-HugoFaz appears twice in the selected group, in OUT-002 and OUT-011. Each work has a separate treatment; the artist has one canonical profile.
+HugoFaz has two photographs in the group: *the Artist in the Open Sea* and *Sina Beizavi in Brazil*.
 
-## Relationship and status
+## Research
 
-> Program: **Keys and Gates**, `6529NM-AP-01`  
-> Curated Acquisition ID: `6529NM-CA-2026-002`  
-> Selected works: **16**  
-> Visitor state: **Selected through an acquisition program; acquisition pending**  
-> Mint qualifier: **Not yet minted; minting route under consideration**
-> Artist count: **15**  
-> Collection relationship: **Not in the permanent Collection; no accession recorded.**
+- [*Access, Control, and Exit*](curatorial-essay.md), an essay on the sixteen photographs
+- [Research and record](institutional-record.md)
 
-The display title for OUT-015 follows the exact UTF-8 submission/media text: *মুক্তিযুদ্ধ - Fight for Freedom*. A compact [transcription and correction note](institutional-record.md#transcription-and-correction-note) records the source-layer history; the historical JSON remains unchanged.
+## Record
+
+Curated Acquisition 6529NM-CA-2026-002, in Acquisition Program 6529NM-AP-01: sixteen photographs by fifteen artists, chosen by vote in the Keys and Gates Wave.
