@@ -43,7 +43,8 @@ GAA_ID = f"{LOT_ID}.GAA-01"
 CERTIFICATE_ID = "6529NM-ACC-2026-007"
 TITLE_INSTRUMENT_ID = f"{LOT_ID}.TITLE-01"
 WAVE_SUMMARY = ROOT / "evidence" / "assembly-collection-wave" / "summary.json"
-DEED_SUMMARY = ROOT / "evidence" / "deed-of-gift-2026-11-29" / "summary.json"
+DEED_SUMMARY = ROOT / "evidence" / "title-instruments" / "punk6529-deed-of-gift-2026-11-29" / "signature.json"
+DEED_ID = "6529NM-DEED-2026-11-29-01"
 LIST_OF_WORKS = ROOT / "evidence" / "assembly-collection-catalogue" / "list-of-works.json"
 DEED_PUBLICATION = "https://etherscan.io/verifySig/343925"
 CUSTODY_SUMMARY = ROOT / "evidence" / "assembly-collection-custody" / "summary.json"
@@ -222,7 +223,7 @@ def deed_ref() -> dict[str, Any]:
     return {
         "evidence_class": "B",
         "label": "Deed of Gift signed by punk6529, with the check of its signature",
-        "observed_at": str(deed["observed_at"]),
+        "observed_at": str(deed["verification"]["verified_at"]),
         "sha256": file_sha256(DEED_SUMMARY),
         "uri": blob(DEED_SUMMARY),
     }
@@ -404,8 +405,8 @@ def lot_statement(wave: dict[str, Any], custody: dict[str, Any]) -> dict[str, An
 
 def accession_certificate(wave: dict[str, Any], custody: dict[str, Any]) -> dict[str, Any]:
     deed = load(DEED_SUMMARY)
-    instrument_sha256 = str(deed["message"]["sha256"])
-    title_bound_at = str(deed["observed_at"])
+    instrument_sha256 = str(deed["message_sha256"])
+    title_bound_at = str(deed["verification"]["verified_at"])
     objects = custody["objects"]
     museum = str(custody["museum_address"])
     donor = str(custody["donor_address"])
@@ -454,7 +455,7 @@ def accession_certificate(wave: dict[str, Any], custody: dict[str, Any]) -> dict
                 {
                     "authority_reference": CERTIFICATE_ID,
                     "event_name": "deed_of_gift_title_binding",
-                    "event_semantics": "The Deed of Gift is dated 29 November 2026. The event time is when the Museum verified the donor address's signature and bound the deed to the 48 delivery transfers.",
+                    "event_semantics": "The Deed of Gift (6529NM-DEED-2026-11-29-01) is dated 29 November 2026. The event time is when its signature was verified against the donor address that made the 48 delivery transfers.",
                     "event_type": "title_passage",
                     "evidence_refs": [deed_ref()],
                     "instrument": {
@@ -529,12 +530,13 @@ def accession_certificate(wave: dict[str, Any], custody: dict[str, Any]) -> dict
                 "gift_acceptance_authorization": GAA_ID,
                 "proposal": PROPOSAL_ID,
                 "title_basis": "Deed of Gift signed by the donor address 0x6daa633c23615a29471deafae351727867e7dad1, by punk6529, personally and as authorized signatory of 6529 Holdings LLC and its subsidiaries.",
-                "title_evidence": "evidence/deed-of-gift-2026-11-29/summary.json",
+                "title_evidence": "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json",
+                "title_instrument_deed": DEED_ID,
             },
             "subject_id": LOT_ID,
             "title_bindings": [
                 {
-                    "basis": f"Deed of Gift {TITLE_INSTRUMENT_ID} gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+                    "basis": f"Deed of Gift {DEED_ID}, recorded for this lot as {TITLE_INSTRUMENT_ID}, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
                     "block_number": item["block_number"],
                     "bound_at": title_bound_at,
                     "custodian_reference": CUSTODIAN,
@@ -594,7 +596,7 @@ def register_row(custody: dict[str, Any]) -> dict[str, Any]:
             f"records/accessions/{LOT_ID}/accession-statement.json",
             "evidence/assembly-collection-wave/summary.json",
             "evidence/assembly-collection-custody/summary.json",
-            "evidence/deed-of-gift-2026-11-29/summary.json",
+            "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json",
         ],
         "completion_limits": COMPLETION_BLOCKERS,
         "accession_certificate_record": CERTIFICATE_ID,

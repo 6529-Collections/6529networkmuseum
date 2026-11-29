@@ -19,11 +19,12 @@ Lot `6529NM.2026.007`, 160 tokens, Gift of punk6529. Wave proposal 1623969 (drop
   `0xe2cb37443f0dd688941f607fb19cd622d547010bc176e428ae83b303df5dd7b7`. Result: 160 of 160 scheduled tokens delivered
   once, one unit each; none outside the schedule; every ERC-721 owned by the Museum with no token-level approval;
   every ERC-1155 at Museum balance 1 and donor balance 0. 37 contracts.
-- `scripts/verify_deed_of_gift_signature.py` retained the donor's Deed of Gift in `evidence/deed-of-gift-2026-11-29`:
-  the exact signed bytes (SHA-256 `0f65a591…5038`), the EIP-191 signature, and the `ecrecover` precompile call at
-  finalized block 26,521,315 that returns `0x6daa633c…7dad1`, the address that sent all 160 works. `cast wallet
-  verify` (Foundry 1.7.1) agrees. Verified 14:08:11 UTC. The deed covers lots `.001`, `.002`, `.003`, `.005` and
-  `.007`; its `title_instrument_ids` give `<lot>.TITLE-01` for each.
+- The title instrument is the shared Deed of Gift `6529NM-DEED-2026-11-29-01` in
+  `evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/` (on main through #91; the validator recovers the
+  signer from the stored bytes). Signature verified at 14:01:59 UTC. `6529NM.2026.007.TITLE-01` is this lot's name
+  for it; lots `.001` and `.002` use `TITLE-01` for their earlier institutional title declarations.
+- `evidence/assembly-collection-catalogue/list-of-works.json` gives artist, title, date and medium for each work,
+  built from the harvested metadata and media; artists are named only at certain or high attribution.
 
 ## Record choices
 
@@ -38,7 +39,7 @@ Lot `6529NM.2026.007`, 160 tokens, Gift of punk6529. Wave proposal 1623969 (drop
 - **Accession certificate** `6529NM-ACC-2026-007`: the title passage instrument is the deed (`off_chain_instrument`,
   reference `6529NM.2026.007.TITLE-01`, SHA-256 of the signed bytes, URI the Etherscan publication). One executed
   title binding per object, each naming its delivery transaction. Events: receipt 11:10:35 (last delivery),
-  acceptance and acquisition 13:30:00, title passage 14:08:11 (signature verified), custody registration and
+  acceptance and acquisition 13:30:00, title passage 14:01:59 (signature verified), custody registration and
   accession 14:15:00.
 - **Accessioned, gate open.** The lot statement is `intake_status: accessioned` with `accession_status:
   not_complete`; the GAA boundary is `accessioned` with title and certificate `executed` and rights, condition,

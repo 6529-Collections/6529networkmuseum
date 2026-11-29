@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xabeddeccd60a2af2ae7a3e46bac1f8ebe13bd4f06034121771b7efb4186292f2"
+      "digest": "0x3b70b244a76032b0d4fc6c5d488acb53f436f2ab66a8abdff379b251de84405d"
     },
     "effectiveAt": 1795959000,
     "recordType": "ACCESSION_LOT",
@@ -49,9 +49,9 @@
       {
         "evidence_class": "B",
         "label": "Deed of Gift signed by punk6529, with the check of its signature",
-        "observed_at": "2026-11-29T14:08:11.816Z",
-        "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json"
+        "observed_at": "2026-11-29T14:01:59Z",
+        "sha256": "sha256:b7c4046433f0b07db0d886481d8fa53eb7f887fbed7bab7e3f4b555d58f34338",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json"
       }
     ],
     "formal_acceptance_date": "2026-11-29T13:30:00.000Z",
@@ -231,7 +231,7 @@
       "6529NM.2026.007.160"
     ],
     "observed_at": "2026-11-29T14:15:00.000Z",
-    "payload_sha256": "sha256:07f007b9673ec691ae4cec17710e19157cdb7cd1157a3bd4e8afdf01c6bf093d",
+    "payload_sha256": "sha256:913a9aca3b0d23fbe95c3f91f6145e88017728c3870577566cbc5b4da3c3565a",
     "record_id": "6529NM.2026.007",
     "record_status": "review_pending",
     "record_type": "ACCESSION_LOT",

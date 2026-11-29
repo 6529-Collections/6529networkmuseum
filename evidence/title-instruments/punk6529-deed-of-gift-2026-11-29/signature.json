@@ -1,0 +1,35 @@
+{
+  "instrument_id": "6529NM-DEED-2026-11-29-01",
+  "instrument_type": "Deed of Gift",
+  "grantor": "punk6529, for himself and as authorized signatory of 6529 Holdings LLC and its subsidiaries",
+  "grantee": "6529 Network Museum",
+  "signed_on": "2026-11-29",
+  "signer_address": "0x6daa633c23615a29471deafae351727867e7dad1",
+  "signature_scheme": "EIP-191 personal_sign",
+  "message_path": "signed-message.txt",
+  "message_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+  "message_bytes": 1266,
+  "eip191_message_hash": "0xc8dcc37aea4e790acc9a179165cf096f779cb6a8866932d5d843bd6e68a26cc3",
+  "signature": "0x3fea64391edf248167dfcef070ba9cec302b096b5954e678d1db2371013f919e5a760d540de1153a937b7be50f1c4f151d12a4c781e65a7ff09e64de8802695a1c",
+  "published_verification": "https://etherscan.io/verifySig/343925",
+  "verification": {
+    "method": "cast wallet verify --address <signer_address> <message> <signature>",
+    "tool": "Foundry cast 1.7.1",
+    "result": "Validation succeeded. Address 0x6DAA633C23615a29471dEaFae351727867E7dAD1 signed this message.",
+    "verified_at": "2026-11-29T14:01:59Z"
+  },
+  "lots": [
+    "6529NM.2026.001",
+    "6529NM.2026.002",
+    "6529NM.2026.003",
+    "6529NM.2026.005",
+    "6529NM.2026.007"
+  ],
+  "transfers_named": {
+    "6529NM.2026.005": {
+      "transaction_hash": "0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808",
+      "block_number": 25970845
+    }
+  },
+  "note": "signed-message.txt holds the exact signed bytes: UTF-8, LF line endings, no final newline."
+}
