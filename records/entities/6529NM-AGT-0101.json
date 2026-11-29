@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd87eb4626d3452156e5329afade14afa420b2fc1a3310ed9a7a6f030470eeeaa"
+      "digest": "0xf6f5f72eddf342688dbd213ccda99def4a581f851a522dd74688a32eabccfd0b"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
       {
         "evidence_class": "E",
-        "label": "Julie Blackmon artist-practice study",
+        "label": "Julie Blackmon: The Household as Stage, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/julie-blackmon-artist-practice.md"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a2129d6dcce42d52712960850f97b08909f847b2b00a13b3cff596b4e70167a6",
+    "payload_sha256": "sha256:33513c6fc00f199a615ff8df427108bd5e8557496c0f28c5cbc24b729923944b",
     "preferred_label": "Julie Blackmon",
     "profile": {
       "agent_kind": "PERSON",
@@ -56,7 +56,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
+            "label": "Text issued with Night Windows",
             "observed_at": "2026-11-29T13:17:32Z",
             "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
           },
@@ -86,7 +86,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -103,7 +103,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
+              "label": "Text issued with Night Windows",
               "observed_at": "2026-11-29T13:17:32Z",
               "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
             }
@@ -116,7 +116,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
+              "label": "Text issued with Night Windows",
               "observed_at": "2026-11-29T13:17:32Z",
               "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
             }
@@ -141,7 +141,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "creator of works in The Assembly Collection, lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,
@@ -164,13 +164,13 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },
         {
           "evidence_class": "E",
-          "label": "Julie Blackmon artist-practice study",
+          "label": "Julie Blackmon: The Household as Stage, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/julie-blackmon-artist-practice.md"
         }

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa242438631cb06992e43313a57867ab33bf5cb618eebb1deef732c77445004c9"
+      "digest": "0xa7c4ba015efc4b138746d00cd8a790ff2e7163fe4ee308a0a56eac1a73c7d657"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Daniel Gordon artist-practice study",
+        "label": "Daniel Gordon: Faces Made of Pictures, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d57675d7134abfab74867ad51cb4e7b4c81370b014b7a34bbdc26aae8e39116e",
+    "payload_sha256": "sha256:37b304f0eed25b2cb0f76138a5ea8d276a3ac9424d499e46011b62a74e2e393d",
     "preferred_label": "Daniel Gordon",
     "profile": {
       "authority": {
@@ -57,13 +57,13 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Daniel Gordon artist-practice study",
+            "label": "Daniel Gordon: Faces Made of Pictures, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Portrait Studio #1 (OpenSea metadata service)",
+            "label": "Text issued with Portrait Studio #1",
             "observed_at": "2026-11-29T13:18:03Z",
             "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521"
           },
@@ -110,7 +110,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata, Portrait Studio #1 (OpenSea metadata service)",
+              "label": "Text issued with Portrait Studio #1",
               "observed_at": "2026-11-29T13:18:03Z",
               "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521"
             }
@@ -123,7 +123,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Portrait Studio #1 (OpenSea metadata service)",
+              "label": "Text issued with Portrait Studio #1",
               "observed_at": "2026-11-29T13:18:03Z",
               "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521"
             }
@@ -155,7 +155,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Daniel Gordon artist-practice study",
+            "label": "Daniel Gordon: Faces Made of Pictures, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
           },
@@ -178,7 +178,7 @@
             "uri": "https://hoodmuseum.dartmouth.edu/objects/2018.37.128"
           }
         ],
-        "summary": "Daniel Gordon prints images found online, cuts and assembles them into paper sculptures of heads, figures and still lifes, and photographs the result in the studio. Portrait Studio, begun about 2008, applied the method to the portrait; still life has been his principal subject since."
+        "summary": "Daniel Gordon, born in Boston in 1980, prints images found online, cuts and assembles them into paper heads, figures and still lifes, and photographs what he has built with every seam in view. Portrait Studio, begun about 2008, applied the method to the portrait; by 2013 still life had joined the portrait and has since become his principal subject."
       },
       "profile_type": "ARTIST"
     },
@@ -202,13 +202,13 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Daniel Gordon artist-practice study",
+          "label": "Daniel Gordon: Faces Made of Pictures, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

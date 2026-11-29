@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1bf40e75483edfc390854b86f641dc1e7a7c5f574c70cedb4583f27abc0efd1d"
+      "digest": "0xef00984edef6a64a08851e117fb2881839eca48f0d4f42c8b94aeb3f87b74b74"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
       {
         "evidence_class": "E",
-        "label": "Daniel Gordon artist-practice study",
+        "label": "Daniel Gordon: Faces Made of Pictures, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:db02e74d3fab8294dff67f7843c68370be8fa23a98bd06cd30ad82478305abac",
+    "payload_sha256": "sha256:d94e46777f3344deb6ce231bb901c83e93bcfe1a450257b273cab0d9051b27ef",
     "preferred_label": "Daniel Gordon",
     "profile": {
       "agent_kind": "PERSON",
@@ -56,7 +56,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Token metadata, Portrait Studio #1 (OpenSea metadata service)",
+            "label": "Text issued with Portrait Studio #1",
             "observed_at": "2026-11-29T13:18:03Z",
             "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521"
           },
@@ -92,7 +92,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -109,7 +109,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata, Portrait Studio #1 (OpenSea metadata service)",
+              "label": "Text issued with Portrait Studio #1",
               "observed_at": "2026-11-29T13:18:03Z",
               "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521"
             }
@@ -122,7 +122,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Portrait Studio #1 (OpenSea metadata service)",
+              "label": "Text issued with Portrait Studio #1",
               "observed_at": "2026-11-29T13:18:03Z",
               "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521"
             }
@@ -147,7 +147,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "creator of works in The Assembly Collection, lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,
@@ -170,13 +170,13 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },
         {
           "evidence_class": "E",
-          "label": "Daniel Gordon artist-practice study",
+          "label": "Daniel Gordon: Faces Made of Pictures, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
         }

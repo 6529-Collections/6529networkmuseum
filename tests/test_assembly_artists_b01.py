@@ -14,30 +14,19 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import assembly_artists_b01 as batch  # noqa: E402
 import migrate_public_entities as migration  # noqa: E402
 
-STUDY_HEADINGS = [
-    "## Practice and development",
-    "## Bodies of work",
-    "## The works in this gift",
-    "## Sources",
+SHARED_H2 = ["## In the Assembly Collection", "## Sources"]
+SOURCE_H3 = [
     "### Artist and gallery sources",
-    "### Holdings and authority sources",
-    "### Work sources",
+    "### Collections and reference files",
+    "### The works",
     "### Publication details",
 ]
+REQUIRED_H3 = {"### Artist and gallery sources", "### The works", "### Publication details"}
 HOLDING_LABEL = re.compile(r"^Public collection: [^;]+, [^;]+; [^;]+$")
 
 
 def payload(entity_id: str) -> dict:
     return json.loads((ROOT / "records" / "entities" / f"{entity_id}.json").read_text(encoding="utf-8"))["payload"]
-
-
-def headings_for(text: str) -> list[str]:
-    # A single work is "The work in this gift"; the section is the same.
-    return [
-        "## The works in this gift" if line == "## The work in this gift" else line
-        for line in text.splitlines()
-        if line.startswith("## ") or line.startswith("### ")
-    ]
 
 
 class AssemblyArtistsB01Tests(unittest.TestCase):
@@ -98,7 +87,13 @@ class AssemblyArtistsB01Tests(unittest.TestCase):
         for artist in batch.ARTISTS:
             path = ROOT / batch.study_path(artist)
             text = path.read_text(encoding="utf-8")
-            self.assertEqual(headings_for(text), STUDY_HEADINGS, path.name)
+            h2 = [line for line in text.splitlines() if line.startswith("## ")]
+            h3 = [line for line in text.splitlines() if line.startswith("### ")]
+            # Two sections named for the artist's own practice, then the shared ones.
+            self.assertEqual(len(h2), 4, path.name)
+            self.assertEqual(h2[2:], SHARED_H2, path.name)
+            self.assertEqual(h3, [heading for heading in SOURCE_H3 if heading in h3], path.name)
+            self.assertTrue(REQUIRED_H3 <= set(h3), path.name)
             title = text.splitlines()[0]
             self.assertTrue(title.startswith(f"# {artist['label']}: "), path.name)
             self.assertIn(f"“{title[2:]},” version 1, 29 November 2026.", text)

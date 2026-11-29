@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4568650527418a8d6c48fd45e807feee5b36f321e2964ff266ec4c71c43040a5"
+      "digest": "0xa4c13eb2d36c2e25b8da9180352b1a3b0420d6bcf6e59469b337c7c41d1f10e6"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Maria Lax artist-practice study",
+        "label": "Maria Lax: Lights over Pudasjärvi, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:2b68bb6d2816370aacb638f8dd07692de7351187c4f168d4b703f456a7d19d05",
+    "payload_sha256": "sha256:eb8fc37915d5d9288f7c123ff0e1cefeb457f793a32cad13ad3bf6b85ca77146",
     "preferred_label": "Maria Lax",
     "profile": {
       "authority": {
@@ -57,19 +57,19 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Maria Lax artist-practice study",
+            "label": "Maria Lax: Lights over Pudasjärvi, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md"
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave proposal 1623969, text naming the artist",
+            "label": "Proposal to accept The Assembly Collection, which names the artist",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Some Kind of Heavenly Fire, Heavenly Fire #11",
+            "label": "Text issued with Heavenly Fire #11",
             "observed_at": "2026-11-29T13:17:59Z",
             "uri": "ipfs://QmVS4RKHHfPJGSJKvSYU8Wk4cR4N7Rg7S2FrbgUvA4wbz8/metadata.json"
           },
@@ -117,7 +117,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Museum Wave proposal 1623969, text naming the artist",
+              "label": "Proposal to accept The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:21:05.128Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -136,7 +136,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Maria Lax artist-practice study",
+            "label": "Maria Lax: Lights over Pudasjärvi, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md"
           },
@@ -183,13 +183,13 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Maria Lax artist-practice study",
+          "label": "Maria Lax: Lights over Pudasjärvi, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

@@ -21,8 +21,8 @@
 | Maria Lax | `6529NM-ART-0106` | `6529NM-AGT-0106` | provisional | none | none | .103 |
 
 The studies are under `records/accessions/6529NM.2026.007/public/artists/`, one per artist, with the same
-sections: an opening that states the argument and looks at a work in the gift, practice and development, bodies of work, the works in this gift,
-sources, and numbered notes.
+structure: an opening that states the argument and looks at a work in the Collection, two sections named for the
+artist's practice and its bodies of work, "In the Assembly Collection", sources, and numbered notes.
 
 ## Authority rule
 

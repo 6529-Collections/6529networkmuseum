@@ -29,7 +29,7 @@ LOT = "6529NM.2026.007"
 DECISION_ID = "6529NM-GOV-1623969"
 DECISION_PATH = f"records/governance/{DECISION_ID}.json"
 STUDY_ROOT = f"records/accessions/{LOT}/public/artists"
-ROLE_CONTEXT = "creator of works in The Assembly Collection, lot 6529NM.2026.007"
+ROLE_CONTEXT = "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
 
 # Observation times: token metadata as harvested for the lot, the decision
 # readback, authority files, web sources, and collection pages.
@@ -57,32 +57,32 @@ def holding(institution: str, city: str, item: str, uri: str, observed_at: str =
     return (f"Public collection: {institution}, {city}; {item}", uri, observed_at, "D")
 
 
-DECISION: Source = ("Museum Wave decision 1623969, The Assembly Collection", DECISION_PATH, DECISION_AT, "B")
+DECISION: Source = ("The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection", DECISION_PATH, DECISION_AT, "B")
 # The proposal text names Summer Wagner, Maria Lax and Matthew Porter among the
 # staged photographers; the token metadata of their works does not.
 PROPOSAL: Source = (
-    "Museum Wave proposal 1623969, text naming the artist",
+    "Proposal to accept The Assembly Collection, which names the artist",
     "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac",
     DECISION_AT,
     "B",
 )
 
-CREWDSON_TOKEN: Source = ("Token metadata, Gregory Crewdson: Dream House, token 52", "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA", "2026-11-29T13:17:39Z", "B")
+CREWDSON_TOKEN: Source = ("Text issued with Untitled, 2002 (Dream House)", "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA", "2026-11-29T13:17:39Z", "B")
 CREWDSON_TEMPLON = web("Templon, Gregory Crewdson artist page and CV", "https://www.templon.com/artists/gregory-crewdson/")
 CREWDSON_PURCHASE = web("SUNY Purchase, Gregory Crewdson alumni profile", "https://www.purchase.edu/live/profiles/3359-gregory-crewdson-85")
 CREWDSON_SUBSTACK = web("Gregory Crewdson, Dream House 20th Anniversary #1", "https://gregorycrewdson.substack.com/p/dream-house-20th-anniversary-1")
 CREWDSON_AVANT = web("Avant Arte, Gregory Crewdson: 25 years of Twilight", "https://avantarte.com/insights/articles/gregory-crewdson-25-years-of-twilight", "D")
 
-BLACKMON_TOKEN: Source = ("Token metadata, Quantum Art, Homegrown - Night Windows", "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59", "2026-11-29T13:17:32Z", "B")
+BLACKMON_TOKEN: Source = ("Text issued with Night Windows", "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59", "2026-11-29T13:17:32Z", "B")
 BLACKMON_BIO = web("Julie Blackmon, biography", "https://www.julieblackmon.com/bio")
 BLACKMON_MANN = web("Robert Mann Gallery, Julie Blackmon biography", "https://www.robertmann.com/bio-blackmon")
 
-GORDON_TOKEN: Source = ("Token metadata, Portrait Studio #1 (OpenSea metadata service)", "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521", "2026-11-29T13:18:03Z", "B")
+GORDON_TOKEN: Source = ("Text issued with Portrait Studio #1", "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521", "2026-11-29T13:18:03Z", "B")
 GORDON_KASMIN = web("Kasmin Gallery, Daniel Gordon", "https://www.kasmingallery.com/artists/12/works/")
 GORDON_APERTURE = web("Aperture, Daniel Gordon: Houseplants", "https://store.aperture.org/products/daniel-gordon-houseplants")
 GORDON_NYPL = web("New York Public Library, Photographers' Identities Catalog 281235, American, born 1980", "https://pic.nypl.org/constituents/281235.json", "D")
 
-ZANK_TOKEN: Source = ("Token metadata, BEN ZANK, Bethells #56/101", "https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56", "2026-11-29T13:17:55Z", "B")
+ZANK_TOKEN: Source = ("Text issued with Bethells #56/101", "https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56", "2026-11-29T13:17:55Z", "B")
 ZANK_SITE = web("Ben Zank, book and biography", "https://www.benzank.com/book")
 ZANK_CRIMSON = web("The Harvard Crimson, Portrait of an Artist: Benjamin R. Zank", "https://www.thecrimson.com/article/2020/12/8/portrait-of-an-artist-zank/", "D")
 ZANK_COLOSSAL = web("Colossal, Ben Zank, 20 March 2026, Instagram benzank", "https://www.thisiscolossal.com/2026/03/ben-zank-surreal-portraits/", "D")
@@ -95,7 +95,7 @@ WAGNER_SITE = web("Summer Wagner, about", "https://www.summergwagner.com/aboutsu
 WAGNER_COLLECTIONS = web("Summer Wagner, collections", "https://www.summergwagner.com/summerwagnercollections")
 WAGNER_INT = web("It's Nice That, Summer Wagner, 4 December 2024", "https://www.itsnicethat.com/articles/summer-wagner-photography-discover-041224", "D")
 
-LAX_TOKEN: Source = ("Token metadata, Some Kind of Heavenly Fire, Heavenly Fire #11", "ipfs://QmVS4RKHHfPJGSJKvSYU8Wk4cR4N7Rg7S2FrbgUvA4wbz8/metadata.json", "2026-11-29T13:17:59Z", "B")
+LAX_TOKEN: Source = ("Text issued with Heavenly Fire #11", "ipfs://QmVS4RKHHfPJGSJKvSYU8Wk4cR4N7Rg7S2FrbgUvA4wbz8/metadata.json", "2026-11-29T13:17:59Z", "B")
 LAX_OPEN_DOORS = web("Open Doors Gallery, Maria Lax", "https://opendoors.gallery/artists/maria-lax")
 LAX_SETANTA = web("Setanta Books, Maria Lax", "https://www.setantabooks.com/en-us/collections/maria-lax")
 LAX_FUJIFILM = web("Fujifilm, GFX Challenge Grant 2021, Maria Lax, born 1987 in Oulu", "https://www.fujifilm-x.com/en-ca/gfx-challenge-grant-program/year-2021/regional-grant-award/maria-lax/")
@@ -126,11 +126,11 @@ ARTISTS: list[dict[str, Any]] = [
             ulan("500128025", "American photographer, born 1962 in Brooklyn"),
             wikidata("Q1347062", "born 26 September 1962, photographer, ULAN 500128025"),
         ],
-        "summary": "Gregory Crewdson stages photographs of American towns and houses at dusk with the crews, lighting and sets of film production, joining many exposures into one picture. Dream House (2002), his only editorial commission, was made on location at a closed family house in Rutland, Vermont.",
+        "summary": "Gregory Crewdson, born in Brooklyn in 1962, lights American streets and houses with a film crew and joins many exposures into a single picture. Untitled, 2002, from Dream House, the portfolio he calls his only editorial commission, came to the Museum with four of the studies made for it at a closed family house in Rutland, Vermont.",
         "areas": ["staged photography", "cinematic lighting", "American small towns"],
         "practice_sources": [CREWDSON_SUBSTACK, CREWDSON_AVANT, CREWDSON_TEMPLON],
         "holdings": [
-            holding("Whitney Museum of American Art", "New York", "19 works, 1993 to 2021-22", "https://whitney.org/artists/4138", HOLDINGS_RECHECKED_AT),
+            holding("Whitney Museum of American Art", "New York", "19 works, 1993 to 2021–22", "https://whitney.org/artists/4138", HOLDINGS_RECHECKED_AT),
             holding("The Metropolitan Museum of Art", "New York", "Untitled, 1988, 1991.1173", "https://www.metmuseum.org/art/collection/search/266458", HOLDINGS_RECHECKED_AT),
             holding("Nelson-Atkins Museum of Art", "Kansas City", "Untitled (Twilight), 2001, 2022.36", "https://art.nelson-atkins.org/objects/73902/untitled"),
             holding("Saint Louis Art Museum", "St. Louis", "Untitled (Natural Wonder), 1993, 31:1994", "https://www.slam.org/collection/objects/55269/"),
@@ -190,7 +190,7 @@ ARTISTS: list[dict[str, Any]] = [
             ulan("500293806", "American photographer and collagist, born 1980 in Boston"),
             wikidata("Q5217313", "born 1980, Bard College and Yale School of Art, ULAN 500293806"),
         ],
-        "summary": "Daniel Gordon prints images found online, cuts and assembles them into paper sculptures of heads, figures and still lifes, and photographs the result in the studio. Portrait Studio, begun about 2008, applied the method to the portrait; still life has been his principal subject since.",
+        "summary": "Daniel Gordon, born in Boston in 1980, prints images found online, cuts and assembles them into paper heads, figures and still lifes, and photographs what he has built with every seam in view. Portrait Studio, begun about 2008, applied the method to the portrait; by 2013 still life had joined the portrait and has since become his principal subject.",
         "areas": ["constructed photography", "collage", "portraiture and still life"],
         "practice_sources": [GORDON_KASMIN, GORDON_APERTURE],
         "holdings": [
@@ -208,7 +208,6 @@ ARTISTS: list[dict[str, Any]] = [
         "names": [
             ("Ben Zank", "preferred", "artist_statement", [ZANK_SITE, ZANK_TOKEN]),
             ("Ben Zank", "source_label", "published_source", [ZANK_TOKEN]),
-            ("Benjamin R. Zank", "alternate", "published_source", [ZANK_CRIMSON]),
         ],
         "authority_sources": [
             ZANK_TOKEN,
@@ -217,7 +216,7 @@ ARTISTS: list[dict[str, Any]] = [
             ZANK_COLOSSAL,
             wikidata("Q108764522", "photographer, Instagram benzank"),
         ],
-        "summary": "Ben Zank stages pictures on location in which a figure's face is hidden by a plant, an object or the ground itself, turning ordinary streets and landscapes into scenes of isolation. Urban Anomalies gathers nearly a decade of this work.",
+        "summary": "Ben Zank, born in the Bronx in 1991, stages pictures on location in which a figure's face is hidden or its body buried. In Growth Plan, in the Museum, a man's head disappears into a canna plant on a city sidewalk; Urban Anomalies gathers nearly a decade of such pictures.",
         "areas": ["staged photography", "surreal portraiture", "self-portraiture"],
         "practice_sources": [ZANK_SITE, ZANK_CRIMSON, ZANK_COLOSSAL],
         "holdings": [],
@@ -243,7 +242,7 @@ ARTISTS: list[dict[str, Any]] = [
             ulan("500524788", "American photographer, born 1975 in State College"),
             wikidata("Q133617292", "born 1975 in State College, photographer"),
         ],
-        "summary": "Matthew Porter builds photographs by montage, studio models and digital work. His long series of airborne muscle cars, published as The Heights, sets scale models in mid-air over streets in San Francisco and Los Angeles, each picture a freeze-frame from an imagined 1970s car chase.",
+        "summary": "Matthew Porter, born in State College, Pennsylvania, in 1975, hangs scale-model muscle cars on strings and sets them into streets he photographs in San Francisco and Los Angeles. Each picture in the series, published as The Heights in 2019, is a freeze-frame from an imagined 1970s car chase.",
         "areas": ["constructed photography", "montage", "the American West"],
         "practice_sources": [PORTER_APERTURE, PORTER_XIPPAS, PORTER_VERSE],
         "holdings": [
@@ -263,7 +262,7 @@ ARTISTS: list[dict[str, Any]] = [
             ("Summer Wagner", "source_label", "wave", [PROPOSAL]),
         ],
         "authority_sources": [PROPOSAL, WAGNER_SITE, WAGNER_COLLECTIONS, WAGNER_INT],
-        "summary": "Summer Wagner stages photographs on location, often with the nude figure in the landscapes of the post-industrial Midwest, using long exposures, practical effects and colour grading. She began photographing in 2020 and first released her work as NFTs on Foundation in October 2021.",
+        "summary": "Summer Wagner, trained as a film-maker, stages photographs as rituals: nude figures kneel, bow and reach into water in real landscapes, toned so that skin and ground share one colour. She took up photography in earnest in 2020; Druid's Prayer #1 and #2, in the Museum, were made in 2021.",
         "areas": ["staged photography", "the figure in landscape", "the American Midwest"],
         "practice_sources": [WAGNER_SITE, WAGNER_COLLECTIONS, WAGNER_INT],
         "holdings": [],
@@ -297,6 +296,14 @@ def identity_source_key(artist: dict[str, Any]) -> str:
     return f"{LOT}:artist:{artist['key']}"
 
 
+def study_label(m, artist: dict[str, Any]) -> str:
+    """The study's own title, as a reader would cite it."""
+    first_line = (m.ROOT / study_path(artist)).read_text(encoding="utf-8").splitlines()[0]
+    if not first_line.startswith("# "):
+        raise ValueError(f"Assembly B01 study has no title line: {study_path(artist)}")
+    return f"{first_line[2:]}, 6529 Network Museum, 2026"
+
+
 def record_ids() -> set[str]:
     return {artist[kind] for artist in ARTISTS for kind in ("art", "agt")}
 
@@ -326,7 +333,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
             bound = indexes[entity_type].get(source_key)
             if bound != artist[field]:
                 raise ValueError(f"Assembly B01 {entity_type} binding for {source_key!r} is {bound!r}, expected {artist[field]!r}")
-        study = m.evidence(f"{artist['label']} artist-practice study", study_path(artist), at, "E")
+        study = m.evidence(study_label(m, artist), study_path(artist), at, "E")
         authority_evidence = [ev(source) for source in artist["authority_sources"]]
         practice_evidence = [study, *(ev(source) for source in artist["practice_sources"]), *(ev(source) for source in artist["holdings"])]
         variants = [

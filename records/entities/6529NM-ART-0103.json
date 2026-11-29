@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x35a380406fbe17fbf571c8b4b97279179509adb19a0f6b026ebc3bd75900196c"
+      "digest": "0x31cfb4edcc06b86985accc9d616c6f914cc2de3207650fa5217e5c7bfff620ce"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Ben Zank artist-practice study",
+        "label": "Ben Zank: The Hidden Face, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:f4bd8f2dc3407862ba4ab8ae90517a05ad50098c4c69d174e7b99f58bcdfa228",
+    "payload_sha256": "sha256:b9166d77ebf4b376a83164a5ece242a2ea0e932d3ebe9cb22c9997306b2e68c6",
     "preferred_label": "Ben Zank",
     "profile": {
       "authority": {
@@ -57,13 +57,13 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Ben Zank artist-practice study",
+            "label": "Ben Zank: The Hidden Face, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, BEN ZANK, Bethells #56/101",
+            "label": "Text issued with Bethells #56/101",
             "observed_at": "2026-11-29T13:17:55Z",
             "uri": "https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56"
           },
@@ -104,7 +104,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata, BEN ZANK, Bethells #56/101",
+              "label": "Text issued with Bethells #56/101",
               "observed_at": "2026-11-29T13:17:55Z",
               "uri": "https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56"
             }
@@ -117,7 +117,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, BEN ZANK, Bethells #56/101",
+              "label": "Text issued with Bethells #56/101",
               "observed_at": "2026-11-29T13:17:55Z",
               "uri": "https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56"
             }
@@ -125,19 +125,6 @@
           "source_kind": "published_source",
           "value": "Ben Zank",
           "variant_role": "source_label"
-        },
-        {
-          "evidence_refs": [
-            {
-              "evidence_class": "D",
-              "label": "The Harvard Crimson, Portrait of an Artist: Benjamin R. Zank",
-              "observed_at": "2026-11-29T14:00:00Z",
-              "uri": "https://www.thecrimson.com/article/2020/12/8/portrait-of-an-artist-zank/"
-            }
-          ],
-          "source_kind": "published_source",
-          "value": "Benjamin R. Zank",
-          "variant_role": "alternate"
         }
       ],
       "practice": {
@@ -149,7 +136,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Ben Zank artist-practice study",
+            "label": "Ben Zank: The Hidden Face, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md"
           },
@@ -172,7 +159,7 @@
             "uri": "https://www.thisiscolossal.com/2026/03/ben-zank-surreal-portraits/"
           }
         ],
-        "summary": "Ben Zank stages pictures on location in which a figure's face is hidden by a plant, an object or the ground itself, turning ordinary streets and landscapes into scenes of isolation. Urban Anomalies gathers nearly a decade of this work."
+        "summary": "Ben Zank, born in the Bronx in 1991, stages pictures on location in which a figure's face is hidden or its body buried. In Growth Plan, in the Museum, a man's head disappears into a canna plant on a city sidewalk; Urban Anomalies gathers nearly a decade of such pictures."
       },
       "profile_type": "ARTIST"
     },
@@ -196,13 +183,13 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Ben Zank artist-practice study",
+          "label": "Ben Zank: The Hidden Face, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

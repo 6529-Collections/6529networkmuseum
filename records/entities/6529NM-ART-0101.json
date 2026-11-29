@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x906bd75fca9d90971cbc5ceb097500cd201702bd3b0774543524f3301a4b32c0"
+      "digest": "0x8dc9c0255946ab2252163115dbae10b1defc1b2c22e783abda0fe3bb4e93157e"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Julie Blackmon artist-practice study",
+        "label": "Julie Blackmon: The Household as Stage, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/julie-blackmon-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c632efbb0263aa4888a8b89b22f56221bd61f3e8a345c4f8805bc8b845a755d6",
+    "payload_sha256": "sha256:f4ceab277233af396afcb2b625f4a89585f6d044bf50a76e992c1f499b100f17",
     "preferred_label": "Julie Blackmon",
     "profile": {
       "authority": {
@@ -57,13 +57,13 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Julie Blackmon artist-practice study",
+            "label": "Julie Blackmon: The Household as Stage, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/julie-blackmon-artist-practice.md"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
+            "label": "Text issued with Night Windows",
             "observed_at": "2026-11-29T13:17:32Z",
             "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
           },
@@ -104,7 +104,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
+              "label": "Text issued with Night Windows",
               "observed_at": "2026-11-29T13:17:32Z",
               "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
             }
@@ -117,7 +117,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
+              "label": "Text issued with Night Windows",
               "observed_at": "2026-11-29T13:17:32Z",
               "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
             }
@@ -149,7 +149,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Julie Blackmon artist-practice study",
+            "label": "Julie Blackmon: The Household as Stage, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/julie-blackmon-artist-practice.md"
           },
@@ -208,13 +208,13 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Julie Blackmon artist-practice study",
+          "label": "Julie Blackmon: The Household as Stage, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/julie-blackmon-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

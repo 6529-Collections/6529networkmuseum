@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3c1311787f2fb8cc828d365a202e3e86e8e18b96917007ad34e08b165db46210"
+      "digest": "0x70fb93919b15eda2b6282baf3765d2d7681147df1d4415bf4da516e35d3c3908"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
       {
         "evidence_class": "E",
-        "label": "Matthew Porter artist-practice study",
+        "label": "Matthew Porter: The Car in Mid-Air, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:e93413218b046aebd7ed99fb8fd48d4e20828d15029c3eca58a084afe96e1fef",
+    "payload_sha256": "sha256:679376a83f021be16c8781343ea9bb0ec38fd42f57b7beedacdbbeef8260757b",
     "preferred_label": "Matthew Porter",
     "profile": {
       "agent_kind": "PERSON",
@@ -74,7 +74,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave proposal 1623969, text naming the artist",
+            "label": "Proposal to accept The Assembly Collection, which names the artist",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
@@ -92,7 +92,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -122,7 +122,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Museum Wave proposal 1623969, text naming the artist",
+              "label": "Proposal to accept The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:21:05.128Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -147,7 +147,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "creator of works in The Assembly Collection, lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,
@@ -170,13 +170,13 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },
         {
           "evidence_class": "E",
-          "label": "Matthew Porter artist-practice study",
+          "label": "Matthew Porter: The Car in Mid-Air, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
         }

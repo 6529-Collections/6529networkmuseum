@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xfa05b44663696e0d1ade8fead12d60927810031cdc38c5bcfc005cf410eb2e30"
+      "digest": "0x2fe7bbbbef81cc8d0e3a4d8183b0165d0bb0c428e4b15b552413dd792bc3d6b0"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Gregory Crewdson artist-practice study",
+        "label": "Gregory Crewdson: The House at Dusk, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:85f3aa60683f79154c2fba9575e20187dc1f5114170e27420d60631088da84df",
+    "payload_sha256": "sha256:a5569eee0ae58ea04c50838ed1b6f55df4b6553318128c5e617ddf0fe15f7144",
     "preferred_label": "Gregory Crewdson",
     "profile": {
       "authority": {
@@ -57,13 +57,13 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Gregory Crewdson artist-practice study",
+            "label": "Gregory Crewdson: The House at Dusk, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
+            "label": "Text issued with Untitled, 2002 (Dream House)",
             "observed_at": "2026-11-29T13:17:39Z",
             "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
           },
@@ -98,7 +98,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
+              "label": "Text issued with Untitled, 2002 (Dream House)",
               "observed_at": "2026-11-29T13:17:39Z",
               "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
             },
@@ -117,7 +117,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
+              "label": "Text issued with Untitled, 2002 (Dream House)",
               "observed_at": "2026-11-29T13:17:39Z",
               "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
             }
@@ -149,7 +149,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Gregory Crewdson artist-practice study",
+            "label": "Gregory Crewdson: The House at Dusk, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
           },
@@ -173,7 +173,7 @@
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: Whitney Museum of American Art, New York; 19 works, 1993 to 2021-22",
+            "label": "Public collection: Whitney Museum of American Art, New York; 19 works, 1993 to 2021–22",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://whitney.org/artists/4138"
           },
@@ -220,7 +220,7 @@
             "uri": "https://tba21.org/dream-house-2002"
           }
         ],
-        "summary": "Gregory Crewdson stages photographs of American towns and houses at dusk with the crews, lighting and sets of film production, joining many exposures into one picture. Dream House (2002), his only editorial commission, was made on location at a closed family house in Rutland, Vermont."
+        "summary": "Gregory Crewdson, born in Brooklyn in 1962, lights American streets and houses with a film crew and joins many exposures into a single picture. Untitled, 2002, from Dream House, the portfolio he calls his only editorial commission, came to the Museum with four of the studies made for it at a closed family house in Rutland, Vermont."
       },
       "profile_type": "ARTIST"
     },
@@ -244,13 +244,13 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Gregory Crewdson artist-practice study",
+          "label": "Gregory Crewdson: The House at Dusk, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

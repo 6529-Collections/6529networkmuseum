@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd092e29a62916e32c3d98c62766cf5aa39eb3c51637676416794b6ef930d2fe5"
+      "digest": "0xaf61df6e975be6f511af4b2ba04bf398bbcd6b7c90016603b698eeeb8d3006ec"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
       {
         "evidence_class": "E",
-        "label": "Maria Lax artist-practice study",
+        "label": "Maria Lax: Lights over Pudasjärvi, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:9d337052caf2b7222887c8c5146b9a235b1cfdc213befa4ab8262b209cebeec5",
+    "payload_sha256": "sha256:cfb9cc8eef67f4ba077602f54809a5d94724d6c27d192c8b763ebf2696773dd0",
     "preferred_label": "Maria Lax",
     "profile": {
       "agent_kind": "PERSON",
@@ -56,13 +56,13 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Museum Wave proposal 1623969, text naming the artist",
+            "label": "Proposal to accept The Assembly Collection, which names the artist",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Some Kind of Heavenly Fire, Heavenly Fire #11",
+            "label": "Text issued with Heavenly Fire #11",
             "observed_at": "2026-11-29T13:17:59Z",
             "uri": "ipfs://QmVS4RKHHfPJGSJKvSYU8Wk4cR4N7Rg7S2FrbgUvA4wbz8/metadata.json"
           },
@@ -86,7 +86,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -116,7 +116,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Museum Wave proposal 1623969, text naming the artist",
+              "label": "Proposal to accept The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:21:05.128Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -128,7 +128,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "creator of works in The Assembly Collection, lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,
@@ -151,13 +151,13 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },
         {
           "evidence_class": "E",
-          "label": "Maria Lax artist-practice study",
+          "label": "Maria Lax: Lights over Pudasjärvi, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md"
         }

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x778edb8f097e8323cc6f85ac2097aa4ffbb231c285121989849d7456b956c8f7"
+      "digest": "0xe54573b371a525dec7416cf4ced493eb7e7c0bfa4bcbb821a85380a65570126c"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
       {
         "evidence_class": "E",
-        "label": "Gregory Crewdson artist-practice study",
+        "label": "Gregory Crewdson: The House at Dusk, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:887e4f2bc39cf8ddf161cbb3202bcb9c7db1924bb9f1bb4b1e768756f59c95dd",
+    "payload_sha256": "sha256:67cdef543e54473679df5a658d0a36ec0746d6b3f7b4d80a361f5f53453aa7f4",
     "preferred_label": "Gregory Crewdson",
     "profile": {
       "agent_kind": "PERSON",
@@ -56,7 +56,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
+            "label": "Text issued with Untitled, 2002 (Dream House)",
             "observed_at": "2026-11-29T13:17:39Z",
             "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
           },
@@ -86,7 +86,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -97,7 +97,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
+              "label": "Text issued with Untitled, 2002 (Dream House)",
               "observed_at": "2026-11-29T13:17:39Z",
               "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
             },
@@ -116,7 +116,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
+              "label": "Text issued with Untitled, 2002 (Dream House)",
               "observed_at": "2026-11-29T13:17:39Z",
               "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
             }
@@ -141,7 +141,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "creator of works in The Assembly Collection, lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,
@@ -164,13 +164,13 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },
         {
           "evidence_class": "E",
-          "label": "Gregory Crewdson artist-practice study",
+          "label": "Gregory Crewdson: The House at Dusk, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
         }

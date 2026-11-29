@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6b71e85e068f76d2637dad160075ddf76d262fc28d388eff927e1a2cce1626b8"
+      "digest": "0x00e31f37b0e46c260e065cb7808b495eee45928494d625d51d620f4801bd902e"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Matthew Porter artist-practice study",
+        "label": "Matthew Porter: The Car in Mid-Air, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:746a9134bde8a60ac2d619f502367c25ea8b3f319036ee5be2b4e6cb3afd8914",
+    "payload_sha256": "sha256:8c1727e0956aa5242adf0cebfc2766e28ce04eb0425b25ce80965facc733650a",
     "preferred_label": "Matthew Porter",
     "profile": {
       "authority": {
@@ -57,7 +57,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Matthew Porter artist-practice study",
+            "label": "Matthew Porter: The Car in Mid-Air, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
           },
@@ -81,7 +81,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave proposal 1623969, text naming the artist",
+            "label": "Proposal to accept The Assembly Collection, which names the artist",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
@@ -123,7 +123,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Museum Wave proposal 1623969, text naming the artist",
+              "label": "Proposal to accept The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:21:05.128Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -155,7 +155,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Matthew Porter artist-practice study",
+            "label": "Matthew Porter: The Car in Mid-Air, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
           },
@@ -184,7 +184,7 @@
             "uri": "https://www.metmuseum.org/art/collection/search/302427"
           }
         ],
-        "summary": "Matthew Porter builds photographs by montage, studio models and digital work. His long series of airborne muscle cars, published as The Heights, sets scale models in mid-air over streets in San Francisco and Los Angeles, each picture a freeze-frame from an imagined 1970s car chase."
+        "summary": "Matthew Porter, born in State College, Pennsylvania, in 1975, hangs scale-model muscle cars on strings and sets them into streets he photographs in San Francisco and Los Angeles. Each picture in the series, published as The Heights in 2019, is a freeze-frame from an imagined 1970s car chase."
       },
       "profile_type": "ARTIST"
     },
@@ -208,13 +208,13 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Matthew Porter artist-practice study",
+          "label": "Matthew Porter: The Car in Mid-Air, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
