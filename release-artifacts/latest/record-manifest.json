@@ -1800,8 +1800,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/unidentified-photographer-artist-practice.md",
-      "sha256": "sha256:43c42ff6f0bad44c77df8b721823c35ea420e232184e3332d324b733548a44e8",
-      "size": 4967
+      "sha256": "sha256:171f5cab97602e4e461ae6bc157de2e3f4a99d3ff4dadec45885314545bfa526",
+      "size": 5058
     },
     {
       "byte_mode": "lf-normalized",
@@ -4878,11 +4878,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x49c7319c8d825de03281209f7f63bd143c06a4002fbd0d888f4b6d4773495623"
+        "digest": "0xad0418280e47d170187f9bd1d3f407956a9b5262c38e84c9fe6ad690fd3d7ea4"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:946b808f9e5fae9a6c03b7e53b9ab4eee60fb0eb824369d7868ef1521aec6c99",
-      "size": 5316194
+      "sha256": "sha256:2f3219843aa938076883a74178a247b5d40f3005cc4fe835ae0e520186ebd768",
+      "size": 5316285
     },
     {
       "byte_mode": "lf-normalized",
@@ -9119,9 +9119,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xef0753056d7a23e9fbd8a5cdd38aa0a8f96370083030245707022fc055b8a0a3"
+    "digest": "0x54368adcd84da9f25fb4b8103a41645b767daf5c67daa0295c966b925b894057"
   },
-  "manifest_sha256": "sha256:691511a73c1b406322fea21a65da65c11d5508b65095cbc8593d676b66a4a260",
+  "manifest_sha256": "sha256:a157a10877cb421310cb21a823600ac326c69b5cfd00c51a81c71b178f7b9a75",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

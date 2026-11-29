@@ -2,7 +2,7 @@
 
 *Photographers unknown; three colour slides from the first Carousel Curated drop, 2022*
 
-Three slides in the gift reached Carousel Curated without their makers' names, and two of them without a date or a place. In place of a caption, the archive filed those two by tags for what they show: a car, a fire engine, a couple, a kiss. The tags list objects and miss what each photographer framed: men in dark uniforms dragging a hose behind the embracing couple, and a hillside of houses above the water behind a woman in a convertible.
+Three slides in the gift reached Carousel Curated without their makers' names, and two of them without a date, a place or notes. In their place the archive added tags for what those two show: *#23* is tagged for a car, a fire engine, a camera, a couple and a kiss, and *#1* for a woman, a convertible, a dress and the colour yellow. The tags list objects and miss what each photographer framed: men in dark uniforms dragging a hose across the road, and a hillside thick with houses and trees above a stretch of water.
 
 ## How the archive framed them
 
@@ -22,7 +22,7 @@ A colour slide is a single positive image on the film the camera exposed, mounte
 
 *Carousel Curated #1* is a portrait at close range. A young woman with waved blonde hair, dressed in sleeveless yellow, sits in a pale blue and white convertible and looks straight at the camera, unsmiling. Behind her a hillside thick with houses and trees rises above a stretch of water.
 
-The three slides came from three submitters and probably from three different photographers, and none of them can be attributed. Each photographer is known only by where they stood: above a game in the mountains, at the kerb beside another camera, close beside a parked convertible.
+The three slides came from three submitters and probably from three different photographers, and none of them can be attributed. Each photographer is known only by where they stood: above a game in the mountains, in a street beside a second photographer, at close range to a woman in a convertible.
 
 ## Sources
 
