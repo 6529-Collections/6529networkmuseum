@@ -66,6 +66,8 @@ DISPLAY_AUTHORITY_ID = f"{ACCESSION_ID}.DISPLAY-01"
 DISPLAY_AUTHORITY_PATH = f"records/accessions/{ACCESSION_ID}/public/web-presentation-authority.md"
 MAX_ANIMATION_CSS_WIDTH = 512
 ANIMATION_CSS_SIZE = "min(512px, 100%)"
+# The display authority states the same rule in words for its readers.
+ANIMATION_CSS_SIZE_PROSE = "size the player to 512 CSS pixels or the width of its container, whichever is smaller"
 PLAY_CONTROL_NAME = "Play flashing animation"
 WARNING_TEXT = (
     "Flashing imagery. When played, this animation flickers continuously: black-and-white streaks and bright "
@@ -456,7 +458,7 @@ def verify() -> tuple[int, int]:
     if f"record_id: {DISPLAY_AUTHORITY_ID}" not in authority_text or "status: active" not in authority_text:
         raise MaxPainMediaError("active display authority is missing")
     authority_prose = " ".join(authority_text.replace("**", "").replace("> ", " ").split())
-    for required in (WARNING_TEXT, f'"{PLAY_CONTROL_NAME}"', f"`{ANIMATION_CSS_SIZE}`"):
+    for required in (WARNING_TEXT, f'"{PLAY_CONTROL_NAME}"', ANIMATION_CSS_SIZE_PROSE):
         if required not in authority_prose:
             raise MaxPainMediaError(f"display authority does not state the pinned display rule: {required[:40]}")
     reviewed_state = value.get("record_control", {}).get("record_status") == "reviewed"

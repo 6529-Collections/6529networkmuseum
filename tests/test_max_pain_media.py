@@ -106,7 +106,7 @@ class MaxPainMediaFixtureTests(unittest.TestCase):
         authority.parent.mkdir(parents=True, exist_ok=True)
         authority.write_text(
             f"---\nrecord_id: {media.DISPLAY_AUTHORITY_ID}\nstatus: active\n---\n\n"
-            f'Give the play control the accessible name "{media.PLAY_CONTROL_NAME}". Size the player as `{media.ANIMATION_CSS_SIZE}`.\n\n'
+            f'Give the play control the accessible name "{media.PLAY_CONTROL_NAME}". Show it no larger than 512 CSS pixels, and {media.ANIMATION_CSS_SIZE_PROSE}.\n\n'
             f"> **{media.WARNING_TEXT.split(' ', 2)[0]} {media.WARNING_TEXT.split(' ', 2)[1]}** {media.WARNING_TEXT.split(' ', 2)[2]}\n",
             encoding="utf-8",
         )
@@ -244,7 +244,7 @@ class MaxPainMediaFixtureTests(unittest.TestCase):
         authority = self.root / media.DISPLAY_AUTHORITY_PATH
         with self.patched():
             media.write_json(self.manifest_path, self.generate())
-            for missing in ("Zooming in or screen magnification", media.PLAY_CONTROL_NAME, media.ANIMATION_CSS_SIZE):
+            for missing in ("Zooming in or screen magnification", media.PLAY_CONTROL_NAME, media.ANIMATION_CSS_SIZE_PROSE):
                 with self.subTest(missing=missing):
                     original = authority.read_text(encoding="utf-8")
                     authority.write_text(original.replace(missing, "removed"), encoding="utf-8")

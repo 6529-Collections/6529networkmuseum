@@ -2,9 +2,9 @@
 
 A rounded teal head fills a black square. A broad hot-pink band clamps across the middle of the face, and on it sit two large black eyes, each crowned by a curling mint-green flame. Below, rows of teal blocks form a grille-like mouth, and thin black-and-white checkered streaks run down through the face. The animation is eight frames long and lasts four tenths of a second. On every frame the band switches between hot pink and magenta, the streaks flicker, and the flames are redrawn.[^looking]
 
-This is XCOPY's *MAX PAIN*, edition 4188 of 7,394, from a ten-minute open edition sold on Nifty Gateway on 24 March 2022.[^drop] On 2 September 2026 the organizer, Shelby, bought it with money raised in twenty-five equal shares from members of the 6529 Network and transferred it the same day to the 6529 Network Museum's wallet.
+This is XCOPY's *MAX PAIN*, edition 4188 of 7,394, from a ten-minute open edition sold on Nifty Gateway on 24 March 2022.[^drop] On 2 September 2026 the organizer, Shelby, bought it for the Museum, as twenty-five members of the 6529 Network had voted, each agreeing to pay an equal share, and transferred it the same day to the 6529 Network Museum's wallet.
 
-Press reports of the sale led with its speed and its total,[^press] and the edition later became the raw material for XCOPY's burns. That market history has become part of the work. XCOPY sold one image to thousands of collectors and later asked them to spend it, and a third of the edition has since been destroyed. Edition 4188 came through intact, and in 2026 it was bought with money raised in twenty-five equal shares so that a museum could keep it.
+Press reports of the sale led with its speed and its total,[^press] and the edition later became the raw material for XCOPY's burns. That market history has become part of the work. XCOPY sold one image to thousands of collectors and later asked them to spend it, and a third of the edition has since been destroyed. Edition 4188 came through intact, and in 2026 it was bought on a vote of twenty-five members of the 6529 Network, who agreed to share the cost, so that a museum could keep it.
 
 ## Looking
 

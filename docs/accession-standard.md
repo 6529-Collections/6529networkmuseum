@@ -93,8 +93,8 @@ the exact object schedule, the governing decisions, and these purchase facts:
   balances show aggregate inflows only, so a per-contributor payment is stated
   only with its source and attribution.
 - **Custody receipts.** The agent-to-Museum transfer for every object.
-- **Public credit.** A purchase credit line, for example "Acquired through a
-  community-funded purchase authorized by the 6529 Network Museum Wave, 2026".
+- **Public credit.** A purchase credit line, for example "Purchase organized by
+  Shelby, with funds raised from members of the 6529 Network, 2026".
   The validator rejects gift or donation wording.
 
 `scripts/validate.py` requires the payment and the Museum receipt to be
