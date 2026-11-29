@@ -109,8 +109,9 @@ Acceptance, acquisition, title passage, custody receipt, and formal accession ar
 - Rights/donor-transfer record: `[...]`
 - Copyright/authorial-rights status: `[...]`
 - Token/title rights status: `[...]`
-- Display/exhibition: `[granted | not_granted | conditional | unknown | not_applicable]`
-- Public catalogue/publication: `[granted | not_granted | conditional | unknown | not_applicable]`
+- Museum display: `displayed` (every work the Museum holds; see the [rights map](../RIGHTS.md#display-of-the-collection))
+- Loan or exhibition by another venue: `[granted | not_granted | conditional | unknown | not_applicable]`
+- Print or third-party publication: `[granted | not_granted | conditional | unknown | not_applicable]`
 - Reproduction: `[granted | not_granted | conditional | unknown | not_applicable]`
 - Print/merchandising: `[granted | not_granted | conditional | unknown | not_applicable]`
 - Derivative/adaptation: `[granted | not_granted | conditional | unknown | not_applicable]`
@@ -132,7 +133,7 @@ Acceptance, acquisition, title passage, custody receipt, and formal accession ar
 - C2PA 2.4 manifest/claim/asset assertion IDs and validation status: `[...]`
 - Interoperability mapping/export status: `[mapped | pending | not_applicable]`
 - Public inventory record: `[...]`
-- Display/publication status: `[not_ready | restricted | pending | ready]`
+- Display status: `[derivatives_in_progress | displayed]`
 - Documentation surrogate disclaimer: `[...]`
 
 ## Evidence register

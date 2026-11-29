@@ -112,8 +112,9 @@ disclaimer.
 ### 5. Rights, provenance, and technical state
 
 Separate token ownership, legal title, copyright, reproduction permission,
-display permission, custody, media availability, and preservation. Record the
-current evidence and the consequences of any unresolved term.
+custody, media availability, and preservation. Record the current evidence and
+the consequences of any unresolved term. Once received, every work is displayed
+as the [rights map](../RIGHTS.md#display-of-the-collection) states.
 
 The proposal may use publicly issued upstream media for the Wave presentation
 when the source exposes it for that purpose. Credit and rights remain visible.

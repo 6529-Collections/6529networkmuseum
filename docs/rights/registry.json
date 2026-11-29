@@ -858,12 +858,12 @@
       },
       "museum_practice_matrix": {
         "display_the_work": {
-          "status": "contextual",
-          "note": "The Museum may display a lawfully acquired work after documenting its search and the basis for presentation. The missing rights holder does not require the work to disappear from view."
+          "status": "ordinary",
+          "note": "The Museum displays a work it holds while the rights holder remains unidentified. The search for the rights holder is recorded, and display does not wait for its result."
         },
         "publish_online": {
-          "status": "contextual",
-          "note": "A collection record and proportionate identification view may be published after a documented risk review, with a contact and correction route and controlled high-resolution access where appropriate."
+          "status": "ordinary",
+          "note": "The collection page shows the work with its display derivatives, the record of the search, and a contact route for the rights holder. Downloads stay off."
         },
         "publish_in_print": {
           "status": "contextual",
@@ -1026,12 +1026,12 @@
       },
       "museum_practice_matrix": {
         "display_the_work": {
-          "status": "contextual",
-          "note": "Copyright does not bar display. The Museum identifies and follows the privacy, publicity, cultural, data-protection, trademark, export, or other legal restriction that remains."
+          "status": "ordinary",
+          "note": "The Museum displays the work it holds. A remaining privacy, publicity, cultural, or other non-copyright restriction shapes how the derivative is made and described, not whether the work is shown."
         },
         "publish_online": {
-          "status": "contextual",
-          "note": "A collection page and preview may be published when the named non-copyright restriction permits it, with that restriction explained to visitors."
+          "status": "ordinary",
+          "note": "The collection page shows the work, and the remaining non-copyright restriction is explained to visitors beside it."
         },
         "publish_in_print": {
           "status": "contextual",
@@ -1086,8 +1086,8 @@
           "note": "The work may be displayed in the United States on the stated copyright record, subject to contract and other rights. Foreign presentations receive a jurisdiction check."
         },
         "publish_online": {
-          "status": "contextual",
-          "note": "The Museum may publish a collection page with the United States limitation stated plainly. Global delivery and downloadable files receive a jurisdiction-aware review."
+          "status": "ordinary",
+          "note": "The collection page shows the work worldwide, with the United States limitation stated plainly. Downloads stay off."
         },
         "publish_in_print": {
           "status": "contextual",
@@ -1138,12 +1138,12 @@
       },
       "museum_practice_matrix": {
         "display_the_work": {
-          "status": "contextual",
-          "note": "Copyright has not yet been evaluated. The Museum may display a lawfully acquired work after recording the acquisition basis, artist instructions, and a proportionate risk decision."
+          "status": "ordinary",
+          "note": "Copyright has not yet been evaluated. The Museum displays the work it holds while the evaluation is pending and records the acquisition basis and artist instructions."
         },
         "publish_online": {
-          "status": "contextual",
-          "note": "Metadata and a faithful identification view may accompany the collection record after a proportionate review. Full-resolution downloads and substitute-quality access wait for deeper assessment."
+          "status": "ordinary",
+          "note": "The collection page shows the work with its display derivatives while copyright evaluation is pending. Full-resolution downloads wait for the evaluation."
         },
         "publish_in_print": {
           "status": "contextual",
@@ -1194,12 +1194,12 @@
       },
       "museum_practice_matrix": {
         "display_the_work": {
-          "status": "contextual",
-          "note": "The Museum has investigated without reaching a firm conclusion. Ordinary display may proceed when the recorded acquisition basis and risk assessment support it."
+          "status": "ordinary",
+          "note": "The Museum investigated without reaching a firm conclusion. It displays the work it holds and records the research and its limits."
         },
         "publish_online": {
-          "status": "contextual",
-          "note": "Metadata and a proportionate identification view may accompany the collection record. High-resolution or substitute-quality access receives separate review."
+          "status": "ordinary",
+          "note": "The collection page shows the work with its display derivatives and the unresolved determination. Downloads stay off."
         },
         "publish_in_print": {
           "status": "contextual",

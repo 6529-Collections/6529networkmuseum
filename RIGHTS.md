@@ -24,9 +24,38 @@ licenses, copyright, terms, and evidentiary uses. A file's presence in this
 repository is not a transfer of copyright and does not imply permission for
 uses beyond its stated rights.
 
-Object ownership, token custody, copyright, display permission, preservation
-permission, and reuse rights are separate facts. Consult the relevant record
-and source before reusing material.
+Title, token custody, copyright, and reuse rights are separate facts. Consult
+the relevant record and source before reusing material.
+
+## Display of the collection
+
+The Museum displays every work in its collection. Each work it holds has
+public display derivatives and a public page, with zoom, full-screen viewing,
+and a link to the token's own media.
+
+Display rests on holding the work. NFT licenses and platform terms give the
+holder display, and marketplaces, platforms, and collectors show these works in
+the same way. The Museum shows a work it holds as the work is shown everywhere
+else.
+
+Copyright and commercial rights stay with the artist. The Museum does not sell
+or license reproductions, and a display derivative gives a visitor no reuse
+right. Each rights record states the copyright holder and the license or terms
+that apply. That statement governs reuse and credit; it is not a condition on
+display.
+
+How a derivative is made can vary: format, size, colour handling, a smaller
+size where a subject's privacy calls for it, and accessibility text. Whether a
+work is shown does not vary.
+
+The [Donation Acceptance Policy](policies/donation-acceptance.md) states that a
+gift of an NFT does not necessarily transfer copyright, commercial,
+reproduction, display, or preservation rights. The Museum reads that sentence
+as a statement about the copyright holder's rights, which stay with the artist.
+It does not limit the Museum's display of the works it holds.
+
+Lot presentation manifests cite the rule as `6529NM-COLLECTION-DISPLAY-01`. No
+lot needs a display record of its own.
 
 The public [Rights in digital art](records/institutional-practice/rights-and-licenses.md)
 handbook explains copyright, the public domain, NFT ownership, standard

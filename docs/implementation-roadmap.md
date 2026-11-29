@@ -516,6 +516,144 @@ gates, and merge. A direct reviewed child B and immutable catalog activation C
 must follow before frontend PR #3695 is rebound. No catalog activation is
 inferred here.
 
+## 2026-10-18 — Museum gifts, acquisition programs, and funding assets policy
+
+A public drops-API readback at `2026-10-18T08:28:48.748Z` reported Museum Wave
+proposal serial `1282091` as `WINNER`, with decision time
+`2026-08-10T09:55:07.644Z`. The repository had recorded it only as a
+`PARTICIPATORY` proposal from 8 August. This change adds the exact policy text
+as `policies/museum-gifts-acquisition-programs-and-funding-assets.md`
+(`6529NM-POL-004`), the review-pending decision record
+`records/governance/6529NM-GOV-1282091.json`, and the public-safe evidence
+package `evidence/waves/museum-wave-governance-2026-10-18/`. The part-content
+SHA-256 matches the publication receipt. Withdrawn proposals `1281404` and
+`1282040` returned HTTP 404.
+
+The policy now governs gifts of art, acquisition programs, funding gifts,
+non-approved assets, and unsolicited transfers. It amends the Donation
+Acceptance Policy only where necessary, applies prospectively, and does not
+reopen the Casey Reas accession. Open follow-ups: an append-only amendment to
+the approved-collections register, an update to the proposed-gift Wave
+standard, the decision record's independent review, and visitor publication
+through reviewed B and catalog C.
+The ledger is `notes/wip/2026-10-18-museum-gifts-funding-policy-adoption.md`.
+
+## 2026-10-18 — Funding assets policy release checkpoint
+
+An independent reviewer approved candidate A
+`9dd1c3e9ae7c0d8c77071b0b109a2cdc9bb7095f` at `2026-10-18T09:39:49Z`.
+Reviewed B `17bb167cc948666e527feb2ffb7287de980cbb42` and catalog C
+`7f3a0af033b9fa1f82800e44cf809c6999422523` follow it on branch
+`museum-funding-assets-policy`. C activates catalog
+`6529NM-PUBCAT-17bb167cc948666e527feb2ffb7287de980cbb42`, which includes the
+policy text. The decision record `6529NM-GOV-1282091` carries the same review
+binding. Merge, frontend binding, and deployment remain open. The other
+follow-ups listed in the previous entry are unchanged.
+
+## 2026-11-29 — Museum Wave decisions after the 1 August register
+
+A public drops-API readback at `2026-11-29T12:52:58.143Z` reported Museum Wave
+proposal serials `1282949`, `1310268`, and `1069256` as `WINNER`. The
+governance register records proposals present at its 1 August snapshot only.
+This change adds the exact policy text of serial `1282949` as
+`policies/temporary-exclusion-of-6529-origin-collections.md` (`6529NM-POL-005`),
+the review-pending decision records `6529NM-GOV-1282949` and
+`6529NM-GOV-1310268`, and the public-safe evidence package
+`evidence/waves/museum-wave-governance-2026-11-29/`. Serial `1069256` remains
+recorded in the register as `PARTICIPATORY` at snapshot, and Grifters by XCOPY
+and the original Lost Robbies are not entered in the approved collections
+register; `notes/wip/2026-11-29-museum-governance-decisions.md` records why.
+Independent review and the register revision remain open.
+
+## 2026-11-29 — Acquisition and program decisions, accession numbers, and identifier blocks
+
+Public drops-API readbacks on 29 November reported seven acquisition and
+program decisions as `WINNER`. Four come from the Museum Wave and three from
+The Memes Main Stage, where a winning card can fund a Museum program or
+acquisition. The governance register holds the proposals in its 1 August
+Museum Wave snapshot and nothing else, so each decision is recorded as its own
+review-pending `GOVERNANCE_DECISION` record, the form pull request #73 uses for
+the funding-assets policy decision `6529NM-GOV-1282091`. A Main Stage decision uses the same
+record type: `source.uri` names the Main Stage Wave, and `authority_effect`
+states what the card commits to the Museum. The evidence comes from
+`scripts/acquire_wave_governance_evidence.py`, which now takes `--wave-id` for
+the Main Stage and `--multipart` for proposals written across several parts.
+Neither option changes a default run.
+
+| Record | Wave | Decision | Decision time (UTC) |
+|---|---|---|---|
+| `6529NM-GOV-943899` | Main Stage | Keys and Gates card (The Memes #493) funds program `6529NM-AP-01` | 2026-05-06 16:00:00 |
+| `6529NM-GOV-1336667` | Museum Wave | Community purchase of one MAX PAIN by XCOPY | 2026-08-27 18:30:18 |
+| `6529NM-GOV-1344468` | Museum Wave | Gift selection: Sebastião Salgado, *Amazônia*, six tokens | 2026-08-30 14:50:07 |
+| `6529NM-GOV-1400081` | Main Stage | Chromie Squiggle Museum Acquisition card (The Memes #550, THE VAULT) | 2026-09-16 16:00:00 |
+| `6529NM-GOV-1430698` | Main Stage | Permanent Pepe card (The Memes #551) funds original Rare Pepe acquisitions | 2026-09-18 16:00:00 |
+| `6529NM-GOV-1623969` | Museum Wave | Gift selection: The Assembly Collection, 160 tokens | 2026-11-06 11:21:57 |
+| `6529NM-GOV-1661405` | Museum Wave | Meme Card funded acquisition of Terraforms parcels | 2026-11-16 17:44:57 |
+
+The evidence packages are
+`evidence/waves/museum-wave-governance-2026-11-29-acquisitions/` and
+`evidence/waves/main-stage-governance-2026-11-29/`.
+
+### Accession numbers
+
+Lot numbers follow arrival in Museum custody, as lots `.001` to `.003` did.
+The owner confirmed the order on 29 November.
+
+| Lot | Work | In custody | Decision |
+|---|---|---|---|
+| `6529NM.2026.004` | XCOPY, MAX PAIN #4188/7394, community purchase | 2 September 2026 | `6529NM-GOV-1336667` |
+| `6529NM.2026.005` | Sebastião Salgado, *Amazônia*, six photographs, gift of punk6529 | 13 September 2026 | `6529NM-GOV-1344468` |
+| `6529NM.2026.006` | Chromie Squiggle #6529, purchase funded through The Memes #550 | 19 October 2026 | `6529NM-GOV-1400081` |
+| `6529NM.2026.007` | The Assembly Collection, 160 works, gift of punk6529 | 29 November 2026 | `6529NM-GOV-1623969` |
+
+Draft #74 uses `.005` for MAX PAIN, draft #71 uses `.004` for Salgado, and
+draft #75 uses `.004.01` for the Squiggle. Each lot's own pull request takes
+the number above. Each lot records its own custody evidence.
+
+### Identifier blocks
+
+Public entity and relation identifiers are stable and do not follow lot order:
+`6529NM-ACC-ENT-0004` is the Salgado lot and `6529NM-ACC-ENT-0005` is MAX PAIN.
+Drafts #71 and #74 keep the identifiers they already use; none collide. Each
+workstream takes new identifiers only from its block. The Assembly artist and
+object batches split the Assembly blocks further.
+
+| Prefix | `main` | MAX PAIN `.004` (#74) | Salgado `.005` (#71) | Squiggle `.006` | Programs and Terraforms | Assembly `.007` |
+|---|---|---|---|---|---|---|
+| `AGT`, `ART` | 0001–0023 | `ART-0025`; new from 0040–0049 | `ART-0024`; new from 0050–0059 | 0060–0079 | 0080–0099 | 0100–0199 |
+| `W` | 0001–0029 | 0036; new from 0040–0049 | 0030–0035; new from 0050–0059 | 0060–0079 | 0080–0099 | 0100–0259 |
+| `PRJ` | 0001–0007 | 0009; new from 0040–0049 | 0008; new from 0050–0059 | 0060–0079 | 0080–0099 | 0100–0219 |
+| `ORG` | 0001–0002 | new from 0040–0049 | new from 0050–0059 | 0060–0079 | 0080–0099 | 0100–0129 |
+| `RP` | 0001–0003 | new from 0040–0049 | new from 0050–0059 | 0060–0079 | 0080–0099 | 0100–0149 |
+| `MED` | 0001–0053 | 0060–0061; new from 0062–0065 | 0054–0059; new from 0066–0069 | 0070–0079 | 0080–0099 | 0400–1299 |
+| `REL` | 0001–0239 | 0280–0287; new from 0288–0299 | 0240–0279; new from 0300–0349 | 0400–0499 | 0500–0599 | 1000–2799 |
+| `ACC-ENT` | 0001–0003 | 0005 | 0004 | 0007 | none | 0006 |
+| `CA` | 2026-001–004 | 2026-006 | 2026-005 | 2026-008 | 2026-010–019 | 2026-007 |
+| `CA-OBS` | 0001–0005 | 0007 | 0006 | 0008–0009 | 0010–0019 | 0020–0039 |
+| `PG` | 2026-001–002 | none | 2026-003 | none | none | 2026-004 |
+| `AP`, `AP-ENT` | `AP-01`; 0001–0002 | none | none | none | `AP-02` and `AP-ENT-0003` for Permanent Pepe; `AP-03` and `AP-ENT-0004` for Terraforms if it is recorded as a program | none |
+
+Where an Assembly artist or organization already has a record on `main`, that
+record is reused: Lorenzo Meloni is `ART-0021` and `AGT-0022`, and Magnum Photos is
+`ORG-0002`. Keys and Gates keeps `6529NM-AP-01` and its existing identifiers.
+The lot records, the independent review of the seven decision records, and
+visitor publication remain open; the orchestration ledger tracks them.
+
+## 2026-11-29 — Every held work is displayed
+
+The Museum displays every work in its collection: public display derivatives,
+a public page, zoom, full-screen viewing and the token's own media. The rule is
+in [`RIGHTS.md`](../RIGHTS.md#display-of-the-collection) and `AGENTS.md`; the
+standards, templates, rights registry readings, validators and media
+generators follow it. New accession lots cite `6529NM-COLLECTION-DISPLAY-01`
+in their presentation manifests and need no lot display record.
+
+Next: give the five Magnum Works (`6529NM.2026.002`) `museum_generated_public_derivative`
+media references from the lot's presentation manifest with the standard
+affordances, and add zoom and full-screen viewing to the Vera Molnár still.
+These change reviewed entity records and go through the publication review
+flow.
+
 ## 2026-11-29 — Assembly artist batch B10
 
 Batch B10 of the Assembly Collection (`6529NM.2026.007`) adds AGENT and ARTIST

@@ -4130,6 +4130,109 @@ entity replay (370 records), publication inventory and bundle checks, Vera
 media validation, release-manifest validation, and the complete Museum/Casey
 validator all pass on the correction branch.
 
+### 2026-10-18 - Museum gifts, acquisition programs, and funding assets policy adopted
+
+A keyless public drops-API readback at `2026-10-18T08:28:48.748Z` reported
+proposal serial `1282091`, drop `6387c484-c602-4a2f-8d8b-456395cf077f`, as
+`WINNER` with `winning_context.decision_time` `2026-08-10T09:55:07.644Z`,
+`rating` `109,017,036`, and 21 raters. SHA-256 over the UTF-8 bytes of the API
+part content is
+`ce4962072ddd0cbfacb7a071be51ae779c4cae40410851e6386e49ca405becb2`, the digest
+in the 8 August publication receipt. Withdrawn serials `1281404` and `1282040`
+returned HTTP 404.
+
+Branch `museum-funding-assets-policy` records the policy as `6529NM-POL-004`,
+the review-pending decision `6529NM-GOV-1282091`, the evidence package, and
+the acquisition script `scripts/acquire_wave_governance_evidence.py`. The owner
+asked for this record to land as its own pull request before the MAX PAIN
+accession. Status, checks, and release state are in
+`notes/wip/2026-10-18-museum-gifts-funding-policy-adoption.md`.
+
+### 2026-10-18 - Funding assets policy A/B/C release on branch
+
+Independent review approved candidate A
+`9dd1c3e9ae7c0d8c77071b0b109a2cdc9bb7095f` (manifest SHA-256
+`sha256:74eea95ef31da7f314f1d1d9935b2e4d0775010dde8ceab0205c27918dcdd866`,
+Keccak `0x64a95512f8901579e36a6d443e534e6335dcf04cb75c2916115a003c7b30cc02`)
+at `2026-10-18T09:39:49Z`. Reviewed B is
+`17bb167cc948666e527feb2ffb7287de980cbb42`. Catalog C
+`7f3a0af033b9fa1f82800e44cf809c6999422523` activates
+`6529NM-PUBCAT-17bb167cc948666e527feb2ffb7287de980cbb42` after
+`6529NM-PUBCAT-92966f2836ebf2af06edfe0fe2cff25041307c92`. Catalog check,
+transition check from `3926d78f`, and the full validation set pass. A later
+commit applies the review binding to `6529NM-GOV-1282091`. Nothing has been
+pushed or deployed.
+
+### 2026-11-29 - Museum Wave decisions after the 1 August register
+
+A keyless public drops-API readback completed at `2026-11-29T12:52:58.143Z`
+reported serials `1282949` (decision time `2026-08-11T09:03:09.156Z`),
+`1310268` (`2026-08-21T21:42:09.935Z`), and `1069256`
+(`2026-08-10T03:30:07.380Z`) as `WINNER`. Records `6529NM-POL-005`,
+`6529NM-GOV-1282949`, and `6529NM-GOV-1310268` are constructed and await
+independent review. The register revision for serial `1069256` and the two
+collection preapprovals is unresolved. Nothing has been deployed.
+
+### 2026-11-29 - Acquisition and program decisions, lot numbers, identifier blocks
+
+Keyless public drops-API readbacks completed at `2026-11-29T13:21:05.807Z`
+(Museum Wave) and `2026-11-29T13:21:11.884Z` (The Memes Main Stage) reported
+seven decisions as `WINNER`:
+
+| Serial | Drop | Rating | Raters |
+|---|---|---|---|
+| `1336667` MAX PAIN by XCOPY | `87e1fc3a-deef-4d1d-bf36-b2a44507f17b` | 97,358,417 | 25 |
+| `1344468` Salgado, *Amazônia* (six parts) | `4eeb759a-74e8-43b6-a155-f9b015f003df` | 73,600,740 | 15 |
+| `1623969` The Assembly Collection (five parts) | `0092c0c3-8e89-467d-b890-5995423b5aac` | 160,881,473 | 45 |
+| `1661405` Terraforms acquisition | `9228008e-dee5-4f81-89bd-72016166c6ff` | 72,534,451 | 17 |
+| `943899` Keys and Gates (Main Stage) | `50a07ae1-6b8c-4e4a-b835-5489428a1595` | 132,542,952 | 132 |
+| `1400081` Chromie Squiggle Museum Acquisition (Main Stage) | `21864547-9df2-46f0-9ef9-c6bf13814b5c` | 60,979,208 | 81 |
+| `1430698` Permanent Pepe (Main Stage) | `a5835e6d-ddfa-454b-9ec9-470ec2a91eac` | 81,478,471 | 105 |
+
+Records `6529NM-GOV-<serial>` for all seven are constructed and await
+independent review. The Memes contract's `uri(id)` for cards 493, 550, and 551
+returned the Arweave metadata cited in the three Main Stage records. The two
+multipart proposals carry one evidence reference per part and no
+`proposal_text_sha256`, since no single part holds the whole proposal.
+
+Lot numbers follow arrival in custody: `.004` MAX PAIN, `.005` Salgado, `.006`
+Chromie Squiggle #6529, `.007` The Assembly Collection. The identifier blocks
+for the parallel lot and program workstreams are in the roadmap entry of the
+same date. Pull request #73 adds `scripts/acquire_wave_governance_evidence.py`; this
+change adds the same file with `--wave-id` and `--multipart`, so #73 takes the
+version on `main` when it merges `main` in. Nothing has been deployed.
+
+### 2026-11-29 - the Museum displays every work it holds
+
+The owner directed on 29 November 2026 that the Museum displays every work in
+its collection, with public display derivatives, a public page and the standard
+affordances. Display rests on holding the work. Rights records state copyright
+and terms for reuse and credit; they are not a condition on display.
+
+The rule is in `RIGHTS.md` ("Display of the collection", cited as
+`6529NM-COLLECTION-DISPLAY-01`) and `AGENTS.md`. The accession and stewardship
+standards, the proposed-gift and program-media documents, the public entity
+ontology and the templates no longer treat display as a permission. The
+rights registry's Museum reading of display and online presentation is
+`ordinary` for every expression where it had been `contextual`.
+
+In the machinery, a rights status no longer removes zoom, full-screen or
+interactive affordances in `scripts/validate.py`. The publication inventory
+publishes every accession lot that has a presentation manifest, and a bad
+citation now fails the check instead of dropping the lot's media. A lot
+manifest cites the collection rule or a lot display record. The Keys and Gates
+media generator has no withheld state and requires a derivative for every
+selected work. `tests/test_collection_display_rule.py` keeps the rule in place.
+
+The publication record review stage (`prepared_for_contextual_museum_display_pending_review`
+before an independent review) remains: it reviews the record's accuracy, not
+whether a work may be shown.
+
+Open: the public entity layer still presents the five Magnum works through
+their historical Wave images, and the Vera Molnár still lacks zoom and
+full-screen. Both need regenerated entity records through the reviewed
+publication flow (candidate, independent review, catalog activation).
+
 ### 2026-11-29 - Assembly artist batch B10
 
 Branch `assembly-artists-b10` adds six AGENT and six ARTIST records, generated by
