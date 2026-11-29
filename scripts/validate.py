@@ -41,6 +41,7 @@ TYPED_REFERENCE_TARGET_TYPE_MATRIX = {
 # collection"). A rights status records copyright and reuse terms; it never
 # removes a display affordance. Only download, a reuse affordance, depends on it.
 REUSE_AFFORDANCE_RIGHTS_STATUSES = {"cleared", "cleared_with_conditions"}
+VISUAL_AFFORDANCES = {"thumbnail", "hero", "zoom", "fullscreen"}
 
 
 class DuplicateJsonKeyError(ValueError):
@@ -1082,8 +1083,8 @@ def validate_public_media(media: Any, label: str) -> list[str]:
         or source_status != "mutable_external"
     ):
         issues.append(f"{label}: interact_sandboxed requires visual mutable-external text/html")
-    if any(item in affordances for item in {"zoom", "fullscreen"}) and visual is not True:
-        issues.append(f"{label}: zoom/fullscreen requires visual media")
+    if visual is not True and any(item in affordances for item in VISUAL_AFFORDANCES):
+        issues.append(f"{label}: thumbnail, hero, zoom, and fullscreen require visual media")
     return issues
 
 
