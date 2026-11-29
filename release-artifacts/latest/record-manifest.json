@@ -56,8 +56,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:6e4325cea1745d34bb927c366c64024ace8ecda7eea87d291bba16576772c147",
-      "size": 66952
+      "sha256": "sha256:c8ced1eaacbf1f79f13f9c2faecdd3ae2b0936ff77450bc1498a84909667debd",
+      "size": 67506
     },
     {
       "byte_mode": "lf-normalized",
@@ -82,6 +82,12 @@
       "path": "docs/casey-accession-control.md",
       "sha256": "sha256:97d166a72d654b70a88afa0429a9ebb24fbb33d1c5dc1612c11dc6036321cd13",
       "size": 7661
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "path": "docs/catalogue-model.md",
+      "sha256": "sha256:0069e64edaa490e34686a2112d0c01fc8d597c5b6b0c4ae6b4cf391522b1cf88",
+      "size": 13555
     },
     {
       "byte_mode": "lf-normalized",
@@ -222,8 +228,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/implementation-roadmap.md",
-      "sha256": "sha256:80ebd24d83ad3411e1784c89a211d4eb7e4da85cf291429262db33b1cfb395cf",
-      "size": 43701
+      "sha256": "sha256:02c73a2e60d5b275cd691914d2ce26e4cb5b72cdb6b777b18d10f4aba0262019",
+      "size": 44326
     },
     {
       "byte_mode": "lf-normalized",
@@ -9039,9 +9045,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x941baa72a6e74e10cbd90f585aa22ab87e09c404659544378c3f2568933d5bc4"
+    "digest": "0x1cd70bfd6bf17929a91f3b8bc42cf1cf4f0ff2cc8d5ca2aeaa3e3f6c65908803"
   },
-  "manifest_sha256": "sha256:26f34857b3a828c8a103252d31707d393d96251a13162af525d12b33ef656713",
+  "manifest_sha256": "sha256:a3d2837bed32e315e7e724f39f47d5c2cbf4bbe4fef98fcdd72cf83b51dc1add",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
