@@ -16,9 +16,11 @@ by the token, contract or the artist's own published address, and by the
 artist's own site and independent press.
 
 Each ARTIST record's practice evidence names the public collections that hold
-the artist's work, one class-D reference per holding labelled
-``Public collection: <institution>, <city>; <object or page>``, sourced to the
-institution's own collection page.
+the artist's work in the form set by ``artist_public_collections`` (#85): one
+class-D reference per holding, labelled with the institution, the city where
+the name does not give it, and the work's title, with a note that opens
+``Public collection holding`` and carries the object number. Each is sourced
+to the institution's own collection page.
 
 Platform names, handles and ENS names appear in the evidence labels, where they
 identify the artist; the name variants hold names only.
@@ -27,6 +29,8 @@ identify the artist; the name variants hold names only.
 from __future__ import annotations
 
 from typing import Any
+
+import artist_public_collections as public_collections
 
 ACTOR = "claude-task:assembly-artists-b09-2026-11-29"
 CONSTRUCTED_AT = "2026-11-29T17:00:00Z"
@@ -57,8 +61,8 @@ def chain(label: str, uri: str) -> Source:
     return (label, uri, WEB_AT, "A")
 
 
-def holding(institution: str, city: str, item: str, uri: str, observed_at: str = HOLDINGS_AT) -> Source:
-    return (f"Public collection: {institution}, {city}; {item}", uri, observed_at, "D")
+def holding(institution: str, city: str | None, title: str | None, record: str | None, uri: str, observed_at: str = HOLDINGS_AT) -> dict[str, Any]:
+    return public_collections.holding(institution, city, title, record, uri, observed_at)
 
 
 DECISION: Source = ("The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection", DECISION_PATH, DECISION_AT, "B")
@@ -202,7 +206,7 @@ ARTISTS: list[dict[str, Any]] = [
         "areas": ["appropriated photography", "collage and print process", "AI and the photographic image"],
         "practice_sources": [GEJ_SITE, GEJ_BJP, GEJ_YIELD, GEJ_C4, GEJ_OBSCURA, OBSCURA_FOUNDRY],
         "holdings": [
-            holding("Victoria and Albert Museum", "London", "Flowers for Donald and Countries glorious, 2018, photobook, 38041019000496", "https://collections.vam.ac.uk/item/O1786572/"),
+            holding("Victoria and Albert Museum", "London", "Flowers for Donald and Countries glorious", "38041019000496", "https://collections.vam.ac.uk/item/O1786572/"),
         ],
     },
     {
@@ -326,7 +330,8 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
                 raise ValueError(f"Assembly B09 {entity_type} binding for {source_key!r} is {bound!r}, expected {artist[field]!r}")
         study = m.evidence(study_label(m, artist), study_path(artist), at, "E")
         authority_evidence = [ev(source) for source in artist["authority_sources"]]
-        practice_evidence = [study, *(ev(source) for source in artist["practice_sources"]), *(ev(source) for source in artist["holdings"])]
+        holdings = sorted(artist["holdings"], key=public_collections.sort_key)
+        practice_evidence = [study, *(ev(source) for source in artist["practice_sources"]), *(public_collections.holding_evidence(item) for item in holdings)]
         variants = [
             {"value": value, "variant_role": role, "source_kind": kind, "evidence_refs": [ev(source) for source in sources]}
             for value, role, kind, sources in artist["names"]

@@ -28,7 +28,7 @@ def closing_headings(has_holdings: bool) -> list[str]:
     ]
 
 
-HOLDING_LABEL = re.compile(r"^Public collection: [^;]+, [^;]+; [^;]+$")
+HOLDING_LABEL = re.compile(r"^[^:;]+(, [^:;]+)?: .+$")
 
 
 def payload(entity_id: str) -> dict:
@@ -77,10 +77,10 @@ class AssemblyArtistsB09Tests(unittest.TestCase):
             expected = "established" if authority_files else "provisional"
             self.assertEqual(artist["authority_status"], expected, artist["key"])
 
-    def test_public_collections_are_class_d_practice_evidence(self) -> None:
+    def test_public_collections_follow_the_holdings_format(self) -> None:
         for artist in batch.ARTISTS:
             practice = payload(artist["art"])["profile"]["practice"]["evidence_refs"]
-            holdings = [ref for ref in practice if ref["label"].startswith("Public collection: ")]
+            holdings = [ref for ref in practice if ref.get("notes", "").startswith("Public collection holding")]
             self.assertEqual(len(holdings), len(artist["holdings"]), artist["key"])
             for ref in holdings:
                 self.assertEqual(ref["evidence_class"], "D")
@@ -89,7 +89,13 @@ class AssemblyArtistsB09Tests(unittest.TestCase):
 
     def test_earlier_review_scope_is_unchanged(self) -> None:
         records = migration.build_records(False, None)
-        arguments = migration.infer_scoped_review_arguments(records)
+        # The public-collection amendments (#85) form their own scope as well.
+        earlier = {
+            relative: record
+            for relative, record in records.items()
+            if record["payload"]["constructor"]["id"] != migration.artist_public_collections.ACTOR
+        }
+        arguments = migration.infer_scoped_review_arguments(earlier)
         self.assertTrue(arguments["reviewed"])
         self.assertEqual(arguments["scoped_review_arguments"][batch.ACTOR], {"reviewed": False, "reviewer_id": None})
 

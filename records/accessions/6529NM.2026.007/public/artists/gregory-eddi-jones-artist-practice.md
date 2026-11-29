@@ -42,7 +42,7 @@ In #14 pink blossom and pale blue sky fill the square. Over them a sequence of w
 
 ### Collections and reference files
 
-[Victoria and Albert Museum, *Flowers for Donald and Countries glorious*, 2018, photobook, 38041019000496](https://collections.vam.ac.uk/item/O1786572/).
+[Victoria and Albert Museum, London: *Flowers for Donald and Countries glorious*](https://collections.vam.ac.uk/item/O1786572/), 2018, photobook, 38041019000496.
 
 ### The works
 
