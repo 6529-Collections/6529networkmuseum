@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1ef8bd3c29dc4024cce2d17686d5376ef2fc23e1534dc33f504b6e762276dfb7"
+      "digest": "0x2098d3be75624c264ee0f4caabdecec721b0666ee9307564dd9f2b7f39bb4009"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c78620eeb7becdf0d54beb22dc6e283e421c8e9988518f1ee03782fc792043b9",
+    "payload_sha256": "sha256:4990aa1f093f12fb34cf5c81fd1ce1016e9f2d879f67a07572479dcb51da5cea",
     "preferred_label": "Amy Woodward",
     "profile": {
       "authority": {
@@ -219,7 +219,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

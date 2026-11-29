@@ -65,7 +65,7 @@ def holding(institution: str, city: str | None, title: str | None, record: str |
     return public_collections.holding(institution, city, title, record, uri, observed_at)
 
 
-DECISION: Source = ("The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection", DECISION_PATH, DECISION_AT, "B")
+DECISION: Source = ("Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift", DECISION_PATH, DECISION_AT, "B")
 FOUNDATION_CONTRACT = "https://etherscan.io/address/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405"
 OBSCURA_FOUNDRY = web("Obscura, Introducing the Obscura Foundry Commission, 18 March 2022", "https://paragraph.com/@obscuradao/introducing-the-obscura-foundry-commission")
 

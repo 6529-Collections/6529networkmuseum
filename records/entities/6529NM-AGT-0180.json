@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe89ad261e9a138024f236927f870f8914378d2ef7407b9d21410b7c0d954da90"
+      "digest": "0x5b8c2468680d862622b897f7b711cf619928d46269796d16525fc8c303257c50"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:afc32cdb2d0815fd2721b45c0bb69e55f173e60b8f7c55aef3882db0e892f13c",
+    "payload_sha256": "sha256:e5a4d9152cc59721bfe7c67d1d15ebc14c2f2d16e269431ef89c503d4348177e",
     "preferred_label": "Amy Woodward",
     "profile": {
       "agent_kind": "PERSON",
@@ -104,7 +104,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+            "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -169,7 +169,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },

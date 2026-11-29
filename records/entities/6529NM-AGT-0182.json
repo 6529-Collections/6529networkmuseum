@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x096f083dd486a18fba89a27b91cd65ac5b819832a0ae73db1a9d99c6f90d92a4"
+      "digest": "0xb19c88fdcf63a5a1afb9191158bca2818f48cda948be98c7cad6da8fa065324a"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:2211ab414a8b832fb3d6ce906237b278ac3519a4f8d5e8d86feb16e4c084d4e6",
+    "payload_sha256": "sha256:191216bde231d48f828acdbe260c43ae8b09ecac0facd130b6f45e9e8bda8233",
     "preferred_label": "Gregory Eddi Jones",
     "profile": {
       "agent_kind": "PERSON",
@@ -92,7 +92,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+            "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -163,7 +163,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },

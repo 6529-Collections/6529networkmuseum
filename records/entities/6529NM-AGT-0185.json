@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1aee31697fbedfcc9c0ff9de626bfa54e1b1205a0d8254f9903f190f73133ba2"
+      "digest": "0x5427f6ad3a7cdddf1b46dda0a578ee1b155cfc58ab2a11f6f3af588d07ddb642"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:94f52080a481197ef45389038ed544d4840cfd4cd34fc80e2c8fb786d6b06480",
+    "payload_sha256": "sha256:4c3c6e59a16197d3b8e5ded189b3cedfbaf552b636dee4c22642670a29a203a1",
     "preferred_label": "Omar Z. Robles",
     "profile": {
       "agent_kind": "PERSON",
@@ -98,7 +98,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+            "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -163,7 +163,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },

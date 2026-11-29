@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf7e6f4c6a23352c0f9555b583138babe804dc5f6af313e7d76740b17bf36cf4d"
+      "digest": "0x85f547ed1ec96b8371dba1e84270a5234ccc41fe8328a94cd959a23f49dbeb05"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:f97f86ed4b00e5f02215477e4dc38ba56d1e610754a9323186b7709c9a4eda60",
+    "payload_sha256": "sha256:b43eaaf4855c3844e3fc47cd4557b74db1d4ea4c1ad401b2a59e5725f59bea7f",
     "preferred_label": "Gregory Eddi Jones",
     "profile": {
       "authority": {
@@ -226,7 +226,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

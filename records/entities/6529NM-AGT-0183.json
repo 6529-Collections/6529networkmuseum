@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8b32eb4c0c1289f1eeb145a52765f3d634d81fc7429f5e5de5e6087c5b0cd6a7"
+      "digest": "0x57ebea282266ba299dcea569b5b79b9e6081588ee80bc51b9d5fd388bbf72cb0"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:61e186f18e1b7b47b4938fbf12c57fb27a04b5ec53522f220c194f2872600c7e",
+    "payload_sha256": "sha256:4e47941c739f2105c8c6a29143f9232cec3f3ebdda33c514067cf2c860cc93c3",
     "preferred_label": "Fernando Gallegos",
     "profile": {
       "agent_kind": "PERSON",
@@ -92,7 +92,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+            "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -170,7 +170,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },

@@ -1,8 +1,10 @@
 # Ryan Struck: The Things We Throw Away
 
-Ryan Struck photographs what people discard. For more than a decade he has followed abandoned television sets to the curbs and roadsides of the northeastern United States, treating each set as a portrait of the consumer life that put it out. The same attention to the overlooked runs through his pictures of beach trash cans, the road and the coast. In *Small Set* a little television stands on the gravel in front of a one-storey house with white siding and red shutters. An old tyre leans beside it. A new porch roof on raw timber posts shades the door, weeds climb the wall, and trees crowd the roof behind. Struck's note for the picture records that, driving through Pennsylvania, a tiny screen caught the edge of his vision.[^1]
+Based in New York[^1]
 
-Struck describes himself as a self-taught photographer and director based in New York City.[^2] He studied history and archaeology and did not train in film; in 2018 *Maekan* traced his path from archaeology to photography and then to directing.[^3] His commercial work, for brands, agencies and magazines, covers lifestyle, action, surf and portrait photography; the clients he lists include Patagonia, Red Bull, Google, *Outside*, *Rolling Stone*, *GQ* and Timex.[^2] As a director he has made a spot for the shoemaker GREATS (2018), the Clif Bar short *It Starts With The River* (2019), about Living Lands & Waters on the Ohio River, and films for Timex.[^4]
+Ryan Struck photographs what people discard. For more than a decade he has followed abandoned television sets to the curbs and roadsides of the northeastern United States, treating each set as a portrait of the consumer life that put it out. The same attention to the overlooked runs through his pictures of beach trash cans, the road and the coast. In *Small Set* a little television stands on the gravel in front of a one-storey house with white siding and red shutters. An old tyre leans beside it. A new porch roof on raw timber posts shades the door, weeds climb the wall, and trees crowd the roof behind. Struck's note for the picture records that, driving through Pennsylvania, a tiny screen caught the edge of his vision.[^2]
+
+Struck describes himself as a self-taught photographer and director.[^1] He studied history and archaeology and did not train in film; in 2018 *Maekan* traced his path from archaeology to photography and then to directing.[^3] His commercial work, for brands, agencies and magazines, covers lifestyle, action, surf and portrait photography; the clients he lists include Patagonia, Red Bull, Google, *Outside*, *Rolling Stone*, *GQ* and Timex.[^1] As a director he has made a spot for the shoemaker GREATS (2018), the Clif Bar short *It Starts With The River* (2019), about Living Lands & Waters on the Ohio River, and films for Timex.[^4]
 
 ## The television series
 
@@ -24,7 +26,7 @@ Struck registered ryanstruck.eth and opened his Foundation account on 12 Decembe
 
 *Small Set* belongs to *TV Series*, which Struck released himself on 29 March 2022. Fifteen photographs followed between March and early April and were first sold through OpenSea that April; a sixteenth, *Survivor*, was added in December 2023.[^12] *Booooooom* presented the release in May 2022.[^13] The series' *Channel 1* is, by its own note, the original television that started the project, photographed in 2013.[^12]
 
-*Small Set* was released on 30 March 2022.[^12] Its screen is the smallest thing in the frame. The house behind it is half renewed: the porch posts are raw new timber, the siding and shutters older, the yard unfinished, and the set sits at the threshold beside the tyre like the last of an old life waiting to be cleared. Struck photographs the scene level and from the front, so the small dark screen faces the camera from the doorstep.[^1]
+*Small Set* was released on 30 March 2022.[^12] Its screen is the smallest thing in the frame. The house behind it is half renewed: the porch posts are raw new timber, the siding and shutters older, the yard unfinished, and the set sits at the threshold beside the tyre like the last of an old life waiting to be cleared. Struck photographs the scene level and from the front, so the small dark screen faces the camera from the doorstep.[^2]
 
 ## Sources
 
@@ -42,8 +44,8 @@ Published by the 6529 Network Museum, version 1, 29 November 2026. Research cuto
 
 Suggested citation: 6529 Network Museum, “Ryan Struck: The Things We Throw Away,” version 1, 29 November 2026.
 
-[^1]: Museum observation of *Small Set*, 29 November 2026; [token metadata](https://arweave.net/85PeTNc6ujyL4tcmKldR-khpxf03zil7PxdH9Ichsjk), which names the artist. Copyright in the photograph remains with the artist; its terms read © Ryan Struck 2022, all rights reserved, and state that the NFT is not to be printed or copied in any physical medium.
-[^2]: [Ryan Struck, Bio and Contact](https://ryanstruck.com/Bio-&-Contact/1/). *Booooooom* also calls him New York-based; the structured data of his site describes him as based in New Jersey.
+[^1]: [Ryan Struck, Bio and Contact](https://ryanstruck.com/Bio-&-Contact/1/). *Booooooom* also calls him New York-based; the structured data of his site describes him as based in New Jersey.
+[^2]: Museum observation of *Small Set*, 29 November 2026; [token metadata](https://arweave.net/85PeTNc6ujyL4tcmKldR-khpxf03zil7PxdH9Ichsjk), which names the artist. Copyright in the photograph remains with the artist; its terms read © Ryan Struck 2022, all rights reserved, and state that the NFT is not to be printed or copied in any physical medium.
 [^3]: [*Maekan*, Eugene Kan, 18 October 2018, archived](https://web.archive.org/web/20191019222013/https://maekan.com/article/relics-on-the-curbside-a-series-of-abandoned-tvs-with-ryan-struck/).
 [^4]: Video pages on [the artist's site](https://ryanstruck.com/), posted November 2018, January 2019 and November 2019.
 [^5]: [*Booooooom*, Photographer Spotlight, 28 June 2018](https://www.booooooom.com/2018/06/28/photographer-spotlight-ryan-struck/).
