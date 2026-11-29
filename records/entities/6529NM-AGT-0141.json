@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd3113b118d18460bc1e49b61ea568fe85b7776e40209a1f1198f46d79f50d817"
+      "digest": "0x09fe7794b0123dff7124bd9c927eec67d18dce8d1dc0213058e6fd06a7c3e72c"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -45,14 +45,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969 names the artist",
+        "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:474ca95e651b66c16fea601d20270700f36c17e47f11461bb63c7c8b2e8e307d",
+    "payload_sha256": "sha256:ae8c68af7a677ae811f83c41b049c8009bf3282061d7e3ac67875483581219d8",
     "preferred_label": "Poulomi Basu",
     "profile": {
       "agent_kind": "PERSON",
@@ -74,7 +74,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969 names the artist",
+            "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
             "observed_at": "2026-11-29T13:24:43.051Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
@@ -104,7 +104,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Museum Wave decision 1623969 names the artist",
+              "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:24:43.051Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -117,7 +117,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata description, Centralia #7",
+              "label": "Release text of Centralia #7",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/80141737210111839928667523403933295145384279437019335330195524798370386280449"
             }
@@ -163,7 +163,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969 names the artist",
+          "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
           "observed_at": "2026-11-29T13:24:43.051Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
         }

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xfd25503c79200bcd62a2dac026cb17f97d6a20a31352f6d6397c7b1216927e6e"
+      "digest": "0x82611caeee6d213b61192c77d0b379d2189301c31534122901a609e313f9f5f9"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "Pietro Paolini artist-practice study",
         "observed_at": "2026-11-29T14:20:00Z",
-        "sha256": "sha256:7e6089d92e177fda63e8b5f44ccc52490097c0d3405e4251bb2ee256d28dc78c",
+        "sha256": "sha256:bf958d34ffe9f51a40a7422c2a9e2977082c32a9e4548bb70d2750bfc4578ac7",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pietro-paolini-artist-practice.md"
       },
       {
@@ -46,20 +46,20 @@
       },
       {
         "evidence_class": "B",
-        "label": "TerraProject, Bolivianas, linking the token collection",
+        "label": "TerraProject, Bolivianas, with a link to the Foundation collection",
         "observed_at": "2026-11-29T14:15:00Z",
         "uri": "https://www.terraproject.net/works/bolivianas/"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata description, Buscando a Bolivar - Bolivia#03",
+        "label": "Token text of Buscando a Bolívar – Bolivia#03, with Paolini’s account of the journey",
         "observed_at": "2026-11-29T14:15:00Z",
         "uri": "ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:4e74095715b960e37a9a60f09ce0b2c13a110fd15f2e2621b9cf3f37755301ed",
+    "payload_sha256": "sha256:dad3b7ca53c421be5296a331f71b01864028a50718a8e50b0d4e2c72a4127f21",
     "preferred_label": "Pietro Paolini",
     "profile": {
       "authority": {
@@ -72,7 +72,7 @@
             "evidence_class": "E",
             "label": "Pietro Paolini artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:7e6089d92e177fda63e8b5f44ccc52490097c0d3405e4251bb2ee256d28dc78c",
+            "sha256": "sha256:bf958d34ffe9f51a40a7422c2a9e2977082c32a9e4548bb70d2750bfc4578ac7",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pietro-paolini-artist-practice.md"
           },
           {
@@ -101,7 +101,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Editorial RM, Buscando a Bolivar",
+              "label": "Editorial RM, Buscando a Bolívar",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://www.editorialrm.com/en/catalog/buscando-a-bolivar"
             }
@@ -122,11 +122,11 @@
             "evidence_class": "E",
             "label": "Pietro Paolini artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:7e6089d92e177fda63e8b5f44ccc52490097c0d3405e4251bb2ee256d28dc78c",
+            "sha256": "sha256:bf958d34ffe9f51a40a7422c2a9e2977082c32a9e4548bb70d2750bfc4578ac7",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pietro-paolini-artist-practice.md"
           }
         ],
-        "summary": "Pietro Paolini, a Florentine photographer and a founder of the collective TerraProject, photographed Bolivia, Ecuador and Venezuela under Morales, Correa and Chávez for Buscando a Bolívar (2019). The Museum holds his 2010 view of La Paz from the Bolivian part of the project."
+        "summary": "Pietro Paolini, a Florentine photographer and a founder of the collective TerraProject, photographed Bolivia under Evo Morales, Ecuador under Rafael Correa and Venezuela around the death of Hugo Chávez between 2009 and 2014, and gathered the work in Buscando a Bolívar (2019). The Museum holds his 2010 view of La Paz from the Bolivian part."
       },
       "profile_type": "ARTIST"
     },
@@ -150,7 +150,7 @@
           "evidence_class": "E",
           "label": "Pietro Paolini artist-practice study",
           "observed_at": "2026-11-29T14:20:00Z",
-          "sha256": "sha256:7e6089d92e177fda63e8b5f44ccc52490097c0d3405e4251bb2ee256d28dc78c",
+          "sha256": "sha256:bf958d34ffe9f51a40a7422c2a9e2977082c32a9e4548bb70d2750bfc4578ac7",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pietro-paolini-artist-practice.md"
         },
         {
@@ -161,13 +161,13 @@
         },
         {
           "evidence_class": "B",
-          "label": "TerraProject, Bolivianas, linking the token collection",
+          "label": "TerraProject, Bolivianas, with a link to the Foundation collection",
           "observed_at": "2026-11-29T14:15:00Z",
           "uri": "https://www.terraproject.net/works/bolivianas/"
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata description, Buscando a Bolivar - Bolivia#03",
+          "label": "Token text of Buscando a Bolívar – Bolivia#03, with Paolini’s account of the journey",
           "observed_at": "2026-11-29T14:15:00Z",
           "uri": "ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json"
         }

@@ -46,7 +46,9 @@ def _holding(label: str, record_note: str, uri: str, observed_at: str) -> dict[s
     return _source(label, uri, "D", record_note, observed_at=observed_at)
 
 
-WAVE = _source("Museum Wave decision 1623969 names the artist", WAVE_DECISION_URL, "B", observed_at=WAVE_OBSERVED_AT)
+AGENT_ONLY = {"agent_only": True}
+
+WAVE = _source("The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist", WAVE_DECISION_URL, "B", observed_at=WAVE_OBSERVED_AT)
 
 # Each entry: identity keys and IDs, the study file, the practice summary, the
 # name variants with their evidence, and the identity and authority evidence.
@@ -64,11 +66,11 @@ ARTISTS: list[dict[str, Any]] = [
                 _source("Tate artist record", "https://www.tate.org.uk/art/artists/cristina-de-middel-20458", "D"),
                 WAVE,
             ]),
-            ("Cristina De Middel", "alternate", "artist_statement", [
+            ("Cristina De Middel", "alternate", "artist_statement", AGENT_ONLY, [
                 _source("Artist curriculum vitae", "https://lademiddel.com/wp-content/uploads/2026/07/CV_Cristina-De-Middel.0226.ENGLISH-.pdf", "B"),
             ]),
-            ("Cristina De Middel", "source_label", "published_source", [
-                _source("Token metadata Creator field, HAMBA from THE AFRONAUTS", "https://arweave.net/Ob7Z9WgK0JaqYAJdsqAq7iMoAuXkte0hBWrnmPlaXsA", "B"),
+            ("Cristina De Middel", "source_label", "published_source", AGENT_ONLY, [
+                _source("Artist credit in the token text of HAMBA from THE AFRONAUTS", "https://arweave.net/Ob7Z9WgK0JaqYAJdsqAq7iMoAuXkte0hBWrnmPlaXsA", "B"),
             ]),
             ("Cristina de Middel Puch", "alternate", "published_source", [
                 _source("Spanish Ministry of Culture, Gold Medals for Merit in the Fine Arts 2024", "https://www.cultura.gob.es/actualidad/2024/12/241223-cmin-medallas-bellas-artes.html", "D"),
@@ -80,8 +82,8 @@ ARTISTS: list[dict[str, Any]] = [
             WAVE,
         ],
         "holdings": [
-            _holding('Deutsche Börse Photography Foundation: HAMBA, JAMBO and YINQABA', 'collection artist page, c-prints from The Afronauts dated 2012', 'https://www.deutscheboersephotographyfoundation.org/en/collect/artists/cristina-de-middel.php', '2026-11-29T14:05:00Z'),
-            _holding('Tate', 'Cristina de Middel artist page, 46 works', 'https://www.tate.org.uk/art/artists/cristina-de-middel-20458', '2026-11-29T14:05:00Z'),
+            _holding('Deutsche Börse Photography Foundation, Frankfurt am Main: HAMBA, JAMBO and YINQABA', 'collection artist page, c-prints from The Afronauts dated 2012', 'https://www.deutscheboersephotographyfoundation.org/en/collect/artists/cristina-de-middel.php', '2026-11-29T14:05:00Z'),
+            _holding('Tate, London: 46 works', 'Cristina de Middel artist page', 'https://www.tate.org.uk/art/artists/cristina-de-middel-20458', '2026-11-29T14:05:00Z'),
         ],
         "authority_links": [
             _source("Wikidata Q16215220", "https://www.wikidata.org/wiki/Q16215220", "D",
@@ -102,7 +104,7 @@ ARTISTS: list[dict[str, Any]] = [
                 WAVE,
             ]),
             ("Poulomi Basu", "source_label", "published_source", [
-                _source("Token metadata description, Centralia #7", "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/80141737210111839928667523403933295145384279437019335330195524798370386280449", "B"),
+                _source("Release text of Centralia #7", "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/80141737210111839928667523403933295145384279437019335330195524798370386280449", "B"),
             ]),
         ],
         "identity": [
@@ -133,7 +135,7 @@ ARTISTS: list[dict[str, Any]] = [
                 WAVE,
             ]),
             ("Kris Graves", "source_label", "published_source", [
-                _source("Token metadata Artist attribute, Privileged Mediocrity - The Arm of Stonewall Jackson", "ipfs://QmSwz9nSccSzoekF6AZFEMeB4hi8dDS2zigKXA8mXETiFg/11", "B"),
+                _source("Artist credit in the token text of Privileged Mediocrity – The Arm of Stonewall Jackson", "ipfs://QmSwz9nSccSzoekF6AZFEMeB4hi8dDS2zigKXA8mXETiFg/11", "B"),
             ]),
         ],
         "identity": [
@@ -165,7 +167,7 @@ ARTISTS: list[dict[str, Any]] = [
         ],
         "identity": [
             _source("Artist website", "https://michaelchristopherbrown.com/info", "B"),
-            _source("ENS name of the creator address of the three works", "https://etherscan.io/name-lookup-search?id=michaelchristopherbrown.eth", "A"),
+            _source("michaelchristopherbrown.eth, the Ethereum name of the address that issued the three works", "https://etherscan.io/name-lookup-search?id=michaelchristopherbrown.eth", "A"),
             WAVE,
         ],
         "holdings": [],
@@ -179,7 +181,7 @@ ARTISTS: list[dict[str, Any]] = [
         "label": "Kiliii Yuyan",
         "agent": "6529NM-AGT-0144",
         "artist": "6529NM-ART-0144",
-        "summary": "Kiliii Yuyan, a photographer of Hèzhé (Nanai) and Chinese descent, built skin-on-frame kayaks for about twenty years and began photographing in Alaska, where National Geographic published his story on the Iñupiat whaling crews of Utqiaġvik in 2018. The Museum holds his photograph of a captive gyrfalcon in Nome, Alaska, from the series Rumors of Arctic Belonging.",
+        "summary": "Kiliii Yuyan, a photographer of Hèzhé (Nanai) and Chinese descent, built skin-on-frame kayaks for about twenty years and began photographing in Alaska while learning to sew sealskin boats from Iñupiaq elders in Utqiaġvik. National Geographic published his story on the town’s whaling crews in 2018. The Museum holds his photograph of a captive gyrfalcon in Nome, Alaska, from the series Rumors of Arctic Belonging.",
         "areas": ["documentary photography", "Indigenous communities and conservation", "the Arctic"],
         "names": [
             ("Kiliii Yuyan", "preferred", "artist_statement", [
@@ -187,7 +189,7 @@ ARTISTS: list[dict[str, Any]] = [
                 WAVE,
             ]),
             ("Kiliii Yuyan", "source_label", "published_source", [
-                _source("Token metadata Artist attribute, Rumors of Arctic Belonging - Captive Gyrfalcon, Nome, Alaska", "ipfs://QmVZicoUGtAv47hcYD7hyWGRLBUeumb17okcqBPGNvRPeq/13", "B"),
+                _source("Artist credit in the token text of Rumors of Arctic Belonging – Captive Gyrfalcon, Nome, Alaska", "ipfs://QmVZicoUGtAv47hcYD7hyWGRLBUeumb17okcqBPGNvRPeq/13", "B"),
             ]),
             ("Kiliii Yüyan", "alternate", "published_source", [
                 _source("National Geographic Society, explorer profile", "https://www.nationalgeographic.com/impact/article/kiliii-yuyan-explorer-story", "D"),
@@ -214,7 +216,7 @@ ARTISTS: list[dict[str, Any]] = [
         "areas": ["portrait photography", "documentary photography", "film"],
         "names": [
             ("Joey L", "preferred", "published_source", [
-                _source("Token metadata Artist attribute, Ethiopia - Ahemed at Dallol", "ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22", "B"),
+                _source("Artist credit in the token text of Ethiopia – Ahemed at Dallol", "ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22", "B"),
             ]),
             ("Joey L.", "alternate", "published_source", [
                 _source("Sudest57 photographer page", "https://sudest57.com/en/photographers/joey-l-photographer/", "B"),
@@ -241,19 +243,19 @@ ARTISTS: list[dict[str, Any]] = [
         "label": "Pietro Paolini",
         "agent": "6529NM-AGT-0146",
         "artist": "6529NM-ART-0146",
-        "summary": "Pietro Paolini, a Florentine photographer and a founder of the collective TerraProject, photographed Bolivia, Ecuador and Venezuela under Morales, Correa and Chávez for Buscando a Bolívar (2019). The Museum holds his 2010 view of La Paz from the Bolivian part of the project.",
+        "summary": "Pietro Paolini, a Florentine photographer and a founder of the collective TerraProject, photographed Bolivia under Evo Morales, Ecuador under Rafael Correa and Venezuela around the death of Hugo Chávez between 2009 and 2014, and gathered the work in Buscando a Bolívar (2019). The Museum holds his 2010 view of La Paz from the Bolivian part.",
         "areas": ["documentary photography", "collective practice", "photobooks"],
         "names": [
             ("Pietro Paolini", "preferred", "published_source", [
                 _source("TerraProject, About", "https://www.terraproject.net/about/", "B"),
                 _source("World Press Photo, 2012 Photo Contest", "https://www.worldpressphoto.org/collection/photo-contest/2012/pietro-paolini/1", "D"),
-                _source("Editorial RM, Buscando a Bolivar", "https://www.editorialrm.com/en/catalog/buscando-a-bolivar", "B"),
+                _source("Editorial RM, Buscando a Bolívar", "https://www.editorialrm.com/en/catalog/buscando-a-bolivar", "B"),
             ]),
         ],
         "identity": [
             _source("TerraProject, About", "https://www.terraproject.net/about/", "B"),
-            _source("TerraProject, Bolivianas, linking the token collection", "https://www.terraproject.net/works/bolivianas/", "B"),
-            _source("Token metadata description, Buscando a Bolivar - Bolivia#03", "ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json", "B"),
+            _source("TerraProject, Bolivianas, with a link to the Foundation collection", "https://www.terraproject.net/works/bolivianas/", "B"),
+            _source("Token text of Buscando a Bolívar – Bolivia#03, with Paolini’s account of the journey", "ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json", "B"),
         ],
         "holdings": [],
         "authority_links": [
@@ -322,10 +324,17 @@ def add_records(
             "observed_at": CONSTRUCTED_AT,
             "evidence_class": "E",
         }
-        name_variants = [
-            {"value": value, "variant_role": role, "source_kind": kind, "evidence_refs": refs}
-            for value, role, kind, refs in item["names"]
-        ]
+        # A variant marked AGENT_ONLY (a change of case, for example) stays a
+        # search key on the AGENT authority and is not printed with the artist.
+        agent_variants: list[dict[str, Any]] = []
+        artist_variants: list[dict[str, Any]] = []
+        for value, role, kind, *rest in item["names"]:
+            flags = rest[0] if len(rest) == 2 else {}
+            refs = rest[-1]
+            variant = {"value": value, "variant_role": role, "source_kind": kind, "evidence_refs": refs}
+            agent_variants.append(variant)
+            if not flags.get("agent_only"):
+                artist_variants.append(variant)
         identity = list(item["identity"])
         authority_links = list(item["authority_links"])
 
@@ -335,7 +344,7 @@ def add_records(
                 "profile_type": "AGENT",
                 "agent_kind": "PERSON",
                 "authority": {"authority_status": "established", "authority_record_ids": [], "evidence_refs": identity + authority_links},
-                "name_variants": name_variants,
+                "name_variants": agent_variants,
                 "role_contexts": ["artist", "photographer"],
             },
             [artist_id], identity, reviewed=args.get("reviewed", False),
@@ -348,7 +357,7 @@ def add_records(
                 "profile_type": "ARTIST",
                 "authority": {"authority_status": "established", "authority_record_ids": [agent_id], "evidence_refs": [study, *authority_links]},
                 "practice": {"summary": item["summary"], "areas": item["areas"], "evidence_refs": [study, *item["holdings"]]},
-                "name_variants": name_variants,
+                "name_variants": artist_variants,
             },
             [agent_id], [study, *identity], reviewed=args.get("reviewed", False),
         )

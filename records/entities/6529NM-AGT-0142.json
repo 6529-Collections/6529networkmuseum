@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xfbb0e4c81860c0ebc0860e2f4e3bbac3e2a7dc75a0bacdec32c2be9b60b5ef72"
+      "digest": "0xa817fec1b019c8243dfe04aabde2ce71d4525b63830fa5001f6204ab544b786c"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -45,14 +45,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969 names the artist",
+        "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:df317809d10a8d21bbb9138562d2dc2af10ce95016611a26e4f536a1102d19b3",
+    "payload_sha256": "sha256:69aca5aff44f7d54206040033fd2ffeeb3cf40327ff30fd29aa9dbc1448a5e0e",
     "preferred_label": "Kris Graves",
     "profile": {
       "agent_kind": "PERSON",
@@ -74,7 +74,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969 names the artist",
+            "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
             "observed_at": "2026-11-29T13:24:43.051Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
@@ -104,7 +104,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Museum Wave decision 1623969 names the artist",
+              "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:24:43.051Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -117,7 +117,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Privileged Mediocrity - The Arm of Stonewall Jackson",
+              "label": "Artist credit in the token text of Privileged Mediocrity – The Arm of Stonewall Jackson",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "ipfs://QmSwz9nSccSzoekF6AZFEMeB4hi8dDS2zigKXA8mXETiFg/11"
             }
@@ -163,7 +163,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969 names the artist",
+          "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
           "observed_at": "2026-11-29T13:24:43.051Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
         }

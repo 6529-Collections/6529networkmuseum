@@ -14,15 +14,15 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import assembly_artists_b05 as b05  # noqa: E402
 
-STUDY_HEADINGS = [
-    "## Formation and method",
-    "## Bodies of work",
+# Every study has the same sections in the same order; the first two
+# section headings are written for each artist.
+STUDY_FIXED_TAIL = [
     "## In the Collection",
     "## Sources",
-    "### Artist, publisher and agency sources",
-    "### Institutions, awards and collections",
+    "### Primary sources",
+    "### Institutions",
     "### Interviews and criticism",
-    "### Token records",
+    "### Ethereum records",
     "### Publication details",
 ]
 HOLDING_LABEL = re.compile(r"^[^:;]+(?:: .+)?$")
@@ -68,7 +68,9 @@ class AssemblyArtistsB05Tests(unittest.TestCase):
             self.assertEqual(agent["preferred_label"], artist["preferred_label"])
             preferred = [variant for variant in agent["profile"]["name_variants"] if variant["variant_role"] == "preferred"]
             self.assertEqual([variant["value"] for variant in preferred], [item["label"]])
-            self.assertEqual(agent["profile"]["name_variants"], artist["profile"]["name_variants"])
+            agent_variants = agent["profile"]["name_variants"]
+            for variant in artist["profile"]["name_variants"]:
+                self.assertIn(variant, agent_variants)
 
     def test_study_evidence_is_bound_to_the_study_bytes(self) -> None:
         for item in b05.ARTISTS:
@@ -109,7 +111,9 @@ class AssemblyArtistsB05Tests(unittest.TestCase):
         for item in b05.ARTISTS:
             text = (ROOT / b05.study_path(item)).read_text(encoding="utf-8")
             headings = [line for line in text.splitlines() if line.startswith("## ") or line.startswith("### ")]
-            self.assertEqual(headings, STUDY_HEADINGS, item["key"])
+            self.assertEqual(len(headings), 2 + len(STUDY_FIXED_TAIL), item["key"])
+            self.assertTrue(all(heading.startswith("## ") for heading in headings[:2]), item["key"])
+            self.assertEqual(headings[2:], STUDY_FIXED_TAIL, item["key"])
             self.assertTrue(text.startswith(f"# {item['label']}: "), item["key"])
             self.assertIn("Suggested citation: 6529 Network Museum,", text)
             notes = set(re.findall(r"\[\^(\d+)\]:", text))

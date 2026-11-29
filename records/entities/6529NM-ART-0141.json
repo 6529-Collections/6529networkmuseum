@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x563c4b1f5e66d3c62ac85d6218fd07879577810099dc2e44dce5b3afb26c0eb6"
+      "digest": "0xdeda8c507015bfbf3462c47e3a08afa625a62fb32aeb7262e6607b34e72153c1"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "Poulomi Basu artist-practice study",
         "observed_at": "2026-11-29T14:20:00Z",
-        "sha256": "sha256:eb7338c57212bcce899ccc57bd9d4abd3c3ba984899f2c3d67214a28e2000263",
+        "sha256": "sha256:71ec365a6c4bd7c22273aa8912084445db44bf6681978d41ac068a16f28efc6a",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
       },
       {
@@ -52,14 +52,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969 names the artist",
+        "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:6a7924072b1ae3b99cdea0e4189fc72a0887143da7de0e104e9976c51bee12b7",
+    "payload_sha256": "sha256:3a67fa460b9478dd4acace61ddf3108d266b4fb310c778376fee0ea067f301c0",
     "preferred_label": "Poulomi Basu",
     "profile": {
       "authority": {
@@ -72,7 +72,7 @@
             "evidence_class": "E",
             "label": "Poulomi Basu artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:eb7338c57212bcce899ccc57bd9d4abd3c3ba984899f2c3d67214a28e2000263",
+            "sha256": "sha256:71ec365a6c4bd7c22273aa8912084445db44bf6681978d41ac068a16f28efc6a",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
           },
           {
@@ -101,7 +101,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Museum Wave decision 1623969 names the artist",
+              "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:24:43.051Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -114,7 +114,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata description, Centralia #7",
+              "label": "Release text of Centralia #7",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/80141737210111839928667523403933295145384279437019335330195524798370386280449"
             }
@@ -135,7 +135,7 @@
             "evidence_class": "E",
             "label": "Poulomi Basu artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:eb7338c57212bcce899ccc57bd9d4abd3c3ba984899f2c3d67214a28e2000263",
+            "sha256": "sha256:71ec365a6c4bd7c22273aa8912084445db44bf6681978d41ac068a16f28efc6a",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
           },
           {
@@ -177,7 +177,7 @@
           "evidence_class": "E",
           "label": "Poulomi Basu artist-practice study",
           "observed_at": "2026-11-29T14:20:00Z",
-          "sha256": "sha256:eb7338c57212bcce899ccc57bd9d4abd3c3ba984899f2c3d67214a28e2000263",
+          "sha256": "sha256:71ec365a6c4bd7c22273aa8912084445db44bf6681978d41ac068a16f28efc6a",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
         },
         {
@@ -194,7 +194,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969 names the artist",
+          "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
           "observed_at": "2026-11-29T13:24:43.051Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
         }

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2009e74a232f2370b5815a774db27f79434967e030644561adc6791f426e1bc9"
+      "digest": "0x75fef2361f22270af96181f0ab534fbfd0326446015f8ffa17ed4b50b3482bd0"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "Kiliii Yuyan artist-practice study",
         "observed_at": "2026-11-29T14:20:00Z",
-        "sha256": "sha256:82247b815deaac512f056dcfc4d57416b2287fbc6b25178ffe3a356db521b207",
+        "sha256": "sha256:90a953b581c217737b699bd8b01749b15d370db2f7bbf371cb829a2f6e4878ab",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kiliii-yuyan-artist-practice.md"
       },
       {
@@ -52,14 +52,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969 names the artist",
+        "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:1b733e141cc9e93c8f273a7f8d1d0f96875e01041fad69d3ac711be112d68a43",
+    "payload_sha256": "sha256:30d25bdb1a76431362285c46ec58a3bfaebc65f2f322bbecb8ee1cd1fe8a74d3",
     "preferred_label": "Kiliii Yuyan",
     "profile": {
       "authority": {
@@ -72,7 +72,7 @@
             "evidence_class": "E",
             "label": "Kiliii Yuyan artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:82247b815deaac512f056dcfc4d57416b2287fbc6b25178ffe3a356db521b207",
+            "sha256": "sha256:90a953b581c217737b699bd8b01749b15d370db2f7bbf371cb829a2f6e4878ab",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kiliii-yuyan-artist-practice.md"
           },
           {
@@ -95,7 +95,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Museum Wave decision 1623969 names the artist",
+              "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:24:43.051Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -108,7 +108,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Rumors of Arctic Belonging - Captive Gyrfalcon, Nome, Alaska",
+              "label": "Artist credit in the token text of Rumors of Arctic Belonging – Captive Gyrfalcon, Nome, Alaska",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "ipfs://QmVZicoUGtAv47hcYD7hyWGRLBUeumb17okcqBPGNvRPeq/13"
             }
@@ -148,11 +148,11 @@
             "evidence_class": "E",
             "label": "Kiliii Yuyan artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:82247b815deaac512f056dcfc4d57416b2287fbc6b25178ffe3a356db521b207",
+            "sha256": "sha256:90a953b581c217737b699bd8b01749b15d370db2f7bbf371cb829a2f6e4878ab",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kiliii-yuyan-artist-practice.md"
           }
         ],
-        "summary": "Kiliii Yuyan, a photographer of Hèzhé (Nanai) and Chinese descent, built skin-on-frame kayaks for about twenty years and began photographing in Alaska, where National Geographic published his story on the Iñupiat whaling crews of Utqiaġvik in 2018. The Museum holds his photograph of a captive gyrfalcon in Nome, Alaska, from the series Rumors of Arctic Belonging."
+        "summary": "Kiliii Yuyan, a photographer of Hèzhé (Nanai) and Chinese descent, built skin-on-frame kayaks for about twenty years and began photographing in Alaska while learning to sew sealskin boats from Iñupiaq elders in Utqiaġvik. National Geographic published his story on the town’s whaling crews in 2018. The Museum holds his photograph of a captive gyrfalcon in Nome, Alaska, from the series Rumors of Arctic Belonging."
       },
       "profile_type": "ARTIST"
     },
@@ -176,7 +176,7 @@
           "evidence_class": "E",
           "label": "Kiliii Yuyan artist-practice study",
           "observed_at": "2026-11-29T14:20:00Z",
-          "sha256": "sha256:82247b815deaac512f056dcfc4d57416b2287fbc6b25178ffe3a356db521b207",
+          "sha256": "sha256:90a953b581c217737b699bd8b01749b15d370db2f7bbf371cb829a2f6e4878ab",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kiliii-yuyan-artist-practice.md"
         },
         {
@@ -193,7 +193,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969 names the artist",
+          "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
           "observed_at": "2026-11-29T13:24:43.051Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
         }

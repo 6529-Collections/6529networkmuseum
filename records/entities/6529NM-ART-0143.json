@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x908ce2147119e65a7573fd5cbdd336be21841f20395c716ddac02f840f4939d5"
+      "digest": "0x9631e99e0661257f928c17885c8c8783fbaf4b4eb11eb07c84132a0892a0ea8d"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "Michael Christopher Brown artist-practice study",
         "observed_at": "2026-11-29T14:20:00Z",
-        "sha256": "sha256:1d96944d250eb95a04568b28647777ea26cdb7fea1eb315ff470c4ff785e37ac",
+        "sha256": "sha256:6f847acaa4b6d5c275b9b5f41075524cfc726c11cf5767bb8b5bcb36e11ebab5",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michael-christopher-brown-artist-practice.md"
       },
       {
@@ -46,20 +46,20 @@
       },
       {
         "evidence_class": "A",
-        "label": "ENS name of the creator address of the three works",
+        "label": "michaelchristopherbrown.eth, the Ethereum name of the address that issued the three works",
         "observed_at": "2026-11-29T14:15:00Z",
         "uri": "https://etherscan.io/name-lookup-search?id=michaelchristopherbrown.eth"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969 names the artist",
+        "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:4414a4a972bc4ed5f7a01a291d8d078296054462d6ca4181935d6e87d5e9d156",
+    "payload_sha256": "sha256:b5f90ec8a8815308770a1676d8e27cc0a80cc61130a7a02a457cc97d89cc41de",
     "preferred_label": "Michael Christopher Brown",
     "profile": {
       "authority": {
@@ -72,7 +72,7 @@
             "evidence_class": "E",
             "label": "Michael Christopher Brown artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:1d96944d250eb95a04568b28647777ea26cdb7fea1eb315ff470c4ff785e37ac",
+            "sha256": "sha256:6f847acaa4b6d5c275b9b5f41075524cfc726c11cf5767bb8b5bcb36e11ebab5",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michael-christopher-brown-artist-practice.md"
           },
           {
@@ -108,7 +108,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Museum Wave decision 1623969 names the artist",
+              "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:24:43.051Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -129,7 +129,7 @@
             "evidence_class": "E",
             "label": "Michael Christopher Brown artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:1d96944d250eb95a04568b28647777ea26cdb7fea1eb315ff470c4ff785e37ac",
+            "sha256": "sha256:6f847acaa4b6d5c275b9b5f41075524cfc726c11cf5767bb8b5bcb36e11ebab5",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michael-christopher-brown-artist-practice.md"
           }
         ],
@@ -157,7 +157,7 @@
           "evidence_class": "E",
           "label": "Michael Christopher Brown artist-practice study",
           "observed_at": "2026-11-29T14:20:00Z",
-          "sha256": "sha256:1d96944d250eb95a04568b28647777ea26cdb7fea1eb315ff470c4ff785e37ac",
+          "sha256": "sha256:6f847acaa4b6d5c275b9b5f41075524cfc726c11cf5767bb8b5bcb36e11ebab5",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michael-christopher-brown-artist-practice.md"
         },
         {
@@ -168,13 +168,13 @@
         },
         {
           "evidence_class": "A",
-          "label": "ENS name of the creator address of the three works",
+          "label": "michaelchristopherbrown.eth, the Ethereum name of the address that issued the three works",
           "observed_at": "2026-11-29T14:15:00Z",
           "uri": "https://etherscan.io/name-lookup-search?id=michaelchristopherbrown.eth"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969 names the artist",
+          "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
           "observed_at": "2026-11-29T13:24:43.051Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
         }

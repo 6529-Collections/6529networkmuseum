@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x816e20461e7a7c181a7ae6482d9ecac63bddafdeb13ecbc49124845c98342798"
+      "digest": "0x7b3e6de2030aba8537c0bc7cb8d000143451360defb0f7eac228937e08f389b5"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "Cristina de Middel artist-practice study",
         "observed_at": "2026-11-29T14:20:00Z",
-        "sha256": "sha256:e4d1a3b500a15929e0c945d7525b7a448ccbf442c4eb6deade5522a2c1dad58e",
+        "sha256": "sha256:14759caa70d303b520c83e2955315d73935f2917fed511f9d965f06b4cd2ada7",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/cristina-de-middel-artist-practice.md"
       },
       {
@@ -52,14 +52,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969 names the artist",
+        "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:66ba68365e1ff0ae0cf1cd2a5c93ab1e6e003c6068c53d68c04dccb792034723",
+    "payload_sha256": "sha256:cf078cdc1e799dd6a681267c29ff9a9107ae145e04d6c521883216d8f65f9231",
     "preferred_label": "Cristina de Middel",
     "profile": {
       "authority": {
@@ -72,7 +72,7 @@
             "evidence_class": "E",
             "label": "Cristina de Middel artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:e4d1a3b500a15929e0c945d7525b7a448ccbf442c4eb6deade5522a2c1dad58e",
+            "sha256": "sha256:14759caa70d303b520c83e2955315d73935f2917fed511f9d965f06b4cd2ada7",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/cristina-de-middel-artist-practice.md"
           },
           {
@@ -101,7 +101,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Museum Wave decision 1623969 names the artist",
+              "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:24:43.051Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -109,32 +109,6 @@
           "source_kind": "published_source",
           "value": "Cristina de Middel",
           "variant_role": "preferred"
-        },
-        {
-          "evidence_refs": [
-            {
-              "evidence_class": "B",
-              "label": "Artist curriculum vitae",
-              "observed_at": "2026-11-29T14:15:00Z",
-              "uri": "https://lademiddel.com/wp-content/uploads/2026/07/CV_Cristina-De-Middel.0226.ENGLISH-.pdf"
-            }
-          ],
-          "source_kind": "artist_statement",
-          "value": "Cristina De Middel",
-          "variant_role": "alternate"
-        },
-        {
-          "evidence_refs": [
-            {
-              "evidence_class": "B",
-              "label": "Token metadata Creator field, HAMBA from THE AFRONAUTS",
-              "observed_at": "2026-11-29T14:15:00Z",
-              "uri": "https://arweave.net/Ob7Z9WgK0JaqYAJdsqAq7iMoAuXkte0hBWrnmPlaXsA"
-            }
-          ],
-          "source_kind": "published_source",
-          "value": "Cristina De Middel",
-          "variant_role": "source_label"
         },
         {
           "evidence_refs": [
@@ -161,20 +135,20 @@
             "evidence_class": "E",
             "label": "Cristina de Middel artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:e4d1a3b500a15929e0c945d7525b7a448ccbf442c4eb6deade5522a2c1dad58e",
+            "sha256": "sha256:14759caa70d303b520c83e2955315d73935f2917fed511f9d965f06b4cd2ada7",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/cristina-de-middel-artist-practice.md"
           },
           {
             "evidence_class": "D",
-            "label": "Deutsche Börse Photography Foundation: HAMBA, JAMBO and YINQABA",
+            "label": "Deutsche Börse Photography Foundation, Frankfurt am Main: HAMBA, JAMBO and YINQABA",
             "notes": "collection artist page, c-prints from The Afronauts dated 2012",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://www.deutscheboersephotographyfoundation.org/en/collect/artists/cristina-de-middel.php"
           },
           {
             "evidence_class": "D",
-            "label": "Tate",
-            "notes": "Cristina de Middel artist page, 46 works",
+            "label": "Tate, London: 46 works",
+            "notes": "Cristina de Middel artist page",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://www.tate.org.uk/art/artists/cristina-de-middel-20458"
           }
@@ -203,7 +177,7 @@
           "evidence_class": "E",
           "label": "Cristina de Middel artist-practice study",
           "observed_at": "2026-11-29T14:20:00Z",
-          "sha256": "sha256:e4d1a3b500a15929e0c945d7525b7a448ccbf442c4eb6deade5522a2c1dad58e",
+          "sha256": "sha256:14759caa70d303b520c83e2955315d73935f2917fed511f9d965f06b4cd2ada7",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/cristina-de-middel-artist-practice.md"
         },
         {
@@ -220,7 +194,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969 names the artist",
+          "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
           "observed_at": "2026-11-29T13:24:43.051Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
         }
