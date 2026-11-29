@@ -4,7 +4,7 @@ French and Senegalese, born Paris, 1977; based in Brooklyn
 
 In Delphine Diallo's portraits the sitter is whole and still, and what surrounds her is cut and crowded. In *Samsara* (2018) a young woman lowers her eyes beneath a crown of coiled braids studded with white beads. The black-and-white portrait sits inside a collage of masks and carved heads, archival studio portraits, a skull, a temple and a figure in a pith helmet.[^1][^2] Diallo describes each portrait as a gift to the sitter, made after a long conversation; Fisheye Gallery, which represents her, quotes her: "je donne des photos" (I give photographs).[^3]
 
-Diallo is a French and Senegalese artist and photographer based in Brooklyn. She works in photography and collage, and also in illustration, 3D printing and virtual reality.[^4]
+Diallo works in photography and collage, and also in illustration, 3D printing and virtual reality.[^4]
 
 ## Formation
 
@@ -14,7 +14,7 @@ She began photographing on visits to her family in Senegal and returned to her f
 
 ## The sitting
 
-Diallo spends more time talking with a sitter than photographing her. She invites a woman to her home, offers tea, fruit and flowers, and asks at the end of the conversation whether she is ready to be photographed.[^11][^12] The picture that follows is the gift she describes, returned to a woman who has chosen to be seen. She has always added masks to her portraits, she says, "to express different states of emotions".[^7] Body painters, jewellers and mask makers collaborate on the portraits.[^12] The historian Pascal Blanchard, writing for her 2021 exhibition, says she turned her family in Senegal into living myths.[^3]
+Diallo spends more time talking with a sitter than photographing her. She invites a woman to her home, offers tea, fruit and flowers, and asks at the end of the conversation whether she is ready to be photographed.[^11][^12] The sitter has agreed to the picture before it is taken. She has always added masks to her portraits, she says, "to express different states of emotions".[^7] Body painters, jewellers and mask makers collaborate on the portraits.[^12] The historian Pascal Blanchard, writing for her 2021 exhibition, says she turned her family in Senegal into living myths.[^3]
 
 ## *Highness* and *Divine*
 

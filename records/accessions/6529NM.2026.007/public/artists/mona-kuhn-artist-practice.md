@@ -1,6 +1,6 @@
 # Mona Kuhn: The Nude Among Friends
 
-American, born São Paulo, Brazil, 1969; lives in Los Angeles
+Brazilian, born São Paulo, 1969; lives in Los Angeles
 
 Mona Kuhn photographs the nude with friends she has known for years, and since 2017 she has often solarized her prints, so that a familiar body comes back from the darkroom outlined and metallic. In *Bushes & Succulents* (2017–18) she set solarized photographs of women beside colour photographs of succulents, plants she chose for their endurance.[^1][^2] In *Bushes #32* a woman kneels on one knee against a grey ground, her head shaved, one hand raised beside her face. Solarization has darkened her skin to a metallic sheen and drawn a bright line along her arm, her waist and her thigh, so that the body carries a drawn edge.[^3]
 

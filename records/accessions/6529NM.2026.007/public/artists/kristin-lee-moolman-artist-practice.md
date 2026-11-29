@@ -4,19 +4,17 @@ South African, born in the Karoo; based in Johannesburg
 
 Kristin-Lee Moolman makes fashion portraits with stylists, and she gives the full-length pose of the fashion photograph to her friends and to sitters from outside fashion. *28 Hats for Lamu* (2020), made with the stylist Louise Ford, photographs islanders on Lamu, off the coast of Kenya, wearing hats made for a local contest from waste and found materials.[^1][^2] In *Maxwell Kiptoon, Lamu, 2020* a man stands in the white sand of a dune under a pale overcast sky, bare-chested, in grey trousers and a belt. From a wig piled on his head, long ropes of plastic bottle tops in blue, green, orange and red fall over his shoulders and coil in his hands and on the sand. The wig was made from thousands of bottle tops gathered from the beach over five months.[^3]
 
-Moolman is a South African photographer and filmmaker based in Johannesburg.[^4][^5]
-
 ## Formation
 
-Moolman was born in the Karoo, the semi-desert region of South Africa, and grew up in what she has called a "backwards Afrikaans town" before the end of apartheid.[^6][^5] She moved to Johannesburg, where artists, musicians, actors and dancers, many of them friends or people she met through social media, became her subjects.[^7]
+Moolman was born in the Karoo, the semi-desert region of South Africa, and grew up in what she has called a "backwards Afrikaans town" before the end of apartheid.[^4][^5] She moved to Johannesburg, where artists, musicians, actors and dancers, many of them friends or people she met through social media, became her subjects.[^6]
 
 ## Work with stylists
 
-Dazed included her in the Dazed 100 in 2017, describing photographs that deconstruct restrictive definitions of masculinity and femininity and place gender-nonconforming subjects in mundane suburban landscapes, in a sun-bleached pastel palette.[^5] "I have an issue with how gender and sexuality are defined in contemporary society," she told It's Nice That in 2016.[^7] Of the young men in her early work she said, "This is my life these are my friends," and she has said she would not make them fit stereotypes of South Africans.[^8]
+Dazed included her in the Dazed 100 in 2017, describing photographs that deconstruct restrictive definitions of masculinity and femininity and place gender-nonconforming subjects in mundane suburban landscapes, in a sun-bleached pastel palette.[^5] "I have an issue with how gender and sexuality are defined in contemporary society," she told It's Nice That in 2016.[^6] Of the young men in her early work she said, "This is my life these are my friends," and she has said she would not make them fit stereotypes of South Africans.[^7]
 
-She makes most of her projects with stylists. With Ib Kamara, after a month-long residency together in Johannesburg, she made *2026*, a series imagining Black African menswear ten years ahead; Somerset House showed it from 6 July to 29 August 2016.[^8][^9] She photographed Edun's lookbook in Orlando, Soweto, in 2016, and with Kamara she made the zine *Coachie* for the Late at Tate Britain event *Stance* in 2017.[^10][^11]
+She makes most of her projects with stylists. With Ib Kamara, after a month-long residency together in Johannesburg, she made *2026*, a series imagining Black African menswear ten years ahead; Somerset House showed it from 6 July to 29 August 2016.[^7][^8] She photographed Edun's lookbook in Orlando, Soweto, in 2016, and with Kamara she made the zine *Coachie* for the Late at Tate Britain event *Stance* in 2017.[^9][^10]
 
-She has also directed films. *Banyoloyi A Bosigo (Ultimate Midnite Angels)*, made in 2021 as an extension of Thebe Magugu's *Alchemy* collection, follows a group of queer women. "I wanted these women to have the luxury of just being," she said.[^12]
+She has also directed films. *Banyoloyi A Bosigo (Ultimate Midnite Angels)*, made in 2021 as an extension of Thebe Magugu's *Alchemy* collection, follows a group of queer women. "I wanted these women to have the luxury of just being," she said.[^11]
 
 ## *28 Hats for Lamu* and *Mokoro*
 
@@ -26,7 +24,7 @@ For *Mokoro* (2022) Moolman and Ford photographed and filmed the women of Waremb
 
 ## The works in the gift
 
-Twenty-eight photographs from the project were published on Ethereum through the Foundation platform in February 2022.[^13] Moolman's authorship rests on the credits of 1 Granary and Dazed; the descriptions published with the works are written in the photographer's first person and credit Ford as stylist.[^1][^2][^3] The three portraits came to the Museum in 2026 with The Assembly Collection, gift of punk6529.[^14]
+An account on the Foundation platform with no public name published twenty-eight photographs from the project on Ethereum in February 2022; most of its descriptions end "Photographed by me, styled by Louise Ford".[^12][^3] Moolman's authorship rests on the credits of 1 Granary and Dazed.[^1][^2] The three portraits came to the Museum in 2026 with The Assembly Collection, gift of punk6529.[^13]
 
 In *Abubakar Ali, Lamu, 2020* the sitter stands on a barnacled rock at the water's edge, in a pale checked suit and sandals. His hat, by Rose Nakami, is a spray of shredded blue, green and clear plastic bottles studded with bottle caps, and it covers his eyes. The sea and sky are almost the same grey, and the hat is the most colourful thing in the frame.[^3]
 
@@ -39,17 +37,16 @@ Maxwell Kiptoon faces the camera directly, and the ropes of bottle tops tie the 
 [^1]: Scarlett Baker, "28 Hats for Lamu: a virtual exhibition about environmental empathy", 1 Granary, 10 December 2020, <https://1granary.com/fashion-image/28-hats-for-lamu-a-virtual-exhibition-about-environmental-empathy/>.
 [^2]: Vincent Desmond, "Kristin-Lee Moolman's captivating portraits of a Kenyan creative community", Dazed, 14 June 2022, <https://www.dazeddigital.com/art-photography/article/56311/1/kristin-lee-moolman-interview-photos-kenya-creative-community>.
 [^3]: Text published with the work, *Maxwell Kiptoon, Lamu, 2020*, <ipfs://QmSqvrWuca3t7egdczxwYdkhoqxMYjFkdqf8hC4rRpuV9F/metadata.json>; *Abubakar Ali, Lamu, 2020*, <ipfs://Qmf2qWjR7TLMvydK24goq927iF9D1rRP1qjMtoqay9CMib/metadata.json>; *Hassan Mohammed, Lamu, 2020*, <ipfs://QmaT14GGZ5fwdNm4QJcF38oLkzuL64tKX9djR7A8aUdi7D/metadata.json>.
-[^4]: Dazed, Kristin-Lee Moolman, contributor page, <https://www.dazeddigital.com/user/kristinleemoolman>.
+[^4]: Alexis Thibault, "Kristin-Lee Moolman dynamite le genre en images", Numéro, 30 January 2020, <https://numero.com/mode/kristin-lee-moolman-dynamite-le-genre-en-images/>.
 [^5]: Dazed, "Kristin-Lee Moolman", Dazed 100, 2017, <https://www.dazeddigital.com/projects/article/35423/1/kristin-lee-moolman-photographers-biography-dazed-100-profile>.
-[^6]: Alexis Thibault, "Kristin-Lee Moolman dynamite le genre en images", Numéro, 30 January 2020, <https://numero.com/mode/kristin-lee-moolman-dynamite-le-genre-en-images/>.
-[^7]: Bryony Stone, on Kristin-Lee Moolman and Johannesburg's creative scene, It's Nice That, 15 September 2016, <https://www.itsnicethat.com/articles/photographe-kristin-lee-moolman-captures-the-characters-of-johannesburgs-creative-scene-150916>.
-[^8]: Kareem Reid, "How London is fuelling an African youthquake", Dazed, 1 July 2016, <https://www.dazeddigital.com/photography/article/31866/1/how-london-is-fuelling-an-african-youthquake-ib-kamara-kristin-lee-moolman>.
-[^9]: Out, "Must-See *2026* Exhibit Explores Black Identity, Sexuality and Fashion", 28 July 2016, <https://www.out.com/fashion/2016/7/28/must-see-2026-exhibit-explores-black-identity-sexuality-fashion>.
-[^10]: Ted Stansfield, "Shooting fashion in the suburbs of Soweto", Dazed, 15 March 2016, <https://www.dazeddigital.com/fashion/article/30378/1/shooting-fashion-in-the-suburbs-of-soweto>.
-[^11]: Ashleigh Kane, on Ibrahim Kamara, Kristin-Lee Moolman and *Coachie*, Dazed, 8 August 2017, <https://www.dazeddigital.com/art-photography/article/36992/1/ibrahim-kamara-kristin-lee-moolman-16th-century-art-royalty-coachie>.
-[^12]: Nelson C J, on Thebe Magugu and Kristin-Lee Moolman's film, Dazed, 25 March 2021, <https://www.dazeddigital.com/fashion/article/52308/1/thebe-magugu-kristin-lee-moolman-south-africa-queer-fashion-film-spirituality>.
-[^13]: Etherscan, creation of the "28 Hats For Lamu" collection on Foundation, 28 February 2022, <https://etherscan.io/tx/0x809357bb2de8ec42c4e2a25fefe721744ac5835638d87aec062435c5b00dc8d1>; the collection of twenty-eight works, <https://etherscan.io/token/0x63a4dcba940201a0a6f83f72c262b13df227341d>.
-[^14]: 6529 Network Museum, decision of 6 November 2026 selecting The Assembly Collection as a proposed gift from punk6529, <https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac>. The Museum accepted the gift on 29 November 2026, when the works arrived.
+[^6]: Bryony Stone, on Kristin-Lee Moolman and Johannesburg's creative scene, It's Nice That, 15 September 2016, <https://www.itsnicethat.com/articles/photographe-kristin-lee-moolman-captures-the-characters-of-johannesburgs-creative-scene-150916>.
+[^7]: Kareem Reid, "How London is fuelling an African youthquake", Dazed, 1 July 2016, <https://www.dazeddigital.com/photography/article/31866/1/how-london-is-fuelling-an-african-youthquake-ib-kamara-kristin-lee-moolman>.
+[^8]: Out, "Must-See *2026* Exhibit Explores Black Identity, Sexuality and Fashion", 28 July 2016, <https://www.out.com/fashion/2016/7/28/must-see-2026-exhibit-explores-black-identity-sexuality-fashion>.
+[^9]: Ted Stansfield, "Shooting fashion in the suburbs of Soweto", Dazed, 15 March 2016, <https://www.dazeddigital.com/fashion/article/30378/1/shooting-fashion-in-the-suburbs-of-soweto>.
+[^10]: Ashleigh Kane, on Ibrahim Kamara, Kristin-Lee Moolman and *Coachie*, Dazed, 8 August 2017, <https://www.dazeddigital.com/art-photography/article/36992/1/ibrahim-kamara-kristin-lee-moolman-16th-century-art-royalty-coachie>.
+[^11]: Nelson C J, on Thebe Magugu and Kristin-Lee Moolman's film, Dazed, 25 March 2021, <https://www.dazeddigital.com/fashion/article/52308/1/thebe-magugu-kristin-lee-moolman-south-africa-queer-fashion-film-spirituality>.
+[^12]: Etherscan, creation of the "28 Hats For Lamu" collection on Foundation, 28 February 2022, <https://etherscan.io/tx/0x809357bb2de8ec42c4e2a25fefe721744ac5835638d87aec062435c5b00dc8d1>; the collection of twenty-eight works, <https://etherscan.io/token/0x63a4dcba940201a0a6f83f72c262b13df227341d>.
+[^13]: 6529 Network Museum, decision of 6 November 2026 selecting The Assembly Collection as a proposed gift from punk6529, <https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac>. The Museum accepted the gift on 29 November 2026, when the works arrived.
 
 ## Sources
 

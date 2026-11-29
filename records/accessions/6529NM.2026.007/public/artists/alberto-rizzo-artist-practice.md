@@ -2,7 +2,7 @@
 
 Italian, La Spezia 1931–2004
 
-Alberto Rizzo (1931–2004)[^1] treated the fashion photograph as material to draw on and cut up. *Eye Shadow*, a beauty page he made for *Harper's Bazaar*, shows the method at its simplest. A face is drawn in flat colour, with a black contour, a warm brown oval and a red mouth. One eye is a photograph: photographed lashes, a blue iris and a smudge of pale green shadow sit inside the drawing, while the other eye is only a curved line and a soft grey shading. After photographing the model he drew her face and set her photographed eye into the drawing in the darkroom.[^2]
+Alberto Rizzo[^1] treated the fashion photograph as material to draw on and cut up. *Eye Shadow*, a beauty page he made for *Harper's Bazaar*, shows the method at its simplest. A face is drawn in flat colour, with a black contour, a warm brown oval and a red mouth. One eye is a photograph: photographed lashes, a blue iris and a smudge of pale green shadow sit inside the drawing, while the other eye is only a curved line and a soft grey shading. After photographing the model he drew her face and set her photographed eye into the drawing in the darkroom.[^2]
 
 An Italian photographer, Rizzo made his name in New York fashion magazines from the mid-1960s and later turned to long personal series of street shadows and cut paper.[^1][^2]
 

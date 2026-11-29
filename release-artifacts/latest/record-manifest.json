@@ -1752,14 +1752,14 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/alberto-rizzo-artist-practice.md",
-      "sha256": "sha256:cef0b76b7bea3c0de91b3ec568be47604e379ccfd31dd3ed462db123b747b631",
-      "size": 8049
+      "sha256": "sha256:4d3358980766e4e2cd868f43a73255ca828f455c6383dca3f14e11d0d587b4b9",
+      "size": 8035
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/amanda-lopez-artist-practice.md",
-      "sha256": "sha256:5e2b765eccb27d6380b945636513989d942ae3fba4d5576e021acd5d52625ddd",
-      "size": 9155
+      "sha256": "sha256:a1de2ee5e5c9fe6ad52e2aea033f2ead122164d1334ad54674e81ae18db17f8c",
+      "size": 9106
     },
     {
       "byte_mode": "lf-normalized",
@@ -1770,26 +1770,26 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/delphine-diallo-artist-practice.md",
-      "sha256": "sha256:2309ca7c453b2f9a047b10f1cb5f7c031bfc11ba2505581a5a600ddbbd771568",
-      "size": 9077
+      "sha256": "sha256:bf6b4d925a314cd31d22f1f8421513b2cdc13461ced14f501c8ce2875ce278f3",
+      "size": 8961
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/guy-bourdin-artist-practice.md",
-      "sha256": "sha256:b4774e78b8551ae6011e3da5f8b73e5e292583ea16d4d39dd3779e4ca4794b16",
-      "size": 11479
+      "sha256": "sha256:3e63742e9e1923f7e36cd4e0db8420bf0183d9ea4b085bdafd730698ea9d286c",
+      "size": 11465
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/kristin-lee-moolman-artist-practice.md",
-      "sha256": "sha256:4a1eea81b9d9ceaf734c092a063e7c3c518a08ad5bd3a5503d9cdd1899add056",
-      "size": 9437
+      "sha256": "sha256:a4fb707340eff5fbe984e1d8c5b7b2fe6ebc014bb27f65ae2e81c5b9c48d12e1",
+      "size": 9220
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/mona-kuhn-artist-practice.md",
-      "sha256": "sha256:14400b3932984b1b68e66ae7b4e7f4b52c366858a12db4a7306170c5cc80860d",
-      "size": 8781
+      "sha256": "sha256:ca631cdfe396378eb71777f2b02196b02f2d7190769c81ba4634bf1859f36f59",
+      "size": 8774
     },
     {
       "byte_mode": "lf-normalized",
@@ -4844,11 +4844,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x0b61ffdfbe1c4c3393a6a667f1b10e7a105f987cedf500dae631c0fcaa3de677"
+        "digest": "0xc3bd8ac0520b617e24414570711e520d8bec4ad5374fa698a4ca74b4c15a16e5"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:dfc498ac842c12617eb4a3f8b1a73400c3eed1aaa901fa7174ba92f65d050c68",
-      "size": 5254582
+      "sha256": "sha256:ac683674ba90339e528cb754f7df4df63d35d644ad9da25e9f959ef2a5071a02",
+      "size": 5254164
     },
     {
       "byte_mode": "lf-normalized",
@@ -9067,9 +9067,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x0d52631415ff7d8f59c9beab580ab41a0f38944859a30200fbbe0193a29ff94e"
+    "digest": "0x8db3d11ec6d695c1bc01cd6fe505bd63ccaee56be7b41985296af2e02b899dc8"
   },
-  "manifest_sha256": "sha256:613f7763295e52887c2133872647d3bcd6b14b152803c110a16a5a87e08adfbf",
+  "manifest_sha256": "sha256:88774716dc70d2784d59e910817071beb8b303a76effe6e59f9e5898ac3336bd",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

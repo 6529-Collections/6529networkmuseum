@@ -2,7 +2,7 @@
 
 French, Paris 1928–1991 Paris
 
-Guy Bourdin (1928–1991) turned the fashion photograph into a scene from a story whose ending he withheld. In his advertisements for Charles Jourdan the shoes are shown whole and lit, and the picture does not say what happened to the woman who wore them. In a Jourdan advertisement of spring 1975, a long dark sedan stands at the kerb at night. On the pavement beside it is a chalk outline of a body, with dark red pools and spatters across the concrete, and two pink high-heeled shoes lie apart, one near the outline and one at the lower edge of the frame. No body appears.[^1]
+Guy Bourdin turned the fashion photograph into a scene from a story whose ending he withheld. In his advertisements for Charles Jourdan the shoes are shown whole and lit, and the picture does not say what happened to the woman who wore them. In a Jourdan advertisement of spring 1975, a long dark sedan stands at the kerb at night. On the pavement beside it is a chalk outline of a body, with dark red pools and spatters across the concrete, and two pink high-heeled shoes lie apart, one near the outline and one at the lower edge of the frame. No body appears.[^1]
 
 Bourdin made fashion photographs from 1955 to 1987, chiefly for French *Vogue* and the shoe company Charles Jourdan.[^2][^3] He avoided publicity, and in 1985 he refused the Grand Prix National de la Photographie.[^4]
 

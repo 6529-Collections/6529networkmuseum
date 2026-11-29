@@ -4,7 +4,7 @@ American, born Sacramento, California; based in Denver
 
 Amanda Lopez photographs the image of Our Lady of Guadalupe as her family and friends carry it: on medals and altars, and in the dress and devotion of people she knows. In *Pasado, Presente, Futuro*, a self-portrait, the camera looks down at her open white shirt, where five medals of the Virgin hang on chains of different lengths, from a small oval at the collarbone to a large ornate medal at the breastbone.[^1]
 
-Lopez is a Mexican American portrait, editorial and commercial photographer from Sacramento, California, now based in Denver.[^2] In her own work she photographs her family and Chicano culture, from lowriders to the image of Guadalupe.[^3]
+Lopez is a Mexican American portrait, editorial and commercial photographer.[^2] In her own work she photographs her family and Chicano culture, from lowriders to the image of Guadalupe.[^3]
 
 ## Formation
 
