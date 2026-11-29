@@ -13,7 +13,7 @@ museums, libraries and archives already share, and names its artists and objects
 with the vocabularies those standards use. It publishes the result on a
 blockchain, where anyone can confirm that a copy matches what the Museum
 published and when. Seymour's photograph carries these identifiers in the
-Museum's record:
+Museum's record:[^records]
 
 | Identifier | From | Names |
 | --- | --- | --- |
@@ -237,6 +237,7 @@ description or a still.
 
 ## Notes and sources
 
+[^records]: Version 2 of the Museum's records, in release 2 of its registry on Sepolia, read from IPFS on 29 November 2026: the photograph, [6529NM-W-0024](https://media.6529.io/ipfs/bafkreicca2tgcnatsutwv7b7hlcujd2dkc7xynwdl3bahqudoyhpcydlre); David Seymour, [6529NM-ART-0017](https://media.6529.io/ipfs/bafkreihezk5aiqe7ovwij5h35zoz2by4eulnf3y3alddcgajr2d6tbwvqy); Magnum Photos, [6529NM-ORG-0002](https://media.6529.io/ipfs/bafkreicjmhshytk76bgzqwbtdwpfkmcdcl3lcjwbo7l5rd67j73eyg4kvm); *CENTURY #31*, [6529NM-W-0001](https://media.6529.io/ipfs/bafkreih7e3ihtfrmykpeh77jporh46u2fsfp22zqw2tg2jxdu2qptrehh4), and its token, [6529NM.2026.001.01](https://media.6529.io/ipfs/bafkreid3yzpsoirwq6amlvjeostfl6aqb64swd6ig4xwvdrfzzq2ibzzz4); Casey Reas, [6529NM-ART-0001](https://media.6529.io/ipfs/bafkreidjovy3u6rbzovgy24frfsygjtdaojgcvjfsjg6lydvdecjgmlx6m).
 [^crm]: CIDOC CRM, [home page](https://cidoc-crm.org/), read 29 November 2026.
 [^crm-members]: CIDOC CRM Special Interest Group, [list of members](https://cidoc-crm.org/sig-members-list), read 29 November 2026.
 [^la-model]: Linked Art, [About](https://linked.art/about/) and [Model](https://linked.art/model/), read 29 November 2026.
