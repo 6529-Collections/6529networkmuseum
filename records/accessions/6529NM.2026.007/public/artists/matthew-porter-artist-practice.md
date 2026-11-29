@@ -14,11 +14,9 @@ The cars are one case of a method he uses throughout: a picture starts with a sh
 
 Outside the car series Porter groups pictures by association. *Archipelago* (MACK, 2015) gathers pictures of Kaua'i, the American Southwest and a restaging of Jane Fonda at an anti-war protest, with a text by Lindsay Caplan; the critic Adam Bell read it as a book of associative links.[^10] *Four False Starts* at M+B in Los Angeles in 2016 hung sixteen photographs as four groups of four, among them table-top still lifes with landscapes and plants set into the background.[^11]
 
-Exhibitions placed him early in the history of the altered photograph: *After Photoshop* at the Metropolitan Museum of Art in 2012 and *A Matter of Memory: Photography as Object in the Digital Age* at the George Eastman Museum in 2016, then *Autophoto* at the Fondation Cartier in Paris in 2017.[^12] Aperture published *The Heights* in 2019, twenty-five pictures of airborne cars with a contribution by the novelist Rachel Kushner, and M+B showed the series together for the first time that year in *Skyline Vista*.[^13]
+Exhibitions placed him early in the history of the altered photograph: *After Photoshop* at the Metropolitan Museum of Art in 2012 and *A Matter of Memory: Photography as Object in the Digital Age* at the George Eastman Museum in 2016, then *Autophoto* at the Fondation Cartier in Paris in 2017.[^12] The Met holds one of his car pictures, *110 Junction* (2010, printed 2012).[^13] Aperture published *The Heights* in 2019, twenty-five pictures of airborne cars with a contribution by the novelist Rachel Kushner, and M+B showed the series together for the first time that year in *Skyline Vista*.[^14]
 
-His recent work has moved between the series and new tools. In 2023 he released *sunshine noir*, eighty works made from location shots and studio set-ups.[^14] *Bright sun sours*, his seventh solo exhibition with M+B (2024–25), showed eight photographs printed on adhesive and mounted directly on the wall.[^15] M+B showed new pictures in the series as *Flying Cars* in the summer of 2026.[^16]
-
-The Metropolitan Museum of Art holds *110 Junction* (2010, printed 2012), one of his car pictures.[^17]
+His recent work has moved between the series and new tools. In 2023 he released *sunshine noir*, eighty works made from location shots and studio set-ups.[^15] *Bright sun sours*, his seventh solo exhibition with M+B (2024–25), showed eight photographs printed on adhesive and mounted directly on the wall.[^16] M+B showed new pictures in the series as *Flying Cars* in the summer of 2026.[^17]
 
 ## In the Assembly Collection
 
@@ -58,9 +56,9 @@ Suggested citation: 6529 Network Museum, “Matthew Porter: The Car in Mid-Air,�
 [^10]: [MACK, *Archipelago*](https://mackbooks.co.uk/products/archipelago-br-matthew-porter); [photo-eye, June 2015](https://blog.photoeye.com/2015/06/book-review-archipelago.html).
 [^11]: [Cool Hunting, 2016](https://coolhunting.com/culture/matthew-porter-four-false-starts-show-los-angeles).
 [^12]: [MACK](https://mackbooks.co.uk/products/archipelago-br-matthew-porter); [Xippas](https://www.xippas.com/artists/matthew-porter/); [George Eastman Museum, *A Matter of Memory*](https://eastman.org/matter-memory); [CXA](https://cxainc.com/artist/matthew-porter/biography/).
-[^13]: [Aperture, *The Heights*](https://store.aperture.org/products/matthew-porter-the-heights); [Meer, *Skyline Vista*](https://www.meer.com/en/52799-matthew-porter).
-[^14]: [Verse, Matthew Porter by Matthew Porter](https://verse.works/series/matthew-porter-by-matthew-porter).
-[^15]: [Meer, *Bright sun sours*](https://www.meer.com/en/85818-bright-sun-sours).
-[^16]: [All About Photo, *Flying Cars*](https://www.all-about-photo.com/photography-exhibition/4438/matthew-porter-flying-cars).
-[^17]: [The Metropolitan Museum of Art, 2012.274](https://www.metmuseum.org/art/collection/search/302427); [Verse, *The Heights*](https://verse.works/series/the-heights-by-matthew-porter).
+[^13]: [The Metropolitan Museum of Art, 2012.274](https://www.metmuseum.org/art/collection/search/302427); [Verse, *The Heights*](https://verse.works/series/the-heights-by-matthew-porter).
+[^14]: [Aperture, *The Heights*](https://store.aperture.org/products/matthew-porter-the-heights); [Meer, *Skyline Vista*](https://www.meer.com/en/52799-matthew-porter).
+[^15]: [Verse, Matthew Porter by Matthew Porter](https://verse.works/series/matthew-porter-by-matthew-porter).
+[^16]: [Meer, *Bright sun sours*](https://www.meer.com/en/85818-bright-sun-sours).
+[^17]: [All About Photo, *Flying Cars*](https://www.all-about-photo.com/photography-exhibition/4438/matthew-porter-flying-cars).
 [^18]: [Verse, *The Heights*](https://verse.works/series/the-heights-by-matthew-porter). The text issued with *The Heights #21* gives the car and the city (fields Car: Mercury Cougar; City/State: Los Angeles). It names no artist; the attribution rests on the release published under Porter's name on Verse and on the proposal through which the gift came to the Museum. Copyright in the photograph remains with the artist.

@@ -1752,44 +1752,44 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md",
-      "sha256": "sha256:3b7d63700920d2ba4fb21290a5a7925cc572ede8376ae5a4243e4421dde69c87",
-      "size": 11010
+      "sha256": "sha256:b63e8ac390059bc7e41fee1e4f8e22ce09c3d63ee4a0c7b7c001456402614b87",
+      "size": 11012
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md",
-      "sha256": "sha256:6ff10197ee402d612ba323a4dd5df40c6292d1bd4004fa442f8e979bbc08019c",
-      "size": 12627
+      "sha256": "sha256:50e790486ab4c94ccc89b36e8bae51d6787b1673bca506d605b8069c764b1d92",
+      "size": 12482
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md",
-      "sha256": "sha256:f30f04f55c662a05d3222bf96231b70e99f49e32d69d8b6f599d2fe6db575fa3",
-      "size": 17799
+      "sha256": "sha256:a1501c3b708178fc582e143f8f778a63903349a17c739e62d1a588b8be0fcf63",
+      "size": 17674
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/julie-blackmon-artist-practice.md",
-      "sha256": "sha256:7798d72b5b15b8cfc73d36b423b2a440b45fd200b503fd3e9040b895c8c869b2",
-      "size": 14638
+      "sha256": "sha256:d028a92f34c513dc24d822b7bcd5f41352c30e9cebaf623728bf92028545389a",
+      "size": 14633
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md",
-      "sha256": "sha256:f83a84d1c7eb76ef3350bc84e891a34a289d521008f27c2b93b2840897e06d0a",
-      "size": 11221
+      "sha256": "sha256:75e98b6d6a812327611e5d4762ffdc5c8054deadfcc62e0a496dd6fd72cac1b9",
+      "size": 11441
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md",
-      "sha256": "sha256:a65420b8df876cbe56a9602de3f4ca2e46ab0d41d6009382000cba8fe4599a9e",
-      "size": 9280
+      "sha256": "sha256:d8b0b990921652726f961667fa4bec5beed71d6b351f92c3e3a578c181c3f975",
+      "size": 9256
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md",
-      "sha256": "sha256:0a980869ff83d444a217289a79662a8831f41c5690e39b338dd2b88ba4f25931",
-      "size": 10844
+      "sha256": "sha256:fd5cfed48b72da983366d579c9c822ffb5902d45f731b0969ef44caa80c52c89",
+      "size": 10830
     },
     {
       "byte_mode": "lf-normalized",
@@ -4844,11 +4844,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x36e5c9b394c757d6c1f437a05b340861074d8ef1241fa4346827d8bfaf497881"
+        "digest": "0x26d73de33b140488d051033c49fd7915fdb29c53fddaaf7af6e3e5dcfd828a14"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:e4271b5c5b32218cf7df73f31ebc0ca9d62f2ae4b2a28c20a3ad2dcdc9d529c4",
-      "size": 5291718
+      "sha256": "sha256:21d6a9913914f6bdc2500c67ec09698970a228c59584c1bb9c638d5df05fd54a",
+      "size": 5291625
     },
     {
       "byte_mode": "lf-normalized",
@@ -9067,9 +9067,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x4004c87cc74c5dd681bc5e7b5af3eb08c8069a640e239f920afd961ccfaf2481"
+    "digest": "0xd3afd6aef9582712d18b4cd99836b76c6bf4bad8cef3f33fb40976fff49759ad"
   },
-  "manifest_sha256": "sha256:371a10cd056c40cc700c4d1455d49c093edb120b512889385395ce3e9908e94b",
+  "manifest_sha256": "sha256:770fa775f7dd635263eda1bd02d9a5660e3925bd98afc5a70ef4d7cf3a601816",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

@@ -38,7 +38,7 @@ Zank began to release *Urban Anomalies* as NFTs on OpenSea in August 2021, and i
 
 ### The works
 
-[Token metadata, *Urban Anomalies #68*](https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/90759427057310509927547570395708714779512351118091613108582219572742820200449); [first transfer of *Urban Anomalies #68*, 3 May 2022](https://etherscan.io/tx/0xe5261a175731b191fb343daf923927a992b43b4f14c2da5cdfe6b9c6f3a5d5e2); [token metadata, *Bethells #56/101*](https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56); [*BEN ZANK* contract](https://etherscan.io/address/0xd7a0921faA9222af1cEd7A567c4381A4df8abF9c); [This Is Paper, *Urban Anomalies*, 16 September 2021](https://www.thisispaper.com/mag/urban-anomalies-ben-zank).
+[Text issued with *Urban Anomalies #68*](https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/90759427057310509927547570395708714779512351118091613108582219572742820200449); [first transfer of *Urban Anomalies #68*, 3 May 2022](https://etherscan.io/tx/0xe5261a175731b191fb343daf923927a992b43b4f14c2da5cdfe6b9c6f3a5d5e2); [text issued with *Bethells #56/101*](https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56); [*BEN ZANK* contract](https://etherscan.io/address/0xd7a0921faA9222af1cEd7A567c4381A4df8abF9c); [This Is Paper, *Urban Anomalies*, 16 September 2021](https://www.thisispaper.com/mag/urban-anomalies-ben-zank).
 
 ### Publication details
 

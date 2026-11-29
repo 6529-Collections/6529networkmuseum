@@ -32,7 +32,7 @@ The procedure is the one recorded in these four studies. Crewdson made 8 x 10 bl
 
 The studies show the house through a single evening. In Polaroid Study No. 1 the light is flat and grey, and two people stand on the lawn in front of the house. In Polaroid Study No. 2 the lawn has gone black and the windows have begun to glow. The contact prints carry the edge code of Kodak 400NC film and handwritten marks in the margin. Contact Print No. 2 is blue and pale, the sky still bright above lit windows. Contact Print No. 1 is near night: the ground is black, the sky deep blue, and the windows burn orange. Every study includes the power lines that cross the top of the frame and a branch that hangs in from the right.
 
-The finished photograph removes both. It is wider than the studies, in the 25 x 40 inch proportion of the printed portfolio, and its sky is a heavy field of cloud, brightest at the upper left. The lawn is green and evenly lit, and the windows hold the warm tone of the late contact print against the cool light of the early one. The picture keeps the evening's last light and its first lamps in a single frame, the condition Crewdson's productions are built to make. One contact print carries a handwritten 10 in its margin, the number under which the finished picture was issued.[^18]
+The finished photograph removes both. It is wider than the studies, in the 25 x 40 inch proportion of the printed portfolio, and its sky is a heavy field of cloud, brightest at the upper left. The lawn is green and evenly lit, and the windows hold the warm tone of the late contact print against the cool light of the early one. One contact print carries a handwritten 10 in its margin, the number under which the finished picture was issued.[^18]
 
 Fellowship, the photography platform founded in 2021 by Alejandro Cartagena and Chadwick Tyler, issued *Dream House* as NFTs in 2022, each finished picture in a set of five with two of its contact prints and two of its Polaroids, and the set for the house is complete in the Collection.[^19] Seen in order, the five pictures follow one evening to its end. Wires and a branch cross every study while the light moves from grey to blue to orange; in the finished picture the wires and the branch are gone, and dusk and lamplight hold together.
 
@@ -48,7 +48,7 @@ Fellowship, the photography platform founded in 2021 by Alejandro Cartagena and 
 
 ### The works
 
-[Token 52, *Untitled, 2002*](https://etherscan.io/nft/0x4866f5e34ae43987b93a929152eb3b95902bb0ca/52); [token metadata, Arweave](https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA); [contract creation transaction, 19 April 2022](https://etherscan.io/tx/0x2f86d914fbb175e1fed6b81b831feb2e62e9cfcc7c342de9c6d5a7a9d9d23528); [DAILY by Fellowship, token 52](https://daily.xyz/artwork/0x4866f5e34ae43987b93a929152eb3b95902bb0ca/52).
+[Token 52, *Untitled, 2002*](https://etherscan.io/nft/0x4866f5e34ae43987b93a929152eb3b95902bb0ca/52); [text issued with the works (Arweave)](https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA); [contract creation transaction, 19 April 2022](https://etherscan.io/tx/0x2f86d914fbb175e1fed6b81b831feb2e62e9cfcc7c342de9c6d5a7a9d9d23528); [DAILY by Fellowship, token 52](https://daily.xyz/artwork/0x4866f5e34ae43987b93a929152eb3b95902bb0ca/52).
 
 ### Publication details
 
