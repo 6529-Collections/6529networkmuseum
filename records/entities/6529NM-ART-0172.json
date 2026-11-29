@@ -1,0 +1,222 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x96bdeca4e8ab1f927ed2bf54041fe160ba80890f5731dff74be523159c49ed90"
+    },
+    "effectiveAt": 1795964400,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xddb80c2b87fa022d5d901aef7780a9891f47a2ccf77f308cb262418c094208d0",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0172.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/mike-palmowski",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b08-2026-11-29",
+      "observed_at": "2026-11-29T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
+    "entity_id": "6529NM-ART-0172",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Mike Palmowski artist-practice study",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mike-palmowski-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, WHO WE ARE #108",
+        "observed_at": "2026-11-29T13:17:45Z",
+        "uri": "ipfs://QmVKiKHKNcrGw3cGB4kPpRVJxCjr77tM4NegjZejukPrTZ/metadata.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Mike Palmowski, website",
+        "observed_at": "2026-11-29T14:55:00Z",
+        "uri": "https://mikepalmowski.com/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Mike Palmowski, Foundation profile (archived November 2021)",
+        "observed_at": "2026-11-29T14:55:00Z",
+        "uri": "https://web.archive.org/web/20211108074505/https://foundation.app/@mikepalmowski"
+      }
+    ],
+    "observed_at": "2026-11-29T15:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:0b1a7c7a751b6ae8cde8be950e94433e63cc9ba1192eff8d708915341519179e",
+    "preferred_label": "Mike Palmowski",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0172"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Mike Palmowski artist-practice study",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mike-palmowski-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, WHO WE ARE #108",
+            "observed_at": "2026-11-29T13:17:45Z",
+            "uri": "ipfs://QmVKiKHKNcrGw3cGB4kPpRVJxCjr77tM4NegjZejukPrTZ/metadata.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mike Palmowski, website",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://mikepalmowski.com/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mike Palmowski, Foundation profile (archived November 2021)",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://web.archive.org/web/20211108074505/https://foundation.app/@mikepalmowski"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Mike Palmowski, website",
+              "observed_at": "2026-11-29T14:55:00Z",
+              "uri": "https://mikepalmowski.com/"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #108",
+              "observed_at": "2026-11-29T13:17:45Z",
+              "uri": "ipfs://QmVKiKHKNcrGw3cGB4kPpRVJxCjr77tM4NegjZejukPrTZ/metadata.json"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Mike Palmowski",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #108",
+              "observed_at": "2026-11-29T13:17:45Z",
+              "uri": "ipfs://QmVKiKHKNcrGw3cGB4kPpRVJxCjr77tM4NegjZejukPrTZ/metadata.json"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Mike Palmowski",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "fashion photography",
+          "portraiture",
+          "street photography",
+          "colour film photography"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Mike Palmowski artist-practice study",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mike-palmowski-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mike Palmowski, website",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://mikepalmowski.com/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mike Palmowski, personal work",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://mikepalmowski.com/personal"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mike Palmowski, Foundation profile (archived November 2021)",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://web.archive.org/web/20211108074505/https://foundation.app/@mikepalmowski"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mike Palmowski, Mallorca Bloom (archived October 2021)",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://web.archive.org/web/20211004200330/https://opensea.io/collection/mallorca-bloom"
+          }
+        ],
+        "summary": "Mike Palmowski is a German commercial and fashion photographer who works on 35mm and medium-format film and builds his pictures from coloured light and the held pause of a scene. His personal series include Mallorca Bloom and Simpler Days (2021)."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "mike-palmowski",
+    "record_id": "6529NM-ART-0172",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0172",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0172",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Mike Palmowski artist-practice study",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mike-palmowski-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, WHO WE ARE #108",
+          "observed_at": "2026-11-29T13:17:45Z",
+          "uri": "ipfs://QmVKiKHKNcrGw3cGB4kPpRVJxCjr77tM4NegjZejukPrTZ/metadata.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Mike Palmowski, website",
+          "observed_at": "2026-11-29T14:55:00Z",
+          "uri": "https://mikepalmowski.com/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Mike Palmowski, Foundation profile (archived November 2021)",
+          "observed_at": "2026-11-29T14:55:00Z",
+          "uri": "https://web.archive.org/web/20211108074505/https://foundation.app/@mikepalmowski"
+        }
+      ],
+      "observed_at": "2026-11-29T15:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0172",
+    "visibility": "public"
+  }
+}

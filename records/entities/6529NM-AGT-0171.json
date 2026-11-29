@@ -1,0 +1,206 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x1dfc09890e86fa1b92590a69bc67f4a7c3b00fb2bd1c6c1d70e88d1495797cc7"
+    },
+    "effectiveAt": 1795964400,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xeef2fe0b0b15aa88cd940af6b1a08efa2a49590972e9a5b5146c9ecb08fd851a",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0171.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b08-2026-11-29",
+      "observed_at": "2026-11-29T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
+    "entity_id": "6529NM-AGT-0171",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, WHO WE ARE #34",
+        "observed_at": "2026-11-29T13:17:52Z",
+        "uri": "https://arweave.net/WxaBWNN7taZVr9cHTJuxum-MYXQusQIoiENY1VcrtbM"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, WHO WE ARE #95",
+        "observed_at": "2026-11-29T13:17:44Z",
+        "uri": "ipfs://QmVbFDSi3BmMQ2X2RmW339YPETypUcvwfG5vcgiANBnDMg/metadata.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, SK876_02",
+        "observed_at": "2026-11-29T13:18:02Z",
+        "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/69238379012082582326815842151744673974432907131388900053180832194722231484417"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Grayson Lauffenburger, information and contact",
+        "observed_at": "2026-11-29T14:55:00Z",
+        "uri": "https://www.graysonlauffenburger.com/information"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Grayson Lauffenburger, SK876",
+        "observed_at": "2026-11-29T14:55:00Z",
+        "uri": "https://www.graysonlauffenburger.com/sk876"
+      }
+    ],
+    "observed_at": "2026-11-29T15:00:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:c34100a3cfe616fef0f5332510db9950baa94f7e053cbdf23c76e93295fac801",
+    "preferred_label": "Grayson Lauffenburger",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, WHO WE ARE #34",
+            "observed_at": "2026-11-29T13:17:52Z",
+            "uri": "https://arweave.net/WxaBWNN7taZVr9cHTJuxum-MYXQusQIoiENY1VcrtbM"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, WHO WE ARE #95",
+            "observed_at": "2026-11-29T13:17:44Z",
+            "uri": "ipfs://QmVbFDSi3BmMQ2X2RmW339YPETypUcvwfG5vcgiANBnDMg/metadata.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, SK876_02",
+            "observed_at": "2026-11-29T13:18:02Z",
+            "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/69238379012082582326815842151744673974432907131388900053180832194722231484417"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Grayson Lauffenburger, information and contact",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://www.graysonlauffenburger.com/information"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Grayson Lauffenburger, SK876",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://www.graysonlauffenburger.com/sk876"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Grayson Lauffenburger, information and contact",
+              "observed_at": "2026-11-29T14:55:00Z",
+              "uri": "https://www.graysonlauffenburger.com/information"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #34",
+              "observed_at": "2026-11-29T13:17:52Z",
+              "uri": "https://arweave.net/WxaBWNN7taZVr9cHTJuxum-MYXQusQIoiENY1VcrtbM"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Grayson Lauffenburger",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #34",
+              "observed_at": "2026-11-29T13:17:52Z",
+              "uri": "https://arweave.net/WxaBWNN7taZVr9cHTJuxum-MYXQusQIoiENY1VcrtbM"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #95",
+              "observed_at": "2026-11-29T13:17:44Z",
+              "uri": "ipfs://QmVbFDSi3BmMQ2X2RmW339YPETypUcvwfG5vcgiANBnDMg/metadata.json"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Grayson Lauffenburger",
+          "variant_role": "source_label"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer",
+        "creator of a work in lot 6529NM.2026.007"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0171",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, WHO WE ARE #34",
+          "observed_at": "2026-11-29T13:17:52Z",
+          "uri": "https://arweave.net/WxaBWNN7taZVr9cHTJuxum-MYXQusQIoiENY1VcrtbM"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, WHO WE ARE #95",
+          "observed_at": "2026-11-29T13:17:44Z",
+          "uri": "ipfs://QmVbFDSi3BmMQ2X2RmW339YPETypUcvwfG5vcgiANBnDMg/metadata.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, SK876_02",
+          "observed_at": "2026-11-29T13:18:02Z",
+          "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/69238379012082582326815842151744673974432907131388900053180832194722231484417"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Grayson Lauffenburger, information and contact",
+          "observed_at": "2026-11-29T14:55:00Z",
+          "uri": "https://www.graysonlauffenburger.com/information"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Grayson Lauffenburger, SK876",
+          "observed_at": "2026-11-29T14:55:00Z",
+          "uri": "https://www.graysonlauffenburger.com/sk876"
+        }
+      ],
+      "observed_at": "2026-11-29T15:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0171",
+    "visibility": "public"
+  }
+}

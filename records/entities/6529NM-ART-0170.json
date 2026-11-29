@@ -1,0 +1,265 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xa8cdbaf04690bafd6ff4d7022f8d79cf8d5948520938d0fa3abf24022d6a493d"
+    },
+    "effectiveAt": 1795964400,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x89587f34a6b3a4df2a7c2a4a171a158cdc29b02715ef744a81d887f78d6fe2a3",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0170.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/josip-artukovic",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b08-2026-11-29",
+      "observed_at": "2026-11-29T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
+    "entity_id": "6529NM-ART-0170",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Josip Artuković artist-practice study",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/josip-artukovic-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Tea Soaked Madeleines #6",
+        "observed_at": "2026-11-29T13:17:40Z",
+        "uri": "https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/5/6"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, WHO WE ARE #10",
+        "observed_at": "2026-11-29T13:17:53Z",
+        "uri": "https://arweave.net/ttaLwd6ewkBIhj5n1C8PNGHRddqXJCZquFq8oamO9UU"
+      },
+      {
+        "evidence_class": "B",
+        "label": "PhMuseum, Josip Artuković profile",
+        "observed_at": "2026-11-29T14:55:00Z",
+        "uri": "https://phmuseum.com/u/artukovic-1"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Obscura, Tea Soaked Madeleines: An Interview with Josip Artuković (22 March 2022)",
+        "observed_at": "2026-11-29T14:55:00Z",
+        "uri": "https://paragraph.com/@obscuradao/tea-soaked-madeleines-an-interview-with-josip-artukovi"
+      }
+    ],
+    "observed_at": "2026-11-29T15:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:2041fc0396e47aca8e0d01e57b322b25ce8c370dd6eccf36f2f99721194e4589",
+    "preferred_label": "Josip Artuković",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0170"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Josip Artuković artist-practice study",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/josip-artukovic-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Tea Soaked Madeleines #6",
+            "observed_at": "2026-11-29T13:17:40Z",
+            "uri": "https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/5/6"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, WHO WE ARE #10",
+            "observed_at": "2026-11-29T13:17:53Z",
+            "uri": "https://arweave.net/ttaLwd6ewkBIhj5n1C8PNGHRddqXJCZquFq8oamO9UU"
+          },
+          {
+            "evidence_class": "B",
+            "label": "PhMuseum, Josip Artuković profile",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://phmuseum.com/u/artukovic-1"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Obscura, Tea Soaked Madeleines: An Interview with Josip Artuković (22 March 2022)",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://paragraph.com/@obscuradao/tea-soaked-madeleines-an-interview-with-josip-artukovi"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Tea Soaked Madeleines #6",
+              "observed_at": "2026-11-29T13:17:40Z",
+              "uri": "https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/5/6"
+            },
+            {
+              "evidence_class": "B",
+              "label": "PhMuseum, Josip Artuković profile",
+              "observed_at": "2026-11-29T14:55:00Z",
+              "uri": "https://phmuseum.com/u/artukovic-1"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Josip Artuković",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Tea Soaked Madeleines #6",
+              "observed_at": "2026-11-29T13:17:40Z",
+              "uri": "https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/5/6"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #10",
+              "observed_at": "2026-11-29T13:17:53Z",
+              "uri": "https://arweave.net/ttaLwd6ewkBIhj5n1C8PNGHRddqXJCZquFq8oamO9UU"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Josip Artuković",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #29 (WHO WE ARE 200)",
+              "observed_at": "2026-11-29T13:17:44Z",
+              "uri": "ipfs://QmXPtbHu3qwmSs8bieFioE9mf5DQyH4LZCBjeQ7fhbEhYk/metadata.json"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Josip Artukovic",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "fine art photography",
+          "portraiture",
+          "family and memory",
+          "black-and-white photography"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Josip Artuković artist-practice study",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/josip-artukovic-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "PhMuseum, Josip Artuković profile",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://phmuseum.com/u/artukovic-1"
+          },
+          {
+            "evidence_class": "B",
+            "label": "PhMuseum, Tea Soaked Madeleines",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://phmuseum.com/projects/tea-soaked-madeleines"
+          },
+          {
+            "evidence_class": "B",
+            "label": "ArtConnect, Josip Artuković",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://www.artconnect.com/josip-artukovic-5ax-AlT9hpryrJT-zG_sl"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Obscura, Tea Soaked Madeleines: An Interview with Josip Artuković (22 March 2022)",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://paragraph.com/@obscuradao/tea-soaked-madeleines-an-interview-with-josip-artukovi"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Obscura, Introducing the Obscura Foundry Commission (18 March 2022)",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://paragraph.com/@obscuradao/introducing-the-obscura-foundry-commission"
+          }
+        ],
+        "summary": "Josip Artuković is a Croatian photographer whose black-and-white work treats memory as an inheritance held in ordinary objects and in the bearing of the people who carry it. His series Tea Soaked Madeleines, commissioned by Obscura in 2022, stages members of his family and the objects of their house in eastern Croatia; his portraits set single sitters against a plain ground."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "josip-artukovic",
+    "record_id": "6529NM-ART-0170",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0170",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0170",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Josip Artuković artist-practice study",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/josip-artukovic-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Tea Soaked Madeleines #6",
+          "observed_at": "2026-11-29T13:17:40Z",
+          "uri": "https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/5/6"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, WHO WE ARE #10",
+          "observed_at": "2026-11-29T13:17:53Z",
+          "uri": "https://arweave.net/ttaLwd6ewkBIhj5n1C8PNGHRddqXJCZquFq8oamO9UU"
+        },
+        {
+          "evidence_class": "B",
+          "label": "PhMuseum, Josip Artuković profile",
+          "observed_at": "2026-11-29T14:55:00Z",
+          "uri": "https://phmuseum.com/u/artukovic-1"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Obscura, Tea Soaked Madeleines: An Interview with Josip Artuković (22 March 2022)",
+          "observed_at": "2026-11-29T14:55:00Z",
+          "uri": "https://paragraph.com/@obscuradao/tea-soaked-madeleines-an-interview-with-josip-artukovi"
+        }
+      ],
+      "observed_at": "2026-11-29T15:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0170",
+    "visibility": "public"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "$schema": "https://6529networkmuseum.org/schemas/public-entity-identity-inventory-v1.json",
-  "inventory_version": "1.7.0",
+  "inventory_version": "1.8.0",
   "identity_policy": "Museum entity identity is independent of acquisition, program, accession, artist, chain, wallet, title, and public route key. Source aliases remain typed references and never replace the canonical entity identifier. Component and manifestation targets are either explicit authoritative records or entries in the governed typed-reference registry.",
   "entity_id_patterns": {
     "INSTITUTION": "^6529NM-I-[0-9]{4}$",
@@ -198,7 +198,14 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-002", "entity_id": "6529NM-AGT-0019"},
       {"source_key": "6529NM-PG-2026-001.OBJ-003", "entity_id": "6529NM-AGT-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-AGT-0021"},
-      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"}
+      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"},
+      {"source_key": "6529NM.2026.007:artist:josip-artukovic", "entity_id": "6529NM-AGT-0170"},
+      {"source_key": "6529NM.2026.007:artist:grayson-lauffenburger", "entity_id": "6529NM-AGT-0171"},
+      {"source_key": "6529NM.2026.007:artist:mike-palmowski", "entity_id": "6529NM-AGT-0172"},
+      {"source_key": "6529NM.2026.007:artist:mehdi-nazeri", "entity_id": "6529NM-AGT-0173"},
+      {"source_key": "6529NM.2026.007:artist:wim-van-cappellen", "entity_id": "6529NM-AGT-0174"},
+      {"source_key": "6529NM.2026.007:artist:mia-forrest", "entity_id": "6529NM-AGT-0175"},
+      {"source_key": "6529NM.2026.007:artist:livia-elektra", "entity_id": "6529NM-AGT-0176"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -223,7 +230,14 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-ART-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-ART-0021"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001.Vera-Molnár", "entity_id": "6529NM-ART-0022"},
-      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"}
+      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"},
+      {"source_key": "6529NM.2026.007:artist:josip-artukovic", "entity_id": "6529NM-ART-0170"},
+      {"source_key": "6529NM.2026.007:artist:grayson-lauffenburger", "entity_id": "6529NM-ART-0171"},
+      {"source_key": "6529NM.2026.007:artist:mike-palmowski", "entity_id": "6529NM-ART-0172"},
+      {"source_key": "6529NM.2026.007:artist:mehdi-nazeri", "entity_id": "6529NM-ART-0173"},
+      {"source_key": "6529NM.2026.007:artist:wim-van-cappellen", "entity_id": "6529NM-ART-0174"},
+      {"source_key": "6529NM.2026.007:artist:mia-forrest", "entity_id": "6529NM-ART-0175"},
+      {"source_key": "6529NM.2026.007:artist:livia-elektra", "entity_id": "6529NM-ART-0176"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -449,6 +463,13 @@
     {"entity_id": "6529NM-RP-0003", "entity_type": "RESEARCH_PUBLICATION", "preferred_label": "Conflict at Its Edges", "public_slug": "conflict-at-its-edges", "canonical_route": "/museum/network/research/conflict-at-its-edges"},
     {"entity_id": "6529NM-ART-0022", "entity_type": "ARTIST", "preferred_label": "Vera Molnár", "public_slug": "vera-molnar", "canonical_route": "/museum/network/artists/vera-molnar"},
     {"entity_id": "6529NM-ART-0023", "entity_type": "ARTIST", "preferred_label": "Martin Grasser", "public_slug": "martin-grasser", "canonical_route": "/museum/network/artists/martin-grasser"},
+    {"entity_id": "6529NM-ART-0170", "entity_type": "ARTIST", "preferred_label": "Josip Artuković", "public_slug": "josip-artukovic", "canonical_route": "/museum/network/artists/josip-artukovic"},
+    {"entity_id": "6529NM-ART-0171", "entity_type": "ARTIST", "preferred_label": "Grayson Lauffenburger", "public_slug": "grayson-lauffenburger", "canonical_route": "/museum/network/artists/grayson-lauffenburger"},
+    {"entity_id": "6529NM-ART-0172", "entity_type": "ARTIST", "preferred_label": "Mike Palmowski", "public_slug": "mike-palmowski", "canonical_route": "/museum/network/artists/mike-palmowski"},
+    {"entity_id": "6529NM-ART-0173", "entity_type": "ARTIST", "preferred_label": "Mehdi Nazeri", "public_slug": "mehdi-nazeri", "canonical_route": "/museum/network/artists/mehdi-nazeri"},
+    {"entity_id": "6529NM-ART-0174", "entity_type": "ARTIST", "preferred_label": "Wim Van Cappellen", "public_slug": "wim-van-cappellen", "canonical_route": "/museum/network/artists/wim-van-cappellen"},
+    {"entity_id": "6529NM-ART-0175", "entity_type": "ARTIST", "preferred_label": "Mia Forrest", "public_slug": "mia-forrest", "canonical_route": "/museum/network/artists/mia-forrest"},
+    {"entity_id": "6529NM-ART-0176", "entity_type": "ARTIST", "preferred_label": "Livia Elektra", "public_slug": "livia-elektra", "canonical_route": "/museum/network/artists/livia-elektra"},
     {"entity_id": "6529NM-PRJ-0007", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Themes and Variations", "public_slug": "themes-and-variations", "canonical_route": "/museum/network/projects/themes-and-variations"}
   ]
 }

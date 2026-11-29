@@ -4189,3 +4189,20 @@ Open: the public entity layer still presents the five Magnum works through
 their historical Wave images, and the Vera Molnár still lacks zoom and
 full-screen. Both need regenerated entity records through the reviewed
 publication flow (candidate, independent review, catalog activation).
+
+### 2026-11-29 - Assembly artist batch B08: the WHO WE ARE photographers
+
+Seven artists from lot `6529NM.2026.007` received AGENT and ARTIST records
+(`AGT-0170`–`0176`, `ART-0170`–`0176`) and artist-practice studies: Josip
+Artuković, Grayson Lauffenburger, Mike Palmowski, Mehdi Nazeri, Wim Van
+Cappellen, Mia Forrest and Livia Elektra. The records come from
+`scripts/assembly_artists/b08.py` through the shared Assembly artist hook in
+`scripts/migrate_public_entities.py`. Nazeri, Van Cappellen and Livia Elektra
+are `established` through Wikidata; the other four are `provisional`. No
+public collection holding was found. Details, authority basis and the
+repeated-token-name cautions are in
+`notes/wip/2026-11-29-assembly-artists-b08.md`.
+
+Open: the new records are review-pending and need the independent review and
+catalog activation that the rest of the lot needs. The records cite lot
+`6529NM.2026.007`, which resolves once the lot-shell records are on `main`.
