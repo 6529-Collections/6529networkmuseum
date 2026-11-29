@@ -1,0 +1,55 @@
+{
+  "canonicalization": "Hash the payload object only as UTF-8 JSON with recursively lexicographically sorted object keys, source-order arrays, compact separators, preserved Unicode, and no trailing newline.",
+  "evidence_type": "WAVE_DROP_PUBLIC_SAFE_PROJECTION",
+  "exclusion_note": "Public-safe projection of a live drops-API read. The retained payload keeps only the allowlisted drop identity, Wave, status, rating, decision-time, and per-part digest and media fields. It excludes the author and rater profiles, mentioned users, reactions, boosts, viewer context, wallet addresses, and all other fields. The exact part text is retained separately under parts/. The raw response bytes are not retained; raw_response records their SHA-256 and size.",
+  "observed_at": "2026-11-29T13:21:11.883Z",
+  "package_id": "main-stage-governance-2026-11-29",
+  "payload": {
+    "created_at": "2026-09-13T21:58:46.743Z",
+    "created_at_api_value": 1789336726743,
+    "drop_id": "a5835e6d-ddfa-454b-9ec9-470ec2a91eac",
+    "drop_type": "WINNER",
+    "is_signed": true,
+    "parts": [
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-a5835e6d-ddfa-454b-9ec9-470ec2a91eac-part-1.txt",
+        "content_sha256": "sha256:61f989e246fad581dffb530f9c93339245c374a27cc9705d2d0b7b12936e2936",
+        "content_utf16_code_units": 560,
+        "content_utf8_bytes": 560,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/png",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0f831714-87b4-11ee-9d82-029a0e4b6159/db4405a9-0ca1-443c-ba2e-0d3dc695e3c1/permanent-pepe-gold.png"
+          }
+        ],
+        "part_id": 1
+      }
+    ],
+    "parts_count": 1,
+    "raters_count": 105,
+    "rating": 81478471,
+    "realtime_rating": 81478471,
+    "serial_no": 1430698,
+    "title": "Permanent Pepe",
+    "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077",
+    "wave_name": "The Memes - Main Stage",
+    "winning_context": {
+      "decision_time": "2026-09-18T16:00:00.000Z",
+      "decision_time_api_value": 1789747200000,
+      "place": 1
+    }
+  },
+  "payload_sha256": "sha256:5a0f92856ae3b30e57cfb30aa9f16781074ce8a9a5805574c849a367f2342667",
+  "raw_response": {
+    "http_status": 200,
+    "media_type": "application/json",
+    "reason": "The response contains profile objects with wallet addresses.",
+    "retention": "not_retained",
+    "sha256": "sha256:e6ec74c59eb00f6719e60665fbc8762475cdb297e508648075b4110a31310e57",
+    "size": 20703
+  },
+  "source_url": "https://api.6529.io/api/drops/a5835e6d-ddfa-454b-9ec9-470ec2a91eac"
+}

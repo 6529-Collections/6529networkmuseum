@@ -1,0 +1,82 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x19726666c6ca63870d4e8f8e306a100f15c5abde9142412ee33279b1f32cfc43"
+    },
+    "effectiveAt": 1789747200,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xdda4a5536fb3b23c0752ca6f2d939c6f38ed7e1c1f5d2b8ae5057e5b55c223ef",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1430698.json"
+  },
+  "payload": {
+    "authority_effect": "The Memes Main Stage selected the card Permanent Pepe, by punk6529, for minting, effective at the Main Stage decision time. It was minted as The Memes card #551. The card commits 100% of the artist proceeds from the mint, paid directly to the 6529 Network Museum, to acquiring original Rare Pepe cards. The budget is the final artist ETH received. A TDH-weighted vote in a dedicated Wave, open to all for 30 days after the mint closes, decides which cards and how many. The cards are first held as Emblem Vault-wrapped tokens in the Museum Safe. Rare Pepes are an adopted collection preapproval (6529NM-GOV-1052401). This decision does not itself select, acquire, or accession any card.",
+    "constructor": {
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T13:33:17Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T13:33:17Z",
+    "decision_id": "6529NM-GOV-1430698",
+    "decision_status": "adopted",
+    "effective_at": "2026-09-18T16:00:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Public-safe projection of the Main Stage API readback: WINNER",
+        "notes": "drop_type WINNER; is_signed true as reported by the API (signature not verified); rating 81478471 and realtime_rating 81478471; raters_count 105; winning_context.decision_time 2026-09-18T16:00:00.000Z. The raw response (20703 bytes, sha256:e6ec74c59eb00f6719e60665fbc8762475cdb297e508648075b4110a31310e57) contains profile objects and is not retained.",
+        "observed_at": "2026-11-29T13:21:11.883Z",
+        "sha256": "sha256:4239b250d1a8eb5342ace4a9a0ad24d1d40203ba20ebcc5a17cdaa9c7c6a15a5",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/main-stage-governance-2026-11-29/projections/drop-a5835e6d-ddfa-454b-9ec9-470ec2a91eac.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Exact card text: parts[0].content as returned by the API",
+        "notes": "UTF-8 bytes of parts[0].content, 560 bytes; the file digest is the card-text digest.",
+        "observed_at": "2026-11-29T13:21:11.883Z",
+        "sha256": "sha256:61f989e246fad581dffb530f9c93339245c374a27cc9705d2d0b7b12936e2936",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/main-stage-governance-2026-11-29/parts/drop-a5835e6d-ddfa-454b-9ec9-470ec2a91eac-part-1.txt"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata of The Memes card #551, eip155:1/erc1155:0x33fd426905f149f8376e227d0c9d3340aad17af1/551",
+        "notes": "The Memes contract's uri(551) returned https://arweave.net/m2-kNf0g11RTsGBOvRgEqIXlWLGc95zKakttidqnGkk in an eth_call on 2026-11-29. The 3113-byte JSON served there lists name Permanent Pepe; Artist punk6529; Type - Card 551. The bytes are not retained.",
+        "observed_at": "2026-11-29T13:22:06Z",
+        "sha256": "sha256:1ac90a6bd5005b8ec16d09c33ccb36fb64857d87cb021b79dc47447bbb0ad020",
+        "uri": "https://arweave.net/m2-kNf0g11RTsGBOvRgEqIXlWLGc95zKakttidqnGkk"
+      }
+    ],
+    "observed_at": "2026-11-29T13:21:11.883Z",
+    "payload_sha256": "sha256:20cc927c2582ff70e7459f0dc4380753ffa4a8f9956ee0288fdef69dcd312621",
+    "proposal_text_sha256": "sha256:61f989e246fad581dffb530f9c93339245c374a27cc9705d2d0b7b12936e2936",
+    "record_id": "6529NM-GOV-1430698",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1052401"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "a5835e6d-ddfa-454b-9ec9-470ec2a91eac",
+      "status": "WINNER",
+      "status_evidence_uri": "https://api.6529.io/api/drops/a5835e6d-ddfa-454b-9ec9-470ec2a91eac",
+      "status_observed_at": "2026-11-29T13:21:11.883Z",
+      "uri": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=a5835e6d-ddfa-454b-9ec9-470ec2a91eac",
+      "wave_serial": "1430698"
+    },
+    "subject_id": "6529NM-GOV-1430698",
+    "visibility": "public"
+  }
+}
