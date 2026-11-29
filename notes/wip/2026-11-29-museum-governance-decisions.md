@@ -103,3 +103,12 @@ text #77 added:
 - `references` holds record identifiers only, so `6529NM-POL-004` and
   `6529NM-POL-005` are not added there. `6529NM-GOV-1282949` binds the policy by
   `proposal_text_sha256`, the same digest the policy's Record section states.
+
+## Addendum, 2026-11-29: serial 1069256 recorded
+
+The adoption of serial `1069256` is recorded as
+`records/governance/6529NM-GOV-1069256-ADOPTION.json`. The record ID differs
+from the register's embedded `6529NM-GOV-1069256`, which its `decision_id`
+names, so the register snapshot stays unchanged. The readback is in
+`evidence/waves/museum-wave-governance-2026-11-29-august-decisions/`. The
+approved collections register amendment remains open.
