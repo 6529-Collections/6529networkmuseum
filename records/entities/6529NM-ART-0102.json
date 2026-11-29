@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9133fee84ef8a5e60e757265366911eb6a915a0d8d6be0d0802969d7fbaea1ae"
+      "digest": "0x71d5ff464d0d88c4bfc3ec90dad4d182245514dd30f87daf7337c2f0d5e1c13d"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:2ba9ef2696ed3441b551ef4e142c90138e8ac86c9a4191cbd97d4151abdc9042",
+    "payload_sha256": "sha256:1dc771a73bbf291644292a2f19d322a4a11c26f1fd37549683ee0ad4f2c3e155",
     "preferred_label": "Daniel Gordon",
     "profile": {
       "authority": {
@@ -173,7 +173,8 @@
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: Hood Museum of Art, Dartmouth, Hanover, New Hampshire; Still Life with Shadows and Pears, 2012, 2018.37.128",
+            "label": "Hood Museum of Art, Dartmouth, Hanover, New Hampshire: Still Life with Shadows and Pears",
+            "notes": "Public collection holding; 2018.37.128",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://hoodmuseum.dartmouth.edu/objects/2018.37.128"
           }

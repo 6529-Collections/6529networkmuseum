@@ -22,7 +22,7 @@ SOURCE_H3 = [
     "### Publication details",
 ]
 REQUIRED_H3 = {"### Artist and gallery sources", "### The works", "### Publication details"}
-HOLDING_LABEL = re.compile(r"^Public collection: [^;]+, [^;]+; [^;]+$")
+HOLDING_NOTE = "Public collection holding"
 
 
 def payload(entity_id: str) -> dict:
@@ -70,12 +70,14 @@ class AssemblyArtistsB01Tests(unittest.TestCase):
     def test_public_collections_are_class_d_practice_evidence(self) -> None:
         for artist in batch.ARTISTS:
             practice = payload(artist["art"])["profile"]["practice"]["evidence_refs"]
-            holdings = [ref for ref in practice if ref["label"].startswith("Public collection: ")]
+            holdings = [ref for ref in practice if ref.get("notes", "").startswith(HOLDING_NOTE)]
             self.assertEqual(len(holdings), len(artist["holdings"]), artist["key"])
             for ref in holdings:
                 self.assertEqual(ref["evidence_class"], "D")
-                self.assertRegex(ref["label"], HOLDING_LABEL)
+                self.assertNotIn("Public collection", ref["label"])
                 self.assertTrue(ref["uri"].startswith("https://"))
+            names = [ref["label"].removeprefix("The ").casefold() for ref in holdings]
+            self.assertEqual(names, sorted(names), artist["key"])
 
     def test_earlier_review_scope_is_unchanged(self) -> None:
         records = migration.build_records(False, None)

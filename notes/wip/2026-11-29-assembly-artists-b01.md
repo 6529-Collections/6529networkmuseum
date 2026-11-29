@@ -50,9 +50,10 @@ published artist statement for *Some Kind of Heavenly Fire*. No wallet is tied t
 
 ## Public collections
 
-Each holding below is one class-D practice evidence reference in the ARTIST record, labelled
-`Public collection: <institution>, <city>; <object or page>`, the rule #85 sets for ARTIST records. Each was read
-on the institution's own collection page on 29 November 2026; the studies name them in their sources.
+Each holding below is one class-D practice evidence reference in the ARTIST record, in the form
+`docs/public-entity-ontology.md` sets: the label names the institution, the city where the name does not give it, and
+the work; the note opens with "Public collection holding" and carries the object number. Each was read on the
+institution's own collection page on 29 November 2026.
 
 | Artist | Institution | Record |
 |---|---|---|

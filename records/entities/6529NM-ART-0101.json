@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6a83c400530757bdfb4d050447980af776bab92e5105e67d212d6ab3429c34f3"
+      "digest": "0x1ae8754e77a279159d45606c7d0d3826a6f27e11d5f78ff99852ee4027419cf5"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:078a953e398f460a5a09a4397a08411cfdeb180b9276c52a58c2af00f5d23a21",
+    "payload_sha256": "sha256:5c82cae770400bcdb3aef5d4ee02fe0e849daf2de13c409b48f21beeddce3b5d",
     "preferred_label": "Julie Blackmon",
     "profile": {
       "authority": {
@@ -167,19 +167,22 @@
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: Cleveland Museum of Art, Cleveland; Before the Storm, 2007, 2008.46",
+            "label": "The Cleveland Museum of Art: Before the Storm",
+            "notes": "Public collection holding; 2008.46",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://www.clevelandart.org/art/2008.46"
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: Nelson-Atkins Museum of Art, Kansas City; Birds at Home, 2007, 2008.13.2",
+            "label": "The Nelson-Atkins Museum of Art, Kansas City: Birds at Home",
+            "notes": "Public collection holding; 2008.13.2",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://art.nelson-atkins.org/objects/54432/birds-at-home"
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: Nelson-Atkins Museum of Art, Kansas City; Cherry, 2006, 2018.69.4",
+            "label": "The Nelson-Atkins Museum of Art, Kansas City: Cherry",
+            "notes": "Public collection holding; 2018.69.4",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://art.nelson-atkins.org/objects/71354/cherry"
           }

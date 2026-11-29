@@ -14,9 +14,9 @@ occupation, or a social handle that matches the artist's own. Without an
 authority file the status is ``provisional``.
 
 Each ARTIST record's practice evidence names the public collections that hold
-the artist's work, one class-D reference per holding labelled
-``Public collection: <institution>, <city>; <object or page>``, sourced to the
-institution's own collection page.
+the artist's work, one class-D reference per holding in the form
+docs/public-entity-ontology.md sets, sourced to the institution's own
+collection page.
 """
 
 from __future__ import annotations
@@ -37,6 +37,7 @@ WEB_AT = "2026-11-29T14:00:00Z"
 AUTHORITY_AT = "2026-11-29T14:00:00Z"
 DECISION_AT = "2026-11-29T13:21:05.128Z"
 HOLDINGS_RECHECKED_AT = "2026-11-29T14:05:00Z"
+HOLDING_NOTE = "Public collection holding"
 
 Source = tuple[str, str, str, str]  # label, uri, observed_at, evidence class
 
@@ -53,8 +54,22 @@ def wikidata(qid: str, fact: str) -> Source:
     return (f"Wikidata {qid}, {fact}", f"https://www.wikidata.org/wiki/{qid}", AUTHORITY_AT, "D")
 
 
-def holding(institution: str, city: str, item: str, uri: str, observed_at: str = WEB_AT) -> Source:
-    return (f"Public collection: {institution}, {city}; {item}", uri, observed_at, "D")
+def holding(institution: str, city: str | None, title: str | None, record: str | None, uri: str, observed_at: str = WEB_AT) -> dict[str, Any]:
+    """One public-collection holding, in the form docs/public-entity-ontology.md sets.
+
+    The label is what a visitor reads: the institution's published name, the
+    city where the name does not give it, and the title of the work the source
+    shows. The note opens with "Public collection holding" and carries the
+    holder's object number or the kind of page.
+    """
+
+    label = institution
+    if city:
+        label += f", {city}"
+    if title:
+        label += f": {title}"
+    notes = HOLDING_NOTE if not record else f"{HOLDING_NOTE}; {record}"
+    return {"label": label, "uri": uri, "observed_at": observed_at, "evidence_class": "D", "notes": notes, "institution": institution}
 
 
 DECISION: Source = ("The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection", DECISION_PATH, DECISION_AT, "B")
@@ -130,14 +145,14 @@ ARTISTS: list[dict[str, Any]] = [
         "areas": ["staged photography", "cinematic lighting", "American small towns"],
         "practice_sources": [CREWDSON_SUBSTACK, CREWDSON_AVANT, CREWDSON_TEMPLON],
         "holdings": [
-            holding("Whitney Museum of American Art", "New York", "19 works, 1993 to 2021–22", "https://whitney.org/artists/4138", HOLDINGS_RECHECKED_AT),
-            holding("The Metropolitan Museum of Art", "New York", "Untitled, 1988, 1991.1173", "https://www.metmuseum.org/art/collection/search/266458", HOLDINGS_RECHECKED_AT),
-            holding("Nelson-Atkins Museum of Art", "Kansas City", "Untitled (Twilight), 2001, 2022.36", "https://art.nelson-atkins.org/objects/73902/untitled"),
-            holding("Saint Louis Art Museum", "St. Louis", "Untitled (Natural Wonder), 1993, 31:1994", "https://www.slam.org/collection/objects/55269/"),
-            holding("Princeton University Art Museum", "Princeton", "Untitled (Natural Wonder), 1994, 1995-122", "https://artmuseum.princeton.edu/art/collections/objects/5886"),
-            holding("Yale University Art Gallery", "New Haven", "Hover, 2008.105.3", "https://artgallery.yale.edu/collections/objects/126784"),
-            holding("Montreal Museum of Fine Arts", "Montreal", "Untitled (Birds around Home), 1997, 2001.3", "https://mbam.qc.ca/en/works/35174"),
-            holding("TBA21 Thyssen-Bornemisza Art Contemporary", "Vienna", "Dream House, 2002, twelve digital C-prints", "https://tba21.org/dream-house-2002", HOLDINGS_RECHECKED_AT),
+            holding("Montreal Museum of Fine Arts", None, "Untitled (Birds around Home)", "2001.3", "https://mbam.qc.ca/en/works/35174"),
+            holding("Princeton University Art Museum", None, "Untitled", "1995-122", "https://artmuseum.princeton.edu/art/collections/objects/5886"),
+            holding("Saint Louis Art Museum", None, "Untitled", "31:1994", "https://www.slam.org/collection/objects/55269/"),
+            holding("TBA21 Thyssen-Bornemisza Art Contemporary", "Vienna", "Dream House", "twelve digital C-prints", "https://tba21.org/dream-house-2002", HOLDINGS_RECHECKED_AT),
+            holding("The Metropolitan Museum of Art", "New York", "Untitled", "1991.1173", "https://www.metmuseum.org/art/collection/search/266458", HOLDINGS_RECHECKED_AT),
+            holding("The Nelson-Atkins Museum of Art", "Kansas City", "Untitled", "2022.36", "https://art.nelson-atkins.org/objects/73902/untitled"),
+            holding("Whitney Museum of American Art", "New York", None, "collection artist page, 19 works on 29 November 2026", "https://whitney.org/artists/4138", HOLDINGS_RECHECKED_AT),
+            holding("Yale University Art Gallery", "New Haven", "Untitled, from the series Hover", "2008.105.3", "https://artgallery.yale.edu/collections/objects/126784"),
         ],
     },
     {
@@ -164,9 +179,9 @@ ARTISTS: list[dict[str, Any]] = [
         "areas": ["staged photography", "domestic life", "digital composite"],
         "practice_sources": [BLACKMON_BIO, BLACKMON_MANN],
         "holdings": [
-            holding("Cleveland Museum of Art", "Cleveland", "Before the Storm, 2007, 2008.46", "https://www.clevelandart.org/art/2008.46", HOLDINGS_RECHECKED_AT),
-            holding("Nelson-Atkins Museum of Art", "Kansas City", "Birds at Home, 2007, 2008.13.2", "https://art.nelson-atkins.org/objects/54432/birds-at-home"),
-            holding("Nelson-Atkins Museum of Art", "Kansas City", "Cherry, 2006, 2018.69.4", "https://art.nelson-atkins.org/objects/71354/cherry"),
+            holding("The Cleveland Museum of Art", None, "Before the Storm", "2008.46", "https://www.clevelandart.org/art/2008.46", HOLDINGS_RECHECKED_AT),
+            holding("The Nelson-Atkins Museum of Art", "Kansas City", "Birds at Home", "2008.13.2", "https://art.nelson-atkins.org/objects/54432/birds-at-home"),
+            holding("The Nelson-Atkins Museum of Art", "Kansas City", "Cherry", "2018.69.4", "https://art.nelson-atkins.org/objects/71354/cherry"),
         ],
     },
     {
@@ -194,7 +209,7 @@ ARTISTS: list[dict[str, Any]] = [
         "areas": ["constructed photography", "collage", "portraiture and still life"],
         "practice_sources": [GORDON_KASMIN, GORDON_APERTURE],
         "holdings": [
-            holding("Hood Museum of Art, Dartmouth", "Hanover, New Hampshire", "Still Life with Shadows and Pears, 2012, 2018.37.128", "https://hoodmuseum.dartmouth.edu/objects/2018.37.128", HOLDINGS_RECHECKED_AT),
+            holding("Hood Museum of Art, Dartmouth", "Hanover, New Hampshire", "Still Life with Shadows and Pears", "2018.37.128", "https://hoodmuseum.dartmouth.edu/objects/2018.37.128", HOLDINGS_RECHECKED_AT),
         ],
     },
     {
@@ -246,7 +261,7 @@ ARTISTS: list[dict[str, Any]] = [
         "areas": ["constructed photography", "montage", "the American West"],
         "practice_sources": [PORTER_APERTURE, PORTER_XIPPAS, PORTER_VERSE],
         "holdings": [
-            holding("The Metropolitan Museum of Art", "New York", "110 Junction, 2010, 2012.274", "https://www.metmuseum.org/art/collection/search/302427"),
+            holding("The Metropolitan Museum of Art", "New York", "110 Junction", "2012.274", "https://www.metmuseum.org/art/collection/search/302427"),
         ],
     },
     {
@@ -335,7 +350,8 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
                 raise ValueError(f"Assembly B01 {entity_type} binding for {source_key!r} is {bound!r}, expected {artist[field]!r}")
         study = m.evidence(study_label(m, artist), study_path(artist), at, "E")
         authority_evidence = [ev(source) for source in artist["authority_sources"]]
-        practice_evidence = [study, *(ev(source) for source in artist["practice_sources"]), *(ev(source) for source in artist["holdings"])]
+        holdings = sorted(artist["holdings"], key=lambda item: (item["institution"].removeprefix("The ").casefold(), item["label"].casefold()))
+        practice_evidence = [study, *(ev(source) for source in artist["practice_sources"]), *({k: v for k, v in item.items() if k != "institution"} for item in holdings)]
         variants = [
             {"value": value, "variant_role": role, "source_kind": kind, "evidence_refs": [ev(source) for source in sources]}
             for value, role, kind, sources in artist["names"]

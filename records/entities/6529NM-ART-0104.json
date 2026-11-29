@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0406065a3f955746199eccceef306de2891720cb00c7f9917d31f8ed735821f7"
+      "digest": "0xda057b15793f4f66cf946a055c9e95cd4b6b290b963db0717174b1aedf927a19"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:6f21b68f22cff2e455533b40f58a9601e5918d489c59ee3caff1b8c8982bf20f",
+    "payload_sha256": "sha256:095ea6058226de13dcd0425cfe3ec52c454ace8e444312f49ab4cf0158fcc6c6",
     "preferred_label": "Matthew Porter",
     "profile": {
       "authority": {
@@ -179,7 +179,8 @@
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: The Metropolitan Museum of Art, New York; 110 Junction, 2010, 2012.274",
+            "label": "The Metropolitan Museum of Art, New York: 110 Junction",
+            "notes": "Public collection holding; 2012.274",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.metmuseum.org/art/collection/search/302427"
           }
