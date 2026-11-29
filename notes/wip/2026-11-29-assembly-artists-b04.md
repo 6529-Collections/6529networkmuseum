@@ -53,15 +53,18 @@ records already generated. The identity inventory binds
 slugs. Other batches can add `bNN.py` and the same inventory rows without
 touching the generator.
 
-Adding review-pending records means regenerating the whole public graph in the
-review-pending state (candidate A), as the MAX PAIN and Salgado drafts do; the
-independent review and catalog activation follow separately.
+The fourteen B04 records (twelve new, two amended) form their own review scope,
+as the public-collection amendment's records do: they are review-pending, and
+every earlier record keeps its review binding. The existing-review-state replay
+checks the scopes separately. Independent review and catalog activation follow
+separately.
 
 ## Sources and their limits
 
 - Collection holdings recorded only where the institution's own collection
-  page or data confirms them (`assembly/collections-B04.json`): Güler at the
-  V&A, Sanguinetti at MoMA and SFMOMA, Roberts at the V&A. Roberts's CV lists
+  page or data confirms them, as class-D practice evidence on the ARTIST
+  record in the format of the public entity ontology: Güler at the V&A,
+  Sanguinetti at MoMA and SFMOMA, Roberts at the V&A. Roberts's CV lists
   some thirty further public collections (George Eastman Museum,
   Nelson-Atkins, Museum of Contemporary Photography, Parliamentary Art
   Collection and others) not yet checked against the institutions' pages.

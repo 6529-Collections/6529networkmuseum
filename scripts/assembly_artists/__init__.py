@@ -18,8 +18,10 @@ parallel batches never edit the same lines. A module defines ``BATCH``:
     repository path of the artist-practice study), ``study_title``,
     ``summary``, ``areas``,
     ``role_contexts``, ``authority_sources`` and ``practice_sources``
-    (evidence specifications, see below) and ``name_variants`` (each with
-    ``value``, ``variant_role``, ``source_kind`` and ``sources``).
+    (evidence specifications, see below), ``holdings`` (public-collection
+    holdings in the format of ``docs/public-entity-ontology.md``, added to the
+    practice evidence) and ``name_variants`` (each with ``value``,
+    ``variant_role``, ``source_kind`` and ``sources``).
 ``amendments``
     Extensions of records already on main, keyed by entity ID: a new
     ``record_version``, evidence to add (``authority_sources``, and for an
@@ -30,7 +32,8 @@ parallel batches never edit the same lines. A module defines ``BATCH``:
     takes the batch's constructor and construction time.
 
 An evidence specification is ``{"label", "uri", "observed_at", "class"}``,
-where ``uri`` is an HTTPS, IPFS or Arweave locator or a repository path.
+with an optional ``notes``, where ``uri`` is an HTTPS, IPFS or Arweave locator
+or a repository path.
 
 ``load_batches`` returns every batch in module order. The generator in
 ``migrate_public_entities.py`` turns them into records.

@@ -4273,6 +4273,28 @@ types onto ten public kinds. No record, route or frontend changed. Open: the Get
 acquisition and series sets in release 3; merging the separate ART and AGT records for one person.
 
 
+### 2026-11-29 - public collections holding the Museum's artists
+
+The ARTIST records for Casey Reas, Vera Molnár, David Seymour (Chim), Larry
+Towell and Micha Bar-Am now list the museums and public collections that hold
+their work: 47 holdings, each a class-D practice evidence reference to the
+institution's own collection page or acquisition announcement
+(`scripts/artist_public_collections.py`). Their practice summaries are
+rewritten from the artist studies and the cited pages after the PR #85 language
+review. The five amended records carry their
+own constructor and are review-pending; every other record keeps its
+existing review binding, and `--check-existing-review-state` replays the two
+scopes separately.
+
+No sourced holding was found for Martin Grasser, Moisés Saman, Lorenzo Meloni
+or the fifteen Keys and Gates artists, and their records are unchanged.
+Sebastião Salgado (29 holdings) and Snowfro (3) have no ARTIST record on main
+yet; their holdings belong in those records when the Salgado and Chromie
+Squiggle accessions land. XCOPY has none.
+
+Open: the five records need independent review and a catalog activation before
+the site shows the holdings.
+
 ### 2026-11-29 - Assembly artist batch B04
 
 Batch B04 of lot `6529NM.2026.007` adds AGENT and ARTIST records `0130` to
@@ -4282,7 +4304,8 @@ Meloni's `ART-0021` and `AGT-0022` to version 1.1.0 for his second work. Seven
 artist-practice studies share one structure under
 `records/accessions/6529NM.2026.007/public/artists/`. The records come from
 `scripts/assembly_artists/b04.py` through the public entity generator, which
-now reads one data module per artist batch. The public graph is regenerated
-review-pending (148 entities, 233 relations). The records cite lot
+now reads one data module per artist batch. The fourteen B04 records form their
+own review-pending scope, and every earlier record keeps its review binding, as
+in the public-collection amendment. The records cite lot
 `6529NM.2026.007` and resolve once the lot-shell records are on `main`.
 Details and open sources: `notes/wip/2026-11-29-assembly-artists-b04.md`.

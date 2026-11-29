@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5da604f5ac3d6a6ca28ce214a78b3c1fab571b73a0f0a234cbbe58d18bd81dee"
+      "digest": "0xd680935b4a9531e7a5fd25f610b440a3450f8ee52e0069bb106cbec2a8a50fc0"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -64,7 +64,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:43d1303a87827e9a27c9b2fdf009292d3fda17840bc03cd80ecaf5fb5568cc67",
+    "payload_sha256": "sha256:4c8588ce2388b53127ede311bd32e38a91a233963f1771d3542d755e80cc674c",
     "preferred_label": "Alessandra Sanguinetti",
     "profile": {
       "authority": {
@@ -173,7 +173,15 @@
           },
           {
             "evidence_class": "D",
-            "label": "San Francisco Museum of Modern Art, Alessandra Sanguinetti",
+            "label": "The Museum of Modern Art, New York",
+            "notes": "Public collection holding; collection artist page; constituent 8244 in the Museum of Modern Art's published collection data",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://www.moma.org/artists/8244"
+          },
+          {
+            "evidence_class": "D",
+            "label": "San Francisco Museum of Modern Art",
+            "notes": "Public collection holding; collection artist page, 17 works on 29 November 2026, among them 2005.124 and 2008.153-154",
             "observed_at": "2026-11-29T13:55:00Z",
             "uri": "https://www.sfmoma.org/artist/Alessandra_Sanguinetti/"
           }

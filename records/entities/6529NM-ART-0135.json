@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9225e788091b6a8e80a613781c9203c2c5ee6c28b77f980376187cfd5d700620"
+      "digest": "0xef05900ac95310ceeeacc358141ebdb26ead6f34ab488d1f6645920cc1845b9f"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -64,7 +64,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c97fa0de0bcfcd45f0ece134d566deef15f2d1ffa599a6f618f3987f4b9274cc",
+    "payload_sha256": "sha256:08fa28a0f4bfe5920398db1a9bbc6eab3dfc5f9ced0f08c5f53f99aab5677e6a",
     "preferred_label": "Simon Roberts",
     "profile": {
       "authority": {
@@ -166,8 +166,9 @@
           },
           {
             "evidence_class": "D",
-            "label": "Victoria and Albert Museum, Brighton West Pier, 2011",
-            "observed_at": "2026-11-29T13:55:00Z",
+            "label": "Victoria and Albert Museum, London: Brighton West Pier",
+            "notes": "Public collection holding; E.10-2019",
+            "observed_at": "2026-11-29T13:50:00Z",
             "uri": "https://collections.vam.ac.uk/item/O1418641/"
           }
         ],

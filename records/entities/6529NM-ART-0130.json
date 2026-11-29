@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x27371be2e677cdb830a14e9695da87ceacb05ad93bb57bddc490df07ad45637b"
+      "digest": "0x7aa1d7740f168df7445ed5c74f2d042750be6e5343e845b8b56ed48699dec81b"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -70,7 +70,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:a0265918d3ea3d0b1d77e3690346d7f11079f7b77bf283a1de2423f36cf1f27d",
+    "payload_sha256": "sha256:03298945faa2b6634b3034667ab063b0039a217692724d44333ed0bc4ae09eeb",
     "preferred_label": "Ara Güler",
     "profile": {
       "authority": {
@@ -201,6 +201,13 @@
             "label": "Magnum Photos, Ara Güler, 1928-2018",
             "observed_at": "2026-11-29T13:55:00Z",
             "uri": "https://www.magnumphotos.com/newsroom/ara-guler-1928-2018/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Victoria and Albert Museum, London: Coffee House at Kartal, Turkey, 1956",
+            "notes": "Public collection holding; E.118-2002",
+            "observed_at": "2026-11-29T13:50:00Z",
+            "uri": "https://collections.vam.ac.uk/item/O233943/"
           }
         ],
         "summary": "Ara Güler photographed Istanbul and Anatolia for the Turkish and international press from 1950 and called himself a visual historian. The Museum holds his 1986 photograph of eight Mevlevi dancers in Istanbul, seen from above as a ring of white skirts on a dark floor."

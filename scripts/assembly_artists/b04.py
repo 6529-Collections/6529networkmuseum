@@ -26,6 +26,13 @@ def source(label: str, uri: str, observed_at: str, evidence_class: str) -> dict[
     return {"label": label, "uri": uri, "observed_at": observed_at, "class": evidence_class}
 
 
+def holding(institution: str, title: str | None, record: str, uri: str, observed_at: str) -> dict[str, str]:
+    """A public-collection holding in the format of docs/public-entity-ontology.md."""
+
+    label = institution if title is None else f"{institution}: {title}"
+    return {"label": label, "uri": uri, "observed_at": observed_at, "class": "D", "notes": f"Public collection holding; {record}"}
+
+
 def study(slug: str) -> str:
     return f"{STUDY_ROOT}/{slug}-artist-practice.md"
 
@@ -68,7 +75,6 @@ DEPOORTER_MAGNUM = source("Magnum Photos, Bieke Depoorter profile", "https://www
 
 SANGUINETTI_TOKEN = magnum_token(27, "CTdn5DRc2MNO3s-taNkK4pSoRsrNPj7AWBQ0XSkSzvU", "2026-11-29T13:17:57Z")
 SANGUINETTI_MAGNUM = source("Magnum Photos, Alessandra Sanguinetti profile", "https://www.magnumphotos.com/photographer/alessandra-sanguinetti/", WEB_AT, "B")
-SANGUINETTI_SFMOMA = source("San Francisco Museum of Modern Art, Alessandra Sanguinetti", "https://www.sfmoma.org/artist/Alessandra_Sanguinetti/", WEB_AT, "D")
 
 MELONI_TOKEN = magnum_token(67, "W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo", "2026-11-29T13:17:54Z")
 MELONI_MAGNUM = source("Magnum Photos, Lorenzo Meloni profile", "https://www.magnumphotos.com/photographer/lorenzo-meloni/", WEB_AT, "B")
@@ -104,6 +110,9 @@ BATCH = {
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [GULER_TOKEN, GULER_MUSEUM, GULER_MAGNUM, ulan("500115259"), wikidata("Q623586")],
             "practice_sources": [GULER_MUSEUM, GULER_MAGNUM],
+            "holdings": [
+                holding("Victoria and Albert Museum, London", "Coffee House at Kartal, Turkey, 1956", "E.118-2002", "https://collections.vam.ac.uk/item/O233943/", "2026-11-29T13:50:00Z"),
+            ],
             "name_variants": [
                 preferred("Ara Güler", "published_source", GULER_TOKEN, GULER_MUSEUM),
                 label("Ara Güler", GULER_TOKEN),
@@ -163,7 +172,11 @@ BATCH = {
             "areas": ["documentary photography", "portraiture", "long-term series"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [SANGUINETTI_TOKEN, SANGUINETTI_MAGNUM, ulan("500373005"), wikidata("Q17184148")],
-            "practice_sources": [SANGUINETTI_MAGNUM, SANGUINETTI_SFMOMA],
+            "practice_sources": [SANGUINETTI_MAGNUM],
+            "holdings": [
+                holding("The Museum of Modern Art, New York", None, "collection artist page; constituent 8244 in the Museum of Modern Art's published collection data", "https://www.moma.org/artists/8244", "2026-11-29T13:45:00Z"),
+                holding("San Francisco Museum of Modern Art", None, "collection artist page, 17 works on 29 November 2026, among them 2005.124 and 2008.153-154", "https://www.sfmoma.org/artist/Alessandra_Sanguinetti/", WEB_AT),
+            ],
             "name_variants": [
                 preferred("Alessandra Sanguinetti", "published_source", SANGUINETTI_TOKEN, SANGUINETTI_MAGNUM),
                 label("Alessandra Sanguinetti", SANGUINETTI_TOKEN),
@@ -183,7 +196,10 @@ BATCH = {
             "areas": ["landscape photography", "documentary photography", "large-format photography"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [ROBERTS_PLATES, ROBERTS_SITE, ROBERTS_TOKEN, wikidata("Q7519664")],
-            "practice_sources": [ROBERTS_SITE, ROBERTS_PLATES, ROBERTS_VAM],
+            "practice_sources": [ROBERTS_SITE, ROBERTS_PLATES],
+            "holdings": [
+                holding("Victoria and Albert Museum, London", "Brighton West Pier", "E.10-2019", "https://collections.vam.ac.uk/item/O1418641/", "2026-11-29T13:50:00Z"),
+            ],
             "name_variants": [
                 preferred("Simon Roberts", "artist_statement", ROBERTS_SITE, ROBERTS_PLATES),
                 alternate("Roberts, Simon", "published_source", ROBERTS_VAM),
