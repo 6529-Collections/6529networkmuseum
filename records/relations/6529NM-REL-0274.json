@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x97e14578388493030b427671abb6e5f10aa6e298cd6770dcae226a3fdb54567f"
+      "digest": "0x85a9b8b10bd0b4fa115eab1e5c7258db725c7251e8afd332d4dd817421862833"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_RELATION",
@@ -32,18 +32,18 @@
         "evidence_class": "B",
         "label": "Salgado accession certificate",
         "observed_at": "2026-09-13T22:41:23.205Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
       },
       {
         "evidence_class": "E",
         "label": "Individual object entry",
         "observed_at": "2026-11-05T09:08:50Z",
-        "sha256": "sha256:ea9797ffab375ca06f7b212a1cdae810abf2f31fd63b8cd17ab9942490437229",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/6529NM.2026.004.06.md"
+        "sha256": "sha256:1841127114737b756da84bdba02c8b1876d6d0d5ebb3912938ebfad8fd678daf",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/6529NM.2026.005.06.md"
       }
     ],
     "observed_at": "2026-11-05T09:08:50Z",
-    "payload_sha256": "sha256:05e6ad6a3e76b646062d1bdbf87b1f96bf5dfc3aa9f46670068f794244996eb4",
+    "payload_sha256": "sha256:cad6087b688481b05f125dcba838eb5787b87489bc4e3de669920a3844488f5c",
     "qualifier": {
       "collection_membership_status": "permanent_collection"
     },
@@ -52,11 +52,11 @@
     "record_type": "PUBLIC_RELATION",
     "record_version": "1.1.1",
     "references": [
-      "6529NM-ACC-2026-004",
+      "6529NM-ACC-2026-005",
       "6529NM-C-0001",
       "6529NM-W-0035",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "relation_id": "6529NM-REL-0274",
     "relation_type": "COLLECTION_CONTAINS_WORK",
@@ -65,9 +65,9 @@
     "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
     "source_entity_id": "6529NM-C-0001",
     "source_record_ids": [
-      "6529NM-ACC-2026-004",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM-ACC-2026-005",
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "subject_id": "6529NM-REL-0274",
     "target_entity_id": "6529NM-W-0035",

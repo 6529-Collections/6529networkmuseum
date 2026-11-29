@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8745e2f0010c2023ef6f3ac52b5184f80320c85c8d74d3a34ecbd75654964e17"
+      "digest": "0x285ca791734182b4360c888b82be7bae8805e2543aa097cf1abd3dabd44e1c06"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -36,19 +36,19 @@
         "label": "Sebastião Salgado artist study",
         "observed_at": "2026-11-05T09:08:50Z",
         "sha256": "sha256:952aac0b349b3d0ee05dec44f61e0dd4a2f778b9601537e1eed90ae9429d4452",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/sebastiao-salgado.md"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/sebastiao-salgado.md"
       },
       {
         "evidence_class": "C",
         "label": "Source image and metadata characterization",
         "observed_at": "2026-09-13T22:41:23.205Z",
-        "sha256": "sha256:03ecbf9fe61a8e066ee9730d1644550f164b908b1da65a20f36756cdcc6e9392",
+        "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
       }
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d734ba58b0cc2912669e2fc2a32da57b1089416272333e4c5cd1ca5f6853c5cf",
+    "payload_sha256": "sha256:83736b6053422efa8faa000a5d42b416a6be968ae1c953e8085afb1d0d2624ac",
     "preferred_label": "Sebastião Salgado",
     "profile": {
       "authority": {
@@ -60,13 +60,13 @@
             "label": "Sebastião Salgado artist study",
             "observed_at": "2026-11-05T09:08:50Z",
             "sha256": "sha256:952aac0b349b3d0ee05dec44f61e0dd4a2f778b9601537e1eed90ae9429d4452",
-            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/sebastiao-salgado.md"
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/sebastiao-salgado.md"
           },
           {
             "evidence_class": "C",
             "label": "Source image and metadata characterization",
             "observed_at": "2026-09-13T22:41:23.205Z",
-            "sha256": "sha256:03ecbf9fe61a8e066ee9730d1644550f164b908b1da65a20f36756cdcc6e9392",
+            "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
           }
         ]
@@ -78,7 +78,7 @@
               "evidence_class": "C",
               "label": "Source image and metadata characterization",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:03ecbf9fe61a8e066ee9730d1644550f164b908b1da65a20f36756cdcc6e9392",
+              "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
             }
           ],
@@ -99,7 +99,7 @@
             "label": "Sebastião Salgado artist study",
             "observed_at": "2026-11-05T09:08:50Z",
             "sha256": "sha256:952aac0b349b3d0ee05dec44f61e0dd4a2f778b9601537e1eed90ae9429d4452",
-            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/sebastiao-salgado.md"
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/sebastiao-salgado.md"
           }
         ],
         "summary": "Salgado developed long photographic projects through travel, repeated visits and the sequencing of black-and-white photographs. Amazônia brings forest landscapes and Indigenous communities into that serial practice."
@@ -112,17 +112,17 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.1.1",
     "references": [
-      "6529NM-ACC-2026-004",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM-ACC-2026-005",
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-ACC-2026-004",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM-ACC-2026-005",
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -131,13 +131,13 @@
           "label": "Sebastião Salgado artist study",
           "observed_at": "2026-11-05T09:08:50Z",
           "sha256": "sha256:952aac0b349b3d0ee05dec44f61e0dd4a2f778b9601537e1eed90ae9429d4452",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/sebastiao-salgado.md"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/sebastiao-salgado.md"
         },
         {
           "evidence_class": "C",
           "label": "Source image and metadata characterization",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "sha256": "sha256:03ecbf9fe61a8e066ee9730d1644550f164b908b1da65a20f36756cdcc6e9392",
+          "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
         }
       ],

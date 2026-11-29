@@ -2,14 +2,14 @@
 from pathlib import Path
 
 ACTOR = 'codex-task:01a087a1-5e64-7280-b5f8-82d0df4ec066'
-LOT = '6529NM.2026.004'
+LOT = '6529NM.2026.005'
 BASE = f'records/accessions/{LOT}'
 ARTIST = '6529NM-ART-0024'
 PROJECT = '6529NM-PRJ-0008'
 GROUP = '6529NM-CA-2026-005'
 ACCESSION = '6529NM-ACC-ENT-0004'
 PUBLICATION = '6529NM-RP-0004'
-CERT = '6529NM-ACC-2026-004'
+CERT = '6529NM-ACC-2026-005'
 GAA = LOT + '.GAA-01'
 WORKS = [f'6529NM-W-{i:04d}' for i in range(30, 36)]
 MEDIA = [f'6529NM-MED-{i:04d}' for i in range(54, 60)]

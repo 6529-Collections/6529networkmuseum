@@ -14,3 +14,6 @@ evidence/waves/museum-wave/wave-snapshot.json binary
 
 # Salgado source and observation evidence has raw-byte fixity commitments.
 evidence/salgado-amazonia-*/** binary
+
+# Signed title instruments: the signature covers the exact message bytes.
+evidence/title-instruments/** binary

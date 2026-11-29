@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x67173ef29f784e94eedd3beb6b03759ea13c6ccbf5002f460d2d73a0d61e42cc"
+      "digest": "0x39de37b6ea53741efca5f1adcb6b2692ac27df6bda915d778a0b6c5b3ebdc2ac"
     },
     "effectiveAt": 1789335137,
     "recordType": "WAVE_STATUS_OBSERVATION",
@@ -16,7 +16,7 @@
     },
     "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
     "subjectId": "0x4c21d9eaf102ad6849e589ad64fe41c88f101b8b90d4a4d9b7d8aee868143d08",
-    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/codex/salgado-accession/records/proposed-gifts/6529NM-PG-2026-003/wave-status-observation.json"
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-003/wave-status-observation.json"
   },
   "payload": {
     "api_reported_is_signed": true,
@@ -35,7 +35,7 @@
         "label": "Authenticated exact proposal readback",
         "observed_at": "2026-09-13T21:32:17.6672350Z",
         "sha256": "sha256:7fcc5c3f88609ef3d084e64e185660dbf652949df051474d67a443826a1b4e13",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/codex/salgado-accession/evidence/salgado-amazonia-wave/response.json"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-wave/response.json"
       }
     ],
     "non_effects": [
@@ -52,7 +52,7 @@
     "observation_id": "6529NM-WAVE-OBS-2026-09-13-003",
     "observation_method": "wave_api_status_readback",
     "observed_at": "2026-09-13T21:32:17.6672350Z",
-    "payload_sha256": "sha256:2a5bed20e3cce94e36f13cca23d3e5a1e150f35b437a6e1c0abb5ee2f7f7fb33",
+    "payload_sha256": "sha256:e749d3bf6099b310cb7cb37512b1baf5cb9e40e71c85c29e5da665acb11212d8",
     "prior_observation": {
       "observed_at": "2026-08-25T21:56:48.461Z",
       "source_record_id": "6529NM-PG-2026-003",

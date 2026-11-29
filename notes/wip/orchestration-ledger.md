@@ -4143,3 +4143,13 @@ Thirty actual frontend captures cover the acquisition, six works, artist, projec
 The user explicitly approved the exact eighteen approved display WebPs and existing public Museum CDN destination. All eighteen files were uploaded conditionally and verified by S3 checksum/header readback and exact CDN GET hashes. Delivery totals 9,787,776 bytes; no cache invalidation was required. Source and frontend candidates remain local, with publication integration pending. See the [delivery amendment](2026-11-05-salgado-normal-pages.md#display-delivery-activated--5-november-2026).
 
 5 November 2026: Salgado visitor-copy cleanup approved and staging/production requested. No deployment yet; the existing catalogue protocol requires additional metadata renewal, which automatic approval review rejected pending explicit approval. Current status: notes/wip/2026-11-05-salgado-normal-pages.md.
+
+### 2026-11-29 — Salgado lot renumbering
+
+The owner's 5 November pages are adopted on the accession branch and the lot is
+renumbered 6529NM.2026.005 (register revision 7). Custody and decision
+readbacks are retained as raw bytes, and the donor's signed Deed of Gift is the
+bound title instrument. Completion limit: `independent_review`. The presentation manifest awaits review of
+the identifier change, and the eighteen display files need the
+`6529NM.2026.005` CDN keys. See the
+[renumbering record](2026-11-29-salgado-lot-renumbering.md).

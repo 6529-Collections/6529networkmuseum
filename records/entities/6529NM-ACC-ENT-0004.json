@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc948fc48029520525098424c03e0a6ed8e0ffd2677849db0e93ca37b776c1152"
+      "digest": "0x2c632293dc3037b3c93289a9b62107acc3d500dd1b196a6a5b14326ba1dcf551"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -35,15 +35,15 @@
         "evidence_class": "B",
         "label": "Salgado accession certificate",
         "observed_at": "2026-09-13T22:41:23.205Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
       }
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:86d51c1e853339d1ce328e3c91c3cfa95f485ed7b0a1b3644bc1a134c6645c98",
-    "preferred_label": "Salgado accession 6529NM.2026.004",
+    "payload_sha256": "sha256:43682668fdf42267ee9dd323a6b8ed54909b8583ced4b550f52acc147dd05ed3",
+    "preferred_label": "Salgado accession 6529NM.2026.005",
     "profile": {
-      "accession_number": "6529NM.2026.004",
+      "accession_number": "6529NM.2026.005",
       "accession_status": "complete",
       "admitted_work_entity_ids": [
         "6529NM-W-0030",
@@ -58,11 +58,11 @@
           "evidence_class": "B",
           "label": "Salgado accession certificate",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
         }
       ],
       "profile_type": "ACCESSION",
-      "source_accession_record_id": "6529NM.2026.004"
+      "source_accession_record_id": "6529NM.2026.005"
     },
     "public_slug": null,
     "record_id": "6529NM-ACC-ENT-0004",
@@ -70,29 +70,29 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.1.1",
     "references": [
-      "6529NM-ACC-2026-004",
+      "6529NM-ACC-2026-005",
       "6529NM-W-0030",
       "6529NM-W-0031",
       "6529NM-W-0032",
       "6529NM-W-0033",
       "6529NM-W-0034",
       "6529NM-W-0035",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-ACC-2026-004",
+      "6529NM-ACC-2026-005",
       "6529NM-W-0030",
       "6529NM-W-0031",
       "6529NM-W-0032",
       "6529NM-W-0033",
       "6529NM-W-0034",
       "6529NM-W-0035",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -100,7 +100,7 @@
           "evidence_class": "B",
           "label": "Salgado accession certificate",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
         }
       ],
       "observed_at": "2026-11-05T09:08:50Z",

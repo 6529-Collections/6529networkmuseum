@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x816e0a9dce612bd016cdd77a8ce3d00212d67cd368dec3a5e60b028330960370"
+      "digest": "0x7560306414bc0f73b62599006ca3351e99d80500d68121f7262a12730be6a7c3"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -36,19 +36,19 @@
         "label": "Amazônia project study",
         "observed_at": "2026-11-05T09:08:50Z",
         "sha256": "sha256:b5a53f8bb29dad0c9b7ed886f0e204d339b05e42d499855e1eac8ab7b604678c",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/amazonia-project.md"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/amazonia-project.md"
       },
       {
         "evidence_class": "C",
         "label": "Source image and metadata characterization",
         "observed_at": "2026-09-13T22:41:23.205Z",
-        "sha256": "sha256:03ecbf9fe61a8e066ee9730d1644550f164b908b1da65a20f36756cdcc6e9392",
+        "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
       }
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:92f7a00a0ef804a79377016061b4f0c03beb878aa99c041fd3f16df969fb3a87",
+    "payload_sha256": "sha256:998da16c9c862fe695af44ab6fb1d915e6632409e25f00742f6680bc9db261f8",
     "preferred_label": "Amazônia",
     "profile": {
       "agent_entity_ids": [
@@ -60,13 +60,13 @@
           "label": "Amazônia project study",
           "observed_at": "2026-11-05T09:08:50Z",
           "sha256": "sha256:b5a53f8bb29dad0c9b7ed886f0e204d339b05e42d499855e1eac8ab7b604678c",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/amazonia-project.md"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/amazonia-project.md"
         },
         {
           "evidence_class": "C",
           "label": "Source image and metadata characterization",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "sha256": "sha256:03ecbf9fe61a8e066ee9730d1644550f164b908b1da65a20f36756cdcc6e9392",
+          "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
         }
       ],
@@ -76,9 +76,9 @@
       "project_type": "project",
       "scope_statement": "Amazônia is Salgado’s photographic project on the Amazon forest and its inhabitants. The Museum holds six images in the 2022 token edition, selected as a Museum group.",
       "source_record_ids": [
-        "6529NM.2026.004",
-        "6529NM-ACC-2026-004",
-        "6529NM.2026.004.GAA-01"
+        "6529NM.2026.005",
+        "6529NM-ACC-2026-005",
+        "6529NM.2026.005.GAA-01"
       ],
       "work_entity_ids": [
         "6529NM-W-0030",
@@ -95,19 +95,19 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.1.1",
     "references": [
-      "6529NM-ACC-2026-004",
+      "6529NM-ACC-2026-005",
       "6529NM-ART-0024",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-ACC-2026-004",
+      "6529NM-ACC-2026-005",
       "6529NM-ART-0024",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -116,13 +116,13 @@
           "label": "Amazônia project study",
           "observed_at": "2026-11-05T09:08:50Z",
           "sha256": "sha256:b5a53f8bb29dad0c9b7ed886f0e204d339b05e42d499855e1eac8ab7b604678c",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/amazonia-project.md"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/amazonia-project.md"
         },
         {
           "evidence_class": "C",
           "label": "Source image and metadata characterization",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "sha256": "sha256:03ecbf9fe61a8e066ee9730d1644550f164b908b1da65a20f36756cdcc6e9392",
+          "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
         }
       ],

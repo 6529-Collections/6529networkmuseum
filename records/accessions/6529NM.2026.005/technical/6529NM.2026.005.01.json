@@ -1,0 +1,180 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xf20ea8ddb06b12764830fd646d870ec2c623249f2e8e1e862fd110dd691cbdda"
+    },
+    "effectiveAt": 1789339283,
+    "recordType": "CONDITION_REPORT",
+    "schemaId": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x82f21d72af589a9c836a9e1d1a50f890977f22349df5e8ce148df3f938ff14a2",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/technical/6529NM.2026.005.01.json"
+  },
+  "payload": {
+    "assessments": {
+      "behavior": "not_applicable",
+      "dependencies": "amber",
+      "documentation": "amber",
+      "metadata": "green",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "codex-task:01a087a1-5e64-7280-b5f8-82d0df4ec066",
+      "observed_at": "2026-09-13T21:33:12.534Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-09-13T21:33:12.534Z",
+    "effective_at": "2026-09-13T22:41:23.205Z",
+    "events": [
+      {
+        "authority_reference": "6529NM.2026.005.GAA-01",
+        "event_id": "6529NM.2026.005.COND.01.EVENT.01",
+        "event_type": "condition_assessment",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Finalized custody and exact transfer receipts",
+            "observed_at": "2026-09-13T21:06:04.882Z",
+            "sha256": "sha256:826bf7d1a8722554e86cc1c9b7f3d0ca2c76e5c51691402bb2a3666b3817c43d",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-custody/summary.json"
+          },
+          {
+            "evidence_class": "C",
+            "label": "Source JPEG and metadata characterization",
+            "observed_at": "2026-09-13T21:33:12.534Z",
+            "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
+          }
+        ],
+        "occurred_at": "2026-09-13T21:33:12.534Z"
+      },
+      {
+        "authority_reference": "6529NM.2026.005.GAA-01",
+        "event_id": "6529NM.2026.005.COND.01.EVENT.02",
+        "event_type": "condition_assessment",
+        "evidence_refs": [
+          {
+            "evidence_class": "C",
+            "label": "Two regional source-package restoration tests",
+            "observed_at": "2026-09-13T22:12:10.539Z",
+            "sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
+          }
+        ],
+        "occurred_at": "2026-09-13T22:12:10.539Z"
+      }
+    ],
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "Finalized custody and exact transfer receipts",
+        "observed_at": "2026-09-13T21:06:04.882Z",
+        "sha256": "sha256:826bf7d1a8722554e86cc1c9b7f3d0ca2c76e5c51691402bb2a3666b3817c43d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-custody/summary.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Source JPEG and metadata characterization",
+        "observed_at": "2026-09-13T21:33:12.534Z",
+        "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Mint-to-Museum indexed transfer receipt verification",
+        "observed_at": "2026-09-13T21:31:09.964Z",
+        "sha256": "sha256:42c491b6833adb8cace7acb07cab994b6e1b8f57af6441844afbdb1d9a82619d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-provenance/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Authenticated exact proposal readback",
+        "observed_at": "2026-09-13T21:32:17.6672350Z",
+        "sha256": "sha256:7fcc5c3f88609ef3d084e64e185660dbf652949df051474d67a443826a1b4e13",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-wave/response.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Donor declaration and Museum display determination",
+        "observed_at": "2026-09-13T21:33:12.534Z",
+        "sha256": "sha256:69106efb6c559e941fd79815f854fd27c540599d904c91eb2bd8e2c27b49b3b5",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/4939941ae69d5edf0eec86712186add1666ab410/records/accessions/6529NM.2026.004/public/title-rights-and-display.md"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Two regional source-package restoration tests",
+        "observed_at": "2026-09-13T22:12:10.539Z",
+        "sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Official OFAC exact-address UI observations",
+        "observed_at": "2026-09-13T22:14:05.515Z",
+        "sha256": "sha256:5f00fd717034e33f8c6a57019b3bbfef0131ada9f98d50c6e08a69b947e4ea1e",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-diligence/ofac-address-screening.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Independent Ultra review bound to the exact intake commit",
+        "observed_at": "2026-09-13T22:41:23.205Z",
+        "sha256": "sha256:217f55b0d12bbde57da5748ea940d0617664ce5796ad8c78b8489699cddab59d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/notes/wip/2026-09-13-salgado-commit-review-receipt.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Dated admission amendment with immutable intake predecessors",
+        "observed_at": "2026-09-13T22:41:23.205Z",
+        "sha256": "sha256:007183f7282fe4e9193b6367ab41137dc8b9792598fd5902ae67706dbbe6dc5d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-admission/admission-amendment.json"
+      }
+    ],
+    "method": "Exact receipt/log and pinned finalized custody; source hash matching, full JPEG decode, ICC/geometry characterization and full-frame visual examination.",
+    "object_id": "6529NM.2026.005.01",
+    "observed_at": "2026-09-13T22:41:23.205Z",
+    "outcome": "Readable, fixity-verified source manifestation. Both regional source archives passed restoration and all 18 display copies rebuilt identically. Binding Museum review and archival capture of the final publication edition remain pending.",
+    "payload_sha256": "sha256:eccbddfb258030fe8175877840f668524c076aa56b26c2674c165da9b4cf7e79",
+    "protocol_state": "Static JPEG associated with Ethereum ERC-721; mutable metadata authority and gateway retrieval dependencies recorded separately.",
+    "record_id": "6529NM.2026.005.COND.01",
+    "record_status": "reviewed",
+    "record_type": "CONDITION_REPORT",
+    "record_version": "1.1.0",
+    "references": [
+      "6529NM.2026.005.GAA-01",
+      "6529NM-WAVE-OBS-2026-09-13-003",
+      "6529NM-ACC-2026-005"
+    ],
+    "review_status": "reviewed",
+    "reviewer": {
+      "id": "codex-reviewer:salgado-2026-09-13-independent",
+      "outcome": "approved",
+      "reviewed_at": "2026-09-14T14:26:58.213630Z",
+      "reviewed_commit": "8ef2598b9074b47ae06b6249c2aabe1ce6ef05c7",
+      "reviewed_manifest_keccak": "0x7bb68d188447c7163c7afeaed515038a7e25d6c1d510c1d941e09c87220491e6",
+      "reviewed_manifest_sha256": "sha256:8f12abed62fb3d63b63043538cc99045e59aaa4b0f930af2710a799cdea8a958",
+      "reviewer_ids": [
+        "codex-reviewer:salgado-2026-09-13-independent"
+      ],
+      "role": "reviewer"
+    },
+    "schema_id": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.005.GAA-01",
+        "6529NM-WAVE-OBS-2026-09-13-003"
+      ]
+    },
+    "subject_id": "6529NM.2026.005.COND.01",
+    "visibility": "public"
+  }
+}

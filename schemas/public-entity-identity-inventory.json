@@ -56,8 +56,8 @@
         "preferred_label": "Amazônia: Forest, Water, and Community",
         "public_slug": "forest-water-and-community",
         "source_aliases": [
-          "6529NM.2026.004",
-          "6529NM-ACC-2026-004"
+          "6529NM.2026.005",
+          "6529NM-ACC-2026-005"
         ]
       }
   ],
@@ -73,19 +73,19 @@
     {"alias": "6529NM.2026.003", "canonical_entity_id": "6529NM-CA-2026-004", "alias_kind": "accession_lot"},
     {"alias": "6529NM-ACC-2026-003", "canonical_entity_id": "6529NM-CA-2026-004", "alias_kind": "accession_record"},
       {
-        "alias": "6529NM.2026.004",
+        "alias": "6529NM.2026.005",
         "canonical_entity_id": "6529NM-CA-2026-005",
         "alias_kind": "accession_lot"
       },
       {
-        "alias": "6529NM-ACC-2026-004",
+        "alias": "6529NM-ACC-2026-005",
         "canonical_entity_id": "6529NM-CA-2026-005",
         "alias_kind": "accession_record"
       }
   ],
   "source_aliases": [
-    {"alias": "6529NM.2026.004", "alias_type": "accession_lot", "canonical_entity_id": "6529NM-CA-2026-005", "route_target": true},
-    {"alias": "6529NM-ACC-2026-004", "alias_type": "accession_record", "canonical_entity_id": "6529NM-CA-2026-005", "route_target": false},
+    {"alias": "6529NM.2026.005", "alias_type": "accession_lot", "canonical_entity_id": "6529NM-CA-2026-005", "route_target": true},
+    {"alias": "6529NM-ACC-2026-005", "alias_type": "accession_record", "canonical_entity_id": "6529NM-CA-2026-005", "route_target": false},
     {"alias": "6529NM-AP-GIFT-01", "alias_type": "program_route_key", "canonical_entity_id": "6529NM-AP-ENT-0001", "route_target": true},
     {"alias": "6529NM-AP-01", "alias_type": "source_program", "canonical_entity_id": "6529NM-AP-ENT-0002", "route_target": true},
     {"alias": "6529NM-AP-01", "alias_type": "source_acquisition_context", "canonical_entity_id": "6529NM-CA-2026-002", "route_target": false},
@@ -135,32 +135,32 @@
     {"alias": "6529NM-PG-2026-002.OBJ-001", "canonical_entity_id": "6529NM-W-0029", "alias_kind": "proposal_candidate_object"},
     {"alias": "6529NM.2026.003.01", "canonical_entity_id": "6529NM-W-0029", "alias_kind": "accession_object"},
       {
-        "alias": "6529NM.2026.004.01",
+        "alias": "6529NM.2026.005.01",
         "canonical_entity_id": "6529NM-W-0030",
         "alias_kind": "accession_object"
       },
       {
-        "alias": "6529NM.2026.004.02",
+        "alias": "6529NM.2026.005.02",
         "canonical_entity_id": "6529NM-W-0031",
         "alias_kind": "accession_object"
       },
       {
-        "alias": "6529NM.2026.004.03",
+        "alias": "6529NM.2026.005.03",
         "canonical_entity_id": "6529NM-W-0032",
         "alias_kind": "accession_object"
       },
       {
-        "alias": "6529NM.2026.004.04",
+        "alias": "6529NM.2026.005.04",
         "canonical_entity_id": "6529NM-W-0033",
         "alias_kind": "accession_object"
       },
       {
-        "alias": "6529NM.2026.004.05",
+        "alias": "6529NM.2026.005.05",
         "canonical_entity_id": "6529NM-W-0034",
         "alias_kind": "accession_object"
       },
       {
-        "alias": "6529NM.2026.004.06",
+        "alias": "6529NM.2026.005.06",
         "canonical_entity_id": "6529NM-W-0035",
         "alias_kind": "accession_object"
       }
@@ -222,55 +222,55 @@
     },
       {
         "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",
-        "target_id": "6529NM.2026.004.01.TOKEN",
+        "target_id": "6529NM.2026.005.01.TOKEN",
         "reference_type": "manifestation",
         "target_type": "ERC721_TOKEN_MANIFESTATION",
-        "authoritative_record_id": "6529NM.2026.004.01",
+        "authoritative_record_id": "6529NM.2026.005.01",
         "authoritative_record_type": "WORK_DESCRIPTION",
         "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/226"
       },
       {
         "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",
-        "target_id": "6529NM.2026.004.02.TOKEN",
+        "target_id": "6529NM.2026.005.02.TOKEN",
         "reference_type": "manifestation",
         "target_type": "ERC721_TOKEN_MANIFESTATION",
-        "authoritative_record_id": "6529NM.2026.004.02",
+        "authoritative_record_id": "6529NM.2026.005.02",
         "authoritative_record_type": "WORK_DESCRIPTION",
         "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/1117"
       },
       {
         "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",
-        "target_id": "6529NM.2026.004.03.TOKEN",
+        "target_id": "6529NM.2026.005.03.TOKEN",
         "reference_type": "manifestation",
         "target_type": "ERC721_TOKEN_MANIFESTATION",
-        "authoritative_record_id": "6529NM.2026.004.03",
+        "authoritative_record_id": "6529NM.2026.005.03",
         "authoritative_record_type": "WORK_DESCRIPTION",
         "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/2059"
       },
       {
         "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",
-        "target_id": "6529NM.2026.004.04.TOKEN",
+        "target_id": "6529NM.2026.005.04.TOKEN",
         "reference_type": "manifestation",
         "target_type": "ERC721_TOKEN_MANIFESTATION",
-        "authoritative_record_id": "6529NM.2026.004.04",
+        "authoritative_record_id": "6529NM.2026.005.04",
         "authoritative_record_type": "WORK_DESCRIPTION",
         "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/2216"
       },
       {
         "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",
-        "target_id": "6529NM.2026.004.05.TOKEN",
+        "target_id": "6529NM.2026.005.05.TOKEN",
         "reference_type": "manifestation",
         "target_type": "ERC721_TOKEN_MANIFESTATION",
-        "authoritative_record_id": "6529NM.2026.004.05",
+        "authoritative_record_id": "6529NM.2026.005.05",
         "authoritative_record_type": "WORK_DESCRIPTION",
         "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/2768"
       },
       {
         "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",
-        "target_id": "6529NM.2026.004.06.TOKEN",
+        "target_id": "6529NM.2026.005.06.TOKEN",
         "reference_type": "manifestation",
         "target_type": "ERC721_TOKEN_MANIFESTATION",
-        "authoritative_record_id": "6529NM.2026.004.06",
+        "authoritative_record_id": "6529NM.2026.005.06",
         "authoritative_record_type": "WORK_DESCRIPTION",
         "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/4697"
       }
@@ -369,27 +369,27 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-W-0028"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001", "entity_id": "6529NM-W-0029"},
         {
-          "source_key": "6529NM.2026.004.01",
+          "source_key": "6529NM.2026.005.01",
           "entity_id": "6529NM-W-0030"
         },
         {
-          "source_key": "6529NM.2026.004.02",
+          "source_key": "6529NM.2026.005.02",
           "entity_id": "6529NM-W-0031"
         },
         {
-          "source_key": "6529NM.2026.004.03",
+          "source_key": "6529NM.2026.005.03",
           "entity_id": "6529NM-W-0032"
         },
         {
-          "source_key": "6529NM.2026.004.04",
+          "source_key": "6529NM.2026.005.04",
           "entity_id": "6529NM-W-0033"
         },
         {
-          "source_key": "6529NM.2026.004.05",
+          "source_key": "6529NM.2026.005.05",
           "entity_id": "6529NM-W-0034"
         },
         {
-          "source_key": "6529NM.2026.004.06",
+          "source_key": "6529NM.2026.005.06",
           "entity_id": "6529NM-W-0035"
         }
     ],
@@ -425,7 +425,7 @@
       {"source_key": "6529NM.2026.002", "entity_id": "6529NM-ACC-ENT-0002"},
       {"source_key": "6529NM.2026.003", "entity_id": "6529NM-ACC-ENT-0003"},
         {
-          "source_key": "6529NM.2026.004",
+          "source_key": "6529NM.2026.005",
           "entity_id": "6529NM-ACC-ENT-0004"
         }
     ],
@@ -476,27 +476,27 @@
       {"source_key":"vera-molnar:6529NM.2026.003.01:official-preview","entity_id":"6529NM-MED-0052"},
       {"source_key":"vera-molnar:6529NM.2026.003.01:live-generator","entity_id":"6529NM-MED-0053"},
         {
-          "source_key": "6529NM.2026.004.01:display-1280",
+          "source_key": "6529NM.2026.005.01:display-1280",
           "entity_id": "6529NM-MED-0054"
         },
         {
-          "source_key": "6529NM.2026.004.02:display-1280",
+          "source_key": "6529NM.2026.005.02:display-1280",
           "entity_id": "6529NM-MED-0055"
         },
         {
-          "source_key": "6529NM.2026.004.03:display-1280",
+          "source_key": "6529NM.2026.005.03:display-1280",
           "entity_id": "6529NM-MED-0056"
         },
         {
-          "source_key": "6529NM.2026.004.04:display-1280",
+          "source_key": "6529NM.2026.005.04:display-1280",
           "entity_id": "6529NM-MED-0057"
         },
         {
-          "source_key": "6529NM.2026.004.05:display-1280",
+          "source_key": "6529NM.2026.005.05:display-1280",
           "entity_id": "6529NM-MED-0058"
         },
         {
-          "source_key": "6529NM.2026.004.06:display-1280",
+          "source_key": "6529NM.2026.005.06:display-1280",
           "entity_id": "6529NM-MED-0059"
         }
     ],

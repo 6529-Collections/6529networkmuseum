@@ -261,3 +261,4 @@ Before ending a substantive design or research turn:
 - 2026-11-05 Salgado display delivery: [activation amendment](notes/wip/2026-11-05-salgado-normal-pages.md#display-delivery-activated--5-november-2026). The user approved the exact eighteen display WebPs; all eighteen are uploaded and independently hash-verified through the public Museum CDN. The candidate pages remain pending publication integration.
 
 - 5 November: Salgado copy approved and staging/production requested; additional catalogue metadata renewal awaits explicit approval. [Status](notes/wip/2026-11-05-salgado-normal-pages.md).
+- 29 November: Salgado lot renumbered 6529NM.2026.004 → 6529NM.2026.005 in order of custody receipt; custody re-observed, Wave decision time read back, donor's Deed of Gift bound; second-person review open. [Record](notes/wip/2026-11-29-salgado-lot-renumbering.md).

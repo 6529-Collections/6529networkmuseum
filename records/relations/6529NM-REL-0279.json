@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcb18475d7b85f91d1269999d0dc5948ee60e1672354800eaa5e604261cd6c8ea"
+      "digest": "0x212a8d201953978b16c818e1889bea5da2e10213bc8c9190cd81a905c8d69358"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_RELATION",
@@ -33,11 +33,11 @@
         "label": "Amazônia project study",
         "observed_at": "2026-11-05T09:08:50Z",
         "sha256": "sha256:b5a53f8bb29dad0c9b7ed886f0e204d339b05e42d499855e1eac8ab7b604678c",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/amazonia-project.md"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/amazonia-project.md"
       }
     ],
     "observed_at": "2026-11-05T09:08:50Z",
-    "payload_sha256": "sha256:09e27f044fb405ea97dad13464ca294be0ca9cf8b2e4c16502399225faacdbdc",
+    "payload_sha256": "sha256:a2026ffe43f6343396c8c110dd1efb82b1faed919738d1eaad08cd3a247748ec",
     "qualifier": {
       "role": "creator"
     },
@@ -46,11 +46,11 @@
     "record_type": "PUBLIC_RELATION",
     "record_version": "1.1.1",
     "references": [
-      "6529NM-ACC-2026-004",
+      "6529NM-ACC-2026-005",
       "6529NM-ART-0024",
       "6529NM-PRJ-0008",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "relation_id": "6529NM-REL-0279",
     "relation_type": "AGENT_PLAYS_ROLE",
@@ -59,9 +59,9 @@
     "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
     "source_entity_id": "6529NM-ART-0024",
     "source_record_ids": [
-      "6529NM-ACC-2026-004",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM-ACC-2026-005",
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "subject_id": "6529NM-REL-0279",
     "target_entity_id": "6529NM-PRJ-0008",

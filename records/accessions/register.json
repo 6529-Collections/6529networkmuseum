@@ -41,6 +41,14 @@
       "revision": 5,
       "superseded_at": "2026-09-13T22:41:23.205Z",
       "supersedes": "sha256:ef5af4a3a10824b30b828a4d4038a6c1dca2d005c6357eaf220896eefebd634d"
+    },
+    {
+      "prior_payload_sha256": "sha256:4cb7e8002de60ea042e49f3c89cdf580b52d65fd6a3fe4071b3e44858fb68fea",
+      "prior_review_commit": "c8165b5dff7e8a3a3a15601f057215c941d971fa",
+      "reason": "Renumber the Salgado gift from 6529NM.2026.004 to 6529NM.2026.005, its place in order of custody receipt, before first publication; bind the donor's Deed of Gift of 29 November 2026; record the 29 November 2026 custody observation and the open independent review.",
+      "revision": 6,
+      "superseded_at": "2026-11-29T14:03:38Z",
+      "supersedes": "sha256:4cb7e8002de60ea042e49f3c89cdf580b52d65fd6a3fe4071b3e44858fb68fea"
     }
   ],
   "lots": [
@@ -233,29 +241,34 @@
       }
     },
     {
-      "accession_certificate_record": "6529NM-ACC-2026-004",
-      "accession_lot_id": "6529NM.2026.004",
+      "accession_certificate_record": "6529NM-ACC-2026-005",
+      "accession_lot_id": "6529NM.2026.005",
       "accession_status": "accessioned",
-      "completion_limits": [],
+      "completion_limits": [
+        "independent_review"
+      ],
       "custody": {
         "address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
         "chain_id": "eip155:1",
         "ens": "networkmuseum.6529.eth",
         "evidence_class": "A",
-        "finalized_block": 25971024,
-        "finalized_block_hash": "0x1fdc3989d9b07cd1bd2c48811da35e3ffcd676f30d02424ea57e759c8b85eed9",
-        "observed_at": "2026-09-13T21:06:04.882Z",
+        "finalized_block": 26521123,
+        "finalized_block_hash": "0x5ede042b87c443bf1b22d7df378603193d3557752b88b8a4c0cd993a3c22e933",
+        "observed_at": "2026-11-29T13:26:23.906Z",
         "token_count": 6
       },
       "donation_status": "formally_accepted",
       "donor_public_credit": "Gift of punk6529",
       "evidence_refs": [
-        "records/accessions/6529NM.2026.004/accession-certificate.json",
-        "records/accessions/6529NM.2026.004/public/README.md",
-        "evidence/salgado-amazonia-admission/admission-amendment.json"
+        "records/accessions/6529NM.2026.005/accession-certificate.json",
+        "records/accessions/6529NM.2026.005/public/README.md",
+        "evidence/salgado-amazonia-admission/admission-amendment.json",
+        "evidence/salgado-amazonia-custody-2026-11-29/summary.json",
+        "evidence/salgado-amazonia-decision-2026-11-29/manifest.json",
+        "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json"
       ],
       "formal_acceptance_status": "formally_accepted",
-      "gift_acceptance_authorization_record": "6529NM.2026.004.GAA-01",
+      "gift_acceptance_authorization_record": "6529NM.2026.005.GAA-01",
       "object_count": 6,
       "ongoing_stewardship_actions": [
         "Archive the final reviewed admission/publication edition.",
@@ -277,21 +290,14 @@
   ],
   "record_control": {
     "constructor": {
-      "actor_id": "codex-task:01a087a1-5e64-7280-b5f8-82d0df4ec066",
-      "constructed_at": "2026-09-13T22:41:23.205Z",
+      "actor_id": "claude-task:salgado-lot-renumbering-2026-11-29",
+      "constructed_at": "2026-11-29T14:03:38Z",
       "role": "constructor"
     },
-    "record_status": "reviewed",
-    "review": {
-      "actor_id": "codex-reviewer:salgado-2026-09-13-independent",
-      "outcome": "approved",
-      "payload_sha256": "sha256:4cb7e8002de60ea042e49f3c89cdf580b52d65fd6a3fe4071b3e44858fb68fea",
-      "reviewed_at": "2026-09-13T23:12:43.441632+00:00",
-      "reviewed_commit": "c8165b5dff7e8a3a3a15601f057215c941d971fa",
-      "role": "reviewer"
-    },
-    "revision": 6
+    "record_status": "constructed",
+    "review": null,
+    "revision": 7
   },
   "register_id": "6529NM-ACCESSION-REGISTER",
-  "snapshot_at": "2026-09-13T22:41:23.205Z"
+  "snapshot_at": "2026-11-29T14:03:38Z"
 }

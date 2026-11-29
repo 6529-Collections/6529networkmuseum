@@ -23,16 +23,16 @@ from canonical import canonicalize
 
 
 ROOT = Path(__file__).resolve().parents[1]
-LOT = "6529NM.2026.004"
-ACTOR = "codex-task:01a087a1-5e64-7280-b5f8-82d0df4ec066"
+LOT = "6529NM.2026.005"
+ACTOR = "claude-task:salgado-lot-renumbering-2026-11-29"
 BASE = f"records/accessions/{LOT}/public"
 MANIFEST_PATH = f"{BASE}/presentation-manifest.json"
 AUTHORITY_PATH = f"{BASE}/web-presentation-authority.md"
 MEDIA_ROOT = f"media/accessions/{LOT}"
 SOURCE_PATH = "evidence/salgado-amazonia-sources/manifest.json"
 PREPARATION_PATH = "evidence/salgado-amazonia-preservation/display-preparation.json"
-SOURCE_SHA = "03ecbf9fe61a8e066ee9730d1644550f164b908b1da65a20f36756cdcc6e9392"
-PREPARATION_SHA = "29fc862a8764c7648fba1aff344e99f13020cdb734706bdfd72cd969148587ea"
+SOURCE_SHA = "289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374"
+PREPARATION_SHA = "fe6a8f333d999620db99b69a68b57aa0cebb2249d126a40c18ada17ad5d118d0"
 ICC_SHA = "4ed6f6f05df0d17516662c5fe06ac90e14e0c1936abd15a491b57998c56aef86"
 TOKENS = (226, 1117, 2059, 2216, 2768, 4697)
 WIDTHS = (640, 1280, 2400)

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3c532564cf463d1da25b4007140377ba4d7c3ab980a92f17106175288e8cfb9b"
+      "digest": "0x258f14b44b810d9587c0fa91f316c1fc2f56ebd89475a22de853293a643a6b27"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -35,25 +35,25 @@
         "evidence_class": "E",
         "label": "Collection essay",
         "observed_at": "2026-11-05T09:08:50Z",
-        "sha256": "sha256:7fa734ec4903e1923326a52b8c83d9f23ef18127dc7aee486171dbdc49b033e7",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/forest-water-and-community.md"
+        "sha256": "sha256:a95b9f99d3476d6020b7535b1eb83e435f092e561b9a8c57ac9e47ec9fbf4150",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/forest-water-and-community.md"
       },
       {
         "evidence_class": "B",
         "label": "Salgado accession certificate",
         "observed_at": "2026-09-13T22:41:23.205Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
       },
       {
         "evidence_class": "B",
         "label": "Unrestricted gift acceptance",
         "observed_at": "2026-09-13T22:41:23.205Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/gift-acceptance-authorization.json"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
       }
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:35cc2d2904078c2459d3c69a7bc225248699d22b23c95647b60e55edf9d21db0",
+    "payload_sha256": "sha256:e1f264128ee8f9e34539e2897e54e6a692a41a0f94250f4922e953018e9dd2a4",
     "preferred_label": "Amazônia: Forest, Water, and Community",
     "profile": {
       "acquisition_method": "donation",
@@ -63,20 +63,20 @@
           "evidence_class": "E",
           "label": "Collection essay",
           "observed_at": "2026-11-05T09:08:50Z",
-          "sha256": "sha256:7fa734ec4903e1923326a52b8c83d9f23ef18127dc7aee486171dbdc49b033e7",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/forest-water-and-community.md"
+          "sha256": "sha256:a95b9f99d3476d6020b7535b1eb83e435f092e561b9a8c57ac9e47ec9fbf4150",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/forest-water-and-community.md"
         },
         {
           "evidence_class": "B",
           "label": "Salgado accession certificate",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
         },
         {
           "evidence_class": "B",
           "label": "Unrestricted gift acceptance",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/gift-acceptance-authorization.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
         }
       ],
       "independent_acquisition_facts": {
@@ -87,7 +87,7 @@
               "evidence_class": "A",
               "label": "Finalized custody",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:8ea329d9ce50d4ac7c87ff086be6ab93ba9e61619f9f504e57e6d94846f0d423",
+              "sha256": "sha256:826bf7d1a8722554e86cc1c9b7f3d0ca2c76e5c51691402bb2a3666b3817c43d",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-custody/summary.json"
             }
           ],
@@ -101,8 +101,8 @@
               "evidence_class": "B",
               "label": "Museum display and rights determination",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:983f8687e61b68fa8b7f19dd18e9384e755ac5434d159698519a434a6d7181f9",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/title-rights-and-display.md"
+              "sha256": "sha256:5511fe686dcfb73f81e4a15845a7be25644c6589230ffb4af86adabe3252f1ff",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
             }
           ],
           "notes": "Full-frame, credited and accessible Museum presentation is ready.",
@@ -129,7 +129,7 @@
               "evidence_class": "B",
               "label": "Unrestricted gift acceptance",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/gift-acceptance-authorization.json"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
             }
           ],
           "notes": "The six works were donated without consideration.",
@@ -142,7 +142,7 @@
               "evidence_class": "C",
               "label": "Two regional source-package restoration tests",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:2af890d73e3e2b4de6d5aaa5356b67dcdf6049c4a833becd3ccbe0018992df23",
+              "sha256": "sha256:b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
             }
           ],
@@ -156,8 +156,8 @@
               "evidence_class": "B",
               "label": "Museum display and rights determination",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:983f8687e61b68fa8b7f19dd18e9384e755ac5434d159698519a434a6d7181f9",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/title-rights-and-display.md"
+              "sha256": "sha256:5511fe686dcfb73f81e4a15845a7be25644c6589230ffb4af86adabe3252f1ff",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
             }
           ],
           "notes": "Ordinary credited Museum use is recorded; no general third-party reuse licence is asserted.",
@@ -170,7 +170,7 @@
               "evidence_class": "C",
               "label": "Source image and metadata characterization",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:03ecbf9fe61a8e066ee9730d1644550f164b908b1da65a20f36756cdcc6e9392",
+              "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
             }
           ],
@@ -184,7 +184,7 @@
               "evidence_class": "B",
               "label": "Salgado accession certificate",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
             }
           ],
           "notes": "The Museum records the donor’s transferable token interest separately from copyright.",
@@ -198,7 +198,7 @@
             "evidence_class": "B",
             "label": "Salgado accession certificate",
             "observed_at": "2026-09-13T22:41:23.205Z",
-            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
           }
         ],
         "status": "accessioned_into_permanent_collection"
@@ -210,15 +210,15 @@
               "evidence_class": "B",
               "label": "Salgado accession certificate",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
             }
           ],
           "notes": "The independently reviewed six-work gift is admitted to the permanent Collection.",
           "observation_id": "6529NM-CA-OBS-0006",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "source_record_ids": [
-            "6529NM-ACC-2026-004",
-            "6529NM.2026.004.GAA-01"
+            "6529NM-ACC-2026-005",
+            "6529NM.2026.005.GAA-01"
           ],
           "source_status": "accessioned",
           "status": "accessioned_into_permanent_collection"
@@ -231,17 +231,17 @@
         ],
         "kind": "acquisition_program",
         "source_record_ids": [
-          "6529NM.2026.004.GAA-01"
+          "6529NM.2026.005.GAA-01"
         ]
       },
       "public_credit": "Gift of punk6529",
       "source_work_record_ids": [
-        "6529NM.2026.004.01",
-        "6529NM.2026.004.02",
-        "6529NM.2026.004.03",
-        "6529NM.2026.004.04",
-        "6529NM.2026.004.05",
-        "6529NM.2026.004.06"
+        "6529NM.2026.005.01",
+        "6529NM.2026.005.02",
+        "6529NM.2026.005.03",
+        "6529NM.2026.005.04",
+        "6529NM.2026.005.05",
+        "6529NM.2026.005.06"
       ],
       "thesis": "Six photographs bring forest vegetation, ridges, clouds, river courses and Indigenous communities into a Museum selection from Amazônia.",
       "title": "Amazônia: Forest, Water, and Community",
@@ -260,7 +260,7 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.1.1",
     "references": [
-      "6529NM-ACC-2026-004",
+      "6529NM-ACC-2026-005",
       "6529NM-ACC-ENT-0004",
       "6529NM-AP-ENT-0001",
       "6529NM-W-0030",
@@ -269,14 +269,14 @@
       "6529NM-W-0033",
       "6529NM-W-0034",
       "6529NM-W-0035",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-ACC-2026-004",
+      "6529NM-ACC-2026-005",
       "6529NM-ACC-ENT-0004",
       "6529NM-AP-ENT-0001",
       "6529NM-W-0030",
@@ -285,8 +285,8 @@
       "6529NM-W-0033",
       "6529NM-W-0034",
       "6529NM-W-0035",
-      "6529NM.2026.004",
-      "6529NM.2026.004.GAA-01"
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -294,20 +294,20 @@
           "evidence_class": "E",
           "label": "Collection essay",
           "observed_at": "2026-11-05T09:08:50Z",
-          "sha256": "sha256:7fa734ec4903e1923326a52b8c83d9f23ef18127dc7aee486171dbdc49b033e7",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/forest-water-and-community.md"
+          "sha256": "sha256:a95b9f99d3476d6020b7535b1eb83e435f092e561b9a8c57ac9e47ec9fbf4150",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/forest-water-and-community.md"
         },
         {
           "evidence_class": "B",
           "label": "Salgado accession certificate",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
         },
         {
           "evidence_class": "B",
           "label": "Unrestricted gift acceptance",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/gift-acceptance-authorization.json"
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
         }
       ],
       "observed_at": "2026-11-05T09:08:50Z",

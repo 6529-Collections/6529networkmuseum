@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.6529.io/api/drops/4eeb759a-74e8-43b6-a155-f9b015f003df",
+    "authentication": "none"
+  },
+  "started_at": "2026-11-29T13:26:39.261Z",
+  "completed_at": "2026-11-29T13:26:39.485Z",
+  "observed": {
+    "serial_no": 1344468,
+    "drop_type": "WINNER",
+    "place": 1,
+    "decision_time": "2026-08-30T14:50:07.040Z",
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+  },
+  "hash_algorithm": "sha256",
+  "byte_mode": "raw",
+  "entries": [
+    {
+      "path": "response.json",
+      "sha256": "b3b3d2973d45438999dc63c59e2ec44d651d4c88f5556113a3e80259c0349048",
+      "size": 28143,
+      "media_type": "application/json",
+      "byte_mode": "raw"
+    }
+  ]
+}
