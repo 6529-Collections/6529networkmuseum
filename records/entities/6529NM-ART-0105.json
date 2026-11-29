@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x657e66c5372aa45726e19cb942672e5f093cd12ff2e50b62b00920d35593418b"
+      "digest": "0xda998508842249fb0a51d5fc7f7f34c2a7c2b600bc6ffd6220532f3b8cc881bc"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7a4f425d82bff011afaa1e602ad227b000c232f984e677c4ec0cdbdda4cee2af",
+    "payload_sha256": "sha256:6bdb9b47247a94600cbfe0ef43ea9fa27a210fb330302916351ff4eda4a42b7f",
     "preferred_label": "Summer Wagner",
     "profile": {
       "authority": {
@@ -63,7 +63,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Proposal to accept The Assembly Collection, which names the artist",
+            "label": "Proposal of the gift of The Assembly Collection, which names the artist",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
@@ -111,7 +111,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Proposal to accept The Assembly Collection, which names the artist",
+              "label": "Proposal of the gift of The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:21:05.128Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -183,7 +183,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

@@ -57,11 +57,11 @@ def holding(institution: str, city: str, item: str, uri: str, observed_at: str =
     return (f"Public collection: {institution}, {city}; {item}", uri, observed_at, "D")
 
 
-DECISION: Source = ("The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection", DECISION_PATH, DECISION_AT, "B")
+DECISION: Source = ("The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection", DECISION_PATH, DECISION_AT, "B")
 # The proposal text names Summer Wagner, Maria Lax and Matthew Porter among the
 # staged photographers; the token metadata of their works does not.
 PROPOSAL: Source = (
-    "Proposal to accept The Assembly Collection, which names the artist",
+    "Proposal of the gift of The Assembly Collection, which names the artist",
     "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac",
     DECISION_AT,
     "B",

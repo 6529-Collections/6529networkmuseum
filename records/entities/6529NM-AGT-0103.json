@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x47860d0649e1c46bba1f69543f8cd082450ae524c548184df689dbe01300921a"
+      "digest": "0x42f922f72eafa43fc5552e34885adf7d10c314a17684fb795d7a5fd31d0b1ef6"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:84f5b80a45b701867d3c301fabb5528457789afdd8e65318175aa2fe9bd952e0",
+    "payload_sha256": "sha256:954b3a40d9e1929f6062d140f9e429a7e469dc799a20a7f33013ac795645132b",
     "preferred_label": "Ben Zank",
     "profile": {
       "agent_kind": "PERSON",
@@ -86,7 +86,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -151,7 +151,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },

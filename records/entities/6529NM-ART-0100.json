@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2fe7bbbbef81cc8d0e3a4d8183b0165d0bb0c428e4b15b552413dd792bc3d6b0"
+      "digest": "0xaa6b293f8a36d5c2f922e27301057310796c1e304b53eb8b8cca98337a7ae67e"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:a5569eee0ae58ea04c50838ed1b6f55df4b6553318128c5e617ddf0fe15f7144",
+    "payload_sha256": "sha256:e628d56423ccf9441a613a09541dad9370fcadff58e6209948a282cc6cc3d26d",
     "preferred_label": "Gregory Crewdson",
     "profile": {
       "authority": {
@@ -250,7 +250,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

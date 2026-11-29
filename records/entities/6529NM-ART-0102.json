@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa7c4ba015efc4b138746d00cd8a790ff2e7163fe4ee308a0a56eac1a73c7d657"
+      "digest": "0x9133fee84ef8a5e60e757265366911eb6a915a0d8d6be0d0802969d7fbaea1ae"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:37b304f0eed25b2cb0f76138a5ea8d276a3ac9424d499e46011b62a74e2e393d",
+    "payload_sha256": "sha256:2ba9ef2696ed3441b551ef4e142c90138e8ac86c9a4191cbd97d4151abdc9042",
     "preferred_label": "Daniel Gordon",
     "profile": {
       "authority": {
@@ -208,7 +208,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

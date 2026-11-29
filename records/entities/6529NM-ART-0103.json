@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x31cfb4edcc06b86985accc9d616c6f914cc2de3207650fa5217e5c7bfff620ce"
+      "digest": "0x20355d11c28bbedc43f63f9ff8503a68d60e11b5090d2b5fc6364c9d94b3b7cf"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b9166d77ebf4b376a83164a5ece242a2ea0e932d3ebe9cb22c9997306b2e68c6",
+    "payload_sha256": "sha256:78ca58191f0691ddfa9f8ae451329657a789fe36d39b28c549054d2eb535f460",
     "preferred_label": "Ben Zank",
     "profile": {
       "authority": {
@@ -189,7 +189,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "The 6529 Network's decision of 6 November 2026 to accept The Assembly Collection",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
