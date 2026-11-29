@@ -4254,6 +4254,6 @@ code and EIP-1967 slots, token URIs, metadata bytes, Blockscout transfer histori
 block 26,521,411 (`scripts/acquire_assembly_objects_o3_evidence.py`); all 37 metadata documents match the harvest
 and all 25 digests the metadata declares match the retained media. The four Manifold contracts have a fixed
 implementation (no upgrade function, empty EIP-1967 admin slot). `scripts/assembly_objects_o3_public_entities.py`
-adds 34 accessioned Works with their artist, accession and Collection relations and the shared accession entity
-`6529NM-ACC-ENT-0006`. Open: Works for .083, .084 and .086 (unknown photographers) need a creator entity; series and
+adds 37 accessioned Works with their artist, accession and Collection relations, the shared accession entity
+`6529NM-ACC-ENT-0006` and an Unidentified photographer (`6529NM-ART-0157`) for .083, .084 and .086. Open: series and
 Curated Acquisition links come from the curatorial change; media from the media change; independent review.

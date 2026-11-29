@@ -665,5 +665,5 @@ each work; display derivatives for every work; independent review. The record la
 
 Object batch O3 (37 objects: Obscura, Dream House, The Afronauts, WHO WE ARE, Carousel Curated and Magnum Photos 75)
 has its object, technical and rights records, object entries and evidence package
-(`evidence/assembly-collection-objects-o3`), and 34 Works in the public graph. The three Carousel Curated slides
-with unknown photographers (.083, .084, .086) wait for a creator entity before their Works are added.
+(`evidence/assembly-collection-objects-o3`), and 37 Works in the public graph. The three Carousel Curated slides
+with unknown photographers (.083, .084, .086) are credited to a shared Unidentified photographer, `6529NM-ART-0157`.
