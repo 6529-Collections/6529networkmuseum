@@ -18,4 +18,4 @@ The proposal is kept here as published, in five parts:
 
 Each file holds the exact text of its part. The same bytes, with their SHA-256 digests, are retained in `evidence/assembly-collection-wave`.
 
-The tokens reached the Museum on 29 November 2026, and the Museum formally accepted the gift the same day. The accession is [`6529NM.2026.007`](../../../accessions/6529NM.2026.007/public/gift-and-acquisition.md).
+The tokens reached the Museum on 29 November 2026, and the Museum formally accepted and accessioned the gift the same day. The accession is [`6529NM.2026.007`](../../../accessions/6529NM.2026.007/public/gift-and-acquisition.md).

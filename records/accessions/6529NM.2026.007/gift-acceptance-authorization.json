@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xeed2ae8653394c18c0e40e23164225712881efe18bd2480bd5af7615e2d246fc"
+      "digest": "0x904dde786524d4a9ad169cc6eb752679484260161a17ed7d8b9f7a70fbd008f0"
     },
     "effectiveAt": 1795959000,
     "recordType": "GIFT_ACCEPTANCE_AUTHORIZATION",
@@ -1306,8 +1306,6 @@
     "authorization_kind": "gift_acceptance_and_accession_authorization",
     "authorization_status": "formally_accepted",
     "completion_blockers": [
-      "title_instrument_6529NM.2026.007.TITLE-01_pending_owner_execution",
-      "accession_certificate_6529NM-ACC-2026-007_not_issued",
       "object_records_6529NM.2026.007.001_to_160",
       "rights_records",
       "technical_and_condition_review",
@@ -1318,12 +1316,12 @@
     "completion_boundary": {
       "accession_status": "not_complete",
       "condition": "pending",
-      "current_state": "received_onchain",
-      "external_work_accession_certificate": "pending",
+      "current_state": "accessioned",
+      "external_work_accession_certificate": "executed",
       "independent_review": "pending",
       "preservation": "pending",
       "rights": "pending",
-      "title_binding": "pending"
+      "title_binding": "executed"
     },
     "consideration": {
       "statement": "The gift carries no acquisition price to the Museum. This record makes no valuation, tax, accounting or legal characterization claim.",
@@ -2557,7 +2555,7 @@
       "authentication": "The adopted proposal, the donor's statement in the Museum Wave (serial 1623999) and the delivery of every scheduled token from the donor address corroborate one another.",
       "limitations": [
         "Token custody is separate from copyright, which stays with each work's rights holder.",
-        "Title instrument 6529NM.2026.007.TITLE-01 is pending the donor's execution and is not yet bound to the delivery transactions.",
+        "Title passes by the donor's signed Deed of Gift, 6529NM.2026.007.TITLE-01, bound to each delivery transfer in accession certificate 6529NM-ACC-2026-007.",
         "Earlier ownership of each token, before the donor, is recorded in the object records."
       ],
       "source_type": "user_supplied_donor_and_authority_fact",
@@ -2579,6 +2577,13 @@
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Deed of Gift signed by the donor address, with its EIP-191 signature verification",
+        "observed_at": "2026-11-29T14:08:11.816Z",
+        "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json"
       }
     ],
     "formal_acceptance_date": "2026-11-29T13:30:00.000Z",
@@ -2606,16 +2611,16 @@
       "decision_status": "formally_accepted",
       "documentation_qa_status": "pending_independent_review",
       "effective_at": "2026-11-29T13:30:00.000Z",
-      "publication_semantics": "The Museum formally accepts the gift through this record. Accession certificate 6529NM-ACC-2026-007 follows the donor's execution of title instrument 6529NM.2026.007.TITLE-01."
+      "publication_semantics": "The Museum formally accepts the gift through this record. Accession certificate 6529NM-ACC-2026-007 binds the donor's signed Deed of Gift, 6529NM.2026.007.TITLE-01, to each delivery transfer."
     },
     "non_claims": [
       "The gift does not transfer copyright.",
-      "Formal acceptance does not execute the title binding or issue the accession certificate.",
+      "Acceptance and accession do not complete the object, rights, technical, preservation or display records.",
       "No valuation or tax characterization is made."
     ],
-    "observed_at": "2026-11-29T13:23:44.467Z",
+    "observed_at": "2026-11-29T14:15:00.000Z",
     "outcome": "formally_accepted_gift_and_accession_authorization",
-    "payload_sha256": "sha256:c0247cdf91be86eb5de94bc86b04df8269a904226b040f2adbded701787e3424",
+    "payload_sha256": "sha256:3fd92eba6e40d94f0e587d1eee73e30a72b3297cdbe15c0c9ce04088396ffd4d",
     "permanent_collection_intent": "The Museum accepts the 160 scheduled tokens for the permanent Collection as one gift, to be catalogued, displayed, studied and preserved as individual works within the Assembly Collection.",
     "record_id": "6529NM.2026.007.GAA-01",
     "record_status": "review_pending",
@@ -2623,7 +2628,9 @@
     "record_version": "1.0.0",
     "references": [
       "6529NM-PG-2026-004",
-      "6529NM-WAVE-OBS-2026-11-29-004"
+      "6529NM-WAVE-OBS-2026-11-29-004",
+      "6529NM-GOV-1623969",
+      "6529NM-ACC-2026-007"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
@@ -2631,7 +2638,8 @@
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
-        "6529NM-WAVE-OBS-2026-11-29-004"
+        "6529NM-WAVE-OBS-2026-11-29-004",
+        "6529NM-GOV-1623969"
       ]
     },
     "subject_id": "6529NM.2026.007",

@@ -1,0 +1,106 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x3aae937a4f68e46b7e5bc2b8db8971d0510cf5a8ce5c59318675cc595226a1f8"
+    },
+    "effectiveAt": 1793964117,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x9f4bb0ee3db502875b883dc2f2cf734e0c9afa3cb097c7b636cb4876e0cba1d3",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+  },
+  "payload": {
+    "authority_effect": "Selects the entire 160-token Assembly Collection, identified in the exact gift schedule that forms part 5 of the proposal, as one proposed gift from punk6529 for the permanent Collection, effective at the Wave decision time. The proposal describes an unrestricted gift at no acquisition cost to the Museum, with the credit line Gift of punk6529, and leaves interpretation and scholarship to the Museum. The Museum proceeds with its ordinary donation and accession process. The decision concerns this exact group and creates no obligation concerning future gifts or acquisitions. The gift is lot 6529NM.2026.007. This decision does not itself accept, acquire, or accession any work.",
+    "constructor": {
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T13:33:17Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T13:33:17Z",
+    "decision_id": "6529NM-GOV-1623969",
+    "decision_status": "adopted",
+    "effective_at": "2026-11-06T11:21:57.560Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Public-safe projection of the Wave API readback: WINNER",
+        "notes": "drop_type WINNER; is_signed true as reported by the API (signature not verified); rating 160881473 and realtime_rating 160881473; raters_count 45; winning_context.decision_time 2026-11-06T11:21:57.560Z. The raw response (58961 bytes, sha256:8d4b56f73d2e263afa31bb39a254a537a0ad59004de1ec8f80ff64ca8b2dd4e2) contains profile objects and is not retained.",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "sha256": "sha256:25fe3317b94ad2bef25a8a203e5c56a6236432cf658bb59b812a2742077c81ca",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-acquisitions/projections/drop-0092c0c3-8e89-467d-b890-5995423b5aac.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Exact proposal text, part 1 of 5: parts[0].content as returned by the API",
+        "notes": "UTF-8 bytes of parts[0].content, 1767 bytes. The governance register's proposal-content digest is taken over this first part.",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "sha256": "sha256:07b950c30f21d5b874e599bc9e808cf159c595d3a992c8f5649155baa0ed205d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-acquisitions/parts/drop-0092c0c3-8e89-467d-b890-5995423b5aac-part-1.txt"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Exact proposal text, part 2 of 5: parts[1].content as returned by the API",
+        "notes": "UTF-8 bytes of parts[1].content, 3879 bytes.",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "sha256": "sha256:a75211f17f5712dc35722ae5e37cfc10b6fea7f88bc59b97284db3d55d796aa3",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-acquisitions/parts/drop-0092c0c3-8e89-467d-b890-5995423b5aac-part-2.txt"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Exact proposal text, part 3 of 5: parts[2].content as returned by the API",
+        "notes": "UTF-8 bytes of parts[2].content, 3389 bytes.",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "sha256": "sha256:dc76950bb04fb7a0fbed815c0e60ac8eeb8db75b61347be660a8f90c80a851de",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-acquisitions/parts/drop-0092c0c3-8e89-467d-b890-5995423b5aac-part-3.txt"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Exact proposal text, part 4 of 5: parts[3].content as returned by the API",
+        "notes": "UTF-8 bytes of parts[3].content, 4595 bytes.",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "sha256": "sha256:fd50330737c2ed2bd6effe77dd4ab6f9fe06029dce0ea72c197509d8857a9813",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-acquisitions/parts/drop-0092c0c3-8e89-467d-b890-5995423b5aac-part-4.txt"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Exact proposal text, part 5 of 5: parts[4].content as returned by the API",
+        "notes": "UTF-8 bytes of parts[4].content, 20095 bytes.",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "sha256": "sha256:518c0370363bae92959adac1b2c2d7b38704e85b55cffaf2042c3b08ca94961f",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-acquisitions/parts/drop-0092c0c3-8e89-467d-b890-5995423b5aac-part-5.txt"
+      }
+    ],
+    "observed_at": "2026-11-29T13:21:05.128Z",
+    "payload_sha256": "sha256:114e6a1324d089dcfda30c44bdf0bdc0bcbcb0aba57bd3dc2d062dbd6748161a",
+    "record_id": "6529NM-GOV-1623969",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1052604",
+      "6529NM-GOV-1052812"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "0092c0c3-8e89-467d-b890-5995423b5aac",
+      "status": "WINNER",
+      "status_evidence_uri": "https://api.6529.io/api/drops/0092c0c3-8e89-467d-b890-5995423b5aac",
+      "status_observed_at": "2026-11-29T13:21:05.128Z",
+      "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac",
+      "wave_serial": "1623969"
+    },
+    "subject_id": "6529NM-GOV-1623969",
+    "visibility": "public"
+  }
+}

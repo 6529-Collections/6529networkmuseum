@@ -50,11 +50,11 @@
         },
         "authority_record_id": {
           "type": "string",
-          "pattern": "^6529NM\\.[0-9]{4}\\.[0-9]{3}\\.DISPLAY-[0-9]{2}$"
+          "pattern": "^(6529NM\\.[0-9]{4}\\.[0-9]{3}\\.DISPLAY-[0-9]{2}|6529NM-COLLECTION-DISPLAY-01)$"
         },
         "authority_path": {
           "type": "string",
-          "pattern": "^records/accessions/6529NM\\.[0-9]{4}\\.[0-9]{3}/public/web-presentation-authority\\.md$"
+          "pattern": "^(records/accessions/6529NM\\.[0-9]{4}\\.[0-9]{3}/public/web-presentation-authority\\.md|RIGHTS\\.md)$"
         },
         "cdn_base_url": {
           "const": "https://d3lqz0a4bldqgf.cloudfront.net"
