@@ -8900,8 +8900,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "tests/test_public_entity_layer.py",
-      "sha256": "sha256:97192edb8693f1aa72f1fc21d4d25e734acd0cab92bdff031c9c7997391f475a",
-      "size": 100697
+      "sha256": "sha256:f45e83574cce5eb4362d0c66bb542c7ee1820a9e05ad9a87dfa4a6eff862378e",
+      "size": 101197
     },
     {
       "byte_mode": "lf-normalized",
@@ -8989,9 +8989,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xe41dae26eb2b61380bbf72a6b943dd4eea2add28380611d11c461c0ced1fc555"
+    "digest": "0xf6b6a5d231c487255c9c1eb55e9c5273358cafa1c69174967b8496e13bf7394c"
   },
-  "manifest_sha256": "sha256:b2ea2441147718786cc3c7d0120f1929ea4207e26a4535078e842497da79f73d",
+  "manifest_sha256": "sha256:96584f5b88a3072e17be38cd8ca9b051a1978a6cc24a79df39b809b2ff193a1d",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

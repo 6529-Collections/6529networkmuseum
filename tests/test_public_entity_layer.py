@@ -538,9 +538,18 @@ class PublicEntityLayerTests(unittest.TestCase):
             *[artists[f"6529NM-ART-{index:04d}"] for index in range(17, 22)],
         ]
         proposal_uri = migration.WINNER_SOURCE_URL
+        # Lorenzo Meloni's ARTIST record (ART-0021) is amended by the
+        # Assembly artist batch B04 for his second work; it keeps the
+        # original Magnum evidence and takes the amendment's time.
+        meloni_amendment_at = next(
+            batch["constructed_at"]
+            for batch in migration.ASSEMBLY_ARTIST_BATCHES
+            if "6529NM-ART-0021" in batch.get("amendments", {})
+        )
         for profile in magnum_profiles:
-            self.assertEqual(profile["observed_at"], migration.MAGNUM_PUBLICATION_AT)
-            self.assertEqual(profile["effective_at"], migration.MAGNUM_PUBLICATION_AT)
+            expected_at = meloni_amendment_at if profile["entity_id"] == "6529NM-ART-0021" else migration.MAGNUM_PUBLICATION_AT
+            self.assertEqual(profile["observed_at"], expected_at)
+            self.assertEqual(profile["effective_at"], expected_at)
             labels = {item["label"] for item in profile["evidence_refs"]}
             self.assertTrue(
                 any(
