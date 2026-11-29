@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5be2002f642cfcee9c0787c6497775141f361ba474abfb5c992f02f4c0c71d40"
+      "digest": "0x10e8e37b0e68920307cb68ffd75a4d82b92f0cf0b9b90ded6f7dfbd04754361c"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:625608769bc2b6d76d555c0d36e1a5448bf59a301afd8dcb31bb143646a9ea14",
+    "payload_sha256": "sha256:2afaf1ac36a87f9e8db7d315427272722bf62f5ad6eeab63a9062b686a7b1345",
     "preferred_label": "Laurent Chevalier",
     "profile": {
       "authority": {
@@ -142,7 +142,7 @@
           },
           {
             "evidence_class": "D",
-            "label": "The Metropolitan Museum of Art, Thomas J. Watson Library: Enough",
+            "label": "The Metropolitan Museum of Art: Enough (book, Kris Graves Projects, 2020), Thomas J. Watson Library",
             "notes": "Public collection holding; library collection article, February 2023",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.metmuseum.org/perspectives/library-black-history-month-2023"
