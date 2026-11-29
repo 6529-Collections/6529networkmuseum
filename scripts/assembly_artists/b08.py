@@ -19,7 +19,7 @@ from __future__ import annotations
 
 LOT = "6529NM.2026.007"
 STUDY_ROOT = f"records/accessions/{LOT}/public/artists"
-CONSTRUCTED_AT = "2026-11-29T15:27:00Z"
+CONSTRUCTED_AT = "2026-11-29T16:18:00Z"
 WEB_AT = "2026-11-29T15:20:00Z"
 AUTHORITY_AT = "2026-11-29T14:40:00Z"
 
@@ -122,7 +122,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "provisional",
             "study": study("josip-artukovic"),
-            "summary": "Josip Artuković, a Croatian photographer born in 1993, photographs his family and the objects of their house in eastern Croatia as carriers of inherited memory, and makes black-and-white studio portraits against a plain ground. The Museum holds Tea Soaked Madeleines #6 (2022), two cupped hands holding a teaspoon against a dark sky, and his WHO WE ARE portraits of the photographers Till Janz and Simon Roberts.",
+            "summary": "Josip Artuković, a Croatian photographer born in 1993, photographs his family and the objects of their house in eastern Croatia as carriers of inherited memory, and makes black-and-white studio portraits against a plain ground. The Museum holds Tea Soaked Madeleines #6 (2022), two cupped hands holding a teaspoon against a dark sky, and two WHO WE ARE portraits: #29, of the photographer Till Janz, and #10 (2022), of the photographer Simon Roberts.",
             "areas": ["portraiture", "staged photography", "black-and-white photography"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [ARTUKOVIC_TSM6, ARTUKOVIC_WWA10, ARTUKOVIC_PHMUSEUM, ARTUKOVIC_INTERVIEW],
@@ -159,7 +159,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "provisional",
             "study": study("mike-palmowski"),
-            "summary": "Mike Palmowski, a German commercial and fashion photographer, works on 35mm and medium-format film and builds his pictures from coloured light and a held pause. The Museum holds his WHO WE ARE portrait of the model Jasmin Stock in Leipzig, her chin on her hands, lit red against a green room.",
+            "summary": "Mike Palmowski, a German commercial and fashion photographer, works on 35mm and medium-format film and lights his sitters with the coloured light of the room. The Museum holds WHO WE ARE #108, his portrait of the model Jasmin Stock in Leipzig, her chin on her hands, lit red against a green room.",
             "areas": ["fashion photography", "portraiture", "street photography", "film photography"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [PALMOWSKI_WWA200_108, PALMOWSKI_SITE, PALMOWSKI_FOUNDATION],
@@ -177,7 +177,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("mehdi-nazeri"),
-            "summary": "Mehdi Nazeri, an Iranian documentary photographer born in Bandar Abbas in 1988, follows single lives in southern Iran, from the red ochre miners of Hormuz to families on the margins of Bandar Abbas. The Museum holds his WHO WE ARE portrait of Aqil, a dancer and dress designer who lives on Hormuz, in a black turban against a pink wall.",
+            "summary": "Mehdi Nazeri, an Iranian documentary photographer born in Bandar Abbas in 1988, stays with one story at a time in southern Iran, from the red ochre mine of Hormuz to the margins of Bandar Abbas. The Museum holds WHO WE ARE #179, his portrait of Aqil, a dancer and dress designer who lives on Hormuz, in a black turban against a pink wall.",
             "areas": ["documentary photography", "portraiture", "photography teaching"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [NAZERI_WWA200_179, NAZERI_ABOUT, wikidata("Q33060537")],
@@ -215,7 +215,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "provisional",
             "study": study("mia-forrest"),
-            "summary": "Mia Forrest, an Australian artist trained in music and film, cuts and stretches time in her images, from slit-scan studies of flowers to works patterned by the electrical rhythms of plants. The Museum holds her WHO WE ARE portrait of URTH (2022), a studio sitting cut into bands taken at different moments.",
+            "summary": "Mia Forrest, an Australian artist trained in music and film, cuts and stretches time in her images, from slit-scan studies of flowers to works patterned by the electrical rhythms of plants. The Museum holds WHO WE ARE #41 (2022), a studio portrait of a sitter its caption names as URTH, cut into bands taken at different moments.",
             "areas": ["photography", "moving image", "slit-scan imaging", "textile", "works on paper"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [FORREST_WWA41, FORREST_SITE, FORREST_SITE_2022],
@@ -233,7 +233,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("livia-elektra"),
-            "summary": "Livia Elektra, a Brazilian photographer and musician, sang with the bands Fake Number and VENVS and photographs single and album covers and music videos. The Museum holds her WHO WE ARE portrait of Myllena Dalla in São Paulo (2022), a face half lit in amber behind a veil of blurred light.",
+            "summary": "Livia Elektra, a Brazilian photographer and musician, sang with the bands Fake Number and VENVS and makes photographs for single and album covers and music videos. The Museum holds WHO WE ARE #29 (2022), her portrait of Myllena Dalla in São Paulo, a face half lit in amber behind blurred shapes of the same colour.",
             "areas": ["portrait photography", "music photography", "songwriting"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [ELEKTRA_WWA29, ELEKTRA_WWA200_79, ELEKTRA_FORBES, wikidata("Q111838327")],

@@ -6,9 +6,9 @@ Josip Artuković photographs memory as an inheritance that is held and handled. 
 
 In one photograph from the family series, two hands rise against a dark sky, cupped together as if to receive something or offer it. In the upper palm lies a teaspoon, its bowl catching the only bright light in the frame. Artuković made it in Slavonia, in eastern Croatia, for *Tea Soaked Madeleines*, twenty-five pictures in which members of his family and the objects of their house stand for the workings of memory.
 
-Artuković, a Croatian photographer born in 1993, grew up in the countryside of continental East Croatia. He trained in Dublin and has since lived in The Hague and in Graz, Austria.
+Artuković grew up in the countryside of continental eastern Croatia. He trained in Dublin and has since lived in The Hague and in Graz, Austria.
 
-## Career
+## Training and models
 
 Artuković came to photography while looking for a way into filmmaking: he wanted first, he has said, to learn how to handle a still frame. He trained for two years at Pearse College in Dublin under the mentorship of Martin Cregg, finishing in 2020, and in the same years made short films that he grouped as *Cinematic Postcards*.
 
@@ -16,7 +16,7 @@ He names August Sander as the photographer whose aims meant most to him, and aft
 
 He has always begun, he says, with preconceived ideas and images. His pictures are planned and staged. What is documentary in them is the choice of people and objects, which come from his own family and its house.
 
-## Series
+## The family series and the portraits
 
 *Tea Soaked Madeleines* (2021–2022) takes its title from the episode in Marcel Proust's novel in which the taste of a madeleine dipped in tea returns the narrator's childhood to him. Proust called the experience involuntary memory. Artuković set out to trace the line that runs from his family's emotional history into its present, a history of generational trauma and of personal tragedies woven into the family's relationships.
 

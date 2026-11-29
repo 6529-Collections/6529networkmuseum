@@ -2,25 +2,25 @@
 
 From California; based in Berlin
 
-Grayson Lauffenburger builds a portrait from as little as it can hold: one figure, a plain or geometric frame, and light that gives the body an outline. He holds to that reduction in advertising, sport and documentary work alike. It joins a studio profile in Berlin, a face behind a window grid in Prague and a boy with a skateboard in Kingston.
+Grayson Lauffenburger builds a portrait from as little as it can hold: one figure, a plain or geometric frame, and light that gives the body an outline. He holds to that reduction in advertising, sport and documentary work alike. The three works in the gift hold to it: a profile in a Berlin studio, a face behind a window grid in Prague and a boy with a skateboard in Kingston.
 
 In his WHO WE ARE portrait of Ben Boama, a man is seen in profile at the right edge of a grey field. His face, hair, beard and high-collared jacket are almost lost in shadow; a thin line of light runs along the brow, the nose, the lips and the beard and gives the head its outline. The rest of the frame, two thirds of it, is empty grey.
 
-Lauffenburger is a commercial portrait, sports and lifestyle photographer from California, based in Berlin.
+Lauffenburger makes commercial portraits and sports and lifestyle photographs.
 
-## Career
+## Down to bare bones
 
 Lauffenburger set out his principle in May 2022, in the text for his photograph *GEOMETRY*. “The strongest portraits,” he wrote, “are those that strip an image down to bare bones.” Minimalism, simplicity and geometric shapes, he wrote, have been major themes across his work. His portraits follow that rule: actors and athletes against plain walls, a single figure in an architectural frame, a skater on a concrete ramp. His sitters include the actors Sam Riley, Alexandra Maria Lara, Alexander Schubert and Julius Feldmeier and the boxer Emilio Alvarez.
 
 He studied classics at school, and his interest in Greek and Roman statuary shaped his photograph *Of Stone*. The statuary and the geometry point the same way: a body set against a plain ground and read for its contour. He works with medium-format and twin-lens cameras, among them a Rolleiflex T loaded with Kodak Tri-X 400 and a Mamiya RZ67 with Cinestill 800T.
 
-His commercial work applies the same habits to brands and athletes: athletic lifestyle pictures for Adidas, portraits of the USA Rugby team, a campaign for A. Di Gaeta shoes in Milan, and pictures of Ford, Porsche and Range Rover vehicles. He works for clients in Germany and the Middle East.
+His commercial work, for Adidas, the USA Rugby team, the shoemaker A. Di Gaeta in Milan and the car makers Ford, Porsche and Range Rover, keeps the same reduction: his USA Rugby portraits set one player at a time against the posts and the hills of a training ground at sunset. He works for clients in Germany and the Middle East.
 
-## Series
+## *SK876* and other series
 
 *SK876* records skateboarding culture and portraits in Kingston, Jamaica. The title joins the letters SK to 876, Jamaica's telephone area code. Its black-and-white and colour photographs show boys and young men on concrete bowls and streets, skateboards against walls, and portraits with boards held up to the camera. He spent four weeks in and around Kingston in April 2019, and other photographs from that stay include a portrait of the reggae musician Bunny Wailer at his home in Portland, Jamaica. He released *SK876* in 2021 as fifty-five single photographs, numbered SK876_01 to SK876_55.
 
-*LA Cowboys* follows horses and cowboy culture in Los Angeles, and *This Desert Life* follows people and their work in Joshua Tree. *Marie* is a series of skateboarding in South Africa, made on medium-format film. Many of the single photographs he released in 2021 come from Cape Town, where he worked in March 2021. *A Day at the Beach* (2022) is a sequence of seventeen staged scenes on the shore, with titles such as *Face-First*, *Brain Freeze* and *Resuscitation*. *Pointe* (2022) has twelve photographs titled with single words of movement and position, from *Grasp* and *Bend* to *Levitate* and *Stand*.
+Outside the studio each series holds to one place or one kind of movement. *LA Cowboys* follows horses and cowboy culture in Los Angeles, *This Desert Life* people and their work in Joshua Tree, and *Marie*, made on medium-format film, skateboarding in South Africa; many of his single photographs of 2021 come from Cape Town, where he worked in March 2021. *A Day at the Beach* (2022) stages seventeen scenes on the shore, among them *Face-First*, *Brain Freeze* and *Resuscitation*, and *Pointe* (2022) titles twelve photographs with single words of movement and position, from *Grasp* and *Bend* to *Levitate* and *Stand*.
 
 For WHO WE ARE, Obscura's portrait project of 2021 and 2022, he photographed Ben Boama and the film composer Louis Edlinger in Berlin and Francesco Vincenti in Prague.
 
@@ -40,7 +40,7 @@ In each of the three a single figure is held in a simple geometric frame. In the
 
 ## Record
 
-[*WHO WE ARE #95*](ipfs://QmVbFDSi3BmMQ2X2RmW339YPETypUcvwfG5vcgiANBnDMg/metadata.json) belongs to the first chapter of Obscura's project, *WHO WE ARE 200*, issued on Foundation in the winter of 2021–2022. [*WHO WE ARE #34*](https://arweave.net/WxaBWNN7taZVr9cHTJuxum-MYXQusQIoiENY1VcrtbM) belongs to the second part, begun in January 2022 with fifty portraits shown on billboards across Los Angeles; its published terms name Obscura DAO as licensor. Lauffenburger issued [*SK876_02*](https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/69238379012082582326815842151744673974432907131388900053180832194722231484417) in an edition of one on OpenSea in 2021; the same image is `sk876_02` on [his series page](https://www.graysonlauffenburger.com/sk876). Copyright in all three photographs remains with the artist.
+[*WHO WE ARE #95*](ipfs://QmVbFDSi3BmMQ2X2RmW339YPETypUcvwfG5vcgiANBnDMg/metadata.json) belongs to the first chapter of Obscura's project, *WHO WE ARE 200*, issued on Foundation in the winter of 2021–2022. [*WHO WE ARE #34*](https://arweave.net/WxaBWNN7taZVr9cHTJuxum-MYXQusQIoiENY1VcrtbM) belongs to the second part, begun in January 2022 with fifty portraits shown on billboards across Los Angeles; its published terms name Obscura DAO as licensor. Lauffenburger issued [*SK876_02*](https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/69238379012082582326815842151744673974432907131388900053180832194722231484417) in an edition of one on OpenSea in 2021; the same image appears as sk876_02 on [his series page](https://www.graysonlauffenburger.com/sk876). Copyright in all three photographs remains with the artist.
 
 ## Publication details
 

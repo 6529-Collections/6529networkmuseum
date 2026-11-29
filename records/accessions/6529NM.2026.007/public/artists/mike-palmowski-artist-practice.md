@@ -2,21 +2,21 @@
 
 German; based in Berlin
 
-Mike Palmowski makes photographs that stop a scene at a held moment and let colour carry its mood. He works on film, lights his sitters with the coloured sources of the room or the place, and keeps the grain of the negative in the finished picture, in fashion commissions and personal work alike. His aim, in his own words, is to make the viewer pause.
+Mike Palmowski lights a still photograph the way a cinematographer lights a scene, from coloured sources inside the picture, so that a portrait reads as a moment cut from a film. He works on 35mm and 120 film, in fashion commissions and personal work alike, and keeps the grain of the negative in the finished picture. He has said he wants his pictures to make the viewer pause.
 
 His WHO WE ARE portrait of Jasmin Stock shows the method in one frame. A young woman rests her chin on her folded hands at the edge of a table, looking past the camera to the left. A warm red-orange light falls across her face and fringe; the room behind her is washed in green, with a band of white light along the far wall. The sequins of her sleeves catch both colours. The table surface fills the lower third of the frame, out of focus and tinted by the same light.
 
-Palmowski is a German commercial and fashion photographer. He made the portrait in Leipzig, his base for several years, and now works from Berlin.
+Palmowski, a commercial and fashion photographer, made the portrait in Leipzig, his base for several years, and now works from Berlin.
 
-## Career
+## The still as a scene
 
 In 2021 Palmowski called himself a fine art film photographer. His subject, he wrote, was “cinematic storytelling through portraits and street photography.” He shoots on 35mm and 120 film for clients and for himself, and for one early series he developed and scanned every negative at home. He also works as a director of photography, editor and colourist. In 2021 he published a set of editing presets, *Grain Is Good*, and wrote that his colouring is often inspired by an analogue film look.
 
 For clients he uses the same materials: Le Labo fragrance pictures on 35mm film in Marbella in 2022, and Sylk Swim swimwear on Crete in 2023, on 35mm and 120 film. They are fashion and lifestyle pictures built from location light and colour film.
 
-The personal work divides into portraits and street photographs. The word he uses for both is cinematic. It describes his habit of composing a still frame as a held moment in a scene: a figure caught in a pause, lit by sources inside the picture.
+His personal work divides into portraits and street photographs, and he calls both cinematic: each frame is composed as a moment in a scene, with a figure caught in a pause and lit by sources inside the picture.
 
-## Series
+## Colour film, 2021–2023
 
 *Mallorca Bloom* (2021) gathers twenty-five photographs shot on colour film on the island of Mallorca. He made them, he wrote, after more than a year “in gray Germany and Covid-19,” when the colour of the island struck him. The series is his clearest statement of colour as subject.
 

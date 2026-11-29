@@ -6,15 +6,13 @@ Livia Elektra photographs the way a singer makes a record cover: one face, one w
 
 Her WHO WE ARE portrait of Myllena Dalla, made in São Paulo, shows a young woman's face coming out of darkness in amber light. Blurred shapes of the same warm colour cross the foreground, as if the picture had been taken through glass or past an object held close to the lens. Only one side of her face is in focus: an eye under a lowered lid, the line of the nose, parted lips, loose hair catching the light.
 
-Livia Elektra is a Brazilian photographer and musician.
-
-## Career
+## Songs and record covers
 
 She began writing songs at twelve, she writes, then formed her first band and spent almost eighteen years singing and playing concerts. Fake Number, the band in which she sang under the name Elektra, was formed in 2006 in Lorena, in the state of São Paulo. VENVS, her duo with the musician Evie, was the only Brazilian act in *From Milan with Love: Next Gen*, a streamed concert of new artists in November 2020.
 
-Her photography grew from the same work. By 2022 she was known for photographs for single and album covers and for music videos, after about seven years as a photographer. She describes herself as a photographer and musician who loves everything related to art and does a little of everything, from writing scripts to design. The texts she writes for her works are close to song lyrics, and several of her NFTs pair an image with a short narrative or a verse.
+Her photography grew from the same work. By 2022 she was known for photographs for single and album covers and for music videos, after about seven years as a photographer. She also writes scripts and designs. The texts she writes for her works are close to song lyrics, and several of her NFTs pair an image with a short narrative or a verse.
 
-## Series
+## NFTs and advocacy
 
 She began issuing her work as NFTs in February 2021 on Foundation. There she made *Sound Of Vision* to join photography and music, writing a song to express what she felt when she took the photograph. In 2022 she began publishing on SuperRare, where her series *Find Me Here* (January to April 2022) pairs four photographs with her own texts. *Dancing With Fire* is a tribute, in her words, to all women who face fires every day; *Reborn* is about grief and recovery after the death of her father. *The Miraculous Love Kids* (December 2022), made with GoodNoise and Sthorm, is a charity work for a non-profit that teaches guitar to girls in war-torn and poor regions; she travelled to Pakistan to photograph them.
 
@@ -28,7 +26,7 @@ For WHO WE ARE she photographed herself in São Paulo, her friend the painter Th
 
 The frame is vertical and the face sits in its upper half, turned three-quarters. Light comes from the left and falls off fast, so that the right side of the face is in shadow and merges into the black background. The foreground blur is the same amber as the light, and it forms a soft ring around the face, closing off the edges of the frame. The focus is shallow and placed on the near eye and the lips. The palette is reduced to black and a range of orange from deep brown to the brightest point on the cheek.
 
-Her caption explains why the sitter matters to her: Myllena is her only model who is not an artist. Dalla is a model and content creator who began investing in cryptocurrencies during the pandemic, and Elektra imagines bringing her into the NFT world, perhaps as a collector. The portrait gives an investor the treatment of a singer on an album cover, and it records Elektra's wish to bring the people around her into the new economy her own work had entered.
+Her caption explains why the sitter matters to her: Myllena is her only model who is not an artist. Dalla is a model and content creator who began investing in cryptocurrencies during the pandemic, and Elektra imagines bringing her into the NFT world, perhaps as a collector. The portrait gives an investor the treatment of a singer on an album cover, and its caption imagines her coming to NFTs as a collector.
 
 ## Sources
 
