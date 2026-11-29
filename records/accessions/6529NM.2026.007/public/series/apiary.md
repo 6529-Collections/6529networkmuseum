@@ -12,7 +12,7 @@ Loose Joints published *Apiary* in November 2021 as Friend's second book. It has
 
 ## Forty-three photographs on Foundation
 
-On 25 November 2021 Friend issued forty-three photographs from the series on Foundation, on a contract of his own, and offered them from 1 ETH. The square files repeat the square page of the book. Foundation's page for the release presents *Apiary* as building on *Bastard Countryside*, Friend's earlier work on the British landscape, and turning to unrest across the British Isles.
+On 25 November 2021 Friend issued forty-three photographs from the series on Foundation and offered them from 1 ETH. The square files repeat the square page of the book. Foundation's page for the release presents *Apiary* as building on *Bastard Countryside*, Friend's earlier work on the British landscape, and turning to unrest across the British Isles.
 
 The text that travels with each of the four works asks whether the night celebrates a failed act of political terrorism more than four hundred years old, or shows present-day ideas of democracy “stretched to breaking point”. It ends with Paine: “We have it in our power to begin the world over again.”
 
