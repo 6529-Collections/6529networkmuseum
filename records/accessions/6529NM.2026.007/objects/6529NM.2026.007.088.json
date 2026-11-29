@@ -5,7 +5,7 @@
     "subjectId": "0x9d231b4542177817c84ec54eaaa7be8c5bb4927aa1a0c5c04c7f0d082704031f",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xb343b72cbfe96e703bb84ba672f3dc36ecccfc38b5bac6cd3d2830563673d77d",
+      "digest": "0xf1640d8156b6011c1e2554d7478b2032f2b7da491f8bc4f21fbe7aaba4af9316",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.088.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:90a5bd1fdd661c6c60fcaff7084810e0b0bad732cda4d311e72762a4faa04286",
+    "payload_sha256": "sha256:c3d7721ae7946265a031b76d72a0c89554cc560fcff063a0e6c40cb5d1e98c40",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "The token text names the subject as URTH (Urth Art), the photographer as Mia Forrest, and the place as Byron Bay.",
-      "documented_fact": "The token metadata names the work \"WHO WE ARE #41\". Minted on 27 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x48c0c62eb1af86731260b95d3f3dd0d896bf2f6c4646f34e03051dc8e1c7a379 (block 14,084,837, log 861); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Year 2022; the token was minted on 27 January 2022.",
+      "documented_fact": "The token metadata names the work \"WHO WE ARE #41\". Minted on 27 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x48c0c62eb1af86731260b95d3f3dd0d896bf2f6c4646f34e03051dc8e1c7a379 (block 14,084,837, log 861); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-01-27 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-02-25 to 0xc4f970e0dcc290fe1ff56b24a86c973b524a7c43; 2022-03-09 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Year 2022; the token was minted on 27 January 2022.",
       "evidence_class": "B",
       "museum_interpretation": "A sitter on a blue metal chair raises a round lens filter in front of a tan paper backdrop hung from a light stand. The photograph has been cut into horizontal strips and offset, so the body breaks into misaligned bands. Mia Forrest made the portrait in Byron Bay, Australia, for WHO WE ARE. Its subject is URTH, for Urth Art, a platform that links NFTs to gallery-grade prints. The stand and a wall socket stay in view, so the picture shows the studio in which it was made.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 6,311 × 9,466 px JPEG (RGB, 3,582,185 bytes, sha256:dc7a9d5adf3a7f2f8617c7870eb9c7d817b99c4a1f47cf266fe2a30de8c072ab). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."

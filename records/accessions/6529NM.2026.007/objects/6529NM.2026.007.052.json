@@ -5,7 +5,7 @@
     "subjectId": "0xe77ef6e7d2d0695ed4228e31102c7ea69723b6f660143a2ecd762d975e0e5d20",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xf9693f0323ee3eb6b1ef535f1c0ab432b94e6b7e96f3c368f013d5e0c8ae7d07",
+      "digest": "0x93e7155a6bb6f3e187bdeca5e28507eb85c20a8cb618af48ac85e9b8f1185393",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.052.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:e09c373112f5bc3d33a7d1a2c684f40199d8c8b582e364310f13889c24ce1302",
+    "payload_sha256": "sha256:0150c44ca198fa329c29fe56ae3d342d44bb3c31f01392d3ce7dc09cbf9d0f20",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Smith describes the series as an account of time, grief and the preservation of memory through the library, with photographs that began in print.",
-      "documented_fact": "The token metadata names the work \"TIME & AGAIN #24 by Mickey Smith\". Minted on 11 April 2022 to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5 in transaction 0x9ff063d8e62c96e7b33d84ff0badbc609b1ed3fb655bb3b6c567f181cf5cb250 (block 14,561,448, log 94); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Year 2022; the token was minted on 2022-04-11.",
+      "documented_fact": "The token metadata names the work \"TIME & AGAIN #24 by Mickey Smith\". Minted on 11 April 2022 to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5 in transaction 0x9ff063d8e62c96e7b33d84ff0badbc609b1ed3fb655bb3b6c567f181cf5cb250 (block 14,561,448, log 94); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-04-11 minted to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5; 2022-04-11 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Year 2022; the token was minted on 2022-04-11.",
       "evidence_class": "B",
       "museum_interpretation": "A stack of manila files lies on its side close to the lens, the background out of focus. Over it lies the dark frame of a microfiche card, with a handwritten date, 30 OCT 90, a Contract Research Center heading and the printed words CONTINUATION ON MICROFICHE. Mickey Smith uses the library as an image of memory: newspapers were scanned to microfilm and discarded, then microfilm gave way to the screen, each step keeping less. The series title comes from a text Lawrence Weiner wrote for On Kawara in 2002. Smith's LOOK and EBONY works are also in the Collection.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 2,667 px JPEG (RGB, 3,632,064 bytes, sha256:3dd19b3f230c4e8630ec947c23db6cd5fb132bbbec9d0d8785247c0e273ba265)."

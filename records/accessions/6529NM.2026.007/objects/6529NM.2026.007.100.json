@@ -5,7 +5,7 @@
     "subjectId": "0x6a992d0d0bfa9dddc0be46f04a56fbf771e6e857fb1ffc9f7a78173573259e66",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x172486c11e6b68177b0887945fe55894519c7975a621c0db5a665e06cb056652",
+      "digest": "0x5a656abe2a04d02af5c68501ea34e1d97c79f0ab2c2d77fd4c329cb11f1abc11",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.100.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:22d6cc7b209ca1afbe36cbf1f3cd02c8efd1d8856cf457a02d8d9036cc564b52",
+    "payload_sha256": "sha256:39cb15e58a7b93eac22a09bf199c4d0e9cacc5296ee9c5ff2608e4ff88a79b2e",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Magnum archive caption: Portrait of Agata Kay.",
-      "documented_fact": "The token metadata names the work \"Magnum 75 #53 by Bieke Depoorter. Paris, France. 2017\". Minted on 28 June 2022 to 0xd8d005f66296068a2efc240f7e5910af52a86ee1 in transaction 0x28fc9e22624c4062811fce1653c8544c944fbb8e860e7948bff5308ad7c0e9ba (block 15,037,695, log 179); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Magnum archive caption in the token metadata. Magnum caption: Portrait of Agata Kay.",
+      "documented_fact": "The token metadata names the work \"Magnum 75 #53 by Bieke Depoorter. Paris, France. 2017\". Minted on 28 June 2022 to 0xd8d005f66296068a2efc240f7e5910af52a86ee1 in transaction 0x28fc9e22624c4062811fce1653c8544c944fbb8e860e7948bff5308ad7c0e9ba (block 15,037,695, log 179); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-06-28 minted to 0xd8d005f66296068a2efc240f7e5910af52a86ee1; 2022-07-08 to 0xcda72070e455bb31c7690a170224ce43623d0b6f; 2022-07-13 to 0xf4b5de229cd3eb934860170b9a9ada4c5e5c456e; 2022-07-13 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Magnum archive caption in the token metadata. Magnum caption: Portrait of Agata Kay.",
       "evidence_class": "B",
       "museum_interpretation": "A young woman with slicked-back hair rides an escalator in a tiled underground passage, holding a pale fur coat open over a grey camisole. A cross and a line of Latin are tattooed on her chest. The passengers around her look elsewhere; she looks into the lens. Magnum's caption reads: \"Portrait of Agata Kay.\" Bieke Depoorter photographs her at close range in a public place, and the indifferent crowd makes the directness of the portrait plain. The photograph was chosen for the first curation of Magnum 75.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 6,720 × 4,480 px JPEG (RGB, 3,368,070 bytes, sha256:94c48e84d56f16c1e233e29ddf0f71d47214fa376ecd9073ba32ec51540ad3bf). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."

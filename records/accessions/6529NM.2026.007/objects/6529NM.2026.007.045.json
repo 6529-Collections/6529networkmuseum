@@ -5,7 +5,7 @@
     "subjectId": "0x3f4f18fda6892158f3b02cdbc972c5176aea78891e8915ee17329737ce4d5da3",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x71e2aa4ce164327465cde7f3476f57448d1a02c538ddbdb4e36a85db8895e699",
+      "digest": "0x842748ee59504599dd4637a203a15eb52cf5511ffdfb51efe17dc86e839771a7",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.045.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:c886b805fc42c57fcf258a5d951031dbceed18259cd92a87ab57416a02828041",
+    "payload_sha256": "sha256:d019cd0d157c68653f5b8bad2e43f70fecf3c6066bb3de716fa7663e2e85f599",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "The token description presents Dream House as staged scenes of domestic American life made with film actors, including Philip Seymour Hoffman, Tilda Swinton and Gwyneth Paltrow.",
-      "documented_fact": "The token metadata names the work \"Dream House, 2002, [House] 8 x 10 Black and White Polaroid Study [No. 2]\". Minted on 5 August 2022 to 0x562829508ad81a45bf621be99c130807906d626c in transaction 0x8d6370066cd80f013853603ff1e121427555726f37e4019c67d9181280ff4b7d (block 15,283,704, log 762); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Dream House, Year 2002.",
+      "documented_fact": "The token metadata names the work \"Dream House, 2002, [House] 8 x 10 Black and White Polaroid Study [No. 2]\". Minted on 5 August 2022 to 0x562829508ad81a45bf621be99c130807906d626c in transaction 0x8d6370066cd80f013853603ff1e121427555726f37e4019c67d9181280ff4b7d (block 15,283,704, log 762); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-08-05 minted to 0x562829508ad81a45bf621be99c130807906d626c; 2022-08-10 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Dream House, Year 2002.",
       "evidence_class": "B",
       "museum_interpretation": "A black-and-white Polaroid shows a long, low house at dusk. Two windows are lit and the lawn has gone black; a pale road curves across the foreground under two power lines. It is one of four studies released with Gregory Crewdson's Untitled, 2002, the exterior photograph from Dream House, in a set of five: the final image, two contact prints and two Polaroids. Beside the final picture, the study shows the same house at a darker moment, with the power lines that the final frame leaves out.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 3,096 px JPEG (RGB, 5,090,875 bytes, sha256:35245d61dd30353b47cba7cce36f55ef5bd8c0fdf0ab3992aedc45306a601c1f). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."

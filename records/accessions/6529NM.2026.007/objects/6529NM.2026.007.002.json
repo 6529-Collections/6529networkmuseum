@@ -5,7 +5,7 @@
     "subjectId": "0x79639a2c22b3d4a387f43becbe831c84fe1f90cf0c60218319e9cca9f4cefd70",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xdc289d8a96d492ccb8f0f51906367c1f5d7a1737d8be4dfdf475f681b0ca9b41",
+      "digest": "0x5da27382238d2cc9291c90c31941c324c5a82e1f72fa52f46b432314000c6738",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.002.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:ac4aa929171349680dcd210bb23e091d577e70f21772f7e18a82e42a98c69f0d",
+    "payload_sha256": "sha256:2275c7f441865f2c9f327015de9c66110965e00153425865e9418b0a3ddac49e",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Wu describes Aeroglyphs as his method of intervention in landscape photography: drones carry light through long exposures and leave no trace on the scene.",
-      "documented_fact": "The token metadata names the work \"Aeroglyph Variations #32 by Reuben Wu\". Minted on 21 January 2022 to 0x91e371c3cd3aa81af27b1602d4d8cf9d81ec5a90 in transaction 0x160060dbb66f2b41700f91e0e3868074bcf2badba4340de4fe9c5c4fd9ca6f42 (block 14,049,920, log 158); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: The artist's text in the token metadata: captured in New Mexico on 12 and 13 December 2021.",
+      "documented_fact": "The token metadata names the work \"Aeroglyph Variations #32 by Reuben Wu\". Minted on 21 January 2022 to 0x91e371c3cd3aa81af27b1602d4d8cf9d81ec5a90 in transaction 0x160060dbb66f2b41700f91e0e3868074bcf2badba4340de4fe9c5c4fd9ca6f42 (block 14,049,920, log 158); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-01-21 minted to 0x91e371c3cd3aa81af27b1602d4d8cf9d81ec5a90; 2022-01-21 to 0x7109721443af414ae6324e7082cf38419806cb40; 2022-03-01 to 0x6a9fda468243caabf373386c7e1b4ca867d208a2; 2022-03-10 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The artist's text in the token metadata: captured in New Mexico on 12 and 13 December 2021.",
       "evidence_class": "B",
       "museum_interpretation": "At 14:07 the same capped pillar stands under a deep blue sky streaked by cloud that moved during the exposure. The banded rock glows warm, and two trails of light cross above it in a loose twist. Wu calls these drawn forms glyphs. Every image in Aeroglyph Variations shares this composition. From one image to the next the hour and the glyphs change, and with them the light on the rock, so each image is one state of a single landscape.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 4,000 px JPEG (RGB, 2,810,514 bytes, sha256:527908bd2d0cd774a2f48ca059b6b746f2c2f35da7f0a1e124c2cf928e8d8304)."

@@ -5,7 +5,7 @@
     "subjectId": "0x67164e6fb54ba7ad5015b9d232ad93f1fdc045f31b7d10bbd075357d1ee9228b",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x43f34422eb039f6d945a4a6c0b039422cbb1592ee80050c76e3c22c0276daad1",
+      "digest": "0x7e1a422e1e5a36226f478dfb53c21cbeab308d6e013d18fe8f697a651f0d4389",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.055.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:e9c5d3fe647960955ea0554d194c9448ec14fb8abd95769933d69caae9757db6",
+    "payload_sha256": "sha256:68cad190a1e6ad4d686ae18b046d5ddaa875d3743034be9439530d792a7e2043",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "De Middel writes that she built the series in 2012 from Edward Makuka Nkoloso's 1964 plan to send a Zambian crew to the moon, to question how photography constructs history and stereotype.",
-      "documented_fact": "The token metadata names the work \"THE DANCE from the series THE AFRONAUTS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0x5ad92a8a3cb0c1c6051cdb8b864a49013a19dfc379e89e089e037e4e335617ef (block 13,489,243, log 141); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: The artist's text in the token metadata: she built the series in 2012.",
+      "documented_fact": "The token metadata names the work \"THE DANCE from the series THE AFRONAUTS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0x5ad92a8a3cb0c1c6051cdb8b864a49013a19dfc379e89e089e037e4e335617ef (block 13,489,243, log 141); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2021-10-25 minted to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8; 2021-10-29 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The artist's text in the token metadata: she built the series in 2012.",
       "evidence_class": "B",
       "museum_interpretation": "Two dancers bend toward each other across a bare room, each wearing a white space helmet. She wears a pale patterned dress and sandals; he wears a checked shirt and dark trousers. A panelled door stands open behind her, and a ladder leans against a curtained window. The blue-grey tone and white border give the picture the look of an old print. Cristina de Middel made The Afronauts in 2012 from the story of Edward Makuka Nkoloso, a Zambian science teacher who in 1964 set out to train the first African crew for the moon.",
       "technical_observation": "3 media files named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,033 × 720 px JPEG (RGB, 588,850 bytes, sha256:13ecd5abfcad001fa584fe97cf19adb2e812906187898b1b9a38a9c9c8833b02); 2,500 × 1,742 px JPEG (CMYK, 7,126,432 bytes, sha256:56b8ecf54282c6e46fe1510cc34b4b4a3ebb874f1027e7d65d7e9f184f6fac4d); 517 × 360 px JPEG (RGB, 147,872 bytes, sha256:e43f458c11950bfd97c7ef69b12709d8305265aa821d46ada4f130482d879fb6). The metadata declares the image's SHA-256 (properties.raw_media_signature), and the retained file matches it."

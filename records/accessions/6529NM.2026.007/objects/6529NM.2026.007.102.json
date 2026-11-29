@@ -5,7 +5,7 @@
     "subjectId": "0xd0e93172a7e7dc7f80e195bb6581db267c3a29fb3168bbf713c55c0b7bf208b5",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xb5dbbb82fcb1a0513260beb994eb0ba7d149a2daf44434516f056c99fc611a7f",
+      "digest": "0x48b62392b621e20cd7fbbf78b2d2f4f1e5a71d2e422f52a70ea24c79f17cdb22",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.102.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:a5fb46642c4ef24caf2dd5097b01c25391bdf05e9be5d68251970f0a6888cd9e",
+    "payload_sha256": "sha256:e96b15d0e3ba14e8bb52d4f16f20bf942ab0a8153b73acb6b22cc9b61949c38a",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Magnum archive caption: The separation wall.",
-      "documented_fact": "The token metadata names the work \"Magnum 75 #27 by Alessandra Sanguinetti. Abu Dis, West Bank. 2004\". Minted on 28 June 2022 to 0xd8d005f66296068a2efc240f7e5910af52a86ee1 in transaction 0x43d3188d7726cd6727c0fccb10f12bf10a11df049a6c8c803b4b5e095b593dbd (block 15,037,249, log 176); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Magnum archive caption in the token metadata. Magnum caption: The separation wall.",
+      "documented_fact": "The token metadata names the work \"Magnum 75 #27 by Alessandra Sanguinetti. Abu Dis, West Bank. 2004\". Minted on 28 June 2022 to 0xd8d005f66296068a2efc240f7e5910af52a86ee1 in transaction 0x43d3188d7726cd6727c0fccb10f12bf10a11df049a6c8c803b4b5e095b593dbd (block 15,037,249, log 176); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-06-28 minted to 0xd8d005f66296068a2efc240f7e5910af52a86ee1; 2022-07-04 to 0xcda72070e455bb31c7690a170224ce43623d0b6f; 2022-07-13 to 0xf4b5de229cd3eb934860170b9a9ada4c5e5c456e; 2022-07-13 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Magnum archive caption in the token metadata. Magnum caption: The separation wall.",
       "evidence_class": "B",
       "museum_interpretation": "Two girls in pink walk together across cleared, stony ground toward a wall of tall concrete slabs. Houses and cypress trees stand on the hill beyond it, and broken stone fills the right side of the frame. Magnum's caption reads: \"The separation wall.\" Alessandra Sanguinetti photographed it in Abu Dis, on the West Bank, in 2004. The wall runs the full width of the picture and the children are its only figures, which gives the barrier its scale. Five other Magnum 75 photographs, the group Conflict at Its Edges, were already in the Collection.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,500 × 4,500 px JPEG (RGB, 5,325,819 bytes, sha256:361e74098ca58f00b50d3fb7e349bb9d4484d7dbc6200cbd964effa63a8f045c). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."

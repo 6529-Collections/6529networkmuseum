@@ -5,7 +5,7 @@
     "subjectId": "0xf2e24a35036ad3138e6f72346304beec14b835f602c5bc5f639fff08f27fc313",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x47f5ee8755d47e77252127037efbe638771325492a44117978d8bb30fb994af1",
+      "digest": "0x31e7a589b5ae8b0f9204140dc7535f97681c3dffd2db99d31cbc4467430f45ee",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.070.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:31dc6747e01ed44c4528d83f35827bbf219eec1483302acc5e7ad7a65d55cd99",
+    "payload_sha256": "sha256:f9cd53d0344a028606b97ce8d8d14dedaa28f775e5d8ca2b89e51b459bf14e96",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "The token text names the sitter, Aqil, and the photographer, Mehdi Nazeri.",
-      "documented_fact": "The token metadata names the work \"WHO WE ARE #179\". Minted on 16 December 2021 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xd263a0cb0a59a1a44351a24affb237bac1488d001744bc0033766ca3b2cab221 (block 13,818,291, log 121); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: The token metadata gives no date; the token was minted on 16 December 2021.",
+      "documented_fact": "The token metadata names the work \"WHO WE ARE #179\". Minted on 16 December 2021 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xd263a0cb0a59a1a44351a24affb237bac1488d001744bc0033766ca3b2cab221 (block 13,818,291, log 121); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2021-12-16 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-01-03 to 0xcda72070e455bb31c7690a170224ce43623d0b6f; 2022-02-25 to 0xc4f970e0dcc290fe1ff56b24a86c973b524a7c43; 2022-03-09 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The token metadata gives no date; the token was minted on 16 December 2021.",
       "evidence_class": "B",
       "museum_interpretation": "Aqil faces the camera in a black turban and scarf against a weathered pink wall. His white shirt is printed with blue scalloped bands and line drawings. He is a dancer and dress designer from Bandar Abbas, Iran, who lives on the island of Hormuz and had followed Web3 and NFTs for about a year when Mehdi Nazeri photographed him for WHO WE ARE. Nazeri frames him square to the lens, and the colour of the wall fills every edge of the picture.",
       "technical_observation": "1 media file named by the metadata, retrieved from IPFS on 29 November 2026 and decoded in full: 2,880 × 1,922 px JPEG (RGB, 3,354,685 bytes, sha256:b36cf9fa09f8fc403590de9bbd2507b577d28e9fd3814260f685e726edd7e884)."

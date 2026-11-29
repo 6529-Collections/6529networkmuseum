@@ -5,7 +5,7 @@
     "subjectId": "0x4c82c733855745eda822c9989b2dbc373f19bf2efefddc021a5580bc921aa223",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xc229e5d078023ba9627ae43eb82fa57e32004277071103e16d97405d9f6aa445",
+      "digest": "0x7796cf439272f9713e9c9f511f8eb09c746e6eadf7cac4b734c9c2133cd66da6",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.051.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:8f22e0ba222e27ffb649bf92448bc82ec5f1fb31de3051d085ffdbd6f45ec4f8",
+    "payload_sha256": "sha256:eb871f7f8cecf501c9549f8ba7a99f5dd51bc2cf571ef47f330f86e06baabf2d",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Gallegos describes the series as a study of the Latin American city's awkwardness, photographed late at night in Monterrey.",
-      "documented_fact": "The token metadata names the work \"POINT OF ENTRY #13 by Fernando Gallegos\". Minted on 11 April 2022 to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5 in transaction 0x9ff063d8e62c96e7b33d84ff0badbc609b1ed3fb655bb3b6c567f181cf5cb250 (block 14,561,448, log 96); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Year 2022; the token was minted on 2022-04-11.",
+      "documented_fact": "The token metadata names the work \"POINT OF ENTRY #13 by Fernando Gallegos\". Minted on 11 April 2022 to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5 in transaction 0x9ff063d8e62c96e7b33d84ff0badbc609b1ed3fb655bb3b6c567f181cf5cb250 (block 14,561,448, log 96); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-04-11 minted to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5; 2022-04-11 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Year 2022; the token was minted on 2022-04-11.",
       "evidence_class": "B",
       "museum_interpretation": "A flash lights a concrete marker post with a pyramidal top, standing in weeds at night. A single stem with toothed leaves climbs across its face, and grass stalks throw thin shadows on the dark ground behind. Fernando Gallegos made the series late at night in Monterrey, Mexico. He writes about the \"urban awkwardness\" of the Latin American city and photographs things that seem to stand one step short of a discovery. The flash isolates the post so completely that a roadside fixture takes on the presence of a monument.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 4,000 px JPEG (L, 10,609,818 bytes, sha256:12b7fc0c0fad2129f258f7d18a742a77df541c131e258399f59a573dcafdbdc4)."

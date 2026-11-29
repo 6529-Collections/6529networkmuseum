@@ -5,7 +5,7 @@
     "subjectId": "0x5e4b94a103bebcaeb9130d3cf992ba40d03c3c6a22d0f8d58cc25d8f00afd84a",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x8dfdeae24f008cb546b837a135fa27aa1abc3dab3a4cf6192ab53778c53ba29a",
+      "digest": "0xeb629e38d53c73e4f2b43cdea0e679ed03ab66aea37f9cbcec61268b9e97ee7d",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.053.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:01eeaea7fd502403f1c75eabd7575d28ac5d1953027a04cbe7471f3a0aea2713",
+    "payload_sha256": "sha256:7e1b2c8dc8dae9dcb19df9a15f3a8cb37ed9e8bdfe887a7d940e55de119e5642",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Jones describes Hanami Blocks as stock photographs of cherry blossoms carried by physical and digital editing into a screen-native form.",
-      "documented_fact": "The token metadata names the work \"Hanami Blocks #14 by Gregory Eddi Jones\". Minted on 11 April 2022 to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5 in transaction 0x9ff063d8e62c96e7b33d84ff0badbc609b1ed3fb655bb3b6c567f181cf5cb250 (block 14,561,448, log 92); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Year 2022; the token was minted on 2022-04-11.",
+      "documented_fact": "The token metadata names the work \"Hanami Blocks #14 by Gregory Eddi Jones\". Minted on 11 April 2022 to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5 in transaction 0x9ff063d8e62c96e7b33d84ff0badbc609b1ed3fb655bb3b6c567f181cf5cb250 (block 14,561,448, log 92); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-04-11 minted to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5; 2022-04-11 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Year 2022; the token was minted on 2022-04-11.",
       "evidence_class": "B",
       "museum_interpretation": "Nested rectangles in pale grey and blue frame one another over a soft image of pink cherry blossom against a blue sky. A flat grey block fills the centre, and flares of light glow at the upper left and lower right. Gregory Eddi Jones made the series from stock photographs of cherry blossoms, put through physical and digital editing until the picture reads as windows and frames on a screen. The title borrows hanami, the Japanese custom of gathering under trees in full bloom, and sets that pursuit of bliss against the promises made for new technology.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 3,200 × 4,000 px JPEG (RGB, 2,003,675 bytes, sha256:01616a7b3a314072cdcd7dfdb465b289e9bb2a3c8c0e32792bc8bcdd7a73fa8b)."

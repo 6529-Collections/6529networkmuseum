@@ -5,7 +5,7 @@
     "subjectId": "0x50519e2b9491095d58871d446658e69e37a0e33e75b864f404272f1d195330d4",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xc927579cc50b7981a4d2d9333bde479bd5167dc8efa7ba7072482538cacdf714",
+      "digest": "0x6a4f372a2046e7652aaf2ef7f7575fcc2e94d6ebeca089e811bfb8ffdc904d79",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.087.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:72af69034fb362623d709994d9d7716e559434b50c736eba55bc251f5cd7d2f2",
+    "payload_sha256": "sha256:1a4961f85da0387206dfbfc8102fd169dfe1e0be2ddccca29dddf1a933a2b3e9",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Van Cappellen's text in the token metadata introduces his mother, Mia Van Rooy, aged 88.",
-      "documented_fact": "The token metadata names the work \"WHO WE ARE #49\". Minted on 27 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xfe313a117f76d5876cbff056ee911afe89b840f8be4a5e006277a49696e0f7cc (block 14,085,005, log 87); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Year 2022; the token was minted on 27 January 2022.",
+      "documented_fact": "The token metadata names the work \"WHO WE ARE #49\". Minted on 27 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xfe313a117f76d5876cbff056ee911afe89b840f8be4a5e006277a49696e0f7cc (block 14,085,005, log 87); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-01-27 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-02-25 to 0xc4f970e0dcc290fe1ff56b24a86c973b524a7c43; 2022-03-09 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Year 2022; the token was minted on 27 January 2022.",
       "evidence_class": "B",
       "museum_interpretation": "Mia Van Rooy, 88, stands on a wet path beside a ditch in a foggy field, a walking stick in her right hand and a laptop under her left arm. Her red coat is the strongest colour in the picture; a pale sun hangs behind bare trees. Wim Van Cappellen photographed his mother in Kieldrecht, Belgium, for WHO WE ARE, the portrait series issued by Obscura DAO. A former teacher, journalist, record-shop owner and gallery owner, she came to NFTs through her grandson.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,920 × 2,880 px JPEG (RGB, 1,744,253 bytes, sha256:2af763ca4836f60568432971662625a60a68564b4f6f439d624e59bae03c9700). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."

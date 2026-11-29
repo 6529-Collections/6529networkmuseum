@@ -5,7 +5,7 @@
     "subjectId": "0xd7d5eb1406303f6767dc7fee2650aa8a1f4a13b10f98f3669ce41ebd14763b53",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x34f63ab9bba9e8a801373450dff6857a2a355ce61b86572b5c205ceed2c7d2da",
+      "digest": "0xa4ccab20815449dc4fe4b982ff1704ac6e9b163117c82da77ead54c09f80fa6a",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.090.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:ea66174f605907d633ffb88fd459d8a7269975e1d332a78a0f23c53b22b3337a",
+    "payload_sha256": "sha256:9baddec2026cf83a6be018aa5c0c25ec641f3ec2cfbf980ca4763e065e0ded88",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Elektra's text in the token metadata introduces Myllena Dalla as her only model who is not an artist.",
-      "documented_fact": "The token metadata names the work \"WHO WE ARE #29\". Minted on 26 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x1a165eefc0ea29ce8b9d46e0e351a2299c4741d9e5ef608e9ae32d87988c3307 (block 14,084,277, log 518); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Year 2022; the token was minted on 26 January 2022.",
+      "documented_fact": "The token metadata names the work \"WHO WE ARE #29\". Minted on 26 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x1a165eefc0ea29ce8b9d46e0e351a2299c4741d9e5ef608e9ae32d87988c3307 (block 14,084,277, log 518); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-01-26 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-02-25 to 0xc4f970e0dcc290fe1ff56b24a86c973b524a7c43; 2022-03-09 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Year 2022; the token was minted on 26 January 2022.",
       "evidence_class": "B",
       "museum_interpretation": "Myllena Dalla's face comes out of darkness in warm orange light, lips parted, surrounded by shapes so far out of focus that they read as a haze of colour. Livia Elektra photographed her in São Paulo for WHO WE ARE and calls her \"my only model who is not an artist\": Dalla is a model and content creator who began investing in cryptocurrency during the pandemic. The Collection holds two portraits titled WHO WE ARE #29; the other is Josip Artuković's portrait of Till Janz.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,920 × 2,880 px JPEG (RGB, 2,097,280 bytes, sha256:e22402ea15efbfea8cafd346b0f4716b4fd20fedae05b944ef0c5dc3060ff818). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."

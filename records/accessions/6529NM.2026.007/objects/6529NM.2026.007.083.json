@@ -5,7 +5,7 @@
     "subjectId": "0x06f4e09cf6a83b7f453cde7bc40a09e1c323f4cd7ba999c6498e2994cb74b29f",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x37ce4d72670f01d0f92b2fe23fa440ac61618f816862b884e43c0cbfa1e9c6ea",
+      "digest": "0x57e8e70e23b76e82709fb3bcaac10fc554e19bad1c4b5b669504d41844dd6f33",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.083.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:4b8bcf33c9603fe33e46cbd15899cdff8469fbb235097df6f171be6233ad3d61",
+    "payload_sha256": "sha256:06dda04bffc9723ac509ff661658b0ae1cf065b2e3c7f140372c1402bd27bb72",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Slide notes: \"A group plays volleyball in Krimml, Salzburg, Austria.\" Original artist: unknown.",
-      "documented_fact": "The token metadata names the work \"Carousel Curated #60\". Minted on 22 March 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xad918ce60035555b4ae668300568da0527e157cf51dbc8b9b8071ec591b41634 (block 14,437,111, log 351); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Slide notes in the token metadata: processed 29 January 1989.",
+      "documented_fact": "The token metadata names the work \"Carousel Curated #60\". Minted on 22 March 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xad918ce60035555b4ae668300568da0527e157cf51dbc8b9b8071ec591b41634 (block 14,437,111, log 351); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-03-22 minted to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-05-03 to 0xeee71619e1cfed4d2c502adf4f66f05320e88fd0; 2022-05-03 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Slide notes in the token metadata: processed 29 January 1989.",
       "evidence_class": "B",
       "museum_interpretation": "Young people play volleyball on a grass pitch high in an Alpine valley, with a football goal and a wire fence behind them and an electricity pylon and a range of mountains beyond under summer cloud. The slide notes read: \"A group plays volleyball in Krimml, Salzburg, Austria.\" The slide was processed on 29 January 1989, so the summer scene was photographed before then; the photographer is unknown. Carousel Curated, issued on Obscura, gathers colour slides recovered from attics and flea markets and records who submitted each one and when it was processed. Nyimas Laula submitted this one.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,600 × 1,132 px JPEG (RGB, 690,992 bytes, sha256:5f34264b932789e73a78680b7ef01fada1db07c55a962a223df6745b9176023c). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."

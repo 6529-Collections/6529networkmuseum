@@ -5,7 +5,7 @@
     "subjectId": "0xa209650a233fc8c6e1cb0724931fc9f3b16ebb091e1aeb46ff5d9b220de78985",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x89fa613b2e8575ac4005e910642631e697b2b188ebd0f3e9bf84813cc8e8cc23",
+      "digest": "0x84c91cce80c29bca52fedd59ae58777847a7c6582880b2c019bacd18cd0d8f25",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.050.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:6b319ca180b34089952d4f6ce9a7a61ea867cb53c1ae9a90ba68b8592ad0c78c",
+    "payload_sha256": "sha256:1aeefc3acc6632994fc1e26866bd7e5502757467ead6bc00b82e5e3bb255cfd0",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Artuković describes the series as an account of his family's emotional history, in which mundane objects stand for the structure of memory.",
-      "documented_fact": "The token metadata names the work \"Tea Soaked Madeleines #6 by Josip Artuković\". Minted on 11 April 2022 to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5 in transaction 0x9ff063d8e62c96e7b33d84ff0badbc609b1ed3fb655bb3b6c567f181cf5cb250 (block 14,561,448, log 98); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Year 2022; the token was minted on 2022-04-11.",
+      "documented_fact": "The token metadata names the work \"Tea Soaked Madeleines #6 by Josip Artuković\". Minted on 11 April 2022 to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5 in transaction 0x9ff063d8e62c96e7b33d84ff0badbc609b1ed3fb655bb3b6c567f181cf5cb250 (block 14,561,448, log 98); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-04-11 minted to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5; 2022-04-11 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Year 2022; the token was minted on 2022-04-11.",
       "evidence_class": "B",
       "museum_interpretation": "Two hands rise out of dark sleeves against a black ground, palms open, one cupped inside the other, with a teaspoon lying in the upper palm. The front light gives the spoon's bowl a soft highlight and shows every crease of the skin. Josip Artuković took the series title from the madeleine episode in Proust, where a taste brings back the past without effort of will. In Slavonia, Croatia, he photographed ordinary objects as carriers of his family's memory; here a spoon is held up like an offering.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 3,193 × 4,000 px JPEG (RGB, 6,629,420 bytes, sha256:735f1ed1193d706e6b1835b8e623e6cc03f420f16dbc64cb0653bb39a93eedd0)."

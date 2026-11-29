@@ -5,7 +5,7 @@
     "subjectId": "0x2f05ef9da23f01e862ada1f0a0762557ed8785cccda3fafd8e6ec2a8ed2bacb2",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xddb5941f24b459aa04230a22b1d1ef9b501f944ebfb69127463daa5f95adf520",
+      "digest": "0xe19c76562c41ed4fb722eda6862f17e0a9e5ad151a00eb7cb2a3fda5a9630c2f",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.086.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:284fea41f71ec3a14c63bc6c7c5723797bd92c1c8273df34b5034d134e42a0a3",
+    "payload_sha256": "sha256:bc54aa3f92973b1f773dc075e3e8e8097def7fb9fbecaaf199b47879ab3b6b34",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Slide notes: none. Date processed, location and original artist: unknown.",
-      "documented_fact": "The token metadata names the work \"Carousel Curated #1\". Minted on 21 March 2022 to 0x83e4393d28b57cfb7fb7f13a632054638e632fcc in transaction 0xa90c45c6ef8687c4a2181f1d1b4a1a361a8e848c7c7f5eb4b2dc6b13a02f521a (block 14,427,052, log 453); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Slide notes in the token metadata: date processed unknown.",
+      "documented_fact": "The token metadata names the work \"Carousel Curated #1\". Minted on 21 March 2022 to 0x83e4393d28b57cfb7fb7f13a632054638e632fcc in transaction 0xa90c45c6ef8687c4a2181f1d1b4a1a361a8e848c7c7f5eb4b2dc6b13a02f521a (block 14,427,052, log 453); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-03-21 minted to 0x83e4393d28b57cfb7fb7f13a632054638e632fcc; 2022-03-21 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307; 2022-05-03 to 0xeee71619e1cfed4d2c502adf4f66f05320e88fd0; 2022-05-03 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Slide notes in the token metadata: date processed unknown.",
       "evidence_class": "B",
       "museum_interpretation": "A young woman with short fair hair sits in the back of a pale blue convertible with cream upholstery. She wears a sleeveless yellow blouse and squints a little at the camera. Behind her, a green hillside dotted with white houses drops toward the sea. The photographer is unknown, as are the date and place. This is the first slide in the Carousel Curated catalogue, and like two of the other Carousel slides in the Collection it has no named maker. Jaime Martinez submitted it.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,600 × 1,268 px JPEG (RGB, 392,028 bytes, sha256:5dcf953c946efb8df5712fad503712185f39fbc199042927dcf4820c9114e978). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."

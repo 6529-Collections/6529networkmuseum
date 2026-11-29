@@ -5,7 +5,7 @@
     "subjectId": "0x7a892fdca3dad424106eb0ba2323410180e01c423da7b4279de71d9d439792b0",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x43f725f21f7234bb4b06a11c7cd3d8ceccc1b14a707204b4df0a6c37f361fa2a",
+      "digest": "0xfb4c80e09aa12622f705ffdc42d5dd5c90915008da50ec18e9e6076979f3e064",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.054.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:2f3c07298b96f3105985493f80f3c53919bb3ccaf8c9530bb320d0b63e81a43a",
+    "payload_sha256": "sha256:165878e60efdf4a12a907507f9ab461fc3506993e49f77f94817ca940ad9f3be",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "Pawlak describes the series as a collaboration between artist and machine: algorithm-generated botanicals printed as cyanotypes.",
-      "documented_fact": "The token metadata names the work \"In Translation #2 by Claudia Pawlak\". Minted on 11 April 2022 to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5 in transaction 0x9ff063d8e62c96e7b33d84ff0badbc609b1ed3fb655bb3b6c567f181cf5cb250 (block 14,561,448, log 90); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Year 2022; the token was minted on 2022-04-11.",
+      "documented_fact": "The token metadata names the work \"In Translation #2 by Claudia Pawlak\". Minted on 11 April 2022 to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5 in transaction 0x9ff063d8e62c96e7b33d84ff0badbc609b1ed3fb655bb3b6c567f181cf5cb250 (block 14,561,448, log 90); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-04-11 minted to 0x16c22c89f12a3878a8f1e24bae501cd2aa956fc5; 2022-04-11 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Year 2022; the token was minted on 2022-04-11.",
       "evidence_class": "B",
       "museum_interpretation": "A white plant, one stem with long ragged leaves and a frayed flower head, stands on a field of cyanotype blue like a pressed specimen. Claudia Pawlak trained a machine-learning model to invent botanicals and printed them as cyanotypes, a process she connects to the work of Anna Atkins. A cyanotype usually records an object laid on the paper in sunlight, so it seems to prove that the plant existed. This one exists only in the print.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 3,200 × 4,000 px JPEG (RGB, 12,582,943 bytes, sha256:2142ff455dcfe52aff5802fd20e0f77db7378ddbf646eb5c787a007298663b21)."

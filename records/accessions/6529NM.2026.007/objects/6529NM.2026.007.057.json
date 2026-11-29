@@ -5,7 +5,7 @@
     "subjectId": "0x5e59f6368cbdc70499f91845923737e8bfc0a77350ddbfacc7e2077c68b4da5c",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x580b7e3e6a6a8faa34441fb39bb3dcbe2f853dbf24a0beda034936724ca4ccf7",
+      "digest": "0x2146f34143b2120483bf30a290d9b99dcd6ac7ce8b416a1516b6c900b9089cea",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.057.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:5c015371f29be72aa782ef236daa9e8d3c3cbf385b19a245e3e4bdd3adab0d62",
+    "payload_sha256": "sha256:19761022cd5a69e6ea92b1ec3d274649ccea2c8abd3f74d15f241be923f57223",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -240,7 +240,7 @@
     },
     "claims": {
       "artist_statement": "De Middel writes that she built the series in 2012 from Edward Makuka Nkoloso's 1964 plan to send a Zambian crew to the moon, to question how photography constructs history and stereotype.",
-      "documented_fact": "The token metadata names the work \"JAMBO from the series THE AFRONAUTS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0x3b1801a6a04d689c3e0faf863ea10daf322a0d223c37187ea5a7c3f12a87ba69 (block 13,489,094, log 443); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: The artist's text in the token metadata: she built the series in 2012.",
+      "documented_fact": "The token metadata names the work \"JAMBO from the series THE AFRONAUTS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0x3b1801a6a04d689c3e0faf863ea10daf322a0d223c37187ea5a7c3f12a87ba69 (block 13,489,094, log 443); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2021-10-25 minted to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8; 2021-10-29 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: The artist's text in the token metadata: she built the series in 2012.",
       "evidence_class": "B",
       "museum_interpretation": "A man looks out through the open visor of a white flight helmet, his face framed by dark curls. A raffia collar spreads over the shoulders of an olive flight suit, and a coiled air hose loops across his chest. Behind him a whitewashed brick wall is topped by a heap of scrap metal, with wild grass in front. De Middel assembles her astronauts from costume and improvised equipment. Among the five Afronauts in the Collection, this square colour portrait stands apart from the black-and-white scenes of the dance and the parade.",
       "technical_observation": "3 media files named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 720 × 720 px JPEG (RGB, 382,038 bytes, sha256:c7102c2ec29aef1e488254440714367edba0d6c8393d6b8da6e6a47eb6bc4aa8); 2,500 × 2,500 px JPEG (RGB, 4,149,230 bytes, sha256:dd305a6b39825437277bd3c0b4cf496ef4b3b5ecdb6c0f9a1c3268dd37bd68a6); 360 × 360 px JPEG (RGB, 108,491 bytes, sha256:a135b1221b930cedb228c94f78233605287c5ebf237fc724128627525982f68a). The metadata declares the image's SHA-256 (properties.raw_media_signature), and the retained file matches it."
