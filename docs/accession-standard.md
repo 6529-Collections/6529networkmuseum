@@ -201,6 +201,28 @@ records. The signed text must name that wallet and block. Validation also
 fails if any quoted statement is changed in its record, or if a corrected
 visitor page no longer carries its current wording.
 
+### Statements signed by purchasing agents after accession
+
+The executing agent of an acquisition authorization, who bought the work with
+the funds raised and sent it to the Museum, may later sign a statement of how
+the purchase was carried out. It is recorded as a `SIGNED_STATEMENT_AMENDMENT`
+of kind `purchasing_agent_statement` that names the acquisition authorization
+in `supersedes` and replaces its statement about the executing agent. Each
+transaction the statement names is bound, in `agent_events`, to the event the
+Museum already records for it, in the acquisition authorization or an evidence
+summary, and to that event's retained transaction and receipt; no second copy
+is kept.
+
+Validation recovers the signer from the retained bytes and requires it to be
+the executing agent the acquisition authorization names. Each event must match
+its retained transaction and receipt and the recorded event, and the signed
+text must name its transaction and block. The purchase and every custody
+receipt of the authorization must be among the events, and each receipt must
+move the recorded token by the log the authorization records. Where the
+statement rounds an amount, `stated_amount` quotes it and must round from the
+exact `value_wei`. The certificate's title binding is unchanged: the agent's
+statement confirms that the interest the agent held passed with the transfer.
+
 ## Individual object record minimum
 
 ### Museum and art-historical identity

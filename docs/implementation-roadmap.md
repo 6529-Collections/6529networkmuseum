@@ -933,3 +933,26 @@ signature 343926. Etherscan answered a plain request with a browser check and
 the Museum Wave holds only the link, so the exact text and signature were not
 read and nothing is recorded for Shelby. RegularDad has not signed the
 statement for lot `.006`.
+
+## 2026-11-29 — Shelby's statement as purchasing agent (6529NM.2026.004)
+
+Shelby signed the Statement of Purchasing Agent for *MAX PAIN* #4188/7394 on
+29 November 2026 from `0xe84576bd68882e037d8e4df484ad9a15e2b855bc`, the
+acquisition wallet that `6529NM.2026.004.AQA-01` names as executing agent. The
+owner cleared Etherscan's browser check for signature 343926 in his own
+browser, the page's fields were read there, and the 842-byte text recovers the
+signer. The signed bytes and signature are kept in
+[`evidence/signed-statements/shelby-purchasing-agent-statement-2026-11-29/`](../evidence/signed-statements/shelby-purchasing-agent-statement-2026-11-29/manifest.json).
+
+Lot `.004` gains a `SIGNED_STATEMENT_AMENDMENT` of kind
+`purchasing_agent_statement`. It supersedes the authorization's statement about
+the executing agent and binds the three transactions the statement names to
+the events already recorded: the purchase and the custody receipt in the
+authorization and the residual transfer in the custody summary. The statement's
+"0.0685 ETH" is recorded beside the exact 68,496,911,687,069,084 wei. The
+deed's `TITLE_BINDING_AMENDMENT` was not used: it records a donor's deed that
+is added to the title binding, and Shelby's statement is the executing agent's
+account of the purchase. The title binding stays as recorded. The rule is in
+the [accession standard](accession-standard.md#statements-signed-by-purchasing-agents-after-accession).
+The amendment awaits independent review. RegularDad has not signed the
+statement for lot `.006`.

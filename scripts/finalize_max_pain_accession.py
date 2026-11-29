@@ -284,7 +284,13 @@ def seal_proposal(path: Path) -> dict[str, Any]:
 
 
 def record_paths() -> list[Path]:
-    return sorted(path for path in ACCESSION.rglob("*.json") if path.name != "presentation-manifest.json")
+    return sorted(
+        path
+        for path in ACCESSION.rglob("*.json")
+        if path.name != "presentation-manifest.json"
+        # Later amendments are sealed by their own construction and review.
+        and not path.name.startswith("signed-statement-amendment-")
+    )
 
 
 def main(argv: list[str] | None = None) -> int:

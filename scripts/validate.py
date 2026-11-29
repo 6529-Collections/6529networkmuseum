@@ -11,6 +11,7 @@ import subprocess
 import sys
 import unicodedata
 from datetime import datetime, timezone
+from decimal import ROUND_HALF_UP, Decimal
 from ipaddress import ip_address
 from pathlib import Path, PurePosixPath
 from typing import Any, Iterable
@@ -938,7 +939,11 @@ def validate_title_binding_amendment(payload: dict[str, Any], repository_root: P
 SIGNED_STATEMENT_AMENDMENT_TYPE = "SIGNED_STATEMENT_AMENDMENT"
 # The acquisition authorization statement each kind of signed statement
 # replaces in the current view.
-SIGNED_STATEMENT_REQUIRED_POINTERS = {"statement_of_gift": ("/funding_basis/statement",)}
+SIGNED_STATEMENT_REQUIRED_POINTERS = {
+    "statement_of_gift": ("/funding_basis/statement",),
+    "purchasing_agent_statement": ("/executing_agent/statement",),
+}
+ERC721_TRANSFER_TOPIC = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
 
 
 def load_rpc_result(repository_root: Path, relative: Any) -> tuple[Path | None, Any]:
@@ -953,43 +958,173 @@ def load_rpc_result(repository_root: Path, relative: Any) -> tuple[Path | None, 
     return response_file, response.get("result") if isinstance(response, dict) else None
 
 
-def validate_signed_statement_amendment(payload: dict[str, Any], repository_root: Path = REPO_ROOT) -> list[str]:
-    """Bind a statement signed after accession to the transfer it describes.
+def manifest_digest(repository_root: Path, file: Path) -> str | None:
+    """Return the SHA-256 that the nearest enclosing evidence manifest lists for a file."""
+    evidence_root = (repository_root / "evidence").resolve()
+    directory = file.parent
+    while directory.is_relative_to(evidence_root) and directory != evidence_root:
+        manifest_file = directory / "manifest.json"
+        if manifest_file.is_file():
+            try:
+                entries = load_json(manifest_file).get("entries", [])
+            except (OSError, ValueError, AttributeError, DuplicateJsonKeyError):
+                entries = []
+            for entry in entries if isinstance(entries, list) else []:
+                if isinstance(entry, dict) and isinstance(entry.get("path"), str) and (directory / entry["path"]).resolve() == file:
+                    return str(entry.get("sha256", "")).removeprefix("sha256:")
+        directory = directory.parent
+    return None
 
-    The signature must recover, from the retained bytes, to the address that
-    sent the payment; the retained transaction and receipt must show that
-    payment, into the wallet the acquisition authorization names, as the
-    amendment records it; and every superseded statement must still stand in
-    the acquisition authorization as quoted.
+
+def observed_transaction(transaction: dict[str, Any]) -> dict[str, Any]:
+    """Project a JSON-RPC transaction onto the fields an amendment records."""
+    return {
+        "transaction_hash": str(transaction.get("hash", "")).lower(),
+        "from": str(transaction.get("from", "")).lower(),
+        "to": str(transaction.get("to", "")).lower(),
+        "value_wei": str(int(str(transaction.get("value")), 16)),
+        "block_number": int(str(transaction.get("blockNumber")), 16),
+    }
+
+
+def erc721_transfer_at(receipt: dict[str, Any], log_index: Any) -> tuple[str, str, str, int] | None:
+    """Return (contract, from, to, token_id) of the ERC-721 Transfer log at log_index, if any."""
+    for log in receipt.get("logs", []) if isinstance(receipt.get("logs"), list) else []:
+        topics = log.get("topics") if isinstance(log, dict) else None
+        try:
+            if isinstance(topics, list) and len(topics) == 4 and topics[0] == ERC721_TRANSFER_TOPIC and int(str(log.get("logIndex")), 16) == log_index:
+                return (str(log.get("address", "")).lower(), "0x" + topics[1][-40:].lower(), "0x" + topics[2][-40:].lower(), int(topics[3], 16))
+        except (TypeError, ValueError):
+            return None
+    return None
+
+
+def check_agent_events(
+    label: str,
+    payload: dict[str, Any],
+    authorization: dict[str, Any],
+    signer: Any,
+    message: bytes | None,
+    repository_root: Path,
+    issues: list[str],
+) -> None:
+    """Bind a purchasing agent's statement to the events the Museum already records.
+
+    The signer must be the acquisition authorization's executing agent. Each
+    event must match its retained transaction and receipt, be listed in its
+    evidence manifest, be the event recorded at recorded_in, and be named in
+    the signed text with its block. The purchase and every custody receipt of
+    the authorization must be among the events, and each must move the
+    authorization's token by the log the authorization records.
     """
-    if payload.get("record_type") != SIGNED_STATEMENT_AMENDMENT_TYPE:
-        return []
-    label = SIGNED_STATEMENT_AMENDMENT_TYPE
-    issues: list[str] = []
-    lot_id = payload.get("accession_lot_id")
-    if not isinstance(lot_id, str) or not re.fullmatch(r"6529NM\.\d{4}\.\d{3}", lot_id):
-        return [f"{label} accession_lot_id must identify an accession lot"]
-    if payload.get("subject_id") != lot_id:
-        issues.append(f"{label} subject_id must equal accession_lot_id")
-    if not str(payload.get("record_id", "")).startswith(f"{lot_id}.STMT-AMD-"):
-        issues.append(f"{label} record_id must belong to accession lot {lot_id}")
-    authorization_relative = f"records/accessions/{lot_id}/acquisition-authorization.json"
-    authorization_file = repository_file(repository_root, authorization_relative)
-    try:
-        authorization = load_json(authorization_file)["payload"] if authorization_file else None
-    except (OSError, ValueError, KeyError, TypeError, DuplicateJsonKeyError):
-        authorization = None
-    if not isinstance(authorization, dict) or authorization.get("record_type") != "ACQUISITION_AUTHORIZATION" or authorization.get("subject_id") != lot_id:
-        return issues + [f"{label} requires the ACQUISITION_AUTHORIZATION at {authorization_relative}"]
-    if payload.get("supersedes") != authorization.get("record_id"):
-        issues.append(f"{label} must supersede the acquisition authorization {authorization.get('record_id')}")
+    executing_agent = authorization.get("executing_agent") if isinstance(authorization.get("executing_agent"), dict) else {}
+    if signer != executing_agent.get("address"):
+        issues.append(f"{label} signed_statement.signer_address must be the executing agent of {authorization.get('record_id')}")
+    text = message.decode("utf-8", errors="replace") if message is not None else None
+    assets = {asset.get("object_id"): asset for asset in authorization.get("assets", []) if isinstance(asset, dict)}
+    events = payload.get("agent_events") if isinstance(payload.get("agent_events"), list) else []
+    seen: dict[str, set[str]] = {}
+    for index, event in enumerate(events):
+        if not isinstance(event, dict):
+            continue
+        where = f"agent_events[{index}]"
+        role = str(event.get("role"))
+        transaction_hash = event.get("transaction_hash")
+        seen.setdefault(role, set()).add(str(transaction_hash))
+        if event.get("from") != signer:
+            issues.append(f"{label} {where}.from must equal signed_statement.signer_address")
+        if text is not None:
+            for field in ("transaction_hash", "block_number"):
+                if str(event.get(field)) not in text:
+                    issues.append(f"{label} the signed text must name {where}.{field} {event.get(field)}")
+        stated = event.get("stated_amount")
+        if stated is not None:
+            match = re.fullmatch(r"(\d+)\.(\d+) ETH", str(stated))
+            if text is None or not match or str(stated) not in text:
+                issues.append(f"{label} {where}.stated_amount must be an amount the signed text states")
+            else:
+                places = len(match.group(2))
+                exact = Decimal(str(event.get("value_wei", "0"))) / Decimal(10) ** 18
+                if exact.quantize(Decimal(1).scaleb(-places), rounding=ROUND_HALF_UP) != Decimal(match.group(1) + "." + match.group(2)):
+                    issues.append(f"{label} {where}.stated_amount does not round from value_wei")
+        transaction_file, transaction = load_rpc_result(repository_root, event.get("transaction_response_path"))
+        receipt_file, receipt = load_rpc_result(repository_root, event.get("receipt_response_path"))
+        for kind, response_file, result in (("transaction", transaction_file, transaction), ("receipt", receipt_file, receipt)):
+            if not isinstance(result, dict):
+                issues.append(f"{label} {where}.{kind}_response_path must name a retained JSON-RPC {kind} response")
+            elif response_file is None or manifest_digest(repository_root, response_file) != hashlib.sha256(response_file.read_bytes()).hexdigest():
+                issues.append(f"{label} evidence manifest must list the {where} {kind} response with its SHA-256")
+        if isinstance(transaction, dict):
+            try:
+                observed = observed_transaction(transaction)
+            except ValueError:
+                observed = {}
+                issues.append(f"{label} {where} retained transaction response is malformed")
+            for field, value in observed.items():
+                if event.get(field) != value:
+                    issues.append(f"{label} {where}.{field} does not match the retained transaction")
+        if isinstance(receipt, dict):
+            if str(receipt.get("transactionHash", "")).lower() != transaction_hash:
+                issues.append(f"{label} {where} retained receipt is for another transaction")
+            if receipt.get("status") != event.get("receipt_status") or receipt.get("status") != "0x1":
+                issues.append(f"{label} {where} retained receipt must show the transaction succeeded")
 
-    statement = payload.get("signed_statement") if isinstance(payload.get("signed_statement"), dict) else {}
-    signer = statement.get("signer_address")
-    if not str(statement.get("reference", "")).startswith(f"{lot_id}.STMT-"):
-        issues.append(f"{label} signed_statement.reference must belong to accession lot {lot_id}")
-    message, listed = check_signed_message(label, "signed_statement", statement, repository_root, issues)
+        recorded_in = event.get("recorded_in") if isinstance(event.get("recorded_in"), dict) else {}
+        recorded_file = repository_file(repository_root, recorded_in.get("path"))
+        recorded: Any = None
+        if recorded_file is not None:
+            try:
+                document = load_json(recorded_file)
+                target = document.get("payload") if document.get("$schema") == OFFCHAIN_ENVELOPE_SCHEMA else document
+                recorded = resolve_json_pointer(target, recorded_in.get("pointer"))
+            except (OSError, ValueError, KeyError, AttributeError, DuplicateJsonKeyError):
+                recorded = None
+        if not isinstance(recorded, dict):
+            issues.append(f"{label} {where}.recorded_in must point to the event as the Museum already records it")
+            continue
+        # A custody receipt records the token's recipient as "to"; the
+        # transaction's own "to" is then the token contract.
+        compared = ("transaction_hash", "block_number", "from") if role == "museum_receipt" else ("transaction_hash", "block_number", "from", "to", "value_wei")
+        for field in compared:
+            if field in recorded and str(recorded.get(field)).lower() != str(event.get(field)).lower():
+                issues.append(f"{label} {where}.{field} differs from the event recorded at {recorded_in.get('path')}{recorded_in.get('pointer')}")
+        token_logs = recorded.get("logs") if role == "museum_receipt" else recorded.get("transfer_logs")
+        if role in {"purchase", "museum_receipt"} and isinstance(receipt, dict):
+            if not isinstance(token_logs, list) or not token_logs:
+                issues.append(f"{label} {where} records no token transfer log at {recorded_in.get('path')}{recorded_in.get('pointer')}")
+            for log in token_logs if isinstance(token_logs, list) else []:
+                asset = assets.get(log.get("object_id")) if isinstance(log, dict) else None
+                transfer = erc721_transfer_at(receipt, log.get("log_index")) if isinstance(log, dict) else None
+                recipient = recorded.get("to") if role == "museum_receipt" else signer
+                expected = (
+                    (str(asset.get("contract", "")).lower(), signer, str(recipient).lower(), int(str(asset.get("token_id"))))
+                    if isinstance(asset, dict) and str(asset.get("token_id", "")).isdigit()
+                    else None
+                )
+                if role == "purchase" and transfer is not None and expected is not None:
+                    expected = (expected[0], transfer[1], expected[2], expected[3])
+                if expected is None or transfer != expected:
+                    issues.append(f"{label} {where} receipt log {log.get('log_index') if isinstance(log, dict) else None} does not move the recorded token to {recipient}")
 
+    payment = authorization.get("consideration", {}).get("payment_transaction") if isinstance(authorization.get("consideration"), dict) else None
+    if isinstance(payment, dict) and str(payment.get("transaction_hash")) not in seen.get("purchase", set()):
+        issues.append(f"{label} agent_events must include the purchase recorded in {authorization.get('record_id')}")
+    for receipt_record in authorization.get("custody_receipts", []) if isinstance(authorization.get("custody_receipts"), list) else []:
+        if isinstance(receipt_record, dict) and str(receipt_record.get("transaction_hash")) not in seen.get("museum_receipt", set()):
+            issues.append(f"{label} agent_events must include the custody receipt {receipt_record.get('transaction_hash')}")
+
+
+def check_gift_payment(
+    label: str,
+    payload: dict[str, Any],
+    authorization: dict[str, Any],
+    signer: Any,
+    message: bytes | None,
+    listed: dict[Path, Any],
+    repository_root: Path,
+    issues: list[str],
+) -> None:
+    """Bind a statement of gift to the payment it describes, sent into the purchasing wallet."""
     payment = payload.get("payment") if isinstance(payload.get("payment"), dict) else {}
     if payment.get("from") != signer:
         issues.append(f"{label} payment.from must equal signed_statement.signer_address")
@@ -1039,6 +1174,49 @@ def validate_signed_statement_amendment(payload: dict[str, Any], repository_root
             issues.append(f"{label} payment.block_number and block_time must match the retained block")
         if payment.get("transaction_hash") not in [str(item).lower() for item in block.get("transactions", []) if isinstance(item, str)]:
             issues.append(f"{label} retained block does not include the payment transaction")
+
+
+def validate_signed_statement_amendment(payload: dict[str, Any], repository_root: Path = REPO_ROOT) -> list[str]:
+    """Bind a statement signed after accession to the events it describes.
+
+    The signature must recover, from the retained bytes, to the signer. A
+    statement of gift must be signed by the address that sent the payment into
+    the purchasing wallet; a purchasing agent's statement must be signed by the
+    executing agent and bound to the purchase and custody receipt the Museum
+    already records. Every superseded statement must still stand as quoted.
+    """
+    if payload.get("record_type") != SIGNED_STATEMENT_AMENDMENT_TYPE:
+        return []
+    label = SIGNED_STATEMENT_AMENDMENT_TYPE
+    issues: list[str] = []
+    lot_id = payload.get("accession_lot_id")
+    if not isinstance(lot_id, str) or not re.fullmatch(r"6529NM\.\d{4}\.\d{3}", lot_id):
+        return [f"{label} accession_lot_id must identify an accession lot"]
+    if payload.get("subject_id") != lot_id:
+        issues.append(f"{label} subject_id must equal accession_lot_id")
+    if not str(payload.get("record_id", "")).startswith(f"{lot_id}.STMT-AMD-"):
+        issues.append(f"{label} record_id must belong to accession lot {lot_id}")
+    authorization_relative = f"records/accessions/{lot_id}/acquisition-authorization.json"
+    authorization_file = repository_file(repository_root, authorization_relative)
+    try:
+        authorization = load_json(authorization_file)["payload"] if authorization_file else None
+    except (OSError, ValueError, KeyError, TypeError, DuplicateJsonKeyError):
+        authorization = None
+    if not isinstance(authorization, dict) or authorization.get("record_type") != "ACQUISITION_AUTHORIZATION" or authorization.get("subject_id") != lot_id:
+        return issues + [f"{label} requires the ACQUISITION_AUTHORIZATION at {authorization_relative}"]
+    if payload.get("supersedes") != authorization.get("record_id"):
+        issues.append(f"{label} must supersede the acquisition authorization {authorization.get('record_id')}")
+
+    statement = payload.get("signed_statement") if isinstance(payload.get("signed_statement"), dict) else {}
+    signer = statement.get("signer_address")
+    if not str(statement.get("reference", "")).startswith(f"{lot_id}.STMT-"):
+        issues.append(f"{label} signed_statement.reference must belong to accession lot {lot_id}")
+    message, listed = check_signed_message(label, "signed_statement", statement, repository_root, issues)
+
+    if statement.get("kind") == "purchasing_agent_statement":
+        check_agent_events(label, payload, authorization, signer, message, repository_root, issues)
+    else:
+        check_gift_payment(label, payload, authorization, signer, message, listed, repository_root, issues)
 
     required_statements = {
         (authorization_relative, pointer) for pointer in SIGNED_STATEMENT_REQUIRED_POINTERS.get(str(statement.get("kind")), ())

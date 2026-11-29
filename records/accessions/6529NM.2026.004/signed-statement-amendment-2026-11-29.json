@@ -1,0 +1,259 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0142484da825e96298e27581ae6284e8920c57c28e5dbccedce0b608b17506e3"
+    },
+    "effectiveAt": 1795983300,
+    "recordType": "SIGNED_STATEMENT_AMENDMENT",
+    "schemaId": "0x99e319c6214849ac8fef0c0496f0200f8b86f60a169ff357dabc8a90a96c6c77",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xf50907dfb388f783fc79c40125030c30fbad30d36d99084881d16f30a7dc3d93",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/signed-statement-amendment-2026-11-29.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.004",
+    "agent_events": [
+      {
+        "block_number": 25889852,
+        "from": "0xe84576bd68882e037d8e4df484ad9a15e2b855bc",
+        "receipt_response_path": "evidence/xcopy-max-pain-4188-funding/raw/rpc/0004-agent_purchase-receipt-response.json",
+        "receipt_status": "0x1",
+        "recorded_in": {
+          "path": "records/accessions/6529NM.2026.004/acquisition-authorization.json",
+          "pointer": "/consideration/payment_transaction"
+        },
+        "role": "purchase",
+        "to": "0x0000000000000068f116a894984e2db1123eb395",
+        "transaction_hash": "0xdf8b07004bfed397920355ac80991a9dd592c896ca77b1fadb5655f8c85aa4d6",
+        "transaction_response_path": "evidence/xcopy-max-pain-4188-funding/raw/rpc/0003-agent_purchase-transaction-response.json",
+        "value_wei": "458999999900000000"
+      },
+      {
+        "block_number": 25889990,
+        "from": "0xe84576bd68882e037d8e4df484ad9a15e2b855bc",
+        "receipt_response_path": "evidence/xcopy-max-pain-4188-funding/raw/rpc/0006-museum_receipt_transfer-receipt-response.json",
+        "receipt_status": "0x1",
+        "recorded_in": {
+          "path": "records/accessions/6529NM.2026.004/acquisition-authorization.json",
+          "pointer": "/custody_receipts/0"
+        },
+        "role": "museum_receipt",
+        "to": "0xd1169e5349d1cb9941f3dcba135c8a4b9eacfdde",
+        "transaction_hash": "0xe7511598bbdabd1d4ff1c5bb7e6d1f9157a413fbcf305f0392cc30c92252ea03",
+        "transaction_response_path": "evidence/xcopy-max-pain-4188-funding/raw/rpc/0005-museum_receipt_transfer-transaction-response.json",
+        "value_wei": "0"
+      },
+      {
+        "block_number": 25975418,
+        "from": "0xe84576bd68882e037d8e4df484ad9a15e2b855bc",
+        "receipt_response_path": "evidence/xcopy-max-pain-4188-funding/raw/rpc/0008-residual_transfer_to_museum_safe-receipt-response.json",
+        "receipt_status": "0x1",
+        "recorded_in": {
+          "path": "evidence/xcopy-max-pain-4188-custody/summary.json",
+          "pointer": "/residual_transfer"
+        },
+        "role": "remainder",
+        "stated_amount": "0.0685 ETH",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x7d7b7733c696858dda93374395a978a4f7cb0cf4b631e2a81ab595f70d5debef",
+        "transaction_response_path": "evidence/xcopy-max-pain-4188-funding/raw/rpc/0007-residual_transfer_to_museum_safe-transaction-response.json",
+        "value_wei": "68496911687069084"
+      }
+    ],
+    "constructor": {
+      "id": "claude-task:signed-statements-2026-11-29",
+      "observed_at": "2026-11-29T20:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T20:15:00Z",
+    "effective_at": "2026-11-29T20:15:00Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Statement of Purchasing Agent: signed text",
+        "notes": "Repository path evidence/signed-statements/shelby-purchasing-agent-statement-2026-11-29/signed-message.txt. Signer recovered from these bytes on 2026-11-29 with Foundry cast 1.7.1 (20:02:53Z) and scripts/eip191.py.",
+        "observed_at": "2026-11-29T20:02:53Z",
+        "sha256": "sha256:121dadf49e7e668be39325eabff16e50ca1f7180d48f2a3d1a63cb966ab726c6",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/7f7deeefc06e3156947d88994da8087d9237e974"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Statement of Purchasing Agent: signature, signer and verification",
+        "notes": "Repository path evidence/signed-statements/shelby-purchasing-agent-statement-2026-11-29/signature.json.",
+        "observed_at": "2026-11-29T20:02:53Z",
+        "sha256": "sha256:5618d8ebf4947e1777d1d9ea6ab450942bfbe4114c227921f94b29c7afdc9b53",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/e318362634e21d06f03b885909c5b154a83e8095"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Statement of Purchasing Agent: file list with checksums",
+        "notes": "Repository path evidence/signed-statements/shelby-purchasing-agent-statement-2026-11-29/manifest.json.",
+        "observed_at": "2026-11-29T20:02:53Z",
+        "sha256": "sha256:8628ab1d40e7c844b59f31f385b6cad1c0cebac514f0d40baa56d44ca2c3af47",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/ae43b31f498d30076a5c352dd8dcb4eef4be9069"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Etherscan: verified signature",
+        "notes": "Published by the signer, who posted this link in the 6529 Network Museum Wave (serial 1719963). Etherscan answers plain requests with a browser check; the owner cleared it in his own browser on 29 November 2026, and the page's address, message and signature fields were read there.",
+        "observed_at": "2026-11-29T20:05:06.065Z",
+        "sha256": "not_available_local",
+        "uri": "https://etherscan.io/verifySig/343926"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave: Shelby's link to the signature",
+        "notes": "Serial 1719963, 29 November 2026, 14:31:40 UTC, a reply to the Museum's request (serial 1719888).",
+        "observed_at": "2026-11-29T20:05:06.065Z",
+        "sha256": "sha256:5720f547e98f04dfcea09e40ec3b71770b7abe82c998a74491b62c047f6c5a3e",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/8c693e0d15987eaa0ac99f0249cf22cdb5f85e02"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave: the statement's text",
+        "notes": "Serial 1719888, 29 November 2026, 14:11:37 UTC; it carries the exact signed text.",
+        "observed_at": "2026-11-29T19:08:36.891Z",
+        "sha256": "sha256:6499abd14b7751506964826e84b088e328119aef75760b59fdd965b14ad64e69",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/d3d1b2d2add0943ea0df3a41f6e8e02a13e510af"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave: the organizer's funding call, read again",
+        "notes": "Serial 1354590, 28 August 2026: Shelby asks the voters to send their shares to the signing address. The part's digest equals the one kept in evidence/xcopy-max-pain-4188-supplement/wave/funding_call_2026_08_28.json.",
+        "observed_at": "2026-11-29T20:05:06.065Z",
+        "sha256": "sha256:36414b1fc1a37bda4f6d8b0ae69784e318ed7c5bcbf947e7b4106186f6082da9",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/06d03461bf5dba3099642b1d6bff6f891c50e1de"
+      },
+      {
+        "evidence_class": "B",
+        "label": "6529 profile Shelby: the signing address",
+        "notes": "The profile does not list the signing address among its consolidated wallets.",
+        "observed_at": "2026-11-29T20:03:57.581Z",
+        "sha256": "sha256:02278ebf43568388c5e12b5b6be07e2014c71678558ac7549ffb9e807f4a6d61",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/b9b092803c6518fcc1d606efb4a8ce76a5b70a02"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Finalized custody summary",
+        "observed_at": "2026-10-18T08:05:44.157Z",
+        "sha256": "sha256:7315085b5d1a6f34520aae0e68ca582e5fa7f36679353f3ec94bd5ae8f3252ce",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-custody/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Aggregate funding evidence summary",
+        "observed_at": "2026-10-18T08:24:57.120Z",
+        "sha256": "sha256:d7173d0db514df32e6359ae4bcd725fb861eabf2d77f2e32bf2d16c95769f781",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-funding/summary.json"
+      }
+    ],
+    "non_claims": [
+      "Title stays as recorded in 6529NM-ACC-2026-004; the statement confirms that the interest Shelby held passed with the transfer to the Museum.",
+      "The account of the contributions is Shelby's; chain data show only the acquisition wallet's aggregate balances, and no contributor or payer address is recorded.",
+      "The Museum ties the signing address to Shelby through the statement itself, the acquisition authorization, Shelby's funding call of 28 August 2026 and the link Shelby posted to the signature; the 6529 profile Shelby does not list the address.",
+      "No valuation, tax or accounting claim is made."
+    ],
+    "observed_at": "2026-11-29T20:05:06.065Z",
+    "payload_sha256": "sha256:90cceffa6cfb53a3373bf8b2559311ad7ebb106d8ab9ebc97b877ff232365a7e",
+    "preserved_statements": [],
+    "prior_payload_sha256": "sha256:7689467797fb5c82fa0b3944bf75be9756794fdcf1a1c965437ae9b82624f83c",
+    "record_effect": [
+      "Shelby's statement as purchasing agent (SHA-256 121dadf49e7e668be39325eabff16e50ca1f7180d48f2a3d1a63cb966ab726c6) is added to the acquisition record.",
+      "The statement is bound to the purchase, the transfer to the Museum and the transfer of the remainder that the Museum already records. The remainder it gives as 0.0685 ETH is 68,496,911,687,069,084 wei (0.068496911687069084 ETH).",
+      "The acquisition authorization 6529NM.2026.004.AQA-01 keeps its original wording; the wording that now applies is quoted beside the original in this record.",
+      "Each visitor page listed in this record now names the statement; any wording it replaced is quoted beside the new.",
+      "Title, custody, accession date, rights, condition and display records are unchanged, and the remainder stays outside the accession."
+    ],
+    "record_id": "6529NM.2026.004.STMT-AMD-01",
+    "record_status": "review_pending",
+    "record_type": "SIGNED_STATEMENT_AMENDMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.004",
+      "6529NM.2026.004.AQA-01",
+      "6529NM-ACC-2026-004"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "revised_public_statements": [
+      {
+        "current_statement": "On 29 November 2026 Shelby signed, from the acquisition wallet, a statement that names the purchase, the transfer to the Museum and the transaction that sent the remaining ETH. It ends: \"Neither I nor any contributor kept any interest in the work. All right, title and interest I held in it passed to the Museum.\"[^statement]",
+        "path": "records/accessions/6529NM.2026.004/public/community-funded-acquisition.md",
+        "statement": null
+      },
+      {
+        "current_statement": "[^statement]: Shelby, statement of the purchasing agent, [published on Etherscan](https://etherscan.io/verifySig/343926) and linked in the 6529 Network Museum's discussion on 6529.io, 29 November 2026. The statement gives the remainder as 0.0685 ETH; the transaction sent 0.068496911687069084 ETH. The full text is in the [Sources and Chronology](source-and-chronology.md).",
+        "path": "records/accessions/6529NM.2026.004/public/community-funded-acquisition.md",
+        "statement": null
+      },
+      {
+        "current_statement": "Version 1, 18 October 2026. Research cutoff: 18 October 2026. On 29 November 2026 the Museum added Shelby's signed statement. Revised from",
+        "path": "records/accessions/6529NM.2026.004/public/community-funded-acquisition.md",
+        "statement": "Version 1, 18 October 2026. Research cutoff: 18 October 2026. Revised from"
+      },
+      {
+        "current_statement": "| 29 November 2026, 14:31:40 | Publication: purchasing agent's statement | In the Museum Wave, Shelby links a statement signed from the acquisition wallet and published on Etherscan. Under the heading \"6529 Network Museum - Statement of Purchasing Agent\" it reads: \"I, Shelby, acted for the 6529 Network Museum under Museum Wave decision 1336667. With funds contributed in equal shares by the voters who supported that decision, I bought MAX PAIN #4188 by XCOPY (token 171000104188) in transaction 0xdf8b07004bfed397920355ac80991a9dd592c896ca77b1fadb5655f8c85aa4d6, block 25889852. I transferred it to the Museum at 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c (networkmuseum.6529.eth) in transaction 0xe7511598bbdabd1d4ff1c5bb7e6d1f9157a413fbcf305f0392cc30c92252ea03, block 25889990, and sent the remaining 0.0685 ETH to the Museum in transaction 0x7d7b7733c696858dda93374395a978a4f7cb0cf4b631e2a81ab595f70d5debef, block 25975418. Neither I nor any contributor kept any interest in the work. All right, title and interest I held in it passed to the Museum.\" The 0.0685 ETH it names is the residual of 14 September, 0.068496911687069084 ETH on chain. | B | [^21] |",
+        "path": "records/accessions/6529NM.2026.004/public/source-and-chronology.md",
+        "statement": null
+      },
+      {
+        "current_statement": "[^21]: Shelby, statement of the purchasing agent, [published on Etherscan](https://etherscan.io/verifySig/343926) and linked in the Museum Wave on 29 November 2026, 14:31:40; the signature recovers to the acquisition wallet that sent the three transactions it names (class B).",
+        "path": "records/accessions/6529NM.2026.004/public/source-and-chronology.md",
+        "statement": null
+      },
+      {
+        "current_statement": "Published by the 6529 Network Museum, version 1, 18 October 2026. Research cutoff: 18 October 2026. Note 16 checked again on 29 November 2026; the row of 29 November 2026 and note 21 added that day.",
+        "path": "records/accessions/6529NM.2026.004/public/source-and-chronology.md",
+        "statement": "Published by the 6529 Network Museum, version 1, 18 October 2026. Research cutoff: 18 October 2026. Note 16 checked again on 29 November 2026."
+      },
+      {
+        "current_statement": "On 29 November 2026 Shelby, the organizer, signed a statement from the acquisition wallet. It names the purchase, the transfer and the transaction that sent the remaining ETH, and states that neither Shelby nor any contributor kept any interest in the work.[^4]",
+        "path": "records/accessions/6529NM.2026.004/public/acquisition-authorization.md",
+        "statement": null
+      },
+      {
+        "current_statement": "[^4]: Shelby, statement of the purchasing agent, [published on Etherscan](https://etherscan.io/verifySig/343926), 29 November 2026; recorded as amendment 6529NM.2026.004.STMT-AMD-01.",
+        "path": "records/accessions/6529NM.2026.004/public/acquisition-authorization.md",
+        "statement": null
+      }
+    ],
+    "schema_id": "0x99e319c6214849ac8fef0c0496f0200f8b86f60a169ff357dabc8a90a96c6c77",
+    "signed_statement": {
+      "evidence_manifest_path": "evidence/signed-statements/shelby-purchasing-agent-statement-2026-11-29/manifest.json",
+      "evidence_manifest_sha256": "sha256:8628ab1d40e7c844b59f31f385b6cad1c0cebac514f0d40baa56d44ca2c3af47",
+      "kind": "purchasing_agent_statement",
+      "message_path": "evidence/signed-statements/shelby-purchasing-agent-statement-2026-11-29/signed-message.txt",
+      "message_sha256": "sha256:121dadf49e7e668be39325eabff16e50ca1f7180d48f2a3d1a63cb966ab726c6",
+      "message_size": 842,
+      "name": "Statement of Purchasing Agent",
+      "publication_uri": "https://etherscan.io/verifySig/343926",
+      "reference": "6529NM.2026.004.STMT-01",
+      "signatory": "Shelby",
+      "signature": "0x443270c1a156b217ee9e2b0b6a0c45e7be4a29f66e09ba2aa60dd27cb81439647ce9ebfe4ef4ef5266d3759f4211fda88b2fc198091b18e8178904dedc2769841b",
+      "signature_scheme": "eip191_personal_sign",
+      "signed_on": "2026-11-29",
+      "signer_address": "0xe84576bd68882e037d8e4df484ad9a15e2b855bc"
+    },
+    "subject_id": "6529NM.2026.004",
+    "superseded_statements": [
+      {
+        "current_statement": "The organizer's acquisition wallet bought the token under the Wave authorization and transferred it to Museum custody 28 minutes later. The proposal states that contributors hold no interest. On 29 November 2026 Shelby, the organizer, signed a statement from that wallet that neither Shelby nor any contributor kept any interest in the work and that all right, title and interest Shelby held in it passed to the Museum.",
+        "path": "records/accessions/6529NM.2026.004/acquisition-authorization.json",
+        "pointer": "/executing_agent/statement",
+        "record_id": "6529NM.2026.004.AQA-01",
+        "statement": "The organizer's acquisition wallet bought the token under the Wave authorization and transferred it to Museum custody 28 minutes later. The proposal states that contributors hold no interest, and the agent asserts none."
+      }
+    ],
+    "supersedes": "6529NM.2026.004.AQA-01",
+    "supersession_reason": "On 29 November 2026 Shelby, the purchasing agent, signed a statement from the acquisition wallet that bought the work and sent it to the Museum. The statement is added to the acquisition record; the purchase, the transfer and the accession stay as recorded.",
+    "visibility": "public"
+  }
+}

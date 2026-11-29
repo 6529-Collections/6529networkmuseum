@@ -1,0 +1,41 @@
+{
+  "byte_mode": "raw",
+  "entries": [
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/api/profile-shelby-signer-wallet-projection.json",
+      "sha256": "02278ebf43568388c5e12b5b6be07e2014c71678558ac7549ffb9e807f4a6d61",
+      "size": 523
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/api/wave-drop-1354590-funding-call-reread.json",
+      "sha256": "36414b1fc1a37bda4f6d8b0ae69784e318ed7c5bcbf947e7b4106186f6082da9",
+      "size": 1152
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/api/wave-drop-1719963-projection.json",
+      "sha256": "5720f547e98f04dfcea09e40ec3b71770b7abe82c998a74491b62c047f6c5a3e",
+      "size": 938
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "signature.json",
+      "sha256": "5618d8ebf4947e1777d1d9ea6ab450942bfbe4114c227921f94b29c7afdc9b53",
+      "size": 5212
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
+      "path": "signed-message.txt",
+      "sha256": "121dadf49e7e668be39325eabff16e50ca1f7180d48f2a3d1a63cb966ab726c6",
+      "size": 842
+    }
+  ],
+  "hash_algorithm": "sha256"
+}
