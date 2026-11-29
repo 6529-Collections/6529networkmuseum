@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x60a8a751575566826ec0877f7352091390cfba0007312ddea23cecfe246cda01"
+      "digest": "0x37d96c0926555b350dbf2eb73bc0fb5e862cbabaa0577713eaac93f39b42ecca"
     },
     "effectiveAt": 1795959159,
     "recordType": "ACCESSION_PROGRAM",
@@ -41,13 +41,13 @@
       "6529NM-GOV-1430698"
     ],
     "title": "Permanent Pepe",
-    "subtitle": "Original Rare Pepe acquisition program funded by The Memes #551",
+    "subtitle": "Rare Pepe cards bought with the artist proceeds of The Memes #551",
     "status": "acquisition_in_progress",
     "status_as_of": "2026-11-29T13:32:39Z",
-    "curatorial_premise": "pepes belong in museums.  in particular, our network museum, given they were a critical source of inspiration for the memes.",
+    "curatorial_premise": "Rare Pepe cards were, in punk6529's words, \"a critical source of inspiration for the memes\". The Museum's decision 1052401 brought original Rare Pepes within its collecting scope, and The Memes #551 paid for these.",
     "acquisition_method": "purchase",
     "rights_requirement": "The authorizing card states no rights terms. A vault token conveys no copyright or reproduction right by itself; rights are reviewed for each card before accession.",
-    "selection_mechanism": "which cards and how many will be determined by that budget and a TDH-weighted vote in a dedicated Wave, open to all for 30 days after the mint closes.",
+    "selection_mechanism": "The card's terms give the choice of cards to a TDH-weighted vote in a dedicated Wave, open to all for 30 days after the mint. No vote or adopted delegation has yet chosen a card.",
     "benefit_work_model": "A Main Stage Meme Card whose artist proceeds are paid to the Museum Safe as the acquisition budget.",
     "authorities_and_sources": {
       "authorizing_decision": {
@@ -383,6 +383,6 @@
       "program_text": "records/programs/6529NM-AP-02/README.md",
       "evidence_package": "evidence/permanent-pepe-program/summary.json"
     },
-    "payload_sha256": "sha256:c9c15e3a7667314e22a3e55720c2d60dec039887d1f1ecb1b596ee022178530e"
+    "payload_sha256": "sha256:00e01ec736ba8f589c60598c5f0521f5563c57e7d6635dc27f8d6136a248bb74"
   }
 }

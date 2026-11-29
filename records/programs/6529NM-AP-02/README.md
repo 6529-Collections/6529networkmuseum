@@ -1,48 +1,34 @@
-# Permanent Pepe — original Rare Pepe acquisition program
+# Permanent Pepe
 
-**Program ID:** `6529NM-AP-02`  
-**Status:** acquisition in progress, observed 29 November 2026 at finalized block 26,521,155 (13:17:11 UTC)  
-**Machine record:** [`program.json`](program.json), review pending  
-**Authorizing decision:** [`6529NM-GOV-1430698`](../../governance/6529NM-GOV-1430698.json)  
-**Evidence:** [program evidence package](../../../evidence/permanent-pepe-program/summary.json)
+Status: **Coming**
 
-The program uses the artist proceeds of one Meme Card to buy original Rare Pepe cards for the Museum. Twenty-one cards have been bought. None is yet in Museum custody, and none is accessioned.
+Twenty-one Rare Pepe cards, bought between 2 and 28 November 2026 with the artist proceeds of a Meme Card, *Permanent Pepe* by punk6529 (The Memes #551). Rare Pepes are cards that many artists issued as Counterparty assets on Bitcoin from 2016 to 2018. The cards are held as Emblem Vault tokens at the address that bought them. No adopted decision yet stands behind the choice of cards, and none has reached the Museum Safe.
 
-## Authority
+## The Meme Card
 
-Main Stage is the 6529 Wave where holders vote on Meme Card submissions, weighted by TDH, the voting weight that holding 6529 NFTs earns. The Main Stage card *Permanent Pepe* by punk6529, drop serial 1430698 ([drop](https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=a5835e6d-ddfa-454b-9ec9-470ec2a91eac)), was decided on 18 September 2026 at 16:00 UTC, with 81,478,471 TDH from 105 voters. It was minted as The Memes #551 on 21 September 2026: 328 cards at 0.06529 ETH. The card names the 6529 Network Museum as its designated payee, at the Museum Safe `0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c`.
+On 18 September 2026 the 6529 Network voted on the Main Stage to mint [*Permanent Pepe*](https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=a5835e6d-ddfa-454b-9ec9-470ec2a91eac) by punk6529; 105 voters cast 81,478,471 TDH for it. The Main Stage is the 6529 Wave where holders vote on Meme Card submissions, and TDH is the voting weight that holding 6529 NFTs earns. It was minted as The Memes #551 on 21 September 2026, 328 cards at 0.06529 ETH each. The card names the Museum as the payee of its artist proceeds.
 
-The card states the program terms:
+punk6529 wrote that Rare Pepes "were a critical source of inspiration for the memes" and set the terms on the card. All of punk6529's artist proceeds from the mint go to the Museum to buy original Rare Pepe cards, and the budget is the artist ETH received. A TDH-weighted vote in a dedicated Wave, open to all for 30 days after the mint, chooses which cards and how many. The cards are first held as Emblem Vault tokens in the Museum Safe.
 
-> pepes belong in museums.  in particular, our network museum, given they were a critical source of inspiration for the memes.
->
-> 100% of my artist proceeds from this mint will be paid directly to the 6529 Network Museum to acquire original Rare Pepe cards.
->
-> the acquisition budget is the final amount of artist ETH I receive.
->
-> which cards and how many will be determined by that budget and a TDH-weighted vote in a dedicated Wave, open to all for 30 days after the mint closes.
->
-> the cards will initially be held as Emblem Vault-wrapped tokens in the Museum Safe
-
-The Museum Wave decision 1052401, *Original Rare Pepes donation preapproval* (`6529NM-GOV-1052401`, adopted), places original Rare Pepes within the collecting scope. It approves no exact card, price or purchase.
+An earlier Museum decision, *Original Rare Pepes donation preapproval* (decision 1052401, **Adopted**, 4 June 2026), brought original Rare Pepes within what the Museum collects. It left each card, price and purchase to a later decision.
 
 ## Funding
 
-On 23 September 2026 at 10:05:23 UTC the Museum Safe received 7.63893 ETH from `0x4b76837f8d8ad0a28590d06e53dcd44b6b7d4554` in transaction `0x7c4eb40b8d09964e4f49886334edc2cd86b361329361c71276741063fe0fc519` (block 26,039,471). The receipt is verified on chain. No later proceeds reached the Safe before the observation block. The budget is 7.63893 ETH.
+On 23 September 2026 the Museum Safe received 7.63893 ETH, the card's artist proceeds and the whole budget. No further proceeds had arrived by 29 November 2026.
 
-## Selection
+## Choosing the cards
 
-The dedicated Wave is [Rare Pepe Card Acquisition for Network Museum (Permanent Pepe)](https://6529.io/waves/9da0c424-238f-4842-8946-25dad828d4d1), created by DarrenSRS on 30 October 2026. Its first posts say that it replaced an earlier Wave whose voting was set up incorrectly, and that one proposal had been approved there. The public API returns nothing for that earlier Wave.
+On 30 October 2026 DarrenSRS opened the Wave [Rare Pepe Card Acquisition for Network Museum (Permanent Pepe)](https://6529.io/waves/9da0c424-238f-4842-8946-25dad828d4d1) to choose the cards. Its first posts say it replaced an earlier Wave whose voting was set up incorrectly, and that one proposal had been approved there. That earlier Wave could not be retrieved on 29 November 2026.
 
-Card proposals followed on 30 October, among them SHITCOINCARD, STILLPEPE and EARTHPEPE. On 13 November DarrenSRS proposed that he act as the network's delegate to identify and buy cards with the remaining budget (serial 1666422). Posts the same day report that the proposal reached its threshold. At observation the live API returns the Wave as a chat Wave with no decisions. The Museum therefore records no adopted delegation and no per-card decision; the selection authority for each card remains open.
+Proposals for cards followed from 30 October, among them SHITCOINCARD, STILLPEPE and EARTHPEPE. On 13 November DarrenSRS proposed that he act as the network's delegate and buy cards with the remaining budget (serial 1666422); posts the same day report that the proposal reached its threshold. The Wave is set up for discussion and shows no decisions, so no adopted decision stands behind the delegation or behind any single card.
 
-## Purchases
+## The cards bought
 
-On 1 November 2026 at 02:40:47 UTC the Museum Safe sent the whole budget, 7.63893 ETH, to the purchasing address `0x6a63606c43de45ffa870610afe973235f29b83fc` in transaction `0x38d7588dbac7e70d432fa85d1ba3461d39bc9b203c8135edb4668e1710d6a7be` (block 26,316,991). The address has no 6529 profile. It was first funded on 30 October 2026 by `0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d`, an owner of the Museum Safe. The same transaction also transferred nineteen copies of The Memes #550 from the Safe; that transfer belongs to the Chromie Squiggle record.
+On 1 November 2026 the Museum Safe sent the whole budget, 7.63893 ETH, to a separate address that made the purchases. That address has no 6529 profile, and who controls it is not documented; one of the Safe's owners first funded it on 30 October 2026. The same transaction moved nineteen copies of The Memes #550 out of the Safe, a transfer that belongs with the [Chromie Squiggle #6529 decision](../../governance/6529NM-GOV-1400081.json).
 
-Between 2 and 28 November 2026 the purchasing address bought twenty-one Emblem Vault tokens on contract `0x7e6027a6a84fc1f6db6782c523efe62c923e46ff`. Each vault's metadata describes one Rare Pepe from the Counterparty chain. The purchases cost 0.640349 ETH and 3.335 WETH, including marketplace fees paid in WETH: 3.975349 ETH and WETH together. DarrenSRS reported on 17 November that "just over 3eth" had been used at that date.
+Between 2 and 28 November 2026 that address bought twenty-one Emblem Vault tokens. An Emblem Vault token on Ethereum holds an asset from another chain and can be opened to release it. The metadata of each vault describes one Rare Pepe issued on Counterparty. The purchases cost 0.640349 ETH and 3.335 WETH, marketplace fees included, 3.975349 ETH and WETH together. On 17 November DarrenSRS reported that "just over 3eth" had been spent.
 
-| Vault title | Bought | Paid |
+| Card | Bought | Paid |
 | --- | --- | --- |
 | GOXPEPE, Series 1 Card 2 | 2 Nov 2026 | 0.25 WETH |
 | EARTHPEPE, Series 12 Card 7 | 14 Nov 2026 | 0.0099 ETH |
@@ -66,15 +52,17 @@ Between 2 and 28 November 2026 the purchasing address bought twenty-one Emblem V
 | PEPELIBRARY, Series 2 Card 13 | 28 Nov 2026 | 0.04 WETH |
 | HAIRPEPE, Series 1 Card 18 | 28 Nov 2026 | 0.12 WETH |
 
-The token identifiers, CAIP-19 citations and receipt transactions are in [`program.json`](program.json). At the observation block all twenty-one tokens are held at the purchasing address and none at the Museum Safe. The purchasing address also holds 1.761264480402945805 ETH and 1.915 WETH.
+On 29 November 2026 all twenty-one cards were at the purchasing address and none was in the Museum Safe. The address also held about 1.76 ETH and 1.915 WETH.
 
-## Record effect
+## Record
 
-- Authority: the Main Stage card, recorded above.
-- Funding: 7.63893 ETH received, verified on chain.
-- Selection: no adopted per-card decision or delegation is recorded.
-- Purchase: twenty-one cards bought, held at the purchasing address.
-- Custody: none at the Museum. The program terms place the cards in the Museum Safe; that transfer has not happened.
-- Accession: none. Each card still needs a selection authority, vault and Counterparty asset identity, transfer to the Museum Safe with a custody receipt, title documentation, rights, technical and preservation records, an accession record and second-person review.
+Before a card enters the Collection, a decision must select it, from the Wave or an adopted delegation. Its vault and the Counterparty asset inside must be identified. It also needs a transfer to the Museum Safe with a custody receipt, title documentation, rights, technical and preservation records, and an accession record. The card's terms place the cards in the Museum Safe; that transfer has not happened.
 
-The record does not establish who controls the purchasing address.
+| Event | Time (UTC) | Transaction | Block |
+| --- | --- | --- | --- |
+| Proceeds received from `0x4b76837f8d8ad0a28590d06e53dcd44b6b7d4554` | 23 September 2026, 10:05:23 | `0x7c4eb40b8d09964e4f49886334edc2cd86b361329361c71276741063fe0fc519` | 26,039,471 |
+| Budget sent to the purchasing address `0x6a63606c43de45ffa870610afe973235f29b83fc` | 1 November 2026, 02:40:47 | `0x38d7588dbac7e70d432fa85d1ba3461d39bc9b203c8135edb4668e1710d6a7be` | 26,316,991 |
+
+Museum Safe `0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c`; the purchasing address was first funded by its owner `0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d`. The vaults are on Emblem Vault contract `0x7e6027a6a84fc1f6db6782c523efe62c923e46ff`; token identifiers and purchase transactions are in the program record. At the record's observation the purchasing address held 1.761264480402945805 ETH and 1.915 WETH.
+
+Record as of 29 November 2026, Ethereum block 26,521,155 (13:17:11 UTC). Program ID `6529NM-AP-02`. Main Stage drop 1430698, decided 18 September 2026 at 16:00 UTC; decision [`6529NM-GOV-1430698`](../../governance/6529NM-GOV-1430698.json). [Program record](program.json) and [evidence](../../../evidence/permanent-pepe-program/summary.json).

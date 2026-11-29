@@ -2,10 +2,10 @@
 
 Program records separate authorization, selection, minting, acquisition, transfer, accession, cataloguing, preservation, and display status.
 
-| Program | Title | Funding | Status, 29 November 2026 |
-| --- | --- | --- | --- |
-| [`6529NM-AP-01`](6529NM-AP-01/program.json) | Keys and Gates | The Memes #493 | Selection and payment complete; minting pending. The sixteen works wait for the 6529Stream contract. See the [funding and artist payment amendment](6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md). |
-| [`6529NM-AP-02`](6529NM-AP-02/README.md) | Permanent Pepe | The Memes #551 | Acquisition in progress. Twenty-one Rare Pepe vaults bought and held at a purchasing address; none in Museum custody. |
-| [`6529NM-AP-03`](6529NM-AP-03/README.md) | Terraforms by Mathcastles: Binary and Meadow | A Main Stage card not yet decided | Authorized and parcels selected; funding pending. |
+| Program | Funded by | Status | 29 November 2026 | ID |
+| --- | --- | --- | --- | --- |
+| [Keys and Gates](../../docs/programs/keys-and-gates.md) | The Memes #493 | Coming | Sixteen photographs, paid for on 16 September 2026 and not yet minted. They wait for the 6529Stream contract. | `6529NM-AP-01` |
+| [Permanent Pepe](6529NM-AP-02/README.md) | The Memes #551 | Coming | Twenty-one Rare Pepe cards bought in November 2026, held at the purchasing address. | `6529NM-AP-02` |
+| [Terraforms by Mathcastles: Binary and Meadow](6529NM-AP-03/README.md) | *Character Set* by SonOfLasG, not yet chosen for minting | Coming | Five parcels named and a sixth to be found. None bought. | `6529NM-AP-03` |
 
-`6529NM-AP-01` keeps its original program record and carries later status in append-only amendments. `6529NM-AP-02` and `6529NM-AP-03` are envelope records under the generic `ACCESSION_PROGRAM` profile, review pending. No work in any program is an accession register entry.
+No work in the three programs is in the Collection yet. Keys and Gates keeps its program record of 1 August 2026, and later changes to it are recorded in dated amendments.

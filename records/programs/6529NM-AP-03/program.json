@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc227978210af1e9cc97e85684df6908c6d106021385d2ec8ebf41b2fa42bb591"
+      "digest": "0x3a7e2161c2fb8ab7aed48a960b42a2b7fe7f3ca3968fba9069c5137232783fd9"
     },
     "effectiveAt": 1795959126,
     "recordType": "ACCESSION_PROGRAM",
@@ -41,10 +41,10 @@
       "6529NM-GOV-1661405"
     ],
     "title": "Terraforms by Mathcastles: Binary and Meadow",
-    "subtitle": "Meme Card funded acquisition of two collector-defined Terraforms sets",
-    "status": "selection_complete",
+    "subtitle": "Two sets of Terraforms parcels, grouped by collectors, to be bought with the artist proceeds of a Meme Card",
+    "status": "acquisition_in_progress",
     "status_as_of": "2026-11-29T13:32:06Z",
-    "curatorial_premise": "The two sets offer distinct ways into Terraforms. Binary makes its zeros and ones conspicuous: computational symbols become marks in a moving landscape. Meadow offers the sensory suggestion of wind passing through grass. These are collector defined groupings, and the intention is to use them for close looking and comparison.",
+    "curatorial_premise": "SonOfLasG proposed the two sets for comparison. In Binary, zeros and ones become marks in a moving landscape; Meadow suggests wind passing through grass. Collectors defined both groupings.",
     "acquisition_method": "purchase",
     "rights_requirement": "The authorizing proposal states no rights terms. Holding a parcel conveys no copyright or reproduction right by itself; rights are reviewed for each parcel before accession.",
     "selection_mechanism": "Named in the authorizing proposal: three Binary parcels and two Meadow parcels from one seller, and one biome 60 parcel still to be sourced to complete Meadow. An Antenna-on parcel is optional if funds permit. If proceeds are insufficient, the acquisition is reduced, with complete sets first.",
@@ -194,6 +194,6 @@
       "program_text": "records/programs/6529NM-AP-03/README.md",
       "evidence_package": "evidence/terraforms-acquisition-authorization/summary.json"
     },
-    "payload_sha256": "sha256:df4ac9a598ffbd5484ba9b7db504b1b5f79548347b3b8c038aa0a51ad9aafcc4"
+    "payload_sha256": "sha256:8dc0cc95f9314bf7bcde9cc05576be063c74a31edcb94e7399a0c4b5934dc0d9"
   }
 }

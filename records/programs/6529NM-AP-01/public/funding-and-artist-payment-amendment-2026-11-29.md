@@ -1,40 +1,26 @@
-# Keys and Gates — funding and artist payment amendment
+# Keys and Gates: funding and payments to the artists
 
-**Record ID:** `6529NM-AP-01-FUNDING-PAYMENT-2026-11-29-001`  
-**Issued:** 29 November 2026  
-**Chain observation:** finalized block 26,521,155, 29 November 2026, 13:17:11 UTC  
-**Amends:** the current program status in [`program.json`](../program.json), recorded on 1 August 2026 as `selection_complete_acquisition_and_accession_unverified`  
-**Evidence:** [funding and payment evidence package](../../../../evidence/keys-and-gates-artist-payments/summary.json)
+Status: **Coming**
 
-## Status
+The sixteen Keys and Gates photographs are paid for and not yet minted. The 6529 Network chose them in a vote that closed on 9 July 2026, and on 16 September 2026 the Museum Safe paid 0.5 ETH for each. Fifteen payments are matched to the artist's own wallet; the payment for Minalisa's *Checkpoint* is not yet traced to the artist. Until the photographs are minted, none has a token, a custody receipt or an accession number.
 
-Selection and payment are complete. Minting is pending.
+## Funding
 
-The sixteen outcomes remain `selected_unminted`. No contract, token, CAIP-19 identifier, title binding, custody receipt or accession number exists for any selected work.
+The program is paid for by a Meme Card. On 6 May 2026 the 6529 Network voted on the Main Stage to mint [*Keys and Gates*](https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=50a07ae1-6b8c-4e4a-b835-5489428a1595) by 6529er; 132 voters cast 132,542,952 TDH for it. The Main Stage is the 6529 Wave where holders vote on Meme Card submissions, and TDH is the voting weight that holding 6529 NFTs earns. The card was minted on 8 May 2026 as The Memes #493, 328 cards at 0.06529 ETH each. Its text calls it "a 6529 Network Museum Benefit Work Edition and Accession Program #1", sets the budget by the number minted and names networkmuseum.6529.eth to hold the works.
 
-## Funding authority
-
-Main Stage is the 6529 Wave where holders vote on Meme Card submissions, weighted by TDH, the voting weight that holding 6529 NFTs earns. The program is funded by the Main Stage card *Keys and Gates* by 6529er, drop serial 943899 ([drop](https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=50a07ae1-6b8c-4e4a-b835-5489428a1595); governance record [`6529NM-GOV-943899`](../../../governance/6529NM-GOV-943899.json)). The card was decided on 6 May 2026 at 16:00 UTC, with 132,542,952 TDH from 132 voters, and minted as The Memes #493 on 8 May 2026: 328 cards at 0.06529 ETH. Its text names it "a 6529 Network Museum Benefit Work Edition and Accession Program #1", with a budget based on mints and custody at `networkmuseum.6529.eth`.
-
-On 9 May 2026 at 07:50:59 UTC the Museum Safe, `0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c`, received 8.128605 ETH from `0x4b76837f8d8ad0a28590d06e53dcd44b6b7d4554` in transaction `0xb5a147056b6a34ef396a918e21b0f9a6d5b2ef1e7698f655513a74994e47b348` (block 25,056,142). The Museum records this receipt as the card's artist proceeds because it arrived the day after the mint. The transfer does not state its purpose. The card's metadata names 6529er's address as the payment address and no designated payee; the proceeds reached the Museum Safe.
+On 9 May 2026, the day after the mint, the Museum Safe received 8.128605 ETH. The Museum takes this to be the card's artist proceeds from the timing alone. The transfer names no purpose, and the card lists 6529er's own address for payment, with no designated payee.
 
 ## Selection
 
-The selection contest is the program Wave [Keys and Gates](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427), a TDH vote from 9 May 2026 19:45 UTC to 9 July 2026 12:00 UTC. It returned sixteen `WINNER` submissions, places 1 to 16. The 1 August 2026 observation in `program.json` and the [outcome records](../outcomes/) remain the selection record. This amendment does not change them.
+The sixteen photographs were chosen in a vote weighted by TDH on the [Keys and Gates Wave](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427), open from 9 May 2026, 19:45 UTC, to 9 July 2026, 12:00 UTC. The Wave ranked them 1 to 16.
 
-## Artist payments
+## Payments to the artists
 
-On 16 September 2026, between 23:54 and 23:59 UTC, the Museum Safe executed three transactions that paid 0.5 ETH for each of the sixteen selected works: 8 ETH in fifteen transfers. HugoFaz received one transfer of 1 ETH for places 2 and 11. The program terms set the purchase price at 0.5 ETH per acquired work.
+The program terms set the price at 0.5 ETH for each work. On 16 September 2026, between 23:54 and 23:59 UTC, the Museum Safe sent 8 ETH in three transactions and fifteen transfers, 0.5 ETH for each of the sixteen places. HugoFaz received one transfer of 1 ETH for places 2 and 11. Fourteen transfers reached a wallet listed on the artist's 6529 profile. The fifteenth, 0.5 ETH, went to an address listed on no selected artist's profile, and no transfer matches place 10, Minalisa's *Checkpoint*. punk6529 states that all sixteen artists were paid; the Museum has not confirmed that this transfer paid for *Checkpoint*.
 
-| Transaction | Hash | Block | Time (UTC) |
-| --- | --- | --- | --- |
-| A | `0xf56ed6ffeec3d8e47dd377405b633248f7acae98f33b2fa893079e70a32674b2` | 25,993,455 | 23:54:47 |
-| B | `0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181` | 25,993,471 | 23:57:59 |
-| C | `0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b` | 25,993,478 | 23:59:23 |
+One owner of the Museum Safe submitted all three transactions, each a batch of transfers through the Safe's MultiSendCallOnly contract. The Museum checked each payee against the wallets listed on the artist's 6529 profile.
 
-Each transaction is a Safe execution through MultiSendCallOnly, submitted by `0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d`, an owner of the Safe. Each payee was checked against the wallets that the artist's 6529 profile lists.
-
-| Place | Work | Artist | Payee | Profile link | Tx |
+| Place | Work | Artist | Paid to | Wallet on the artist's profile | Transaction |
 | --- | --- | --- | --- | --- | --- |
 | 01 | *Take the Key!* | GulYildiz | `0xd735db175fb7cc284ed04f220d21d0cafa7ba1ef` | primary wallet | A |
 | 02 | *the Artist in the Open Sea* | HugoFaz | `0x47d539d4dd9b6f21ccabc5c96bbbf7071290938e` | primary wallet | A |
@@ -52,17 +38,21 @@ Each transaction is a Safe execution through MultiSendCallOnly, submitted by `0x
 | 14 | *Morning Glory* | Zoku | `0x9c31993be9e616139a4f07092a3e1ff523a85f3c` | primary wallet | C |
 | 15 | *Fight for Freedom* | shamspranto | `0x975b06fb0b1aa8d300f68aabfe42972ff98a23ec` | primary wallet | C |
 | 16 | *No Access* | Veerendra | `0xc9ceeabc1ac7b96fc45a1c94edaa3b10197cedfa` | primary wallet | A |
-
-Fifteen places are verified: the payment reached a wallet linked to the artist's profile. Transaction C also paid 0.5 ETH to `0x8a84f739366d00762d04668ae5c82d5e7dfd22a2`, an address linked to no selected artist's profile. Place 10 is the only place without a matching transfer. The Museum has not confirmed that this transfer is the payment for *Checkpoint*; the owner states that all sixteen artists were paid.
+| none | none matched | not identified | `0x8a84f739366d00762d04668ae5c82d5e7dfd22a2` | none | C |
 
 Of the 8.128605 ETH received, 0.128605 ETH was not paid out and remains in the Museum Safe.
 
-## Record effect
+## Record
 
-- Funding: received and recorded above.
-- Selection: complete, unchanged.
-- Payment of the purchase price: made for sixteen places, with the payee verified for fifteen.
-- Mint: pending. The works wait for the 6529Stream contract; the choice between a dedicated instance and a subcollection on the main deployment remains open.
-- Title, custody and accession: not started. Payment does not pass title. Each work still needs its mint, title binding, custody receipt, rights, technical and preservation records, an accession record and second-person review.
+Payment does not pass title. Before a photograph enters the Collection it needs a mint, title documentation, a transfer to the Museum with a custody receipt, rights, technical and preservation records, and an accession record. The mint waits for the 6529Stream contract. The choice between a dedicated instance and a subcollection on the main deployment is still open.
 
-The registrar-gate item "purchase and mint transaction evidence" is now met for the purchase and open for the mint. `program.json` and the outcome records are not rewritten; this amendment carries the current status.
+| Event | Time (UTC) | Transaction | Block |
+| --- | --- | --- | --- |
+| Proceeds received from `0x4b76837f8d8ad0a28590d06e53dcd44b6b7d4554` | 9 May 2026, 07:50:59 | `0xb5a147056b6a34ef396a918e21b0f9a6d5b2ef1e7698f655513a74994e47b348` | 25,056,142 |
+| Payments A | 16 September 2026, 23:54:47 | `0xf56ed6ffeec3d8e47dd377405b633248f7acae98f33b2fa893079e70a32674b2` | 25,993,455 |
+| Payments B | 16 September 2026, 23:57:59 | `0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181` | 25,993,471 |
+| Payments C | 16 September 2026, 23:59:23 | `0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b` | 25,993,478 |
+
+Museum Safe `0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c`; the three payments were submitted by its owner `0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d`.
+
+Record as of 29 November 2026, Ethereum block 26,521,155 (13:17:11 UTC). Record ID `6529NM-AP-01-FUNDING-PAYMENT-2026-11-29-001`, issued 29 November 2026. It amends the [program record](../program.json) of 1 August 2026; the [outcome records](../outcomes/) keep the selection. Funding card: Main Stage drop 943899, decided 6 May 2026 at 16:00 UTC; decision [`6529NM-GOV-943899`](../../../governance/6529NM-GOV-943899.json). [Transactions and wallet checks](../../../../evidence/keys-and-gates-artist-payments/summary.json).

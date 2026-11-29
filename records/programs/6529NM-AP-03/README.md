@@ -1,48 +1,43 @@
-# Terraforms by Mathcastles: Binary and Meadow — acquisition authorization
+# Terraforms by Mathcastles: Binary and Meadow
 
-**Program ID:** `6529NM-AP-03`  
-**Status:** authorized, parcels selected, funding pending; observed 29 November 2026 at finalized block 26,521,155 (13:17:11 UTC)  
-**Machine record:** [`program.json`](program.json), review pending  
-**Authorizing decision:** [`6529NM-GOV-1661405`](../../governance/6529NM-GOV-1661405.json)  
-**Evidence:** [authorization evidence package](../../../evidence/terraforms-acquisition-authorization/summary.json)
+Status: **Coming**
 
-The Museum Wave has authorized the purchase of two collector-defined Terraforms sets, Binary and Meadow, with the artist proceeds of a Meme Card. The card has not been decided. No parcel has been bought, paid for or transferred.
+Five parcels from Terraforms by Mathcastles, and a sixth still to be found, in two sets that collectors grouped: Binary and Meadow. Terraforms, released on Ethereum in 2021, is a generative work made entirely on chain: each parcel is an animated landscape built from characters and drawn by the contract itself. On 16 November 2026 a vote in the 6529 Network Museum Wave approved buying them with the artist proceeds of SonOfLasG's Meme Card *Character Set*. That card has not yet been chosen for minting, and no parcel has been bought or transferred.
 
-## Authority
+## The decision
 
-The Museum Wave is the 6529 Wave where holders vote on the Museum's collecting decisions, weighted by TDH, the voting weight that holding 6529 NFTs earns. SonOfLasG's proposal, Museum Wave drop serial 1661405 ([drop](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?serialNo=1661405)), was created on 12 November 2026. The live API returns it as `WINNER`, place 1, decided on 16 November 2026 at 17:44:57 UTC, with 72,534,451 TDH from 17 voters.
+On 16 November 2026 at 17:44:57 UTC the 6529 Network Museum Wave adopted [SonOfLasG's proposal](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?serialNo=1661405) of 12 November to buy the two sets. It ranked first, with 72,534,451 TDH from 17 voters. The Museum Wave is the 6529 Wave where holders vote on the Museum's collecting decisions, and TDH is the voting weight that holding 6529 NFTs earns. Decision: **Adopted**.
 
-The proposal states why these works:
+SonOfLasG's proposal gives the reason for these two sets:
 
 > The two sets offer distinct ways into Terraforms. Binary makes its zeros and ones conspicuous: computational symbols become marks in a moving landscape. Meadow offers the sensory suggestion of wind passing through grass. These are collector defined groupings, and the intention is to use them for close looking and comparison.
 
 ## Parcels
 
-| Set | Parcel | Token | Status |
-| --- | --- | --- | --- |
-| Binary | Arc | #8910 | authorized, not acquired |
-| Binary | Kairo | #5760 | authorized, not acquired |
-| Binary | Dhampir | #1627 | authorized, not acquired |
-| Meadow | Riso | #8519 | authorized, not acquired |
-| Meadow | Calyx | #2740 | authorized, not acquired |
-| Meadow | a biome 60 parcel | to be sourced | being sourced |
-| optional | an Antenna-on parcel | none chosen | if funds permit |
+| Set | Parcel | Token |
+| --- | --- | --- |
+| Binary | Arc | #8910 |
+| Binary | Kairo | #5760 |
+| Binary | Dhampir | #1627 |
+| Meadow | Riso | #8519 |
+| Meadow | Calyx | #2740 |
+| Meadow | A biome 60 parcel, still to be found | none yet |
+| Optional, if funds allow | An Antenna-on parcel | none chosen |
 
-The five named parcels are on the Terraforms contract `0x4e1f41613c9084fdb9e34e11fae9412427480e56`. The proposal says that the seller, TerraformsOTC, has agreed in writing to the pricing approach for the three Binary parcels and the seller's two Meadow parcels. At the observation block none of the five is held by the Museum Safe, and the Safe holds no Terraforms token.
+All five named parcels come from one seller, TerraformsOTC, who has agreed in writing to how their prices will be set, according to the proposal. On 29 November 2026 the Museum Safe held no Terraforms parcel.
 
 ## Funding and terms
 
-The proposal sets the funding and execution terms:
+The proposal sets out how the purchase is to be paid for and carried out:
 
 > I propose to dedicate all primary proceeds payable to me from the card, after platform deductions, to the acquisition and documented execution costs.
 
-The planning allowance for the five named parcels is about 1.25–1.35 ETH. The proposal calls it neither a fixed quote nor a reservation; the price is to be reassessed once funds are available, using the seller's estimator, recent sales and listings. Sellers are to transfer parcels directly to the Museum's receiving wallet. If proceeds fall short, the acquisition is reduced with complete sets first. Any surplus is to be offered to the Museum as unrestricted funding.
+The proposal puts the five named parcels at about 1.25–1.35 ETH, a planning figure; no price is fixed and no parcel is reserved. The price is to be set again once the funds arrive, from the seller's estimator, recent sales and listings. Sellers are to send the parcels directly to the Museum's receiving wallet. If the proceeds fall short, complete sets are bought first. Any surplus is to be offered to the Museum as unrestricted funding.
 
-The funding card is SonOfLasG's Main Stage submission *Character Set* (serial 1680030), a sequence of 272 characters drawn from the Terraforms animation ranges. Its text says that if it is minted, the artist proceeds fund this acquisition. At observation it was ranked first and not yet decided. Its payment address is the artist's own; the Museum is not a designated payee.
+The money is to come from SonOfLasG's Meme Card *Character Set* (Main Stage serial 1680030), a sequence of 272 characters drawn from the Terraforms animation ranges. Its text pledges the artist proceeds to this purchase if the card is minted. On 29 November 2026 it ranked first on the Main Stage, the 6529 Wave where holders vote on Meme Card submissions, and had not been chosen. Its proceeds go to SonOfLasG's own address; the Museum is not named as payee.
 
-## Record effect
+## Record
 
-- Authority: the Museum Wave decision, recorded above.
-- Selection: five parcels named; a biome 60 parcel still to be sourced.
-- Funding: the card has not been decided or minted; no proceeds exist.
-- Purchase, custody and accession: none. Each parcel still needs the funding, an agreed price and payment evidence, transfer to the Museum Safe with a custody receipt, title documentation, rights, technical and preservation records, an accession record and second-person review.
+Before a parcel enters the Collection it needs the funding, an agreed price and proof of payment, and a transfer to the Museum Safe with a custody receipt. It also needs title documentation, rights, technical and preservation records, and an accession record.
+
+Record as of 29 November 2026, Ethereum block 26,521,155 (13:17:11 UTC). Program ID `6529NM-AP-03`. Terraforms contract `0x4e1f41613c9084fdb9e34e11fae9412427480e56`. Decision [`6529NM-GOV-1661405`](../../governance/6529NM-GOV-1661405.json), Museum Wave drop serial 1661405. [Program record](program.json) and [evidence](../../../evidence/terraforms-acquisition-authorization/summary.json).

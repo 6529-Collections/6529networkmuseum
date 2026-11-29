@@ -6,7 +6,7 @@ This directory is the initial public-facing scholarship layer for the Keys and G
 
 Keys and Gates is a public photographic acquisition page linked to Curated Acquisition `6529NM-CA-2026-002` and Acquisition Program `6529NM-AP-01`. It presents sixteen photographs selected in 2026. Visitor state: **Selected through the Keys and Gates acquisition program; acquisition pending. Not yet minted; minting route under consideration.** The supporting institutional record retains the formal lifecycle evidence and registrar boundary.
 
-The public catalogue is linked to Acquisition Program `6529NM-AP-01` and its program Wave. It does not replace or amend the canonical program and outcome records. The [funding and artist payment amendment](funding-and-artist-payment-amendment-2026-11-29.md) records the Main Stage funding card, the proceeds received, and the 0.5 ETH payment for each selected work on 16 September 2026. Selection and payment are complete; minting is pending.
+The public catalogue is linked to Acquisition Program `6529NM-AP-01` and its program Wave. It does not replace or amend the canonical program and outcome records. The sixteen photographs are [paid for](funding-and-artist-payment-amendment-2026-11-29.md) and not yet minted. On 16 September 2026 the Museum Safe paid 0.5 ETH for each; fifteen payments are matched to the artist's own wallet.
 
 ## Corpus map
 
