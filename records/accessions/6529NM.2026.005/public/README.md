@@ -3,15 +3,15 @@
 Six photographs by Sebastião Salgado from *Amazônia*, made between 2016 and
 2019. Gift of punk6529, 2026. Object numbers 6529NM.2026.005.01–.06.
 
-Made between 2016 and 2019, the photographs bring together forest, mountains,
-water and weather, a portrait at Maronal and a gathering at Nova Esperança.
-They come from Salgado's 2022 *Amazônia* digital edition.
+They show forest beside the Jaú River, the Imeri mountains, weather and a
+river in Roraima, a portrait at Maronal and a gathering at Nova Esperança.
+All six come from Salgado's 2022 *Amazônia* digital edition.
 
 ## Catalogue
 
-- [Forest, Water, and Community](forest-water-and-community.md)
-- [Sebastião Salgado: a practice of sustained projects](sebastiao-salgado.md)
-- [Amazônia: photographs, books and a digital edition](amazonia-project.md)
+- [Six photographs from *Amazônia*](forest-water-and-community.md)
+- [Sebastião Salgado](sebastiao-salgado.md)
+- [*Amazônia* and its 2022 edition](amazonia-project.md)
 - [A gift of six Amazônia photographs](acquisition-narrative.md)
 
 | Object | Photograph | Token |
@@ -35,14 +35,12 @@ They come from Salgado's 2022 *Amazônia* digital edition.
 - [Gift acceptance authorization](../gift-acceptance-authorization.json)
 - [Accession processing record](../accession-statement.json)
 
-The exact transfer, finalized custody, source-file fixity, photographic
-characterization and indexed provenance are documented in six object records,
-six rights statements and six condition reports. The [accession certificate](../accession-certificate.json)
-records admission following the appointed independent Ultra review of the
-catalogue and intake evidence. Gift acceptance, title, custody and accession
-have separate dated entries.
-
-Both private regional source archives passed exact-version restoration:
-341 files verified and eighteen display images rebuilt identically from each.
-The source package and later publication editions retain distinct archive
-scopes. The [admission statement](accession.md) describes the act and continuing care.
+Six object records, six rights statements and six condition reports document
+the transfer, custody, files and provenance of each photograph. The
+[accession certificate](../accession-certificate.json) records the accession,
+made after an AI reviewer appointed by punk6529 approved the catalogue and
+gift records; gift acceptance, title, custody and accession each have a dated
+entry. Both archive copies of the source files were restored on 13 September
+2026: 341 files checked, and all 18 display images rebuilt byte for byte from
+each. The [accession statement](accession.md) describes the accession and the
+care that follows.

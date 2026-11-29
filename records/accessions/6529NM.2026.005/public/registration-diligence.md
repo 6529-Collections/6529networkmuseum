@@ -1,60 +1,51 @@
 # Registration diligence
 
 **Scope:** Six Amazônia photographs, lot 6529NM.2026.005.\
-**Prepared:** 13 September 2026; independent intake review approved.
+**Prepared:** 13 September 2026.
 
-The donor's unrestricted-gift declaration, the exact proposal and the
-completed delivery supply the Museum's title and acceptance basis. The
-[title record](title-rights-and-display.md) binds that declaration to the six
-tokens and their single donor-to-Museum transfer. No consideration or
-continuing donor condition is recorded. No further donor questionnaire is
-required for the documented Museum uses.
+The donor's Deed of Gift of 29 November 2026, the approved proposal and the
+delivery of 13 September establish the Museum's title and its acceptance of
+the gift; the [title record](title-rights-and-display.md) sets them out. The
+gift carries no payment and no continuing condition.
 
-## Control and encumbrance assessment
+## Ownership and claims
 
-The retained finalized-block reads show Museum ownership and zero
-token-specific approvals for all six objects. The receipt-verified indexed
-history joins each mint to the Museum transfer. The source files, token
-identities and donor instruction agree on the object schedule. No adverse
-title claim, pledge, custody dispute or competing gift condition was
-identified in the materials examined for this accession.
+Reads of the contract at a finalized block show the Museum as owner of all
+six tokens, with no approvals on any of them. The ownership history, checked
+against each transaction receipt, runs from each mint to the Museum. The
+source files, the tokens and the donor's instruction name the same six works.
+The materials examined show no competing claim, pledge, custody dispute or
+gift condition.
 
-This assessment has a defined scope. Zero token-specific approval does not
-exclude an approval-for-all operator. Public wallet records do not expose
-every private agreement, legal claim or security incident. No universal
-certificate of freedom from encumbrance is asserted. These limits remain
-part of ordinary stewardship and do not create a request for more donor
-rights information. Any later adverse claim or custody discrepancy requires
-a dated registrar assessment.
+Two limits apply. The check found no approvals on the six tokens but does
+not rule out an operator approved for all of the Museum's tokens, and public
+wallet records do not show private agreements, legal claims or security
+incidents. A registrar will assess and date any later claim or custody
+discrepancy.
 
-Contract administration is described in the
-[technical review](technical-and-condition-review.md). Metadata authority
-remains distinct from Museum token custody and photographic copyright.
+The [technical review](technical-and-condition-review.md) sets out who
+administers the contract. Control of the metadata, custody of the tokens and
+the photographer's copyright are held by different parties.
 
-## Exact-address sanctions screen
+## Sanctions search
 
-On 13 September 2026, the Museum used the official
-[OFAC Sanctions List Search](https://sanctionssearch.ofac.treas.gov/).
-The digital-currency-address field was searched with all other filters at
-All or blank and minimum name score 100. A known listed address first
-returned CHATEX, CYBER2, SDN. The donor, Museum custody address, token
-contract, implementation, owner, four admins and registered extension then
-each returned zero results: ten exact-address searches in total.
+On 13 September 2026 the Museum searched the US Treasury's
+[OFAC Sanctions List Search](https://sanctionssearch.ofac.treas.gov/) by
+digital-currency address, with an exact-match setting. A test search for an
+address known to be listed returned its entry, as expected. Ten addresses then
+returned no results: the donor, the Museum, the token contract, its
+implementation, its owner, its four admins and its registered extension. The
+Museum's screening record keeps the time of each search, the addresses, the
+results and the list dates the site displayed.
 
-The [screening record](../../../../evidence/salgado-amazonia-diligence/ofac-address-screening.json)
-retains the individual observation times, exact addresses, rendered results,
-positive control and displayed list-update dates. It records structured
-observations of the official interface, without claiming retained HTTP
-response bytes.
+The result covers those ten addresses on 13 September 2026. The search did
+not identify the people behind the wallets, screen names, trace
+transactions, apply the 50 Percent Rule or check other governments' lists,
+and it is not a legal clearance.
 
-The finding is limited to those addresses at that time. It does not identify
-the civil person behind a wallet, screen names, trace transaction exposure,
-apply the 50 Percent Rule, search other authorities' lists or establish a
-general legal clearance.
+## Status
 
-## Completion assessment
-
-Title and donor terms, exact custody, contract authority, provenance,
-the scoped encumbrance assessment and exact-address screening are documented.
-The source archive has passed two regional restoration tests. The [accession certificate](../accession-certificate.json) records
-admission to the Collection.
+Title, the donor's terms, custody, control of the contract, ownership history,
+claims and the sanctions search are documented above, and both archive copies
+of the source files have been restored. The
+[accession certificate](../accession-certificate.json) records the accession.

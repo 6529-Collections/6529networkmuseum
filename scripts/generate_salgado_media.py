@@ -39,6 +39,16 @@ WIDTHS = (640, 1280, 2400)
 TRANSFORM = "webp-v2-q82-m6-fixed-icc"
 CDN = "https://d3lqz0a4bldqgf.cloudfront.net"
 CACHE = "public, max-age=31536000, immutable"
+# Alt text revised on 29 November 2026 after the language review of PR #71. The
+# retained preparation record keeps the 13 September descriptions.
+ALT_TEXT = {
+    226: "Black-and-white photograph of dense forest: slender pale tree trunks rise through drooping palm fronds, with dark gaps between the plants and no sky.",
+    1117: "Black-and-white photograph of a dark ridge in front of a long, flat-topped cliff, with bright clouds above and a hazy forest plain to the left.",
+    2059: "Black-and-white aerial photograph of tall bright clouds over forest, with pale curtains of rain near the horizon and broad cloud shadows on the trees.",
+    2216: "Black-and-white vertical portrait of a young person looking at the camera, a dark painted band across the eyes, dots on the cheeks and pale strands over the forehead and beside the face, on a dark background.",
+    2768: "Black-and-white aerial photograph of a pale river winding in tight bends through dark forest that fills the frame.",
+    4697: "Black-and-white photograph of a person in a broad feather headdress at right, holding a dark carved object upright, with people standing farther back in a forest clearing.",
+}
 
 
 class SalgadoMediaError(ValueError):
@@ -103,7 +113,7 @@ def build_manifest(generated_at: str, root: Path = ROOT) -> dict:
                 "colour_profile_status": display["colour_profile_status"],
             },
             "presentation": {
-                "role": "web_presentation_surrogate", "alt_text": display["accessibility_text"],
+                "role": "web_presentation_surrogate", "alt_text": ALT_TEXT.get(source["token_id"], display["accessibility_text"]),
                 "alt_text_status": "reviewed_accessibility_description",
                 "public_widths": list(WIDTHS), "derivatives": derivatives,
             },
@@ -135,7 +145,7 @@ def build_manifest(generated_at: str, root: Path = ROOT) -> dict:
             "overwrite_policy": "fail if an existing key does not contain the declared bytes",
         },
         "rights_boundary": {
-            "status": "Credited ordinary Museum display under the recorded unrestricted-gift determination; photograph copyright retained",
+            "status": "Credited Museum display. Copyright stays with the rights holders.",
             "source_originals": "The exact retained JPEGs remain source objects. The public payload contains only the reviewed WebPs; source originals and their embedded metadata remain in restricted preservation storage.",
             "technical_transformation": "Full-frame colour conversion, proportion-preserving Lanczos resize and WebP compression; no crop, retouching, watermark or alteration of depicted content.",
             "no_general_reuse": "Ordinary Museum use does not grant a general third-party reproduction, commercial-use, sublicensing or model-training licence.",

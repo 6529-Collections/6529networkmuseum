@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6c3e1d7d9093d3183b72ff3316a606300023fe7eac5d9eb090fc7aa7fece2ff5"
+      "digest": "0xb8fe26f266611d65e909dc9cdf47fd1c9ad78558f2c9f0bfb93db6b28640e298"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -49,26 +49,26 @@
         "evidence_class": "B",
         "label": "Museum display and rights determination",
         "observed_at": "2026-09-13T22:41:23.205Z",
-        "sha256": "sha256:5511fe686dcfb73f81e4a15845a7be25644c6589230ffb4af86adabe3252f1ff",
+        "sha256": "sha256:5224ce0eca53559efb328016810c9f2cb5610217639aefcc4e63389074ad96c9",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
       },
       {
         "evidence_class": "B",
-        "label": "Accession web presentation authority",
+        "label": "Display rule",
         "observed_at": "2026-11-05T09:08:50Z",
-        "sha256": "sha256:3faf9bf821a241a096b38b71c3f6b2a27831c283a8f3c0e4341ccd81401e1dda",
+        "sha256": "sha256:e9ddc66c407e9544675140c9171bf135e1d058b5fabc1944d26aeb8eeb7d48ab",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
       },
       {
         "evidence_class": "C",
-        "label": "Accession responsive presentation manifest",
+        "label": "Image sizes and sources",
         "observed_at": "2026-11-29T13:24:46Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/presentation-manifest.json"
       }
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a14585f733c6732d7a0d2cb77f6b1243861d7bfa05c5ec05e72b6902a47c315f",
+    "payload_sha256": "sha256:4bca7187dbadc2a14bf4bb062f957c2a7eb3ff82fbcfb03648ccef3437cb51aa",
     "preferred_label": "Aerial view, Roraima: clouds and rain",
     "profile": {
       "media": {
@@ -77,12 +77,12 @@
             "evidence_class": "E",
             "label": "Individual object entry",
             "observed_at": "2026-11-05T09:08:50Z",
-            "sha256": "sha256:c377aaf2ccf4d40265c8f6f9debb1807490c6777c84cca99fd7c44d083c06b5c",
+            "sha256": "sha256:412e155f96bf37b7a9b065f901ca679c2e77bcb4a266b826f312eb4fa70d8dc5",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/6529NM.2026.005.03.md"
           },
           {
             "evidence_class": "C",
-            "label": "Accession responsive presentation manifest",
+            "label": "Image sizes and sources",
             "observed_at": "2026-11-29T13:24:46Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/presentation-manifest.json"
           }
@@ -90,7 +90,7 @@
         "accessibility_publication_entity_id": null,
         "accessibility_status": "provided",
         "accessibility_subject_policy": "not_applicable",
-        "accessibility_text": "Bright clouds and distant rain above forest crossed by broad cloud shadows.",
+        "accessibility_text": "Black-and-white aerial photograph of tall bright clouds over forest, with pale curtains of rain near the horizon and broad cloud shadows on the trees.",
         "allowed_ui_affordances": [
           "view",
           "thumbnail",
@@ -98,11 +98,11 @@
           "alt_text",
           "copy_citation"
         ],
-        "credit": "Gift of punk6529. Photograph © Sebastião Salgado.",
+        "credit": "Gift of punk6529, 2026. © Sebastião Salgado",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
-          "basis": "Byte-identical derivative regenerated independently from each restored regional source package.",
+          "basis": "Rebuilt byte for byte from each archive copy.",
           "digest": "sha256:3e167ca316d11466266b6b8a65d12d03b9dbff9cdfbded3f5a66b5e9ae47d8fb",
           "status": "verified",
           "verified_at": "2026-09-13T22:41:23.205Z"
@@ -120,14 +120,14 @@
               "evidence_class": "B",
               "label": "Museum display and rights determination",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:5511fe686dcfb73f81e4a15845a7be25644c6589230ffb4af86adabe3252f1ff",
+              "sha256": "sha256:5224ce0eca53559efb328016810c9f2cb5610217639aefcc4e63389074ad96c9",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
             },
             {
               "evidence_class": "B",
-              "label": "Accession web presentation authority",
+              "label": "Display rule",
               "observed_at": "2026-11-05T09:08:50Z",
-              "sha256": "sha256:3faf9bf821a241a096b38b71c3f6b2a27831c283a8f3c0e4341ccd81401e1dda",
+              "sha256": "sha256:e9ddc66c407e9544675140c9171bf135e1d058b5fabc1944d26aeb8eeb7d48ab",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
             }
           ],
@@ -159,7 +159,7 @@
             },
             {
               "evidence_class": "C",
-              "label": "Accession responsive presentation manifest",
+              "label": "Image sizes and sources",
               "observed_at": "2026-11-29T13:24:46Z",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/presentation-manifest.json"
             }
@@ -175,7 +175,7 @@
         "subject_entity_id": "6529NM-W-0032",
         "token_source_fixity": {
           "algorithm": "sha256",
-          "basis": "Retained source JPEG verified against the approved source snapshot; no assertion about future gateway responses.",
+          "basis": "Matches the source JPEG checked in August 2026.",
           "digest": "sha256:29ecd8ee4657f93c2978be0a3e14db813d12efecf606b00c7eda15185870e2f6",
           "status": "verified",
           "verified_at": "2026-09-13T22:41:23.205Z"
@@ -233,19 +233,19 @@
           "evidence_class": "B",
           "label": "Museum display and rights determination",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "sha256": "sha256:5511fe686dcfb73f81e4a15845a7be25644c6589230ffb4af86adabe3252f1ff",
+          "sha256": "sha256:5224ce0eca53559efb328016810c9f2cb5610217639aefcc4e63389074ad96c9",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
         },
         {
           "evidence_class": "B",
-          "label": "Accession web presentation authority",
+          "label": "Display rule",
           "observed_at": "2026-11-05T09:08:50Z",
-          "sha256": "sha256:3faf9bf821a241a096b38b71c3f6b2a27831c283a8f3c0e4341ccd81401e1dda",
+          "sha256": "sha256:e9ddc66c407e9544675140c9171bf135e1d058b5fabc1944d26aeb8eeb7d48ab",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/web-presentation-authority.md"
         },
         {
           "evidence_class": "C",
-          "label": "Accession responsive presentation manifest",
+          "label": "Image sizes and sources",
           "observed_at": "2026-11-29T13:24:46Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/presentation-manifest.json"
         }

@@ -1,12 +1,11 @@
-# Sebastião Salgado: a practice of sustained projects
+# Sebastião Salgado
 
-
-Sebastião Salgado built his career around photographic projects pursued over
-years and assembled into books and exhibitions. *Workers*, *Migrations*,
-*Genesis* and *Amazônia* address subjects on a large scale: manual labour,
-displacement, the natural world and the Amazon. Their cumulative form is
-central to his practice. Individual photographs acquire further meaning
-through the places, people and events brought alongside them.
+Sebastião Salgado worked in series that took years and ended as books and
+exhibitions: *Workers* on manual labour, *Migrations* on displacement,
+*Genesis* on the natural world and *Amazônia* on the Amazon. A single Salgado
+photograph rarely stands alone. Its meaning depends on the photographs set
+beside it, and on Lélia Wanick Salgado, who designed the books and arranged
+the exhibitions.
 
 ## Working in series
 
@@ -15,18 +14,17 @@ the International Coffee Organization before turning to photography in 1973.
 He worked with Sygma, Gamma and Magnum Photos. In 1994 he and Lélia Wanick
 Salgado established Amazonas Images.[^1]
 
-His economic training preceded a sustained interest in how people work and
-live within larger social conditions. *Other Americas* and *Sahel*, both
+He came to photography from economics, and his early series follow how
+people work and where they are forced to move. *Other Americas* and *Sahel*, both
 published in 1986, were followed by *Workers* in 1993 and *Migrations* in 2000.
 Writing in 1999, Lisa Hostetler identified the series as essential to the
 context Salgado gives his subjects.[^2]
 
-This way of working made editing and publication consequential parts of the
-practice. Lélia shaped the design of the books and the arrangement of the
-exhibitions. Her work gave the accumulated photographs an order, pace and physical
-setting.[^3]
+Working in series made editing part of the work. Lélia Wanick Salgado
+designed the books and arranged the exhibitions, deciding the order of the
+photographs and the rooms they hung in.[^3]
 
-## Documentary photography and beauty
+## Sontag and Wiley
 
 Salgado's dramatic black-and-white style has prompted a substantial critical
 debate. Discussing *Migrations* in 2002, Susan Sontag questioned its treatment
@@ -37,7 +35,7 @@ histories.[^4]
 Chris Wiley, writing in 2025, defended the force of Salgado's style. In his
 reading, photographic beauty could intensify the act of bearing witness.[^5]
 
-## The environmental projects
+## *Genesis* and *Amazônia*
 
 *Genesis*, published in 2013, brought landscapes, wildlife and Indigenous
 communities to the centre of his work. *Amazônia*, published in 2021,

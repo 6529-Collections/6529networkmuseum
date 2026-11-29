@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x921221b166a3ce322aa08fcebdc17f263d6dbc930afcc01da838108d6b38d0fd"
+      "digest": "0x4f7076b5f5932f7e7121bbfd253328f6e85c576b10152958ec3d0fd27076f355"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "Collection essay",
         "observed_at": "2026-11-05T09:08:50Z",
-        "sha256": "sha256:a95b9f99d3476d6020b7535b1eb83e435f092e561b9a8c57ac9e47ec9fbf4150",
+        "sha256": "sha256:da5c4efb11e33442810d47e1d592be01ff456870296a4a243719b317f2e6a754",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/forest-water-and-community.md"
       },
       {
@@ -53,7 +53,7 @@
     ],
     "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:e0797ae000a9e6e8a03611ab9ed1d589cae3416d00b5e596417e14d3e37430bb",
+    "payload_sha256": "sha256:4d384779ca3f800b9e7af66dcea348dfb26f71c7edb54758aacc8356d66932cb",
     "preferred_label": "Amazônia: Forest, Water, and Community",
     "profile": {
       "acquisition_method": "donation",
@@ -63,7 +63,7 @@
           "evidence_class": "E",
           "label": "Collection essay",
           "observed_at": "2026-11-05T09:08:50Z",
-          "sha256": "sha256:a95b9f99d3476d6020b7535b1eb83e435f092e561b9a8c57ac9e47ec9fbf4150",
+          "sha256": "sha256:da5c4efb11e33442810d47e1d592be01ff456870296a4a243719b317f2e6a754",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/forest-water-and-community.md"
         },
         {
@@ -101,11 +101,11 @@
               "evidence_class": "B",
               "label": "Museum display and rights determination",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:5511fe686dcfb73f81e4a15845a7be25644c6589230ffb4af86adabe3252f1ff",
+              "sha256": "sha256:5224ce0eca53559efb328016810c9f2cb5610217639aefcc4e63389074ad96c9",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
             }
           ],
-          "notes": "Full-frame, credited and accessible Museum presentation is ready.",
+          "notes": "Shown whole, with credit and alt text.",
           "status": "verified_with_conditions"
         },
         "mint": {
@@ -132,7 +132,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
             }
           ],
-          "notes": "The six works were donated without consideration.",
+          "notes": "Given at no cost to the Museum.",
           "status": "not_applicable"
         },
         "preservation": {
@@ -146,7 +146,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
             }
           ],
-          "notes": "Both source archives passed restoration; subsequent publication editions are retained through separate captures.",
+          "notes": "Both archive copies restored; later texts archived separately.",
           "status": "in_progress"
         },
         "rights": {
@@ -156,11 +156,11 @@
               "evidence_class": "B",
               "label": "Museum display and rights determination",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:5511fe686dcfb73f81e4a15845a7be25644c6589230ffb4af86adabe3252f1ff",
+              "sha256": "sha256:5224ce0eca53559efb328016810c9f2cb5610217639aefcc4e63389074ad96c9",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/title-rights-and-display.md"
             }
           ],
-          "notes": "Ordinary credited Museum use is recorded; no general third-party reuse licence is asserted.",
+          "notes": "The Museum may show and publish the photographs with credit. It grants no licence for reuse by others.",
           "status": "verified_with_conditions"
         },
         "technical": {
@@ -174,7 +174,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
             }
           ],
-          "notes": "The JPEGs decode and display; mutable metadata authority and retrieval dependencies remain documented.",
+          "notes": "The files decode and display. The contract’s owner and admins can change the metadata.",
           "status": "verified_with_conditions"
         },
         "title": {
@@ -187,7 +187,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
             }
           ],
-          "notes": "The Museum records the donor’s transferable token interest separately from copyright.",
+          "notes": "The gift passed the donor’s interest in the tokens; copyright stays with the rights holders.",
           "status": "verified"
         }
       },
@@ -213,7 +213,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
             }
           ],
-          "notes": "The independently reviewed six-work gift is admitted to the permanent Collection.",
+          "notes": "In the Collection since 13 September 2026.",
           "observation_id": "6529NM-CA-OBS-0006",
           "observed_at": "2026-09-13T22:41:23.205Z",
           "source_record_ids": [
@@ -234,7 +234,7 @@
           "6529NM.2026.005.GAA-01"
         ]
       },
-      "public_credit": "Gift of punk6529",
+      "public_credit": "Gift of punk6529, 2026",
       "source_work_record_ids": [
         "6529NM.2026.005.01",
         "6529NM.2026.005.02",
@@ -294,7 +294,7 @@
           "evidence_class": "E",
           "label": "Collection essay",
           "observed_at": "2026-11-05T09:08:50Z",
-          "sha256": "sha256:a95b9f99d3476d6020b7535b1eb83e435f092e561b9a8c57ac9e47ec9fbf4150",
+          "sha256": "sha256:da5c4efb11e33442810d47e1d592be01ff456870296a4a243719b317f2e6a754",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/forest-water-and-community.md"
         },
         {

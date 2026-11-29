@@ -1,13 +1,10 @@
 # A gift of six Amazônia photographs
 
+On 13 September 2026 punk6529 gave the 6529 Network Museum six photographs by [Sebastião Salgado](/museum/network/artists/sebastiao-salgado), accessioned as **6529NM.2026.005**, objects **.01–.06**, under the title *Amazônia: Forest, Water, and Community*.[^1] Four are landscapes, two of them aerial views over Roraima; two were made in the Indigenous communities of Maronal and Nova Esperança.
 
-Punk6529 donated six photographs by [Sebastião Salgado](/museum/network/artists/sebastiao-salgado) to the 6529 Network Museum on 13 September 2026. The Museum accessioned them as **6529NM.2026.005**, objects **.01–.06**, under the title *Amazônia: Forest, Water, and Community*.[^1]
+The Museum Wave adopted the proposal for the six-work gift on 30 August 2026. The tokens arrived on 13 September, and the Museum accepted and accessioned them the same day ([chronology](source-and-chronology.md)).[^2]
 
-The gift comprises four landscapes and two photographs made in the Indigenous communities of Maronal and Nova Esperança.
-
-The Museum Wave adopted the proposal for the six-work gift on 30 August 2026. Delivery, gift acceptance and accession are documented in the [source chronology](source-and-chronology.md) and [accession certificate](../accession-certificate.json).[^2]
-
-The gift is unrestricted. The credit is **Gift of punk6529. Photograph © Sebastião Salgado.**[^3]
+The gift is unrestricted. Credit: **Gift of punk6529, 2026. © Sebastião Salgado**[^3]
 
 
 [^1]: [Accession statement](accession.md) and certificate [6529NM-ACC-2026-005](../accession-certificate.json).

@@ -1,19 +1,19 @@
 # Display and preservation
 
-**Scope:** Six finished photographic JPEG manifestations and their token,
-metadata, provenance, title and catalogue documentation.\
-**Status:** Source retention, two regional replicas and offline restoration
-verified; independent intake review is approved. Later admission/publication editions have a separate archive scope.
+**Scope:** Six photographs as JPEG files, with their tokens, metadata,
+ownership history, title and catalogue.\
+**Checked:** 13 September 2026; both archive copies restored. Texts written later are archived separately.
 
-The source JPEGs remain unchanged. Each file has a recorded SHA-256 digest,
-byte count, decoded dimensions, orientation and embedded colour profile. The
-six metadata responses are retained separately, including the issuer's
-captions and date codes. The package also retains the evidence for tokenURI,
-finalized custody and transfer provenance.
+The source JPEGs stay unchanged. For each file the Museum records a checksum,
+the size, the dimensions, the orientation and the embedded colour profile. The
+six metadata files, with the edition's captions and date codes, are kept
+separately, together with the records of each token's metadata address,
+custody and ownership history.
 
-The Museum's display position covers ordinary credited exhibition, catalogue,
-educational presentation and faithful copies for care. The artist's copyright
-and gift credit are identified in the rights record.
+The Museum shows the photographs with credit in exhibitions, the catalogue
+and teaching, and keeps faithful copies for their care. The
+[title record](title-rights-and-display.md) names the copyright holder and
+the gift credit.
 
 ## Presentation instructions
 
@@ -28,32 +28,30 @@ and gift credit are identified in the rights record.
   removes precise location fields from presentation copies while retaining
   original metadata in the private source package.
 - Present artist, descriptive/source caption, photographic year, edition
-  token number and “Gift of punk6529. Photograph © Sebastião Salgado.” Keep
-  the Museum's descriptive titles distinguishable from issuer titles.
+  token number and “Gift of punk6529, 2026. © Sebastião Salgado”. Keep
+  the Museum's descriptive titles distinct from the edition's titles.
 - Provide concise visual alternative text. Identify communities through the
   source captions; do not infer the names of photographed individuals.
 
-## Recovery scope
+## Recovery
 
 Recovery means extracting and verifying the six source JPEGs and metadata
-responses, then rebuilding the display copies without using the issuer's
+responses, then rebuilding the display copies without using the edition's
 gateway. It also requires the source manifest, technical profile, rights
 determination and chain evidence. Camera originals and unheld physical prints
 are outside this package's scope.
 
-A working directory and a second directory on the same host do not satisfy
-the independent-copy requirement. The archival record must identify two
-recoverable storage objects, their version/fixity evidence and a restoration
-test. Private locations and access details remain outside the public repository;
-the public record identifies custodial aliases and the verified scope.
+Two copies count as independent only when they are separate stored objects,
+each with its own version and checksum record and a tested restoration; two
+folders on one machine do not qualify. The public record names the copies by
+alias. Their locations and access details stay private.
 
-The package's ability to reproduce these six photographs is separate from
-the long-term availability of Ethereum, the issuer's metadata services, or
-the broader *Amazônia* edition. Preserve both the recorded URI and the exact
-bytes so a changed endpoint can be investigated without losing the observed
-manifestation.
+The package can rebuild these six photographs whatever happens to Ethereum,
+the edition's metadata service or the wider *Amazônia* edition. The Museum
+keeps both the recorded metadata address and the exact files, so a changed
+address can be traced back to what was first recorded.
 
-## Verified source-package restoration
+## Restoration test, 13 September 2026
 
 On 13 September 2026, two private, encrypted, versioned regional archive
 objects were downloaded by their exact version identifiers. Each 43,150,603-byte
@@ -62,23 +60,18 @@ archive matched SHA-256
 All 341 internal files passed the manifest's length and checksum checks.
 
 From each restored package, the six JPEGs decoded and all 18 display copies
-were rebuilt without an issuer gateway. Every rebuilt copy matched the
-previously prepared WebP bytes. The
-[restoration record](../../../../evidence/salgado-amazonia-preservation/restoration-summary.json)
-documents the method and results, using custodial aliases. Exact storage
-locations and object-version receipts remain restricted.
+were rebuilt without the edition's gateway. Every rebuilt copy matched the
+earlier display files byte for byte. The Museum's restoration record gives
+the method and results under the storage aliases; storage locations and
+version receipts stay private.
 
-The two regional copies share one AWS account and its administration. The
-source-preservation scope is recoverable, while later catalogue amendments,
-the binding review and the eventual publication edition require a subsequent
-package edition. The archive does not purport to contain documents written
-after its capture.
+Both regional copies sit in one AWS account under one administration. They
+restore the source package as captured on 13 September 2026. Texts written
+after that date go into a later archive edition.
 
 ## Display copies
 
-The eighteen approved display copies are now organized under the Museum's
-existing content-addressed accession-media paths. Their
-[presentation manifest](presentation-manifest.json) binds each photograph
-to its 640-, 1280- and 2400-pixel copies, source identity and
-[web presentation authority](web-presentation-authority.md).
-The image bytes are identical to the previously verified copies.
+The [presentation manifest](presentation-manifest.json) lists each
+photograph's 640-, 1,280- and 2,400-pixel copies, its source and the
+[display rule](web-presentation-authority.md). The files are the same, byte
+for byte, as the copies checked on 13 September.

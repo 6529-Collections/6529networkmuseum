@@ -1,5 +1,7 @@
 # Proposed gift: Sebastião Salgado, *Amazônia*
 
+*Proposal as published, 25 August 2026.*
+
 Six photographs move from the forest floor to the mountain and river systems
 above it, then return to two Indigenous communities whose lives cannot be
 separated from this land. Together they offer a concentrated view of

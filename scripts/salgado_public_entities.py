@@ -62,8 +62,8 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
     se = ev('Source files and metadata', 'evidence/salgado-amazonia-sources/manifest.json', 'C')
     pe = ev('Two regional source-package restoration tests', 'evidence/salgado-amazonia-preservation/restoration-summary.json', 'C')
     re = ev('Museum display and rights determination', BASE + '/public/title-rights-and-display.md')
-    me = m.evidence('Accession responsive presentation manifest', media_path, media['generated_at'], 'C')
-    de = ev('Accession web presentation authority', BASE + '/public/web-presentation-authority.md')
+    me = m.evidence('Image sizes and sources', media_path, media['generated_at'], 'C')
+    de = ev('Display rule', BASE + '/public/web-presentation-authority.md')
     essay = ev('Collection essay', BASE + '/public/forest-water-and-community.md', 'E')
 
     def finish(relative, payload):
@@ -107,13 +107,13 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
     facts = {}
     fact_specs = {
         'mint': ('verified', 'Minted in 2022.', ev('Ownership history from mint to Museum', 'evidence/salgado-amazonia-provenance/summary.json', 'A')),
-        'payment': ('not_applicable', 'The six works were donated without consideration.', ge),
-        'title': ('verified', 'The Museum records the donor’s transferable token interest separately from copyright.', ce),
+        'payment': ('not_applicable', 'Given at no cost to the Museum.', ge),
+        'title': ('verified', 'The gift passed the donor’s interest in the tokens; copyright stays with the rights holders.', ce),
         'custody': ('verified', 'The six tokens were verified at finalized Ethereum block 25971024.', ev('Finalized custody', 'evidence/salgado-amazonia-custody/summary.json', 'A')),
-        'rights': ('verified_with_conditions', 'Ordinary credited Museum use is recorded; no general third-party reuse licence is asserted.', re),
-        'technical': ('verified_with_conditions', 'The JPEGs decode and display; mutable metadata authority and retrieval dependencies remain documented.', se),
-        'preservation': ('in_progress', 'Both source archives passed restoration; subsequent publication editions are retained through separate captures.', pe),
-        'display': ('verified_with_conditions', 'Full-frame, credited and accessible Museum presentation is ready.', re)}
+        'rights': ('verified_with_conditions', 'The Museum may show and publish the photographs with credit. It grants no licence for reuse by others.', re),
+        'technical': ('verified_with_conditions', 'The files decode and display. The contract’s owner and admins can change the metadata.', se),
+        'preservation': ('in_progress', 'Both archive copies restored; later texts archived separately.', pe),
+        'display': ('verified_with_conditions', 'Shown whole, with credit and alt text.', re)}
     for name, (status, note, evidence) in fact_specs.items():
         facts[name] = {'status': status, 'as_of': at, 'notes': note, 'evidence_refs': [evidence]}
     for i, (wid, mid, source, display) in enumerate(zip(WORKS, MEDIA, sources['objects'], media['items']), 1):
@@ -124,7 +124,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
         # The recorded caption year is distinct from the NFT release year.
         import re as regex
         text = (m.ROOT / BASE / 'public' / (oid + '.md')).read_text(encoding='utf8')
-        year = regex.search(r'\*\*Date:\*\* (\d{4})', text).group(1)
+        year = regex.search(r'\*, from \*Amazônia\*, (\d{4})', text).group(1)
         entity(wid, 'WORK', title, wid, '/museum/network/works/' + wid,
             {'profile_type': 'WORK', 'title': title, 'creator_entity_ids': [ARTIST],
              'creation_date': {'display': year, 'status': 'established', 'earliest': year + '-01-01', 'latest': year + '-12-31', 'evidence_refs': [oe, se]},
@@ -135,7 +135,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
              'lifecycle_observations': [m.lifecycle_observation(f'6529NM-W-OBS-{39+i:04d}', 'accessioned_into_permanent_collection', 'accessioned', at, [CERT, oid], 'Gift of punk6529, 13 September 2026.', [ce])],
              'component_references': [m.authoritative_typed_reference('component', oid, 'WORK_DESCRIPTION', [ce])],
              'manifestation_references': [m.governed_typed_reference(identity_inventory, 'manifestation', oid + '.TOKEN', oid, [se], source_status='verified')],
-             'identity_boundary': 'Photographic image, token, Museum title, copyright and accession are distinct records.', 'evidence_refs': [oe, ce, se]},
+             'identity_boundary': f'Sebastião Salgado’s photograph {title}, {year}, issued as token {source["token_id"]} of the Amazônia digital edition, 2022.', 'evidence_refs': [oe, ce, se]},
              references + [oid, ARTIST, PROJECT, GROUP, ACCESSION], [oe, ce, se], [mid])
         if display['work_entity_id'] != wid or display['media_reference_entity_id'] != mid or display['source']['sha256'] != source['image']['sha256']:
             raise ValueError(f'Salgado presentation identity mismatch: {wid}')
@@ -146,11 +146,11 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
             raise ValueError(f'Salgado media fixity mismatch: {image_path}')
         profile = m.media_profile('museum_generated_public_derivative', None, image_path, 'image/webp', True, derivative['width'], derivative['height'],
             display['presentation']['alt_text'], 'provided', wid, obj['credit_line'], 'cleared_with_conditions', 'retrieved', [oid, LOT + f'.RIGHTS.{i:02d}'], PUBLICATION_AT,
-            {'status': 'verified', 'algorithm': 'sha256', 'digest': digest, 'verified_at': at, 'basis': 'Byte-identical derivative regenerated independently from each restored regional source package.'},
+            {'status': 'verified', 'algorithm': 'sha256', 'digest': digest, 'verified_at': at, 'basis': 'Rebuilt byte for byte from each archive copy.'},
             ['view', 'thumbnail', 'hero', 'alt_text', 'copy_citation'], source_byte_size=derivative['byte_size'],
             transform='Full-frame Adobe RGB to fixed sRGB; Lanczos resize; WebP quality 82, method 6; EXIF/XMP stripped.',
             token_source_locator={'uri': source['image']['uri'], 'repository_path': None},
-            token_source_fixity={'status': 'verified', 'algorithm': 'sha256', 'digest': source['image']['sha256'], 'verified_at': at, 'basis': 'Retained source JPEG verified against the approved source snapshot; no assertion about future gateway responses.'},
+            token_source_fixity={'status': 'verified', 'algorithm': 'sha256', 'digest': source['image']['sha256'], 'verified_at': at, 'basis': 'Matches the source JPEG checked in August 2026.'},
             rights_label='Credited Museum display', rights_evidence_refs=[re, de], source_observation_evidence_refs=[se, pe, me], accessibility_evidence_refs=[oe, me])
         entity(mid, 'MEDIA_REFERENCE', title, None, None, profile, references + [wid, oid], [se, pe, re, de, me])
         for predicate, source_id, target in [('ARTIST_CREATES_WORK', ARTIST, wid), ('PROJECT_CONTEXTUALIZES_WORK', PROJECT, wid), ('CURATED_ACQUISITION_BRINGS_TOGETHER_WORK', GROUP, wid), ('ACCESSION_ADMITS_WORK', ACCESSION, wid), ('COLLECTION_CONTAINS_WORK', collection, wid), ('ENTITY_HAS_MEDIA', wid, mid)]:
@@ -159,15 +159,15 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
                          'COLLECTION_CONTAINS_WORK': {'collection_membership_status': 'permanent_collection'},
                          'ENTITY_HAS_MEDIA': {'media_context': 'primary'}}.get(predicate, {})
             relation(predicate, source_id, target, [ce, oe], qualifier)
-    entity(ACCESSION, 'ACCESSION', 'Salgado accession ' + LOT, None, None,
+    entity(ACCESSION, 'ACCESSION', 'Gift of six photographs by Sebastião Salgado, 2026', None, None,
         {'profile_type': 'ACCESSION', 'accession_number': LOT, 'accession_status': 'complete', 'admitted_work_entity_ids': WORKS, 'source_accession_record_id': LOT, 'evidence_refs': [ce]}, references + WORKS, [ce])
     entity(GROUP, 'CURATED_ACQUISITION', TITLE, 'forest-water-and-community', '/museum/network/acquisitions/forest-water-and-community',
         {'profile_type': 'CURATED_ACQUISITION', 'title': TITLE, 'thesis': 'Six photographs by Sebastião Salgado from Amazônia, made between 2016 and 2019 in Amazonas, Roraima and Acre, given by punk6529 in 2026.',
          'acquisition_method': 'donation', 'program_or_pathway': {'kind': 'acquisition_program', 'entity_ids': [program], 'source_record_ids': [GAA]},
          'work_entity_ids': WORKS, 'source_work_record_ids': certificate['object_ids'], 'collection_effect': 'permanent_collection',
          'lifecycle': {'status': 'accessioned_into_permanent_collection', 'as_of': at, 'evidence_refs': [ce]},
-         'lifecycle_observations': [m.lifecycle_observation('6529NM-CA-OBS-0006', 'accessioned_into_permanent_collection', 'accessioned', at, [CERT, GAA], 'The independently reviewed six-work gift is admitted to the permanent Collection.', [ce])],
-         'independent_acquisition_facts': facts, 'public_credit': 'Gift of punk6529', 'evidence_refs': [essay, ce, ge]}, references + WORKS + [program, ACCESSION], [essay, ce, ge])
+         'lifecycle_observations': [m.lifecycle_observation('6529NM-CA-OBS-0006', 'accessioned_into_permanent_collection', 'accessioned', at, [CERT, GAA], 'In the Collection since 13 September 2026.', [ce])],
+         'independent_acquisition_facts': facts, 'public_credit': 'Gift of punk6529, 2026', 'evidence_refs': [essay, ce, ge]}, references + WORKS + [program, ACCESSION], [essay, ce, ge])
     relation('ACQUISITION_PROGRAM_PRODUCES_ACQUISITION', program, GROUP, [ge])
     relation('AGENT_PLAYS_ROLE', ARTIST, PROJECT, [pre], {'role': 'creator'})
     # Membership changes are new assertions in this review scope. The original
