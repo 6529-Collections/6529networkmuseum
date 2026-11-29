@@ -62,8 +62,8 @@ def alternate(value: str, kind: str, *sources: dict[str, str]) -> dict[str, obje
     return {"value": value, "variant_role": "alternate", "source_kind": kind, "sources": list(sources)}
 
 
-WAVE_DECISION = source("Museum Wave decision 1623969, The Assembly Collection", DECISION, "2026-11-29T13:21:05.128Z", "B")
-WAVE_PROPOSAL = source("Museum Wave proposal 1623969, text and gift schedule", "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac", "2026-11-29T13:21:05.128Z", "B")
+WAVE_DECISION = source("Decision to select The Assembly Collection as a gift, 6 November 2026", DECISION, "2026-11-29T13:21:05.128Z", "B")
+WAVE_PROPOSAL = source("Proposal and gift schedule, The Assembly Collection, 2026", "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac", "2026-11-29T13:21:05.128Z", "B")
 
 CARTAGENA_TOKEN = source("Token metadata, Siblings #14, The Alejandro Cartagena Archive (OpenSea metadata service)", "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000001600000000001", TOKEN_AT, "B")
 CARTAGENA_ABOUT = source("Alejandro Cartagena, About", "https://alejandrocartagena.com/about", WEB_AT, "B")
@@ -94,7 +94,7 @@ CRONENBERG_LOC_BOOK = source("Library of Congress catalogue record, The Endings 
 
 HUGOFAZ_STATEMENT = source("HugoFaz, Keys and Gates submission statement naming Hugo Faz", "records/programs/6529NM-AP-01/outcomes/OUT-002.json", CONSTRUCTED_AT, "B")
 HUGOFAZ_SUBMITTER = source("Token metadata, Carousel Curated #16, Submitter: Hugo Faz", "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16", TOKEN_AT, "B")
-HUGOFAZ_PRIOR = source("Superseded HugoFaz agent projection", "https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/records/entities/6529NM-AGT-0003.json", CONSTRUCTED_AT, "B")
+HUGOFAZ_PRIOR = source("Earlier version of this record (1.0.0)", "https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/records/entities/6529NM-AGT-0003.json", CONSTRUCTED_AT, "B")
 
 
 BATCH = {
@@ -111,7 +111,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("alejandro-cartagena"),
-            "summary": "Alejandro Cartagena photographs the housing estates and highways of Monterrey's expansion and collects, republishes and recuts found Mexican photographs. The twenty-five archive prints in the Assembly gift come from that collection of vernacular photographs.",
+            "summary": "Alejandro Cartagena, born in Santo Domingo in 1977 and based in Monterrey since 1990, photographs the housing estates and highways of the city's expansion, and collects, republishes and cuts apart found Mexican studio and family photographs. The Museum holds twenty-five scans of found prints from his archive, released from August 2021.",
             "areas": ["documentary photography", "found and vernacular photographs", "photobooks and publishing", "archive practice"],
             "role_contexts": ["photographer", "collector and publisher of found photographs", "photobook publisher"],
             "authority_sources": [wikidata("Q107193024"), CARTAGENA_ABOUT, CARTAGENA_SFMOMA, CARTAGENA_TOKEN, WAVE_DECISION],
@@ -129,7 +129,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("mickey-smith"),
-            "summary": "Mickey Smith photographs bound periodicals and books on library shelves as the last reader left them, without touching or relighting them. The Assembly gift holds both Library of Obsolescence triptychs, EBONY and LOOK, and TIME & AGAIN #24 from her 2022 Obscura Foundry commission.",
+            "summary": "Mickey Smith, born in Duluth, Minnesota, in 1972 and living in New Zealand since 2012, photographs bound periodicals and books on library shelves as the last reader left them, without touching or relighting them. The Museum holds two complete triptychs from The Library of Obsolescence, EBONY and LOOK, and TIME & AGAIN #24 from her 2022 Obscura Foundry commission.",
             "areas": ["photography", "conceptual art", "libraries and archives", "installation"],
             "role_contexts": ["artist", "photographer"],
             "authority_sources": [wikidata("Q6838790"), SMITH_BIO, SMITH_TOKEN, WAVE_DECISION],
@@ -149,7 +149,7 @@ BATCH = {
             "study": study("silomar-godinho"),
             "summary": "Silomar Godinho made colour slides as an amateur photographer in Brazil in the 1970s. Carousel Curated #16, his portrait of his future wife on the coast at Natal, processed in December 1975, was submitted to the Carousel Curated slide archive by his son, Hugo Faz.",
             "areas": ["amateur photography", "colour slide film", "family photography"],
-            "role_contexts": ["amateur photographer", "original photographer of a found colour slide"],
+            "role_contexts": ["amateur photographer", "photographer of Carousel Curated #16"],
             "authority_sources": [GODINHO_TOKEN, WAVE_DECISION],
             "practice_sources": [GODINHO_TOKEN, CAROUSEL_WIKI],
             "name_variants": [
@@ -165,8 +165,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("hans-kemp"),
-            "summary": "Hans Kemp is a Dutch photographer and publisher who has worked in Asia since 1986. His book Bikes of Burden records loads carried on motorbikes in Vietnam, and the Assembly gift holds Bikes of Burden #1, the image he chose for the book's cover.",
-            "areas": ["documentary photography", "street photography", "photobooks and publishing", "Southeast Asia"],
+            "summary": "Hans Kemp, a Dutch photographer and publisher born in 1962, has lived and worked in Asia since the early 1990s, in Hong Kong, Vietnam and now Bangkok. His book Bikes of Burden photographs motorbikes in Vietnam carrying loads far wider than their frames; the Museum holds Bikes of Burden #1, the image he chose for the book's cover.",
+            "areas": ["documentary photography", "street photography", "photobooks and publishing", "photography of Southeast Asia"],
             "role_contexts": ["photographer", "publisher"],
             "authority_sources": [loc_name("nr99029762"), wikidata("Q94296259"), KEMP_ABOUT, KEMP_TOKEN, WAVE_DECISION],
             "practice_sources": [KEMP_ABOUT, KEMP_BIKES],
@@ -184,7 +184,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("luiz-braga"),
-            "summary": "Luiz Braga has photographed Belém and the Amazon riverside since the 1970s, taking his colour from painted houses and boats, from artificial light at night and, since 2004, from a night-vision technique he now calls Mapa do Éden. Amazon Facades #31 and #23 return to the painted house fronts where his colour work began.",
+            "summary": "Luiz Braga, born in Belém in 1956, has photographed the city and the Amazon riverside since the 1970s, taking his colour from painted houses and boats and from artificial light at night; since 2004 he has turned a camera's night-shot mode on daylight for the series now called Mapa do Éden. The Museum holds Amazon Facades #31 and #23, two painted house fronts of the kind where his colour work began.",
             "areas": ["colour photography", "documentary photography", "Amazonian popular culture", "portraiture"],
             "role_contexts": ["photographer"],
             "authority_sources": [ulan("500337689"), wikidata("Q99493098"), BRAGA_SITE, BRAGA_TOKEN, WAVE_DECISION],
@@ -203,7 +203,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("trevor-traynor"),
-            "summary": "Trevor Traynor is an American photographer and director who works in long series on hip-hop culture, transit architecture and the city. NEWSSTANDS photographs news kiosks and their operators from one frontal position in more than twenty cities; the Assembly gift holds Newsstand 068, made in Barcelona in 2012.",
+            "summary": "Trevor Traynor, an American photographer and director, has photographed news kiosks and their operators for NEWSSTANDS since 2012, always from the same frontal position, in more than twenty cities, alongside long series on hip-hop and on subway stations. The Museum holds Newsstand 068, made in Barcelona in 2012.",
             "areas": ["photography", "street photography", "serial photography", "print culture"],
             "role_contexts": ["photographer", "director"],
             "authority_sources": [TRAYNOR_NEWSSTANDS, TRAYNOR_MYL, TRAYNOR_TOKEN, WAVE_DECISION],
@@ -221,7 +221,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("caitlin-cronenberg"),
-            "summary": "Caitlin Cronenberg is a Canadian photographer and film director known for celebrity and editorial portraiture. The Endings, made with the art director Jessica Ennis, stages the ends of relationships as single cinematic photographs; the Assembly gift holds a unique work from the series and a copy of its interactive NFT book.",
+            "summary": "Caitlin Cronenberg, a Canadian photographer and film director born in Toronto in 1984, made her name with portraits of musicians, actors and politicians. The Endings, made with the art director Jessica Ennis, stages the ends of relationships as single photographs cast and lit like film scenes; the Museum holds the photograph Slow Burn and copy 431 of the book's interactive edition.",
             "areas": ["portrait photography", "staged photography", "photobooks", "film direction"],
             "role_contexts": ["photographer", "film director"],
             "authority_sources": [loc_name("n2017069866"), wikidata("Q56855485"), CRONENBERG_LOC_BOOK, CRONENBERG_TOKEN, WAVE_DECISION],

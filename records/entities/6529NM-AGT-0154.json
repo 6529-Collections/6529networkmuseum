@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb9958ed13b44c1b69a8598b20121b4c6e8d7cccc43f1e8f6e12e67167d4acffc"
+      "digest": "0x6b436775887d7511fb733ef871b2007d576b044ab1351db5a0f5950db4ae6709"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -57,14 +57,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:748fbeb034d645a0eec51a95406822b94d81b23ca67f337f1116a0fd590f893a",
+    "payload_sha256": "sha256:655a4f07893e739ec6d233c07b4010102939bbee95a6f26b7d58bae1c2f6df0f",
     "preferred_label": "Luiz Braga",
     "profile": {
       "agent_kind": "PERSON",
@@ -98,7 +98,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -198,7 +198,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

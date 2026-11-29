@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x48204bf43c39899300c9d154ab7150c346fa752963c403547931375012c54578"
+      "digest": "0x1b23d95c3b1d2e09eb3f73ff35ee29041bbd80323604dfd8c3a8d434b0b2d8e9"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -63,14 +63,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c624aaf2d9881f8bba2e1596a3e25f79a03a698af49402eacc4728f8e9e97c84",
+    "payload_sha256": "sha256:07338b620e63610ade2875e9f94c600fcb5ec040a2c1eabaa7b293b9fba5d589",
     "preferred_label": "Luiz Braga",
     "profile": {
       "authority": {
@@ -111,7 +111,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -191,7 +191,7 @@
             "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
           }
         ],
-        "summary": "Luiz Braga has photographed Belém and the Amazon riverside since the 1970s, taking his colour from painted houses and boats, from artificial light at night and, since 2004, from a night-vision technique he now calls Mapa do Éden. Amazon Facades #31 and #23 return to the painted house fronts where his colour work began."
+        "summary": "Luiz Braga, born in Belém in 1956, has photographed the city and the Amazon riverside since the 1970s, taking his colour from painted houses and boats and from artificial light at night; since 2004 he has turned a camera's night-shot mode on daylight for the series now called Mapa do Éden. The Museum holds Amazon Facades #31 and #23, two painted house fronts of the kind where his colour work began."
       },
       "profile_type": "ARTIST"
     },
@@ -245,7 +245,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

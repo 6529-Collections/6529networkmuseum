@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc2c8988968dd221260c30abd5ed4711e80c3a930f625e80ea25634cfb0c5f22e"
+      "digest": "0x298d2183fb2d7612d77ec904eae1542c73ae408cba122e7a1470af8c0a07d6ad"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -57,14 +57,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:e565a4d1c0d26edfb6fccc1eee145934cd1d4a79aed00f5a09e2cb0f1ba8b137",
+    "payload_sha256": "sha256:3642f33ef7eceaabaa3f14e8aa41d3473721de0d89f7ce8053ebd649efa9adfc",
     "preferred_label": "Caitlin Cronenberg",
     "profile": {
       "agent_kind": "PERSON",
@@ -98,7 +98,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -199,7 +199,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

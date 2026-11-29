@@ -1,20 +1,22 @@
 # Caitlin Cronenberg: The Staged Ending
 
-Caitlin Cronenberg makes photographs that borrow the means of cinema: cast performers, built sets, controlled light and a story implied by a single frame. Her portraits of musicians, actors and politicians made her name in editorial and commercial photography. *The Endings*, her book with the art director Jessica Ennis, turns the same means to fiction. Each picture stages a moment at the end of a relationship and asks one photograph to carry the weight of a scene from a film.
+*Canadian, born Toronto, 1984*
+
+Caitlin Cronenberg makes photographs that borrow the means of cinema: cast performers, built sets, controlled light and a story implied by a single frame. Her portraits of musicians, actors and politicians made her name in editorial and commercial photography. *The Endings*, her book with the art director Jessica Ennis, turns the same means to fiction. Each picture stages a moment at the end of a relationship, cast and lit like a scene from a film and resolved in a single frame.
 
 Cronenberg was born in Toronto on 27 October 1984. She is the daughter of the director David Cronenberg and Carolyn Zeifman. She studied fashion at Ryerson University in Toronto, and her first book grew out of a school assignment on lighting. *POSER* (2010) gathers 136 black-and-white nudes made over three years, without direction or retouching, and she self-published it with hand-stitched binding. In 2009 she told the *Globe and Mail* that she had never wanted to make moving pictures. In 2022 she shot her first feature film.
 
-## Practice and development
+## Portraits and film
 
-Through the 2010s Cronenberg worked steadily in portrait and editorial photography. In 2012 she photographed her father and her brother, the director Brandon Cronenberg, at the Cannes Film Festival for the *Globe and Mail*. *W* magazine published her photographs for a 2015 feature on Drake and the artist KAWS. In 2018 the *Globe and Mail* described her as known for the cover of Drake's album *Views*, for her portraits of Justin Trudeau and for celebrity photographs at the Toronto International Film Festival. Apple used her images and video for its 2017 campaign *A Portrait of Canada*.
+Through the 2010s her portraits stayed close to the film world. In 2012 she photographed her father and her brother, the director Brandon Cronenberg, at the Cannes Film Festival for the *Globe and Mail*, and by 2018 the same paper knew her for celebrity photographs at the Toronto International Film Festival, for the cover of Drake's album *Views* and for her portraits of Justin Trudeau. *W* magazine published her photographs for a 2015 feature on Drake and the artist KAWS, and Apple used her images and video for its 2017 campaign *A Portrait of Canada*.
 
-From 2017 her work turned toward the moving image. She directed the music video for Hollerado's "I Got You" in 2017. In 2021 she shot and produced *The Death of David Cronenberg*, a one-minute film written by and starring her father, sold as a unique NFT on SuperRare. Her first feature, *Humane*, written by Michael Sparaga and starring Jay Baruchel, Emily Hampshire and Peter Gallagher, was filmed in Hamilton, Ontario, in 2022. It was released by Elevation Pictures and IFC Films in April 2024. In 2026 she was an executive producer of *The Tower That Built a City*, a documentary on the CN Tower selected for the Hot Docs festival.
+From 2017 her work turned toward the moving image. She directed the music video for Hollerado's "I Got You" in 2017. In 2021 she shot and produced *The Death of David Cronenberg*, a one-minute film written by and starring her father, sold on SuperRare as a single edition. Her first feature, *Humane*, written by Michael Sparaga and starring Jay Baruchel, Emily Hampshire and Peter Gallagher, was filmed in Hamilton, Ontario, in 2022. It was released by Elevation Pictures and IFC Films in April 2024. In 2026 she was an executive producer of *The Tower That Built a City*, a documentary on the CN Tower selected for the Hot Docs festival.
 
-## Bodies of work
+## *The Endings*
 
 *The Endings* began in 2011 as a crowdfunded collaboration with Jessica Ennis, then a New York art director. The idea came from late-night conversations between the two about their own breakups. Stories were collected through the project's website, and actresses performed them as tableaux; the first set starred Christine Horne and came with a short film. Cronenberg's stated aim was to give a still image as much emotion as a film. The book took seven years. Chronicle Books published *The Endings: Photographic Stories of Love, Loss, Heartbreak, and Beginning Again* in 2018, in 136 pages with a foreword by the director Mary Harron. Its cast includes Julianne Moore, Keira Knightley, Gugu Mbatha-Raw, Patricia Clarkson and Imogen Poots, each living a fictional role, often drawn from real experience, in front of the camera.
 
-Cronenberg released *The Endings* on Ethereum in 2022 in two forms. In February she issued twenty-four unique photographs from the series through Foundation. In late April she released an interactive edition of the book itself, limited to 500 copies at 0.35 ETH each.
+Cronenberg released *The Endings* on Ethereum in 2022 in two forms. In February she issued twenty-four unique photographs from the series through Foundation. In late April she released an interactive edition of the book itself, limited to 500 copies.
 
 ## In the Assembly gift
 

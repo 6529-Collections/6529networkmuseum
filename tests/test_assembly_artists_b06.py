@@ -13,8 +13,6 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from assembly_artists.b06 import BATCH  # noqa: E402
 
 STUDY_SECTIONS = [
-    "## Practice and development",
-    "## Bodies of work",
     "## In the Assembly gift",
     "## Sources",
     "### Publication details",
@@ -50,6 +48,7 @@ class AssemblyArtistsB06Tests(unittest.TestCase):
                 self.assertTrue(study.is_file())
                 text = study.read_text(encoding="utf-8")
                 self.assertTrue(text.startswith(f"# {row['name']}: "))
+                self.assertEqual(sum(line.startswith("## ") for line in text.splitlines()), 4)
                 positions = [text.find(section) for section in STUDY_SECTIONS]
                 self.assertNotIn(-1, positions)
                 self.assertEqual(positions, sorted(positions))

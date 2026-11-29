@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x00cd87b1d25bcffa16942415d1a203bcf949b4451b6aedeb5476c28609f9708d"
+      "digest": "0xb480acdf439b488ccf55cf625d38387e98811003c823e599ff2c9215fe738668"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -63,14 +63,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:fd1a748fb79f4a730608b7027aea42d8246e5b7971b7ca6785ff882deb04b0e8",
+    "payload_sha256": "sha256:bc9bf6f33cd3a3e12bdab1546e50452628aa7815df4733d4c58d82a6e61c6fdc",
     "preferred_label": "Caitlin Cronenberg",
     "profile": {
       "authority": {
@@ -111,7 +111,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -185,7 +185,7 @@
             "uri": "https://www.loc.gov/item/2017055969/"
           }
         ],
-        "summary": "Caitlin Cronenberg is a Canadian photographer and film director known for celebrity and editorial portraiture. The Endings, made with the art director Jessica Ennis, stages the ends of relationships as single cinematic photographs; the Assembly gift holds a unique work from the series and a copy of its interactive NFT book."
+        "summary": "Caitlin Cronenberg, a Canadian photographer and film director born in Toronto in 1984, made her name with portraits of musicians, actors and politicians. The Endings, made with the art director Jessica Ennis, stages the ends of relationships as single photographs cast and lit like film scenes; the Museum holds the photograph Slow Burn and copy 431 of the book's interactive edition."
       },
       "profile_type": "ARTIST"
     },
@@ -239,7 +239,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

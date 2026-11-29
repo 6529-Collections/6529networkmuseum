@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x657d1bd7b267e785b24eab66d431afbb5bffd563e5a5be4ac276ca5e345fc3b9"
+      "digest": "0xe4da73f774c3f661ae36f215ba79273b48668d0b0f367e9b4dfd2117bf599248"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -63,14 +63,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b12f618be09a1f70397fe5124c600d3b730feebf823a97f116354eac9612ce3d",
+    "payload_sha256": "sha256:e63fe5fd96fca17b5483194456a6a59f003b6bb260f8478ac68646330682016c",
     "preferred_label": "Hans Kemp",
     "profile": {
       "authority": {
@@ -111,7 +111,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -169,7 +169,7 @@
           "documentary photography",
           "street photography",
           "photobooks and publishing",
-          "Southeast Asia"
+          "photography of Southeast Asia"
         ],
         "evidence_refs": [
           {
@@ -191,7 +191,7 @@
             "uri": "https://www.hanskemp.com/bikes-of-burden/"
           }
         ],
-        "summary": "Hans Kemp is a Dutch photographer and publisher who has worked in Asia since 1986. His book Bikes of Burden records loads carried on motorbikes in Vietnam, and the Assembly gift holds Bikes of Burden #1, the image he chose for the book's cover."
+        "summary": "Hans Kemp, a Dutch photographer and publisher born in 1962, has lived and worked in Asia since the early 1990s, in Hong Kong, Vietnam and now Bangkok. His book Bikes of Burden photographs motorbikes in Vietnam carrying loads far wider than their frames; the Museum holds Bikes of Burden #1, the image he chose for the book's cover."
       },
       "profile_type": "ARTIST"
     },
@@ -245,7 +245,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

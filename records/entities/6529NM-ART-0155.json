@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8c05c6adfbc19b5ed8797386c256a837170ab9863c98b613515cfa4c03ecd16d"
+      "digest": "0x20142748b92abecbe4e513c3aa507d8161c774bee4535b365e65f1d7356370d5"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -57,14 +57,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:3c3519aa2eaae1b2682205e31931cd8db9fa59f2d37ee619987ff515a7195404",
+    "payload_sha256": "sha256:0c0cf97e5eb33281c4d767eec9aa8d8b325e2b108841ba49115401e423a19509",
     "preferred_label": "Trevor Traynor",
     "profile": {
       "authority": {
@@ -99,7 +99,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -160,7 +160,7 @@
             "uri": "https://www.trevortraynor.com/madeyoulookphotos"
           }
         ],
-        "summary": "Trevor Traynor is an American photographer and director who works in long series on hip-hop culture, transit architecture and the city. NEWSSTANDS photographs news kiosks and their operators from one frontal position in more than twenty cities; the Assembly gift holds Newsstand 068, made in Barcelona in 2012."
+        "summary": "Trevor Traynor, an American photographer and director, has photographed news kiosks and their operators for NEWSSTANDS since 2012, always from the same frontal position, in more than twenty cities, alongside long series on hip-hop and on subway stations. The Museum holds Newsstand 068, made in Barcelona in 2012."
       },
       "profile_type": "ARTIST"
     },
@@ -208,7 +208,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

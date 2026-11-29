@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa4462f01d939d81ed1b93c83584ee0040dba6ce4596332a89a8ddf5cfb5f069b"
+      "digest": "0x722311645823d002313612a120cd74ca81a2f05610eb9d2a4a123d9eeaaa487c"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -57,14 +57,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:78c478955c0894bc12cd5fc34df353485acc2d913998c40f824ff25b5d103ebe",
+    "payload_sha256": "sha256:d486ee6cd8b6955d6674a0e0ded671b625a2809bae914d2f6df7183f5b4dcf21",
     "preferred_label": "Mickey Smith",
     "profile": {
       "authority": {
@@ -99,7 +99,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -135,7 +135,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Museum Wave proposal 1623969, text and gift schedule",
+              "label": "Proposal and gift schedule, The Assembly Collection, 2026",
               "observed_at": "2026-11-29T13:21:05.128Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -172,7 +172,7 @@
             "uri": "https://www.obscura.io/collections/mickey-smith"
           }
         ],
-        "summary": "Mickey Smith photographs bound periodicals and books on library shelves as the last reader left them, without touching or relighting them. The Assembly gift holds both Library of Obsolescence triptychs, EBONY and LOOK, and TIME & AGAIN #24 from her 2022 Obscura Foundry commission."
+        "summary": "Mickey Smith, born in Duluth, Minnesota, in 1972 and living in New Zealand since 2012, photographs bound periodicals and books on library shelves as the last reader left them, without touching or relighting them. The Museum holds two complete triptychs from The Library of Obsolescence, EBONY and LOOK, and TIME & AGAIN #24 from her 2022 Obscura Foundry commission."
       },
       "profile_type": "ARTIST"
     },
@@ -220,7 +220,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

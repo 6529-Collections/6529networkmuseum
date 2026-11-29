@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8e630e657b9091cc2b3ad39e6264db99a73432aebef75530a00e930261b3fae4"
+      "digest": "0x3a4028f578defce2fff697a122ace19f46a6136a86dee72bb470fb46d71502ea"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -57,14 +57,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Superseded HugoFaz agent projection",
+        "label": "Earlier version of this record (1.0.0)",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/records/entities/6529NM-AGT-0003.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:87b36dc5a503b46e55b02b5668bfa080c40517045e428bcaf34433711bb1b210",
+    "payload_sha256": "sha256:86322d8daf0ae3abe9e5bacf03579ec7d1a51791f4f50a0bbf5e94874d5b9825",
     "preferred_label": "HugoFaz",
     "profile": {
       "agent_kind": "PERSON",
@@ -92,7 +92,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Superseded HugoFaz agent projection",
+            "label": "Earlier version of this record (1.0.0)",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/records/entities/6529NM-AGT-0003.json"
           }

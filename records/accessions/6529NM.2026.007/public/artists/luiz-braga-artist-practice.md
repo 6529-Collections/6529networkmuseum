@@ -1,30 +1,35 @@
 # Luiz Braga: Colour from the Riverside
 
+*Brazilian, born Belém, Pará, 1956; lives in Belém*
+
 Luiz Braga has photographed Belém and the Amazon riverside for fifty years, and colour is the material of his work. He takes it from the places he photographs: the paint riverside families choose for their houses and boats, and the green cast of mercury-vapour light after dark. His pictures treat those colours as the record of a riverside culture and the way it builds and celebrates.
 
 Braga was born in Belém, Pará, in 1956. He received his first camera at eleven, set up a darkroom in the family basement and joined the Fotoclube do Pará at seventeen. Belém had no school of photography or fine art, so he trained as an architect. He opened his first studio in 1975 and later studied printing in New York with George Tice. He still lives and works in Belém.
 
-## Practice and development
+## From Kodachrome to night vision
 
-Braga's first exhibitions came in 1979 and 1980 in Belém. In 1984 *No Olho da Rua* showed 28 photographs in Belém and at the Centro Cultural São Paulo, his first exhibition outside his city. His colour work began in 1981, on his way to architecture school through Belém's riverside periphery. It developed through the Instituto Nacional de Artes Plásticas project *Visualidade Popular na Amazônia* (Popular Visuality in the Amazon), in which he found his colour on the façades of houses and shops. A critic once dismissed the results as doors and windows. Braga, for his part, speaks of the colours the riverside caboclo chooses to paint a boat or a house. He shot on Kodachrome and waited about three months for each batch of film to return from processing abroad.
+His colour work began in 1981, on his way to architecture school through Belém's riverside periphery. It developed through the Instituto Nacional de Artes Plásticas project *Visualidade Popular na Amazônia* (Popular Visuality in the Amazon), in which he found his colour on the façades of houses and shops. He shot on Kodachrome and waited about three months for each batch of film to return from processing abroad. A critic dismissed the results as doors and windows; Braga speaks of the colours the riverside caboclo chooses to paint a boat or a house. After first exhibitions in Belém in 1979 and 1980, *No Olho da Rua* (1984) showed twenty-eight photographs in Belém and at the Centro Cultural São Paulo, his first exhibition outside his city.
 
 Around 1984 and 1985 he returned for a time to black and white, which he regards as the origin of his work. Colour came back through an accident. In 1986 he photographed *Babá Patchouli* under mercury-vapour light without a filter, and the picture came out green. After six months he accepted the cast as a language, and the photograph won the Leopold Godowsky Jr. Color Photography Award from Boston University in 1991. He has described his method as painting with light, and he uses daylight film in conditions it was not made for.
 
 In 2004 Braga found the night-shot mode of a digital camera, made for total darkness, and began using it in daylight with filters to control the overexposure. The images are grainy and reduce the colour of the scene to one luminous green. *Fé em Deus* (2006), made in Axixá, Maranhão, opened the series. The curator Paulo Herkenhoff named it *Nightvision*, and in 2019 Braga renamed it *Mapa do Éden*, after a reading of the poet João de Jesus Paes Loureiro.
 
-## Bodies of work
+## Series and exhibitions
 
-His series include *A Margem do Olhar* (1987), *Anos-luz* (1992), *Retratos Amazônicos* (2005), *Arraial da Luz* (2005–2017), *Retumbante Natureza Humanizada* (2014) and, since 2018, *Mitos e Encantarias*, made on the island of Marajó and drawing on figures of Amazonian legend such as the Curupira and the Matinta. In 2017 Itaú Cultural's Rumos programme supported a return, thirty years on, to Belém's riverside periphery. His books include *Anos-luz* (1992), *Retratos Amazônicos* (2005), a photographic chronicle of the Ver-o-Peso market with texts by João de Jesus Paes Loureiro and Milton Hatoum (2008), and *Luiz Braga | Fotografias* (Cobogó, 2014), with a text by Eder Chiodetto.
+His recent work goes back to the riverside and out to the island of Marajó. In 2017 Itaú Cultural's Rumos programme supported a return, thirty years on, to Belém's riverside periphery, and since 2018 *Mitos e Encantarias*, made on Marajó, has drawn on figures of Amazonian legend such as the Curupira and the Matinta. Two exhibitions have gathered the decades: the 2016 showing of *Retumbante Natureza Humanizada* at the Museu do Estado do Pará, curated by Diógenes Moura, covered work from 1976 to 2014, and *Luiz Braga: Máscara, espelho e escudo* at the Instituto Tomie Ohtake in 2021, curated by Paulo Miyada and Priscyla Gomes, brought his colour portraits of four decades together for the first time.
 
-Braga represented Brazil at the 53rd Venice Biennale in 2009, with Delson Uchôa, in a pavilion curated by Ivo Mesquita. *Retumbante Natureza Humanizada* opened at Sesc Pinheiros in São Paulo in 2014 and won the APCA prize for best photography exhibition. Its 2016 showing at the Museu do Estado do Pará, curated by Diógenes Moura, covered work from 1976 to 2014. In 2021 the Instituto Tomie Ohtake presented *Luiz Braga: Máscara, espelho e escudo*, curated by Paulo Miyada and Priscyla Gomes. It brought his colour portraits of four decades together for the first time. MASP included him in *Histórias brasileiras* in 2022. The Museu de Arte Moderna de São Paulo holds his *Rosa no arraial* (1990).
+- Series: *A Margem do Olhar* (1987); *Anos-luz* (1992); *Retratos Amazônicos* (2005); *Arraial da Luz* (2005–2017); *Retumbante Natureza Humanizada* (2014); *Mitos e Encantarias* (from 2018).
+- Books: *Anos-luz* (1992); *Retratos Amazônicos* (2005); a photographic chronicle of the Ver-o-Peso market, texts by João de Jesus Paes Loureiro and Milton Hatoum (2008); *Luiz Braga | Fotografias* (Cobogó, 2014), text by Eder Chiodetto.
+- Exhibitions: Brazilian pavilion, 53rd Venice Biennale, with Delson Uchôa, curated by Ivo Mesquita, 2009; *Retumbante Natureza Humanizada*, Sesc Pinheiros, São Paulo, 2014, APCA prize for best photography exhibition; *Histórias brasileiras*, MASP, 2022.
+- Collection: Museu de Arte Moderna de São Paulo, *Rosa no arraial* (1990).
 
 ## In the Assembly gift
 
-The Museum holds two photographs from *Amazon Facades*, a series of digital photographs released as unique NFTs on OpenSea from October 2021 and numbered to at least #49. Both pictures are set square to a single house front.
+The Museum holds two photographs from *Amazon Facades*, a series of digital photographs released one by one on OpenSea from October 2021. Both pictures are set square to a single house front.
 
 *Amazon Facades #31* shows a two-storey wooden house painted lime green, its posts, rails and eaves picked out in orange. A balcony runs across the upper floor. Below, a gate of orange and green diagonals closes a carport where a car is parked, and a satellite dish rises from the roof against a blue sky with high cloud. The neighbouring houses are plain timber or white, so the green front stands out from the street. *Amazon Facades #23* comes closer. An orange wall carries two tall green doors with white and orange panels, set behind a white balustrade cut in a repeated diamond pattern. Wooden benches line the veranda, and satellite dishes sit on the tiled roof.
 
-The pair returns to the subject in which Braga first found his colour in the 1980s, the painted fronts of houses and shops. The frontal view treats each façade as a design made by its owners, with the geometry of balustrade, door panel and gate carrying as much as the colour. The satellite dishes and the parked car date the pictures to recent years. The houses keep the painted façade tradition Braga has followed since he began.
+The pair returns to the subject in which Braga first found his colour in the 1980s, the painted fronts of houses and shops. The frontal view treats each façade as a design made by its owners, with the geometry of balustrade, door panel and gate carrying as much as the colour. The satellite dishes and the parked car place the pictures decades after his first façades. The houses keep the painted façade tradition Braga has followed since he began.
 
 ## Sources
 

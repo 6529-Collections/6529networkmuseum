@@ -1,26 +1,26 @@
 # Silomar Godinho: A Slide from Natal, 1975
 
-Silomar Godinho made his colour slides for a family and a slide projector. One of them, a portrait of the woman he would marry, made on the coast at Natal during her Christmas visit in 1975, reached a public audience almost fifty years later. His son scanned the family's slides and submitted this one to Carousel Curated, an online archive of found slide film, and it now belongs to the Museum.
+*Amateur photographer, active in Natal, Brazil, in the 1970s*
 
-Hugo Faz's note for the slide gives its history. In the mid-1970s Godinho was posted to Natal, in Rio Grande do Norte in Brazil's north-east, for two years of work, before he married. His future wife lived far away in the south-east. He photographed with a camera he had bought on a visit to the United States a year earlier. The note, published with the slide in 2022, says that he developed Alzheimer's disease at sixty and has since been in the care of his wife and son. The family scanned his slides, more than three hundred of them, and projected them on the television. He no longer knew why he had been in the places they show, but he recognised several of the pictures.
+Silomar Godinho made his colour slides for his family and a slide projector. One of them, a portrait of the woman he would marry, made on the coast at Natal during her Christmas visit in 1975, is the only one of the four Carousel Curated slides in the Museum whose maker and circumstances are known. His son, Hugo Faz, scanned the family's slides and submitted this one to Carousel Curated, an online archive of found slide film, with a note that gives the picture what the anonymous slides around it have lost: the photographer's name and the reason he was there.
 
-## Practice and development
+The note gives its history. In the mid-1970s Godinho was posted to Natal, in Rio Grande do Norte in Brazil's north-east, for two years of work, before he married. His future wife lived far away in the south-east. He photographed with a camera he had bought on a visit to the United States a year earlier. The note says that he fell ill at sixty and has since been in the care of his wife and son. The family scanned his slides, more than three hundred of them, and projected them on the television. He no longer knew why he had been in the places they show, but he recognised several of the pictures.
 
-Godinho's photography belongs to the slide culture of the 1970s. Before digital photography, professional and amateur photographers alike used colour positive slide film to show their pictures in projected slideshows. The slide in the Museum is on Photoplast film made in Brazil, and its date, 24 December 1975, is the date recorded for its processing. The edge of its mount shows as the dark border around the scan.
+## The family slides
 
-A collection of more than three hundred slides is a sustained practice. It records the places and events of the years Godinho spent working away from home, made with a camera he had carried back from abroad. The slides kept those years for the family as pictures to gather round and watch together. After his illness, projection gave them a way to share the pictures with him again.
+Godinho shot colour slide film and showed the pictures by projection, as amateur and professional photographers did before digital cameras. The slide in the Museum is on Photoplast film made in Brazil, and its date, 24 December 1975, is the date recorded for its processing. The edge of its mount shows as the dark border around the scan.
 
-## Bodies of work
+The more than three hundred slides record the places and events of the years Godinho spent working away from home. For the family they were pictures to gather round and watch together, and after his illness projection gave them a way to share the pictures with him again.
 
-The family archive of more than three hundred slides is the body of work. The slide submitted to Carousel Curated brought one of its pictures into public circulation.
+## Carousel Curated
 
-Carousel Curated was Obscura's first community project, co-founded by Felix Denomme and Oliver Dahl. It set out to become the world's largest archive of found slide film, a catalogue of the photographed human experience before the internet. Submitters sent in slides recovered from attics, antique shops, flea markets and family collections, and each drop held eighty slides, the capacity of a Kodak Carousel projector tray. The first drop appeared in March 2022. Each slide carries the name of the person who submitted it, its processing date, its place, its original photographer where known and the submitter's notes.
+Carousel Curated was Obscura's first community project, co-founded by Felix Denomme and Oliver Dahl. Its founders set out to build the largest archive of found slide film in the world. Submitters sent in slides recovered from attics, antique shops, flea markets and family collections, and each drop held eighty slides, the capacity of a Kodak Carousel projector tray. The first drop appeared in March 2022. Each slide carries the name of the person who submitted it, its processing date, its place, its original photographer where known and the submitter's notes.
 
 ## In the Assembly gift
 
 The Museum holds *Carousel Curated #16*, released in the first drop in March 2022. A young woman sits on dark rocks at the edge of the sea in a red two-piece swimsuit, one hand on the rock behind her, her legs stretched along the ledge. A wave breaks behind her and throws spray high across the sky. The film has shifted toward violet, so the sky carries a purple cast and the swimsuit reads deep red. She looks toward the camera, composed, while the water bursts around her, and the exposure catches the wave at its height.
 
-The slide records her visit from the south-east to Natal before the couple married, photographed by a man working far from home with a camera bought abroad. Its colour shift records five decades in the life of the film.
+The picture keeps her visit from the south-east before the couple married; the violet cast is what five decades have done to the film.
 
 The gift also holds three other slides from the same drop, *Carousel Curated #1*, *#23* and *#60*, whose original photographers are unknown. One shows a woman in a yellow dress seated in a convertible. A red-bordered Kodachrome shows a couple embracing beside a fire engine, and the third, processed in January 1989, a volleyball game in Krimml, Austria. Beside them, Godinho's slide is the one whose maker and circumstances are known. Its note shows what the anonymous slides of the archive have lost.
 

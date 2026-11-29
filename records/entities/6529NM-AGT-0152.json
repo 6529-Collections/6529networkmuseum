@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf99143b8c7d3da4760a2075b6a836d8a9c35e9abdfc35989d9baea5c71e9bea7"
+      "digest": "0x315d5a3ae12cbdd5f974cb394eba1ff02c38d64970b5c441e3f67debeb581078"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:021a7e7cb35ed59a442804ee8cc84d855b835654e986a8de98556b97feca65da",
+    "payload_sha256": "sha256:5360b9246da4e4dbf29e5d386d006266ba93c358e14342ab64e6f6307e77c333",
     "preferred_label": "Silomar Godinho",
     "profile": {
       "agent_kind": "PERSON",
@@ -62,7 +62,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -99,7 +99,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "amateur photographer",
-        "original photographer of a found colour slide"
+        "photographer of Carousel Curated #16"
       ]
     },
     "public_slug": null,
@@ -126,7 +126,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
