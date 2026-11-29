@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x51cffd7d144f27b52b797d87bcc560e1b4ee5daff844a09efbfc97a368bd54fc"
+      "digest": "0xf0e56b7d602c4ce1695a7bb0a00ce76a8d6753d35a9c025c62b497c0771691bf"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white film photograph made with a Contax T3; digital image (JPEG), 2,183 × 3,000 px; ERC-1155 token on Ethereum",
     "object_id": "6529NM.2026.007.107",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:817c870bf52826f9ac2221cc971e15331f0b7b917b1c72ea2044d3a75b104c03",
+    "payload_sha256": "sha256:e76b26caaab89537dc8e3f43e3a782c8e3e668c257444ec8de31556d7e0d05c1",
     "preservation": {
       "fixity_sha256": "sha256:86f2c67c5b90c86a0c003c3da15d8d8030329d85d4746d2071fb56d81cedfc1d",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -245,9 +245,9 @@
     "subject_id": "6529NM.2026.007.107",
     "title": "Pasado, Presente, Futuro",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520468,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

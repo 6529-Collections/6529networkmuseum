@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2076af84bb182a2f5678a64ef6ccb27b9d0fa8e0bb1013270a5428fe47d40033"
+      "digest": "0x585aef993480dea23998dfcdcb5849a8a3df44199b22c00a7c780d50e5202f68"
     },
-    "effectiveAt": 1786022370,
+    "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/projects/magnum-photos-75",
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-06T13:19:30.726Z",
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
     "entity_id": "6529NM-PRJ-0006",
     "entity_status": "review_pending",
     "entity_type": "PROJECT_OR_SERIES",
@@ -42,11 +42,23 @@
         "label": "Five-work proposal set",
         "observed_at": "2026-08-06T13:19:30.726Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Magnum Photos 75: Five Photographs from the First Curation",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/magnum-photos-75-assembly.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
       }
     ],
-    "observed_at": "2026-08-06T13:19:30.726Z",
+    "observed_at": "2026-11-29T17:00:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b126c29d30d96acf4c94e4e5da0aacef13923eb0cb0945653eee4e1eeaf29b23",
+    "payload_sha256": "sha256:044a97c1428c1a8126acaaf7b88ded4a4535d3b3c3f6535c9f1d339ec7517df9",
     "preferred_label": "Magnum Photos 75",
     "profile": {
       "agent_entity_ids": [
@@ -64,36 +76,60 @@
           "label": "Five-work proposal set",
           "observed_at": "2026-08-06T13:19:30.726Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
+        },
+        {
+          "evidence_class": "E",
+          "label": "Magnum Photos 75: Five Photographs from the First Curation",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/magnum-photos-75-assembly.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         }
       ],
-      "ownership_boundary": "Magnum Photos 75 is the broader source project. Conflict at Its Edges is the Museum's Curated Acquisition; each photograph remains an independent Work, represented in the Collection by its accessioned token manifestation.",
+      "ownership_boundary": "The Museum holds ten of its photographs: five acquired in August 2026 as Conflict at Its Edges and five given by punk6529 in 2026 with the Assembly Collection.",
       "profile_type": "PROJECT_OR_SERIES",
       "project_relation_basis": "proposal_work_set",
       "project_type": "series",
-      "scope_statement": "Magnum Photos 75 was a 2022 anniversary project that brought photographs from the Magnum archive into a tokenized publication context. This record concerns the five Works now accessioned through Conflict at Its Edges.",
+      "scope_statement": "Magnum Photos 75 was the NFT release with which Magnum Photos marked its seventy-fifth anniversary in 2022, drawing photographs from the agency's archive in curated drops. The Museum holds ten: five acquired in August 2026 as Conflict at Its Edges, and five from Alejandro Cartagena's first curation that came with the Assembly Collection in 2026.",
       "source_record_ids": [
         "6529NM-PG-2026-001",
         "6529NM-PG-2026-001.OBJ-001",
         "6529NM-PG-2026-001.OBJ-002",
         "6529NM-PG-2026-001.OBJ-003",
         "6529NM-PG-2026-001.OBJ-004",
-        "6529NM-PG-2026-001.OBJ-005"
+        "6529NM-PG-2026-001.OBJ-005",
+        "6529NM.2026.007.098",
+        "6529NM.2026.007.099",
+        "6529NM.2026.007.100",
+        "6529NM.2026.007.101",
+        "6529NM.2026.007.102",
+        "6529NM-ACC-2026-007"
       ],
       "work_entity_ids": [
         "6529NM-W-0024",
         "6529NM-W-0025",
         "6529NM-W-0026",
         "6529NM-W-0027",
-        "6529NM-W-0028"
+        "6529NM-W-0028",
+        "6529NM-W-0197",
+        "6529NM-W-0198",
+        "6529NM-W-0199",
+        "6529NM-W-0200",
+        "6529NM-W-0201"
       ]
     },
     "public_slug": "magnum-photos-75",
     "record_id": "6529NM-PRJ-0006",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ACC-2026-002",
+      "6529NM-ACC-2026-007",
       "6529NM-ORG-0002",
       "6529NM-PG-2026-001",
       "6529NM-W-0024",
@@ -101,13 +137,24 @@
       "6529NM-W-0026",
       "6529NM-W-0027",
       "6529NM-W-0028",
-      "6529NM.2026.002"
+      "6529NM-W-0197",
+      "6529NM-W-0198",
+      "6529NM-W-0199",
+      "6529NM-W-0200",
+      "6529NM-W-0201",
+      "6529NM.2026.002",
+      "6529NM.2026.007.098",
+      "6529NM.2026.007.099",
+      "6529NM.2026.007.100",
+      "6529NM.2026.007.101",
+      "6529NM.2026.007.102"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-ACC-2026-002",
+      "6529NM-ACC-2026-007",
       "6529NM-ORG-0002",
       "6529NM-PG-2026-001",
       "6529NM-W-0024",
@@ -115,24 +162,34 @@
       "6529NM-W-0026",
       "6529NM-W-0027",
       "6529NM-W-0028",
-      "6529NM.2026.002"
+      "6529NM-W-0197",
+      "6529NM-W-0198",
+      "6529NM-W-0199",
+      "6529NM-W-0200",
+      "6529NM-W-0201",
+      "6529NM.2026.002",
+      "6529NM.2026.007.098",
+      "6529NM.2026.007.099",
+      "6529NM.2026.007.100",
+      "6529NM.2026.007.101",
+      "6529NM.2026.007.102"
     ],
     "status_observation": {
       "evidence_refs": [
         {
-          "evidence_class": "B",
-          "label": "Magnum Photos 75 research profile",
-          "observed_at": "2026-08-09T00:00:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/entities/magnum-photos-75.md"
+          "evidence_class": "E",
+          "label": "Magnum Photos 75: Five Photographs from the First Curation",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/magnum-photos-75-assembly.md"
         },
         {
           "evidence_class": "B",
-          "label": "Five-work proposal set",
-          "observed_at": "2026-08-06T13:19:30.726Z",
-          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
+          "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         }
       ],
-      "observed_at": "2026-08-06T13:19:30.726Z",
+      "observed_at": "2026-11-29T17:00:00.000Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-PRJ-0006",

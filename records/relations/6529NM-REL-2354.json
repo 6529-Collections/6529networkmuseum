@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1edfae33f48878a3130da98264357d2074514f774df18807b03b854fcd599112"
+      "digest": "0x4c387a273ae494ebc17918d6c55e58218616986f47b4132ec0b3117fcb9b29a4"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_RELATION",
@@ -32,12 +32,12 @@
         "evidence_class": "B",
         "label": "Accession certificate",
         "observed_at": "2026-11-29T14:15:00.000Z",
-        "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+        "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
       }
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:15b4ede86213b2d418d28c1dea861962dd2e3b1d7df174ce4671e515cf98fbda",
+    "payload_sha256": "sha256:3e625025ce9ffb24e2e282177c79c4aa15c1c7929c0e22c397043c777523ccd8",
     "qualifier": {
       "collection_membership_status": "permanent_collection"
     },

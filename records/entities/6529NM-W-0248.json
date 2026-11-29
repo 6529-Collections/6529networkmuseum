@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xfe021b7ae3c74f5b4aa9d056e082420a88f057d2b25f93230c4a50940bb51297"
+      "digest": "0x90e328c154e22fad3139b12b1472b64ce61cb04730baf6e6542720f700daf92e"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0541"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b89fc27758d271824e0190284ce53d7dad3ed0ff719d092f051000ea17617e9c",
+    "payload_sha256": "sha256:d1d47073466a6760eb30d2547afab1458f811ad6ea88af9c4e2dadd47e20c409",
     "preferred_label": "Michael Christopher Brown, 35",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0259"
+      ],
       "title": "35",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0143",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0259",
       "6529NM.2026.007",
       "6529NM.2026.007.149",
       "6529NM.2026.007.COND.149",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0143",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0259",
       "6529NM.2026.007",
       "6529NM.2026.007.149",
       "6529NM.2026.007.COND.149",

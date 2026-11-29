@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcb34a1ee1fb1d434fce4c1457041947dbf53af7b6e6857cd736759c683ef7b57"
+      "digest": "0xa76c1dc3d6b7d35296941ba199e82963e1f3f5b3bf4827e31c07b4bed4cebda6"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0531"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:2cb3cf2fcbcbd98cb466264b37237335e86e585d4b593190c07da6ac584f96c5",
+    "payload_sha256": "sha256:8077526cd69f05030ecd5f7cbb8d69141e54f61bf5abec978d359b481725f50d",
     "preferred_label": "Michelle Viljoen, From The Other Side #12",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0258"
+      ],
       "title": "From The Other Side #12",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0184",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0258",
       "6529NM.2026.007",
       "6529NM.2026.007.139",
       "6529NM.2026.007.COND.139",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0184",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0258",
       "6529NM.2026.007",
       "6529NM.2026.007.139",
       "6529NM.2026.007.COND.139",

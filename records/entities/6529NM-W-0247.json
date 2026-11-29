@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcf33656d3d78243fa528ec5dab1774ac1ae245c3a2033f406f6971b25e3978c6"
+      "digest": "0x985f2d55b895c1af19d745b3aeae4a89d9924f5a143b3e2df431f582521b54f5"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0540"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:a33d7c394d738b277781823aef77e7f810de4ab0289acefb457f312486be8bd2",
+    "payload_sha256": "sha256:b2adaa3c991895cf74789893b3bf96c19c112bbb1c5b4b6b7ba4ba29f09896a5",
     "preferred_label": "Mickey Smith, LOOK #3",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0207"
+      ],
       "title": "LOOK #3",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0151",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0207",
       "6529NM.2026.007",
       "6529NM.2026.007.148",
       "6529NM.2026.007.COND.148",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0151",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0207",
       "6529NM.2026.007",
       "6529NM.2026.007.148",
       "6529NM.2026.007.COND.148",

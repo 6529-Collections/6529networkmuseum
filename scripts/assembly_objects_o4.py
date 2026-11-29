@@ -65,7 +65,7 @@ REL_FIRST = 2250  # O4 relation block 2250-2499
 PATHS = {
     "custody": "evidence/assembly-collection-custody/summary.json",
     "wave": "evidence/assembly-collection-wave/summary.json",
-    "deed": "evidence/deed-of-gift-2026-11-29/summary.json",
+    "deed": "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json",
     "sources": "evidence/assembly-collection-objects-o4/summary.json",
     "dependencies": "evidence/assembly-collection-objects-o4/the-endings-431-dependencies.json",
     "gaa": f"records/accessions/{LOT_ID}/gift-acceptance-authorization.json",

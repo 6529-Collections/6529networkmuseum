@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa9129745331f409c06d78c5b1408acc16dc91b6bfc089dc4b86954c2193d9ee1"
+      "digest": "0x91df608ce579822b4ca4ba7f24e1f298bac0f69bde71bd907f8f1b0030377c8a"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0532"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:1376d3a43eb75f04e5bd633cf97eee5179ee0d89d502d27ab7fbf02358d81498",
+    "payload_sha256": "sha256:aeb36fe8142d28300b99936ff62bb9dca8e203c5d773470d197ce271d15099b6",
     "preferred_label": "Claudia Pawlak, Serce Matki #8",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0212"
+      ],
       "title": "Serce Matki #8",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0181",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0212",
       "6529NM.2026.007",
       "6529NM.2026.007.140",
       "6529NM.2026.007.COND.140",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0181",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0212",
       "6529NM.2026.007",
       "6529NM.2026.007.140",
       "6529NM.2026.007.COND.140",

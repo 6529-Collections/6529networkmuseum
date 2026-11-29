@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5dbbaa9ff0f6c6e8446152363cc3d90a6dd4dd380c8525f0866b8c8d46fd01d7"
+      "digest": "0xf9a2bfec88fe53d513963c3858d4c3423ac8c740b1089f37a88996518aa9ad67"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -56,15 +56,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0911"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:4000bb3d1adc29881b774af638c46f19d33a46725612928a33cc14c32f006f17",
+    "payload_sha256": "sha256:48098f646631974bf3cf7a84c75f00894fe140d51f28a709ccfdedd99fbb68cb",
     "preferred_label": "Hanami Blocks #14",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -220,7 +225,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0230"
+      ],
       "title": "Hanami Blocks #14",
       "work_lifecycle_status": "accessioned"
     },
@@ -235,6 +242,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0182",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0230",
       "6529NM.2026.007",
       "6529NM.2026.007.053",
       "6529NM.2026.007.GAA-01"
@@ -248,6 +257,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0182",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0230",
       "6529NM.2026.007",
       "6529NM.2026.007.053",
       "6529NM.2026.007.GAA-01"

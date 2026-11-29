@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xecee685eede8b3080458aaff603e6c600f059e7921e9259452392c99d7291258"
+      "digest": "0x80fbae8c87fa558cd8bba91d678a15ca441f71870ed0c0ef702608d91bc05184"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Composite of colour photographs of one place taken over time; digital image (JPEG), 4,000 × 2,667 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.081",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:44cb48f55e1730c086c13e6c3f3fcc09eb6b8dd66f6354f74d2d4e8a702f1424",
+    "payload_sha256": "sha256:977c9937e2189182520a439de001efd6028bd2e379f7c1c5d18e69498f865f15",
     "preservation": {
       "fixity_sha256": "sha256:4604a9f736c14d23106cc1ce358b40d44168d1ea902c7cfb658998e1aa27fe7e",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -245,9 +245,9 @@
     "subject_id": "6529NM.2026.007.081",
     "title": "Frog Pond, Summer",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520508,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

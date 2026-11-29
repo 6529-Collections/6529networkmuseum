@@ -1,0 +1,191 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb95675e664da9918d83214109ebc75a2837e9716472b4453597b643f2a7b4567"
+    },
+    "effectiveAt": 1795970400,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xf56cf47987bc3d2d5c0b2444ead418b9b5b1f0568bdc8c2f7095b96ab1d18b85",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-MED-1160.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-media-007-2026-11-29",
+      "observed_at": "2026-11-29T16:40:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T16:40:00Z",
+    "effective_at": "2026-11-29T16:40:00Z",
+    "entity_id": "6529NM-MED-1160",
+    "entity_status": "review_pending",
+    "entity_type": "MEDIA_REFERENCE",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Lot presentation manifest",
+        "observed_at": "2026-11-29T16:40:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Token media sources, sizes and SHA-256",
+        "observed_at": "2026-11-29T16:40:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-media/sources.json"
+      }
+    ],
+    "observed_at": "2026-11-29T16:40:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:7809a52de0991a35ff7913950e68092a5e0175cc5c804c5c38988c5776a4f0c9",
+    "preferred_label": "Sadéos #36/75: video",
+    "profile": {
+      "media": {
+        "accessibility_evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Object entry alt text",
+            "observed_at": "2026-11-29T16:40:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.080.md"
+          }
+        ],
+        "accessibility_publication_entity_id": null,
+        "accessibility_status": "provided",
+        "accessibility_subject_policy": "not_applicable",
+        "accessibility_text": "Black-and-white video portrait: a young man seated on a boat deck holds a tall spear and a round studded shield, a shell collar on his chest, mangroves behind; a carved dark frame surrounds him, with the name Σαδαῖος at its foot.",
+        "allowed_ui_affordances": [
+          "alt_text",
+          "play",
+          "open_token_source",
+          "copy_citation"
+        ],
+        "credit": "Yatreda, Sadéos #36/75. The Assembly Collection, Gift of punk6529, 2026.",
+        "derived_from_media_entity_id": null,
+        "fixity": {
+          "algorithm": "sha256",
+          "basis": "The host can change what this URL serves (mutable). SHA-256 of the video the Museum read; the bytes are kept in the Museum's media store and are not retained in this repository.",
+          "digest": "sha256:51d5be1537339bfb4216365e2caeef373c6e78172308d503ec43490b777bfd63",
+          "status": "verified",
+          "verified_at": "2026-11-29T13:30:00Z"
+        },
+        "height": 3840,
+        "identity_inference_prohibition": null,
+        "media_role": "token_linked_source_media",
+        "media_type": "video/mp4",
+        "publication_boundary": "token_source",
+        "publication_context_entity_ids": [],
+        "publication_part_number": null,
+        "rights": {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Work rights record",
+              "observed_at": "2026-11-29T16:40:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.080.json"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Display of the collection (6529NM-COLLECTION-DISPLAY-01)",
+              "observed_at": "2026-11-29T16:40:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
+            }
+          ],
+          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "observed_at": "2026-11-29T16:40:00Z",
+          "statement_entity_id": null,
+          "status": "cleared_with_conditions"
+        },
+        "source_byte_size": 99140018,
+        "source_locator": {
+          "repository_path": null,
+          "uri": "https://media.niftygateway.com/video/upload/v1661107798/aChrisly/YATREDA/ANDROMEDA/ASSETS/OE%20PACK/WOOD%20FRAMES%201-9/PACK-Sade%CC%81os_b34n9i.mp4"
+        },
+        "source_observation": {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Lot presentation manifest",
+              "observed_at": "2026-11-29T16:40:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json"
+            },
+            {
+              "evidence_class": "C",
+              "label": "Token media sources, sizes and SHA-256",
+              "observed_at": "2026-11-29T16:40:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-media/sources.json"
+            }
+          ],
+          "notes": "Source observation and mutable-host boundary remain separate from preservation status.",
+          "observed_at": "2026-11-29T16:40:00Z",
+          "status": "mutable_external"
+        },
+        "source_record_ids": [
+          "6529NM.2026.007.080",
+          "6529NM.2026.007.RIGHTS.080"
+        ],
+        "subject_entity_id": "6529NM-W-0179",
+        "token_source_fixity": {
+          "algorithm": "sha256",
+          "basis": "The host can change what this URL serves (mutable). SHA-256 of the video the Museum read; the bytes are kept in the Museum's media store and are not retained in this repository.",
+          "digest": "sha256:51d5be1537339bfb4216365e2caeef373c6e78172308d503ec43490b777bfd63",
+          "status": "verified",
+          "verified_at": "2026-11-29T13:30:00Z"
+        },
+        "token_source_locator": {
+          "repository_path": null,
+          "uri": "https://media.niftygateway.com/video/upload/v1661107798/aChrisly/YATREDA/ANDROMEDA/ASSETS/OE%20PACK/WOOD%20FRAMES%201-9/PACK-Sade%CC%81os_b34n9i.mp4"
+        },
+        "transform_profile": null,
+        "visual": true,
+        "wave_proposal_context": null,
+        "width": 2160
+      },
+      "profile_type": "MEDIA_REFERENCE"
+    },
+    "public_slug": null,
+    "record_id": "6529NM-MED-1160",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007.080",
+      "6529NM.2026.007.RIGHTS.080"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007.080",
+      "6529NM.2026.007.RIGHTS.080"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Lot presentation manifest",
+          "observed_at": "2026-11-29T16:40:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json"
+        },
+        {
+          "evidence_class": "C",
+          "label": "Token media sources, sizes and SHA-256",
+          "observed_at": "2026-11-29T16:40:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-media/sources.json"
+        }
+      ],
+      "observed_at": "2026-11-29T16:40:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-MED-1160",
+    "visibility": "public"
+  }
+}

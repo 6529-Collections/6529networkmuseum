@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x947fa04a78408b0c98d1fe3aa0fe3d6881a7b0d9aedfee97f971571e4926a29c"
+      "digest": "0xbf7e95372fa7f8e0970e1a75fbb9fb356c55f89309e79ae718f6fc2e2fe3db40"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_RELATION",
@@ -32,7 +32,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:a42342b885fbba27bf44af4c116dd7a273261f9f08a8c3d8ef11eb69fa486399",
+        "sha256": "sha256:0a7b7e7402a8d156cb84b5a34ce4b925493ee016c2083ba1da034ae91e5a0181",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.041.json"
       },
       {
@@ -44,7 +44,7 @@
       }
     ],
     "observed_at": "2026-11-29T14:30:00.000Z",
-    "payload_sha256": "sha256:18e06360856d83378e0a172a31445ffd2e2102d122ba6b1dde080a56feb411ba",
+    "payload_sha256": "sha256:2092583fdcc6d6898c581559e154d3a69163bca1e01924c58876e6525e1f93c9",
     "qualifier": {
       "role": "creator"
     },

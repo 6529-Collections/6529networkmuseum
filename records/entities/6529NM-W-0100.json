@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x55f9c7882604dd406727ce2dc2daeea7fc2f64743a6ae9c70fae439648195615"
+      "digest": "0xb6797e9a6d99c2a9bfe5e0a0e663405d723b4e16fd49ebd3be87f7ae0f39daaf"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -56,15 +56,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0900"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:ce9ad62d1259fabfd7690219b2862e2b99892cb399d5f2611c665bdd4e1fcda1",
+    "payload_sha256": "sha256:132c8dc64913e21d9011e950f44db5ff69210b0b3e00cf9a31c7e95748ef25a3",
     "preferred_label": "Aeroglyph Variations #49",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -220,7 +225,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0208"
+      ],
       "title": "Aeroglyph Variations #49",
       "work_lifecycle_status": "accessioned"
     },
@@ -235,6 +242,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0164",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0208",
       "6529NM.2026.007",
       "6529NM.2026.007.001",
       "6529NM.2026.007.GAA-01"
@@ -248,6 +257,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0164",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0208",
       "6529NM.2026.007",
       "6529NM.2026.007.001",
       "6529NM.2026.007.GAA-01"

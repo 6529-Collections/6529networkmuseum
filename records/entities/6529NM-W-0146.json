@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8f393310d9e724ba5781b64bb6c4413756bc52a4a8f37a83145afe19ebdf7580"
+      "digest": "0x676f05f1cc37a3dac14f50966eb2e33afc2fd966e2278a87012231c340acd823"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -56,15 +56,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0905"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:377977b1dfe23fb18e9d01f9bf479a2c4bbf5069e3a870ccc5b4d627612f7d73",
+    "payload_sha256": "sha256:9d3f530c8553c6f683305aa2a437960a72b6d3a2124a2db99c714f51e9b8a91b",
     "preferred_label": "[House] 8 x 10 Contact Print [No. 2]",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -220,7 +225,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0200"
+      ],
       "title": "[House] 8 x 10 Contact Print [No. 2]",
       "work_lifecycle_status": "accessioned"
     },
@@ -235,6 +242,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0100",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0200",
       "6529NM.2026.007",
       "6529NM.2026.007.047",
       "6529NM.2026.007.GAA-01"
@@ -248,6 +257,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0100",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0200",
       "6529NM.2026.007",
       "6529NM.2026.007.047",
       "6529NM.2026.007.GAA-01"

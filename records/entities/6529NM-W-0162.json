@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x99394955a0c71c1326986496a6ef1547ed397126be627655ee0416966b1f9628"
+      "digest": "0x57c9c98cf8c474f59d0b875fbe86369115e7e86ec5fc46b55b857625db878a84"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -35,21 +35,21 @@
         "evidence_class": "E",
         "label": "Object entry",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:bba7ae516b97d40c962dbe7992dd80eb08754e4f0a63f54cfcc1365464f1ac1b",
+        "sha256": "sha256:7be21766001deb10db7ea7bee107a5ca7c71c0dc50c66a35cec9b629b2f03ae5",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.063.md"
       },
       {
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:7ae566d3933b81c1971b0a83821a6f6e4174ad1721fe3362796c1e53e7c8e30a",
+        "sha256": "sha256:df11ead4fa5ec9d978e384989ccfeffc49cb2c60465754670cf80d3d300b48f1",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.063.json"
       },
       {
         "evidence_class": "B",
         "label": "Accession certificate",
         "observed_at": "2026-11-29T14:15:00.000Z",
-        "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+        "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-1113"
+    ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7dc44428450e59da776acce095b2b0ffb098fcec71fde72d5510a2af753b0627",
+    "payload_sha256": "sha256:1fa6f560c7de5627714ab3fa16590978576eefaca7c8b4663872b4040f8527d5",
     "preferred_label": "Maxwell Kiptoon, Lamu, 2020",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -79,7 +84,7 @@
             "evidence_class": "B",
             "label": "Accession certificate",
             "observed_at": "2026-11-29T14:15:00.000Z",
-            "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+            "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
           }
         ],
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:40:00.000Z",
-              "sha256": "sha256:7ae566d3933b81c1971b0a83821a6f6e4174ad1721fe3362796c1e53e7c8e30a",
+              "sha256": "sha256:df11ead4fa5ec9d978e384989ccfeffc49cb2c60465754670cf80d3d300b48f1",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.063.json"
             }
           ],
@@ -139,7 +144,7 @@
             "evidence_class": "B",
             "label": "Accession certificate",
             "observed_at": "2026-11-29T14:15:00.000Z",
-            "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+            "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
           }
         ],
@@ -151,14 +156,14 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:bba7ae516b97d40c962dbe7992dd80eb08754e4f0a63f54cfcc1365464f1ac1b",
+          "sha256": "sha256:7be21766001deb10db7ea7bee107a5ca7c71c0dc50c66a35cec9b629b2f03ae5",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.063.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:7ae566d3933b81c1971b0a83821a6f6e4174ad1721fe3362796c1e53e7c8e30a",
+          "sha256": "sha256:df11ead4fa5ec9d978e384989ccfeffc49cb2c60465754670cf80d3d300b48f1",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.063.json"
         },
         {
@@ -177,7 +182,7 @@
               "evidence_class": "B",
               "label": "Accession certificate",
               "observed_at": "2026-11-29T14:15:00.000Z",
-              "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+              "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
             }
           ],
@@ -232,7 +237,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0241"
+      ],
       "title": "Maxwell Kiptoon, Lamu, 2020",
       "work_lifecycle_status": "accessioned"
     },
@@ -247,6 +254,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0126",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0241",
       "6529NM.2026.007",
       "6529NM.2026.007.063",
       "6529NM.2026.007.GAA-01"
@@ -260,6 +269,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0126",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0241",
       "6529NM.2026.007",
       "6529NM.2026.007.063",
       "6529NM.2026.007.GAA-01"
@@ -270,21 +281,21 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:bba7ae516b97d40c962dbe7992dd80eb08754e4f0a63f54cfcc1365464f1ac1b",
+          "sha256": "sha256:7be21766001deb10db7ea7bee107a5ca7c71c0dc50c66a35cec9b629b2f03ae5",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.063.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:7ae566d3933b81c1971b0a83821a6f6e4174ad1721fe3362796c1e53e7c8e30a",
+          "sha256": "sha256:df11ead4fa5ec9d978e384989ccfeffc49cb2c60465754670cf80d3d300b48f1",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.063.json"
         },
         {
           "evidence_class": "B",
           "label": "Accession certificate",
           "observed_at": "2026-11-29T14:15:00.000Z",
-          "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+          "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         },
         {

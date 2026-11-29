@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x431e39bedaa6621e9dc75b4593de29e7ff03a9f6a04be1b3a45b029373dd1f20"
+      "digest": "0x4351f73b74b1c78de82139d825abad1bcd32ff4596a84f8e157ea95743552f2e"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0501"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:6bed6437e52fae129165a079fa77519fad3ebc791f0fdbf33fdc91e971319f0a",
+    "payload_sha256": "sha256:e1a4f7c910c97b0921060265b4ff1029a15cfd295d15c97e2b6e4c4b20ad0160",
     "preferred_label": "Yener Torun, COMMUNICATION BREAKDOWN",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0254"
+      ],
       "title": "COMMUNICATION BREAKDOWN",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0196",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0254",
       "6529NM.2026.007",
       "6529NM.2026.007.109",
       "6529NM.2026.007.COND.109",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0196",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0254",
       "6529NM.2026.007",
       "6529NM.2026.007.109",
       "6529NM.2026.007.COND.109",

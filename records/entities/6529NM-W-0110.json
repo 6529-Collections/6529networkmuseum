@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x31c780ad77bc8e5c92777621854003fbcab9a4379b293640b9d0a085d7405fb5"
+      "digest": "0x3e012155a82f49e49f2fdde4aa405cbe50cfd0351579b165ec532ba4792aa909"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:a8e1a64a4fc57a77a118bb8f176e828fe3aafdfcfeddb5eff6951622f6fccfcb",
+        "sha256": "sha256:1b654e6a4683beca22aa8a576d01533cfd322f474629d56a195a84fdb7f529c9",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.011.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0700"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7c898cae1be25d57d1348790a965746d7e97527fbc562b42ce910f0db9ee4b85",
+    "payload_sha256": "sha256:558a3e67bd4ee64340caf959fbb045f8f19321a093b9c0575e31b3904124eebf",
     "preferred_label": "Nymphaeaceae #1",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:a8e1a64a4fc57a77a118bb8f176e828fe3aafdfcfeddb5eff6951622f6fccfcb",
+              "sha256": "sha256:1b654e6a4683beca22aa8a576d01533cfd322f474629d56a195a84fdb7f529c9",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.011.json"
             }
           ],
@@ -152,7 +157,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:a8e1a64a4fc57a77a118bb8f176e828fe3aafdfcfeddb5eff6951622f6fccfcb",
+          "sha256": "sha256:1b654e6a4683beca22aa8a576d01533cfd322f474629d56a195a84fdb7f529c9",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.011.json"
         },
         {
@@ -241,6 +246,7 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0180",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
       "6529NM.2026.007",
       "6529NM.2026.007.011",
       "6529NM.2026.007.GAA-01"
@@ -254,6 +260,7 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0180",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
       "6529NM.2026.007",
       "6529NM.2026.007.011",
       "6529NM.2026.007.GAA-01"
@@ -271,7 +278,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:a8e1a64a4fc57a77a118bb8f176e828fe3aafdfcfeddb5eff6951622f6fccfcb",
+          "sha256": "sha256:1b654e6a4683beca22aa8a576d01533cfd322f474629d56a195a84fdb7f529c9",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.011.json"
         },
         {

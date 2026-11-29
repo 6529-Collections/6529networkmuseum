@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8085da70f353231963663e0ab6dfd800f84a4e0d14be879cd4c0f0b2dd50b158"
+      "digest": "0xba53aa445bbb2125f2281cadb130d95cad0c89d303666dda9c7c3a3737fc947f"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.121",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:0a2a1bdd69dad55f997980aa45b273141abf84ddd7164bad681638b0d27a0ab8",
+    "payload_sha256": "sha256:6c8d74fd38f2599274c5a8af6b2e86d6082966eff9a342c28a8282dea54c9035",
     "preservation": {
       "fixity_sha256": "sha256:2b1057ffc48a5f8ed62500a516a3da44ace745658f3b5d22ec7fcc60663769b1",
       "observed_at": "2026-11-29T14:13:58Z",
@@ -265,7 +265,7 @@
     "uncertainties": [
       "OpenSea's API serves the metadata and can change it; the Museum keeps the captures of 29 November 2026.",
       "The image file is served from OpenSea's CDN; the Museum keeps a copy identified by its SHA-256.",
-      "Date (20th century): Cartagena presents the archive as 20th Century Photographs; the token describes a found print from Mexico."
+      "Date (20th century): The token describes a found print from Mexico in The Alejandro Cartagena Archive."
     ],
     "visibility": "public"
   }

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6031187709224a2653058f6ee1db55fa673ab393fe8605330866f422b7a6f198"
+      "digest": "0x335921039bf088231653dd61408958f06b9bfdfc3e0d9839012c1a326c502d64"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T15:30:00Z",
-        "sha256": "sha256:7a43298dd1f727e02afb0d981860c291a93089088b909c140a2cc5c1491e0d12",
+        "sha256": "sha256:0f5831d60c1d5caad1ecb4496ff4effc7bade833312efb3b5f737663b911fdfa",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.130.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0522"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:485eeffd1e7cb6adb491f91a531638a28df1d162619fc809ef1e9b5b9957f6c4",
+    "payload_sha256": "sha256:4dbe968d5df7810305dc52a390c80dc8702c0ca68de84bde7c820ec13dcb1702",
     "preferred_label": "Alejandro Cartagena, Babies #9",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T15:30:00Z",
-              "sha256": "sha256:7a43298dd1f727e02afb0d981860c291a93089088b909c140a2cc5c1491e0d12",
+              "sha256": "sha256:0f5831d60c1d5caad1ecb4496ff4effc7bade833312efb3b5f737663b911fdfa",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.130.json"
             }
           ],
@@ -159,7 +164,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:7a43298dd1f727e02afb0d981860c291a93089088b909c140a2cc5c1491e0d12",
+          "sha256": "sha256:0f5831d60c1d5caad1ecb4496ff4effc7bade833312efb3b5f737663b911fdfa",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.130.json"
         },
         {
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0205"
+      ],
       "title": "Babies #9",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0150",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0205",
       "6529NM.2026.007",
       "6529NM.2026.007.130",
       "6529NM.2026.007.COND.130",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0150",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0205",
       "6529NM.2026.007",
       "6529NM.2026.007.130",
       "6529NM.2026.007.COND.130",
@@ -262,7 +273,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:7a43298dd1f727e02afb0d981860c291a93089088b909c140a2cc5c1491e0d12",
+          "sha256": "sha256:0f5831d60c1d5caad1ecb4496ff4effc7bade833312efb3b5f737663b911fdfa",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.130.json"
         },
         {

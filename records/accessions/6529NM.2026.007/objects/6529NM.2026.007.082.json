@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x49ccefe7c211cefdb0129558a46747412403c224fc1a35a80289e2f0c726e48f"
+      "digest": "0xec96cb34156bb94ccc565f1e945b38cf89d7261cdb2384482e8567b74c5f380d"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph made with an iPhone 4S; digital image (JPEG), 1,800 × 1,800 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.082",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:4ed6d8133cf323e732557ec96d4cc40c5111f289436b04c619247cd6fe5600da",
+    "payload_sha256": "sha256:2ff0ce471a24a55f5534ae72f9b2475006030a13c5d1d2eb49956e321e9a8396",
     "preservation": {
       "fixity_sha256": "sha256:d867e969945475b0541cee92d58824f5bb6f622b656a12fed84a7a4e6f9d9f89",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -245,9 +245,9 @@
     "subject_id": "6529NM.2026.007.082",
     "title": "Newsstand 068",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520468,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

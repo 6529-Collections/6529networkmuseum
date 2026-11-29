@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1eda34de7b295c3ea8acc8207670686ace8c1c4972b7098783d2c7c32b70ac95"
+      "digest": "0x2b1b3b0ebd069d1e0bbdb9b1ec11ff7f360e1724eec325c5a25b2fc9855f666a"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:6f8a37e2a0193aee9055dac589e94d0e02317239bc8982b31a5f42aca2e59b86",
+        "sha256": "sha256:cf5398d2b658599a05bdb39b9bba26efa1d013542d920abe8ad5b813704c3e38",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.024.json"
       },
       {
@@ -60,15 +60,21 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0713",
+      "6529NM-MED-0762"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:0b6198470fbca4fc78dafc328c1071b76437c2825fa32da5144b2b9c387f1e49",
+    "payload_sha256": "sha256:423728f822db1a3bfa565bd6dcfbdb77dd0d77d4907fa572d69528faaa167544",
     "preferred_label": "Crystal Scum",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +102,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:6f8a37e2a0193aee9055dac589e94d0e02317239bc8982b31a5f42aca2e59b86",
+              "sha256": "sha256:cf5398d2b658599a05bdb39b9bba26efa1d013542d920abe8ad5b813704c3e38",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.024.json"
             }
           ],
@@ -152,7 +158,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:6f8a37e2a0193aee9055dac589e94d0e02317239bc8982b31a5f42aca2e59b86",
+          "sha256": "sha256:cf5398d2b658599a05bdb39b9bba26efa1d013542d920abe8ad5b813704c3e38",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.024.json"
         },
         {
@@ -241,6 +247,7 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0163",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
       "6529NM.2026.007",
       "6529NM.2026.007.024",
       "6529NM.2026.007.GAA-01"
@@ -254,6 +261,7 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0163",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
       "6529NM.2026.007",
       "6529NM.2026.007.024",
       "6529NM.2026.007.GAA-01"
@@ -271,7 +279,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:6f8a37e2a0193aee9055dac589e94d0e02317239bc8982b31a5f42aca2e59b86",
+          "sha256": "sha256:cf5398d2b658599a05bdb39b9bba26efa1d013542d920abe8ad5b813704c3e38",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.024.json"
         },
         {

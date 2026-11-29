@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0a48075965a4481c4c5d0da25ed3ad9ae6ec06ae9efefde4348c5ef771606263"
+      "digest": "0x8660d237120243f989d81dbc57c740be8b167db81a38a08fe81d73b986f65112"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -56,15 +56,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0929"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:62653117def4e933d4b5b9acc81e06b3097b84fdf05da555099e5b52d0dfd08e",
+    "payload_sha256": "sha256:ad22b34167bed18e6a1678d2e0e3f623cbac858d18c86b3c15702bc1ec2f98fe",
     "preferred_label": "WHO WE ARE #29",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -220,7 +225,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0204"
+      ],
       "title": "WHO WE ARE #29",
       "work_lifecycle_status": "accessioned"
     },
@@ -235,6 +242,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0176",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0204",
       "6529NM.2026.007",
       "6529NM.2026.007.090",
       "6529NM.2026.007.GAA-01"
@@ -248,6 +257,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0176",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0204",
       "6529NM.2026.007",
       "6529NM.2026.007.090",
       "6529NM.2026.007.GAA-01"

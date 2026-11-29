@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x286711cc13006da8beec8ebb77cd61355d0f6ae54bad64d2e0ee3ff50fdac9a0"
+      "digest": "0xe07353c0429f6250fb8681ae2cfd710c4f529ba647f8ae0ee9f94dc08d09bede"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -35,21 +35,21 @@
         "evidence_class": "E",
         "label": "Object entry",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:75ff1628c60aa4e5f0ceacd24935d8eb153b9ee7af95d431ddfb88362383cc42",
+        "sha256": "sha256:f9d4a417f4b36a1732760453491e32978f43a4c5a5fb2852b43bf33536032f2f",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.075.md"
       },
       {
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:9e5829e1cc3f28359a4c5c8c3457662870a4a7fd76ca798205bf80bb5b564369",
+        "sha256": "sha256:71216f946b90e3044e84f9871b31419ece19d94be38f671d9b712f1b92a06c0c",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.075.json"
       },
       {
         "evidence_class": "B",
         "label": "Accession certificate",
         "observed_at": "2026-11-29T14:15:00.000Z",
-        "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+        "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-1121"
+    ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:07625d9c6b4a1df8f9e32c0ecfa942d0e1801e60e2139dab5080930b0038c603",
+    "payload_sha256": "sha256:482a6e2042cfaff7873e860f36a105e4d614c708807f709035a3a93abdc1a0cc",
     "preferred_label": "Dog Days, Bogotá #37",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -79,7 +84,7 @@
             "evidence_class": "B",
             "label": "Accession certificate",
             "observed_at": "2026-11-29T14:15:00.000Z",
-            "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+            "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
           }
         ],
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:40:00.000Z",
-              "sha256": "sha256:9e5829e1cc3f28359a4c5c8c3457662870a4a7fd76ca798205bf80bb5b564369",
+              "sha256": "sha256:71216f946b90e3044e84f9871b31419ece19d94be38f671d9b712f1b92a06c0c",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.075.json"
             }
           ],
@@ -145,7 +150,7 @@
             "evidence_class": "B",
             "label": "Accession certificate",
             "observed_at": "2026-11-29T14:15:00.000Z",
-            "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+            "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
           }
         ],
@@ -157,14 +162,14 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:75ff1628c60aa4e5f0ceacd24935d8eb153b9ee7af95d431ddfb88362383cc42",
+          "sha256": "sha256:f9d4a417f4b36a1732760453491e32978f43a4c5a5fb2852b43bf33536032f2f",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.075.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:9e5829e1cc3f28359a4c5c8c3457662870a4a7fd76ca798205bf80bb5b564369",
+          "sha256": "sha256:71216f946b90e3044e84f9871b31419ece19d94be38f671d9b712f1b92a06c0c",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.075.json"
         },
         {
@@ -183,7 +188,7 @@
               "evidence_class": "B",
               "label": "Accession certificate",
               "observed_at": "2026-11-29T14:15:00.000Z",
-              "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+              "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
             }
           ],
@@ -238,7 +243,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0201"
+      ],
       "title": "Dog Days, Bogotá #37",
       "work_lifecycle_status": "accessioned"
     },
@@ -253,6 +260,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0112",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0201",
       "6529NM.2026.007",
       "6529NM.2026.007.075",
       "6529NM.2026.007.GAA-01"
@@ -266,6 +275,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0112",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0201",
       "6529NM.2026.007",
       "6529NM.2026.007.075",
       "6529NM.2026.007.GAA-01"
@@ -276,21 +287,21 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:75ff1628c60aa4e5f0ceacd24935d8eb153b9ee7af95d431ddfb88362383cc42",
+          "sha256": "sha256:f9d4a417f4b36a1732760453491e32978f43a4c5a5fb2852b43bf33536032f2f",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.075.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:9e5829e1cc3f28359a4c5c8c3457662870a4a7fd76ca798205bf80bb5b564369",
+          "sha256": "sha256:71216f946b90e3044e84f9871b31419ece19d94be38f671d9b712f1b92a06c0c",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.075.json"
         },
         {
           "evidence_class": "B",
           "label": "Accession certificate",
           "observed_at": "2026-11-29T14:15:00.000Z",
-          "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+          "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         },
         {

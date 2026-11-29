@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6899174428b63bfd674919c814bcf64cf6eb43ed67ffecf1fe70c693b2c885da"
+      "digest": "0x8c624a3039ee385df9dfb1b2f47d4f272699af3b274a968d0c77d44d5277ffb2"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white photograph; digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.074",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:9f75848d0ca593cbf7d23144fe4f75b93966e9466de7fccbff87aceef732ddc8",
+    "payload_sha256": "sha256:55b83d565a6b153d93c9ccce748ad92b64980f4c7293f94ee5c6077000458d82",
     "preservation": {
       "fixity_sha256": "sha256:513240829526c8717a88bbcd5db3be72631aa2d603c7d44cfa5dc57b0cfc1c1b",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -245,9 +245,9 @@
     "subject_id": "6529NM.2026.007.074",
     "title": "Apiary #41",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520144,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

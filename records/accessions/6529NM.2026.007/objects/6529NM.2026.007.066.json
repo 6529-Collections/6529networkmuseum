@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x13db6e235f7c9187ab9444c1ece73a211d770a41bebf0fd1dcdc47fd3a9e7992"
+      "digest": "0xbb5792131d8a463d675674cb9c7b23e6d0745810c921089032457eeb6f139f80"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Photomicrograph, black and white; digital image (PNG), 1,920 × 1,441 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.066",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:516099272c9f23f988a16339c1e99f3ce9aa9584164f7a55edbf432e34b4ef60",
+    "payload_sha256": "sha256:91c921a899e0cd0f2a2e0a240fa3befe39758c32912c3e69d90142070c792071",
     "preservation": {
       "fixity_sha256": "sha256:605c5198f2fa8052c6d2146ce7a20f716ac437c17fe0b0242fff690e4393b996",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -245,9 +245,9 @@
     "subject_id": "6529NM.2026.007.066",
     "title": "mixotroph",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520453,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

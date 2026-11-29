@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5ff23769a81fafe1b61c88d4f5f1273b34e92d83d12bd23ed2b20f89064e9c64"
+      "digest": "0xfcc2e1eba7eb3b24674197ad3eb45aa8ad1c1333d633eaf04934153ecc7723da"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -35,21 +35,21 @@
         "evidence_class": "E",
         "label": "Object entry",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:ce51acb4be33ae61f1d22663f4d73be73914124eb734601f0c5dd11f3c50ca3f",
+        "sha256": "sha256:f9a3d26c8f4fa1c192d8b9d5955b6d260f23117f8664a70c1aa7c3e37992a9ef",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.106.md"
       },
       {
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:a565b28bcb4fc828f701e152930615c21d95bbd7d9be65b9b37a584d4c235bf5",
+        "sha256": "sha256:19e16da69e4e5402d06672b2a56cd638122cd30e9ffb7e7355b7e84f7bff0f28",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.106.json"
       },
       {
         "evidence_class": "B",
         "label": "Accession certificate",
         "observed_at": "2026-11-29T14:15:00.000Z",
-        "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+        "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
       },
       {
@@ -60,15 +60,21 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-1137",
+      "6529NM-MED-1162"
+    ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:587a6af8a22e1ac57e6464004db47e89d1ce9c2134dafca868bcdfc7b3056219",
+    "payload_sha256": "sha256:8d387a2f359e93319b0d7f1a6778abe6c5ba8e84645f4f96857858c33559aa61",
     "preferred_label": "STRONG HAIR : 089 : ፹፱",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -79,7 +85,7 @@
             "evidence_class": "B",
             "label": "Accession certificate",
             "observed_at": "2026-11-29T14:15:00.000Z",
-            "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+            "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
           }
         ],
@@ -96,7 +102,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:40:00.000Z",
-              "sha256": "sha256:a565b28bcb4fc828f701e152930615c21d95bbd7d9be65b9b37a584d4c235bf5",
+              "sha256": "sha256:19e16da69e4e5402d06672b2a56cd638122cd30e9ffb7e7355b7e84f7bff0f28",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.106.json"
             }
           ],
@@ -139,7 +145,7 @@
             "evidence_class": "B",
             "label": "Accession certificate",
             "observed_at": "2026-11-29T14:15:00.000Z",
-            "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+            "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
           }
         ],
@@ -151,14 +157,14 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:ce51acb4be33ae61f1d22663f4d73be73914124eb734601f0c5dd11f3c50ca3f",
+          "sha256": "sha256:f9a3d26c8f4fa1c192d8b9d5955b6d260f23117f8664a70c1aa7c3e37992a9ef",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.106.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:a565b28bcb4fc828f701e152930615c21d95bbd7d9be65b9b37a584d4c235bf5",
+          "sha256": "sha256:19e16da69e4e5402d06672b2a56cd638122cd30e9ffb7e7355b7e84f7bff0f28",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.106.json"
         },
         {
@@ -177,7 +183,7 @@
               "evidence_class": "B",
               "label": "Accession certificate",
               "observed_at": "2026-11-29T14:15:00.000Z",
-              "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+              "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
             }
           ],
@@ -232,7 +238,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0252"
+      ],
       "title": "STRONG HAIR : 089 : ፹፱",
       "work_lifecycle_status": "accessioned"
     },
@@ -247,6 +255,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0160",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0252",
       "6529NM.2026.007",
       "6529NM.2026.007.106",
       "6529NM.2026.007.GAA-01"
@@ -260,6 +270,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0160",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0252",
       "6529NM.2026.007",
       "6529NM.2026.007.106",
       "6529NM.2026.007.GAA-01"
@@ -270,21 +282,21 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:ce51acb4be33ae61f1d22663f4d73be73914124eb734601f0c5dd11f3c50ca3f",
+          "sha256": "sha256:f9a3d26c8f4fa1c192d8b9d5955b6d260f23117f8664a70c1aa7c3e37992a9ef",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.106.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:a565b28bcb4fc828f701e152930615c21d95bbd7d9be65b9b37a584d4c235bf5",
+          "sha256": "sha256:19e16da69e4e5402d06672b2a56cd638122cd30e9ffb7e7355b7e84f7bff0f28",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.106.json"
         },
         {
           "evidence_class": "B",
           "label": "Accession certificate",
           "observed_at": "2026-11-29T14:15:00.000Z",
-          "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+          "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         },
         {

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc98848e8beec3096e46d0882c335c25afa63a18f9592192d5e29af786e56fc33"
+      "digest": "0x73f0f253b39890744bf069823e438394fa3fee9767959c34235122a2606f0dcd"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:ab85fe794004178ed8650ed96c49c8ce8e65095e61452a5add8f934cb927776d",
+        "sha256": "sha256:af8e3c0ac8dc4539bc8afa994cc93d85f49060a66fc290ea0824ddee6743cc3d",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.038.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0724"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d3c26593236ea836a75a3a61e1f4b821e8e46e1796742b831d680e6c76676099",
+    "payload_sha256": "sha256:77a878a6cd18e13f0567c5bfe1f762f405b7333385fb22788b5e9d591cd9f754",
     "preferred_label": "Weeds",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:ab85fe794004178ed8650ed96c49c8ce8e65095e61452a5add8f934cb927776d",
+              "sha256": "sha256:af8e3c0ac8dc4539bc8afa994cc93d85f49060a66fc290ea0824ddee6743cc3d",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.038.json"
             }
           ],
@@ -152,7 +157,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:ab85fe794004178ed8650ed96c49c8ce8e65095e61452a5add8f934cb927776d",
+          "sha256": "sha256:af8e3c0ac8dc4539bc8afa994cc93d85f49060a66fc290ea0824ddee6743cc3d",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.038.json"
         },
         {
@@ -226,7 +231,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0222"
+      ],
       "title": "Weeds",
       "work_lifecycle_status": "accessioned"
     },
@@ -241,6 +248,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0101",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0222",
       "6529NM.2026.007",
       "6529NM.2026.007.038",
       "6529NM.2026.007.GAA-01"
@@ -254,6 +263,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0101",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0222",
       "6529NM.2026.007",
       "6529NM.2026.007.038",
       "6529NM.2026.007.GAA-01"
@@ -271,7 +282,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:ab85fe794004178ed8650ed96c49c8ce8e65095e61452a5add8f934cb927776d",
+          "sha256": "sha256:af8e3c0ac8dc4539bc8afa994cc93d85f49060a66fc290ea0824ddee6743cc3d",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.038.json"
         },
         {

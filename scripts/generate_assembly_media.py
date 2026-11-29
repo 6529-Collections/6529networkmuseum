@@ -53,9 +53,9 @@ EVIDENCE_ROOT = ROOT / "evidence" / "assembly-collection-media"
 SOURCES_PATH = EVIDENCE_ROOT / "sources.json"
 DEPENDENCIES_PATH = EVIDENCE_ROOT / "the-endings-431-dependencies.json"
 EVIDENCE_MANIFEST_PATH = EVIDENCE_ROOT / "manifest.json"
-SCHEMA_PATH = ROOT / "schemas" / "accession-media-presentation-v3.schema.json"
-SCHEMA_REF = "../../../../schemas/accession-media-presentation-v3.schema.json"
-SCHEMA_PROFILE = "6529NM_ACCESSION_MEDIA_PRESENTATION_V3"
+SCHEMA_PATH = ROOT / "schemas" / "accession-media-presentation-v4.schema.json"
+SCHEMA_REF = "../../../../schemas/accession-media-presentation-v4.schema.json"
+SCHEMA_PROFILE = "6529NM_ACCESSION_MEDIA_PRESENTATION_V4"
 CDN_BASE = "https://d3lqz0a4bldqgf.cloudfront.net"
 CDN_PREFIX = f"museum/accessions/{ACCESSION_ID}"
 WIDTHS = (640, 1280, 2400)
@@ -580,8 +580,10 @@ def load_sources() -> list[dict[str, Any]]:
 # ---------------------------------------------------------------- alt text
 
 
-ALT_LINE = re.compile(r"^\*\*Alt text:?\*\*:?\s*(?P<text>\S.*?)\s*$", re.MULTILINE)
-ALT_HEADING = re.compile(r"^#{2,3}\s+Alt text\s*$", re.MULTILINE | re.IGNORECASE)
+# Object entries label the alt text "Image description" (the label the language
+# review asked for) or, in earlier entries, "Alt text".
+ALT_LINE = re.compile(r"^\*\*(?:Alt text|Image description):?\*\*:?\s*(?P<text>\S.*?)\s*$", re.MULTILINE)
+ALT_HEADING = re.compile(r"^#{2,3}\s+(?:Alt text|Image description)\s*$", re.MULTILINE | re.IGNORECASE)
 
 
 MARKDOWN_LINK = re.compile(r"\[([^\]]+)\]\([^)]+\)")

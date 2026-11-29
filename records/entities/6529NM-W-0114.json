@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x511ef6a6ff79a8f9f7f8c4e7f15fa1b7e397ae25fecd78b75c412fd1f696202f"
+      "digest": "0x57247e014e8513927e576d61cbeeec3aa719854969707decd47f3bd614fb7cdf"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:6b32193b18193307086ceb25a53564d24b9d12d9f5d2798a60a534de5810e954",
+        "sha256": "sha256:b0bc6f3854811ccc7f827dee87ecef01ce04d43458734a1d282e3f46e71dcdb3",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.015.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0704"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:3c98a2004005d4a96f6c147d0d48db487ac97901948b518603efc0b3e5956698",
+    "payload_sha256": "sha256:c725ed0dc13fe7e4c6eb13f989b130644ab082894cccfa63e0667d4c043d468c",
     "preferred_label": "God's People 0075",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:6b32193b18193307086ceb25a53564d24b9d12d9f5d2798a60a534de5810e954",
+              "sha256": "sha256:b0bc6f3854811ccc7f827dee87ecef01ce04d43458734a1d282e3f46e71dcdb3",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.015.json"
             }
           ],
@@ -152,7 +157,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:6b32193b18193307086ceb25a53564d24b9d12d9f5d2798a60a534de5810e954",
+          "sha256": "sha256:b0bc6f3854811ccc7f827dee87ecef01ce04d43458734a1d282e3f46e71dcdb3",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.015.json"
         },
         {
@@ -226,7 +231,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0210"
+      ],
       "title": "God's People 0075",
       "work_lifecycle_status": "accessioned"
     },
@@ -241,6 +248,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0192",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0210",
       "6529NM.2026.007",
       "6529NM.2026.007.015",
       "6529NM.2026.007.GAA-01"
@@ -254,6 +263,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0192",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0210",
       "6529NM.2026.007",
       "6529NM.2026.007.015",
       "6529NM.2026.007.GAA-01"
@@ -271,7 +282,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:6b32193b18193307086ceb25a53564d24b9d12d9f5d2798a60a534de5810e954",
+          "sha256": "sha256:b0bc6f3854811ccc7f827dee87ecef01ce04d43458734a1d282e3f46e71dcdb3",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.015.json"
         },
         {

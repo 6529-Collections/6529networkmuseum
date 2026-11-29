@@ -714,24 +714,6 @@ and the website's navigation, page addresses, structured data and language gate.
 current, publish release 3 from the mapping, rebuild the site on the ten kinds within the 6529.io release
 windows, then enforce the state model in the validator.
 
-## 2026-11-29 - The Assembly Collection accession
-
-Lot `6529NM.2026.007` holds 160 tokens, received, formally accepted and accessioned on 29 November 2026. Title passes
-by the donor's Deed of Gift (`6529NM.2026.007.TITLE-01`), signed from the delivering address and bound to each of the
-160 transfers in certificate `6529NM-ACC-2026-007`; the deed is the shared instrument `6529NM-DEED-2026-11-29-01` in
-`evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/`. Open gates, in order: object, technical and rights records for
-each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
-`notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
-
-## 2026-11-29 — Catalogue model
-
-[`docs/catalogue-model.md`](catalogue-model.md) sets the ten kinds of public thing (Decision, Policy,
-Collection, Acquisition, Series, Exhibition, Work, Artist, Essay, Tool), one home for each text, the decision,
-acquisition and work state tracks with their evidence, the mapping to 6529 Provenance families for release 3,
-and the website's navigation, page addresses, structured data and language gate. Order: bring the record
-current, publish release 3 from the mapping, rebuild the site on the ten kinds within the 6529.io release
-windows, then enforce the state model in the validator.
-
 ## 2026-11-29 — Program records: Keys and Gates payment, Permanent Pepe, Terraforms
 
 Keys and Gates (`6529NM-AP-01`): selection is complete, fifteen of the sixteen
@@ -778,11 +760,13 @@ The artist records for the B04 batch of lot `6529NM.2026.007` are constructed
 review-pending: six new AGENT and ARTIST pairs (`0130` to `0133`, `0135`,
 `0136`), the amendment of Lorenzo Meloni's `ART-0021` and `AGT-0022`, and seven
 artist-practice studies. Work records and `ARTIST_CREATES_WORK` relations come
+with the object batches. The construction note is
 `notes/wip/2026-11-29-assembly-artists-b04.md`.
 
 ## 2026-11-29 — Assembly artist batch B09
 
 The artist records for the B09 batch of lot `6529NM.2026.007` are constructed
+review-pending in their own review scope: seven new AGENT and ARTIST pairs
 (`0180` to `0186`) and seven artist-practice studies. Work records and
 `ARTIST_CREATES_WORK` relations come with the object batches. The construction
 note is `notes/wip/2026-11-29-assembly-artists-b09.md`.
@@ -797,12 +781,23 @@ Ahmet Sel, .060 is Eman Ali, .109 is Yener Torun, and .011, .012 and .017 are
 Amy Woodward, recorded with batch B09. The records stay pending independent
 review. Work records and creator relations follow with the object records.
 Evidence and open items: `notes/wip/2026-11-29-assembly-artists-b10.md`.
+
+## 2026-11-29 — Catalogue model
+
+[`docs/catalogue-model.md`](catalogue-model.md) sets the ten kinds of public thing (Decision, Policy,
+Collection, Acquisition, Series, Exhibition, Work, Artist, Essay, Tool), one home for each text, the decision,
+acquisition and work state tracks with their evidence, the mapping to 6529 Provenance families for release 3,
+and the website's navigation, page addresses, structured data and language gate. Order: bring the record
+current, publish release 3 from the mapping, rebuild the site on the ten kinds within the 6529.io release
+windows, then enforce the state model in the validator.
 Object batch O3 (37 objects: Obscura, Dream House, The Afronauts, WHO WE ARE, Carousel Curated and Magnum Photos 75)
 has its object, technical and rights records, object entries and evidence package
 (`evidence/assembly-collection-objects-o3`), and 37 Works in the public graph. The three Carousel Curated slides
 with unknown photographers (.083, .084, .086) are credited to a shared Unidentified photographer, `6529NM-ART-0157`.
 160 transfers in certificate `6529NM-ACC-2026-007`; the verification is in `evidence/deed-of-gift-2026-11-29`, which
 covers lots `.001`, `.002`, `.003`, `.005` and `.007`. Open gates, in order: object, technical and rights records for
+each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
+`notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
 
 ## 2026-11-29 - Assembly objects, batch O4
 

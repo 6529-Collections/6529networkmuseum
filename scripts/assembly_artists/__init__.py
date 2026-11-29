@@ -15,8 +15,8 @@ parallel batches never edit the same lines. A module defines ``BATCH``:
     ``key`` (the public slug; the identity inventory binds
     ``<lot>:artist:<key>`` to the two IDs), ``name``, ``agent_id``,
     ``artist_id``, ``agent_kind``, ``authority_status``, ``study`` (the
-    repository path of the artist-practice study), ``study_title``,
-    ``summary``, ``areas``,
+    repository path of the artist-practice study), ``study_title`` (optional;
+    without it the study is cited by its own title line), ``summary``, ``areas``,
     ``role_contexts``, ``authority_sources`` and ``practice_sources``
     (evidence specifications, see below), ``holdings`` (public-collection
     holdings in the format of ``docs/public-entity-ontology.md``, added to the

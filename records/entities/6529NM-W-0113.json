@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x44e5d0ca83362b7c9317f76744797bb9173faa27470e940a270661a184ce977a"
+      "digest": "0x776415c7df5230c43e3e4b4e77da367d576522cedff1997f040f1db7bcd7750c"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:2357312a78eabc825f72f8ae44953bdbd98e53e0e7729de83b07f333759f9675",
+        "sha256": "sha256:4e448b78ab77e0f9a266ee62ad15008f8c1c9c7db654a8312caaf4dbf1bfa4bb",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.014.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0703"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:2a06870af8b180ce25ad601db03d0b9fcbbd40dbd488bc239a86bc9c12b30800",
+    "payload_sha256": "sha256:0021e8052ddee911e71c7d2a4ea9a2d68ff2f905b5409ad9678516626eaf030a",
     "preferred_label": "Druid's Prayer #2",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:2357312a78eabc825f72f8ae44953bdbd98e53e0e7729de83b07f333759f9675",
+              "sha256": "sha256:4e448b78ab77e0f9a266ee62ad15008f8c1c9c7db654a8312caaf4dbf1bfa4bb",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.014.json"
             }
           ],
@@ -152,7 +157,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:2357312a78eabc825f72f8ae44953bdbd98e53e0e7729de83b07f333759f9675",
+          "sha256": "sha256:4e448b78ab77e0f9a266ee62ad15008f8c1c9c7db654a8312caaf4dbf1bfa4bb",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.014.json"
         },
         {
@@ -226,7 +231,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0236"
+      ],
       "title": "Druid's Prayer #2",
       "work_lifecycle_status": "accessioned"
     },
@@ -241,6 +248,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0105",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0236",
       "6529NM.2026.007",
       "6529NM.2026.007.014",
       "6529NM.2026.007.GAA-01"
@@ -254,6 +263,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0105",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0236",
       "6529NM.2026.007",
       "6529NM.2026.007.014",
       "6529NM.2026.007.GAA-01"
@@ -271,7 +282,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:2357312a78eabc825f72f8ae44953bdbd98e53e0e7729de83b07f333759f9675",
+          "sha256": "sha256:4e448b78ab77e0f9a266ee62ad15008f8c1c9c7db654a8312caaf4dbf1bfa4bb",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.014.json"
         },
         {

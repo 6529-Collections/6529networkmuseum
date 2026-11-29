@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x73c5b8d0f7ab4c5d975e97ca6fe8e6a49874e888e92bcc6489bae3f8214fed3a"
+      "digest": "0xdcc92253aa448de1e32902ffda82f757033b468327a04eaea29db6a1694da4a7"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; digital image (JPEG), 3,000 × 2,400 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.004",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:126562162f551957a32b6aee700d0ec0c40fab4a0814864cce13c5a0b28a86e8",
+    "payload_sha256": "sha256:37ff029dc22737b8c8644769880c98063a155a88932fb742b67b21303b040cfa",
     "preservation": {
       "fixity_sha256": "sha256:3160fa055ad75b4ba8d9216cfb337b8454cce847cc441c8690db34355f4dc128",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -245,9 +245,9 @@
     "subject_id": "6529NM.2026.007.004",
     "title": "Buscando a Bolívar - Bolivia#03",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520458,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

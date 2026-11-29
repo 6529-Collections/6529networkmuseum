@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xaa8d7be157e3576177ffc8aad9df9f9e2a8dbb7ecc3caa415090798244888211"
+      "digest": "0x04b706ad83c9e23a98af7ba570c640a72aaa1448d5e99fea4a5e4cf092fe28e6"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -116,7 +116,7 @@
     "medium": "Photobook in HTML, one page that loads 635 image and video files (614 JPEG, 13 MP4, 8 PNG); cover image (JPEG), 4,000 × 2,964 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.104",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:12a2dacfb530739d597d8c667741d328fb6ee76eb3ff3bcf10c4c9006e72dc2d",
+    "payload_sha256": "sha256:0ddc0afa14e9c5a78e4db29a73de00f93fd94dc92002a3b405f7de8013eda209",
     "preservation": {
       "fixity_sha256": "sha256:a013642490c5708886bb030e6a72a0b10f7c2d4ebb36b1ec4e54b1e3897b90bf",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -252,9 +252,9 @@
     "subject_id": "6529NM.2026.007.104",
     "title": "The Endings 431",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520519,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

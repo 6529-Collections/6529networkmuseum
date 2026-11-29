@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x615794e3be11e17cf7baac912af60b35e0faafd0cc8db233bdbe901b7216250a"
+      "digest": "0x2307a8c04cf4660378091a1fd172258832f679e81ce752db203d88824e7ad12e"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph from an 8 × 10 inch negative; digital image (JPEG), 4,000 × 3,169 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.027",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:435678a0d199bb2d736b6ec28301e6d1bb25dd550626ac541485311e28041e1f",
+    "payload_sha256": "sha256:47c287edd7729120d1359a91c4202593605bb6fc296cb63b4e9493aed424f674",
     "preservation": {
       "fixity_sha256": "sha256:5ba9a9fd18f7d533dd13f5534e8e5974db5a9bc6ce85b8012033858daca8bd1e",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -245,9 +245,9 @@
     "subject_id": "6529NM.2026.007.027",
     "title": "Truro, Massachusetts, 1976",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520067,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

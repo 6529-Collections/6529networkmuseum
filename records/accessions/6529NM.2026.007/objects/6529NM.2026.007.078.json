@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0650359e57d985ace5d849883f7282f6d63b20ee02fea7e3825f4958446c71d1"
+      "digest": "0x772887a00f87355a6657b2c685d75413305dc71b122e9dd107ba6918527db558"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.078",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:884a259977065a6971ffc6bb225d4d34ae8eba11fb37a8d93eab64bc33c079d2",
+    "payload_sha256": "sha256:29cd8741ed6f4a1bbdf043f0b30765f0b0c33b8dd4578c2f5b57dd72d72f6ff3",
     "preservation": {
       "fixity_sha256": "sha256:64480e6beb015ab49e1f79c6d3633d5fcc419b22890d5664a9b17031621a4f32",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -245,9 +245,9 @@
     "subject_id": "6529NM.2026.007.078",
     "title": "Dog Days, Bogotá #6",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520480,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

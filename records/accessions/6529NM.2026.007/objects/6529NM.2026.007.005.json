@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb99be465a40b5fa7651465eea14a0df819c15d93cec299bd71de13fbf4ea4368"
+      "digest": "0xfaf1af56abdff7e2add8d7ed961171354f1430a00dec13e47e362bf4871492ab"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Digital collage, an AI-generated image over a page from a 1949 photography magazine; digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.005",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:9b7d9f447c27364738e19b19f9cc06e915ea6231a441ab3ca601da5f2cc95304",
+    "payload_sha256": "sha256:cfe601cce316d4b131f6c8280f746e2e582410c8fa52d6144a9080066109dd2b",
     "preservation": {
       "fixity_sha256": "sha256:dc051f1487b8c02c54b0e05eaa2e4504e02ce5ced3003deb476449a0f7ea833d",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -245,9 +245,9 @@
     "subject_id": "6529NM.2026.007.005",
     "title": "49/23 (#003)",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520392,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

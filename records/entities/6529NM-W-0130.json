@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdee8163f08d6d2ca73fbe4580d845aefcb80a20f80ea985d73a6fba81df4cf9f"
+      "digest": "0x22085000aecee2becca4f36f0655f119eb44a935b2ec27293145b95c226f149b"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:cf52323020918c62745ec17a9f5c9215b13fd81a842d2db408091e4d96e25c96",
+        "sha256": "sha256:10e9e2ad212153f7e7e3abc12ac767600aa40ac0e1ab4d1d8b8f72f2a05c2268",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.031.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0717"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:3f7430e151d60ff7c0f9c8ab9bd774fcb0a340496890d3a606cc5821000591d8",
+    "payload_sha256": "sha256:0e1b6e9db3cf042805d6f9ad4b25982b7d4675dd5d30cd2886156753e17e434c",
     "preferred_label": "Live and Love No. 2",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:cf52323020918c62745ec17a9f5c9215b13fd81a842d2db408091e4d96e25c96",
+              "sha256": "sha256:10e9e2ad212153f7e7e3abc12ac767600aa40ac0e1ab4d1d8b8f72f2a05c2268",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.031.json"
             }
           ],
@@ -152,7 +157,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:cf52323020918c62745ec17a9f5c9215b13fd81a842d2db408091e4d96e25c96",
+          "sha256": "sha256:10e9e2ad212153f7e7e3abc12ac767600aa40ac0e1ab4d1d8b8f72f2a05c2268",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.031.json"
         },
         {
@@ -226,7 +231,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0214"
+      ],
       "title": "Live and Love No. 2",
       "work_lifecycle_status": "accessioned"
     },
@@ -241,6 +248,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0124",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0214",
       "6529NM.2026.007",
       "6529NM.2026.007.031",
       "6529NM.2026.007.GAA-01"
@@ -254,6 +263,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0124",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0214",
       "6529NM.2026.007",
       "6529NM.2026.007.031",
       "6529NM.2026.007.GAA-01"
@@ -271,7 +282,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:cf52323020918c62745ec17a9f5c9215b13fd81a842d2db408091e4d96e25c96",
+          "sha256": "sha256:10e9e2ad212153f7e7e3abc12ac767600aa40ac0e1ab4d1d8b8f72f2a05c2268",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.031.json"
         },
         {

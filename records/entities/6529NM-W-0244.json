@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4d77b7feb79d4c711230b34e3ca2e80730d2efeaaa003b00d6ee3bd89c6f8061"
+      "digest": "0x4741dbb9cfcad63f4e8d57b7bb47113c448e7f5745e4e3ff67523fef58df7e74"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0537"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:edc274fb36b89401c5db95612fe219bb1dabcea90d60a748c59bc6f39887ba14",
+    "payload_sha256": "sha256:fead8b5bb9e16568e51610e963696b30c95d91f8f21bbff8844e9982e49e5ef6",
     "preferred_label": "Mickey Smith, EBONY #3",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0207"
+      ],
       "title": "EBONY #3",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0151",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0207",
       "6529NM.2026.007",
       "6529NM.2026.007.145",
       "6529NM.2026.007.COND.145",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0151",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0207",
       "6529NM.2026.007",
       "6529NM.2026.007.145",
       "6529NM.2026.007.COND.145",

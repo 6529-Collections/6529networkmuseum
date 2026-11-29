@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe0715b16bf5af4625db4be7ad252fa32d401a698eec370e5327165ad66243689"
+      "digest": "0x2fdba54c60a96863abd291782ac84681540c25856be5b881cab9d1e704917968"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:626338697997e5b2f0e0ebae678e702a676c65da4eedced7a4922082612f9f99",
+        "sha256": "sha256:2f4cffa12f22f84efc7154b7831eef2a56e664c8e2b56c72ad9662fe65cfd90c",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.035.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0721"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:99dc96f929d80be28c32103f39e3623334398710d4f53b562c073c18ac88beaa",
+    "payload_sha256": "sha256:11a0e1c9c0c083ac66490671171f89d458048f616e26ceff4362c6d996b15da6",
     "preferred_label": "Bushes #32",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:626338697997e5b2f0e0ebae678e702a676c65da4eedced7a4922082612f9f99",
+              "sha256": "sha256:2f4cffa12f22f84efc7154b7831eef2a56e664c8e2b56c72ad9662fe65cfd90c",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.035.json"
             }
           ],
@@ -152,7 +157,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:626338697997e5b2f0e0ebae678e702a676c65da4eedced7a4922082612f9f99",
+          "sha256": "sha256:2f4cffa12f22f84efc7154b7831eef2a56e664c8e2b56c72ad9662fe65cfd90c",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.035.json"
         },
         {
@@ -226,7 +231,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0220"
+      ],
       "title": "Bushes #32",
       "work_lifecycle_status": "accessioned"
     },
@@ -241,6 +248,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0121",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0220",
       "6529NM.2026.007",
       "6529NM.2026.007.035",
       "6529NM.2026.007.GAA-01"
@@ -254,6 +263,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0121",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0220",
       "6529NM.2026.007",
       "6529NM.2026.007.035",
       "6529NM.2026.007.GAA-01"
@@ -271,7 +282,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:626338697997e5b2f0e0ebae678e702a676c65da4eedced7a4922082612f9f99",
+          "sha256": "sha256:2f4cffa12f22f84efc7154b7831eef2a56e664c8e2b56c72ad9662fe65cfd90c",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.035.json"
         },
         {

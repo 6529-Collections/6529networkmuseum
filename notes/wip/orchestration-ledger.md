@@ -4337,33 +4337,6 @@ rewrites their authority effects and evidence labels. The governance decision
 schema gains an optional `title`. The adopted policy text and both proposal
 texts are unchanged. Detail is in
 `notes/wip/2026-11-29-museum-governance-decisions.md`.
-## 2026-11-29 — Catalogue model standard
-
-Added `docs/catalogue-model.md` on punk6529's direction. It replaces the primary navigation and route table
-of `docs/public-information-architecture.md` when the site adopts it, and maps the ontology's source entity
-types onto ten public kinds. No record, route or frontend changed. Open: the Getty AAT terms that classify
-acquisition and series sets in release 3; merging the separate ART and AGT records for one person.
-
-### 2026-11-29 14:15 UTC - Assembly Collection accession
-
-Lot `6529NM.2026.007`, The Assembly Collection, Gift of punk6529: 160 tokens selected by Wave proposal 1623969
-(decided 6 November 2026, record `6529NM-GOV-1623969`) and received in 48 transactions on 29 November 2026. The change
-records the Wave readback (`6529NM-WAVE-OBS-2026-11-29-004`, proposal `6529NM-PG-2026-004`), formal acceptance
-(`6529NM.2026.007.GAA-01`), custody for all 160 tokens at finalized block 26,521,091, the Deed of Gift signed by the
-donor address (`6529NM-DEED-2026-11-29-01`, verified at 14:01:59 UTC), and accession certificate `6529NM-ACC-2026-007` with one executed title
-donor address and verified at 14:08:11 UTC, and accession certificate `6529NM-ACC-2026-007` with one executed title
-binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
-records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
-independent review is open.
-
-### 2026-11-29 15:30 UTC - Assembly objects O1 (OpenSea Shared Storefront)
-
-Objects `6529NM.2026.007.108` to `.159`, Works `6529NM-W-0207` to `6529NM-W-0258`: object, technical and rights records
-and object entries, built by `scripts/build_assembly_objects_o1.py`; storefront evidence in
-`evidence/assembly-collection-opensea-storefront` (contract code, `uri(id)` and `totalSupply(id)` at block 26,521,091,
-metadata at the contract's URI byte-identical to the harvest for all 52, decode check of each original). The Works join
-the permanent Collection through `6529NM-ACC-ENT-0006`. Series and the Curated Acquisition follow in the curatorial
-change; independent review is open. Notes: `notes/wip/2026-11-29-assembly-objects-o1.md`.
 
 ## 2026-11-29 — Catalogue model standard
 
@@ -4447,20 +4420,6 @@ and no earlier reviewed record changes. Public collections are class-D practice
 evidence in the ARTIST records. Details and open items:
 `notes/wip/2026-11-29-assembly-artists-b01.md`.
 
-### 2026-11-29 - Assembly artists, batch B02
-
-AGENT and ARTIST records `6529NM-AGT-0110`–`0116` and `6529NM-ART-0110`–`0116`
-for Joel Meyerowitz, Bruce Gilden, Alec Soth, Richard Renaldi, Sally Davies,
-Laurent Chevalier, and Pelle Cass, built by `scripts/assembly_artists_b02.py`
-and bound through the identity inventory, with one artist-practice study each
-in `records/accessions/6529NM.2026.007/public/artists/`. The fourteen records
-form their own review scope and are review-pending; every earlier record keeps
-its review binding. Each ARTIST record lists the public collections holding the
-artist's work in the format of `scripts/artist_public_collections.py`. The records cite decision
-`6529NM-GOV-1623969`; the lot references follow once the lot records are on
-`main`. Work records and creator relations stay with the object streams.
-Details: `notes/wip/2026-11-29-assembly-artists-b02.md`.
-
 ### 2026-11-29 - Assembly artists, batch B03
 
 Seven AGENT and seven ARTIST records (`6529NM-AGT-0120`..`0126`,
@@ -4478,6 +4437,39 @@ Open: independent review of the fourteen records and seven studies; the
 estate and the publisher of the Guy Bourdin release (Fellowship) have no
 agent records yet.
 
+### 2026-11-29 14:20 UTC - Assembly artists, batch B05
+
+Constructed seven AGENT and seven ARTIST entities (`6529NM-AGT-0140`..`0146`,
+`6529NM-ART-0140`..`0146`) and seven artist-practice studies for accession
+`6529NM.2026.007`: Cristina de Middel, Poulomi Basu, Kris Graves, Michael
+Christopher Brown, Kiliii Yuyan, Joey L and Pietro Paolini. The records are a
+review-pending addition built by `scripts/assembly_artists_b05.py`; the earlier
+graph keeps its 2026-08-23 review binding. Notes:
+`notes/wip/2026-11-29-assembly-artists-b05.md`.
+
+### 2026-11-29 - Assembly artist batch B07
+
+Fourteen review-pending records (`6529NM-AGT-0160`..`0166`, `6529NM-ART-0160`..`0166`) and seven
+artist-practice studies for lot `6529NM.2026.007`: Yatreda, Diana Sinclair, Misha de Ridder, Devendra Banhart,
+Reuben Wu, Akosua Viktoria Adu-Sanyah (Ava Silvery) and Ella Barnes. The generator appends them as a separate
+review scope (`SCOPED_EXTENSIONS`), and `--preserve-existing-review-state` regenerates without changing any
+reviewed record. Work relations come from the lot's object records. Details and open items:
+`notes/wip/2026-11-29-assembly-artists-b07.md`.
+
+### 2026-11-29 - Assembly artists, batch B02
+
+AGENT and ARTIST records `6529NM-AGT-0110`–`0116` and `6529NM-ART-0110`–`0116`
+for Joel Meyerowitz, Bruce Gilden, Alec Soth, Richard Renaldi, Sally Davies,
+Laurent Chevalier, and Pelle Cass, built by `scripts/assembly_artists_b02.py`
+and bound through the identity inventory, with one artist-practice study each
+in `records/accessions/6529NM.2026.007/public/artists/`. The fourteen records
+form their own review scope and are review-pending; every earlier record keeps
+its review binding. Each ARTIST record lists the public collections holding the
+artist's work in the format of `scripts/artist_public_collections.py`. The records cite decision
+`6529NM-GOV-1623969`; the lot references follow once the lot records are on
+`main`. Work records and creator relations stay with the object streams.
+Details: `notes/wip/2026-11-29-assembly-artists-b02.md`.
+
 ### 2026-11-29 - Assembly artist batch B04
 
 Batch B04 of lot `6529NM.2026.007` adds AGENT and ARTIST records `0130` to
@@ -4492,16 +4484,6 @@ own review-pending scope, and every earlier record keeps its review binding, as
 in the public-collection amendment. The records cite lot
 `6529NM.2026.007` and resolve once the lot-shell records are on `main`.
 Details and open sources: `notes/wip/2026-11-29-assembly-artists-b04.md`.
-
-### 2026-11-29 14:20 UTC - Assembly artists, batch B05
-
-Constructed seven AGENT and seven ARTIST entities (`6529NM-AGT-0140`..`0146`,
-`6529NM-ART-0140`..`0146`) and seven artist-practice studies for accession
-`6529NM.2026.007`: Cristina de Middel, Poulomi Basu, Kris Graves, Michael
-Christopher Brown, Kiliii Yuyan, Joey L and Pietro Paolini. The records are a
-review-pending addition built by `scripts/assembly_artists_b05.py`; the earlier
-graph keeps its 2026-08-23 review binding. Notes:
-`notes/wip/2026-11-29-assembly-artists-b05.md`.
 
 ### 2026-11-29 14:30 UTC - Assembly artist authority, batch B06
 
@@ -4528,15 +4510,6 @@ public-collection amendments of #85 do: they are review-pending until
 independently reviewed, and every earlier record keeps its review binding
 (386 generated records). Public-collection holdings for Cartagena and Braga
 are class-D practice evidence in the #85 form. 
-
-### 2026-11-29 - Assembly artist batch B07
-
-Fourteen review-pending records (`6529NM-AGT-0160`..`0166`, `6529NM-ART-0160`..`0166`) and seven
-artist-practice studies for lot `6529NM.2026.007`: Yatreda, Diana Sinclair, Misha de Ridder, Devendra Banhart,
-Reuben Wu, Akosua Viktoria Adu-Sanyah (Ava Silvery) and Ella Barnes. The generator appends them as a separate
-review scope (`SCOPED_EXTENSIONS`), and `--preserve-existing-review-state` regenerates without changing any
-reviewed record. Work relations come from the lot's object records. Details and open items:
-`notes/wip/2026-11-29-assembly-artists-b07.md`.
 
 ### 2026-11-29 - Assembly artist batch B08: the WHO WE ARE photographers
 
@@ -4567,6 +4540,7 @@ Batch B09 of lot `6529NM.2026.007` adds AGENT and ARTIST records `0180` to
 Michelle Viljoen, Omar Z. Robles, Ryan Struck). Seven artist-practice studies
 share one structure under `records/accessions/6529NM.2026.007/public/artists/`.
 The records come from `scripts/assembly_artists_b09.py`, a separately reviewed
+scope of the public entity generator: the fourteen records are review-pending
 and no earlier reviewed record changes. Amy Woodward's records cover the three
 Foundation works by creator 0x269d...55a7 (#11, #12, #17) as well as #92.
 Details and open items: `notes/wip/2026-11-29-assembly-artists-b09.md`.
@@ -4582,6 +4556,22 @@ Amy Woodward (batch B09). `6529NM-ART/AGT-0194` unused. The new records are
 `review_pending`; the published graph keeps its binding, and replay skips the
 pending additions. Merge after the lot shell (#84). Detail:
 `notes/wip/2026-11-29-assembly-artists-b10.md`.
+
+### 2026-11-29 15:30 UTC - Assembly objects O1 (OpenSea Shared Storefront)
+
+Objects `6529NM.2026.007.108` to `.159`, Works `6529NM-W-0207` to `6529NM-W-0258`: object, technical and rights records
+and object entries, built by `scripts/build_assembly_objects_o1.py`; storefront evidence in
+`evidence/assembly-collection-opensea-storefront` (contract code, `uri(id)` and `totalSupply(id)` at block 26,521,091,
+metadata at the contract's URI byte-identical to the harvest for all 52, decode check of each original). The Works join
+the permanent Collection through `6529NM-ACC-ENT-0006`. Series and the Curated Acquisition follow in the curatorial
+change; independent review is open. Notes: `notes/wip/2026-11-29-assembly-objects-o1.md`.
+
+## 2026-11-29 — Catalogue model standard
+
+Added `docs/catalogue-model.md` on punk6529's direction. It replaces the primary navigation and route table
+of `docs/public-information-architecture.md` when the site adopts it, and maps the ontology's source entity
+types onto ten public kinds. No record, route or frontend changed. Open: the Getty AAT terms that classify
+acquisition and series sets in release 3; merging the separate ART and AGT records for one person.
 
 ### 2026-11-29 - Assembly objects, batch O2 (Foundation and Quantum Art)
 

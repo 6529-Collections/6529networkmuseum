@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc176e9a57a61e6ab764b1a4ba3fc39ed878039742b1dea6a7febf437df6d4f4d"
+      "digest": "0x94a8f62e3938eedfa4933ab686071fa55cc1b7ff06ce80125e8f83894e3e19de"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0546"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:abd03204b970723353d0d55cf4d47aa99cae9b5e338743bad3630af79cef031b",
+    "payload_sha256": "sha256:f7b43d010877d242e28845757c60b2450c69ac93abffd91f25c17e16c5088c4a",
     "preferred_label": "Luiz Braga, Amazon Facades #23",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0261"
+      ],
       "title": "Amazon Facades #23",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0154",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0261",
       "6529NM.2026.007",
       "6529NM.2026.007.154",
       "6529NM.2026.007.COND.154",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0154",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0261",
       "6529NM.2026.007",
       "6529NM.2026.007.154",
       "6529NM.2026.007.COND.154",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7eee44bd085c60b03487a0afb3c1bd1374f449a7170dd3466958c26295b1c428"
+      "digest": "0x7c31ed0caafdff98d3db8617fa2557ab7924a624423627188ff007589d67d57f"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -72,7 +72,7 @@
       "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
-      "status": "not_assessed"
+      "status": "ready"
     },
     "effective_at": "2026-11-29T14:30:00.000Z",
     "evidence_grade": "A/B/C",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.036",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:653b89d5a79dadf5e61e2d958242a25a883a643a31952dd1d6a9db3e75a8985e",
+    "payload_sha256": "sha256:0df16af34b535926c521b4ca64d8b62d8c9052a5491215595d02023f63a3a12b",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

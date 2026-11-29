@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x21f01d7edc09eeb8272e18bfba5c0c26dfef3a1386ea798f4c8f86332067d745"
+      "digest": "0xd6c76cd48022cf120c9c06f87838521d57e1e887c96ddc4f299f164fc03f88d6"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:d63b5564f721e0df9b738c932dc76c10db598c1efe61d17f738619539a3f023b",
+        "sha256": "sha256:3ac617a8f92c0727aaba81a051bbc015d4fe9326651ba6a86f8962d8c52122b0",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.017.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0706"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:ba18297087e2abb0ac03fa391a26328b746b37cffa33b1f44917a908c4c37a0d",
+    "payload_sha256": "sha256:dbfc6bafae840712b1f80fb99fb44d5235e3fb3cce94dd93f9fa20f883f78734",
     "preferred_label": "Tani and her daughters",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:d63b5564f721e0df9b738c932dc76c10db598c1efe61d17f738619539a3f023b",
+              "sha256": "sha256:3ac617a8f92c0727aaba81a051bbc015d4fe9326651ba6a86f8962d8c52122b0",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.017.json"
             }
           ],
@@ -152,7 +157,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:d63b5564f721e0df9b738c932dc76c10db598c1efe61d17f738619539a3f023b",
+          "sha256": "sha256:3ac617a8f92c0727aaba81a051bbc015d4fe9326651ba6a86f8962d8c52122b0",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.017.json"
         },
         {
@@ -241,6 +246,7 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0180",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
       "6529NM.2026.007",
       "6529NM.2026.007.017",
       "6529NM.2026.007.GAA-01"
@@ -254,6 +260,7 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0180",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
       "6529NM.2026.007",
       "6529NM.2026.007.017",
       "6529NM.2026.007.GAA-01"
@@ -271,7 +278,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:d63b5564f721e0df9b738c932dc76c10db598c1efe61d17f738619539a3f023b",
+          "sha256": "sha256:3ac617a8f92c0727aaba81a051bbc015d4fe9326651ba6a86f8962d8c52122b0",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.017.json"
         },
         {

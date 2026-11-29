@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4b389870a31eda70313c80d0ab51f0c0551f070e1c5f65123f2b150fef0795f9"
+      "digest": "0xd1cc3337882f74a35c7ac3e20d98aae0826e8c2446409cf5dbc85abf7b04482d"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:ea5b47bb92db2184d8d7c55d09e9d84951f03ef66a4a30b402bc4922998fa804",
+        "sha256": "sha256:2ece78c1303ff16a81e3367e50bd672331889e9358929a21ee174b7b00f3c031",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.043.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0729"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:01e546b4f9d2bb83a8dae1755031b3c8f37a6ec3c6166e2a8ad4074358cbe9d3",
+    "payload_sha256": "sha256:bafaa34a3cf09bb24630bf4efe6254b63a4b7e3d43a1b163e95eb2b629b696d8",
     "preferred_label": "2021_0113",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:ea5b47bb92db2184d8d7c55d09e9d84951f03ef66a4a30b402bc4922998fa804",
+              "sha256": "sha256:2ece78c1303ff16a81e3367e50bd672331889e9358929a21ee174b7b00f3c031",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.043.json"
             }
           ],
@@ -152,7 +157,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:ea5b47bb92db2184d8d7c55d09e9d84951f03ef66a4a30b402bc4922998fa804",
+          "sha256": "sha256:2ece78c1303ff16a81e3367e50bd672331889e9358929a21ee174b7b00f3c031",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.043.json"
         },
         {
@@ -226,7 +231,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0226"
+      ],
       "title": "2021_0113",
       "work_lifecycle_status": "accessioned"
     },
@@ -241,6 +248,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0123",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0226",
       "6529NM.2026.007",
       "6529NM.2026.007.043",
       "6529NM.2026.007.GAA-01"
@@ -254,6 +263,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0123",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0226",
       "6529NM.2026.007",
       "6529NM.2026.007.043",
       "6529NM.2026.007.GAA-01"
@@ -271,7 +282,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:ea5b47bb92db2184d8d7c55d09e9d84951f03ef66a4a30b402bc4922998fa804",
+          "sha256": "sha256:2ece78c1303ff16a81e3367e50bd672331889e9358929a21ee174b7b00f3c031",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.043.json"
         },
         {

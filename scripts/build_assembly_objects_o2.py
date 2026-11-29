@@ -498,8 +498,8 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
             "credit_line": credit,
             "manifest_uri": PRESENTATION_MANIFEST,
             "observed_at": CONSTRUCTED_AT,
-            # Set from the lot's presentation manifest when the media stream adds it.
-            "status": "not_assessed",
+            # The lot's presentation manifest lists this work's display derivatives.
+            "status": "ready",
         },
         "effective_at": CONSTRUCTED_AT,
         "evidence_grade": "A/B/C",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x17657612a208328c8e0adae63d247851681fd1fa8f2d4a6216b8ac9a147a9aa9"
+      "digest": "0xba5ead46e6a43d530f2536c35e6e0cbac99b2dc5d005c7b22a1d4176e19995db"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0548"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:52cd80be0b628a7300c5101cd8d3d094f1e9a0c305d8123fa2e4aa1ca5569cf1",
+    "payload_sha256": "sha256:b20bb15abd35df495f96f7734a65e10261c08a04a5e37ea35bb894f59221defb",
     "preferred_label": "Kris Graves, Southern Horror #94",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0211"
+      ],
       "title": "Southern Horror #94",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0142",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0211",
       "6529NM.2026.007",
       "6529NM.2026.007.156",
       "6529NM.2026.007.COND.156",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0142",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0211",
       "6529NM.2026.007",
       "6529NM.2026.007.156",
       "6529NM.2026.007.COND.156",

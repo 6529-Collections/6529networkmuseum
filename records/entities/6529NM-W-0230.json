@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x145c260531c7ca1bb1a5977f90760565e6828a888633537ee77246201cef504a"
+      "digest": "0x4f32acbfae27484b32219d1360c618f2b12c3a66f40ccddf0aacdf8ee4a082cb"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T15:30:00Z",
-        "sha256": "sha256:d4627e7ce93258d07d2de8308a08f8ccf37de2641bf115f53b4f279043849849",
+        "sha256": "sha256:3bc06137b8e2cf2206a20d31c869a95ef079f56a2546c4d6501ff5d5e90003e6",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.131.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0523"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:9515b28ea3a7170433c42cd51cbaee62ee8a6f5bc545b9094c1b2767bcb2eee9",
+    "payload_sha256": "sha256:a0946b027a5690b0fdeacfb4d200c123eaa24060ae27c2fe76032212d3ff7c01",
     "preferred_label": "Alejandro Cartagena, Landscapes #5",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T15:30:00Z",
-              "sha256": "sha256:d4627e7ce93258d07d2de8308a08f8ccf37de2641bf115f53b4f279043849849",
+              "sha256": "sha256:3bc06137b8e2cf2206a20d31c869a95ef079f56a2546c4d6501ff5d5e90003e6",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.131.json"
             }
           ],
@@ -159,7 +164,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:d4627e7ce93258d07d2de8308a08f8ccf37de2641bf115f53b4f279043849849",
+          "sha256": "sha256:3bc06137b8e2cf2206a20d31c869a95ef079f56a2546c4d6501ff5d5e90003e6",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.131.json"
         },
         {
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0205"
+      ],
       "title": "Landscapes #5",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0150",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0205",
       "6529NM.2026.007",
       "6529NM.2026.007.131",
       "6529NM.2026.007.COND.131",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0150",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0205",
       "6529NM.2026.007",
       "6529NM.2026.007.131",
       "6529NM.2026.007.COND.131",
@@ -262,7 +273,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:d4627e7ce93258d07d2de8308a08f8ccf37de2641bf115f53b4f279043849849",
+          "sha256": "sha256:3bc06137b8e2cf2206a20d31c869a95ef079f56a2546c4d6501ff5d5e90003e6",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.131.json"
         },
         {

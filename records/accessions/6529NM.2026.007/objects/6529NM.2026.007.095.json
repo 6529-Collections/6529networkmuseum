@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7f6acdd9aa16ab335512933c7d8fc0e05fc9d008a165f6c62c80c1c1900f6852"
+      "digest": "0x85b65f9cefc7992fcef2c2200075f6148994f336c191794b3a82f1b3f7a51264"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; digital image (JPEG), 4,000 × 2,672 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.095",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:3c65efe2b5bc58a56a9e511e227ee078c907b1ca78c69d66997d183642b64965",
+    "payload_sha256": "sha256:0c439c41439df79193b1e19f6ee4e36797f8d51e2c49b6d996bb05d1a82493de",
     "preservation": {
       "fixity_sha256": "sha256:1afd5b0dd19e558d24b1cab7b6ba38bec6f53a81569414d9f419a599fb90b0e0",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -245,9 +245,9 @@
     "subject_id": "6529NM.2026.007.095",
     "title": "Ad Campaign, 1975",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520395,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

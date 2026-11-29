@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x59b157a165e4a2e9911a551f98c73ba71d5eb7ce9d41deb9bd68ecc64743a045"
+      "digest": "0x773536f10df1f3fcbf83df20536446ade4fc8acac3b59500b926069edd26bcd1"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0502"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:75bfa4745c1d698e9de0d1ed34a7e084f4f94d064396e1a47eb2d0a14242d8d5",
+    "payload_sha256": "sha256:f549b16492153c098fabb84f6d026f1b02cf8d75595ac24ff2637fe20abeb55c",
     "preferred_label": "Ben Zank, Urban Anomalies #68",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0255"
+      ],
       "title": "Urban Anomalies #68",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0103",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0255",
       "6529NM.2026.007",
       "6529NM.2026.007.110",
       "6529NM.2026.007.COND.110",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0103",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0255",
       "6529NM.2026.007",
       "6529NM.2026.007.110",
       "6529NM.2026.007.COND.110",

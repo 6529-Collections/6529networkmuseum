@@ -1,7 +1,7 @@
 {
   "accession_id": "6529NM.2026.007",
-  "built_at": "2026-11-29T15:30:00Z",
-  "method": "Artist names are given only where the attribution is certain (a token field or the contract names the artist) or high (two independent facts agree); other works read Unidentified, and the Carousel Curated slides read Anonymous photographer. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it; a title in square brackets is the Museum's description of a work whose own title is not recorded. A year at the end of a title is the date, as is the metadata's year attribute; a dash means no date is recorded. Medium gives the source object where the token describes one, the file's format and pixel size as harvested, and the token standard.",
+  "built_at": "2026-11-29T17:00:00Z",
+  "method": "Artist names are given where the attribution is certain (a token field or the contract names the artist) or high (two independent facts agree); for nine works the name follows the lot's artist and object records, which each row cites under attribution_evidence. Three Carousel Curated slides whose photographers are not known read Unidentified photographer. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it; a title in square brackets is the Museum's description of a work whose own title is not recorded. A year at the end of a title is the date, as is the metadata's year attribute; a dash means no date is recorded. Medium gives the source object where the token describes one, the file's format and pixel size as harvested, and the token standard.",
   "record_type": "ASSEMBLY_COLLECTION_LIST_OF_WORKS",
   "sources": "Token metadata and media harvested on 29 November 2026 from each token's metadata URI; each row keeps the metadata URI and the SHA-256 of the metadata and of the first media file.",
   "works": [
@@ -123,8 +123,8 @@
       "token_name": "One Sun, One Shadow #28"
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "probable",
+      "artist": "Ahmet Sel",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:e7c8ecc5346284960562d33086c52ceb23a1d215fb9e00425f48ec2dad802c9c",
       "medium": "Digital image (JPEG), 4,504 × 2,910 px; ERC-721 token on Ethereum",
@@ -133,11 +133,15 @@
       "object_id": "6529NM.2026.007.010",
       "schedule_number": 10,
       "title": "*Children of the poisoned pond*",
-      "token_name": "Children of the poisoned pond"
+      "token_name": "Children of the poisoned pond",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0193.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.010.json"
+      ]
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "unidentified",
+      "artist": "Amy Woodward",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:6c522ce9b449eac1e7d46a7dd183389799663bf23025a6d6e076d0df2f8711eb",
       "medium": "Digital image (JPEG), 3,000 × 2,000 px; ERC-721 token on Ethereum",
@@ -146,11 +150,15 @@
       "object_id": "6529NM.2026.007.011",
       "schedule_number": 11,
       "title": "*Nymphaeaceae #1*",
-      "token_name": "Nymphaeaceae #1"
+      "token_name": "Nymphaeaceae #1",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0180.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.011.json"
+      ]
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "unidentified",
+      "artist": "Amy Woodward",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:75c875f08ba6aa3f0df76bc29583412f3d8280ace464a4e1e68acac5e3729ccd",
       "medium": "Digital image (JPEG), 2,832 × 4,256 px; ERC-721 token on Ethereum",
@@ -159,7 +167,11 @@
       "object_id": "6529NM.2026.007.012",
       "schedule_number": 12,
       "title": "*J in the shower #2*",
-      "token_name": "J in the shower #2"
+      "token_name": "J in the shower #2",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0180.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.012.json"
+      ]
     },
     {
       "artist": "Summer Wagner",
@@ -214,8 +226,8 @@
       "token_name": "God's People 0072 (2021)"
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "unidentified",
+      "artist": "Amy Woodward",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:c2b30617395bba74ec11e8ade1a492a48b48cb2e7d794d1195533cd963d5b223",
       "medium": "Digital image (JPEG), 4,847 × 6,059 px; ERC-721 token on Ethereum",
@@ -224,7 +236,11 @@
       "object_id": "6529NM.2026.007.017",
       "schedule_number": 17,
       "title": "*Tani and her daughters*",
-      "token_name": "Tani and her daughters"
+      "token_name": "Tani and her daughters",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0180.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.017.json"
+      ]
     },
     {
       "artist": "Chadwick Tyler",
@@ -773,8 +789,8 @@
       "token_name": "HAMBA from THE AFRONAUTS"
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "unidentified",
+      "artist": "Eman Ali",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:1d78389d5805e604d033d1272c8cb5dc6a2f9eac10bea3475bdf1456c4de6736",
       "medium": "Digital image (JPEG), 3,005 × 4,000 px; ERC-721 token on Ethereum",
@@ -783,7 +799,11 @@
       "object_id": "6529NM.2026.007.060",
       "schedule_number": 60,
       "title": "*Luna*",
-      "token_name": "Luna"
+      "token_name": "Luna",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0195.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.060.json"
+      ]
     },
     {
       "artist": "Kristin-Lee Moolman",
@@ -1072,8 +1092,8 @@
       "token_name": "Newsstand 068"
     },
     {
-      "artist": "Anonymous photographer",
-      "attribution_confidence": "anonymous",
+      "artist": "Unidentified photographer",
+      "attribution_confidence": "unidentified",
       "date": "1989",
       "media_sha256": "sha256:5f34264b932789e73a78680b7ef01fada1db07c55a962a223df6745b9176023c",
       "medium": "Colour slide; digital image (JPEG), 1,600 × 1,132 px; ERC-721 token on Ethereum",
@@ -1082,11 +1102,15 @@
       "object_id": "6529NM.2026.007.083",
       "schedule_number": 83,
       "title": "*Carousel Curated #60*",
-      "token_name": "Carousel Curated #60"
+      "token_name": "Carousel Curated #60",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0157.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.083.json"
+      ]
     },
     {
-      "artist": "Anonymous photographer",
-      "attribution_confidence": "anonymous",
+      "artist": "Unidentified photographer",
+      "attribution_confidence": "unidentified",
       "date": "—",
       "media_sha256": "sha256:39e221913ac4c09c98324e18dc4cf4fd9a10932509f45dde5f1016947fbd5afc",
       "medium": "Colour slide; digital image (JPEG), 7,320 × 4,799 px; ERC-721 token on Ethereum",
@@ -1095,7 +1119,11 @@
       "object_id": "6529NM.2026.007.084",
       "schedule_number": 84,
       "title": "*Carousel Curated #23*",
-      "token_name": "Carousel Curated #23"
+      "token_name": "Carousel Curated #23",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0157.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.084.json"
+      ]
     },
     {
       "artist": "Silomar Godinho",
@@ -1111,8 +1139,8 @@
       "token_name": "Carousel Curated #16"
     },
     {
-      "artist": "Anonymous photographer",
-      "attribution_confidence": "anonymous",
+      "artist": "Unidentified photographer",
+      "attribution_confidence": "unidentified",
       "date": "—",
       "media_sha256": "sha256:5dcf953c946efb8df5712fad503712185f39fbc199042927dcf4820c9114e978",
       "medium": "Colour slide; digital image (JPEG), 1,600 × 1,268 px; ERC-721 token on Ethereum",
@@ -1121,7 +1149,11 @@
       "object_id": "6529NM.2026.007.086",
       "schedule_number": 86,
       "title": "*Carousel Curated #1*",
-      "token_name": "Carousel Curated #1"
+      "token_name": "Carousel Curated #1",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0157.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.086.json"
+      ]
     },
     {
       "artist": "Wim Van Cappellen",
@@ -1410,8 +1442,8 @@
       "token_name": "The Heights #21"
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "unidentified",
+      "artist": "Yener Torun",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:5f2220691f90dbe3d9174b0fee013dd7eaeeda186d1ece0bbb516be3efd87a89",
       "medium": "Digital image (JPEG), 4,000 × 4,162 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
@@ -1420,7 +1452,11 @@
       "object_id": "6529NM.2026.007.109",
       "schedule_number": 109,
       "title": "*COMMUNICATION BREAKDOWN*",
-      "token_name": "COMMUNICATION BREAKDOWN"
+      "token_name": "COMMUNICATION BREAKDOWN",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0196.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.109.json"
+      ]
     },
     {
       "artist": "Ben Zank",
@@ -1445,7 +1481,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.111",
       "schedule_number": 111,
-      "title": "*Siblings #14*, from *20th Century Photographs*",
+      "title": "*Siblings #14*, from *The Alejandro Cartagena Archive*",
       "token_name": "Siblings #14"
     },
     {
@@ -1458,7 +1494,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.112",
       "schedule_number": 112,
-      "title": "*Group of friends #79*, from *20th Century Photographs*",
+      "title": "*Group of friends #79*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #79"
     },
     {
@@ -1471,7 +1507,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.113",
       "schedule_number": 113,
-      "title": "*Group of friends #61*, from *20th Century Photographs*",
+      "title": "*Group of friends #61*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #61"
     },
     {
@@ -1484,7 +1520,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.114",
       "schedule_number": 114,
-      "title": "*Group of friends #59*, from *20th Century Photographs*",
+      "title": "*Group of friends #59*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #59"
     },
     {
@@ -1497,7 +1533,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.115",
       "schedule_number": 115,
-      "title": "*Group of friends #58*, from *20th Century Photographs*",
+      "title": "*Group of friends #58*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #58"
     },
     {
@@ -1510,7 +1546,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.116",
       "schedule_number": 116,
-      "title": "*Group of friends #52*, from *20th Century Photographs*",
+      "title": "*Group of friends #52*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #52"
     },
     {
@@ -1523,7 +1559,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.117",
       "schedule_number": 117,
-      "title": "*Portraits of Women #81*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #81*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #81"
     },
     {
@@ -1536,7 +1572,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.118",
       "schedule_number": 118,
-      "title": "*Portraits of Women #75*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #75*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #75"
     },
     {
@@ -1549,7 +1585,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.119",
       "schedule_number": 119,
-      "title": "*Portraits of Women #68*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #68*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #68"
     },
     {
@@ -1562,7 +1598,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.120",
       "schedule_number": 120,
-      "title": "*Portraits of Women #56*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #56*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #56"
     },
     {
@@ -1575,7 +1611,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.121",
       "schedule_number": 121,
-      "title": "*Portraits of Men #61*, from *20th Century Photographs*",
+      "title": "*Portraits of Men #61*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Men #61"
     },
     {
@@ -1588,7 +1624,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.122",
       "schedule_number": 122,
-      "title": "*Portraits of Men #60*, from *20th Century Photographs*",
+      "title": "*Portraits of Men #60*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Men #60"
     },
     {
@@ -1601,7 +1637,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.123",
       "schedule_number": 123,
-      "title": "*Group of friends #42*, from *20th Century Photographs*",
+      "title": "*Group of friends #42*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #42"
     },
     {
@@ -1614,7 +1650,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.124",
       "schedule_number": 124,
-      "title": "*Group of friends #39*, from *20th Century Photographs*",
+      "title": "*Group of friends #39*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #39"
     },
     {
@@ -1627,7 +1663,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.125",
       "schedule_number": 125,
-      "title": "*Group of friends #30*, from *20th Century Photographs*",
+      "title": "*Group of friends #30*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #30"
     },
     {
@@ -1640,7 +1676,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.126",
       "schedule_number": 126,
-      "title": "*Group of friends #26*, from *20th Century Photographs*",
+      "title": "*Group of friends #26*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #26"
     },
     {
@@ -1653,7 +1689,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.127",
       "schedule_number": 127,
-      "title": "*Group of friends #24*, from *20th Century Photographs*",
+      "title": "*Group of friends #24*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #24"
     },
     {
@@ -1666,7 +1702,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.128",
       "schedule_number": 128,
-      "title": "*Group of friends #22*, from *20th Century Photographs*",
+      "title": "*Group of friends #22*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #22"
     },
     {
@@ -1679,7 +1715,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.129",
       "schedule_number": 129,
-      "title": "*Portraits of Men #34*, from *20th Century Photographs*",
+      "title": "*Portraits of Men #34*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Men #34"
     },
     {
@@ -1692,7 +1728,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.130",
       "schedule_number": 130,
-      "title": "*Babies #9*, from *20th Century Photographs*",
+      "title": "*Babies #9*, from *The Alejandro Cartagena Archive*",
       "token_name": "Babies #9"
     },
     {
@@ -1705,7 +1741,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.131",
       "schedule_number": 131,
-      "title": "*Landscapes #5*, from *20th Century Photographs*",
+      "title": "*Landscapes #5*, from *The Alejandro Cartagena Archive*",
       "token_name": "Landscapes #5"
     },
     {
@@ -1718,7 +1754,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.132",
       "schedule_number": 132,
-      "title": "*Religion #3*, from *20th Century Photographs*",
+      "title": "*Religion #3*, from *The Alejandro Cartagena Archive*",
       "token_name": "Religion #3"
     },
     {
@@ -1731,7 +1767,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.133",
       "schedule_number": 133,
-      "title": "*Portraits of Women #23*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #23*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #23"
     },
     {
@@ -1744,7 +1780,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.134",
       "schedule_number": 134,
-      "title": "*Portraits of Women #44*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #44*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #44"
     },
     {
@@ -1757,7 +1793,7 @@
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.135",
       "schedule_number": 135,
-      "title": "*Portraits of Women #17*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #17*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #17"
     },
     {

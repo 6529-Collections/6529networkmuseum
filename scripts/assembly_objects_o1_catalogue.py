@@ -27,7 +27,7 @@ TWENTIETH_CENTURY = {
     "status": "approximate",
     "earliest": "1901-01-01",
     "latest": "2000-12-31",
-    "basis": "Cartagena presents the archive as 20th Century Photographs; the token describes a found print from Mexico.",
+    "basis": "The token describes a found print from Mexico in The Alejandro Cartagena Archive.",
 }
 
 

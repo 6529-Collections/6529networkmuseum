@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5a842f2d800082fd23e9552458b3ed5f097c85294f66f21783fc2ef41e50126d"
+      "digest": "0x2df7dbfc15429830ea24ea231b129406a3283dce56e92ed1d85fa87d065e5ebf"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T15:30:00Z",
-        "sha256": "sha256:5d74730832bbe44434e2e90cb32bd2f1d1efc32a1f4cc8648c72130272471e38",
+        "sha256": "sha256:ae7074cab2c9d0986a867a7943882c3e93a0cbbed18700d53c37ad732d03f998",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.124.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0516"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:f7e6308a27f11123f99ca36b03873611553ed4aacf91e29d8d9a8126bd3aa7b5",
+    "payload_sha256": "sha256:36711538b9c20915febcdff613107c3749148541e928a7f912d54632b18ae349",
     "preferred_label": "Alejandro Cartagena, Group of friends #39",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T15:30:00Z",
-              "sha256": "sha256:5d74730832bbe44434e2e90cb32bd2f1d1efc32a1f4cc8648c72130272471e38",
+              "sha256": "sha256:ae7074cab2c9d0986a867a7943882c3e93a0cbbed18700d53c37ad732d03f998",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.124.json"
             }
           ],
@@ -159,7 +164,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:5d74730832bbe44434e2e90cb32bd2f1d1efc32a1f4cc8648c72130272471e38",
+          "sha256": "sha256:ae7074cab2c9d0986a867a7943882c3e93a0cbbed18700d53c37ad732d03f998",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.124.json"
         },
         {
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0205"
+      ],
       "title": "Group of friends #39",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0150",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0205",
       "6529NM.2026.007",
       "6529NM.2026.007.124",
       "6529NM.2026.007.COND.124",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0150",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0205",
       "6529NM.2026.007",
       "6529NM.2026.007.124",
       "6529NM.2026.007.COND.124",
@@ -262,7 +273,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:5d74730832bbe44434e2e90cb32bd2f1d1efc32a1f4cc8648c72130272471e38",
+          "sha256": "sha256:ae7074cab2c9d0986a867a7943882c3e93a0cbbed18700d53c37ad732d03f998",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.124.json"
         },
         {

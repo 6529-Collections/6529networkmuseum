@@ -15,6 +15,7 @@ curatorial and media modules.
 """
 from __future__ import annotations
 
+import json
 from typing import Any
 
 ACTOR = "claude-task:assembly-objects-o3-2026-11-29"
@@ -128,6 +129,35 @@ RELATION_IDS = [row["relation_id"] for row in relation_bindings()]
 CONSTRUCTED_RECORD_IDS = {*WORK_IDS, *RELATION_IDS, UNIDENTIFIED_ARTIST, UNIDENTIFIED_AGENT}
 
 
+def extend_unidentified_pair(m: Any, records: dict[str, dict[str, Any]], slides: list[int], slide_refs: list[dict[str, Any]], entry_refs: list[dict[str, Any]], source_label: dict[str, Any]) -> None:
+    """Add O3's slide evidence to the unidentified-photographer pair another batch built."""
+
+    def merged(existing: list[dict[str, Any]], added: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        result = list(existing)
+        for item in added:
+            if item not in result:
+                result.append(item)
+        return result
+
+    slide_ids = [object_id(number) for number in slides]
+    for record_id, practice in ((UNIDENTIFIED_AGENT, False), (UNIDENTIFIED_ARTIST, True)):
+        relative = f"records/entities/{record_id}.json"
+        record = records[relative]
+        payload = json.loads(json.dumps(record["payload"]))
+        profile = payload["profile"]
+        profile["authority"]["evidence_refs"] = merged(profile["authority"]["evidence_refs"], slide_refs)
+        if practice:
+            profile["practice"]["evidence_refs"] = merged(profile["practice"]["evidence_refs"], [*slide_refs, *entry_refs])
+        if all(variant["value"] != source_label["value"] for variant in profile["name_variants"]):
+            profile["name_variants"] = [*profile["name_variants"], source_label]
+        payload["evidence_refs"] = merged(payload["evidence_refs"], [*slide_refs, *(entry_refs if practice else [])])
+        for field in ("references", "source_record_ids"):
+            payload[field] = sorted({*payload[field], *slide_ids})
+        if payload.get("record_status") != "review_pending":
+            raise ValueError(f"{record_id} is reviewed; O3 extends only a review-pending pair")
+        records[relative] = m.finalize(payload, relative, False, None)
+
+
 def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: dict[str, str], used_relation_keys: set[str], identity_inventory: dict[str, Any]) -> None:
     """Append the O3 Works and their relations, and extend the shared accession and Collection.
 
@@ -169,25 +199,31 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: di
         {"value": "Unidentified photographer", "variant_role": "preferred", "source_kind": "museum_record", "evidence_refs": entry_refs},
         {"value": "Unknown", "variant_role": "source_label", "source_kind": "published_source", "evidence_refs": slide_refs},
     ]
-    relative, payload = m.entity(UNIDENTIFIED_AGENT, "AGENT", "Unidentified photographer", None, None, ACCESSIONED_AT, {
-        "profile_type": "AGENT",
-        "agent_kind": "PERSON",
-        "authority": {"authority_status": "unavailable", "authority_record_ids": [], "evidence_refs": slide_refs},
-        "name_variants": names,
-        "role_contexts": ["photographer"],
-    }, [LOT, *(object_id(number) for number in slides)], slide_refs, reviewed=args.get("reviewed", False))
-    finish(relative, payload)
-    relative, payload = m.entity(UNIDENTIFIED_ARTIST, "ARTIST", "Unidentified photographer", UNIDENTIFIED_SLUG, "/museum/network/artists/" + UNIDENTIFIED_SLUG, ACCESSIONED_AT, {
-        "profile_type": "ARTIST",
-        "authority": {"authority_status": "unavailable", "authority_record_ids": [UNIDENTIFIED_AGENT], "evidence_refs": slide_refs},
-        "practice": {
-            "summary": "Three colour slides in the Collection, Carousel Curated #1, #23 and #60, are by photographers who have not been identified. The notes issued with each slide give the original artist as \"Unknown\".",
-            "areas": ["photography", "colour slides"],
-            "evidence_refs": [*slide_refs, *entry_refs],
-        },
-        "name_variants": names,
-    }, [UNIDENTIFIED_AGENT, LOT, *(object_id(number) for number in slides)], [*slide_refs, *entry_refs], reviewed=args.get("reviewed", False))
-    finish(relative, payload)
+    if f"records/entities/{UNIDENTIFIED_ARTIST}.json" in records:
+        # Artist batch B06 (#88) builds the shared pair with its study. O3 adds
+        # the slide notes and object entries as evidence and the "Unknown"
+        # source label, and leaves B06's summary and constructor in place.
+        extend_unidentified_pair(m, records, slides, slide_refs, entry_refs, names[1])
+    else:
+        relative, payload = m.entity(UNIDENTIFIED_AGENT, "AGENT", "Unidentified photographer", None, None, ACCESSIONED_AT, {
+            "profile_type": "AGENT",
+            "agent_kind": "PERSON",
+            "authority": {"authority_status": "unavailable", "authority_record_ids": [], "evidence_refs": slide_refs},
+            "name_variants": names,
+            "role_contexts": ["photographer"],
+        }, [LOT, *(object_id(number) for number in slides)], slide_refs, reviewed=args.get("reviewed", False))
+        finish(relative, payload)
+        relative, payload = m.entity(UNIDENTIFIED_ARTIST, "ARTIST", "Unidentified photographer", UNIDENTIFIED_SLUG, "/museum/network/artists/" + UNIDENTIFIED_SLUG, ACCESSIONED_AT, {
+            "profile_type": "ARTIST",
+            "authority": {"authority_status": "unavailable", "authority_record_ids": [UNIDENTIFIED_AGENT], "evidence_refs": slide_refs},
+            "practice": {
+                "summary": "Three colour slides in the Collection, Carousel Curated #1, #23 and #60, are by photographers who have not been identified. The notes issued with each slide give the original artist as \"Unknown\".",
+                "areas": ["photography", "colour slides"],
+                "evidence_refs": [*slide_refs, *entry_refs],
+            },
+            "name_variants": names,
+        }, [UNIDENTIFIED_AGENT, LOT, *(object_id(number) for number in slides)], [*slide_refs, *entry_refs], reviewed=args.get("reviewed", False))
+        finish(relative, payload)
 
     for number in BUILT:
         artist, display, status, earliest, latest = WORKS[number]

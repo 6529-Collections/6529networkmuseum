@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x389a03ed99dd51244a6f3d6c308922dc310507867303a23ea2b8b3130063f274"
+      "digest": "0x164bef8c18196ad4f2079e313e169744c5f5b1bee386f24025e105b41c66a89c"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0551"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:01523a3587800a480a9b8e81172ec38faabc32a90ac6517e46b37e7aca30bc80",
+    "payload_sha256": "sha256:bc4a1a23f1ccc9dc20930bd71a4d15936050035f3425f3813666fb44c43db488",
     "preferred_label": "Daniel Gordon, Portrait Studio #1",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0262"
+      ],
       "title": "Portrait Studio #1",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0102",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0262",
       "6529NM.2026.007",
       "6529NM.2026.007.159",
       "6529NM.2026.007.COND.159",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0102",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0262",
       "6529NM.2026.007",
       "6529NM.2026.007.159",
       "6529NM.2026.007.COND.159",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0be184bac657359ab1066c6e9a7a5e48fdd674f489a3c5ccc66eea31994ad150"
+      "digest": "0xf5763a8c0673c44414bc2fecfc43cfdb4490ee2ef4d2efefbb935d9452c8ff5e"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0544"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:a8f2f8d593ee3e208ef60046d4b62d8cae0703f8bd4b1bc964403e880eca7086",
+    "payload_sha256": "sha256:84c7510c96faf6305f00a0b0de285f929e2cc2f3b53a6d5ed9696a25297a7852",
     "preferred_label": "Hans Kemp, Bikes of Burden #1. Chicken and Ducks",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0260"
+      ],
       "title": "Bikes of Burden #1. Chicken and Ducks",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0153",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0260",
       "6529NM.2026.007",
       "6529NM.2026.007.152",
       "6529NM.2026.007.COND.152",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0153",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0260",
       "6529NM.2026.007",
       "6529NM.2026.007.152",
       "6529NM.2026.007.COND.152",

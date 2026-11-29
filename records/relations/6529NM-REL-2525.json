@@ -1,0 +1,67 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0fb6f89e6551953d2d0e64310c12aa9cda37b6db1877a35da3a7213cecb2a87c"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x64e5db1cd7eb4d03ae628c8783b2c066cd695a240c308b2fff771115156dc5cc",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-2525.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T14:15:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "payload_sha256": "sha256:e4810154bfcdfdc7eddff588e72bdb55c0e9713c38be3d469e86f4c5bab23bfa",
+    "qualifier": {
+      "display_order": 26
+    },
+    "record_id": "6529NM-REL-2525",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-CA-2026-007",
+      "6529NM-W-0125",
+      "6529NM.2026.007.026"
+    ],
+    "relation_id": "6529NM-REL-2525",
+    "relation_type": "CURATED_ACQUISITION_BRINGS_TOGETHER_WORK",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-CA-2026-007",
+    "source_record_ids": [
+      "6529NM-ACC-2026-007",
+      "6529NM.2026.007.026"
+    ],
+    "subject_id": "6529NM-REL-2525",
+    "target_entity_id": "6529NM-W-0125",
+    "visibility": "public"
+  }
+}

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7a4121d40d075cf0ca565c66fded7b0ce075e1bf7e728e622fb6fbc4601c79c0"
+      "digest": "0xb9727575ea0f683433a98129aaf6fd87e77f86368a401add78a4be2078347373"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:4081d20357df00059422c0f77ef03554f83dc46d059ea2c5c3c142f3eeb3e4a4",
+        "sha256": "sha256:dc9ed749d158e186ea67c4c05ad228098bfb0ea875f636ca211626671b618899",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.022.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0711"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:9228072fed75e5b782e7ea1a362abfd806832cabcb829dd7694d191915eea12d",
+    "payload_sha256": "sha256:b84543454e9c05bea624d9031300d0665af69f0f17f8a9b7a165e77adcdec131",
     "preferred_label": "Impulse - Self Portrait",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:4081d20357df00059422c0f77ef03554f83dc46d059ea2c5c3c142f3eeb3e4a4",
+              "sha256": "sha256:dc9ed749d158e186ea67c4c05ad228098bfb0ea875f636ca211626671b618899",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.022.json"
             }
           ],
@@ -152,7 +157,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:4081d20357df00059422c0f77ef03554f83dc46d059ea2c5c3c142f3eeb3e4a4",
+          "sha256": "sha256:dc9ed749d158e186ea67c4c05ad228098bfb0ea875f636ca211626671b618899",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.022.json"
         },
         {
@@ -241,6 +246,7 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0181",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
       "6529NM.2026.007",
       "6529NM.2026.007.022",
       "6529NM.2026.007.GAA-01"
@@ -254,6 +260,7 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0181",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
       "6529NM.2026.007",
       "6529NM.2026.007.022",
       "6529NM.2026.007.GAA-01"
@@ -271,7 +278,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:4081d20357df00059422c0f77ef03554f83dc46d059ea2c5c3c142f3eeb3e4a4",
+          "sha256": "sha256:dc9ed749d158e186ea67c4c05ad228098bfb0ea875f636ca211626671b618899",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.022.json"
         },
         {

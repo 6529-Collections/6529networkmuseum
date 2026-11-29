@@ -93,17 +93,25 @@ that need the whole repository or need to compare values:
   pending or reviewed state already committed. This replay does not grant
   approval; publication activation separately verifies the exact candidate-A
   parent, reviewer binding, and review-only A-to-B delta. The command verifies
-  the Stream-shaped public projection: 157 `PUBLIC_ENTITY` records, 241 closed
+  the Stream-shaped public projection: 683 `PUBLIC_ENTITY` records, 1332 closed
   `PUBLIC_RELATION` records, and one append-only `WAVE_STATUS_OBSERVATION`
-  (399 generated records in total). Six withdrawn draft relation assertions
+  (2016 generated records in total). Six withdrawn draft relation assertions
   retain append-only identity tombstones and their identifiers cannot be
-  reused.
-  The graph gate covers 31 Artist entities, 2 Organization entities, 8
-  Project/Series entities, 30 acquisition-independent Work entities, two
+  reused. The records of The Assembly Collection (accession `6529NM.2026.007`)
+  come from the modules listed in `ASSEMBLY_MODULES`, in build order: artist
+  authorities, Works, display media, then series, platforms and the Curated
+  Acquisition. They are independently constructed additions: they stay
+  review-pending until their own exact-candidate review (for the fourteen
+  records of artist batch B05, `--reviewed --review-assembly-b05`), and the
+  replay sets aside every constructor in `assembly_constructor_ids()` and keeps
+  the earlier graph's review binding unchanged.
+  The graph gate covers 93 Artist entities, 12 Organization entities, 72
+  Project/Series entities, 190 acquisition-independent Work entities, two
   Acquisition Programs, exact slug/route families, typed Artist
-  creator relations, 14 permanent Collection memberships across the Casey,
-  Magnum, and Vera Molnár accessions and the review-pending MAX PAIN
-  accession, and 16 Keys and Gates selections outside the Collection.
+  creator relations, 174 permanent Collection memberships across the Casey,
+  Magnum, and Vera Molnár accessions and the review-pending MAX PAIN and
+  Assembly Collection accessions, and 16 Keys and Gates selections outside the
+  Collection.
 - `tests/test_public_entity_layer.py` verifies every Work/media join against its
   governed presentation state: all 7 Casey Works have an official visual still
   and sandboxed live generator, while the 16 Keys and Gates derivatives and

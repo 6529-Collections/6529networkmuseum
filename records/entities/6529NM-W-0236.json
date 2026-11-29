@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3877d6608fcd55bb12f26bcfe75e6a25275d89f619539322140507c326b37880"
+      "digest": "0x2c7375aa3fef08092fa65cc037c977e4d4cae018ab4c148c551b3ca1163c13c7"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0529"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:42888988c3623cdbab078f1b96e6041f2a255c4096c9b503a07e19a128bf5731",
+    "payload_sha256": "sha256:e0f9f0ddc0520ac99409f78df2ab16db33142136a702891a6825e04bcb34dd7f",
     "preferred_label": "Grayson Lauffenburger, SK876_02",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0257"
+      ],
       "title": "SK876_02",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0171",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0257",
       "6529NM.2026.007",
       "6529NM.2026.007.137",
       "6529NM.2026.007.COND.137",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0171",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0257",
       "6529NM.2026.007",
       "6529NM.2026.007.137",
       "6529NM.2026.007.COND.137",

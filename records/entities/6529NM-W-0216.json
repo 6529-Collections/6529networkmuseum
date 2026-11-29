@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3845b9b886fa95c21f70211d8613ac38ceffd5bb90b92c0f5c225e101c6e6aea"
+      "digest": "0x80865eb8894263718056ff090929487782027f08eb8819749b1ee0041aecae3a"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T15:30:00Z",
-        "sha256": "sha256:e0acfb76048dcd086056b969724d5acb1f8a387edd9cea0e0e8fe0fa82278724",
+        "sha256": "sha256:c2a4becb3f0e2555182cb41b1196a15e44419e2d6e1bdd06b19be551d8ddd0b5",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.117.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0509"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:48804158a3a69250478e91edc02b6a4b5d173a9ac6204f80dd22f8a9e427afb6",
+    "payload_sha256": "sha256:4ad6032d18d243c41e8516f339da2c89eb7bcb7778ea37994031a357673494e0",
     "preferred_label": "Alejandro Cartagena, Portraits of Women #81",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T15:30:00Z",
-              "sha256": "sha256:e0acfb76048dcd086056b969724d5acb1f8a387edd9cea0e0e8fe0fa82278724",
+              "sha256": "sha256:c2a4becb3f0e2555182cb41b1196a15e44419e2d6e1bdd06b19be551d8ddd0b5",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.117.json"
             }
           ],
@@ -159,7 +164,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:e0acfb76048dcd086056b969724d5acb1f8a387edd9cea0e0e8fe0fa82278724",
+          "sha256": "sha256:c2a4becb3f0e2555182cb41b1196a15e44419e2d6e1bdd06b19be551d8ddd0b5",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.117.json"
         },
         {
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0205"
+      ],
       "title": "Portraits of Women #81",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0150",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0205",
       "6529NM.2026.007",
       "6529NM.2026.007.117",
       "6529NM.2026.007.COND.117",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0150",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0205",
       "6529NM.2026.007",
       "6529NM.2026.007.117",
       "6529NM.2026.007.COND.117",
@@ -262,7 +273,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:e0acfb76048dcd086056b969724d5acb1f8a387edd9cea0e0e8fe0fa82278724",
+          "sha256": "sha256:c2a4becb3f0e2555182cb41b1196a15e44419e2d6e1bdd06b19be551d8ddd0b5",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.117.json"
         },
         {

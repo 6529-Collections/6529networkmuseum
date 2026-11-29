@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe197cd49f4e7f563ccad2d6a369f16040b819dec36b0907744104ff204f80bb5"
+      "digest": "0x34cf7d0b736948b0cafc9faf3e62651bde4f77552ccfa65adb4b90f6217756f1"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:3fdcd78342e4a3ad4a8d9f1df390916a078ac046b32ff1aed82a729a9307866e",
+        "sha256": "sha256:0769af865fafae04252fa21fd2d7f350a8ffc4be6bf34d9fe85498e5b8e683b7",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.034.json"
       },
       {
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0720"
+    ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:95490d72b53512f763853cab07543551b1f404d433c5ed549d8b68906cb7c478",
+    "payload_sha256": "sha256:8e8200c4a298e08cc7fad9713a6eee5644cebe226a23cd094ea959e6a46e27a3",
     "preferred_label": "Succulents #32",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -96,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:3fdcd78342e4a3ad4a8d9f1df390916a078ac046b32ff1aed82a729a9307866e",
+              "sha256": "sha256:0769af865fafae04252fa21fd2d7f350a8ffc4be6bf34d9fe85498e5b8e683b7",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.034.json"
             }
           ],
@@ -152,7 +157,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:3fdcd78342e4a3ad4a8d9f1df390916a078ac046b32ff1aed82a729a9307866e",
+          "sha256": "sha256:0769af865fafae04252fa21fd2d7f350a8ffc4be6bf34d9fe85498e5b8e683b7",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.034.json"
         },
         {
@@ -226,7 +231,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0220"
+      ],
       "title": "Succulents #32",
       "work_lifecycle_status": "accessioned"
     },
@@ -241,6 +248,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0121",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0220",
       "6529NM.2026.007",
       "6529NM.2026.007.034",
       "6529NM.2026.007.GAA-01"
@@ -254,6 +263,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0121",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0220",
       "6529NM.2026.007",
       "6529NM.2026.007.034",
       "6529NM.2026.007.GAA-01"
@@ -271,7 +282,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:3fdcd78342e4a3ad4a8d9f1df390916a078ac046b32ff1aed82a729a9307866e",
+          "sha256": "sha256:0769af865fafae04252fa21fd2d7f350a8ffc4be6bf34d9fe85498e5b8e683b7",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.034.json"
         },
         {

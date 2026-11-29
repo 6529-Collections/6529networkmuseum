@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1cf9a7ea0992426fe836117264b26cd88e3c3d0f933637f6049de193bbba0cb3"
+      "digest": "0x3da2859f818ed5389a6ec7a082689bd7d5084ae66ec99c14e32f361d1c41143c"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; digital image (JPEG), 4,504 × 2,910 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.010",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:8afcfcdabfc596f6bad2f910f5502c04656c4ab57b852c66dd496dd090e7170c",
+    "payload_sha256": "sha256:257b89b5c254693b819d4d145acb79fa3ca7ce31a7d957c8146428a5a12c5849",
     "preservation": {
       "fixity_sha256": "sha256:e7c8ecc5346284960562d33086c52ceb23a1d215fb9e00425f48ec2dad802c9c",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -245,9 +245,9 @@
     "subject_id": "6529NM.2026.007.010",
     "title": "Children of the poisoned pond",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520496,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x95c483ab4fb54de6fd7f3362db63bdf945cd6d36eabb2ea4dc6621989da74f4a"
+      "digest": "0xdc9b6794db1797919ee96d65f804e2c26c30d31bbc13832864f24a5559453925"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -60,15 +60,20 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
       }
     ],
+    "media_entity_ids": [
+      "6529NM-MED-0500"
+    ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:2f9b3a1512e55b4019585566f9b34f7b37c8952ab06f40827ad7e840635156c0",
+    "payload_sha256": "sha256:b74aac38f00281bc41c6955f4b065d9834fea0ae2b9d8ae643233a36a7161a19",
     "preferred_label": "Matthew Porter, The Heights #21",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
       ],
-      "acquisition_entity_ids": [],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-007"
+      ],
       "collection_membership": {
         "accession_entity_ids": [
           "6529NM-ACC-ENT-0006"
@@ -213,7 +218,9 @@
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
       ],
-      "project_or_series_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0253"
+      ],
       "title": "The Heights #21",
       "work_lifecycle_status": "accessioned"
     },
@@ -228,6 +235,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0104",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0253",
       "6529NM.2026.007",
       "6529NM.2026.007.108",
       "6529NM.2026.007.COND.108",
@@ -243,6 +252,8 @@
       "6529NM-AP-ENT-0001",
       "6529NM-ART-0104",
       "6529NM-C-0001",
+      "6529NM-CA-2026-007",
+      "6529NM-PRJ-0253",
       "6529NM.2026.007",
       "6529NM.2026.007.108",
       "6529NM.2026.007.COND.108",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7fb53dba248083457fc8e25f7df61d57e938ec074e1ff2e42fa7db42b80f7f82"
+      "digest": "0x843193d597a753bf8602e79f57c76d2961776a8a613fefb6baace05d8ce14034"
     },
     "effectiveAt": 1795962360,
     "recordType": "CONDITION_REPORT",
@@ -23,7 +23,7 @@
       "behavior": "not_applicable",
       "contract": "green",
       "dependencies": "not_applicable",
-      "documentation": "amber",
+      "documentation": "green",
       "media_fixity": "green",
       "metadata": "green",
       "rendering": "green",
@@ -94,8 +94,8 @@
     "method": "Read the Assembly harvest of 29 November 2026 (token URIs, metadata and media fetched once through IPFS, Arweave and HTTP gateways), re-hashed every retained file, decoded each image in full with Pillow, read MP4 duration and frame size from the container, and played both videos in a browser media element.",
     "object_id": "6529NM.2026.007.009",
     "observed_at": "2026-11-29T14:26:00Z",
-    "outcome": "Token, metadata and media verified; the record names each dependency that is outside content-addressed storage.",
-    "payload_sha256": "sha256:d0a9a4bede315277694773026896e07b888f5569229ddebcd57d58258561fd78",
+    "outcome": "Token, metadata and media verified; the work displays from content-addressed files.",
+    "payload_sha256": "sha256:2e2bd46df7ff82cf5d4ab03cee5c494b2611b6a1529700fb2fafc85dcded124d",
     "protocol_state": "ERC-721 token 34 on contract 0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8 (One Sun, One Shadow), an EIP-1167 minimal clone whose implementation cannot change (implementation 0x331c421106619d4217d41c3e073b1e64f4974563). Token URI ipfs://QmcrpH6DfU8HhUyU1WZzTJ2Tj97ArYuDBx3YBPKjWT1KH8/metadata.json; metadata on IPFS, content-addressed. Media: JPEG, 2,000 × 1,600 pixels.",
     "record_id": "6529NM.2026.007.COND.009",
     "record_status": "review_pending",

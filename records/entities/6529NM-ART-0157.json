@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa3dd4ca9ce7d41a3d966fb3c75ba98ea287f493fb903c48278d992e020ce9350"
+      "digest": "0xc3c85d17d6ca296b37ba28652a00c6f3d50457345b891f60e50ecd7dc105e444"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -66,11 +66,47 @@
         "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Carousel Curated slide notes, 6529NM.2026.007.083: Original Artist: Unknown",
+        "observed_at": "2026-11-29T14:22:45.307Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-16ff9004244fb1cd1dabc733411ff88e6eb4b3931d74c78d5a2382d66890ad44.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Carousel Curated slide notes, 6529NM.2026.007.084: Original Artist: Unknown",
+        "observed_at": "2026-11-29T14:22:49.014Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Carousel Curated slide notes, 6529NM.2026.007.086: Original Artist: Unknown",
+        "observed_at": "2026-11-29T14:22:56.129Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-d6a30e63f3779ca20c097841dadc7e236cc5f625c1bfaf8a72b165c52a59f544.json"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Object entry",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.083.md"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Object entry",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.084.md"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Object entry",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.086.md"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b1751e8394090af8aa087358eab4dc1191103c23a6ddf76e8e1b55b075f88914",
+    "payload_sha256": "sha256:5e2a5680ef0449b2e79fd060ba9bd583ed2eb816f261230c5c7755594f68d463",
     "preferred_label": "Unidentified photographer",
     "profile": {
       "authority": {
@@ -114,6 +150,24 @@
             "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.083: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:45.307Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-16ff9004244fb1cd1dabc733411ff88e6eb4b3931d74c78d5a2382d66890ad44.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.084: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:49.014Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.086: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:56.129Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-d6a30e63f3779ca20c097841dadc7e236cc5f625c1bfaf8a72b165c52a59f544.json"
           }
         ]
       },
@@ -204,6 +258,42 @@
             "label": "Obscura wiki, Carousel Curated",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://broken-fisher-2f4.notion.site/Carousel-Curated-4d8fa5c7c1b041f8a5a67972e24c0e80"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.083: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:45.307Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-16ff9004244fb1cd1dabc733411ff88e6eb4b3931d74c78d5a2382d66890ad44.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.084: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:49.014Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-9ccff0b544e0068e923ea9d45143397fbde8d032e8bf11378a7f322694d67d3c.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Carousel Curated slide notes, 6529NM.2026.007.086: Original Artist: Unknown",
+            "observed_at": "2026-11-29T14:22:56.129Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-d6a30e63f3779ca20c097841dadc7e236cc5f625c1bfaf8a72b165c52a59f544.json"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Object entry",
+            "observed_at": "2026-11-29T14:30:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.083.md"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Object entry",
+            "observed_at": "2026-11-29T14:30:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.084.md"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Object entry",
+            "observed_at": "2026-11-29T14:30:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.086.md"
           }
         ],
         "summary": "Three colour slides from the first Carousel Curated drop, released in March 2022, reached the archive without their photographers' names: Carousel Curated #60, a volleyball game at Krimml, Austria, processed in January 1989; #23, a couple embracing beside a fire engine, on red-bordered Kodachrome; and #1, a young woman in a convertible. Each may be by a different photographer."
@@ -217,14 +307,20 @@
     "record_version": "1.0.0",
     "references": [
       "6529NM-AGT-0157",
-      "6529NM.2026.007"
+      "6529NM.2026.007",
+      "6529NM.2026.007.083",
+      "6529NM.2026.007.084",
+      "6529NM.2026.007.086"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AGT-0157",
-      "6529NM.2026.007"
+      "6529NM.2026.007",
+      "6529NM.2026.007.083",
+      "6529NM.2026.007.084",
+      "6529NM.2026.007.086"
     ],
     "status_observation": {
       "evidence_refs": [

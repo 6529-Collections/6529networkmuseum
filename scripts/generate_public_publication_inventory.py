@@ -34,7 +34,11 @@ PUBLICATION_BUNDLE_PATH = "records/publication/visitor-corpus-bundle-v1.json"
 PUBLICATION_INVENTORY_SCHEMA = "https://6529networkmuseum.org/schemas/public-publication-inventory-v1.json"
 PUBLICATION_BUNDLE_SCHEMA = "https://6529networkmuseum.org/schemas/public-publication-bundle-v1.json"
 JCS_ID = "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
-MAX_BUNDLE_BYTES = 8_000_000
+# The visitor corpus bundle carries every public record. With The Assembly
+# Collection (lot 6529NM.2026.007) it is about 17 MB, over the earlier 8 MB
+# ceiling. Catalog activation keeps the site reader's 8 MB ceiling
+# (publication_catalog.MAX_BUNDLE_BYTES) until the reader is raised.
+MAX_BUNDLE_BYTES = 32_000_000
 TEXT_EXTENSIONS = {".json", ".md", ".txt", ".py", ".yml", ".yaml", ".svg", ".gitattributes", ".gitignore"}
 MEDIA_EXTENSIONS = {".webp", ".png", ".jpg", ".jpeg", ".gif", ".avif", ".pdf", ".svg"}
 # The Museum displays every work it holds (RIGHTS.md, "Display of the

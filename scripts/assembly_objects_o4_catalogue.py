@@ -151,7 +151,7 @@ WORKS: dict[int, dict] = {
         'creator': 'Shane Lavalette',
         'artist_line': 'Shane Lavalette (American, born 1987)',
         'artist_id': '6529NM-ART-0191',
-        'date': UNDATED,
+        'date': ('2010', '2010-01-01', '2010-12-31', 'established', 'The High Museum of Art, Atlanta, holds the same photograph as Kaylen Swinging (2012.27.18) and dates it 2010.'),
         'series': 'One Sun, One Shadow',
         'medium': 'Colour photograph',
         'label': (
@@ -172,7 +172,9 @@ WORKS: dict[int, dict] = {
             'A girl hanging backward from a rope swing in a yard, brush pile and woods behind, a yellow rope across'
             ' the grass.'
         ),
-        'sources': [],
+        'sources': [
+            ('High Museum of Art, *Kaylen Swinging*, 2012.27.18', 'https://high.org/collection/kaylen-swinging/', 'D'),
+        ],
     },
     10: {
         'creator': 'Ahmet Sel',

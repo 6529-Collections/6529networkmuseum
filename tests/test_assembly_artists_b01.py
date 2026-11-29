@@ -84,7 +84,14 @@ class AssemblyArtistsB01Tests(unittest.TestCase):
         collections_actor = migration.artist_public_collections.ACTOR
         records = {relative: record for relative, record in records.items() if record["payload"]["constructor"]["id"] != collections_actor}
         arguments = migration.infer_scoped_review_arguments(records)
-        self.assertTrue(arguments["reviewed"])
+        # The earlier scope replays its own committed state: reviewed, or pending
+        # while a later accession (such as MAX PAIN, 6529NM.2026.004) holds it.
+        earlier = [
+            json.loads((ROOT / relative).read_text(encoding="utf-8"))["payload"]
+            for relative, record in records.items()
+            if not migration.is_assembly_record(record["payload"]) and (ROOT / relative).is_file()
+        ]
+        self.assertEqual(arguments["reviewed"], all(item["record_status"] == "reviewed" for item in earlier))
         self.assertEqual(arguments["scoped_review_arguments"][batch.ACTOR], {"reviewed": False, "reviewer_id": None})
 
     def test_every_study_has_the_same_structure_and_closed_notes(self) -> None:

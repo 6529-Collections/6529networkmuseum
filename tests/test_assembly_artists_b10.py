@@ -36,7 +36,7 @@ class AssemblyArtistsB10Tests(unittest.TestCase):
         self.assertEqual(numbers, {190, 191, 192, 193, 195, 196})
         self.assertFalse((ROOT / "records/entities/6529NM-ART-0194.json").exists())
         self.assertFalse((ROOT / "records/entities/6529NM-AGT-0194.json").exists())
-        self.assertIn(b10, migration.ASSEMBLY_ARTIST_MODULES)
+        self.assertIn(b10, migration.ASSEMBLY_MODULES)
 
     def test_records_are_pending_and_linked(self) -> None:
         for artist in b10.ARTISTS:
