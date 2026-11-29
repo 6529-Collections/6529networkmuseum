@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9f28b8001875e81073f23abffc692ae18399cf4f89ab41b07de09414075eba93"
+      "digest": "0x04ecf09d6b0267f84c07b3d59be1f848b6e4cfbfb4b681136116f27fe4c4e52f"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:d5bf0225b7979fd372910c9dff94c05dbeccbd840af6030e89fa5187ba74f47d",
-    "preferred_label": "Alejandro Cartagena, Group of friends #30: display image",
+    "payload_sha256": "sha256:83da9a177c7c645dbf8e13ab0e797b382a26d9148f076bcaaea9928515ba1408",
+    "preferred_label": "Group of friends #30: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Alejandro Cartagena, Alejandro Cartagena, Group of friends #30. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Alejandro Cartagena, Group of friends #30. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

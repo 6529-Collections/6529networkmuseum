@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xda6db10a5aa376aa39e20393379d92f077756968d3fb225aede496762170245d"
+      "digest": "0x92429531608e611c01e4aba706df22d0379854a3d74d27e8112e24d87f78bfc3"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:ab625f4f763b803d0312d994a704752837a812fbdeebb08c42fed359d9152c3b",
-    "preferred_label": "Luiz Braga, Amazon Facades #23: display image",
+    "payload_sha256": "sha256:bb71c5396ec633ba892d9a465b372b1560ae849f39d1d79eed30c28fedc26a7f",
+    "preferred_label": "Amazon Facades #23: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Luiz Braga, Luiz Braga, Amazon Facades #23. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Luiz Braga, Amazon Facades #23. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

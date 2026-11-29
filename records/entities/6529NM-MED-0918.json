@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa598107095ac80e3ea78cea7f93a17e3e51798e573d833fbd0c620f86b44dd7b"
+      "digest": "0x9397846dabc66d5803538134846feed9c0102153f10a6970a90daf64dcab0680"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:f38d3f67abbf7a63f3a73aaaebc3dbedc5fff0fcca1356a710307f6bc46b8d4f",
+    "payload_sha256": "sha256:32e7ae2fe1feb6367cde03f7c8c70702f1e00d99624b8c8c1c9558bdeecfd64f",
     "preferred_label": "WHO WE ARE #29: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Josip Artuković, WHO WE ARE #29. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Josip Artuković, WHO WE ARE #29. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

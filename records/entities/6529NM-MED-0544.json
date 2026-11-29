@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x522fa0e973fd6908f983d63edac281b42ca0be5130fe656664ed0110393add72"
+      "digest": "0x9d41cb7791c0c4b97e9bd9e6b37f21b16c7d9ff2b1c6a73c388e0a92f881e817"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:87bdab7769cf85c12803e311c27f5b42f4f3c0dbccdc8eab818632b92bfad54d",
-    "preferred_label": "Hans Kemp, Bikes of Burden #1. Chicken and Ducks: display image",
+    "payload_sha256": "sha256:902e81963c6d95655cc5149842b0356006ae6c5ff3866f9046176455c9ab9f9e",
+    "preferred_label": "Bikes of Burden #1. Chicken and Ducks: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Hans Kemp, Hans Kemp, Bikes of Burden #1. Chicken and Ducks. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Hans Kemp, Bikes of Burden #1. Chicken and Ducks. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

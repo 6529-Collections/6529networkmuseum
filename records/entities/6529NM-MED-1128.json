@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x019c21e327a337502bf61bedb5898e5519e6c64cf5194b4b4efa91b23d40f6c3"
+      "digest": "0xc6cf8c92e1462dd5049d3b4c7a31d170725a37a59415c0f227c27ac64ec21512"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:aef754a509e55ae8565db9cdc74de725a8c4bae393a9608f4619504805661d64",
+    "payload_sha256": "sha256:05d0454e66c23e3aa63224d61da9c93649c0699ab522391541f70545fa35ac20",
     "preferred_label": "Newsstand 068: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Trevor Traynor, Newsstand 068. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Trevor Traynor, Newsstand 068. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

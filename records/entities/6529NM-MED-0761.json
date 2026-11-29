@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x39e22f0b3cfafe9a4aa83ed4c4cd3dcdd50d3e97cac4d067f9492364c189e0ea"
+      "digest": "0x27b3a24807a84526d8f3834995ceca3e3dc01cad72e5f08866c58f6c8e55c87f"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:ed2e0885d5a13cdc5ff71bc89d1028f2988ac8554f55c2d1d8ed046c44a58405",
+    "payload_sha256": "sha256:7eda0066aff71d7e951abc6d936ec4d2b568c8cc89234163ab53306282939fc4",
     "preferred_label": "water makes us wet: video",
     "profile": {
       "media": {
@@ -61,14 +61,14 @@
         "accessibility_publication_entity_id": null,
         "accessibility_status": "provided",
         "accessibility_subject_policy": "not_applicable",
-        "accessibility_text": "One-minute colour video with sound of a forested mountainside in bright sun, crossed from top to bottom by a diagonal shaft of light with a faint rainbow edge; the trees barely move.",
+        "accessibility_text": "One-minute colour video with sound: a sunlit wooded mountainside crossed by a shaft of light, then clear shallow water running over stones and glinting in the sun; near the end a person lowers their face into a stone basin.",
         "allowed_ui_affordances": [
           "alt_text",
           "play",
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Misha de Ridder, water makes us wet. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Misha de Ridder, water makes us wet. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -99,7 +99,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

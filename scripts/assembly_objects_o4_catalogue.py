@@ -173,7 +173,7 @@ WORKS: dict[int, dict] = {
             ' the grass.'
         ),
         'sources': [
-            ('High Museum of Art, *Kaylen Swinging*, 2012.27.18', 'https://high.org/collection/kaylen-swinging/', 'D'),
+            ('High Museum of Art, *Kaylen Swinging*, 2012.27.18', 'https://high.org/collection/kaylen-swinging/', 'D', 'a print of the same photograph, dated 2010'),
         ],
     },
     10: {
@@ -840,6 +840,7 @@ WORKS: dict[int, dict] = {
         'sources': [],
     },
     96: {
+        'title': '[Woman in a field before an empty goal]',
         'creator': 'Guy Bourdin',
         'artist_line': 'Guy Bourdin (French, 1928–1991)',
         'artist_id': '6529NM-ART-0120',

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x224c10c0e3fc381a9a9554eda797e0a0e73171c86efca70737a34de206057331"
+      "digest": "0x4648b749a0bd2a307faac2ae9e36a4bf95854061fdff682081f37451e5255add"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:557e33bb362a9aa8f38e669c4083d63d013706a18c6dc761f91660fc25bfdaf0",
+    "payload_sha256": "sha256:9ba65f85635933f785f19f3b68dc13c4c9d30d630caad1e87d079def7b2c4000",
     "preferred_label": "TIME & AGAIN #24: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Mickey Smith, TIME & AGAIN #24. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Mickey Smith, TIME & AGAIN #24. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

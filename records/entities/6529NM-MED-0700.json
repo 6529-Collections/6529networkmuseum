@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe6e3eca0669851c975e627902fcf16cf7ab5ed392639c18a4a6024df4d804154"
+      "digest": "0xce4e9d02ed798bf5698f45152c6c634b9eca62bbb3f6f5359f70e46a41674f8f"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:6166d031dea3dbbcc3852f2927184886fcaf2c65e71338a344bba5021d034a56",
+    "payload_sha256": "sha256:8b73a417c2709c6f4de5d76ac07b4949a99c90ac4bad415123e472f2c20db3e4",
     "preferred_label": "Nymphaeaceae #1: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Amy Woodward, Nymphaeaceae #1. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Amy Woodward, Nymphaeaceae #1. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

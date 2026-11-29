@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf69d1d7b4e4700f307b5df23752652b89760b3954c1973fc75737af8b4b78c38"
+      "digest": "0xf3959fe31ca94d8af04ce1286a9a50237195c37861f52b9893d27418fbeab743"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a8c33adfef7bfe05ac19b5a5c2aad2440ffb3d50bda26546081643b4bf8aa08a",
+    "payload_sha256": "sha256:24a9c7e97be92b62761d05343d51d638734fd39d640060445eb2fdc942a1e5d8",
     "preferred_label": "God's People 0075: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Chadwick Tyler, God's People 0075. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Chadwick Tyler, God's People 0075. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x09f0639dd067f440a89b813eac0affabce1ae79e82569c2eaedb2ceb23be60e3"
+      "digest": "0xef65ccdca313317a97e978987cb5d402cdb61bab343eddccbaaac095d0ffe78d"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a46b58bb274353a8d730881b0c83ae7cd648735f3b4a5960bb706ad6f6597d09",
+    "payload_sha256": "sha256:25094e4d422d1cbbcfaa22af170565b835ed07534174d1ce56058e94c9aae9ed",
     "preferred_label": "oceanographic sensors: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Akosua Viktoria Adu-Sanyah, oceanographic sensors. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Akosua Viktoria Adu-Sanyah, oceanographic sensors. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

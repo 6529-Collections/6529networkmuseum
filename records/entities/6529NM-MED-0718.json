@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x11a1d93020946b5b9bcbf07188af16c77afea106b65931468966d1869b709117"
+      "digest": "0x2582bced3fd54df3d0f45c825e9ebb95b15b34ce004f235dbf4dc5f8915f1c5e"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:b6f8ce211e5fc9b52c30b5795173c7c355a1532665f885c93fca50146676ce5d",
+    "payload_sha256": "sha256:ab14087e2558cfbceb95d87680f56adb3c99c2a0769c224c133c354c2f374f27",
     "preferred_label": "Malick Sidibe's Camera: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Delphine Diallo, Malick Sidibe's Camera. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Delphine Diallo, Malick Sidibe's Camera. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

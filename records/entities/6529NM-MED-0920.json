@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa01a54f289cba5e18c592fb92f14502e1e9e2847a9c856e861877387bcfbc0ed"
+      "digest": "0xdf41709e4e39ae6e559f449576f027101c56dbb5641c66b32767834fcd499041"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a6be33a8379cd68b52e7643f60f8296e71fac34fa506da7bd4c8e6d559c3948a",
+    "payload_sha256": "sha256:64493099a7ee8f795105eb66a31b7b2db126b5ae25a9315e3aa3eeb2ed3c2683",
     "preferred_label": "WHO WE ARE #108: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Mike Palmowski, WHO WE ARE #108. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Mike Palmowski, WHO WE ARE #108. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

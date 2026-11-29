@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa4e672e7f0b5e03bb687d94eb3af7bf86378f95b58c92b2d80776b99be93eabc"
+      "digest": "0x357066c1a4f168bace92a20d2c1bb38442a40a0975ffa67f9de9a6683d7e3574"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:ea2d44d6ef4ff55d8f99a7d4d8b2453202701a685b797c5390eefe5b1a72b116",
+    "payload_sha256": "sha256:fdb0c580195b9e8afbe1190f7d58d9fa9ac311307d3499e6c126c01ca4297795",
     "preferred_label": "WHO WE ARE #179: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Mehdi Nazeri, WHO WE ARE #179. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Mehdi Nazeri, WHO WE ARE #179. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

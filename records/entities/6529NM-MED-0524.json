@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2a0819025eced8ab551fc919e054604ccde4c762943e3a1609d85bb7a5b5494b"
+      "digest": "0x7e6da05682302d2f24982892f311cadbbdd5e88d0ddcaa282671ba852713a3bc"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:c26eef5e73e74dfa222a59c492a79257daa1681ec27357d726e750546c773bf2",
-    "preferred_label": "Alejandro Cartagena, Religion #3: display image",
+    "payload_sha256": "sha256:c7d18bb1d311efde35e84735f52960795ef260562706013f340387fd6dc8482a",
+    "preferred_label": "Religion #3: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Alejandro Cartagena, Alejandro Cartagena, Religion #3. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Alejandro Cartagena, Religion #3. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

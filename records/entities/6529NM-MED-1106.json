@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x32ca9f383d37add472e3219a1a8f1031682b5b91259cf8d5878ceec33bcd00aa"
+      "digest": "0x25b7c69906eb3ec5486cd1171d352683233f1ee6bfc3c663f19356022d8f5e5f"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:96a3a407d022d7cc7526773b536857a2a86537c946486c5520a274fbd3e40ed1",
+    "payload_sha256": "sha256:ca307d60c9462398d1cbffca01ec7f6dc6d8996ef8c86c5ed88e61b7373656eb",
     "preferred_label": "Children of the poisoned pond: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Ahmet Sel, Children of the poisoned pond. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Ahmet Sel, Children of the poisoned pond. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6acdc942402fb4282b4be0cf7afe885e74b3707465a5ccc949d5447b6f36e099"
+      "digest": "0x7caca6647a4d609144fb69c948ce0292f93fd42daa56808021a8fd68e66d8877"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:dfe8a2ab334da869b4b9077c4f84e81d58322d28cfb1681436673f099ad0a987",
+    "payload_sha256": "sha256:44df2480b4904177eecdc59623771624b01792bec9150ad5f45a13505b360539",
     "preferred_label": "Abu Dis, West Bank: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Alessandra Sanguinetti, Abu Dis, West Bank. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Alessandra Sanguinetti, Abu Dis, West Bank. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

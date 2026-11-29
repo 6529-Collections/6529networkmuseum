@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbc8e3291da21c74b63c8a488214f4d54fcb35e1cd3aa11c7de2e73ab04dc831e"
+      "digest": "0x5b08099e975f602b0a305bb35b086b7dc1869047ac23b7d3e77ddc44e23b9ca7"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:d809487767cf05b060b0ded40ee70aa504c7752ef307ed45c1a88e59dde07378",
+    "payload_sha256": "sha256:131bdda5075f5a55795bf6c83ccf23a47b14c985b3e87174aaaf3c1ec56f6513",
     "preferred_label": "Sacred Crown: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Amanda Lopez, Sacred Crown. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Amanda Lopez, Sacred Crown. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x487121143c5aca351128d4d11892dd9d13fb0980b9dd811cc392eba6b462740e"
+      "digest": "0x536ebd8903c1312472b143c50595c2f07c7293a1e098712bc07024ab22266f75"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:c282f2099443c4095cefe33048d676164f5814a9255aa65f5d6ea98a8849c709",
+    "payload_sha256": "sha256:ac137b8ed8a8380620e5315e4de19c4c6ea3396adb53e905623edfb29df2b091",
     "preferred_label": "Untitled: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Gregory Crewdson, Untitled. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Gregory Crewdson, Untitled. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

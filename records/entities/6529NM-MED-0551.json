@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xeaeec84b1a0a7ef98145df81055c29fd142a99e7818f7736184957da1e82794a"
+      "digest": "0x409485e44930ed87bcf3710a390290f1a3489285a5badfdb47c0e60b74f6f404"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:fd04411b04a8bdbcd6574d3fea07be66d683114e30398ea4bdfad674bdee533a",
-    "preferred_label": "Daniel Gordon, Portrait Studio #1: display image",
+    "payload_sha256": "sha256:6e5f0c6c79bb70a39cace2a92e4ca7c891fdb809fec1e5be59f3d202e8d44463",
+    "preferred_label": "Portrait Studio #1: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Daniel Gordon, Daniel Gordon, Portrait Studio #1. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Daniel Gordon, Portrait Studio #1. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

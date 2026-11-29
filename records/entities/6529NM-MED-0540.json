@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe80b01d6918b6b3f6c691df4599ea5adc7c09a8824e6ea43644556102a59f26b"
+      "digest": "0x7d8f28cc023c3116f27e0558aae0a1009c69c6c9e27c1aa0214df901b163f1c2"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:08c04f58a85e735832c65ecef4f7d94ebf956b88b82a754ed3c23d79bd4f2511",
-    "preferred_label": "Mickey Smith, LOOK #3: display image",
+    "payload_sha256": "sha256:e9f6db2fd52bc7cbef2c069e5d31347ea274eaa547e9047e564588277107fa95",
+    "preferred_label": "LOOK #3: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Mickey Smith, Mickey Smith, LOOK #3. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Mickey Smith, LOOK #3. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

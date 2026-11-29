@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0a800c7063291357ee20542ac76dc329916bb75bb664d8da218c05b52f95c60f"
+      "digest": "0x1348aa787e38d917eafab33772ec38a3dba379b70e10840b223aede23c1f379f"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:6d7a86dae405f59a623b7db0b3cf13719ca55d3dd584eed47fd1a11648cd3b99",
+    "payload_sha256": "sha256:11d72c1df5f0297727be05b6554578ada73d6189fc7a092118cce723e2fae1bb",
     "preferred_label": "WHO WE ARE #34: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Grayson Lauffenburger, WHO WE ARE #34. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Grayson Lauffenburger, WHO WE ARE #34. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

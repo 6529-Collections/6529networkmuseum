@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x278d7a1e60acb04584a14c6f85d475e560642eff2c9210d0823a9425afe767ba"
+      "digest": "0x6404ed39127f0e69d8476d2df9055a1a356890ee8ae6a16a02ee0bbca60a8bc8"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:1aaf8c4c9c4888cfd75aef42d0d2e9202e787417fc652bce1d508e7f305c37b8",
+    "payload_sha256": "sha256:43e5052e498f8d79a6f7d8fb686b77156d6b1b1138a0c25f022a2c65172c3244",
     "preferred_label": "Carousel Curated #60: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Unidentified photographer, Carousel Curated #60. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Unidentified photographer, Carousel Curated #60. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

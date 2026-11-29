@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5c77d853805fc0d6882fc09c5634faa105b4433ad94d4343cb37ca0cb7cfb43e"
+      "digest": "0xcd80b98736b362b9b575e3ea22f120ae7764d166293989ab3b4431be7277b43e"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:7a38cb5fd3b8ecbb622ba7975155879bf6bada1bf6d581d3accaf81ae60720fb",
+    "payload_sha256": "sha256:999edad28e5cbfc4a0040c4529e56583bd328e3f741d69304a6b52272f2518a1",
     "preferred_label": "WHO WE ARE #7: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Amy Woodward, WHO WE ARE #7. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Amy Woodward, WHO WE ARE #7. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

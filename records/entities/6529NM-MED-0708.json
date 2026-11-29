@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe7813f3e2bbddf2c08a3daaf10a8d7a997f9ec3a1a9444992b8b551981865ab4"
+      "digest": "0x55594c2585d12c476bc85420de0cca15fdd3a93c10d76cdfa8d146bd409e0265"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:26b234c90ca406268c18bd0132bc8e59ef810e1bc1b4f8376e2c91508be5cfa3",
+    "payload_sha256": "sha256:15d9118ce6c74b0ec072b820e826f42bac97048427c31942c5dcf65604ebeedb",
     "preferred_label": "Reimagining Black Gold: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Diana Sinclair, Reimagining Black Gold. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Diana Sinclair, Reimagining Black Gold. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": "6529NM-MED-0760",
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

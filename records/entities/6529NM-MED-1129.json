@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x60009699f09294ac2d2e3223d15b33274de3459e8d380213b95cc86fa2400294"
+      "digest": "0x1b1484d23450713c63b0da96b88bd232c7475dc564706c26b8e67989ce0e0fc8"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:70729168c9d49c76fc40fad23fce08350adcf02d6fa1b53d33756b3b9094a568",
+    "payload_sha256": "sha256:6d4a7cc1392a34feba2e2b1c94fb66c9b40e2a78324f8d8671bdc9d1d850c454",
     "preferred_label": "27, 1986: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Bruce Gilden, 27, 1986. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Bruce Gilden, 27, 1986. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

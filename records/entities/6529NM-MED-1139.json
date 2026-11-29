@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x11eeaba9e95b0e0a47338d17bf9d7de1cd9893a83b28a9b5e87720782b59bec8"
+      "digest": "0x1e7c4494aa7687d6ab75ef6d8446b9313a64f0b12db1621ef3396fdd10d64564"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:51af9c0a6ddbb02020b8e67a808e3ff9455b6fa2a565f1ae3ab19b87a80cf9d6",
+    "payload_sha256": "sha256:62850436ab4252aa058bdd4588db5be3c4bf359966ea510c5485aa1478ef5b8c",
     "preferred_label": "Pyongyang Sci-Tech Complex I: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Stephan Gladieu, Pyongyang Sci-Tech Complex I. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Stephan Gladieu, Pyongyang Sci-Tech Complex I. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

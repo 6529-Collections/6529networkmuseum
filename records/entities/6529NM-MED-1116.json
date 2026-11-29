@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdcd24042c19088ab5dfba2e952b73c4b3b4ab098302f63c04a91031e79acee6f"
+      "digest": "0xa9db4cb09805b766eaa40fe1cf56f4ff82c200e54a9ecd4cd44d1d1dd4fa1187"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:b24befa30bafaa1be5d7ba29f27c24ea4c1897fceb47f62d822a6d42f1ad9da5",
+    "payload_sha256": "sha256:2fcb5369b86f5b9c7df468ee625b921d4dd1046d55f9fd2830440aaac825d0d5",
     "preferred_label": "mixotroph: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Akosua Viktoria Adu-Sanyah, mixotroph. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Akosua Viktoria Adu-Sanyah, mixotroph. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -1,6 +1,6 @@
 # *Imagine The Earth Is Your Lover*
 
-*Imagine The Earth Is Your Lover* gathers twenty-three one-minute videos in which artists picture their love for the Earth, and Misha de Ridder's contribution, the work in the Museum, spends its minute on sunlight over a wooded mountainside. Annie Sprinkle and Beth Stephens curated the series for The One Minutes, in a collaboration with the Maastricht Institute of Arts, and it premiered online at Het Nieuwe Instituut on 30 October 2020. De Ridder shot *water makes us wet* in Italy in the summer of 2020. The Museum holds *water makes us wet* (6529NM.2026.007.023), part of the Assembly Collection given by punk6529.
+*Imagine The Earth Is Your Lover* gathers twenty-three one-minute videos in which artists picture their love for the Earth, and Misha de Ridder's contribution, the work in the Museum, spends most of its minute on sunlight in shallow running water. Annie Sprinkle and Beth Stephens curated the series for The One Minutes, in a collaboration with the Maastricht Institute of Arts, and it premiered online at Het Nieuwe Instituut on 30 October 2020. De Ridder shot *water makes us wet* in Italy in the summer of 2020. The Museum holds *water makes us wet* (6529NM.2026.007.023), part of the Assembly Collection given by punk6529.
 
 ## Earth as lover
 
@@ -10,9 +10,9 @@ Sprinkle and Stephens married the Earth in a public ceremony in 2008 and came ou
 
 ## The video in the Museum
 
-*water makes us wet* (6529NM.2026.007.023) runs for one minute, in colour with sound, as a single fixed shot. The camera looks up at a steep mountainside in hard sunlight. Conifers stand along the ridge against a pale blue sky at the upper left, and below them a rock face fades into bright haze. Across the lower third, trees and shrubs catch the sun in full green, and a pale slab of rock shows at the lower right edge. From the top of the frame a long shaft of light slants down to the lower left, edged with faint bands of spectral colour where the sun strikes the lens. The frame holds still, and the shaft stays where it falls from the first second to the last.
+*water makes us wet* (6529NM.2026.007.023) runs for one minute, in colour with sound. It opens on a steep mountainside in hard sunlight. Conifers stand along the ridge against a pale blue sky, a rock face fades into bright haze below them, and a long shaft of light slants down from the top of the frame, edged with faint bands of spectral colour where the sun strikes the lens. The camera tilts down over rock and then, for about fifty seconds, holds close on clear, shallow water running over a stony bed. The ripples throw a moving net of light on the stones, and sun glints gather on the surface. The water fades to black. For about two seconds a person in a blue checked shirt then lowers their face into a stone basin beneath a thin falling stream, and the screen goes dark.
 
-De Ridder released the video as a single NFT on Foundation in May 2021 and pledged half of the proceeds of its sale to Sprinkle and Stephens's nonprofit, E.A.R.T.H. Lab, in support of the ecosex movement. Its title repeats the main title of the curators' feature film. The minute itself goes to one view of a sunlit slope, held without a cut.
+De Ridder released the video as a single NFT on Foundation in May 2021 and pledged half of the proceeds of its sale to Sprinkle and Stephens's nonprofit, E.A.R.T.H. Lab, in support of the ecosex movement. Its title repeats the main title of the curators' feature film. Most of the minute goes to light moving on shallow water.
 
 ## Sources
 

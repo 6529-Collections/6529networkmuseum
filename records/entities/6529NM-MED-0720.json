@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x71f4f2408bdc8be51496621872d40935eb1c5b2ed05a41164447d4383f7cce74"
+      "digest": "0x47993d5a8d931e7db58b90875096685312dfdf00d027ac9efa594dd8eb41ceda"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:aa9e1acae84fdab2e932f246578dfbc2569d23c9aa81f9937397e635116d56d4",
+    "payload_sha256": "sha256:dcaf1efc81e621ec6fc6b2cfabcc959090eb868f53d85d9d381e0dd5be704377",
     "preferred_label": "Succulents #32: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Mona Kuhn, Succulents #32. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Mona Kuhn, Succulents #32. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

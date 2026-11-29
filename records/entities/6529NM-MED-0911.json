@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa0c5e6c6bf0fb358125849d0910d18c080f98fb2dd23f9b3cdbc8441a5db58fa"
+      "digest": "0x3de6d114fa8e2a845500652cd928106edc81218a03bdb9d879c842abd9646b3c"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:4a50653fb8561c2dce7aa9995437b4682325e74e64aa98fff2056e91b8b3fb19",
+    "payload_sha256": "sha256:5c874790a3901a47b8c62fdb310b4530e763823a819b7fec1f79fb420eb44ca7",
     "preferred_label": "Hanami Blocks #14: display image",
     "profile": {
       "media": {
@@ -61,7 +61,7 @@
         "accessibility_publication_entity_id": null,
         "accessibility_status": "provided",
         "accessibility_subject_policy": "not_applicable",
-        "accessibility_text": "Digital image of nested pale grey and blue rectangles over a soft photograph of pink cherry blossom and blue sky, with a grey block in the centre.",
+        "accessibility_text": "Colour digital image: nested pale grey and blue rectangles over a soft photograph of pink cherry blossom and blue sky, with a grey block in the centre.",
         "allowed_ui_affordances": [
           "view",
           "thumbnail",
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Gregory Eddi Jones, Hanami Blocks #14. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Gregory Eddi Jones, Hanami Blocks #14. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

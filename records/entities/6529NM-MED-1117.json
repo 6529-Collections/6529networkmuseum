@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbb9e664f6e101b62eecb0429584c045183de546e10700b79e786ccbb65d886e2"
+      "digest": "0x7cfd321d6515ec33790027b95bf973a25a676f86aac8d33d6a251a946d759a22"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:7d8bb73808b59a9c5d2de4b8ae4edee94950c91e10578df3a26bf9f920ca0954",
+    "payload_sha256": "sha256:0fd5e5953e61fa9e731cd233756d908b4ba89756392ab219cac41640330d7a10",
     "preferred_label": "Apiary #1: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Robin Friend, Apiary #1. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Robin Friend, Apiary #1. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

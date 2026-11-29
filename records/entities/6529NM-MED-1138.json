@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf09c019228e901c07b5a6b350622257e7ea5fce09a144e569423fe475edee110"
+      "digest": "0x77abca996aa81b6d634bf4fd324494a0649ef48e5e0733b6a9e7800b32a1c8f9"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:2c5991d5995cc78abe6e222ebcc8b13e32724ae430b605b082b7cd90af480156",
+    "payload_sha256": "sha256:e77aebb1d938b81af3261570edd7009cad6a89edffa7fc4dd981de9c57216229",
     "preferred_label": "Pasado, Presente, Futuro: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Amanda Lopez, Pasado, Presente, Futuro. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Amanda Lopez, Pasado, Presente, Futuro. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd3d04d462ab0bbf0ee55c96efdea40a59022efe966040f13eefa0607ee5b05ad"
+      "digest": "0x9e9627159a07782de4603506d9c9599f103eb02db2c19495cfdbea5dc22411f3"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:6bd93ff90f1045c16aa3fec3f1fb58106ece22bcf26cf80e25166ed8c4d0313a",
+    "payload_sha256": "sha256:9c289f628c5fa35ac7ced07edae362383bdbbde667a1183f1552c90fc8e8af9e",
     "preferred_label": "Crystal Scum: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Devendra Banhart, Crystal Scum. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Devendra Banhart, Crystal Scum. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": "6529NM-MED-0762",
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1f202e8c23893c23f9f3cb9ce453fa57f640a1644561044020a9a7d81b109c2b"
+      "digest": "0x2ac264b750fbd4b6a849e833dbdfea916fd23a9a9d5570b88923c672ec431fe2"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:51a5f23316ed98c637279c5fa30efd8f67203505c1ce3183e5b0de93306ed198",
-    "preferred_label": "Grayson Lauffenburger, SK876_02: display image",
+    "payload_sha256": "sha256:2e5930906cd52c4e46122a7336bb188e079df7f85a79e11b1146ee89b308b84b",
+    "preferred_label": "SK876_02: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Grayson Lauffenburger, Grayson Lauffenburger, SK876_02. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Grayson Lauffenburger, SK876_02. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

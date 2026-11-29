@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf5367255953ec592f4d637b55669720511bddcab67445f774afd5332ca75cbed"
+      "digest": "0x4b66f416c4b673904f3cb3a92a2f6f4c0871011e42c8e81c6e74b43b112568cf"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a4ce28811c8cd8154a66541723c822463fb3d34a869a94848fa7300bdcf33a20",
+    "payload_sha256": "sha256:6334d8e74f745cb7c1ffb34c5707cb389ce8672e72cc0be309a72df44102b023",
     "preferred_label": "Paris, France: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Lorenzo Meloni, Paris, France. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Lorenzo Meloni, Paris, France. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

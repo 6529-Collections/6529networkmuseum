@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x445324aca6c3e042dca5fa9dc91ddef04b0549139da454b600f420aac77349ab"
+      "digest": "0x561fc5abe140736167d01c30f5bcf52e6749b7710a168080f13a1b52ac93eff4"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:fc584cf67549a62baaf714cab34afdf65f92ce1d73c83a6eb2b2b166b83b6c8a",
+    "payload_sha256": "sha256:d8bbcaa7ff87d44d9f4b9b209ba40e8cb171816039259a1b0a46cffbd15e5ffa",
     "preferred_label": "Bethells #56/101: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Ben Zank, Bethells #56/101. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Ben Zank, Bethells #56/101. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

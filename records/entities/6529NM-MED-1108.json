@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x89f1a9b70fe7b7d6caff045f5c295c5f7b256a5b25f848394d1e63598355190a"
+      "digest": "0x2e4298028ad3978d971d293a89411b6bb235644f5b77047c3df76853c246af14"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:3926214512f7177c97613afdd8aab88946b7f297d16313ebdd1eafc0940a9889",
+    "payload_sha256": "sha256:d044330a23aafeae85d41c60538ba5ad71860cccc1e392d5b774e7dc7da05a09",
     "preferred_label": "Vivian, Provincetown, Massachusetts, 1976: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Joel Meyerowitz, Vivian, Provincetown, Massachusetts, 1976. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Joel Meyerowitz, Vivian, Provincetown, Massachusetts, 1976. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

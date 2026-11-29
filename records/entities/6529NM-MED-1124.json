@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe77437d2270c238d9aeae284b829e3f96da4100d9c88a59fd6de14b9982a75da"
+      "digest": "0xfb4ce4e30c5671851c4f71c88809b42bbce9840cd433443d453b7b7f3802aa8b"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:ec946683d9aeb833f1e19476d7138d2f8b8350d6da6c2ac3e7f0f2324b8a3889",
+    "payload_sha256": "sha256:95ca9c7929ab439e9de6e6093e92a123354a493baaf0cabb83706f13e8f8bfb9",
     "preferred_label": "Dog Days, Bogotá #6: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Alec Soth, Dog Days, Bogotá #6. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Alec Soth, Dog Days, Bogotá #6. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

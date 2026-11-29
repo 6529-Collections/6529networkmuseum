@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7f93e0018bf04fbb06e33a48afea67c4377dbb5d39ed4d3c2ad8879cdd8f76fd"
+      "digest": "0xa9ea616e94d3f4fe23838f32e844c412fe6efec642b6bbaaf06e0298666e5f64"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:2ef4fd17eef6c72f1f214af3a191be4c9aa3c3c634e06ed4a24308e6727c1936",
+    "payload_sha256": "sha256:a160f90ce555f8f64298da7969ca839daf168e9539df95fd03dd81bac3e60ac7",
     "preferred_label": "Weeds: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Julie Blackmon, Weeds. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Julie Blackmon, Weeds. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

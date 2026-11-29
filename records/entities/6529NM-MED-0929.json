@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbd19e28056de318dd9811f8ec1913ee6f45ab9f8dd04c3ff6e0e0631e7ac194a"
+      "digest": "0x1ed333102a579e82f25c0c599fc4251f353e7eb8ccfd6cbab99369e5a4999d1e"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:b17b081feb10afdd1a9d1fb4960df918ae2906f337df80dd61f8c19837dc9e78",
+    "payload_sha256": "sha256:31f62791358512b08ca9b77a75c6ab43277f646ebd443a509916bb1a41c11fd9",
     "preferred_label": "WHO WE ARE #29: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Livia Elektra, WHO WE ARE #29. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Livia Elektra, WHO WE ARE #29. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

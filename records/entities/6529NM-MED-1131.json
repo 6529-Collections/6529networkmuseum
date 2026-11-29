@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdc9677f51fc3386b527c977d98f192441cc1cb22a90c1121f8835e852249d933"
+      "digest": "0x14797f8a7ff9348e9668d8529c6101ba3c3dbff5786e01355cb202c827ef5119"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:e82b508dfaffc3f7441cb312a0bfd79479f2604847054a3463265051e78eea8f",
+    "payload_sha256": "sha256:8547b99504f5af11cef21fb410997e56688a0a9548beb77e60cdc6b9cb953abe",
     "preferred_label": "Ad Campaign, 1975: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Guy Bourdin, Ad Campaign, 1975. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Guy Bourdin, Ad Campaign, 1975. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

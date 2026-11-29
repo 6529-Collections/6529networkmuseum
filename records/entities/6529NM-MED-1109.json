@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0148076b1709ea7bbd94623654c2eb562b18a89628e71cdd09d3006d2fa200a6"
+      "digest": "0x7064d5e734a92b72f391dec36eb05118c5fb2d6df212857fd665fa07ea6ddc2b"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:ceab6f2fa52ed9d91627fa6b43f6c139c9fd860a4ced4840f04e3224c360eeb9",
+    "payload_sha256": "sha256:5017d2c79def3b0911d0073cf5094305a31be0b28ac8e3e13e07f1dd010c0e86",
     "preferred_label": "Truro, Massachusetts, 1976: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Joel Meyerowitz, Truro, Massachusetts, 1976. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Joel Meyerowitz, Truro, Massachusetts, 1976. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

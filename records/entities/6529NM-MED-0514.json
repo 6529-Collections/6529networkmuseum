@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6adf3467487be02e06814805c1d1d557ffc193de03961d95eb9f415b441fb7ca"
+      "digest": "0xa444514cb8e84e2afa77a0c2e35af591132ae79b0bffe28e58042c8c3541fbbb"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:6bb9608f7c929e0968990874faa50d590e7eedaec62049547bf40753f0c593ab",
-    "preferred_label": "Alejandro Cartagena, Portraits of Men #60: display image",
+    "payload_sha256": "sha256:2031b2aa722654a71762714c894c148506c6092bfb7594565749a7d95fdc7634",
+    "preferred_label": "Portraits of Men #60: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Alejandro Cartagena, Alejandro Cartagena, Portraits of Men #60. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Alejandro Cartagena, Portraits of Men #60. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

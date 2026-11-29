@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe5d06935c1b6f6e980d582d3fa4b4007cea8e2f6a8010bea6ac926437c1901b7"
+      "digest": "0x980ddaa89d59694f047b13914e3098a68d2ea3e8fcd9ee58c733cd75b87675c8"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a6f5882d851bf5f46a155f2e1ef39a8f6f8a88d7572a9aea560b8d0dadc0e5de",
+    "payload_sha256": "sha256:a1607c86608fc1f9b02da314ecc578c3c68821adc9db157c3f91b1f0032d6f86",
     "preferred_label": "Istanbul, Turkey: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Sabiha Çimen, Istanbul, Turkey. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Sabiha Çimen, Istanbul, Turkey. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

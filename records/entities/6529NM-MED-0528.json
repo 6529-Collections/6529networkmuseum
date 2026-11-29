@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9f63d23c13c19f39858e9477d22a19bdaf993f9c7b7b7569392930dafc8c09cd"
+      "digest": "0x018524b66bc0dea3062da30fe585244e591db8dbb4023a76a14e34ffd9284650"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:75e3bc8dd98089ae321480883a0e9e821df03c62c652bac52b8ed12e0fc0a618",
-    "preferred_label": "Poulomi Basu, Centralia #7: display image",
+    "payload_sha256": "sha256:535968f37818093aca3bf9e1f5fb3e4e883532b066b1e6700a72a57845092c82",
+    "preferred_label": "Centralia #7: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Poulomi Basu, Poulomi Basu, Centralia #7. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Poulomi Basu, Centralia #7. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd2f1e496e974e6b21800432ce07b0b67d2c14d7ed6968aa1cdcfe24e0f6c88ef"
+      "digest": "0x211d0f3ac98b7656ec31c9deca44426cdd513325b60edce3638cba4eeb38df92"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:e89d92fd51d0e68803813c5b0e2f112ec8cd8a7115a2b24c619e1c309125fa2a",
-    "preferred_label": "Alejandro Cartagena, Portraits of Women #75: display image",
+    "payload_sha256": "sha256:77d897e17ed6ff637f8273291ba0a3a3e53d702273a06c167654f1e362ec647a",
+    "preferred_label": "Portraits of Women #75: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Alejandro Cartagena, Alejandro Cartagena, Portraits of Women #75. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Alejandro Cartagena, Portraits of Women #75. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

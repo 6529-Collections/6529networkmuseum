@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x94140ede201cfb0c46096354c44deaaf09aba687064de94c92e89785b5bf46c5"
+      "digest": "0xea3639b42ed7bbfda23f91b571177f32ec8d7cb98d34f0892276d37b15581ae3"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:2c005ed7707d29595749f7d2b64b8fb71513e00d9a7b524b7ba9103d50abf6f1",
-    "preferred_label": "Mickey Smith, LOOK #2: display image",
+    "payload_sha256": "sha256:a88da426a86a4b1e162185a1f1a56cc2b6296400ea3ea4c3facf355beabc7917",
+    "preferred_label": "LOOK #2: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Mickey Smith, Mickey Smith, LOOK #2. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Mickey Smith, LOOK #2. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

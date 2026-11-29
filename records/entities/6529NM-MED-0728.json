@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc201139e67e61149e02b0c6a0b7da986639cc9180fd465320f5c537419251edb"
+      "digest": "0x98c7f64305a924471a13d84f07a81e69ba485d5f18aa7474439d0b3852358af2"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:ab2241cf7aff2fef23f58c2f27d2bab16e7643d5bfa8866eab7dc18e9a313c1e",
+    "payload_sha256": "sha256:bd436499b3eb21d955ece6ae21c1a225ab5c79b182b0f4437084a320e27cb916",
     "preferred_label": "Eye Shadow: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Alberto Rizzo, Eye Shadow. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Alberto Rizzo, Eye Shadow. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

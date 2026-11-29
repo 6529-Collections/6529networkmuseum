@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe855cf77809bb20af87807d37d82f50fc0a41a2382ab206426da346c16b2d4da"
+      "digest": "0xc3039a13f4e13dae71648f522267b9d5e5cc983d8a83c9556ae4b5ebbab310df"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:caa73cdfb6774edfad380961eafb2c98da407a911f6c9e67d94e5a86992d7408",
-    "preferred_label": "Yener Torun, COMMUNICATION BREAKDOWN: display image",
+    "payload_sha256": "sha256:b9cd3a709f8b4b21c82598375560d0760d158d4df4dcb39c211d64407e03156f",
+    "preferred_label": "COMMUNICATION BREAKDOWN: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Yener Torun, Yener Torun, COMMUNICATION BREAKDOWN. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Yener Torun, COMMUNICATION BREAKDOWN. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

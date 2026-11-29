@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3d52e9b4effdc64103604374844b862ef7ce374a075103f2a28964523cbf635a"
+      "digest": "0x3705c3ed25297dc1fb768936644c840bfe931325a6717de527ebf98d4dc77afa"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:843f2fd0ec3999653844498295bc18c2f45747b184990d41337e15c62fa4efbd",
-    "preferred_label": "Kris Graves, Southern Horror #78: display image",
+    "payload_sha256": "sha256:90e19fa339db4258a22a5275133ae553963bb8752c8ccd8589833926395778c3",
+    "preferred_label": "Southern Horror #78: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Kris Graves, Kris Graves, Southern Horror #78. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Kris Graves, Southern Horror #78. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

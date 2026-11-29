@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x68c5da8e2c64f04fae59ef3c8abbe47f42e7b6c12123887a896723aba88efb4a"
+      "digest": "0x2570c27c99e7ce39bee5bf4c2863cb307b47b4b91fd7a6ce71e14f21f37d8260"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:6769299537a5c1dc7e4225728538019c45c17217f87fb76decf6870d8b2d35f9",
+    "payload_sha256": "sha256:f84544c20548e516cff407b1231cfd96a0a12ac5ffee404612ebc464d0030666",
     "preferred_label": "Frog Pond, Summer: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Pelle Cass, Frog Pond, Summer. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Pelle Cass, Frog Pond, Summer. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

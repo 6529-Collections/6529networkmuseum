@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xef08ec981517795b7739aae6fb081c0d0d123a8bb4681bf79d70c6c45132c1df"
+      "digest": "0x036601eb6355068b1ccc56c520f134902da81a9c99443b09b3394c809dbd2a6e"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:fc8c73c898f44db3412134aa4fcb803347fe557a32d3b33d68642dec71af54f4",
+    "payload_sha256": "sha256:18e5de47ea7ad38db078f4406ab252c14dc52809aa50b84ffda409fa31eee093",
     "preferred_label": "Tani and her daughters: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Amy Woodward, Tani and her daughters. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Amy Woodward, Tani and her daughters. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

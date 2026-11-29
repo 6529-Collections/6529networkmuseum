@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7176bd5b81a5b8efd777ba798e557ba42eead3b9b7b940db6a42fe78538c5ba2"
+      "digest": "0xe9fcb7ad496d90ed925a0b94351b1b4a0cfa552ec0a44cc34140e6e3e11d32bb"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:cb487bf9f567edfa2a12ea9cf685fe49004e4ba70db9ec55a73897acd964f426",
+    "payload_sha256": "sha256:7cfcc099cad6681d9a24cd4a8b4b63f438be2b251cc001674c2035c7f1e6ad87",
     "preferred_label": "The Dance: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Cristina de Middel, The Dance. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Cristina de Middel, The Dance. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

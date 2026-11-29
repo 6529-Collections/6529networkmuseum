@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb2679ecf523f9cf05bffcc8d32379c707e36bf2ee9dc818852c293b65f723cda"
+      "digest": "0xa43a63facfec573b12fa52539b729a123277e59b8fb186f4a65f6021abf12220"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:64a07e4ca294065c30da25409f8611dd815bb30670a1739f58dc0807b0846b65",
+    "payload_sha256": "sha256:aaf15b48eb65f00ed2db05cd1a6fbf719ee3e3d7c778f8c393cf6238309bd351",
     "preferred_label": "Jambo: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Cristina de Middel, Jambo. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Cristina de Middel, Jambo. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

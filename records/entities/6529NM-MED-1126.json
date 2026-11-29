@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x043cfe6695515eb4dd76eaf57b4942c942b5525f03081bd7544523246d1cd2aa"
+      "digest": "0xdb3abe72542664270b8c4daf1735fbca38d8017cb75e3d93d0d08cc3fc65f6bd"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:3d5d23e7b9ae8071490449f4f90f04e933457ceb709c35075978d7c054f13c12",
+    "payload_sha256": "sha256:4211af2b4c068c61f8262eba5d6746e0a6343d96a777351354962f05fcaa79d8",
     "preferred_label": "Sadéos #36/75: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Yatreda, Sadéos #36/75. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Yatreda, Sadéos #36/75. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

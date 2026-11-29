@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd50ee5d96723831cc31436b26170ce3ede90ed9a934ac1fac63796adff936ed0"
+      "digest": "0x24224c1287b4d67ebed463e863715c21bbba4549d3256fc65281c64d68fccae1"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a478d996ca397fca115afd68c0c9280eff3590ce8ba5ddf699400b5a5bcafd93",
-    "preferred_label": "Michelle Viljoen, From The Other Side #13: display image",
+    "payload_sha256": "sha256:5ad52d9e69a919da0c5cc574ff0b530cf72844613da4fa751402aa39a770b876",
+    "preferred_label": "From The Other Side #13: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Michelle Viljoen, Michelle Viljoen, From The Other Side #13. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Michelle Viljoen, From The Other Side #13. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

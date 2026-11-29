@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc655efdae4226380c0e97070b59482eefeeaa3c128d579415c0a217c3ab4edf2"
+      "digest": "0x27bccc047702c9026df6e20aaef901bdd99b1d47c1bfb05ef2ba2f12410903b3"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:2345e062da71070c0fd444d3f382226974e29466f785764f302baa9592132e3f",
+    "payload_sha256": "sha256:e3d7e3ba13535a5f236756cd6ef4cef308c3527dd6f213db46d50a2a291eaa05",
     "preferred_label": "Ahemed at Dallol: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Joey L, Ahemed at Dallol. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Joey L, Ahemed at Dallol. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

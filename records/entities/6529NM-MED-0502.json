@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x41df0f904d15e7898f5e2847871931a8f267c4a74d0577460acd52bb907e0cf8"
+      "digest": "0x031ff8de120814d2cb58c4921fc58900a43bdfb41647ca3f8de8ac35fb79563a"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:867e9987fafbefa786f590ce8ed33eb161d92b47fc1aeae5e52c29c264c1afef",
-    "preferred_label": "Ben Zank, Urban Anomalies #68: display image",
+    "payload_sha256": "sha256:4acc6dc504bfc29f40259ed5cf7e384ddd7989b589d0867a5daff315e4c290fb",
+    "preferred_label": "Urban Anomalies #68: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Ben Zank, Ben Zank, Urban Anomalies #68. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Ben Zank, Urban Anomalies #68. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x980ed6dab807912ee4a351bcfe06f90571876b5b40085e1732f22cec71debc94"
+      "digest": "0x627adbd5cdfb67f69b0b73381570cf1c7967c58d171b170ec3313b1660902b31"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:6ee8c601c1233d2c8dc00d788b0df9739888f4bec5cfa489ca996897825163d3",
-    "preferred_label": "Michael Christopher Brown, 19: display image",
+    "payload_sha256": "sha256:28d57702376a47edb368c82fe05967e22e28ce68a6d45e0466df06571b1b272a",
+    "preferred_label": "19: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Michael Christopher Brown, Michael Christopher Brown, 19. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Michael Christopher Brown, 19. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

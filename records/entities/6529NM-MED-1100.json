@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xfa35f3ab5f15350f49b6fb5118b36dd7a86f341378a944e61f1e2f81b27e1c3a"
+      "digest": "0xb1f504e0122831eb27a972d46f1cf484188a8cc16b1d3c4f3c7faa2bd51d9270"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:1c6a6243ebe9c807eaeefce90bc69333acc4f67f26b8cbbba185000a18b9dad0",
+    "payload_sha256": "sha256:17a8d19a6b86f09364c2886862c36a408e727c56722b3ceb2d99865d6a4d7540",
     "preferred_label": "Buscando a Bolívar - Bolivia#03: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Pietro Paolini, Buscando a Bolívar - Bolivia#03. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Pietro Paolini, Buscando a Bolívar - Bolivia#03. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

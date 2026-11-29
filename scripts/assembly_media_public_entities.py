@@ -36,7 +36,7 @@ DISPLAY_AFFORDANCES = [
 ]
 VIDEO_AFFORDANCES = ["alt_text", "play", "open_token_source", "copy_citation"]
 BOOK_AFFORDANCES = ["open_token_source", "copy_citation"]
-CREDIT_LINE = "The Assembly Collection, Gift of punk6529, 2026."
+CREDIT_LINE = "Gift of punk6529, 2026."
 CONTENT_ADDRESSED = ("ipfs://", "ar://", "https://arweave.net/")
 
 
@@ -132,7 +132,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, review_argumen
         entry_path = item["presentation"]["alt_text_source"]
         rights_id = f"{LOT}.RIGHTS.{number:03d}"
         refs = [object_id, rights_id]
-        title = work_payload["preferred_label"]
+        title = work_payload["profile"]["title"]
         creators = [
             records[f"records/entities/{creator}.json"]["payload"]["preferred_label"]
             for creator in work_payload.get("profile", {}).get("creator_entity_ids", [])
@@ -194,7 +194,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, review_argumen
             accessibility_evidence_refs=alt_ev,
         )
         display_profile["media"]["rights"]["notes"] = (
-            "The work's rights record states its copyright holder and any licence or platform terms."
+            "The gift transferred the token, and copyright stays with the rights holder."
         )
         display_id = bound(number, "display", row["display_media_entity_id"])
         media_entity(display_id, f"{title}: display image", display_profile, refs, [manifest_ev, sources_ev])

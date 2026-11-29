@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbf272e53b55132f1421b6152066033fe3543e9f28d0f48cf544c058e38f1ef5f"
+      "digest": "0x3a0a54059a0b4137662ecc563b872c0554848fa265e37040966a824ddaf1cbc8"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:8342f9be0cd53711751a591164baf49c67ecb5e5fa48386e4888ecf5cd668525",
+    "payload_sha256": "sha256:e271ff95f6552d7752e0bc287b1f276c59b92ead0f56609a31a220da2a197320",
     "preferred_label": "2021_0113: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Amy Elkins, 2021_0113. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Amy Elkins, 2021_0113. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

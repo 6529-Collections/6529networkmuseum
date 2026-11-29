@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x97ed2804a5137ef4d26ee118f2b789f55c4e232638977140b3739f58eec37de8"
+      "digest": "0x319189f16d109e130a5e13e6138dfa799aa228057030c5ab220ae33164f836c8"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a42cd1438d02561befc44a04b5d84ce4ed9041cf297f9dbe16ac3f028bb418b8",
-    "preferred_label": "Alejandro Cartagena, Group of friends #26: display image",
+    "payload_sha256": "sha256:7e2ac47056c78d694dea65b8c2bb2dd10ae14617eed0d28606d57944f392b878",
+    "preferred_label": "Group of friends #26: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Alejandro Cartagena, Alejandro Cartagena, Group of friends #26. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Alejandro Cartagena, Group of friends #26. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf6991f0f95d0cf56c65521edd4fb8b752d7fc5c67ecfc02327794d746f529927"
+      "digest": "0xd527f8e9dcd1e90c8dc1e1fe5e918028d8a41c4b8852b1f01c6a65d9da1dd742"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:7c0a69ec36d45b7bc64f33791856ae6c29f957355199f07c3c0146034636cfe5",
-    "preferred_label": "Alejandro Cartagena, Babies #9: display image",
+    "payload_sha256": "sha256:8c6c8a2651c39bddb131aa3ad5da8e34ef967d70c9ed394ee42ea3d93cbd01a6",
+    "preferred_label": "Babies #9: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Alejandro Cartagena, Alejandro Cartagena, Babies #9. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Alejandro Cartagena, Babies #9. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

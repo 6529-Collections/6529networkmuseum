@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9dcbb7c06853b5c221e5cd3a395c84bfe3fe62a1745f78c5fccc3a138b7a0b05"
+      "digest": "0xf9a8d5c55552bfe9f6b4d2f9bb805a9b402408ab610d8a53f811fd26b6d85642"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:17a238adbf0e19fac66e206c3fd3bf3175bd89afa2fd652fcaffdedfa758e223",
+    "payload_sha256": "sha256:2240825193a459618d98df011f527314a920a7fab9092622159adda90c2c06c0",
     "preferred_label": "Bastard Countryside #13 Skull: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Robin Friend, Bastard Countryside #13 Skull. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Robin Friend, Bastard Countryside #13 Skull. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

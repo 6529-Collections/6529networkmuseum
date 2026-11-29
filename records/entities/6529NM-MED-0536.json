@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbc375de4077fa892b23f1372a2f64412948f5497a2c9e7e92b76e864a617ab6a"
+      "digest": "0x867548e6ed4f9d2364c38bc765af797ac3aaffcfdb9252691dc38f85df1003e6"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:2db9ca1c2bfef71fa4318be2b46cb354fa1ea73a02a9c2f67170b1d59891274b",
-    "preferred_label": "Mickey Smith, EBONY #2: display image",
+    "payload_sha256": "sha256:d28321e422f35d7fe7ee40f60d5ec64d7ccabc3428249bb1b7876359ec0e38d2",
+    "preferred_label": "EBONY #2: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Mickey Smith, Mickey Smith, EBONY #2. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Mickey Smith, EBONY #2. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

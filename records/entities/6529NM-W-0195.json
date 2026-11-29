@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x570d39dcca6c53f070d789df297e013cdb5f1d63295f5b5be5111ebc012bb0ef"
+      "digest": "0x4783f0146d723be32c61a3e4398ba0318321fccbecef7d65fde6da11a906754e"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -35,14 +35,14 @@
         "evidence_class": "E",
         "label": "Object entry",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:8f9448a1d441155d0856627651f6a2a406fd40655e3736d29ceb3e317057debc",
+        "sha256": "sha256:96339c39ea86cfb6ede2abe707d30b3e2089dfe710ffbadc8868bc45c686c91e",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.096.md"
       },
       {
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:4705411c3df23b0f9d600f2aac141f7dcaa20acf99d21ce987c6edd5d7517107",
+        "sha256": "sha256:a2d17860162abcb09046a4fea1acfdb42f73be53b0e01f18372d7afc0c3610ad",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.096.json"
       },
       {
@@ -65,8 +65,8 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:09b467d95911ad1c08bc78cc08296a2cde4a2bcba0cec78cfe6d21b3bae2ff9a",
-    "preferred_label": "Guy Bourdin Archives",
+    "payload_sha256": "sha256:19cd6bbd829badc48631b4b95a9a8175eb7ea10db8c321c3e05af423d6d36ecf",
+    "preferred_label": "[Woman in a field before an empty goal]",
     "profile": {
       "accession_entity_ids": [
         "6529NM-ACC-ENT-0006"
@@ -101,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:40:00.000Z",
-              "sha256": "sha256:4705411c3df23b0f9d600f2aac141f7dcaa20acf99d21ce987c6edd5d7517107",
+              "sha256": "sha256:a2d17860162abcb09046a4fea1acfdb42f73be53b0e01f18372d7afc0c3610ad",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.096.json"
             }
           ],
@@ -150,14 +150,14 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:8f9448a1d441155d0856627651f6a2a406fd40655e3736d29ceb3e317057debc",
+          "sha256": "sha256:96339c39ea86cfb6ede2abe707d30b3e2089dfe710ffbadc8868bc45c686c91e",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.096.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:4705411c3df23b0f9d600f2aac141f7dcaa20acf99d21ce987c6edd5d7517107",
+          "sha256": "sha256:a2d17860162abcb09046a4fea1acfdb42f73be53b0e01f18372d7afc0c3610ad",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.096.json"
         },
         {
@@ -168,7 +168,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "Guy Bourdin Archives, held by the Museum as ERC-721 token 46 on Ethereum.",
+      "identity_boundary": "[Woman in a field before an empty goal], held by the Museum as ERC-721 token 46 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [
@@ -234,7 +234,7 @@
       "project_or_series_entity_ids": [
         "6529NM-PRJ-0248"
       ],
-      "title": "Guy Bourdin Archives",
+      "title": "[Woman in a field before an empty goal]",
       "work_lifecycle_status": "accessioned"
     },
     "public_slug": "6529NM-W-0195",
@@ -275,14 +275,14 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:8f9448a1d441155d0856627651f6a2a406fd40655e3736d29ceb3e317057debc",
+          "sha256": "sha256:96339c39ea86cfb6ede2abe707d30b3e2089dfe710ffbadc8868bc45c686c91e",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.096.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:4705411c3df23b0f9d600f2aac141f7dcaa20acf99d21ce987c6edd5d7517107",
+          "sha256": "sha256:a2d17860162abcb09046a4fea1acfdb42f73be53b0e01f18372d7afc0c3610ad",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.096.json"
         },
         {

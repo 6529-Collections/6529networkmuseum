@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x077fae75f0336dc833fb2f2ef91ab0bfb7c6b3eddb0a12b074ef32469581a9c8"
+      "digest": "0x0121fc2cd64c4e248ea2afa17ee64c539c1003692c6c913c07313c3daf233668"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:c0fd180536209b7524486a0b2a46a8b1563fe6cb2129d9ea6fdf1567c2337fef",
+    "payload_sha256": "sha256:f4ec453c51a10c733e036710c162f11a21886d052cabcbb9bc28ee4cd22079f7",
     "preferred_label": "Heavenly Fire #11: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Maria Lax, Heavenly Fire #11. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Maria Lax, Heavenly Fire #11. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

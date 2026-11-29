@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb5cd67796fd575b7c7acf47d54fe1672fec4a608178056d993b1314167732b6f"
+      "digest": "0xbe9c0f300f940b8d50df51fc725a50c7644aafbc0fe1f6a86a5a84704c793a95"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:5e7dec94c9a96d5eb1a657a3583f6c29717a56a83ece1b55643b287d6104b872",
+    "payload_sha256": "sha256:3322e4ba7124d37f2c1726597382696738971bf683939823d0a61c9882ed0dcf",
     "preferred_label": "Polyarnye Nochi #4: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Simon Roberts, Polyarnye Nochi #4. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Simon Roberts, Polyarnye Nochi #4. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

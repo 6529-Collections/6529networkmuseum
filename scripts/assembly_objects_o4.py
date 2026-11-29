@@ -239,8 +239,17 @@ def credit_line(n: int, lot: Lot) -> str:
 
 
 def title_of(n: int, lot: Lot) -> str:
+    # A catalogue "title" overrides the token's name: a title in square
+    # brackets is the Museum's description of a work whose own title is not
+    # recorded, and the list of works, the entry and the Work use it alike.
+    if WORKS[n].get("title"):
+        return WORKS[n]["title"]
     source = lot.source_objects[object_id(n)]
     return (source["metadata_name"] or source["schedule_title"]).strip()
+
+
+def styled_title(title: str) -> str:
+    return title if title.startswith("[") else f"*{title}*"
 
 
 def rights_statement_text(source: dict[str, Any]) -> list[str]:
@@ -729,6 +738,7 @@ def study_link(n: int) -> str | None:
         "6529NM-ART-0155": "trevor-traynor", "6529NM-ART-0111": "bruce-gilden", "6529NM-ART-0156": "caitlin-cronenberg",
         "6529NM-ART-0120": "guy-bourdin", "6529NM-ART-0103": "ben-zank", "6529NM-ART-0106": "maria-lax", "6529NM-ART-0135": "simon-roberts",
         "6529NM-ART-0125": "amanda-lopez", "6529NM-ART-0136": "stephan-gladieu",
+        "6529NM-ART-0193": "ahmet-sel", "6529NM-ART-0195": "eman-ali",
     }
     slug = slug_by_artist.get(WORKS[n]["artist_id"])
     if slug and (LOT_DIR / "public" / "artists" / f"{slug}-artist-practice.md").is_file():
@@ -779,7 +789,7 @@ def entry_markdown(n: int, lot: Lot) -> str:
     lines = [f"# {title}", ""]
     artist_line = entry.get("artist_line") or creator_name(n)
     name, _, rest = artist_line.partition(" (")
-    tombstone = [f"**{name}**" + (f" ({rest}" if rest else ""), f"*{title}*, {date_label(n)}"]
+    tombstone = [f"**{name}**" + (f" ({rest}" if rest else ""), f"{styled_title(title)}, {date_label(n)}"]
     if entry.get("series") and entry["series"] != title:
         tombstone.append(f"From *{entry['series']}*")
     tombstone.append(medium_text(n, source))
@@ -827,7 +837,8 @@ def entry_markdown(n: int, lot: Lot) -> str:
     if study:
         documentation += f", [artist study]({study})"
     record.append(f"**Documentation:** {documentation}")
-    outside = [f"[{label}]({url})" for label, url, _cls in entry["sources"]]
+    # A source may carry a note printed after its link, as (label, url, class, note).
+    outside = [f"[{source[0]}]({source[1]})" + (f", {source[3]}" if len(source) > 3 else "") for source in entry["sources"]]
     record.append("**Sources:** the token metadata" + ("; " + "; ".join(outside) if outside else "") + ".")
     lines.append("  \n".join(record))
     return "\n".join(lines) + "\n"
@@ -1074,7 +1085,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
             notes=basis,
         )]
         if status != "not_established":
-            date_refs += [evidence(label.replace("*", ""), url, CONSTRUCTED_AT, cls) for label, url, cls in entry["sources"]]
+            date_refs += [evidence(label.replace("*", ""), url, CONSTRUCTED_AT, cls) for label, url, cls, *_note in entry["sources"]]
         manifestations = []
         if source["token_standard"] == "ERC-721":
             manifestations.append(m.governed_typed_reference(identity_inventory, "manifestation", f"{oid}.TOKEN", oid, [custody_ref], source_status="verified"))

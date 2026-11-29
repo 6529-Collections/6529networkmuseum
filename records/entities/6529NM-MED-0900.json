@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x822305e684379a6a00b19a374c2e2e164463657c9b911d564bc2ec11ef3b6d19"
+      "digest": "0x3e91cb8870a596fc5829f180981b52cd865f12245ed3ecef199ba749351831ca"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:ce507244a90f5e297e1098d5a30bea70d23a86c6f0a2eb9d108d97dc09a6cd2d",
+    "payload_sha256": "sha256:10e23e180ce19bd6c8df3f9b280b1e01165139c45366774fdc59a1dde1ddb618",
     "preferred_label": "Aeroglyph Variations #49: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Reuben Wu, Aeroglyph Variations #49. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Reuben Wu, Aeroglyph Variations #49. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

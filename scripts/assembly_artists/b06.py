@@ -264,7 +264,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "unavailable",
             "study": study("unidentified-photographer"),
-            "summary": "Three colour slides from the first Carousel Curated drop, released in March 2022, reached the archive without their photographers' names: Carousel Curated #60, a volleyball game at Krimml, Austria, processed in January 1989; #23, a couple embracing beside a fire engine, on red-bordered Kodachrome; and #1, a young woman in a convertible. Each may be by a different photographer.",
+            "summary": "Three colour slides from the first Carousel Curated drop, released in March 2022, reached the archive without their photographers' names: Carousel Curated #60, a volleyball game at Krimml, Austria, processed in January 1989; #23, a couple embracing beside a fire engine, on red-bordered Kodachrome; and #1, a young woman in a convertible. The three are probably by three different photographers.",
             "areas": ["colour slide film", "found photographs"],
             "role_contexts": ["unidentified photographer of found colour slides"],
             "authority_sources": [UNKNOWN_60, UNKNOWN_23, UNKNOWN_1, CAROUSEL_WIKI, WAVE_DECISION],

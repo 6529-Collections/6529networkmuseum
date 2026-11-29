@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x432277b12a121e1970d8bf30817b132c4b6e4ec73e3885c5873805b7ea3dc5ec"
+      "digest": "0x81ffaaf3f776060876ba5c482b7e60f451066c2615bec290e1d2242ccdfdc81b"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:ecb3e6e7fd3d606e2247a413f940fb71e33c0186f94a0d29e4d104a6a1e4968b",
+    "payload_sha256": "sha256:253782a8ddb00633d7c10ce159d96d86728dd5b452515d531e96b867098e6a64",
     "preferred_label": "Druid's Prayer #1: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Summer Wagner, Druid's Prayer #1. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Summer Wagner, Druid's Prayer #1. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4b398bbe41dbfb02bc1a445d792c08328e6189bbd0564d2e4f86675c7c5a16e0"
+      "digest": "0xfbe03103e77b0e35de67e7dbb9d0463ece2b4e7d4fc1f3770c798512927e7cf3"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:385be40753075f5400a21cb04836b833bd16a2e6c7141ead38243f31fe57d508",
-    "preferred_label": "Claudia Pawlak, Serce Matki #8: display image",
+    "payload_sha256": "sha256:1a3de4ead1dde6f0bba5fd1dbcc7f419475e80dd6e6554ea5d01bdee2e2a3f5d",
+    "preferred_label": "Serce Matki #8: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Claudia Pawlak, Claudia Pawlak, Serce Matki #8. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Claudia Pawlak, Serce Matki #8. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

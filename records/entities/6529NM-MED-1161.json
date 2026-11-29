@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x64faf3a60a0f60efe6061cb01b7dc15bf7e818651811f191d4b4d301bc4f4dd9"
+      "digest": "0x0dda8d4520c2828529912976f9590bd8e5fc83cdcce16f8d3a4973fbc93eec7a"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:0b007aca11eda871178a2cb5f5acb8767df4d9739b63e9c0d5ab2f201d2459ea",
+    "payload_sha256": "sha256:8ce6781a4ccc5552e74f47779716a1f63a69381d0ceba297b3f2d5eb0f1b848b",
     "preferred_label": "The Endings 431: HTML book",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Caitlin Cronenberg, The Endings 431. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Caitlin Cronenberg, The Endings 431. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

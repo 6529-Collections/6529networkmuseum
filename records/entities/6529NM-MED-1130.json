@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2f44d249114a2a5cfed56b94ac84f92eb389372b46ac443e6b6b28b11d0ae29f"
+      "digest": "0x269c464003198f3fde8d9adae70926efec901249b864942fc8220797207ab0e6"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:1ce2cb43153096d55b59752b8a2b494b131566ad3f7f3a95ad3a497bf5304274",
+    "payload_sha256": "sha256:6c30c56475dd643523949d7d50fcce5aff74a34c7ac71c618bed32551a4feb3d",
     "preferred_label": "Slow Burn: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Caitlin Cronenberg, Slow Burn. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Caitlin Cronenberg, Slow Burn. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

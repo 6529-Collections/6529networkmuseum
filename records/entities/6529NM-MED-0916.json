@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x276c8422ed9a0fd34b66366ecb8f3af9cda898914f6417066f140ee6ac8079d1"
+      "digest": "0x6f992b6a6e71f1f473e81adbef633738aad8bff34c73479b91f4f44de851bb85"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:8ce9e6b6926ef565abe4fa6838d1454ca88e9a7db7bc7de49f3d1eb0d2d5dc02",
+    "payload_sha256": "sha256:013b467322b24cc9fa5484096c09a098ac8a2b656ae49bfa8ca4e998fad4bf35",
     "preferred_label": "Yinqaba: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Cristina de Middel, Yinqaba. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Cristina de Middel, Yinqaba. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9ee6e88332b4fa61cef011dcfb63981302228b5042a3bef7140509aaa64ad5c6"
+      "digest": "0xbb4f4452aac13a45fb8443ff397c66d5fde662fcb8d485ca7eaff38a563f18b1"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:19a15bfcf853ac6e483dfa2df42ac58c72af1e0e9c2dc20ac7fdac878a0183bb",
+    "payload_sha256": "sha256:5f1121f4b5af3137fac82099a63c6fcb21b9641b3e432d1bf619e8b734f393b9",
     "preferred_label": "Bushes #32: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Mona Kuhn, Bushes #32. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Mona Kuhn, Bushes #32. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbbdae3fd014395e2c7b6d7192ddca955f02cdc33d4fdb48d83fe61074bfa7d35"
+      "digest": "0x53128f2f07c31e0d90c6334281f7948272507f4df6f74a47619f23c492d5888a"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:9d76a31acee0562d664860b42080842185e6166529d5c5ab9e779b793a1f7fc5",
+    "payload_sha256": "sha256:8f7217e05aea570db4417ca50c8ff2dbf234e9782b9bbe6b386f521a91e55b0e",
     "preferred_label": "History: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Akosua Viktoria Adu-Sanyah, History. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Akosua Viktoria Adu-Sanyah, History. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

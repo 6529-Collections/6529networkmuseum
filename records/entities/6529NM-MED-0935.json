@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x27d08c796cf023c70be1b8033b056f2a63ef12c9af25010af1b7ee7b2f5fe0fe"
+      "digest": "0xe61952c216584e4a386b30af46b902b56e450aac2c1b1586b1bf3507bb8eacbc"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:faae6373dbe54d1b138b04b0ca8a733c8171a07d991ca29ee6ff26d2cb4cdf1d",
+    "payload_sha256": "sha256:721b8f5ea3c12903d188df41c16b003c75fc9e06374afdd53c5082d7e44748c0",
     "preferred_label": "Istanbul, Turkey: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Ara Güler, Istanbul, Turkey. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Ara Güler, Istanbul, Turkey. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdb7e99dc54f60188f41b65b3b3258373bc31cf599c56eb1230104b8e03388b2a"
+      "digest": "0x15275efce7dffb00da107229a7de5b2d78229fe3031d1a316c382ad13d079709"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:1885eea4fee582a35802f62fa267faca3604b1f48288d874543dd2438f2a9d97",
+    "payload_sha256": "sha256:3bd6aa94382ba98fcbbfaeb3d6b01662a60fc5f2d1619174ba4acaffa8294918",
     "preferred_label": "[House] 8 x 10 Contact Print [No. 1]: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Gregory Crewdson, [House] 8 x 10 Contact Print [No. 1]. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Gregory Crewdson, [House] 8 x 10 Contact Print [No. 1]. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

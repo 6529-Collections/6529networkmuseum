@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9915406b7caeb3d4b7f7efad1345456a1d86562401ecff09bfbc819005465115"
+      "digest": "0xce98cc5eec9974b390b1458d2933ab1d378b05edfb18ae1d2bda32e595e5baea"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:65c11dcd9c806dfd7bd0791bbd7ced9c776db0cdc1b8970bda48d29678c6f6ea",
-    "preferred_label": "Alejandro Cartagena, Landscapes #5: display image",
+    "payload_sha256": "sha256:814a90efd4832d8a09b5dabfbcf6e7223ed50d9a727ef4a93849faf0ad875fc6",
+    "preferred_label": "Landscapes #5: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Alejandro Cartagena, Alejandro Cartagena, Landscapes #5. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Alejandro Cartagena, Landscapes #5. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

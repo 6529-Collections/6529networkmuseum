@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0cbd57ad3d922f378a0936e01ede483dc942b50d14ca79497e28743a6100ada7"
+      "digest": "0x64b99e80308076424890d318f852f3c53763c4aec9407dacb605dcfb118ba761"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:62caabe04166ea51245dcd192a4ea35799dedd6674a793ea95f9f2f0a8ff0214",
+    "payload_sha256": "sha256:52d47917d4ba3a2fa0f398624b0d783d72eed129b5e08cdc26eaad402a0c7d7e",
     "preferred_label": "[House] 8 x 10 Black and White Polaroid Study [No. 1]: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Gregory Crewdson, [House] 8 x 10 Black and White Polaroid Study [No. 1]. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Gregory Crewdson, [House] 8 x 10 Black and White Polaroid Study [No. 1]. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2ab4bf7bb742e1904f9e86274364abefbfd836d1a4b5411b9d846e0d5e9d4b5b"
+      "digest": "0x107c6cc6b389dee95674279e0c311bedd0734e096fe3155dfc095ae5ce6e5e44"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:938fa0d2ae22da40af1ed6b8a23d37c6a7ee46caec506ad9b747e273077faab8",
+    "payload_sha256": "sha256:f4f421b990cc8994db5aefe19007d4c77f31be287eaf532c74f1b3e2570b84e1",
     "preferred_label": "Small Set: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Ryan Struck, Small Set. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Ryan Struck, Small Set. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

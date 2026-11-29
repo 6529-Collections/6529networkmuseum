@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x352b09ad2cca88b91635681eff6aa56d1a899cd2cb505cea9bf6bae12eb0bb5d"
+      "digest": "0x1b5f7e52f13590a486ef54286d194baeb05f4a6367de98368193fb9336763bb2"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:db79933c688cce325b5ebe041fa9d673f69bddb16ba4846bbc0b6548bf14528f",
+    "payload_sha256": "sha256:0138f8608f80f1662211bbe70132c6e2963e82a8d33cac5aa1de39ffdbe8a31d",
     "preferred_label": "49/23 (#002): display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Gregory Eddi Jones, 49/23 (#002). The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Gregory Eddi Jones, 49/23 (#002). Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

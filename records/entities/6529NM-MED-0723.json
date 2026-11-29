@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x212e3a6e5ecbbe3436d8450abbcc6f9150de1a79207e3e5abc79dd5de957838a"
+      "digest": "0xa9f80b80acbfd560fb24005f84ba3c08eaa982418a0ccf46dfad9a27242c39e0"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:20155e2138354cf86c8dac3cac8e9c4167cf9c9a07710d4a9ff5bed6bbc901b8",
+    "payload_sha256": "sha256:9afbc7ade9289fe0b8f9dce4209e3ce83a01a5fa98e31226c5810ad339d0cd19",
     "preferred_label": "Night Windows: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Julie Blackmon, Night Windows. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Julie Blackmon, Night Windows. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

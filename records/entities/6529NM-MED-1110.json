@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9b57969dae283fb561171d37d656ae40751046aa41f070ffc8d01db3e4ab18a0"
+      "digest": "0x5fb5e86bf6d675672c3f5496df4f9cdbc781db2d6d41356df5f394737fd4448a"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:42046eb684ea1a084b0c553ee85bb216121a57bd8a38b66a50fade2e41e41105",
+    "payload_sha256": "sha256:5c5d6df36f0d733169fdc6c00026ab8c0553f102ff46e83b88be41a7f5b81ebb",
     "preferred_label": "Luna: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Eman Ali, Luna. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Eman Ali, Luna. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe0a55450f5211dfbdd8540880c41d91c1cfe66a2e2a7e789fb8d6db096c53802"
+      "digest": "0xb56e8c43c3520c16fbcd63b02d074468cd98006c0c7c336f137021e8ecd331bb"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:4affdaa46b4eaf29f39b976e0f0c7eb0a134e399935d737ba14c8c47a42310ad",
-    "preferred_label": "Guy Bourdin Archives: display image",
+    "payload_sha256": "sha256:a4aa85de956c4a6f945e997a2de5b8a5e4b840741d57cb10546c42dcc9f9154c",
+    "preferred_label": "[Woman in a field before an empty goal]: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Guy Bourdin, Guy Bourdin Archives. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Guy Bourdin, [Woman in a field before an empty goal]. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

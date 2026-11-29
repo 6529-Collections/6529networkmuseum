@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdaea408d30ebe9988f6adde422489c4a05053a05c61c895aba7024ba15d9ecf0"
+      "digest": "0x1ed0e7b8a92f3be2daef61e0a452a9576f13a32fd71a972409ad8b0b94282cb0"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:67d2213cbb2ccc285e07f3165a6ea68817c4c6307c76e4d9a02378e470bbd467",
+    "payload_sha256": "sha256:c7128f095d2e6a114c8745bf2cbbe96f7a2ef63491cfd4acc59a6c7e70f06bad",
     "preferred_label": "Baller: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Omar Z. Robles, Baller. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Omar Z. Robles, Baller. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

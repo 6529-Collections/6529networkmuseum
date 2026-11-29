@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcb1af0be92d52df2a7d156104febdbdf7d2f8316ad1288055b2d3456c662a32d"
+      "digest": "0x25b0264bbabd4ded767332fc50f80ae3083f5a79ff91a34b35e937db46d89a5a"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:c0bb3281d2da2831fe12ec06fa3ee338d6d88a6867f874e0854a43e30e62d525",
+    "payload_sha256": "sha256:dc88585ea0898652c22498bccea2c12b0ac0cc94e67ab870ecab89be7d5b8003",
     "preferred_label": "In Translation #2: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Claudia Pawlak, In Translation #2. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Claudia Pawlak, In Translation #2. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

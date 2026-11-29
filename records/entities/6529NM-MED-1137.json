@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb12b43ae9e803ecab1017f1d7d97f56380c9246b8ffd194329e223266ea01cfb"
+      "digest": "0x7cc7273fd020cca883dbf905480688533ad948bda29c7a264ad631e7c872c8bd"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a1fb01a1bf29d9c0c06ef08fbf3c3c7f2af71c5eb92094f99733b042b5b4df18",
+    "payload_sha256": "sha256:f51787520801e9e64cd8488ee16142372f5afee5a229006590e9da0c33752f14",
     "preferred_label": "STRONG HAIR : 089 : ፹፱: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Yatreda, STRONG HAIR : 089 : ፹፱. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Yatreda, STRONG HAIR : 089 : ፹፱. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": "6529NM-MED-1162",
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

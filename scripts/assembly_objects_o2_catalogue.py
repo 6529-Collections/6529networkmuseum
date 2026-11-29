@@ -284,15 +284,19 @@ WORKS: dict[int, dict[str, object]] = {
         "date": _date("2020", "2020-06-01", "2020-09-30", "The token's description: shot in Italy in the summer of 2020."),
         "medium": "Video, colour, sound, 60 seconds; QuickTime (H.264)",
         "label": (
-            "For one minute the camera holds on a wooded mountainside in hard sunlight. A shaft of light edged with "
-            "faint spectral colour cuts diagonally across the frame while the trees below barely move. De Ridder made "
+            "The video opens on a wooded mountainside in hard sunlight, crossed by a shaft of light edged with faint "
+            "spectral colour. The camera tilts down over rock and then, for most of the minute, holds close on clear, "
+            "shallow water running over stones, where the ripples throw a moving net of light and the sun glints on "
+            "the surface. Near the end, for about two seconds, a person in a blue checked shirt lowers their face into "
+            "a stone basin beneath a thin falling stream. De Ridder made "
             "the video in Italy in the summer of 2020 for The One Minutes series *Imagine the Earth Is Your Lover*, "
             "curated by Annie Sprinkle and Beth Stephens. He pledged half of the token's sale to the two artists' "
             "nonprofit, E.A.R.T.H. Lab, in support of their ecosex movement."
         ),
         "alt": (
-            "One-minute colour video with sound of a forested mountainside in bright sun, crossed from top to bottom "
-            "by a diagonal shaft of light with a faint rainbow edge; the trees barely move."
+            "One-minute colour video with sound: a sunlit wooded mountainside crossed by a shaft of light, then clear "
+            "shallow water running over stones and glinting in the sun; near the end a person lowers their face into "
+            "a stone basin."
         ),
         "sources": [],
     },

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdc5d07cdc21ae6e653466f3044e361c3b9ab312e147a5a4424b4aeeb11bab7eb"
+      "digest": "0xf4ecfff9b00fee806cb8594686cd552e8b0382bde47d6d6dd6cc601dad6d9256"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:eecd75b6f054c39fb72d81162fdc7b36863e9cd62233d6c1f71d68de368ae91f",
+    "payload_sha256": "sha256:69aa6d01a46245cde0059604dbea03740457e0c821874a2ab1bca1acafd73928",
     "preferred_label": "WHO WE ARE #41: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Mia Forrest, WHO WE ARE #41. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Mia Forrest, WHO WE ARE #41. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"

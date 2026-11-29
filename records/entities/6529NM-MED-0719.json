@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe79831f63405c68177bc23377967d338110b2fb88c6fb96edce5a1285f3c6576"
+      "digest": "0xd115e19823ed288df88e3976ca34bcd6941bab649aedad27f02204a1d086b523"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:829c55161f1d3af0a40ccde4b970e462e383482524bac9744b795bb0ce916dd9",
+    "payload_sha256": "sha256:d150ff5951af65005a650e515c23c0bc0edf93f5f715585f5db97a1cc14e3ef6",
     "preferred_label": "Captive Gyrfalcon, Nome, Alaska: display image",
     "profile": {
       "media": {
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Kiliii Yuyan, Captive Gyrfalcon, Nome, Alaska. The Assembly Collection, Gift of punk6529, 2026.",
+        "credit": "Kiliii Yuyan, Captive Gyrfalcon, Nome, Alaska. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",
@@ -103,7 +103,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md"
             }
           ],
-          "notes": "The work's rights record states its copyright holder and any licence or platform terms.",
+          "notes": "The gift transferred the token, and copyright stays with the rights holder.",
           "observed_at": "2026-11-29T16:40:00Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"
