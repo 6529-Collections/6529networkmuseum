@@ -3,15 +3,15 @@
   "record_control": {
     "constructor": {
       "actor_id": "claude-task:salgado-lot-renumbering-2026-11-29",
-      "constructed_at": "2026-11-29T17:36:56Z",
+      "constructed_at": "2026-11-29T17:52:57Z",
       "role": "constructor"
     },
     "record_status": "constructed",
     "review": null,
-    "revision": 8
+    "revision": 9
   },
   "register_id": "6529NM-ACCESSION-REGISTER",
-  "snapshot_at": "2026-11-29T17:36:56Z",
+  "snapshot_at": "2026-11-29T17:52:57Z",
   "amendment_history": [
     {
       "revision": 1,
@@ -62,12 +62,20 @@
       "reason": "Appended The Assembly Collection, 160 tokens received, formally accepted and accessioned on 29 November 2026 under certificate 6529NM-ACC-2026-007; object, rights, technical, preservation and display records and independent review remain open."
     },
     {
-      "prior_payload_sha256": "sha256:f0a49c072e4d9251dbab01b39a22eeb4609c3ca236cd981675b06227244a914d",
-      "prior_review_commit": "7229559385e2873aedfe4f442e359c222f5eec41",
-      "reason": "Append the Salgado gift as 6529NM.2026.005, received on 13 September 2026 and numbered in order of custody receipt (prepared in draft as 6529NM.2026.004); record the 29 November 2026 custody observation and the donor's deed of gift of 29 November 2026, on which title now also rests; one completion limit, independent review.",
       "revision": 7,
-      "superseded_at": "2026-11-29T17:36:56Z",
-      "supersedes": "sha256:f0a49c072e4d9251dbab01b39a22eeb4609c3ca236cd981675b06227244a914d"
+      "superseded_at": "2026-11-29T15:00:00Z",
+      "supersedes": "sha256:f0a49c072e4d9251dbab01b39a22eeb4609c3ca236cd981675b06227244a914d",
+      "prior_payload_sha256": "sha256:f0a49c072e4d9251dbab01b39a22eeb4609c3ca236cd981675b06227244a914d",
+      "prior_review_commit": "9383489168f2b883d22f47f97ad8b88f6b5af41f",
+      "reason": "Appended the network-funded purchase accession of Snowfro, Chromie Squiggle #6529, after Main Stage decision 1400081, the holder's direct delivery to the Museum Safe, the payment, finalized custody evidence, and formal acceptance."
+    },
+    {
+      "prior_payload_sha256": "sha256:01d7d467f462eacb8bcec763347802a20099830c8fca129c6cfb7cb9e58a6655",
+      "prior_review_commit": "c523e249b0052a3c1274b338bd24b9cfe56cce91",
+      "reason": "Append the Salgado gift as 6529NM.2026.005, received on 13 September 2026 and numbered in order of custody receipt (prepared in draft as 6529NM.2026.004); record the 29 November 2026 custody observation and the donor's deed of gift of 29 November 2026, on which title now also rests; one completion limit, independent review.",
+      "revision": 8,
+      "superseded_at": "2026-11-29T17:52:57Z",
+      "supersedes": "sha256:01d7d467f462eacb8bcec763347802a20099830c8fca129c6cfb7cb9e58a6655"
     }
   ],
   "lots": [
@@ -367,6 +375,66 @@
         "transaction_hash": "0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808",
         "transfer_count": 6
       }
+    },
+    {
+      "accession_lot_id": "6529NM.2026.006",
+      "preferred_title": "Snowfro, Chromie Squiggle #6529",
+      "object_count": 1,
+      "acquisition_method": "purchase",
+      "acquisition_status": "formally_accepted",
+      "accession_status": "accessioned",
+      "formal_acceptance_status": "formally_accepted",
+      "acquisition_authorization_record": "6529NM.2026.006.AQA-01",
+      "accession_certificate_record": "6529NM-ACC-2026-006",
+      "public_credit": "Purchased with the proceeds of Meme Card #550, proposed by RegularDad, and a contribution from MadaCollects, 2026",
+      "funding_basis_summary": "The artist proceeds of Meme Card #550, dedicated to a Museum purchase of a Chromie Squiggle by Main Stage decision 1400081 (2.513665 ETH, received in the Museum Safe and sent to the coordinator's purchase wallet), and a supplementary 0.5 ETH matching MadaCollects's offer; contributors hold no ownership interest.",
+      "consideration_summary": {
+        "asset": "eip155:1/slip44:60",
+        "amount_wei": "3010000000000000000",
+        "payment_transaction": "0x8895c9e85bd2e38f1527d95ddd384a5734ac925631a0a66750909c0159ebb59e",
+        "payer_role": "executing_agent",
+        "evidence_class": "A"
+      },
+      "custody": {
+        "ens": "networkmuseum.6529.eth",
+        "chain_id": "eip155:1",
+        "address": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+        "observed_at": "2026-11-29T13:27:39.859Z",
+        "finalized_block": 26521123,
+        "finalized_block_hash": "0x5ede042b87c443bf1b22d7df378603193d3557752b88b8a4c0cd993a3c22e933",
+        "token_count": 1,
+        "evidence_class": "A"
+      },
+      "receipt_event": {
+        "transaction_hash": "0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6",
+        "block_number": 26227049,
+        "block_time": "2026-10-19T13:54:11Z",
+        "from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+        "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+        "transfer_count": 1,
+        "receipt_status": "0x1",
+        "evidence_class": "A",
+        "token_id": 6529,
+        "log_index": 394
+      },
+      "evidence_refs": [
+        "records/accessions/6529NM.2026.006/accession-certificate.json",
+        "records/accessions/6529NM.2026.006/acquisition-authorization.json",
+        "evidence/chromie-squiggle-6529-custody/summary.json",
+        "evidence/chromie-squiggle-6529-funding/summary.json",
+        "evidence/chromie-squiggle-6529-technical/manifest.json",
+        "evidence/chromie-squiggle-6529-sources/manifest.json",
+        "records/accessions/6529NM.2026.006/public/presentation-manifest.json"
+      ],
+      "completion_limits": [
+        "independent_review",
+        "rendering_from_onchain_sources_in_second_environment"
+      ],
+      "ongoing_stewardship_actions": [
+        "Retain the on-chain project script, token hash, metadata and official still with their fixity.",
+        "Show the still and the live generator, uncropped and unaltered, under the Chromie Squiggles NFT License.",
+        "Render the work from on-chain sources in a second environment and record the result."
+      ]
     },
     {
       "accession_lot_id": "6529NM.2026.007",

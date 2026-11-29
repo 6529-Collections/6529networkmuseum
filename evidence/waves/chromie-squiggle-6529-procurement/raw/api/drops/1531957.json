@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:47:00.346Z",
+  "projection": {
+    "author_handle": "SquiggleDAO",
+    "created_at": 1792159250002,
+    "created_at_iso": "2026-10-16T14:00:50.002Z",
+    "drop_type": "CHAT",
+    "id": "e797b1af-504e-4aca-9fa1-80df42f81640",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "Got some great news, the owner accepted the 3.01 ETH deal boooom",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1531957,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 7854,
+  "response_sha256": "sha256:e7b56d40fc39e4a616066f94584a6bbbd868b6f713b2c3f9b7a71918a880877b",
+  "source_url": "https://api.6529.io/api/drops/e797b1af-504e-4aca-9fa1-80df42f81640"
+}

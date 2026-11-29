@@ -1,0 +1,395 @@
+{
+  "accession_id": "6529NM.2026.006",
+  "arithmetic": {
+    "card_mint_price_wei": "65290000000000000",
+    "card_payout_over_half_mint_price": 77.0,
+    "card_payout_wei": "2513665000000000000",
+    "note": "The payout equals half the mint price of 77 editions. The count of paid editions is stated by the organizer and the owner, not read from the chain here.",
+    "payout_plus_contribution_wei": "3013665000000000000",
+    "price_wei": "3010000000000000000",
+    "purchase_wallet_after_payment_wei": "3656069901053000"
+  },
+  "balance_checkpoints": [
+    {
+      "address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "balance_wei": "287101911687069084",
+      "block_number": 26024836,
+      "checkpoint": "before_card_payout",
+      "holder_role": "museum_safe"
+    },
+    {
+      "address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "balance_wei": "2800766911687069084",
+      "block_number": 26024837,
+      "checkpoint": "after_card_payout",
+      "holder_role": "museum_safe"
+    },
+    {
+      "address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "balance_wei": "10439696911687069084",
+      "block_number": 26191621,
+      "checkpoint": "before_safe_transfer",
+      "holder_role": "museum_safe"
+    },
+    {
+      "address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "balance_wei": "7926031911687069084",
+      "block_number": 26191622,
+      "checkpoint": "after_safe_transfer",
+      "holder_role": "museum_safe"
+    },
+    {
+      "address": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+      "balance_wei": "0",
+      "block_number": 26191621,
+      "checkpoint": "before_safe_transfer",
+      "holder_role": "purchase_wallet",
+      "nonce": 0
+    },
+    {
+      "address": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+      "balance_wei": "2513665000000000000",
+      "block_number": 26191622,
+      "checkpoint": "after_safe_transfer",
+      "holder_role": "purchase_wallet",
+      "nonce": 0
+    },
+    {
+      "address": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+      "balance_wei": "2513665000000000000",
+      "block_number": 26207179,
+      "checkpoint": "before_contribution",
+      "holder_role": "purchase_wallet",
+      "nonce": 0
+    },
+    {
+      "address": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+      "balance_wei": "3013665000000000000",
+      "block_number": 26207180,
+      "checkpoint": "after_contribution",
+      "holder_role": "purchase_wallet",
+      "nonce": 0
+    },
+    {
+      "address": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+      "balance_wei": "3013665000000000000",
+      "block_number": 26227395,
+      "checkpoint": "before_payment",
+      "holder_role": "purchase_wallet",
+      "nonce": 0
+    },
+    {
+      "address": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+      "balance_wei": "3656069901053000",
+      "block_number": 26227396,
+      "checkpoint": "after_payment",
+      "holder_role": "purchase_wallet",
+      "nonce": 1
+    },
+    {
+      "address": "0xb37b10229f92741aa21e122fdb0c33d2a46b9247",
+      "balance_wei": "0",
+      "block_number": 26227395,
+      "checkpoint": "before_payment",
+      "holder_role": "seller_payment_address"
+    },
+    {
+      "address": "0xb37b10229f92741aa21e122fdb0c33d2a46b9247",
+      "balance_wei": "3010000000000000000",
+      "block_number": 26227396,
+      "checkpoint": "after_payment",
+      "holder_role": "seller_payment_address"
+    }
+  ],
+  "calls": [
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "chain-id",
+      "method": "eth_chainId",
+      "observed_at": "2026-11-29T13:27:25.303Z",
+      "request_path": "raw/rpc/0001-chain-id-request.json",
+      "response_path": "raw/rpc/0001-chain-id-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "card-payout-transaction",
+      "method": "eth_getTransactionByHash",
+      "observed_at": "2026-11-29T13:27:25.334Z",
+      "request_path": "raw/rpc/0002-card-payout-transaction-request.json",
+      "response_path": "raw/rpc/0002-card-payout-transaction-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "card-payout-receipt",
+      "method": "eth_getTransactionReceipt",
+      "observed_at": "2026-11-29T13:27:25.382Z",
+      "request_path": "raw/rpc/0003-card-payout-receipt-request.json",
+      "response_path": "raw/rpc/0003-card-payout-receipt-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "card-payout-block",
+      "method": "eth_getBlockByNumber",
+      "observed_at": "2026-11-29T13:27:25.426Z",
+      "request_path": "raw/rpc/0004-card-payout-block-request.json",
+      "response_path": "raw/rpc/0004-card-payout-block-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "safe-transfer-transaction",
+      "method": "eth_getTransactionByHash",
+      "observed_at": "2026-11-29T13:27:25.463Z",
+      "request_path": "raw/rpc/0005-safe-transfer-transaction-request.json",
+      "response_path": "raw/rpc/0005-safe-transfer-transaction-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "safe-transfer-receipt",
+      "method": "eth_getTransactionReceipt",
+      "observed_at": "2026-11-29T13:27:25.508Z",
+      "request_path": "raw/rpc/0006-safe-transfer-receipt-request.json",
+      "response_path": "raw/rpc/0006-safe-transfer-receipt-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "safe-transfer-block",
+      "method": "eth_getBlockByNumber",
+      "observed_at": "2026-11-29T13:27:25.547Z",
+      "request_path": "raw/rpc/0007-safe-transfer-block-request.json",
+      "response_path": "raw/rpc/0007-safe-transfer-block-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "safe-transfer-input",
+      "method": "eth_getTransactionByHash",
+      "observed_at": "2026-11-29T13:27:25.584Z",
+      "request_path": "raw/rpc/0008-safe-transfer-input-request.json",
+      "response_path": "raw/rpc/0008-safe-transfer-input-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "seller-payment-transaction",
+      "method": "eth_getTransactionByHash",
+      "observed_at": "2026-11-29T13:27:25.626Z",
+      "request_path": "raw/rpc/0009-seller-payment-transaction-request.json",
+      "response_path": "raw/rpc/0009-seller-payment-transaction-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "seller-payment-receipt",
+      "method": "eth_getTransactionReceipt",
+      "observed_at": "2026-11-29T13:27:25.667Z",
+      "request_path": "raw/rpc/0010-seller-payment-receipt-request.json",
+      "response_path": "raw/rpc/0010-seller-payment-receipt-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "seller-payment-block",
+      "method": "eth_getBlockByNumber",
+      "observed_at": "2026-11-29T13:27:25.707Z",
+      "request_path": "raw/rpc/0011-seller-payment-block-request.json",
+      "response_path": "raw/rpc/0011-seller-payment-block-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "museum-safe-before-card-payout-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:25.816Z",
+      "request_path": "raw/rpc/0012-museum-safe-before-card-payout-balance-request.json",
+      "response_path": "raw/rpc/0012-museum-safe-before-card-payout-balance-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "museum-safe-after-card-payout-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:25.916Z",
+      "request_path": "raw/rpc/0013-museum-safe-after-card-payout-balance-request.json",
+      "response_path": "raw/rpc/0013-museum-safe-after-card-payout-balance-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "museum-safe-before-safe-transfer-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:26.041Z",
+      "request_path": "raw/rpc/0014-museum-safe-before-safe-transfer-balance-request.json",
+      "response_path": "raw/rpc/0014-museum-safe-before-safe-transfer-balance-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "museum-safe-after-safe-transfer-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:26.178Z",
+      "request_path": "raw/rpc/0015-museum-safe-after-safe-transfer-balance-request.json",
+      "response_path": "raw/rpc/0015-museum-safe-after-safe-transfer-balance-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-before-safe-transfer-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:26.347Z",
+      "request_path": "raw/rpc/0016-purchase-wallet-before-safe-transfer-balance-request.json",
+      "response_path": "raw/rpc/0016-purchase-wallet-before-safe-transfer-balance-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-before-safe-transfer-nonce",
+      "method": "eth_getTransactionCount",
+      "observed_at": "2026-11-29T13:27:26.478Z",
+      "request_path": "raw/rpc/0017-purchase-wallet-before-safe-transfer-nonce-request.json",
+      "response_path": "raw/rpc/0017-purchase-wallet-before-safe-transfer-nonce-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-after-safe-transfer-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:26.615Z",
+      "request_path": "raw/rpc/0018-purchase-wallet-after-safe-transfer-balance-request.json",
+      "response_path": "raw/rpc/0018-purchase-wallet-after-safe-transfer-balance-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-after-safe-transfer-nonce",
+      "method": "eth_getTransactionCount",
+      "observed_at": "2026-11-29T13:27:26.750Z",
+      "request_path": "raw/rpc/0019-purchase-wallet-after-safe-transfer-nonce-request.json",
+      "response_path": "raw/rpc/0019-purchase-wallet-after-safe-transfer-nonce-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-before-contribution-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:26.913Z",
+      "request_path": "raw/rpc/0020-purchase-wallet-before-contribution-balance-request.json",
+      "response_path": "raw/rpc/0020-purchase-wallet-before-contribution-balance-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-before-contribution-nonce",
+      "method": "eth_getTransactionCount",
+      "observed_at": "2026-11-29T13:27:27.071Z",
+      "request_path": "raw/rpc/0021-purchase-wallet-before-contribution-nonce-request.json",
+      "response_path": "raw/rpc/0021-purchase-wallet-before-contribution-nonce-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-after-contribution-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:27.190Z",
+      "request_path": "raw/rpc/0022-purchase-wallet-after-contribution-balance-request.json",
+      "response_path": "raw/rpc/0022-purchase-wallet-after-contribution-balance-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-after-contribution-nonce",
+      "method": "eth_getTransactionCount",
+      "observed_at": "2026-11-29T13:27:27.353Z",
+      "request_path": "raw/rpc/0023-purchase-wallet-after-contribution-nonce-request.json",
+      "response_path": "raw/rpc/0023-purchase-wallet-after-contribution-nonce-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-before-payment-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:27.486Z",
+      "request_path": "raw/rpc/0024-purchase-wallet-before-payment-balance-request.json",
+      "response_path": "raw/rpc/0024-purchase-wallet-before-payment-balance-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-before-payment-nonce",
+      "method": "eth_getTransactionCount",
+      "observed_at": "2026-11-29T13:27:27.623Z",
+      "request_path": "raw/rpc/0025-purchase-wallet-before-payment-nonce-request.json",
+      "response_path": "raw/rpc/0025-purchase-wallet-before-payment-nonce-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-after-payment-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:27.734Z",
+      "request_path": "raw/rpc/0026-purchase-wallet-after-payment-balance-request.json",
+      "response_path": "raw/rpc/0026-purchase-wallet-after-payment-balance-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "purchase-wallet-after-payment-nonce",
+      "method": "eth_getTransactionCount",
+      "observed_at": "2026-11-29T13:27:27.864Z",
+      "request_path": "raw/rpc/0027-purchase-wallet-after-payment-nonce-request.json",
+      "response_path": "raw/rpc/0027-purchase-wallet-after-payment-nonce-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "seller-payment-address-before-payment-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:28.043Z",
+      "request_path": "raw/rpc/0028-seller-payment-address-before-payment-balance-request.json",
+      "response_path": "raw/rpc/0028-seller-payment-address-before-payment-balance-response.json"
+    },
+    {
+      "endpoint": "https://eth.drpc.org",
+      "label": "seller-payment-address-after-payment-balance",
+      "method": "eth_getBalance",
+      "observed_at": "2026-11-29T13:27:28.168Z",
+      "request_path": "raw/rpc/0029-seller-payment-address-after-payment-balance-request.json",
+      "response_path": "raw/rpc/0029-seller-payment-address-after-payment-balance-response.json"
+    }
+  ],
+  "card_payout": {
+    "block_hash": "0xa947cf6069007398b89d20962f6f98029471a0feda10cfbb9abb6656e6ee823f",
+    "block_number": 26024837,
+    "block_time": "2026-09-21T08:56:23Z",
+    "from": "0x4b76837f8d8ad0a28590d06e53dcd44b6b7d4554",
+    "input_selector": "0x",
+    "meme_card": 550,
+    "receipt_status": "0x1",
+    "sender_profile_handle": "6529Deployer",
+    "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+    "transaction_hash": "0x96ea2e6b04e26b6a86f87039405ca6f75434b3364cec01451e7b919ca6e42e3a",
+    "value_wei": "2513665000000000000"
+  },
+  "derived_inflows": [
+    {
+      "attribution": "The Museum does not request, derive or record the paying address.",
+      "block_number": 26207180,
+      "derived_inflow_wei": "500000000000000000",
+      "holder_role": "purchase_wallet",
+      "method": "balance after the block minus balance before it, with the wallet's nonce unchanged"
+    }
+  ],
+  "non_claims": [
+    "No contributor or payer address is recorded.",
+    "No person or organization is inferred from the seller's payment address or the holding address.",
+    "No valuation, tax or accounting characterization is made."
+  ],
+  "object_id": "6529NM.2026.006.01",
+  "observed_at": "2026-11-29T13:27:25.242Z",
+  "safe_transfer": {
+    "block_hash": "0x0c6b16d72b65b846e7f258aa90cada34d152cddc6414b3422302bf2c672feb60",
+    "block_number": 26191622,
+    "block_time": "2026-10-14T15:25:23Z",
+    "from": "0x840710fff13d70111323380bebfa9de5cebf95eb",
+    "inner_call": {
+      "data_length": 0,
+      "operation": 0,
+      "to": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+      "value_wei": "2513665000000000000"
+    },
+    "input_selector": "0x6a761202",
+    "receipt_status": "0x1",
+    "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+    "transaction_hash": "0x618d011c16eb54937dbfe568aa6185b95f904f976f0ebfd9904623e94cdfcea1",
+    "value_wei": "0"
+  },
+  "seller_payment": {
+    "block_hash": "0xb4ffc2cf0b5ff39550beb8a138b088b0f488224359768ec9cf4a3e9d5c9530e3",
+    "block_number": 26227396,
+    "block_time": "2026-10-19T15:03:59Z",
+    "from": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+    "input_selector": "0x",
+    "receipt_status": "0x1",
+    "to": "0xb37b10229f92741aa21e122fdb0c33d2a46b9247",
+    "transaction_hash": "0x8895c9e85bd2e38f1527d95ddd384a5734ac925631a0a66750909c0159ebb59e",
+    "value_wei": "3010000000000000000"
+  }
+}

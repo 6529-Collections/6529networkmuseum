@@ -279,10 +279,41 @@ class PurchaseAcquisitionTests(unittest.TestCase):
 
     def test_repository_purchase_lot_agrees_with_its_authorization(self) -> None:
         register = load_json(REPO_ROOT / "records/accessions/register.json")
-        aqa = load_json(REPO_ROOT / "records/accessions/6529NM.2026.004/acquisition-authorization.json")["payload"]
-        lot = load_json(REPO_ROOT / "records/accessions/6529NM.2026.004/accession-statement.json")["payload"]
-        self.assertEqual([], validate_register_purchase_lots([("register.json", register)], [("aqa.json", aqa)]))
-        self.assertEqual([], validate_purchase_provenance_joins([("aqa.json", aqa), ("lot.json", lot)]))
+        authorizations = []
+        for lot_id in ("6529NM.2026.004", "6529NM.2026.006"):
+            aqa = load_json(REPO_ROOT / f"records/accessions/{lot_id}/acquisition-authorization.json")["payload"]
+            lot = load_json(REPO_ROOT / f"records/accessions/{lot_id}/accession-statement.json")["payload"]
+            self.assertEqual([], validate_acquisition_authorization(aqa), lot_id)
+            self.assertEqual([], validate_purchase_provenance_joins([("aqa.json", aqa), ("lot.json", lot)]), lot_id)
+            authorizations.append((f"{lot_id}.json", aqa))
+        self.assertEqual([], validate_register_purchase_lots([("register.json", register)], authorizations))
+
+    def test_seller_direct_delivery_is_a_separate_closed_path(self) -> None:
+        aqa = load_json(REPO_ROOT / "records/accessions/6529NM.2026.006/acquisition-authorization.json")["payload"]
+        lot = load_json(REPO_ROOT / "records/accessions/6529NM.2026.006/accession-statement.json")["payload"]
+        self.assertEqual("seller_direct_delivery", aqa["delivery_path"])
+        self.assertEqual([], self.schema_errors(AQA_SCHEMA_URI, aqa))
+
+        with_logs = copy.deepcopy(aqa)
+        with_logs["consideration"]["payment_transaction"]["transfer_logs"] = [
+            {"object_id": "6529NM.2026.006.01", "log_index": 1, "from_party": "seller", "to": aqa["executing_agent"]["address"]}
+        ]
+        self.assertTrue(self.schema_errors(AQA_SCHEMA_URI, with_logs))
+        self.assertTrue(any("transfer_logs must be absent" in issue for issue in validate_acquisition_authorization(with_logs)))
+
+        from_agent = copy.deepcopy(aqa)
+        from_agent["custody_receipts"][0]["from"] = aqa["executing_agent"]["address"]
+        self.assertTrue(any("must be the seller" in issue for issue in validate_acquisition_authorization(from_agent)))
+        self.assertTrue(validate_purchase_provenance_joins([("aqa.json", from_agent), ("lot.json", lot)]))
+
+        paid_to_museum = copy.deepcopy(aqa)
+        paid_to_museum["consideration"]["payment_transaction"]["to"] = aqa["custody_receipts"][0]["to"]
+        self.assertTrue(any("seller's payee" in issue for issue in validate_acquisition_authorization(paid_to_museum)))
+
+        default_path = copy.deepcopy(aqa)
+        del default_path["delivery_path"]
+        self.assertTrue(self.schema_errors(AQA_SCHEMA_URI, default_path))
+        self.assertTrue(validate_acquisition_authorization(default_path))
 
     def test_gift_authorization_records_are_outside_the_purchase_validator(self) -> None:
         for lot in ("6529NM.2026.001", "6529NM.2026.002", "6529NM.2026.003"):
@@ -355,7 +386,7 @@ class PurchaseAcquisitionTests(unittest.TestCase):
         gift_lot = next(lot for lot in register["lots"] if lot["accession_lot_id"] == "6529NM.2026.003")
         self.assertEqual("formally_accepted", gift_lot["donation_status"])
         purchase_lots = [lot for lot in register["lots"] if lot.get("acquisition_method") == "purchase"]
-        self.assertEqual(["6529NM.2026.004"], [lot["accession_lot_id"] for lot in purchase_lots])
+        self.assertEqual(["6529NM.2026.004", "6529NM.2026.006"], [lot["accession_lot_id"] for lot in purchase_lots])
         invalid_gift = {
             "purchase authorization on gift": {**gift_lot, "acquisition_authorization_record": "6529NM.2026.003.AQA-01"},
             "purchase method on gift": {**gift_lot, "acquisition_method": "purchase"},

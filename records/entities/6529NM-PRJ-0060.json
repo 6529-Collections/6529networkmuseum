@@ -1,0 +1,141 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xcb871352ead5b15906b28132891427113f517644b0c495c2ebee2020b4737fe1"
+    },
+    "effectiveAt": 1795964400,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xa38687a403d7b9943cc067b6849b9b6c470ecd6191ec3f4cc45ed336d0050943",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-PRJ-0060.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/projects/chromie-squiggle",
+    "constructor": {
+      "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
+      "observed_at": "2026-11-29T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
+    "entity_id": "6529NM-PRJ-0060",
+    "entity_status": "review_pending",
+    "entity_type": "PROJECT_OR_SERIES",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Chromie Squiggle project study",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/chromie-squiggle-project.md"
+      },
+      {
+        "evidence_class": "A",
+        "label": "On-chain project script",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/derived/scripts/project-0-script-00.js.txt"
+      },
+      {
+        "evidence_class": "A",
+        "label": "On-chain project and token state",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+      }
+    ],
+    "observed_at": "2026-11-29T15:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:7f9782e1aee927a8e2b963d59129ba9fbde464c8f7ccd1999f7648ccbeaad237",
+    "preferred_label": "Chromie Squiggle",
+    "profile": {
+      "agent_entity_ids": [
+        "6529NM-ART-0060"
+      ],
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Chromie Squiggle project study",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/chromie-squiggle-project.md"
+        },
+        {
+          "evidence_class": "A",
+          "label": "On-chain project script",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/derived/scripts/project-0-script-00.js.txt"
+        },
+        {
+          "evidence_class": "A",
+          "label": "On-chain project and token state",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+        }
+      ],
+      "ownership_boundary": "The project is the artist's release on the Art Blocks platform. The Museum holds one of its tokens through a separate purchase accession.",
+      "profile_type": "PROJECT_OR_SERIES",
+      "project_relation_basis": "source_project_record",
+      "project_type": "project",
+      "scope_statement": "Chromie Squiggle is Art Blocks project 0, released on 27 November 2020: one p5.js script, stored and locked on the original Art Blocks contract, that draws each of its 10,000 outputs from a token hash. Minting is paused and every output exists.",
+      "source_record_ids": [
+        "6529NM.2026.006.01",
+        "6529NM.2026.006.COND.01"
+      ],
+      "work_entity_ids": [
+        "6529NM-W-0060"
+      ]
+    },
+    "public_slug": "chromie-squiggle",
+    "record_id": "6529NM-PRJ-0060",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0060",
+      "6529NM-W-0060",
+      "6529NM.2026.006.01",
+      "6529NM.2026.006.COND.01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0060",
+      "6529NM-W-0060",
+      "6529NM.2026.006.01",
+      "6529NM.2026.006.COND.01"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Chromie Squiggle project study",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/chromie-squiggle-project.md"
+        },
+        {
+          "evidence_class": "A",
+          "label": "On-chain project script",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/derived/scripts/project-0-script-00.js.txt"
+        },
+        {
+          "evidence_class": "A",
+          "label": "On-chain project and token state",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+        }
+      ],
+      "observed_at": "2026-11-29T15:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-PRJ-0060",
+    "visibility": "public"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xdb39d217026fd570e4bce63f0575dd1b427e36bde6fef81ca50660aec97b79eb"
+    },
+    "effectiveAt": 1795964400,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xbb494888ef22fb4db17e589f901b7cc7e54869512f9b48fba13308a3492f81e9",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-0404.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
+      "observed_at": "2026-11-29T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Permanent Collection accession relation",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/accession-certificate.json"
+      }
+    ],
+    "observed_at": "2026-11-29T15:00:00Z",
+    "payload_sha256": "sha256:e51a7cd59cb4ba1a0df5e273c8b9d7db58a6e204bb26fac594d60f4640ea7f2f",
+    "qualifier": {
+      "collection_membership_status": "permanent_collection"
+    },
+    "record_id": "6529NM-REL-0404",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-006",
+      "6529NM-C-0001",
+      "6529NM-W-0060",
+      "6529NM.2026.006.01"
+    ],
+    "relation_id": "6529NM-REL-0404",
+    "relation_type": "COLLECTION_CONTAINS_WORK",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-C-0001",
+    "source_record_ids": [
+      "6529NM-ACC-2026-006",
+      "6529NM.2026.006.01"
+    ],
+    "subject_id": "6529NM-REL-0404",
+    "target_entity_id": "6529NM-W-0060",
+    "visibility": "public"
+  }
+}

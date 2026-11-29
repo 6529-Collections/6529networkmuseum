@@ -39,7 +39,7 @@ from migrate_public_entities import (  # noqa: E402
     verify_evidence_paths,
 )
 
-TEST_REVIEWED_AT = "2026-10-19T00:00:00Z"
+TEST_REVIEWED_AT = "2026-11-30T00:00:00Z"
 TEST_REVIEWED_COMMIT = "a" * 40
 TEST_REVIEWED_MANIFEST_SHA256 = "sha256:" + "b" * 64
 TEST_REVIEWED_MANIFEST_KECCAK = "0x" + "c" * 64
@@ -257,17 +257,17 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_exact_projection_counts_and_profile_counts(self) -> None:
         counts = Counter(payload["record_type"] for payload in self.payloads())
-        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 159, "PUBLIC_RELATION": 279, "WAVE_STATUS_OBSERVATION": 1}))
+        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 166, "PUBLIC_RELATION": 287, "WAVE_STATUS_OBSERVATION": 1}))
         entities = self.entities()
-        self.assertEqual(sum(payload["entity_type"] == "ARTIST" for payload in entities.values()), 25)
+        self.assertEqual(sum(payload["entity_type"] == "ARTIST" for payload in entities.values()), 26)
         self.assertEqual(sum(payload["entity_type"] == "ORGANIZATION" for payload in entities.values()), 2)
-        self.assertEqual(sum(payload["entity_type"] == "PROJECT_OR_SERIES" for payload in entities.values()), 9)
-        self.assertEqual(sum(payload["entity_type"] == "WORK" for payload in entities.values()), 36)
+        self.assertEqual(sum(payload["entity_type"] == "PROJECT_OR_SERIES" for payload in entities.values()), 10)
+        self.assertEqual(sum(payload["entity_type"] == "WORK" for payload in entities.values()), 37)
         self.assertEqual(sum(payload["entity_type"] == "AGENT" for payload in entities.values()), 21)
-        self.assertEqual(sum(payload["entity_type"] == "MEDIA_REFERENCE" for payload in entities.values()), 48)
+        self.assertEqual(sum(payload["entity_type"] == "MEDIA_REFERENCE" for payload in entities.values()), 50)
         self.assertEqual(sum(payload["entity_type"] == "ACQUISITION_PROGRAM" for payload in entities.values()), 2)
         self.assertEqual(sum(payload["entity_type"] == "RESEARCH_PUBLICATION" for payload in entities.values()), 3)
-        self.assertEqual(len(self.relations()), 279)
+        self.assertEqual(len(self.relations()), 287)
         sample = next(iter(entities.values()))
         self.assertEqual(sample["reviewer"]["reviewed_at"], TEST_REVIEWED_AT)
         self.assertEqual(sample["reviewer"]["reviewed_commit"], TEST_REVIEWED_COMMIT)
@@ -293,7 +293,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         records = build_records(
             reviewed=True, review_salgado=True,
             reviewer_id="codex-review:test-independent",
-            reviewed_at="2026-11-06T00:00:00Z",
+            reviewed_at="2026-11-30T00:00:00Z",
             reviewed_commit=TEST_REVIEWED_COMMIT,
             reviewed_manifest_sha256=TEST_REVIEWED_MANIFEST_SHA256,
             reviewed_manifest_keccak=TEST_REVIEWED_MANIFEST_KECCAK,
@@ -344,7 +344,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         self.assertEqual(relation_ids[:158], [f"6529NM-REL-{index:04d}" for index in range(1, 159)])
         self.assertEqual(
             relation_ids[158:],
-            [*(f"6529NM-REL-{index:04d}" for index in range(165, 277)), "6529NM-REL-0279", *(f"6529NM-REL-{index:04d}" for index in range(280, 288))],
+            [*(f"6529NM-REL-{index:04d}" for index in range(165, 277)), "6529NM-REL-0279", *(f"6529NM-REL-{index:04d}" for index in range(280, 288)), *(f"6529NM-REL-{index:04d}" for index in range(400, 408))],
         )
         retired = load_json(ROOT / "schemas/public-relation-identity-inventory.json")["retired_relation_ids"]
         self.assertEqual([row["relation_id"] for row in retired], [f"6529NM-REL-{index:04d}" for index in range(159, 165)])
@@ -549,13 +549,13 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_canonical_ids_slugs_routes_and_artist_relations_are_closed(self) -> None:
         entities = self.entities()
         works = {key: value for key, value in entities.items() if value["entity_type"] == "WORK"}
-        self.assertEqual(set(works), {f"6529NM-W-{index:04d}" for index in range(1, 37)})
+        self.assertEqual(set(works), {*(f"6529NM-W-{index:04d}" for index in range(1, 37)), "6529NM-W-0060"})
         for work_id, work in works.items():
             expected_slug = work_id
             self.assertEqual(work["public_slug"], expected_slug)
             self.assertEqual(work["canonical_route"], f"/museum/network/works/{expected_slug}")
         artists = {payload["entity_id"]: payload for payload in entities.values() if payload["entity_type"] == "ARTIST"}
-        self.assertEqual(len(artists), 25)
+        self.assertEqual(len(artists), 26)
         self.assertNotIn("artist-", " ".join(payload["public_slug"] for payload in artists.values()))
         expected_artist_slugs = {row["entity_id"]: row["public_slug"] for row in self.inventory["public_slug_inventory"] if row["entity_type"] == "ARTIST"}
         self.assertEqual({key: value["public_slug"] for key, value in artists.items()}, expected_artist_slugs)
@@ -573,7 +573,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         self.assertIn("public/scholarship/entities/magnum-photos-75.md", json.dumps(magnum_project))
         self.assertIn(migration.WINNER_SOURCE_URL, json.dumps(magnum_project))
         creator_relations = [relation for relation in self.relations() if relation["relation_type"] == "ARTIST_CREATES_WORK"]
-        self.assertEqual(len(creator_relations), 37)
+        self.assertEqual(len(creator_relations), 38)
         self.assertTrue(all(entities[relation["source_entity_id"]]["entity_type"] == "ARTIST" for relation in creator_relations))
         hugo = next(payload for payload in artists.values() if payload["preferred_label"] == "HugoFaz")
         self.assertEqual({relation["target_entity_id"] for relation in creator_relations if relation["source_entity_id"] == hugo["entity_id"]}, {"6529NM-W-0009", "6529NM-W-0018"})
@@ -691,7 +691,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         entities = self.entities()
         media = {key: value for key, value in entities.items() if value["entity_type"] == "MEDIA_REFERENCE"}
         media_relations = [relation for relation in self.relations() if relation["relation_type"] == "ENTITY_HAS_MEDIA" and entities[relation["source_entity_id"]]["entity_type"] == "WORK"]
-        self.assertEqual({relation["source_entity_id"] for relation in media_relations}, {f"6529NM-W-{index:04d}" for index in range(1, 37)})
+        self.assertEqual({relation["source_entity_id"] for relation in media_relations}, {*(f"6529NM-W-{index:04d}" for index in range(1, 37)), "6529NM-W-0060"})
         target_counts = Counter(relation["target_entity_id"] for relation in media_relations)
         self.assertTrue(all(count == 1 for count in target_counts.values()))
         for relation in media_relations:
@@ -802,11 +802,11 @@ class PublicEntityLayerTests(unittest.TestCase):
         )["payload"]
         corrections = amendment["presentation_corrections"]
 
-        self.assertEqual(len(entities), 159)
-        self.assertEqual(len(relations), 279)
+        self.assertEqual(len(entities), 166)
+        self.assertEqual(len(relations), 287)
         self.assertEqual(
             len([entity for entity in entities.values() if entity["entity_type"] == "MEDIA_REFERENCE"]),
-            48,
+            50,
         )
         self.assertEqual(len(corrections), 7)
 
@@ -908,9 +908,10 @@ class PublicEntityLayerTests(unittest.TestCase):
             *{f"6529NM-W-{index:04d}" for index in range(1, 8)},
             *{f"6529NM-W-{index:04d}" for index in range(24, 29)},
             *{f"6529NM-W-{index:04d}" for index in range(29, 37)},
+            "6529NM-W-0060",
         }
-        self.assertEqual(len(collection_relations), 20)
-        self.assertEqual(len(accession_relations), 20)
+        self.assertEqual(len(collection_relations), 21)
+        self.assertEqual(len(accession_relations), 21)
         self.assertEqual({relation["target_entity_id"] for relation in collection_relations}, expected)
         self.assertTrue(all(entities[relation["target_entity_id"]]["profile"]["collection_membership"]["status"] == "permanent_collection" for relation in collection_relations))
         permanent_work_ids = {entity_id for entity_id, payload in entities.items() if payload["entity_type"] == "WORK" and payload["profile"]["collection_membership"]["status"] == "permanent_collection"}
@@ -1020,7 +1021,7 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_project_agents_have_source_backed_bidirectional_role_relations(self) -> None:
         entities = self.entities()
         relations = [relation for relation in self.relations() if relation["relation_type"] in {"AGENT_PLAYS_ROLE", "ORGANIZATION_ORIGINATES_PROJECT"}]
-        self.assertEqual(len(relations), 10)
+        self.assertEqual(len(relations), 11)
         for project_id, project in entities.items():
             if project["entity_type"] != "PROJECT_OR_SERIES":
                 continue
@@ -1078,7 +1079,7 @@ class PublicEntityLayerTests(unittest.TestCase):
                         self.assertEqual(reference["source_record_id"], target["authoritative_record_id"])
                         expected_authority_type = (
                             "WORK_DESCRIPTION"
-                            if work_id in {f"6529NM-W-{i:04d}" for i in range(29, 37)}
+                            if work_id in {*(f"6529NM-W-{i:04d}" for i in range(29, 37)), "6529NM-W-0060"}
                             else "PROPOSED_GIFT"
                         )
                         self.assertEqual(target["authoritative_record_type"], expected_authority_type)
@@ -1181,7 +1182,7 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_review_pending_candidate_state_is_not_archived_and_cannot_be_final(self) -> None:
         candidate = build_records()
         candidate_entities = [record["payload"] for record in candidate.values() if record["payload"].get("record_type") == "PUBLIC_ENTITY"]
-        self.assertEqual(len(candidate_entities), 159)
+        self.assertEqual(len(candidate_entities), 166)
         self.assertTrue(all(payload["entity_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["record_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["reviewer"] is None for payload in candidate_entities))
@@ -1195,15 +1196,17 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_control_plane_projection_totals_and_presentation_states_are_current(self) -> None:
         control_plane = (ROOT / "docs/control-plane.md").read_text(encoding="utf-8")
-        self.assertIn("159 `PUBLIC_ENTITY` records, 279 closed", control_plane)
-        self.assertIn("(439 generated records in total)", control_plane)
+        self.assertIn("166 `PUBLIC_ENTITY` records, 287 closed", control_plane)
+        self.assertIn("(454 generated records in total)", control_plane)
         self.assertIn("all 7 Casey Works have an official visual still", control_plane)
-        self.assertIn("20 permanent Collection memberships", control_plane)
+        self.assertIn("21 permanent Collection memberships", control_plane)
         self.assertIn("five accessioned Magnum", control_plane)
         self.assertNotIn("120 `PUBLIC_ENTITY` records, 205 closed", control_plane)
         self.assertNotIn("(326 generated records in total)", control_plane)
         self.assertNotIn("136 `PUBLIC_ENTITY` records, 233 closed", control_plane)
         self.assertNotIn("(370 generated records in total)", control_plane)
+        self.assertNotIn("143 `PUBLIC_ENTITY` records, 241 closed", control_plane)
+        self.assertNotIn("(385 generated records in total)", control_plane)
 
     def test_wave_receipt_and_visual_amendment_are_exact_and_mutation_safe(self) -> None:
         receipt = load_json(ROOT / "records/proposed-gifts/6529NM-PG-2026-001/wave-publication-observation-2026-08-08.json")
@@ -1272,9 +1275,9 @@ class PublicEntityLayerTests(unittest.TestCase):
             for observation in work["profile"]["lifecycle_observations"]
         }
         expected = {row["entity_id"] for row in self.inventory["identity_bindings"]["WORK_LIFECYCLE_OBSERVATION"]}
-        self.assertEqual(len(observations), 46)
+        self.assertEqual(len(observations), 47)
         self.assertEqual(set(observations), expected)
-        self.assertEqual(len(set(observations)), 46)
+        self.assertEqual(len(set(observations)), 47)
         for observation_id, work_id in observations.items():
             self.assertIn(work_id, self.entities())
 
@@ -1293,7 +1296,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         expected_static = {
             "INSTITUTION": {"6529NM-I-0001"},
             "COLLECTION": {"6529NM-C-0001"},
-            "ACCESSION": {"6529NM-ACC-ENT-0001", "6529NM-ACC-ENT-0002", "6529NM-ACC-ENT-0003", "6529NM-ACC-ENT-0004", "6529NM-ACC-ENT-0005"},
+            "ACCESSION": {"6529NM-ACC-ENT-0001", "6529NM-ACC-ENT-0002", "6529NM-ACC-ENT-0003", "6529NM-ACC-ENT-0004", "6529NM-ACC-ENT-0005", "6529NM-ACC-ENT-0007"},
             "RESEARCH_PUBLICATION": {"6529NM-RP-0001", "6529NM-RP-0002", "6529NM-RP-0003"},
         }
         indexes = identity_binding_indexes(self.inventory)

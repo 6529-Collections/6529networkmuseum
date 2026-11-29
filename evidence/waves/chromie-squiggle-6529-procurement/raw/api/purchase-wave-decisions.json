@@ -1,0 +1,57 @@
+{
+  "observed_at": "2026-11-29T14:46:54.820Z",
+  "projection": [
+    {
+      "decision_time": 1790481540000,
+      "decision_time_iso": "2026-09-27T03:59:00.000Z",
+      "winners": [
+        {
+          "drop": {
+            "author_handle": "RegularDad",
+            "created_at": 1790090255761,
+            "created_at_iso": "2026-09-22T15:17:35.761Z",
+            "drop_type": "WINNER",
+            "id": "484c2749-4353-4a1a-92e7-f4c2a33cbf6d",
+            "is_signed": false,
+            "parts": [
+              {
+                "content": "@Regulardad and @[SquiggleDAO] Collaborate to find best option/price for the museum purchase.",
+                "media": [],
+                "part_id": 1
+              }
+            ],
+            "raters_count": 1,
+            "rating": 1000000,
+            "reply_to_drop_id": null,
+            "serial_no": 1459160,
+            "title": null,
+            "updated_at": null,
+            "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34",
+            "winning_context": {
+              "awards": [
+                {
+                  "description": "Purchase of Squiggle for the 6529 Network Museum / Purchase of Squiggle for the 6529 Network Museum",
+                  "type": "MANUAL"
+                },
+                {
+                  "description": "Purchase Chromie Squiggle for the 6529 Network Museum / Purchase Chromie Squiggle for the 6529 Network Museum",
+                  "type": "MANUAL"
+                }
+              ],
+              "decision_time": 1790481540000,
+              "place": 1,
+              "sale_price": null,
+              "sale_price_currency": null,
+              "sale_time": null
+            }
+          },
+          "place": 1
+        }
+      ]
+    }
+  ],
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 4783,
+  "response_sha256": "sha256:125e812320d76159bc6da98057de95e2aff86683ddbb5c473560530f097376ee",
+  "source_url": "https://api.6529.io/api/waves/49f96d04-e6a2-49b3-9694-432d563d7b34/decisions"
+}

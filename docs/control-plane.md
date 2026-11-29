@@ -93,20 +93,20 @@ that need the whole repository or need to compare values:
   review binding and the separate pending Salgado addition. This replay does not grant
   approval; publication activation separately verifies the exact candidate-A
   parent, reviewer binding, and review-only A-to-B delta. The command verifies
-  the Stream-shaped public projection: 159 `PUBLIC_ENTITY` records, 279 closed
+  the Stream-shaped public projection: 166 `PUBLIC_ENTITY` records, 287 closed
   `PUBLIC_RELATION` records, and one append-only `WAVE_STATUS_OBSERVATION`
-  (439 generated records in total). Six withdrawn draft relation assertions
+  (454 generated records in total). Six withdrawn draft relation assertions
   retain append-only identity tombstones and their identifiers cannot be
   reused.
-  The graph gate covers 25 Artist entities, 2 Organization entities, 9
-  Project/Series entities, 36 acquisition-independent Work entities, two
+  The graph gate covers 26 Artist entities, 2 Organization entities, 10
+  Project/Series entities, 37 acquisition-independent Work entities, two
   Acquisition Programs, exact slug/route families, typed Artist
-  creator relations, 20 permanent Collection memberships across the Casey,
+  creator relations, 21 permanent Collection memberships across the Casey,
   Magnum, Vera Molnár and Salgado accessions and the review-pending MAX PAIN
-  accession, and 16 Keys and Gates selections outside the Collection.
+  and Chromie Squiggle #6529 accessions, and 16 Keys and Gates selections outside the Collection.
   The Salgado addition and the two membership projections it amends are
-  pending review, as are the MAX PAIN addition and the artist records amended
-  with public-collection holdings.
+  pending review, as are the MAX PAIN and Chromie Squiggle #6529 additions and
+  the artist records amended with public-collection holdings.
 - `tests/test_public_entity_layer.py` verifies every Work/media join against its
   governed presentation state: all 7 Casey Works have an official visual still
   and sandboxed live generator, while the 16 Keys and Gates derivatives and

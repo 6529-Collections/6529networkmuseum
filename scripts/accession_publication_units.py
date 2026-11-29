@@ -112,6 +112,26 @@ ACCESSION_PUBLICATION_UNITS: tuple[AccessionPublicationUnit, ...] = (
             "scripts/salgado_public_entities.py",
         ),
     ),
+    AccessionPublicationUnit(
+        accession_lot_id="6529NM.2026.006",
+        presentation_manifest_path=presentation_manifest_path("6529NM.2026.006"),
+        review_bound_record_paths=(
+            "records/accessions/6529NM.2026.006/accession-certificate.json",
+            "records/accessions/6529NM.2026.006/accession-statement.json",
+            "records/accessions/6529NM.2026.006/acquisition-authorization.json",
+            "records/accessions/6529NM.2026.006/objects/6529NM.2026.006.01.json",
+            "records/accessions/6529NM.2026.006/rights/6529NM.2026.006.RIGHTS.01.json",
+            "records/accessions/6529NM.2026.006/technical/6529NM.2026.006.01.json",
+        ),
+        review_bound_presentation=True,
+        deterministic_generator_paths=(
+            "scripts/accession_publication_units.py",
+            "scripts/build_chromie_squiggle_6529_accession.py",
+            "scripts/generate_chromie_squiggle_6529_media.py",
+            "scripts/migrate_public_entities.py",
+            "scripts/publication_catalog.py",
+        ),
+    ),
 )
 
 

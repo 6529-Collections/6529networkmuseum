@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:46:56.614Z",
+  "projection": {
+    "author_handle": "RegularDad",
+    "created_at": 1789673069496,
+    "created_at_iso": "2026-09-17T19:24:29.496Z",
+    "drop_type": "CHAT",
+    "id": "1c160d01-885e-4480-bc3d-2144ac135c15",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "https://6529.io/waves/ca404bda-b278-4aa2-b84d-067b85a3ab43",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1444934,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2964,
+  "response_sha256": "sha256:fce1dd5b5fe3be98a14d9a00c3562fd76ca690e037c45cb60cb4c5f5fbfd7a0d",
+  "source_url": "https://api.6529.io/api/drops/1c160d01-885e-4480-bc3d-2144ac135c15"
+}

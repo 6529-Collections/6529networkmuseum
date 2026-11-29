@@ -1,0 +1,235 @@
+{
+  "accession_id": "6529NM.2026.006",
+  "caip19": "eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+  "calls": [
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "chain-id",
+      "method": "eth_chainId",
+      "observed_at": "2026-11-29T13:27:20.482Z",
+      "request_path": "raw/rpc/0001-chain-id-request.json",
+      "response_path": "raw/rpc/0001-chain-id-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "finalized-block",
+      "method": "eth_getBlockByNumber",
+      "observed_at": "2026-11-29T13:27:20.513Z",
+      "request_path": "raw/rpc/0002-finalized-block-request.json",
+      "response_path": "raw/rpc/0002-finalized-block-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "contract-runtime-code",
+      "method": "eth_getCode",
+      "observed_at": "2026-11-29T13:27:20.559Z",
+      "request_path": "raw/rpc/0003-contract-runtime-code-request.json",
+      "response_path": "raw/rpc/0003-contract-runtime-code-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "name",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:20.605Z",
+      "request_path": "raw/rpc/0004-name-request.json",
+      "response_path": "raw/rpc/0004-name-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "symbol",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:20.647Z",
+      "request_path": "raw/rpc/0005-symbol-request.json",
+      "response_path": "raw/rpc/0005-symbol-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-project-id",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:20.687Z",
+      "request_path": "raw/rpc/0006-token-project-id-request.json",
+      "response_path": "raw/rpc/0006-token-project-id-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:20.730Z",
+      "request_path": "raw/rpc/0007-token-hashes-request.json",
+      "response_path": "raw/rpc/0007-token-hashes-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "project-details",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:20.777Z",
+      "request_path": "raw/rpc/0008-project-details-request.json",
+      "response_path": "raw/rpc/0008-project-details-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "project-script-info",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:20.821Z",
+      "request_path": "raw/rpc/0009-project-script-info-request.json",
+      "response_path": "raw/rpc/0009-project-script-info-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "project-token-info",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:20.862Z",
+      "request_path": "raw/rpc/0010-project-token-info-request.json",
+      "response_path": "raw/rpc/0010-project-token-info-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "project-uri-info",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:20.905Z",
+      "request_path": "raw/rpc/0011-project-uri-info-request.json",
+      "response_path": "raw/rpc/0011-project-uri-info-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-uri",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:20.946Z",
+      "request_path": "raw/rpc/0012-token-uri-request.json",
+      "response_path": "raw/rpc/0012-token-uri-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "owner-of",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:20.986Z",
+      "request_path": "raw/rpc/0013-owner-of-request.json",
+      "response_path": "raw/rpc/0013-owner-of-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "project-script-00",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:21.045Z",
+      "request_path": "raw/rpc/0014-project-script-00-request.json",
+      "response_path": "raw/rpc/0014-project-script-00-response.json"
+    }
+  ],
+  "contract": {
+    "address": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+    "name": "Art Blocks",
+    "runtime_code_bytes": 24342,
+    "runtime_code_sha256": "sha256:b42bf52f573456343a81ee93a641884f5dd3c1aa06e2ecfc78d0d61b7d19eb0c",
+    "symbol": "BLOCKS"
+  },
+  "evidence_block": {
+    "block_hash": "0x5ede042b87c443bf1b22d7df378603193d3557752b88b8a4c0cd993a3c22e933",
+    "block_number": 26521123,
+    "block_time": "2026-11-29T13:10:47Z"
+  },
+  "non_claims": [
+    "The platform metadata and the preview still are mutable service responses; the on-chain script and token hash are the binding sources.",
+    "Feature names are platform classifications, not curatorial judgments."
+  ],
+  "object_id": "6529NM.2026.006.01",
+  "observed_at": "2026-11-29T13:27:20.430Z",
+  "platform_metadata": {
+    "artist": "Snowfro",
+    "aspect_ratio": 1.5,
+    "features": {
+      "Color Direction": "Forward",
+      "Color Spread": 33,
+      "End Color": 190,
+      "Height": 3,
+      "Segments": 19,
+      "Spectrum": "Normal",
+      "Start Color": 75,
+      "Steps Between": 200,
+      "Type": "Ribbed"
+    },
+    "generator_url": "https://generator.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+    "is_static": false,
+    "license": "NFT License",
+    "name": "Chromie Squiggle #6529",
+    "observation": {
+      "byte_length": 2791,
+      "final_url": "https://token.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+      "media_type": "application/json",
+      "observed_at": "2026-11-29T13:27:21.178Z",
+      "path": "raw/http/token-metadata.json",
+      "response_headers": [
+        [
+          "content-type",
+          "application/json"
+        ]
+      ],
+      "sha256": "sha256:3119af011b109b502d1fb1f7d5976110ad2dab3f66c6255cda5c5a866ed04e3e",
+      "status": 200,
+      "url": "https://token.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529"
+    },
+    "preview_asset_url": "https://media-proxy.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529.png",
+    "script_type": "p5@1.0.0"
+  },
+  "preview_still": {
+    "byte_length": 436548,
+    "final_url": "https://artblocks-mainnet.s3.amazonaws.com/6529.png",
+    "media_type": "image/png",
+    "observed_at": "2026-11-29T13:27:21.570Z",
+    "path": "raw/http/preview.png",
+    "response_headers": [
+      [
+        "content-type",
+        "image/png"
+      ],
+      [
+        "content-length",
+        "436548"
+      ]
+    ],
+    "sha256": "sha256:50fb2aed310f256fbdad49120441e208171e2e325b035ef15be1eeb71e6db5a5",
+    "status": 200,
+    "url": "https://media-proxy.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529.png"
+  },
+  "project": {
+    "active": true,
+    "artist": "Snowfro",
+    "artist_address": "0xf3860788d1597cecf938424baabe976fac87dc26",
+    "base_uri": "https://api.artblocks.io/token/",
+    "description": "Simple and easily identifiable, each squiggle embodies the soul of the Art Blocks platform. Consider each my personal signature as an artist, developer, and tinkerer. Public minting of the Chromie Squiggle is permanently paused. They are now reserved for manual distribution to collectors and community members over a longer period of time. Please visit OpenSea to explore Squiggles available on the secondary market. ",
+    "dynamic": true,
+    "hashes_per_token": 1,
+    "invocations": 10000,
+    "ipfs_hash": "",
+    "license": "NFT License",
+    "locked": true,
+    "max_invocations": 10000,
+    "paused": true,
+    "price_per_token_wei": "0",
+    "project_name": "Chromie Squiggle",
+    "script_count": 1,
+    "script_json": {
+      "aspectRatio": "1.5",
+      "curation_status": "curated",
+      "instructions": "click to animate | space bar changes background color",
+      "interactive": "true",
+      "type": "p5js",
+      "version": "1.0.0"
+    },
+    "scripts": [
+      {
+        "characters": 5519,
+        "index": 0,
+        "path": "derived/scripts/project-0-script-00.js.txt",
+        "sha256": "sha256:d6e475f342854bcc8424867a97965e1bca31b79971c71a21456d8c1a9b230390"
+      }
+    ],
+    "website": "https://www.twitter.com/artonblockchain"
+  },
+  "token": {
+    "owner_of": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+    "project_id": 0,
+    "token_hash": "0xa26445775f4debf15cab60ab2ef32ddb926e21464e72e8360555e801a24bcaf3",
+    "token_id": 6529,
+    "token_uri": "https://api.artblocks.io/token/6529"
+  }
+}
