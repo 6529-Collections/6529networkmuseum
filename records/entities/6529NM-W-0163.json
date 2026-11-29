@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0d390d1d6483cadc169d1afe39ff959c3c1627d9947035c29c2564c2d1368fdb"
+      "digest": "0xe78ccf197506a0696ec7479d2845d12c13e0e252718fe876d2695aa454f70ab4"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:215196dbbe370ca13d02262507c8e78966049c0fc0d4795acaeea7a79ecf3ed7",
+    "payload_sha256": "sha256:28e469be77b1923b19de521584c4bc37a83f4ee04f9fa9a9f56a3a9a666d3e62",
     "preferred_label": "oceanographic sensors",
     "profile": {
       "accession_entity_ids": [
@@ -169,7 +169,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "oceanographic sensors, held by the Museum as ERC-721 token 21 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

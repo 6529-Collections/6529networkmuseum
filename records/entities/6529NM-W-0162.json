@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd4cdff56539fd22cf9078d68ec35e6a810f5c80a73b57e1efa281a302b8f0700"
+      "digest": "0x99394955a0c71c1326986496a6ef1547ed397126be627655ee0416966b1f9628"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:73328ba6f7ba4e8c90bf45573ceb2198b2b667f68e09d9e0ee5e6eb0f474567d",
+    "payload_sha256": "sha256:7dc44428450e59da776acce095b2b0ffb098fcec71fde72d5510a2af753b0627",
     "preferred_label": "Maxwell Kiptoon, Lamu, 2020",
     "profile": {
       "accession_entity_ids": [
@@ -169,7 +169,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Maxwell Kiptoon, Lamu, 2020, held by the Museum as ERC-721 token 1 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

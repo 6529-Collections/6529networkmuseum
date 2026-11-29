@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8937df02f26cc8ab785162a3fd1e1a8eb03a8072ed5d11fe7ce4230438fdde62"
+      "digest": "0x798b6f9c1d1b7aba6ba0a0c248587f20913123e8c5ddddb72ca537d028274436"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:ffb9a14b0a7893df77128afbb488a313ffb1494fd02f1aadc2a5a94c5d0d9618",
+    "payload_sha256": "sha256:ba035bee435b62a01daa4be2a3b47c55938272cf21652572e99d7d26a87a25aa",
     "preferred_label": "Dog Days, Bogotá #12",
     "profile": {
       "accession_entity_ids": [
@@ -175,7 +175,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Dog Days, Bogotá #12, held by the Museum as ERC-721 token 12 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc7f52487d678f16a0dd25797787d4754c8473361bc7db2e43f3675095cb7bc1c"
+      "digest": "0x37319f39466b3c85a9a14774ff97f50386a5c8804898a9a1f4da2b02f6749e10"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:2b2c91194a5c100f90f829a25a87703e345d925890948c1328f953828a9abebf",
+    "payload_sha256": "sha256:f1ce365897539854cf1ff08e387ee4d51e3521c94a309a5a0b443e9f198a185f",
     "preferred_label": "49/23 (#002)",
     "profile": {
       "accession_entity_ids": [
@@ -163,7 +163,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "49/23 (#002), held by the Museum as ERC-721 token 1 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

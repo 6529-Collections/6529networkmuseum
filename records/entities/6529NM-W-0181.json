@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8acbec9f810b6e03eff9b2ddafa08c115aa7855fc4a57e8ea1a7c9feff6e1937"
+      "digest": "0x3a44963a9e12de67e3243db6a4c0d207c4e493c9b95bb0f9c4ad82418f202cf6"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:04a77c5eb38f98e1df7cbbfaf9d3e9650b61e1306534dd751dfb6b6cbaa83be7",
+    "payload_sha256": "sha256:ceeb1e6e11984133c75d7f53977a549518d751d9b7caa117ec95e299259d9e80",
     "preferred_label": "Newsstand 068",
     "profile": {
       "accession_entity_ids": [
@@ -169,7 +169,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Newsstand 068, held by the Museum as ERC-721 token 67 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

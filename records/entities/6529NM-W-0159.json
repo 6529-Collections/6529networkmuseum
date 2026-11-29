@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x99b198399c66b296335a4fb5bdf6382213bc15ad712e9c732a9cfefeacaa35b6"
+      "digest": "0xe6b78a19a85c0f64fc7f06679bcc96ce142d697895083cc30ca78044e7ed40a6"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:20a9daad9217230540eae68fd85f96747b4c82f223a2e58046ecacf9bba30615",
+    "payload_sha256": "sha256:7c2370107ad29974a30d14edfacbc87ab9ec29ce4883753da82dcdfd7b858ce0",
     "preferred_label": "Luna",
     "profile": {
       "accession_entity_ids": [
@@ -163,7 +163,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Luna, held by the Museum as ERC-721 token 4 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

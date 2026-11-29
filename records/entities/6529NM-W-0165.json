@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xff3594f7fb326951da0c5dd6396dd598e09fe563691db88a673dbdcb08808a77"
+      "digest": "0xd94d7927dace143d7c20c88c137b3454827eeee7e8441159d29e5a650b0b6c04"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:59d403e1ac3cad22acc883f39bd0a8ba9f2b3086f266188601343a299a6d66cd",
+    "payload_sha256": "sha256:efbcd59633456c4b9c073bd4291033d0565ada6d45a26fc5e9b21f7aa17316ed",
     "preferred_label": "mixotroph",
     "profile": {
       "accession_entity_ids": [
@@ -169,7 +169,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "mixotroph, held by the Museum as ERC-721 token 4 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

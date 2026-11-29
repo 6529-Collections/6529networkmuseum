@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x14b51fcb563be5a1969b797bfa1652100de159c8d9101f1ef0ab5741f252b90e"
+      "digest": "0x996c051f025d30eb7493a8f0cd6f83b495a4b20fc2e8857d0d31ed37e4d1cd80"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:6df776b3dc826d0a8ae22bca7ae7964a45bf09bf67df47654d7a8b512343d526",
+    "payload_sha256": "sha256:a33bcbc5dde138948a4aef08f4691b78b7553981c747a3354bce4d1d36c550da",
     "preferred_label": "Opening",
     "profile": {
       "accession_entity_ids": [
@@ -163,7 +163,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Opening, held by the Museum as ERC-721 token 6 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

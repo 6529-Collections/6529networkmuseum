@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa270e11ed95af741016f2109a965b5422d680ef98909e31fcc1a292fc790b659"
+      "digest": "0x228f9ad19e4d47f92175fe3b58d9a80b3f79de2d2ec43996223eb3acf9699b89"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:03b957bf70a9d03e5ba21e4447056c5d390ecbf3640e6e554b0ebadcc44ad4e0",
+    "payload_sha256": "sha256:0e63ffa6a7b56d6f9c75727e10743667cc03ab165a46764ab3cfae572aaaf35f",
     "preferred_label": "Frog Pond, Summer",
     "profile": {
       "accession_entity_ids": [
@@ -163,7 +163,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Frog Pond, Summer, held by the Museum as ERC-721 token 19 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

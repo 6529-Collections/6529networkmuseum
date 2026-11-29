@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe1d01528d091b55024eaf5a1437d69068000df32cbc429b54831d59f50eca8bf"
+      "digest": "0xc63be4e5056f83309a314f69c9a1aa1c84d5aa778e20ca231278a187c8eeaef5"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:624993900165a5c020ccdff78d2f8bc92f023745eb9c72232c9e2ed6b7a0a3f6",
+    "payload_sha256": "sha256:f513192ab8635046d26fdd2f47049aef9a9f8ccd6ac597145859873e4cf83466",
     "preferred_label": "Pyongyang Sci-Tech Complex I",
     "profile": {
       "accession_entity_ids": [
@@ -169,7 +169,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Pyongyang Sci-Tech Complex I, held by the Museum as ERC-1155 token 26 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

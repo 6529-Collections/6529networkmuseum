@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x928c719a140e1b8f0660e4ec76f0e53ec833262e716f98a7342a146d5fbe17ac"
+      "digest": "0x370716cf897250d950988f6f4d0f0885db08604812022dbd88cfaf310c6a5c08"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:8056c20d917ebbe286f80decf6d15ab9c0fc6758355a0922e26b63a2b514818f",
+    "payload_sha256": "sha256:6be4f59949d3f1615344a2a9f02ece1ff0d5dc0e2662340c27d22a7bb77abc9e",
     "preferred_label": "Children of the poisoned pond",
     "profile": {
       "accession_entity_ids": [
@@ -163,7 +163,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Children of the poisoned pond, held by the Museum as ERC-721 token 5 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

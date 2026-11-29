@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa747c350bac9542b893897869634bda4199e4771ac1c95839e17428436269138"
+      "digest": "0x8b20473e7f44465670f28877fe949df4d264d62e8e903f354c2e62dd0091093f"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:523cae6c4101fbd598c013f513fd523ef9fcd13d504ff45c69bb4a03df20982a",
+    "payload_sha256": "sha256:18163ab552f70504d489149cbac9f9d64f4c6dab0058c4bf9c851463fa18f66c",
     "preferred_label": "Guy Bourdin Archives",
     "profile": {
       "accession_entity_ids": [
@@ -163,7 +163,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Guy Bourdin Archives, held by the Museum as ERC-721 token 46 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

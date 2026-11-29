@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf22dd1e8d5f644d05692e5d9ee7f261d032d20a4b8abb185a6579e25540634e5"
+      "digest": "0x02e58c5a2c5c19c06f111725174bed2170e27cf40dff07a25c9f263a25b94ada"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:2dcfee42baab87ba2aa564cbcc0e6bc480375d793314a1504db348b9b407a028",
+    "payload_sha256": "sha256:bec7f261af70f0ebc4e7f36d99753f7d07abe5ed4cfd71281b5bbdeca6755245",
     "preferred_label": "Abubakar Ali, Lamu, 2020",
     "profile": {
       "accession_entity_ids": [
@@ -169,7 +169,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Abubakar Ali, Lamu, 2020, held by the Museum as ERC-721 token 28 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

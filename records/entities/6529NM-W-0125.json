@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5ad8fb9dc3bbcb31350d1749a7462cd6dfded43e69697c69a6bb0fbadffc1880"
+      "digest": "0x586acd40e9cc43b20bbf8bb1906084c7c77745959f9a754acf206544911be810"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:6966b898cee45a5ef0c35b3d425a0d5482342cf9fdadb3ab18ccab24f5d54c0a",
+    "payload_sha256": "sha256:599ed133c7aa5e86e120e61e9d3df035936e76c089d2d9d755741a1a7c5af1b5",
     "preferred_label": "Vivian, Provincetown, Massachusetts, 1976",
     "profile": {
       "accession_entity_ids": [
@@ -163,7 +163,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Vivian, Provincetown, Massachusetts, 1976, held by the Museum as ERC-721 token 26 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

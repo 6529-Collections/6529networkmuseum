@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3d9927a67da6a058cbbf044cd0d2686e07a7b072690a0607dfc2664f618e4fcb"
+      "digest": "0x568bc07148cc4e87a4f140b06654ed1efa7a21edc6524949dc3c11177872f296"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:43dd61ff39133cd9162f0a80da7b3b564bb391e9a5a57f9df2bf942732379c4e",
+    "payload_sha256": "sha256:90443b4c9c59569658409eb4fca3b88d7349df4bf04264cd992dc8b93d10c64f",
     "preferred_label": "Sadéos #36/75",
     "profile": {
       "accession_entity_ids": [
@@ -169,7 +169,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Sadéos #36/75, held by the Museum as ERC-721 token 461 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

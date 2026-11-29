@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa9d07bbf59e8b14014f6e3a0dbc65c7af180a1ea15d5f052c1f5b9edc135e493"
+      "digest": "0x2c89d36b9f07a82ba7d21e9e98f706255ea7dab9cf6dd863f6ca8c2a87018e42"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:255560129cd20e5307f83fd1f3f21839693b05de52be9c0043d9bbdb1f4e5753",
+    "payload_sha256": "sha256:2fdf299501f9a27d101630b639b70bc488a5d0e927a0b96ba8e631722d7c8d88",
     "preferred_label": "Polyarnye Nochi #4",
     "profile": {
       "accession_entity_ids": [
@@ -169,7 +169,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Polyarnye Nochi #4, held by the Museum as ERC-721 token 9 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

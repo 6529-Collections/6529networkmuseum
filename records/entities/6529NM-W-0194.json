@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x93851df05a3fa13cb174c0085886f90ad202179874378e27256dacd9b26ebb3e"
+      "digest": "0xbbfc7d98b440dcf86dbd866b0d5586361e9d3df2727d938a1878ae22830f9ca3"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:39ed521be14b11fb24bd0639f3b9f218038c23a899376b1f87a2426668ef8b48",
+    "payload_sha256": "sha256:9cfdfe2efe77a6df53262a91052be7e6c2eba1ea40cb4371f7165724be1cc6f9",
     "preferred_label": "Ad Campaign, 1975",
     "profile": {
       "accession_entity_ids": [
@@ -163,7 +163,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Ad Campaign, 1975, held by the Museum as ERC-721 token 47 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

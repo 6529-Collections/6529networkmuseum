@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x973e59187426019767c556c933fb87aa5eac65f57508652fdcf9a54557cc2951"
+      "digest": "0x8b6ffa7392fdf8bacd483f39c241b56e1d26f0c13ec7141254aed89eb05c73cd"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c12739692cc737fe1e958bd9a84c559cc2f229f28be5d6a68778493f46c4066a",
+    "payload_sha256": "sha256:b7f35679584319bedbede4a5f94677fbdfd2261c0fe2b6dbfa0bfad87cbee063",
     "preferred_label": "Slow Burn",
     "profile": {
       "accession_entity_ids": [
@@ -163,7 +163,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Slow Burn, held by the Museum as ERC-721 token 17 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

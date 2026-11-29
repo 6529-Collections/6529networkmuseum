@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x13fa0a462a75dbb629de9707d2e4a3ae46e6be0d50512a63b480f9f45e164eb9"
+      "digest": "0x3efea19271cc5d20b5507dcee19521e0eab4e3b4004bd8c8597dfbb218e34e31"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b2a45904fdb48007c74bc983fa9789e82f4e70d13d2cd1c98cbb1de86fdc3874",
+    "payload_sha256": "sha256:9e852314841e0880aa9bf772450f9f1e9991584bdbd262818bace86ff74786ed",
     "preferred_label": "Hassan Mohammed, Lamu, 2020",
     "profile": {
       "accession_entity_ids": [
@@ -169,7 +169,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Hassan Mohammed, Lamu, 2020, held by the Museum as ERC-721 token 23 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

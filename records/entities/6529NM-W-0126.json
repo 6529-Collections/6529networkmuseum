@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x37cdde788a4d6ff19b199fc172e76dc0156a0355284f05d7231a003658bbcd22"
+      "digest": "0xa3cbb4e5aa53ad371bbefb2ea24fd88cfb8e39e2450fca03051440aeb7de39ae"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:a5c485027cf34b5399eaf4b4baeff3459e638fb1179d64417c2c2aa3f414992a",
+    "payload_sha256": "sha256:8757ee497fe3ff90f1339944dc657f30f1bb2efb8795a86196f2059a0c43f8e9",
     "preferred_label": "Truro, Massachusetts, 1976",
     "profile": {
       "accession_entity_ids": [
@@ -163,7 +163,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Truro, Massachusetts, 1976, held by the Museum as ERC-721 token 25 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7155ce0ba694e75f4d3ce7b9a59eca3bb357f11166953196491c5be90500650d"
+      "digest": "0x28d4dff95b68497cdcccd6293c66cc0db964544154794c36dadd1ebe542d5f21"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:94226703f169a270108a8e928ef9e7c822f92124202f27a915a473b2249bffed",
+    "payload_sha256": "sha256:3461bf468f0529bb547792010fff7ed623c866280efee496bf5e0e61abf2596a",
     "preferred_label": "Buscando a Bolívar - Bolivia#03",
     "profile": {
       "accession_entity_ids": [
@@ -169,7 +169,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "Buscando a Bolívar - Bolivia#03, held by the Museum as ERC-721 token 7 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4f49646fbdcc9e1fae1f0990f9fd3bd1c4f951c2bb9fd80f259fc9c86de62df6"
+      "digest": "0xc37b878d401f5fcfcf943aa7ff26f81187d6004455ce1897b482adc88de7960e"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:a963fa04d636315789d139ec147528ca74b74dcb61631d7c2c3d10c8427c62e9",
+    "payload_sha256": "sha256:d8f8fcbfa06f54a214022f084cbac0a97722a5b6cb2929becdd529e5ccc3536b",
     "preferred_label": "One Sun, One Shadow #28",
     "profile": {
       "accession_entity_ids": [
@@ -163,7 +163,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "One Sun, One Shadow #28, held by the Museum as ERC-721 token 34 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [

@@ -1103,7 +1103,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
             )],
             "component_references": [m.authoritative_typed_reference("component", oid, "WORK_DESCRIPTION", [object_ref])],
             "manifestation_references": manifestations,
-            "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+            "identity_boundary": f"{title_of(n, lot)}, held by the Museum as {source['token_standard']} token {source['token_id']} on Ethereum.",
             "evidence_refs": [entry_ref, object_ref, sources_ref],
         }
         references = [LOT_ID, oid, GAA_ID, CERTIFICATE_ID, aid, ACCESSION_ENTITY, COLLECTION, GIFT_PROGRAM]

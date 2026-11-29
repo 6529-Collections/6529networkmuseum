@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4230847108578340cdef376e116f53be05602e5ea3634a929e367ed0fcb1ae1f"
+      "digest": "0x887209c0e8a823b6672a3f046814c2385f6bdabffdaa2b1629e95fbfc3a8ba73"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:579fba4d1ad87c009a97f6a4ae8753440fc7d442546fe3e796fc223b418cb369",
+    "payload_sha256": "sha256:67169012d4d735b72ac881c2cadb13f3f9253e980ba4ae5fa7f89a99fec87d1a",
     "preferred_label": "The Endings 431",
     "profile": {
       "accession_entity_ids": [
@@ -175,7 +175,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "The Endings 431, held by the Museum as ERC-721 token 431 on Ethereum.",
       "lifecycle_observations": [
         {
           "evidence_refs": [
