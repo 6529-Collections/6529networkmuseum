@@ -1,0 +1,24 @@
+{
+  "id": "5f207393-5418-4a75-8738-e40edb44a94d",
+  "name": "6529 Network Museum",
+  "voting": {
+    "credit_category": null,
+    "credit_scope": "DROP",
+    "credit_type": "TDH",
+    "forbid_negative_votes": false,
+    "period": {
+      "max": null,
+      "min": 1779906061322
+    },
+    "signature_required": false
+  },
+  "wave": {
+    "decisions_strategy": null,
+    "max_winners": null,
+    "no_of_decisions_done": 16,
+    "time_lock_ms": 86400000,
+    "type": "APPROVE",
+    "winning_threshold": 69000000,
+    "winning_threshold_min_duration_ms": 86400000
+  }
+}

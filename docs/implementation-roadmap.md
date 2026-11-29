@@ -735,6 +735,15 @@ and AP-ENT-0004 (reserved in the identifier blocks) for the visitor site; the
 transfer of the Rare Pepe vaults to the Museum Safe; a selection authority for
 each Rare Pepe card; confirmation of the Keys and Gates place 10 payee.
 
+## 2026-11-29 - The Assembly Collection accession
+
+Lot `6529NM.2026.007` holds 160 tokens, received, formally accepted and accessioned on 29 November 2026. Title passes
+by the donor's Deed of Gift (`6529NM.2026.007.TITLE-01`), signed from the delivering address and bound to each of the
+160 transfers in certificate `6529NM-ACC-2026-007`; the deed is the shared instrument `6529NM-DEED-2026-11-29-01` in
+`evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/`. Open gates, in order: object, technical and rights records for
+each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
+`notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
+
 ## 2026-11-29 — Chromie Squiggle #6529 accession (6529NM.2026.006)
 
 Snowfro, *Chromie Squiggle #6529*, is accessioned as `6529NM.2026.006.01`, a purchase under The Memes Main

@@ -1,0 +1,94 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x969c0d99f6d1fdde3c593c4bb3d435979741929acf5cad68abb50857d6dac41b"
+    },
+    "effectiveAt": 1795958683,
+    "recordType": "WAVE_STATUS_OBSERVATION",
+    "schemaId": "0xfe0b5244859ffb994766ff3aeace88f12961e07bb97941c647044327737c9be1",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xfecf0646c2f6311609bdb55e965cd178ebeb2f752fd5dd75937adf35c1bec879",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-004/wave-status-observation.json"
+  },
+  "payload": {
+    "api_reported_is_signed": true,
+    "constructor": {
+      "id": "claude-task:assembly-lot-shell-2026-11-29",
+      "observed_at": "2026-11-29T13:24:43.051Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T13:24:43.051Z",
+    "drop_id": "0092c0c3-8e89-467d-b890-5995423b5aac",
+    "drop_type": "WINNER",
+    "effective_at": "2026-11-29T13:24:43.051Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Result of the vote and the five parts of the proposal, read from the public Wave record on 29 November 2026",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "sha256": "sha256:a8984de7256dcbad42f6a1c19ee7b7624608a14a68b50da0f709b8470cb696d7",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-wave/summary.json"
+      }
+    ],
+    "non_effects": [
+      "acceptance_not_established",
+      "transfer_not_established",
+      "title_not_established",
+      "custody_not_established",
+      "rights_not_established",
+      "technical_not_established",
+      "preservation_not_established",
+      "accession_not_established",
+      "collection_membership_not_established"
+    ],
+    "observation_id": "6529NM-WAVE-OBS-2026-11-29-004",
+    "observation_method": "wave_api_status_readback",
+    "observed_at": "2026-11-29T13:24:43.051Z",
+    "payload_sha256": "sha256:f065e3b17e47f9148566f7c73f69dfbd1cf32eeaef82b0d73b34d6a5694d8e0b",
+    "prior_observation": {
+      "observed_at": "2026-11-04T22:01:14.933Z",
+      "source_record_id": "6529NM-PG-2026-004",
+      "source_record_path": null,
+      "source_repository_visibility": "complete_manifest_only",
+      "source_status": "PARTICIPATORY",
+      "source_url": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+    },
+    "proposal_id": "6529NM-PG-2026-004",
+    "rater_count": 45,
+    "rating": 160881473,
+    "realtime_rating": 160881473,
+    "record_id": "6529NM-WAVE-OBS-2026-11-29-004",
+    "record_status": "review_pending",
+    "record_type": "WAVE_STATUS_OBSERVATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-PG-2026-004"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xfe0b5244859ffb994766ff3aeace88f12961e07bb97941c647044327737c9be1",
+    "selection_effect": "selected_by_museum_wave_acquisition_review_in_progress",
+    "serial_no": 1623969,
+    "source": {
+      "source_record_ids": [
+        "6529NM-PG-2026-004"
+      ]
+    },
+    "source_record_ids": [
+      "6529NM-PG-2026-004"
+    ],
+    "source_status": "WINNER",
+    "source_url": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac",
+    "subject_id": "6529NM-WAVE-OBS-2026-11-29-004",
+    "visibility": "public",
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+  }
+}
