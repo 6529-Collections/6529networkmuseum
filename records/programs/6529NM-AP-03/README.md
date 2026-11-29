@@ -34,7 +34,7 @@ The proposal sets out how the purchase is to be paid for and carried out:
 
 The proposal puts the five named parcels at about 1.25–1.35 ETH, a planning figure; no price is fixed and no parcel is reserved. The price is to be set again once the funds arrive, from the seller's estimator, recent sales and listings. Sellers are to send the parcels directly to the Museum's receiving wallet. If the proceeds fall short, complete sets are bought first. Any surplus is to be offered to the Museum as unrestricted funding.
 
-The money is to come from SonOfLasG's Meme Card *Character Set* (Main Stage serial 1680030), a sequence of 272 characters drawn from the Terraforms animation ranges. Its text pledges the artist proceeds to this purchase if the card is minted. On 29 November 2026 it ranked first on the Main Stage, the 6529 Wave where holders vote on Meme Card submissions, and had not been chosen. The card names no designated payee; the Museum is not its payee.
+The money is to come from SonOfLasG's Meme Card *Character Set* (Main Stage serial 1680030), a sequence of 272 characters drawn from the Terraforms animation ranges. Its text pledges the artist proceeds to this purchase if the card is minted. On 29 November 2026 it ranked first on the Main Stage, the 6529 Wave where holders vote on Meme Card submissions, and had not been chosen. The card names no designated payee, so its artist proceeds go to the payment address SonOfLasG gave with the submission.
 
 ## Record
 

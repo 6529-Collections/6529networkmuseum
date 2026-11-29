@@ -4094,8 +4094,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-02/README.md",
-      "sha256": "sha256:651a462b73355704797f7d6a0a497c6ee6aa2e00d71e294d8919ac9d98c66c79",
-      "size": 7278
+      "sha256": "sha256:db7199f9167c64ca0a39635adf378c774d6a8031bb8905f26f0aa336d5e2809f",
+      "size": 7311
     },
     {
       "byte_mode": "lf-normalized",
@@ -4111,8 +4111,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-03/README.md",
-      "sha256": "sha256:a4adb9e234398c07c3baf113d10a93834c06ab07c4c2dcc3929d49a4efa47e51",
-      "size": 3921
+      "sha256": "sha256:6349fb37c950c8ad1b4ff3e9cc63d583da02c531c869c8f692d00af529a95a10",
+      "size": 3977
     },
     {
       "byte_mode": "lf-normalized",
@@ -8843,9 +8843,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xebf02061c37f4a7fd6d28f4dfa42a6b4445c6400ac8986d24b1b992cffb74167"
+    "digest": "0xefe2dc184153f6e388cb05060b61c4661525f29ce4557ee6f998f1cdc17d53ff"
   },
-  "manifest_sha256": "sha256:ddb5d0c447782b9e6b95485cfd46e06088696781bce142e72fdb5dea86f0c019",
+  "manifest_sha256": "sha256:31e97f1c512bce968e8f4bfb16e01340008e0474f97eaff44fcb45db72196550",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

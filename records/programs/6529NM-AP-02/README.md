@@ -4,7 +4,7 @@ Status: **Coming**
 
 Twenty-one Rare Pepe cards, bought between 2 and 28 November 2026 with the artist proceeds of a Meme Card, *Permanent Pepe* by punk6529 (The Memes #551). Rare Pepes are cards that many artists issued as Counterparty assets on Bitcoin from 2016 to 2018. The cards are held as Emblem Vault tokens at the address that bought them. No adopted decision yet stands behind the choice of cards, and none has reached the Museum Safe.
 
-The cards reach back to the first months of the Rare Pepe Directory. Nine come from Series 1 of 2016, among them GOXPEPE and SHITCOINCARD, the second and third cards of that series. Their titles point to three subjects. Crypto's own history and losses: GOXPEPE, after the collapse of the Mt. Gox exchange, and DAOPEPEHACK, after the 2016 hack of The DAO. The history of painting: MONALISAPEPE, KANDINSKYPEP and PEPELCHTNSTN. American political imagery: GADSDENPEPE, LIBERTYPEPE and DEBATEPEPE. BOYSCLUBPEPE returns Pepe to Matt Furie's comic *Boy's Club*, where the character began.
+The cards reach back to the first months of the Rare Pepe Directory: nine come from Series 1 of 2016, among them GOXPEPE and SHITCOINCARD, the second and third cards of that series. Their titles turn to crypto's own losses, to painting and to American politics. GOXPEPE recalls the collapse of the Mt. Gox exchange and DAOPEPEHACK the 2016 hack of The DAO. MONALISAPEPE, KANDINSKYPEP and PEPELCHTNSTN borrow from Leonardo, Kandinsky and Lichtenstein. GADSDENPEPE, LIBERTYPEPE and DEBATEPEPE take up American political imagery. BOYSCLUBPEPE returns Pepe to Matt Furie's comic *Boy's Club*, where the character began.
 
 ## The Meme Card
 
