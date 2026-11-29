@@ -4255,3 +4255,13 @@ fails if a quoted historical statement changes. The amendments are
 Open: independent review of the three amendments. PR #71 (`.005`) cites this
 folder. PR #84 (`.007`) keeps a second copy in `evidence/deed-of-gift-2026-11-29/`
 under `6529NM.2026.007.TITLE-01`; it should cite this folder instead.
+
+### 2026-11-29 - Visitor text for the 1282949 and 1310268 decisions
+
+The language review of #77 graded its visitor-facing text 3 of 10. The
+follow-up rewrites the `6529NM-POL-005` header as a standfirst and a Record
+section, gives `6529NM-GOV-1282949` and `6529NM-GOV-1310268` titles, and
+rewrites their authority effects and evidence labels. The governance decision
+schema gains an optional `title`. The adopted policy text and both proposal
+texts are unchanged. Detail is in
+`notes/wip/2026-11-29-museum-governance-decisions.md`.
