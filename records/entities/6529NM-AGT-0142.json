@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa817fec1b019c8243dfe04aabde2ce71d4525b63830fa5001f6204ab544b786c"
+      "digest": "0xde219bfb8e59910b046d9557df6a2285155fb18455d749fc02f9c9efadbc4f68"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -45,14 +45,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+        "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:69aca5aff44f7d54206040033fd2ffeeb3cf40327ff30fd29aa9dbc1448a5e0e",
+    "payload_sha256": "sha256:8084d0da6b0d33d60873ac1849cccb28f7547ed31c964558648cd004fdc56d9a",
     "preferred_label": "Kris Graves",
     "profile": {
       "agent_kind": "PERSON",
@@ -74,7 +74,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+            "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
             "observed_at": "2026-11-29T13:24:43.051Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
@@ -104,7 +104,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+              "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
               "observed_at": "2026-11-29T13:24:43.051Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -163,7 +163,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+          "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
           "observed_at": "2026-11-29T13:24:43.051Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
         }

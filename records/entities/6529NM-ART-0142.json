@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x958a81a7be6860cc86978a00dcce63005e079d5bc866253c9d7c2ac6b613cc59"
+      "digest": "0x717cb2ad184a86bca2c795ba903eecddc39f114468ba1c951c65178e596f0082"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -52,14 +52,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+        "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:678dded0f5cb7175475f0a13cc64edb783e7c92df94967ef1b490f3103595c40",
+    "payload_sha256": "sha256:ebe5f4bcac33c8787b1d76071f60f5f968429d6abde6fe762f179eeb56ac55dd",
     "preferred_label": "Kris Graves",
     "profile": {
       "authority": {
@@ -101,7 +101,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+              "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
               "observed_at": "2026-11-29T13:24:43.051Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -187,7 +187,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+          "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
           "observed_at": "2026-11-29T13:24:43.051Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
         }

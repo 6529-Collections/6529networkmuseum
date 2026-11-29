@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x75fef2361f22270af96181f0ab534fbfd0326446015f8ffa17ed4b50b3482bd0"
+      "digest": "0x56aab1929d5a3a0408bbfc5e88014471959d7249c256a786e97b384aad6cf2fb"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -52,14 +52,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+        "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:30d25bdb1a76431362285c46ec58a3bfaebc65f2f322bbecb8ee1cd1fe8a74d3",
+    "payload_sha256": "sha256:a8cc6d416ea3edf515f89f2bf38ce4ef27381a4608bdd21390d8e5fffc7f8947",
     "preferred_label": "Kiliii Yuyan",
     "profile": {
       "authority": {
@@ -95,7 +95,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+              "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
               "observed_at": "2026-11-29T13:24:43.051Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -193,7 +193,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+          "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
           "observed_at": "2026-11-29T13:24:43.051Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
         }

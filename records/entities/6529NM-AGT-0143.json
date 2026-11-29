@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa8dd14555c85a67efddad7df9549be2e83ba940bb1db60fe58421f6333eb2af1"
+      "digest": "0x05ddacffe15d755918bc3f9817cb2cefbe141260eb5f040da4a18bf3e2335396"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -45,14 +45,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+        "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:e4f889c24635352021c339c525af121e3c50139668f14664c5d76ec4ec781218",
+    "payload_sha256": "sha256:4c50fa2c1e16381b5db6edab7e4e5985ad383dce7604dd82fbaca9103f67ca43",
     "preferred_label": "Michael Christopher Brown",
     "profile": {
       "agent_kind": "PERSON",
@@ -74,7 +74,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+            "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
             "observed_at": "2026-11-29T13:24:43.051Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
@@ -111,7 +111,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+              "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
               "observed_at": "2026-11-29T13:24:43.051Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -157,7 +157,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+          "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
           "observed_at": "2026-11-29T13:24:43.051Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
         }

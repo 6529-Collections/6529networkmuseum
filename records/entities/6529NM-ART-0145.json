@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb691a521fc0b766dc7bcaa401e7b354393bfc52f280721e6103645a6d123574f"
+      "digest": "0x93cad791f8ee97e2a448b4eaf50a922602056e473e252e15d33e180e37977d50"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -52,14 +52,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+        "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       }
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:9f490eab4b36a160efe68971f233c4a13b6c4dba2db119bf1f6f705f4fd422bf",
+    "payload_sha256": "sha256:25de8352c7d8b19c6e40c2f533138366d662ba4d10e6df256172d2a8c09adfc8",
     "preferred_label": "Joey L",
     "profile": {
       "authority": {
@@ -121,7 +121,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+              "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
               "observed_at": "2026-11-29T13:24:43.051Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
@@ -200,7 +200,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist",
+          "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
           "observed_at": "2026-11-29T13:24:43.051Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
         }

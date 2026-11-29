@@ -48,7 +48,7 @@ def _holding(label: str, record_note: str, uri: str, observed_at: str) -> dict[s
 
 AGENT_ONLY = {"agent_only": True}
 
-WAVE = _source("The 6529 Network Museum’s decision to select The Assembly Collection, which names the artist", WAVE_DECISION_URL, "B", observed_at=WAVE_OBSERVED_AT)
+WAVE = _source("The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist", WAVE_DECISION_URL, "B", observed_at=WAVE_OBSERVED_AT)
 
 # Each entry: identity keys and IDs, the study file, the practice summary, the
 # name variants with their evidence, and the identity and authority evidence.
