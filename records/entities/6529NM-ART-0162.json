@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x07fe027b482ba18c97693f3157ec3416cff86122456a532bfcdb218a98fec0ba"
+      "digest": "0xeeaf5fadbb92da60d461c1469044e6ead1a7642623c7ef239b146f1cd75b7b4f"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:ccf18062c2272edf5daa1bed1108d4bd414478641c0d703d25bef095c9b7ff27",
+    "payload_sha256": "sha256:bdc36684d19318dcf19be5e070a5c3653a0bbcbf66fbed3b5633ad4a28d75cf6",
     "preferred_label": "Misha de Ridder",
     "profile": {
       "authority": {
@@ -105,25 +105,6 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Misha de Ridder, CV",
-              "observed_at": "2026-11-29T14:15:00Z",
-              "uri": "https://www.mishaderidder.com/cv.html"
-            },
-            {
-              "evidence_class": "D",
-              "label": "Nederlands Fotomuseum, (Un)Natural Light",
-              "observed_at": "2026-11-29T14:15:00Z",
-              "uri": "https://www.nederlandsfotomuseum.nl/en/exhibition/unnatural-light/"
-            }
-          ],
-          "source_kind": "artist_statement",
-          "value": "misha de ridder",
-          "variant_role": "alternate"
-        },
-        {
-          "evidence_refs": [
-            {
-              "evidence_class": "B",
               "label": "Museum Wave decision 1623969",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
@@ -149,7 +130,7 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/misha-de-ridder-artist-practice.md"
           }
         ],
-        "summary": "Misha de Ridder makes slow photographs and films of light, landscape and perception with large-format and moving-image cameras. His one-minute films and blockchain releases extend that attention to duration."
+        "summary": "Misha de Ridder, born in Alkmaar in 1971, photographs dunes, chalk cliffs and open country on film with a large-format field camera, waiting until the light makes a place look unreal. His film water makes us wet, in the Museum, holds for one minute on sunlight in shallow running water."
       },
       "profile_type": "ARTIST"
     },

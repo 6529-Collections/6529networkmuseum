@@ -16,10 +16,13 @@ the lot's object records and are not part of this batch.
 | Akosua Viktoria Adu-Sanyah (Ava Silvery) | `6529NM-ART-0165` | `6529NM-AGT-0165` | PERSON | established | `akosua-viktoria-adu-sanyah-artist-practice.md` |
 | Ella Barnes | `6529NM-ART-0166` | `6529NM-AGT-0166` | PERSON | established | `ella-barnes-artist-practice.md` |
 
-Studies are in `records/accessions/6529NM.2026.007/public/artists/`. Each has the same sections: opening,
-Formation and method, Bodies of work, In the Assembly Collection, Sources (artist and primary; critical,
-press and institutional; token and chain), Publication details, and numbered notes.
-`tests/test_assembly_artists_b07.py` holds that structure.
+Studies are in `records/accessions/6529NM.2026.007/public/artists/`. Each has the same structure: an opening
+that states the thesis, a section on method and a section on the bodies of work (each named for its content),
+In the Assembly Collection, Sources (artist and primary; critical, press and institutional; Ethereum records),
+Publication details, and notes numbered in order of first use. `tests/test_assembly_artists_b07.py` holds that
+structure. The language review on PR #86 (head `57351ae`) was applied; its two verification markers were
+resolved by narrowing the text (the token text of *water makes us wet* does not name de Ridder; *Moonflower* and
+*Surya* stay attributed to the minting account).
 
 ## Generation
 

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf1dc7b9a12ea748acd8c17cbedc6fe400c37d2c4dc5853fa3171387dfee176ba"
+      "digest": "0x7baa373c04e70f24443979beef088e8cedf9db3f9bab59c2e2adaff7e6359c42"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:4e1f4ca4242437073310ee1303cd99a0b2785ccc644c4da255b3e7f51be7f47e",
+    "payload_sha256": "sha256:6e19299e8efba0ecac167124a6581a5d79f61ae41bb174c53ed2a60c7cff7d72",
     "preferred_label": "Misha de Ridder",
     "profile": {
       "agent_kind": "PERSON",
@@ -104,25 +104,6 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Misha de Ridder, CV",
-              "observed_at": "2026-11-29T14:15:00Z",
-              "uri": "https://www.mishaderidder.com/cv.html"
-            },
-            {
-              "evidence_class": "D",
-              "label": "Nederlands Fotomuseum, (Un)Natural Light",
-              "observed_at": "2026-11-29T14:15:00Z",
-              "uri": "https://www.nederlandsfotomuseum.nl/en/exhibition/unnatural-light/"
-            }
-          ],
-          "source_kind": "artist_statement",
-          "value": "misha de ridder",
-          "variant_role": "alternate"
-        },
-        {
-          "evidence_refs": [
-            {
-              "evidence_class": "B",
               "label": "Museum Wave decision 1623969",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
@@ -135,7 +116,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "creator of works in The Assembly Collection, lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,

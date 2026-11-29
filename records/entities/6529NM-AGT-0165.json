@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xec472e624ec1c6d592fd41d21628cf8cfe59fc1d5e81900111f9bcf7b59c298b"
+      "digest": "0x05ab68a48198854a8d992cc9238261b5f3805954e3ac20fc0f60d8c3ba487e5b"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:bf2e5a42db24067c184cf1d9bacc609e324b332b1c1c8c95077a150a621aad58",
+    "payload_sha256": "sha256:d7ae56e0fd61c8c8033a32ecfe8742dd2506364e6e2023d1dba6f2da42d53c53",
     "preferred_label": "Akosua Viktoria Adu-Sanyah",
     "profile": {
       "agent_kind": "PERSON",
@@ -129,7 +129,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "History metadata, created_by",
+              "label": "Artist credit in the token text of History",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs"
             }
@@ -141,7 +141,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "creator of works in The Assembly Collection, lot 6529NM.2026.007"
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
       ]
     },
     "public_slug": null,

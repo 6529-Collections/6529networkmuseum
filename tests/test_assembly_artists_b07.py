@@ -14,14 +14,12 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import assembly_artists_b07 as batch  # noqa: E402
 import migrate_public_entities as migration  # noqa: E402
 
-STUDY_HEADINGS = [
-    "## Formation and method",
-    "## Bodies of work",
+STUDY_FIXED_HEADINGS = [
     "## In the Assembly Collection",
     "## Sources",
     "### Artist and primary sources",
     "### Critical, press and institutional sources",
-    "### Token and chain records",
+    "### Ethereum records",
     "### Publication details",
 ]
 
@@ -72,7 +70,10 @@ class AssemblyArtistsB07Tests(unittest.TestCase):
             path = ROOT / batch.study_path(artist)
             text = path.read_text(encoding="utf-8")
             headings = [line for line in text.splitlines() if line.startswith("## ") or line.startswith("### ")]
-            self.assertEqual(headings, STUDY_HEADINGS, path.name)
+            self.assertEqual(len(headings), 8, path.name)
+            self.assertTrue(all(h.startswith("## ") for h in headings[:2]), path.name)
+            self.assertEqual(len(set(headings[:2]) & set(STUDY_FIXED_HEADINGS)), 0, path.name)
+            self.assertEqual(headings[2:], STUDY_FIXED_HEADINGS, path.name)
             title = text.splitlines()[0]
             self.assertTrue(title.startswith(f"# {artist['label']}: "), path.name)
             self.assertIn(f"“{title[2:]},” version 1, 29 November 2026.", text)

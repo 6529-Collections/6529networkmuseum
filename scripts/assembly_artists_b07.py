@@ -16,7 +16,7 @@ LOT = "6529NM.2026.007"
 DECISION_ID = "6529NM-GOV-1623969"
 DECISION_PATH = f"records/governance/{DECISION_ID}.json"
 STUDY_ROOT = f"records/accessions/{LOT}/public/artists"
-ROLE_CONTEXT = "creator of works in The Assembly Collection, lot 6529NM.2026.007"
+ROLE_CONTEXT = "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
 
 # Each artist: reserved IDs, kind, labels, authority, name variants, practice,
 # public-collection holdings and the outside sources behind them. A holding is
@@ -44,7 +44,7 @@ ARTISTS: list[dict[str, Any]] = [
             ("Strong Hair series page", "https://yatreda.com/strong-hair", "B"),
             ("Strong Hair collection contract", "https://etherscan.io/address/0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18", "A"),
         ],
-        "summary": "Yatreda is a family-based collective of Ethiopian artists, led by its founder Kiya Tadele, that makes motion portraits, film, digital works and sculpture from Ethiopian history, legend and living culture. Its slow, monochrome portraits hold costumed and adorned sitters before a camera that turns or waits.",
+        "summary": "Yatreda, a family collective of Ethiopian artists led by its founder, Kiya Tadele, films costumed sitters in slow black-and-white portraits drawn from Ethiopian history and legend. The camera turns around each sitter or holds still for half a minute or more.",
         "areas": ["motion portraiture", "film and digital art", "Ethiopian history and legend", "sculpture"],
     },
     {
@@ -64,7 +64,7 @@ ARTISTS: list[dict[str, Any]] = [
             ("Fortune NFTy 50 entry giving her wallet as dianaesinclair.eth", "https://fortune.com/nfty-50/2021/diana-sinclair/", "D"),
             ("Foundation token 71666 minted to dianaesinclair.eth", "https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666", "A"),
         ],
-        "summary": "Diana Sinclair works across photography, video, cyanotype, sculpture and installation, with water as both subject and material. Her first photographic series, I Am the Black Gold of the Sun, returns in the Museum's work as a reimagined video loop.",
+        "summary": "Diana Sinclair, born in 2004, has made water her subject since 2020, from her first photographs of a young man standing thigh-deep in it to cyanotypes and a pool-tile sculpture about segregated swimming pools. Reimagining Black Gold (2021), in the Museum, returns to that first series as a short video loop.",
         "areas": ["photography", "video and generative image", "cyanotype and installation", "Black diaspora histories"],
     },
     {
@@ -77,7 +77,6 @@ ARTISTS: list[dict[str, Any]] = [
         "authority_status": "provisional",
         "names": [
             ("Misha de Ridder", "preferred", "artist_statement", [("Misha de Ridder, CV", "https://www.mishaderidder.com/cv.html", "B")]),
-            ("misha de ridder", "alternate", "artist_statement", [("Misha de Ridder, CV", "https://www.mishaderidder.com/cv.html", "B"), ("Nederlands Fotomuseum, (Un)Natural Light", "https://www.nederlandsfotomuseum.nl/en/exhibition/unnatural-light/", "D")]),
             ("Misha de Ridder", "source_label", "wave", [("Museum Wave decision 1623969", DECISION_PATH, "B")]),
         ],
         "authority_sources": [
@@ -86,7 +85,7 @@ ARTISTS: list[dict[str, Any]] = [
             ("Nieuwe Instituut, Imagine The Earth Is Your Lover, participant list", "https://nieuweinstituut.nl/en/events/imagine-earth-your-lover", "D"),
             ("Foundation token 33877 minted by feralmimesis.eth", "https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877", "A"),
         ],
-        "summary": "Misha de Ridder makes slow photographs and films of light, landscape and perception with large-format and moving-image cameras. His one-minute films and blockchain releases extend that attention to duration.",
+        "summary": "Misha de Ridder, born in Alkmaar in 1971, photographs dunes, chalk cliffs and open country on film with a large-format field camera, waiting until the light makes a place look unreal. His film water makes us wet, in the Museum, holds for one minute on sunlight in shallow running water.",
         "areas": ["landscape photography", "moving image", "photobooks", "protocol art"],
     },
     {
@@ -109,7 +108,7 @@ ARTISTS: list[dict[str, Any]] = [
         "holdings": [
             ("Public collection: San Francisco Museum of Modern Art, San Francisco; Banded King Snake and Thunder Maiden, 2007, 2007.181", "https://www.sfmoma.org/artwork/2007.181/", "D"),
         ],
-        "summary": "Devendra Banhart draws, paints and writes poetry alongside his music, drawing on devotional painting traditions and on humour. His works on Foundation set a painting or a photograph in motion to a score.",
+        "summary": "Devendra Banhart, born in Houston in 1981, has drawn and painted beside his music for more than two decades, borrowing forms from thangka painting and ukiyo-e prints. Crystal Scum (2021), in the Museum, animates a photograph of a mat of algae and sets it to a score.",
         "areas": ["drawing and painting", "poetry", "music", "animated image with sound"],
     },
     {
@@ -129,7 +128,7 @@ ARTISTS: list[dict[str, Any]] = [
             ("Obscura, Aeroglyph Variations", "https://obscura.io/curated/reuben-wu", "B"),
             ("Wikidata Q11301458, photographer, member of Ladytron", "https://www.wikidata.org/wiki/Q11301458", "D"),
         ],
-        "summary": "Reuben Wu lights remote landscapes with lamps carried by drones and records the lit land and the light's path in long exposures. His Aeroglyph Variations repeat one composition across the hours of a day and the glyphs drawn above it.",
+        "summary": "Reuben Wu lights remote landscapes with lamps carried by drones and records the lit land and the light's path in long exposures. His Aeroglyph Variations (2022) keep one view of a sandstone pillar in New Mexico while the hour and the lines of light above it change.",
         "areas": ["landscape photography", "drone-carried light", "long exposure", "serial photography"],
     },
     {
@@ -143,7 +142,7 @@ ARTISTS: list[dict[str, Any]] = [
         "names": [
             ("Akosua Viktoria Adu-Sanyah", "preferred", "artist_statement", [("Akosua Viktoria Adu-Sanyah, About", "https://akosuaviktoria.com/about", "B"), ("Behold The Ocean credits", "https://www.beholdtheocean.com/why-and-how", "B")]),
             ("Ava Silvery", "pseudonym", "artist_statement", [("Behold The Ocean credits: Ava Silvery / Akosua Viktoria Adu-Sanyah", "https://www.beholdtheocean.com/why-and-how", "B"), ("Contract name Ava Silvery", "https://etherscan.io/address/0x76501fde1ccb70b2cf4bc25209562b6e4373abb2", "A")]),
-            ("Akosua Viktoria A. // Ava Silvery", "source_label", "artist_statement", [("History metadata, created_by", "https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs", "B")]),
+            ("Akosua Viktoria A. // Ava Silvery", "source_label", "artist_statement", [("Artist credit in the token text of History", "https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs", "B")]),
         ],
         "authority_sources": [
             ("Akosua Viktoria Adu-Sanyah, About", "https://akosuaviktoria.com/about", "B"),
@@ -151,7 +150,7 @@ ARTISTS: list[dict[str, Any]] = [
             ("Ava Silvery contract created from avasilvery.eth", "https://etherscan.io/tx/0x11342319822564bb078885f12131142858882b88859eaaa28f1e4fe181c303d7", "A"),
             ("Wikidata Q132238695, born 1990, active in Switzerland", "https://www.wikidata.org/wiki/Q132238695", "D"),
         ],
-        "summary": "Akosua Viktoria Adu-Sanyah works with analogue photography, the colour darkroom, installation and the book. Behold The Ocean, published under the name Ava Silvery, photographs climate research in the Strait of Magellan and gives the scientists' words as captions.",
+        "summary": "Akosua Viktoria Adu-Sanyah, a German-Ghanaian artist born in 1990 and based in Zurich, prints in the analogue colour darkroom. Behold The Ocean, published under the name Ava Silvery, photographs climate research in the Strait of Magellan and captions the pictures with the scientists' words.",
         "areas": ["analogue photography", "darkroom process", "climate science and the ocean", "installation and the photobook"],
     },
     {

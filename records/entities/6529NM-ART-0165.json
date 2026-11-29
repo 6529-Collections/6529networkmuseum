@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x907012755ac7097787f6d97478e56f78b23ebf9c75035b1193127d61ef6cd029"
+      "digest": "0x4df23f047ceb742a47a5e9ab4c482754ba23b139d05d8091f4e8072afd0ecc65"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:9d6625e3282441b5b99f206ad4acddd3af691e1f200103a82c6c25e66579220a",
+    "payload_sha256": "sha256:7189a390a4f6ba5b2f319a5908e748735a35107589a1ce6354dc0bcb4241c2d4",
     "preferred_label": "Akosua Viktoria Adu-Sanyah",
     "profile": {
       "authority": {
@@ -130,7 +130,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "History metadata, created_by",
+              "label": "Artist credit in the token text of History",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs"
             }
@@ -155,7 +155,7 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/akosua-viktoria-adu-sanyah-artist-practice.md"
           }
         ],
-        "summary": "Akosua Viktoria Adu-Sanyah works with analogue photography, the colour darkroom, installation and the book. Behold The Ocean, published under the name Ava Silvery, photographs climate research in the Strait of Magellan and gives the scientists' words as captions."
+        "summary": "Akosua Viktoria Adu-Sanyah, a German-Ghanaian artist born in 1990 and based in Zurich, prints in the analogue colour darkroom. Behold The Ocean, published under the name Ava Silvery, photographs climate research in the Strait of Magellan and captions the pictures with the scientists' words."
       },
       "profile_type": "ARTIST"
     },
