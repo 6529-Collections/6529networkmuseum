@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5dac0e2d7b854e175d0940220905ab16b07071005166f72244a05ae31251153e"
+      "digest": "0xa200652a9ccd38aef900c05a7abac9179cfe4062017ac9de3d767312427617b9"
     },
-    "effectiveAt": 1795960800,
+    "effectiveAt": 1795964400,
     "recordType": "CONDITION_REPORT",
     "schemaId": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
     "signatureHash": {
@@ -30,11 +30,11 @@
     },
     "constructor": {
       "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
-      "observed_at": "2026-11-29T14:00:00Z",
+      "observed_at": "2026-11-29T15:00:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T14:00:00Z",
-    "effective_at": "2026-11-29T14:00:00Z",
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
     "events": [
       {
         "authority_reference": "6529NM-ACC-2026-006",
@@ -56,14 +56,14 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/manifest.json"
           }
         ],
-        "occurred_at": "2026-11-29T14:00:00Z"
+        "occurred_at": "2026-11-29T15:00:00Z"
       }
     ],
     "method": "Read the token's owner, hash and project on the original Art Blocks contract at a finalized block; decoded the locked project script and its script settings; compared the Art Blocks metadata hash with the on-chain hash; viewed the official still; reviewed the Transfer census from mint to the Museum.",
     "object_id": "6529NM.2026.006.01",
-    "observed_at": "2026-11-29T14:00:00Z",
+    "observed_at": "2026-11-29T15:00:00Z",
     "outcome": "Pass with conditions: token identity, hash, finalized custody and the locked on-chain script match. The script requires p5.js 1.0.0, and the Art Blocks metadata, still and generator are service dependencies until the Museum records a rendering from on-chain sources in a second environment.",
-    "payload_sha256": "sha256:05bbf2982ea33d3cecd62b931cdc112b18a5585359f7adb3bac4d264c355a4ac",
+    "payload_sha256": "sha256:ddc78051bee7e9e5ad5d6c206d97c6fe190e904df8d2b30d5328718c333025e1",
     "protocol_state": "ERC-721 non-static generative software on the original Art Blocks contract; p5.js 1.0.0; interactive browser renderer",
     "record_id": "6529NM.2026.006.COND.01",
     "record_status": "review_pending",

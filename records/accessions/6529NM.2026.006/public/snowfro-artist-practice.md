@@ -1,29 +1,31 @@
 # Snowfro (Erick Calderon)
 
-Erick Calderon, who works as Snowfro, wrote *Chromie Squiggle* and built Art Blocks, the platform on which it was released as project 0 in November 2020. His practice joins the two: the Squiggle is a short generative program, and Art Blocks is the system that lets a buyer's transaction produce the hash from which such a program draws an individual work.
+Born in Mexico City
 
-## Tile, colour and the demo
+Erick Calderon, who works as Snowfro, wrote *Chromie Squiggle* to show how much variation one algorithm could draw, and built Art Blocks to release his own work. The platform opened in November 2020 with the Squiggle as project 0. Its procedure, in which a buyer's transaction supplies the hash from which a short program draws a work, is the one the Squiggle first demonstrated, and Art Blocks is that procedure opened to other artists.
 
-Calderon has described coming to code from the design trade. He has sold ceramic tile since he was 22 and comes, in his words, "from the tile, design, and architecture world."[^1] The Squiggle began, he has said, as a functional question: how many ways a point can be drawn on a screen, and how much variation one algorithm can show. He made it as a proof of concept, grew attached to "this squiggly colorful line," and decided later to call it art.[^1] SquiggleDAO's account in the purchase Wave adds that Calderon generated and printed early Squiggles in 2018 for customers of his tile business and offered them a matching digital work; the Museum has not checked that account.[^2]
+## Before Art Blocks
+
+Calderon has sold ceramic tile since he was 22 and comes, in his words, "from the tile, design, and architecture world."[^1] His interest in colour gradients began there. His business 3D-printed moulds for small mosaic tiles, and he spent hours arranging colour transitions from a palette of about 22 tile colours, transitions that resolve only at the right distance.[^2] The Squiggle began, he has said, as a functional question: how many ways a point can be drawn on a screen, and how much variation one algorithm can show. He made it as a proof of concept, grew attached to "this squiggly colorful line," and decided later to call it art.[^1] According to SquiggleDAO, a group of Squiggle collectors, Calderon generated and printed early Squiggles in 2018 for customers of his tile business and offered them a matching digital work; the account is unverified.[^3]
 
 ## Art Blocks
 
-Calderon has said that Art Blocks was first meant to help him make his own work, and that he developed it into a platform for other artists when he ran out of time to make work himself.[^1] The platform's procedure, in which the collector's mint supplies the randomness, is the one the Squiggle first demonstrated. In an interview with Malte Rauch he has spoken of the difficulty of choosing among generative outputs and of his wish to accept the range an algorithm produces.[^3]
+Calderon has said that Art Blocks was first meant to help him make his own work, and that he developed it into a platform for other artists when he ran out of time to make work himself.[^1] He designed its interface around a difficulty he saw in generative art: artists and collectors alike find it nearly impossible to choose among outputs, so the platform celebrates everything an algorithm can produce instead of releasing a curated set.[^2]
 
 ## On display and preservation
 
-Calderon favours showing a Squiggle live, so that visitors can find the click that sets it moving, and values the fact that a token remains viewable through its generator link wherever it is held.[^1] The Museum shows #6529 that way and keeps the on-chain script and hash from which it is drawn.
+Calderon favours showing a Squiggle live, so that visitors can find the click that sets it moving, and values that a token stays viewable through its generator link wherever it is held. He calls the click an Easter egg that people discover on their own.[^1]
 
-## In the Collection
+## Works in the Collection
 
-*Chromie Squiggle #6529*, 2021, object [`6529NM.2026.006.01`](6529NM.2026.006.01.md).
+- [*Chromie Squiggle #6529*](6529NM.2026.006.01.md), 2021
 
 ## Notes
 
-[^1]: Erick Calderon, interviewed by Dhyandra Lawson, ["Erick Calderon's Chromie Squiggle 9,999"](https://unframed.lacma.org/2024/08/21/erick-calderon%E2%80%99s-chromie-squiggle-9999), LACMA *Unframed*, 21 August 2024 (class D; artist testimony).
-[^2]: SquiggleDAO in the purchase Wave, 21 October 2026, serial 1561884, `evidence/waves/chromie-squiggle-6529-procurement/raw/api/drops/1561884.json` (class D).
-[^3]: Malte Rauch interviews Snowfro, ["100 Untitled Spaces by Snowfro"](https://www.brightmoments.io/quarterly/snowfro), *Bright Moments Quarterly*, November 2022 (class D), as summarized in SonOfLasG's contributor essay (PR #76).
+[^1]: Erick Calderon, interviewed by Dhyandra Lawson, ["Erick Calderon's Chromie Squiggle 9,999"](https://unframed.lacma.org/2024/08/21/erick-calderon%E2%80%99s-chromie-squiggle-9999), LACMA *Unframed*, 21 August 2024.
+[^2]: Snowfro, interviewed by Malte Rauch, ["100 Untitled Spaces by Snowfro"](https://www.brightmoments.io/quarterly/snowfro), *Bright Moments Quarterly*, November 2022.
+[^3]: SquiggleDAO, message in the purchase discussion on 6529.io, 21 October 2026.
 
 ## Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum, version 1, 29 November 2026. Research to 29 November 2026.

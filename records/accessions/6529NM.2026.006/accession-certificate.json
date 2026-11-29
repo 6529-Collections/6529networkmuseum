@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdea3baa1f9732222712ac60dd2fbc207a0fd22a7b8521bc44f9242f414b66771"
+      "digest": "0x05aed36457516f7588b8366ba622c8bd1b84531a962ab82d7b2e1fca8312371a"
     },
-    "effectiveAt": 1795960800,
+    "effectiveAt": 1795964400,
     "recordType": "ACCESSION",
     "schemaId": "0xc04bb48f95c8db4fe7f26a20106533f987003843f2fed36fd6d89f207ddfbd86",
     "signatureHash": {
@@ -19,17 +19,17 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/accession-certificate.json"
   },
   "payload": {
-    "acceptance_date": "2026-11-29T14:00:00Z",
+    "acceptance_date": "2026-11-29T15:00:00Z",
     "accession_number": "6529NM.2026.006",
     "acquiring_institution": "6529 Network Museum",
     "acquisition_method": "purchase",
     "constructor": {
       "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
-      "observed_at": "2026-11-29T14:00:00Z",
+      "observed_at": "2026-11-29T15:00:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T14:00:00Z",
-    "effective_at": "2026-11-29T14:00:00Z",
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
     "events": [
       {
         "authority_reference": "6529NM.2026.006.AQA-01",
@@ -55,18 +55,18 @@
             "evidence_class": "B",
             "label": "Public-safe projection of the Main Stage drop readback: WINNER",
             "notes": "drop_type WINNER; winning_context.place 1; decision time 2026-09-16T16:00:00.000Z; rating 60979208; raters_count 81; is_signed true as reported by the API (signature not verified). Profile objects and payment addresses are not retained.",
-            "observed_at": "2026-11-29T13:27:28.658Z",
-            "sha256": "sha256:981f5a74eaac2d95dc9757012180afb29a20731862e06dd1ee8780c7f3186d2d",
+            "observed_at": "2026-11-29T14:46:53.840Z",
+            "sha256": "sha256:8fdcdf62d75feb8a48bf6f8b45f12d978aa9de738cab39037190b66c2ca6f549",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/chromie-squiggle-6529-procurement/raw/api/main-stage-drop-21864547-9df2-46f0-9ef9-c6bf13814b5c.json"
           },
           {
             "evidence_class": "B",
             "label": "Acquisition authorization",
-            "observed_at": "2026-11-29T14:00:00Z",
+            "observed_at": "2026-11-29T15:00:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/acquisition-authorization.json"
           }
         ],
-        "occurred_at": "2026-11-29T14:00:00Z"
+        "occurred_at": "2026-11-29T15:00:00Z"
       },
       {
         "authority_reference": "6529NM.2026.006.AQA-01",
@@ -89,7 +89,7 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-funding/summary.json"
           }
         ],
-        "occurred_at": "2026-11-29T14:00:00Z",
+        "occurred_at": "2026-11-29T15:00:00Z",
         "source_occurred_at": "2026-10-19T15:03:59Z"
       },
       {
@@ -100,7 +100,7 @@
           {
             "evidence_class": "B",
             "label": "Institutional purchase title declaration",
-            "observed_at": "2026-11-29T14:00:00Z",
+            "observed_at": "2026-11-29T15:00:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/accession-certificate.json"
           }
         ],
@@ -110,7 +110,7 @@
           "reference": "6529NM-ACC-2026-006",
           "sha256": "sha256:7126cb5d5f906f363463155a8c9c258203494ae6420ac6888dec12735cf5cf9b"
         },
-        "occurred_at": "2026-11-29T14:00:00Z"
+        "occurred_at": "2026-11-29T15:00:00Z"
       },
       {
         "authority_reference": "6529NM.2026.006.AQA-01",
@@ -134,7 +134,7 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-custody/summary.json"
           }
         ],
-        "occurred_at": "2026-11-29T14:00:00Z"
+        "occurred_at": "2026-11-29T15:00:00Z"
       },
       {
         "authority_reference": "6529NM-ACC-2026-006",
@@ -144,11 +144,11 @@
           {
             "evidence_class": "B",
             "label": "Accession statement",
-            "observed_at": "2026-11-29T14:00:00Z",
+            "observed_at": "2026-11-29T15:00:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/accession-statement.json"
           }
         ],
-        "occurred_at": "2026-11-29T14:00:00Z"
+        "occurred_at": "2026-11-29T15:00:00Z"
       }
     ],
     "evidence_refs": [
@@ -170,13 +170,13 @@
     "object_ids": [
       "6529NM.2026.006.01"
     ],
-    "observed_at": "2026-11-29T14:00:00Z",
+    "observed_at": "2026-11-29T15:00:00Z",
     "ongoing_stewardship_actions": [
       "retain the on-chain script, token hash, metadata and still with their fixity",
       "render the work from on-chain sources in a second environment and keep the result",
       "keep the live generator on the object page and record its behaviour by date"
     ],
-    "payload_sha256": "sha256:7499214fec580226d0bdbafed100400bef19c60156b1a0c03e2ec2516cc59528",
+    "payload_sha256": "sha256:993e0f197c3cbe0fd002e8918993917a68906d084a6ac323e5c7efdbbcad4adc",
     "record_id": "6529NM-ACC-2026-006",
     "record_status": "review_pending",
     "record_type": "ACCESSION",
@@ -211,7 +211,7 @@
       {
         "basis": "Acquisition Authorization 6529NM.2026.006.AQA-01 and the institutional purchase title declaration in Accession Certificate 6529NM-ACC-2026-006 bind the holder's transferable token interest, delivered directly to the Museum and paid for in full, to this exact object.",
         "block_number": 26227049,
-        "bound_at": "2026-11-29T14:00:00Z",
+        "bound_at": "2026-11-29T15:00:00Z",
         "custodian_reference": "networkmuseum.6529.eth",
         "from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
         "instrument_sha256": "sha256:7126cb5d5f906f363463155a8c9c258203494ae6420ac6888dec12735cf5cf9b",

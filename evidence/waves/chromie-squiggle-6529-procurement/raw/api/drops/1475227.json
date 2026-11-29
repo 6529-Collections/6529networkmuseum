@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:46:57.939Z",
+  "projection": {
+    "author_handle": "gpebbles",
+    "created_at": 1790693884861,
+    "created_at_iso": "2026-09-29T14:58:04.861Z",
+    "drop_type": "CHAT",
+    "id": "9744ecf8-382c-4b64-824e-8f1529afb1ec",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "https://www.gondi.xyz/collections/chromie-squiggle-by-snowfro/5173",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1475227,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2826,
+  "response_sha256": "sha256:1bdd32980e0c35ef728d50d44fec6e9bdd2a7d748bbe71a04d742afffaa5b45c",
+  "source_url": "https://api.6529.io/api/drops/9744ecf8-382c-4b64-824e-8f1529afb1ec"
+}

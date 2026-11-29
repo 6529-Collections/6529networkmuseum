@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x11f08d929e42745ce418ea742ca8bdf0dd3a2c8adbff3bed5e6cc426fa49a8c8"
+      "digest": "0x3c9b2a6c8e8ee9e5fb6e217e740f94b8efb95c8c8348d49ab93a4623f1af2658"
     },
-    "effectiveAt": 1795960800,
+    "effectiveAt": 1795964400,
     "recordType": "RIGHTS_STATEMENT",
     "schemaId": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "basis": "Under the Chromie Squiggles NFT License the artist, Erick Calderon (Snowfro), owns all intellectual property in the work; the current owner of the token holds a licence to use, copy and display it for non-commercial purposes, and the licence encourages display by museums for the public and scholarly recognition of generative art. The work may not be modified, cropped or recoloured, used to advertise or endorse, or made the basis of a derivative work. The token metadata and the contract name the licence as NFT License.",
     "constructor": {
       "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
-      "observed_at": "2026-11-29T14:00:00Z",
+      "observed_at": "2026-11-29T15:00:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T14:00:00Z",
-    "effective_at": "2026-11-29T14:00:00Z",
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
     "events": [
       {
         "authority_reference": "6529NM.2026.006.AQA-01",
@@ -55,59 +55,59 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/manifest.json"
           }
         ],
-        "occurred_at": "2026-11-29T14:00:00Z"
+        "occurred_at": "2026-11-29T15:00:00Z"
       }
     ],
     "grants": {
       "accessibility": {
         "basis": "Alt text, long descriptions and captions describe the work without altering it.",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "ai_training": {
         "basis": "The licence grants no use as training material.",
         "grant_status": "denied",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "derivative_use": {
         "basis": "The licence bars derivative works except the owner's personal, non-commercial use.",
         "grant_status": "denied",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "exhibition": {
         "basis": "The Museum, as owner of the token, displays the work and its live generator, uncropped and unaltered, with credit.",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "migration_emulation": {
         "basis": "Rendering the on-chain script with the token hash in another environment reproduces the same work; the rendering must not change its shapes or colours.",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "preservation": {
         "basis": "The Museum keeps copies of the script, hash, metadata and still for archival and educational purposes.",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "print": {
         "basis": "The Museum makes no print or merchandise use; the licence limits commercial merchandise.",
         "grant_status": "denied",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "publication": {
         "basis": "Non-commercial Museum publication of the work, its images and its catalogue entry, uncropped and unaltered, with credit.",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "reproduction": {
         "basis": "Copies for the Museum's non-commercial display, publication and study, uncropped and unaltered.",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       }
     },
     "object_id": "6529NM.2026.006.01",
-    "observed_at": "2026-11-29T14:00:00Z",
-    "payload_sha256": "sha256:1ed0a075042e5be6cb2757f1483527daa3b354bafccd870d5f2d976be8d34a53",
+    "observed_at": "2026-11-29T15:00:00Z",
+    "payload_sha256": "sha256:24780b300d71b81add7cdde65c54294f05444f7343bb9ffde13d719e6a8cc019",
     "record_id": "6529NM.2026.006.RIGHTS.01",
     "record_status": "review_pending",
     "record_type": "RIGHTS_STATEMENT",

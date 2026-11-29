@@ -42,7 +42,7 @@ DISPLAY_ID = f"{ACCESSION_ID}.DISPLAY-01"
 DECISION_ID = "6529NM-GOV-1400081"
 ACCESSION_ROOT = ROOT / "records" / "accessions" / ACCESSION_ID
 
-CONSTRUCTED_AT = "2026-11-29T14:00:00Z"
+CONSTRUCTED_AT = "2026-11-29T15:00:00Z"
 CONSTRUCTOR = {"id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29", "observed_at": CONSTRUCTED_AT, "role": "constructor"}
 MUSEUM_ADDRESS = "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
 CUSTODY_ACCOUNT = f"eip155:1:{MUSEUM_ADDRESS}"
@@ -53,10 +53,10 @@ TITLE = "Chromie Squiggle #6529"
 CREATOR = "Snowfro (Erick Calderon)"
 GENERATOR_URI = f"https://generator.artblocks.io/1/{CONTRACT}/{TOKEN_ID}"
 METADATA_URI = f"https://token.artblocks.io/1/{CONTRACT}/{TOKEN_ID}"
-CREDIT = (
-    f"Snowfro (Erick Calderon), Chromie Squiggle #6529, 2021. Ethereum token {CAIP19}. "
-    "Purchased with the proceeds of Meme Card #550, organized by RegularDad, and a contribution from "
-    "MadaCollects; sale arranged by SquiggleDAO, 2026."
+CREDIT = "Purchased with the proceeds of Meme Card #550, proposed by RegularDad, and a contribution from MadaCollects, 2026"
+MEDIUM = (
+    "Interactive generative script (JavaScript with p5.js 1.0.0) and token hash, stored on Ethereum and drawn live in a "
+    "browser; ERC-721 token"
 )
 LICENCE_URL = "https://www.squigglefoundation.org/squigglelicense"
 
@@ -489,7 +489,7 @@ def acquisition_authorization(facts: Facts) -> dict[str, Any]:
                 "The card's terms do not name the purchase wallet or describe how the seller would be paid.",
                 "The card's terms state no rights or display requirements.",
             ],
-            "public_credit": "Purchased with the proceeds of Meme Card #550, organized by RegularDad, and a contribution from MadaCollects; sale arranged by SquiggleDAO, 2026",
+            "public_credit": CREDIT,
             "seller": {"address_disclosure": "accession_lot_provenance_schedule", "provenance_record_id": ACCESSION_ID, "role": "earlier_private_holder"},
             "source": {"source_record_ids": [DECISION_ID]},
             "token_selection": {
@@ -692,7 +692,7 @@ def object_record(facts: Facts) -> dict[str, Any]:
             "current_state": "accessioned",
             "display": {"credit_line": CREDIT, "manifest_uri": BLOB + f"records/accessions/{ACCESSION_ID}/public/web-presentation-authority.md", "observed_at": CONSTRUCTED_AT, "status": "ready_with_conditions"},
             "evidence_grade": "A/B/C",
-            "medium": "On-chain generative software (p5.js 1.0.0) with a token-specific hash; Ethereum ERC-721 token on the original Art Blocks contract; live, interactive browser generator",
+            "medium": MEDIUM,
             "object_id": OBJECT_ID,
             "preservation": {
                 "fixity_sha256": file_sha256(f"{TECHNICAL}/manifest.json"),

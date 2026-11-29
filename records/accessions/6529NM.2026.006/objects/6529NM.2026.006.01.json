@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x78163f1de9765320d2b2d951d4a34e90d2d609d668d29ce8d611e6a587e7d582"
+      "digest": "0x73195bdc6fbd9cb792261a8761e3c822adcdecf8cb535a704cd748bacd6349ed"
     },
-    "effectiveAt": 1795960800,
+    "effectiveAt": 1795964400,
     "recordType": "WORK_DESCRIPTION",
     "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
     "signatureHash": {
@@ -61,7 +61,7 @@
       "metadata": "amber",
       "method": "Reviewed the exact token, the finalized owner, the Transfer census, the locked on-chain project script and token hash, the Art Blocks metadata and the preview still.",
       "narrative": "Token identity, hash, finalized custody and the locked on-chain script are verified. The p5.js library, the Art Blocks metadata and the live generator are service dependencies until the Museum renders the work from on-chain sources in a second environment.",
-      "observed_at": "2026-11-29T14:00:00Z",
+      "observed_at": "2026-11-29T15:00:00Z",
       "protocol_state": "ERC-721 non-static generative software on the original Art Blocks contract; p5.js 1.0.0; interactive browser renderer",
       "rendering": "amber",
       "script": "green",
@@ -69,28 +69,28 @@
     },
     "constructor": {
       "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
-      "observed_at": "2026-11-29T14:00:00Z",
+      "observed_at": "2026-11-29T15:00:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T14:00:00Z",
+    "created_at": "2026-11-29T15:00:00Z",
     "creator": "Snowfro (Erick Calderon)",
-    "credit_line": "Snowfro (Erick Calderon), Chromie Squiggle #6529, 2021. Ethereum token eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529. Purchased with the proceeds of Meme Card #550, organized by RegularDad, and a contribution from MadaCollects; sale arranged by SquiggleDAO, 2026.",
+    "credit_line": "Purchased with the proceeds of Meme Card #550, proposed by RegularDad, and a contribution from MadaCollects, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Snowfro (Erick Calderon), Chromie Squiggle #6529, 2021. Ethereum token eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529. Purchased with the proceeds of Meme Card #550, organized by RegularDad, and a contribution from MadaCollects; sale arranged by SquiggleDAO, 2026.",
+      "credit_line": "Purchased with the proceeds of Meme Card #550, proposed by RegularDad, and a contribution from MadaCollects, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/web-presentation-authority.md",
-      "observed_at": "2026-11-29T14:00:00Z",
+      "observed_at": "2026-11-29T15:00:00Z",
       "status": "ready_with_conditions"
     },
-    "effective_at": "2026-11-29T14:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
     "evidence_grade": "A/B/C",
-    "medium": "On-chain generative software (p5.js 1.0.0) with a token-specific hash; Ethereum ERC-721 token on the original Art Blocks contract; live, interactive browser generator",
+    "medium": "Interactive generative script (JavaScript with p5.js 1.0.0) and token hash, stored on Ethereum and drawn live in a browser; ERC-721 token",
     "object_id": "6529NM.2026.006.01",
-    "observed_at": "2026-11-29T14:00:00Z",
-    "payload_sha256": "sha256:f4f452178cb1180672a2509b44c342fff6f8c0a9852afd62057a17b489cf6822",
+    "observed_at": "2026-11-29T15:00:00Z",
+    "payload_sha256": "sha256:4c398cfe881824053c6b4c082a39ec22d360f1c39342af79bdd2fb38cbe1c8f0",
     "preservation": {
       "fixity_sha256": "sha256:7b061295306a2045d22885b0d20095d7867762d866d99e26bcd7b52719138113",
-      "observed_at": "2026-11-29T14:00:00Z",
+      "observed_at": "2026-11-29T15:00:00Z",
       "package_uri": "https://github.com/6529-Collections/6529networkmuseum/tree/main/evidence/chromie-squiggle-6529-technical",
       "render_environment": "The live Art Blocks generator is the primary browser display. The Museum retains the on-chain script, the token hash, the metadata and the official still.",
       "status": "in_progress"
@@ -123,55 +123,55 @@
         "basis": "Alt text, long descriptions and captions describe the work without altering it. Under the Chromie Squiggles NFT License the artist, Erick Calderon (Snowfro), owns all intellectual property in the work; the current owner of the token holds a licence to use, copy and display it for non-commercial purposes, and the licence encourages display by museums for the public and scholarly recognition of generative art. The work may not be modified, cropped or recoloured, used to advertise or endorse, or made the basis of a derivative work. The token metadata and the contract name the licence as NFT License.",
         "evidence_ref": "6529NM.2026.006.RIGHTS.01",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "ai_training": {
         "basis": "The licence grants no use as training material. Under the Chromie Squiggles NFT License the artist, Erick Calderon (Snowfro), owns all intellectual property in the work; the current owner of the token holds a licence to use, copy and display it for non-commercial purposes, and the licence encourages display by museums for the public and scholarly recognition of generative art. The work may not be modified, cropped or recoloured, used to advertise or endorse, or made the basis of a derivative work. The token metadata and the contract name the licence as NFT License.",
         "evidence_ref": "6529NM.2026.006.RIGHTS.01",
         "grant_status": "denied",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "derivative_use": {
         "basis": "The licence bars derivative works except the owner's personal, non-commercial use. Under the Chromie Squiggles NFT License the artist, Erick Calderon (Snowfro), owns all intellectual property in the work; the current owner of the token holds a licence to use, copy and display it for non-commercial purposes, and the licence encourages display by museums for the public and scholarly recognition of generative art. The work may not be modified, cropped or recoloured, used to advertise or endorse, or made the basis of a derivative work. The token metadata and the contract name the licence as NFT License.",
         "evidence_ref": "6529NM.2026.006.RIGHTS.01",
         "grant_status": "denied",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "exhibition": {
         "basis": "The Museum, as owner of the token, displays the work and its live generator, uncropped and unaltered, with credit. Under the Chromie Squiggles NFT License the artist, Erick Calderon (Snowfro), owns all intellectual property in the work; the current owner of the token holds a licence to use, copy and display it for non-commercial purposes, and the licence encourages display by museums for the public and scholarly recognition of generative art. The work may not be modified, cropped or recoloured, used to advertise or endorse, or made the basis of a derivative work. The token metadata and the contract name the licence as NFT License.",
         "evidence_ref": "6529NM.2026.006.RIGHTS.01",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "migration_emulation": {
         "basis": "Rendering the on-chain script with the token hash in another environment reproduces the same work; the rendering must not change its shapes or colours. Under the Chromie Squiggles NFT License the artist, Erick Calderon (Snowfro), owns all intellectual property in the work; the current owner of the token holds a licence to use, copy and display it for non-commercial purposes, and the licence encourages display by museums for the public and scholarly recognition of generative art. The work may not be modified, cropped or recoloured, used to advertise or endorse, or made the basis of a derivative work. The token metadata and the contract name the licence as NFT License.",
         "evidence_ref": "6529NM.2026.006.RIGHTS.01",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "preservation": {
         "basis": "The Museum keeps copies of the script, hash, metadata and still for archival and educational purposes. Under the Chromie Squiggles NFT License the artist, Erick Calderon (Snowfro), owns all intellectual property in the work; the current owner of the token holds a licence to use, copy and display it for non-commercial purposes, and the licence encourages display by museums for the public and scholarly recognition of generative art. The work may not be modified, cropped or recoloured, used to advertise or endorse, or made the basis of a derivative work. The token metadata and the contract name the licence as NFT License.",
         "evidence_ref": "6529NM.2026.006.RIGHTS.01",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "print": {
         "basis": "The Museum makes no print or merchandise use; the licence limits commercial merchandise. Under the Chromie Squiggles NFT License the artist, Erick Calderon (Snowfro), owns all intellectual property in the work; the current owner of the token holds a licence to use, copy and display it for non-commercial purposes, and the licence encourages display by museums for the public and scholarly recognition of generative art. The work may not be modified, cropped or recoloured, used to advertise or endorse, or made the basis of a derivative work. The token metadata and the contract name the licence as NFT License.",
         "evidence_ref": "6529NM.2026.006.RIGHTS.01",
         "grant_status": "denied",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "publication": {
         "basis": "Non-commercial Museum publication of the work, its images and its catalogue entry, uncropped and unaltered, with credit. Under the Chromie Squiggles NFT License the artist, Erick Calderon (Snowfro), owns all intellectual property in the work; the current owner of the token holds a licence to use, copy and display it for non-commercial purposes, and the licence encourages display by museums for the public and scholarly recognition of generative art. The work may not be modified, cropped or recoloured, used to advertise or endorse, or made the basis of a derivative work. The token metadata and the contract name the licence as NFT License.",
         "evidence_ref": "6529NM.2026.006.RIGHTS.01",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       },
       "reproduction": {
         "basis": "Copies for the Museum's non-commercial display, publication and study, uncropped and unaltered. Under the Chromie Squiggles NFT License the artist, Erick Calderon (Snowfro), owns all intellectual property in the work; the current owner of the token holds a licence to use, copy and display it for non-commercial purposes, and the licence encourages display by museums for the public and scholarly recognition of generative art. The work may not be modified, cropped or recoloured, used to advertise or endorse, or made the basis of a derivative work. The token metadata and the contract name the licence as NFT License.",
         "evidence_ref": "6529NM.2026.006.RIGHTS.01",
         "grant_status": "granted_with_conditions",
-        "observed_at": "2026-11-29T14:00:00Z"
+        "observed_at": "2026-11-29T15:00:00Z"
       }
     },
     "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
@@ -223,7 +223,7 @@
         "evidence_refs": [
           "6529NM-ACC-2026-006"
         ],
-        "observed_at": "2026-11-29T14:00:00Z",
+        "observed_at": "2026-11-29T15:00:00Z",
         "state": "accessioned"
       }
     ],
@@ -233,7 +233,7 @@
     "title_binding": {
       "basis": "Acquisition Authorization 6529NM.2026.006.AQA-01 and the institutional purchase title declaration in Accession Certificate 6529NM-ACC-2026-006 bind the holder's transferable token interest, delivered directly to the Museum and paid for in full, to this exact object.",
       "block_number": 26227049,
-      "bound_at": "2026-11-29T14:00:00Z",
+      "bound_at": "2026-11-29T15:00:00Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
       "instrument_sha256": "sha256:7126cb5d5f906f363463155a8c9c258203494ae6420ac6888dec12735cf5cf9b",

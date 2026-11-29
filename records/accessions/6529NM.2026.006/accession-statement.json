@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6681fe8d04edfbe1fafb9d7d2c5a8466bb174713f2d2f994212f2836f8f633ea"
+      "digest": "0x703ad4ef1589c519d211157f4af9734e66eee3fe8aada5b466be813032dfe9ca"
     },
-    "effectiveAt": 1795960800,
+    "effectiveAt": 1795964400,
     "recordType": "ACCESSION_LOT",
     "schemaId": "0xefb854ed3d30d5f3c03815c8b8abc70ae24738b2712e2cfd3a228a8c811939d4",
     "signatureHash": {
@@ -19,18 +19,18 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/accession-statement.json"
   },
   "payload": {
-    "acceptance_date": "2026-11-29T14:00:00Z",
+    "acceptance_date": "2026-11-29T15:00:00Z",
     "accession_number": "6529NM.2026.006",
     "accession_status": "complete",
     "acquisition_authorization_record": "6529NM.2026.006.AQA-01",
     "acquisition_method": "purchase",
     "constructor": {
       "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
-      "observed_at": "2026-11-29T14:00:00Z",
+      "observed_at": "2026-11-29T15:00:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T14:00:00Z",
-    "effective_at": "2026-11-29T14:00:00Z",
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
     "evidence_grade": "A/B/C",
     "evidence_refs": [
       {
@@ -58,12 +58,12 @@
         "evidence_class": "B",
         "label": "Public-safe projection of the Main Stage drop readback: WINNER",
         "notes": "drop_type WINNER; winning_context.place 1; decision time 2026-09-16T16:00:00.000Z; rating 60979208; raters_count 81; is_signed true as reported by the API (signature not verified). Profile objects and payment addresses are not retained.",
-        "observed_at": "2026-11-29T13:27:28.658Z",
-        "sha256": "sha256:981f5a74eaac2d95dc9757012180afb29a20731862e06dd1ee8780c7f3186d2d",
+        "observed_at": "2026-11-29T14:46:53.840Z",
+        "sha256": "sha256:8fdcdf62d75feb8a48bf6f8b45f12d978aa9de738cab39037190b66c2ca6f549",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/chromie-squiggle-6529-procurement/raw/api/main-stage-drop-21864547-9df2-46f0-9ef9-c6bf13814b5c.json"
       }
     ],
-    "formal_acceptance_date": "2026-11-29T14:00:00Z",
+    "formal_acceptance_date": "2026-11-29T15:00:00Z",
     "formal_acceptance_status": "formally_accepted",
     "governing_references": [
       "6529NM-GOV-1400081",
@@ -79,8 +79,8 @@
     "object_ids": [
       "6529NM.2026.006.01"
     ],
-    "observed_at": "2026-11-29T14:00:00Z",
-    "payload_sha256": "sha256:24fd915f14a78e140815d1206dbb065ed7eac4121754925c9a50bfcbf7ffcdd6",
+    "observed_at": "2026-11-29T15:00:00Z",
+    "payload_sha256": "sha256:8c3bd622273c157268e4c5f7cfe48bd0011c497d529c40cb6704fd7c9d149b3c",
     "preservation_manifest": {
       "active_stewardship_actions": [
         "retain the on-chain project script, token hash, metadata and preview still with their fixity",
@@ -186,7 +186,7 @@
       "record_control": {
         "constructor": {
           "actor_id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
-          "constructed_at": "2026-11-29T14:00:00Z",
+          "constructed_at": "2026-11-29T15:00:00Z",
           "role": "constructor"
         },
         "record_status": "constructed",
