@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2f103b014601acd9d362bec9045ad3942a0276f52126c41c32f24bffb16dd548"
+      "digest": "0x6648ef8aa9e490c652df3b95114b8a37ac48af2b333240aaf45cb6f2d45d0429"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -51,14 +51,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:64fe6348103dd3b23a3a89ba3b39f66ed878eab36963583685495730b1ac43d4",
+    "payload_sha256": "sha256:d455c1f36b204f7edb165f647714cccf4634116efdffc924264a888590218675",
     "preferred_label": "Mickey Smith",
     "profile": {
       "agent_kind": "PERSON",
@@ -86,7 +86,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -174,7 +174,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

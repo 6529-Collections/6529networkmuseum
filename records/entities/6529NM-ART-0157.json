@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc370df21da02fe9b356401970ca55399dccf3a06ab450a82389f87c063a43ed3"
+      "digest": "0xa3dd4ca9ce7d41a3d966fb3c75ba98ea287f493fb903c48278d992e020ce9350"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -63,14 +63,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:9df4e501fad86f0dcfd85755bebf484046386820ae845e0b813cf1d5e69b6807",
+    "payload_sha256": "sha256:b1751e8394090af8aa087358eab4dc1191103c23a6ddf76e8e1b55b075f88914",
     "preferred_label": "Unidentified photographer",
     "profile": {
       "authority": {
@@ -111,7 +111,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -206,7 +206,7 @@
             "uri": "https://broken-fisher-2f4.notion.site/Carousel-Curated-4d8fa5c7c1b041f8a5a67972e24c0e80"
           }
         ],
-        "summary": "The Museum uses this record for the unknown photographers of three colour slides from the first Carousel Curated drop: Carousel Curated #60, a volleyball game at Krimml, Austria, processed in January 1989; #23, a couple embracing beside a fire engine on red-bordered Kodachrome; and #1, a young woman in a convertible. Their records give no maker, and each slide may be by a different photographer."
+        "summary": "Three colour slides from the first Carousel Curated drop, released in March 2022, reached the archive without their photographers' names: Carousel Curated #60, a volleyball game at Krimml, Austria, processed in January 1989; #23, a couple embracing beside a fire engine, on red-bordered Kodachrome; and #1, a young woman in a convertible. Each may be by a different photographer."
       },
       "profile_type": "ARTIST"
     },
@@ -260,7 +260,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

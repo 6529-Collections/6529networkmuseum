@@ -22,7 +22,7 @@ The Museum holds *Carousel Curated #16*, released in the first drop in March 202
 
 The picture keeps her visit from the south-east before the couple married; the violet cast is what five decades have done to the film.
 
-The gift also holds three other slides from the same drop, *Carousel Curated #1*, *#23* and *#60*, whose original photographers are unknown. One shows a woman in a yellow dress seated in a convertible. A red-bordered Kodachrome shows a couple embracing beside a fire engine, and the third, processed in January 1989, a volleyball game in Krimml, Austria. The Krimml slide can be dated only by its processing; Godinho's can also be placed in a life.
+The gift also holds three other slides from the same drop, *Carousel Curated #1*, *#23* and *#60*, whose original photographers are unknown. One shows a woman in yellow seated in a convertible. A red-bordered Kodachrome shows a couple embracing beside a fire engine, and the third, processed in January 1989, a volleyball game in Krimml, Austria. The Krimml slide can be dated only by its processing; Godinho's can also be placed in a life.
 
 ## Sources
 

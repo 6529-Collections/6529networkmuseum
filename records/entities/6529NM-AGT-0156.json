@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x298d2183fb2d7612d77ec904eae1542c73ae408cba122e7a1470af8c0a07d6ad"
+      "digest": "0x33d5b0c008027f40c3524f9fec696a3bcd7d6b30badccfcb0fea1ceaa3372906"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -57,14 +57,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:3642f33ef7eceaabaa3f14e8aa41d3473721de0d89f7ce8053ebd649efa9adfc",
+    "payload_sha256": "sha256:0719f6aa810177b54ae1141cd81479b2fe7c6b563feb00a4c0eba10aa399c2f3",
     "preferred_label": "Caitlin Cronenberg",
     "profile": {
       "agent_kind": "PERSON",
@@ -98,7 +98,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -199,7 +199,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

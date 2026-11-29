@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe66df4b566dcb2b1a3dba9532a2d6fd8e710ea152ebe08c53d91fb8743491df4"
+      "digest": "0x89f1ae9948a386623e809fe160b3fc11adf49c491d0aa652870db3ed9ab5bf6e"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -57,14 +57,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:0f7b00ec50262672fa9de0b565ee2b81301d2f48e287d3b3d3d47da2cc9ed3be",
+    "payload_sha256": "sha256:5595c386ffa4bd39df5ecd72d74b06adbb023d5fd7b12938fbcf98d8ad9d4b8c",
     "preferred_label": "Alejandro Cartagena",
     "profile": {
       "agent_kind": "PERSON",
@@ -98,7 +98,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -193,7 +193,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision to select The Assembly Collection as a gift, 6 November 2026",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

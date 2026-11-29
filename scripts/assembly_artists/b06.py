@@ -62,7 +62,7 @@ def alternate(value: str, kind: str, *sources: dict[str, str]) -> dict[str, obje
     return {"value": value, "variant_role": "alternate", "source_kind": kind, "sources": list(sources)}
 
 
-WAVE_DECISION = source("Decision to select The Assembly Collection as a gift, 6 November 2026", DECISION, "2026-11-29T13:21:05.128Z", "B")
+WAVE_DECISION = source("The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection", DECISION, "2026-11-29T13:21:05.128Z", "B")
 WAVE_PROPOSAL = source("Proposal and gift schedule, The Assembly Collection, 2026", "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac", "2026-11-29T13:21:05.128Z", "B")
 
 CARTAGENA_TOKEN = source("Token metadata, Siblings #14, The Alejandro Cartagena Archive (OpenSea metadata service)", "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000001600000000001", TOKEN_AT, "B")
@@ -247,7 +247,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "unavailable",
             "study": study("unidentified-photographer"),
-            "summary": "The Museum uses this record for the unknown photographers of three colour slides from the first Carousel Curated drop: Carousel Curated #60, a volleyball game at Krimml, Austria, processed in January 1989; #23, a couple embracing beside a fire engine on red-bordered Kodachrome; and #1, a young woman in a convertible. Their records give no maker, and each slide may be by a different photographer.",
+            "summary": "Three colour slides from the first Carousel Curated drop, released in March 2022, reached the archive without their photographers' names: Carousel Curated #60, a volleyball game at Krimml, Austria, processed in January 1989; #23, a couple embracing beside a fire engine, on red-bordered Kodachrome; and #1, a young woman in a convertible. Each may be by a different photographer.",
             "areas": ["colour slide film", "found photographs"],
             "role_contexts": ["unidentified photographer of found colour slides"],
             "authority_sources": [UNKNOWN_60, UNKNOWN_23, UNKNOWN_1, CAROUSEL_WIKI, WAVE_DECISION],

@@ -2,7 +2,7 @@
 
 *Photographers unknown; three colour slides from the first Carousel Curated drop, 2022*
 
-Three slides in the gift reached Carousel Curated without their makers' names. What survives is the picture and the frame the archive put around it: the name of the person who submitted it, a processing date and a place where the slide recorded them, and a list of what the picture shows. The three slides show how much a found photograph keeps when its maker is lost, and how much of its meaning the archive has to supply.
+Three slides in the gift reached Carousel Curated without their makers' names, and two of them without a date or a place. In place of a caption, the archive filed those two by tags for what they show: a car, a fire engine, a couple, a kiss. The tags list objects and miss what each photographer framed: men in dark uniforms dragging a hose behind the embracing couple, and a hillside of houses above the water behind a woman in a convertible.
 
 ## How the archive framed them
 
@@ -12,7 +12,7 @@ For these slides the record is thin. *Carousel Curated #60*, submitted by Nyimas
 
 ## Found slides
 
-A colour slide is a single positive image on the film the camera exposed, mounted in a small frame for projection. Each slide is therefore an original. When a family's slides leave the house, the pictures go out without the captions, conversations and slideshows that once explained them. Carousel's tags restore a kind of order, by subject, colour and setting, while the people in the pictures stay unnamed. The scans keep the slides' physical edges: the black of the mount around *#60*, the rounded red border of the Kodachrome mount on *#23*, the worn margin of the film on *#1*.
+A colour slide is a single positive image on the film the camera exposed, mounted in a small frame for projection. Each slide is therefore an original. A slide that leaves the people who made it loses its captions and the slideshow talk that once explained it. Carousel's tags sort the slides again by subject, colour and setting, and the people in the pictures stay unnamed. The scans keep the slides' physical edges: the black of the mount around *#60*, the rounded red border of the Kodachrome mount on *#23*, the worn margin of the film on *#1*.
 
 ## In the Assembly gift
 
@@ -20,9 +20,9 @@ A colour slide is a single positive image on the film the camera exposed, mounte
 
 *Carousel Curated #23* is a street scene with two subjects. In the foreground a young couple embraces on the pavement: the man in a tan coat, the woman in a navy dress with a flower pinned at her shoulder, her face pressed into his. Behind them a red fire engine with brass fittings stands at the kerb, and men in dark uniforms drag a hose across the road. Palm trees, low bungalows and power lines fill the background. At the left edge a hand holds a small camera, so a second photographer was at work beside the first.
 
-*Carousel Curated #1* is a portrait at close range. A young woman with waved blonde hair, in a sleeveless yellow blouse, sits in a pale blue and white convertible and looks straight at the camera, unsmiling. Behind her a hillside thick with houses and trees rises above a stretch of water.
+*Carousel Curated #1* is a portrait at close range. A young woman with waved blonde hair, dressed in sleeveless yellow, sits in a pale blue and white convertible and looks straight at the camera, unsmiling. Behind her a hillside thick with houses and trees rises above a stretch of water.
 
-The three slides came from three submitters and probably from three different photographers. The Museum records them under one shared name because none of them can be attributed. Beside them, *Carousel Curated #16* by Silomar Godinho shows what a slide gains when its family's account travels with it.
+The three slides came from three submitters and probably from three different photographers, and none of them can be attributed. Each photographer is known only by where they stood: above a game in the mountains, at the kerb beside another camera, close beside a parked convertible.
 
 ## Sources
 
