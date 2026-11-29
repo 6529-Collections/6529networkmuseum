@@ -50,8 +50,9 @@ WORKS: dict[int, dict[str, object]] = {
             "Collection."
         ),
         "alt": (
-            "Green lily pads mottled with rust float on dark water in the lower left, with one closed white-and-orange "
-            "bud among them; the upper part of the frame is black water with faint reflections of trees."
+            "Colour photograph of green lily pads mottled with rust floating on dark water in the lower left, with "
+            "one closed white-and-orange bud among them; the upper part of the frame is black water with faint "
+            "reflections of trees."
         ),
         "sources": [("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
     },
@@ -64,13 +65,13 @@ WORKS: dict[int, dict[str, object]] = {
         "label": (
             "A nude figure stands behind the hammered glass of a shower door. The glass breaks the body into soft, "
             "pebbled patches of pink and tan; dark curls frame the head, and a spot of red marks the mouth. Posture "
-            "and the warmth of skin come through the glass while every detail dissolves. Woodward treats a private, "
-            "daily moment as a study in concealment. The Assembly Collection also holds her *Nymphaeaceae #1* and "
-            "*Tani and her daughters*."
+            "and the warmth of skin come through the glass while every detail dissolves. The title gives the sitter "
+            "only an initial. Woodward issued the photograph on Foundation in November 2021 as a single edition, and "
+            "her *Nymphaeaceae #1* and *Tani and her daughters* came to the Museum with it."
         ),
         "alt": (
-            "A nude figure with dark curly hair, seen through textured shower glass that breaks the body into blurred "
-            "pink and tan patches; a touch of red marks the lips."
+            "Colour photograph of a nude figure with dark curly hair seen through textured shower glass, which breaks "
+            "the body into blurred pink and tan patches; a touch of red marks the lips."
         ),
         "sources": [("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
     },
@@ -84,15 +85,15 @@ WORKS: dict[int, dict[str, object]] = {
             "Two nude women kneel at the foot of an old tree, heads bowed toward each other and hands pressed to the "
             "earth. The trunk rises behind them in folds of grey bark, and its roots spread across the ground like "
             "the limbs of another body. Warm gold light gives skin and bark one palette. Wagner's caption places the "
-            "pair \"in-between the infinite soil and mutable flesh\" and dates the photograph to September 2021. With "
-            "*Druid's Prayer #2*, it belongs to the collection's staged photographs, in which an ordinary setting "
-            "carries something charged."
+            "pair \"in-between the infinite soil and mutable flesh\" and dates the photograph to September 2021. She "
+            "issued it on Foundation on 11 October 2021, the same day as *Druid's Prayer #2*, which came to the "
+            "Museum with it."
         ),
         "alt": (
-            "Two nude women kneel facing each other with heads bowed and hands on the soil, at the base of a huge tree "
-            "whose roots spread across the ground, in warm golden light."
+            "Colour photograph of two nude women kneeling face to face with heads bowed and hands on the soil, at the "
+            "base of a huge tree whose roots spread across the ground, in warm golden light."
         ),
-        "sources": [("Gift proposal", PROPOSAL_ARTISTS)],
+        "sources": [],
     },
     14: {
         "artist_key": "summer-wagner",
@@ -109,8 +110,8 @@ WORKS: dict[int, dict[str, object]] = {
             "water."
         ),
         "alt": (
-            "A nude woman with wet curly hair kneels in shallow brown water, bent forward with her hands under the "
-            "surface; ripples spread around her and her reflection lies below her."
+            "Colour photograph of a nude woman with wet curly hair kneeling in shallow brown water, bent forward with "
+            "her hands under the surface; ripples spread around her and her reflection lies below her."
         ),
         "sources": [],
     },
@@ -129,8 +130,8 @@ WORKS: dict[int, dict[str, object]] = {
             "everyday life in the South.\""
         ),
         "alt": (
-            "A person sits on a metal chair against a pale cinder-block wall in low sunlight, beside a pine tree whose "
-            "shadow falls across the wall; cups and bottles litter the sidewalk."
+            "Colour photograph of a person on a metal chair against a pale cinder-block wall in low sunlight, beside "
+            "a pine tree whose shadow falls across the wall; cups and bottles litter the sidewalk."
         ),
         "sources": [],
     },
@@ -149,8 +150,8 @@ WORKS: dict[int, dict[str, object]] = {
             "description of pictures with \"no gloss or overblown technique.\""
         ),
         "alt": (
-            "A young person in a pink sports top, blue shorts and flip-flops stands facing the camera on cracked "
-            "concrete under low sun, holding a plastic bag, with a service-station canopy and stacked tyres behind."
+            "Colour photograph of a young person in a pink sports top, blue shorts and flip-flops standing on cracked "
+            "concrete in low sun, holding a plastic bag, with a service-station canopy and stacked tyres behind."
         ),
         "sources": [],
     },
@@ -164,12 +165,13 @@ WORKS: dict[int, dict[str, object]] = {
             "In a dark garden, a woman in a loose white blouse sits on a chair with her daughters wrapped around her. "
             "A curly-haired child on her lap presses close, another girl leans in from behind, and their hair hides "
             "every face. Sunlight falls through the leaves in patches, and orange cosmos flowers rise on long stems "
-            "in the foreground. Woodward's caption reads \"Tani and her daughters, in the flowers,\" and she names "
-            "early motherhood and \"the whirring visual hum of domesticity\" as the subjects of her work."
+            "in the foreground. Woodward's caption reads \"Tani and her daughters, in the flowers,\" and her statement "
+            "says her work often attends to \"the early motherhood experience and the whirring visual hum of "
+            "domesticity.\""
         ),
         "alt": (
-            "A woman in a white blouse sits in a shaded garden holding two young girls close, their faces hidden in "
-            "each other's hair; the younger child sits on her lap, and orange flowers rise in the foreground."
+            "Colour photograph of a woman in a white blouse in a shaded garden, holding two young girls whose faces "
+            "are hidden in each other's hair; the younger sits on her lap, and orange flowers rise in the foreground."
         ),
         "sources": [("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
     },
@@ -181,10 +183,11 @@ WORKS: dict[int, dict[str, object]] = {
         "medium": "Digital photograph, black and white; JPEG",
         "label": (
             "Three children, streaked and caked with mud, clamber over a large black rubber tube. One hugs it with "
-            "both arms and looks down, a second climbs higher, and a third has turned away from the camera. The "
-            "black-and-white print turns mud on skin and on rubber into one grey texture. Tyler made the photograph "
-            "in 2015 for *God's People*, the series he began in 2013. Mark Reddy describes the series as Tyler's "
-            "exploration of his roots in the South; here those roots include children at play in the mud."
+            "both arms and looks down, a second climbs higher, and a third has turned away from the camera. In black "
+            "and white, mud on skin and mud on rubber become one grey texture. Tyler made the photograph in 2015 for "
+            "*God's People*, the series he began in 2013. Mark Reddy's text for the series says Tyler traces his "
+            "\"cultural, political and personal roots\" through a candid record of portraits, landscapes and still "
+            "life."
         ),
         "alt": (
             "Black-and-white photograph of three mud-covered children climbing over a large black rubber tube; one in "
@@ -202,14 +205,14 @@ WORKS: dict[int, dict[str, object]] = {
             "A figure stands shoulder-deep in dark water, head bowed beneath a mass of curls and both hands raised to "
             "the head. Skin and fingers shine gold against the green-black water, which moves in slow ripples for the "
             "ten seconds of the work. Sinclair's note calls it a return to \"the series that i first began with, "
-            "reimagining the artwork as i am now,\" and names its means as photography and generative work. It is one "
-            "of the collection's moving images, which carry photography into time."
+            "reimagining the artwork as i am now,\" and names its means as photography and generative work. She adds "
+            "that \"stepping into the depths was a risk, but it submerged me in purpose.\""
         ),
         "alt": (
-            "A figure with a large mass of curly hair stands shoulder-deep in dark rippling water, head bowed and both "
-            "hands raised to the head, the skin and hands shining gold."
+            "Ten-second silent video of a figure with a mass of curly hair standing shoulder-deep in dark rippling "
+            "water, head bowed and both hands raised to the head, the skin and hands shining gold."
         ),
-        "sources": [("Gift proposal", PROPOSAL_MOVING_IMAGES)],
+        "sources": [],
     },
     20: {
         "artist_key": "chadwick-tyler",
@@ -220,13 +223,14 @@ WORKS: dict[int, dict[str, object]] = {
         "label": (
             "A girl in a red-and-white majorette costume walks down a parade route, her braided hair gathered in a "
             "bun and her gaze turned aside. Behind her, girls in matching costumes carry batons along the double "
-            "yellow line, and spectators crowd the kerb. She stands apart from the procession in expression as much "
-            "as in focus: the others smile toward the crowd, and she looks somewhere else. Tyler made the photograph "
-            "in 2018 for *God's People*, his series on everyday life in the South, begun in 2013."
+            "yellow line, and spectators crowd the kerb. The others smile toward the crowd; she looks away, and she "
+            "is the one figure in sharp focus. Tyler took the photograph in 2018, five years into *God's People*, his "
+            "series on everyday life in the South."
         ),
         "alt": (
-            "A young girl in a red-and-white majorette costume walks in a street parade looking to one side; behind "
-            "her, other girls in costumes carry batons along a yellow centre line past spectators."
+            "Colour photograph of a young girl in a red-and-white majorette costume walking in a street parade and "
+            "looking to one side; behind her, girls in costume carry batons along a yellow centre line past "
+            "spectators."
         ),
         "sources": [],
     },
@@ -245,24 +249,23 @@ WORKS: dict[int, dict[str, object]] = {
             "his series *APIARY*."
         ),
         "alt": (
-            "An old tyre leans against the base of a silver birch on dark, burnt ground, with a small animal skull "
-            "resting on top of the tyre and pale roots spreading out."
+            "Colour photograph of an old tyre leaning against the base of a silver birch on dark, burnt ground, with "
+            "a small animal skull resting on the tyre and pale roots spreading out."
         ),
         "sources": [],
     },
     22: {
         "artist_key": "claudia-pawlak",
         "title": "Impulse - Self Portrait",
-        "series": "Impulse",
+        "series": None,
         "date": _date(None),
         "medium": "Four photographs on medium-format colour film, scanned; JPEG",
         "label": (
             "Four square frames show the artist on a lawn before dark spruce trees, in an orange print dress, holding "
             "a bunch of lily of the valley. A garden hose sprays her from the side, and in each frame she laughs as "
             "the water arcs in. Her other hand grips the cable release that fires the camera. Pawlak calls the work "
-            "\"a performance about trust and submitting to the art form,\" made on a Hasselblad 503CX with Kodak "
-            "Portra 400 film. The grid keeps the order of the exposures, and the instant of release becomes the "
-            "subject."
+            "\"a performance about trust and submitting to the art form,\" made on a Hasselblad 503CX with Kodak Portra "
+            "400 film. Each frame is the instant she pressed the release."
         ),
         "alt": (
             "A grid of four square photographs of a woman in an orange dress holding lily of the valley on a lawn in "
@@ -284,10 +287,10 @@ WORKS: dict[int, dict[str, object]] = {
             "nonprofit, E.A.R.T.H. Lab, in support of their ecosex movement."
         ),
         "alt": (
-            "A still view of a forested mountainside in bright sun, crossed from top to bottom by a diagonal shaft of "
-            "light with a faint rainbow edge."
+            "One-minute colour video with sound of a forested mountainside in bright sun, crossed from top to bottom "
+            "by a diagonal shaft of light with a faint rainbow edge; the trees barely move."
         ),
-        "sources": [("Gift proposal", PROPOSAL_MOVING_IMAGES)],
+        "sources": [],
     },
     24: {
         "artist_key": "devendra-banhart",
@@ -299,13 +302,14 @@ WORKS: dict[int, dict[str, object]] = {
             "A mat of yellow-green algae fills the frame, thick and folded like a relief map, and shifts slightly "
             "over thirty seconds while a sound score plays. Banhart's text tells how the work began: driving up the "
             "California coast with an app called Scum Finder, he found \"the big one I had always been searching for,\" "
-            "dropped a contact microphone into it and recorded what came out. The work sets a photograph in slight "
-            "motion under that sound, and brings music into the collection's moving images."
+            "dropped a contact microphone into it and recorded what came out. The token's description names the "
+            "work's two parts: \"Photograph\" and \"Animated with Score.\""
         ),
         "alt": (
-            "A close view of a thick, folded mat of yellow-green algae filling the whole frame."
+            "Thirty-second colour video with sound: a thick, folded mat of yellow-green algae fills the whole frame "
+            "and shifts slightly."
         ),
-        "sources": [("Gift proposal", PROPOSAL_MOVING_IMAGES)],
+        "sources": [],
     },
     28: {
         "artist_key": "amanda-lopez",
@@ -322,15 +326,15 @@ WORKS: dict[int, dict[str, object]] = {
             "a crown."
         ),
         "alt": (
-            "The back of a head wrapped in a teal durag printed with the Louis Vuitton monogram, tied at the nape, "
-            "against a clear blue sky."
+            "Colour photograph of the back of a head wrapped in a teal durag printed with the Louis Vuitton monogram, "
+            "tied at the nape, against a clear blue sky."
         ),
         "sources": [],
     },
     29: {
         "artist_key": "laurent-chevalier",
-        "title": "#71",
-        "series": "Enough",
+        "title": "Enough #71",
+        "series": None,
         "date": _date(None),
         "medium": "Photograph from 35 mm black-and-white negative; JPEG",
         "label": (
@@ -338,8 +342,8 @@ WORKS: dict[int, dict[str, object]] = {
             "in a Calvin Klein T-shirt. The frame cuts off his face, so the exchange plays out between her reaching "
             "hand and the shadow of his arm across his jeans. Her own T-shirt carries a slogan about a prince and "
             "Daddy. A boy waits in a doorway behind them. Chevalier's *Enough* follows Black life in New York over "
-            "five years on 35 mm black-and-white film, with poems by Jamila Lysicott, in the line of street observers "
-            "such as Roy DeCarava."
+            "five years on 35 mm black-and-white film, with poems by Jamila Lysicott; the token's description names "
+            "Roy DeCarava among the observers before him."
         ),
         "alt": (
             "Black-and-white street photograph: a girl holding a paper bag reaches into the pocket of a tall man in a "
@@ -358,8 +362,8 @@ WORKS: dict[int, dict[str, object]] = {
             "Around this black-and-white portrait Diallo lays a border of cut-out photographs and painted line: "
             "carved masks, temple gateways, a tiger, an elephant, a skull, studio portraits of women. The border "
             "gathers images from many places and periods around one sitter. The work belongs to *Divine*, Diallo's "
-            "series on women, for which she works with body painters and mask makers and draws on mythology and "
-            "spiritual symbols."
+            "series of portraits of women, made with body painters and mask makers. The token's description quotes "
+            "her: \"I am not taking pictures, I am giving pictures.\""
         ),
         "alt": (
             "Black-and-white portrait of a young woman looking down, her braided hair sculpted into large coils with "
@@ -378,7 +382,7 @@ WORKS: dict[int, dict[str, object]] = {
             "above shaved sides, a ring passes through her nostril, and a single white painted line runs from her ear "
             "along the jaw and down the neck. The line is the only mark on the skin; it follows the profile like a "
             "contour drawn over the photograph. The portrait belongs to Diallo's *Divine*, made with body painters. "
-            "Diallo spends more time speaking with her sitters than photographing them."
+            "The token's description says she spends more time speaking with her sitters than photographing them."
         ),
         "alt": (
             "Profile portrait of a young woman with locs gathered high and shaved sides, a nose ring, and a thin white "
@@ -400,8 +404,8 @@ WORKS: dict[int, dict[str, object]] = {
             "belongs to, it turns to the tools of the studio portrait and to the photographers who used them."
         ),
         "alt": (
-            "Three old twin-lens reflex cameras, a Rolleiflex, a Lubitel 166 and a Yashica, on a wooden board, framed "
-            "by a collage of contact strips, portraits, a starfish, a shell and a feather."
+            "Colour photograph with collage: three old twin-lens reflex cameras, a Rolleiflex, a Lubitel 166 and a "
+            "Yashica, on a wooden board, framed by contact strips, portraits, a starfish, a shell and a feather."
         ),
         "sources": [],
     },
@@ -420,8 +424,8 @@ WORKS: dict[int, dict[str, object]] = {
             "outsider.\""
         ),
         "alt": (
-            "A grey-and-white speckled gyrfalcon perched on a small wooden shelf against a weathered plank wall, with "
-            "a leather strap hanging from its leg."
+            "Colour photograph of a grey-and-white speckled gyrfalcon perched on a small wooden shelf against a "
+            "weathered plank wall, with a leather strap hanging from its leg."
         ),
         "sources": [],
     },
@@ -430,17 +434,17 @@ WORKS: dict[int, dict[str, object]] = {
         "title": "Succulents #32",
         "series": "Bushes and Succulents",
         "date": _date(None),
-        "medium": "Digital photograph; JPEG",
+        "medium": "Colour photograph; JPEG",
         "label": (
             "A rosette of narrow silver-green leaves fills the frame. Each leaf is ribbed with a pale midline and "
-            "covered in fine hairs, and at the centre new growth curls inward in loose tendrils. The eye follows the "
-            "radiating lines and loses track of scale, as it does in Georgia O'Keeffe's flower paintings. Kuhn made "
-            "*Bushes and Succulents* after returning to the darkroom. The Assembly Collection holds this plant study "
-            "with *Bushes #32*, a solarized nude from the same series."
+            "covered in fine hairs, and at the centre new growth curls inward in loose tendrils. With the plant "
+            "filling the frame, nothing shows its size. The token's description compares *Bushes and Succulents* to "
+            "Georgia O'Keeffe's flower paintings and describes Kuhn's return to the darkroom for the series. *Bushes "
+            "#32*, a solarized nude from the same series, came to the Museum with this work."
         ),
         "alt": (
-            "Close view from above of a plant rosette with narrow, hairy silver-green leaves radiating from a centre "
-            "of curling new growth."
+            "Colour photograph, from above, of a plant rosette with narrow, hairy silver-green leaves radiating from "
+            "a centre of curling new growth."
         ),
         "sources": [],
     },
@@ -455,8 +459,7 @@ WORKS: dict[int, dict[str, object]] = {
             "lowered. Solarization reverses part of the tonal scale, so a bright line outlines the body and the skin "
             "takes on a metallic sheen against the grey ground. Kuhn returned to the darkroom for *Bushes and "
             "Succulents* and made it with women of many ages and body shapes; the process draws the figure as much as "
-            "it records it. The Assembly Collection holds this nude with *Succulents #32*, a plant study from the "
-            "same series."
+            "it records it. *Succulents #32*, a plant study from the same series, came to the Museum with this work."
         ),
         "alt": (
             "Solarized black-and-white photograph of a nude woman with a shaved head crouching on one knee, elbow on "
@@ -474,15 +477,13 @@ WORKS: dict[int, dict[str, object]] = {
             "Four people stand in a row on a grassy verge beside bare trees: an older woman in a green jacket, a "
             "woman in a pink cap who holds her arm, a bearded man in a navy fleece with his arm around them, and a "
             "boy whose hand he holds. They look like a family. For *Touching Strangers*, Renaldi asked strangers "
-            "across the United States to pose together, touching, before his 8 × 10 inch view camera. Beside Alec "
-            "Soth's *Dog Days, Bogotá*, also in the collection, the picture shows how much intimacy a photographer "
-            "can direct."
+            "across the United States to pose together, touching, before his 8 × 10 inch view camera."
         ),
         "alt": (
-            "Four people stand close in a row on grass beside bare trees: an older woman in a green jacket, a woman in "
-            "a pink cap, a bearded man in a navy fleece, and a boy holding the man's hand."
+            "Colour photograph of four people standing close in a row on grass beside bare trees: an older woman in a "
+            "green jacket, a woman in a pink cap, a bearded man in a navy fleece, and a boy holding the man's hand."
         ),
-        "sources": [("Gift proposal", PROPOSAL_ARTISTS)],
+        "sources": [],
     },
     37: {
         "artist_key": "julie-blackmon",
@@ -499,11 +500,11 @@ WORKS: dict[int, dict[str, object]] = {
             "her pictures quote."
         ),
         "alt": (
-            "Night view of a grey clapboard house with three lit windows: a curtain blowing out on the left, a man by "
-            "a red lamp with a woman's bare legs on the floor in the centre, and a Siamese cat on a blue settee on "
-            "the right."
+            "Colour photograph at night of a grey clapboard house with three lit windows: a curtain blowing out on "
+            "the left, a man by a red lamp with a woman's bare legs on the floor in the centre, a Siamese cat on a "
+            "blue settee on the right."
         ),
-        "sources": [("Gift proposal", PROPOSAL_ARTISTS)],
+        "sources": [],
     },
     38: {
         "artist_key": "julie-blackmon",
@@ -519,11 +520,10 @@ WORKS: dict[int, dict[str, object]] = {
             "no adult is in sight, and the idyll carries a hint of danger."
         ),
         "alt": (
-            "Four children on a teal blanket in a weedy field: a shirtless boy in a flat cap on a stool blowing smoke "
-            "rings, two children lying on cushions, and a girl looking up and laughing; a watermelon slice and snacks "
-            "lie nearby."
+            "Colour photograph of four children on a teal blanket in a weedy field: a shirtless boy in a flat cap on "
+            "a stool blowing smoke rings, two children lying on cushions, and a girl looking up and laughing."
         ),
-        "sources": [("Gift proposal", PROPOSAL_ARTISTS)],
+        "sources": [],
     },
     39: {
         "artist_key": "joey-l",
@@ -540,8 +540,8 @@ WORKS: dict[int, dict[str, object]] = {
             "gives the strange ground its human scale."
         ),
         "alt": (
-            "A man in a white shawl and patterned sarong walks away across a field of yellow sulphur crusts, green "
-            "pools and red mineral ground under a hazy sky."
+            "Colour photograph of a man in a white shawl and patterned sarong walking away across a field of yellow "
+            "sulphur crusts, green pools and red mineral ground under a hazy sky."
         ),
         "sources": [],
     },
@@ -559,9 +559,8 @@ WORKS: dict[int, dict[str, object]] = {
             "years, made the portrait there on 15 July 2015 for *New Yorkers*, her series of people at home."
         ),
         "alt": (
-            "An older man in a black cap and open plaid shirt sits in an office chair with his hand at his chin, in a "
-            "small room with dark green walls, a map of the United States and a radiator; a coffee cup is in the "
-            "foreground."
+            "Colour photograph of an older man in a black cap and open plaid shirt sitting in an office chair with "
+            "his hand at his chin, in a small room with dark green walls, a map of the United States and a radiator."
         ),
         "sources": [],
     },
@@ -579,15 +578,15 @@ WORKS: dict[int, dict[str, object]] = {
             "Confederate general carries that subject without a figure in the frame."
         ),
         "alt": (
-            "A weathered granite marker inscribed \"Arm of Stonewall Jackson, May 3, 1863\" stands in mown grass, with "
-            "green fields, trees and a split-rail fence beyond under a clear sky."
+            "Colour photograph of a weathered granite marker inscribed \"Arm of Stonewall Jackson, May 3, 1863\" in "
+            "mown grass, with green fields, trees and a split-rail fence beyond under a clear sky."
         ),
         "sources": [],
     },
     42: {
         "artist_key": "alberto-rizzo",
         "title": "Eye Shadow",
-        "series": "Rizzo Collection",
+        "series": None,
         "date": _date(None),
         "medium": "Photograph and drawing combined in the darkroom; JPEG",
         "label": (
@@ -598,8 +597,8 @@ WORKS: dict[int, dict[str, object]] = {
             "moved from fashion photography to shadow studies and cut paper over nearly forty years."
         ),
         "alt": (
-            "A stylized drawn face in flat tan with black outlines and red lips, with one realistic photographed blue "
-            "eye with lashes and pale green eye shadow; the other eye is suggested by a curved line."
+            "Photograph and drawing: a stylized face in flat tan with black outlines and red lips, with one "
+            "photographed blue eye with lashes and pale green eye shadow; the other eye is a curved line."
         ),
         "sources": [],
     },
@@ -614,7 +613,8 @@ WORKS: dict[int, dict[str, object]] = {
             "above her head, while a trailing vine of round leaves hangs over her shoulder. The raised arm both hides "
             "and frames the face. Elkins made a self-portrait every day for 377 days, from 30 March 2020 to 10 April "
             "2021, the day of her second vaccination, printing each as a cyanotype on pretreated cotton in whatever "
-            "sunlight she could find. *Anxious Pleasures* turns months of isolation into a daily practice."
+            "sunlight she could find. She printed them with what she had at hand: a budget printer, transparency film "
+            "and cotton sheets pretreated with cyanotype chemicals."
         ),
         "alt": (
             "Blue cyanotype self-portrait of a woman with one arm raised across her face and her hand spread above "
@@ -641,6 +641,46 @@ WORKS: dict[int, dict[str, object]] = {
         ),
         "sources": [],
     },
+}
+
+
+# The tombstone's artist line: nationality and dates only where a source states
+# them. Julie Blackmon and Delphine Diallo from their tokens' descriptions; Amy
+# Woodward from her Foundation profile; the others from the artist-practice
+# studies of batches B01-B10 (records/accessions/6529NM.2026.007/public/artists/).
+ARTIST_LINES: dict[str, str] = {
+    "amy-woodward": "Amy Woodward, Australian",
+    "summer-wagner": "Summer Wagner, born 1996",
+    "chadwick-tyler": "Chadwick Tyler",
+    "diana-sinclair": "Diana Sinclair, born 2004",
+    "robin-friend": "Robin Friend, British Australian, born 1983",
+    "claudia-pawlak": "Claudia Pawlak",
+    "misha-de-ridder": "Misha de Ridder, born 1971",
+    "devendra-banhart": "Devendra Banhart, born 1981",
+    "amanda-lopez": "Amanda Lopez, Mexican American",
+    "laurent-chevalier": "Laurent Chevalier",
+    "delphine-diallo": "Delphine Diallo, French-Senegalese, born 1977",
+    "kiliii-yuyan": "Kiliii Yuyan, born 1979",
+    "mona-kuhn": "Mona Kuhn, born 1969",
+    "richard-renaldi": "Richard Renaldi, born 1968",
+    "julie-blackmon": "Julie Blackmon, American, born 1966",
+    "joey-l": "Joey L, Canadian, born 1989",
+    "sally-davies": "Sally Davies",
+    "kris-graves": "Kris Graves, born 1982",
+    "alberto-rizzo": "Alberto Rizzo, Italian, 1931–2004",
+    "amy-elkins": "Amy Elkins, born 1979",
+}
+
+
+# Artist-practice studies of batches B01-B10, by artist key.
+STUDIES = {
+    key: f"records/accessions/6529NM.2026.007/public/artists/{key}-artist-practice.md"
+    for key in (
+        "summer-wagner", "chadwick-tyler", "diana-sinclair", "robin-friend", "misha-de-ridder",
+        "devendra-banhart", "amanda-lopez", "laurent-chevalier", "delphine-diallo", "kiliii-yuyan",
+        "mona-kuhn", "richard-renaldi", "julie-blackmon", "joey-l", "sally-davies", "kris-graves",
+        "alberto-rizzo", "amy-elkins",
+    )
 }
 
 

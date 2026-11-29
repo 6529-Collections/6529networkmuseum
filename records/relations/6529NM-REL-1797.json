@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe4b7533b26cae67cd9dd3055abf8f0d4956deb85180eb725781dee6718b2492a"
+      "digest": "0x5bddd77ad250f22e7de5d46c7cd0af3502a554ae2245648fbf5c3aff2af4c90d"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_RELATION",
@@ -37,14 +37,14 @@
       },
       {
         "evidence_class": "A",
-        "label": "Delivery receipts and custody at one finalized block",
+        "label": "Delivery to the Museum, 29 November 2026",
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00.000Z",
-    "payload_sha256": "sha256:679135fdcd62d02848d305a6ac8b4d65cbfe936770cfb880de71c5c83c11c750",
+    "payload_sha256": "sha256:9faef55c0ec8a2197f224bb1ef8e4cb40230f72e536615a8e13be8e0086a2618",
     "qualifier": {
       "accession_object_id": "6529NM.2026.007.018"
     },

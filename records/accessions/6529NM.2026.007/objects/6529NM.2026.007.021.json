@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe2c6e2bd20f686735775abe9d5a72e46a28e9285d518e8f0a1673d3c90dc4145"
+      "digest": "0x480089c81cdf576aae764b83a22af5ee234b652415833e4d26d6ea843858d13a"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -66,17 +66,17 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Robin Friend",
-    "credit_line": "Robin Friend, Bastard Countryside #13 Skull, n.d. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Robin Friend, Bastard Countryside #13 Skull, n.d. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
-      "status": "ready"
+      "status": "not_assessed"
     },
     "effective_at": "2026-11-29T14:30:00.000Z",
     "evidence_grade": "A/B/C",
-    "medium": "Photograph from 5 × 4 inch film; JPEG, 2,400 × 3,000 pixels",
+    "medium": "Photograph from 5 × 4 inch film; JPEG, 2,400 × 3,000 pixels; ERC-721 token on Ethereum, minted on Foundation, 28 July 2021",
     "metadata_snapshot": {
       "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
       "keccak256": "0xd773cbdbed2144cd1f7f28921e4b98802c99a566bb7eaad0b647c319a7c45cb9",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.021",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:c6240790d9ab7f2e09080f82aa23bd0e88e8843295a885e803d7084e24e37b6c",
+    "payload_sha256": "sha256:c182b728d25ea6eadf9aacac3a77a0e11b91c2c29879447fefcdbce8ccbf87c6",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

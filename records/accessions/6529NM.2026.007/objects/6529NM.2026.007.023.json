@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9deaae73f90777dd347f06a66af0f5c9564909fdc35cbfc340a87eeacbcd0929"
+      "digest": "0x4943e7ade7508215c18cefdc57ab36175187a0e21db359295e2a48c066a5eb71"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -66,17 +66,17 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Misha de Ridder",
-    "credit_line": "Misha de Ridder, water makes us wet, 2020. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Misha de Ridder, water makes us wet, 2020. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
-      "status": "ready"
+      "status": "not_assessed"
     },
     "effective_at": "2026-11-29T14:30:00.000Z",
     "evidence_grade": "A/B/C",
-    "medium": "Video, colour, sound, 60 seconds; QuickTime (H.264), 1,920 × 1,080 pixels",
+    "medium": "Video, colour, sound, 60 seconds; QuickTime (H.264), 1,920 × 1,080 pixels; ERC-721 token on Ethereum, minted on Foundation, 4 May 2021",
     "metadata_snapshot": {
       "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
       "keccak256": "0xd662c83fa25925e39c0a11c948d5bece0a730088ea8f04be43c463aae044d987",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.023",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:fc8d3b7d0d923c023555b6a92cddeabef948efcc74ff00c1c45af7361b8407bd",
+    "payload_sha256": "sha256:b23377cc2c44419331184deee8cec98106beb33262ea61235ae16d17e5e503af",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

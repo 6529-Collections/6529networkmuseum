@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7c6196348e5d7bca91abd52635e36d7d5faf98ca7baf036ae62353d18e9c0074"
+      "digest": "0x46658820c6ac825decdc673adead5bad8f9c83a310b21eb8f750b0ab5efa8d4f"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -66,17 +66,17 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Summer Wagner",
-    "credit_line": "Summer Wagner, Druid's Prayer #1, 2021. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Summer Wagner, Druid's Prayer #1, 2021. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
-      "status": "ready"
+      "status": "not_assessed"
     },
     "effective_at": "2026-11-29T14:30:00.000Z",
     "evidence_grade": "A/B/C",
-    "medium": "Digital photograph; JPEG, 6,000 × 4,000 pixels",
+    "medium": "Digital photograph; JPEG, 6,000 × 4,000 pixels; ERC-721 token on Ethereum, minted on Foundation, 11 October 2021",
     "metadata_snapshot": {
       "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
       "keccak256": "0xcbdfb918ed98e0d791ee6bc87b1e8f40b6dbd89e601fd804b9dae8bd144e898a",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.013",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:400add79d9c062053f2a19872ed40e60150b1a28b9383d81b5c8b6e898a07cf6",
+    "payload_sha256": "sha256:86f2b9077a82eb60e6648eabe2500bbce1e632ded017889c7c25d8f8c356a5ed",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

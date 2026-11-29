@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf7a82da8293a303e77ef4fd62d9b9009461229c75ea2f2740c03b6127c1b4f1c"
+      "digest": "0x5fc8470e9c26fc3328f387f2141e3a010f7814488a46b92a88a4a7eee16fc4dc"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -68,17 +68,17 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Amy Woodward",
-    "credit_line": "Amy Woodward, J in the shower #2, n.d. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Amy Woodward, J in the shower #2, n.d. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
-      "status": "ready"
+      "status": "not_assessed"
     },
     "effective_at": "2026-11-29T14:30:00.000Z",
     "evidence_grade": "A/B/C",
-    "medium": "Photograph; JPEG, 2,832 × 4,256 pixels",
+    "medium": "Photograph; JPEG, 2,832 × 4,256 pixels; ERC-721 token on Ethereum, minted on Foundation, 14 November 2021",
     "metadata_snapshot": {
       "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
       "keccak256": "0x3abc7347ff7b34357bcf571bc007ff2eba39847471581ee7c4dcef9319ca1413",
@@ -90,7 +90,7 @@
     },
     "object_id": "6529NM.2026.007.012",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:b04c6f1c1317b56190a84586ab35d8057f06a02d3ae42dcf3d2192f23a32c57b",
+    "payload_sha256": "sha256:aeb99e95b6f37b76ba286cb2561efd65c0f931b298a9525b54f88e3baaa5abb9",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1041e605aeea0c9ba0ad973c55fbf11292389d6182e611ee5dff87de2ec13bfa"
+      "digest": "0x43d5fc7af5c2fcc8f03da5bb4e6432af8997bfa3c62c5f60b28baa10e1c0b70a"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -66,17 +66,17 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Alberto Rizzo",
-    "credit_line": "Alberto Rizzo, Eye Shadow, n.d. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Alberto Rizzo, Eye Shadow, n.d. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
-      "status": "ready"
+      "status": "not_assessed"
     },
     "effective_at": "2026-11-29T14:30:00.000Z",
     "evidence_grade": "A/B/C",
-    "medium": "Photograph and drawing combined in the darkroom; JPEG, 3,972 × 5,329 pixels",
+    "medium": "Photograph and drawing combined in the darkroom; JPEG, 3,972 × 5,329 pixels; ERC-721 token on Ethereum, minted on Quantum Art, 3 November 2021",
     "metadata_snapshot": {
       "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
       "keccak256": "0x633a0908f5271d98693cd6ff1cc63135ac661588fdd8f6d30aa9b7f5c464abcc",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.042",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:cbf092c4759d1de1044d2c49d8dfabd6b7472c7e2f17bc7bbb4f14efdf0711b5",
+    "payload_sha256": "sha256:493517cf9a9e793e1b1fb4de861c9a9392d518fc45f741018392d331449c6a53",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x97fbd92dfde9798c51ad362b2fe15c7fb6601f85722e5d6b70fb78215e6f96cb"
+      "digest": "0x101367d3b6825eeab30875c4675cf32885a058244df0cd2f1630f49f6525225b"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -66,17 +66,17 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Amanda Lopez",
-    "credit_line": "Amanda Lopez, Sacred Crown, 2019. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Amanda Lopez, Sacred Crown, 2019. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
-      "status": "ready"
+      "status": "not_assessed"
     },
     "effective_at": "2026-11-29T14:30:00.000Z",
     "evidence_grade": "A/B/C",
-    "medium": "Digital photograph; JPEG, 3,536 × 4,500 pixels",
+    "medium": "Digital photograph; JPEG, 3,536 × 4,500 pixels; ERC-721 token on Ethereum, minted on Quantum Art, 20 January 2022",
     "metadata_snapshot": {
       "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
       "keccak256": "0xd8f763d10575f19633f4a5e819cb6d763d5d724f3fe817ee63c234acca6e92e5",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.028",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:395b1010b1501a10ec24edfdecbd7bcad7758900433281c515919cec3fd32b88",
+    "payload_sha256": "sha256:f5839f33a5c5325154dc9a0671c40c34641d3b3834c475a826c6eb069cc32387",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

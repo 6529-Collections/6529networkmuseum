@@ -270,8 +270,9 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
     artist_name = str(artist["name"])
     creator_name = artist_name
     date_display = str(date["display"])  # type: ignore[index]
-    credit = f"{artist_name}, {title}, {date_display}{'' if date_display.endswith('.') else '.'} The Assembly Collection, gift of punk6529, 2026."
-    medium = f"{work['medium']}, {pixels(media)}"
+    credit = "Gift of punk6529, 2026"
+    platform_name = "Foundation" if reading["contract"] == FOUNDATION else "Quantum Art"
+    medium = f"{work['medium']}, {pixels(media)}; ERC-721 token on Ethereum, minted on {platform_name}, {long_date(mint['block_time'])}"
     metadata = reading["metadata"]
     raw_metadata = EVIDENCE_DIR / metadata["raw"]
     metadata_keccak = "0x" + keccak256(raw_metadata.read_bytes()).hex()
@@ -497,7 +498,8 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
             "credit_line": credit,
             "manifest_uri": PRESENTATION_MANIFEST,
             "observed_at": CONSTRUCTED_AT,
-            "status": "ready",
+            # Set from the lot's presentation manifest when the media stream adds it.
+            "status": "not_assessed",
         },
         "effective_at": CONSTRUCTED_AT,
         "evidence_grade": "A/B/C",
@@ -549,30 +551,37 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
 
     # ---------------------------------------------------------------- entry
     series = work.get("series")
+    artist_line = catalogue.ARTIST_LINES[str(work["artist_key"])]
+    token_name = str(reading["metadata"]["name"])
+    if any(0x1D400 <= ord(char) <= 0x1D7FF for char in token_name):
+        # Screen readers spell out mathematical alphanumeric letters one by one.
+        token_name = f"*{title}*, set in Unicode mathematical sans-serif bold italic letters"
     title_line = f"*{title}*, {date_display}"
     if series:
         title_line = f"*{title}*, from the series *{series}*, {date_display}"
-    contract_name = "Foundation" if reading["contract"] == FOUNDATION else "Quantum Art"
     sources = [f"[token metadata]({reading['token_uri']})"]
+    if str(work["artist_key"]) in catalogue.STUDIES:
+        sources.append(f"[artist study]({blob(catalogue.STUDIES[str(work['artist_key'])])})")
     for label, path in work.get("sources", []):  # type: ignore[union-attr]
         target = str(path) if str(path).startswith("https://") else blob(str(path))
         sources.append(f"[{label[0].lower() + label[1:] if label.startswith('Gift') else label}]({target})")
     entry_lines = [
         f"# {title}",
         "",
-        f"**{artist_name}**  ",
+        "**" + artist_line.replace(artist_name, artist_name + "**", 1) + "  ",
         f"{title_line}  ",
         f"{medium}  ",
-        f"Ethereum token (ERC-721) on {contract_name}, token {reading['token_id']}, minted {long_date(mint['block_time'])}  ",
-        "The Assembly Collection. Gift of punk6529, 2026  ",
-        f"Object number {object_id}",
+        f"{object_id}  ",
+        credit,
         "",
         str(work["label"]),
+        "",
+        "## Record",
         "",
         f"**Alt text:** {work['alt']}",
         "",
         f"**Token:** `{reading['caip19']}`  ",
-        *([f"**Token name:** {reading['metadata']['name']}  "] if title != reading["metadata"]["name"] else []),
+        *([f"**Token name:** {token_name}  "] if title != reading["metadata"]["name"] else []),
         "**Sources:** " + ", ".join(sources) + ".",
         "",
     ]

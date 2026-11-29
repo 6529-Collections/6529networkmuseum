@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x66fbad9935c48d3a7117ff12ee840bceb40f59dfbefd51af59c01e4abdf63159"
+      "digest": "0x599ad29df575d744752da3544625744e9f4919f7c824daafce8010a26f41ab91"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -66,17 +66,17 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Delphine Diallo",
-    "credit_line": "Delphine Diallo, Samsara, 2018. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Delphine Diallo, Samsara, 2018. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
-      "status": "ready"
+      "status": "not_assessed"
     },
     "effective_at": "2026-11-29T14:30:00.000Z",
     "evidence_grade": "A/B/C",
-    "medium": "Photograph with collage; JPEG, 3,029 × 4,500 pixels",
+    "medium": "Photograph with collage; JPEG, 3,029 × 4,500 pixels; ERC-721 token on Ethereum, minted on Quantum Art, 30 December 2021",
     "metadata_snapshot": {
       "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
       "keccak256": "0x1a7b210cd854fa9d6dc1d402c2500e5cb2b1ecbf85607be7f41dd14f96bcba98",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.030",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:f360064981f36296f36cf4c797198eedf332883330138b4d7cfa42be4da4a3a4",
+    "payload_sha256": "sha256:d1685548faafd9dfdd80858b6e23372917179035fa65704a2d34a33cadec435c",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

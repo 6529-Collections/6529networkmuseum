@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xce437e9495e5029a97c2262aba9f5ba3324ce87fdb734692a28946c2d9e00fac"
+      "digest": "0x8142a37f2c69066dfdbbc847131e53135d7965e73cea5ada1e6cc2a5b2a2f326"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -66,17 +66,17 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Kris Graves",
-    "credit_line": "Kris Graves, The Arm of Stonewall Jackson, 2020. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Kris Graves, The Arm of Stonewall Jackson, 2020. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
-      "status": "ready"
+      "status": "not_assessed"
     },
     "effective_at": "2026-11-29T14:30:00.000Z",
     "evidence_grade": "A/B/C",
-    "medium": "Digital photograph; JPEG, 3,915 × 3,132 pixels",
+    "medium": "Digital photograph; JPEG, 3,915 × 3,132 pixels; ERC-721 token on Ethereum, minted on Quantum Art, 4 November 2021",
     "metadata_snapshot": {
       "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
       "keccak256": "0x5bc40d85f402230857a8fc8837dd415158140308cb652eb8c5674a82357f75dc",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.041",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:6562cd77ae5f4ba223b0ea78834ad6937faca2de3e1312a8392b0c7126e1884c",
+    "payload_sha256": "sha256:a183ef71e2e15739f7621811920fe52b2c7ab2662d7d13141cd8f3fe53300dd5",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

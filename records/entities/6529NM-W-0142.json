@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xceb929b51d28710021b572e65ed707e6f151ecbde4038f2a07437a211b746efc"
+      "digest": "0xa1af1c2ac00f1d49e0941641193d948b8f0ada07e2ed1dd993ad791eae7f7a73"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -35,14 +35,14 @@
         "evidence_class": "E",
         "label": "Object entry",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:0cc3ec994a22ece805c85aae2f54a37cf3780729091360d9109dd9834137c93d",
+        "sha256": "sha256:bebe115ba836a288e86616347ad588b14e34c316a29f64cddfb024dbe33a0b99",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.043.md"
       },
       {
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:546d7c7c6a62196aa26f96adc025a7b5557cd46fa5d52c25af3a1bd6c44537ad",
+        "sha256": "sha256:4a25dd887650715d28d215f27253fc53ee48fd91926560f8af90b425a09ac624",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.043.json"
       },
       {
@@ -54,7 +54,7 @@
       },
       {
         "evidence_class": "A",
-        "label": "Chain, metadata, mint and media readings for objects .011-.024 and .028-.044",
+        "label": "Ethereum and IPFS readings, 29 November 2026",
         "observed_at": "2026-11-29T14:12:57.396Z",
         "sha256": "sha256:ad979eed40c580c08c38a24766d0ade636609f462e4f31e00725ed617b4e8570",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7dc011df6b5f2cd51f0d5f54f8d7d26dc1ec9000343bb61b85e4c5027187e8ae",
+    "payload_sha256": "sha256:aa76dc1fb4a8dd387ba1aa4e6a0fee13a9ea6ba350963da1dc93a828e8752561",
     "preferred_label": "2021_0113",
     "profile": {
       "accession_entity_ids": [
@@ -96,7 +96,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:30:00.000Z",
-              "sha256": "sha256:546d7c7c6a62196aa26f96adc025a7b5557cd46fa5d52c25af3a1bd6c44537ad",
+              "sha256": "sha256:4a25dd887650715d28d215f27253fc53ee48fd91926560f8af90b425a09ac624",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.043.json"
             }
           ],
@@ -145,25 +145,25 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:0cc3ec994a22ece805c85aae2f54a37cf3780729091360d9109dd9834137c93d",
+          "sha256": "sha256:bebe115ba836a288e86616347ad588b14e34c316a29f64cddfb024dbe33a0b99",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.043.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:546d7c7c6a62196aa26f96adc025a7b5557cd46fa5d52c25af3a1bd6c44537ad",
+          "sha256": "sha256:4a25dd887650715d28d215f27253fc53ee48fd91926560f8af90b425a09ac624",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.043.json"
         },
         {
           "evidence_class": "A",
-          "label": "Chain, metadata, mint and media readings for objects .011-.024 and .028-.044",
+          "label": "Ethereum and IPFS readings, 29 November 2026",
           "observed_at": "2026-11-29T14:12:57.396Z",
           "sha256": "sha256:ad979eed40c580c08c38a24766d0ade636609f462e4f31e00725ed617b4e8570",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+      "identity_boundary": "The Museum owns the token; the artist keeps the copyright.",
       "lifecycle_observations": [
         {
           "evidence_refs": [
@@ -175,7 +175,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
             }
           ],
-          "notes": "Accessioned with The Assembly Collection, gift of punk6529.",
+          "notes": "Accessioned on 29 November 2026 with the Assembly Collection, a gift of punk6529.",
           "observation_id": "6529NM-W-OBS-0142",
           "observed_at": "2026-11-29T14:15:00.000Z",
           "source_record_ids": [
@@ -192,7 +192,7 @@
           "evidence_refs": [
             {
               "evidence_class": "A",
-              "label": "Delivery receipts and custody at one finalized block",
+              "label": "Delivery to the Museum, 29 November 2026",
               "observed_at": "2026-11-29T13:23:44.467Z",
               "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
@@ -207,19 +207,19 @@
           "target_type": "ERC721_TOKEN_MANIFESTATION"
         }
       ],
-      "medium": "Cyanotype on cotton; JPEG reproduction, 2,073 × 2,700 pixels",
+      "medium": "Cyanotype on cotton; JPEG reproduction, 2,073 × 2,700 pixels; ERC-721 token on Ethereum, minted on Quantum Art, 9 November 2021",
       "mint_fact": {
         "as_of": "2026-11-29T14:12:57.396Z",
         "evidence_refs": [
           {
             "evidence_class": "A",
-            "label": "Chain, metadata, mint and media readings for objects .011-.024 and .028-.044",
+            "label": "Ethereum and IPFS readings, 29 November 2026",
             "observed_at": "2026-11-29T14:12:57.396Z",
             "sha256": "sha256:ad979eed40c580c08c38a24766d0ade636609f462e4f31e00725ed617b4e8570",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
           }
         ],
-        "notes": "Minted on 2021-11-09 in transaction 0x1f6ac265f4179aa391eb65ad33a2c57944cbcd4cfd2848a203e6761284ad57c0, before the gift; minting and the gift are separate facts.",
+        "notes": "Minted on Quantum Art on 9 November 2021.",
         "status": "verified"
       },
       "profile_type": "WORK",
@@ -264,14 +264,14 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:0cc3ec994a22ece805c85aae2f54a37cf3780729091360d9109dd9834137c93d",
+          "sha256": "sha256:bebe115ba836a288e86616347ad588b14e34c316a29f64cddfb024dbe33a0b99",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.043.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:30:00.000Z",
-          "sha256": "sha256:546d7c7c6a62196aa26f96adc025a7b5557cd46fa5d52c25af3a1bd6c44537ad",
+          "sha256": "sha256:4a25dd887650715d28d215f27253fc53ee48fd91926560f8af90b425a09ac624",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.043.json"
         },
         {
@@ -283,7 +283,7 @@
         },
         {
           "evidence_class": "A",
-          "label": "Chain, metadata, mint and media readings for objects .011-.024 and .028-.044",
+          "label": "Ethereum and IPFS readings, 29 November 2026",
           "observed_at": "2026-11-29T14:12:57.396Z",
           "sha256": "sha256:ad979eed40c580c08c38a24766d0ade636609f462e4f31e00725ed617b4e8570",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"

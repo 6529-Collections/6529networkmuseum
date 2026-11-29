@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x455af8a162da68564af3d441eb5cdb07df991d33cd57e96df7ed5318c831643a"
+      "digest": "0xa36f2ea1e0236639be6b78fb0881a13ae96768a8d52c308387b7dd33be153bf7"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -66,17 +66,17 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Richard Renaldi",
-    "credit_line": "Richard Renaldi, Jane, Teressa, Robert, and Thomas, n.d. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Richard Renaldi, Jane, Teressa, Robert, and Thomas, n.d. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
-      "status": "ready"
+      "status": "not_assessed"
     },
     "effective_at": "2026-11-29T14:30:00.000Z",
     "evidence_grade": "A/B/C",
-    "medium": "Photograph made with an 8 × 10 inch view camera; JPEG, 3,456 × 4,320 pixels",
+    "medium": "Photograph made with an 8 × 10 inch view camera; JPEG, 3,456 × 4,320 pixels; ERC-721 token on Ethereum, minted on Quantum Art, 2 December 2021",
     "metadata_snapshot": {
       "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
       "keccak256": "0x4f41d244069f0feefdce6a2aa1a7dfd4b0a3a9fdf3f18e79f379459549c81c24",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.036",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:8be4cb05aeec76ea3dc633009bca1353575cdbee8f7c16a7955002a31e3608a0",
+    "payload_sha256": "sha256:07d48b336ee62c60ded5b5b77216f4f400392dc453644341728dd68b982dabb1",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

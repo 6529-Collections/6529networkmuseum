@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x09a4a8446300a4a61dcee0d4ad3d68b01b426afb99f505194eabb98677440378"
+      "digest": "0xbfa845dfc178ed427bc32b9369d1f13429a0f5689c43a7d8236db9ee33031d4f"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -66,17 +66,17 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Chadwick Tyler",
-    "credit_line": "Chadwick Tyler, God's People 0067, 2015. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Chadwick Tyler, God's People 0067, 2015. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
-      "status": "ready"
+      "status": "not_assessed"
     },
     "effective_at": "2026-11-29T14:30:00.000Z",
     "evidence_grade": "A/B/C",
-    "medium": "Digital photograph, black and white; JPEG, 7,360 × 4,906 pixels",
+    "medium": "Digital photograph, black and white; JPEG, 7,360 × 4,906 pixels; ERC-721 token on Ethereum, minted on Foundation, 14 August 2021",
     "metadata_snapshot": {
       "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
       "keccak256": "0xe12aaced536fc63a4c2dafa557adc45cbed607d8456e687481169252f9648eaf",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.018",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:5effde97adf7eb4205d6e77660de792b4795a1e3bed7ee1e27a9534df9a7318d",
+    "payload_sha256": "sha256:95c5ff2746e857a690eda4019ccdf5bf789c47781416f02decd42923f79b3a40",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

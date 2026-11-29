@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb5031ba3b551659b7f789760436603cd51f10d596a7a8ba5193aaad6f9535a64"
+      "digest": "0x7ced8f71e80e2d45b1c93632a59bff106f3ec512430305eb9d4afd3507190390"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_RELATION",
@@ -32,19 +32,19 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:30:00.000Z",
-        "sha256": "sha256:ccf27264f650be77880360d97f0772e4543602c519a8c752b09c6b9602ed0ee2",
+        "sha256": "sha256:5d80d583f3061e4b6bbdd039c579922d3be9978597616dc572cc0162816d2ab6",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.016.json"
       },
       {
         "evidence_class": "A",
-        "label": "Chain, metadata, mint and media readings for objects .011-.024 and .028-.044",
+        "label": "Ethereum and IPFS readings, 29 November 2026",
         "observed_at": "2026-11-29T14:12:57.396Z",
         "sha256": "sha256:ad979eed40c580c08c38a24766d0ade636609f462e4f31e00725ed617b4e8570",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00.000Z",
-    "payload_sha256": "sha256:b6cec1029a90d1e636cc4babc24da668a2e07013fbc8e451b4f52890947443eb",
+    "payload_sha256": "sha256:5410c3d8150e274419d6de6fa8fb1ff2b4de6a8c6d87d3356b6add28c1efccf7",
     "qualifier": {
       "role": "creator"
     },

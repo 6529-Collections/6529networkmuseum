@@ -80,6 +80,14 @@ ID_MAP_ARTISTS = {
 }
 
 
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def long_date(value: str) -> str:
+    year, month, day = (int(part) for part in value[:10].split("-"))
+    return f"{day} {MONTHS[month - 1]} {year}"
+
+
 def object_id(n: int) -> str:
     return f"{LOT_ID}.{n:03d}"
 
@@ -136,8 +144,8 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
 
     certificate_ref = ev("Accession certificate 6529NM-ACC-2026-007", f"{LOT_DIR}/accession-certificate.json", ACCESSIONED_AT, "B")
     statement_ref = ev("Accession statement 6529NM.2026.007", f"{LOT_DIR}/accession-statement.json", ACCESSIONED_AT, "B")
-    custody_ref = ev("Delivery receipts and custody at one finalized block", CUSTODY, custody["observed_at"], "A")
-    technical_ref = ev("Chain, metadata, mint and media readings for objects .011-.024 and .028-.044", EVIDENCE, evidence_summary["observed_at"], "A")
+    custody_ref = ev("Delivery to the Museum, 29 November 2026", CUSTODY, custody["observed_at"], "A")
+    technical_ref = ev("Ethereum and IPFS readings, 29 November 2026", EVIDENCE, evidence_summary["observed_at"], "A")
 
     def finish(relative: str, payload: dict[str, Any], *, new: bool = True) -> None:
         # Every record this scope writes or amends carries the scope's
@@ -201,7 +209,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
                 "status": "verified",
                 "as_of": evidence_summary["observed_at"],
                 "evidence_refs": [technical_ref],
-                "notes": f"Minted on {mint['block_time'][:10]} in transaction {mint['transaction_hash']}, before the gift; minting and the gift are separate facts.",
+                "notes": f"Minted on {reading['platform']} on {long_date(mint['block_time'])}.",
             },
             "collection_membership": {"status": "permanent_collection", "collection_entity_id": COLLECTION, "accession_entity_ids": [ACCESSION_ENTITY], "source_record_ids": [LOT_ID, CERTIFICATE_ID], "evidence_refs": [certificate_ref]},
             "project_or_series_entity_ids": [],
@@ -211,12 +219,12 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
             "lifecycle_observations": [
                 m.lifecycle_observation(
                     observation_id(n), "accessioned_into_permanent_collection", "accessioned", ACCESSIONED_AT,
-                    [CERTIFICATE_ID, oid], "Accessioned with The Assembly Collection, gift of punk6529.", [certificate_ref],
+                    [CERTIFICATE_ID, oid], "Accessioned on 29 November 2026 with the Assembly Collection, a gift of punk6529.", [certificate_ref],
                 )
             ],
             "component_references": [m.authoritative_typed_reference("component", oid, "WORK_DESCRIPTION", [object_ref])],
             "manifestation_references": [m.governed_typed_reference(identity_inventory, "manifestation", f"{oid}.TOKEN", oid, [custody_ref], source_status="verified")],
-            "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
+            "identity_boundary": "The Museum owns the token; the artist keeps the copyright.",
             "evidence_refs": [entry_ref, object_ref, technical_ref],
         }
         references = [LOT_ID, oid, GAA_ID, CERTIFICATE_ID, aid, ACCESSION_ENTITY, COLLECTION, GIFT_PROGRAM]
@@ -246,7 +254,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
             "source_accession_record_id": LOT_ID,
             "evidence_refs": [statement_ref, certificate_ref, custody_ref],
         }
-        relative, payload = m.entity(ACCESSION_ENTITY, "ACCESSION", f"The Assembly Collection accession {LOT_ID}", None, None, ACCESSIONED_AT, profile, [CERTIFICATE_ID, LOT_ID, GAA_ID, *works], [statement_ref, certificate_ref, custody_ref], reviewed=bool(args.get("reviewed")))
+        relative, payload = m.entity(ACCESSION_ENTITY, "ACCESSION", "The Assembly Collection, accessioned 29 November 2026", None, None, ACCESSIONED_AT, profile, [CERTIFICATE_ID, LOT_ID, GAA_ID, *works], [statement_ref, certificate_ref, custody_ref], reviewed=bool(args.get("reviewed")))
         finish(relative, payload)
 
     # The Collection lists every Work it contains.
