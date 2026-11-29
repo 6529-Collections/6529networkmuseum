@@ -516,6 +516,80 @@ gates, and merge. A direct reviewed child B and immutable catalog activation C
 must follow before frontend PR #3695 is rebound. No catalog activation is
 inferred here.
 
+## 2026-11-29 — Acquisition and program decisions, accession numbers, and identifier blocks
+
+Public drops-API readbacks on 29 November reported seven acquisition and
+program decisions as `WINNER`. Four come from the Museum Wave and three from
+The Memes Main Stage, where a winning card can fund a Museum program or
+acquisition. The governance register holds the proposals in its 1 August
+Museum Wave snapshot and nothing else, so each decision is recorded as its own
+review-pending `GOVERNANCE_DECISION` record, the form pull request #73 uses for
+the funding-assets policy decision `6529NM-GOV-1282091`. A Main Stage decision uses the same
+record type: `source.uri` names the Main Stage Wave, and `authority_effect`
+states what the card commits to the Museum. The evidence comes from
+`scripts/acquire_wave_governance_evidence.py`, which now takes `--wave-id` for
+the Main Stage and `--multipart` for proposals written across several parts.
+Neither option changes a default run.
+
+| Record | Wave | Decision | Decision time (UTC) |
+|---|---|---|---|
+| `6529NM-GOV-943899` | Main Stage | Keys and Gates card (The Memes #493) funds program `6529NM-AP-01` | 2026-05-06 16:00:00 |
+| `6529NM-GOV-1336667` | Museum Wave | Community purchase of one MAX PAIN by XCOPY | 2026-08-27 18:30:18 |
+| `6529NM-GOV-1344468` | Museum Wave | Gift selection: Sebastião Salgado, *Amazônia*, six tokens | 2026-08-30 14:50:07 |
+| `6529NM-GOV-1400081` | Main Stage | Chromie Squiggle Museum Acquisition card (The Memes #550, THE VAULT) | 2026-09-16 16:00:00 |
+| `6529NM-GOV-1430698` | Main Stage | Permanent Pepe card (The Memes #551) funds original Rare Pepe acquisitions | 2026-09-18 16:00:00 |
+| `6529NM-GOV-1623969` | Museum Wave | Gift selection: The Assembly Collection, 160 tokens | 2026-11-06 11:21:57 |
+| `6529NM-GOV-1661405` | Museum Wave | Meme Card funded acquisition of Terraforms parcels | 2026-11-16 17:44:57 |
+
+The evidence packages are
+`evidence/waves/museum-wave-governance-2026-11-29-acquisitions/` and
+`evidence/waves/main-stage-governance-2026-11-29/`.
+
+### Accession numbers
+
+Lot numbers follow arrival in Museum custody, as lots `.001` to `.003` did.
+The owner confirmed the order on 29 November.
+
+| Lot | Work | In custody | Decision |
+|---|---|---|---|
+| `6529NM.2026.004` | XCOPY, MAX PAIN #4188/7394, community purchase | 2 September 2026 | `6529NM-GOV-1336667` |
+| `6529NM.2026.005` | Sebastião Salgado, *Amazônia*, six photographs, gift of punk6529 | 13 September 2026 | `6529NM-GOV-1344468` |
+| `6529NM.2026.006` | Chromie Squiggle #6529, purchase funded through The Memes #550 | 19 October 2026 | `6529NM-GOV-1400081` |
+| `6529NM.2026.007` | The Assembly Collection, 160 works, gift of punk6529 | 29 November 2026 | `6529NM-GOV-1623969` |
+
+Draft #74 uses `.005` for MAX PAIN, draft #71 uses `.004` for Salgado, and
+draft #75 uses `.004.01` for the Squiggle. Each lot's own pull request takes
+the number above. Each lot records its own custody evidence.
+
+### Identifier blocks
+
+Public entity and relation identifiers are stable and do not follow lot order:
+`6529NM-ACC-ENT-0004` is the Salgado lot and `6529NM-ACC-ENT-0005` is MAX PAIN.
+Drafts #71 and #74 keep the identifiers they already use; none collide. Each
+workstream takes new identifiers only from its block. The Assembly artist and
+object batches split the Assembly blocks further.
+
+| Prefix | `main` | MAX PAIN `.004` (#74) | Salgado `.005` (#71) | Squiggle `.006` | Programs and Terraforms | Assembly `.007` |
+|---|---|---|---|---|---|---|
+| `AGT`, `ART` | 0001–0023 | `ART-0025`; new from 0040–0049 | `ART-0024`; new from 0050–0059 | 0060–0079 | 0080–0099 | 0100–0199 |
+| `W` | 0001–0029 | 0036; new from 0040–0049 | 0030–0035; new from 0050–0059 | 0060–0079 | 0080–0099 | 0100–0259 |
+| `PRJ` | 0001–0007 | 0009; new from 0040–0049 | 0008; new from 0050–0059 | 0060–0079 | 0080–0099 | 0100–0219 |
+| `ORG` | 0001–0002 | new from 0040–0049 | new from 0050–0059 | 0060–0079 | 0080–0099 | 0100–0129 |
+| `RP` | 0001–0003 | new from 0040–0049 | new from 0050–0059 | 0060–0079 | 0080–0099 | 0100–0149 |
+| `MED` | 0001–0053 | 0060–0061; new from 0062–0065 | 0054–0059; new from 0066–0069 | 0070–0079 | 0080–0099 | 0400–1299 |
+| `REL` | 0001–0239 | 0280–0287; new from 0288–0299 | 0240–0279; new from 0300–0349 | 0400–0499 | 0500–0599 | 1000–2799 |
+| `ACC-ENT` | 0001–0003 | 0005 | 0004 | 0007 | none | 0006 |
+| `CA` | 2026-001–004 | 2026-006 | 2026-005 | 2026-008 | 2026-010–019 | 2026-007 |
+| `CA-OBS` | 0001–0005 | 0007 | 0006 | 0008–0009 | 0010–0019 | 0020–0039 |
+| `PG` | 2026-001–002 | none | 2026-003 | none | none | 2026-004 |
+| `AP`, `AP-ENT` | `AP-01`; 0001–0002 | none | none | none | `AP-02` and `AP-ENT-0003` for Permanent Pepe; `AP-03` and `AP-ENT-0004` for Terraforms if it is recorded as a program | none |
+
+Where an Assembly artist or organization already has a record on `main`, that
+record is reused: Lorenzo Meloni is `ART-0021` and `AGT-0022`, and Magnum Photos is
+`ORG-0002`. Keys and Gates keeps `6529NM-AP-01` and its existing identifiers.
+The lot records, the independent review of the seven decision records, and
+visitor publication remain open; the orchestration ledger tracks them.
+
 ## 2026-11-29 — Every held work is displayed
 
 The Museum displays every work in its collection: public display derivatives,

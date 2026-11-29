@@ -1,0 +1,71 @@
+{
+  "byte_mode": "raw",
+  "entries": [
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
+      "path": "parts/drop-21864547-9df2-46f0-9ef9-c6bf13814b5c-part-1.txt",
+      "sha256": "0a53aaa5d63d1b69cc873d5b16a4e0c5fd124f0a8aa074385fec7e264fafde55",
+      "size": 68,
+      "source_id": "drop-21864547-9df2-46f0-9ef9-c6bf13814b5c-part-1",
+      "url": "https://api.6529.io/api/drops/21864547-9df2-46f0-9ef9-c6bf13814b5c"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
+      "path": "parts/drop-50a07ae1-6b8c-4e4a-b835-5489428a1595-part-1.txt",
+      "sha256": "c8a890199571f8f6c05f28f3cd0cea285a8dd9f6aa455632fb88c966681a1d84",
+      "size": 500,
+      "source_id": "drop-50a07ae1-6b8c-4e4a-b835-5489428a1595-part-1",
+      "url": "https://api.6529.io/api/drops/50a07ae1-6b8c-4e4a-b835-5489428a1595"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
+      "path": "parts/drop-a5835e6d-ddfa-454b-9ec9-470ec2a91eac-part-1.txt",
+      "sha256": "61f989e246fad581dffb530f9c93339245c374a27cc9705d2d0b7b12936e2936",
+      "size": 560,
+      "source_id": "drop-a5835e6d-ddfa-454b-9ec9-470ec2a91eac-part-1",
+      "url": "https://api.6529.io/api/drops/a5835e6d-ddfa-454b-9ec9-470ec2a91eac"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "projections/drop-21864547-9df2-46f0-9ef9-c6bf13814b5c.json",
+      "sha256": "2b90dc1caa665b4934041c51a115cd5e0478ea0def666f346709dd8235c30a0f",
+      "size": 2666,
+      "source_id": "projection-21864547-9df2-46f0-9ef9-c6bf13814b5c",
+      "url": "https://api.6529.io/api/drops/21864547-9df2-46f0-9ef9-c6bf13814b5c"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "projections/drop-50a07ae1-6b8c-4e4a-b835-5489428a1595.json",
+      "sha256": "f883a883c652b49d08c654823568e560570db0bde6c96636efc536fa35554180",
+      "size": 2641,
+      "source_id": "projection-50a07ae1-6b8c-4e4a-b835-5489428a1595",
+      "url": "https://api.6529.io/api/drops/50a07ae1-6b8c-4e4a-b835-5489428a1595"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "projections/drop-a5835e6d-ddfa-454b-9ec9-470ec2a91eac.json",
+      "sha256": "4239b250d1a8eb5342ace4a9a0ad24d1d40203ba20ebcc5a17cdaa9c7c6a15a5",
+      "size": 2644,
+      "source_id": "projection-a5835e6d-ddfa-454b-9ec9-470ec2a91eac",
+      "url": "https://api.6529.io/api/drops/a5835e6d-ddfa-454b-9ec9-470ec2a91eac"
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "summary.json",
+      "sha256": "1fa6717b5bd54a812bd98d89c369292c5929f8cb48192539d7f710b753c2c3f4",
+      "size": 12255,
+      "source_id": "summary"
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "manifest_type": "6529NM_WAVE_GOVERNANCE_EVIDENCE",
+  "manifest_version": "1.0.0",
+  "package_id": "main-stage-governance-2026-11-29"
+}
