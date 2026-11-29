@@ -1,0 +1,223 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x834bed1c0fe592161a85afb3d2f83684ed695c115ae610238eccbc71011e4a48"
+    },
+    "effectiveAt": 1795970280,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x043718ab2a237fb0cb4d10696a1179bce166f6b884824e36b008b285b788da13",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0175.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/mia-forrest",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b08-2026-11-29",
+      "observed_at": "2026-11-29T16:38:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T16:38:00Z",
+    "effective_at": "2026-11-29T16:38:00Z",
+    "entity_id": "6529NM-ART-0175",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Mia Forrest: Time Cut into the Image”",
+        "observed_at": "2026-11-29T16:38:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, WHO WE ARE #41",
+        "observed_at": "2026-11-29T13:17:51Z",
+        "uri": "https://arweave.net/sAp3GNvSX9JV43w7xTfKWu8Rf1gKTyueUrvxYFSihfw"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Mia Forrest, website",
+        "observed_at": "2026-11-29T15:20:00Z",
+        "uri": "https://www.mia-forrest.com/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Mia Forrest, website (archived February 2022)",
+        "observed_at": "2026-11-29T15:20:00Z",
+        "uri": "https://web.archive.org/web/20220201104936/http://www.mia-forrest.com/"
+      }
+    ],
+    "observed_at": "2026-11-29T16:38:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:a27973d5b911c60c01898128b02937f0dc3ab172918e3b188df2bdaa6a0a2bf4",
+    "preferred_label": "Mia Forrest",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0175"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Mia Forrest: Time Cut into the Image”",
+            "observed_at": "2026-11-29T16:38:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, WHO WE ARE #41",
+            "observed_at": "2026-11-29T13:17:51Z",
+            "uri": "https://arweave.net/sAp3GNvSX9JV43w7xTfKWu8Rf1gKTyueUrvxYFSihfw"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mia Forrest, website",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://www.mia-forrest.com/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mia Forrest, website (archived February 2022)",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://web.archive.org/web/20220201104936/http://www.mia-forrest.com/"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Mia Forrest, website",
+              "observed_at": "2026-11-29T15:20:00Z",
+              "uri": "https://www.mia-forrest.com/"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #41",
+              "observed_at": "2026-11-29T13:17:51Z",
+              "uri": "https://arweave.net/sAp3GNvSX9JV43w7xTfKWu8Rf1gKTyueUrvxYFSihfw"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Mia Forrest",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, WHO WE ARE #41",
+              "observed_at": "2026-11-29T13:17:51Z",
+              "uri": "https://arweave.net/sAp3GNvSX9JV43w7xTfKWu8Rf1gKTyueUrvxYFSihfw"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Mia Forrest",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "photography",
+          "moving image",
+          "slit-scan imaging",
+          "textile",
+          "works on paper"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Mia Forrest: Time Cut into the Image”",
+            "observed_at": "2026-11-29T16:38:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mia Forrest, website",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://www.mia-forrest.com/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mia Forrest, website (archived February 2022)",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://web.archive.org/web/20220201104936/http://www.mia-forrest.com/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mia Forrest, Bloom",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://www.mia-forrest.com/bloom"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Mia Forrest, Seasons",
+            "observed_at": "2026-11-29T15:20:00Z",
+            "uri": "https://www.mia-forrest.com/seasons"
+          }
+        ],
+        "summary": "Mia Forrest, an Australian artist trained in music and film, cuts and stretches time in her images, from slit-scan studies of flowers to works patterned by the electrical rhythms of plants. The Museum holds WHO WE ARE #41 (2022), a studio portrait of a sitter its caption names as URTH, cut into bands taken at different moments."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "mia-forrest",
+    "record_id": "6529NM-ART-0175",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0175",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0175",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Mia Forrest: Time Cut into the Image”",
+          "observed_at": "2026-11-29T16:38:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, WHO WE ARE #41",
+          "observed_at": "2026-11-29T13:17:51Z",
+          "uri": "https://arweave.net/sAp3GNvSX9JV43w7xTfKWu8Rf1gKTyueUrvxYFSihfw"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Mia Forrest, website",
+          "observed_at": "2026-11-29T15:20:00Z",
+          "uri": "https://www.mia-forrest.com/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Mia Forrest, website (archived February 2022)",
+          "observed_at": "2026-11-29T15:20:00Z",
+          "uri": "https://web.archive.org/web/20220201104936/http://www.mia-forrest.com/"
+        }
+      ],
+      "observed_at": "2026-11-29T16:38:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0175",
+    "visibility": "public"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x7e9a8b5616be60e860d40b8ed6a1e848b90ee167114add1af9a61399de2fc8f5"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xd8e0d74fef2ca3a8883246a77b3b4cd18bcf05928ecfd8b26aae802bf1068e7e",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-2816.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "The Afronauts, series essay",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/the-afronauts.md"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "payload_sha256": "sha256:65575541c2317c1e8e8ba4379ef34c97ea0036dddaf9195523ee9fc98aade7c7",
+    "qualifier": {
+      "role": "creator"
+    },
+    "record_id": "6529NM-REL-2816",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0140",
+      "6529NM-PRJ-0202",
+      "6529NM.2026.007.055"
+    ],
+    "relation_id": "6529NM-REL-2816",
+    "relation_type": "AGENT_PLAYS_ROLE",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-ART-0140",
+    "source_record_ids": [
+      "6529NM.2026.007.055"
+    ],
+    "subject_id": "6529NM-REL-2816",
+    "target_entity_id": "6529NM-PRJ-0202",
+    "visibility": "public"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "accession_id": "6529NM.2026.007",
-  "built_at": "2026-11-29T15:30:00Z",
-  "method": "Artist names are given only where the attribution is certain (a token field or the contract names the artist) or high (two independent facts agree); other works read Unidentified, and the Carousel Curated slides read Anonymous photographer. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it; a title in square brackets is the Museum's description of a work whose own title is not recorded. A year at the end of a title is the date, as is the metadata's year attribute; a dash means no date is recorded. Medium gives the source object where the token describes one, the file's format and pixel size as harvested, and the token standard.",
+  "built_at": "2026-11-29T19:10:00Z",
+  "method": "Artist names are given where the attribution is certain (a token field or the contract names the artist) or high (two independent facts agree); for nine works the name follows the lot's artist and object records, which each row cites under attribution_evidence. Three Carousel Curated slides whose photographers are not known read Unidentified photographer. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it; a title in square brackets is the Museum's description of a work whose own title is not recorded. A year at the end of a title is the date, as is the metadata's year attribute; a dash means no date is recorded. Medium gives the source object where the token describes one, the file's format and pixel size as harvested, and the token standard.",
   "record_type": "ASSEMBLY_COLLECTION_LIST_OF_WORKS",
   "sources": "Token metadata and media harvested on 29 November 2026 from each token's metadata URI; each row keeps the metadata URI and the SHA-256 of the metadata and of the first media file.",
   "works": [
@@ -47,7 +47,7 @@
     {
       "artist": "Pietro Paolini",
       "attribution_confidence": "high",
-      "date": "—",
+      "date": "2010",
       "media_sha256": "sha256:3160fa055ad75b4ba8d9216cfb337b8454cce847cc441c8690db34355f4dc128",
       "medium": "Digital image (JPEG), 3,000 × 2,400 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:129d707ca74c64d2b133f17b8fdcb4a173f108e8a4d877277c9ea3b4dc2e7573",
@@ -60,7 +60,7 @@
     {
       "artist": "Gregory Eddi Jones",
       "attribution_confidence": "certain",
-      "date": "1949/2023",
+      "date": "2023",
       "media_sha256": "sha256:dc051f1487b8c02c54b0e05eaa2e4504e02ce5ced3003deb476449a0f7ea833d",
       "medium": "Digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:8662076cf1f8b977bce2d7c59a8c1eba3e08abd05fe6f3b5361fe70aaaae523c",
@@ -73,7 +73,7 @@
     {
       "artist": "Gregory Eddi Jones",
       "attribution_confidence": "certain",
-      "date": "1949/2023",
+      "date": "2023",
       "media_sha256": "sha256:e3a8f4895b41a55aab6248f10971cf5383ccfa99a2350ae18cfb9163defba40f",
       "medium": "Digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:212a82de8145bc6451759d5260f89c420be7949bb19a20f9f2b29086607413e0",
@@ -86,7 +86,7 @@
     {
       "artist": "Gregory Eddi Jones",
       "attribution_confidence": "certain",
-      "date": "1949/2023",
+      "date": "2023",
       "media_sha256": "sha256:7acd28f413fe93da994a659e74571e25a76c6acf312fe921cf7c4028261a2598",
       "medium": "Digital image (JPEG), 2,857 × 4,000 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:af42e8be2c989b8b972d3a624e29c2c3278ad6eb32960ee6ad0683df0cf4d477",
@@ -112,7 +112,7 @@
     {
       "artist": "Shane Lavalette",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2010",
       "media_sha256": "sha256:96fecdcae7a8e66e4688ca4e0b15e0e72fd11b60f3762ca38926e95e22ae6886",
       "medium": "Digital image (JPEG), 2,000 × 1,600 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:fe586156810e6dd6b1303e9d566abc4c41082ab600b7dfba611803cab51d14da",
@@ -123,8 +123,8 @@
       "token_name": "One Sun, One Shadow #28"
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "probable",
+      "artist": "Ahmet Sel",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:e7c8ecc5346284960562d33086c52ceb23a1d215fb9e00425f48ec2dad802c9c",
       "medium": "Digital image (JPEG), 4,504 × 2,910 px; ERC-721 token on Ethereum",
@@ -133,11 +133,15 @@
       "object_id": "6529NM.2026.007.010",
       "schedule_number": 10,
       "title": "*Children of the poisoned pond*",
-      "token_name": "Children of the poisoned pond"
+      "token_name": "Children of the poisoned pond",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0193.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.010.json"
+      ]
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "unidentified",
+      "artist": "Amy Woodward",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:6c522ce9b449eac1e7d46a7dd183389799663bf23025a6d6e076d0df2f8711eb",
       "medium": "Digital image (JPEG), 3,000 × 2,000 px; ERC-721 token on Ethereum",
@@ -146,11 +150,15 @@
       "object_id": "6529NM.2026.007.011",
       "schedule_number": 11,
       "title": "*Nymphaeaceae #1*",
-      "token_name": "Nymphaeaceae #1"
+      "token_name": "Nymphaeaceae #1",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0180.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.011.json"
+      ]
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "unidentified",
+      "artist": "Amy Woodward",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:75c875f08ba6aa3f0df76bc29583412f3d8280ace464a4e1e68acac5e3729ccd",
       "medium": "Digital image (JPEG), 2,832 × 4,256 px; ERC-721 token on Ethereum",
@@ -159,12 +167,16 @@
       "object_id": "6529NM.2026.007.012",
       "schedule_number": 12,
       "title": "*J in the shower #2*",
-      "token_name": "J in the shower #2"
+      "token_name": "J in the shower #2",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0180.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.012.json"
+      ]
     },
     {
       "artist": "Summer Wagner",
       "attribution_confidence": "high",
-      "date": "—",
+      "date": "2021",
       "media_sha256": "sha256:e2737e642b46061cde7780646921553f616748fd29397cd6ccbc0b53b44bb7fe",
       "medium": "Digital image (JPEG), 6,000 × 4,000 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:e70bc71101cd9ce5e1e9d256e74d9b159bafab258b2048f69bd5c2ddaa9783e6",
@@ -177,7 +189,7 @@
     {
       "artist": "Summer Wagner",
       "attribution_confidence": "high",
-      "date": "—",
+      "date": "2021",
       "media_sha256": "sha256:17f04374f7090d29ee5df2f146a355896af521e8be2e3ff1230593137716e640",
       "medium": "Digital image (JPEG), 6,000 × 3,243 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:0a3ce26f91870b0171b2801b317fa4b05a7a6fcc671023d216061e5074cd446b",
@@ -214,8 +226,8 @@
       "token_name": "God's People 0072 (2021)"
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "unidentified",
+      "artist": "Amy Woodward",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:c2b30617395bba74ec11e8ade1a492a48b48cb2e7d794d1195533cd963d5b223",
       "medium": "Digital image (JPEG), 4,847 × 6,059 px; ERC-721 token on Ethereum",
@@ -224,7 +236,11 @@
       "object_id": "6529NM.2026.007.017",
       "schedule_number": 17,
       "title": "*Tani and her daughters*",
-      "token_name": "Tani and her daughters"
+      "token_name": "Tani and her daughters",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0180.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.017.json"
+      ]
     },
     {
       "artist": "Chadwick Tyler",
@@ -294,7 +310,7 @@
     {
       "artist": "Misha de Ridder",
       "attribution_confidence": "high",
-      "date": "—",
+      "date": "2020",
       "media_sha256": "sha256:21e1f5a8ed7aa4ff336090c7d62756c6f0b1eca7ad70a3390b027ca9021e42dd",
       "medium": "Video (QuickTime); ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:2bb3687fd8712d04679f20a0e8a6d42a13c87703c2f21cd5bb5ea19f7436b83b",
@@ -320,7 +336,7 @@
     {
       "artist": "Omar Z. Robles",
       "attribution_confidence": "high",
-      "date": "—",
+      "date": "16 October 2021",
       "media_sha256": "sha256:5fe34545e54e1abf687dca27e6455a91433c3f9980a90a10dcc5f33e163e58b3",
       "medium": "Digital image (JPEG), 4,980 × 3,984 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:77e7998c715fc039d339ed22825ada9b0aa1db0a5742912378bc0e82fa1d8731",
@@ -333,40 +349,40 @@
     {
       "artist": "Joel Meyerowitz",
       "attribution_confidence": "certain",
-      "date": "1976",
+      "date": "3 September 1976",
       "media_sha256": "sha256:aded19f4ae3e04d10b343341fc1f0b2e5667a5cedc0126a8cdd267b3adc1b42b",
       "medium": "Digital image (JPEG), 4,000 × 3,177 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:a93bda13946ba6a35fcd913492a4af788652bea4ee73cac53242fba341dcffd4",
       "metadata_uri": "https://arweave.net/zV6NAVMrcQlnramohqIsBsIY3b3LsoBGwf3KtM-BI80",
       "object_id": "6529NM.2026.007.026",
       "schedule_number": 26,
-      "title": "*Vivian, Provincetown, Massachusetts*",
+      "title": "*Vivian, Provincetown, Massachusetts, 1976*",
       "token_name": "Vivian, Provincetown, Massachusetts, 1976"
     },
     {
       "artist": "Joel Meyerowitz",
       "attribution_confidence": "certain",
-      "date": "1976",
+      "date": "12 July 1976",
       "media_sha256": "sha256:5ba9a9fd18f7d533dd13f5534e8e5974db5a9bc6ce85b8012033858daca8bd1e",
       "medium": "Digital image (JPEG), 4,000 × 3,169 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:8b912aa3ddff1b4ea16bf2efbe5f0a991b9a858e0035ed31703fede73e262990",
       "metadata_uri": "https://arweave.net/_PRAfl2704zbxftfJ4s228i8Nfswh10elS4A4M0_3yo",
       "object_id": "6529NM.2026.007.027",
       "schedule_number": 27,
-      "title": "*Truro, Massachusetts*",
+      "title": "*Truro, Massachusetts, 1976*",
       "token_name": "Truro, Massachusetts, 1976"
     },
     {
       "artist": "Amanda Lopez",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2019",
       "media_sha256": "sha256:b4c740d573177d8652b1bdea4940d7c2000c821980d493e34ac9f0b52d43ec14",
       "medium": "Digital image (JPEG), 3,536 × 4,500 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:83b278d079864c21a70f14bf176532770e378ef9b4de835ac7e45d5328fc0a4b",
       "metadata_uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24",
       "object_id": "6529NM.2026.007.028",
       "schedule_number": 28,
-      "title": "*Guadalupe - Sacred Crown*",
+      "title": "*Sacred Crown*, from *Guadalupe*",
       "token_name": "Guadalupe - Sacred Crown"
     },
     {
@@ -385,40 +401,40 @@
     {
       "artist": "Delphine Diallo",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2018",
       "media_sha256": "sha256:925d3891c7d4fd58b22618e034dc1b88ed638379451852bd2f39f792747374c0",
       "medium": "Digital image (JPEG), 3,029 × 4,500 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:f0d6b2820c7334e83797d0ec73a20ce5d2c7fbb4b1be12c1b8bebd591694e4b3",
       "metadata_uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44",
       "object_id": "6529NM.2026.007.030",
       "schedule_number": 30,
-      "title": "*Divine - Samsara*",
+      "title": "*Samsara*, from *Divine*",
       "token_name": "Divine - Samsara"
     },
     {
       "artist": "Delphine Diallo",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2021",
       "media_sha256": "sha256:787f2450de1122c4b665d22c013d1277316158afd2b2dff8fa71a48c355481d2",
       "medium": "Digital image (JPEG), 3,000 × 4,500 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:77ed0c692468f9569cca4508624f936b1394f6df3b20c6b0760d8efc97e75ad5",
       "metadata_uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/28",
       "object_id": "6529NM.2026.007.031",
       "schedule_number": 31,
-      "title": "*Divine - Live and Love No. 2*",
+      "title": "*Live and Love No. 2*, from *Divine*",
       "token_name": "Divine - Live and Love No. 2"
     },
     {
       "artist": "Delphine Diallo",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2015",
       "media_sha256": "sha256:4443eb741dd3bca4a06df76dfc541e7c16071a7c192bad7200549785ef904437",
       "medium": "Digital image (JPEG), 4,500 × 3,247 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:70dbffd9f445659e22ddb7acd5866334eb3b485684b2bfeeb3c2cdf7a2047a1b",
       "metadata_uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/16",
       "object_id": "6529NM.2026.007.032",
       "schedule_number": 32,
-      "title": "*Divine - Malick Sidibe's Camera*",
+      "title": "*Malick Sidibe's Camera*, from *Divine*",
       "token_name": "Divine - Malick Sidibe's Camera"
     },
     {
@@ -444,7 +460,7 @@
       "metadata_uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/53",
       "object_id": "6529NM.2026.007.034",
       "schedule_number": 34,
-      "title": "*Bushes and Succulents - Succulents #32*",
+      "title": "*Succulents #32*, from *Bushes and Succulents*",
       "token_name": "Bushes and Succulents - Succulents #32"
     },
     {
@@ -457,7 +473,7 @@
       "metadata_uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41",
       "object_id": "6529NM.2026.007.035",
       "schedule_number": 35,
-      "title": "*Bushes and Succulents - Bushes #32*",
+      "title": "*Bushes #32*, from *Bushes and Succulents*",
       "token_name": "Bushes and Succulents - Bushes #32"
     },
     {
@@ -515,7 +531,7 @@
     {
       "artist": "Sally Davies",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "15 July 2015",
       "media_sha256": "sha256:7a4663556b3e0d7cd1c37dafa3bd264e4ed53d594a7a0e529296a00809c2f6e6",
       "medium": "Digital image (JPEG), 5,500 × 3,643 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:5efd15723983f1b730ab02e1b0d9e14a2e38ef8197c6ba83c3ad8776c62253fc",
@@ -528,7 +544,7 @@
     {
       "artist": "Kris Graves",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2020",
       "media_sha256": "sha256:de1448bafd0441ce672dd6647fe21bfb77a82e7afb11cf54bd0a2bb108701b44",
       "medium": "Digital image (JPEG), 3,915 × 3,132 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:b11304576f1d7d99c69e356f23afa564efadf3b5d3bc7449c374f81c96ce5aeb",
@@ -548,13 +564,13 @@
       "metadata_uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72",
       "object_id": "6529NM.2026.007.042",
       "schedule_number": 42,
-      "title": "*Rizzo Collection #5*",
+      "title": "*Eye Shadow*",
       "token_name": "Rizzo Collection #5"
     },
     {
       "artist": "Amy Elkins",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2020–21",
       "media_sha256": "sha256:37da06f7f1f49539f0b846821082db502710b6d7d2d28df561037c0937ea4bdb",
       "medium": "Digital image (JPEG), 2,073 × 2,700 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:fbaa9924a71ca5a6b3a8971ce88301aca003feca9d85d02e518d3eab23a8d8fb",
@@ -567,7 +583,7 @@
     {
       "artist": "Amy Elkins",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2020–21",
       "media_sha256": "sha256:22cadb5e2e395b6a9dfdf1f82b833501034e95dc08344082ee587f89c0bb43a0",
       "medium": "Digital image (JPEG), 2,068 × 2,700 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:1c448b68e3d322f77e6cc6b1dd5de68f4f7c08e8d38c307aacf89e56007ae644",
@@ -710,71 +726,71 @@
     {
       "artist": "Cristina de Middel",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2011–12",
       "media_sha256": "sha256:13ecd5abfcad001fa584fe97cf19adb2e812906187898b1b9a38a9c9c8833b02",
       "medium": "Digital image (JPEG), 1,033 × 720 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:1be1e5d0369589b6cf5694ffbbc0ecf9b9ca09b757637de37cfdd8bd2bbaf911",
       "metadata_uri": "https://arweave.net/306y_wTkphBJE3_OjbgFCYHdZBosD_l5o9BatOyfCtg",
       "object_id": "6529NM.2026.007.055",
       "schedule_number": 55,
-      "title": "*THE DANCE*, from the series *The Afronauts*",
+      "title": "*The Dance*, from the series *The Afronauts*",
       "token_name": "THE DANCE from the series THE AFRONAUTS"
     },
     {
       "artist": "Cristina de Middel",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2011–12",
       "media_sha256": "sha256:31fa2685288e5970b461ebadafe8de5d09df49fb864eece396157f5697b7ff84",
       "medium": "Digital image (JPEG), 1,033 × 720 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:7d7fd00dfab1e049998892d65dd8b19fa21859d22d6aaa2c3b139469e804b81d",
       "metadata_uri": "https://arweave.net/gSg4GGkRUHyZUEkzlZtxv6qCdK1OR4lKx_2U6r6Aank",
       "object_id": "6529NM.2026.007.056",
       "schedule_number": 56,
-      "title": "*THE PARADE*, from the series *The Afronauts*",
+      "title": "*The Parade*, from the series *The Afronauts*",
       "token_name": "THE PARADE from the series THE AFRONAUTS"
     },
     {
       "artist": "Cristina de Middel",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2011–12",
       "media_sha256": "sha256:c7102c2ec29aef1e488254440714367edba0d6c8393d6b8da6e6a47eb6bc4aa8",
       "medium": "Digital image (JPEG), 720 × 720 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:24d8bad0a046da2dfb5e1a0ca0cf6e29c77aed8545854bea8f7e1a591ef2e08f",
       "metadata_uri": "https://arweave.net/pobrDTVH_mpd9So-rtp1ovOWX4QgtxJk65mWnaFqEn8",
       "object_id": "6529NM.2026.007.057",
       "schedule_number": 57,
-      "title": "*JAMBO*, from the series *The Afronauts*",
+      "title": "*Jambo*, from the series *The Afronauts*",
       "token_name": "JAMBO from the series THE AFRONAUTS"
     },
     {
       "artist": "Cristina de Middel",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2011–12",
       "media_sha256": "sha256:672bcbfaca2156682c7e883346e35d4a6d856f429e9191b23457cad0096c3b37",
       "medium": "Digital image (JPEG), 720 × 720 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:1f9cd7e33e1182d6253b7bd7e521f1dd83b0c1c70384318b009b031b95b1eeb7",
       "metadata_uri": "https://arweave.net/GDFIqQEQ_cmeHpP60yelp9EKMyzxnHIjpqu4EAD_Ahs",
       "object_id": "6529NM.2026.007.058",
       "schedule_number": 58,
-      "title": "*YINQABA*, from the series *The Afronauts*",
+      "title": "*Yinqaba*, from the series *The Afronauts*",
       "token_name": "YINQABA from the series THE AFRONAURS"
     },
     {
       "artist": "Cristina de Middel",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2011–12",
       "media_sha256": "sha256:b1de42b7ec10282247f1ff80b30d8ae8159f163fa54f848142ca72c9f7da1e3a",
       "medium": "Digital image (JPEG), 720 × 720 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:5dc58c11aeb03d85a293219aba934de82cdc7163d6565fc9d2ac8a00f39bda09",
       "metadata_uri": "https://arweave.net/Ob7Z9WgK0JaqYAJdsqAq7iMoAuXkte0hBWrnmPlaXsA",
       "object_id": "6529NM.2026.007.059",
       "schedule_number": 59,
-      "title": "*HAMBA*, from the series *The Afronauts*",
+      "title": "*Hamba*, from the series *The Afronauts*",
       "token_name": "HAMBA from THE AFRONAUTS"
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "unidentified",
+      "artist": "Eman Ali",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:1d78389d5805e604d033d1272c8cb5dc6a2f9eac10bea3475bdf1456c4de6736",
       "medium": "Digital image (JPEG), 3,005 × 4,000 px; ERC-721 token on Ethereum",
@@ -783,7 +799,11 @@
       "object_id": "6529NM.2026.007.060",
       "schedule_number": 60,
       "title": "*Luna*",
-      "token_name": "Luna"
+      "token_name": "Luna",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0195.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.060.json"
+      ]
     },
     {
       "artist": "Kristin-Lee Moolman",
@@ -795,7 +815,7 @@
       "metadata_uri": "ipfs://Qmf2qWjR7TLMvydK24goq927iF9D1rRP1qjMtoqay9CMib/metadata.json",
       "object_id": "6529NM.2026.007.061",
       "schedule_number": 61,
-      "title": "*Abubakar Ali, Lamu*",
+      "title": "*Abubakar Ali, Lamu, 2020*",
       "token_name": "Abubakar Ali, Lamu, 2020"
     },
     {
@@ -808,7 +828,7 @@
       "metadata_uri": "ipfs://QmaT14GGZ5fwdNm4QJcF38oLkzuL64tKX9djR7A8aUdi7D/metadata.json",
       "object_id": "6529NM.2026.007.062",
       "schedule_number": 62,
-      "title": "*Hassan Mohammed, Lamu*",
+      "title": "*Hassan Mohammed, Lamu, 2020*",
       "token_name": "Hassan Mohammed, Lamu, 2020"
     },
     {
@@ -821,13 +841,13 @@
       "metadata_uri": "ipfs://QmSqvrWuca3t7egdczxwYdkhoqxMYjFkdqf8hC4rRpuV9F/metadata.json",
       "object_id": "6529NM.2026.007.063",
       "schedule_number": 63,
-      "title": "*Maxwell Kiptoon, Lamu*",
+      "title": "*Maxwell Kiptoon, Lamu, 2020*",
       "token_name": "Maxwell Kiptoon, Lamu, 2020"
     },
     {
-      "artist": "Ava Silvery (Akosua Viktoria A.)",
+      "artist": "Akosua Viktoria Adu-Sanyah",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "c. 2020",
       "media_sha256": "sha256:57240e9978cfaec2564766eab255f1df19e8426c3a993d24878a4c5d32fe55c5",
       "medium": "Digital image (PNG), 1,842 × 1,227 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:eb882b17256cc2948b584dca57e47dd1e7d6bbf163edb4cfb0e9cfd6d2534951",
@@ -838,9 +858,9 @@
       "token_name": "oceanographic sensors"
     },
     {
-      "artist": "Ava Silvery (Akosua Viktoria A.)",
+      "artist": "Akosua Viktoria Adu-Sanyah",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "c. 2020",
       "media_sha256": "sha256:96c9d0cfc4f8c5de0cc91b9c43a4157cd0ddd34d1c525ae2ea2404be8d86dce4",
       "medium": "Digital image (PNG), 5,092 × 3,823 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:75d997689c65cedec9452c831a106bdb57e55a728db37d2fa84fcf879d9b826a",
@@ -851,9 +871,9 @@
       "token_name": "History"
     },
     {
-      "artist": "Ava Silvery (Akosua Viktoria A.)",
+      "artist": "Akosua Viktoria Adu-Sanyah",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "c. 2020",
       "media_sha256": "sha256:605c5198f2fa8052c6d2146ce7a20f716ac437c17fe0b0242fff690e4393b996",
       "medium": "Digital image (PNG), 1,920 × 1,441 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:0f9a88e76cf8cfb88ec334d6cba72d8223509e159311217569b2d119c1a66f0c",
@@ -879,7 +899,7 @@
     {
       "artist": "Grayson Lauffenburger",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2021",
       "media_sha256": "sha256:ea06a5e6315ee721748d7dc2e32d549be646b3143101c4c4ecb1ad07bf7f3d27",
       "medium": "Digital image (JPEG), 2,880 × 2,160 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:f527e23f8de3c8f4d51aba0f5b08bb680dc6683d9e7af46b3c5edb2928617648",
@@ -905,7 +925,7 @@
     {
       "artist": "Mehdi Nazeri",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2021",
       "media_sha256": "sha256:b36cf9fa09f8fc403590de9bbd2507b577d28e9fd3814260f685e726edd7e884",
       "medium": "Digital image (JPEG), 2,880 × 1,922 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:097a00a4f6c75c340669e3e3e834a90c050c3ad4274778e96e874bb743fc50a7",
@@ -970,7 +990,7 @@
     {
       "artist": "Alec Soth",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2003",
       "media_sha256": "sha256:fcf3b65971d45add6072cfe32ed67e73cd524147ce0d178510b6677574c9982a",
       "medium": "Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:e23d02af3fa88084137e06a590c83dc949c481a879861afc42373804e5f9830c",
@@ -983,7 +1003,7 @@
     {
       "artist": "Alec Soth",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2003",
       "media_sha256": "sha256:ae90f9a54f27739086f4e7093bb8a63d48a3407c701cd1fc1aa27a4ca1a2e471",
       "medium": "Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:4e6dfe78d32e02d0bcfc86f27de8c1948e484e70fd0fed641162049815d12204",
@@ -996,7 +1016,7 @@
     {
       "artist": "Alec Soth",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2003",
       "media_sha256": "sha256:606e39ce0fea3a651567bac302b3e9d59e838e6342696c18c033c8b64b7667d3",
       "medium": "Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:32f9b35a056b0cb2ce240937cfb12449fc36da916e1e9abb7662fbfe8ee255ba",
@@ -1009,7 +1029,7 @@
     {
       "artist": "Alec Soth",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2003",
       "media_sha256": "sha256:64480e6beb015ab49e1f79c6d3633d5fcc419b22890d5664a9b17031621a4f32",
       "medium": "Digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:9bc6737fd86329e4d2f762c3565c3f10e4f610235afb55c197217ffbf7a62427",
@@ -1035,14 +1055,14 @@
     {
       "artist": "Yatreda",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2022",
       "media_sha256": "sha256:51d5be1537339bfb4216365e2caeef373c6e78172308d503ec43490b777bfd63",
       "medium": "Video (MP4); ERC-721 token on Ethereum; number 36 in an edition of 75",
       "metadata_sha256": "sha256:83efd40fc64c81f91f2c382e917e7a6c0e5671679ad84cfab38e2b74accc8e94",
       "metadata_uri": "ipfs://Qmcfd6UHV6VBJxo4FqgathBe8UkraKmwA7dvh43p3DaoMQ/461",
       "object_id": "6529NM.2026.007.080",
       "schedule_number": 80,
-      "title": "*Sadéos*, from *Andromeda of Aethiopia*",
+      "title": "*Sadéos #36/75*, from *Andromeda of Aethiopia*",
       "token_name": "Sadéos #36/75"
     },
     {
@@ -1061,7 +1081,7 @@
     {
       "artist": "Trevor Traynor",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2012",
       "media_sha256": "sha256:d867e969945475b0541cee92d58824f5bb6f622b656a12fed84a7a4e6f9d9f89",
       "medium": "Digital image (JPEG), 1,800 × 1,800 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:bdeaf40bc97e48c7495fe7576148952a555488e4589d1b3552b061cc05cd519d",
@@ -1072,9 +1092,9 @@
       "token_name": "Newsstand 068"
     },
     {
-      "artist": "Anonymous photographer",
-      "attribution_confidence": "anonymous",
-      "date": "1989",
+      "artist": "Unidentified photographer",
+      "attribution_confidence": "unidentified",
+      "date": "before 29 January 1989",
       "media_sha256": "sha256:5f34264b932789e73a78680b7ef01fada1db07c55a962a223df6745b9176023c",
       "medium": "Colour slide; digital image (JPEG), 1,600 × 1,132 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:16ff9004244fb1cd1dabc733411ff88e6eb4b3931d74c78d5a2382d66890ad44",
@@ -1082,11 +1102,15 @@
       "object_id": "6529NM.2026.007.083",
       "schedule_number": 83,
       "title": "*Carousel Curated #60*",
-      "token_name": "Carousel Curated #60"
+      "token_name": "Carousel Curated #60",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0157.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.083.json"
+      ]
     },
     {
-      "artist": "Anonymous photographer",
-      "attribution_confidence": "anonymous",
+      "artist": "Unidentified photographer",
+      "attribution_confidence": "unidentified",
       "date": "—",
       "media_sha256": "sha256:39e221913ac4c09c98324e18dc4cf4fd9a10932509f45dde5f1016947fbd5afc",
       "medium": "Colour slide; digital image (JPEG), 7,320 × 4,799 px; ERC-721 token on Ethereum",
@@ -1095,7 +1119,11 @@
       "object_id": "6529NM.2026.007.084",
       "schedule_number": 84,
       "title": "*Carousel Curated #23*",
-      "token_name": "Carousel Curated #23"
+      "token_name": "Carousel Curated #23",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0157.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.084.json"
+      ]
     },
     {
       "artist": "Silomar Godinho",
@@ -1111,8 +1139,8 @@
       "token_name": "Carousel Curated #16"
     },
     {
-      "artist": "Anonymous photographer",
-      "attribution_confidence": "anonymous",
+      "artist": "Unidentified photographer",
+      "attribution_confidence": "unidentified",
       "date": "—",
       "media_sha256": "sha256:5dcf953c946efb8df5712fad503712185f39fbc199042927dcf4820c9114e978",
       "medium": "Colour slide; digital image (JPEG), 1,600 × 1,268 px; ERC-721 token on Ethereum",
@@ -1121,7 +1149,11 @@
       "object_id": "6529NM.2026.007.086",
       "schedule_number": 86,
       "title": "*Carousel Curated #1*",
-      "token_name": "Carousel Curated #1"
+      "token_name": "Carousel Curated #1",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0157.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.086.json"
+      ]
     },
     {
       "artist": "Wim Van Cappellen",
@@ -1152,7 +1184,7 @@
     {
       "artist": "Grayson Lauffenburger",
       "attribution_confidence": "certain",
-      "date": "2022",
+      "date": "2021",
       "media_sha256": "sha256:2c27b0e04a1b52b96526431ee367ef80a82cfff0b616c07aa8f94a72c980d7c4",
       "medium": "Digital image (JPEG), 2,160 × 2,880 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:24838f5252bedaf5718e7877f846ff16757fc1717f2dc325897a771e5b44e9e7",
@@ -1165,7 +1197,7 @@
     {
       "artist": "Livia Elektra",
       "attribution_confidence": "certain",
-      "date": "2022",
+      "date": "2021",
       "media_sha256": "sha256:e22402ea15efbfea8cafd346b0f4716b4fd20fedae05b944ef0c5dc3060ff818",
       "medium": "Digital image (JPEG), 1,920 × 2,880 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:83f05d9d3f1fb99a6e97d47a861d6bd74695741e7a116e7612c55bd1b2ad7979",
@@ -1211,7 +1243,7 @@
       "metadata_uri": "ipfs://Qmf4DtFvanfe5ntg31yXiB7qb63r5E8pDA4YyQKs6e883C/metadata.json",
       "object_id": "6529NM.2026.007.093",
       "schedule_number": 93,
-      "title": "*27*",
+      "title": "*27, 1986*",
       "token_name": "27, 1986"
     },
     {
@@ -1237,7 +1269,7 @@
       "metadata_uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY",
       "object_id": "6529NM.2026.007.095",
       "schedule_number": 95,
-      "title": "*Ad Campaign*",
+      "title": "*Ad Campaign, 1975*",
       "token_name": "Ad Campaign, 1975"
     },
     {
@@ -1256,14 +1288,14 @@
     {
       "artist": "Ben Zank",
       "attribution_confidence": "certain",
-      "date": "2015",
+      "date": "21 November 2015",
       "media_sha256": "sha256:48075fbda0ebbba577d9cc2eadd1dcc6e0fb6583f60f86640785d7d173457e1f",
       "medium": "Digital image (JPEG), 3,806 × 2,855 px; ERC-721 token on Ethereum; number 56 in an edition of 101",
       "metadata_sha256": "sha256:b68d00328813ac94e0123d25915931ec8b9ac753594248f8f3dfe36402a475f9",
       "metadata_uri": "https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56",
       "object_id": "6529NM.2026.007.097",
       "schedule_number": 97,
-      "title": "*Bethells*",
+      "title": "*Bethells #56/101*",
       "token_name": "Bethells #56/101"
     },
     {
@@ -1347,7 +1379,7 @@
     {
       "artist": "Caitlin Cronenberg",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2022",
       "media_sha256": "sha256:6cacba5c1cec875b0864d6b141f15a4eeaa0406ccbd29c5d3dce8a9dffb9b6f1",
       "medium": "Digital image (JPEG), 4,000 × 2,964 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:3d26e3fdf6ae4740d1ae3523160ba59ff4ccab3914cfc0817c41677144593491",
@@ -1360,7 +1392,7 @@
     {
       "artist": "Simon Roberts",
       "attribution_confidence": "high",
-      "date": "—",
+      "date": "January 2005",
       "media_sha256": "sha256:91dd7978f0fe9143dfa1600b2285b342b15c549f09991824a5644cfd60e8c88d",
       "medium": "Digital image (JPEG), 2,000 × 1,573 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:26615d7a823d0e0c6a6090c2d23f2f80b5d7c7b9a1d6798a5c4a52b828d6a244",
@@ -1373,7 +1405,7 @@
     {
       "artist": "Yatreda",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2022",
       "media_sha256": "sha256:4c464f1b9800a2bd48ff176239e68f1be6678d9e39e8b36d547c130f79f114fa",
       "medium": "Video (MP4); ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:7dec3a4229fed38c28c8f710105b0c980380d6150b205c7b0492a320c9430176",
@@ -1410,8 +1442,8 @@
       "token_name": "The Heights #21"
     },
     {
-      "artist": "Unidentified",
-      "attribution_confidence": "unidentified",
+      "artist": "Yener Torun",
+      "attribution_confidence": "high",
       "date": "—",
       "media_sha256": "sha256:5f2220691f90dbe3d9174b0fee013dd7eaeeda186d1ece0bbb516be3efd87a89",
       "medium": "Digital image (JPEG), 4,000 × 4,162 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
@@ -1420,12 +1452,16 @@
       "object_id": "6529NM.2026.007.109",
       "schedule_number": 109,
       "title": "*COMMUNICATION BREAKDOWN*",
-      "token_name": "COMMUNICATION BREAKDOWN"
+      "token_name": "COMMUNICATION BREAKDOWN",
+      "attribution_evidence": [
+        "records/entities/6529NM-ART-0196.json",
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.109.json"
+      ]
     },
     {
       "artist": "Ben Zank",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2021",
       "media_sha256": "sha256:05b54309f206f43424ff8cc0281d056fdd11c291b9fc7f5d0ff57abe5afd9876",
       "medium": "Digital image (JPEG), 5,175 × 3,450 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:51e17fa4d96d2ac0fac66e49bef30e0797a5574756399d4e1532aa1347f6e07c",
@@ -1438,332 +1474,332 @@
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:41aeb62f05fe3a0f7be533e7bfbc6fe5e3695357bb1d354ca2df3879780103d6",
       "medium": "Found photograph; digital image (PNG), 3,000 × 2,171 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:50e060f738cd0d0c9a75acb3a173fc40354b1cb42434a0ee25912f9129332bec",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.111",
       "schedule_number": 111,
-      "title": "*Siblings #14*, from *20th Century Photographs*",
+      "title": "*Siblings #14*, from *The Alejandro Cartagena Archive*",
       "token_name": "Siblings #14"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:d7c4516e18a533b22098b0c112dd71a6c74a153e4178034b9dcc1564f2ee8f8e",
       "medium": "Found photograph; digital image (PNG), 3,000 × 2,141 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:65afe753ea458d9f6fae2f2e3f373280199d07eab4942da11787e663f0584806",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.112",
       "schedule_number": 112,
-      "title": "*Group of friends #79*, from *20th Century Photographs*",
+      "title": "*Group of friends #79*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #79"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:e14aee6563ffd0e1043d18b5ce389cb24dbb034d2e8a863d9e1594eb82af0c07",
       "medium": "Found photograph; digital image (PNG), 1,902 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:39f062d90022d08b3733edc8b9e2733f7a04bd00825e5550047b504a71df3831",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.113",
       "schedule_number": 113,
-      "title": "*Group of friends #61*, from *20th Century Photographs*",
+      "title": "*Group of friends #61*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #61"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:3d37d726351a960a7e6df5202e4c089cfbde5c4f51da5491ae90c3d19ea5ab82",
       "medium": "Found photograph; digital image (PNG), 2,161 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:dcec63f754542ea20cbbad8f998edd01a2c0130865d6900811e19a7cf93d651e",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.114",
       "schedule_number": 114,
-      "title": "*Group of friends #59*, from *20th Century Photographs*",
+      "title": "*Group of friends #59*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #59"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:ce3391784f62e9697f30153ca4257b517a08274bb73aeb8dbce435973a0f6ffc",
       "medium": "Found photograph; digital image (PNG), 3,000 × 2,146 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:4b4b2f8d392c677663516c9616a6cc81f2105cb508406b6075c1439ae4aadfbf",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.115",
       "schedule_number": 115,
-      "title": "*Group of friends #58*, from *20th Century Photographs*",
+      "title": "*Group of friends #58*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #58"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:da44554465865b0df6727eca824d8fecfedaf026f9a0ad71573da45987e26c35",
       "medium": "Found photograph; digital image (PNG), 3,000 × 2,128 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:5780c7938dfab19c6200a122696be28f08aac2396b17d3b36cb06a03c7b67bc0",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.116",
       "schedule_number": 116,
-      "title": "*Group of friends #52*, from *20th Century Photographs*",
+      "title": "*Group of friends #52*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #52"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:313ee4f799d59614ffb28766efb313d3bb6c3ad5eca55e527ecced9170ce803c",
       "medium": "Found photograph; digital image (PNG), 2,649 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:9b38ea8e08119050fc05740aedcb1d7ceea423793333ac519c3b160cde092ab3",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.117",
       "schedule_number": 117,
-      "title": "*Portraits of Women #81*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #81*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #81"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:37ce671d4db74504690b5833e3a8c865e09fa1d0766bdcecdde123031bc1eaf7",
       "medium": "Found photograph; digital image (PNG), 2,385 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:e08e18bf6e0a0797fc8d011e9d7e0aeb46b2f47b9867167408913f6daa463292",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.118",
       "schedule_number": 118,
-      "title": "*Portraits of Women #75*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #75*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #75"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:01695edb57e484b807c492c33d01da47ffc96ab90c90222687aef7efa938411a",
       "medium": "Found photograph; digital image (PNG), 1,643 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:f87dceeb3cee8f3b42832bed87b4883cad4ad2cb0b64c074ebaf6236533cea71",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.119",
       "schedule_number": 119,
-      "title": "*Portraits of Women #68*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #68*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #68"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:f7ba3cb12c73454249c0a86cbfe71be775f20fe8465ceecff5d9f5dc9790a3cb",
       "medium": "Found photograph; digital image (PNG), 2,136 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:499a79cf2c9ed3e336935f182586466066b7c2a2e6b43e26ba53086aa21777c1",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.120",
       "schedule_number": 120,
-      "title": "*Portraits of Women #56*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #56*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #56"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:2b1057ffc48a5f8ed62500a516a3da44ace745658f3b5d22ec7fcc60663769b1",
       "medium": "Found photograph; digital image (PNG), 2,914 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:0a2eb77535ee926d1a09097e080cac608bcc058b426166114ee44b2e76827cdb",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.121",
       "schedule_number": 121,
-      "title": "*Portraits of Men #61*, from *20th Century Photographs*",
+      "title": "*Portraits of Men #61*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Men #61"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:25b37907e8adf7770c32d7a980ae35de8d646ebc5fe82c1e36facd1cf3e87dc4",
       "medium": "Found photograph; digital image (PNG), 2,320 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:39e551be17dcc92a0bd5f2b206e46fe40857a61881b760b9c18e48c9c8cea82d",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.122",
       "schedule_number": 122,
-      "title": "*Portraits of Men #60*, from *20th Century Photographs*",
+      "title": "*Portraits of Men #60*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Men #60"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:d11a268177570c1236c46e13319741e2d940cbd80669694e75a1412a9aed9089",
       "medium": "Found photograph; digital image (PNG), 3,000 × 2,140 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:598197fa4477101af18691d81733c00ad4170631b3f7c480f36b419345fc0836",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.123",
       "schedule_number": 123,
-      "title": "*Group of friends #42*, from *20th Century Photographs*",
+      "title": "*Group of friends #42*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #42"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:75361ecc2dba67ec10e7ba9415bb4966c1edb2b39503bda6d33b0fa55e7aa106",
       "medium": "Found photograph; digital image (PNG), 5,885 × 4,165 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:d8e6d59ca2386c353aa57a0e14dd7a82a9f4a12615fc07a41257b064e4b437c2",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.124",
       "schedule_number": 124,
-      "title": "*Group of friends #39*, from *20th Century Photographs*",
+      "title": "*Group of friends #39*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #39"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:5aabf5a9d418bee206ba7804ad0cd29927a8cba49642506ee211f24c0b311d84",
       "medium": "Found photograph; digital image (PNG), 4,704 × 7,478 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:647e86858d580ee41cc7808b7b53151873cb0455b9cca24bf889c91dcd918ed8",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.125",
       "schedule_number": 125,
-      "title": "*Group of friends #30*, from *20th Century Photographs*",
+      "title": "*Group of friends #30*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #30"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:e5ff34b524c3aee2c7429cb75553bc19ed8e21a633ad297034d0936f8e8254b9",
       "medium": "Found photograph; digital image (PNG), 5,653 × 4,085 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:e1dc0f52546cd3ad550e6545cc0df393292da283718d4573a630455c3eeaf1e7",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.126",
       "schedule_number": 126,
-      "title": "*Group of friends #26*, from *20th Century Photographs*",
+      "title": "*Group of friends #26*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #26"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:02be6bd042cdd588cf4f7d756ce042d0e0ca27b8a6383d94a95a07d3a62653c5",
       "medium": "Found photograph; digital image (PNG), 6,866 × 5,350 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:4193a7e9846e976589b43b4f6a0b3ae9112ee7ca26e53e6c1eb03c4521f5a76b",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.127",
       "schedule_number": 127,
-      "title": "*Group of friends #24*, from *20th Century Photographs*",
+      "title": "*Group of friends #24*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #24"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "1937",
       "media_sha256": "sha256:6b45a652694bd51706d2f4f55b435f7c1db929c3d46a0253d0e5da13c5b5e44e",
       "medium": "Found photograph; digital image (PNG), 3,990 × 5,436 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:f569355e40d7c7219b4a57c8a47c80d395011ce08bb9af495c19e1449c582fc7",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.128",
       "schedule_number": 128,
-      "title": "*Group of friends #22*, from *20th Century Photographs*",
+      "title": "*Group of friends #22*, from *The Alejandro Cartagena Archive*",
       "token_name": "Group of friends #22"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:50ab50eba226821a251a68b443f03d9938e1aa3a42a88a60b4c8c69652b3aca1",
       "medium": "Found photograph; digital image (PNG), 1,856 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:516126454e7e6ddd12641529c3625eb931dff52cf642ff3bf564eabffa8149cc",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.129",
       "schedule_number": 129,
-      "title": "*Portraits of Men #34*, from *20th Century Photographs*",
+      "title": "*Portraits of Men #34*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Men #34"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:f9f773eb511305f119278e74526ba1a9b4c25bced5ee150f298f67d4fe74f840",
       "medium": "Found photograph; digital image (PNG), 2,030 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:7137ebe068498f88c2589410e8a2996cb85e6bc2b19713eceb0290c11fabba6e",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.130",
       "schedule_number": 130,
-      "title": "*Babies #9*, from *20th Century Photographs*",
+      "title": "*Babies #9*, from *The Alejandro Cartagena Archive*",
       "token_name": "Babies #9"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:dbd0bcbad673c33dd3fe19aeb30f3fd5cbdf48f307adb9b9feba0ed3d1f2e3e7",
       "medium": "Found photograph; digital image (PNG), 2,435 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:d0da7b4a643fa5befb1116c2d9a24aac45734a755c9de3c42c0bfd3fb780b725",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.131",
       "schedule_number": 131,
-      "title": "*Landscapes #5*, from *20th Century Photographs*",
+      "title": "*Landscapes #5*, from *The Alejandro Cartagena Archive*",
       "token_name": "Landscapes #5"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:a4fec1119099534fd15e264e5517380a53df40815f8d463d860671df7737615f",
       "medium": "Found photograph; digital image (PNG), 2,133 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:6d0c305c5654685361be94aefdbe61dc87e1712556d6cf31e7dd1268b924b74b",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.132",
       "schedule_number": 132,
-      "title": "*Religion #3*, from *20th Century Photographs*",
+      "title": "*Religion #3*, from *The Alejandro Cartagena Archive*",
       "token_name": "Religion #3"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:817a9bd562a5e5025c4cedb8d2e525fda90e27c2d8132b9f61372586c6969b91",
       "medium": "Found photograph; digital image (PNG), 2,601 × 3,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:1e9073c0370bea61c02f51feb39702f45f00f7060172f1168da2f98789e570c5",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.133",
       "schedule_number": 133,
-      "title": "*Portraits of Women #23*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #23*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #23"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:c116588191a8b84c2d7ef6f0bb46aba89e058fa125ab1d6fb8f436d383b239fc",
       "medium": "Found photograph; digital image (PNG), 2,657 × 4,024 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:d334a7af151d727f72b6b14b33f650c33b68e6be318d3734095a99a03ec48ebe",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.134",
       "schedule_number": 134,
-      "title": "*Portraits of Women #44*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #44*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #44"
     },
     {
       "artist": "Alejandro Cartagena",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "20th century",
       "media_sha256": "sha256:2abb9f1fc54e0cd23b478c4de110c0786f4dc5aabea5877cc1559efaddc37a04",
       "medium": "Found photograph; digital image (PNG), 2,227 × 3,449 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:f112c81f6fa4321a2a671b4d1fdddb7bb34554d10acf61414a0ffd6a7c219bed",
       "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x{id}",
       "object_id": "6529NM.2026.007.135",
       "schedule_number": 135,
-      "title": "*Portraits of Women #17*, from *20th Century Photographs*",
+      "title": "*Portraits of Women #17*, from *The Alejandro Cartagena Archive*",
       "token_name": "Portraits of Women #17"
     },
     {
       "artist": "Poulomi Basu",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2010–2020",
       "media_sha256": "sha256:ff58078c1e31898ae91f5bf466813a14e7fa584c1dd99f56db544592378ad774",
       "medium": "Digital image (JPEG), 3,000 × 2,399 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:49655e01442e3947b07db397db127f8516a53ed8a595341d286e17fdeaff70d6",
@@ -1815,7 +1851,7 @@
     {
       "artist": "Claudia Pawlak",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2019",
       "media_sha256": "sha256:ea1d42e2875ec347c0103b9f5af481fa40167bc7bf59281e2331ed5b3fd079a2",
       "medium": "Digital image (JPEG), 6,000 × 6,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:22937c8e587762e1ca57db02427ce06282f61f0ea3b66078fcad09b337f64abe",
@@ -1828,7 +1864,7 @@
     {
       "artist": "Claudia Pawlak",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2019",
       "media_sha256": "sha256:2524797b2bed97062721bcfc83f55571f53314e325375f42f1ec12972b172a96",
       "medium": "Digital image (JPEG), 6,000 × 6,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:b99033e53d8036b3230741e74ef0c46691959eb0efdd271c91d1d3143328dd02",
@@ -1841,7 +1877,7 @@
     {
       "artist": "Claudia Pawlak",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2019",
       "media_sha256": "sha256:5b477c578e569c1091039e77840f29eac365bbf715b4aa3469012cbb310b5775",
       "medium": "Digital image (JPEG), 6,000 × 6,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:ecf248be721a239ac60889c0aa09c3367e76d3ba0f1ecdfa1d0e43ab4afdce98",
@@ -1854,7 +1890,7 @@
     {
       "artist": "Mickey Smith",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2008",
       "media_sha256": "sha256:d10f11566e258e6d2c013db03c895f3994570ff99930340e149c34bddad0c11d",
       "medium": "Digital image (JPEG), 1,333 × 2,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:53d2503d073544bd6dff54c4a582fb37a3e9190a4517ea201f6f34a470089ca4",
@@ -1867,7 +1903,7 @@
     {
       "artist": "Mickey Smith",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2008",
       "media_sha256": "sha256:cf12e86f3dd69597a915a06b086ea8d22c6683f65940e698f2d8292c6e23dd70",
       "medium": "Digital image (JPEG), 1,333 × 2,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:508888b912d804e5f7cb1f060251dfdb899d963ea535aea8b19b14095a65e425",
@@ -1880,7 +1916,7 @@
     {
       "artist": "Mickey Smith",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2008",
       "media_sha256": "sha256:4a8c196a199d3139a4a628f10b7d3e74ef225e53a06a8281605b742e024b0868",
       "medium": "Digital image (JPEG), 1,333 × 2,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:595353666c2ebedbd27227e2c979f68121d35eb272f60e4bd8f688cc53f69088",
@@ -1893,7 +1929,7 @@
     {
       "artist": "Mickey Smith",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2008",
       "media_sha256": "sha256:d33d578f2a21f0c54f9457b9dc1b5893cf7011c81e1b782446ba3fb9f30f13c0",
       "medium": "Digital image (JPEG), 2,000 × 1,333 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:062057f0e6a9b7b2c32c5c8a3c6407fb247e07104478f4059b968af5dbcfc366",
@@ -1906,7 +1942,7 @@
     {
       "artist": "Mickey Smith",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2008",
       "media_sha256": "sha256:c0495da6bf5eac37a94ad06f3fd7f8fcbcc72431de3307c70990b3fd19dc1abb",
       "medium": "Digital image (JPEG), 2,000 × 1,333 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:c43f0c517f2fa416694d3f6154ec8ef88253e70ffe77cab5b15bbec1302dcc6e",
@@ -1919,7 +1955,7 @@
     {
       "artist": "Mickey Smith",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2008",
       "media_sha256": "sha256:42bbd9dd6b5688bbe3d44cead05572ca22a1cbba8d8be6bfa5256f3302b845f8",
       "medium": "Digital image (JPEG), 2,000 × 1,333 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:8586047b8786ac218d22a93bcfa3830b5ba2e7cc522126bd21582218db9d1df9",
@@ -1971,7 +2007,7 @@
     {
       "artist": "Hans Kemp",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2003 or 2010–2011",
       "media_sha256": "sha256:650813dd677493f6df9ad78d7070cf7318b11fa63b82cbeab09e7b8d22897f91",
       "medium": "Digital image (JPEG), 2,835 × 1,890 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:eeac7ec0a3702fa38d7194e298604ccaebf72d6cfa892e890a37afebf8d467c1",
@@ -2010,7 +2046,7 @@
     {
       "artist": "Kris Graves",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2020",
       "media_sha256": "sha256:c06b3d6d3f8f9737e28b32d184ecd55ccd481a6537c2364734eb84fe52c3f2e7",
       "medium": "Digital image (JPEG), 2,700 × 2,160 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:ccb1edc456e93c7fdf70c9b1c294f91ec5fc5fb441f556ca63f90b38547de39e",
@@ -2023,7 +2059,7 @@
     {
       "artist": "Kris Graves",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2020",
       "media_sha256": "sha256:bda935081d1526d81bfd536269a2be7ea751eb866adfa8b940c01d94caa2deba",
       "medium": "Digital image (JPEG), 2,880 × 2,160 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:49dbfae71d8aa41a86efaebaae0cc2a53fa20bf14b1c11af3916e3360f77f524",
@@ -2036,7 +2072,7 @@
     {
       "artist": "Kris Graves",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "2020",
       "media_sha256": "sha256:ea8403997377d7b88812c21777b70b60d7476f8ffc20db08a21b3461107a50ff",
       "medium": "Digital image (JPEG), 2,700 × 2,160 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "metadata_sha256": "sha256:3df49646f3d333acc85e6ae4109a4d8ca42281dbd152f91ffa1416a9baeff2f8",

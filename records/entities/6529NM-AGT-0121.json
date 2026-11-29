@@ -1,0 +1,157 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x1cc1e3a5eee13585676e1ed3261085d6602cfdc963366aae29dbd3cde3a0ecaa"
+    },
+    "effectiveAt": 1795958252,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x3d3d8a8ee2ebb89f3ab0c6acd1632ea64f1b68c4c37fe144c0e90e853e6eada3",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0121.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b03-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T13:17:32Z",
+    "entity_id": "6529NM-AGT-0121",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
+        "observed_at": "2026-11-29T13:17:32Z",
+        "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T13:17:32Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:9210e2e03f3d7ed1550d1b563eb07e82c69d87fbeff67b050d22027516d846d5",
+    "preferred_label": "Mona Kuhn",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500344462, Brazilian photographer, born 1969, active in the United States",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500344462"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q16205823, born 1969 in São Paulo",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q16205823"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
+            "observed_at": "2026-11-29T13:17:32Z",
+            "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500344462, Brazilian photographer, born 1969, active in the United States",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500344462"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q16205823, born 1969 in São Paulo",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q16205823"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
+              "observed_at": "2026-11-29T13:17:32Z",
+              "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Mona Kuhn",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
+              "observed_at": "2026-11-29T13:17:32Z",
+              "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Mona Kuhn",
+          "variant_role": "source_label"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0121",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
+          "observed_at": "2026-11-29T13:17:32Z",
+          "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T13:17:32Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0121",
+    "visibility": "public"
+  }
+}

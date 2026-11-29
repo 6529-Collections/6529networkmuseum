@@ -1,0 +1,24 @@
+{
+  "manifest_type": "6529NM_ASSEMBLY_COLLECTION_MEDIA_SOURCES",
+  "manifest_version": "1.0.0",
+  "subject_id": "6529NM.2026.007",
+  "generated_at": "2026-11-29T13:26:45Z",
+  "hash_algorithm": "sha256",
+  "byte_mode": "raw",
+  "entries": [
+    {
+      "path": "sources.json",
+      "media_type": "application/json",
+      "byte_mode": "raw",
+      "sha256": "dba7c5d31201c7721d8ec83114eedbe010150e9bd01e7f9dbbfecea75233ac08",
+      "size": 307333
+    },
+    {
+      "path": "the-endings-431-dependencies.json",
+      "media_type": "application/json",
+      "byte_mode": "raw",
+      "sha256": "caf3438404c615d2117eec3f4b4462e695dcd7a811fd26a6125f19df692103a3",
+      "size": 354273
+    }
+  ]
+}

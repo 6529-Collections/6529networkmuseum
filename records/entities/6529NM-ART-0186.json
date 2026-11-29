@@ -1,0 +1,209 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb9567d1e3b39e4952cac4255fd3c92a0b1c512b154df565a10d16ab888be1334"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xbc6a9969c97a635e0e9992c9ab7ae04d8cf285b0ebf3e9728a8390d0f0618e3e",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0186.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/ryan-struck",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b09-2026-11-29",
+      "observed_at": "2026-11-29T17:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00Z",
+    "effective_at": "2026-11-29T17:00:00Z",
+    "entity_id": "6529NM-ART-0186",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Ryan Struck: The Things We Throw Away”",
+        "observed_at": "2026-11-29T17:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ryan-struck-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:d7660fec2f963aa27522f0a865a3a084be35bce5b4778246e7e001ab55e852c9",
+    "preferred_label": "Ryan Struck",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0186"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Ryan Struck: The Things We Throw Away”",
+            "observed_at": "2026-11-29T17:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ryan-struck-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist credit in the token text of Small Set",
+            "observed_at": "2026-11-29T13:17:48Z",
+            "uri": "https://arweave.net/85PeTNc6ujyL4tcmKldR-khpxf03zil7PxdH9Ichsjk"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Ryan Struck, Bio and Contact",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://ryanstruck.com/Bio-&-Contact/1/"
+          },
+          {
+            "evidence_class": "A",
+            "label": "ENS name ryanstruck.eth for 0x8611abf2e6fc4ba00e9e3d10cdb1e5382cde1f84, deployer of the TV Series contract",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://bens.services.blockscout.com/api/v1/1/domains/ryanstruck.eth"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation profile @ryanstruck, archived 12 December 2024",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20241212015308/https://foundation.app/%40ryanstruck"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Maekan, Eugene Kan, Relics on the Curbside, 18 October 2018, archived",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20191019222013/https://maekan.com/article/relics-on-the-curbside-a-series-of-abandoned-tvs-with-ryan-struck/"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Ryan Struck, Bio and Contact",
+              "observed_at": "2026-11-29T14:45:00Z",
+              "uri": "https://ryanstruck.com/Bio-&-Contact/1/"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of Small Set",
+              "observed_at": "2026-11-29T13:17:48Z",
+              "uri": "https://arweave.net/85PeTNc6ujyL4tcmKldR-khpxf03zil7PxdH9Ichsjk"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Ryan Struck",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of Small Set",
+              "observed_at": "2026-11-29T13:17:48Z",
+              "uri": "https://arweave.net/85PeTNc6ujyL4tcmKldR-khpxf03zil7PxdH9Ichsjk"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Ryan Struck",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "documentary photography",
+          "consumer waste and the roadside",
+          "infrared photography"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Ryan Struck: The Things We Throw Away”",
+            "observed_at": "2026-11-29T17:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ryan-struck-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Ryan Struck, TV Series",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://ryanstruck.com/Personal/TV-Series/1/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Maekan, Eugene Kan, Relics on the Curbside, 18 October 2018, archived",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20191019222013/https://maekan.com/article/relics-on-the-curbside-a-series-of-abandoned-tvs-with-ryan-struck/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Booooooom, Photographer Spotlight: Ryan Struck, 28 June 2018",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.booooooom.com/2018/06/28/photographer-spotlight-ryan-struck/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Booooooom, Photographer Spotlight: Ryan Struck, 6 May 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.booooooom.com/2022/05/06/photographer-spotlight-ryan-struck-2/"
+          }
+        ],
+        "summary": "Ryan Struck, a self-taught photographer and director based in New York, has photographed television sets left on curbs and roadsides in New Jersey, New York, Pennsylvania, Massachusetts and Iceland since 2013. The Museum holds Small Set, released in 2022, a small television on the gravel in front of a house in Pennsylvania."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "ryan-struck",
+    "record_id": "6529NM-ART-0186",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0186",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0186",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Ryan Struck: The Things We Throw Away”",
+          "observed_at": "2026-11-29T17:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ryan-struck-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0186",
+    "visibility": "public"
+  }
+}

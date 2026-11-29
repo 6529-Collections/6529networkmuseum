@@ -1,0 +1,190 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x85e209f904e7d8e41ab9d2b37fc21c140cd6abfab5f4bb063bc1c29971bc7c8b"
+    },
+    "effectiveAt": 1795964100,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x836e79a98e137e8bd324254bef565f949e604e57b4a102040f283d8229de8975",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0104.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b01-2026-11-29",
+      "observed_at": "2026-11-29T14:55:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:55:00Z",
+    "effective_at": "2026-11-29T14:55:00Z",
+    "entity_id": "6529NM-AGT-0104",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Matthew Porter: The Car in Mid-Air, 6529 Network Museum, 2026",
+        "observed_at": "2026-11-29T14:55:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
+      }
+    ],
+    "observed_at": "2026-11-29T14:55:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:831960142adbc45480b693fe1da2e9c15fe8d2f5c38e383f0061a56510be5a6f",
+    "preferred_label": "Matthew Porter",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "D",
+            "label": "Verse, The Heights by Matthew Porter",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://verse.works/series/the-heights-by-matthew-porter"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Aperture, Matthew Porter: The Heights",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://store.aperture.org/products/matthew-porter-the-heights"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Xippas, Matthew Porter",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.xippas.com/artists/matthew-porter/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Proposal for the gift of The Assembly Collection, which names the artist",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500524788, American photographer, born 1975 in State College",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500524788"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q133617292, born 1975 in State College, photographer",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q133617292"
+          },
+          {
+            "evidence_class": "B",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Aperture, Matthew Porter: The Heights",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://store.aperture.org/products/matthew-porter-the-heights"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Verse, The Heights by Matthew Porter",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://verse.works/series/the-heights-by-matthew-porter"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Matthew Porter",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Proposal for the gift of The Assembly Collection, which names the artist",
+              "observed_at": "2026-11-29T13:21:05.128Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "wave",
+          "value": "Matthew Porter",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500524788, American photographer, born 1975 in State College",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500524788"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Porter, Matthew",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0104",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0104",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0104",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        },
+        {
+          "evidence_class": "E",
+          "label": "Matthew Porter: The Car in Mid-Air, 6529 Network Museum, 2026",
+          "observed_at": "2026-11-29T14:55:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
+        }
+      ],
+      "observed_at": "2026-11-29T14:55:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0104",
+    "visibility": "public"
+  }
+}

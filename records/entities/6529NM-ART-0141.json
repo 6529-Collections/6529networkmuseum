@@ -1,0 +1,208 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb4cb6dc19aedc43887b52f56791eb8562246920904f0c6a2b6a45fb239e229e3"
+    },
+    "effectiveAt": 1795962000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x11838d16cf3a99fb696a5386937f939ce357f4fc3fa57b8e7d2a50d675d5b5ce",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0141.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/poulomi-basu",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b05-2026-11-29",
+      "observed_at": "2026-11-29T14:20:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:20:00Z",
+    "effective_at": "2026-11-29T14:20:00Z",
+    "entity_id": "6529NM-ART-0141",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Poulomi Basu artist-practice study",
+        "observed_at": "2026-11-29T14:20:00Z",
+        "sha256": "sha256:67dfe7c63f10cf02e872c32478518950ecc0a99565ed9fb77cf3bfdad9218962",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist website",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.poulomibasu.com/about"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Victoria and Albert Museum collection record",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://collections.vam.ac.uk/item/O1712507/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      }
+    ],
+    "observed_at": "2026-11-29T14:20:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:d7d02e3f6cb15b611cc4673eea5e37405b69fa4e1ad4a2eb2950c0cf8533f47e",
+    "preferred_label": "Poulomi Basu",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0141"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Poulomi Basu artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:67dfe7c63f10cf02e872c32478518950ecc0a99565ed9fb77cf3bfdad9218962",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q107526649",
+            "notes": "Matched by birth year 1983, Indian citizenship, occupation photographer and official website poulomibasu.com. No Getty ULAN record found.",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q107526649"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Rencontres d'Arles artist page",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.rencontres-arles.com/en/poulomi-basu"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Dewi Lewis Publishing, Centralia",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.dewilewis.com/products/centralia"
+            },
+            {
+              "evidence_class": "B",
+              "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+              "observed_at": "2026-11-29T13:24:43.051Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Poulomi Basu",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Release text of Centralia #7",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/80141737210111839928667523403933295145384279437019335330195524798370386280449"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Poulomi Basu",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "documentary photography",
+          "staged photography",
+          "film and virtual reality"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Poulomi Basu artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:67dfe7c63f10cf02e872c32478518950ecc0a99565ed9fb77cf3bfdad9218962",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Autograph, London: Fireflies",
+            "notes": "Public collection holding; published accession of 22 works, June 2021",
+            "observed_at": "2026-11-29T14:10:00Z",
+            "uri": "https://autograph.org.uk/exhibitions/poulomi-basu-fireflies"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Victoria and Albert Museum, London: #2, from the series ‘Centralia’",
+            "notes": "Public collection holding; PH.2012-2022",
+            "observed_at": "2026-11-29T14:05:00Z",
+            "uri": "https://collections.vam.ac.uk/item/O1712507/"
+          }
+        ],
+        "summary": "Poulomi Basu photographs violence against women and against land in India and Nepal, and has carried that work into film and virtual reality. Centralia, made over ten years in the forests of central and eastern India, follows the war there between Maoist guerrillas and the Indian state; the Museum holds Centralia #7, a landscape of smoking spoil heaps."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "poulomi-basu",
+    "record_id": "6529NM-ART-0141",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0141"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0141"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Poulomi Basu artist-practice study",
+          "observed_at": "2026-11-29T14:20:00Z",
+          "sha256": "sha256:67dfe7c63f10cf02e872c32478518950ecc0a99565ed9fb77cf3bfdad9218962",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Artist website",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.poulomibasu.com/about"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Victoria and Albert Museum collection record",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://collections.vam.ac.uk/item/O1712507/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+          "observed_at": "2026-11-29T13:24:43.051Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        }
+      ],
+      "observed_at": "2026-11-29T14:20:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0141",
+    "visibility": "public"
+  }
+}

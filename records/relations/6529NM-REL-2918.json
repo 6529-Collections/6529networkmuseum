@@ -1,0 +1,65 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x6f6fb7e432f87e8815b6feb638bb2a9b6af31c4a55e6c2176fdaa77aee1f0570"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x513c1c0a71030b5de67315ae6a8fd2a2f2f56347488c901952fdd3e07c2e98e8",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-2918.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "The Heights, series essay",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/the-heights.md"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "payload_sha256": "sha256:0ba225b1cd89561cc56e4668eb417069ccdaef7c4cdb503a1103e48d6d7077be",
+    "qualifier": {
+      "role": "publisher"
+    },
+    "record_id": "6529NM-REL-2918",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ORG-0124",
+      "6529NM-PRJ-0253",
+      "6529NM.2026.007.108"
+    ],
+    "relation_id": "6529NM-REL-2918",
+    "relation_type": "ORGANIZATION_PUBLISHES_PROJECT",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-ORG-0124",
+    "source_record_ids": [
+      "6529NM.2026.007.108"
+    ],
+    "subject_id": "6529NM-REL-2918",
+    "target_entity_id": "6529NM-PRJ-0253",
+    "visibility": "public"
+  }
+}

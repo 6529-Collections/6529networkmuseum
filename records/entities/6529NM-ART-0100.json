@@ -1,0 +1,272 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x9b8e91eb36efe146cad721df71ab2ba2fb5480285d52f5f6c086073695511dd8"
+    },
+    "effectiveAt": 1795964100,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x21f245449c84a2eaddb44fd45766bbcca0e11ce35be438fb181c29da425df939",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0100.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/gregory-crewdson",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b01-2026-11-29",
+      "observed_at": "2026-11-29T14:55:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:55:00Z",
+    "effective_at": "2026-11-29T14:55:00Z",
+    "entity_id": "6529NM-ART-0100",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Gregory Crewdson: The House at Dusk, 6529 Network Museum, 2026",
+        "observed_at": "2026-11-29T14:55:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:55:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:92b19b07f84eeaf84a33a826263bb071297b3b390828eece3b534c186c18064c",
+    "preferred_label": "Gregory Crewdson",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0100"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Gregory Crewdson: The House at Dusk, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Text issued with Untitled, 2002 (Dream House)",
+            "observed_at": "2026-11-29T13:17:39Z",
+            "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Templon, Gregory Crewdson artist page and CV",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.templon.com/artists/gregory-crewdson/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "SUNY Purchase, Gregory Crewdson alumni profile",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.purchase.edu/live/profiles/3359-gregory-crewdson-85"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500128025, American photographer, born 1962 in Brooklyn",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500128025"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q1347062, born 26 September 1962, photographer, ULAN 500128025",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q1347062"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Untitled, 2002 (Dream House)",
+              "observed_at": "2026-11-29T13:17:39Z",
+              "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Templon, Gregory Crewdson artist page and CV",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.templon.com/artists/gregory-crewdson/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Gregory Crewdson",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Untitled, 2002 (Dream House)",
+              "observed_at": "2026-11-29T13:17:39Z",
+              "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Gregory Crewdson",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500128025, American photographer, born 1962 in Brooklyn",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500128025"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Crewdson, Gregory",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "staged photography",
+          "cinematic lighting",
+          "American small towns"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Gregory Crewdson: The House at Dusk, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Gregory Crewdson, Dream House 20th Anniversary #1",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://gregorycrewdson.substack.com/p/dream-house-20th-anniversary-1"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Avant Arte, Gregory Crewdson: 25 years of Twilight",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://avantarte.com/insights/articles/gregory-crewdson-25-years-of-twilight"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Templon, Gregory Crewdson artist page and CV",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.templon.com/artists/gregory-crewdson/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Metropolitan Museum of Art, New York: Untitled",
+            "notes": "Public collection holding; 1991.1173",
+            "observed_at": "2026-11-29T14:05:00Z",
+            "uri": "https://www.metmuseum.org/art/collection/search/266458"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Montreal Museum of Fine Arts: Untitled (Birds around Home)",
+            "notes": "Public collection holding; 2001.3",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://mbam.qc.ca/en/works/35174"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Nelson-Atkins Museum of Art, Kansas City: Untitled",
+            "notes": "Public collection holding; 2022.36",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://art.nelson-atkins.org/objects/73902/untitled"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Princeton University Art Museum: Untitled",
+            "notes": "Public collection holding; 1995-122",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://artmuseum.princeton.edu/art/collections/objects/5886"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Saint Louis Art Museum: Untitled",
+            "notes": "Public collection holding; 31:1994",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.slam.org/collection/objects/55269/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "TBA21 Thyssen-Bornemisza Art Contemporary, Vienna: Dream House",
+            "notes": "Public collection holding; twelve digital C-prints",
+            "observed_at": "2026-11-29T14:05:00Z",
+            "uri": "https://tba21.org/dream-house-2002"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Whitney Museum of American Art, New York",
+            "notes": "Public collection holding; collection artist page, 19 works on 29 November 2026",
+            "observed_at": "2026-11-29T14:05:00Z",
+            "uri": "https://whitney.org/artists/4138"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Yale University Art Gallery, New Haven: Untitled, from the series Hover",
+            "notes": "Public collection holding; 2008.105.3",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://artgallery.yale.edu/collections/objects/126784"
+          }
+        ],
+        "summary": "Gregory Crewdson, born in Brooklyn in 1962, lights American streets and houses with a film crew and joins many exposures into a single picture. Untitled, 2002, from Dream House, the portfolio he calls his only editorial commission, came to the Museum with four of the studies made for it at a closed family house in Rutland, Vermont."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "gregory-crewdson",
+    "record_id": "6529NM-ART-0100",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0100",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0100",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Gregory Crewdson: The House at Dusk, 6529 Network Museum, 2026",
+          "observed_at": "2026-11-29T14:55:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:55:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0100",
+    "visibility": "public"
+  }
+}

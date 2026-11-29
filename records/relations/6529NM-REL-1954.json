@@ -1,0 +1,74 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb9052aeccb81b04907700474b13bcf5e9ad834308acbd6a86a4da2bb92bf3b88"
+    },
+    "effectiveAt": 1795970400,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xc9b297c0e64e44af823d8202f38e6d779dc591aed485af8c3b5c38351fa7c5cf",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-1954.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-task:assembly-media-007-2026-11-29",
+      "observed_at": "2026-11-29T16:40:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T16:40:00Z",
+    "effective_at": "2026-11-29T16:40:00Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Lot presentation manifest",
+        "observed_at": "2026-11-29T16:40:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Token media sources, sizes and SHA-256",
+        "observed_at": "2026-11-29T16:40:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-media/sources.json"
+      }
+    ],
+    "observed_at": "2026-11-29T16:40:00Z",
+    "payload_sha256": "sha256:383a751c8963e3e188bcd35e9303e57c61b7b5a1df94cc0eda5c118a46918dd3",
+    "qualifier": {
+      "display_order": 1,
+      "media_context": "primary"
+    },
+    "record_id": "6529NM-REL-1954",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-MED-0714",
+      "6529NM-W-0127",
+      "6529NM.2026.007.028",
+      "6529NM.2026.007.RIGHTS.028"
+    ],
+    "relation_id": "6529NM-REL-1954",
+    "relation_type": "ENTITY_HAS_MEDIA",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-W-0127",
+    "source_record_ids": [
+      "6529NM.2026.007.028",
+      "6529NM.2026.007.RIGHTS.028"
+    ],
+    "subject_id": "6529NM-REL-1954",
+    "target_entity_id": "6529NM-MED-0714",
+    "visibility": "public"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xfe4d275be26506ff17a1acf171eb081be1e096a6ef86d8833e71dd147fe03bc2"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x303d44292eb96076dea70a8b97853cd9744575af7e217696d8aa01191cdd9287",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ORG-0120.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/organizations/quantum-art",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "entity_id": "6529NM-ORG-0120",
+    "entity_status": "review_pending",
+    "entity_type": "ORGANIZATION",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Quantum Art home page, archived 13 August 2021",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://web.archive.org/web/20210813004813/https://quantum.art/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Quantum Art home page, archived 28 November 2021",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://web.archive.org/web/20211128003334/https://www.quantum.art/"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Quantum Art contract",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://etherscan.io/address/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:7df0ab435e5ec49234b524d07fd17958ccfaff020817c1ff38fffc95e4f616df",
+    "preferred_label": "Quantum Art",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Quantum Art home page, archived 13 August 2021",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://web.archive.org/web/20210813004813/https://quantum.art/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Quantum Art home page, archived 28 November 2021",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://web.archive.org/web/20211128003334/https://www.quantum.art/"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Quantum Art contract",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://etherscan.io/address/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8"
+          }
+        ]
+      },
+      "history_summary": "Quantum Art presented itself in August 2021 as a platform for photographs issued as NFTs. From November 2021 it released photographers' series under the name Quantum Curated, among them work by Julie Blackmon, Joey L and Sally Davies, from a contract deployed on 2 November 2021.",
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Quantum Art home page, archived 13 August 2021",
+              "observed_at": "2026-11-29T17:00:00.000Z",
+              "uri": "https://web.archive.org/web/20210813004813/https://quantum.art/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Quantum Art",
+          "variant_role": "preferred"
+        }
+      ],
+      "organization_kind": "platform",
+      "profile_type": "ORGANIZATION",
+      "roles": [
+        "photography NFT platform",
+        "issuer of Quantum Curated"
+      ]
+    },
+    "public_slug": "quantum-art",
+    "record_id": "6529NM-ORG-0120",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007.028",
+      "6529NM.2026.007.029",
+      "6529NM.2026.007.030",
+      "6529NM.2026.007.031",
+      "6529NM.2026.007.032",
+      "6529NM.2026.007.033",
+      "6529NM.2026.007.034",
+      "6529NM.2026.007.035",
+      "6529NM.2026.007.036",
+      "6529NM.2026.007.037",
+      "6529NM.2026.007.038",
+      "6529NM.2026.007.039",
+      "6529NM.2026.007.040",
+      "6529NM.2026.007.041",
+      "6529NM.2026.007.042",
+      "6529NM.2026.007.043",
+      "6529NM.2026.007.044",
+      "6529NM.2026.007.107"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007.028",
+      "6529NM.2026.007.029",
+      "6529NM.2026.007.030",
+      "6529NM.2026.007.031",
+      "6529NM.2026.007.032",
+      "6529NM.2026.007.033",
+      "6529NM.2026.007.034",
+      "6529NM.2026.007.035",
+      "6529NM.2026.007.036",
+      "6529NM.2026.007.037",
+      "6529NM.2026.007.038",
+      "6529NM.2026.007.039",
+      "6529NM.2026.007.040",
+      "6529NM.2026.007.041",
+      "6529NM.2026.007.042",
+      "6529NM.2026.007.043",
+      "6529NM.2026.007.044",
+      "6529NM.2026.007.107"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Quantum Art home page, archived 13 August 2021",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://web.archive.org/web/20210813004813/https://quantum.art/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Quantum Art home page, archived 28 November 2021",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://web.archive.org/web/20211128003334/https://www.quantum.art/"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Quantum Art contract",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://etherscan.io/address/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ORG-0120",
+    "visibility": "public"
+  }
+}

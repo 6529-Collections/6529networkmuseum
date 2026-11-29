@@ -93,20 +93,29 @@ that need the whole repository or need to compare values:
   review binding and the separate pending Salgado addition. This replay does not grant
   approval; publication activation separately verifies the exact candidate-A
   parent, reviewer binding, and review-only A-to-B delta. The command verifies
-  the Stream-shaped public projection: 166 `PUBLIC_ENTITY` records, 287 closed
+  the Stream-shaped public projection: 706 `PUBLIC_ENTITY` records, 1378 closed
   `PUBLIC_RELATION` records, and one append-only `WAVE_STATUS_OBSERVATION`
-  (454 generated records in total). Six withdrawn draft relation assertions
+  (2085 generated records in total). Six withdrawn draft relation assertions
   retain append-only identity tombstones and their identifiers cannot be
   reused.
-  The graph gate covers 26 Artist entities, 2 Organization entities, 10
-  Project/Series entities, 37 acquisition-independent Work entities, two
+  The graph gate covers 95 Artist entities, 12 Organization entities, 74
+  Project/Series entities, 197 acquisition-independent Work entities, two
   Acquisition Programs, exact slug/route families, typed Artist
-  creator relations, 21 permanent Collection memberships across the Casey,
-  Magnum, Vera Molnár and Salgado accessions and the review-pending MAX PAIN
-  and Chromie Squiggle #6529 accessions, and 16 Keys and Gates selections outside the Collection.
+  creator relations, 181 permanent Collection memberships across the Casey,
+  Magnum, Vera Molnár and Salgado accessions and the review-pending MAX PAIN,
+  Chromie Squiggle #6529 and Assembly Collection accessions, and 16 Keys and
+  Gates selections outside the Collection.
   The Salgado addition and the two membership projections it amends are
   pending review, as are the MAX PAIN and Chromie Squiggle #6529 additions and
   the artist records amended with public-collection holdings.
+  The records of The Assembly Collection (accession `6529NM.2026.007`) come
+  from the modules listed in `ASSEMBLY_MODULES`, in build order: artist
+  authorities, Works, display media, then series, platforms and the Curated
+  Acquisition. They are independently constructed additions: they stay
+  review-pending until their own exact-candidate review (for the fourteen
+  records of artist batch B05, `--reviewed --review-assembly-b05`), and the
+  replay sets aside every constructor in `assembly_constructor_ids()` and keeps
+  the earlier graph's review binding unchanged.
 - `tests/test_public_entity_layer.py` verifies every Work/media join against its
   governed presentation state: all 7 Casey Works have an official visual still
   and sandboxed live generator, while the 16 Keys and Gates derivatives and

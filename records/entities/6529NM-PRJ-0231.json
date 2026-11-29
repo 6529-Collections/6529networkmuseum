@@ -1,0 +1,134 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x8c5082c937d7908b73fd5e09dc762dc184e4cbefe86363f0728c3382f2743e6d"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x523a4efe964b79d97677ba40f3fc1637461026d17082a5903d63a72a857554d9",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-PRJ-0231.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/projects/49-23",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "entity_id": "6529NM-PRJ-0231",
+    "entity_status": "review_pending",
+    "entity_type": "PROJECT_OR_SERIES",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "49/23, series essay",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/49-23.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:c12d47a4b4cb21bdc56d063a2cc8789a86b35639d4f0112a6340c01c0a47e266",
+    "preferred_label": "49/23",
+    "profile": {
+      "agent_entity_ids": [
+        "6529NM-ART-0182"
+      ],
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "49/23, series essay",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/49-23.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+        }
+      ],
+      "ownership_boundary": "The Museum holds three of its works, given by punk6529 in 2026 with the Assembly Collection.",
+      "profile_type": "PROJECT_OR_SERIES",
+      "project_relation_basis": "artist_defined",
+      "project_type": "series",
+      "scope_statement": "Gregory Eddi Jones's AI-made images laid over the pages of a 1949 photography magazine, released by Assembly in March 2023. The Museum holds three.",
+      "source_record_ids": [
+        "6529NM.2026.007.005",
+        "6529NM.2026.007.006",
+        "6529NM.2026.007.007"
+      ],
+      "work_entity_ids": [
+        "6529NM-W-0104",
+        "6529NM-W-0105",
+        "6529NM-W-0106"
+      ]
+    },
+    "public_slug": "49-23",
+    "record_id": "6529NM-PRJ-0231",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ART-0182",
+      "6529NM-W-0104",
+      "6529NM-W-0105",
+      "6529NM-W-0106",
+      "6529NM.2026.007.005",
+      "6529NM.2026.007.006",
+      "6529NM.2026.007.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ART-0182",
+      "6529NM-W-0104",
+      "6529NM-W-0105",
+      "6529NM-W-0106",
+      "6529NM.2026.007.005",
+      "6529NM.2026.007.006",
+      "6529NM.2026.007.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "49/23, series essay",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/49-23.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-PRJ-0231",
+    "visibility": "public"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x935e4edad99236e925f871bdf6d7fd0f0a80115c7543486d173cc04102efd054"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x1fc2408744b57d23ad348723b0f51e875cba8edd3d3efc63f9922bc0cc8efd82",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-PRJ-0201.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/projects/dog-days-bogota",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "entity_id": "6529NM-PRJ-0201",
+    "entity_status": "review_pending",
+    "entity_type": "PROJECT_OR_SERIES",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Dog Days, Bogotá, series essay",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/dog-days-bogota.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:cd42554da0afccb3c61cd8f395646f7633db1d5af8570137f579245b9fb46aca",
+    "preferred_label": "Dog Days, Bogotá",
+    "profile": {
+      "agent_entity_ids": [
+        "6529NM-ART-0112"
+      ],
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Dog Days, Bogotá, series essay",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/dog-days-bogota.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+        }
+      ],
+      "ownership_boundary": "The Museum holds four of its works, given by punk6529 in 2026 with the Assembly Collection.",
+      "profile_type": "PROJECT_OR_SERIES",
+      "project_relation_basis": "artist_defined",
+      "project_type": "series",
+      "scope_statement": "Alec Soth's photographs of Bogotá, made in 2003 during the adoption of his daughter, published by Steidl in 2007 and issued as NFTs by Assembly in 2022. The Museum holds four of them.",
+      "source_record_ids": [
+        "6529NM.2026.007.075",
+        "6529NM.2026.007.076",
+        "6529NM.2026.007.077",
+        "6529NM.2026.007.078"
+      ],
+      "work_entity_ids": [
+        "6529NM-W-0174",
+        "6529NM-W-0175",
+        "6529NM-W-0176",
+        "6529NM-W-0177"
+      ]
+    },
+    "public_slug": "dog-days-bogota",
+    "record_id": "6529NM-PRJ-0201",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ART-0112",
+      "6529NM-W-0174",
+      "6529NM-W-0175",
+      "6529NM-W-0176",
+      "6529NM-W-0177",
+      "6529NM.2026.007.075",
+      "6529NM.2026.007.076",
+      "6529NM.2026.007.077",
+      "6529NM.2026.007.078"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ART-0112",
+      "6529NM-W-0174",
+      "6529NM-W-0175",
+      "6529NM-W-0176",
+      "6529NM-W-0177",
+      "6529NM.2026.007.075",
+      "6529NM.2026.007.076",
+      "6529NM.2026.007.077",
+      "6529NM.2026.007.078"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Dog Days, Bogotá, series essay",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/dog-days-bogota.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-PRJ-0201",
+    "visibility": "public"
+  }
+}

@@ -132,6 +132,13 @@ ACCESSION_PUBLICATION_UNITS: tuple[AccessionPublicationUnit, ...] = (
             "scripts/publication_catalog.py",
         ),
     ),
+    # The Assembly Collection: its presentation manifest (160 works) is a
+    # public media-source manifest. Its records stay review pending in the
+    # public entity graph; none is review-bound here yet.
+    AccessionPublicationUnit(
+        accession_lot_id="6529NM.2026.007",
+        presentation_manifest_path=presentation_manifest_path("6529NM.2026.007"),
+    ),
 )
 
 

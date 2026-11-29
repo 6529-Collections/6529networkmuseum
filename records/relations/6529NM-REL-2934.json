@@ -1,0 +1,65 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb8414a262137e684bcd78f8186644b285ee883fc7ba0492a232bfef3be843daf"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xf1c294c46c73611d57d1bef6a36db35f7ed349278fe68d56db2482900927f4ac",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-2934.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Cape Light, series essay",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/cape-light.md"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "payload_sha256": "sha256:e6cfab35c5c7bde24e211cb3044e161bfb3149cb9f0d3d72e03a5a428dc42867",
+    "qualifier": {
+      "role": "publisher"
+    },
+    "record_id": "6529NM-REL-2934",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ORG-0127",
+      "6529NM-PRJ-0239",
+      "6529NM.2026.007.026"
+    ],
+    "relation_id": "6529NM-REL-2934",
+    "relation_type": "ORGANIZATION_PUBLISHES_PROJECT",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-ORG-0127",
+    "source_record_ids": [
+      "6529NM.2026.007.026"
+    ],
+    "subject_id": "6529NM-REL-2934",
+    "target_entity_id": "6529NM-PRJ-0239",
+    "visibility": "public"
+  }
+}

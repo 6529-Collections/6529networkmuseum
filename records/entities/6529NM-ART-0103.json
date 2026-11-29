@@ -1,0 +1,203 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x20355d11c28bbedc43f63f9ff8503a68d60e11b5090d2b5fc6364c9d94b3b7cf"
+    },
+    "effectiveAt": 1795964100,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x01bd6f586d4a92c0740bc5657319da483a983b7b90445c94331c1ec8d466ecf7",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0103.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/ben-zank",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b01-2026-11-29",
+      "observed_at": "2026-11-29T14:55:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:55:00Z",
+    "effective_at": "2026-11-29T14:55:00Z",
+    "entity_id": "6529NM-ART-0103",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Ben Zank: The Hidden Face, 6529 Network Museum, 2026",
+        "observed_at": "2026-11-29T14:55:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:55:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:78ca58191f0691ddfa9f8ae451329657a789fe36d39b28c549054d2eb535f460",
+    "preferred_label": "Ben Zank",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0103"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Ben Zank: The Hidden Face, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Text issued with Bethells #56/101",
+            "observed_at": "2026-11-29T13:17:55Z",
+            "uri": "https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Ben Zank, book and biography",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.benzank.com/book"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Harvard Crimson, Portrait of an Artist: Benjamin R. Zank",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.thecrimson.com/article/2020/12/8/portrait-of-an-artist-zank/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Colossal, Ben Zank, 20 March 2026, Instagram benzank",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.thisiscolossal.com/2026/03/ben-zank-surreal-portraits/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q108764522, photographer, Instagram benzank",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q108764522"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Ben Zank, book and biography",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.benzank.com/book"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Bethells #56/101",
+              "observed_at": "2026-11-29T13:17:55Z",
+              "uri": "https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Ben Zank",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Bethells #56/101",
+              "observed_at": "2026-11-29T13:17:55Z",
+              "uri": "https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Ben Zank",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "staged photography",
+          "surreal portraiture",
+          "self-portraiture"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Ben Zank: The Hidden Face, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Ben Zank, book and biography",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.benzank.com/book"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Harvard Crimson, Portrait of an Artist: Benjamin R. Zank",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.thecrimson.com/article/2020/12/8/portrait-of-an-artist-zank/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Colossal, Ben Zank, 20 March 2026, Instagram benzank",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.thisiscolossal.com/2026/03/ben-zank-surreal-portraits/"
+          }
+        ],
+        "summary": "Ben Zank, born in the Bronx in 1991, stages pictures on location in which a figure's face is hidden or its body buried. In Growth Plan, in the Museum, a man's head disappears into a canna plant on a city sidewalk; Urban Anomalies gathers nearly a decade of such pictures."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "ben-zank",
+    "record_id": "6529NM-ART-0103",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0103",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0103",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Ben Zank: The Hidden Face, 6529 Network Museum, 2026",
+          "observed_at": "2026-11-29T14:55:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:55:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0103",
+    "visibility": "public"
+  }
+}

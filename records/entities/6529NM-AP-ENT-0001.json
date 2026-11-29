@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9779b7c3b5028f27bfc1b054243972544d95ea8f2b4c91ed12b5da2c32803bef"
+      "digest": "0xbc689d946ba07c21078d30ec143b96e34e4c603a01e872da05a19af69504c581"
     },
-    "effectiveAt": 1789339283,
+    "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/acquisition-programs/gift-acquisitions",
     "constructor": {
-      "id": "codex-task:01a087a1-5e64-7280-b5f8-82d0df4ec066",
-      "observed_at": "2026-11-05T09:08:50Z",
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-05T09:08:50Z",
-    "effective_at": "2026-09-13T22:41:23.205Z",
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T14:15:00.000Z",
     "entity_id": "6529NM-AP-ENT-0001",
     "entity_status": "review_pending",
     "entity_type": "ACQUISITION_PROGRAM",
@@ -48,11 +48,17 @@
         "label": "Earlier collection list",
         "observed_at": "2026-09-13T22:41:23.205Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/records/entities/6529NM-AP-ENT-0001.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The Museum's acceptance of the gift, 29 November 2026",
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "observed_at": "2026-11-05T09:08:50Z",
+    "observed_at": "2026-11-29T17:00:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b15a38e7a0a5a5c34ea9003f08e6f1cf9288c79104bab86f5a7dea59a6b33bd2",
+    "payload_sha256": "sha256:992aade03ba4deefb2940be93b2779dd422e5e95431361d036fbf46368c14911",
     "preferred_label": "Gift Acquisitions",
     "profile": {
       "authority_record_ids": [
@@ -77,7 +83,8 @@
         "6529NM-CA-2026-001",
         "6529NM-CA-2026-003",
         "6529NM-CA-2026-004",
-        "6529NM-CA-2026-005"
+        "6529NM-CA-2026-005",
+        "6529NM-CA-2026-007"
       ],
       "profile_type": "ACQUISITION_PROGRAM",
       "program_id": "6529NM-AP-ENT-0001",
@@ -90,13 +97,14 @@
     "record_id": "6529NM-AP-ENT-0001",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.1.1",
+    "record_version": "1.2.0",
     "references": [
       "6529NM-ACC-2026-005",
       "6529NM-GOV-1052156",
       "6529NM-GOV-1052812",
       "6529NM.2026.005",
-      "6529NM.2026.005.GAA-01"
+      "6529NM.2026.005.GAA-01",
+      "6529NM.2026.007.GAA-01"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
@@ -106,18 +114,19 @@
       "6529NM-GOV-1052156",
       "6529NM-GOV-1052812",
       "6529NM.2026.005",
-      "6529NM.2026.005.GAA-01"
+      "6529NM.2026.005.GAA-01",
+      "6529NM.2026.007.GAA-01"
     ],
     "status_observation": {
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Salgado accession certificate",
-          "observed_at": "2026-09-13T22:41:23.205Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/accession-certificate.json"
+          "label": "The Museum's acceptance of the gift, 29 November 2026",
+          "observed_at": "2026-11-29T13:30:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
         }
       ],
-      "observed_at": "2026-11-05T09:08:50Z",
+      "observed_at": "2026-11-29T17:00:00.000Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-AP-ENT-0001",

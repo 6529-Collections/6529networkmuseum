@@ -1,0 +1,187 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x3e794089de3fa91571fa36cb743cc13bdd1f8284eb322735f7cea254a3fb6e57"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x85d74ef841366b23731e5b7d306af21a6e8d88a86111143d7b77c4eaf73b4326",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0160.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/yatreda",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b07-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
+    "entity_id": "6529NM-ART-0160",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Yatreda artist-practice study",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/yatreda-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:15:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:4319df5cf7023c8935fc22b427f80c0ad93e4c1494061c2776b372d4703894b2",
+    "preferred_label": "Yatreda",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0160"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Yatreda artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/yatreda-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Yatreda biography: family-based collective led by its founder Kiya Tadele",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://yatreda.com/bio"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Strong Hair series page",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://yatreda.com/strong-hair"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Strong Hair collection contract, contract of eip155:1/erc721:0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18/89",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://etherscan.io/address/0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Yatreda biography",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://yatreda.com/bio"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Yatreda",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Yatreda biography",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://yatreda.com/bio"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "ያጥሬዳ",
+          "variant_role": "alternate"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Museum Wave decision 1623969",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+            },
+            {
+              "evidence_class": "A",
+              "label": "Contract name ANDROMEDA OF AETHIOPIA VOL II by Yatreda, contract of eip155:1/erc721:0xa2830b0519ab246a52a85ba09cf0f11f36b105db/461",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://etherscan.io/address/0xa2830b0519ab246a52a85ba09cf0f11f36b105db"
+            }
+          ],
+          "source_kind": "wave",
+          "value": "Yatreda",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "motion portraiture",
+          "film and digital art",
+          "Ethiopian history and legend",
+          "sculpture"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Yatreda artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/yatreda-artist-practice.md"
+          }
+        ],
+        "summary": "Yatreda, a family collective of Ethiopian artists led by its founder, Kiya Tadele, films costumed sitters in slow black-and-white portraits drawn from Ethiopian history and legend. The camera turns around each sitter or holds still for half a minute or more."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "yatreda",
+    "record_id": "6529NM-ART-0160",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0160",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0160",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Yatreda artist-practice study",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/yatreda-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0160",
+    "visibility": "public"
+  }
+}

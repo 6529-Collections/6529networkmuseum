@@ -1,0 +1,176 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0ceea7c9e59d102ce27a70489aafe8711d1908b41af8d9d25d550eb42ce5f5db"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x0674b27b31ef850fed8f48c9207e0e3b6f252915c9b32bf284b0850ecd8cc33f",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0155.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b06-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-AGT-0155",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Trevor Traynor, NEWSSTANDS",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.trevortraynor.com/newsstandsxyz"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Trevor Traynor, Made You Look",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.trevortraynor.com/madeyoulookphotos"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Newsstand 068 (Photographer: Trevor Traynor)",
+        "observed_at": "2026-11-29T13:20:00Z",
+        "uri": "https://etherscan.io/nft/0xb40d894215584dbf1577207762ef161e12db630d/67"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:6aead50fc6bb8d1ba08c65f877419951153f1f5bbc0befbc037896348f1dfde9",
+    "preferred_label": "Trevor Traynor",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Trevor Traynor, NEWSSTANDS",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.trevortraynor.com/newsstandsxyz"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Trevor Traynor, Made You Look",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.trevortraynor.com/madeyoulookphotos"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Newsstand 068 (Photographer: Trevor Traynor)",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://etherscan.io/nft/0xb40d894215584dbf1577207762ef161e12db630d/67"
+          },
+          {
+            "evidence_class": "B",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Trevor Traynor, NEWSSTANDS",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.trevortraynor.com/newsstandsxyz"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Trevor Traynor",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Newsstand 068 (Photographer: Trevor Traynor)",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0xb40d894215584dbf1577207762ef161e12db630d/67"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Trevor Traynor",
+          "variant_role": "source_label"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer",
+        "director"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0155",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Trevor Traynor, NEWSSTANDS",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.trevortraynor.com/newsstandsxyz"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Trevor Traynor, Made You Look",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.trevortraynor.com/madeyoulookphotos"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Newsstand 068 (Photographer: Trevor Traynor)",
+          "observed_at": "2026-11-29T13:20:00Z",
+          "uri": "https://etherscan.io/nft/0xb40d894215584dbf1577207762ef161e12db630d/67"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0155",
+    "visibility": "public"
+  }
+}

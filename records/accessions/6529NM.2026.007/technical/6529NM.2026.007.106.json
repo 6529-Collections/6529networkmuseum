@@ -1,0 +1,120 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x9b8a4803d19dee625ec20467f5c31a82be16880db5f8029c10593659f541fe8e"
+    },
+    "effectiveAt": 1795962360,
+    "recordType": "CONDITION_REPORT",
+    "schemaId": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xf14befdc11db73856c4ad4a2297251f83eb65e4e5ece93b87e8aaa2bc0ab50cf",
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.106.json"
+  },
+  "payload": {
+    "assessments": {
+      "behavior": "green",
+      "contract": "green",
+      "dependencies": "not_applicable",
+      "documentation": "green",
+      "media_fixity": "green",
+      "metadata": "green",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o4-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00.000Z",
+    "effective_at": "2026-11-29T14:26:00Z",
+    "events": [
+      {
+        "authority_reference": "6529NM.2026.007.GAA-01",
+        "event_id": "6529NM.2026.007.COND.106.EVENT.condition_assessment.26521091",
+        "event_type": "condition_assessment",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Delivery and custody of the 160 works in the gift",
+            "observed_at": "2026-11-29T13:23:44.467Z",
+            "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+          },
+          {
+            "evidence_class": "C",
+            "label": "Token metadata and media, with their digests, 29 November 2026",
+            "observed_at": "2026-11-29T14:26:00Z",
+            "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata",
+            "notes": "SHA-256 of the bytes read: sha256:7dec3a4229fed38c28c8f710105b0c980380d6150b205c7b0492a320c9430176",
+            "observed_at": "2026-11-29T13:18:04Z",
+            "uri": "https://ipfs.io/ipfs/QmXEGWEuG6apNnst5WC8UKq3Qg1V7aKNeDDozDEtJdxr8a/metadata.json"
+          }
+        ],
+        "occurred_at": "2026-11-29T14:26:00Z"
+      }
+    ],
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "Delivery and custody of the 160 works in the gift",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
+        "observed_at": "2026-11-29T14:26:00Z",
+        "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata",
+        "notes": "SHA-256 of the bytes read: sha256:7dec3a4229fed38c28c8f710105b0c980380d6150b205c7b0492a320c9430176",
+        "observed_at": "2026-11-29T13:18:04Z",
+        "uri": "https://ipfs.io/ipfs/QmXEGWEuG6apNnst5WC8UKq3Qg1V7aKNeDDozDEtJdxr8a/metadata.json"
+      }
+    ],
+    "method": "Read the Assembly harvest of 29 November 2026 (token URIs, metadata and media fetched once through IPFS, Arweave and HTTP gateways), re-hashed every retained file, decoded each image in full with Pillow, read MP4 duration and frame size from the container, and played both videos in a browser media element.",
+    "object_id": "6529NM.2026.007.106",
+    "observed_at": "2026-11-29T14:26:00Z",
+    "outcome": "Token, metadata and media verified; the work displays from content-addressed files.",
+    "payload_sha256": "sha256:3e03cb5e6b0bfdf6ebe4f60bc26f2131e920647acbdc72543eb595ea8e6aba31",
+    "protocol_state": "ERC-721 token 89 on contract 0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18 (Strong Hair ጠንካራ ፀጉር), an EIP-1167 minimal clone whose implementation cannot change (implementation 0xe38f942db7a1b4213d6213f70c499b59287b01f1). Token URI ipfs://QmXEGWEuG6apNnst5WC8UKq3Qg1V7aKNeDDozDEtJdxr8a/metadata.json; metadata on IPFS, content-addressed. Media: MP4 video, 2,880 × 2,160 pixels, 32 seconds.",
+    "record_id": "6529NM.2026.007.COND.106",
+    "record_status": "review_pending",
+    "record_type": "CONDITION_REPORT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.106"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.007.106",
+        "6529NM.2026.007.GAA-01"
+      ]
+    },
+    "subject_id": "6529NM.2026.007.COND.106",
+    "visibility": "public"
+  }
+}

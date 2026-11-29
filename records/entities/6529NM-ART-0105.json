@@ -1,0 +1,197 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x25235b1508dbedc5c06a6567d7027860e18ec377f33556ff42c6691ec819ef3c"
+    },
+    "effectiveAt": 1795964100,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xe619348c225455271def490c77cb2b673c6b4929f99a895a3ebace211150d1dd",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0105.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/summer-wagner",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b01-2026-11-29",
+      "observed_at": "2026-11-29T14:55:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:55:00Z",
+    "effective_at": "2026-11-29T14:55:00Z",
+    "entity_id": "6529NM-ART-0105",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Summer Wagner: Staged Rituals, 6529 Network Museum, 2026",
+        "observed_at": "2026-11-29T14:55:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:55:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:51b46c72e7bd7e7dc6d74e3657b83c63bd3f3ba55cf1d0bb442d0ff661dcc9c8",
+    "preferred_label": "Summer Wagner",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0105"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Summer Wagner: Staged Rituals, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Proposal for the gift of The Assembly Collection, which names the artist",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Summer Wagner, about",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.summergwagner.com/aboutsummerwagner"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Summer Wagner, collections",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.summergwagner.com/summerwagnercollections"
+          },
+          {
+            "evidence_class": "D",
+            "label": "It's Nice That, Summer Wagner, 4 December 2024",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.itsnicethat.com/articles/summer-wagner-photography-discover-041224"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Summer Wagner, about",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.summergwagner.com/aboutsummerwagner"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Summer Wagner, collections",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.summergwagner.com/summerwagnercollections"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Summer Wagner",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Proposal for the gift of The Assembly Collection, which names the artist",
+              "observed_at": "2026-11-29T13:21:05.128Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "wave",
+          "value": "Summer Wagner",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "staged photography",
+          "the figure in landscape",
+          "the American Midwest"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Summer Wagner: Staged Rituals, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Summer Wagner, about",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.summergwagner.com/aboutsummerwagner"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Summer Wagner, collections",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.summergwagner.com/summerwagnercollections"
+          },
+          {
+            "evidence_class": "D",
+            "label": "It's Nice That, Summer Wagner, 4 December 2024",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.itsnicethat.com/articles/summer-wagner-photography-discover-041224"
+          }
+        ],
+        "summary": "Summer Wagner, trained as a film-maker, stages photographs as rituals: nude figures kneel, bow and reach into water in real landscapes, toned so that skin and ground share one colour. She took up photography in earnest in 2020; Druid's Prayer #1 and #2, in the Museum, were made in 2021."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "summer-wagner",
+    "record_id": "6529NM-ART-0105",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0105",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0105",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Summer Wagner: Staged Rituals, 6529 Network Museum, 2026",
+          "observed_at": "2026-11-29T14:55:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:55:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0105",
+    "visibility": "public"
+  }
+}

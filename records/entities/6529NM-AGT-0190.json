@@ -1,0 +1,234 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x9e7f74288ca0b49a55608c42678a100d504e38e8062526092a5e56ec8f2bd092"
+    },
+    "effectiveAt": 1795963200,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xa353a515184d4e3e6524e449d030bb864b0a1b73e9271d0c82584d8948b677d8",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0190.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b10-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00Z",
+    "effective_at": "2026-11-29T14:40:00Z",
+    "entity_id": "6529NM-AGT-0190",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Robin Friend, About",
+        "observed_at": "2026-11-29T14:28:07Z",
+        "uri": "https://robinfriend.co.uk/about"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Ethereum record: robinfriend.eth issued Bastard Countryside #13 Skull and owns the APIARY contract",
+        "notes": "Read at finalized block 26521443: Foundation contract tokenCreator(65252) and APIARY 0x96a851a8318ec8183067953f68eaeabff7b4ec38 owner() both return 0x66a31e7e5753331472af2a62383ac8508a47dfc1 (robinfriend.eth).",
+        "observed_at": "2026-11-29T14:29:12Z",
+        "uri": "https://etherscan.io/address/0x66a31e7e5753331472af2a62383ac8508a47dfc1"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Ethereum record: the Museum's four Apiary works were minted on 25 November 2021",
+        "notes": "APIARY tokens 3, 20, 32 and 43 were minted to robinfriend.eth in transactions 0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2 (block 13683480), 0xd48c874b40e315f9b9af68a0e5be000cb95e5fb8106905f1f26f99d62cb81a56 (13684275), 0x580311cf495ed967d708543394104207a3789b59774a68f20ef95d05b2a5baef (13684868) and 0x1bdf239a649510d97b795d40c44433a7abc6101ff50e0e1980a456c6ae17011e (13685102), between 12:32 and 18:37 UTC on 25 November 2021.",
+        "observed_at": "2026-11-29T15:56:55Z",
+        "uri": "https://etherscan.io/tx/0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Foundation, Bastard Countryside #13 Skull",
+        "notes": "Creator robinfriend; mint transaction 0x9cd101ec480d444313505a91226ed09ca773c7d94bdd6d2e7fcdc61e80aaa31e.",
+        "observed_at": "2021-08-11T11:16:45Z",
+        "uri": "https://web.archive.org/web/20210811111645/https://foundation.app/@robinfriend/bastard-countryside-13-skull-65252"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata, Robin Friend (Q109442608)",
+        "notes": "British-Australian photographer, born 1983 in London; matches the artist's own description as a British Australian photographer.",
+        "observed_at": "2026-11-29T14:28:08Z",
+        "uri": "https://www.wikidata.org/wiki/Q109442608"
+      }
+    ],
+    "observed_at": "2026-11-29T14:40:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:a24175916f8b49228555e6400df80c747c089758f312a07a8ad8c529a0347df8",
+    "preferred_label": "Robin Friend",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Robin Friend, About",
+            "observed_at": "2026-11-29T14:28:07Z",
+            "uri": "https://robinfriend.co.uk/about"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Ethereum record: robinfriend.eth issued Bastard Countryside #13 Skull and owns the APIARY contract",
+            "notes": "Read at finalized block 26521443: Foundation contract tokenCreator(65252) and APIARY 0x96a851a8318ec8183067953f68eaeabff7b4ec38 owner() both return 0x66a31e7e5753331472af2a62383ac8508a47dfc1 (robinfriend.eth).",
+            "observed_at": "2026-11-29T14:29:12Z",
+            "uri": "https://etherscan.io/address/0x66a31e7e5753331472af2a62383ac8508a47dfc1"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Ethereum record: the Museum's four Apiary works were minted on 25 November 2021",
+            "notes": "APIARY tokens 3, 20, 32 and 43 were minted to robinfriend.eth in transactions 0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2 (block 13683480), 0xd48c874b40e315f9b9af68a0e5be000cb95e5fb8106905f1f26f99d62cb81a56 (13684275), 0x580311cf495ed967d708543394104207a3789b59774a68f20ef95d05b2a5baef (13684868) and 0x1bdf239a649510d97b795d40c44433a7abc6101ff50e0e1980a456c6ae17011e (13685102), between 12:32 and 18:37 UTC on 25 November 2021.",
+            "observed_at": "2026-11-29T15:56:55Z",
+            "uri": "https://etherscan.io/tx/0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation, Bastard Countryside #13 Skull",
+            "notes": "Creator robinfriend; mint transaction 0x9cd101ec480d444313505a91226ed09ca773c7d94bdd6d2e7fcdc61e80aaa31e.",
+            "observed_at": "2021-08-11T11:16:45Z",
+            "uri": "https://web.archive.org/web/20210811111645/https://foundation.app/@robinfriend/bastard-countryside-13-skull-65252"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata, Robin Friend (Q109442608)",
+            "notes": "British-Australian photographer, born 1983 in London; matches the artist's own description as a British Australian photographer.",
+            "observed_at": "2026-11-29T14:28:08Z",
+            "uri": "https://www.wikidata.org/wiki/Q109442608"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Robin Friend, About",
+              "observed_at": "2026-11-29T14:28:07Z",
+              "uri": "https://robinfriend.co.uk/about"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Robin Friend",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Assembly Collection proposal names Robin Friend",
+              "notes": "Museum Wave decision 1623969.",
+              "observed_at": "2026-11-04T22:01:14.933Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "proposal",
+          "value": "Robin Friend",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Foundation profile robinfriend",
+              "notes": "Profile of wallet 0x66a31e7e5753331472af2a62383ac8508a47dfc1, verified by Twitter post https://twitter.com/Robin__Friend/status/1405492181373235203; website robinfriend.co.uk.",
+              "observed_at": "2021-07-14T20:11:13Z",
+              "uri": "https://web.archive.org/web/20210714201113/https://foundation.app/@robinfriend"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "robinfriend",
+          "variant_role": "alternate"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "A",
+              "label": "robinfriend.eth, the Ethereum name of the address that issued the works",
+              "notes": "Reverse resolution of 0x66a31e7e5753331472af2a62383ac8508a47dfc1.",
+              "observed_at": "2026-11-29T14:29:17Z",
+              "uri": "https://app.ens.domains/robinfriend.eth"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "robinfriend.eth",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0190",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0190"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0190"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Robin Friend, About",
+          "observed_at": "2026-11-29T14:28:07Z",
+          "uri": "https://robinfriend.co.uk/about"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Ethereum record: robinfriend.eth issued Bastard Countryside #13 Skull and owns the APIARY contract",
+          "notes": "Read at finalized block 26521443: Foundation contract tokenCreator(65252) and APIARY 0x96a851a8318ec8183067953f68eaeabff7b4ec38 owner() both return 0x66a31e7e5753331472af2a62383ac8508a47dfc1 (robinfriend.eth).",
+          "observed_at": "2026-11-29T14:29:12Z",
+          "uri": "https://etherscan.io/address/0x66a31e7e5753331472af2a62383ac8508a47dfc1"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Ethereum record: the Museum's four Apiary works were minted on 25 November 2021",
+          "notes": "APIARY tokens 3, 20, 32 and 43 were minted to robinfriend.eth in transactions 0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2 (block 13683480), 0xd48c874b40e315f9b9af68a0e5be000cb95e5fb8106905f1f26f99d62cb81a56 (13684275), 0x580311cf495ed967d708543394104207a3789b59774a68f20ef95d05b2a5baef (13684868) and 0x1bdf239a649510d97b795d40c44433a7abc6101ff50e0e1980a456c6ae17011e (13685102), between 12:32 and 18:37 UTC on 25 November 2021.",
+          "observed_at": "2026-11-29T15:56:55Z",
+          "uri": "https://etherscan.io/tx/0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Foundation, Bastard Countryside #13 Skull",
+          "notes": "Creator robinfriend; mint transaction 0x9cd101ec480d444313505a91226ed09ca773c7d94bdd6d2e7fcdc61e80aaa31e.",
+          "observed_at": "2021-08-11T11:16:45Z",
+          "uri": "https://web.archive.org/web/20210811111645/https://foundation.app/@robinfriend/bastard-countryside-13-skull-65252"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata, Robin Friend (Q109442608)",
+          "notes": "British-Australian photographer, born 1983 in London; matches the artist's own description as a British Australian photographer.",
+          "observed_at": "2026-11-29T14:28:08Z",
+          "uri": "https://www.wikidata.org/wiki/Q109442608"
+        }
+      ],
+      "observed_at": "2026-11-29T14:40:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0190",
+    "visibility": "public"
+  }
+}

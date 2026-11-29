@@ -1,0 +1,208 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x427888642fa24812440b94d573cb841139bb7a41a884885bfd1e928773b67603"
+    },
+    "effectiveAt": 1795962000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x1d501a2e285ceb60e6229628ac9b9827f58c585c1dbe780835f900c5610067c7",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0140.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/cristina-de-middel",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b05-2026-11-29",
+      "observed_at": "2026-11-29T14:20:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:20:00Z",
+    "effective_at": "2026-11-29T14:20:00Z",
+    "entity_id": "6529NM-ART-0140",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Cristina de Middel artist-practice study",
+        "observed_at": "2026-11-29T14:20:00Z",
+        "sha256": "sha256:14759caa70d303b520c83e2955315d73935f2917fed511f9d965f06b4cd2ada7",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/cristina-de-middel-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist website",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://lademiddel.com/about"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Magnum Photos photographer profile",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.magnumphotos.com/photographer/cristina-de-middel/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      }
+    ],
+    "observed_at": "2026-11-29T14:20:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:c83117cdc2746036f135a93b3ac8f3bbc6fae164df0379e3ede048599af3cc08",
+    "preferred_label": "Cristina de Middel",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0140"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Cristina de Middel artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:14759caa70d303b520c83e2955315d73935f2917fed511f9d965f06b4cd2ada7",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/cristina-de-middel-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q16215220",
+            "notes": "Matched by birth year 1975, birthplace Alicante, occupation photographer and Tate artist ID 20458. No Getty ULAN record found.",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q16215220"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Magnum Photos photographer profile",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.magnumphotos.com/photographer/cristina-de-middel/"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Tate artist record",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.tate.org.uk/art/artists/cristina-de-middel-20458"
+            },
+            {
+              "evidence_class": "B",
+              "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+              "observed_at": "2026-11-29T13:24:43.051Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Cristina de Middel",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Spanish Ministry of Culture, Gold Medals for Merit in the Fine Arts 2024",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.cultura.gob.es/actualidad/2024/12/241223-cmin-medallas-bellas-artes.html"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Cristina de Middel Puch",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "documentary photography",
+          "staged photography",
+          "photobooks"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Cristina de Middel artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:14759caa70d303b520c83e2955315d73935f2917fed511f9d965f06b4cd2ada7",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/cristina-de-middel-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Deutsche Börse Photography Foundation, Frankfurt am Main: HAMBA, JAMBO and YINQABA",
+            "notes": "Public collection holding; collection artist page, c-prints dated 2012",
+            "observed_at": "2026-11-29T14:05:00Z",
+            "uri": "https://www.deutscheboersephotographyfoundation.org/en/collect/artists/cristina-de-middel.php"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Tate, London: 46 works",
+            "notes": "Public collection holding; collection artist page, 46 works",
+            "observed_at": "2026-11-29T14:05:00Z",
+            "uri": "https://www.tate.org.uk/art/artists/cristina-de-middel-20458"
+          }
+        ],
+        "summary": "Cristina de Middel worked as a press photographer in Spain before she began retelling documented stories in images she stages herself. The Afronauts (2012) restages a Zambian plan of 1964 to send a crew to the moon; the Museum holds five of its photographs, among them THE PARADE and HAMBA."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "cristina-de-middel",
+    "record_id": "6529NM-ART-0140",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0140"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0140"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Cristina de Middel artist-practice study",
+          "observed_at": "2026-11-29T14:20:00Z",
+          "sha256": "sha256:14759caa70d303b520c83e2955315d73935f2917fed511f9d965f06b4cd2ada7",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/cristina-de-middel-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Artist website",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://lademiddel.com/about"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Magnum Photos photographer profile",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.magnumphotos.com/photographer/cristina-de-middel/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+          "observed_at": "2026-11-29T13:24:43.051Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        }
+      ],
+      "observed_at": "2026-11-29T14:20:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0140",
+    "visibility": "public"
+  }
+}

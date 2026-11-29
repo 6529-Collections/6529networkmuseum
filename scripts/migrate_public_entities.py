@@ -19,6 +19,29 @@ from Crypto.Hash import keccak
 import artist_public_collections
 from canonical import canonicalize
 import salgado_public_entities
+# The Assembly Collection (lot 6529NM.2026.007) is built by modules written in
+# parallel, one per batch. ASSEMBLY_MODULES below lists every one in build order.
+import assembly_artists
+import assembly_artists_b01
+import assembly_artists_b02
+import assembly_artists_b03
+import assembly_artists_b05
+import assembly_artists_b07
+import assembly_artists_b09
+import assembly_artists_b10
+import assembly_curatorial_007
+import assembly_media_public_entities
+import assembly_objects_o1_entities
+import assembly_objects_o2_public_entities
+import assembly_objects_o3_public_entities
+import assembly_objects_o4
+from assembly_artists import load_batches as load_assembly_artist_batches
+
+# Independently constructed additions to the reviewed public graph. Each module
+# exposes CONSTRUCTED_RECORD_IDS and add_records(m, records, identity_inventory,
+# review_arguments). Their records stay review_pending until an exact-candidate
+# review names the module with --review-addition; replay never promotes them.
+INDEPENDENT_ADDITIONS = (assembly_artists_b03,)
 
 ROOT = Path(__file__).resolve().parent.parent
 ENTITIES_DIR = ROOT / "records" / "entities"
@@ -368,6 +391,16 @@ IDENTITY_BINDING_ENTITY_TYPES = (
 )
 IDENTITY_BINDING_AUXILIARY_TYPES = ("WORK_LIFECYCLE_OBSERVATION",)
 IDENTITY_BINDING_TYPES = (*IDENTITY_BINDING_ENTITY_TYPES, *IDENTITY_BINDING_AUXILIARY_TYPES)
+ASSEMBLY_ARTIST_BATCHES = load_assembly_artist_batches()
+# Records constructed by an Assembly artist batch carry that batch's
+# constructor and construction time; amended records take them on when the
+# amendment is applied.
+ASSEMBLY_CONSTRUCTION = {
+    record_id: (batch["constructor_id"], batch["constructed_at"])
+    for batch in ASSEMBLY_ARTIST_BATCHES
+    for artist in batch["artists"]
+    for record_id in (artist["agent_id"], artist["artist_id"])
+}
 
 
 class DuplicateJsonKeyError(ValueError):
@@ -784,6 +817,8 @@ def construction_scope(record_id: str) -> tuple[str, str]:
 
 def common(record_type: str, record_id: str, effective_at: str, refs: list[str], evidence_refs: list[dict[str, Any]]) -> dict[str, Any]:
     constructor_id, constructed_at = construction_scope(record_id)
+    if record_id in ASSEMBLY_CONSTRUCTION:
+        constructor_id, constructed_at = ASSEMBLY_CONSTRUCTION[record_id]
     profile = {
         "record_id": record_id,
         "record_type": record_type,
@@ -977,6 +1012,123 @@ def media_profile(role: str, locator_uri: str | None, repository_path: str | Non
     return profile
 
 
+# Separately reviewed projection scopes, applied in this order. Each module
+# appends its own records through ``add_records`` and names its constructor in
+# ``ACTOR``. Its review state is replayed separately, so an added scope never
+# changes an earlier review binding. A new scope adds one import and one entry.
+SCOPED_EXTENSIONS = (assembly_artists_b01, assembly_artists_b07, assembly_artists_b09, assembly_objects_o1_entities, assembly_objects_o2_public_entities)
+
+
+def scoped_extension_modules() -> list[Any]:
+    return list(SCOPED_EXTENSIONS)
+
+
+# Every Assembly Collection module, in build order: artist authorities, then
+# Works, then display media, then the curatorial module, which joins the Works
+# to series, platforms and the Curated Acquisition. ``assembly_artists`` is the
+# package of batch data (B04, B06, B08) that build_records turns into records.
+# The modules were written in parallel and keep their own calling conventions;
+# build_records calls each one in this order (add_assembly_module).
+ASSEMBLY_MODULES = (
+    assembly_artists_b01,
+    assembly_artists_b02,
+    assembly_artists_b03,
+    assembly_artists,
+    assembly_artists_b05,
+    assembly_artists_b07,
+    assembly_artists_b09,
+    assembly_artists_b10,
+    assembly_objects_o1_entities,
+    assembly_objects_o2_public_entities,
+    assembly_objects_o3_public_entities,
+    assembly_objects_o4,
+    assembly_media_public_entities,
+    assembly_curatorial_007,
+)
+
+
+# The object batches each extend two shared records: the lot's accession entity
+# and the permanent Collection. Once every object module has run, those records
+# take one shared Assembly constructor and stay review pending, so no earlier
+# review covers the Works they now list.
+ASSEMBLY_SHARED_CONSTRUCTOR_ID = "claude-task:assembly-collection-007-2026-11-29"
+ASSEMBLY_SHARED_RECORD_IDS = ("6529NM-ACC-ENT-0006", "6529NM-C-0001")
+
+
+def assembly_constructor_ids() -> frozenset[str]:
+    """Return the constructor IDs of every Assembly module.
+
+    Every record an Assembly module creates or amends carries one of these IDs.
+    This is the one list that the review-state replay and the tests set aside
+    from the earlier graph.
+    """
+
+    constructors: set[str] = {ASSEMBLY_SHARED_CONSTRUCTOR_ID}
+    for module in ASSEMBLY_MODULES:
+        if module is assembly_artists:
+            constructors.update(batch["constructor_id"] for batch in load_assembly_artist_batches())
+        else:
+            constructors.add(getattr(module, "ACTOR", None) or module.CONSTRUCTOR_ID)
+    return frozenset(constructors)
+
+
+def is_authority_file(ref: dict[str, Any]) -> bool:
+    uri = str(ref.get("uri", "")).lower()
+    return "vocab.getty.edu" in uri or "/ulan" in uri or "wikidata.org" in uri
+
+
+def apply_assembly_authority_rule(records: dict[str, dict[str, Any]]) -> list[str]:
+    """One authority-status rule for every Assembly artist.
+
+    An artist is ``established`` only when an agency or artist source names
+    them and a Getty ULAN or Wikidata entry matches on a second fact; otherwise
+    ``provisional``. The batches applied this differently, so an Assembly
+    ARTIST (and its AGENT) marked established without a ULAN or Wikidata
+    authority among its evidence becomes provisional. Other statuses stay.
+    Returns the ARTIST IDs that changed.
+    """
+
+    changed: list[str] = []
+    for relative in sorted(records):
+        payload = records[relative]["payload"]
+        if payload.get("entity_type") != "ARTIST" or not is_assembly_record(payload):
+            continue
+        authority = payload["profile"]["authority"]
+        agents = [f"records/entities/{agent_id}.json" for agent_id in authority.get("authority_record_ids", []) if f"records/entities/{agent_id}.json" in records]
+        refs = list(authority.get("evidence_refs", []))
+        for agent in agents:
+            refs.extend(records[agent]["payload"]["profile"]["authority"].get("evidence_refs", []))
+        files = [ref for ref in refs if is_authority_file(ref)]
+        others = [ref for ref in refs if not is_authority_file(ref)]
+        if authority.get("authority_status") != "established" or (files and others):
+            continue
+        for target in [relative, *agents]:
+            updated = json.loads(json.dumps(records[target]["payload"]))
+            if updated["profile"]["authority"].get("authority_status") != "established":
+                continue
+            updated["profile"]["authority"]["authority_status"] = "provisional"
+            reviewer = updated.get("reviewer") if updated.get("record_status") == "reviewed" else None
+            if reviewer:
+                records[target] = finalize(
+                    updated, target, True, reviewer["id"],
+                    reviewed_at=reviewer["reviewed_at"],
+                    reviewed_commit=reviewer["reviewed_commit"],
+                    reviewed_manifest_sha256=reviewer["reviewed_manifest_sha256"],
+                    reviewed_manifest_keccak=reviewer["reviewed_manifest_keccak"],
+                )
+            else:
+                records[target] = finalize(updated, target, False, None)
+        changed.append(payload["entity_id"])
+    return changed
+
+
+def is_assembly_record(payload: dict[str, Any]) -> bool:
+    """Return whether an Assembly module constructed (or last amended) this record."""
+
+    constructor = payload.get("constructor") if isinstance(payload.get("constructor"), dict) else {}
+    return constructor.get("id") in assembly_constructor_ids()
+
+
 def verify_evidence_paths(records: dict[str, dict[str, Any]]) -> None:
     missing: set[str] = set()
 
@@ -999,6 +1151,66 @@ def verify_evidence_paths(records: dict[str, dict[str, Any]]) -> None:
         raise ValueError("public migration contains nonexistent evidence paths: " + ", ".join(sorted(missing)))
 
 
+def assembly_evidence(spec: dict[str, str]) -> dict[str, Any]:
+    item = evidence(spec["label"], spec["uri"], spec["observed_at"], spec["class"])
+    # A public-collection holding carries its note, as in artist_public_collections.
+    if spec.get("notes"):
+        item["notes"] = spec["notes"]
+    return item
+
+
+def assembly_study_label(path: str, constructed_at: str) -> str:
+    """Cite an Assembly artist study by its own title, as its suggested citation does."""
+    first_line = (ROOT / path).read_text(encoding="utf-8").splitlines()[0]
+    if not first_line.startswith("# "):
+        raise ValueError(f"assembly artist study has no title line: {path}")
+    return f"6529 Network Museum, “{first_line[2:].strip()},” {constructed_at[:4]}"
+
+
+# Batches whose study citation is the study's title alone, without the year.
+ASSEMBLY_TITLE_ONLY_STUDY_CITATIONS = frozenset({"B08"})
+
+
+def assembly_study_evidence_label(spec: dict[str, Any], constructed_at: str, batch: str = "") -> str:
+    """Cite an Assembly artist study the way its batch does.
+
+    B04 names the study title in its data. B08 cites the study's title line
+    alone; the other batches cite the title line and the year.
+    """
+    if "study_title" in spec:
+        return f"{spec['study_title']}, 6529 Network Museum, 2026"
+    if batch in ASSEMBLY_TITLE_ONLY_STUDY_CITATIONS:
+        lines = (ROOT / spec["study"]).read_text(encoding="utf-8").splitlines()
+        if not lines or not lines[0].startswith("# "):
+            raise ValueError(f"assembly study {spec['study']} has no title line")
+        return f"6529 Network Museum, “{lines[0][2:].strip()}”"
+    return assembly_study_label(spec["study"], constructed_at)
+
+
+def unique_evidence(*groups: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    seen: set[str] = set()
+    result: list[dict[str, Any]] = []
+    for group in groups:
+        for item in group:
+            key = json.dumps(item, sort_keys=True, ensure_ascii=False)
+            if key not in seen:
+                seen.add(key)
+                result.append(item)
+    return result
+
+
+def assembly_name_variants(variants: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    return [
+        {
+            "value": variant["value"],
+            "variant_role": variant["variant_role"],
+            "source_kind": variant["source_kind"],
+            "evidence_refs": unique_evidence([assembly_evidence(item) for item in variant["sources"]]),
+        }
+        for variant in variants
+    ]
+
+
 def build_records(
     reviewed: bool = False,
     reviewer_id: str | None = None,
@@ -1007,8 +1219,13 @@ def build_records(
     reviewed_commit: str | None = None,
     reviewed_manifest_sha256: str | None = None,
     reviewed_manifest_keccak: str | None = None,
+    reviewed_additions: frozenset[str] | set[str] = frozenset(),
     review_salgado: bool = False,
     public_collections_review_arguments: dict[str, Any] | None = None,
+    scoped_review_arguments: dict[str, dict[str, Any]] | None = None,
+    review_assembly_b05: bool = False,
+    assembly_b02_review_arguments: dict[str, Any] | None = None,
+    assembly_review_arguments: dict[str, Any] | None = None,
 ) -> dict[str, dict[str, Any]]:
     vocab = load_json(VOCAB_PATH)
     identity_inventory = load_json(IDENTITY_INVENTORY_PATH)
@@ -2416,6 +2633,215 @@ def build_records(
             "reviewed_manifest_keccak": reviewed_manifest_keccak,
         } if review_salgado else None,
     )
+    # The Assembly Collection modules run here, in ASSEMBLY_MODULES order.
+    this_module = sys.modules[__name__]
+    global_review_arguments = {
+        "reviewed": reviewed,
+        "reviewer_id": reviewer_id,
+        "reviewed_at": reviewed_at,
+        "reviewed_commit": reviewed_commit,
+        "reviewed_manifest_sha256": reviewed_manifest_sha256,
+        "reviewed_manifest_keccak": reviewed_manifest_keccak,
+    }
+
+    def add_assembly_b02() -> None:
+        # Assembly Collection (6529NM.2026.007) artist batch B02: AGENT and ARTIST
+        # authorities for seven photographers, bound through the identity inventory.
+        # They form their own review scope, so earlier review bindings stay intact.
+        b02_review = assembly_b02_review_arguments or {"reviewed": False, "reviewer_id": None}
+
+        def finish_b02(payload: dict[str, Any], relative: str) -> dict[str, Any]:
+            return finalize(
+                payload,
+                relative,
+                b02_review.get("reviewed", False),
+                b02_review.get("reviewer_id"),
+                reviewed_at=b02_review.get("reviewed_at"),
+                reviewed_commit=b02_review.get("reviewed_commit"),
+                reviewed_manifest_sha256=b02_review.get("reviewed_manifest_sha256"),
+                reviewed_manifest_keccak=b02_review.get("reviewed_manifest_keccak"),
+            )
+
+        assembly_artists_b02.add_records(sys.modules[__name__], records, identity_indexes, finish_b02, b02_review.get("reviewed", False))
+
+    def add_assembly_artist_batches() -> None:
+        # Assembly artist records, new and amended, form their own review scope:
+        # they stay review-pending until reviewed, and every earlier record keeps
+        # its existing review binding.
+        assembly_args = assembly_review_arguments or {"reviewed": False, "reviewer_id": None}
+
+        def finish_assembly(payload: dict[str, Any], relative: str) -> dict[str, Any]:
+            return finalize(payload, relative, **assembly_args)
+
+        def add_assembly_entity(*args: Any, **kwargs: Any) -> str:
+            relative, payload = entity(*args, reviewed=bool(assembly_args.get("reviewed")), **kwargs)
+            if relative in records:
+                raise ValueError(f"duplicate generated entity record {relative}")
+            records[relative] = finish_assembly(payload, relative)
+            return payload["entity_id"]
+
+        for assembly_batch in ASSEMBLY_ARTIST_BATCHES:
+            lot = assembly_batch["lot"]
+            constructor_id = assembly_batch["constructor_id"]
+            constructed_at = assembly_batch["constructed_at"]
+            for spec in assembly_batch["artists"]:
+                source_key = f"{lot}:artist:{spec['key']}"
+                agent_id = fixed_id("AGENT", source_key)
+                artist_id = fixed_id("ARTIST", source_key)
+                if (agent_id, artist_id) != (spec["agent_id"], spec["artist_id"]):
+                    raise ValueError(f"assembly artist {spec['key']!r} IDs disagree with the identity inventory")
+                study_evidence = evidence(assembly_study_evidence_label(spec, constructed_at, assembly_batch["batch"]), spec["study"], constructed_at, "E")
+                authority_refs = unique_evidence([assembly_evidence(item) for item in spec["authority_sources"]])
+                practice_refs = unique_evidence(
+                    [study_evidence],
+                    [assembly_evidence(item) for item in spec["practice_sources"]],
+                    [assembly_evidence(item) for item in spec.get("holdings", [])],
+                )
+                add_assembly_entity(agent_id, "AGENT", spec["name"], None, None, constructed_at, {
+                    "profile_type": "AGENT",
+                    "agent_kind": spec["agent_kind"],
+                    "authority": {"authority_status": spec["authority_status"], "authority_record_ids": [], "evidence_refs": authority_refs},
+                    "name_variants": assembly_name_variants(spec["name_variants"]),
+                    "role_contexts": spec["role_contexts"],
+                }, [lot], authority_refs)
+                artist_refs = unique_evidence([study_evidence], authority_refs)
+                add_assembly_entity(artist_id, "ARTIST", spec["name"], slug_inventory[artist_id]["public_slug"], slug_inventory[artist_id]["canonical_route"], constructed_at, {
+                    "profile_type": "ARTIST",
+                    "authority": {"authority_status": spec["authority_status"], "authority_record_ids": [agent_id], "evidence_refs": artist_refs},
+                    "practice": {"summary": spec["summary"], "areas": spec["areas"], "evidence_refs": practice_refs},
+                    "name_variants": assembly_name_variants(spec["name_variants"]),
+                }, [agent_id, lot], artist_refs)
+            for entity_id, amendment in sorted(assembly_batch.get("amendments", {}).items()):
+                relative = f"records/entities/{entity_id}.json"
+                if relative not in records:
+                    raise ValueError(f"assembly amendment target {entity_id} is not generated")
+                payload = json.loads(json.dumps(records[relative]["payload"]))
+                payload["record_version"] = amendment["record_version"]
+                payload["constructor"] = {"id": constructor_id, "role": "constructor", "observed_at": constructed_at}
+                for field in ("created_at", "observed_at", "effective_at"):
+                    payload[field] = constructed_at
+                payload["status_observation"]["observed_at"] = constructed_at
+                profile = payload["profile"]
+                added_refs = [assembly_evidence(item) for item in amendment["authority_sources"]]
+                if "study" in amendment:
+                    added_refs.insert(0, evidence(assembly_study_evidence_label(amendment, constructed_at, assembly_batch["batch"]), amendment["study"], constructed_at, "E"))
+                if "authority_status" in amendment:
+                    profile["authority"]["authority_status"] = amendment["authority_status"]
+                profile["authority"]["evidence_refs"] = unique_evidence(profile["authority"]["evidence_refs"], added_refs)
+                if "summary" in amendment:
+                    practice_refs = [added_refs[0], *(assembly_evidence(item) for item in amendment["practice_sources"])]
+                    profile["practice"] = {
+                        "summary": amendment["summary"],
+                        "areas": amendment["areas"],
+                        "evidence_refs": unique_evidence(profile["practice"]["evidence_refs"], practice_refs),
+                    }
+                if "role_contexts" in amendment:
+                    profile["role_contexts"] = list(amendment["role_contexts"])
+                if "add_role_contexts" in amendment:
+                    profile["role_contexts"] = list(dict.fromkeys([*profile["role_contexts"], *amendment["add_role_contexts"]]))
+                relabels = amendment.get("relabel_evidence", {})
+                if relabels:
+                    def relabel(value: Any) -> Any:
+                        if isinstance(value, dict):
+                            updated = {key: relabel(child) for key, child in value.items()}
+                            if "evidence_class" in updated and updated.get("label") in relabels:
+                                updated["label"] = relabels[updated["label"]]
+                            return updated
+                        if isinstance(value, list):
+                            return [relabel(child) for child in value]
+                        return value
+                    payload = relabel(payload)
+                    profile = payload["profile"]
+                profile["name_variants"] = [*profile["name_variants"], *assembly_name_variants(amendment.get("add_name_variants", []))]
+                payload["references"] = sorted({*payload["references"], *amendment["add_source_record_ids"]})
+                payload["source_record_ids"] = sorted({*payload["source_record_ids"], *amendment["add_source_record_ids"]})
+                payload["evidence_refs"] = unique_evidence(payload["evidence_refs"], added_refs)
+                amended_status = "published" if assembly_args.get("reviewed") else "review_pending"
+                payload["entity_status"] = amended_status
+                payload["status_observation"]["status_label"] = amended_status
+                payload["reviewer"] = None
+                payload["record_status"] = "review_pending"
+                payload["review_status"] = "pending_independent_review"
+                records[relative] = finish_assembly(payload, relative)
+
+    def add_assembly_module(module: Any) -> None:
+        if module is assembly_artists:
+            add_assembly_artist_batches()
+        elif module is assembly_artists_b02:
+            add_assembly_b02()
+        elif module in INDEPENDENT_ADDITIONS:
+            module.add_records(
+                this_module, records, identity_inventory,
+                review_arguments=global_review_arguments if module.__name__ in reviewed_additions else None,
+            )
+        elif module is assembly_artists_b05:
+            # Assembly artist batch B05 is an independently constructed addition. It
+            # stays review-pending unless its own exact-candidate review is supplied.
+            module.add_records(
+                this_module, records, relation_indexes, used_relation_keys, identity_inventory,
+                review_arguments=global_review_arguments if review_assembly_b05 else None,
+            )
+        elif module in SCOPED_EXTENSIONS:
+            module.add_records(
+                this_module, records, relation_indexes, used_relation_keys,
+                identity_inventory, (scoped_review_arguments or {}).get(module.ACTOR),
+            )
+        elif module is assembly_media_public_entities:
+            # Display media for every Work; it amends each Work's media list.
+            module.add_records(this_module, records, relation_indexes, used_relation_keys)
+        else:
+            # B10, O3, O4 and the curatorial module: independently constructed,
+            # review-pending additions. The curatorial module comes last because
+            # it joins the Works to series, platforms and the Curated Acquisition.
+            module.add_records(this_module, records, relation_indexes, used_relation_keys, identity_inventory)
+
+    def dedupe_shared_evidence(value: Any) -> Any:
+        """Each object batch cites the lot's certificate; keep one citation per source."""
+        if isinstance(value, dict):
+            return {key: dedupe_shared_evidence(child) for key, child in value.items()}
+        if isinstance(value, list) and value and all(isinstance(item, dict) and "uri" in item and "evidence_class" in item for item in value):
+            best: dict[tuple[str, str], dict[str, Any]] = {}
+            order: list[tuple[str, str]] = []
+            for item in value:
+                key = (item["uri"], item["evidence_class"])
+                if key not in best:
+                    order.append(key)
+                    best[key] = item
+                elif ("sha256" in item, len(item.get("label", ""))) > ("sha256" in best[key], len(best[key].get("label", ""))):
+                    best[key] = item
+            return [best[key] for key in order]
+        if isinstance(value, list):
+            return [dedupe_shared_evidence(child) for child in value]
+        return value
+
+    def share_assembly_lot_records() -> None:
+        object_modules = [module for module in ASSEMBLY_MODULES if module.__name__.startswith("assembly_objects_")]
+        shared_at = max(module.CONSTRUCTED_AT for module in object_modules)
+        for entity_id in ASSEMBLY_SHARED_RECORD_IDS:
+            relative = f"records/entities/{entity_id}.json"
+            if relative not in records:
+                continue
+            payload = dedupe_shared_evidence(json.loads(json.dumps(records[relative]["payload"])))
+            payload["constructor"] = {"id": ASSEMBLY_SHARED_CONSTRUCTOR_ID, "role": "constructor", "observed_at": shared_at}
+            for field in ("created_at", "observed_at", "effective_at"):
+                payload[field] = shared_at
+            payload["status_observation"]["observed_at"] = shared_at
+            payload["status_observation"]["status_label"] = "review_pending"
+            payload["entity_status"] = "review_pending"
+            payload["reviewer"] = None
+            payload["record_status"] = "review_pending"
+            payload["review_status"] = "pending_independent_review"
+            records[relative] = finalize(payload, relative, False, None)
+
+    shared = False
+    for module in ASSEMBLY_MODULES:
+        if not shared and module in (assembly_media_public_entities, assembly_curatorial_007):
+            share_assembly_lot_records()
+            shared = True
+        add_assembly_module(module)
+    if not shared:
+        share_assembly_lot_records()
+    apply_assembly_authority_rule(records)
     generated_entities = [record["payload"] for relative, record in records.items() if relative.startswith("records/entities/")]
     actual_entity_types = {payload["entity_type"] for payload in generated_entities}
     if actual_entity_types != set(IDENTITY_BINDING_ENTITY_TYPES):
@@ -2580,6 +3006,29 @@ def infer_existing_review_arguments(
 
     pending_paths: list[str] = []
     reviewed_bindings: list[tuple[str, str, str, str, str]] = []
+    reviewed_additions: set[str] = set()
+    skipped_addition_ids: set[str] = set()
+    for addition in INDEPENDENT_ADDITIONS:
+        states = {
+            load_json(root / relative)["payload"].get("record_status")
+            for relative in records
+            if Path(relative).stem in addition.CONSTRUCTED_RECORD_IDS and (root / relative).is_file()
+        }
+        if len(states) > 1:
+            raise ValueError(f"existing {addition.__name__} projections mix pending and reviewed states")
+        if states == {"reviewed"}:
+            reviewed_additions.add(addition.__name__)
+        else:
+            skipped_addition_ids.update(addition.CONSTRUCTED_RECORD_IDS)
+    assembly_b05_states = {
+        load_json(root / relative)["payload"]["record_status"]
+        for relative in records
+        if Path(relative).stem in assembly_artists_b05.CONSTRUCTED_RECORD_IDS
+        and (root / relative).is_file()
+    }
+    if len(assembly_b05_states) > 1:
+        raise ValueError("existing Assembly B05 projections mix pending and reviewed states")
+    review_assembly_b05 = assembly_b05_states == {"reviewed"}
     salgado_states = {
         load_json(root / relative)["payload"]["record_status"]
         for relative in records
@@ -2590,6 +3039,14 @@ def infer_existing_review_arguments(
         raise ValueError("existing Salgado projections mix pending and reviewed states")
     review_salgado = salgado_states == {"reviewed"}
     for relative in sorted(records):
+        # An independent addition keeps its own pending state while the
+        # earlier published graph keeps its review binding. Assembly B05 is an
+        # independently constructed addition too; its pending projection never
+        # joins or promotes the earlier graph's review binding.
+        if Path(relative).stem in skipped_addition_ids:
+            continue
+        if not review_assembly_b05 and Path(relative).stem in assembly_artists_b05.CONSTRUCTED_RECORD_IDS:
+            continue
         # Salgado is an independently constructed addition. Its current
         # projection remains pending while the earlier published graph keeps
         # its original review binding; replay never promotes that addition.
@@ -2605,6 +3062,11 @@ def infer_existing_review_arguments(
         payload = record.get("payload") if isinstance(record, dict) else None
         if not isinstance(payload, dict):
             raise ValueError(f"existing generated record has no payload: {relative}")
+        # Lot 6529NM.2026.007 (The Assembly Collection) projections are built by
+        # the modules in ASSEMBLY_MODULES after the earlier graph. They stay review
+        # pending; replay never promotes them with the earlier review.
+        if payload.get("record_status") == "review_pending" and is_assembly_record(payload):
+            continue
         record_status = payload.get("record_status")
         review_status = payload.get("review_status")
         reviewer = payload.get("reviewer")
@@ -2679,14 +3141,70 @@ def infer_existing_review_arguments(
         "reviewed_commit": reviewed_commit,
         "reviewed_manifest_sha256": reviewed_manifest_sha256,
         "reviewed_manifest_keccak": reviewed_manifest_keccak,
+        **({"reviewed_additions": frozenset(reviewed_additions)} if reviewed_additions else {}),
+        **({"review_assembly_b05": True} if review_assembly_b05 else {}),
         **({"review_salgado": True} if review_salgado else {}),
     }
+
+
+def infer_scoped_review_arguments(records: dict[str, dict[str, Any]]) -> dict[str, Any]:
+    """Replay the committed review state of the base graph and of each scope."""
+
+    remaining = dict(records)
+    amended_scope = {
+        relative: record
+        for relative, record in remaining.items()
+        if record["payload"]["constructor"]["id"] == artist_public_collections.ACTOR
+    }
+    for relative in amended_scope:
+        remaining.pop(relative)
+    # Assembly batch B02 is its own review scope (scripts/assembly_artists_b02.py).
+    b02_scope = {
+        relative: record
+        for relative, record in remaining.items()
+        if record["payload"]["constructor"]["id"] == assembly_artists_b02.ACTOR
+    }
+    for relative in b02_scope:
+        remaining.pop(relative)
+    # The batches in scripts/assembly_artists/ share one review scope.
+    assembly_actors = {batch["constructor_id"] for batch in ASSEMBLY_ARTIST_BATCHES}
+    assembly_scope = {
+        relative: record
+        for relative, record in remaining.items()
+        if record["payload"]["constructor"]["id"] in assembly_actors
+    }
+    for relative in assembly_scope:
+        remaining.pop(relative)
+    scoped: dict[str, dict[str, Any]] = {}
+    for extension in scoped_extension_modules():
+        scope = {
+            relative: record
+            for relative, record in remaining.items()
+            if record["payload"]["constructor"]["id"] == extension.ACTOR
+        }
+        for relative in scope:
+            remaining.pop(relative)
+        scoped[extension.ACTOR] = infer_existing_review_arguments(scope)
+    arguments = infer_existing_review_arguments(remaining)
+    arguments["public_collections_review_arguments"] = infer_existing_review_arguments(amended_scope)
+    arguments["assembly_b02_review_arguments"] = infer_existing_review_arguments(b02_scope)
+    arguments["assembly_review_arguments"] = infer_existing_review_arguments(assembly_scope)
+    arguments["scoped_review_arguments"] = scoped
+    return arguments
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="verify generated bytes without writing")
     parser.add_argument("--reviewed", action="store_true", help="emit independently reviewed status")
+    parser.add_argument(
+        "--review-addition",
+        action="append",
+        default=[],
+        choices=[addition.__name__ for addition in INDEPENDENT_ADDITIONS],
+        help="include this independent addition in the exact candidate review (repeatable; requires --reviewed)",
+    )
+    parser.add_argument("--review-assembly-b05", action="store_true", help="include the Assembly B05 artist projections in this exact candidate review")
     parser.add_argument("--review-salgado", action="store_true", help="include the new Salgado projections in this exact candidate review")
     parser.add_argument("--reviewer-id", help="independent reviewer actor ID required with --reviewed")
     parser.add_argument("--reviewed-at", help="review completion time, after construction, required with --reviewed")
@@ -2698,7 +3216,21 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="with --check, replay the one consistent pending or reviewed state already committed",
     )
+    parser.add_argument(
+        "--preserve-existing-review-state",
+        action="store_true",
+        help="write mode: replay each committed review scope and refuse to change a reviewed record",
+    )
+    parser.add_argument(
+        "--review-scope",
+        help="with --reviewed and the review arguments: the ACTOR of one scoped extension to record as reviewed; "
+        "every other scope and the base graph replay their committed review state unchanged",
+    )
     args = parser.parse_args(argv)
+    if args.review_addition and not args.reviewed:
+        parser.error("--review-addition requires --reviewed and an independent exact-candidate review")
+    if args.review_assembly_b05 and not args.reviewed:
+        parser.error("--review-assembly-b05 requires --reviewed and an independent exact-candidate review")
     if args.review_salgado and not args.reviewed:
         parser.error("--review-salgado requires --reviewed and an independent exact-candidate review")
     explicit_review_arguments = any(
@@ -2711,7 +3243,7 @@ def main(argv: list[str] | None = None) -> int:
             args.reviewed_manifest_keccak,
         )
     )
-    if args.check_existing_review_state and (not args.check or args.reviewed or args.review_salgado or explicit_review_arguments):
+    if args.check_existing_review_state and (not args.check or args.reviewed or args.review_addition or args.review_assembly_b05 or args.review_salgado or explicit_review_arguments):
         parser.error("--check-existing-review-state requires --check and cannot be combined with explicit review arguments")
     generation_arguments: dict[str, Any] = {
         "reviewed": args.reviewed,
@@ -2720,23 +3252,44 @@ def main(argv: list[str] | None = None) -> int:
         "reviewed_commit": args.reviewed_commit,
         "reviewed_manifest_sha256": args.reviewed_manifest_sha256,
         "reviewed_manifest_keccak": args.reviewed_manifest_keccak,
+        "reviewed_additions": frozenset(args.review_addition),
+        "review_assembly_b05": args.review_assembly_b05,
         "review_salgado": args.review_salgado,
     }
-    if args.check_existing_review_state:
+    if args.preserve_existing_review_state and (args.check or args.reviewed or explicit_review_arguments):
+        parser.error("--preserve-existing-review-state is a write mode and cannot be combined with --check or explicit review arguments")
+    scope_actors = {extension.ACTOR for extension in scoped_extension_modules()}
+    if args.review_scope is not None:
+        if args.review_scope not in scope_actors:
+            parser.error(f"--review-scope must name a scoped extension ACTOR: {sorted(scope_actors)}")
+        if not args.reviewed or args.check_existing_review_state or args.preserve_existing_review_state:
+            parser.error("--review-scope requires --reviewed and cannot be combined with the replay modes")
+    if args.check_existing_review_state or args.preserve_existing_review_state or args.review_scope is not None:
         pending_records = build_records(False, None)
         try:
-            amended_scope = {
-                relative: record
-                for relative, record in pending_records.items()
-                if record["payload"]["constructor"]["id"] == artist_public_collections.ACTOR
-            }
-            earlier_scope = {relative: record for relative, record in pending_records.items() if relative not in amended_scope}
-            generation_arguments = infer_existing_review_arguments(earlier_scope)
-            generation_arguments["public_collections_review_arguments"] = infer_existing_review_arguments(amended_scope)
+            replayed = infer_scoped_review_arguments(pending_records)
         except ValueError as exc:
             print(f"Public entity migration review-state replay refused: {exc}")
             return 1
+        if args.review_scope is not None:
+            replayed["scoped_review_arguments"][args.review_scope] = generation_arguments
+        generation_arguments = replayed
     records = build_records(**generation_arguments)
+    if args.preserve_existing_review_state or args.review_scope is not None:
+        changed_reviewed = []
+        for relative, record in sorted(records.items()):
+            destination = ROOT / relative
+            if not destination.is_file() or record["payload"].get("record_status") != "reviewed":
+                continue
+            if record["payload"]["constructor"]["id"] == args.review_scope:
+                continue
+            encoded = json.dumps(record, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+            if destination.read_text(encoding="utf-8") != encoded:
+                changed_reviewed.append(relative)
+        if changed_reviewed:
+            print("Public entity migration refused: a reviewed record would change under its existing review binding:")
+            print("\n".join(f"- {path}" for path in changed_reviewed))
+            return 1
     unexpected_inventory, missing_inventory = generated_directory_issues(records)
     inventory_issues = [*unexpected_inventory, *missing_inventory]
     # Missing expected outputs are repairable in write mode; stale unexpected

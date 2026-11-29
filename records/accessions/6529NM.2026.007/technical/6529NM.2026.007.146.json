@@ -1,0 +1,140 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x5d1fd6300e3e8df0e87876582f5a46d91c1cf0e980bc5903e86f8f3e336cdb28"
+    },
+    "effectiveAt": 1795966200,
+    "recordType": "CONDITION_REPORT",
+    "schemaId": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x438f7a2e4389f16187f6df222023a5aabdbe5871225da56b39c04e48a6eb116a",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.146.json"
+  },
+  "payload": {
+    "assessments": {
+      "behavior": "not_applicable",
+      "dependencies": "amber",
+      "documentation": "green",
+      "metadata": "amber",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o1-2026-11-29",
+      "observed_at": "2026-11-29T15:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:30:00Z",
+    "effective_at": "2026-11-29T15:30:00Z",
+    "events": [
+      {
+        "authority_reference": "6529NM.2026.007.GAA-01",
+        "event_id": "6529NM.2026.007.COND.146.EVENT.01",
+        "event_type": "condition_assessment",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "OpenSea Shared Storefront contract, token URI, metadata and media check",
+            "observed_at": "2026-11-29T14:15:07.030Z",
+            "sha256": "sha256:6f5354c6dfd6693938ad2f66a5e3e128463faf55c55ce41c418e877f5e02e23d",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Delivery receipts and custody at one finalized block",
+            "observed_at": "2026-11-29T13:23:44.467Z",
+            "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata served at the contract's URI",
+            "observed_at": "2026-11-29T14:14:30.332Z",
+            "sha256": "sha256:062057f0e6a9b7b2c32c5c8a3c6407fb247e07104478f4059b968af5dbcfc366",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/raw/metadata-contract-uri/sha256-062057f0e6a9b7b2c32c5c8a3c6407fb247e07104478f4059b968af5dbcfc366.json"
+          },
+          {
+            "evidence_class": "C",
+            "label": "Original image file, fetched and hashed by the Museum",
+            "observed_at": "2026-11-29T13:30:30Z",
+            "sha256": "sha256:d33d578f2a21f0c54f9457b9dc1b5893cf7011c81e1b782446ba3fb9f30f13c0",
+            "uri": "https://raw2.seadn.io/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/ce975a6dfce13dfe718e10c7785883/12ce975a6dfce13dfe718e10c7785883.jpeg"
+          }
+        ],
+        "occurred_at": "2026-11-29T14:14:30Z"
+      }
+    ],
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "OpenSea Shared Storefront contract, token URI, metadata and media check",
+        "observed_at": "2026-11-29T14:15:07.030Z",
+        "sha256": "sha256:6f5354c6dfd6693938ad2f66a5e3e128463faf55c55ce41c418e877f5e02e23d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Delivery receipts and custody at one finalized block",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata served at the contract's URI",
+        "observed_at": "2026-11-29T14:14:30.332Z",
+        "sha256": "sha256:062057f0e6a9b7b2c32c5c8a3c6407fb247e07104478f4059b968af5dbcfc366",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/raw/metadata-contract-uri/sha256-062057f0e6a9b7b2c32c5c8a3c6407fb247e07104478f4059b968af5dbcfc366.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata captured by the Museum's harvest",
+        "observed_at": "2026-11-29T13:18:03Z",
+        "sha256": "sha256:062057f0e6a9b7b2c32c5c8a3c6407fb247e07104478f4059b968af5dbcfc366",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/raw/metadata-harvest/sha256-062057f0e6a9b7b2c32c5c8a3c6407fb247e07104478f4059b968af5dbcfc366.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Original image file, fetched and hashed by the Museum",
+        "observed_at": "2026-11-29T13:30:30Z",
+        "sha256": "sha256:d33d578f2a21f0c54f9457b9dc1b5893cf7011c81e1b782446ba3fb9f30f13c0",
+        "uri": "https://raw2.seadn.io/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/ce975a6dfce13dfe718e10c7785883/12ce975a6dfce13dfe718e10c7785883.jpeg"
+      }
+    ],
+    "method": "Read uri(id), totalSupply(id), the contract's runtime code and its EIP-1967 implementation slot at finalized block 26,521,091. Fetched the metadata at the contract's URI and compared it byte for byte with the harvest capture. Decoded the Museum's copy of the original image in full, compared its SHA-256 and size with the harvest record, and looked at the whole image.",
+    "object_id": "6529NM.2026.007.146",
+    "observed_at": "2026-11-29T14:15:07.030Z",
+    "outcome": "Token held by the Museum, total supply 1, maximum supply 1 in the token ID. The metadata served at 14:14 UTC matched the 13:18 UTC capture byte for byte (SHA-256 062057f0…c366); the Museum keeps both captures. Original file: JPEG, 2000 × 1333 pixels, RGB with an Adobe RGB (1998) profile, 2,433,432 bytes, SHA-256 d33d578f…13c0. It decodes completely and matches the harvest record. Looked at as a whole and in detail: no visible file damage, banding or compression artefacts.",
+    "payload_sha256": "sha256:8302cfba31ff1e8241270d5950d4196b9d298c3d925792fcaefe34d7cecd42d4",
+    "protocol_state": "Static image. ERC-1155 token on the OpenSea Shared Storefront, a contract with its own code and no proxy. uri(id) returns OpenSea's metadata template; no token-specific URI is set, so OpenSea's API serves the metadata and can change it. The image is on OpenSea's image CDN; the metadata names no content-addressed copy.",
+    "record_id": "6529NM.2026.007.COND.146",
+    "record_status": "review_pending",
+    "record_type": "CONDITION_REPORT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.146",
+      "6529NM.2026.007.GAA-01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.007.GAA-01",
+        "6529NM.2026.007.146"
+      ]
+    },
+    "subject_id": "6529NM.2026.007.COND.146",
+    "visibility": "public"
+  }
+}

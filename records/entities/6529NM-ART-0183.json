@@ -1,0 +1,234 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xa41d37283a24f15d5f354cc206354fb7d9ae02be3464e20b2b6aacd3a077ea71"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xf04059ecb209442569302576ad8906b00d340aa2f0635fed3e21f91e434ec954",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0183.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/fernando-gallegos",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b09-2026-11-29",
+      "observed_at": "2026-11-29T17:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00Z",
+    "effective_at": "2026-11-29T17:00:00Z",
+    "entity_id": "6529NM-ART-0183",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Fernando Gallegos: The Awkward City”",
+        "observed_at": "2026-11-29T17:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/fernando-gallegos-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:452c97010f5f1215e2b8b8ee5fc45a7b95b7608eef773d45a1bca905950c9eed",
+    "preferred_label": "Fernando Gallegos",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0183"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Fernando Gallegos: The Awkward City”",
+            "observed_at": "2026-11-29T17:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/fernando-gallegos-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist credit in the token text of POINT OF ENTRY #13",
+            "observed_at": "2026-11-29T13:17:40Z",
+            "uri": "https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/4/13"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Fernando Gallegos, CV, archived 23 September 2023",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20230923205119/https://gallegosfer.com/cv"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation profile @gallegosfer, archived",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20260122065315/https://foundation.app/@gallegosfer"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura, POINT OF ENTRY: an interview with Fernando Gallegos, 25 March 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://paragraph.com/@obscuradao/point-of-entry-an-interview-with-fernando-gallegos"
+          },
+          {
+            "evidence_class": "D",
+            "label": "UANL, El trabajo fotográfico como forma narrativa, master's thesis, 2020",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://rediab.uanl.mx/Record/eprints-24969/Details"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Revista Croma, Ricardo Vera Mejía, Regular Coffee and Books: Café y Fotolibros, 30 June 2023",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://revistacroma.uanl.mx/index.php/revista/article/view/108"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Fernando Gallegos, CV, archived 23 September 2023",
+              "observed_at": "2026-11-29T14:45:00Z",
+              "uri": "https://web.archive.org/web/20230923205119/https://gallegosfer.com/cv"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of POINT OF ENTRY #13",
+              "observed_at": "2026-11-29T13:17:40Z",
+              "uri": "https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/4/13"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Fernando Gallegos",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of POINT OF ENTRY #13",
+              "observed_at": "2026-11-29T13:17:40Z",
+              "uri": "https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/4/13"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Fernando Gallegos",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "UANL, El trabajo fotográfico como forma narrativa, master's thesis, 2020",
+              "observed_at": "2026-11-29T14:45:00Z",
+              "uri": "https://rediab.uanl.mx/Record/eprints-24969/Details"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Fernando Luis Gallegos Morales",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "urban landscape",
+          "night photography",
+          "photobook editing"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Fernando Gallegos: The Awkward City”",
+            "observed_at": "2026-11-29T17:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/fernando-gallegos-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Revista Croma, Ricardo Vera Mejía, Regular Coffee and Books: Café y Fotolibros, 30 June 2023",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://revistacroma.uanl.mx/index.php/revista/article/view/108"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Fernando Gallegos, About, archived 14 June 2025",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20250614111437/https://gallegosfer.com/about"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura, POINT OF ENTRY: an interview with Fernando Gallegos, 25 March 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://paragraph.com/@obscuradao/point-of-entry-an-interview-with-fernando-gallegos"
+          },
+          {
+            "evidence_class": "D",
+            "label": "UANL, El trabajo fotográfico como forma narrativa, master's thesis, 2020",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://rediab.uanl.mx/Record/eprints-24969/Details"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura, Introducing the Obscura Foundry Commission, 18 March 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://paragraph.com/@obscuradao/introducing-the-obscura-foundry-commission"
+          }
+        ],
+        "summary": "Fernando Gallegos, born in Hermosillo, Sonora, in 1987, photographs the Latin American city in fragments, often at night, and edits photobooks for Alejandro Cartagena and others. The Museum holds POINT OF ENTRY #13 (2022), a concrete post lit white by a flash, with a climbing plant on its face."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "fernando-gallegos",
+    "record_id": "6529NM-ART-0183",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0183",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0183",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Fernando Gallegos: The Awkward City”",
+          "observed_at": "2026-11-29T17:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/fernando-gallegos-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0183",
+    "visibility": "public"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xd96b45a9fe24ba9d24f1e938868f8a7fdc1fc25a4b49b0fc71e9fb259c702ca8"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x7a8a58030612b8d268b7c3699d1f7e47eb48bc9ba83c20ce12d5babd721f5cfc",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0165.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/akosua-viktoria-adu-sanyah",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b07-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
+    "entity_id": "6529NM-ART-0165",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Akosua Viktoria Adu-Sanyah artist-practice study",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/akosua-viktoria-adu-sanyah-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:15:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:9c8a2fc909b355e742319fb0de5a277e73a250adcbd8dbce021f116d50149646",
+    "preferred_label": "Akosua Viktoria Adu-Sanyah",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0165"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Akosua Viktoria Adu-Sanyah artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/akosua-viktoria-adu-sanyah-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Akosua Viktoria Adu-Sanyah, About",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://akosuaviktoria.com/about"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Behold The Ocean, Chapter 1 work pages No 04, No 18 and No 21",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.beholdtheocean.com/chapter-1"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Ava Silvery contract created from avasilvery.eth",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://etherscan.io/tx/0x11342319822564bb078885f12131142858882b88859eaaa28f1e4fe181c303d7"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q132238695, born 1990, active in Switzerland",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q132238695"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Akosua Viktoria Adu-Sanyah, About",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://akosuaviktoria.com/about"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Behold The Ocean credits",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.beholdtheocean.com/why-and-how"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Akosua Viktoria Adu-Sanyah",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Behold The Ocean credits: Ava Silvery / Akosua Viktoria Adu-Sanyah",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.beholdtheocean.com/why-and-how"
+            },
+            {
+              "evidence_class": "A",
+              "label": "Contract name Ava Silvery, contract of eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/4, /18 and /21",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://etherscan.io/address/0x76501fde1ccb70b2cf4bc25209562b6e4373abb2"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Ava Silvery",
+          "variant_role": "pseudonym"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of History, eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/18",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Akosua Viktoria A. // Ava Silvery",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "analogue photography",
+          "darkroom process",
+          "climate science and the ocean",
+          "installation and the photobook"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Akosua Viktoria Adu-Sanyah artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/akosua-viktoria-adu-sanyah-artist-practice.md"
+          }
+        ],
+        "summary": "Akosua Viktoria Adu-Sanyah, a German-Ghanaian artist born in 1990 and based in Zurich, prints in the analogue colour darkroom. Behold The Ocean, published under the name Ava Silvery, photographs climate research in the Strait of Magellan and captions the pictures with the scientists' words."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "akosua-viktoria-adu-sanyah",
+    "record_id": "6529NM-ART-0165",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0165",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0165",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Akosua Viktoria Adu-Sanyah artist-practice study",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/akosua-viktoria-adu-sanyah-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0165",
+    "visibility": "public"
+  }
+}

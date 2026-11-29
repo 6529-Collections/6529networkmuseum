@@ -1,0 +1,134 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xc0eda0746a9e43511ed1f50a7c6068e5807fca0311edcbe98f8e55f4b83ed0c2"
+    },
+    "effectiveAt": 1795962360,
+    "recordType": "CONDITION_REPORT",
+    "schemaId": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x576660cecd4ed2c223a9b8cd3581d8e906a2f057e0abe8604fc91b25b0b2cedf",
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.104.json"
+  },
+  "payload": {
+    "assessments": {
+      "behavior": "red",
+      "contract": "green",
+      "dependencies": "red",
+      "documentation": "green",
+      "media_fixity": "green",
+      "metadata": "amber",
+      "rendering": "red",
+      "script": "amber",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o4-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00.000Z",
+    "effective_at": "2026-11-29T14:26:00Z",
+    "events": [
+      {
+        "authority_reference": "6529NM.2026.007.GAA-01",
+        "event_id": "6529NM.2026.007.COND.104.EVENT.condition_assessment.26521091",
+        "event_type": "condition_assessment",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Delivery and custody of the 160 works in the gift",
+            "observed_at": "2026-11-29T13:23:44.467Z",
+            "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+          },
+          {
+            "evidence_class": "C",
+            "label": "Token metadata and media, with their digests, 29 November 2026",
+            "observed_at": "2026-11-29T14:26:00Z",
+            "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata",
+            "notes": "SHA-256 of the bytes read: sha256:3d26e3fdf6ae4740d1ae3523160ba59ff4ccab3914cfc0817c41677144593491",
+            "observed_at": "2026-11-29T13:18:03Z",
+            "uri": "https://theendings.mypinata.cloud/ipfs/QmNbxQnGs8WsgwQQYw75QBGZThLqcRi9wHRE31zGHQkXYn/431"
+          },
+          {
+            "evidence_class": "C",
+            "label": "The 635 files the book loads, with digests",
+            "observed_at": "2026-11-29T14:26:00Z",
+            "sha256": "sha256:f9be09e57115a6b1bf47b494c3bf41b1351d294b1f238a96e5dc4d2d310ce42b",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/the-endings-431-dependencies.json"
+          }
+        ],
+        "occurred_at": "2026-11-29T14:26:00Z"
+      }
+    ],
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "Delivery and custody of the 160 works in the gift",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
+        "observed_at": "2026-11-29T14:26:00Z",
+        "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata",
+        "notes": "SHA-256 of the bytes read: sha256:3d26e3fdf6ae4740d1ae3523160ba59ff4ccab3914cfc0817c41677144593491",
+        "observed_at": "2026-11-29T13:18:03Z",
+        "uri": "https://theendings.mypinata.cloud/ipfs/QmNbxQnGs8WsgwQQYw75QBGZThLqcRi9wHRE31zGHQkXYn/431"
+      },
+      {
+        "evidence_class": "C",
+        "label": "The 635 files the book loads, with digests",
+        "observed_at": "2026-11-29T14:26:00Z",
+        "sha256": "sha256:f9be09e57115a6b1bf47b494c3bf41b1351d294b1f238a96e5dc4d2d310ce42b",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/the-endings-431-dependencies.json"
+      }
+    ],
+    "method": "Read the Assembly harvest of 29 November 2026 (token URIs, metadata and media fetched once through IPFS, Arweave and HTTP gateways), re-hashed every retained file, decoded each image in full with Pillow, read MP4 duration and frame size from the container, and played both videos in a browser media element.",
+    "object_id": "6529NM.2026.007.104",
+    "observed_at": "2026-11-29T14:26:00Z",
+    "outcome": "Token verified and every file held with its digest. The book does not open from its published URLs: the gateway they name is disabled. Display needs the Museum's copies served by CID.",
+    "payload_sha256": "sha256:b21483836aba4ab6a0c2212c76718d330bd1b1cada2182d6c73d46f226b8c0b6",
+    "protocol_state": "ERC-721 token 431 on contract 0xea232fa18ec871df1caa0a7068d7b5127942f86e (The Endings), a contract with its own runtime code and no proxy (11,119 bytes). Token URI https://theendings.mypinata.cloud/ipfs/QmNbxQnGs8WsgwQQYw75QBGZThLqcRi9wHRE31zGHQkXYn/431; metadata at a dedicated Pinata gateway on IPFS, content-addressed by CID. Media: HTML page; cover image JPEG, 4,000 × 2,964 pixels. The HTML book loads 635 files (614 JPEG, 13 MP4, 8 PNG; 1,177,729,855 bytes) from theendings.mypinata.cloud.",
+    "record_id": "6529NM.2026.007.COND.104",
+    "record_status": "review_pending",
+    "record_type": "CONDITION_REPORT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.104"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.007.104",
+        "6529NM.2026.007.GAA-01"
+      ]
+    },
+    "subject_id": "6529NM.2026.007.COND.104",
+    "visibility": "public"
+  }
+}

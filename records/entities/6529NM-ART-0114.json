@@ -1,0 +1,166 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x005ba44cb1f98b4fd7e1cdcfdb7f2db1568f3c0cc8a7ecdda2e40a8a86a37f8a"
+    },
+    "effectiveAt": 1795966200,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x05e8028e81846adde5b48b03ea87be933e389bd9753eb664ee82fb14f99ac4e2",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0114.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/sally-davies",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b02-2026-11-29",
+      "observed_at": "2026-11-29T15:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:30:00Z",
+    "effective_at": "2026-11-29T15:30:00Z",
+    "entity_id": "6529NM-ART-0114",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Sally Davies: New Yorkers at Home",
+        "observed_at": "2026-11-29T15:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sally-davies-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist biography",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.sallydaviesphoto.com/content.html?page=1"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q3945647",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q3945647"
+      }
+    ],
+    "observed_at": "2026-11-29T15:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:81ede745557b97a745c3be345d69728ffcea0a36f2c50b95a19c85f82ea8a4f4",
+    "preferred_label": "Sally Davies",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0114"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Sally Davies: New Yorkers at Home",
+            "observed_at": "2026-11-29T15:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sally-davies-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist biography",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.sallydaviesphoto.com/content.html?page=1"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q3945647",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q3945647"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, New Yorkers – Charlie Romanofski",
+              "observed_at": "2026-11-29T13:17:33Z",
+              "uri": "https://ipfs.io/ipfs/QmYPYrcYTqdaodeUBUYnGHfpVXzZYfA79LUfu4HhPy78G3/58"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist biography",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.sallydaviesphoto.com/content.html?page=1"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Sally Davies",
+          "variant_role": "preferred"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "street photography",
+          "portraiture",
+          "painting"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Sally Davies: New Yorkers at Home",
+            "observed_at": "2026-11-29T15:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sally-davies-artist-practice.md"
+          }
+        ],
+        "summary": "Sally Davies, a painter and photographer who grew up in Canada, moved to New York in 1983 and has photographed the Lower East Side and the East Village for decades. In New Yorkers she photographs the city's residents at home, among the things they have gathered."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "sally-davies",
+    "record_id": "6529NM-ART-0114",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0114",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0114",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Sally Davies: New Yorkers at Home",
+          "observed_at": "2026-11-29T15:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sally-davies-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Artist biography",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.sallydaviesphoto.com/content.html?page=1"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q3945647",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q3945647"
+        }
+      ],
+      "observed_at": "2026-11-29T15:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0114",
+    "visibility": "public"
+  }
+}
