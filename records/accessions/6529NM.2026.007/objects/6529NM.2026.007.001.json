@@ -5,7 +5,7 @@
     "subjectId": "0xba17d29c446705963e5f149be8fa134e4e38b8d8896f960b54d6c0581c27c24e",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xab83f6977f52b22cd02d61a735fa7060e0497dd109a5a638848e1e88e4a4b305",
+      "digest": "0xa3fde48d43e3629d23119a80d9c137762383d60928815069462ddf189721d5c9",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.001.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:7283ca9c732b57c5dbce01a806e7f027fec7ae7958b2949f6452537650d1fc41",
+    "payload_sha256": "sha256:7389d22a3e6138aa2a434e41b153d9570e02e11f177f03305e18a3130e002296",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "Wu describes Aeroglyphs as his method of intervention in landscape photography: drones carry light through long exposures and leave no trace on the scene.",
       "documented_fact": "The token metadata names the work \"Aeroglyph Variations #49 by Reuben Wu\". Minted on 21 January 2022 to 0xe72eb31b59f85b19499a0f3b3260011894fa0d65 in transaction 0x3a03ed5cbea67de0d5a1e03793ed6d04596ee1a1878eaea739072a96533c846e (block 14,050,610, log 73); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: The artist's text in the token metadata: captured in New Mexico on 12 and 13 December 2021.",
       "evidence_class": "B",
-      "museum_interpretation": "Two lines of white light loop down out of the night sky and wrap the flat cap of a rock pillar in the New Mexico badlands. Stars show above, and a thin band of dusk lies on the horizon. Reuben Wu drew the lines with a light carried by a drone during a long exposure; the token records the time as 19:14. Aeroglyph Variations is 55 images made from one viewpoint over about 20 hours on 12 and 13 December 2021. Wu cites Alejandro Cartagena's Carpoolers as a model and treats the photographer as an algorithm: the frame holds still while the hour and the drawn light change. Obscura commissioned the series for Obscura Curated.",
+      "museum_interpretation": "Two lines of white light loop down out of the night sky and wrap the flat cap of a rock pillar in the New Mexico badlands. Stars show above, and a thin band of dusk lies on the horizon. Reuben Wu drew the lines with a light carried by a drone during a long exposure made at 19:14. Aeroglyph Variations is 55 images made from one viewpoint over about 20 hours on 12 and 13 December 2021. Wu cites Alejandro Cartagena's Carpoolers as a model and treats the photographer as an algorithm: the frame holds still while the hour and the drawn light change. Obscura commissioned the series for Obscura Curated.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 4,000 px JPEG (RGB, 2,350,858 bytes, sha256:c90d57792c9a738643666c4153a38261b156b96b8fb327e0a8a8fdd89e267fe5)."
     },
     "current_state": "accessioned",

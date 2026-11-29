@@ -5,7 +5,7 @@
     "subjectId": "0xd0e93172a7e7dc7f80e195bb6581db267c3a29fb3168bbf713c55c0b7bf208b5",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xba73aa05c234b1bcc5106d6967d7af5214b355bf8c70e0c920c1f8b5885a40c9",
+      "digest": "0xb5dbbb82fcb1a0513260beb994eb0ba7d149a2daf44434516f056c99fc611a7f",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.102.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:5b1b5eba397db274a7af86a5277fa21355061d781e6479b4a0bf43d688383d03",
+    "payload_sha256": "sha256:a5fb46642c4ef24caf2dd5097b01c25391bdf05e9be5d68251970f0a6888cd9e",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "Magnum archive caption: The separation wall.",
       "documented_fact": "The token metadata names the work \"Magnum 75 #27 by Alessandra Sanguinetti. Abu Dis, West Bank. 2004\". Minted on 28 June 2022 to 0xd8d005f66296068a2efc240f7e5910af52a86ee1 in transaction 0x43d3188d7726cd6727c0fccb10f12bf10a11df049a6c8c803b4b5e095b593dbd (block 15,037,249, log 176); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Magnum archive caption in the token metadata. Magnum caption: The separation wall.",
       "evidence_class": "B",
-      "museum_interpretation": "Two girls in pink walk together across cleared, stony ground toward a wall of tall concrete slabs. Houses and cypress trees stand on the hill beyond it, and broken stone fills the right side of the frame. Magnum's caption reads: \"The separation wall.\" Alessandra Sanguinetti photographed it in Abu Dis, on the West Bank, in 2004. The wall runs the full width of the picture and the children are its only figures, which gives the barrier its scale. The Museum already holds five Magnum 75 photographs of conflict, the group Conflict at Its Edges.",
+      "museum_interpretation": "Two girls in pink walk together across cleared, stony ground toward a wall of tall concrete slabs. Houses and cypress trees stand on the hill beyond it, and broken stone fills the right side of the frame. Magnum's caption reads: \"The separation wall.\" Alessandra Sanguinetti photographed it in Abu Dis, on the West Bank, in 2004. The wall runs the full width of the picture and the children are its only figures, which gives the barrier its scale. Five other Magnum 75 photographs, the group Conflict at Its Edges, were already in the Collection.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,500 × 4,500 px JPEG (RGB, 5,325,819 bytes, sha256:361e74098ca58f00b50d3fb7e349bb9d4484d7dbc6200cbd964effa63a8f045c). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",

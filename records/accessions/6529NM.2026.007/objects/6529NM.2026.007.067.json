@@ -5,7 +5,7 @@
     "subjectId": "0x563fb234a1fd403d5abc9f4f4646a82611dc327f2b4792c889863453b74b64c2",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x9ad58cd9d8228654cda062a7a956e989990ad82d12d64e93f13010f3c96e72fe",
+      "digest": "0xd4964676a365fa3ab3140d032adb7c14aab2859646c1fcd13d396b4733d9d6b5",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.067.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:9860d9fc20a1343b4e1072e738674c7589102cb63caaeaafe36e04d6240f72ac",
+    "payload_sha256": "sha256:16fd281b6041b6c9c1779d0b6d9a2e48c1b956b2eaf2d38b31fe08b2481e77e1",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "The token text names the sitter, Till Janz, the photographer, Josip Artuković, and the place, London.",
       "documented_fact": "The token metadata names the work \"WHO WE ARE #29\". Minted on 1 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x2c3cfbf898b047c2ba426e2544973e124f389e94276d0ed592ea01093d27be2d (block 13,921,945, log 318); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: The token metadata gives no date; the token was minted on 1 January 2022.",
       "evidence_class": "B",
-      "museum_interpretation": "Till Janz, a photographer and 3D artist, sits for a black-and-white portrait in a black turtleneck against a pale wall. His head is turned a little and his gaze holds level with the lens. Josip Artuković photographed him in London for WHO WE ARE, a series of portraits of people in the NFT community; the token text notes that Janz sold his own work on SuperRare. Two tokens in the Collection carry the title WHO WE ARE #29: this one, token 190 of the WHO WE ARE 200 contract, and Livia Elektra's portrait of Myllena Dalla.",
+      "museum_interpretation": "Till Janz, a photographer and 3D artist, sits for a black-and-white portrait in a black turtleneck against a pale wall. His head is turned a little and his gaze holds level with the lens. Josip Artuković photographed him in London for WHO WE ARE, a series of portraits of people in the NFT community. Janz has sold his own photographs on SuperRare. The Collection holds two portraits titled WHO WE ARE #29; the other is Livia Elektra's portrait of Myllena Dalla.",
       "technical_observation": "1 media file named by the metadata, retrieved from IPFS on 29 November 2026 and decoded in full: 2,299 × 2,880 px JPEG (RGB, 2,852,642 bytes, sha256:c4bf93118ac8ebeea5f6bf99a66ba6af7586253d217556218e09a02b5cd0bbc2)."
     },
     "current_state": "accessioned",

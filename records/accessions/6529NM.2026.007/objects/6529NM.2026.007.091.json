@@ -5,7 +5,7 @@
     "subjectId": "0x0637dfb2647927640f598d85e0d89ecc17b5463b8c27e0f11d52f859841e9626",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x590ba2488b83c3ff9c7cd1c99dcee3cc0dfff822fb40b29eff34a256585340c2",
+      "digest": "0xad4a2d3ecfeaf5b149a98acbbb9f6f2eb3a48ef7471f412561b92b83b0ffad57",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.091.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:8220a6e316241c2c37a3bfe99f1183a1b0be35cf5e6252bbec9adb9b5cb64c1b",
+    "payload_sha256": "sha256:3f7e32415403eee18c7ff7dd340c645e57736f71800add088171af8d026cc5c1",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "The token text names the sitter, Simon Roberts (b. 1974), the photographer, Josip Artuković, and the place, London.",
       "documented_fact": "The token metadata names the work \"WHO WE ARE #10\". Minted on 26 January 2022 to 0xefa518b2f1487f244337e59f4c7a16f3f256db57 in transaction 0x85906a223b4094edbbc25f6cdcdfc46bde3288d40d67f9db9b4e9c0cd7d22cfb (block 14,083,694, log 245); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Year 2022; the token was minted on 26 January 2022.",
       "evidence_class": "B",
-      "museum_interpretation": "A close black-and-white portrait of the British photographer Simon Roberts, in a white T-shirt against a grey wall, looking straight into the lens. Josip Artuković photographed him in London for WHO WE ARE. The token text describes Roberts, born in 1974, as a photographer of landscape and belonging whose first NFT release came in December 2021. Roberts is also an artist in the Collection, with Polyarnye Nochi #4 (6529NM.2026.007.105), so here one photographer of the gift sits for another.",
+      "museum_interpretation": "A close black-and-white portrait of the British photographer Simon Roberts, in a white T-shirt against a grey wall, looking straight into the lens. Josip Artuković photographed him in London for WHO WE ARE. Roberts, born in 1974, photographs landscape and questions of identity and belonging; his first NFT release came in December 2021. His own Polyarnye Nochi #4 is also in the Collection, so here one photographer of the gift sits for another.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,775 × 2,223 px JPEG (RGB, 2,590,171 bytes, sha256:8107543c92aef1d8aa33fad8114ad364f53e2e465053f8a9b30840c55a32b8f5). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",

@@ -5,7 +5,7 @@
     "subjectId": "0xf9c1054f672dd86cf425af776b77da8ac30ca34d934c1f74e9e8ead9e2a9526b",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xb8a4c944a09b24bdbc2ce493c5606e8e5d2d58321f2eaddabab5501ac706eae1",
+      "digest": "0x95dc9d27e99baf0a963a6fdb6450f0452a5bcb02079cdf68dbcd4ba6d9e6b0f2",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.068.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:6a28ca4313ab9f136d8428621f097001603b887f7e954bdb5f8ac5b91c0d698d",
+    "payload_sha256": "sha256:cece450aa95a58a295cde166ec21db01169564e7bf3355b00e9771d2f9baeb8d",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "The token text names the sitter, Ben Boama, the photographer, Grayson Lauffenburger, and the place, Berlin.",
       "documented_fact": "The token metadata names the work \"WHO WE ARE #95\". Minted on 26 December 2021 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x513c4da1f52f614861a614027a678c586afb07fcc85dfd71c5e7750430e7baba (block 13,883,636, log 340); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: The token metadata gives no date; the token was minted on 26 December 2021.",
       "evidence_class": "B",
-      "museum_interpretation": "Ben Boama is seen in strict profile against a grey backdrop. A narrow light from the right picks out his cheek, lips and the edge of his hair, and the rest of the frame falls into shadow. Grayson Lauffenburger photographed him in Berlin for WHO WE ARE. The token quotes Boama as \"a long time investor, who believes in DeFi protocols.\" Lauffenburger also made WHO WE ARE #34 in the Collection; here the portrait keeps the face half hidden and lets the line of the profile carry it.",
+      "museum_interpretation": "Ben Boama is seen in strict profile against a grey backdrop. A narrow light from the right picks out his cheek, lips and the edge of his hair, and the rest of the frame falls into shadow. Grayson Lauffenburger photographed him in Berlin for WHO WE ARE. Boama describes himself as \"a long time investor, who believes in DeFi protocols.\" Lauffenburger also made WHO WE ARE #34 in the Collection; here the portrait keeps the face half hidden and lets the line of the profile carry it.",
       "technical_observation": "1 media file named by the metadata, retrieved from IPFS on 29 November 2026 and decoded in full: 2,880 × 2,160 px JPEG (RGB, 3,021,740 bytes, sha256:ea06a5e6315ee721748d7dc2e32d549be646b3143101c4c4ecb1ad07bf7f3d27)."
     },
     "current_state": "accessioned",

@@ -5,7 +5,7 @@
     "subjectId": "0xc78cb289e74c297500681092977c6f629175faf9f97ecf71a3b863ae4503d17e",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x629287a422d67c69f1d39a356cffee199bfc8ac208332afcd77010395f31b83c",
+      "digest": "0xd0491e6711d394310973d17b4f329b9330d9ddb7ab3cd335aacbae467ed3894e",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.069.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:f1ce04225c8975b1a6508318b62aadcf7e47ad8c7b606fd952138bdde47ca821",
+    "payload_sha256": "sha256:eb580e96cf436462225200cdd8f8598e5fbc8aaefc09acbe1ac27a0f69e8b09f",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "The token text names the sitter, Jasmin Stock, the photographer, Mike Palmowski, and the place, Leipzig.",
       "documented_fact": "The token metadata names the work \"WHO WE ARE #108\". Minted on 24 December 2021 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x828b893595a7da22b1e04b7296480aec451af93584279ef8e8fca740a2bb6f66 (block 13,869,084, log 806); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: The token metadata gives no date; the token was minted on 24 December 2021.",
       "evidence_class": "B",
-      "museum_interpretation": "Jasmin Stock rests her chin on her crossed arms at a table and looks past the camera. Green light fills the room behind her and a warm red light falls on her face and hair; her sequined sleeves catch both. Mike Palmowski photographed her in Leipzig for WHO WE ARE. The token describes her as a model who reads about NFTs and follows their artists but has yet to buy or sell one. Among the sitters of the series in the Collection, she is the one who watches the scene from outside.",
+      "museum_interpretation": "Jasmin Stock rests her chin on her crossed arms at a table and looks past the camera. Green light fills the room behind her and a warm red light falls on her face and hair; her sequined sleeves catch both. Mike Palmowski photographed her in Leipzig for WHO WE ARE. A model, she reads about NFTs and follows their artists but has yet to buy or sell one. Among the sitters of the series in the Collection, she is the one who watches the scene from outside.",
       "technical_observation": "1 media file named by the metadata, retrieved from IPFS on 29 November 2026 and decoded in full: 2,880 × 2,367 px JPEG (RGB, 6,833,367 bytes, sha256:4f9641717bdcfff55783ccd44ab27e7581dac5d54ffa75bcd27adf64f48b5f15)."
     },
     "current_state": "accessioned",

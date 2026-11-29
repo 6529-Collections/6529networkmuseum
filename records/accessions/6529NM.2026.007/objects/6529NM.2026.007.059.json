@@ -5,7 +5,7 @@
     "subjectId": "0x8ff31d4ce3396b41a3c628169cfc9ac453bdab5ee8621cde5603f028a6533cbc",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x80204752239ed11426d8e732ead18b5bbd23313cc3317ca347af665e7e7cb732",
+      "digest": "0x96da9bad30902883a6870f170cc9d85674448dafa4f485b0e317a61f0d2c6248",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.059.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:6eb80e77707d8b46ce179cb9a4713fff15427fd0b6772b9d8af8d3e5a6ad40c1",
+    "payload_sha256": "sha256:8334f5c5ddef56b5a315ada3bb209243f1a3a6d90e691d0a1dbbda54e34216f2",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "De Middel writes that she built the series in 2012 from Edward Makuka Nkoloso's 1964 plan to send a Zambian crew to the moon, to question how photography constructs history and stereotype.",
       "documented_fact": "The token metadata names the work \"HAMBA from THE AFRONAUTS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0xd57a2f3d988c5a68f4815bd53d478f17722499c91b9a288d2387bf397d432d1f (block 13,488,385, log 211); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: The artist's text in the token metadata: she built the series in 2012.",
       "evidence_class": "B",
-      "museum_interpretation": "A figure in a patterned suit and boots, with a woven basket strapped to the back and a helmet on, climbs a bare hillside with one foot raised, set against a pale, cloud-streaked sky. The low viewpoint places the climber at the top of the slope, between earth and sky, and the expedition of the series becomes a walk up a dry hill. Hamba is token 1 of The Afronauts contract. It and the other four Afronauts in the Collection were all minted on 25 October 2021.",
+      "museum_interpretation": "A figure in a patterned suit and boots, with a woven basket strapped to the back and a helmet on, climbs a bare hillside with one foot raised, set against a pale, cloud-streaked sky. The low viewpoint places the climber at the top of the slope, between earth and sky, and the expedition of the series becomes a walk up a dry hill. De Middel released Hamba as the first of The Afronauts on 25 October 2021, the same day as the other four photographs from the series in the Collection.",
       "technical_observation": "3 media files named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 720 × 720 px JPEG (RGB, 300,085 bytes, sha256:b1de42b7ec10282247f1ff80b30d8ae8159f163fa54f848142ca72c9f7da1e3a); 1,000 × 1,000 px JPEG (RGB, 636,073 bytes, sha256:fd1be93c6e7b5a088589b3731be97d092f5ff81eb194ce14a174c5342dee0341); 360 × 360 px JPEG (RGB, 85,155 bytes, sha256:db79ccaa3361ded3700bcd807b6e1237ca078a314a0ac9d272e3922813a87b71). The metadata declares the image's SHA-256 (properties.raw_media_signature), and the retained file matches it."
     },
     "current_state": "accessioned",

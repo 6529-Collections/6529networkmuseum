@@ -5,7 +5,7 @@
     "subjectId": "0x43d34879d8f3b30858bd8db6b5a941f6161edbd042fc09aa7ef60309ffbe5c71",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xabcd44c43361a39085df177438e2410667dc9fea8a340c6b3d2d4555b1046feb",
+      "digest": "0x201aae9d394eb5d52500c928c24e2de46f6ecf6ba1001977939f6bedf93755cc",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.046.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:d9b486e2412eb4518ea1fd9be04f336398b549e8292ebceff78df7902f97b159",
+    "payload_sha256": "sha256:bcebc23a919d143b46b71c818368198dffc9b399fbac0f8339394bf22adf7398",
     "source": {
       "source_record_ids": [
         "6529NM-ACC-2026-007",
@@ -98,7 +98,7 @@
       "documentation": "green"
     },
     "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Black-and-white Polaroid: two men stand on a sloping lawn facing a long wooden ranch house with clipped shrubs, a road curving across the foreground.",
+    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Black-and-white Polaroid: two people stand on a sloping lawn facing a long wooden ranch house with clipped shrubs, a road curving across the foreground.",
     "events": [
       {
         "event_id": "6529NM.2026.007.COND.046.EVENT.condition_assessment.26521411",

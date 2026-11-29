@@ -5,7 +5,7 @@
     "subjectId": "0x0dd60a1b251d959abbcd0e8915db4b0fc442edcd10899e7968f59f61f8f78a77",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xd50210952ea3ccf5ad4256a4742ce35426d3c12d34989f3afc050981065cf367",
+      "digest": "0x189f86934202a5eda3e4be7541620ba0f47486ed78e096282715f4762d115c4e",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.089.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:3d7b375d914119d18a3c58773d6e0e16729f67675b94eb19781aa8235a1f04a8",
+    "payload_sha256": "sha256:96e0de6315f1458ec02764245d20be37b80449c203656e2b90c2bdfd5f5362c0",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "The token text names the sitter, Francesco Vincenti, the photographer, Grayson Lauffenburger, and the place, Prague.",
       "documented_fact": "The token metadata names the work \"WHO WE ARE #34\". Minted on 27 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0x0b3246339a91c4dc148c3e8eb5c75b0c5fd2da4804cb4a0804a1d9083245ec86 (block 14,084,405, log 327); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Year 2022; the token was minted on 27 January 2022.",
       "evidence_class": "B",
-      "museum_interpretation": "Most of the frame is an old window, six panes of patterned and clouded glass in a brown wooden frame. In the lowest right pane a face rises into view as far as the eyes, looking aside, as if over a sill. Grayson Lauffenburger photographed Francesco Vincenti in Prague for WHO WE ARE; the token text says Vincenti works in business development at Somnium Space, a virtual-reality platform built on blockchain. The portrait gives its sitter one pane of six and gives the glass the rest.",
+      "museum_interpretation": "Most of the frame is an old window, six panes of patterned and clouded glass in a brown wooden frame. In the lowest right pane a face rises into view as far as the eyes, looking aside, as if over a sill. Grayson Lauffenburger photographed Francesco Vincenti in Prague for WHO WE ARE. Vincenti works in business development at Somnium Space, a virtual-reality platform built on blockchain. The portrait gives its sitter one pane of six and gives the glass the rest.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 2,160 × 2,880 px JPEG (RGB, 3,285,746 bytes, sha256:2c27b0e04a1b52b96526431ee367ef80a82cfff0b616c07aa8f94a72c980d7c4). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",

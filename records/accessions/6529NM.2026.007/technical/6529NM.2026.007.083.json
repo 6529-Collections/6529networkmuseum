@@ -5,7 +5,7 @@
     "subjectId": "0x1919df17ca5903bc28956d8e4a93ed71f36de725428a09e7a7c81b081d07a5cb",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xe040a8d2a06d1f0b783a9f4141c3e73f26242c9dc0a873149e130697eae83546",
+      "digest": "0x84437f951abbd1484b2d3c71b21bde766bc28da7974bec8390b55217b35ecd27",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.083.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:cd8dc0b8837c02461c05277fef9d16e3e4060078941685684559424c6bf895cc",
+    "payload_sha256": "sha256:9c412f6bc55c1394c41b8e251cfc293b64918726410fa8172b7fd5025be5c5a4",
     "source": {
       "source_record_ids": [
         "6529NM-ACC-2026-007",
@@ -98,7 +98,7 @@
       "documentation": "green"
     },
     "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
-    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Faded colour slide: teenagers playing volleyball on a grass pitch, with a goal, a fence, an electricity pylon and mountains behind.",
+    "outcome": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Faded colour slide: young people playing volleyball on a grass pitch, with a goal, a fence, an electricity pylon and mountains behind.",
     "events": [
       {
         "event_id": "6529NM.2026.007.COND.083.EVENT.condition_assessment.26521411",

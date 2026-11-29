@@ -5,7 +5,7 @@
     "subjectId": "0x399a7dcccb5e8dd40910fc9c9f57027d7c361833e983ce87cd243c8f11936773",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x96ce969ba42fdab1fa99510294e707666fd53b83449a49c62b0139fa1b2f3c87",
+      "digest": "0xcefa8498b64e34b319585e4b65bbd402720d9d3a23794e96eb02afe1fcf76dad",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.056.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:3bb9a5996958094b7a05c3bf2ca7d94f04a330912785b77ff478190dd75c005c",
+    "payload_sha256": "sha256:ef11f7af48bc784e800507bbfd88d3440911fd09ad027ebe45a366f2e439aa30",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "De Middel writes that she built the series in 2012 from Edward Makuka Nkoloso's 1964 plan to send a Zambian crew to the moon, to question how photography constructs history and stereotype.",
       "documented_fact": "The token metadata names the work \"THE PARADE from the series THE AFRONAUTS\". Minted on 25 October 2021 to 0xcb269f336c32c847c2e6f0f707d28373c1cd1ff8 in transaction 0x0aa89521db8c2f98d27e22b3f43b35a6b5084b782f172a54b69a9cb9fdbda0f1 (block 13,489,174, log 161); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: The artist's text in the token metadata: she built the series in 2012.",
       "evidence_class": "B",
-      "museum_interpretation": "Five figures in padded white suits and boxy helmets with slot visors walk in single file toward the camera, past conical thatched houses. Children watch from the shade at the left, and banana leaves hang at the right. The grain and tone are those of a news photograph from the 1960s. In de Middel's account, Nkoloso founded the Zambian National Academy of Science, Space Research and Astronomical Research twenty miles from Lusaka. After ten years as a photojournalist, she made The Afronauts to ask how readily viewers accept the images put in front of them.",
+      "museum_interpretation": "Five figures in padded white suits and boxy helmets with slot visors walk in single file toward the camera, past conical thatched houses. Children watch from the shade at the left, and banana leaves hang at the right. The grain and tone recall a news photograph from the 1960s. In de Middel's account, Nkoloso founded the Zambian National Academy of Science, Space Research and Astronomical Research twenty miles from Lusaka. After ten years as a photojournalist, she made The Afronauts to ask how readily viewers accept the images put in front of them.",
       "technical_observation": "3 media files named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,033 × 720 px JPEG (RGB, 589,502 bytes, sha256:31fa2685288e5970b461ebadafe8de5d09df49fb864eece396157f5697b7ff84); 2,500 × 1,742 px JPEG (CMYK, 6,040,058 bytes, sha256:5a646fc559979fec48aa8e303c2a1bb5f2e83cc6934a853203a2504df791e420); 517 × 360 px JPEG (RGB, 156,615 bytes, sha256:b05aedc718d8630043c45f7cab62073f5c50e57101868a1de62240e9d4e168ea). The metadata declares the image's SHA-256 (properties.raw_media_signature), and the retained file matches it."
     },
     "current_state": "accessioned",

@@ -5,7 +5,7 @@
     "subjectId": "0xc618a3456c0e69564e16e9ba61c3e8ebb9b018faa4e4fe4f6c06cdc0e03d30e0",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xdb783663936c1d9d2743897d5f6b173be69af96fd30d0c45888180cb232592dc",
+      "digest": "0xd5000d6ce8f9ac1ceea15ae5db6b8f67e7aff4b6f8d2ae5548df9e3cbd7e9d80",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.047.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:7c808f89cf04ae2013a8aaceada21b35d7ee4e24c44428ca2a9b458f79898479",
+    "payload_sha256": "sha256:c57ca69b487b5d947edf87eabd1f25efe6d8c494a76ce74d7593da7033fb37c6",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "The token description presents Dream House as staged scenes of domestic American life made with film actors, including Philip Seymour Hoffman, Tilda Swinton and Gwyneth Paltrow.",
       "documented_fact": "The token metadata names the work \"Dream House, 2002, [House] 8 x 10 Contact Print [No. 2]\". Minted on 5 August 2022 to 0x562829508ad81a45bf621be99c130807906d626c in transaction 0xda0d55ee0b44625ca219fb3e9cb152d9a714a482d8c3d6b87d3d0218844ec3ad (block 15,283,633, log 107); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Dream House, Year 2002.",
       "evidence_class": "B",
-      "museum_interpretation": "A colour contact print shows the house at twilight in a cold cyan light, its windows glowing above a blue lawn and road. The film edge carries the stock name Kodak 400NC, and at the right edge someone has written 4 and D by hand. With its darker pair, Contact Print No. 1, and the two Polaroids, it belongs to the five-token set for Crewdson's Untitled, 2002. The sheet keeps the full frame with its rebate and notations; the finished photograph crops the view to a wider, shallower frame.",
+      "museum_interpretation": "A colour contact print shows the house at twilight in a cold cyan light, its windows glowing above a blue lawn and road. The film edge carries the stock name Kodak 400NC, and at the right edge someone has written 4 and D by hand. With its darker pair, Contact Print No. 1, and the two Polaroids, it belongs to the set of five for Crewdson's Untitled, 2002. The sheet keeps the full frame with its rebate and notations; the finished photograph crops the view to a wider, shallower frame.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 3,221 px JPEG (RGB, 6,486,751 bytes, sha256:98c2ab53884c1d604de17cc6fd8f24cecf8933149bac5219b229fae18959a0f8). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",

@@ -5,7 +5,7 @@
     "subjectId": "0xf2e24a35036ad3138e6f72346304beec14b835f602c5bc5f639fff08f27fc313",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x7867b399a60cb3e0625e620431e3f68a6f05c70ca5c1246703029d4a838c9a5a",
+      "digest": "0x47f5ee8755d47e77252127037efbe638771325492a44117978d8bb30fb994af1",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.070.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:0fd9e47459d613884f27c9d9f13bd0f20f5f504dd1932d0a9a9743b80cc409a5",
+    "payload_sha256": "sha256:31dc6747e01ed44c4528d83f35827bbf219eec1483302acc5e7ad7a65d55cd99",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "The token text names the sitter, Aqil, and the photographer, Mehdi Nazeri.",
       "documented_fact": "The token metadata names the work \"WHO WE ARE #179\". Minted on 16 December 2021 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xd263a0cb0a59a1a44351a24affb237bac1488d001744bc0033766ca3b2cab221 (block 13,818,291, log 121); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: The token metadata gives no date; the token was minted on 16 December 2021.",
       "evidence_class": "B",
-      "museum_interpretation": "Aqil faces the camera in a black turban and scarf against a weathered pink wall. His white shirt is printed with blue scalloped bands and line drawings. The token text introduces him as a 30-year-old dancer and dress designer from Bandar Abbas, Iran, who lives on the island of Hormuz and has known Web3 and NFTs for about a year. Mehdi Nazeri frames him square to the lens, and the colour of the wall fills every edge of the picture. The portrait was made for WHO WE ARE.",
+      "museum_interpretation": "Aqil faces the camera in a black turban and scarf against a weathered pink wall. His white shirt is printed with blue scalloped bands and line drawings. He is a dancer and dress designer from Bandar Abbas, Iran, who lives on the island of Hormuz and had followed Web3 and NFTs for about a year when Mehdi Nazeri photographed him for WHO WE ARE. Nazeri frames him square to the lens, and the colour of the wall fills every edge of the picture.",
       "technical_observation": "1 media file named by the metadata, retrieved from IPFS on 29 November 2026 and decoded in full: 2,880 × 1,922 px JPEG (RGB, 3,354,685 bytes, sha256:b36cf9fa09f8fc403590de9bbd2507b577d28e9fd3814260f685e726edd7e884)."
     },
     "current_state": "accessioned",
