@@ -5,7 +5,7 @@
     "subjectId": "0x22054be2faa05d6aa59762766e4fe7ed14e5c50294954e70ef2d15c8c5b451e7",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x31ce68f580dd9b055dde70f3f35685bf96263ec2509f601ae71ea57aba82b0a0",
+      "digest": "0x722d60e9e839b39796448fb330f00cc060ccc19965fe67fe92fa5dbfbbbac15f",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.098.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:f4a62c617fa76dc085d71f05f0dff6527d7d0a6fc6fd258f9ac3488198816b33",
+    "payload_sha256": "sha256:6e9cc3ff4710e9e56d5d2574775cb904cdaaac7f974852cc8dc5fa10ff865bcb",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "Magnum archive caption: Protester. 1 May 2016. Hooded youth clashing with riot police.",
       "documented_fact": "The token metadata names the work \"Magnum 75 #67 by Lorenzo Meloni. Paris, France. 2016\". Minted on 28 June 2022 to 0xd8d005f66296068a2efc240f7e5910af52a86ee1 in transaction 0x8b280774277b74c0eafa917b28a1cb2379e839dacea3f87278907fc3806476e0 (block 15,037,890, log 145); 6 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Magnum archive caption in the token metadata: 1 May 2016. Magnum caption: Protester. 1 May 2016. Hooded youth clashing with riot police.",
       "evidence_class": "B",
-      "museum_interpretation": "A hooded figure walks out of a dense blue-white haze, carrying a flat board or placard at one side. Only the outline is clear: hood, shoulders, a gloved hand. Magnum's caption reads: \"Protester. 1 May 2016. Hooded youth clashing with riot police.\" The haze hides the street, the police and the crowd that the caption names and leaves one walker in it. The Collection also holds Meloni's Palmyra, Syria, from the same year (6529NM.2026.002.05). Both come from Magnum 75, the first NFT collection by Magnum Photos, created in 2022.",
+      "museum_interpretation": "A hooded figure walks out of a dense blue-white haze, carrying a flat board or placard at one side. Only the outline is clear, from the hood down to a gloved hand. Magnum's caption reads: \"Protester. 1 May 2016. Hooded youth clashing with riot police.\" The haze hides the police and the crowd that the caption names and leaves one walker in it. The Collection also holds Meloni's Palmyra, Syria, from the same year (6529NM.2026.002.05). Both come from Magnum 75, the first NFT collection by Magnum Photos, created in 2022.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 5,000 px JPEG (RGB, 4,967,302 bytes, sha256:60d8a6220e1e160b55e190d48abddcf1b2deebb6817f38e89ed6883613e4d2e5). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",

@@ -613,3 +613,8 @@ by the donor's Deed of Gift (`6529NM.2026.007.TITLE-01`), signed from the delive
 covers lots `.001`, `.002`, `.003`, `.005` and `.007`. Open gates, in order: object, technical and rights records for
 each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
 `notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
+
+Object batch O3 (37 objects: Obscura, Dream House, The Afronauts, WHO WE ARE, Carousel Curated and Magnum Photos 75)
+has its object, technical and rights records, object entries and evidence package
+(`evidence/assembly-collection-objects-o3`), and 34 Works in the public graph. The three Carousel Curated slides
+with unknown photographers (.083, .084, .086) wait for a creator entity before their Works are added.

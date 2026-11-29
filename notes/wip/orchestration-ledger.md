@@ -4200,3 +4200,17 @@ donor address and verified at 14:08:11 UTC, and accession certificate `6529NM-AC
 binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
 records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
 independent review is open.
+
+### 2026-11-29 15:00 UTC - Assembly objects, batch O3
+
+Thirty-seven objects of lot `6529NM.2026.007` (Obscura Curated .001-.003, Gregory Crewdson: Dream House
+.045-.049, Obscura Foundry .050-.054, The Afronauts .055-.059, WHO WE ARE 200 .067-.070, Carousel Curated
+.083-.086, WHO WE ARE .087-.092, Magnum Photos 75 .098-.102) have object, technical (condition) and rights
+records and object entries with labels and alt text. `evidence/assembly-collection-objects-o3` keeps the contract
+code and EIP-1967 slots, token URIs, metadata bytes, Blockscout transfer histories and mint receipts at finalized
+block 26,521,411 (`scripts/acquire_assembly_objects_o3_evidence.py`); all 37 metadata documents match the harvest
+and all 25 digests the metadata declares match the retained media. The four Manifold contracts have a fixed
+implementation (no upgrade function, empty EIP-1967 admin slot). `scripts/assembly_objects_o3_public_entities.py`
+adds 34 accessioned Works with their artist, accession and Collection relations and the shared accession entity
+`6529NM-ACC-ENT-0006`. Open: Works for .083, .084 and .086 (unknown photographers) need a creator entity; series and
+Curated Acquisition links come from the curatorial change; media from the media change; independent review.

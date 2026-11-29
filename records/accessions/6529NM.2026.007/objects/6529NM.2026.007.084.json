@@ -5,7 +5,7 @@
     "subjectId": "0x4b52bcab891131677998b573f9606e6b6867dcad0d10478e89e1e0e13cbe88e5",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x902bb03a390bd21f8876b460615b579159b31f81ae0c6b4b4f3aad0f0f7e7fa5",
+      "digest": "0x34594d184b73361a6b8401dd5982a79912c8076bfa64a22e808488eb121a69c6",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.084.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:3bbb2d85ae441ca8f93905f6bd81fc5277a302e31eb7bd26b28f4c30226bf969",
+    "payload_sha256": "sha256:74c45c6d528f7dabf4b28d9c5f6c98bc18b5243f91a596546d8a24a4615e4c49",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "Slide notes: none. Date processed, location and original artist: unknown.",
       "documented_fact": "The token metadata names the work \"Carousel Curated #23\". Minted on 22 March 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xc98cccb49b4d10782ff7133f26c90464145e017fbec1ae38d6b8a4d390e79fe0 (block 14,433,847, log 250); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Slide notes in the token metadata: date processed unknown.",
       "evidence_class": "B",
-      "museum_interpretation": "A man in a tan overcoat and a woman in a navy dress kiss on the pavement beside a red fire engine. Behind them, firemen drag hoses across the street, and at the left edge a hand holds a small camera. Palms and low houses line the road. The slide is a red-border Kodachrome. Its date, place and photographer are recorded as unknown, and nothing survives to say what brought the couple and the fire crew into one frame. Matthew Reamer submitted it to Carousel Curated.",
+      "museum_interpretation": "A man in a tan overcoat and a woman in a navy dress kiss on the pavement beside a red fire engine. Behind them, firemen drag hoses across the street, and at the left edge a hand holds a small camera. Palms and low houses line the road. The slide is a red-border Kodachrome. Its maker is unknown, as are its date and place, and nothing survives to say what brought the couple and the fire crew into one frame. Matthew Reamer submitted it to Carousel Curated.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 7,320 × 4,799 px JPEG (RGB, 16,992,897 bytes, sha256:39e221913ac4c09c98324e18dc4cf4fd9a10932509f45dde5f1016947fbd5afc). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",

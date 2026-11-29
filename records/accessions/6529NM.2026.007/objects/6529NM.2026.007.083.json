@@ -5,7 +5,7 @@
     "subjectId": "0x06f4e09cf6a83b7f453cde7bc40a09e1c323f4cd7ba999c6498e2994cb74b29f",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xe7368a815df509a983a9d6deed0788ea59457571ae74545b8e79efffabbc53a9",
+      "digest": "0x95fb6ccd6d75fd70b9c3a7f6120d988b07e04319cc37179258a4664d8ef00e14",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.083.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:f21a09c0a5765a1bd07c85ae0459161ef3c5815e7dd19e10fb4b986d6402fa9f",
+    "payload_sha256": "sha256:482c989ec907a4cf6a365e8b0c083a0b5b75dd72fed248934695e7c8cca2cdea",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "Slide notes: \"A group plays volleyball in Krimml, Salzburg, Austria.\" Original artist: unknown.",
       "documented_fact": "The token metadata names the work \"Carousel Curated #60\". Minted on 22 March 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xad918ce60035555b4ae668300568da0527e157cf51dbc8b9b8071ec591b41634 (block 14,437,111, log 351); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Slide notes in the token metadata: processed 29 January 1989.",
       "evidence_class": "B",
-      "museum_interpretation": "Teenagers play volleyball on a grass pitch high in an Alpine valley, with a football goal and a wire fence behind them and an electricity pylon and a range of mountains beyond under summer cloud. The slide notes read: \"A group plays volleyball in Krimml, Salzburg, Austria.\" The slide was processed on 29 January 1989, so the summer scene was photographed before then; the photographer is unknown. Carousel Curated, issued on Obscura, gathers colour slides recovered from attics and flea markets and records each one's submitter, processing date and slide notes. Nyimas Laula submitted this one.",
+      "museum_interpretation": "Teenagers play volleyball on a grass pitch high in an Alpine valley, with a football goal and a wire fence behind them and an electricity pylon and a range of mountains beyond under summer cloud. The slide notes read: \"A group plays volleyball in Krimml, Salzburg, Austria.\" The slide was processed on 29 January 1989, so the summer scene was photographed before then; the photographer is unknown. Carousel Curated, issued on Obscura, gathers colour slides recovered from attics and flea markets and records who submitted each one and when it was processed. Nyimas Laula submitted this one.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,600 × 1,132 px JPEG (RGB, 690,992 bytes, sha256:5f34264b932789e73a78680b7ef01fada1db07c55a962a223df6745b9176023c). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",

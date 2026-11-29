@@ -5,7 +5,7 @@
     "subjectId": "0x80504d66c37d449f8eaa98734a31d25f1a763b0f832345e9aa73d7bae129594c",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xe4635c8441d4a9f79db917ac9d37cf0d40b6d6fb749a388dbf964e091f33b2f7",
+      "digest": "0xdc5ac5e29f92072e7c93e9f049753baca51117253219fc7d29a19e9816d747a0",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.048.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:47bd574c43a5d0a605f1483aef7bb83adaedfb57ef4959e62accdef53da7b1fd",
+    "payload_sha256": "sha256:1d36ae3fddd00ece9695c2df5788e555929777e6dff3d06bf5f4eaa40dfb7362",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -242,7 +242,7 @@
       "artist_statement": "The token description presents Dream House as staged scenes of domestic American life made with film actors, including Philip Seymour Hoffman, Tilda Swinton and Gwyneth Paltrow.",
       "documented_fact": "The token metadata names the work \"Dream House, 2002, [House] 8 x 10 Contact Print [No. 1]\". Minted on 5 August 2022 to 0x562829508ad81a45bf621be99c130807906d626c in transaction 0xe95919917a5c8ff22164e8d4d6313111c20fcda1eff0492747a89a5995e5a7b5 (block 15,283,621, log 287); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Dream House, Year 2002.",
       "evidence_class": "B",
-      "museum_interpretation": "The darker of the two contact prints: the sky is a saturated night blue, the lawn almost black, and only the windows and an open side door hold warm light. Kodak 400NC is printed along the film edge, and 10 and D are written at the right. Set beside Contact Print No. 2, the Polaroids and the final photograph, the sheet shows one view of the house across a wide range of light, from grey day to full night. Crewdson's final image settles between them, at dusk.",
+      "museum_interpretation": "The darker of the two contact prints: the sky is a saturated night blue, the lawn almost black, and only the windows and an open side door hold warm light. Kodak 400NC is printed along the film edge, and 10 and D are written at the right. Beside the other studies and the final photograph, the sheet shows one view of the house across a wide range of light, from grey day to full night. Crewdson's final image settles between them, at dusk.",
       "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 3,169 px JPEG (RGB, 4,127,707 bytes, sha256:e84b63b74b43594ac499ffd9f1fe05c2f5b78069f547e73fa145f2755b9f747c). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
     },
     "current_state": "accessioned",
