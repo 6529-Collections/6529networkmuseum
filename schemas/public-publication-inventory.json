@@ -143,27 +143,10 @@
       "records/accessions/6529NM.2026.004/public/xcopy-artist-practice.md",
       "records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json",
       "records/accessions/6529NM.2026.004/technical/6529NM.2026.004.01.json",
-      "records/accessions/6529NM.2026.006/accession-certificate.json",
-      "records/accessions/6529NM.2026.006/accession-statement.json",
-      "records/accessions/6529NM.2026.006/acquisition-authorization.json",
-      "records/accessions/6529NM.2026.006/objects/6529NM.2026.006.01.json",
-      "records/accessions/6529NM.2026.006/public/6529NM.2026.006.01.md",
-      "records/accessions/6529NM.2026.006/public/accession-certificate.md",
-      "records/accessions/6529NM.2026.006/public/acquisition-authorization.md",
-      "records/accessions/6529NM.2026.006/public/alt-text.md",
-      "records/accessions/6529NM.2026.006/public/chromie-squiggle-project.md",
-      "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
-      "records/accessions/6529NM.2026.006/public/presentation-manifest.json",
-      "records/accessions/6529NM.2026.006/public/snowfro-artist-practice.md",
-      "records/accessions/6529NM.2026.006/public/source-and-chronology.md",
-      "records/accessions/6529NM.2026.006/public/web-presentation-authority.md",
-      "records/accessions/6529NM.2026.006/rights/6529NM.2026.006.RIGHTS.01.json",
-      "records/accessions/6529NM.2026.006/technical/6529NM.2026.006.01.json",
       "records/entities/6529NM-ACC-ENT-0001.json",
       "records/entities/6529NM-ACC-ENT-0002.json",
       "records/entities/6529NM-ACC-ENT-0003.json",
       "records/entities/6529NM-ACC-ENT-0005.json",
-      "records/entities/6529NM-ACC-ENT-0007.json",
       "records/entities/6529NM-AGT-0001.json",
       "records/entities/6529NM-AGT-0002.json",
       "records/entities/6529NM-AGT-0003.json",
@@ -211,14 +194,12 @@
       "records/entities/6529NM-ART-0022.json",
       "records/entities/6529NM-ART-0023.json",
       "records/entities/6529NM-ART-0025.json",
-      "records/entities/6529NM-ART-0060.json",
       "records/entities/6529NM-C-0001.json",
       "records/entities/6529NM-CA-2026-001.json",
       "records/entities/6529NM-CA-2026-002.json",
       "records/entities/6529NM-CA-2026-003.json",
       "records/entities/6529NM-CA-2026-004.json",
       "records/entities/6529NM-CA-2026-006.json",
-      "records/entities/6529NM-CA-2026-008.json",
       "records/entities/6529NM-I-0001.json",
       "records/entities/6529NM-MED-0001.json",
       "records/entities/6529NM-MED-0002.json",
@@ -262,8 +243,6 @@
       "records/entities/6529NM-MED-0053.json",
       "records/entities/6529NM-MED-0060.json",
       "records/entities/6529NM-MED-0061.json",
-      "records/entities/6529NM-MED-0070.json",
-      "records/entities/6529NM-MED-0071.json",
       "records/entities/6529NM-ORG-0001.json",
       "records/entities/6529NM-ORG-0002.json",
       "records/entities/6529NM-PRJ-0001.json",
@@ -274,7 +253,6 @@
       "records/entities/6529NM-PRJ-0006.json",
       "records/entities/6529NM-PRJ-0007.json",
       "records/entities/6529NM-PRJ-0009.json",
-      "records/entities/6529NM-PRJ-0060.json",
       "records/entities/6529NM-RP-0001.json",
       "records/entities/6529NM-RP-0002.json",
       "records/entities/6529NM-RP-0003.json",
@@ -308,7 +286,6 @@
       "records/entities/6529NM-W-0028.json",
       "records/entities/6529NM-W-0029.json",
       "records/entities/6529NM-W-0036.json",
-      "records/entities/6529NM-W-0060.json",
       "records/institutional-practice/a-field-of-practice.md",
       "records/institutional-practice/adjacent-chain-native-practice.md",
       "records/institutional-practice/profiles/acmi.md",
@@ -362,6 +339,7 @@
       "records/programs/6529NM-AP-01/public/contexts/index.md",
       "records/programs/6529NM-AP-01/public/curated-acquisition.md",
       "records/programs/6529NM-AP-01/public/curatorial-essay.md",
+      "records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md",
       "records/programs/6529NM-AP-01/public/institutional-record.md",
       "records/programs/6529NM-AP-01/public/media-delivery-withdrawal-amendment-2026-08-09.md",
       "records/programs/6529NM-AP-01/public/media-display-authorization-amendment-2026-08-11.md",
@@ -666,14 +644,6 @@
       "records/relations/6529NM-REL-0285.json",
       "records/relations/6529NM-REL-0286.json",
       "records/relations/6529NM-REL-0287.json",
-      "records/relations/6529NM-REL-0400.json",
-      "records/relations/6529NM-REL-0401.json",
-      "records/relations/6529NM-REL-0402.json",
-      "records/relations/6529NM-REL-0403.json",
-      "records/relations/6529NM-REL-0404.json",
-      "records/relations/6529NM-REL-0405.json",
-      "records/relations/6529NM-REL-0406.json",
-      "records/relations/6529NM-REL-0407.json",
       "schemas/accession-lot.schema.json",
       "schemas/accession-program.schema.json",
       "schemas/accession.schema.json",
@@ -720,12 +690,12 @@
     "schema": "https://6529networkmuseum.org/schemas/public-publication-bundle-v1.json"
   },
   "counts": {
-    "approved_public_media": 69,
-    "public_assembly_control_document": 148,
-    "public_curatorial_manuscript": 152,
-    "public_entity_record": 150,
-    "public_media_source_manifest": 6,
-    "public_relation_record": 249,
+    "approved_public_media": 66,
+    "public_assembly_control_document": 142,
+    "public_curatorial_manuscript": 144,
+    "public_entity_record": 143,
+    "public_media_source_manifest": 5,
+    "public_relation_record": 241,
     "wave_observation": 1
   },
   "entries": [
@@ -1133,27 +1103,6 @@
       "delivery_role": "media_asset",
       "kind": "approved_public_media",
       "path": "media/accessions/6529NM.2026.004/6529NM-W-0036/3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e/webp-v2-q82-m6-fixed-icc/640.webp",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "deferred_on_demand",
-      "delivery_role": "media_asset",
-      "kind": "approved_public_media",
-      "path": "media/accessions/6529NM.2026.006/6529NM-W-0060/50fb2aed310f256fbdad49120441e208171e2e325b035ef15be1eeb71e6db5a5/webp-v2-q82-m6-fixed-icc/1280.webp",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "deferred_on_demand",
-      "delivery_role": "media_asset",
-      "kind": "approved_public_media",
-      "path": "media/accessions/6529NM.2026.006/6529NM-W-0060/50fb2aed310f256fbdad49120441e208171e2e325b035ef15be1eeb71e6db5a5/webp-v2-q82-m6-fixed-icc/2400.webp",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "deferred_on_demand",
-      "delivery_role": "media_asset",
-      "kind": "approved_public_media",
-      "path": "media/accessions/6529NM.2026.006/6529NM-W-0060/50fb2aed310f256fbdad49120441e208171e2e325b035ef15be1eeb71e6db5a5/webp-v2-q82-m6-fixed-icc/640.webp",
       "required_in_catalog": true
     },
     {
@@ -2181,118 +2130,6 @@
     {
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
-      "kind": "public_assembly_control_document",
-      "path": "records/accessions/6529NM.2026.006/accession-certificate.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_assembly_control_document",
-      "path": "records/accessions/6529NM.2026.006/accession-statement.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_assembly_control_document",
-      "path": "records/accessions/6529NM.2026.006/acquisition-authorization.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_assembly_control_document",
-      "path": "records/accessions/6529NM.2026.006/objects/6529NM.2026.006.01.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_curatorial_manuscript",
-      "path": "records/accessions/6529NM.2026.006/public/6529NM.2026.006.01.md",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_curatorial_manuscript",
-      "path": "records/accessions/6529NM.2026.006/public/accession-certificate.md",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_curatorial_manuscript",
-      "path": "records/accessions/6529NM.2026.006/public/acquisition-authorization.md",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_curatorial_manuscript",
-      "path": "records/accessions/6529NM.2026.006/public/alt-text.md",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_curatorial_manuscript",
-      "path": "records/accessions/6529NM.2026.006/public/chromie-squiggle-project.md",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_curatorial_manuscript",
-      "path": "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_media_source_manifest",
-      "path": "records/accessions/6529NM.2026.006/public/presentation-manifest.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_curatorial_manuscript",
-      "path": "records/accessions/6529NM.2026.006/public/snowfro-artist-practice.md",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_curatorial_manuscript",
-      "path": "records/accessions/6529NM.2026.006/public/source-and-chronology.md",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_curatorial_manuscript",
-      "path": "records/accessions/6529NM.2026.006/public/web-presentation-authority.md",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_assembly_control_document",
-      "path": "records/accessions/6529NM.2026.006/rights/6529NM.2026.006.RIGHTS.01.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_assembly_control_document",
-      "path": "records/accessions/6529NM.2026.006/technical/6529NM.2026.006.01.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-ACC-ENT-0001.json",
       "required_in_catalog": true
@@ -2316,13 +2153,6 @@
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-ACC-ENT-0005.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_entity_record",
-      "path": "records/entities/6529NM-ACC-ENT-0007.json",
       "required_in_catalog": true
     },
     {
@@ -2658,13 +2488,6 @@
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
-      "path": "records/entities/6529NM-ART-0060.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_entity_record",
       "path": "records/entities/6529NM-C-0001.json",
       "required_in_catalog": true
     },
@@ -2701,13 +2524,6 @@
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-CA-2026-006.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_entity_record",
-      "path": "records/entities/6529NM-CA-2026-008.json",
       "required_in_catalog": true
     },
     {
@@ -3015,20 +2831,6 @@
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
-      "path": "records/entities/6529NM-MED-0070.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_entity_record",
-      "path": "records/entities/6529NM-MED-0071.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_entity_record",
       "path": "records/entities/6529NM-ORG-0001.json",
       "required_in_catalog": true
     },
@@ -3093,13 +2895,6 @@
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-PRJ-0009.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_entity_record",
-      "path": "records/entities/6529NM-PRJ-0060.json",
       "required_in_catalog": true
     },
     {
@@ -3331,13 +3126,6 @@
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-W-0036.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_entity_record",
-      "path": "records/entities/6529NM-W-0060.json",
       "required_in_catalog": true
     },
     {
@@ -3709,6 +3497,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_curatorial_manuscript",
       "path": "records/programs/6529NM-AP-01/public/curatorial-essay.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md",
       "required_in_catalog": true
     },
     {
@@ -5849,62 +5644,6 @@
     {
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-0400.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-0401.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-0402.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-0403.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-0404.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-0405.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-0406.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-0407.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
       "path": "schemas/accession-lot.schema.json",
       "required_in_catalog": true
@@ -6156,8 +5895,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0x8b2936f36a79b7ffbe0a75cb80d63481563fc161dcf915a6e68dd16baff49c4f",
-    "body_sha256": "sha256:8104b23048bbbdabfed48ad168b334e020f4e476e25d090cbad8e4b9e214530c",
+    "body_keccak256": "0xc7bd07f97b2f00ced9f0640c79462e3447f7b16dfde7ca79dd515f487bcce071",
+    "body_sha256": "sha256:9cae71648e9ea0f376f44110fb091856637ffa714d785a44693ac9adc9ac969e",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",
