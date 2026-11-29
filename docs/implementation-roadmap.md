@@ -589,3 +589,27 @@ record is reused: Lorenzo Meloni is `ART-0021` and `AGT-0022`, and Magnum Photos
 `ORG-0002`. Keys and Gates keeps `6529NM-AP-01` and its existing identifiers.
 The lot records, the independent review of the seven decision records, and
 visitor publication remain open; the orchestration ledger tracks them.
+
+## 2026-11-29 — Every held work is displayed
+
+The Museum displays every work in its collection: public display derivatives,
+a public page, zoom, full-screen viewing and the token's own media. The rule is
+in [`RIGHTS.md`](../RIGHTS.md#display-of-the-collection) and `AGENTS.md`; the
+standards, templates, rights registry readings, validators and media
+generators follow it. New accession lots cite `6529NM-COLLECTION-DISPLAY-01`
+in their presentation manifests and need no lot display record.
+
+Next: give the five Magnum Works (`6529NM.2026.002`) `museum_generated_public_derivative`
+media references from the lot's presentation manifest with the standard
+affordances, and add zoom and full-screen viewing to the Vera Molnár still.
+These change reviewed entity records and go through the publication review
+flow.
+
+## 2026-11-29 - The Assembly Collection accession
+
+Lot `6529NM.2026.007` holds 160 tokens, received, formally accepted and accessioned on 29 November 2026. Title passes
+by the donor's Deed of Gift (`6529NM.2026.007.TITLE-01`), signed from the delivering address and bound to each of the
+160 transfers in certificate `6529NM-ACC-2026-007`; the verification is in `evidence/deed-of-gift-2026-11-29`, which
+covers lots `.001`, `.002`, `.003`, `.005` and `.007`. Open gates, in order: object, technical and rights records for
+each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
+`notes/wip/2026-11-29-assembly-collection-lot-shell.md`.

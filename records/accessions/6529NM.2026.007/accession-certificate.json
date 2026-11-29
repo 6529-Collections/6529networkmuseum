@@ -1,0 +1,3404 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xe200bcb52b0f9ebc12c6d20bf40580bf5c9175a6d4e2239bc620f5e64315826c"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "ACCESSION",
+    "schemaId": "0xc04bb48f95c8db4fe7f26a20106533f987003843f2fed36fd6d89f207ddfbd86",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x96ce750edcd92056b59e80e8d5100adea1890dd66ffa09460d6b29b5255ed72b",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+  },
+  "payload": {
+    "acceptance_date": "2026-11-29T13:30:00.000Z",
+    "accession_number": "6529NM.2026.007",
+    "acquiring_institution": "6529 Network Museum",
+    "acquisition_method": "donation",
+    "constructor": {
+      "id": "claude-task:assembly-lot-shell-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:15:00.000Z",
+    "effective_at": "2026-11-29T14:15:00.000Z",
+    "events": [
+      {
+        "authority_reference": "6529NM.2026.007.GAA-01",
+        "event_name": "delivery_of_160_tokens_in_48_transactions",
+        "event_semantics": "The 160 tokens were delivered between 2026-11-29T09:00:35Z and 2026-11-29T11:10:35Z; the event time is the last delivery.",
+        "event_type": "receipt",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+            "observed_at": "2026-11-29T13:23:44.467Z",
+            "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+          }
+        ],
+        "occurred_at": "2026-11-29T11:10:35Z",
+        "source_occurred_at": "2026-11-29T09:00:35Z"
+      },
+      {
+        "authority_reference": "6529NM.2026.007.GAA-01",
+        "event_name": "formal_gift_acceptance",
+        "event_type": "acceptance",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Public Wave API WINNER readback with the exact text of all five parts",
+            "observed_at": "2026-11-29T13:24:43.051Z",
+            "sha256": "sha256:a8984de7256dcbad42f6a1c19ee7b7624608a14a68b50da0f709b8470cb696d7",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-wave/summary.json"
+          }
+        ],
+        "occurred_at": "2026-11-29T13:30:00.000Z"
+      },
+      {
+        "authority_reference": "6529NM.2026.007.GAA-01",
+        "event_name": "donation_acquisition",
+        "event_type": "acquisition",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Gift acceptance authorization",
+            "observed_at": "2026-11-29T13:30:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
+          }
+        ],
+        "occurred_at": "2026-11-29T13:30:00.000Z"
+      },
+      {
+        "authority_reference": "6529NM-ACC-2026-007",
+        "event_name": "deed_of_gift_title_binding",
+        "event_semantics": "The Deed of Gift is dated 29 November 2026. The event time is when the Museum verified the donor address's signature and bound the deed to the 48 delivery transfers.",
+        "event_type": "title_passage",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Deed of Gift signed by the donor address, with its EIP-191 signature verification",
+            "observed_at": "2026-11-29T14:08:11.816Z",
+            "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json"
+          }
+        ],
+        "instrument": {
+          "custodian_reference": "networkmuseum.6529.eth",
+          "kind": "off_chain_instrument",
+          "reference": "6529NM.2026.007.TITLE-01",
+          "sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+          "uri": "https://etherscan.io/verifySig/343925"
+        },
+        "occurred_at": "2026-11-29T14:08:11.816Z"
+      },
+      {
+        "authority_reference": "6529NM.2026.007.GAA-01",
+        "custody_paths": [
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.001",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.002",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.003",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.004",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.005",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.006",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.007",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.008",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.009",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.010",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.011",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.012",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.013",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.014",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.015",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.016",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.017",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.018",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.019",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.020",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.021",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.022",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.023",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.024",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.025",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.026",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.027",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.028",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.029",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.030",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.031",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.032",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.033",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.034",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.035",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.036",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.037",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.038",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.039",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.040",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.041",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.042",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.043",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.044",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.045",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.046",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.047",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.048",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.049",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.050",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.051",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.052",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.053",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.054",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.055",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.056",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.057",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.058",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.059",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.060",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.061",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.062",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.063",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.064",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.065",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.066",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.067",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.068",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.069",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.070",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.071",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.072",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.073",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.074",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.075",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.076",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.077",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.078",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.079",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.080",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.081",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.082",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.083",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.084",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.085",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.086",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.087",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.088",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.089",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.090",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.091",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.092",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.093",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.094",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.095",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.096",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.097",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.098",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.099",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.100",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.101",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.102",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.103",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.104",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.105",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.106",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.107",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.108",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.109",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.110",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.111",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.112",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.113",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.114",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.115",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.116",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.117",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.118",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.119",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.120",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.121",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.122",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.123",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.124",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.125",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.126",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.127",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.128",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.129",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.130",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.131",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.132",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.133",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.134",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.135",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.136",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.137",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.138",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.139",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.140",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.141",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.142",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.143",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.144",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.145",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.146",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.147",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.148",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.149",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.150",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.151",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.152",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.153",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.154",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.155",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.156",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.157",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.158",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.159",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          {
+            "custodian_reference": "networkmuseum.6529.eth",
+            "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+            "kind": "onchain_token",
+            "object_id": "6529NM.2026.007.160",
+            "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          }
+        ],
+        "event_name": "institutional_custody_registration",
+        "event_type": "custody_receipt",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+            "observed_at": "2026-11-29T13:23:44.467Z",
+            "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+          }
+        ],
+        "occurred_at": "2026-11-29T14:15:00.000Z"
+      },
+      {
+        "authority_reference": "6529NM-ACC-2026-007",
+        "event_name": "permanent_collection_accession",
+        "event_type": "accession",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Accession certificate",
+            "observed_at": "2026-11-29T14:15:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+          }
+        ],
+        "occurred_at": "2026-11-29T14:15:00.000Z"
+      }
+    ],
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Public Wave API WINNER readback with the exact text of all five parts",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "sha256": "sha256:a8984de7256dcbad42f6a1c19ee7b7624608a14a68b50da0f709b8470cb696d7",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-wave/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Deed of Gift signed by the donor address, with its EIP-191 signature verification",
+        "observed_at": "2026-11-29T14:08:11.816Z",
+        "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json"
+      }
+    ],
+    "object_ids": [
+      "6529NM.2026.007.001",
+      "6529NM.2026.007.002",
+      "6529NM.2026.007.003",
+      "6529NM.2026.007.004",
+      "6529NM.2026.007.005",
+      "6529NM.2026.007.006",
+      "6529NM.2026.007.007",
+      "6529NM.2026.007.008",
+      "6529NM.2026.007.009",
+      "6529NM.2026.007.010",
+      "6529NM.2026.007.011",
+      "6529NM.2026.007.012",
+      "6529NM.2026.007.013",
+      "6529NM.2026.007.014",
+      "6529NM.2026.007.015",
+      "6529NM.2026.007.016",
+      "6529NM.2026.007.017",
+      "6529NM.2026.007.018",
+      "6529NM.2026.007.019",
+      "6529NM.2026.007.020",
+      "6529NM.2026.007.021",
+      "6529NM.2026.007.022",
+      "6529NM.2026.007.023",
+      "6529NM.2026.007.024",
+      "6529NM.2026.007.025",
+      "6529NM.2026.007.026",
+      "6529NM.2026.007.027",
+      "6529NM.2026.007.028",
+      "6529NM.2026.007.029",
+      "6529NM.2026.007.030",
+      "6529NM.2026.007.031",
+      "6529NM.2026.007.032",
+      "6529NM.2026.007.033",
+      "6529NM.2026.007.034",
+      "6529NM.2026.007.035",
+      "6529NM.2026.007.036",
+      "6529NM.2026.007.037",
+      "6529NM.2026.007.038",
+      "6529NM.2026.007.039",
+      "6529NM.2026.007.040",
+      "6529NM.2026.007.041",
+      "6529NM.2026.007.042",
+      "6529NM.2026.007.043",
+      "6529NM.2026.007.044",
+      "6529NM.2026.007.045",
+      "6529NM.2026.007.046",
+      "6529NM.2026.007.047",
+      "6529NM.2026.007.048",
+      "6529NM.2026.007.049",
+      "6529NM.2026.007.050",
+      "6529NM.2026.007.051",
+      "6529NM.2026.007.052",
+      "6529NM.2026.007.053",
+      "6529NM.2026.007.054",
+      "6529NM.2026.007.055",
+      "6529NM.2026.007.056",
+      "6529NM.2026.007.057",
+      "6529NM.2026.007.058",
+      "6529NM.2026.007.059",
+      "6529NM.2026.007.060",
+      "6529NM.2026.007.061",
+      "6529NM.2026.007.062",
+      "6529NM.2026.007.063",
+      "6529NM.2026.007.064",
+      "6529NM.2026.007.065",
+      "6529NM.2026.007.066",
+      "6529NM.2026.007.067",
+      "6529NM.2026.007.068",
+      "6529NM.2026.007.069",
+      "6529NM.2026.007.070",
+      "6529NM.2026.007.071",
+      "6529NM.2026.007.072",
+      "6529NM.2026.007.073",
+      "6529NM.2026.007.074",
+      "6529NM.2026.007.075",
+      "6529NM.2026.007.076",
+      "6529NM.2026.007.077",
+      "6529NM.2026.007.078",
+      "6529NM.2026.007.079",
+      "6529NM.2026.007.080",
+      "6529NM.2026.007.081",
+      "6529NM.2026.007.082",
+      "6529NM.2026.007.083",
+      "6529NM.2026.007.084",
+      "6529NM.2026.007.085",
+      "6529NM.2026.007.086",
+      "6529NM.2026.007.087",
+      "6529NM.2026.007.088",
+      "6529NM.2026.007.089",
+      "6529NM.2026.007.090",
+      "6529NM.2026.007.091",
+      "6529NM.2026.007.092",
+      "6529NM.2026.007.093",
+      "6529NM.2026.007.094",
+      "6529NM.2026.007.095",
+      "6529NM.2026.007.096",
+      "6529NM.2026.007.097",
+      "6529NM.2026.007.098",
+      "6529NM.2026.007.099",
+      "6529NM.2026.007.100",
+      "6529NM.2026.007.101",
+      "6529NM.2026.007.102",
+      "6529NM.2026.007.103",
+      "6529NM.2026.007.104",
+      "6529NM.2026.007.105",
+      "6529NM.2026.007.106",
+      "6529NM.2026.007.107",
+      "6529NM.2026.007.108",
+      "6529NM.2026.007.109",
+      "6529NM.2026.007.110",
+      "6529NM.2026.007.111",
+      "6529NM.2026.007.112",
+      "6529NM.2026.007.113",
+      "6529NM.2026.007.114",
+      "6529NM.2026.007.115",
+      "6529NM.2026.007.116",
+      "6529NM.2026.007.117",
+      "6529NM.2026.007.118",
+      "6529NM.2026.007.119",
+      "6529NM.2026.007.120",
+      "6529NM.2026.007.121",
+      "6529NM.2026.007.122",
+      "6529NM.2026.007.123",
+      "6529NM.2026.007.124",
+      "6529NM.2026.007.125",
+      "6529NM.2026.007.126",
+      "6529NM.2026.007.127",
+      "6529NM.2026.007.128",
+      "6529NM.2026.007.129",
+      "6529NM.2026.007.130",
+      "6529NM.2026.007.131",
+      "6529NM.2026.007.132",
+      "6529NM.2026.007.133",
+      "6529NM.2026.007.134",
+      "6529NM.2026.007.135",
+      "6529NM.2026.007.136",
+      "6529NM.2026.007.137",
+      "6529NM.2026.007.138",
+      "6529NM.2026.007.139",
+      "6529NM.2026.007.140",
+      "6529NM.2026.007.141",
+      "6529NM.2026.007.142",
+      "6529NM.2026.007.143",
+      "6529NM.2026.007.144",
+      "6529NM.2026.007.145",
+      "6529NM.2026.007.146",
+      "6529NM.2026.007.147",
+      "6529NM.2026.007.148",
+      "6529NM.2026.007.149",
+      "6529NM.2026.007.150",
+      "6529NM.2026.007.151",
+      "6529NM.2026.007.152",
+      "6529NM.2026.007.153",
+      "6529NM.2026.007.154",
+      "6529NM.2026.007.155",
+      "6529NM.2026.007.156",
+      "6529NM.2026.007.157",
+      "6529NM.2026.007.158",
+      "6529NM.2026.007.159",
+      "6529NM.2026.007.160"
+    ],
+    "observed_at": "2026-11-29T14:15:00.000Z",
+    "ongoing_stewardship_actions": [
+      "write an object, technical and rights record for each of the 160 works",
+      "retain each work's metadata and media with fixity",
+      "publish display derivatives for every work",
+      "complete independent review of the lot"
+    ],
+    "payload_sha256": "sha256:4f7a44a4f03ccaabef2b9ff28ba70c5f4dabbf5cf9ec3955e92abc01e482f10c",
+    "record_id": "6529NM-ACC-2026-007",
+    "record_status": "review_pending",
+    "record_type": "ACCESSION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.GAA-01",
+      "6529NM-GOV-1623969"
+    ],
+    "review_outcomes": {
+      "condition_and_technical": "pending object technical records",
+      "curatorial": "collection statement written; object entries pending",
+      "display": "every work is displayed; derivatives in preparation",
+      "identity_and_custody": "pass at finalized block 26521091",
+      "independent_review": "pending",
+      "institutional_authority": "formally accepted under 6529NM.2026.007.GAA-01",
+      "preservation": "pending",
+      "provenance": "delivery from the donor verified for all 160 tokens; earlier ownership pending object records",
+      "rights": "pending object rights records",
+      "title": "pass by the donor's signed Deed of Gift, bound to each delivery transfer"
+    },
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xc04bb48f95c8db4fe7f26a20106533f987003843f2fed36fd6d89f207ddfbd86",
+    "source": {
+      "custody_evidence": "evidence/assembly-collection-custody/summary.json",
+      "gift_acceptance_authorization": "6529NM.2026.007.GAA-01",
+      "proposal": "6529NM-PG-2026-004",
+      "title_basis": "Deed of Gift signed by the donor address 0x6daa633c23615a29471deafae351727867e7dad1, by punk6529, personally and as authorized signatory of 6529 Holdings LLC and its subsidiaries.",
+      "title_evidence": "evidence/deed-of-gift-2026-11-29/summary.json"
+    },
+    "subject_id": "6529NM.2026.007",
+    "title_bindings": [
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520247,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.001",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520247,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.002",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520247,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.003",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520458,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.004",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x8b9269a6eb489e36a2916694ea7babd71b3304fbef6d3796c058757c4108317a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520392,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.005",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x101003e333d31f48065fabd6bf2413356ebaa4e0c1fe36a8be07f6bd8404f55e"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520453,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.006",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520392,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.007",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x101003e333d31f48065fabd6bf2413356ebaa4e0c1fe36a8be07f6bd8404f55e"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520519,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.008",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x99435f01e63151edd7bc202e293be0ffc83bdd3fdef37f8c990586cbe59709e3"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520453,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.009",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520496,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.010",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xfaf43afe9930be8513298c25fbca8536e7e00f9a1e6f8f785ec92b6c85cc8dd3"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520201,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.011",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xc2a92ad25249754b9a3a0fdec4557792c140254969925c79e9923a88aa3524b9"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520121,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.012",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520121,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.013",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520173,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.014",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520121,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.015",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520121,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.016",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520121,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.017",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520201,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.018",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xc2a92ad25249754b9a3a0fdec4557792c140254969925c79e9923a88aa3524b9"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520173,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.019",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520121,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.020",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520121,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.021",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520121,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.022",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520173,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.023",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520173,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.024",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520129,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.025",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xcb5bd6a6456d92edb06c410385ddc7e8ac43c00a92df60ebfe79a7de8e67ec8e"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520067,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.026",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x4916739c1cd5eacfae1fb4948848705042e2d97983b8622f6098e515a15d3379"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520067,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.027",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x4916739c1cd5eacfae1fb4948848705042e2d97983b8622f6098e515a15d3379"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520428,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.028",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520458,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.029",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x8b9269a6eb489e36a2916694ea7babd71b3304fbef6d3796c058757c4108317a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520399,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.030",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xa9c63a81dd2bc90683daa0ccbac340dc7d96ce7f4aa58e06382fd72c470ca89c"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520019,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.031",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x4128f087673785fb687807c8c4748f0ffd22d1f786770d90dd98de61b45b2593"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520399,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.032",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xa9c63a81dd2bc90683daa0ccbac340dc7d96ce7f4aa58e06382fd72c470ca89c"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520428,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.033",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520155,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.034",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x18480e9d3bb3b9bc62d207aa49814638a5f271586d85693e4ddb8bb77b8e7458"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520164,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.035",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x35b682bef3ddc433cdfa4a3cf7953f4cc6fc8f4085686ce3652da60c9052a8a2"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520428,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.036",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520500,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.037",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x5d4e7fc6e7294d6864f59004eb818b55f75d74f27c12c026afeec06cb2f0262e"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26519876,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.038",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd6e31804485684b84deb9c50af15d246d393c40acd6fa63e022f040fffaec0a9"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520480,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.039",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xdd376a7a52d44a92e8b310c5a880a6f8e7a64f28e52f4079cac0130ba7c3d7fa"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520458,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.040",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x8b9269a6eb489e36a2916694ea7babd71b3304fbef6d3796c058757c4108317a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520164,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.041",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x35b682bef3ddc433cdfa4a3cf7953f4cc6fc8f4085686ce3652da60c9052a8a2"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520500,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.042",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x5d4e7fc6e7294d6864f59004eb818b55f75d74f27c12c026afeec06cb2f0262e"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520155,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.043",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x18480e9d3bb3b9bc62d207aa49814638a5f271586d85693e4ddb8bb77b8e7458"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520164,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.044",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x35b682bef3ddc433cdfa4a3cf7953f4cc6fc8f4085686ce3652da60c9052a8a2"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520110,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.045",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520110,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.046",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520110,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.047",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520110,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.048",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520110,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.049",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520247,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.050",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520247,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.051",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520247,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.052",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520247,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.053",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520247,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.054",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520191,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.055",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0c53230f853c41ae10cf8d059dd3608da56c2553639d8e17881b2abceddc3ac7"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520191,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.056",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0c53230f853c41ae10cf8d059dd3608da56c2553639d8e17881b2abceddc3ac7"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520191,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.057",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0c53230f853c41ae10cf8d059dd3608da56c2553639d8e17881b2abceddc3ac7"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520191,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.058",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0c53230f853c41ae10cf8d059dd3608da56c2553639d8e17881b2abceddc3ac7"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520191,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.059",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0c53230f853c41ae10cf8d059dd3608da56c2553639d8e17881b2abceddc3ac7"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520519,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.060",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x99435f01e63151edd7bc202e293be0ffc83bdd3fdef37f8c990586cbe59709e3"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520421,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.061",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xee0c13b71b21fd613a9c6579c37043add9320eab0f1c1a0d075d8c289f931075"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520421,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.062",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xee0c13b71b21fd613a9c6579c37043add9320eab0f1c1a0d075d8c289f931075"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520421,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.063",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xee0c13b71b21fd613a9c6579c37043add9320eab0f1c1a0d075d8c289f931075"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520164,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.064",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x35b682bef3ddc433cdfa4a3cf7953f4cc6fc8f4085686ce3652da60c9052a8a2"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520524,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.065",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf5e83afb960edd6ef1b312f5c0d1d7436160851e81e69aa18efd50773ed14a3e"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520453,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.066",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520232,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.067",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520232,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.068",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520232,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.069",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520232,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.070",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520164,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.071",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x35b682bef3ddc433cdfa4a3cf7953f4cc6fc8f4085686ce3652da60c9052a8a2"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520453,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.072",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520144,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.073",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xce9b6a79222d03d603241e29439aa1d0d5098d74d81ec53f9e9d8a240123e89f"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520144,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.074",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xce9b6a79222d03d603241e29439aa1d0d5098d74d81ec53f9e9d8a240123e89f"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520030,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.075",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x7426702730ef7f862ba7c1bf890471196f05ed8eda6c0000ac1b48492f441546"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520030,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.076",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x7426702730ef7f862ba7c1bf890471196f05ed8eda6c0000ac1b48492f441546"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520030,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.077",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x7426702730ef7f862ba7c1bf890471196f05ed8eda6c0000ac1b48492f441546"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520480,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.078",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xdd376a7a52d44a92e8b310c5a880a6f8e7a64f28e52f4079cac0130ba7c3d7fa"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520468,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.079",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x105f201b19c8a28eea2d4b1fef7fc01f886fee89dda50b1fdb5b0767c493fd75"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520453,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.080",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520508,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.081",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x576e380f3f2c3c112a969ba09c9e136071a0b01e99b85ccef32d85d3178702c1"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520468,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.082",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x105f201b19c8a28eea2d4b1fef7fc01f886fee89dda50b1fdb5b0767c493fd75"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520217,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.083",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf9ac767e6a5af2803a7a56ae33f825b2b5bb7ca565243c2c7b2840360cfc8d56"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520217,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.084",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf9ac767e6a5af2803a7a56ae33f825b2b5bb7ca565243c2c7b2840360cfc8d56"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520217,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.085",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf9ac767e6a5af2803a7a56ae33f825b2b5bb7ca565243c2c7b2840360cfc8d56"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520217,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.086",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf9ac767e6a5af2803a7a56ae33f825b2b5bb7ca565243c2c7b2840360cfc8d56"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520232,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.087",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520232,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.088",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520232,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.089",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520232,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.090",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520232,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.091",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520232,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.092",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520508,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.093",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x576e380f3f2c3c112a969ba09c9e136071a0b01e99b85ccef32d85d3178702c1"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520257,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.094",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520395,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.095",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x44dafdcf39a8304b157a0f81d417e713ef59905d59ec2c5fd19119ad13690e7f"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520058,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.096",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xb10d4a3ae3259ede8af947dd0a1eafe91d0c64f37f6d9156fd13180c8772ea73"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520484,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.097",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x0722fbe09c55ce5da152e050b4f6bb18cd1304678b1e388537cc24914904f405"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520449,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.098",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xc205175534d75827288490007d55f10ba929b4b2735f1a0b7ec38ad95b362e0b"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520446,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.099",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd83d518a5a720e3d82be7bb6568caca16af3254e4162ba65ff8c33bd9c189269"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520444,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.100",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x2051f9123040e022e80cc8c2868e566b9d3fe996ed6579956dff674967b6bfe2"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520441,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.101",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x798a592992fb7dbbfbaf7610c18fecc18bbc8e81bcd9b64ed478f92d932b9113"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520439,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.102",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x14b095f3eedddf71061a3b9eeb642a49147b2ec34677425c0230ed768aacfd25"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520428,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.103",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520519,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.104",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x99435f01e63151edd7bc202e293be0ffc83bdd3fdef37f8c990586cbe59709e3"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520519,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.105",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x99435f01e63151edd7bc202e293be0ffc83bdd3fdef37f8c990586cbe59709e3"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520008,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.106",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x522873186f60392fd8d7b5e5fa6f1cc79b8e8b4fa4cea800e3499e30bc529ff8"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520468,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.107",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x105f201b19c8a28eea2d4b1fef7fc01f886fee89dda50b1fdb5b0767c493fd75"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520500,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.108",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x5d4e7fc6e7294d6864f59004eb818b55f75d74f27c12c026afeec06cb2f0262e"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520490,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.109",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xdc97a44b641d0e2d92c36ba921bc1c8a90e223ceb9a575afa7ea3f48f5acef62"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520384,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.110",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x7dd16eb744a512d35d8e4e94d702b2c99f5849f0b764d0a6e6e4e6875d2cb993"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.111",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.112",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.113",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.114",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.115",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.116",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.117",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.118",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.119",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.120",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.121",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.122",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.123",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520415,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.124",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x3dd3551454e8c1417f8933d49112bac2230e5dad52d0ca0dc91f0c143fd4cd3d"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.125",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.126",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.127",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.128",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.129",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.130",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.131",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.132",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.133",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.134",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520378,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.135",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520508,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.136",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x576e380f3f2c3c112a969ba09c9e136071a0b01e99b85ccef32d85d3178702c1"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520468,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.137",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x105f201b19c8a28eea2d4b1fef7fc01f886fee89dda50b1fdb5b0767c493fd75"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520458,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.138",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x8b9269a6eb489e36a2916694ea7babd71b3304fbef6d3796c058757c4108317a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520428,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.139",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520257,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.140",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520257,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.141",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520257,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.142",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520406,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.143",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520406,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.144",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520406,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.145",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520406,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.146",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520406,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.147",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520406,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.148",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520257,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.149",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520468,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.150",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x105f201b19c8a28eea2d4b1fef7fc01f886fee89dda50b1fdb5b0767c493fd75"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520257,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.151",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520074,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.152",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x44f715edb8dda1892fc7e3b894d71b7c8f285fa61ab6b3d5a23b6101b20db736"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520257,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.153",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520257,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.154",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520387,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.155",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xa2bee70f59c03680263857d0d8de0daa422d9d3652b79441fa05e656be428d85"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520428,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.156",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520387,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.157",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0xa2bee70f59c03680263857d0d8de0daa422d9d3652b79441fa05e656be428d85"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520475,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.158",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x4802412bb4891a28fbc0185875beda765ad7e1624a0ea0f9f4723f243fccaebc"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520475,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.159",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x4802412bb4891a28fbc0185875beda765ad7e1624a0ea0f9f4723f243fccaebc"
+      },
+      {
+        "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+        "block_number": 26520487,
+        "bound_at": "2026-11-29T14:08:11.816Z",
+        "custodian_reference": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "object_id": "6529NM.2026.007.160",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x32c34e13f2962f7498df33e73d9a166a0248e07f58c40414e6610318a49ba2a0"
+      }
+    ],
+    "visibility": "public"
+  }
+}

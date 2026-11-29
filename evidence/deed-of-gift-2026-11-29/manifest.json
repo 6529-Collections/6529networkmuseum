@@ -1,0 +1,42 @@
+{
+  "byte_mode": "raw",
+  "entries": [
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
+      "path": "deed-of-gift-signed-message.txt",
+      "sha256": "0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "size": 1266
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/chain/sha256-1b4c9948350921489f387c8ac3eddf70c737d393b182e71eba1ff4c83a96dc9e.json",
+      "sha256": "1b4c9948350921489f387c8ac3eddf70c737d393b182e71eba1ff4c83a96dc9e",
+      "size": 39
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/ecrecover/sha256-54b0a76df6a833eedefe551de852dd7635e643938ea5f96c946ef4ba3b27b511.json",
+      "sha256": "54b0a76df6a833eedefe551de852dd7635e643938ea5f96c946ef4ba3b27b511",
+      "size": 102
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/finalized-block/sha256-c5c22a6edde6f21f1c527c4e2feeffb9b98a44b1d102a0b8dd8a7ea3a2f38b1e.json",
+      "sha256": "c5c22a6edde6f21f1c527c4e2feeffb9b98a44b1d102a0b8dd8a7ea3a2f38b1e",
+      "size": 12783
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "summary.json",
+      "sha256": "f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a",
+      "size": 5178
+    }
+  ],
+  "generated_at": "2026-11-29T14:08:11.857Z",
+  "hash_algorithm": "sha256"
+}

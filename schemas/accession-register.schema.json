@@ -83,7 +83,7 @@
                 "transfer_count": {"const": 1},
                 "receipt_status": {"const": "0x1"},
                 "evidence_class": {"type": "string", "minLength": 1},
-                "token_id": {"type": "integer", "minimum": 0},
+                "token_id": {"oneOf": [{"type": "integer", "minimum": 0}, {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}]},
                 "log_index": {"type": "integer", "minimum": 0}
               }
             }
