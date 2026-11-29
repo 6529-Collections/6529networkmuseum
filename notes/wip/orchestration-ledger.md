@@ -4130,14 +4130,73 @@ entity replay (370 records), publication inventory and bundle checks, Vera
 media validation, release-manifest validation, and the complete Museum/Casey
 validator all pass on the correction branch.
 
-### 2026-11-29 13:30 UTC - Assembly Collection lot shell
+### 2026-11-29 - Acquisition and program decisions, lot numbers, identifier blocks
+
+Keyless public drops-API readbacks completed at `2026-11-29T13:21:05.807Z`
+(Museum Wave) and `2026-11-29T13:21:11.884Z` (The Memes Main Stage) reported
+seven decisions as `WINNER`:
+
+| Serial | Drop | Rating | Raters |
+|---|---|---|---|
+| `1336667` MAX PAIN by XCOPY | `87e1fc3a-deef-4d1d-bf36-b2a44507f17b` | 97,358,417 | 25 |
+| `1344468` Salgado, *Amazônia* (six parts) | `4eeb759a-74e8-43b6-a155-f9b015f003df` | 73,600,740 | 15 |
+| `1623969` The Assembly Collection (five parts) | `0092c0c3-8e89-467d-b890-5995423b5aac` | 160,881,473 | 45 |
+| `1661405` Terraforms acquisition | `9228008e-dee5-4f81-89bd-72016166c6ff` | 72,534,451 | 17 |
+| `943899` Keys and Gates (Main Stage) | `50a07ae1-6b8c-4e4a-b835-5489428a1595` | 132,542,952 | 132 |
+| `1400081` Chromie Squiggle Museum Acquisition (Main Stage) | `21864547-9df2-46f0-9ef9-c6bf13814b5c` | 60,979,208 | 81 |
+| `1430698` Permanent Pepe (Main Stage) | `a5835e6d-ddfa-454b-9ec9-470ec2a91eac` | 81,478,471 | 105 |
+
+Records `6529NM-GOV-<serial>` for all seven are constructed and await
+independent review. The Memes contract's `uri(id)` for cards 493, 550, and 551
+returned the Arweave metadata cited in the three Main Stage records. The two
+multipart proposals carry one evidence reference per part and no
+`proposal_text_sha256`, since no single part holds the whole proposal.
+
+Lot numbers follow arrival in custody: `.004` MAX PAIN, `.005` Salgado, `.006`
+Chromie Squiggle #6529, `.007` The Assembly Collection. The identifier blocks
+for the parallel lot and program workstreams are in the roadmap entry of the
+same date. Pull request #73 adds `scripts/acquire_wave_governance_evidence.py`; this
+change adds the same file with `--wave-id` and `--multipart`, so #73 takes the
+version on `main` when it merges `main` in. Nothing has been deployed.
+
+### 2026-11-29 - the Museum displays every work it holds
+
+The owner directed on 29 November 2026 that the Museum displays every work in
+its collection, with public display derivatives, a public page and the standard
+affordances. Display rests on holding the work. Rights records state copyright
+and terms for reuse and credit; they are not a condition on display.
+
+The rule is in `RIGHTS.md` ("Display of the collection", cited as
+`6529NM-COLLECTION-DISPLAY-01`) and `AGENTS.md`. The accession and stewardship
+standards, the proposed-gift and program-media documents, the public entity
+ontology and the templates no longer treat display as a permission. The
+rights registry's Museum reading of display and online presentation is
+`ordinary` for every expression where it had been `contextual`.
+
+In the machinery, a rights status no longer removes zoom, full-screen or
+interactive affordances in `scripts/validate.py`. The publication inventory
+publishes every accession lot that has a presentation manifest, and a bad
+citation now fails the check instead of dropping the lot's media. A lot
+manifest cites the collection rule or a lot display record. The Keys and Gates
+media generator has no withheld state and requires a derivative for every
+selected work. `tests/test_collection_display_rule.py` keeps the rule in place.
+
+The publication record review stage (`prepared_for_contextual_museum_display_pending_review`
+before an independent review) remains: it reviews the record's accuracy, not
+whether a work may be shown.
+
+Open: the public entity layer still presents the five Magnum works through
+their historical Wave images, and the Vera Molnár still lacks zoom and
+full-screen. Both need regenerated entity records through the reviewed
+publication flow (candidate, independent review, catalog activation).
+
+### 2026-11-29 14:15 UTC - Assembly Collection accession
 
 Lot `6529NM.2026.007`, The Assembly Collection, Gift of punk6529: 160 tokens selected by Wave proposal 1623969
-(decided 6 November 2026) and received in 48 transactions on 29 November 2026. The lot shell records the Wave
-readback (`6529NM-WAVE-OBS-2026-11-29-004`, proposal `6529NM-PG-2026-004`), formal acceptance
-(`6529NM.2026.007.GAA-01`), the lot statement at `received_onchain` / `not_complete`, the register row, custody for all
-160 tokens at finalized block 26,521,091, the gift schedule bound to the delivery transactions, and the collection
-statement, gift narrative, chronology and certificate pages. Title instrument `6529NM.2026.007.TITLE-01` is pending
-owner execution; certificate `6529NM-ACC-2026-007` is not issued; independent review is pending. Object, technical,
-rights, artist and media records follow in their own changes, on the layout in
-`notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
+(decided 6 November 2026, record `6529NM-GOV-1623969`) and received in 48 transactions on 29 November 2026. The change
+records the Wave readback (`6529NM-WAVE-OBS-2026-11-29-004`, proposal `6529NM-PG-2026-004`), formal acceptance
+(`6529NM.2026.007.GAA-01`), custody for all 160 tokens at finalized block 26,521,091, the Deed of Gift signed by the
+donor address and verified at 14:08:11 UTC, and accession certificate `6529NM-ACC-2026-007` with one executed title
+binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
+records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
+independent review is open.

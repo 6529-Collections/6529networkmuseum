@@ -6,12 +6,12 @@
     "constructor": {
       "actor_id": "claude-task:assembly-lot-shell-2026-11-29",
       "role": "constructor",
-      "constructed_at": "2026-11-29T13:30:00.000Z"
+      "constructed_at": "2026-11-29T14:15:00.000Z"
     },
     "review": null
   },
   "register_id": "6529NM-ACCESSION-REGISTER",
-  "snapshot_at": "2026-11-29T13:30:00.000Z",
+  "snapshot_at": "2026-11-29T14:15:00.000Z",
   "amendment_history": [
     {
       "revision": 1,
@@ -47,11 +47,11 @@
     },
     {
       "revision": 5,
-      "superseded_at": "2026-11-29T13:30:00.000Z",
+      "superseded_at": "2026-11-29T14:15:00.000Z",
       "supersedes": "sha256:ef5af4a3a10824b30b828a4d4038a6c1dca2d005c6357eaf220896eefebd634d",
       "prior_payload_sha256": "sha256:ef5af4a3a10824b30b828a4d4038a6c1dca2d005c6357eaf220896eefebd634d",
       "prior_review_commit": "2545700a6eebecae51af6877e1dfcc82ead6ee7b",
-      "reason": "Appended The Assembly Collection, 160 tokens received on 29 November 2026 and formally accepted as a gift; the accession certificate is not yet issued and the lot remains documentation_in_progress."
+      "reason": "Appended The Assembly Collection, 160 tokens received, formally accepted and accessioned on 29 November 2026 under certificate 6529NM-ACC-2026-007; object, rights, technical, preservation and display records and independent review remain open."
     }
   ],
   "lots": [
@@ -248,7 +248,7 @@
       "preferred_title": "The Assembly Collection",
       "object_count": 160,
       "donation_status": "formally_accepted",
-      "accession_status": "documentation_in_progress",
+      "accession_status": "accessioned",
       "formal_acceptance_status": "formally_accepted",
       "gift_acceptance_authorization_record": "6529NM.2026.007.GAA-01",
       "donor_public_credit": "Gift of punk6529",
@@ -2185,14 +2185,14 @@
         }
       ],
       "evidence_refs": [
+        "records/accessions/6529NM.2026.007/accession-certificate.json",
         "records/accessions/6529NM.2026.007/gift-acceptance-authorization.json",
         "records/accessions/6529NM.2026.007/accession-statement.json",
         "evidence/assembly-collection-wave/summary.json",
-        "evidence/assembly-collection-custody/summary.json"
+        "evidence/assembly-collection-custody/summary.json",
+        "evidence/deed-of-gift-2026-11-29/summary.json"
       ],
       "completion_limits": [
-        "title_instrument_6529NM.2026.007.TITLE-01_pending_owner_execution",
-        "accession_certificate_6529NM-ACC-2026-007_not_issued",
         "object_records_6529NM.2026.007.001_to_160",
         "rights_records",
         "technical_and_condition_review",
@@ -2202,7 +2202,6 @@
       ],
       "accession_certificate_record": "6529NM-ACC-2026-007",
       "ongoing_stewardship_actions": [
-        "Execute and bind title instrument 6529NM.2026.007.TITLE-01 to the 48 delivery transactions.",
         "Write an object, technical and rights record for each of the 160 works.",
         "Retain each work's metadata and media with fixity and publish display derivatives for every work.",
         "Complete independent review of the lot and object records."

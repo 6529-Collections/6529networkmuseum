@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf45e5138ed5529e223b9cf3d4d9245aeb5d0732921ae03a97b6888d1dc4dce54"
+      "digest": "0xdc3f12acf683f68858ea1e7079705676b82f65354c3d976837bef122b138af6a"
     },
     "effectiveAt": 1795959000,
     "recordType": "ACCESSION_LOT",
@@ -45,18 +45,26 @@
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Deed of Gift signed by the donor address, with its EIP-191 signature verification",
+        "observed_at": "2026-11-29T14:08:11.816Z",
+        "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json"
       }
     ],
     "formal_acceptance_date": "2026-11-29T13:30:00.000Z",
     "formal_acceptance_status": "formally_accepted",
     "gift_acceptance_authorization_record": "6529NM.2026.007.GAA-01",
     "governing_references": [
+      "6529NM-GOV-1623969",
       "6529NM-WAVE-OBS-2026-11-29-004",
       "6529NM.2026.007.GAA-01"
     ],
-    "intake_status": "received_onchain",
+    "intake_status": "accessioned",
     "non_claims": [
-      "Custody and formal acceptance do not complete the accession.",
+      "Accession does not complete the object, rights, technical, preservation or display records.",
       "The gift does not transfer copyright.",
       "The schedule titles are the titles published in proposal 1623969; catalogue titles are set in the object records."
     ],
@@ -222,20 +230,20 @@
       "6529NM.2026.007.159",
       "6529NM.2026.007.160"
     ],
-    "observed_at": "2026-11-29T13:23:44.467Z",
-    "payload_sha256": "sha256:247b46e4d4a5770d5e24803b740d0df3392e80ce6c8b65a17d21500f8036d698",
+    "observed_at": "2026-11-29T14:15:00.000Z",
+    "payload_sha256": "sha256:0f206b44ddd73449374e79d95df6a83a766a5214ea0818d29f4b20963a46182f",
     "record_id": "6529NM.2026.007",
     "record_status": "review_pending",
     "record_type": "ACCESSION_LOT",
     "record_version": "1.0.0",
     "references": [
       "6529NM-PG-2026-004",
+      "6529NM-GOV-1623969",
       "6529NM-WAVE-OBS-2026-11-29-004",
-      "6529NM.2026.007.GAA-01"
+      "6529NM.2026.007.GAA-01",
+      "6529NM-ACC-2026-007"
     ],
     "remaining_gates": [
-      "title_instrument_6529NM.2026.007.TITLE-01_pending_owner_execution",
-      "accession_certificate_6529NM-ACC-2026-007_not_issued",
       "object_records_6529NM.2026.007.001_to_160",
       "rights_records",
       "technical_and_condition_review",
@@ -249,6 +257,7 @@
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
+        "6529NM-GOV-1623969",
         "6529NM-WAVE-OBS-2026-11-29-004",
         "6529NM.2026.007.GAA-01"
       ]

@@ -81,7 +81,7 @@ _[Title]_, [date]
 
 ## Rights, provenance, and technical state
 
-[Separate token ownership, donor authority, title, custody, copyright, display/reproduction permission, metadata/media, and preservation.]
+[Separate token ownership, donor authority, title, custody, copyright, reproduction permission, metadata/media, and preservation.]
 
 ## Resolution
 

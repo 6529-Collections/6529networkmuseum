@@ -1,4 +1,4 @@
-# The Assembly Collection lot shell, 29 November 2026
+# The Assembly Collection lot shell and accession, 29 November 2026
 
 Lot `6529NM.2026.007`, 160 tokens, Gift of punk6529. Wave proposal 1623969 (drop
 `0092c0c3-8e89-467d-b890-5995423b5aac`), decided 6 November 2026 at 11:21:57 UTC. Tokens received 29 November 2026,
@@ -19,6 +19,11 @@ Lot `6529NM.2026.007`, 160 tokens, Gift of punk6529. Wave proposal 1623969 (drop
   `0xe2cb37443f0dd688941f607fb19cd622d547010bc176e428ae83b303df5dd7b7`. Result: 160 of 160 scheduled tokens delivered
   once, one unit each; none outside the schedule; every ERC-721 owned by the Museum with no token-level approval;
   every ERC-1155 at Museum balance 1 and donor balance 0. 37 contracts.
+- `scripts/verify_deed_of_gift_signature.py` retained the donor's Deed of Gift in `evidence/deed-of-gift-2026-11-29`:
+  the exact signed bytes (SHA-256 `0f65a591…5038`), the EIP-191 signature, and the `ecrecover` precompile call at
+  finalized block 26,521,315 that returns `0x6daa633c…7dad1`, the address that sent all 160 works. `cast wallet
+  verify` (Foundry 1.7.1) agrees. Verified 14:08:11 UTC. The deed covers lots `.001`, `.002`, `.003`, `.005` and
+  `.007`; its `title_instrument_ids` give `<lot>.TITLE-01` for each.
 
 ## Record choices
 
@@ -30,9 +35,14 @@ Lot `6529NM.2026.007`, 160 tokens, Gift of punk6529. Wave proposal 1623969 (drop
   belongs to the object records. It is therefore not a row in `records/proposed-gifts/register.json`.
 - **Prior Wave state.** The schema needs a `PARTICIPATORY` prior observation. The Museum did not read the drop while
   it was open; the record uses the publication state at the API's creation time, and the status amendment says so.
-- **No accession certificate yet.** An `ACCESSION` record requires an executed title binding for every object. Title
-  instrument `6529NM.2026.007.TITLE-01` is pending the owner's execution, so `accession-certificate.json` is not
-  written. The GAA and the lot statement carry `received_onchain`, `not_complete`, and the blockers.
+- **Accession certificate** `6529NM-ACC-2026-007`: the title passage instrument is the deed (`off_chain_instrument`,
+  reference `6529NM.2026.007.TITLE-01`, SHA-256 of the signed bytes, URI the Etherscan publication). One executed
+  title binding per object, each naming its delivery transaction. Events: receipt 11:10:35 (last delivery),
+  acceptance and acquisition 13:30:00, title passage 14:08:11 (signature verified), custody registration and
+  accession 14:15:00.
+- **Accessioned, gate open.** The lot statement is `intake_status: accessioned` with `accession_status:
+  not_complete`; the GAA boundary is `accessioned` with title and certificate `executed` and rights, condition,
+  preservation and review `pending`; the register row is `accessioned` with the open items in `completion_limits`.
 - **Validator changes.** `validate_gift_acceptance_authorization` now identifies a receipt log by transaction and log
   index when a gift arrives in several transactions: log indices repeat across blocks (eleven do here). The Wave
   observation is added to the exact-readback inventory. The register schema admits a decimal-string `token_id`,
@@ -44,13 +54,11 @@ Lot `6529NM.2026.007`, 160 tokens, Gift of punk6529. Wave proposal 1623969 (drop
 
 ## Open gates
 
-1. Title instrument `6529NM.2026.007.TITLE-01`: owner execution, then the certificate `6529NM-ACC-2026-007` with one
-   executed binding per object.
-2. Object, technical and rights records for 160 works.
-3. Display derivatives and the presentation manifest for every work.
-4. Independent review of the lot and its records.
-5. The catalogue PDF is linked, not retained.
-6. RAW DAO formation is one participant's account (HugoFaz, serials 1624720 and 1624833); test it against the token
+1. Object, technical and rights records for 160 works.
+2. Display derivatives and the presentation manifest for every work; the manifest cites `6529NM-COLLECTION-DISPLAY-01`.
+3. Independent review of the lot and its records.
+4. The catalogue PDF is linked, not retained.
+5. RAW DAO formation is one participant's account (HugoFaz, serials 1624720 and 1624833); test it against the token
    histories.
 
 ## Layout for the work that follows

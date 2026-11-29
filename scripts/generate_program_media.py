@@ -34,8 +34,10 @@ MEDIA_ROOT = REPO_ROOT / "media" / "programs" / PROGRAM_ID
 CDN_BASE_URL = "https://d3lqz0a4bldqgf.cloudfront.net"
 CDN_KEY_PREFIX = f"museum/programs/{PROGRAM_ID}"
 TRANSFORM_PROFILE = "6529NM_WEB_PRESENTATION_WEBP_V2_Q82_M6_FIXED_ICC"
-WITHHELD_DELIVERY_STATUS = "withheld_pending_reviewed_display_authority"
+# Every selected work is shown. The status value and the program display record
+# keep the field values the 6529.io frontend reads; there is no withheld state.
 APPROVED_DELIVERY_STATUS = "approved_by_reviewed_display_authority"
+PROGRAM_DISPLAY_RECORD_ID = "6529NM-AP-01-MEDIA-DISPLAY-2026-08-11-009"
 TRANSFORM_PATH = "webp-v2-q82-m6-fixed-icc"
 WIDTHS = (640, 1280, 2400)
 QUALITY = 82
@@ -150,6 +152,10 @@ def load_accessibility() -> tuple[dict[str, str], dict[str, list[int]]]:
             or any(width not in WIDTHS for width in widths)
         ):
             raise ProgramMediaError(f"invalid public widths for {record_id}")
+        if not widths:
+            raise ProgramMediaError(
+                f"public widths for {record_id} are empty; every selected work is shown"
+            )
         public_widths[record_id] = widths
     return result, public_widths
 
@@ -359,7 +365,7 @@ def generate_manifest(
     source_observed_at: str,
     constructed_at: str,
     constructor_actor: str,
-    display_authority_record: str | None = None,
+    display_authority_record: str = PROGRAM_DISPLAY_RECORD_ID,
 ) -> dict[str, Any]:
     if not source_dir.is_dir():
         raise ProgramMediaError(f"source directory does not exist: {source_dir}")
@@ -368,14 +374,9 @@ def generate_manifest(
     outcome_ids = {require_string(outcome.get("record_id"), "record_id") for outcome in outcomes}
     if set(alt_texts) != outcome_ids:
         raise ProgramMediaError("accessibility and outcome record ID sets differ")
-    has_public_derivatives = any(public_widths.values())
-    if has_public_derivatives and not display_authority_record:
-        raise ProgramMediaError(
-            "generation of public derivatives requires an exact reviewed display-authority record"
-        )
-    delivery_status = (
-        APPROVED_DELIVERY_STATUS if has_public_derivatives else WITHHELD_DELIVERY_STATUS
-    )
+    if not display_authority_record:
+        raise ProgramMediaError("the program display record identifier is empty")
+    delivery_status = APPROVED_DELIVERY_STATUS
     items = [
         generate_item(
             outcome,
@@ -561,19 +562,10 @@ def verify_manifest() -> tuple[int, int]:
         raise ProgramMediaError("media manifest delivery control is missing")
     delivery_status = delivery.get("status")
     authority_record = delivery.get("authority_record_id")
-    has_public_derivatives = any(public_widths.values())
-    if delivery_status == WITHHELD_DELIVERY_STATUS:
-        if has_public_derivatives or authority_record is not None:
-            raise ProgramMediaError(
-                "withheld delivery requires empty public widths and no display-authority record"
-            )
-    elif delivery_status == APPROVED_DELIVERY_STATUS:
-        if not has_public_derivatives or not isinstance(authority_record, str) or not authority_record:
-            raise ProgramMediaError(
-                "approved delivery requires public widths and an exact display-authority record"
-            )
-    else:
+    if delivery_status != APPROVED_DELIVERY_STATUS:
         raise ProgramMediaError("media manifest delivery status is not recognized")
+    if not isinstance(authority_record, str) or not authority_record:
+        raise ProgramMediaError("media manifest must cite the program display record")
     manifest_ids = {
         require_string(item.get("record_id"), "media manifest record_id")
         for item in items
@@ -679,7 +671,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--constructor-actor", help="public constructor identifier")
     parser.add_argument(
         "--display-authority-record",
-        help="exact reviewed authority record required before generating any public derivative",
+        default=PROGRAM_DISPLAY_RECORD_ID,
+        help="program display record cited by the manifest (default: the active Keys and Gates record)",
     )
     args = parser.parse_args(argv)
     try:
