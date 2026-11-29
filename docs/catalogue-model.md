@@ -92,6 +92,18 @@ another. The steps of track 3 are the register flags of the [accession standard]
 An acquisition can also close as **Declined** or **Withdrawn**, with the decision or statement that closes
 it.
 
+Every acquisition names its path into the Museum and the people and decisions behind it:
+
+| Path | How it works | First example |
+| --- | --- | --- |
+| Gift | A holder offers works, and the Network accepts them | The Casey Reas gift, `6529NM.2026.001` |
+| Community purchase | A member proposes a purchase, and those who vote for it share the price | MAX PAIN #4188, bought by 25 contributors |
+| Meme Card funding | A Meme Card's proceeds pay for a chosen work | Chromie Squiggle #6529 |
+| Open call | A Meme Card funds a call, a Wave selects the works, and the artists are paid | Keys and Gates |
+
+The path, the funders, the voters' decision and the payments are records, so the site can draw each
+acquisition's route from source to Collection.
+
 ### Track 3: each work after accession
 
 | Flag | Evidence |
