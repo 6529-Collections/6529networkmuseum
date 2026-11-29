@@ -8158,8 +8158,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/assembly_curatorial_007.py",
-      "sha256": "sha256:e11afa01848e514adadfa6d81956d1db088a5f68cedf6bcc749002e2842d07de",
-      "size": 42729
+      "sha256": "sha256:2ec33bc54602d683232eb92de965fa2093c80d844e34d62ab1bc9bc8935d7f6d",
+      "size": 42885
     },
     {
       "byte_mode": "lf-normalized",
@@ -9057,9 +9057,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x28e8e7b918973821d64d6a379c92827720cba7e66b75aa19e4a63ba5039459c5"
+    "digest": "0x31e6dc779962b01f5da28c4d370fb872137744fb704cfdce256a3aedf0771943"
   },
-  "manifest_sha256": "sha256:a9dc3425fed40b54c60c8a63af67bb303e30b176cc33fe5512b5500137ee9c5b",
+  "manifest_sha256": "sha256:03ee2b6849a76ec6ca0ccc91931304a6b30eeaeb33dd500ea3e0eb8a4dd2eb4a",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

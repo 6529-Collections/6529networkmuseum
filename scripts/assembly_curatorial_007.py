@@ -562,8 +562,10 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: di
         "display": fact("verified", ACCESSIONED_AT, "The Museum displays every work it holds.", [ce]),
     }
     observations = [
-        m.lifecycle_observation("6529NM-CA-OBS-0020", "selected_by_museum_wave_acquisition_review_in_progress", "WINNER", SELECTED_AT, [WAVE_OBS, GOV],
-                                "The Museum Wave selected the 160-token gift; the public Wave API reported WINNER.", [we]),
+        # The governance record carries the Wave's WINNER readback; the in-memory
+        # graph holds no lot Wave observation, so this cites the decision as "selected".
+        m.lifecycle_observation("6529NM-CA-OBS-0020", "selected_by_museum_wave_acquisition_review_in_progress", "selected", SELECTED_AT, [GOV, WAVE_OBS],
+                                "The Museum Wave selected the 160-token gift in decision 1623969.", [we]),
         m.lifecycle_observation("6529NM-CA-OBS-0021", "acquisition_complete", "accession_review_in_progress", ACCEPTED_AT, [GAA],
                                 "The Museum formally accepted the gift after all 160 tokens reached its address.", [ge, ke]),
         m.lifecycle_observation("6529NM-CA-OBS-0022", "accessioned_into_permanent_collection", "accessioned", ACCESSIONED_AT, [CERT],
