@@ -26,7 +26,7 @@ In 2021 Obscura commissioned her to photograph people in the web3 and NFT world 
 
 ## In the Assembly Collection
 
-*WHO WE ARE #41* (2022) names its sitter as URTH, the platform Urth Art, which makes prints of NFTs.
+*WHO WE ARE #41* (2022) names its sitter as URTH, the platform Urth Art, which links NFTs to prints.
 
 The frame is vertical and shows the whole studio. The backdrop paper hangs from a crossbar held by the C-stand at the right and curls onto the white floor. The bare wall, the stand's base and a cable to the socket are all inside the picture. The figure sits on the chair at the centre. At first glance the image reads as a studio portrait. Looked at closely, it is made of strips and blocks taken from different exposures and set side by side. Clothes change between bands, a strip of face with a filter held to the eye floats beside the head, and two pairs of feet share the floor. The tan rectangle of the backdrop holds the composition together while the figure in front of it is rebuilt from pieces of time.
 

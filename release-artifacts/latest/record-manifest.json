@@ -1913,8 +1913,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md",
-      "sha256": "sha256:ed32bb713c51a5ea8c10fac68c3eec903d56c2335e623955ba8c57b1d12f5d42",
-      "size": 8711
+      "sha256": "sha256:374402b4afd29fb166874fab1c3665ca231db0e2ac24fa3247952e9d6bcdbc15",
+      "size": 8751
     },
     {
       "byte_mode": "lf-normalized",
@@ -1937,7 +1937,7 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md",
-      "sha256": "sha256:ea1ce962ad5640ebcb082624de7b074c469209c7f1d9bb2801687194442d5589",
+      "sha256": "sha256:9d6c3872b7b7be0959b42c748378b04281a80bc474833c71e8fe0cd9a34c5b9d",
       "size": 8500
     },
     {
@@ -5105,11 +5105,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x4a4b93dc3754390923d6e6f8ccedce4315edf951b3771b9f3935d4b147808b6c"
+        "digest": "0xcd5147e0f30a65b178b7e800970eb0237ba58502042fddfb78ad2e9a80f33c3e"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:09e81ae5118fde9a290e51d1a31974b3d579dc4d6c198eae1ec8291f90518ac9",
-      "size": 5354212
+      "sha256": "sha256:c6720926ed81d0f3a3b9bf036ea9e674a319edc4351cf01b44c87d5c1d06560d",
+      "size": 5354252
     },
     {
       "byte_mode": "lf-normalized",
@@ -9629,9 +9629,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x6ba1d84dfefbc430f9c484c7b658783f2044d04d0b0226a8319614e89fb6012c"
+    "digest": "0x22627009a75553b6fa76e30e9720bb35fcc85b38504c262b98aa001e21a3bf07"
   },
-  "manifest_sha256": "sha256:4c4efa9626ba1cbca6114edd8ac99c10fd8a5a27e3799baa83b3ef68c0d8a32d",
+  "manifest_sha256": "sha256:65017316274c2ea8d0704aa19eeb8f9cb8b3c2868ca594cf36aeb7df6af1a74b",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
