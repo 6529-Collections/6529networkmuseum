@@ -1,0 +1,14 @@
+{
+  "observed_at": "2026-11-29T19:08:30.346Z",
+  "projection": {
+    "handle": "MadaCollects",
+    "signer_wallet_in_consolidation": {
+      "address": "0x89900edbf6b88e99ad849ea34d6e3df969631380",
+      "ens": "madacollects.eth"
+    }
+  },
+  "projection_note": "Public-safe projection: only the profile handle and the consolidated wallet that signed the statement are kept; the profile's other wallets are not retained.",
+  "response_byte_length": 1185,
+  "response_sha256": "sha256:2f94a7dc9c533b291e13143c06ddb6f8c8c878bb962e734d88bc59715bfa08ee",
+  "source_url": "https://api.6529.io/api/profiles/MadaCollects"
+}

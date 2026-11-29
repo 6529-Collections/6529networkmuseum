@@ -4712,3 +4712,23 @@ raters and a rating of 2,866,125 (15 raters and 5,646,938 at the 1 August
 snapshot). All seven part digests equal the register's `proposal_content_hash`.
 Records `6529NM-GOV-<serial>-ADOPTION` (six) and `6529NM-GOV-1052714-STATUS` are
 constructed and await independent review. The register is unchanged.
+
+### 2026-11-29 - Signed statements: MadaCollects recorded on .006; Shelby not recorded
+
+MadaCollects's Statement of Gift (Etherscan signature 343927, Museum Wave serial
+1719973, 14:35:24 UTC) was verified with Foundry cast 1.7.1 at
+`2026-11-29T19:08:30Z`: the 247 signed bytes recover to
+`0x89900edbf6b88e99ad849ea34d6e3df969631380`. madacollects.eth resolves to that
+address and back, and the 6529 profile MadaCollects lists it. rpc1.6529.io
+returned transaction `0x4deea1ed758fb4f81b534d06d4962bbcd6625b634823388f1ff2a7464193b409`
+from it to the purchase wallet `0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2`,
+0.5 ETH, block 26,207,180 (16 October 2026, 19:25:47 UTC), status 1, finalized
+at the reading (finalized block 26,522,817). Recorded as
+`6529NM.2026.006.STMT-AMD-01` (review pending), with the evidence under
+`evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/`.
+
+Shelby (lot .004): `https://etherscan.io/verifySig/343926` returned HTTP 403
+with a browser check to a plain request at 19:01 UTC, and the only Shelby post
+about it in the Museum Wave (reply serial 1719963, 14:31:40 UTC) carries the
+link without the text or the signature. Nothing is recorded for Shelby until
+the exact text and signature are available. RegularDad (.006) has not signed.

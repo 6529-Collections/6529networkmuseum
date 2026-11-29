@@ -1,0 +1,107 @@
+{
+  "eip191_message_hash": "0xd3a14b8196ac382b897b60b00673fcab07ca699505be6d02c58b0cb975d5728c",
+  "identity": {
+    "ens_forward": {
+      "method": "cast resolve-name, Foundry cast 1.7.1, endpoint https://rpc1.6529.io",
+      "name": "madacollects.eth",
+      "observed_at": "2026-11-29T19:08:30Z",
+      "resolves_to": "0x89900edbf6b88e99ad849ea34d6e3df969631380"
+    },
+    "ens_reverse": {
+      "address": "0x89900edbf6b88e99ad849ea34d6e3df969631380",
+      "method": "cast lookup-address, Foundry cast 1.7.1, endpoint https://rpc1.6529.io",
+      "observed_at": "2026-11-29T19:08:30Z",
+      "primary_name": "madacollects.eth"
+    },
+    "profile_6529": {
+      "fact": "The 6529 profile MadaCollects lists the signer address among its consolidated wallets.",
+      "handle": "MadaCollects",
+      "path": "raw/api/profile-madacollects-signer-wallet-projection.json"
+    }
+  },
+  "lot": "6529NM.2026.006",
+  "message_bytes": 247,
+  "message_path": "signed-message.txt",
+  "message_sha256": "sha256:c29e3c33a22c1a935d1b46e198f45100f55dffc874935c76dfdebfe388e726fb",
+  "note": "signed-message.txt holds the exact signed bytes: UTF-8, one line, no final newline. The statement's title, 6529 Network Museum - Statement of Gift, was not part of the signed text. The signature was made between the two Wave posts named above.",
+  "payment": {
+    "block_hash": "0xb63a0c4e4cc24c819495a3ab8adb64bc5339ad830466186eeb5c37073cabf704",
+    "block_number": 26207180,
+    "block_time": "2026-10-16T19:25:47Z",
+    "calls": [
+      {
+        "label": "chain-id",
+        "method": "eth_chainId",
+        "observed_at": "2026-11-29T19:07:28.054Z",
+        "request_path": "raw/rpc/0001-chain-id-request.json",
+        "response_path": "raw/rpc/0001-chain-id-response.json"
+      },
+      {
+        "label": "gift-transaction",
+        "method": "eth_getTransactionByHash",
+        "observed_at": "2026-11-29T19:07:28.174Z",
+        "request_path": "raw/rpc/0002-gift-transaction-request.json",
+        "response_path": "raw/rpc/0002-gift-transaction-response.json"
+      },
+      {
+        "label": "gift-receipt",
+        "method": "eth_getTransactionReceipt",
+        "observed_at": "2026-11-29T19:07:28.277Z",
+        "request_path": "raw/rpc/0003-gift-receipt-request.json",
+        "response_path": "raw/rpc/0003-gift-receipt-response.json"
+      },
+      {
+        "label": "gift-block",
+        "method": "eth_getBlockByNumber",
+        "observed_at": "2026-11-29T19:07:28.384Z",
+        "request_path": "raw/rpc/0004-gift-block-request.json",
+        "response_path": "raw/rpc/0004-gift-block-response.json"
+      },
+      {
+        "label": "finalized-block",
+        "method": "eth_getBlockByNumber",
+        "observed_at": "2026-11-29T19:07:28.486Z",
+        "request_path": "raw/rpc/0005-finalized-block-request.json",
+        "response_path": "raw/rpc/0005-finalized-block-response.json"
+      }
+    ],
+    "endpoint": "https://rpc1.6529.io",
+    "finalized_block_at_reading": {
+      "block_hash": "0x73eb5623fbc05f59b62aba7435634c65464721a59fd112abbea86c24226275ea",
+      "block_number": 26522817
+    },
+    "from": "0x89900edbf6b88e99ad849ea34d6e3df969631380",
+    "input": "0x",
+    "receipt_status": "0x1",
+    "to": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+    "transaction_hash": "0x4deea1ed758fb4f81b534d06d4962bbcd6625b634823388f1ff2a7464193b409",
+    "value_wei": "500000000000000000"
+  },
+  "published_verification": "https://etherscan.io/verifySig/343927",
+  "signatory": "MadaCollects",
+  "signature": "0x09e11aa42f5f15acaa243ef8d0098707c496012268afaa8067eac9fd1d7550ae2005a7fc893a49f76f50fc5afca2cb0f37d4cf29fa20b5ca1270fc455a9655781b",
+  "signature_posted": {
+    "created_at_iso": "2026-11-29T14:35:24.064Z",
+    "fact": "MadaCollects posted the Etherscan link to the signed statement in the 6529 Network Museum Wave.",
+    "path": "raw/api/wave-drop-1719973-projection.json",
+    "serial_no": 1719973
+  },
+  "signature_scheme": "EIP-191 personal_sign",
+  "signed_on": "2026-11-29",
+  "signer_address": "0x89900edbf6b88e99ad849ea34d6e3df969631380",
+  "signer_ens": "madacollects.eth",
+  "statement_id": "6529NM.2026.006.STMT-01",
+  "statement_text_posted": {
+    "created_at_iso": "2026-11-29T14:11:37.302Z",
+    "fact": "The Museum posted the statement's exact text, for MadaCollects to sign, in the 6529 Network Museum Wave.",
+    "path": "raw/api/wave-drop-1719888-projection.json",
+    "serial_no": 1719888
+  },
+  "statement_type": "Statement of Gift",
+  "verification": {
+    "method": "cast wallet verify --address <signer_address> <message> <signature>",
+    "result": "Validation succeeded. Address 0x89900edbf6B88e99aD849Ea34d6e3dF969631380 signed this message.",
+    "tool": "Foundry cast 1.7.1",
+    "verified_at": "2026-11-29T19:08:30Z"
+  }
+}

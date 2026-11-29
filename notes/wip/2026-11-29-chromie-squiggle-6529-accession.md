@@ -29,6 +29,8 @@ presentation manifest. Both have `--check`.
   `delivery_path: seller_direct_delivery`: the custody receipt comes from the seller, the payment moves no token
   and may follow the receipt, and the token never passes through the agent.
 - The 0.5 ETH contribution is derived from balance arithmetic, and no paying address is recorded.
+  Later on 29 November MadaCollects signed a Statement of Gift from the sending address; amendment
+  `6529NM.2026.006.STMT-AMD-01` records that address and the transaction, and the AQA stays as written.
 - The 0.003656 ETH of card proceeds left in the purchase wallet after payment and gas is outside the accession.
 - Rights: the artist holds the intellectual property (Chromie Squiggles NFT License); the Museum, as owner,
   shows the still and the live generator, uncropped and unaltered.

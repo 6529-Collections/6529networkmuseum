@@ -908,3 +908,28 @@ snapshot stays unchanged, and each proposal-text digest equals the register's
 The evidence package is
 `evidence/waves/museum-wave-governance-2026-11-29-june-decisions/`. Release 3
 can date the six adoptions from these records instead of the creation times.
+
+## 2026-11-29 — Signed statements from funders and purchasing agents
+
+The Museum asked the people who acted for the Network on *MAX PAIN* #4188 and
+*Chromie Squiggle #6529* to sign short statements from the wallets that moved
+the work or the money. MadaCollects signed a Statement of Gift on 29 November
+2026 from `0x89900edbf6b88e99ad849ea34d6e3df969631380` (madacollects.eth), the
+address that sent the 0.5 ETH to the Squiggle purchase wallet in transaction
+`0x4deea1ed758fb4f81b534d06d4962bbcd6625b634823388f1ff2a7464193b409`, block
+26,207,180. The signed bytes, the signature and the transaction, receipt and
+block are kept in
+[`evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/`](../evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/manifest.json).
+
+Lot `.006` gains a `SIGNED_STATEMENT_AMENDMENT` that supersedes the funding
+statement of `6529NM.2026.006.AQA-01`, which recorded no paying address. The
+purchase essay credits MadaCollects as donor of the 0.5 ETH and the chronology
+gives the transaction and the signed text. The rule is in the
+[accession standard](accession-standard.md#statements-signed-by-funders-after-accession).
+The amendment awaits independent review.
+
+Open: Shelby answered the request for lot `.004` with a link to Etherscan
+signature 343926. Etherscan answered a plain request with a browser check and
+the Museum Wave holds only the link, so the exact text and signature were not
+read and nothing is recorded for Shelby. RegularDad has not signed the
+statement for lot `.006`.
