@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xfeaa63464051ede99492ef77ec6135da8cb548532b85a16533f32a2700dfc663"
+      "digest": "0xbc25dc88a676174eb87f53883dcb58cf9097e52c40e38bceab29267169f78198"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -86,14 +86,14 @@
     "evidence_refs": [
       {
         "evidence_class": "A",
-        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "label": "Delivery and custody of the 160 works in the gift",
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "label": "Metadata and media of the forty works, with their digests",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -109,7 +109,7 @@
     "medium": "Digital collage: an AI-generated image laid over a 1949 magazine page; JPEG, 2,857 × 4,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.007",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:198dab28a9ae59cf0bfec30be580bcef594679a264f09b3558512e1db3a3e60a",
+    "payload_sha256": "sha256:1d75cc05d3d8018535fe506769608cb9df39205044cb0e2439c1c1239873e547",
     "preservation": {
       "fixity_sha256": "sha256:7acd28f413fe93da994a659e74571e25a76c6acf312fe921cf7c4028261a2598",
       "observed_at": "2026-11-29T14:26:00Z",

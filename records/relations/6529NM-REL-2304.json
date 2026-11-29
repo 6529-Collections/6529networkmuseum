@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2aad972f759db75c9781721ee81466214da42c7b42f5ea8269928cb03c8b0856"
+      "digest": "0xcc67cbfce5530a80afbc1b4aea748d04b63461b09a2973478b119b94c608b2c5"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_RELATION",
@@ -30,21 +30,21 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Accession certificate 6529NM-ACC-2026-007",
+        "label": "Accession certificate",
         "observed_at": "2026-11-29T14:15:00.000Z",
         "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
       },
       {
         "evidence_class": "A",
-        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "label": "Delivery and custody of the 160 works in the gift",
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
       }
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:fcbdfe28179f8a8ffc1b41ce18ea7ae3662150fbe60490695588981a073af806",
+    "payload_sha256": "sha256:559c350597a553e46f57190283dad4e105bde18d100e6e6e3b1936e58e7a146e",
     "qualifier": {
       "accession_object_id": "6529NM.2026.007.064"
     },

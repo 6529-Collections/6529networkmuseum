@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2a18b31711246aaf107029c49dbfd980471eda1c2683b382f8f86d0c8dfbb263"
+      "digest": "0x2dca7e7b3ae45bd4ce56a185d4b634df2f94ca60fcd6e2fe620a4a8e8bdaae08"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -35,26 +35,26 @@
         "evidence_class": "E",
         "label": "Object entry",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:c11cb9fb3b258e78042d6cd5769f8a653419203c1f43dbb3e22f133649b6dd68",
+        "sha256": "sha256:391f8a6a5d94dbd586793c7bd98bd372a71ed6d4871a661b5937de7255db0e82",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.107.md"
       },
       {
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:9b4483c6fd9caa07ce2b3818c9b3fd76afe3d5f232bfcb1b42dc0864adbb7b4a",
+        "sha256": "sha256:97bd369cc94fae45aea82c03592d154e1e339258e58e90e6fb02dd27d7452e98",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.107.json"
       },
       {
         "evidence_class": "B",
-        "label": "Accession certificate 6529NM-ACC-2026-007",
+        "label": "Accession certificate",
         "observed_at": "2026-11-29T14:15:00.000Z",
         "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "label": "Metadata and media of the forty works, with their digests",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:9609525a75ad033036397bb66ad67151c22c44c0f6f1a79c0b58528bd4828175",
+    "payload_sha256": "sha256:f3e66a6365e21b688196ffe531cef75c4bff0c84e8ee5c9c7dd50ec4a16739ed",
     "preferred_label": "Pasado, Presente, Futuro",
     "profile": {
       "accession_entity_ids": [
@@ -77,7 +77,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Accession certificate 6529NM-ACC-2026-007",
+            "label": "Accession certificate",
             "observed_at": "2026-11-29T14:15:00.000Z",
             "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
@@ -96,7 +96,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:40:00.000Z",
-              "sha256": "sha256:9b4483c6fd9caa07ce2b3818c9b3fd76afe3d5f232bfcb1b42dc0864adbb7b4a",
+              "sha256": "sha256:97bd369cc94fae45aea82c03592d154e1e339258e58e90e6fb02dd27d7452e98",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.107.json"
             }
           ],
@@ -131,7 +131,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Accession certificate 6529NM-ACC-2026-007",
+            "label": "Accession certificate",
             "observed_at": "2026-11-29T14:15:00.000Z",
             "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
@@ -145,19 +145,19 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:c11cb9fb3b258e78042d6cd5769f8a653419203c1f43dbb3e22f133649b6dd68",
+          "sha256": "sha256:391f8a6a5d94dbd586793c7bd98bd372a71ed6d4871a661b5937de7255db0e82",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.107.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:9b4483c6fd9caa07ce2b3818c9b3fd76afe3d5f232bfcb1b42dc0864adbb7b4a",
+          "sha256": "sha256:97bd369cc94fae45aea82c03592d154e1e339258e58e90e6fb02dd27d7452e98",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.107.json"
         },
         {
           "evidence_class": "C",
-          "label": "Metadata and media digests, decoding and dependencies for batch O4",
+          "label": "Metadata and media of the forty works, with their digests",
           "observed_at": "2026-11-29T14:26:00Z",
           "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -169,7 +169,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Accession certificate 6529NM-ACC-2026-007",
+              "label": "Accession certificate",
               "observed_at": "2026-11-29T14:15:00.000Z",
               "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
@@ -193,7 +193,7 @@
         "evidence_refs": [
           {
             "evidence_class": "A",
-            "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+            "label": "Delivery and custody of the 160 works in the gift",
             "observed_at": "2026-11-29T13:23:44.467Z",
             "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
@@ -244,26 +244,26 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:c11cb9fb3b258e78042d6cd5769f8a653419203c1f43dbb3e22f133649b6dd68",
+          "sha256": "sha256:391f8a6a5d94dbd586793c7bd98bd372a71ed6d4871a661b5937de7255db0e82",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.107.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:9b4483c6fd9caa07ce2b3818c9b3fd76afe3d5f232bfcb1b42dc0864adbb7b4a",
+          "sha256": "sha256:97bd369cc94fae45aea82c03592d154e1e339258e58e90e6fb02dd27d7452e98",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.107.json"
         },
         {
           "evidence_class": "B",
-          "label": "Accession certificate 6529NM-ACC-2026-007",
+          "label": "Accession certificate",
           "observed_at": "2026-11-29T14:15:00.000Z",
           "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         },
         {
           "evidence_class": "C",
-          "label": "Metadata and media digests, decoding and dependencies for batch O4",
+          "label": "Metadata and media of the forty works, with their digests",
           "observed_at": "2026-11-29T14:26:00Z",
           "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"

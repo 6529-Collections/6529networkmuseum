@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa56698a2c8cb3cfa016e43b4bb2684b9630a592cd8b5b273be41a2f33932eb06"
+      "digest": "0x74702e1040f47daf4733f31d43979e44242e8ed81b694dc1d47a0e533c66923a"
     },
     "effectiveAt": 1795962360,
     "recordType": "CONDITION_REPORT",
@@ -45,14 +45,14 @@
         "evidence_refs": [
           {
             "evidence_class": "A",
-            "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+            "label": "Delivery and custody of the 160 works in the gift",
             "observed_at": "2026-11-29T13:23:44.467Z",
             "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
           },
           {
             "evidence_class": "C",
-            "label": "Metadata and media digests, decoding and dependencies for batch O4",
+            "label": "Metadata and media of the forty works, with their digests",
             "observed_at": "2026-11-29T14:26:00Z",
             "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -71,14 +71,14 @@
     "evidence_refs": [
       {
         "evidence_class": "A",
-        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "label": "Delivery and custody of the 160 works in the gift",
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "label": "Metadata and media of the forty works, with their digests",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -95,7 +95,7 @@
     "object_id": "6529NM.2026.007.077",
     "observed_at": "2026-11-29T14:26:00Z",
     "outcome": "Token, metadata and media verified; the work displays from content-addressed files.",
-    "payload_sha256": "sha256:1fcc32b1e33d36347033a053a160756115ea8a67116f552b9fbd7940c3bc55fb",
+    "payload_sha256": "sha256:ed16df198e6136407fd516b9a43e5dfd72c43d4bdbdb05383215e306b51fe2ca",
     "protocol_state": "ERC-721 token 12 on contract 0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c (Dog Days, Bogota by Alec Soth), an EIP-1967 proxy (implementation 0xe4e4003afe3765aca8149a82fc064c0b125b9e5a). Token URI https://arweave.net/fYiOSZiPOooA94SwREN0UfRyFmRRpHXvkHtS1vGcQk0; metadata on Arweave, content-addressed. Media: JPEG, 2,000 × 2,000 pixels.",
     "record_id": "6529NM.2026.007.COND.077",
     "record_status": "review_pending",

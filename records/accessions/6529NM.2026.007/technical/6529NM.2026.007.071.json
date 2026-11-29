@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6b4c45ec4cbebc170ec4cbf44786728673f042a0af98c072bee25cfeb7c1d3a6"
+      "digest": "0xac2c6c97a5393425b5017728e3d7d46261bab38c6b681fbac1a28f1e12b3084c"
     },
     "effectiveAt": 1795962360,
     "recordType": "CONDITION_REPORT",
@@ -45,14 +45,14 @@
         "evidence_refs": [
           {
             "evidence_class": "A",
-            "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+            "label": "Delivery and custody of the 160 works in the gift",
             "observed_at": "2026-11-29T13:23:44.467Z",
             "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
           },
           {
             "evidence_class": "C",
-            "label": "Metadata and media digests, decoding and dependencies for batch O4",
+            "label": "Metadata and media of the forty works, with their digests",
             "observed_at": "2026-11-29T14:26:00Z",
             "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -71,14 +71,14 @@
     "evidence_refs": [
       {
         "evidence_class": "A",
-        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "label": "Delivery and custody of the 160 works in the gift",
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "label": "Metadata and media of the forty works, with their digests",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -95,7 +95,7 @@
     "object_id": "6529NM.2026.007.071",
     "observed_at": "2026-11-29T14:26:00Z",
     "outcome": "Token, metadata and media verified; the record names each dependency that is outside content-addressed storage.",
-    "payload_sha256": "sha256:7a60e173e502bb2917277f1dacca4fa8c7f18774bd74a91ea2026f80abd7ca52",
+    "payload_sha256": "sha256:ee7f2b29fa190dfc6eaac2abec1fd8332537a68b669d3c316bc23d98a4897715",
     "protocol_state": "ERC-721 token 43 on contract 0x96a851a8318ec8183067953f68eaeabff7b4ec38 (APIARY), an EIP-1167 minimal clone whose implementation cannot change (implementation 0x331c421106619d4217d41c3e073b1e64f4974563). Token URI ipfs://QmU4ySfrDJ3Cbe3SP9n4HRA2cs9hpiG9dkTmTs857t78ee/metadata.json; metadata on IPFS, content-addressed. Media: JPEG, 2,000 × 2,000 pixels.",
     "record_id": "6529NM.2026.007.COND.071",
     "record_status": "review_pending",

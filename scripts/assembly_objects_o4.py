@@ -422,8 +422,8 @@ def source_evidence_refs(n: int, lot: Lot) -> list[dict[str, Any]]:
     source = lot.source_objects[object_id(n)]
     observed = lot.sources["observed_at"]
     refs = [
-        evidence("Delivery receipts and custody at one finalized block for all 160 scheduled tokens", PATHS["custody"], lot.custody_observed_at, "A"),
-        evidence("Metadata and media digests, decoding and dependencies for batch O4", PATHS["sources"], observed, "C"),
+        evidence("Delivery and custody of the 160 works in the gift", PATHS["custody"], lot.custody_observed_at, "A"),
+        evidence("Metadata and media of the forty works, with their digests", PATHS["sources"], observed, "C"),
         evidence(
             "Token metadata" + (" (OpenSea's cache; the Arweave address returned 404)" if source["metadata"]["secondary_source"] else ""),
             gateway(source["metadata"]["fetched_from"] if source["metadata"]["secondary_source"] else source["metadata"]["token_uri"]),
@@ -551,7 +551,7 @@ def uncertainties(n: int, source: dict[str, Any]) -> list[str]:
     if source["metadata"]["secondary_source"]:
         items.append("The metadata at the token's Arweave address returned 404 from arweave.net and six other nodes on 29 November 2026; the record uses OpenSea's cache.")
     if source["contract"]["code"]["kind"] == "eip1967_proxy":
-        items.append("The contract is an EIP-1967 proxy; whether its implementation can be replaced, and who can reset token URIs, was not tested for this batch.")
+        items.append("The contract is an EIP-1967 proxy; whether its implementation can be replaced, and who can reset token URIs, was not tested.")
     if n == 104:
         items.append("Whether the files stay pinned on IPFS after the dedicated gateway theendings.mypinata.cloud was disabled is unknown; the Museum holds copies with digests.")
     if n == 80:
@@ -759,9 +759,9 @@ def entry_markdown(n: int, lot: Lot) -> str:
     tombstone.append(f"{entry['medium']}; {media_description(n, source)}")
     if entry.get("edition"):
         tombstone.append(f"Edition: {entry['edition']}")
-    tombstone.append(f"{token_line(source)} `{source['caip19']}`")
+    tombstone.append(f"{source['token_standard']} token {source['token_id']} on Ethereum")
     tombstone.append("The Assembly Collection, gift of punk6529, 2026")
-    tombstone.append(oid)
+    tombstone.append(f"Accession number {oid}")
     lines.append("  \n".join(tombstone))
     lines += ["", entry["label"], "", f"**Alt text:** {entry['alt']}", ""]
     notices = []
@@ -780,7 +780,8 @@ def entry_markdown(n: int, lot: Lot) -> str:
     metadata_uri = source["metadata"]["fetched_from"] if source["metadata"]["secondary_source"] else source["metadata"]["token_uri"]
     media_uri = media["source_uri"]
     media_url = gateway(media_uri) if media_uri.startswith(("ipfs://", "https://")) else gateway("ipfs://" + media_uri)
-    links = [f"[token metadata]({gateway(metadata_uri)})", f"[{media_link_label(media)}]({media_url})"]
+    etherscan = f"https://etherscan.io/nft/{source['contract']['address']}/{source['token_id']}"
+    links = [f"[token on Etherscan]({etherscan})", f"[token metadata]({gateway(metadata_uri)})", f"[{media_link_label(media)}]({media_url})"]
     licence = [row["value"] for row in source["metadata"]["rights_statements"] if row["field"] == "properties.licence"]
     if licence:
         links.append(f"[licence]({gateway(licence[0])})")
@@ -992,10 +993,10 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
         raise ValueError("Assembly O4 Works need accession certificate 6529NM-ACC-2026-007")
     accessioned_at = lot.accessioned_at
     observed = lot.sources["observed_at"]
-    certificate_ref = evidence("Accession certificate 6529NM-ACC-2026-007", PATHS["certificate"], accessioned_at, "B")
-    statement_ref = evidence("Accession statement 6529NM.2026.007", f"records/accessions/{LOT_ID}/accession-statement.json", accessioned_at, "B")
-    custody_ref = evidence("Delivery receipts and custody at one finalized block for all 160 scheduled tokens", PATHS["custody"], lot.custody_observed_at, "A")
-    sources_ref = evidence("Metadata and media digests, decoding and dependencies for batch O4", PATHS["sources"], observed, "C")
+    certificate_ref = evidence("Accession certificate", PATHS["certificate"], accessioned_at, "B")
+    statement_ref = evidence("Accession statement", f"records/accessions/{LOT_ID}/accession-statement.json", accessioned_at, "B")
+    custody_ref = evidence("Delivery and custody of the 160 works in the gift", PATHS["custody"], lot.custody_observed_at, "A")
+    sources_ref = evidence("Metadata and media of the forty works, with their digests", PATHS["sources"], observed, "C")
 
     def finish(relative: str, payload: dict[str, Any]) -> None:
         if relative in records:

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe7bbdee8f4fddcd84f716e9d2e2b5198d0f2e4e5e5a079e5c40536c751d5e76a"
+      "digest": "0xb77836ae05cddcf55225bdaefcef44e594921deffbbb90eae980faf91c4256c4"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -86,14 +86,14 @@
     "evidence_refs": [
       {
         "evidence_class": "A",
-        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "label": "Delivery and custody of the 160 works in the gift",
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "label": "Metadata and media of the forty works, with their digests",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -109,7 +109,7 @@
     "medium": "Colour photograph made with an iPhone 4S; JPEG, 1,800 × 1,800 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.082",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:7e5487a202a02c3c3b1b4a522e536b5244c43b375fca81017506a211d2219cf4",
+    "payload_sha256": "sha256:d70044f7b816fbc9da6cb4a09a577c092649049f5ec2ee52d26ed0f5aa729090",
     "preservation": {
       "fixity_sha256": "sha256:d867e969945475b0541cee92d58824f5bb6f622b656a12fed84a7a4e6f9d9f89",
       "observed_at": "2026-11-29T14:26:00Z",

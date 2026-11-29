@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf5d702e058f386b971f9c9fe5203a6779c0be736fa2bd704c87cd123419e34f4"
+      "digest": "0xc850241212c500ebe1e6255e62d8dbe681294b16f19990c4f1604dd429f771d9"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -86,14 +86,14 @@
     "evidence_refs": [
       {
         "evidence_class": "A",
-        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "label": "Delivery and custody of the 160 works in the gift",
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "label": "Metadata and media of the forty works, with their digests",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 4,000 × 3,198 pixels; Ethereum ERC-1155 token",
     "object_id": "6529NM.2026.007.160",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:8df1e60ea62df52a0c659afcb0d9b57dc537ca136dadddd8a1ac61c8b29b8657",
+    "payload_sha256": "sha256:3df89e42db1216c535a97384a147b7899b63e0c93ad9347d4ca4f919fe90013a",
     "preservation": {
       "fixity_sha256": "sha256:a276ce986ec536175ca70c37d1fadc018120541fa4ad8f1662af1ab7f2df50c7",
       "observed_at": "2026-11-29T14:26:00Z",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2c248e381fea0539c1845732d6dc310d1056eb45afeac7503772d75b018b2f34"
+      "digest": "0x02e91f0ac15118f8caee4e6ce222a1cb8fbb727801c440e41995c6d44a22e5a1"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -86,14 +86,14 @@
     "evidence_refs": [
       {
         "evidence_class": "A",
-        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "label": "Delivery and custody of the 160 works in the gift",
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
       },
       {
         "evidence_class": "C",
-        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "label": "Metadata and media of the forty works, with their digests",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 4,000 × 2,962 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.096",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:49d44e4941710d98b34b406f4b29e4703c512928255e4e97cdfa972c072d4fcd",
+    "payload_sha256": "sha256:4a4f8a2d99f16c8c3b11ede3b47fb2f5db02cb4ad2e7566e97442cf0e0865af2",
     "preservation": {
       "fixity_sha256": "sha256:9eb08cd8cd039cca1169edb274c72824f2588563353d837818a5cecbcdbf3e98",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -258,7 +258,7 @@
     },
     "uncertainties": [
       "The token metadata and the cited sources give no date for the photograph.",
-      "The contract is an EIP-1967 proxy; whether its implementation can be replaced, and who can reset token URIs, was not tested for this batch."
+      "The contract is an EIP-1967 proxy; whether its implementation can be replaced, and who can reset token URIs, was not tested."
     ],
     "visibility": "public"
   }

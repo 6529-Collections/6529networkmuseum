@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb90ca951ae8670e01a0020372bc2f7123a7045b2d6daf721e9fd0e60b889ca66"
+      "digest": "0xf1902b58a980dbb89c9d0c1f35438719f209c12c84701d8211778379afdc5e12"
     },
     "effectiveAt": 1795962360,
     "recordType": "RIGHTS_STATEMENT",
@@ -35,7 +35,7 @@
         "evidence_refs": [
           {
             "evidence_class": "C",
-            "label": "Metadata and media digests, decoding and dependencies for batch O4",
+            "label": "Metadata and media of the forty works, with their digests",
             "observed_at": "2026-11-29T14:26:00Z",
             "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -54,7 +54,7 @@
     "evidence_refs": [
       {
         "evidence_class": "C",
-        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "label": "Metadata and media of the forty works, with their digests",
         "observed_at": "2026-11-29T14:26:00Z",
         "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
@@ -125,7 +125,7 @@
     },
     "object_id": "6529NM.2026.007.078",
     "observed_at": "2026-11-29T14:26:00Z",
-    "payload_sha256": "sha256:0784fd7c8230aaac70a4cc33638c3b0a6ab49a338beabbcab1c15b67a0b03540",
+    "payload_sha256": "sha256:d2edce7d67ab1cf687df110f8f7a46bced1773f349654a17f96445bc18396a54",
     "record_id": "6529NM.2026.007.RIGHTS.078",
     "record_status": "review_pending",
     "record_type": "RIGHTS_STATEMENT",
