@@ -28,6 +28,7 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
         for entity_id, holdings in collections.HOLDINGS.items():
             payload = records[f"records/entities/{entity_id}.json"]["payload"]
             self.assertEqual(payload["entity_type"], "ARTIST")
+            self.assertEqual(payload["profile"]["practice"]["summary"], collections.SUMMARIES[entity_id])
             refs = [ref for ref in payload["profile"]["practice"]["evidence_refs"] if ref.get("notes", "").startswith(collections.NOTE_PREFIX)]
             self.assertEqual([ref["uri"] for ref in refs], [item["url"] for item in holdings])
             self.assertEqual(holdings, sorted(holdings, key=collections.sort_key))

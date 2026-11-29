@@ -4260,9 +4260,11 @@ under `6529NM.2026.007.TITLE-01`; it should cite this folder instead.
 
 The ARTIST records for Casey Reas, Vera Molnár, David Seymour (Chim), Larry
 Towell and Micha Bar-Am now list the museums and public collections that hold
-their work: 48 holdings, each a class-D practice evidence reference to the
+their work: 47 holdings, each a class-D practice evidence reference to the
 institution's own collection page or acquisition announcement
-(`scripts/artist_public_collections.py`). The five amended records carry their
+(`scripts/artist_public_collections.py`). Their practice summaries are
+rewritten from the artist studies and the cited pages after the PR #85 language
+review. The five amended records carry their
 own constructor and are review-pending; every other record keeps its
 existing review binding, and `--check-existing-review-state` replays the two
 scopes separately.

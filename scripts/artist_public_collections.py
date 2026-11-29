@@ -8,7 +8,9 @@ institution's published name, the city where the name does not give it, and
 the title of the work the source shows. The holder's object number, the kind
 of page and any count go in the evidence note, which opens with
 "Public collection holding". Each list is in alphabetical order of
-institution. Artists with no sourced holding are left unchanged.
+institution. The amendment also re-issues each practice summary with facts
+from the artist study and the cited collection pages. Artists with no sourced
+holding are left unchanged.
 
 The amended ARTIST records form their own review scope: they carry this
 module's constructor and stay review-pending until reviewed, while every other
@@ -69,7 +71,7 @@ HOLDINGS: dict[str, list[dict[str, Any]]] = {
     "6529NM-ART-0017": [
         holding("Amgueddfa Cymru – Museum Wales", "Cardiff", "First child (Miriam Trito) born in the settlement of Alma, Israel", "NMW A 55589",
                 "https://museum.wales/collections/online/object/f906b3a6-354e-3f0b-a48c-ef178588cfd9", MAGNUM_AT),
-        holding("The Cleveland Museum of Art", None, "Paul Vaillant-Couturier at the tribute to Romain Rolland", "2018.529",
+        holding("The Cleveland Museum of Art", None, "French writer Paul Vaillant-Couturier at the tribute to French writer Romain Rolland for his 70th birthday, Palais de la Mutualité, Paris, January 31, 1936", "2018.529",
                 "https://www.clevelandart.org/art/2018.529", MAGNUM_AT),
         holding("George Eastman Museum", "Rochester", None, "collection person page, 166 works on 29 November 2026",
                 "https://collections.eastman.org/people/54616/chim-david-seymour", MAGNUM_AT),
@@ -77,7 +79,7 @@ HOLDINGS: dict[str, list[dict[str, Any]]] = {
                 "https://www.harvardartmuseums.org/collections/object/55144", MAGNUM_AT),
         holding("International Center of Photography", "New York", None, "collection constituent page, 2,301 items on 29 November 2026",
                 "https://www.icp.org/browse/archive/constituents/chim-david-seymour", MAGNUM_AT),
-        holding("Library of Congress", "Washington, DC", "David “Chim” Seymour photograph collection", "acquisition announcement",
+        holding("Library of Congress", "Washington, DC", "David Seymour (CHIM) photograph collection", "acquisition announcement of 173 photographs",
                 "https://blogs.loc.gov/picturethis/2023/06/vatican-city-israel-and-other-new-additions-to-the-david-chim-seymour-photograph-collection/", MAGNUM_AT),
         holding("Los Angeles County Museum of Art", None, "Spanish Civil War, Barcelona", "M.91.359.6",
                 "https://collections.lacma.org/object/96807", MAGNUM_AT),
@@ -96,7 +98,7 @@ HOLDINGS: dict[str, list[dict[str, Any]]] = {
                 "https://museum.wales/collections/online/object/f3a5366e-38bb-375a-9fe7-f2173cf50499", MAGNUM_AT),
         holding("The J. Paul Getty Museum", "Los Angeles", "La Batea Colony, Zacatecas, Mexico", "2010.4.3",
                 "https://www.getty.edu/art/collection/object/109E64", MAGNUM_AT),
-        holding("The Montreal Museum of Fine Arts", None, "Rafah Refugee Camp, Gaza", "2011.297",
+        holding("Montreal Museum of Fine Arts", None, "Rafah Refugee Camp, Gaza", "2011.297",
                 "https://www.mbam.qc.ca/en/works/59068/", MAGNUM_AT),
         holding("Museum London", "London, Ontario", "Jenin Refugee Camp, West Bank, May 2002", "019.A.078",
                 "https://collection.museumlondon.ca/objects/58482/jenin-refugee-camp-west-bank-may-2002", MAGNUM_AT),
@@ -148,10 +150,8 @@ HOLDINGS: dict[str, list[dict[str, Any]]] = {
                 "https://www.nga.gov/artists/49303-vera-molnar", MOLNAR_AT),
         holding("Paksi Képtár, Paksi Városi Múzeum", "Paks", "1924-ben születtem 2/2 B", "PVM.PK.2009.7.2",
                 "https://to.hu.museum-digital.org/object/185154", MOLNAR_AT_2),
-        holding("Sainsbury Centre, University of East Anglia", "Norwich", "Twenty-five Squares", "31319C",
+        holding("Sainsbury Museum and Art Centre, University of East Anglia", "Norwich", "Twenty-five Squares", "31319C",
                 "https://sainsburymuseum.com/art-and-objects/31319c-twenty-five-squares/", MOLNAR_AT_2),
-        holding("Stiftung für Konkrete Kunst und Design, Museum für Konkrete Kunst und Design", "Ingolstadt", "Hypertransformations", "foundation collection page",
-                "https://mkkd-ingolstadt.de/stiftung/vera-moln%C3%A1r", MOLNAR_AT_2),
         holding("Tate", None, "Transformations 1-21", "collection artist page; T15545",
                 "https://www.tate.org.uk/art/artists/vera-molnar-29208", MOLNAR_AT),
         holding("Victoria and Albert Museum", "London", "(Des)Ordres", "E.271-2011",
@@ -159,6 +159,40 @@ HOLDINGS: dict[str, list[dict[str, Any]]] = {
         holding("ZKM | Center for Art and Media Karlsruhe", None, None, "person page: artist of the collection",
                 "https://zkm.de/en/person/vera-molnar", MOLNAR_AT_2),
     ],
+}
+
+
+# Practice summaries re-issued with the holdings. Each states facts from the
+# artist study or from the collection pages cited in the same practice evidence.
+SUMMARIES: dict[str, str] = {
+    "6529NM-ART-0001": (
+        "Casey Reas writes software that generates images. With Ben Fry he began Processing, a programming "
+        "environment for the visual arts, in 2001. In his Process series, developed from 2004, a short English "
+        "text describes forms and their behaviors and software draws the result, as in Process 8 of 2005 and "
+        "Process 18 (Software 3) of 2010."
+    ),
+    "6529NM-ART-0017": (
+        "David Seymour photographed the Spanish Civil War in Barcelona about 1936, Greek orphans in 1948 and, in "
+        "1951, the first children born at Alma, a settlement of Italian immigrants in Israel. The Museum's "
+        "photograph shows a patrol on the border between the Negev Desert and Jordan in 1952."
+    ),
+    "6529NM-ART-0018": (
+        "Larry Towell photographs in black and white and returns to the same places over many years. In the 1980s "
+        "he photographed the civil war in El Salvador; later subjects include the refugee camps at Jenin and Rafah "
+        "in 2002 and 2003. The Museum's photograph, made in Suchitoto in 1986, shows two government soldiers with "
+        "rifles inside a church, beneath a large crucifix."
+    ),
+    "6529NM-ART-0019": (
+        "Micha Bar-Am photographed Israel's wars and civic life at close range. First Soldier at the Wall was made "
+        "in the Six Day War in 1967. The Museum's photograph, Demonstration, Western Wall, Jerusalem, made in 1989, "
+        "shows a figure moving through smoke as a canister hangs in the air."
+    ),
+    "6529NM-ART-0022": (
+        "Vera Molnár made geometric drawings by hand, as in Quatre éléments distribués au hasard of 1959, and from "
+        "1968 with a computer and a plotter, as in A la recherche de Paul Klee of 1970. She set a rule, repeated "
+        "it, and let error and chance vary the result. Her titles name the operation, as in Interruptions and "
+        "Transformations."
+    ),
 }
 
 
@@ -208,6 +242,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], review_arguments: di
         # its practice, authority and status fields, and the holdings belong
         # to practice alone.
         practice["evidence_refs"] = [*practice["evidence_refs"], *added]
+        practice["summary"] = SUMMARIES[entity_id]
         payload["record_version"] = RECORD_VERSION
         payload["constructor"] = {"id": ACTOR, "role": "constructor", "observed_at": CONSTRUCTED_AT}
         for field in ("created_at", "observed_at", "effective_at"):

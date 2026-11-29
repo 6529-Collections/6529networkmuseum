@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9ea95b8f0286c6b8498c725aa1ed358df652c51820925154157e81bcf5b616ff"
+      "digest": "0x83721773216d2436ae54152fc8cd09a8bb5444d4accbfd8a65aaf4bd93196be2"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7005b453a92b080b36bdae8d82f0311e8ce05ab94aaa63f834af9db5fa3ed05f",
+    "payload_sha256": "sha256:f4822a788b7a778553489be26cb0aa89bfb3788475d31658b48d9959a36c7e14",
     "preferred_label": "Vera Molnár",
     "profile": {
       "authority": {
@@ -223,17 +223,10 @@
           },
           {
             "evidence_class": "D",
-            "label": "Sainsbury Centre, University of East Anglia, Norwich: Twenty-five Squares",
+            "label": "Sainsbury Museum and Art Centre, University of East Anglia, Norwich: Twenty-five Squares",
             "notes": "Public collection holding; 31319C",
             "observed_at": "2026-11-29T14:04:12Z",
             "uri": "https://sainsburymuseum.com/art-and-objects/31319c-twenty-five-squares/"
-          },
-          {
-            "evidence_class": "D",
-            "label": "Stiftung für Konkrete Kunst und Design, Museum für Konkrete Kunst und Design, Ingolstadt: Hypertransformations",
-            "notes": "Public collection holding; foundation collection page",
-            "observed_at": "2026-11-29T14:04:12Z",
-            "uri": "https://mkkd-ingolstadt.de/stiftung/vera-moln%C3%A1r"
           },
           {
             "evidence_class": "D",
@@ -257,7 +250,7 @@
             "uri": "https://zkm.de/en/person/vera-molnar"
           }
         ],
-        "summary": "Vera Molnár made geometric abstraction through drawing, plotting, and code. She used rules to set a field in motion, then allowed repetition, error, and variation to alter what the system could produce."
+        "summary": "Vera Molnár made geometric drawings by hand, as in Quatre éléments distribués au hasard of 1959, and from 1968 with a computer and a plotter, as in A la recherche de Paul Klee of 1970. She set a rule, repeated it, and let error and chance vary the result. Her titles name the operation, as in Interruptions and Transformations."
       },
       "profile_type": "ARTIST"
     },

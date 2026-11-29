@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb0ec83a07900508577fd6a45e3232412653f71fc2f647653012538a8af0a0b8b"
+      "digest": "0x79d602b33973e2e4586962b87d82263a14c6b36738f8662f2917a8217711cd02"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c3657d3fb5ef960aee832b4a91d1841c1f3e82347e5d4938956620717429c886",
+    "payload_sha256": "sha256:d786444fee0e04c181a6f8ae19a1807c068974178ef52c77f188a6c664fcf6cd",
     "preferred_label": "David Seymour",
     "profile": {
       "authority": {
@@ -119,7 +119,7 @@
           },
           {
             "evidence_class": "D",
-            "label": "The Cleveland Museum of Art: Paul Vaillant-Couturier at the tribute to Romain Rolland",
+            "label": "The Cleveland Museum of Art: French writer Paul Vaillant-Couturier at the tribute to French writer Romain Rolland for his 70th birthday, Palais de la Mutualité, Paris, January 31, 1936",
             "notes": "Public collection holding; 2018.529",
             "observed_at": "2026-11-29T13:54:59Z",
             "uri": "https://www.clevelandart.org/art/2018.529"
@@ -147,8 +147,8 @@
           },
           {
             "evidence_class": "D",
-            "label": "Library of Congress, Washington, DC: David “Chim” Seymour photograph collection",
-            "notes": "Public collection holding; acquisition announcement",
+            "label": "Library of Congress, Washington, DC: David Seymour (CHIM) photograph collection",
+            "notes": "Public collection holding; acquisition announcement of 173 photographs",
             "observed_at": "2026-11-29T13:54:59Z",
             "uri": "https://blogs.loc.gov/picturethis/2023/06/vatican-city-israel-and-other-new-additions-to-the-david-chim-seymour-photograph-collection/"
           },
@@ -188,7 +188,7 @@
             "uri": "https://collections.vam.ac.uk/item/O86054/"
           }
         ],
-        "summary": "David Seymour's photographs often turn from the spectacle of war to its human aftermath, particularly children, displacement, and reconstruction. The selected 1952 Negev photograph belongs to this sustained attention to lives organized by borders and political upheaval."
+        "summary": "David Seymour photographed the Spanish Civil War in Barcelona about 1936, Greek orphans in 1948 and, in 1951, the first children born at Alma, a settlement of Italian immigrants in Israel. The Museum's photograph shows a patrol on the border between the Negev Desert and Jordan in 1952."
       },
       "profile_type": "ARTIST"
     },
