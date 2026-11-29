@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x77c5a2f04a5161098f9a0a9ed5d0bf3c9dbf3c67a0db9a63526add58842c1ee0"
+      "digest": "0xe57880690457b405977b408b48136e7ba664b0564e0740bfea9776c415d11a74"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -70,7 +70,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:1e0b852322de5b29410f3445124003be39246bfc13360c0dfae4852e906b0112",
+    "payload_sha256": "sha256:b356a5cb6ed053d1e8652724fb6cc11df2551ef92470fa17333a6d61c2c7da10",
     "preferred_label": "Luiz Braga",
     "profile": {
       "authority": {
@@ -189,6 +189,13 @@
             "label": "Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Museu de Arte Moderna de São Paulo: Rosa no arraial",
+            "notes": "Public collection holding; credit line \"Coleção MAM São Paulo\" on the museum's site search page; no collection-record page found",
+            "observed_at": "2026-11-29T14:05:00Z",
+            "uri": "https://mam.org.br/?s=luiz+braga"
           }
         ],
         "summary": "Luiz Braga, born in Belém in 1956, has photographed the city and the Amazon riverside since the 1970s, taking his colour from painted houses and boats and from artificial light at night; since 2004 he has turned a camera's night-shot mode on daylight for the series now called Mapa do Éden. The Museum holds Amazon Facades #31 and #23, two painted house fronts of the kind where his colour work began."

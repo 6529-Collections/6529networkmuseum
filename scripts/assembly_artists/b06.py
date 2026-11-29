@@ -50,6 +50,13 @@ def loc_name(lccn: str) -> dict[str, str]:
     return source(f"Library of Congress Name Authority File {lccn}", f"https://id.loc.gov/authorities/names/{lccn}.html", AUTHORITY_AT, "D")
 
 
+def holding(institution: str, title: str, record: str, uri: str, observed_at: str) -> dict[str, str]:
+    """A public-collection holding in the form of docs/public-entity-ontology.md."""
+    spec = source(f"{institution}: {title}", uri, observed_at, "D")
+    spec["notes"] = f"Public collection holding; {record}"
+    return spec
+
+
 def preferred(value: str, kind: str, *sources: dict[str, str]) -> dict[str, object]:
     return {"value": value, "variant_role": "preferred", "source_kind": kind, "sources": list(sources)}
 
@@ -68,6 +75,13 @@ WAVE_PROPOSAL = source("Proposal and gift schedule, The Assembly Collection, 202
 CARTAGENA_TOKEN = source("Token metadata, Siblings #14, The Alejandro Cartagena Archive (OpenSea metadata service)", "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000001600000000001", TOKEN_AT, "B")
 CARTAGENA_ABOUT = source("Alejandro Cartagena, About", "https://alejandrocartagena.com/about", WEB_AT, "B")
 CARTAGENA_SFMOMA = source("SFMOMA, Alejandro Cartagena collection record", "https://www.sfmoma.org/artist/Alejandro_Cartagena/", WEB_AT, "D")
+# Public collections, each on the institution's own page, in institution order.
+CARTAGENA_HOLDINGS = [
+    holding("National Gallery of Victoria, Melbourne", "Carpoolers # 5", "2024.187, Bowness Family Fund for Photography, 2024", "https://ngv.vic.gov.au/explore/collection/work/152171", "2026-11-29T13:40:00Z"),
+    holding("San Francisco Museum of Modern Art", "Grupos Recortados #62, from the series Photographic Structures", "2019.202, Accessions Committee Fund purchase", "https://www.sfmoma.org/artwork/2019.202/", "2026-11-29T13:50:00Z"),
+    holding("San Francisco Museum of Modern Art", "Suburbia Mexicana, Lost Rivers #32 [NFT]", "PH23.040.m1, gift of Fellowship; the collection artist page lists prints from Suburbia Mexicana, Carpoolers and Photographic Structures and seven NFT versions", "https://www.sfmoma.org/artwork/PH23.040.m1/", "2026-11-29T13:50:00Z"),
+    holding("Santa Barbara Museum of Art", "Car Poolers 20 and Fragmented Cities, Escobedo", "collection artist page, 2 works on 29 November 2026", "https://collections.sbma.net/people/6835/alejandro-cartagena/objects", "2026-11-29T13:52:00Z"),
+]
 CARTAGENA_APERTURE = source("Aperture, Alejandro Cartagena: Ground Rules", "https://store.aperture.org/products/alejandro-cartagena-ground-rules", WEB_AT, "B")
 
 SMITH_TOKEN = source("Token metadata, TIME & AGAIN #24 by Mickey Smith", "https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074", TOKEN_AT, "B")
@@ -83,6 +97,9 @@ KEMP_BIKES = source("Hans Kemp, Bikes of Burden", "https://www.hanskemp.com/bike
 
 BRAGA_TOKEN = source("Token metadata, Amazon Facades #31 (Artist: Luiz Braga)", "https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/15826926224869239857655383558262259138198887829202176581703316097017644580865", TOKEN_AT, "B")
 BRAGA_SITE = source("Luiz Braga, official site", "https://www.luizbraga.com.br/", WEB_AT, "B")
+BRAGA_HOLDINGS = [
+    holding("Museu de Arte Moderna de São Paulo", "Rosa no arraial", "credit line \"Coleção MAM São Paulo\" on the museum's site search page; no collection-record page found", "https://mam.org.br/?s=luiz+braga", "2026-11-29T14:05:00Z"),
+]
 BRAGA_TOMIE = source("Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo", "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo", WEB_AT, "B")
 
 TRAYNOR_TOKEN = source("Token metadata, Newsstand 068 (Photographer: Trevor Traynor)", "https://etherscan.io/nft/0xb40d894215584dbf1577207762ef161e12db630d/67", TOKEN_AT, "B")
@@ -119,7 +136,7 @@ BATCH = {
             "areas": ["documentary photography", "found and vernacular photographs", "photobooks and publishing", "archive practice"],
             "role_contexts": ["photographer", "collector and publisher of found photographs", "photobook publisher"],
             "authority_sources": [wikidata("Q107193024"), CARTAGENA_ABOUT, CARTAGENA_SFMOMA, CARTAGENA_TOKEN, WAVE_DECISION],
-            "practice_sources": [CARTAGENA_ABOUT, CARTAGENA_APERTURE, CARTAGENA_SFMOMA],
+            "practice_sources": [CARTAGENA_ABOUT, CARTAGENA_APERTURE, *CARTAGENA_HOLDINGS],
             "name_variants": [
                 preferred("Alejandro Cartagena", "published_source", CARTAGENA_ABOUT, wikidata("Q107193024")),
                 label("Alejandro Cartagena", CARTAGENA_TOKEN, WAVE_PROPOSAL),
@@ -192,7 +209,7 @@ BATCH = {
             "areas": ["colour photography", "documentary photography", "Amazonian popular culture", "portraiture"],
             "role_contexts": ["photographer"],
             "authority_sources": [ulan("500337689"), wikidata("Q99493098"), BRAGA_SITE, BRAGA_TOKEN, WAVE_DECISION],
-            "practice_sources": [BRAGA_SITE, BRAGA_TOMIE],
+            "practice_sources": [BRAGA_SITE, BRAGA_TOMIE, *BRAGA_HOLDINGS],
             "name_variants": [
                 preferred("Luiz Braga", "published_source", BRAGA_SITE, ulan("500337689")),
                 label("Luiz Braga", BRAGA_TOKEN),

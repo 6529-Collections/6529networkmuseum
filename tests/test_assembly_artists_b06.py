@@ -71,6 +71,16 @@ class AssemblyArtistsB06Tests(unittest.TestCase):
                 inventory["public_slug_inventory"],
             )
 
+    def test_public_collection_holdings_follow_the_shared_form(self) -> None:
+        expected = {"6529NM-ART-0150": 4, "6529NM-ART-0154": 1}
+        for row in BATCH["artists"]:
+            refs = payload(row["artist_id"])["profile"]["practice"]["evidence_refs"]
+            holdings = [ref for ref in refs if str(ref.get("notes", "")).startswith("Public collection holding")]
+            self.assertEqual(len(holdings), expected.get(row["artist_id"], 0), row["name"])
+            self.assertTrue(all(ref["evidence_class"] == "D" for ref in holdings))
+            names = [ref["label"].split(":", 1)[0].removeprefix("The ").casefold() for ref in holdings]
+            self.assertEqual(names, sorted(names))
+
     def test_hugofaz_amendment_records_the_carousel_submission(self) -> None:
         agent = payload(HUGOFAZ)
         self.assertEqual(agent["record_version"], "1.1.0")

@@ -4271,6 +4271,29 @@ Added `docs/catalogue-model.md` on punk6529's direction. It replaces the primary
 of `docs/public-information-architecture.md` when the site adopts it, and maps the ontology's source entity
 types onto ten public kinds. No record, route or frontend changed. Open: the Getty AAT terms that classify
 acquisition and series sets in release 3; merging the separate ART and AGT records for one person.
+
+
+### 2026-11-29 - public collections holding the Museum's artists
+
+The ARTIST records for Casey Reas, Vera Molnár, David Seymour (Chim), Larry
+Towell and Micha Bar-Am now list the museums and public collections that hold
+their work: 47 holdings, each a class-D practice evidence reference to the
+institution's own collection page or acquisition announcement
+(`scripts/artist_public_collections.py`). Their practice summaries are
+rewritten from the artist studies and the cited pages after the PR #85 language
+review. The five amended records carry their
+own constructor and are review-pending; every other record keeps its
+existing review binding, and `--check-existing-review-state` replays the two
+scopes separately.
+
+No sourced holding was found for Martin Grasser, Moisés Saman, Lorenzo Meloni
+or the fifteen Keys and Gates artists, and their records are unchanged.
+Sebastião Salgado (29 holdings) and Snowfro (3) have no ARTIST record on main
+yet; their holdings belong in those records when the Salgado and Chromie
+Squiggle accessions land. XCOPY has none.
+
+Open: the five records need independent review and a catalog activation before
+the site shows the holdings.
 ### 2026-11-29 14:30 UTC - Assembly artist authority, batch B06
 
 Batch B06 of The Assembly Collection (lot 6529NM.2026.007, Museum Wave decision
@@ -4290,8 +4313,9 @@ Assembly artist generator in `build_records` (the `assembly_artists` package
 that batches B01 and B04 also use). AGENT and ARTIST records cite lot
 `6529NM.2026.007` as their source record, so they resolve once the lot shell is
 on `main`. Work records and `ARTIST_CREATES_WORK` relations belong to the
-object records for the lot; the batch adds no relations. The regenerated public
-graph (384 records) is in pending state and needs the exact-candidate review
-and reviewed promotion before publication. Collections that hold each
-artist's work, each checked on the institution's own page, are listed in the
-shared batch notes.
+object records for the lot; the batch adds no relations. The Assembly artist
+records, and the HugoFaz amendment, form their own review scope, as the
+public-collection amendments of #85 do: they are review-pending until
+independently reviewed, and every earlier record keeps its review binding
+(386 generated records). Public-collection holdings for Cartagena and Braga
+are class-D practice evidence in the #85 form. 
