@@ -120,6 +120,12 @@ Status vocabulary:
 | [`records/accessions/6529NM.2026.001/public/custody-title-and-compliance-diligence.md`](records/accessions/6529NM.2026.001/public/custody-title-and-compliance-diligence.md) | reviewed revision 2 public diligence note | Human-readable title, custody, encumbrance, sanctions-screening, limitations, and standing-action conclusions for the accessioned lot |
 | [`evidence/casey-reas-diligence/manifest.json`](evidence/casey-reas-diligence/manifest.json) | content-addressed post-accession evidence package | Twenty-two-file package retaining nineteen exact JSON-RPC responses, the custody audit, the point-in-time official OFAC UI screening transcript, and package documentation |
 
+## Essays
+
+| File | Status | Contents |
+|---|---|---|
+| [`records/essays/public/the-collection-in-museum-standards.md`](records/essays/public/the-collection-in-museum-standards.md) | public essay, review pending (`6529NM-RP-0005`) | The Collection in Museum Standards: CIDOC CRM and Linked Art, the Getty vocabularies, Wikidata, LIDO, IIIF, PREMIS, Spectrum, EDTF, CAIP-19 and the 6529 Provenance registry, with David Seymour's 1952 photograph and *CENTURY #31* as examples |
+
 ## Working standards and architecture
 
 | File | Status | Contents |
@@ -224,6 +230,7 @@ Status vocabulary:
 
 | File | Status | Contents |
 |---|---|---|
+| [`notes/wip/2026-11-29-museum-standards-essay.md`](notes/wip/2026-11-29-museum-standards-essay.md) | WIP note | The museum standards essay: why it is `RP-0005`, the worked examples, sources that refused automated reading, and open items |
 | [`notes/wip/2026-11-29-assembly-objects-o4.md`](notes/wip/2026-11-29-assembly-objects-o4.md) | active batch ledger | Assembly object batch O4: record layout, entity conventions shared with O1–O3, condition findings (.096 truncated harvest copy, .104 disabled gateway, .107 lost Arweave data) and open items |
 | [`notes/wip/2026-11-29-assembly-curatorial.md`](notes/wip/2026-11-29-assembly-curatorial.md) | active curatorial ledger | Assembly Collection series decisions, platform organizations, Curated Acquisition `6529NM-CA-2026-007`, relation ID allocation and open items |
 | [`notes/wip/2026-11-29-assembly-collection-lot-shell.md`](notes/wip/2026-11-29-assembly-collection-lot-shell.md) | active accession ledger | Assembly Collection lot shell and accession: evidence runs, the Deed of Gift verification, record choices, open gates, and the layout and ID blocks for the artist, object and media work that follows |
