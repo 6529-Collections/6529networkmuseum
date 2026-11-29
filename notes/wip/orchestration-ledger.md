@@ -4191,3 +4191,34 @@ for the parallel lot and program workstreams are in the roadmap entry of the
 same date. Pull request #73 adds `scripts/acquire_wave_governance_evidence.py`; this
 change adds the same file with `--wave-id` and `--multipart`, so #73 takes the
 version on `main` when it merges `main` in. Nothing has been deployed.
+
+### 2026-11-29 - the Museum displays every work it holds
+
+The owner directed on 29 November 2026 that the Museum displays every work in
+its collection, with public display derivatives, a public page and the standard
+affordances. Display rests on holding the work. Rights records state copyright
+and terms for reuse and credit; they are not a condition on display.
+
+The rule is in `RIGHTS.md` ("Display of the collection", cited as
+`6529NM-COLLECTION-DISPLAY-01`) and `AGENTS.md`. The accession and stewardship
+standards, the proposed-gift and program-media documents, the public entity
+ontology and the templates no longer treat display as a permission. The
+rights registry's Museum reading of display and online presentation is
+`ordinary` for every expression where it had been `contextual`.
+
+In the machinery, a rights status no longer removes zoom, full-screen or
+interactive affordances in `scripts/validate.py`. The publication inventory
+publishes every accession lot that has a presentation manifest, and a bad
+citation now fails the check instead of dropping the lot's media. A lot
+manifest cites the collection rule or a lot display record. The Keys and Gates
+media generator has no withheld state and requires a derivative for every
+selected work. `tests/test_collection_display_rule.py` keeps the rule in place.
+
+The publication record review stage (`prepared_for_contextual_museum_display_pending_review`
+before an independent review) remains: it reviews the record's accuracy, not
+whether a work may be shown.
+
+Open: the public entity layer still presents the five Magnum works through
+their historical Wave images, and the Vera Molnár still lacks zoom and
+full-screen. Both need regenerated entity records through the reviewed
+publication flow (candidate, independent review, catalog activation).
