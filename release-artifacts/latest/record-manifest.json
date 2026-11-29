@@ -8321,8 +8321,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/guy-bourdin-artist-practice.md",
-      "sha256": "sha256:3e63742e9e1923f7e36cd4e0db8420bf0183d9ea4b085bdafd730698ea9d286c",
-      "size": 11465
+      "sha256": "sha256:18036d546a4fd1749ea557ac8892e1799af48b77b4f921e9a33444706940740e",
+      "size": 11535
     },
     {
       "byte_mode": "lf-normalized",
@@ -8788,8 +8788,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/series/guy-bourdin-portfolio-1-2022.md",
-      "sha256": "sha256:7a0a44931d1e1b566518cabc0b717dc8b8ab8a121f009fc7fe63ecd06d6d1d33",
-      "size": 5487
+      "sha256": "sha256:aa1e7ad2df5923ee7be57fde89ddfd76bb4db07b5045f3bf81f0c1db954953a1",
+      "size": 5557
     },
     {
       "byte_mode": "lf-normalized",
@@ -21939,11 +21939,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xf6f1978f39fe624490fc11406cba2f4b9bed5bd3a6dd0dcb3eb10010c32c7374"
+        "digest": "0x9ff3a340dfc610c30e1995d3ccc820c2b753b8902965fd146d647387fa7db86a"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:028d7612ab79a4d6666272dfeabf1bd2066f5d6e6af233e805980ee586e326cd",
-      "size": 17851854
+      "sha256": "sha256:96ace7414eace2af08274fc47afd777ebd1db9d19b81ca0d4e2977916290f280",
+      "size": 17851994
     },
     {
       "byte_mode": "lf-normalized",
@@ -39233,9 +39233,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xb1e1303f5191ea1ced04605925e18c341fdc4eed90af3f6ff98d8c6a3c2c0ea2"
+    "digest": "0x2c4fafd7d0876f8438d5b82ef78ab1079bcfe6a2870c0a3542031e5d2be9207f"
   },
-  "manifest_sha256": "sha256:7a2c694fd41961cd96f696c1d6c7221eab93a0fe2e16add5c37f5645b330c94e",
+  "manifest_sha256": "sha256:7e7aef80ca9ece80ac11d1fb22e1a3df6d97660ea15100986745007578d535c2",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
