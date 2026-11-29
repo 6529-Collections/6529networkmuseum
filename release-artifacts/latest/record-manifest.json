@@ -1913,8 +1913,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md",
-      "sha256": "sha256:374402b4afd29fb166874fab1c3665ca231db0e2ac24fa3247952e9d6bcdbc15",
-      "size": 8751
+      "sha256": "sha256:fde4e1101783dbdd3db471352a5b07719c48c5c3152998a1ac76bf852b650fbd",
+      "size": 8773
     },
     {
       "byte_mode": "lf-normalized",
@@ -5105,11 +5105,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xfd6ad8fd0dd27c21ebd1eda3b96a40f1abc62fc4b505812fe9a632f8b8efcfa2"
+        "digest": "0x69c87d57ec6c3a1c6caf1ca6a753eb05a236ed9f41c4b07175a1b9d75a98c47a"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:5bee6440435ab1f349b1e49b531a9829f967da142b4ec9681002c527b317e876",
-      "size": 5354220
+      "sha256": "sha256:2aec53fe78a20f7cf5d0b5e2e51b1cf21e798ba92bd57b09d485a340c1ca417c",
+      "size": 5354242
     },
     {
       "byte_mode": "lf-normalized",
@@ -9629,9 +9629,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x334956df63416a07da7e32867400fe3541740e97292d1395744f4051563a3b21"
+    "digest": "0x150b6db91e67496225f0729c29da8fcb953f98e2c52f7885c3746d4cbbe97160"
   },
-  "manifest_sha256": "sha256:48825fb542fd4057853c42d412535e6970c19f46a34dbc3dc4a1527f6402f8f7",
+  "manifest_sha256": "sha256:789070844252fe473f5d15e84319a31b7ff97659d8f82e50f47c97de28872cbb",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
