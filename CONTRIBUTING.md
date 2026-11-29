@@ -60,9 +60,10 @@ claims, and marketplace rarity scores.
 
 Use CAIP-19-shaped citations for on-chain objects. Record the chain, contract,
 token, transaction, block, observation time, method, and finality assumptions.
-Preserve title, custody, copyright, display rights, and preservation rights as
-separate facts. Accession requires its own reviewed record; wallet custody,
-transfers, airdrops, and Wave `WINNER` labels establish other facts.
+Preserve title, custody, copyright, and preservation rights as separate facts.
+Accession requires its own reviewed record; wallet custody, transfers,
+airdrops, and Wave `WINNER` labels establish other facts. The Museum displays
+every work it holds ([rights map](RIGHTS.md#display-of-the-collection)).
 
 ### Improving accessibility
 

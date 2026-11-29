@@ -48,13 +48,13 @@ For a `non_token_digital_object` or `hybrid` object, use the off-chain event pat
 
 ## Rights matrix
 
-Record the status, basis, scope, territory, term, conditions, and evidence for every material use. `unknown` is a valid recorded outcome.
+Record the status, basis, scope, territory, term, conditions, and evidence for every material use. `unknown` is a valid recorded outcome. The Museum's display of a work it holds, on its own site and in its own records, is not a row in this matrix: every held work is displayed ([rights map](../RIGHTS.md#display-of-the-collection)).
 
 | Use class | Status | Basis/license/consent | Scope/territory/term | Conditions/credit | Evidence ref/hash | Reviewer |
 |---|---|---|---|---|---|---|
-| Display/exhibition | `[granted/not_granted/conditional/unknown/not_applicable]` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
-| Public catalogue/publication | `[granted/not_granted/conditional/unknown/not_applicable]` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
-| Reproduction/online access | `[granted/not_granted/conditional/unknown/not_applicable]` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
+| Loan or exhibition by another venue | `[granted/not_granted/conditional/unknown/not_applicable]` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
+| Print or third-party publication | `[granted/not_granted/conditional/unknown/not_applicable]` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
+| Reproduction or download by others | `[granted/not_granted/conditional/unknown/not_applicable]` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
 | Print/merchandising | `[granted/not_granted/conditional/unknown/not_applicable]` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
 | Derivative/adaptation | `[granted/not_granted/conditional/unknown/not_applicable]` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
 | Preservation/backup | `[granted/not_granted/conditional/unknown/not_applicable]` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
@@ -66,7 +66,7 @@ Keep copyright, moral rights, trademark, token ownership, contractual rights, an
 
 ## Conditions and restrictions
 
-- Display or placement conditions: `[...]`
+- Artist display instructions (orientation, aspect, sound, timing, placement): `[...]`
 - Required artist/collector/donor credit: `[...]`
 - Embargo, privacy, consent, or sensitive-content restrictions: `[...]`
 - Naming, promotion, resale, market, valuation, or related-acquisition conditions: `[...]`

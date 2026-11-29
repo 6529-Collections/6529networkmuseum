@@ -1,0 +1,77 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x1a1608317a81757b2a4fdb9053d19670f1e89ad2dd169ab7d37202002e3f16ba"
+    },
+    "effectiveAt": 1786438989,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xa064880cfc3fa9999918fadc83309e589e0d9af123a560139bc067e9ebaddb84",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1282949.json"
+  },
+  "payload": {
+    "authority_effect": "On 11 August 2026 the 6529 Network voted in the Museum's Wave that the Museum will not acquire or accession works from Meme Cards, 6529 Gradients, NextGen collections, Meme Lab or ReMemes before 1 January 2028. The rule covers every route into the Collection: gift, purchase, acquisition program and transfer, solicited or not. It renews for a further year each 1 January unless an adopted proposal changes or ends it first, and the Museum's Wave can reconsider it in the last quarter of 2027 and of each later year. Any exception needs its own adopted proposal. While in force, the rule overrides the General NFT Collecting Scope, and it removes no work accessioned before its adoption. Meme Cards can still fund and authorize acquisition programs for work made beyond 6529, and programs already authorized, Keys and Gates among them, continue on their adopted terms.",
+    "constructor": {
+      "id": "claude-code-task:museum-governance-decisions-2026-11-29",
+      "observed_at": "2026-11-29T13:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T13:30:00Z",
+    "decision_id": "6529NM-GOV-1282949",
+    "decision_status": "adopted",
+    "effective_at": "2026-08-11T09:03:09.156Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Vote result from the Museum's Wave, read from the 6529 API on 29 November 2026; profiles and wallet addresses removed",
+        "notes": "18 voters; decided 11 August 2026 at 09:03 UTC.",
+        "observed_at": "2026-11-29T12:52:56.762Z",
+        "sha256": "sha256:6d0e7c571aa08dbde59675cb51eb9fc18f9e3ba150e2c6517f8031ceca56f9f4",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29/projections/drop-b6766ce4-c6c3-4be4-ac13-81784cbfc649.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Proposal text, exactly as the 6529 API returned it",
+        "notes": "2,509 bytes of UTF-8 text. Its SHA-256 is the digest the decision binds.",
+        "observed_at": "2026-11-29T12:52:56.762Z",
+        "sha256": "sha256:ee25100f3d3288c7c733fc212997cc65ae336ec62a8419c377853eca81b6f9e6",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29/parts/drop-b6766ce4-c6c3-4be4-ac13-81784cbfc649-part-1.txt"
+      }
+    ],
+    "observed_at": "2026-11-29T12:52:56.762Z",
+    "payload_sha256": "sha256:9bfe46912ff35ad6eae8c7f8a6c5a7313ccc3438e71487fd8f646e6bf08bdfe5",
+    "proposal_text_sha256": "sha256:ee25100f3d3288c7c733fc212997cc65ae336ec62a8419c377853eca81b6f9e6",
+    "record_id": "6529NM-GOV-1282949",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1052604",
+      "6529NM-GOV-1052812",
+      "6529NM-GOV-1282091"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "b6766ce4-c6c3-4be4-ac13-81784cbfc649",
+      "status": "WINNER",
+      "status_evidence_uri": "https://api.6529.io/api/drops/b6766ce4-c6c3-4be4-ac13-81784cbfc649",
+      "status_observed_at": "2026-11-29T12:52:56.762Z",
+      "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=b6766ce4-c6c3-4be4-ac13-81784cbfc649",
+      "wave_serial": "1282949"
+    },
+    "subject_id": "6529NM-GOV-1282949",
+    "title": "Pause on acquiring works from 6529 projects",
+    "visibility": "public"
+  }
+}
