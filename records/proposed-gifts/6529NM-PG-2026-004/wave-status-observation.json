@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3370cafac74a63301933cf5ef434378b1a060db05adc641774b2a8e8f1ca532a"
+      "digest": "0x969c0d99f6d1fdde3c593c4bb3d435979741929acf5cad68abb50857d6dac41b"
     },
     "effectiveAt": 1795958683,
     "recordType": "WAVE_STATUS_OBSERVATION",
@@ -32,7 +32,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Public Wave API WINNER readback with the exact text of all five parts",
+        "label": "Result of the vote and the five parts of the proposal, read from the public Wave record on 29 November 2026",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "sha256": "sha256:a8984de7256dcbad42f6a1c19ee7b7624608a14a68b50da0f709b8470cb696d7",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-wave/summary.json"
@@ -52,7 +52,7 @@
     "observation_id": "6529NM-WAVE-OBS-2026-11-29-004",
     "observation_method": "wave_api_status_readback",
     "observed_at": "2026-11-29T13:24:43.051Z",
-    "payload_sha256": "sha256:d8df21fb257750df3477e7db2c678a245859d4adab2605fff7c80eea30066d53",
+    "payload_sha256": "sha256:f065e3b17e47f9148566f7c73f69dfbd1cf32eeaef82b0d73b34d6a5694d8e0b",
     "prior_observation": {
       "observed_at": "2026-11-04T22:01:14.933Z",
       "source_record_id": "6529NM-PG-2026-004",

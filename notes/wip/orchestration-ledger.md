@@ -2,6 +2,10 @@
 
 This append-oriented log preserves work state across task compaction and agent handoff. It is operational memory, not adopted policy.
 
+## 2026-09-27 — MAX PAIN publication contribution
+
+Contributor reports Shelby's editorial approval and authorizes opening a PR. The approved scribe-pass essay and revised blurb/credits are submitted unchanged under `notes/wip/max-pain-4188-staging/`, with a source chronology and review handoff. No accession identifier or completion gate is invented. Maintainers must confirm accession placement and promote through the Museum publication pipeline; exact media and institutional review remain pending.
+
 ## 2026-08-01 — autonomous build opened
 
 ### Mandate
@@ -4163,6 +4167,40 @@ transition check from `3926d78f`, and the full validation set pass. A later
 commit applies the review binding to `6529NM-GOV-1282091`. Nothing has been
 pushed or deployed.
 
+### 2026-10-18 - MAX PAIN #4188/7394 accessioned as a community-funded purchase
+
+Branch `max-pain-4188-accession` combines the contributor's submission
+(`5d241715`, authorship preserved), the purchase record model
+(`ACQUISITION_AUTHORIZATION`, purchase title declaration, purchase register
+lots, the `records/proposed-acquisitions/` family, and the per-accession
+publication table), and the evidence and media work (GIF raw evidence, the
+custody, source, technical, and funding packages, and media schema v3 with
+first-frame posters and a token-linked animation). It then constructs
+accession `6529NM.2026.004`, object `6529NM.2026.004.01`, Acquisition
+Authorization `6529NM.2026.004.AQA-01`, Accession Certificate
+`6529NM-ACC-2026-004`, governance decision `6529NM-GOV-1336667`, proposal
+record `6529NM-PA-2026-001`, the flash-analysis evidence package, the public
+manuscripts, register revision 6, and the Work, Artist, Project, Curated
+Acquisition, Accession, and two Media entities with eight relations. A
+purchase seller is now recorded by role, with its address only in the lot's
+provenance schedule. The 0.068496911687069084 ETH residual is outside the
+accession: the Museum has received the funds but has not accepted them.
+Candidate A is the branch's final commit; status, open items, and the
+regeneration sequence are in
+`notes/wip/2026-10-18-max-pain-4188-accession-and-release.md`.
+
+## 2026-10-18 — MAX PAIN contributor submission promoted
+
+The contributor's organizer-approved submission, staged under
+`notes/wip/max-pain-4188-staging/` by the 2026-09-27 entry above, is promoted
+into accession `6529NM.2026.004`: its essay became the signed public essay,
+revised under the coordinator's v3 text, and its blurb, credits, and
+chronology informed the object entry, the credits list, and the Sources and
+Chronology record. The staging folder is removed from the tree. Its original
+text is preserved unchanged in the contributor's commit `5d241715` on pull
+request #72 (`777ac81c` before the rebase and
+`ea1e4b77f107131b3dfe91b6bded1d60e81c798b` on branch
+`max-pain-4188-accession`). That commit is not altered.
 ### 2026-11-29 - Museum Wave decisions after the 1 August register
 
 A keyless public drops-API readback completed at `2026-11-29T12:52:58.143Z`
@@ -4233,13 +4271,119 @@ their historical Wave images, and the Vera Molnár still lacks zoom and
 full-screen. Both need regenerated entity records through the reviewed
 publication flow (candidate, independent review, catalog activation).
 
+### 2026-11-29 - MAX PAIN renumbered to lot 6529NM.2026.004
+
+The owner numbered the 2026 lots by arrival in Museum custody: MAX PAIN
+(2 September) is `6529NM.2026.004` and the Salgado gift (13 September) is
+`6529NM.2026.005`. The draft numbered MAX PAIN `.005`. Every lot path, record
+ID, certificate number (`6529NM-ACC-2026-004`), evidence package ID, and text
+now uses `.004`; the evidence packages were rebound to their new bytes, and the
+records, entities, media manifest, publication inventory, bundle, and release
+manifest were regenerated. Entity IDs are unchanged. The readings, their
+observation times, and the media bytes are unchanged.
+
+The residual funds are recorded as received, not accepted, quoting the
+organizer's Wave message of 14 September 2026 ("for any future XCOPY
+purchases"). The earlier wording said the Museum had asked the organizer how
+to hold them; no such request was on record, so the question was put on
+pull request #74 on 29 November 2026. The essay's publication details cite
+pull request #72, and Shelby is credited as organizer and purchasing agent. The organizer's
+X post of 7 September 2026 was re-read through X's embed service: it calls the
+token "the first XCOPY piece donated to the museum", and its 23 tagged handles
+and one untagged name match the credits. The record attributes that claim to the organizer and adds
+only what the register shows: no earlier lot includes a work by XCOPY.
+
+Merging `main` brought in the register's `6529NM-GOV-1336667`, from the
+2026-11-29 readback, in place of this branch's record of the same decision. The
+2026-10-18 readback package stays as evidence that the accession records cite.
+
+After #79, `DISPLAY-01` cites the collection display rule (`RIGHTS.md`,
+"Display of the collection") as the basis for showing the work, and sets
+only how the flashing animation is shown. Its rights section states CC0 1.0
+as the license for reuse, not as a condition on display. The inventory now
+finds every lot with a presentation manifest, so the lot table's media list
+no longer feeds it.
+
+The second-person review of the lot stays open.
+### 2026-11-29 - donor Deed of Gift recorded for lots .001-.003
+
+punk6529 signed a Deed of Gift on 29 November 2026 from
+`0x6daa633c23615a29471deafae351727867e7dad1`, the address that sent every work
+in lots `.001`, `.002`, `.003`, `.005` and `.007`. The deed is
+`6529NM-DEED-2026-11-29-01` in
+`evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/`: the 1,266 signed
+bytes (SHA-256 `0f65a591…c435038`) and the EIP-191 signature. The files are
+byte-identical to the copy on PR #71, which chose the folder. Three checks made
+that day matched: Foundry `cast wallet verify`, recovery with
+`scripts/eip191.py`, and the Etherscan page `verifySig/343925`.
+
+`records/accessions/6529NM.2026.00{1,2,3}/title-binding-amendment-2026-11-29.json`
+add the deed to the executed title bindings. Each supersedes its certificate's
+title-basis wording and keeps the certificate, the object records, the binding
+times and the transfers as they were. `scripts/validate.py` recovers the signer from the retained bytes and
+fails if a quoted historical statement changes. The amendments are
+`review_pending`.
+
+Open: independent review of the three amendments. PR #71 (`.005`) cites this
+folder. PR #84 (`.007`) keeps a second copy in `evidence/deed-of-gift-2026-11-29/`
+under `6529NM.2026.007.TITLE-01`; it should cite this folder instead.
+
+### 2026-11-29 - Visitor text for the 1282949 and 1310268 decisions
+
+The language review of #77 graded its visitor-facing text 3 of 10. The
+follow-up rewrites the `6529NM-POL-005` header as a standfirst and a Record
+section, gives `6529NM-GOV-1282949` and `6529NM-GOV-1310268` titles, and
+rewrites their authority effects and evidence labels. The governance decision
+schema gains an optional `title`. The adopted policy text and both proposal
+texts are unchanged. Detail is in
+`notes/wip/2026-11-29-museum-governance-decisions.md`.
+## 2026-11-29 — Catalogue model standard
+
+Added `docs/catalogue-model.md` on punk6529's direction. It replaces the primary navigation and route table
+of `docs/public-information-architecture.md` when the site adopts it, and maps the ontology's source entity
+types onto ten public kinds. No record, route or frontend changed. Open: the Getty AAT terms that classify
+acquisition and series sets in release 3; merging the separate ART and AGT records for one person.
+
+
+### 2026-11-29 - public collections holding the Museum's artists
+
+The ARTIST records for Casey Reas, Vera Molnár, David Seymour (Chim), Larry
+Towell and Micha Bar-Am now list the museums and public collections that hold
+their work: 47 holdings, each a class-D practice evidence reference to the
+institution's own collection page or acquisition announcement
+(`scripts/artist_public_collections.py`). Their practice summaries are
+rewritten from the artist studies and the cited pages after the PR #85 language
+review. The five amended records carry their
+own constructor and are review-pending; every other record keeps its
+existing review binding, and `--check-existing-review-state` replays the two
+scopes separately.
+
+No sourced holding was found for Martin Grasser, Moisés Saman, Lorenzo Meloni
+or the fifteen Keys and Gates artists, and their records are unchanged.
+Sebastião Salgado (29 holdings) and Snowfro (3) have no ARTIST record on main
+yet; their holdings belong in those records when the Salgado and Chromie
+Squiggle accessions land. XCOPY has none.
+
+Open: the five records need independent review and a catalog activation before
+the site shows the holdings.
+
+### 2026-11-29 14:00 UTC - program catch-up (Keys and Gates, Permanent Pepe, Terraforms)
+
+Recorded the Keys and Gates funding and artist payments as an append-only
+amendment, and added review-pending program records `6529NM-AP-02` (Permanent
+Pepe) and `6529NM-AP-03` (Terraforms) with evidence packages captured at
+finalized block 26,521,155. No contract, token, custody event or accession
+number is assigned to any Keys and Gates outcome. No Rare Pepe vault or
+Terraforms parcel is in Museum custody. Public entities for the two new
+programs are not generated yet.
+
 ### 2026-11-29 14:15 UTC - Assembly Collection accession
 
 Lot `6529NM.2026.007`, The Assembly Collection, Gift of punk6529: 160 tokens selected by Wave proposal 1623969
 (decided 6 November 2026, record `6529NM-GOV-1623969`) and received in 48 transactions on 29 November 2026. The change
 records the Wave readback (`6529NM-WAVE-OBS-2026-11-29-004`, proposal `6529NM-PG-2026-004`), formal acceptance
 (`6529NM.2026.007.GAA-01`), custody for all 160 tokens at finalized block 26,521,091, the Deed of Gift signed by the
-donor address and verified at 14:08:11 UTC, and accession certificate `6529NM-ACC-2026-007` with one executed title
+donor address (`6529NM-DEED-2026-11-29-01`, verified at 14:01:59 UTC), and accession certificate `6529NM-ACC-2026-007` with one executed title
 binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
 records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
 independent review is open.
