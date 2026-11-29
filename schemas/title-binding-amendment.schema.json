@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://6529networkmuseum.org/schemas/title-binding-amendment-v1.json",
+  "title": "6529 Network Museum append-only title binding amendment",
+  "description": "Records a title instrument executed after accession. It supersedes the title-basis statements of one ACCESSION certificate and its object records for the current view. It leaves those records, the executed binding, its date and its transfer unchanged.",
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "address": {"type": "string", "pattern": "^0x[0-9a-f]{40}$"},
+    "transaction": {"type": "string", "pattern": "^0x[0-9a-f]{64}$"},
+    "lotId": {"type": "string", "pattern": "^6529NM\\.\\d{4}\\.\\d{3}$"},
+    "repositoryPath": {"type": "string", "pattern": "^(?:records|evidence)/[A-Za-z0-9._/-]+$"},
+    "titleInstrument": {
+      "type": "object",
+      "properties": {
+        "reference": {"type": "string", "pattern": "^(?:6529NM\\.\\d{4}\\.\\d{3}\\.TITLE-\\d{2}|6529NM-DEED-\\d{4}-\\d{2}-\\d{2}-\\d{2})$", "description": "A lot-scoped title instrument ID, or the ID of a deed that covers several lots."},
+        "kind": {"const": "donor_signed_deed_of_gift"},
+        "name": {"type": "string", "minLength": 1},
+        "signatory": {"type": "string", "minLength": 1},
+        "signer_address": {"$ref": "#/$defs/address"},
+        "signed_on": {"type": "string", "format": "date"},
+        "signature_scheme": {"const": "eip191_personal_sign"},
+        "signature": {"type": "string", "pattern": "^0x[0-9a-f]{130}$"},
+        "message_path": {"$ref": "#/$defs/repositoryPath"},
+        "message_sha256": {"$ref": "#/$defs/sha256"},
+        "message_size": {"type": "integer", "minimum": 1},
+        "lot_statement": {"type": "string", "minLength": 1},
+        "evidence_manifest_path": {"$ref": "#/$defs/repositoryPath"},
+        "evidence_manifest_sha256": {"$ref": "#/$defs/sha256"},
+        "publication_uri": {"type": "string", "pattern": "^https://[^\\s]+$"},
+        "custodian_reference": {"type": "string", "minLength": 1}
+      },
+      "required": ["reference", "kind", "name", "signatory", "signer_address", "signed_on", "signature_scheme", "signature", "message_path", "message_sha256", "message_size", "lot_statement", "evidence_manifest_path", "evidence_manifest_sha256", "publication_uri", "custodian_reference"],
+      "unevaluatedProperties": false
+    },
+    "bindingRow": {
+      "type": "object",
+      "description": "One executed binding restated from the superseded certificate, with the instrument this amendment adds.",
+      "properties": {
+        "object_id": {"type": "string", "pattern": "^6529NM\\.\\d{4}\\.\\d{3}\\.\\d+$"},
+        "status": {"const": "executed"},
+        "transfer_transaction": {"$ref": "#/$defs/transaction"},
+        "block_number": {"type": "integer", "minimum": 0},
+        "from": {"$ref": "#/$defs/address"},
+        "to": {"$ref": "#/$defs/address"},
+        "bound_at": {"type": "string", "format": "date-time"},
+        "instrument_sha256": {"$ref": "#/$defs/sha256"},
+        "added_instrument_sha256": {"$ref": "#/$defs/sha256"}
+      },
+      "required": ["object_id", "status", "transfer_transaction", "block_number", "from", "to", "bound_at", "instrument_sha256", "added_instrument_sha256"],
+      "unevaluatedProperties": false
+    },
+    "supersededStatement": {
+      "type": "object",
+      "description": "A statement in an envelope record whose current-view wording this amendment replaces. The record keeps the statement unchanged.",
+      "properties": {
+        "record_id": {"$ref": "https://6529networkmuseum.org/schemas/common-v1.json#/$defs/id"},
+        "path": {"$ref": "#/$defs/repositoryPath"},
+        "pointer": {"type": "string", "pattern": "^(?:/[A-Za-z0-9_]+)+$", "description": "RFC 6901 pointer into the record payload."},
+        "statement": {"type": "string", "minLength": 1},
+        "current_statement": {"type": "string", "minLength": 1}
+      },
+      "required": ["record_id", "path", "pointer", "statement", "current_statement"],
+      "unevaluatedProperties": false
+    },
+    "preservedStatement": {
+      "type": "object",
+      "description": "A statement that was accurate when made and that the later instrument now postdates. It is kept as written.",
+      "properties": {
+        "path": {"$ref": "#/$defs/repositoryPath"},
+        "pointer": {"type": ["string", "null"], "pattern": "^(?:/[A-Za-z0-9_]+)+$", "description": "RFC 6901 pointer into a JSON record, or null for exact text in a Markdown page."},
+        "statement": {"type": "string", "minLength": 1}
+      },
+      "required": ["path", "pointer", "statement"],
+      "unevaluatedProperties": false
+    }
+  },
+  "allOf": [
+    {"$ref": "https://6529networkmuseum.org/schemas/common-v1.json#/$defs/commonPayload"},
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {"const": "TITLE_BINDING_AMENDMENT"},
+        "schema_id": {"const": "0x0b26d494054c2bc7a20bc263d02e1739d31155057ebeac45a1ee7ce0bd9e83df"},
+        "record_id": {"type": "string", "pattern": "^6529NM\\.\\d{4}\\.\\d{3}\\.TITLE-AMD-\\d{2}$"},
+        "subject_id": {"$ref": "#/$defs/lotId"},
+        "accession_lot_id": {"$ref": "#/$defs/lotId"},
+        "supersedes": {"type": "string", "pattern": "^6529NM-ACC-\\d{4}-\\d{3}$"},
+        "prior_payload_sha256": {"$ref": "#/$defs/sha256", "description": "payload_sha256 of the superseded certificate when this amendment was made."},
+        "title_instrument": {"$ref": "#/$defs/titleInstrument"},
+        "title_bindings": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/bindingRow"}},
+        "superseded_statements": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/supersededStatement"}},
+        "preserved_statements": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/preservedStatement"}},
+        "record_effect": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "non_claims": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+      },
+      "required": ["accession_lot_id", "supersedes", "supersession_reason", "prior_payload_sha256", "title_instrument", "title_bindings", "superseded_statements", "preserved_statements", "record_effect", "non_claims", "evidence_refs"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

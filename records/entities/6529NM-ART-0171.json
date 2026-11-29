@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa2ff974e60565e4799caa8b6bddbc31a80a6708b66fb5427b8e6271aa726313f"
+      "digest": "0x5be6d82636f39899be11e1a8109abd523892fccdb7e562d17943b8e5be605c0e"
     },
-    "effectiveAt": 1795964400,
+    "effectiveAt": 1795966020,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": "/museum/network/artists/grayson-lauffenburger",
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T15:00:00Z",
+      "observed_at": "2026-11-29T15:27:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T15:00:00Z",
-    "effective_at": "2026-11-29T15:00:00Z",
+    "created_at": "2026-11-29T15:27:00Z",
+    "effective_at": "2026-11-29T15:27:00Z",
     "entity_id": "6529NM-ART-0171",
     "entity_status": "review_pending",
     "entity_type": "ARTIST",
@@ -34,7 +34,7 @@
       {
         "evidence_class": "E",
         "label": "Grayson Lauffenburger artist-practice study",
-        "observed_at": "2026-11-29T15:00:00Z",
+        "observed_at": "2026-11-29T15:27:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md"
       },
       {
@@ -58,19 +58,19 @@
       {
         "evidence_class": "B",
         "label": "Grayson Lauffenburger, information and contact",
-        "observed_at": "2026-11-29T14:55:00Z",
+        "observed_at": "2026-11-29T15:20:00Z",
         "uri": "https://www.graysonlauffenburger.com/information"
       },
       {
         "evidence_class": "B",
         "label": "Grayson Lauffenburger, SK876",
-        "observed_at": "2026-11-29T14:55:00Z",
+        "observed_at": "2026-11-29T15:20:00Z",
         "uri": "https://www.graysonlauffenburger.com/sk876"
       }
     ],
-    "observed_at": "2026-11-29T15:00:00Z",
+    "observed_at": "2026-11-29T15:27:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:e17cc9844b172397a34c73db4f7bf3c31b12fc45953d684e480e544401d3cfb8",
+    "payload_sha256": "sha256:a829ebad0923e4ac2ceb473127232629ae394b01d30ada7670cd267324c68f39",
     "preferred_label": "Grayson Lauffenburger",
     "profile": {
       "authority": {
@@ -82,7 +82,7 @@
           {
             "evidence_class": "E",
             "label": "Grayson Lauffenburger artist-practice study",
-            "observed_at": "2026-11-29T15:00:00Z",
+            "observed_at": "2026-11-29T15:27:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md"
           },
           {
@@ -106,13 +106,13 @@
           {
             "evidence_class": "B",
             "label": "Grayson Lauffenburger, information and contact",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://www.graysonlauffenburger.com/information"
           },
           {
             "evidence_class": "B",
             "label": "Grayson Lauffenburger, SK876",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://www.graysonlauffenburger.com/sk876"
           }
         ]
@@ -123,7 +123,7 @@
             {
               "evidence_class": "B",
               "label": "Grayson Lauffenburger, information and contact",
-              "observed_at": "2026-11-29T14:55:00Z",
+              "observed_at": "2026-11-29T15:20:00Z",
               "uri": "https://www.graysonlauffenburger.com/information"
             },
             {
@@ -160,37 +160,37 @@
       "practice": {
         "areas": [
           "portraiture",
-          "commercial and sports photography",
-          "documentary series",
-          "film photography"
+          "sports photography",
+          "commercial photography",
+          "documentary photography"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
             "label": "Grayson Lauffenburger artist-practice study",
-            "observed_at": "2026-11-29T15:00:00Z",
+            "observed_at": "2026-11-29T15:27:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md"
           },
           {
             "evidence_class": "B",
             "label": "Grayson Lauffenburger, information and contact",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://www.graysonlauffenburger.com/information"
           },
           {
             "evidence_class": "B",
             "label": "Grayson Lauffenburger, SK876",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://www.graysonlauffenburger.com/sk876"
           },
           {
             "evidence_class": "B",
             "label": "Grayson Lauffenburger, GEOMETRY, artist's text",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://eth.blockscout.com/api/v2/tokens/0x10551a9bCF027F451631c204548cB72005517E17/instances/1"
           }
         ],
-        "summary": "Grayson Lauffenburger is a photographer from California, based in Berlin, whose commercial, sports and documentary portraits reduce a picture to one figure in a plain or geometric frame. His series SK876 records skateboarding culture and portraits in Kingston, Jamaica."
+        "summary": "Grayson Lauffenburger, a photographer from California based in Berlin, reduces his commercial, sports and documentary portraits to one figure in a plain or geometric frame. The Museum holds two of his WHO WE ARE portraits, Ben Boama in profile in Berlin and Francesco Vincenti behind a window grid in Prague, and SK876_02, a boy holding a skateboard behind his head in Kingston, Jamaica."
       },
       "profile_type": "ARTIST"
     },
@@ -215,7 +215,7 @@
         {
           "evidence_class": "E",
           "label": "Grayson Lauffenburger artist-practice study",
-          "observed_at": "2026-11-29T15:00:00Z",
+          "observed_at": "2026-11-29T15:27:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md"
         },
         {
@@ -239,17 +239,17 @@
         {
           "evidence_class": "B",
           "label": "Grayson Lauffenburger, information and contact",
-          "observed_at": "2026-11-29T14:55:00Z",
+          "observed_at": "2026-11-29T15:20:00Z",
           "uri": "https://www.graysonlauffenburger.com/information"
         },
         {
           "evidence_class": "B",
           "label": "Grayson Lauffenburger, SK876",
-          "observed_at": "2026-11-29T14:55:00Z",
+          "observed_at": "2026-11-29T15:20:00Z",
           "uri": "https://www.graysonlauffenburger.com/sk876"
         }
       ],
-      "observed_at": "2026-11-29T15:00:00Z",
+      "observed_at": "2026-11-29T15:27:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0171",

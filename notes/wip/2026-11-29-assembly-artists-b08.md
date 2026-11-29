@@ -6,8 +6,11 @@ Grayson Lauffenburger, Mike Palmowski, Mehdi Nazeri, Wim Van Cappellen, Mia
 Forrest and Livia Elektra. Each has an AGENT record, an ARTIST record and an
 artist-practice study in
 `records/accessions/6529NM.2026.007/public/artists/`, with the same sections
-for all seven: practice and development, bodies of work, the work or works in
-this gift, sources.
+for all seven: Career, Series, In the Assembly Collection, Sources, Record (how
+each work was issued, its stated terms, the authority record) and Publication
+details. Each study opens on its thesis. AGENT `role_contexts` is
+`["photographer"]`; the ARTIST summary names the artist and the work the Museum
+holds.
 
 ## Records
 

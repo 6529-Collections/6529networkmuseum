@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe8aac704d7e5cf9daf506871a440e44e72c9c400de45f8fde8248407fe1c5d41"
+      "digest": "0xb65d47463b872d74bd02004afff6d6e4cd3022527f8c01a7f61d895a364c35d3"
     },
-    "effectiveAt": 1795964400,
+    "effectiveAt": 1795966020,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": null,
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T15:00:00Z",
+      "observed_at": "2026-11-29T15:27:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T15:00:00Z",
-    "effective_at": "2026-11-29T15:00:00Z",
+    "created_at": "2026-11-29T15:27:00Z",
+    "effective_at": "2026-11-29T15:27:00Z",
     "entity_id": "6529NM-AGT-0172",
     "entity_status": "review_pending",
     "entity_type": "AGENT",
@@ -40,19 +40,19 @@
       {
         "evidence_class": "B",
         "label": "Mike Palmowski, website",
-        "observed_at": "2026-11-29T14:55:00Z",
+        "observed_at": "2026-11-29T15:20:00Z",
         "uri": "https://mikepalmowski.com/"
       },
       {
         "evidence_class": "B",
         "label": "Mike Palmowski, Foundation profile (archived November 2021)",
-        "observed_at": "2026-11-29T14:55:00Z",
+        "observed_at": "2026-11-29T15:20:00Z",
         "uri": "https://web.archive.org/web/20211108074505/https://foundation.app/@mikepalmowski"
       }
     ],
-    "observed_at": "2026-11-29T15:00:00Z",
+    "observed_at": "2026-11-29T15:27:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:bf9ce6c58418df8b042cba4c46c55319c3d39cd3132da94b410960810dae349a",
+    "payload_sha256": "sha256:33da13e5dedc7e0eb76ff68fda8e322ba7dc592ced7be46c994527d450aa1a19",
     "preferred_label": "Mike Palmowski",
     "profile": {
       "agent_kind": "PERSON",
@@ -69,13 +69,13 @@
           {
             "evidence_class": "B",
             "label": "Mike Palmowski, website",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://mikepalmowski.com/"
           },
           {
             "evidence_class": "B",
             "label": "Mike Palmowski, Foundation profile (archived November 2021)",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://web.archive.org/web/20211108074505/https://foundation.app/@mikepalmowski"
           }
         ]
@@ -86,7 +86,7 @@
             {
               "evidence_class": "B",
               "label": "Mike Palmowski, website",
-              "observed_at": "2026-11-29T14:55:00Z",
+              "observed_at": "2026-11-29T15:20:00Z",
               "uri": "https://mikepalmowski.com/"
             },
             {
@@ -116,8 +116,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator of a work in lot 6529NM.2026.007"
+        "photographer"
       ]
     },
     "public_slug": null,
@@ -145,17 +144,17 @@
         {
           "evidence_class": "B",
           "label": "Mike Palmowski, website",
-          "observed_at": "2026-11-29T14:55:00Z",
+          "observed_at": "2026-11-29T15:20:00Z",
           "uri": "https://mikepalmowski.com/"
         },
         {
           "evidence_class": "B",
           "label": "Mike Palmowski, Foundation profile (archived November 2021)",
-          "observed_at": "2026-11-29T14:55:00Z",
+          "observed_at": "2026-11-29T15:20:00Z",
           "uri": "https://web.archive.org/web/20211108074505/https://foundation.app/@mikepalmowski"
         }
       ],
-      "observed_at": "2026-11-29T15:00:00Z",
+      "observed_at": "2026-11-29T15:27:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-AGT-0172",

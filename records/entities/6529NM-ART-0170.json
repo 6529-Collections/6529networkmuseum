@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa8cdbaf04690bafd6ff4d7022f8d79cf8d5948520938d0fa3abf24022d6a493d"
+      "digest": "0xbd8e387d21e67b1fdf92d59f8bb1217bc67b5e415a4426eb965878c2612b58bd"
     },
-    "effectiveAt": 1795964400,
+    "effectiveAt": 1795966020,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": "/museum/network/artists/josip-artukovic",
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T15:00:00Z",
+      "observed_at": "2026-11-29T15:27:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T15:00:00Z",
-    "effective_at": "2026-11-29T15:00:00Z",
+    "created_at": "2026-11-29T15:27:00Z",
+    "effective_at": "2026-11-29T15:27:00Z",
     "entity_id": "6529NM-ART-0170",
     "entity_status": "review_pending",
     "entity_type": "ARTIST",
@@ -34,7 +34,7 @@
       {
         "evidence_class": "E",
         "label": "Josip Artuković artist-practice study",
-        "observed_at": "2026-11-29T15:00:00Z",
+        "observed_at": "2026-11-29T15:27:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/josip-artukovic-artist-practice.md"
       },
       {
@@ -52,19 +52,19 @@
       {
         "evidence_class": "B",
         "label": "PhMuseum, Josip Artuković profile",
-        "observed_at": "2026-11-29T14:55:00Z",
+        "observed_at": "2026-11-29T15:20:00Z",
         "uri": "https://phmuseum.com/u/artukovic-1"
       },
       {
         "evidence_class": "D",
         "label": "Obscura, Tea Soaked Madeleines: An Interview with Josip Artuković (22 March 2022)",
-        "observed_at": "2026-11-29T14:55:00Z",
+        "observed_at": "2026-11-29T15:20:00Z",
         "uri": "https://paragraph.com/@obscuradao/tea-soaked-madeleines-an-interview-with-josip-artukovi"
       }
     ],
-    "observed_at": "2026-11-29T15:00:00Z",
+    "observed_at": "2026-11-29T15:27:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:2041fc0396e47aca8e0d01e57b322b25ce8c370dd6eccf36f2f99721194e4589",
+    "payload_sha256": "sha256:b3866195c12f4949daee820cd358393ae9873ecaee72c114222cf203acefcaff",
     "preferred_label": "Josip Artuković",
     "profile": {
       "authority": {
@@ -76,7 +76,7 @@
           {
             "evidence_class": "E",
             "label": "Josip Artuković artist-practice study",
-            "observed_at": "2026-11-29T15:00:00Z",
+            "observed_at": "2026-11-29T15:27:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/josip-artukovic-artist-practice.md"
           },
           {
@@ -94,13 +94,13 @@
           {
             "evidence_class": "B",
             "label": "PhMuseum, Josip Artuković profile",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://phmuseum.com/u/artukovic-1"
           },
           {
             "evidence_class": "D",
             "label": "Obscura, Tea Soaked Madeleines: An Interview with Josip Artuković (22 March 2022)",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://paragraph.com/@obscuradao/tea-soaked-madeleines-an-interview-with-josip-artukovi"
           }
         ]
@@ -117,7 +117,7 @@
             {
               "evidence_class": "B",
               "label": "PhMuseum, Josip Artuković profile",
-              "observed_at": "2026-11-29T14:55:00Z",
+              "observed_at": "2026-11-29T15:20:00Z",
               "uri": "https://phmuseum.com/u/artukovic-1"
             }
           ],
@@ -160,50 +160,49 @@
       ],
       "practice": {
         "areas": [
-          "fine art photography",
           "portraiture",
-          "family and memory",
+          "staged photography",
           "black-and-white photography"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
             "label": "Josip Artuković artist-practice study",
-            "observed_at": "2026-11-29T15:00:00Z",
+            "observed_at": "2026-11-29T15:27:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/josip-artukovic-artist-practice.md"
           },
           {
             "evidence_class": "B",
             "label": "PhMuseum, Josip Artuković profile",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://phmuseum.com/u/artukovic-1"
           },
           {
             "evidence_class": "B",
             "label": "PhMuseum, Tea Soaked Madeleines",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://phmuseum.com/projects/tea-soaked-madeleines"
           },
           {
             "evidence_class": "B",
             "label": "ArtConnect, Josip Artuković",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://www.artconnect.com/josip-artukovic-5ax-AlT9hpryrJT-zG_sl"
           },
           {
             "evidence_class": "D",
             "label": "Obscura, Tea Soaked Madeleines: An Interview with Josip Artuković (22 March 2022)",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://paragraph.com/@obscuradao/tea-soaked-madeleines-an-interview-with-josip-artukovi"
           },
           {
             "evidence_class": "D",
             "label": "Obscura, Introducing the Obscura Foundry Commission (18 March 2022)",
-            "observed_at": "2026-11-29T14:55:00Z",
+            "observed_at": "2026-11-29T15:20:00Z",
             "uri": "https://paragraph.com/@obscuradao/introducing-the-obscura-foundry-commission"
           }
         ],
-        "summary": "Josip Artuković is a Croatian photographer whose black-and-white work treats memory as an inheritance held in ordinary objects and in the bearing of the people who carry it. His series Tea Soaked Madeleines, commissioned by Obscura in 2022, stages members of his family and the objects of their house in eastern Croatia; his portraits set single sitters against a plain ground."
+        "summary": "Josip Artuković, a Croatian photographer born in 1993, photographs his family and the objects of their house in eastern Croatia as carriers of inherited memory, and makes black-and-white studio portraits against a plain ground. The Museum holds Tea Soaked Madeleines #6 (2022), two cupped hands holding a teaspoon against a dark sky, and his WHO WE ARE portraits of the photographers Till Janz and Simon Roberts."
       },
       "profile_type": "ARTIST"
     },
@@ -228,7 +227,7 @@
         {
           "evidence_class": "E",
           "label": "Josip Artuković artist-practice study",
-          "observed_at": "2026-11-29T15:00:00Z",
+          "observed_at": "2026-11-29T15:27:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/josip-artukovic-artist-practice.md"
         },
         {
@@ -246,17 +245,17 @@
         {
           "evidence_class": "B",
           "label": "PhMuseum, Josip Artuković profile",
-          "observed_at": "2026-11-29T14:55:00Z",
+          "observed_at": "2026-11-29T15:20:00Z",
           "uri": "https://phmuseum.com/u/artukovic-1"
         },
         {
           "evidence_class": "D",
           "label": "Obscura, Tea Soaked Madeleines: An Interview with Josip Artuković (22 March 2022)",
-          "observed_at": "2026-11-29T14:55:00Z",
+          "observed_at": "2026-11-29T15:20:00Z",
           "uri": "https://paragraph.com/@obscuradao/tea-soaked-madeleines-an-interview-with-josip-artukovi"
         }
       ],
-      "observed_at": "2026-11-29T15:00:00Z",
+      "observed_at": "2026-11-29T15:27:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0170",

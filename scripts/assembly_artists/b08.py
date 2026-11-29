@@ -19,8 +19,8 @@ from __future__ import annotations
 
 LOT = "6529NM.2026.007"
 STUDY_ROOT = f"records/accessions/{LOT}/public/artists"
-CONSTRUCTED_AT = "2026-11-29T15:00:00Z"
-WEB_AT = "2026-11-29T14:55:00Z"
+CONSTRUCTED_AT = "2026-11-29T15:27:00Z"
+WEB_AT = "2026-11-29T15:20:00Z"
 AUTHORITY_AT = "2026-11-29T14:40:00Z"
 
 
@@ -106,7 +106,7 @@ ELEKTRA_FORBES = web("Forbes Brasil, De discos a NFTs (25 May 2022)", "https://f
 ELEKTRA_OLHAR = web("Olhar Digital, Artistas brasileiros se rendem de vez aos NFTs (27 October 2022)", "https://olhardigital.com.br/2022/10/27/colunistas/artistas-brasileiros-se-rendem-de-vez-aos-nfts/", "D")
 ELEKTRA_SUPERRARE = web("SuperRare, Livia Elektra", "https://superrare.com/elektra")
 
-PHOTOGRAPHER_ROLES = ["photographer", f"creator of a work in lot {LOT}"]
+PHOTOGRAPHER_ROLES = ["photographer"]
 
 BATCH = {
     "batch": "B08",
@@ -122,8 +122,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "provisional",
             "study": study("josip-artukovic"),
-            "summary": "Josip Artuković is a Croatian photographer whose black-and-white work treats memory as an inheritance held in ordinary objects and in the bearing of the people who carry it. His series Tea Soaked Madeleines, commissioned by Obscura in 2022, stages members of his family and the objects of their house in eastern Croatia; his portraits set single sitters against a plain ground.",
-            "areas": ["fine art photography", "portraiture", "family and memory", "black-and-white photography"],
+            "summary": "Josip Artuković, a Croatian photographer born in 1993, photographs his family and the objects of their house in eastern Croatia as carriers of inherited memory, and makes black-and-white studio portraits against a plain ground. The Museum holds Tea Soaked Madeleines #6 (2022), two cupped hands holding a teaspoon against a dark sky, and his WHO WE ARE portraits of the photographers Till Janz and Simon Roberts.",
+            "areas": ["portraiture", "staged photography", "black-and-white photography"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [ARTUKOVIC_TSM6, ARTUKOVIC_WWA10, ARTUKOVIC_PHMUSEUM, ARTUKOVIC_INTERVIEW],
             "practice_sources": [ARTUKOVIC_PHMUSEUM, ARTUKOVIC_PROJECT, ARTUKOVIC_ARTCONNECT, ARTUKOVIC_INTERVIEW, ARTUKOVIC_FOUNDRY],
@@ -141,8 +141,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "provisional",
             "study": study("grayson-lauffenburger"),
-            "summary": "Grayson Lauffenburger is a photographer from California, based in Berlin, whose commercial, sports and documentary portraits reduce a picture to one figure in a plain or geometric frame. His series SK876 records skateboarding culture and portraits in Kingston, Jamaica.",
-            "areas": ["portraiture", "commercial and sports photography", "documentary series", "film photography"],
+            "summary": "Grayson Lauffenburger, a photographer from California based in Berlin, reduces his commercial, sports and documentary portraits to one figure in a plain or geometric frame. The Museum holds two of his WHO WE ARE portraits, Ben Boama in profile in Berlin and Francesco Vincenti behind a window grid in Prague, and SK876_02, a boy holding a skateboard behind his head in Kingston, Jamaica.",
+            "areas": ["portraiture", "sports photography", "commercial photography", "documentary photography"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [LAUFFENBURGER_WWA34, LAUFFENBURGER_WWA200_95, LAUFFENBURGER_SK876_02, LAUFFENBURGER_SITE, LAUFFENBURGER_SK876],
             "practice_sources": [LAUFFENBURGER_SITE, LAUFFENBURGER_SK876, LAUFFENBURGER_GEOMETRY],
@@ -159,8 +159,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "provisional",
             "study": study("mike-palmowski"),
-            "summary": "Mike Palmowski is a German commercial and fashion photographer who works on 35mm and medium-format film and builds his pictures from coloured light and the held pause of a scene. His personal series include Mallorca Bloom and Simpler Days (2021).",
-            "areas": ["fashion photography", "portraiture", "street photography", "colour film photography"],
+            "summary": "Mike Palmowski, a German commercial and fashion photographer, works on 35mm and medium-format film and builds his pictures from coloured light and a held pause. The Museum holds his WHO WE ARE portrait of the model Jasmin Stock in Leipzig, her chin on her hands, lit red against a green room.",
+            "areas": ["fashion photography", "portraiture", "street photography", "film photography"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [PALMOWSKI_WWA200_108, PALMOWSKI_SITE, PALMOWSKI_FOUNDATION],
             "practice_sources": [PALMOWSKI_SITE, PALMOWSKI_PERSONAL, PALMOWSKI_FOUNDATION, PALMOWSKI_MALLORCA],
@@ -177,8 +177,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("mehdi-nazeri"),
-            "summary": "Mehdi Nazeri is an Iranian documentary photographer, born in Bandar Abbas in 1988 and based in Dubai, who follows single lives and places in southern Iran over long periods. His projects record the red ochre miners of Hormuz Island, the margins of Bandar Abbas and child labour in the brick kilns near Isfahan.",
-            "areas": ["documentary photography", "portraiture", "southern Iran", "labour and social conditions"],
+            "summary": "Mehdi Nazeri, an Iranian documentary photographer born in Bandar Abbas in 1988, follows single lives in southern Iran, from the red ochre miners of Hormuz to families on the margins of Bandar Abbas. The Museum holds his WHO WE ARE portrait of Aqil, a dancer and dress designer who lives on Hormuz, in a black turban against a pink wall.",
+            "areas": ["documentary photography", "portraiture", "photography teaching"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [NAZERI_WWA200_179, NAZERI_ABOUT, wikidata("Q33060537")],
             "practice_sources": [NAZERI_ABOUT, NAZERI_PROJECTS, NAZERI_MOSCOW, NAZERI_REFOCUS],
@@ -196,8 +196,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("wim-van-cappellen"),
-            "summary": "Wim Van Cappellen is a Belgian photographer, born in Antwerp, who covered conflicts and disasters for the Paris agency REA in the 1990s and later helped run the Brussels press agency Reporters. Since returning to photography during the pandemic he has made portraits and reportage in Belgium and works with the photography platform Obscura, which names him among its founders.",
-            "areas": ["photojournalism", "portraiture", "reportage", "photography curation"],
+            "summary": "Wim Van Cappellen, a Belgian photographer born in Antwerp, covered conflicts and disasters for the Paris agency REA in the 1990s before helping to run the Brussels agency Reporters. The Museum holds his WHO WE ARE portrait of his mother, Mia Van Rooy, at eighty-eight, with a cane and a laptop beside a ditch in the fog at Kieldrecht.",
+            "areas": ["photojournalism", "portraiture", "reportage"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [VAN_CAPPELLEN_WWA49, VAN_CAPPELLEN_ABOUT, wikidata("Q97000389")],
             "practice_sources": [VAN_CAPPELLEN_HOME, VAN_CAPPELLEN_ABOUT, VAN_CAPPELLEN_OBSCURA, VAN_CAPPELLEN_TWT, VELLUM_LA],
@@ -215,8 +215,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "provisional",
             "study": study("mia-forrest"),
-            "summary": "Mia Forrest is an Australian artist trained in music and film whose photographs and moving images cut and stretch time, from slit-scan studies of flowers to portraits assembled from several moments. Her later work uses natural processes, such as plant biodata and sound-driven pigment, as the systems that generate her images.",
-            "areas": ["photography", "moving image and slit-scan", "generative systems", "botanical subjects"],
+            "summary": "Mia Forrest, an Australian artist trained in music and film, cuts and stretches time in her images, from slit-scan studies of flowers to works patterned by the electrical rhythms of plants. The Museum holds her WHO WE ARE portrait of URTH (2022), a studio sitting cut into bands taken at different moments.",
+            "areas": ["photography", "moving image", "slit-scan imaging", "textile", "works on paper"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [FORREST_WWA41, FORREST_SITE, FORREST_SITE_2022],
             "practice_sources": [FORREST_SITE, FORREST_SITE_2022, FORREST_BLOOM, FORREST_SEASONS],
@@ -233,8 +233,8 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("livia-elektra"),
-            "summary": "Livia Elektra is a Brazilian photographer and musician, the singer of the bands Fake Number and VENVS, known for her photographs for single and album covers and music videos. Her portraits and NFT works pair a single face and warm light with texts written like lyrics.",
-            "areas": ["portrait photography", "music photography", "photography and song"],
+            "summary": "Livia Elektra, a Brazilian photographer and musician, sang with the bands Fake Number and VENVS and photographs single and album covers and music videos. The Museum holds her WHO WE ARE portrait of Myllena Dalla in São Paulo (2022), a face half lit in amber behind a veil of blurred light.",
+            "areas": ["portrait photography", "music photography", "songwriting"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [ELEKTRA_WWA29, ELEKTRA_WWA200_79, ELEKTRA_FORBES, wikidata("Q111838327")],
             "practice_sources": [ELEKTRA_WWA200_79, ELEKTRA_FORBES, ELEKTRA_OLHAR, ELEKTRA_SUPERRARE],
