@@ -61,7 +61,7 @@ DECISION: Source = ("The 6529 Network's vote of 6 November 2026 for the gift of 
 # The proposal text names Summer Wagner, Maria Lax and Matthew Porter among the
 # staged photographers; the token metadata of their works does not.
 PROPOSAL: Source = (
-    "Proposal of the gift of The Assembly Collection, which names the artist",
+    "Proposal for the gift of The Assembly Collection, which names the artist",
     "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac",
     DECISION_AT,
     "B",

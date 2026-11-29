@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf8ebfb8c5f82e1c82fef82de90a2eaecd97ab692888d1bf2e488e93eedcd4b68"
+      "digest": "0x85e209f904e7d8e41ab9d2b37fc21c140cd6abfab5f4bb063bc1c29971bc7c8b"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:92e7ca302e8583a8436a509756f0ff45cad6eef40c0d425d8069ff9eb51237b0",
+    "payload_sha256": "sha256:831960142adbc45480b693fe1da2e9c15fe8d2f5c38e383f0061a56510be5a6f",
     "preferred_label": "Matthew Porter",
     "profile": {
       "agent_kind": "PERSON",
@@ -74,7 +74,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Proposal of the gift of The Assembly Collection, which names the artist",
+            "label": "Proposal for the gift of The Assembly Collection, which names the artist",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
@@ -122,7 +122,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Proposal of the gift of The Assembly Collection, which names the artist",
+              "label": "Proposal for the gift of The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:21:05.128Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }

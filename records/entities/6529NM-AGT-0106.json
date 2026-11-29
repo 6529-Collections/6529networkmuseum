@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0b3c8cec278b30d65a47211f6308bfde5532777c3e88ea5e63b51c5cb1042151"
+      "digest": "0x13ee02c866bc5c0a5fececc9bfb68585381f960aec3e8e361f7fc218fecaa1b4"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:20e53a38803c73ee45a3a5aad033d606b7e2ed6fb33a558d358c225b1e5deac0",
+    "payload_sha256": "sha256:d9f419187e6b3ec7bed39dad81725022d38e891ff45f66f018a4d5d9c7cc75b4",
     "preferred_label": "Maria Lax",
     "profile": {
       "agent_kind": "PERSON",
@@ -56,7 +56,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Proposal of the gift of The Assembly Collection, which names the artist",
+            "label": "Proposal for the gift of The Assembly Collection, which names the artist",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
@@ -116,7 +116,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Proposal of the gift of The Assembly Collection, which names the artist",
+              "label": "Proposal for the gift of The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:21:05.128Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }

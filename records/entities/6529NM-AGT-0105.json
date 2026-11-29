@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1f4b29c3fa87ab65d7a023d13708b0ef1759876dde0829ccab91d42d1a961f3c"
+      "digest": "0xc0a485f2cdb4e64244a5f6feffe37d5e75dc26416e8035051e928a868ecd6ef7"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:1b117bbcbbffbf4f61f5f0b7628564e07504d3d3d195df2b1c9fd8796386ce9b",
+    "payload_sha256": "sha256:ce80f0a03df3f4c3aa4e1f56a989f3e4d321b4c16e566667f3856085cd26abc1",
     "preferred_label": "Summer Wagner",
     "profile": {
       "agent_kind": "PERSON",
@@ -56,7 +56,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Proposal of the gift of The Assembly Collection, which names the artist",
+            "label": "Proposal for the gift of The Assembly Collection, which names the artist",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
           },
@@ -110,7 +110,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Proposal of the gift of The Assembly Collection, which names the artist",
+              "label": "Proposal for the gift of The Assembly Collection, which names the artist",
               "observed_at": "2026-11-29T13:21:05.128Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
