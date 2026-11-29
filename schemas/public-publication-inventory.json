@@ -131,6 +131,22 @@
       "records/accessions/6529NM.2026.007/public/gift-acceptance-authorization.md",
       "records/accessions/6529NM.2026.007/public/gift-and-acquisition.md",
       "records/accessions/6529NM.2026.007/public/gift-schedule.md",
+      "records/accessions/6529NM.2026.007/public/series/aeroglyph-variations.md",
+      "records/accessions/6529NM.2026.007/public/series/alejandro-cartagena-archive.md",
+      "records/accessions/6529NM.2026.007/public/series/apiary.md",
+      "records/accessions/6529NM.2026.007/public/series/bastard-countryside.md",
+      "records/accessions/6529NM.2026.007/public/series/dog-days-bogota.md",
+      "records/accessions/6529NM.2026.007/public/series/dream-house.md",
+      "records/accessions/6529NM.2026.007/public/series/gods-people.md",
+      "records/accessions/6529NM.2026.007/public/series/in-translation.md",
+      "records/accessions/6529NM.2026.007/public/series/library-of-obsolescence.md",
+      "records/accessions/6529NM.2026.007/public/series/magnum-photos-75-assembly.md",
+      "records/accessions/6529NM.2026.007/public/series/privileged-mediocrity.md",
+      "records/accessions/6529NM.2026.007/public/series/serce-matki.md",
+      "records/accessions/6529NM.2026.007/public/series/southern-horror.md",
+      "records/accessions/6529NM.2026.007/public/series/the-afronauts.md",
+      "records/accessions/6529NM.2026.007/public/series/the-endings.md",
+      "records/accessions/6529NM.2026.007/public/series/who-we-are.md",
       "records/accessions/6529NM.2026.007/public/source-and-chronology.md",
       "records/entities/6529NM-ACC-ENT-0001.json",
       "records/entities/6529NM-ACC-ENT-0002.json",
@@ -663,7 +679,7 @@
   "counts": {
     "approved_public_media": 63,
     "public_assembly_control_document": 133,
-    "public_curatorial_manuscript": 140,
+    "public_curatorial_manuscript": 156,
     "public_entity_record": 136,
     "public_media_source_manifest": 4,
     "public_relation_record": 233,
@@ -1991,6 +2007,118 @@
       "delivery_role": "assembly_document",
       "kind": "public_curatorial_manuscript",
       "path": "records/accessions/6529NM.2026.007/public/gift-schedule.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/aeroglyph-variations.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/alejandro-cartagena-archive.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/apiary.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/bastard-countryside.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/dog-days-bogota.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/dream-house.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/gods-people.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/in-translation.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/library-of-obsolescence.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/magnum-photos-75-assembly.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/privileged-mediocrity.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/serce-matki.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/southern-horror.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/the-afronauts.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/the-endings.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/series/who-we-are.md",
       "required_in_catalog": true
     },
     {
@@ -5642,8 +5770,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0x335c82278ba170ef33feacf4fc57ade3525ce536bfc78382e3d22f8810ac0ceb",
-    "body_sha256": "sha256:cc7650691821f2f1b46b19563287c97219d1350a93447da5fdad6da0f4450129",
+    "body_keccak256": "0x1451d0a69704140e0753052db507651a4286b3ad8840d2e7454526d5a4dca349",
+    "body_sha256": "sha256:c4e9704da90e3d025a5155c733180ed252e610370b7058d96d32318e89469123",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",

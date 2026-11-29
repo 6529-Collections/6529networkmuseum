@@ -17,6 +17,7 @@ from typing import Any
 from Crypto.Hash import keccak
 
 from canonical import canonicalize
+import assembly_curatorial_007
 
 ROOT = Path(__file__).resolve().parent.parent
 ENTITIES_DIR = ROOT / "records" / "entities"
@@ -178,6 +179,8 @@ IDENTITY_BINDING_ENTITY_TYPES = (
     "MEDIA_REFERENCE",
 )
 IDENTITY_BINDING_AUXILIARY_TYPES = ("WORK_LIFECYCLE_OBSERVATION",)
+# Constructor IDs of the lot 6529NM.2026.007 batch modules (objects, artists, curatorial, media).
+ASSEMBLY_CONSTRUCTOR_PREFIX = "claude-task:assembly-"
 IDENTITY_BINDING_TYPES = (*IDENTITY_BINDING_ENTITY_TYPES, *IDENTITY_BINDING_AUXILIARY_TYPES)
 
 
@@ -1911,6 +1914,9 @@ def build_records(
         rights_id = casey_media_corrections[object_id]["rights_record_id"]
         add_relation(f"6529NM-REL-{relation_number:04d}", "ENTITY_HAS_MEDIA", work_id, casey_still_media_ids_by_object[object_id], {"media_context": "primary", "display_order": 1}, CASEY_MEDIA_AT, [object_id, rights_id, "6529NM.2026.001.VO-01", CASEY_MEDIA_AMENDMENT_ID], [source_evidence("Append-only Casey primary still relation", CASEY_MEDIA_AMENDMENT_ID, CASEY_MEDIA_AT)])
         relation_number += 1
+    # Assembly series, platforms and Curated Acquisition. This runs after every
+    # module that builds Assembly Works, because it joins those Works to them.
+    assembly_curatorial_007.add_records(sys.modules[__name__], records, relation_indexes, used_relation_keys, identity_inventory)
     generated_entities = [record["payload"] for relative, record in records.items() if relative.startswith("records/entities/")]
     actual_entity_types = {payload["entity_type"] for payload in generated_entities}
     if actual_entity_types != set(IDENTITY_BINDING_ENTITY_TYPES):
@@ -2083,6 +2089,15 @@ def infer_existing_review_arguments(
         payload = record.get("payload") if isinstance(record, dict) else None
         if not isinstance(payload, dict):
             raise ValueError(f"existing generated record has no payload: {relative}")
+        # Lot 6529NM.2026.007 (The Assembly Collection) projections are built by
+        # independently constructed batch modules after the reviewed graph. They
+        # stay review pending; replay never promotes them with the earlier review.
+        constructor = payload.get("constructor") if isinstance(payload.get("constructor"), dict) else {}
+        if (
+            payload.get("record_status") == "review_pending"
+            and str(constructor.get("id", "")).startswith(ASSEMBLY_CONSTRUCTOR_PREFIX)
+        ):
+            continue
         record_status = payload.get("record_status")
         review_status = payload.get("review_status")
         reviewer = payload.get("reviewer")
