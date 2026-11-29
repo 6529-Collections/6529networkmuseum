@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe3e47f982b5623214f84a98c7e7d123b620db3dacc86bc01cb57b0628d697ed3"
+      "digest": "0x23d502f5840af2719c46a6b7b75c93e0e35aca3edf5c96ec62c4c4f19df60b38"
     },
     "effectiveAt": 1795959126,
     "recordType": "ACCESSION_PROGRAM",
@@ -178,7 +178,7 @@
       {
         "label": "Terraforms authorization evidence package",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/terraforms-acquisition-authorization/summary.json",
-        "sha256": "sha256:0537415b553da2cd48ad9624107b99ee29106c1ae499ca2cf91a6d9f5f667c1f",
+        "sha256": "sha256:6fc7bddffaa378f9195c1f1f71846b6a1567e64c7da4bb4b8da41ef72630055f",
         "observed_at": "2026-11-29T13:32:06Z",
         "evidence_class": "A"
       },
@@ -194,6 +194,6 @@
       "program_text": "records/programs/6529NM-AP-03/README.md",
       "evidence_package": "evidence/terraforms-acquisition-authorization/summary.json"
     },
-    "payload_sha256": "sha256:5b5d344b34ed415b44cb2e16aa6fc5890f95b583bccdb97397df26fa402f1ba2"
+    "payload_sha256": "sha256:430e9c48bfda1795e8bae3315ed0d8b75f9b04389bfff4e0ff73c5cfc85e61c5"
   }
 }

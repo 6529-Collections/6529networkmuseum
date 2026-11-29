@@ -113,14 +113,16 @@
       "size": 102
     },
     {
-      "path": "raw/main-stage-drop/sha256-92993b2e79467b1555a5353d94e6ea0a08b94cda96bdfc5d4076ef26f000d78e.json",
+      "path": "raw/main-stage-drop/sha256-756d521b6f136fc24d4766a8adf58fc8c714bdf7d3ca7d01b2c14eb591fbe587.json",
       "kind": "main-stage-drop",
       "request": {
-        "endpoint": "https://api.6529.io/api/drops/722b96dd-b9df-45de-87bd-6c40a4a4facb"
+        "endpoint": "https://api.6529.io/api/drops/722b96dd-b9df-45de-87bd-6c40a4a4facb",
+        "retained": "drop identity, author handle, rank, rating, title, description, payment_info and content; no profile data",
+        "response_sha256": "sha256:92993b2e79467b1555a5353d94e6ea0a08b94cda96bdfc5d4076ef26f000d78e"
       },
       "request_sha256": "sha256:542ca692ad766f91468ae1bf7575899c04551960e48a54a0002400fc2b99f7c6",
-      "sha256": "sha256:92993b2e79467b1555a5353d94e6ea0a08b94cda96bdfc5d4076ef26f000d78e",
-      "size": 27757
+      "sha256": "sha256:756d521b6f136fc24d4766a8adf58fc8c714bdf7d3ca7d01b2c14eb591fbe587",
+      "size": 9930
     },
     {
       "path": "raw/observation-block/sha256-c9e1e3623d87f64dce05d642161fb7af6144e7f257dbcd8b1731863cb52e0044.json",
@@ -228,14 +230,16 @@
       "size": 102
     },
     {
-      "path": "raw/wave-decisions/sha256-016d5295d0ecc3e23efe9ad03080640087a838a19a84e9b80e987c6c1a9c7b3a.json",
+      "path": "raw/wave-decisions/sha256-20f07bc15aaabd5f2851c737cf4f9124515c83aee9edbe7ff26eb94d08262dee.json",
       "kind": "wave-decisions",
       "request": {
-        "endpoint": "https://api.6529.io/api/waves/5f207393-5418-4a75-8738-e40edb44a94d/decisions?page_size=100"
+        "endpoint": "https://api.6529.io/api/waves/5f207393-5418-4a75-8738-e40edb44a94d/decisions?page_size=100",
+        "retained": "the decision for serial 1661405 only; author handle, rating and content without profile data",
+        "response_sha256": "sha256:016d5295d0ecc3e23efe9ad03080640087a838a19a84e9b80e987c6c1a9c7b3a"
       },
       "request_sha256": "sha256:bafc5e442544f32a199473b19f93ff9d2ce5f33b7b4c46177a5c0f6db3d84b38",
-      "sha256": "sha256:016d5295d0ecc3e23efe9ad03080640087a838a19a84e9b80e987c6c1a9c7b3a",
-      "size": 329067
+      "sha256": "sha256:20f07bc15aaabd5f2851c737cf4f9124515c83aee9edbe7ff26eb94d08262dee",
+      "size": 3665
     }
   ]
 }

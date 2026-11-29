@@ -1245,14 +1245,16 @@
       "size": 43
     },
     {
-      "path": "raw/wave/sha256-2219a0743b65baada4f05abaab283e143d5316ead2f878882be706ac42469c78.json",
+      "path": "raw/wave/sha256-c739f052bab8cab69643dd37f69472d0d21f6c94560a1df87d79da2efd7a1639.json",
       "kind": "wave",
       "request": {
-        "endpoint": "https://api.6529.io/api/waves/9da0c424-238f-4842-8946-25dad828d4d1"
+        "endpoint": "https://api.6529.io/api/waves/9da0c424-238f-4842-8946-25dad828d4d1",
+        "retained": "wave identity, type, voting credit and description only",
+        "response_sha256": "sha256:2219a0743b65baada4f05abaab283e143d5316ead2f878882be706ac42469c78"
       },
       "request_sha256": "sha256:1c4fa195b16663abbdeef724f5e0d1a7334f31b0d361c5bd5a0832528e22bc3c",
-      "sha256": "sha256:2219a0743b65baada4f05abaab283e143d5316ead2f878882be706ac42469c78",
-      "size": 9194
+      "sha256": "sha256:c739f052bab8cab69643dd37f69472d0d21f6c94560a1df87d79da2efd7a1639",
+      "size": 559
     }
   ]
 }
