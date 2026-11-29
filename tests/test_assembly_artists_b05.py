@@ -25,7 +25,7 @@ STUDY_HEADINGS = [
     "### Token records",
     "### Publication details",
 ]
-HOLDING_LABEL = re.compile(r"^Public collection: [^,;]+(?:, [^,;]+)*, [^;]+; .+$")
+HOLDING_LABEL = re.compile(r"^[^:;]+(?:: .+)?$")
 
 
 def load_payload(entity_id: str) -> dict:
@@ -83,11 +83,17 @@ class AssemblyArtistsB05Tests(unittest.TestCase):
     def test_public_collections_follow_the_holding_rule(self) -> None:
         for item in b05.ARTISTS:
             artist = load_payload(item["artist"])
-            holdings = [ref for ref in artist["profile"]["practice"]["evidence_refs"] if ref["label"].startswith("Public collection: ")]
+            holdings = [ref for ref in artist["profile"]["practice"]["evidence_refs"] if ref["evidence_class"] == "D"]
             self.assertEqual(len(holdings), len(item["holdings"]), item["key"])
+            institutions = [ref["label"].split(":")[0] for ref in holdings]
+            self.assertEqual(institutions, sorted(institutions, key=lambda name: name.removeprefix("The ")), item["key"])
             for ref in holdings:
-                self.assertEqual(ref["evidence_class"], "D")
+                # The label is the visitor's line; the holder's number and the
+                # kind of page stay in the note for the Record layer.
                 self.assertRegex(ref["label"], HOLDING_LABEL)
+                self.assertNotIn("Public collection", ref["label"])
+                self.assertNotIn("page", ref["label"])
+                self.assertTrue(ref["notes"])
                 self.assertTrue(ref["uri"].startswith("https://"))
 
     def test_wikidata_links_state_the_confirming_fact(self) -> None:

@@ -38,7 +38,7 @@ Getty ULAN 500005439 and Wikidata Q774078 are the seventeenth-century painter Pi
 
 ## Research decisions
 
-- Studies share one structure: opening, Formation and method, Bodies of work, In the Collection, Sources (four
+- Studies share one structure: thesis-first opening, Formation and method, Bodies of work, In the Collection, Sources (four
   fixed groups), Publication details, numbered notes.
 - Michael Christopher Brown: the three tokens (35 "Party", 12 "Straits of Florida", 19 "El Morro") belong to a
   numbered Cuba series released from michaelchristopherbrown.eth in late 2021. The study places them in *Ondas* by
@@ -46,7 +46,7 @@ Getty ULAN 500005439 and Wikidata Q774078 are the seventeenth-century painter Pi
   and the Assembly catalogue PDF were not read.
 - Pietro Paolini: attribution confirmed by TerraProject's *Bolivianas* page (same caption, link to the Foundation
   collection `bbblv`) and the contract name. The work was released on Foundation (February 2022), not by Assembly.
-- Cristina de Middel: the Art Collection Deutsche Börse lists *HAMBA*, *JAMBO*, *YINQABA*, *BAILE* and *DESFILE*;
+- Cristina de Middel: the Deutsche Börse Photography Foundation lists *HAMBA*, *JAMBO*, *YINQABA*, *BAILE* and *DESFILE*;
   the study states the Spanish meanings and does not assert that the English token titles are the same prints.
 - Kiliii Yuyan: the Amon Carter Museum holds *Joy Mask, IK* (P2021.41) per the Denver Art Museum caption; the Carter's
   own artist page lists no works, so it is named in the study and left out of the collections file.
@@ -55,7 +55,7 @@ Getty ULAN 500005439 and Wikidata Q774078 are the seventeenth-century painter Pi
 
 ## Public collections (shared notes `assembly/collections-B05.json`)
 
-Tate and the Art Collection Deutsche Börse (de Middel); Victoria and Albert Museum and Autograph (Basu); Cleveland
+Tate and the Deutsche Börse Photography Foundation (de Middel); Victoria and Albert Museum and Autograph (Basu); Cleveland
 Museum of Art (Graves). None found on an institution's own page for Brown, Yuyan, Joey L or Paolini.
 
 ## Open
@@ -64,3 +64,11 @@ Museum of Art (Graves). None found on an institution's own page for Brown, Yuyan
 - The Assembly catalogue PDF was not retrieved; it may confirm the Brown series title.
 - At merge: merge `main` after #78 and the `6529NM.2026.007` lot shell, regenerate, and reconcile the shared
   counts and hook code with the other batches.
+
+## Language pass (29 Nov, after the coordinator's merge rule)
+
+The language judge's grade on #85 set the rules applied here before #92 is graded: each study opens on its
+thesis; release and token facts take one sentence; footnotes for close looking read "The work in the Collection";
+practice summaries name works, places and dates in place of theme lists; holding labels read "Institution, City:
+Title" (city only where the name lacks it), sorted by institution, with the holder's number and the kind of page
+in the evidence note.

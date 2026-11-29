@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x76895d87c9096c361155815e2820681372137290a7fc18ed86ec0146df8016ef"
+      "digest": "0x2b798d1f91c760c3f2095ea6169e450865ae2f900e4233ff40d378ab0ca3bcb7"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "Kris Graves artist-practice study",
         "observed_at": "2026-11-29T14:20:00Z",
-        "sha256": "sha256:00edcafeab6e12ee79c0f69147fb3decf8297fee87b22a4d61086e20e8094ddd",
+        "sha256": "sha256:6b12f04c072de6fd73a102e66151d6096c4f4ddd006fcdbb18684f3266857f6f",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kris-graves-artist-practice.md"
       },
       {
@@ -59,7 +59,7 @@
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b0f0fc3fc54419ff48afe26b737d943ed3b1cb2568416ce03733c93e9b8c8424",
+    "payload_sha256": "sha256:851572524798789fd30a1d5c983beb83eac7da597737d4c0ca8321f4b3a84b47",
     "preferred_label": "Kris Graves",
     "profile": {
       "authority": {
@@ -72,7 +72,7 @@
             "evidence_class": "E",
             "label": "Kris Graves artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:00edcafeab6e12ee79c0f69147fb3decf8297fee87b22a4d61086e20e8094ddd",
+            "sha256": "sha256:6b12f04c072de6fd73a102e66151d6096c4f4ddd006fcdbb18684f3266857f6f",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kris-graves-artist-practice.md"
           },
           {
@@ -135,17 +135,18 @@
             "evidence_class": "E",
             "label": "Kris Graves artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:00edcafeab6e12ee79c0f69147fb3decf8297fee87b22a4d61086e20e8094ddd",
+            "sha256": "sha256:6b12f04c072de6fd73a102e66151d6096c4f4ddd006fcdbb18684f3266857f6f",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kris-graves-artist-practice.md"
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: The Cleveland Museum of Art, Cleveland; American Monuments, 2021.106",
+            "label": "The Cleveland Museum of Art: American Monuments",
+            "notes": "collection record 2021.106",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://www.clevelandart.org/art/2021.106"
           }
         ],
-        "summary": "Kris Graves photographs the built environment of the United States as a record of power, from Confederate monuments to the places where Black men were killed by police, and publishes his own and other artists’ work through Kris Graves Projects. The Collection holds four of his monument photographs from 2020."
+        "summary": "Kris Graves photographs American monuments and the places where Black men were killed by police, and publishes photobooks through Kris Graves Projects, which he founded in 2009. The Museum holds four of his monument photographs from 2020, among them the marker for Stonewall Jackson’s arm at Locust Grove, Virginia."
       },
       "profile_type": "ARTIST"
     },
@@ -169,7 +170,7 @@
           "evidence_class": "E",
           "label": "Kris Graves artist-practice study",
           "observed_at": "2026-11-29T14:20:00Z",
-          "sha256": "sha256:00edcafeab6e12ee79c0f69147fb3decf8297fee87b22a4d61086e20e8094ddd",
+          "sha256": "sha256:6b12f04c072de6fd73a102e66151d6096c4f4ddd006fcdbb18684f3266857f6f",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kris-graves-artist-practice.md"
         },
         {

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4973e781ee4f6d0800447491fbd17077640ac8caaeb8e4f582a8a8850e0be4ae"
+      "digest": "0x563c4b1f5e66d3c62ac85d6218fd07879577810099dc2e44dce5b3afb26c0eb6"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -35,7 +35,7 @@
         "evidence_class": "E",
         "label": "Poulomi Basu artist-practice study",
         "observed_at": "2026-11-29T14:20:00Z",
-        "sha256": "sha256:b99cd7dba6ef94c167b8ae85742dd4449cbb3383da846c9877f8af1fb5874497",
+        "sha256": "sha256:eb7338c57212bcce899ccc57bd9d4abd3c3ba984899f2c3d67214a28e2000263",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
       },
       {
@@ -59,7 +59,7 @@
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:4c45d9fe3d45b07391afa8f873823cf3bf107be10dd0f9701ff1c28ef1f3e2e3",
+    "payload_sha256": "sha256:6a7924072b1ae3b99cdea0e4189fc72a0887143da7de0e104e9976c51bee12b7",
     "preferred_label": "Poulomi Basu",
     "profile": {
       "authority": {
@@ -72,7 +72,7 @@
             "evidence_class": "E",
             "label": "Poulomi Basu artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:b99cd7dba6ef94c167b8ae85742dd4449cbb3383da846c9877f8af1fb5874497",
+            "sha256": "sha256:eb7338c57212bcce899ccc57bd9d4abd3c3ba984899f2c3d67214a28e2000263",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
           },
           {
@@ -135,23 +135,25 @@
             "evidence_class": "E",
             "label": "Poulomi Basu artist-practice study",
             "observed_at": "2026-11-29T14:20:00Z",
-            "sha256": "sha256:b99cd7dba6ef94c167b8ae85742dd4449cbb3383da846c9877f8af1fb5874497",
+            "sha256": "sha256:eb7338c57212bcce899ccc57bd9d4abd3c3ba984899f2c3d67214a28e2000263",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: Victoria and Albert Museum, London; #2, from the series ‘Centralia’, PH.2012-2022",
-            "observed_at": "2026-11-29T14:05:00Z",
-            "uri": "https://collections.vam.ac.uk/item/O1712507/"
+            "label": "Autograph, London: Fireflies",
+            "notes": "published accession of 22 works from the series, June 2021",
+            "observed_at": "2026-11-29T14:10:00Z",
+            "uri": "https://autograph.org.uk/exhibitions/poulomi-basu-fireflies"
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: Autograph, London; published accession of 22 works from Fireflies, June 2021",
-            "observed_at": "2026-11-29T14:10:00Z",
-            "uri": "https://autograph.org.uk/exhibitions/poulomi-basu-fireflies"
+            "label": "Victoria and Albert Museum, London: #2, from the series ‘Centralia’",
+            "notes": "collection record PH.2012-2022",
+            "observed_at": "2026-11-29T14:05:00Z",
+            "uri": "https://collections.vam.ac.uk/item/O1712507/"
           }
         ],
-        "summary": "Poulomi Basu joins documentary research to staged photography, film and virtual reality in work on violence against women and against land in South Asia. Centralia #7, in the Collection, is a landscape from her ten-year project on the conflict in the forests of central and eastern India."
+        "summary": "Poulomi Basu photographs violence against women and against land in India and Nepal, and has carried that work into film and virtual reality. Centralia, made over ten years in the forests of central and eastern India, follows the war there between Maoist guerrillas and the Indian state; the Museum holds Centralia #7, a landscape of smoking spoil heaps."
       },
       "profile_type": "ARTIST"
     },
@@ -175,7 +177,7 @@
           "evidence_class": "E",
           "label": "Poulomi Basu artist-practice study",
           "observed_at": "2026-11-29T14:20:00Z",
-          "sha256": "sha256:b99cd7dba6ef94c167b8ae85742dd4449cbb3383da846c9877f8af1fb5874497",
+          "sha256": "sha256:eb7338c57212bcce899ccc57bd9d4abd3c3ba984899f2c3d67214a28e2000263",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md"
         },
         {

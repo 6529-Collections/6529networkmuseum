@@ -1,8 +1,8 @@
 # Kris Graves: Monuments and the Built Landscape of Power
 
-A worn granite marker stands in mown grass at the edge of a Virginia field. Its inscription reads “Arm of Stonewall Jackson, May 3, 1863.” Kris Graves photographed it at Locust Grove in 2020, the year demands to remove Confederate monuments spread across the United States. That year National Geographic commissioned him to photograph memorials, monuments and sites of the antebellum South, and with his friend Marshall Scheuttle he drove some four thousand miles across eight southern states. The pictures belong to a practice that reads power in the built environment: in monuments and their pedestals, in the places where Black men have been killed by police, and in the neighbourhoods of his own city.[^1]
+Kris Graves reads power in the built environment of the United States, in its monuments and in the places where Black men have been killed by police. A worn granite marker in a Virginia field reads “Arm of Stonewall Jackson, May 3, 1863.” Graves photographed it at Locust Grove in 2020, the year demands to remove Confederate monuments spread across the country. That year National Geographic commissioned him to photograph memorials, monuments and sites of the antebellum South. With his friend Marshall Scheuttle he drove some four thousand miles across eight southern states.[^1]
 
-Graves joins documentary and conceptual approaches. He works in series, describing sites plainly and letting their histories supply the charge, and he publishes much of his work himself, through a press founded on the principle that artists denied space should make their own.[^2]
+He works in series and describes each site plainly, leaving its history to the caption. He publishes much of his work himself, through a press founded on the principle that artists denied space should make their own.[^2]
 
 ## Formation and method
 
@@ -20,13 +20,13 @@ The book *Privileged Mediocrity* (2023), co-published by his Monolith Editions a
 
 ## In the Collection
 
-The four works in the Assembly gift come from the monument photographs of 2020. *Privileged Mediocrity – The Arm of Stonewall Jackson* was minted on 4 November 2021 in the first season of Quantum Art’s curated releases. The three *Southern Horror* works are tokens on OpenSea’s shared contract, issued from the address to which the ENS name krisgraves.eth resolves; *Southern Horror #139* was first transferred on 31 August 2021. The *Southern Horror* captions number each image within a group by state and carry Graves’s account of the National Geographic commission and the road trip that followed.[^8]
+The four works in the Assembly gift come from the monument photographs of 2020. Graves began releasing the *Southern Horror* photographs as tokens himself in August 2021, numbering each image within a group by state and captioning it with the site’s history and his account of the commission. *The Arm of Stonewall Jackson* appeared in November 2021 in the first season of Quantum Art’s curated releases.[^8]
 
 *The Arm of Stonewall Jackson* is in colour. Low sun rakes across the grass and the chipped top of the stone; a rail fence and a line of trees close the field behind, and a branch hangs into the upper corner. The marker is a monument at its smallest scale, a headstone for a limb, and the photograph gives it the same level, frontal regard it would give any memorial.[^9]
 
 The *Southern Horror* works are in black and white. In *#139*, outside the Retirement Systems of Alabama on Dexter Avenue in Montgomery, standing forms are wrapped in grey plastic sheeting taped at the seams. Their low pedestals are wrapped too, and a worker in a hard hat and safety vest walks among traffic cones. In *#94*, a small concrete obelisk numbered 13 and carved with the Confederate battle flag stands against a round boxwood on a lawn at Summit Point, West Virginia. The caption identifies it as one of twenty-five markers placed in 1910 by the Jefferson County Camp of the United Confederate Veterans. In *#78*, bronze women in hats carry banners, one of them reading “Votes for Women”: the Tennessee Woman Suffrage Monument in Nashville’s Centennial Park, dedicated in August 2020.[^9]
 
-Together the four works show how far Graves’s survey reaches. It records the covering of monuments, Confederate markers still in place, and a memorial dedicated in the same months to a different history. In the Collection they form a compact view of his survey of how the United States commemorates itself in public space.[^10]
+Together the four works record the covering of monuments, Confederate markers still in place and a memorial dedicated in the same months to a different history. They give the Collection the range of Graves’s survey of how the United States commemorates itself in public space.[^10]
 
 ## Sources
 
@@ -60,5 +60,5 @@ Suggested citation: 6529 Network Museum, “Kris Graves: Monuments and the Built
 [^6]: [*A Bleak Reality*](https://www.krisgravesprojects.com/current/bleak2020); [Cleveland Museum of Art](https://www.clevelandart.org/art/2021.106); [Photoville, *Reclaiming History*](https://photoville.nyc/exhibition/reclaiming-history/).
 [^7]: [Kris Graves Projects, *Privileged Mediocrity*](https://www.krisgravesprojects.com/current/privileged); [Arcadia University](https://www.arcadia.edu/exhibitions/kris-graves-privileged-mediocrity-memorialization-in-america/); [*RNC DNC*](https://www.krisgravesprojects.com/current/rncdnc); [*Calzada de los Misterios*](https://www.krisgravesprojects.com/current/misterios-kris-graves).
 [^8]: [Transfer history of *The Arm of Stonewall Jackson*](https://eth.blockscout.com/api/v2/tokens/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/instances/20011/transfers) and [of *Southern Horror #139*](https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/10691109686083431502166818963425883962656955232587770388242978806451524337665/transfers); [krisgraves.eth](https://etherscan.io/name-lookup-search?id=krisgraves.eth); token metadata for the four works.
-[^9]: Museum observation of the token-linked source images, 29 November 2026; captions from the token metadata.
+[^9]: The work in the Collection; captions from the token metadata.
 [^10]: [Kris Graves Projects, *Privileged Mediocrity*](https://www.krisgravesprojects.com/current/privileged); [Arcadia University](https://www.arcadia.edu/exhibitions/kris-graves-privileged-mediocrity-memorialization-in-america/).

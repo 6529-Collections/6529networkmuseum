@@ -1,6 +1,6 @@
 # Michael Christopher Brown: Reportage and the Limits of Access
 
-In 2011 Michael Christopher Brown went to Libya to photograph an uprising and found himself inside a war. On one of his first days there he dropped his camera and continued with an iPhone. On 20 April, in Misrata, he was wounded in the explosion that killed the photographers Tim Hetherington and Chris Hondros. He told TIME that working with a phone had turned his attention from craft toward what he was photographing and why. The question of access, of what a photographer can reach and at what cost, has organised his work since.[^1]
+Michael Christopher Brown’s work turns on access: what a photographer can reach, and at what cost. In 2011 he went to Libya to photograph an uprising and found himself inside a war. On one of his first days there he dropped his camera and continued with an iPhone. On 20 April, in Misrata, he was wounded in the explosion that killed the photographers Tim Hetherington and Chris Hondros. He told TIME that working with a phone had turned his attention from craft toward what he was photographing and why.[^1]
 
 Brown came to that moment from a career built on long assignments. He grew up in the Skagit Valley, a farming region of Washington State, and has worked for National Geographic since 2004 and for *The New York Times Magazine*. His books and series move between reportage and personal record. His later work extends the question of access into images he could not have photographed at all.[^2]
 
@@ -20,13 +20,13 @@ In 2023 Brown began *90 Miles*, a series of images made with Midjourney about Cu
 
 ## In the Collection
 
-Brown began issuing photographs as tokens on OpenSea’s shared contract on 26 September 2021, from the address to which the ENS name michaelchristopherbrown.eth resolves. His first numbered series drew on the Mbuti photographs. A second numbered series, released from the same address in late 2021, gives each photograph a number and a one-word or place-name description: Joyride, Goodbye, High, Underground, Miramar, Foreigner. The three works in the Assembly gift belong to it, and each was first sold on 22 December 2021.[^8]
+Brown began releasing his photographs as tokens in September 2021, in numbered series drawn first from his Mbuti photographs and then from Cuba. In the Cuba series each photograph has a number and a one-word or place-name description: Joyride, Goodbye, High, Underground, Miramar, Foreigner. The three works in the Assembly gift belong to it.[^8]
 
-The series’ places are Cuban, and its subjects match Brown’s description of *Ondas*, which his shop lists as an OpenSea collection of thirty-five works. Their place in *Ondas* rests on that match of numbering, place and subject.[^9]
+Its places are Cuban, and its subjects are those of *Ondas*, Brown’s project on young Cubans who, unable to obtain visas to leave the island, escape into electronic music and drugs. His own shop lists *Ondas* as a token collection of thirty-five works.[^9]
 
 *35*, described as “Party,” is set in a kitchen. A shirtless young man with his hair in a knot kisses a young woman who has one hand in her own hair. Behind them are a louvred shutter, a wall of flaking cobalt blue and a counter crowded with a water jug, a pot and bottles. At the right edge a red-haired figure, out of focus, blocks part of the view. The photographer stands among the guests, close enough to be jostled. *12*, “Straits of Florida,” is almost entirely dark: night sky and sea meet at a horizon on which a four-masted sailing ship glows with lights. *19*, “El Morro,” looks along the coral-stone walls of a fortress at dusk; a naked woman with red hair climbs the rock face while a small figure stands in the dry moat below.[^10]
 
-Seen together, the three works hold the elements of the *Ondas* account: a private party, the sea that separates Cuba from Florida, and the walls of an old fortress. The ship on the horizon in *12* anticipates the subject Brown would return to in *90 Miles*, the crossing to Florida, which he later chose to depict with generated images. In the Collection the three works stand for the photographs he could take, made from inside the scene, at close range.[^11]
+Seen together, the three works move from a private party to the sea that separates Cuba from Florida and the walls of an old fortress. The ship on the horizon in *12* anticipates the subject Brown would return to in *90 Miles*, the crossing to Florida, which he later chose to depict with generated images. In the Collection the three works stand for the photographs he could take, made from inside the scene, at close range.[^11]
 
 ## Sources
 
@@ -61,5 +61,5 @@ Suggested citation: 6529 Network Museum, “Michael Christopher Brown: Reportage
 [^7]: [*90 Miles*](https://www.michaelchristopherbrown.com/artificial-intelligence/90-miles); [AIRLAB](https://www.airlab.co/90-miles.html); [Photo Oxford](https://photooxford.org/exhibitions/michael-christopher-brown-90-miles); [Art + Math, 2023](https://artandmath.substack.com/p/this-imagery-is-not-real); [The Dead Pixels Newsletter, 2024](https://buttondown.com/pixelverse/archive/our-man-not-in-havana); [*The Difference Between Bullets and Stones*](https://www.michaelchristopherbrown.com/books/the-difference-between-bullets-and-stones).
 [^8]: [ERC-1155 transfers, Blockscout](https://eth.blockscout.com/api/v2/addresses/0x3Ecff09fB0BD0B31a1C02158Ac4ECD7e5f6A6060/token-transfers?type=ERC-1155&token=0x495f947276749Ce646f68AC8c248420045cb7b5e); [michaelchristopherbrown.eth](https://etherscan.io/name-lookup-search?id=michaelchristopherbrown.eth); token metadata for the three works.
 [^9]: [MCB Studio, *Ondas*](https://shop.michaelchristopherbrown.com/products/ondas-nfts); [MCB Studio, NFT collections](https://shop.michaelchristopherbrown.com/collections/nfts); token metadata for the three works.
-[^10]: Museum observation of the token-linked source images, 29 November 2026.
+[^10]: The work in the Collection.
 [^11]: [MCB Studio, *Ondas*](https://shop.michaelchristopherbrown.com/products/ondas-nfts); [*90 Miles*](https://www.michaelchristopherbrown.com/artificial-intelligence/90-miles).

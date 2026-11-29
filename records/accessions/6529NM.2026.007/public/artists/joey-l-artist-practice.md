@@ -1,12 +1,12 @@
 # Joey L: Ethiopia over Thirteen Years
 
-A man in a white shawl walks away from the camera across the hydrothermal field of Dallol, in Ethiopia’s Afar Region. Around him the ground breaks into pools of green water rimmed with yellow sulphur and crusts of rust-red mineral; steam rises on the horizon under an overcast sky. The caption names him: Ahemed, who like his father before him has worked as a navigator at Dallol. Joey L made the photograph as part of *ETHIOPIA*, a body of portraits and landscapes that he describes as gathered over thirteen years in every region of the country.[^1]
+Joey L brings the lighting and finish of commercial portraiture to long engagements with particular communities, above all in Ethiopia, where he has photographed since he was a teenager. His *ETHIOPIA*, a body of portraits and landscapes he describes as gathered over thirteen years in every region of the country, includes a man in a white shawl walking away from the camera across the hydrothermal field of Dallol, in the Afar Region. Around him the ground breaks into pools of green water rimmed with yellow sulphur and crusts of rust-red mineral; steam rises on the horizon under an overcast sky. The caption names him: Ahemed, who like his father before him has worked as a navigator at Dallol.[^1]
 
-Joey L is a Canadian-born photographer and director based in Brooklyn, New York. His practice runs on two tracks: commercial portraiture and film for advertising and television clients, and long personal projects with communities in Ethiopia, India, Kurdistan and New York. The personal work carries the lighting and finish of the commercial work into those settings.[^2]
+Joey L is a Canadian-born photographer and director based in Brooklyn, New York. His practice runs on two tracks: commercial portraiture and film for advertising and television clients, and long personal projects with communities in Ethiopia, India, Kurdistan and New York.[^2]
 
 ## Formation and method
 
-Joey L first used a camera at ten, borrowing his father’s digital point-and-shoot, and has been hired by advertising clients since he was eighteen. Wikidata records him as Joey Lawrence, born in 1989 in Lindsay, Ontario. His clients have included the National Geographic Channel, the History Channel, FX Networks, Summit Entertainment and Canon, and he has taught portrait lighting and portfolio-building in courses for CreativeLive. His commissions include the Lavazza calendar for 2016 and a year-long project for Corteva Agriscience in eight countries, and in 2015 he made the web series *Dudes with Cameras*.[^3]
+Joey L first used a camera at ten, borrowing his father’s digital point-and-shoot, and has been hired by advertising clients since he was eighteen. Born in 1989 in Lindsay, Ontario, he has also been published under the name Joey Lawrence. His clients have included the National Geographic Channel, the History Channel, FX Networks, Summit Entertainment and Canon, and he has taught portrait lighting and portfolio-building in courses for CreativeLive. His commissions include the Lavazza calendar for 2016 and a year-long project for Corteva Agriscience in eight countries, and in 2015 he made the web series *Dudes with Cameras*.[^3]
 
 Lighting and composition are the core of his craft, as the commercial portraiture and lighting courses he teaches make plain. His portraits describe the sitter and the setting with equal precision. In his statement for *ETHIOPIA* he names the wealth inequality and conflict that the dignified register of the portraits leaves out of view, and presents the series as a record of what has withstood the politics of the day.[^4]
 
@@ -18,7 +18,7 @@ Other projects follow the same pattern of return. *Holy Men* grew from a trip to
 
 ## In the Collection
 
-*Ethiopia – Ahemed at Dallol* was minted on 18 November 2021, through an auction on Quantum Art, in the first season of the platform’s curated releases. The token records the medium as digital capture and carries the *ETHIOPIA* statement together with the caption.[^7]
+*Ethiopia – Ahemed at Dallol* was released at auction in November 2021 in the first season of Quantum Art’s curated releases, with the *ETHIOPIA* statement and the caption. It is a digital photograph.[^7]
 
 The photograph places a single figure in a landscape that dwarfs and absorbs him. Ahemed is seen from behind, in a white shawl with a patterned border and a dark printed wrap, sandals on the mineral crust, one foot lifted as he steps between pools. The colours of the ground (sulphur yellow, copper green, iron red) are as saturated as any studio backdrop, and the low grey sky flattens the light across them. Because the face is withheld, the picture rests on the caption’s account of inherited knowledge: a man whose trade, learned from his father, is to find a way across this ground.[^8]
 
@@ -48,12 +48,12 @@ Published by the 6529 Network Museum, version 1, 29 November 2026. Research cuto
 
 Suggested citation: 6529 Network Museum, “Joey L: Ethiopia over Thirteen Years,” version 1, 29 November 2026.
 
-[^1]: Museum observation of the token-linked source image, 29 November 2026; [token metadata](ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22).
+[^1]: The work in the Collection; [token metadata](ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22).
 [^2]: [CreativeLive](https://www.creativelive.com/instructor/joey-l); [Sudest57](https://sudest57.com/en/photographers/joey-l-photographer/).
 [^3]: [Sudest57](https://sudest57.com/en/photographers/joey-l-photographer/); [Wikidata Q6214445](https://www.wikidata.org/wiki/Q6214445); [CreativeLive](https://www.creativelive.com/instructor/joey-l).
 [^4]: [Token metadata](ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22); [CreativeLive](https://www.creativelive.com/instructor/joey-l).
 [^5]: [Token metadata](ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22); [TIME, 2010](https://time.com/archive/7078498/the-cradle-of-mankind/); [CreativeLive](https://www.creativelive.com/instructor/joey-l); [Sudest57](https://sudest57.com/en/photographers/joey-l-photographer/).
 [^6]: [CreativeLive](https://www.creativelive.com/instructor/joey-l); [Sudest57](https://sudest57.com/en/photographers/joey-l-photographer/); [Rudaw, 2015](https://www.rudaw.net/english/world/18072015).
 [^7]: [Transfer history, Blockscout](https://eth.blockscout.com/api/v2/tokens/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/instances/40022/transfers); [token metadata](ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22).
-[^8]: Museum observation of the token-linked source image, 29 November 2026; [token metadata](ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22).
+[^8]: The work in the Collection; [token metadata](ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22).
 [^9]: [Token metadata](ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22).

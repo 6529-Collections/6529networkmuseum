@@ -1,8 +1,8 @@
 # Pietro Paolini: Looking for Bolívar
 
-From a height above La Paz, the city climbs in towers and brick blocks toward the mountains, and a green football pitch sits on a terrace of bare earth cut into the slope. A curved concrete building, a road lined with parked cars and heaps of construction rubble fill the foreground. The caption gives the city’s altitude, four thousand metres, and the year, 2010. Pietro Paolini made the photograph during the years he spent travelling through Bolivia, Ecuador and Venezuela under the presidencies of Evo Morales, Rafael Correa and Hugo Chávez, the journeys he later gathered in the book *Buscando a Bolívar*.[^1]
+Pietro Paolini describes political change through streets, buildings and daily life. Between 2009 and 2014, by his own account, he travelled through Bolivia, Ecuador and Venezuela under the presidencies of Evo Morales, Rafael Correa and Hugo Chávez, and he gathered the journeys in the book *Buscando a Bolívar*. From a height above La Paz, the city climbs in towers and brick blocks toward the mountains, and a green football pitch sits on a terrace of bare earth cut into the slope; a curved concrete building, a road lined with parked cars and heaps of construction rubble fill the foreground. The caption gives the city’s altitude, four thousand metres, and the year, 2010.[^1]
 
-Paolini is an Italian documentary photographer, born in Florence in 1981 and a founding member of the collective TerraProject. His long engagement with the new Latin American socialism, begun in 2004, describes political change through streets, buildings and daily life. His collective’s biography finds magical realism in his work; in his own account of the journey, he found much more than he was looking for.[^2]
+Paolini is an Italian documentary photographer, born in Florence in 1981 and a founding member of the collective TerraProject. His work on the new Latin American socialism began in 2004. His collective’s biography finds magical realism in his work; in his own account of the journey, he found much more than he was looking for.[^2]
 
 ## Formation and method
 
@@ -20,11 +20,11 @@ Paolini’s other projects range from Colombia to his own city. *Caso colectivo 
 
 ## In the Collection
 
-In February 2022 Paolini issued *Buscando a Bolívar* as three collections of nine tokens each on Foundation, one for each country. TerraProject’s pages for the three series link to these collections, and the Bolivia contract carries the name *Buscando a Bolívar #1 – Bolivia*. Token 7, titled *Bolivia#03*, was minted on 25 February 2022 and sold for the first time on 7 July 2022. Its caption matches one that TerraProject publishes in *Bolivianas*, and its description adds Paolini’s first-person account of the journey.[^8]
+In February 2022 Paolini released *Buscando a Bolívar* as tokens on Foundation, in three collections of nine photographs, one for each country; TerraProject’s pages for the three series link to them. *Bolivia#03* is the third photograph of the Bolivia collection. Its caption is one that TerraProject publishes in *Bolivianas*, and its description adds Paolini’s account of the journey.[^8]
 
 The photograph is a panorama in soft, slightly faded colour under a sky of heavy white cloud. Its subject is the city as a political and economic fact: towers of glass and concrete rise above older brick houses, and the football pitch, the new building and the road below are framed by spoil and construction debris. No crowd or event appears. The change the series records is visible in the fabric of the capital.[^9]
 
-*Bolivia#03* gives the Collection a work from a long documentary project made by a photographer working inside a collective. Its token edition, issued by the artist in three collections numbered by country with Bolivia first, keeps the structure of *Buscando a Bolívar* in its on-chain form.[^10]
+*Bolivia#03* gives the Collection a view from the first country of *Buscando a Bolívar*, made by a photographer who works inside a collective and lets a city’s building carry its politics.[^10]
 
 ## Sources
 
@@ -50,7 +50,7 @@ Published by the 6529 Network Museum, version 1, 29 November 2026. Research cuto
 
 Suggested citation: 6529 Network Museum, “Pietro Paolini: Looking for Bolívar,” version 1, 29 November 2026.
 
-[^1]: Museum observation of the token-linked source image, 29 November 2026; [token metadata](ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json); [Editorial RM](https://www.editorialrm.com/en/catalog/buscando-a-bolivar).
+[^1]: The work in the Collection; [Collater.al](https://www.collater.al/en/pietro-paolini-buscando-a-bolivar-photography-reportage/); [token metadata](ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json); [Editorial RM](https://www.editorialrm.com/en/catalog/buscando-a-bolivar).
 [^2]: [World Press Photo, 2012](https://www.worldpressphoto.org/collection/photo-contest/2012/pietro-paolini/1); [TerraProject, About](https://www.terraproject.net/about/); [Fondazione Studio Marangoni, alumni](https://studiomarangoni.it/alumni/pietro-paolini/); [token metadata](ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json).
 [^3]: [Fondazione Studio Marangoni](https://studiomarangoni.it/docenti/pietro-paolini/); [TerraProject, home](https://www.terraproject.net/); [TerraProject, About](https://www.terraproject.net/about/); [*Land Inc.*](https://www.terraproject.net/works/land-inc/); [*Quattro*](https://www.terraproject.net/works/quattro/).
 [^4]: [*Bolivianas*](https://www.terraproject.net/works/bolivianas/); [*Balance on the zero*](https://www.terraproject.net/works/balance-on-the-zero/); [*The two halves*](https://www.terraproject.net/works/the-two-halves/).
@@ -58,5 +58,5 @@ Suggested citation: 6529 Network Museum, “Pietro Paolini: Looking for Bolívar
 [^6]: [Landskrona Foto](https://www.landskronafoto.org/dummy-award-2/); [Breadfield](https://breadfield.com/products/buscando-a-bolivar-pietro-paolini); [Editorial RM](https://www.editorialrm.com/en/catalog/buscando-a-bolivar); [TerraProject, *Buscando a Bolivar*](https://www.terraproject.net/works/buscando-a-bolivar/); [Galleria Nicola Pedana, 2019](https://www.nicolapedana.com/2019/02/along-the-route-pietro-paolini/); [Collater.al](https://www.collater.al/en/pietro-paolini-buscando-a-bolivar-photography-reportage/).
 [^7]: [*Caso colectivo 11.227*](https://www.terraproject.net/works/caso-colectivo-11-227/); [*NoNoise*](https://www.terraproject.net/works/nonoise/).
 [^8]: [Contract, Etherscan](https://etherscan.io/address/0x16cf0e4e8d9cad11d7544a33e6467fe6eab988f3); [transfer history, Blockscout](https://eth.blockscout.com/api/v2/tokens/0x16cf0e4e8d9cad11d7544a33e6467fe6eab988f3/transfers); [first sale](https://etherscan.io/tx/0x6e23d6820fdd8d11381286b87911693828048f4442ab773cc149698726dfbd85); [*Bolivianas*](https://www.terraproject.net/works/bolivianas/); [*Balance on the zero*](https://www.terraproject.net/works/balance-on-the-zero/); [*The two halves*](https://www.terraproject.net/works/the-two-halves/); [token metadata](ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json).
-[^9]: Museum observation of the token-linked source image, 29 November 2026.
+[^9]: The work in the Collection.
 [^10]: [Transfer history, Blockscout](https://eth.blockscout.com/api/v2/tokens/0x16cf0e4e8d9cad11d7544a33e6467fe6eab988f3/transfers); [TerraProject, *Bolivianas*](https://www.terraproject.net/works/bolivianas/).

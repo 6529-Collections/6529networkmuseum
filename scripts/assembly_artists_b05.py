@@ -3,8 +3,8 @@
 The seven artists of batch B05 (documentary, place and history) from accession
 lot 6529NM.2026.007 each receive one AGENT and one ARTIST entity. The ARTIST
 profile cites the Museum's artist-practice study for that artist and, as
-class-D practice evidence, each public collection that holds the artist's work
-(the rule in docs/public-entity-ontology.md); the AGENT profile carries the
+class-D practice evidence, each public collection that holds the artist's work,
+labelled as the line a visitor reads; the AGENT profile carries the
 identity evidence and name variants. Work entities and
 ARTIST_CREATES_WORK relations belong to the object records for the lot.
 
@@ -36,9 +36,14 @@ def _source(label: str, uri: str, evidence_class: str, notes: str | None = None,
     return ref
 
 
-def _holding(institution: str, city: str, what: str, uri: str, observed_at: str) -> dict[str, Any]:
-    """A public collection holding: class D, sourced to the institution's own page."""
-    return _source(f"Public collection: {institution}, {city}; {what}", uri, "D", observed_at=observed_at)
+def _holding(label: str, record_note: str, uri: str, observed_at: str) -> dict[str, Any]:
+    """A public collection holding: class D, sourced to the institution's own page.
+
+    The label is the line a visitor reads, "Institution, City: Title", with the
+    city only where the name does not give it. The holder's object number and
+    the kind of page stay in the note, for the Record layer.
+    """
+    return _source(label, uri, "D", record_note, observed_at=observed_at)
 
 
 WAVE = _source("Museum Wave decision 1623969 names the artist", WAVE_DECISION_URL, "B", observed_at=WAVE_OBSERVED_AT)
@@ -51,7 +56,7 @@ ARTISTS: list[dict[str, Any]] = [
         "label": "Cristina de Middel",
         "agent": "6529NM-AGT-0140",
         "artist": "6529NM-ART-0140",
-        "summary": "Cristina de Middel restages stories with documented historical consequences in the forms of documentary photography, using performers, props and the conventions of the archive to test what photographs are trusted to prove. The five works in the Collection come from The Afronauts (2012), her reconstruction of Zambia’s 1964 space programme.",
+        "summary": "Cristina de Middel worked as a press photographer in Spain before she began retelling documented stories in images she stages herself. The Afronauts (2012) restages a Zambian plan of 1964 to send a crew to the moon; the Museum holds five of its photographs, among them THE PARADE and HAMBA.",
         "areas": ["documentary photography", "staged photography", "photobooks"],
         "names": [
             ("Cristina de Middel", "preferred", "published_source", [
@@ -75,8 +80,8 @@ ARTISTS: list[dict[str, Any]] = [
             WAVE,
         ],
         "holdings": [
-            _holding('Tate', 'London', 'collection artist page, 46 works', 'https://www.tate.org.uk/art/artists/cristina-de-middel-20458', '2026-11-29T14:05:00Z'),
-            _holding('Art Collection Deutsche Börse', 'Eschborn', 'collection artist page, prints from The Afronauts including HAMBA, JAMBO and YINQABA', 'https://www.deutscheboersephotographyfoundation.org/en/collect/artists/cristina-de-middel.php', '2026-11-29T14:05:00Z'),
+            _holding('Deutsche Börse Photography Foundation: HAMBA, JAMBO and YINQABA', 'collection artist page, c-prints from The Afronauts dated 2012', 'https://www.deutscheboersephotographyfoundation.org/en/collect/artists/cristina-de-middel.php', '2026-11-29T14:05:00Z'),
+            _holding('Tate', 'Cristina de Middel artist page, 46 works', 'https://www.tate.org.uk/art/artists/cristina-de-middel-20458', '2026-11-29T14:05:00Z'),
         ],
         "authority_links": [
             _source("Wikidata Q16215220", "https://www.wikidata.org/wiki/Q16215220", "D",
@@ -88,7 +93,7 @@ ARTISTS: list[dict[str, Any]] = [
         "label": "Poulomi Basu",
         "agent": "6529NM-AGT-0141",
         "artist": "6529NM-ART-0141",
-        "summary": "Poulomi Basu joins documentary research to staged photography, film and virtual reality in work on violence against women and against land in South Asia. Centralia #7, in the Collection, is a landscape from her ten-year project on the conflict in the forests of central and eastern India.",
+        "summary": "Poulomi Basu photographs violence against women and against land in India and Nepal, and has carried that work into film and virtual reality. Centralia, made over ten years in the forests of central and eastern India, follows the war there between Maoist guerrillas and the Indian state; the Museum holds Centralia #7, a landscape of smoking spoil heaps.",
         "areas": ["documentary photography", "staged photography", "film and virtual reality"],
         "names": [
             ("Poulomi Basu", "preferred", "published_source", [
@@ -106,8 +111,8 @@ ARTISTS: list[dict[str, Any]] = [
             WAVE,
         ],
         "holdings": [
-            _holding('Victoria and Albert Museum', 'London', '#2, from the series ‘Centralia’, PH.2012-2022', 'https://collections.vam.ac.uk/item/O1712507/', '2026-11-29T14:05:00Z'),
-            _holding('Autograph', 'London', 'published accession of 22 works from Fireflies, June 2021', 'https://autograph.org.uk/exhibitions/poulomi-basu-fireflies', '2026-11-29T14:10:00Z'),
+            _holding('Autograph, London: Fireflies', 'published accession of 22 works from the series, June 2021', 'https://autograph.org.uk/exhibitions/poulomi-basu-fireflies', '2026-11-29T14:10:00Z'),
+            _holding('Victoria and Albert Museum, London: #2, from the series ‘Centralia’', 'collection record PH.2012-2022', 'https://collections.vam.ac.uk/item/O1712507/', '2026-11-29T14:05:00Z'),
         ],
         "authority_links": [
             _source("Wikidata Q107526649", "https://www.wikidata.org/wiki/Q107526649", "D",
@@ -119,7 +124,7 @@ ARTISTS: list[dict[str, Any]] = [
         "label": "Kris Graves",
         "agent": "6529NM-AGT-0142",
         "artist": "6529NM-ART-0142",
-        "summary": "Kris Graves photographs the built environment of the United States as a record of power, from Confederate monuments to the places where Black men were killed by police, and publishes his own and other artists’ work through Kris Graves Projects. The Collection holds four of his monument photographs from 2020.",
+        "summary": "Kris Graves photographs American monuments and the places where Black men were killed by police, and publishes photobooks through Kris Graves Projects, which he founded in 2009. The Museum holds four of his monument photographs from 2020, among them the marker for Stonewall Jackson’s arm at Locust Grove, Virginia.",
         "areas": ["documentary photography", "landscape and the built environment", "publishing"],
         "names": [
             ("Kris Graves", "preferred", "artist_statement", [
@@ -137,7 +142,7 @@ ARTISTS: list[dict[str, Any]] = [
             WAVE,
         ],
         "holdings": [
-            _holding('The Cleveland Museum of Art', 'Cleveland', 'American Monuments, 2021.106', 'https://www.clevelandart.org/art/2021.106', '2026-11-29T14:05:00Z'),
+            _holding('The Cleveland Museum of Art: American Monuments', 'collection record 2021.106', 'https://www.clevelandart.org/art/2021.106', '2026-11-29T14:05:00Z'),
         ],
         "authority_links": [
             _source("Wikidata Q85104376", "https://www.wikidata.org/wiki/Q85104376", "D",
@@ -149,7 +154,7 @@ ARTISTS: list[dict[str, Any]] = [
         "label": "Michael Christopher Brown",
         "agent": "6529NM-AGT-0143",
         "artist": "6529NM-ART-0143",
-        "summary": "Michael Christopher Brown is a documentary photographer whose work, from the phone photographs of Libyan Sugar to his long engagement with Cuba, turns on what a photographer can reach and at what cost. The Collection holds three photographs from a numbered Cuba series of 2021 that the Museum reads as part of Ondas.",
+        "summary": "Michael Christopher Brown photographed the 2011 Libyan uprising on an iPhone and published the pictures in Libyan Sugar (2016). He lived in Cuba in 2015 and 2016; the Museum holds three photographs from a numbered Cuba series he released as tokens in 2021.",
         "areas": ["documentary photography", "photojournalism", "artist books"],
         "names": [
             ("Michael Christopher Brown", "preferred", "artist_statement", [
@@ -174,7 +179,7 @@ ARTISTS: list[dict[str, Any]] = [
         "label": "Kiliii Yuyan",
         "agent": "6529NM-AGT-0144",
         "artist": "6529NM-ART-0144",
-        "summary": "Kiliii Yuyan photographs Indigenous communities and Arctic lands through long immersion, drawing on his Hèzhé (Nanai) and Chinese heritage and his work as a traditional kayak builder. The Collection holds a photograph from Rumors of Arctic Belonging, his series on memory and belonging in the North.",
+        "summary": "Kiliii Yuyan, a photographer of Hèzhé (Nanai) and Chinese descent, built skin-on-frame kayaks for about twenty years and began photographing in Alaska, where National Geographic published his story on the Iñupiat whaling crews of Utqiaġvik in 2018. The Museum holds his photograph of a captive gyrfalcon in Nome, Alaska, from the series Rumors of Arctic Belonging.",
         "areas": ["documentary photography", "Indigenous communities and conservation", "the Arctic"],
         "names": [
             ("Kiliii Yuyan", "preferred", "artist_statement", [
@@ -205,7 +210,7 @@ ARTISTS: list[dict[str, Any]] = [
         "label": "Joey L",
         "agent": "6529NM-AGT-0145",
         "artist": "6529NM-ART-0145",
-        "summary": "Joey L is a portrait photographer and director whose personal projects, above all a thirteen-year body of work in Ethiopia, carry the lighting and finish of his commercial practice into long engagements with particular communities. The Collection holds Ahemed at Dallol from his ETHIOPIA series.",
+        "summary": "Joey L, a Canadian-born photographer and director based in Brooklyn, has photographed in Ethiopia since he was a teenager, in portraits and in a short film made with Daasanach and Hamar people. The Museum holds Ahemed at Dallol, his photograph of a navigator crossing the sulphur springs of Dallol in Ethiopia’s Afar Region.",
         "areas": ["portrait photography", "documentary photography", "film"],
         "names": [
             ("Joey L", "preferred", "published_source", [
@@ -236,7 +241,7 @@ ARTISTS: list[dict[str, Any]] = [
         "label": "Pietro Paolini",
         "agent": "6529NM-AGT-0146",
         "artist": "6529NM-ART-0146",
-        "summary": "Pietro Paolini is an Italian documentary photographer and a founding member of the collective TerraProject whose long projects describe political and social change through place and daily life. The Collection holds a La Paz photograph from Buscando a Bolívar, his work on Bolivia, Ecuador and Venezuela.",
+        "summary": "Pietro Paolini, a Florentine photographer and a founder of the collective TerraProject, photographed Bolivia, Ecuador and Venezuela under Morales, Correa and Chávez for Buscando a Bolívar (2019). The Museum holds his 2010 view of La Paz from the Bolivian part of the project.",
         "areas": ["documentary photography", "collective practice", "photobooks"],
         "names": [
             ("Pietro Paolini", "preferred", "published_source", [
