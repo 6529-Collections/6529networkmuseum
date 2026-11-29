@@ -1,0 +1,408 @@
+{
+  "evidence_id": "6529NM-EVID-AP01-PLACE10-PAYEE-2026-11-29",
+  "program_id": "6529NM-AP-01",
+  "outcome_id": "6529NM-AP-01-OUT-010",
+  "observed_at": "2026-11-29T15:18:57Z",
+  "network": "Ethereum mainnet",
+  "observation_block": {
+    "number": 26521699,
+    "hash": "0xe73817e980495808d033c107e70252f31db0d8c21f4a48ac0a543e4ef5b3dfda",
+    "timestamp": "2026-11-29T15:05:59Z",
+    "tag": "finalized"
+  },
+  "payee": "0x8a84f739366d00762d04668ae5c82d5e7dfd22a2",
+  "payment": {
+    "tx_hash": "0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b",
+    "value_eth": "0.5",
+    "block_number": 25993478,
+    "block_timestamp": "2026-09-16T23:59:23Z"
+  },
+  "artist_handle": "Minalisa",
+  "artist_profile_wallets": [
+    "0x0a6a8853b787492a5f37e435e9922ed44bf48437"
+  ],
+  "findings": {
+    "payee_on_artist_profile": false,
+    "payee_has_6529_profile": false,
+    "payee_ens_reverse_resolver": "0x0000000000000000000000000000000000000000",
+    "payee_has_ens_reverse_record": false,
+    "payee_is_contract": false,
+    "payee_first_funded": {
+      "tx_hash": "0x303f1a14977340b31e7fb44117fbfa575c6c063290ca01aae6978ec14084aab0",
+      "block_timestamp": "2025-10-12T18:49:47Z",
+      "from": "0x47ba1d95f08877fa44e43dccb227409043085671",
+      "value_eth": "0.049"
+    },
+    "transfers_from_artist_profile_wallet_to_payee": [
+      {
+        "tx_hash": "0xf2e6bec9f8e375622315a32bb4fae79506a4173846071516b732d07e48a05705",
+        "block_number": 24132123,
+        "block_timestamp": "2025-12-31T10:50:59Z",
+        "from": "0x0a6a8853b787492a5f37e435e9922ed44bf48437",
+        "to": "0x8a84f739366d00762d04668ae5c82d5e7dfd22a2",
+        "value_eth": "0.1"
+      },
+      {
+        "tx_hash": "0xf25ed81a96f3d9a797494a570d02b01b391b71749d58e6b2e47e8c77197048cf",
+        "block_number": 25162046,
+        "block_timestamp": "2026-05-24T02:05:59Z",
+        "from": "0x0a6a8853b787492a5f37e435e9922ed44bf48437",
+        "to": "0x8a84f739366d00762d04668ae5c82d5e7dfd22a2",
+        "value_eth": "0.035"
+      },
+      {
+        "tx_hash": "0x36f175c80aec7c625884616dee138d97f7de9a1ea85bb456af16b0bff61d0c79",
+        "block_number": 25921160,
+        "block_timestamp": "2026-09-06T22:00:47Z",
+        "from": "0x0a6a8853b787492a5f37e435e9922ed44bf48437",
+        "to": "0x8a84f739366d00762d04668ae5c82d5e7dfd22a2",
+        "value_eth": "0.048"
+      },
+      {
+        "tx_hash": "0x36fd0723a3a12ed92ae80ab1ef58312ff2e522498f58050adc4fb97229d51d7b",
+        "block_number": 26152978,
+        "block_timestamp": "2026-10-09T06:12:23Z",
+        "from": "0x0a6a8853b787492a5f37e435e9922ed44bf48437",
+        "to": "0x8a84f739366d00762d04668ae5c82d5e7dfd22a2",
+        "value_eth": "0.12"
+      },
+      {
+        "tx_hash": "0x72d38a9774ae0f12764ca1dfa2dec83ad8cc7f3d503426d9f19ae25c55683003",
+        "block_number": 26351703,
+        "block_timestamp": "2026-11-05T22:44:35Z",
+        "from": "0x0a6a8853b787492a5f37e435e9922ed44bf48437",
+        "to": "0x8a84f739366d00762d04668ae5c82d5e7dfd22a2",
+        "value_eth": "0.049"
+      }
+    ],
+    "transfers_from_payee_to_artist_profile_wallet": [],
+    "artist_posts_in_program_wave_naming_a_payment_address": 0,
+    "artist_posts_in_program_wave_read": 10
+  },
+  "conclusion": "The payee is not on the artist's 6529 profile, has no 6529 profile and no ENS reverse record, and is not named in the artist's posts in the program Wave. The artist's profile wallet sent ETH to it five times between December 2025 and November 2026. That pattern does not show who controls the payee, so the payment for place 10 is not tied to the artist.",
+  "method": [
+    "Transactions, receipts, blocks, the payee's code and the ENS reverse-registry lookup were read from an Ethereum JSON-RPC endpoint and retained under raw/.",
+    "The payee's 6529 profile lookup was read from the 6529 public API; only its status and handle are retained.",
+    "Transfers between the artist's profile wallet and the payee were found in a public block-explorer index of both addresses and re-read on chain.",
+    "The artist's ten posts in the Keys and Gates Wave were read from the 6529 public API; none names a payment address."
+  ],
+  "raw_evidence": [
+    {
+      "path": "raw/block/sha256-34951aa5aca7d251e3db580e7129ce5763c939a587bfd3fdeb8213cb084eabf9.json",
+      "kind": "block",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x1678d13",
+          false
+        ]
+      },
+      "request_sha256": "sha256:f13598419b921bea4b30d7d2ae9496bf88b81ea10a16d6a5b037f9c60e8c8b25",
+      "sha256": "sha256:34951aa5aca7d251e3db580e7129ce5763c939a587bfd3fdeb8213cb084eabf9",
+      "size": 16371
+    },
+    {
+      "path": "raw/block/sha256-5d2dc8de297d4dfda8b580d8c7db36ccaaa83b2e39cc6ae1f75d6fdcbd70fab5.json",
+      "kind": "block",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x1921857",
+          false
+        ]
+      },
+      "request_sha256": "sha256:5436f78cb795042fa6e24821fc7c6b6c6a214ebe18f1e7292dfd8742bfd6381f",
+      "sha256": "sha256:5d2dc8de297d4dfda8b580d8c7db36ccaaa83b2e39cc6ae1f75d6fdcbd70fab5",
+      "size": 15046
+    },
+    {
+      "path": "raw/block/sha256-7656b6d7f8dda49787d7775dcc831441e6d232d4553c9e64d2e28c1fb05e3b07.json",
+      "kind": "block",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x17ff13e",
+          false
+        ]
+      },
+      "request_sha256": "sha256:2b346d91935d516d08b058e61a8932621791905b518986d6863b203f8e28bcb7",
+      "sha256": "sha256:7656b6d7f8dda49787d7775dcc831441e6d232d4553c9e64d2e28c1fb05e3b07",
+      "size": 16082
+    },
+    {
+      "path": "raw/block/sha256-c6414f26609bf550300c34027d520634b8cbc28e122f12060e9f3aed7a4c8442.json",
+      "kind": "block",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x18f1012",
+          false
+        ]
+      },
+      "request_sha256": "sha256:31a2dfe2475698653f46c4aacd125e70eae6de3dee4a8f82082f8da33f14b63c",
+      "sha256": "sha256:c6414f26609bf550300c34027d520634b8cbc28e122f12060e9f3aed7a4c8442",
+      "size": 19398
+    },
+    {
+      "path": "raw/block/sha256-cbdd5f9a59e092e933f9edfa31f30589aadcdcfad4e2cef5fbcdc5c4f971a07d.json",
+      "kind": "block",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x1703a1b",
+          false
+        ]
+      },
+      "request_sha256": "sha256:2bdf8bc27d0d7a7dd0b1a90b13eb3c6cd488fd3dff0b0975509973e7b074afec",
+      "sha256": "sha256:cbdd5f9a59e092e933f9edfa31f30589aadcdcfad4e2cef5fbcdc5c4f971a07d",
+      "size": 28379
+    },
+    {
+      "path": "raw/block/sha256-ef58da3f81a899d3b113e84f269356b4210a773ce7288f0b0d4a6ee2d44eabe5.json",
+      "kind": "block",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x18b8688",
+          false
+        ]
+      },
+      "request_sha256": "sha256:f8f509e83924fc4df2ac63b54514ba7f8171d8d3f001f884c9316b58cbda0d71",
+      "sha256": "sha256:ef58da3f81a899d3b113e84f269356b4210a773ce7288f0b0d4a6ee2d44eabe5",
+      "size": 22690
+    },
+    {
+      "path": "raw/code/sha256-693e8930e72658ce36bc3e1df09149339c713fea3a1175042642cd57d690de71.json",
+      "kind": "code",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getCode",
+        "params": [
+          "0x8a84f739366d00762d04668ae5c82d5e7dfd22a2",
+          "0x194b063"
+        ]
+      },
+      "request_sha256": "sha256:c708a1892143a321c46e53dbc0a752e89097fd9f385c23d8c2de34fd5d8aecc1",
+      "sha256": "sha256:693e8930e72658ce36bc3e1df09149339c713fea3a1175042642cd57d690de71",
+      "size": 38
+    },
+    {
+      "path": "raw/ens-reverse-resolver/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "ens-reverse-resolver",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x00000000000c2e074ec69a0dfb2997ba6c7d2e1e",
+            "data": "0x0178b8bf5d03a607a2e05b14b109dff5ae74ec137fb347865166df3613f23f1757fed502"
+          },
+          "0x194b063"
+        ]
+      },
+      "request_sha256": "sha256:3fbb4eb43dbabcef92864630cd12865a541180c2b68f1c28af260c0e16b1ef2e",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/observation-block/sha256-b145be81f97e94a0d116ea49ac5b7ae6a5b8414c866b0730b70372e699877645.json",
+      "kind": "observation-block",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "finalized",
+          false
+        ]
+      },
+      "request_sha256": "sha256:6ea5001b7578d1175bacaee192bbf94c5f0f72c8fd529deb3fc1ff5f75aac20a",
+      "sha256": "sha256:b145be81f97e94a0d116ea49ac5b7ae6a5b8414c866b0730b70372e699877645",
+      "size": 8284
+    },
+    {
+      "path": "raw/profile-lookup/sha256-8ee89e11aada1be85f8ec84944939da0b97a6c3e839e7dde8e709c8e798ac72f.json",
+      "kind": "profile-lookup",
+      "request": {
+        "endpoint": "https://api.6529.io/api/profiles/0x8a84f739366d00762d04668ae5c82d5e7dfd22a2",
+        "retained": "status and handle only"
+      },
+      "request_sha256": "sha256:3fc01122450b1a6f81af154e83d57ba4bb91ee204f508480438427cf6162908a",
+      "sha256": "sha256:8ee89e11aada1be85f8ec84944939da0b97a6c3e839e7dde8e709c8e798ac72f",
+      "size": 28
+    },
+    {
+      "path": "raw/receipt/sha256-06726ff60c27b632fcd4900d1af6b3ae10140785ebd7a598ba873eac0ae124f9.json",
+      "kind": "receipt",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0x36fd0723a3a12ed92ae80ab1ef58312ff2e522498f58050adc4fb97229d51d7b"
+        ]
+      },
+      "request_sha256": "sha256:adbec46a82048e31b099606ca476a164b9669cc46a81058fa31a1ae742cf990b",
+      "sha256": "sha256:06726ff60c27b632fcd4900d1af6b3ae10140785ebd7a598ba873eac0ae124f9",
+      "size": 1031
+    },
+    {
+      "path": "raw/receipt/sha256-6bd94fc17b7f0254cc830c78b28d1c229d3272783c66ef16659bdad2656b927c.json",
+      "kind": "receipt",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0x72d38a9774ae0f12764ca1dfa2dec83ad8cc7f3d503426d9f19ae25c55683003"
+        ]
+      },
+      "request_sha256": "sha256:2e6ffe8ff4488129e55f7483a9d7f90fd6cd573586bddd900efdccce00aa12c0",
+      "sha256": "sha256:6bd94fc17b7f0254cc830c78b28d1c229d3272783c66ef16659bdad2656b927c",
+      "size": 1030
+    },
+    {
+      "path": "raw/receipt/sha256-817ccb8c33953206ca006f280604370981c74b19779e4af6664d4e3ab4be0bcc.json",
+      "kind": "receipt",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0xf2e6bec9f8e375622315a32bb4fae79506a4173846071516b732d07e48a05705"
+        ]
+      },
+      "request_sha256": "sha256:92451dc4820395e3691ccf1c544aba421ca82ff44a5773352cf0f4ca619cab2e",
+      "sha256": "sha256:817ccb8c33953206ca006f280604370981c74b19779e4af6664d4e3ab4be0bcc",
+      "size": 1030
+    },
+    {
+      "path": "raw/receipt/sha256-98c61fa37de48aaa34df403036f33563d7ad554cc6d58ae58f878f9c0862bb4c.json",
+      "kind": "receipt",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0x36f175c80aec7c625884616dee138d97f7de9a1ea85bb456af16b0bff61d0c79"
+        ]
+      },
+      "request_sha256": "sha256:d278e4dab6c6bb53ffdcea6108d08214a63c4c5e86b12eeb0a209300e3b96419",
+      "sha256": "sha256:98c61fa37de48aaa34df403036f33563d7ad554cc6d58ae58f878f9c0862bb4c",
+      "size": 1030
+    },
+    {
+      "path": "raw/receipt/sha256-e06c37bd2098bd98dd48e157249b07096f584cb6117f1a098d93f57b122286d2.json",
+      "kind": "receipt",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0x303f1a14977340b31e7fb44117fbfa575c6c063290ca01aae6978ec14084aab0"
+        ]
+      },
+      "request_sha256": "sha256:64f9585b059fa563011518d31fa12feb03d2974825be5d3e82b17a040a378ffa",
+      "sha256": "sha256:e06c37bd2098bd98dd48e157249b07096f584cb6117f1a098d93f57b122286d2",
+      "size": 1030
+    },
+    {
+      "path": "raw/receipt/sha256-eb980834c7c2361b8b77ea3c81d74c06a9082c335aa2fb4788e61a4e75208b79.json",
+      "kind": "receipt",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0xf25ed81a96f3d9a797494a570d02b01b391b71749d58e6b2e47e8c77197048cf"
+        ]
+      },
+      "request_sha256": "sha256:a2a98dfd9ce49689a2e7fe0982ce5cb3ed1cebfb5e91ba24da67695f52f72d09",
+      "sha256": "sha256:eb980834c7c2361b8b77ea3c81d74c06a9082c335aa2fb4788e61a4e75208b79",
+      "size": 1030
+    },
+    {
+      "path": "raw/transaction/sha256-237a882b2364a2087dc2b7141f47a3a62c3863b02dd5a619401f0d70a78fec7a.json",
+      "kind": "transaction",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0x303f1a14977340b31e7fb44117fbfa575c6c063290ca01aae6978ec14084aab0"
+        ]
+      },
+      "request_sha256": "sha256:f415bba90e521987a8af01b7014d443e977651615e5b6665dc3e74d255d93317",
+      "sha256": "sha256:237a882b2364a2087dc2b7141f47a3a62c3863b02dd5a619401f0d70a78fec7a",
+      "size": 750
+    },
+    {
+      "path": "raw/transaction/sha256-299d819e1640dcebf33bf997b0ed1c313c8ab020dcbaa9f9afe2e0a0789007b3.json",
+      "kind": "transaction",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0x36fd0723a3a12ed92ae80ab1ef58312ff2e522498f58050adc4fb97229d51d7b"
+        ]
+      },
+      "request_sha256": "sha256:44e2a7ff7d9a99a1f1f95faa1f0e22687a5f70b2e9f52836bb3c1368352c5a16",
+      "sha256": "sha256:299d819e1640dcebf33bf997b0ed1c313c8ab020dcbaa9f9afe2e0a0789007b3",
+      "size": 753
+    },
+    {
+      "path": "raw/transaction/sha256-665bdb9b724875d2b67ff13e7ca989c76e05ad2acc7c3e2082c6542a0adb5684.json",
+      "kind": "transaction",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0x72d38a9774ae0f12764ca1dfa2dec83ad8cc7f3d503426d9f19ae25c55683003"
+        ]
+      },
+      "request_sha256": "sha256:f68fd85286f53960aa9f39f8ee448471fde40b5f72f4a859f628610fbc494ae6",
+      "sha256": "sha256:665bdb9b724875d2b67ff13e7ca989c76e05ad2acc7c3e2082c6542a0adb5684",
+      "size": 751
+    },
+    {
+      "path": "raw/transaction/sha256-6a668a00a0cddc95adb2315ae0b68e5f8be2d33471d17f656c4de2d860599d76.json",
+      "kind": "transaction",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0x36f175c80aec7c625884616dee138d97f7de9a1ea85bb456af16b0bff61d0c79"
+        ]
+      },
+      "request_sha256": "sha256:e05deee1ae9faae2a63bba1dc4baa94195008c89a3b120cd01c5c87b5203b10a",
+      "sha256": "sha256:6a668a00a0cddc95adb2315ae0b68e5f8be2d33471d17f656c4de2d860599d76",
+      "size": 752
+    },
+    {
+      "path": "raw/transaction/sha256-84978ea667c05949e06aa0b0755e54585e5dd50dd049379129ea30af6622e40e.json",
+      "kind": "transaction",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0xf2e6bec9f8e375622315a32bb4fae79506a4173846071516b732d07e48a05705"
+        ]
+      },
+      "request_sha256": "sha256:cd29012eb43b7334e53df218dfc7adee2e2672f5f53b68f1af6a86b2ee96c7ec",
+      "sha256": "sha256:84978ea667c05949e06aa0b0755e54585e5dd50dd049379129ea30af6622e40e",
+      "size": 752
+    },
+    {
+      "path": "raw/transaction/sha256-de4dba2323d7bc74f15479e5e43d38c944c6178338cac47495adc4e6f4a58bad.json",
+      "kind": "transaction",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0xf25ed81a96f3d9a797494a570d02b01b391b71749d58e6b2e47e8c77197048cf"
+        ]
+      },
+      "request_sha256": "sha256:846b940e96f0b837dc667811608555789f09dda2d48571fc2e5692020998f35c",
+      "sha256": "sha256:de4dba2323d7bc74f15479e5e43d38c944c6178338cac47495adc4e6f4a58bad",
+      "size": 752
+    }
+  ]
+}

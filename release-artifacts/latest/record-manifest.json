@@ -56,8 +56,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:1469e09713f8129dc1646e02e68bbc4fe62e4b51c7ee25749ef4dba4d1ec5dcd",
-      "size": 75826
+      "sha256": "sha256:9967267d4ff5e8362e106766552f1ae23de4cc64c0f656c6ab1c6f643415ff62",
+      "size": 78199
     },
     {
       "byte_mode": "lf-normalized",
@@ -228,8 +228,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/implementation-roadmap.md",
-      "sha256": "sha256:986d93f535e57d15b462bc967f25bd1dfbd37d1017d56c7a2e657511225a6449",
-      "size": 45902
+      "sha256": "sha256:cb30214ef69576b1006eb7938efe3be04e8e85d1cf6d795099253551e608a484",
+      "size": 47336
     },
     {
       "byte_mode": "lf-normalized",
@@ -269,8 +269,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/programs/keys-and-gates.md",
-      "sha256": "sha256:5294e5acf85a794031cf53797f1fb38112b9a47ca71f1b425e86842e3d84c71f",
-      "size": 15428
+      "sha256": "sha256:ab0c06f12acea08d9b1dba71581c2c4bc980e87a20db58cc1921523035882510",
+      "size": 16268
     },
     {
       "byte_mode": "lf-normalized",
@@ -4025,8 +4025,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-01/public/README.md",
-      "sha256": "sha256:872a0403bd84850c83545e389e390429a077f0736171d609a2b0fcf0a9fd5328",
-      "size": 5048
+      "sha256": "sha256:a3a5583a888ac416de18abb3c8585426f1299adc86f2bc45ec62de969caf30a4",
+      "size": 5224
     },
     {
       "byte_mode": "lf-normalized",
@@ -4171,6 +4171,12 @@
       "path": "records/programs/6529NM-AP-01/public/curatorial-essay.md",
       "sha256": "sha256:49ff4fe40358e63db6786caa2f8c93d98770fa10665ebc073565af7b5caf07e8",
       "size": 12186
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "path": "records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md",
+      "sha256": "sha256:9595668bdb99f74d65b7731ae40decc4f9ff6c33d8b901956f088ec58f87b226",
+      "size": 6746
     },
     {
       "byte_mode": "lf-normalized",
@@ -4358,9 +4364,43 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": "records/programs/6529NM-AP-02/README.md",
+      "sha256": "sha256:462ae8b258f438e7ba728a10d76bbe58361aa14b34692b0b50005464a0c1605a",
+      "size": 7847
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0x2a4c00d87fd825f89731a566f149df61fe015ffe6b4581b5c3aaa945d5ddb9b4"
+      },
+      "path": "records/programs/6529NM-AP-02/program.json",
+      "sha256": "sha256:504a20be01316fbc649194ba7b5d2cee03b6c5250d28dbfca14b8e4646da1f3b",
+      "size": 21139
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "path": "records/programs/6529NM-AP-03/README.md",
+      "sha256": "sha256:fc695f76867061276e0b051c16a6d13b1acec89be208650c3e187d9e01e61f4d",
+      "size": 5537
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0x7293b7433f956c3a33b1ab18e4023434c0b7c5d4179881f78d47bf3760b73377"
+      },
+      "path": "records/programs/6529NM-AP-03/program.json",
+      "sha256": "sha256:f27dd302deaef2c285249631ae254f9fba63cd11800d1e4580bfab01f014fa5b",
+      "size": 10063
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": "records/programs/README.md",
-      "sha256": "sha256:5bc8bf562378a26fdd05c2eccbc9a9a38c1cfb44eccb3a6262fea1690b29e6e0",
-      "size": 388
+      "sha256": "sha256:6e8fd3323f528b10e2e1bbaf471add9b8629d3805e2b56b9a77d457e3286624d",
+      "size": 1103
     },
     {
       "byte_mode": "lf-normalized",
@@ -4909,11 +4949,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x3a9c2ffd80d8fddc7f1b86eb911f45fa743fcfaa79d60ab528e6bcb7be11d3d7"
+        "digest": "0xf64e0501678213e568d1311c8a02be77376e8f2330c0ea1b93838393327bdb4a"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:7789123e5c5a630d51f0f5c1a0983f3bb7fdcba55920167a9eb407555a627fea",
-      "size": 5161127
+      "sha256": "sha256:341eea907feaa7d843b455c3fd312ff1eb29754490c76ced0941d86dc01e6207",
+      "size": 5169283
     },
     {
       "byte_mode": "lf-normalized",
@@ -8072,11 +8112,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x228a096eae4eb716bac5dea3714b656949fe3221c52cfcb93205e3b8da5d2855"
+        "digest": "0x45e996769875b538a5dea961d275b212bae1a014837e2ae81bdf129dbb67249b"
       },
       "path": "schemas/public-publication-inventory.json",
-      "sha256": "sha256:89b03a932228465f47344d2d517ca9903a92b06f5ad0485f338924eda7a5fb97",
-      "size": 225798
+      "sha256": "sha256:82c9c9a3a6ed77e859729c33d9de96d1367cd6c1c56ab2777cd791e69eda4d24",
+      "size": 226172
     },
     {
       "byte_mode": "lf-normalized",
@@ -9272,8 +9312,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "tests/test_keys_gates_public_corpus.py",
-      "sha256": "sha256:f57fcab5eb64e42d0069131d44045e87a97ca0f814ef8c3ca3de2ebd0d3fb362",
-      "size": 37269
+      "sha256": "sha256:86de158a4e29fd4d3a52e5cd0abcb0f9b3b744e86bce4c8928f74f1d4082d8d2",
+      "size": 37613
     },
     {
       "byte_mode": "lf-normalized",
@@ -9421,9 +9461,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x8b51002bb0aefc40b4965e4ff8a8d90a7aaec885c2b3097209174dfda45b6aad"
+    "digest": "0x26a8c220bd0e1371132d7554798340e42be0b34757a239b486469d11a0295f25"
   },
-  "manifest_sha256": "sha256:668453323a255574f117ae6403326333390b50ac01cce7b41a7e03097ec791d0",
+  "manifest_sha256": "sha256:c4b503a984c25d7271081bcc671bad20c7526c41103e1e7d50e07f2e160000ea",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

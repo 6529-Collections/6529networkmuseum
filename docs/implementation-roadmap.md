@@ -711,3 +711,27 @@ acquisition and work state tracks with their evidence, the mapping to 6529 Prove
 and the website's navigation, page addresses, structured data and language gate. Order: bring the record
 current, publish release 3 from the mapping, rebuild the site on the ten kinds within the 6529.io release
 windows, then enforce the state model in the validator.
+
+## 2026-11-29 — Program records: Keys and Gates payment, Permanent Pepe, Terraforms
+
+Keys and Gates (`6529NM-AP-01`): selection is complete, fifteen of the sixteen
+payments are tied to the artists, and minting is pending. An append-only amendment records the funding card (The Memes #493),
+the 8.128605 ETH receipt of 9 May 2026, and the sixteen 0.5 ETH payments the
+Museum Safe made on 16 September 2026. Fifteen payees match the artists' 6529
+profile wallets. The place 10 payee is on no artist's profile, has no ENS name
+or 6529 profile, and is not named in the Wave; the Museum cannot tie it to
+Minalisa and does not record *Checkpoint* as paid. The outcomes stay
+`selected_unminted` until the 6529Stream mint.
+
+Permanent Pepe (`6529NM-AP-02`) and Terraforms (`6529NM-AP-03`) are new
+review-pending `ACCESSION_PROGRAM` envelope records. Permanent Pepe received
+7.63893 ETH on 23 September; twenty-one Rare Pepe vaults were bought from 2 to
+28 November and are held at a purchasing address, not the Museum Safe.
+Terraforms is authorized by decision 1661405 with five named parcels; its
+funding card has not been decided.
+
+Open: second-person review of both new records; public entities AP-ENT-0003
+and AP-ENT-0004 (reserved in the identifier blocks) for the visitor site; the
+transfer of the Rare Pepe vaults to the Museum Safe; a selection authority for
+each Rare Pepe card; confirmation of the Keys and Gates place 10 payee.
+
