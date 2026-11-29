@@ -1,0 +1,237 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xdbdc9f35c22e22587226393d15ce3b4c46c85e8c023af7b34c846c25e99fba15"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "WORK_DESCRIPTION",
+    "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xbd8ac6c5cb581f6c2200c3d34b59cc1c104ccfc679a10098d4f919aa527402ad",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.043.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.007",
+    "artist": {
+      "claim_type": "platform_metadata_artist",
+      "evidence_class": "B",
+      "preferred_name": "Amy Elkins",
+      "source_refs": [
+        "evidence/assembly-collection-objects-o2/summary.json",
+        "6529NM-PG-2026-004"
+      ]
+    },
+    "chain_identity": {
+      "acquisition_transaction": "0x18480e9d3bb3b9bc62d207aa49814638a5f271586d85693e4ddb8bb77b8e7458",
+      "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/322",
+      "chain_id": 1,
+      "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+      "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "custody_block": 26521091,
+      "custody_receipt_block": 26520155,
+      "custody_receipt_log": 938,
+      "custody_receipt_transaction": "0x18480e9d3bb3b9bc62d207aa49814638a5f271586d85693e4ddb8bb77b8e7458",
+      "custody_status": "verified",
+      "custody_verified_at": "2026-11-29T13:23:44.467Z",
+      "metadata_sha256": "sha256:fbaa9924a71ca5a6b3a8971ce88301aca003feca9d85d02e518d3eab23a8d8fb",
+      "mint_transaction": "0x1f6ac265f4179aa391eb65ad33a2c57944cbcd4cfd2848a203e6761284ad57c0",
+      "token_id": "322",
+      "token_standard": "ERC-721"
+    },
+    "condition": {
+      "behavior": "not_applicable",
+      "dependencies": "amber",
+      "documentation": "green",
+      "metadata": "amber",
+      "method": "Condition check 6529NM.2026.007.COND.043.",
+      "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Quantum Art's metadata links to https://quantum.art. The contract stays on Ethereum and the metadata and media stay on IPFS, independent of that site.",
+      "observed_at": "2026-11-29T14:12:57.396Z",
+      "protocol_state": "ERC-721 token with IPFS metadata and IPFS media; still image",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o2-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "creator": "Amy Elkins",
+    "credit_line": "Gift of punk6529, 2026",
+    "current_state": "accessioned",
+    "display": {
+      "credit_line": "Gift of punk6529, 2026",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "status": "not_assessed"
+    },
+    "effective_at": "2026-11-29T14:30:00.000Z",
+    "evidence_grade": "A/B/C",
+    "medium": "Cyanotype on cotton; JPEG reproduction, 2,073 × 2,700 pixels; ERC-721 token on Ethereum, minted on Quantum Art, 9 November 2021",
+    "metadata_snapshot": {
+      "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
+      "keccak256": "0xd0d8b6485e177948c6f71e8a60c64bc0dc4f9ecca9d1207fb60674c80c80e5fb",
+      "metadata_token_name": "Anxious Pleasures - 2021_0113",
+      "observed_at": "2026-11-29T14:12:43.145Z",
+      "raw_capture_path": "evidence/assembly-collection-objects-o2/raw/metadata/sha256-fbaa9924a71ca5a6b3a8971ce88301aca003feca9d85d02e518d3eab23a8d8fb.json",
+      "raw_capture_sha256": "sha256:fbaa9924a71ca5a6b3a8971ce88301aca003feca9d85d02e518d3eab23a8d8fb",
+      "sha256": "sha256:fbaa9924a71ca5a6b3a8971ce88301aca003feca9d85d02e518d3eab23a8d8fb"
+    },
+    "object_id": "6529NM.2026.007.043",
+    "observed_at": "2026-11-29T14:12:57.396Z",
+    "payload_sha256": "sha256:9384ef24db46e6f88ad28f5646c02f631e08043324a9e6d9ec10f66027982e7e",
+    "preservation": {
+      "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
+      "observed_at": "2026-11-29T14:12:57.396Z",
+      "package_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/manifest.json",
+      "render_environment": "A current web browser displays the JPEG.",
+      "status": "in_progress"
+    },
+    "record_id": "6529NM.2026.007.043",
+    "record_status": "review_pending",
+    "record_type": "WORK_DESCRIPTION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.GAA-01",
+      "6529NM-ACC-2026-007",
+      "6529NM.2026.007.RIGHTS.043",
+      "6529NM.2026.007.COND.043"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible presentation of the work.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.043",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "ai_training": {
+        "basis": "No licence for machine-learning training passes with the token.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.043",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "derivative_use": {
+        "basis": "No licence for derivative works passes with the token.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.043",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01).",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.043",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "migration_emulation": {
+        "basis": "Format migration of the Museum's preservation copies for continued display.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.043",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "preservation": {
+        "basis": "Museum preservation copies of the token's metadata and media.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.043",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "print": {
+        "basis": "No print licence passes with the token.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.043",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "publication": {
+        "basis": "The Museum's catalogue, records and public pages for the work.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.043",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "reproduction": {
+        "basis": "No reproduction licence passes with the token; copyright stays with the artist. The token metadata names no licence.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.043",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      }
+    },
+    "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "source": {
+      "source_record_ids": [
+        "6529NM-PG-2026-004",
+        "6529NM.2026.007.GAA-01",
+        "6529NM-ACC-2026-007"
+      ]
+    },
+    "source_refs": [
+      "evidence/assembly-collection-objects-o2",
+      "evidence/assembly-collection-custody"
+    ],
+    "state_history": [
+      {
+        "evidence_refs": [
+          "6529NM-PG-2026-004"
+        ],
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "state": "offered"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-WAVE-OBS-2026-11-29-004"
+        ],
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "state": "authorized"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "acquired"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "received_onchain"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-ACC-2026-007"
+        ],
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "state": "accessioned"
+      }
+    ],
+    "state_history_semantics": "Lifecycle observed_at values record when the Museum verified and entered each institutional state. The delivery transfer happened earlier, at 2026-11-29T09:56:23Z in block 26,520,155, and is kept in chain_identity and the custody evidence.",
+    "subject_id": "6529NM.2026.007.043",
+    "title": "2021_0113",
+    "title_binding": {
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
+      "block_number": 26520155,
+      "bound_at": "2026-11-29T14:01:59Z",
+      "custodian_reference": "networkmuseum.6529.eth",
+      "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "object_id": "6529NM.2026.007.043",
+      "status": "executed",
+      "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "transfer_transaction": "0x18480e9d3bb3b9bc62d207aa49814638a5f271586d85693e4ddb8bb77b8e7458"
+    },
+    "uncertainties": [
+      "The contract owner can repoint token URIs with setBaseURI."
+    ],
+    "visibility": "public"
+  }
+}
