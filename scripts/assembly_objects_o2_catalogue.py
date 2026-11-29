@@ -340,10 +340,9 @@ WORKS: dict[int, dict[str, object]] = {
         "label": (
             "On a New York sidewalk, a girl with a paper bag on her hip reaches into the front pocket of a tall man "
             "in a Calvin Klein T-shirt. The frame cuts off his face, so the exchange plays out between her reaching "
-            "hand and the shadow of his arm across his jeans. Her own T-shirt carries a slogan about a prince and "
-            "Daddy. A boy waits in a doorway behind them. Chevalier's *Enough* follows Black life in New York over "
-            "five years on 35 mm black-and-white film, with poems by Jamila Lysicott; the token's description names "
-            "Roy DeCarava among the observers before him."
+            "hand and the shadow of his arm across his jeans. A boy waits in a doorway behind them. Chevalier's "
+            "*Enough* follows Black life in New York over five years on 35 mm black-and-white film, with poems by "
+            "Jamila Lysicott; the token's description names Roy DeCarava among the observers before him."
         ),
         "alt": (
             "Black-and-white street photograph: a girl holding a paper bag reaches into the pocket of a tall man in a "
@@ -458,8 +457,9 @@ WORKS: dict[int, dict[str, object]] = {
             "A nude woman with a shaved head crouches on one knee, her elbow resting on the raised knee and her eyes "
             "lowered. Solarization reverses part of the tonal scale, so a bright line outlines the body and the skin "
             "takes on a metallic sheen against the grey ground. Kuhn returned to the darkroom for *Bushes and "
-            "Succulents* and made it with women of many ages and body shapes; the process draws the figure as much as "
-            "it records it. *Succulents #32*, a plant study from the same series, came to the Museum with this work."
+            "Succulents* and made it with women of many ages and body shapes. The token's description calls "
+            "solarization a darkroom process that \"unites photography with sketching.\" *Succulents #32*, a plant "
+            "study from the same series, came to the Museum with this work."
         ),
         "alt": (
             "Solarized black-and-white photograph of a nude woman with a shaved head crouching on one knee, elbow on "
@@ -610,11 +610,11 @@ WORKS: dict[int, dict[str, object]] = {
         "medium": "Cyanotype on cotton; JPEG reproduction",
         "label": (
             "In a blue cyanotype, a woman raises one arm across her face and spreads her hand against the pale ground "
-            "above her head, while a trailing vine of round leaves hangs over her shoulder. The raised arm both hides "
-            "and frames the face. Elkins made a self-portrait every day for 377 days, from 30 March 2020 to 10 April "
-            "2021, the day of her second vaccination, printing each as a cyanotype on pretreated cotton in whatever "
-            "sunlight she could find. She printed them with what she had at hand: a budget printer, transparency film "
-            "and cotton sheets pretreated with cyanotype chemicals."
+            "above her head, while a trailing vine of round leaves hangs over her shoulder. The raised arm hides the "
+            "face. Elkins made a self-portrait every day for 377 days, from 30 March 2020 to 10 April 2021, the day "
+            "of her second vaccination. She printed each as a cyanotype in whatever sunlight she could find, with "
+            "what she had at hand: a budget printer, transparency film and cotton sheets pretreated with cyanotype "
+            "chemicals."
         ),
         "alt": (
             "Blue cyanotype self-portrait of a woman with one arm raised across her face and her hand spread above "
