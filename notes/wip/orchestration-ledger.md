@@ -4200,3 +4200,14 @@ donor address and verified at 14:08:11 UTC, and accession certificate `6529NM-AC
 binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
 records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
 independent review is open.
+
+### 2026-11-29 - Assembly objects, batch O2 (Foundation and Quantum Art)
+
+Thirty-one works of lot `6529NM.2026.007`, objects `.011`–`.024` on Foundation and `.028`–`.044` on Quantum Art,
+now have object, technical and condition, and rights records, object entries with labels and alt text, and Work
+entities `6529NM-W-0110`–`W-0123` and `W-0127`–`W-0143`, accessioned under `6529NM-ACC-2026-007`. The evidence
+package `evidence/assembly-collection-objects-o2/` holds the chain reads at finalized block 26,521,347, the 31
+metadata documents from IPFS, the 31 mint logs and the media hashes. The batch creates `6529NM-ACC-ENT-0006`, which
+the other object batches extend. Open: the artist entities from batches B01–B10, the photographer behind Foundation
+account `0x269d…b55a7` (`.011`, `.012`, `.017`), and independent review. Ledger:
+`notes/wip/2026-11-29-assembly-objects-o2.md`.
