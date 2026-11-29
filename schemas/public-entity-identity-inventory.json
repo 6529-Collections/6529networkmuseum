@@ -276,7 +276,14 @@
       {"source_key": "6529NM.2026.007:artist:mehdi-nazeri", "entity_id": "6529NM-AGT-0173"},
       {"source_key": "6529NM.2026.007:artist:wim-van-cappellen", "entity_id": "6529NM-AGT-0174"},
       {"source_key": "6529NM.2026.007:artist:mia-forrest", "entity_id": "6529NM-AGT-0175"},
-      {"source_key": "6529NM.2026.007:artist:livia-elektra", "entity_id": "6529NM-AGT-0176"}
+      {"source_key": "6529NM.2026.007:artist:livia-elektra", "entity_id": "6529NM-AGT-0176"},
+      {"source_key": "6529NM.2026.007:artist:amy-woodward", "entity_id": "6529NM-AGT-0180"},
+      {"source_key": "6529NM.2026.007:artist:claudia-pawlak", "entity_id": "6529NM-AGT-0181"},
+      {"source_key": "6529NM.2026.007:artist:gregory-eddi-jones", "entity_id": "6529NM-AGT-0182"},
+      {"source_key": "6529NM.2026.007:artist:fernando-gallegos", "entity_id": "6529NM-AGT-0183"},
+      {"source_key": "6529NM.2026.007:artist:michelle-viljoen", "entity_id": "6529NM-AGT-0184"},
+      {"source_key": "6529NM.2026.007:artist:omar-z-robles", "entity_id": "6529NM-AGT-0185"},
+      {"source_key": "6529NM.2026.007:artist:ryan-struck", "entity_id": "6529NM-AGT-0186"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -358,7 +365,14 @@
       {"source_key": "6529NM.2026.007:artist:mehdi-nazeri", "entity_id": "6529NM-ART-0173"},
       {"source_key": "6529NM.2026.007:artist:wim-van-cappellen", "entity_id": "6529NM-ART-0174"},
       {"source_key": "6529NM.2026.007:artist:mia-forrest", "entity_id": "6529NM-ART-0175"},
-      {"source_key": "6529NM.2026.007:artist:livia-elektra", "entity_id": "6529NM-ART-0176"}
+      {"source_key": "6529NM.2026.007:artist:livia-elektra", "entity_id": "6529NM-ART-0176"},
+      {"source_key": "6529NM.2026.007:artist:amy-woodward", "entity_id": "6529NM-ART-0180"},
+      {"source_key": "6529NM.2026.007:artist:claudia-pawlak", "entity_id": "6529NM-ART-0181"},
+      {"source_key": "6529NM.2026.007:artist:gregory-eddi-jones", "entity_id": "6529NM-ART-0182"},
+      {"source_key": "6529NM.2026.007:artist:fernando-gallegos", "entity_id": "6529NM-ART-0183"},
+      {"source_key": "6529NM.2026.007:artist:michelle-viljoen", "entity_id": "6529NM-ART-0184"},
+      {"source_key": "6529NM.2026.007:artist:omar-z-robles", "entity_id": "6529NM-ART-0185"},
+      {"source_key": "6529NM.2026.007:artist:ryan-struck", "entity_id": "6529NM-ART-0186"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -650,6 +664,13 @@
     {"entity_id": "6529NM-ART-0173", "entity_type": "ARTIST", "preferred_label": "Mehdi Nazeri", "public_slug": "mehdi-nazeri", "canonical_route": "/museum/network/artists/mehdi-nazeri"},
     {"entity_id": "6529NM-ART-0174", "entity_type": "ARTIST", "preferred_label": "Wim Van Cappellen", "public_slug": "wim-van-cappellen", "canonical_route": "/museum/network/artists/wim-van-cappellen"},
     {"entity_id": "6529NM-ART-0175", "entity_type": "ARTIST", "preferred_label": "Mia Forrest", "public_slug": "mia-forrest", "canonical_route": "/museum/network/artists/mia-forrest"},
-    {"entity_id": "6529NM-ART-0176", "entity_type": "ARTIST", "preferred_label": "Livia Elektra", "public_slug": "livia-elektra", "canonical_route": "/museum/network/artists/livia-elektra"}
+    {"entity_id": "6529NM-ART-0176", "entity_type": "ARTIST", "preferred_label": "Livia Elektra", "public_slug": "livia-elektra", "canonical_route": "/museum/network/artists/livia-elektra"},
+    {"entity_id": "6529NM-ART-0180", "entity_type": "ARTIST", "preferred_label": "Amy Woodward", "public_slug": "amy-woodward", "canonical_route": "/museum/network/artists/amy-woodward"},
+    {"entity_id": "6529NM-ART-0181", "entity_type": "ARTIST", "preferred_label": "Claudia Pawlak", "public_slug": "claudia-pawlak", "canonical_route": "/museum/network/artists/claudia-pawlak"},
+    {"entity_id": "6529NM-ART-0182", "entity_type": "ARTIST", "preferred_label": "Gregory Eddi Jones", "public_slug": "gregory-eddi-jones", "canonical_route": "/museum/network/artists/gregory-eddi-jones"},
+    {"entity_id": "6529NM-ART-0183", "entity_type": "ARTIST", "preferred_label": "Fernando Gallegos", "public_slug": "fernando-gallegos", "canonical_route": "/museum/network/artists/fernando-gallegos"},
+    {"entity_id": "6529NM-ART-0184", "entity_type": "ARTIST", "preferred_label": "Michelle Viljoen", "public_slug": "michelle-viljoen", "canonical_route": "/museum/network/artists/michelle-viljoen"},
+    {"entity_id": "6529NM-ART-0185", "entity_type": "ARTIST", "preferred_label": "Omar Z. Robles", "public_slug": "omar-z-robles", "canonical_route": "/museum/network/artists/omar-z-robles"},
+    {"entity_id": "6529NM-ART-0186", "entity_type": "ARTIST", "preferred_label": "Ryan Struck", "public_slug": "ryan-struck", "canonical_route": "/museum/network/artists/ryan-struck"}
   ]
 }

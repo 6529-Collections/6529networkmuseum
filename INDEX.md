@@ -255,6 +255,7 @@ Status vocabulary:
 | [`records/accessions/6529NM.2026.007/public/artists/`](records/accessions/6529NM.2026.007/public/artists/) | review-pending scholarship | Artist-practice studies for the B01 artists of lot `6529NM.2026.007`, one structure for all seven |
 | [`notes/wip/2026-11-29-assembly-artists-b04.md`](notes/wip/2026-11-29-assembly-artists-b04.md) | review-pending construction note | Assembly artist batch B04: AGENT and ARTIST records for Ara Güler, Sabiha Çimen, Bieke Depoorter, Alessandra Sanguinetti, Simon Roberts, and Stephan Gladieu, the amendment of Lorenzo Meloni's records, the authority rule, the per-batch generator modules, and the sources not yet checked |
 | [`records/accessions/6529NM.2026.007/public/artists/`](records/accessions/6529NM.2026.007/public/artists/) | review-pending scholarship | Artist-practice studies for the seven B04 artists of lot `6529NM.2026.007`, one structure for all seven |
+| [`notes/wip/2026-11-29-assembly-artists-b09.md`](notes/wip/2026-11-29-assembly-artists-b09.md) | review-pending construction note | Assembly artist batch B09: AGENT and ARTIST records `0180` to `0186` for Amy Woodward, Claudia Pawlak, Gregory Eddi Jones, Fernando Gallegos, Michelle Viljoen, Omar Z. Robles, and Ryan Struck, with their artist-practice studies under `records/accessions/6529NM.2026.007/public/artists/`, the authority rule, attribution sources, the verified public collection, and open items |
 
 ## Generative analysis tooling
 
