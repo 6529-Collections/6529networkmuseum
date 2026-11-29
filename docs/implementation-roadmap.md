@@ -779,3 +779,17 @@ Like `6529NM-GOV-1282949` and `6529NM-GOV-1310268`, the three records carry a
 6529.io frontend still reads decisions from `decisions.json` only, so it shows
 the Lost Robbies row as it stood at the 1 August snapshot until that register
 and the approved collections entry are amended or the site reads these records.
+
+## 2026-11-29 — Chromie Squiggle #6529 accession (6529NM.2026.006)
+
+Snowfro, *Chromie Squiggle #6529*, is accessioned as `6529NM.2026.006.01`, a purchase under The Memes Main
+Stage decision `6529NM-GOV-1400081`. The artist proceeds of Meme Card #550 (2.513665 ETH) reached the Museum
+Safe on 21 September 2026 and were sent to the coordinator's purchase wallet on 14 October; a further 0.5 ETH
+reached that wallet on 16 October. The holder since the 2021 mint sent the token directly to the Museum on
+19 October 2026 and was paid 3.01 ETH 70 minutes later. A Transfer census finds no other movement of the token.
+
+`ACQUISITION_AUTHORIZATION` gains `delivery_path: seller_direct_delivery` for this case: the custody receipt
+comes from the seller, the payment moves no token and may follow the receipt, and the token never passes
+through the executing agent. Entities use the 29 November blocks (W/ART/PRJ-0060, MED-0070/0071,
+ACC-ENT-0007, CA-2026-008, REL-0400–0407). Independent review and a rendering from on-chain sources in a second
+environment remain open. The ledger is `notes/wip/2026-11-29-chromie-squiggle-6529-accession.md`.

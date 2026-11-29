@@ -1,0 +1,13 @@
+# Acquisition authorization: *Chromie Squiggle #6529*
+
+On 16 September 2026 RegularDad's proposal "Chromie Squiggle Museum Acquisition" won the Main Stage of The Memes, the vote on 6529.io that chooses which submitted works are issued as Meme Cards, with 60,979,208 TDH, the voting weight the network gives for holding its cards over time, from 81 voters. Its terms gave all the ETH of the resulting card to a Museum purchase of a Chromie Squiggle. Under that decision the Museum bought Snowfro's *Chromie Squiggle #6529*, and on 29 November 2026 it accepted the work for the permanent Collection.
+
+The terms let the network vote on the Squiggle and let RegularDad, as coordinator, choose if it could not agree; any remainder was reserved for future Museum purposes. They named no token, price cap, purchase wallet or payment method. The card was minted on 18 September 2026 as Meme Card #550. Its artist proceeds, 2.513665 ETH, reached the Museum's wallet on 21 September and were sent on 14 October to RegularDad's purchase wallet. A further 0.5 ETH reached that wallet on 16 October, matching MadaCollects's offer in the purchase discussion. Those who funded the purchase hold no interest in the work.
+
+The purchase Wave, a public discussion on 6529.io, decided on 27 September 2026 to put the choice of token with RegularDad and SquiggleDAO. SquiggleDAO proposed #6529 on 15 October and reported on 16 October that its holder had accepted 3.01 ETH. The holder sent the token directly to the Museum's address, networkmuseum.6529.eth, on 19 October 2026 at 13:54:11 UTC, and at 15:03:59 UTC RegularDad's purchase wallet paid 3.01 ETH to the address the seller named. The token never passed through the purchase wallet. The seller, a private collector who had held it since the mint, asked to be credited as Anonymous Collector; the seller's address appears only in the provenance schedule.
+
+After the payment and gas, 0.003656 ETH of the card's proceeds remained in the purchase wallet; under the card's terms it is reserved for future Museum purposes.
+
+Credit: Purchased with the proceeds of Meme Card #550, proposed by RegularDad, and a contribution from MadaCollects, 2026
+
+Record: acquisition authorization 6529NM.2026.006.AQA-01; Main Stage decision 6529NM-GOV-1400081 (serial 1400081, drop 21864547-9df2-46f0-9ef9-c6bf13814b5c), first place in the Wave API's readback of 29 November 2026. The API reports the drop as signed; the signature is unverified. Token receipt: transaction `0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6`, block 26,227,049, log 394. Payment: transaction `0x8895c9e85bd2e38f1527d95ddd384a5734ac925631a0a66750909c0159ebb59e`, block 26,227,396. Accession certificate 6529NM-ACC-2026-006.

@@ -1,0 +1,46 @@
+{
+  "observed_at": "2026-11-29T14:46:57.313Z",
+  "projection": {
+    "author_handle": "RegularDad",
+    "created_at": 1790090255761,
+    "created_at_iso": "2026-09-22T15:17:35.761Z",
+    "drop_type": "WINNER",
+    "id": "484c2749-4353-4a1a-92e7-f4c2a33cbf6d",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "@Regulardad and @[SquiggleDAO] Collaborate to find best option/price for the museum purchase.",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 1,
+    "rating": 1000000,
+    "reply_to_drop_id": null,
+    "serial_no": 1459160,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34",
+    "winning_context": {
+      "awards": [
+        {
+          "description": "Purchase of Squiggle for the 6529 Network Museum / Purchase of Squiggle for the 6529 Network Museum",
+          "type": "MANUAL"
+        },
+        {
+          "description": "Purchase Chromie Squiggle for the 6529 Network Museum / Purchase Chromie Squiggle for the 6529 Network Museum",
+          "type": "MANUAL"
+        }
+      ],
+      "decision_time": 1790481540000,
+      "place": 1,
+      "sale_price": null,
+      "sale_price_currency": null,
+      "sale_time": null
+    }
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 4262,
+  "response_sha256": "sha256:ccd3e516c523bc58be8abb3f3274f4c77e538ff8ae9e439a1a0d4c3135c39a25",
+  "source_url": "https://api.6529.io/api/drops/484c2749-4353-4a1a-92e7-f4c2a33cbf6d"
+}

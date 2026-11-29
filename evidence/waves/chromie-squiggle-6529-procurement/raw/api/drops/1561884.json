@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:47:03.494Z",
+  "projection": {
+    "author_handle": "SquiggleDAO",
+    "created_at": 1792625783456,
+    "created_at_iso": "2026-10-21T23:36:23.456Z",
+    "drop_type": "CHAT",
+    "id": "ddb83856-cccb-4e6b-8426-54aafc8e426e",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "We think it would be good to add some context on the Squiggle, lmk what you think of this? Wrote a version and had AI clean it up:\n\n\nOrigins: From Ceramic Light to On-Chain Generative Art\n\nBefore creating Chromie Squiggle, Erick Calderon, known as Snowfro, spent nearly two decades working with ceramic tiles, experimenting with the relationships between color, light, surface, and material. His interest in how colors interact and transform would eventually find expression in code, replacing physical pigments and surfaces with mathematical systems capable of producing thousands of distinct visual compositions.\n\nThe earliest Squiggles appeared in 2018, when Calderon generated and printed approximately 2,000 works for distribution to customers of his tile business, La Nova Tile. Recipients were offered the opportunity to claim a corresponding digital artwork using an Ethereum address. Only fourteen did so. These experiments formed an early bridge between physical art, generative systems, and blockchain-based ownership.\n\nOn November 27, 2020, Calderon launched Art Blocks with Chromie Squiggle as Project #0. Unlike a conventional edition in which an artist determines the final appearance of every work, Art Blocks introduced a system in which collectors participated in the generative process through minting. Each transaction produced a unique token hash that served as an input to the artist's algorithm. The resulting artwork was not selected from a predetermined gallery of finished compositions; its particular form emerged through the interaction of code and blockchain-derived randomness.\n\nThis approach became central to long-form generative art: the artist authors a system capable of producing a large collection of distinct works, while individual outputs are determined through a process beyond the artist's direct selection.\n\nChromie Squiggle eventually reached its full edition of 10,000 artworks, with the final token minted on August 21, 2024. What began as an experimental exercise in color and procedural drawing had become both the inaugural artwork of Art Blocks and a defining example of on-chain generative art.\n\nSources:  https://www.squigglefoundation.org/learn",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1561884,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 4936,
+  "response_sha256": "sha256:889584ff8a522f0ebf51268b26c47ae3b60558053c2211fcf359004a750e9007",
+  "source_url": "https://api.6529.io/api/drops/ddb83856-cccb-4e6b-8426-54aafc8e426e"
+}

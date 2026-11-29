@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:46:58.869Z",
+  "projection": {
+    "author_handle": "SquiggleDAO",
+    "created_at": 1792099524715,
+    "created_at_iso": "2026-10-15T21:25:24.715Z",
+    "drop_type": "CHAT",
+    "id": "db0f9633-dda7-4955-9365-8e8f143555e4",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "https://opensea.io/item/ethereum/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1528979,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 4405,
+  "response_sha256": "sha256:7ac466e19b76a4392e55dd144ca8257a042653ecd336dd81f9386d9b01cb361e",
+  "source_url": "https://api.6529.io/api/drops/db0f9633-dda7-4955-9365-8e8f143555e4"
+}

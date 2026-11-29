@@ -1,0 +1,231 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x703ad4ef1589c519d211157f4af9734e66eee3fe8aada5b466be813032dfe9ca"
+    },
+    "effectiveAt": 1795964400,
+    "recordType": "ACCESSION_LOT",
+    "schemaId": "0xefb854ed3d30d5f3c03815c8b8abc70ae24738b2712e2cfd3a228a8c811939d4",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x03454236870fbe6f6c7fd65755cee0d2b9358e20b57e50e24dbbbba824533318",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/accession-statement.json"
+  },
+  "payload": {
+    "acceptance_date": "2026-11-29T15:00:00Z",
+    "accession_number": "6529NM.2026.006",
+    "accession_status": "complete",
+    "acquisition_authorization_record": "6529NM.2026.006.AQA-01",
+    "acquisition_method": "purchase",
+    "constructor": {
+      "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
+      "observed_at": "2026-11-29T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
+    "evidence_grade": "A/B/C",
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "Finalized custody and Transfer census summary",
+        "observed_at": "2026-11-29T13:27:39.859Z",
+        "sha256": "sha256:badf827878765063a43d7d79bf23cad7bf8cb39035da988df4595e0e3c9fdf74",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-custody/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "On-chain project, token and script manifest",
+        "observed_at": "2026-11-29T13:27:20.430Z",
+        "sha256": "sha256:7b061295306a2045d22885b0d20095d7867762d866d99e26bcd7b52719138113",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/manifest.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Funding evidence summary: card payout, Safe transfer, payment and balance checkpoints",
+        "observed_at": "2026-11-29T13:27:25.242Z",
+        "sha256": "sha256:e7ad15ebcc688dcca64e59f058ceae941ff37039c68fc4b815ff6d2d08d68568",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-funding/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Public-safe projection of the Main Stage drop readback: WINNER",
+        "notes": "drop_type WINNER; winning_context.place 1; decision time 2026-09-16T16:00:00.000Z; rating 60979208; raters_count 81; is_signed true as reported by the API (signature not verified). Profile objects and payment addresses are not retained.",
+        "observed_at": "2026-11-29T14:46:53.840Z",
+        "sha256": "sha256:8fdcdf62d75feb8a48bf6f8b45f12d978aa9de738cab39037190b66c2ca6f549",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/chromie-squiggle-6529-procurement/raw/api/main-stage-drop-21864547-9df2-46f0-9ef9-c6bf13814b5c.json"
+      }
+    ],
+    "formal_acceptance_date": "2026-11-29T15:00:00Z",
+    "formal_acceptance_status": "formally_accepted",
+    "governing_references": [
+      "6529NM-GOV-1400081",
+      "6529NM.2026.006.AQA-01",
+      "6529NM-ACC-2026-006"
+    ],
+    "intake_status": "accessioned",
+    "non_claims": [
+      "The accession does not transfer copyright; the artist holds the intellectual property in the work.",
+      "No valuation or tax characterization is made.",
+      "The card's minters, the coordinator, and the contributor hold no individual or fractional ownership interest in the object."
+    ],
+    "object_ids": [
+      "6529NM.2026.006.01"
+    ],
+    "observed_at": "2026-11-29T15:00:00Z",
+    "payload_sha256": "sha256:8c3bd622273c157268e4c5f7cfe48bd0011c497d529c40cb6704fd7c9d149b3c",
+    "preservation_manifest": {
+      "active_stewardship_actions": [
+        "retain the on-chain project script, token hash, metadata and preview still with their fixity",
+        "retain the p5.js 1.0.0 library the script requires and record a rendering from the on-chain sources in a second environment",
+        "record dated captures of the live generator's interaction: click to animate, arrow keys for speed, space bar for background"
+      ],
+      "fixity_sha256": "sha256:7b061295306a2045d22885b0d20095d7867762d866d99e26bcd7b52719138113",
+      "manifest_sha256": "sha256:7b061295306a2045d22885b0d20095d7867762d866d99e26bcd7b52719138113",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/manifest.json",
+      "objects": [
+        {
+          "generator_raw_status": "retained_onchain_script",
+          "generator_sha256": "sha256:d6e475f342854bcc8424867a97965e1bca31b79971c71a21456d8c1a9b230390",
+          "generator_uri": "https://generator.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+          "metadata_raw_path": "evidence/chromie-squiggle-6529-technical/raw/http/token-metadata.json",
+          "metadata_sha256": "sha256:3119af011b109b502d1fb1f7d5976110ad2dab3f66c6255cda5c5a866ed04e3e",
+          "metadata_uri": "https://token.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+          "object_id": "6529NM.2026.006.01"
+        }
+      ],
+      "raw_generator_status": "retained",
+      "raw_metadata_status": "retained",
+      "status": "in_progress"
+    },
+    "provenance_schedule": {
+      "accession_lot_id": "6529NM.2026.006",
+      "common_receipt": {
+        "block_hash": "0x8fb50bb5a1cdb3cd732aab9ae82ec9e53e9ca71a97a80903d41bf202b12f5028",
+        "block_number": 26227049,
+        "block_time": "2026-10-19T13:54:11Z",
+        "evidence": {
+          "acquisition": {
+            "byte_mode": "raw",
+            "media_type": "application/json",
+            "path": "evidence/chromie-squiggle-6529-custody/summary.json",
+            "sha256": "sha256:badf827878765063a43d7d79bf23cad7bf8cb39035da988df4595e0e3c9fdf74",
+            "size": 6457
+          },
+          "response": {
+            "byte_mode": "raw",
+            "media_type": "application/json",
+            "path": "evidence/chromie-squiggle-6529-custody/raw/rpc/0008-museum-receipt-receipt-response.json",
+            "sha256": "sha256:0161eef5ce4b1c916b6ae117702f4a4b47bc633983afe3cacf382e04aec66842",
+            "size": 1694
+          }
+        },
+        "evidence_grade": "A",
+        "log_indices": {
+          "6529NM.2026.006.01": 394
+        },
+        "museum_custody_address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "purpose": "on-chain receipt into the ENS-resolved Museum custody address; legal title and rights are separate fields",
+        "receipt_status": "0x1",
+        "transaction_from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+        "transaction_hash": "0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6",
+        "transaction_to": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+        "transfer_count": 1,
+        "verification": "direct_rpc_verified"
+      },
+      "evidence_refs": [
+        "evidence/chromie-squiggle-6529-custody/summary.json",
+        "evidence/chromie-squiggle-6529-custody/manifest.json"
+      ],
+      "historical_event_boundary": "A Transfer-log census of the token over blocks 11,658,000 to 26,521,123, in 7,432 windows, returned two events: the mint and the Museum receipt. Both carry a retained transaction, receipt and block response in the custody package.",
+      "objects": [
+        {
+          "chain_object": "eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+          "events": [
+            {
+              "block": 11658972,
+              "block_hash": "0xbd484a27a86f462f3ea7d7b7bb7e9c71b313b6892c167ba74870e51ebd807120",
+              "direct_rpc_verified": true,
+              "from": "0x0000000000000000000000000000000000000000",
+              "kind": "mint",
+              "log": 178,
+              "receipt_status": "0x1",
+              "time": "2021-01-15T09:50:07Z",
+              "to": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+              "tx": "0x321dd57f1ac6f1ba32c997fe153bbc05523cc41b6f019f41fefe7ef33c850853",
+              "verification": "direct_rpc_verified"
+            },
+            {
+              "block": 26227049,
+              "block_hash": "0x8fb50bb5a1cdb3cd732aab9ae82ec9e53e9ca71a97a80903d41bf202b12f5028",
+              "direct_rpc_verified": true,
+              "from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+              "kind": "museum_receipt",
+              "log": 394,
+              "receipt_status": "0x1",
+              "time": "2026-10-19T13:54:11Z",
+              "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+              "tx": "0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6",
+              "verification": "direct_rpc_verified"
+            }
+          ],
+          "object_id": "6529NM.2026.006.01"
+        }
+      ],
+      "provenance_limits": [
+        "This schedule establishes ERC-721 event lineage and custody observations, not legal title, sale terms beyond the recorded transactions, tax treatment, or the identity of any wallet controller.",
+        "The holder from mint to the Museum is recorded here by address only. Public prose names the seller by role and by the credit the seller requested, Anonymous Collector."
+      ],
+      "record_control": {
+        "constructor": {
+          "actor_id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
+          "constructed_at": "2026-11-29T15:00:00Z",
+          "role": "constructor"
+        },
+        "record_status": "constructed",
+        "review": null,
+        "revision": 1
+      },
+      "record_id": "6529NM.2026.006-TX01",
+      "record_type": "transaction_provenance_schedule",
+      "verification_method": {
+        "chain": "Ethereum mainnet",
+        "chain_id": 1,
+        "historical_method": "eth_getTransactionByHash, eth_getTransactionReceipt and eth_getBlockByNumber for the mint and the Museum receipt, and an eth_getLogs census of the token's Transfer events in 2,000-block windows",
+        "primary_evidence": "retained JSON-RPC request and response pairs under evidence/chromie-squiggle-6529-custody/raw/rpc",
+        "rpc_evidence": "Raw responses are content-addressed by the package manifest; the census binds every window's response bytes by digest.",
+        "title_boundary": "event lineage and custody observation are not a legal title chain",
+        "transfer_topic": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+      }
+    },
+    "record_id": "6529NM.2026.006",
+    "record_status": "review_pending",
+    "record_type": "ACCESSION_LOT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1400081",
+      "6529NM.2026.006.AQA-01",
+      "6529NM-ACC-2026-006",
+      "6529NM.2026.006.01"
+    ],
+    "remaining_gates": [],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xefb854ed3d30d5f3c03815c8b8abc70ae24738b2712e2cfd3a228a8c811939d4",
+    "source": {
+      "source_record_ids": [
+        "6529NM-GOV-1400081",
+        "6529NM.2026.006.AQA-01"
+      ]
+    },
+    "subject_id": "6529NM.2026.006",
+    "visibility": "public"
+  }
+}

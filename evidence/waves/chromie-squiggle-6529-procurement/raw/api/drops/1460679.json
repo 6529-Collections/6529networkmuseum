@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:46:57.463Z",
+  "projection": {
+    "author_handle": "reno99",
+    "created_at": 1790124276548,
+    "created_at_iso": "2026-09-23T00:44:36.548Z",
+    "drop_type": "CHAT",
+    "id": "784255d8-b05c-44d0-a505-bb23c09e7f3d",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "These two fuzzies are cheaper on Gondi and under 2.5, ",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1460679,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2727,
+  "response_sha256": "sha256:c97a1391774ee98c782684baf67dd13ba4f48afe80e6f3cf624d57d7d66db2bd",
+  "source_url": "https://api.6529.io/api/drops/784255d8-b05c-44d0-a505-bb23c09e7f3d"
+}

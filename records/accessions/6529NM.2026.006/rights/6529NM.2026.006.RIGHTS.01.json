@@ -1,0 +1,132 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x3c9b2a6c8e8ee9e5fb6e217e740f94b8efb95c8c8348d49ab93a4623f1af2658"
+    },
+    "effectiveAt": 1795964400,
+    "recordType": "RIGHTS_STATEMENT",
+    "schemaId": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xdfd9bbb210bda17fabe82f3c0477d4461251d2eac54da0b853dcb81c9ab16e73",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/rights/6529NM.2026.006.RIGHTS.01.json"
+  },
+  "payload": {
+    "basis": "Under the Chromie Squiggles NFT License the artist, Erick Calderon (Snowfro), owns all intellectual property in the work; the current owner of the token holds a licence to use, copy and display it for non-commercial purposes, and the licence encourages display by museums for the public and scholarly recognition of generative art. The work may not be modified, cropped or recoloured, used to advertise or endorse, or made the basis of a derivative work. The token metadata and the contract name the licence as NFT License.",
+    "constructor": {
+      "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
+      "observed_at": "2026-11-29T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
+    "events": [
+      {
+        "authority_reference": "6529NM.2026.006.AQA-01",
+        "event_id": "6529NM.2026.006.RIGHTS.01.EVENT.rights_assertion.26521123",
+        "event_type": "rights_assertion",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Chromie Squiggles NFT License page transcript",
+            "observed_at": "2026-11-29T13:30:06.940Z",
+            "sha256": "sha256:b25ebc4dfc546977a535954f6b383f07f5d01b411fd156927eaaee2b60d3fdff",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-sources/derived/chromie-squiggles-nft-license-transcript.txt"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata licence label",
+            "observed_at": "2026-11-29T13:27:20.430Z",
+            "sha256": "sha256:3119af011b109b502d1fb1f7d5976110ad2dab3f66c6255cda5c5a866ed04e3e",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/raw/http/token-metadata.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "On-chain project, token and script manifest",
+            "observed_at": "2026-11-29T13:27:20.430Z",
+            "sha256": "sha256:7b061295306a2045d22885b0d20095d7867762d866d99e26bcd7b52719138113",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/manifest.json"
+          }
+        ],
+        "occurred_at": "2026-11-29T15:00:00Z"
+      }
+    ],
+    "grants": {
+      "accessibility": {
+        "basis": "Alt text, long descriptions and captions describe the work without altering it.",
+        "grant_status": "granted_with_conditions",
+        "observed_at": "2026-11-29T15:00:00Z"
+      },
+      "ai_training": {
+        "basis": "The licence grants no use as training material.",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T15:00:00Z"
+      },
+      "derivative_use": {
+        "basis": "The licence bars derivative works except the owner's personal, non-commercial use.",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T15:00:00Z"
+      },
+      "exhibition": {
+        "basis": "The Museum, as owner of the token, displays the work and its live generator, uncropped and unaltered, with credit.",
+        "grant_status": "granted_with_conditions",
+        "observed_at": "2026-11-29T15:00:00Z"
+      },
+      "migration_emulation": {
+        "basis": "Rendering the on-chain script with the token hash in another environment reproduces the same work; the rendering must not change its shapes or colours.",
+        "grant_status": "granted_with_conditions",
+        "observed_at": "2026-11-29T15:00:00Z"
+      },
+      "preservation": {
+        "basis": "The Museum keeps copies of the script, hash, metadata and still for archival and educational purposes.",
+        "grant_status": "granted_with_conditions",
+        "observed_at": "2026-11-29T15:00:00Z"
+      },
+      "print": {
+        "basis": "The Museum makes no print or merchandise use; the licence limits commercial merchandise.",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T15:00:00Z"
+      },
+      "publication": {
+        "basis": "Non-commercial Museum publication of the work, its images and its catalogue entry, uncropped and unaltered, with credit.",
+        "grant_status": "granted_with_conditions",
+        "observed_at": "2026-11-29T15:00:00Z"
+      },
+      "reproduction": {
+        "basis": "Copies for the Museum's non-commercial display, publication and study, uncropped and unaltered.",
+        "grant_status": "granted_with_conditions",
+        "observed_at": "2026-11-29T15:00:00Z"
+      }
+    },
+    "object_id": "6529NM.2026.006.01",
+    "observed_at": "2026-11-29T15:00:00Z",
+    "payload_sha256": "sha256:24780b300d71b81add7cdde65c54294f05444f7343bb9ffde13d719e6a8cc019",
+    "record_id": "6529NM.2026.006.RIGHTS.01",
+    "record_status": "review_pending",
+    "record_type": "RIGHTS_STATEMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.006",
+      "6529NM.2026.006.01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights_holder_reference": "Erick Calderon (Snowfro), author and owner of all intellectual property in Chromie Squiggles; the Museum holds the token owner's licence",
+    "schema_id": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "source": {
+      "source_record_ids": [
+        "6529NM-GOV-1400081",
+        "6529NM.2026.006.AQA-01"
+      ]
+    },
+    "subject_id": "6529NM.2026.006.RIGHTS.01",
+    "visibility": "public"
+  }
+}

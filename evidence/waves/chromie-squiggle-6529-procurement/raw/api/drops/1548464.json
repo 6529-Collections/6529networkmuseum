@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:47:02.730Z",
+  "projection": {
+    "author_handle": "SquiggleDAO",
+    "created_at": 1792418165364,
+    "created_at_iso": "2026-10-19T13:56:05.364Z",
+    "drop_type": "CHAT",
+    "id": "9300e1f9-8501-49fb-8a0b-bc7421a3a3c9",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "You can now send the ETH to that wallet",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1548464,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2763,
+  "response_sha256": "sha256:7c955d9eca3da3ba7202ac076d028bf6e9f00daa491597a95b8b59ad7cbb6528",
+  "source_url": "https://api.6529.io/api/drops/9300e1f9-8501-49fb-8a0b-bc7421a3a3c9"
+}

@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:46:55.377Z",
+  "projection": {
+    "author_handle": "punk6529",
+    "created_at": 1780427970763,
+    "created_at_iso": "2026-06-02T19:19:30.763Z",
+    "drop_type": "CHAT",
+    "id": "68d2c118-8df0-4ded-9e09-e4db9d2051a6",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "if someone wants to get together with others and buy a squiggle or whatever",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1053383,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2876,
+  "response_sha256": "sha256:5600f2dc1b3d04de9283f95ccfd6b0db3d57aa184da9d21764dc9762d5dffe05",
+  "source_url": "https://api.6529.io/api/drops/68d2c118-8df0-4ded-9e09-e4db9d2051a6"
+}

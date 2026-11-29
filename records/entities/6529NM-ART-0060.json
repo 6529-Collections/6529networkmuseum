@@ -1,0 +1,172 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x10973f4de54879506bb3d005cc5f527be0428dde2580fbba807441bdd2531d75"
+    },
+    "effectiveAt": 1795964400,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xee759b1a3e6df67d8b71190ef98a2d9f997dd82044b40a082797a6c5138d0a5c",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0060.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/snowfro",
+    "constructor": {
+      "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
+      "observed_at": "2026-11-29T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
+    "entity_id": "6529NM-ART-0060",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Snowfro artist profile",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/snowfro-artist-practice.md"
+      },
+      {
+        "evidence_class": "A",
+        "label": "On-chain project details",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+      }
+    ],
+    "observed_at": "2026-11-29T15:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:52d7b4e4d0634314a5f791c06dc3d460dd28e8600c96c8fef757bc6db7bd2e47",
+    "preferred_label": "Snowfro",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Snowfro artist profile",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/snowfro-artist-practice.md"
+          },
+          {
+            "evidence_class": "A",
+            "label": "On-chain project details",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Name source",
+              "observed_at": "2026-11-29T15:00:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/objects/6529NM.2026.006.01.json"
+            }
+          ],
+          "source_kind": "museum_record",
+          "value": "Snowfro",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Name source",
+              "observed_at": "2026-11-29T15:00:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/objects/6529NM.2026.006.01.json"
+            }
+          ],
+          "source_kind": "museum_record",
+          "value": "Erick Calderon",
+          "variant_role": "preferred"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "generative art",
+          "creative coding",
+          "on-chain software",
+          "platform building"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Snowfro artist profile",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/snowfro-artist-practice.md"
+          },
+          {
+            "evidence_class": "A",
+            "label": "On-chain project details",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Los Angeles County Museum of Art: Chromie Squiggle 9,999",
+            "notes": "Public collection holding; M.2024.109",
+            "observed_at": "2026-11-29T13:55:25Z",
+            "uri": "https://collections.lacma.org/object/278760"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Toledo Museum of Art: Chromie Squiggle #1458",
+            "notes": "Public collection holding; 2025.18; page of the exhibition Infinite Images: The Art of Algorithms",
+            "observed_at": "2026-11-29T13:55:25Z",
+            "uri": "https://infiniteimages.toledomuseum.org/?p=297"
+          }
+        ],
+        "summary": "Snowfro, the artist Erick Calderon, born in Mexico City in 1981 and working in Houston, wrote Chromie Squiggle, a short p5.js program that draws a coloured line from a token's hash, and built Art Blocks, the platform on which it was released as project 0 in November 2020 and on which a collector's mint supplies the hash. Squiggles are in the collections of the Los Angeles County Museum of Art and the Toledo Museum of Art."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "snowfro",
+    "record_id": "6529NM-ART-0060",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.006.01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.006.01"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Snowfro artist profile",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/snowfro-artist-practice.md"
+        },
+        {
+          "evidence_class": "A",
+          "label": "On-chain project details",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+        }
+      ],
+      "observed_at": "2026-11-29T15:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0060",
+    "visibility": "public"
+  }
+}

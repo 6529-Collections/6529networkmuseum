@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:46:59.819Z",
+  "projection": {
+    "author_handle": "Shelby",
+    "created_at": 1792099844721,
+    "created_at_iso": "2026-10-15T21:30:44.721Z",
+    "drop_type": "CHAT",
+    "id": "1b60c507-85d5-4e9d-a800-0681401c5ca2",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "Ever ",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1529001,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2858,
+  "response_sha256": "sha256:7b36a12d99565f3c0167ffbac9804b933ae417acdb5c46918b43c0fe92bab017",
+  "source_url": "https://api.6529.io/api/drops/1b60c507-85d5-4e9d-a800-0681401c5ca2"
+}

@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:47:03.897Z",
+  "projection": {
+    "author_handle": "punk6529",
+    "created_at": 1793839047946,
+    "created_at_iso": "2026-11-05T00:37:27.946Z",
+    "drop_type": "CHAT",
+    "id": "79700c08-42dc-4f82-ad1b-88b53e17199c",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "we need the squiggle written up too :slightly_smiling_face:",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1624456,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2859,
+  "response_sha256": "sha256:65c8646582ca960639e4b02f794ee70f6c3da24a5ff0fb09ae2ec4d0c964f935",
+  "source_url": "https://api.6529.io/api/drops/79700c08-42dc-4f82-ad1b-88b53e17199c"
+}

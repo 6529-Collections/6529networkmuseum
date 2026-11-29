@@ -4426,3 +4426,12 @@ Records `6529NM-GOV-1069256-ADOPTION`, `6529NM-GOV-1276093`, and
 `6529NM-GOV-1296797` are constructed and await independent review. The
 approved collections register amendment for the original Lost Robbies is open.
 Nothing has been deployed.
+
+### 2026-11-29 - Chromie Squiggle #6529 accession (stream C)
+
+PR #82 accessions Snowfro, *Chromie Squiggle #6529*, as lot `6529NM.2026.006` under Main Stage decision
+`6529NM-GOV-1400081`, building on RegularDad's PR #75 and SonOfLasG's PR #76, which close with a pointer to #82.
+Evidence: custody (mint, receipt, 7,432-window Transfer census), funding (card payout, Safe transfer, 0.5 ETH by
+balance arithmetic, payment), technical (project 0 script and token hash), licence transcript, and Wave
+projections. Records are built by `scripts/build_chromie_squiggle_6529_accession.py`; the AQA uses the new
+`seller_direct_delivery` path. Independent review is pending.
