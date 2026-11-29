@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6dd0165ce2a019364dc1baefad4965cba934c80cb06aeb0dbd9f545922829782"
+      "digest": "0xbd9276554f9780cff17c2f6c7e51d6b20febc8a5644985f86b1d1a6e1facf0cb"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Vivian, Provincetown, Massachusetts, 1976 and credits Joel Meyerowitz.",
+      "artist_statement": "Attribution to Joel Meyerowitz: The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
       "documented_fact": "Date: 3 September 1976. The artist's note in the token description dates the negative 3 September 1976.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A woman lies asleep on a bed in afternoon light, one arm raised above her head. Joel Meyerowitz photographed her through a window screen, and its fine mesh lies over the whole picture, softening skin and sheet into one warm surface. His note on the negative calls the picture an odalisque and dates it 3 September 1976. That summer in Provincetown, on Cape Cod, Meyerowitz was learning to work with an 8 × 10 view camera and exposures of whole seconds, and light became his subject. The photograph is plate 34 of the first edition of Cape Light.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph from an 8 × 10 inch negative; JPEG, 4,000 × 3,177 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.026",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:ab3e18a4386699434e8413e82334595148ab95e59729895facdad088eb2524f6",
+    "payload_sha256": "sha256:e15e27a633fbe497506740c04d5c93db2246c81585ae62f3da1e3b53ec1524fe",
     "preservation": {
       "fixity_sha256": "sha256:aded19f4ae3e04d10b343341fc1f0b2e5667a5cedc0126a8cdd267b3adc1b42b",
       "observed_at": "2026-11-29T14:26:00Z",

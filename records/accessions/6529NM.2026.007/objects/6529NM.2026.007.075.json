@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb091fb6e9e2bf73b8bea14e030e70492448e4908429ae82081d9aaa40e418cb8"
+      "digest": "0x43561a2f82f8df04645897f83305ae056e5d7039666ac61ee8b0fb841741594d"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Dog Days, Bogotá #37 and credits Alec Soth.",
+      "artist_statement": "Attribution to Alec Soth: The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
       "documented_fact": "Date: 2003. Alec Soth dates Dog Days, Bogotá to 2003; the Art Institute of Chicago dates a print from the series 2003.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "The walls of a roofless room stand open to a grey sky, plaster peeling from the brick and a panel of patterned tiles still fixed to one side. Through an empty window frame a shrub in red bloom fills the opening. Rubble covers the floor. Alec Soth made Dog Days, Bogotá in 2003, while he was in the Colombian capital to adopt his daughter. He took his lead from a note her birth mother had written to her, and set out to describe beauty in a hard place. In this ruin a garden in flower is framed by what is left of a house.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 2,000 × 2,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.075",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:c8f6c61560a775a4c595ecf966af5df151602da7424f2e0abf3ceabe60b150f6",
+    "payload_sha256": "sha256:5a0dce7f4f4a403f861d1c96fd95c04f49ddfcfe6db180a96de62dabfa7ba803",
     "preservation": {
       "fixity_sha256": "sha256:fcf3b65971d45add6072cfe32ed67e73cd524147ce0d178510b6677574c9982a",
       "observed_at": "2026-11-29T14:26:00Z",

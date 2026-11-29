@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa9508be2ffb4e0eacd6e06808ce0499160c4de8bc7e8d60f20e76b6f8d6d4985"
+      "digest": "0x84dea8e37f9e69b38795c9e0448acce12da924888ffa00ad952776a946eca228"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Polyarnye Nochi #4 and credits Simon Roberts.",
+      "artist_statement": "Attribution to Simon Roberts: The artist's published project matches the work; the contract's symbol abbreviates the artist and series.",
       "documented_fact": "Date: January 2005. Simon Roberts's plate list for Polyarnye Nochi gives this image as Untitled 10, Kola Bay, Russia, January 2005.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "An abandoned truck stands axle-deep in snow, its grille, headlamps and windscreen furred with frost. Behind it a boxy steel body rises into the fog, and further back the dark hull of a ship fades into the same blue air. Simon Roberts made the photograph at Kola Bay, in Russia's far north-west, in January 2005, during the polar night, when the sun stays below the horizon. Polyarnye Nochi, polar nights, follows the uneasy coexistence of people and nature in that twilight. The truck has become part of the winter that holds it.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 2,000 × 1,573 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.105",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:864ba74d995803a587f73e2694687ecaf31dab27a68658c2b5c75dbe901a0019",
+    "payload_sha256": "sha256:ecb6c343cdfea43d8d5db0d0882c8588fd5443e66d17374646bde51b575f6a1b",
     "preservation": {
       "fixity_sha256": "sha256:91dd7978f0fe9143dfa1600b2285b342b15c549f09991824a5644cfd60e8c88d",
       "observed_at": "2026-11-29T14:26:00Z",

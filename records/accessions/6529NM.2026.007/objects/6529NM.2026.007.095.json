@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x88d3004ed08e6a205284233c5a936b3befe028d4646236f491ea7df7b3c22ced"
+      "digest": "0xcb21afb5e930290342dac4e63741d0b77ba4995193ebde02ad7f28dde34332be"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Ad Campaign, 1975 and credits Guy Bourdin.",
+      "artist_statement": "Attribution to Guy Bourdin: The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
       "documented_fact": "Date: 1975. The token's Year attribute reads 1975.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A dark blue sedan stands at a kerb at night. On the pavement beside it, a chalk outline marks where a body lay, pools of blood spread around it, and two pink high-heeled shoes lie where they fell. No person appears. Guy Bourdin made the photograph for an advertising campaign in 1975 and staged it as the scene of a crime: the shoes remain as evidence and the body is gone. Flash and saturated colour give the empty outline the gloss of a fashion page.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 4,000 × 2,672 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.095",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:9a03611dbdf68e22d498d0af901cb3cfadd04f44d17105471cd23e9930dc0fb5",
+    "payload_sha256": "sha256:ef20076c0c6200d4de3d91c2935141a5a0476eac3fe2d88134bd2c128ae12d5b",
     "preservation": {
       "fixity_sha256": "sha256:1afd5b0dd19e558d24b1cab7b6ba38bec6f53a81569414d9f419a599fb90b0e0",
       "observed_at": "2026-11-29T14:26:00Z",

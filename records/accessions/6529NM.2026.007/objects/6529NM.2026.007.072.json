@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xda58d77780d1753ee188fc11627e36750c732a10df96e96c6fc8dbf0b9f97ec6"
+      "digest": "0x0b518346ab767ee88b4e31f521cfc376c86029f1982762d932cd11d959ced9e5"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Apiary #12 and credits Robin Friend.",
+      "artist_statement": "Attribution to Robin Friend: The contract owner's ENS name is the artist's; Wave proposal 1623969 names the artist for this work; the same wallet created the artist's other attributed work.",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A woman's face fills the square frame, cropped at the brow and the chin. She looks straight at the camera, a faint dark smudge on one cheek and a point of light in each eye. The photograph belongs to Robin Friend's Apiary, made in Lewes, in southern England, around the town's Guy Fawkes Night. At this distance the picture shows nothing of the crowd or the fire. The grain of the black-and-white image and her steady gaze carry it, and in the Collection she faces the downcast man of Apiary #41.",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white photograph; JPEG, 2,000 × 2,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.072",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:754978cdc9d69e770633f177756b922a2eb81d22ac80958a78aba81f336f2409",
+    "payload_sha256": "sha256:693b4689a7ffa4f90475e7d7259fdd27ad41ccc551ecef075f4ec24124f48177",
     "preservation": {
       "fixity_sha256": "sha256:bbb1bdf9149fb328fd7585e52b1e07b70b9dafe63d93c46dd2856048c433d952",
       "observed_at": "2026-11-29T14:26:00Z",

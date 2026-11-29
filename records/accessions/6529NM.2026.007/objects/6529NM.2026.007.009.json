@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5a7fc3a8a6fd3612ddd04b29d47a147d5b3ff2516e85234669983ba2f9b24aea"
+      "digest": "0xe2bc241519fd92ab2103d1834aaab66d9d9c91f961f61f16d50e94896fce32f5"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work One Sun, One Shadow #28 and credits Shane Lavalette.",
+      "artist_statement": "Attribution to Shane Lavalette: The token description names the artist or is the artist's own statement; the contract owner's ENS name is the artist's.",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A girl hangs backward from a rope swing, her hair falling to the grass and her body bent over a wooden seat. Behind her lies a heap of brush and charred debris, and beyond it a wall of trees; a yellow rope trails across the lawn to the lower edge of the frame. Shane Lavalette made the photograph for One Sun, One Shadow, a series commissioned by the High Museum of Art in Atlanta for its exhibition Picturing the South and later published as a monograph. Lavalette came to the American South through its traditional music, and the series looks for that music in the landscape. Here a backyard holds a moment of suspended play.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 2,000 × 1,600 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.009",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:9e7b4a9b0b95557e96acbce10b430af71e9b700903b1648e6ca7cfe54b9b4009",
+    "payload_sha256": "sha256:fcc75f2a4688d4cb01853ae3c7fc89fda360937dc2ac0eda9cf2ce62bc58c49c",
     "preservation": {
       "fixity_sha256": "sha256:96fecdcae7a8e66e4688ca4e0b15e0e72fd11b60f3762ca38926e95e22ae6886",
       "observed_at": "2026-11-29T14:26:00Z",

@@ -44,8 +44,8 @@ Forty works of lot `6529NM.2026.007` on the twenty-six contracts outside the pla
 ## Open
 
 - `ARTIST_CREATES_WORK` needs the ARTIST entities from batches B01–B07, B09 and B10 on `main`.
-- .010 and .060: the photographers are not identified (ART-0193, ART-0195, batch B10). The entries read
-  "Unidentified photographer" until B10's ARTIST records name them; the builder then takes the name from the record.
+- .010 and .060 name no photographer in the token. Batch B10 attributes .010 to Ahmet Sel (ART-0193) and .060 to
+  Eman Ali (ART-0195) from Foundation records; the object records carry those attributions as `attribution`, class D.
 - Undated works keep `not_established` dates; dates came only from metadata, the artist's own sources or
   collection records.
 - Independent review of every record in the batch.

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x71deec6bbbd2ff49edc41f3e376e549919b625d50d5e488a4beba3fbf55fbaa4"
+      "digest": "0x360ae959d8c993ea42134a369d6f0d8545a678faac9bfeac1902df9673ec8ec1"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -21,9 +21,9 @@
   "payload": {
     "accession_lot_id": "6529NM.2026.007",
     "artist": {
-      "claim_type": "attribution_pending",
-      "evidence_class": "E",
-      "preferred_name": "Unidentified photographer",
+      "claim_type": "attribution",
+      "evidence_class": "D",
+      "preferred_name": "Ahmet Sel",
       "source_refs": [
         "6529NM.2026.007.GAA-01",
         "6529NM-ART-0193"
@@ -47,10 +47,10 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Children of the poisoned pond; it names no photographer.",
+      "artist_statement": "The token names no photographer. Foundation's archived token page names the creator AhmetSel with the contract owner's address and links to ahmetsel.com (ARTIST record 6529NM-ART-0193).",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "A girl with wet hair bites at her fingers on a wooden landing while, at the left edge, a boy flips backward into the water. Across the pond a slag heap and the chimneys of a copper smelter send smoke into a white sky. The photographer's caption places the scene in Karabash, near Chelyabinsk in Russia's Ural region, a town it says United Nations pollution reports list among the most polluted places in the world. Fumes from unfiltered copper works and acid rain had loaded the pond with heavy metals, the caption continues, and the village children still swam there. The picture holds their play and the smelter in one frame.",
+      "museum_interpretation": "A girl with wet hair bites at her fingers on a wooden landing while, at the left edge, a boy flips backward into the water. Across the pond a slag heap and the chimneys of a copper smelter send smoke into a white sky. Ahmet Sel's caption places the scene in Karabash, near Chelyabinsk in Russia's Ural region, a town it says United Nations pollution reports list among the most polluted places in the world. Fumes from unfiltered copper works and acid rain had loaded the pond with heavy metals, the caption continues, and the village children still swam there. The picture holds their play and the smelter in one frame.",
       "technical_observation": "A girl with wet hair in the foreground, a boy diving backward at left, a smelter's slag heap and smoking chimneys across the pond. The JPEG file decodes in full at 4,504 × 2,910 pixels."
     },
     "condition": {
@@ -72,11 +72,11 @@
       "role": "constructor"
     },
     "created_at": "2026-11-29T14:40:00.000Z",
-    "creator": "Unidentified photographer",
-    "credit_line": "Unidentified photographer, Children of the poisoned pond, n.d. The Assembly Collection, gift of punk6529, 2026.",
+    "creator": "Ahmet Sel",
+    "credit_line": "Ahmet Sel, Children of the poisoned pond, n.d. The Assembly Collection, gift of punk6529, 2026.",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Unidentified photographer, Children of the poisoned pond, n.d. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Ahmet Sel, Children of the poisoned pond, n.d. The Assembly Collection, gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 4,504 × 2,910 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.010",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:44f628cf4e972e2457115431488368ea258049c05c35a2d02583c901a5f2cf9c",
+    "payload_sha256": "sha256:b0a29590e734d9414274f7af7ccd4b2e2f2b556653f269ab02df723b212f5838",
     "preservation": {
       "fixity_sha256": "sha256:e7c8ecc5346284960562d33086c52ceb23a1d215fb9e00425f48ec2dad802c9c",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -257,8 +257,7 @@
       "transfer_transaction": "0xfaf43afe9930be8513298c25fbca8536e7e00f9a1e6f8f785ec92b6c85cc8dd3"
     },
     "uncertainties": [
-      "The token metadata and the cited sources give no date for the photograph.",
-      "The photographer is not named in the token, its contract or the gift schedule; attribution research is recorded on the ARTIST entity."
+      "The token metadata and the cited sources give no date for the photograph."
     ],
     "visibility": "public"
   }

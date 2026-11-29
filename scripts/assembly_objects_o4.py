@@ -39,7 +39,7 @@ from pathlib import Path
 from typing import Any
 
 from canonical import canonicalize
-from assembly_objects_o4_catalogue import WORKS
+from assembly_objects_o4_catalogue import CREDIT_BASIS, WORKS
 
 ROOT = Path(__file__).resolve().parents[1]
 GITHUB = "https://github.com/6529-Collections/6529networkmuseum/blob/main/"
@@ -581,8 +581,8 @@ def object_record(n: int, lot: Lot) -> dict[str, Any]:
         "title": title,
         "creator": creator,
         "artist": {
-            "claim_type": "source_credit" if entry["creator"] else "attribution_pending",
-            "evidence_class": "B" if entry["creator"] else "E",
+            "claim_type": "attribution" if entry.get("attribution") else "source_credit",
+            "evidence_class": "D" if entry.get("attribution") else "B",
             "preferred_name": creator,
             "source_refs": [GAA_ID, entry["artist_id"]],
         },
@@ -592,7 +592,7 @@ def object_record(n: int, lot: Lot) -> dict[str, Any]:
         "title_binding": title_binding(n, lot),
         "claims": {
             "artist_statement": (
-                f"The token metadata names the work {title}" + (f" and credits {creator}." if entry["creator"] else "; it names no photographer.")
+                entry["attribution"] if entry.get("attribution") else f"Attribution to {creator}: {CREDIT_BASIS[n]}"
             ),
             "documented_fact": f"Date: {entry['date'][0]}. {entry['date'][4]}",
             "evidence_class": "A/B/C/E",

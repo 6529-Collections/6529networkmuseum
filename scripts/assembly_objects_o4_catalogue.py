@@ -147,7 +147,10 @@ WORKS: dict[int, dict] = {
         "sources": [],
     },
     10: {
-        "creator": None,  # set from the ARTIST entity for 6529NM-ART-0193 when it exists
+        "creator": "Ahmet Sel",
+        # The token names no photographer; batch B10 attributes it through the contract owner's archived
+        # Foundation profile and the artist's site (ARTIST record 6529NM-ART-0193).
+        "attribution": "The token names no photographer. Foundation's archived token page names the creator AhmetSel with the contract owner's address and links to ahmetsel.com (ARTIST record 6529NM-ART-0193).",
         "artist_id": "6529NM-ART-0193",
         "date": UNDATED,
         "series": "Lost Diaries",
@@ -155,7 +158,7 @@ WORKS: dict[int, dict] = {
         "label": (
             "A girl with wet hair bites at her fingers on a wooden landing while, at the left edge, a boy flips backward "
             "into the water. Across the pond a slag heap and the chimneys of a copper smelter send smoke into a white sky. "
-            "The photographer's caption places the scene in Karabash, near Chelyabinsk in Russia's Ural region, a town it "
+            "Ahmet Sel's caption places the scene in Karabash, near Chelyabinsk in Russia's Ural region, a town it "
             "says United Nations pollution reports list among the most polluted places in the world. Fumes from unfiltered "
             "copper works and acid rain had loaded the pond with heavy metals, the caption continues, and the village "
             "children still swam there. The picture holds their play and the smelter in one frame."
@@ -232,7 +235,10 @@ WORKS: dict[int, dict] = {
         "sources": [],
     },
     60: {
-        "creator": None,  # set from the ARTIST entity for 6529NM-ART-0195 when it exists
+        "creator": "Eman Ali",
+        # The token names no photographer; batch B10 attributes it through the contract owner's Foundation
+        # collection and profile (ARTIST record 6529NM-ART-0195).
+        "attribution": "The token names no photographer. Foundation lists the contract's collection under Eman Ali, and the owner's profile links to emanali.com (ARTIST record 6529NM-ART-0195).",
         "artist_id": "6529NM-ART-0195",
         "date": UNDATED,
         "series": "A Portrait Study of Hair",
@@ -241,8 +247,8 @@ WORKS: dict[int, dict] = {
             "A woman sits on a draped stool, turned from the camera, her face in profile and in shadow. Her dark hair falls "
             "in one long wave past her shoulders and the seat, almost to the floor. The low studio light catches the "
             "texture of the hair more than any feature of her face, and the grey ground leaves nothing else to look at. "
-            "*Luna* belongs to *A Portrait Study of Hair*, a group of portraits issued together. The length of the hair "
-            "sets the composition, running the full height of the seated figure."
+            "Eman Ali issued *Luna* as part of *A Portrait Study of Hair*. The length of the hair sets the composition, "
+            "running the full height of the seated figure."
         ),
         "alt": (
             "A woman with very long, dark, wavy hair sits on a draped stool against a grey studio backdrop, seen from "
@@ -882,4 +888,46 @@ WORKS: dict[int, dict] = {
             ("Stephan Gladieu, North Koreans portraits", "https://www.stephangladieu.fr/article-08-fr/", "B"),
         ],
     },
+}
+
+# How the Assembly harvest identified each artist (artists.json basis codes, 29 November 2026).
+CREDIT_BASIS: dict[int, str] = {
+    4: "The artist's published project matches the work; the token description names the artist or is the artist's own statement.",
+    5: "The contract's name names the artist; the token metadata names the artist.",
+    6: "The contract's name names the artist; the token metadata names the artist.",
+    7: "The contract's name names the artist; the token metadata names the artist.",
+    8: "The contract owner's ENS name is the artist's; the artist's published project matches the work.",
+    9: "The token description names the artist or is the artist's own statement; the contract owner's ENS name is the artist's.",
+    25: "The contract owner's ENS name is the artist's; the contract's symbol abbreviates the artist and series.",
+    26: "The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
+    27: "The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
+    61: "The token description names the artist or is the artist's own statement; the artist's published project matches the work.",
+    62: "The token description names the artist or is the artist's own statement; the artist's published project matches the work.",
+    63: "The token description names the artist or is the artist's own statement; the artist's published project matches the work.",
+    64: "The token metadata names the artist; the contract's name names the artist; the contract owner's ENS name is the artist's.",
+    65: "The token metadata names the artist; the contract's name names the artist; the contract owner's ENS name is the artist's.",
+    66: "The token metadata names the artist; the contract's name names the artist; the contract owner's ENS name is the artist's.",
+    71: "The contract owner's ENS name is the artist's; Wave proposal 1623969 names the artist for this work; the same wallet created the artist's other attributed work.",
+    72: "The contract owner's ENS name is the artist's; Wave proposal 1623969 names the artist for this work; the same wallet created the artist's other attributed work.",
+    73: "The contract owner's ENS name is the artist's; Wave proposal 1623969 names the artist for this work; the same wallet created the artist's other attributed work.",
+    74: "The contract owner's ENS name is the artist's; Wave proposal 1623969 names the artist for this work; the same wallet created the artist's other attributed work.",
+    75: "The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
+    76: "The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
+    77: "The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
+    78: "The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
+    79: "The token metadata names the artist; the token description names the artist or is the artist's own statement.",
+    80: "The contract's name names the artist; the token description names the artist or is the artist's own statement; Wave proposal 1623969 names the artist for this work.",
+    81: "Wave proposal 1623969 names the artist for this work; the contract is named for the artist's series.",
+    82: "The token description names the artist or is the artist's own statement; the contract owner's ENS name is the artist's.",
+    93: "The contract's name names the artist; the token description names the artist or is the artist's own statement; Wave proposal 1623969 names the artist for this work.",
+    94: "The token description names the artist or is the artist's own statement; the contract owner's ENS name is the artist's.",
+    95: "The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
+    96: "The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
+    97: "The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
+    103: "Wave proposal 1623969 names the artist for this work; the token description names the artist or is the artist's own statement; the contract is named for the artist's series.",
+    104: "The token description names the artist or is the artist's own statement; the contract owner's ENS name is the artist's.",
+    105: "The artist's published project matches the work; the contract's symbol abbreviates the artist and series.",
+    106: "The contract's name names the artist; the token description names the artist or is the artist's own statement; Wave proposal 1623969 names the artist for this work.",
+    107: "The token metadata names the artist; the contract's name names the artist.",
+    160: "The contract's name names the artist; the gift schedule names the artist.",
 }

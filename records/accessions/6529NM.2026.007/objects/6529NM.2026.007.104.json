@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x965d9c876207f77997de39c1cdd0d860c6a586a6278909dba7f55c93340c3c59"
+      "digest": "0x293a89ed08d2b172b8f03d922f446faaa984246970364dab205b089780abdb56"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work The Endings 431 and credits Caitlin Cronenberg.",
+      "artist_statement": "Attribution to Caitlin Cronenberg: The token description names the artist or is the artist's own statement; the contract owner's ENS name is the artist's.",
       "documented_fact": "Date: 2018 (printed book). The token description dates the printed book to 2018 (Chronicle Books).",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "The Endings 431 is a photobook that opens in a web browser. Its cover shows a red-haired woman in a black lace dress seated on a bed, her hands pressed to her ears, with the title in gold above her and a gold seal numbered 431/500. A click turns each page. Caitlin Cronenberg and the art director Jessica Ennis made The Endings as staged stories of love and loss, performed by actors and first published by Chronicle Books in 2018. This edition adds behind-the-scenes pages and a linked table of contents, and it assembles the book from 635 pictures, page images and films stored on IPFS.",
@@ -116,7 +116,7 @@
     "medium": "Interactive photobook in HTML, with 635 linked image and video files; HTML page; cover image JPEG, 4,000 × 2,964 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.104",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:706893a765c40cdf430ae396d0afc7355a720b2d23839b3d47ba2f2d057195a3",
+    "payload_sha256": "sha256:57c2e6d36c79c8d0aa3f910d2d780843e12b120b3038db935d8dd41f7dd58445",
     "preservation": {
       "fixity_sha256": "sha256:a013642490c5708886bb030e6a72a0b10f7c2d4ebb36b1ec4e54b1e3897b90bf",
       "observed_at": "2026-11-29T14:26:00Z",

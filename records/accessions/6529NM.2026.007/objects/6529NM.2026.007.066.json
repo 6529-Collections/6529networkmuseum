@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x242a4e54e8bd5cf6c5c1ff21cab0f76acb6ff63485a03f3cb99e31943a48e785"
+      "digest": "0x2310e9a434683552b0a44cd5c2e85ca66e55c1fe7fa7035e696d2f0fce2cbb50"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work mixotroph and credits Akosua Viktoria Adu-Sanyah.",
+      "artist_statement": "Attribution to Akosua Viktoria Adu-Sanyah: The token metadata names the artist; the contract's name names the artist; the contract owner's ENS name is the artist's.",
       "documented_fact": "Date: c. 2020. Behold The Ocean dates the expedition to December 2020 and January 2021.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A circle of grey light holds a single cell drawn out into a long, thin horn, with smaller oval organisms in loose chains around it. Akosua Viktoria Adu-Sanyah photographed the sample through a microscope during the climate research she followed in southern Chile. The caption gives coordinates in those waters, 53° south, and names the subject a dinoflagellate, one of the plankton that ocean acidification favours; some of these organisms release neurotoxins in harmful algal blooms. At this scale the organism behind a toxic bloom is a delicate drawing in grey.",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white photograph through a microscope; PNG, 1,920 × 1,441 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.066",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:21f6a3ed4c72d2ef8fdd8f211856f4f93900d72fc5c465e00af6c1f51765b851",
+    "payload_sha256": "sha256:5cfa89d97aff209e513710bb64d9d82d4142132ed15e4dfeb2ed1ff10ed356c0",
     "preservation": {
       "fixity_sha256": "sha256:605c5198f2fa8052c6d2146ce7a20f716ac437c17fe0b0242fff690e4393b996",
       "observed_at": "2026-11-29T14:26:00Z",

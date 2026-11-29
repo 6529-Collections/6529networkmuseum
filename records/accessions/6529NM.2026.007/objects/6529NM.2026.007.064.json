@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xfa0a70aa376a600366eaff10ffc6447816c9176eb46691fb1f2280a48be24012"
+      "digest": "0x9707f466c2aec9df54b806d640397f7e9d253342d5791b492e19c1b8076b15bf"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work oceanographic sensors and credits Akosua Viktoria Adu-Sanyah.",
+      "artist_statement": "Attribution to Akosua Viktoria Adu-Sanyah: The token metadata names the artist; the contract's name names the artist; the contract owner's ENS name is the artist's.",
       "documented_fact": "Date: c. 2020. The token text was recorded in December 2020 in the Strait of Magellan; Behold The Ocean dates the expedition to December 2020 and January 2021.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "Gloved hands hold a sensor housing hauled from the sea, its metal frame crusted with mussels and barnacles. The instrument measures the acidity and the dissolved gases of seawater. Akosua Viktoria Adu-Sanyah, who published the project as Ava Silvery, pairs the photograph with the words of the scientist Maximiliano Javier Vergara Jara, recorded in the Strait of Magellan in December 2020: the sensor is a small laboratory that samples the water where no one can be every day. The shells on the casing record its time underwater.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; PNG, 1,842 × 1,227 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.064",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:b335e41ebe216f543cbde89d6f245604194a81736820756f013015a6f7e1ffd6",
+    "payload_sha256": "sha256:e4b296f10f9c9134c9fe284794f596c2fd45d6f604f8a3b70bb371a1049d1c13",
     "preservation": {
       "fixity_sha256": "sha256:57240e9978cfaec2564766eab255f1df19e8426c3a993d24878a4c5d32fe55c5",
       "observed_at": "2026-11-29T14:26:00Z",

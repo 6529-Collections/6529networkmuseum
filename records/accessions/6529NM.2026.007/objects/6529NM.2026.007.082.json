@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe2080da54de3a9f38762a389ed3d474807e53a7ee1ddc2398581043fe09a74af"
+      "digest": "0x5542c011579c15d7cfd3c2a787a2bdfffc66085f3980e6303ec0695fae8c306c"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Newsstand 068 and credits Trevor Traynor.",
+      "artist_statement": "Attribution to Trevor Traynor: The token description names the artist or is the artist's own statement; the contract owner's ENS name is the artist's.",
       "documented_fact": "Date: 2012. The token's Year attribute reads 2012.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A woman in a black jacket and white shirt sits on the counter of her kiosk in Barcelona, hands folded, looking straight at the camera. Around her rise walls of magazines, chewing gum and Barcelona football souvenirs, and the day's newspapers lie at her feet. Trevor Traynor made the photograph in 2012 with an iPhone 4S; it is number 68 of NEWSSTANDS, his collection of one hundred photographs of kiosks and the people who keep them. Square and frontal, each picture gives the vendor the place of a sitter in a portrait studio.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph made with an iPhone 4S; JPEG, 1,800 × 1,800 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.082",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:bc85d59c01fc4fbd3afca4d687878527929fbf345020da4224e87b392e592bee",
+    "payload_sha256": "sha256:37b31579ced87f4496bf50d2d04e849d88ee6f05cfd52b877b65f131cc496e5d",
     "preservation": {
       "fixity_sha256": "sha256:d867e969945475b0541cee92d58824f5bb6f622b656a12fed84a7a4e6f9d9f89",
       "observed_at": "2026-11-29T14:26:00Z",

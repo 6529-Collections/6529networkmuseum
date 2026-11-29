@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdaadfaa94ea2c6c78e28d21caace7cd4346e22d5308f18d457003817ae6282b7"
+      "digest": "0x5edb85fe626a5c31a78cb3b3b09303a611ba3d88c2ebadee77b091403181ffba"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Dog Days, Bogotá #19 and credits Alec Soth.",
+      "artist_statement": "Attribution to Alec Soth: The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
       "documented_fact": "Date: 2003. Alec Soth dates Dog Days, Bogotá to 2003; the newspaper in the picture is dated Saturday 8 February 2003.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A bunch of black grapes lies on a folded newspaper on the red seat of a chrome stool. The page beneath the fruit is from El Espacio of Saturday 8 February 2003, and its headline begins ¡Terror y; the report and its photographs of wounded people concern the car bomb at the Club El Nogal in Bogotá. The floor below is laid with patterned cement tiles. Alec Soth made the photograph for Dog Days, Bogotá while he was in the city to adopt his daughter. The still life sets the day's fruit on the day's news.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 2,000 × 2,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.076",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:e21ef17b627dbef2a6eceb2d3d52270f005ff3bd8617dad9cd2f3b318420c08b",
+    "payload_sha256": "sha256:5ced53a3d721a79e2855a95d52e9ab9a6472728370ffb79b58404e515c8d227b",
     "preservation": {
       "fixity_sha256": "sha256:ae90f9a54f27739086f4e7093bb8a63d48a3407c701cd1fc1aa27a4ca1a2e471",
       "observed_at": "2026-11-29T14:26:00Z",

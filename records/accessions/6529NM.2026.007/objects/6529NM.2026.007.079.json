@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xfe27d74b800af639b2efa302c4421fa43a7b35bf702a817f8acaf76ed2fe4c03"
+      "digest": "0x3e27358e615f70805ad32d82d6864dc2aa93f843feea66c0db1fdd5d5432fdb2"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Small Set and credits Ryan Struck.",
+      "artist_statement": "Attribution to Ryan Struck: The token metadata names the artist; the token description names the artist or is the artist's own statement.",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A small white house with red shutters stands behind new timber posts that hold up its porch roof. On the gravel in front sit a tyre and a small old television set, its screen facing the road. Ryan Struck writes that he was driving through Pennsylvania when the tiny screen caught the edge of his vision. The picture belongs to TV Series. The set is the smallest thing in the frame, and Struck makes it the subject all the same, set on the gravel at the foot of the porch.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 2,560 × 1,697 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.079",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:579d876caad10dd5a6477135f0694cdbb1f80939b8db6f1c1aca099269f56559",
+    "payload_sha256": "sha256:28a691e645459b3b1ef5beed44404ef12c7dc5652d8149cf30dac8c464dc6309",
     "preservation": {
       "fixity_sha256": "sha256:dd53e96e059d0761984dac0f91dbe817309433c6111d3e0da4a8870754c92aac",
       "observed_at": "2026-11-29T14:26:00Z",

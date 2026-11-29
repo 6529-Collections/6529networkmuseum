@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6eb12adc012eda32b8964979c33218586600fe17b443a0d623d13aed60503742"
+      "digest": "0x314a8f5a102bb9a6eb5e88f52a0950bdd0d3ae63bdcfcbe18ae9d44449783e20"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Apiary #41 and credits Robin Friend.",
+      "artist_statement": "Attribution to Robin Friend: The contract owner's ENS name is the artist's; Wave proposal 1623969 names the artist for this work; the same wallet created the artist's other attributed work.",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A man looks down with his eyes half closed, his face filling the frame from brow to chin. Stubble, pores and a faint crease at the mouth hold the light. Robin Friend made the portrait for Apiary, his series on Lewes and its Guy Fawkes Night, and set faces seen this close beside the night scenes of the town. In the Collection the picture answers Apiary #12: the woman there meets the camera, and this man turns his eyes away from it.",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white photograph; JPEG, 2,000 × 2,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.074",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:def12d2adc41d462c00739db9cc19f13259141437e44f04f7c704d072555e987",
+    "payload_sha256": "sha256:0669cf234fc6fe2e90bc51b92ce63a9a61d4815c6a51e1c1da6d74e0ba488587",
     "preservation": {
       "fixity_sha256": "sha256:513240829526c8717a88bbcd5db3be72631aa2d603c7d44cfa5dc57b0cfc1c1b",
       "observed_at": "2026-11-29T14:26:00Z",

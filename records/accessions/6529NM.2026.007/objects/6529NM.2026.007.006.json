@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x970f3dde7802b447bb775ea688a0b1e6a91b0a484eff53b4f311cde1a13cd6c8"
+      "digest": "0x5b2bce832f26f304070bab47fa45d2e5eecff7060f36aff63a8c79f58b3ddd5e"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work 49/23 (#002) and credits Gregory Eddi Jones.",
+      "artist_statement": "Attribution to Gregory Eddi Jones: The contract's name names the artist; the token metadata names the artist.",
       "documented_fact": "Date: 2023. The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A jointed robotic hand, white with black hinges, rises against a pale panel that shades from pink to blue. Behind it runs page 5 of a 1949 photography magazine: instructions for washing prints and the start of a chapter on trouble-shooting, with small example pictures captioned by cause and cure. Gregory Eddi Jones generated the hand with AI software and set it over the page for 49/23, his 2023 series of collages on vintage photography magazines; the token names its subject Hand of God. The page teaches an amateur to find the faults in a print. The hand above it was made without any of the steps the page describes.",
@@ -109,7 +109,7 @@
     "medium": "Digital collage: an AI-generated image laid over a 1949 magazine page; JPEG, 2,857 × 4,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.006",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:eb323426740cb1696a814ff811efa1d5679bc08677af82ce53048ff97f8f7fd4",
+    "payload_sha256": "sha256:9c11c979b1d3c90d26ce34aeb78833ce70c0466eb8301f9ff463278b674ede90",
     "preservation": {
       "fixity_sha256": "sha256:e3a8f4895b41a55aab6248f10971cf5383ccfa99a2350ae18cfb9163defba40f",
       "observed_at": "2026-11-29T14:26:00Z",

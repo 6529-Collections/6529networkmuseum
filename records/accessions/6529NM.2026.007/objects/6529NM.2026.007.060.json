@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x39c410a26c39d31ade399034d04c950ba33f93286dd9f280af443b07f4dec8b9"
+      "digest": "0x379a9c9be822df235a50ab51d59ece6dbcd72dbceb8c12305155127d2a8a1bdf"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -21,9 +21,9 @@
   "payload": {
     "accession_lot_id": "6529NM.2026.007",
     "artist": {
-      "claim_type": "attribution_pending",
-      "evidence_class": "E",
-      "preferred_name": "Unidentified photographer",
+      "claim_type": "attribution",
+      "evidence_class": "D",
+      "preferred_name": "Eman Ali",
       "source_refs": [
         "6529NM.2026.007.GAA-01",
         "6529NM-ART-0195"
@@ -47,10 +47,10 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Luna; it names no photographer.",
+      "artist_statement": "The token names no photographer. Foundation lists the contract's collection under Eman Ali, and the owner's profile links to emanali.com (ARTIST record 6529NM-ART-0195).",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "A woman sits on a draped stool, turned from the camera, her face in profile and in shadow. Her dark hair falls in one long wave past her shoulders and the seat, almost to the floor. The low studio light catches the texture of the hair more than any feature of her face, and the grey ground leaves nothing else to look at. Luna belongs to A Portrait Study of Hair, a group of portraits issued together. The length of the hair sets the composition, running the full height of the seated figure.",
+      "museum_interpretation": "A woman sits on a draped stool, turned from the camera, her face in profile and in shadow. Her dark hair falls in one long wave past her shoulders and the seat, almost to the floor. The low studio light catches the texture of the hair more than any feature of her face, and the grey ground leaves nothing else to look at. Eman Ali issued Luna as part of A Portrait Study of Hair. The length of the hair sets the composition, running the full height of the seated figure.",
       "technical_observation": "A seated woman seen from behind in profile against a grey backdrop, her dark wavy hair falling nearly to the floor. The JPEG file decodes in full at 3,005 × 4,000 pixels."
     },
     "condition": {
@@ -72,11 +72,11 @@
       "role": "constructor"
     },
     "created_at": "2026-11-29T14:40:00.000Z",
-    "creator": "Unidentified photographer",
-    "credit_line": "Unidentified photographer, Luna, n.d. The Assembly Collection, gift of punk6529, 2026.",
+    "creator": "Eman Ali",
+    "credit_line": "Eman Ali, Luna, n.d. The Assembly Collection, gift of punk6529, 2026.",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Unidentified photographer, Luna, n.d. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Eman Ali, Luna, n.d. The Assembly Collection, gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:26:00Z",
       "status": "ready"
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 3,005 × 4,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.060",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:e544f5e16e53be043bccfd05ef4e10c9ca281ab1c673f4aa06799b1f73936ef3",
+    "payload_sha256": "sha256:9e3f860363bebac6b56ad0026a9816a5b0e3efc673442041eb0e8ddd5975e845",
     "preservation": {
       "fixity_sha256": "sha256:1d78389d5805e604d033d1272c8cb5dc6a2f9eac10bea3475bdf1456c4de6736",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -257,8 +257,7 @@
       "transfer_transaction": "0x99435f01e63151edd7bc202e293be0ffc83bdd3fdef37f8c990586cbe59709e3"
     },
     "uncertainties": [
-      "The token metadata and the cited sources give no date for the photograph.",
-      "The photographer is not named in the token, its contract or the gift schedule; attribution research is recorded on the ARTIST entity."
+      "The token metadata and the cited sources give no date for the photograph."
     ],
     "visibility": "public"
   }

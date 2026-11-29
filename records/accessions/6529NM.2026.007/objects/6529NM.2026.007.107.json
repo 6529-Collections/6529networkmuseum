@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3200f21a3e386ac19c736e89142b0dc0902d8808c1dd80646cb9b2c3936f5fb4"
+      "digest": "0x12d6943dc12f0ba248d5351f9defb44be135328c013fafe2ed243a18b92b7754"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-1155"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Pasado, Presente, Futuro and credits Amanda Lopez.",
+      "artist_statement": "Attribution to Amanda Lopez: The token metadata names the artist; the contract's name names the artist.",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "Medallions of the Virgin of Guadalupe hang on layered chains across an open white shirt, five of them at different lengths, catching the sun against the skin. Amanda Lopez made the self-portrait with a Contax T3 camera on black-and-white film for Guadalupe, a personal project on what Mexico's patron saint has meant in her life. She issued the image in an edition of sixty. Each medal repeats the same image at a different size, and the title, Pasado, Presente, Futuro, gives the chains a span of time.",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white film photograph; JPEG, 2,183 × 3,000 pixels (OpenSea's stored copy); Ethereum ERC-1155 token",
     "object_id": "6529NM.2026.007.107",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:c74c1486a73154eabf2e530e4c7cf69eeb9706e8e15d0ed3b6934403e837bcfd",
+    "payload_sha256": "sha256:1061939a726f2eb024f34552aa66c09b0b85a0802f4714eec31b5ea4b112f2ba",
     "preservation": {
       "fixity_sha256": "sha256:86f2c67c5b90c86a0c003c3da15d8d8030329d85d4746d2071fb56d81cedfc1d",
       "observed_at": "2026-11-29T14:26:00Z",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x020e23afdbe4339f491c51f826c5eeefe77e032514f4818ffe425d739ede7a72"
+      "digest": "0x85ce8c9cc7789f10102b01c128d493aa45b6eb39dd6be7d36be0d725cd752661"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Dog Days, Bogotá #12 and credits Alec Soth.",
+      "artist_statement": "Attribution to Alec Soth: The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
       "documented_fact": "Date: 2003. Alec Soth dates Dog Days, Bogotá to 2003; the Art Institute of Chicago dates a print from the series 2003.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A young man in the green uniform of the Colombian national police plays the clarinet, his eyes lowered behind thin wire glasses. He sits outdoors against a wall of brick and breeze block, with dark leaves crowding in at the left and red flowers rising at the right. Alec Soth made the portrait in Bogotá in 2003 for Dog Days, Bogotá. Soth photographs the policeman as a musician, and the uniform becomes one fact among others in the frame.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 2,000 × 2,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.077",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:dfee9cd3e28552fbf7db2e91d7dddd98e41e194b4713473418ca7ac4b180bace",
+    "payload_sha256": "sha256:7ea21bb67b27e6ea7492d4736a944ef452241cec0afe40df1d73bd57c04da525",
     "preservation": {
       "fixity_sha256": "sha256:606e39ce0fea3a651567bac302b3e9d59e838e6342696c18c033c8b64b7667d3",
       "observed_at": "2026-11-29T14:26:00Z",

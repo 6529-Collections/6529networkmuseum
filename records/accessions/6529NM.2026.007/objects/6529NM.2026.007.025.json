@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe8f4d60e16d2d83b54b918fc7136dbaa23e93f35ce7548180cd5ec61f74f9080"
+      "digest": "0xfe276f53565be074e2fd388eec7e95dbb2229a27cafad00737e8fd1477317b62"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Baller and credits Omar Z. Robles.",
+      "artist_statement": "Attribution to Omar Z. Robles: The contract owner's ENS name is the artist's; the contract's symbol abbreviates the artist and series.",
       "documented_fact": "Date: 16 October 2021. The token description dates the photograph 16 October 2021.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A young man rides a bicycle through a crosswalk, shirtless, a backpack on his shoulders and a basketball balanced on his head. He grins toward the camera. Behind him the pedestrian signal counts down from seven, and the people at the corner wait at the kerb. Omar Z. Robles made the photograph on 16 October 2021 for City, a series in which, he writes, the street and the strangers on it hold his questions and supply his answers. The picture is a matter of timing: a balance held for the seconds the signal allows.",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white photograph; JPEG, 4,980 × 3,984 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.025",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:565f5cbbd353a9879da0278084353451b1472863c6b82fbd819159a21547fda7",
+    "payload_sha256": "sha256:0a9834dc2c6ca31f20794e9b52b60e3b5abf50e5988b9d0ebad2dbceab5ac037",
     "preservation": {
       "fixity_sha256": "sha256:5fe34545e54e1abf687dca27e6455a91433c3f9980a90a10dcc5f33e163e58b3",
       "observed_at": "2026-11-29T14:26:00Z",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcd6fcc8d6ddb717703386713216703bda4f8a0c0ce0914526efee794f8f9dacb"
+      "digest": "0xcaf0ec45a1c36832e11fbc7d877dea24920063e894a30b05eb2bcc5a2eb877ca"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work 49/23 (#003) and credits Gregory Eddi Jones.",
+      "artist_statement": "Attribution to Gregory Eddi Jones: The contract's name names the artist; the token metadata names the artist.",
       "documented_fact": "Date: 2023. The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A rabbit in a black top hat and bow tie stares out from a black ground. Gregory Eddi Jones made the animal with an AI image generator and laid it over page 7 of an August 1949 photography magazine, where an advertisement offers colour prints from a laboratory in Albany, New York. The old type shows through the fur. 49/23 pairs pages from 1949 with images generated in 2023 and sets a medium's printed past against software that makes convincing pictures without a camera. The advertisement promises faithful colour; the portrait above it shows an animal that never stood before a lens.",
@@ -109,7 +109,7 @@
     "medium": "Digital collage: an AI-generated image laid over a 1949 magazine page; JPEG, 2,857 × 4,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.005",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:986e641bc8df585230a96063d59f92d7dcdfa6a168a81644005390ae06148db7",
+    "payload_sha256": "sha256:4bdf80d8570be82d741eabe77debbd34531b090f8560a26d3d8b9548d100c073",
     "preservation": {
       "fixity_sha256": "sha256:dc051f1487b8c02c54b0e05eaa2e4504e02ce5ced3003deb476449a0f7ea833d",
       "observed_at": "2026-11-29T14:26:00Z",

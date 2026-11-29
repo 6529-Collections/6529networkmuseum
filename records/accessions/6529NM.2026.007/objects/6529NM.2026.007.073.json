@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbf7f3136e0c346a97248237f1cb793200f72126cc4703ef4f90aefae3a7101c3"
+      "digest": "0x072c4a5ed06463ce1bf6f58f2c5c9e3b6297faa160fcd9a494bdc0825acbe42a"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Apiary #24 and credits Robin Friend.",
+      "artist_statement": "Attribution to Robin Friend: The contract owner's ENS name is the artist's; Wave proposal 1623969 names the artist for this work; the same wallet created the artist's other attributed work.",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "Sheep run through a cloud of smoke at night, caught by a flash that turns their wool white and their eyes to points of light. The cloud billows above them in a rough dome, and the field below is black. Robin Friend made the photograph for Apiary, his series on Lewes, in southern England, and its Guy Fawkes Night. The flash and the smoke give the running flock the look of a procession, and the picture keeps the night's unease without showing a single person.",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white photograph; JPEG, 2,000 × 2,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.073",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:4cf13c1e8fb2dca087165e83c81d5dad28fc4dd9c49abe64375b6b0f6059455e",
+    "payload_sha256": "sha256:2d989c87f050bee8e9753a76df2a6a51f31c4b2e0458401ebef4c1a42d6fae9e",
     "preservation": {
       "fixity_sha256": "sha256:681014d4db50085e2ffe7199debf548e86ccf2ec7f4470e3e7f6932665b1218a",
       "observed_at": "2026-11-29T14:26:00Z",

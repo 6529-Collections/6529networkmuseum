@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x56eef2d64bb939adb7f557bd964100016711737fd2d2fffd27dbbb7f8907070f"
+      "digest": "0x1f7fc2a49d8658a0bae348e1ab6f210127a5eeefb94c72fc541ea07c46a27a67"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Slow Burn and credits Caitlin Cronenberg.",
+      "artist_statement": "Attribution to Caitlin Cronenberg: The token description names the artist or is the artist's own statement; the contract owner's ENS name is the artist's.",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A young woman with tangled blonde hair sits on the edge of an unmade bed, a sheet bunched around her, her eyes lowered. Behind her two people lie asleep across the mattress. Daylight from a tall barred window falls on white walls and a bare wooden floor. Caitlin Cronenberg made the photograph for the story Stay High in The Endings, her book with the art director Jessica Ennis, in which actors perform stories of love and loss; this story stars Juno Temple. The frame holds the morning after as one scene, with a single figure awake among the sleepers.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 4,256 × 2,832 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.094",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:03c67d1108357f361edf4fde5ac689d1ff5c1386945c775bf18621d4055f2f84",
+    "payload_sha256": "sha256:cd0f70431e559c0c9c69f3c8c1ac5c0c637f7a77aecfcd37670d3c2c6a110057",
     "preservation": {
       "fixity_sha256": "sha256:0b809cc1414f280846c562d74b0a74ba7b4d63cafb679d3d11188dab7524ca4e",
       "observed_at": "2026-11-29T14:26:00Z",

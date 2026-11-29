@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9972e1ef2b59c34df1a33ab2ab73fd292840dde555f081d3bd3e144d2e22771e"
+      "digest": "0xa68d1cce481709efeae9362fb3a55a633475a91eeda9ac171d43121ed55e3667"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Truro, Massachusetts, 1976 and credits Joel Meyerowitz.",
+      "artist_statement": "Attribution to Joel Meyerowitz: The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
       "documented_fact": "Date: 12 July 1976. The artist's note in the token description is dated 12 July; the title and Year trait give 1976.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "Four cottages stand on sandy ground under a sky gone almost black before a storm. Sunlight still falls on the clapboard, on a line of washing strung between two houses and on a silver car parked beside a red cottage. A small child waits in the doorway of the nearest house. Joel Meyerowitz made the photograph in Truro, on Cape Cod, on 12 July 1976, with an 8 × 10 view camera. It is plate 6 of Cape Light and appears in Taking My Time (Phaidon, 2012). The picture sets the colour of an ordinary summer day against the weather about to break over it.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph from an 8 × 10 inch negative; JPEG, 4,000 × 3,169 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.027",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:e9a1c3b2a1c2b4e916cac751d256b84459c36ae8f6f2dc93acd57abc4d48767d",
+    "payload_sha256": "sha256:8cfd7bb50077c2cf20df97b3709496604f76048402c88f228006ac0f1c058fd0",
     "preservation": {
       "fixity_sha256": "sha256:5ba9a9fd18f7d533dd13f5534e8e5974db5a9bc6ce85b8012033858daca8bd1e",
       "observed_at": "2026-11-29T14:26:00Z",

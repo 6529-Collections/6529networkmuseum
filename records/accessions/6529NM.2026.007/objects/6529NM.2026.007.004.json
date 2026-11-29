@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x68957b3d0ef7bef8248ed7a936e32b58da36da4efa7d47bf765bd372e7623f5b"
+      "digest": "0xaa9c0028124512918b12c0ff1b02d51d677c175dfdf448efd0b838dd06f5b4d7"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Buscando a Bolívar - Bolivia#03 and credits Pietro Paolini.",
+      "artist_statement": "Attribution to Pietro Paolini: The artist's published project matches the work; the token description names the artist or is the artist's own statement.",
       "documented_fact": "Date: 2010. The token description dates the photograph to Bolivia, 2010.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "La Paz climbs a hillside under a high, broken cloud. Apartment towers line the ridge, and below them a football pitch sits fenced and empty on an embankment of raw earth. Pietro Paolini made the photograph in 2010 on the journeys through Bolivia, Ecuador and Venezuela that became Buscando a Bolívar (2009–2014), years in which Evo Morales, Rafael Correa and Hugo Chávez led the three countries. The flat, even light gives the towers and the cut ground the same weight, and the city reads as a place still being built.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 3,000 × 2,400 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.004",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:783fe68e87c1d4183394cda06c5423cdd80a0466c71eafed07fb9893e3ed0593",
+    "payload_sha256": "sha256:d2b5d8194d9724669f55acf78899335257e63138876de199b19bfa88cdedeef2",
     "preservation": {
       "fixity_sha256": "sha256:3160fa055ad75b4ba8d9216cfb337b8454cce847cc441c8690db34355f4dc128",
       "observed_at": "2026-11-29T14:26:00Z",

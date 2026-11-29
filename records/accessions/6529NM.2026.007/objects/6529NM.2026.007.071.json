@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbf7b8ba6676b33da84a8b6aad15f991664ef35013dcbffad11505df8c5dafd4d"
+      "digest": "0xd1cd9bee87bb76cbdc15df1aaddd1e24b70c02dfbf355235181520519163406d"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Apiary #1 and credits Robin Friend.",
+      "artist_statement": "Attribution to Robin Friend: The contract owner's ENS name is the artist's; Wave proposal 1623969 names the artist for this work; the same wallet created the artist's other attributed work.",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A full moon hangs at the centre of a black sky, ringed by drifting cloud. Apiary #1 is the first picture in Robin Friend's series on Lewes, a small town in southern England known for its frenzied Guy Fawkes Night celebrations. Friend's statement asks whose side the viewer is on: the night marks a failed plot of more than four hundred years ago, and it also tests present-day ideas of democracy and belonging. The moon sets the hour for the pictures that follow it.",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white photograph; JPEG, 2,000 × 2,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.071",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:9399e70e484217521132e2481214d5a4bd56a5d8d5ba573cfc401e4190a80a45",
+    "payload_sha256": "sha256:7d880c2598ecfa712740d2dec75008722d6b07e6c86ed20b048efdea0ac01c4e",
     "preservation": {
       "fixity_sha256": "sha256:08474d37e5daf7c25ae2c391034fd97a7fb8d9bf5d8fb049e4bea7548cd3e09f",
       "observed_at": "2026-11-29T14:26:00Z",

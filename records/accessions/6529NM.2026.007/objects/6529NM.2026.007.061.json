@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x666c96c6a8fcb68655c079009b674fa93b8d73a3b71f86c008c642d116900b56"
+      "digest": "0x35d6d1aa6f83d940a5f9093c086430ebdd5b4a7c8e8fa7eda608b6e6bfbdc38c"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Abubakar Ali, Lamu, 2020 and credits Kristin-Lee Moolman.",
+      "artist_statement": "Attribution to Kristin-Lee Moolman: The token description names the artist or is the artist's own statement; the artist's published project matches the work.",
       "documented_fact": "Date: 2020. The title gives Lamu, 2020.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "Abubakar Ali stands on a barnacled rock at the edge of the sea, dressed in a pale checked suit and flip-flops. His head disappears inside a sculpture of shredded plastic bottles, a burst of translucent blue and green studded with coloured caps. Rose Nakami made the hat from bottles found on the beach. Kristin-Lee Moolman photographed it on Lamu in 2020 for 28 Hats for Lamu, with styling by Louise Ford. The suit and the sky are washed pale, so the plastic carries the colour of the picture.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 3,000 × 4,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.061",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:be04d4a3a4d22f276d0ec2619e9542c6b4461425265f0d0ac36bc0abcf691c22",
+    "payload_sha256": "sha256:db896815cb29dff778502ce98a97d4627f8831b898f4be17b6b335bf19acf7d5",
     "preservation": {
       "fixity_sha256": "sha256:e63f14667481803882a4bf40c1021202a914509c5041b70eb785aa59f17159cc",
       "observed_at": "2026-11-29T14:26:00Z",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x82b0f147243840ccee7e690f782c70ca2eec3de9961457c1c48cc3c14a9a61be"
+      "digest": "0x6248587caef948ec849db6e0ad44f84d6d695baca2d66cc6650454296af00378"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Opening and credits Ella Barnes.",
+      "artist_statement": "Attribution to Ella Barnes: The contract owner's ENS name is the artist's; the artist's published project matches the work.",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A pale dome rises from the bottom edge of the sheet to a single point, its white fading into Prussian blue. Ella Barnes made Opening as a cyanotype on watercolour paper, shaping the image with shadow and exposing it to sunlight; the token carries a digital image of that print, with the grain of the paper visible across the blue. The work belongs to Soul Shapes, her series of cyanotypes. Its text speaks of stillness and of becoming translucent, and the form has soft edges that dissolve into the ground around them.",
@@ -109,7 +109,7 @@
     "medium": "Cyanotype on watercolour paper, presented as a digital image; JPEG, 3,000 × 4,181 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.008",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:79923a4dacf26c57f170eddd32b3effefcf58c6789e1cfc4b45e347b2b586a14",
+    "payload_sha256": "sha256:f4d29913873ac5024f6c2792c8661e6c84c854d323908d21a18b73ad4b3e161d",
     "preservation": {
       "fixity_sha256": "sha256:760911389f093bc5a024887f51a9841e638737d0f0dde25b3627bf2a69ba2c01",
       "observed_at": "2026-11-29T14:26:00Z",

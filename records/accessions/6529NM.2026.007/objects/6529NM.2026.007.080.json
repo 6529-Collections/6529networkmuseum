@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x11bfca17a57f99aaaa8dbf0c1a142ea65c6c72586bd2d9f10287a0a113e5e432"
+      "digest": "0xf54ee65cb970a58c2d434b03615ec0899848e1a8c60d8ea92eea3834efdab1fa"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Sadéos #36/75 and credits Yatreda.",
+      "artist_statement": "Attribution to Yatreda: The contract's name names the artist; the token description names the artist or is the artist's own statement; Wave proposal 1623969 names the artist for this work.",
       "documented_fact": "Date: 2022. Yatreda dates Andromeda of Aethiopia to 2022; Volume II was released on 1 September 2022.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A young man sits on the deck of a wooden boat with mangroves and open water behind him, a spear upright in his right hand and a round studded shield at his knee. A white wrap crosses one shoulder; a collar of shells lies on his chest. A carved dark frame encloses the scene, with his name in Greek, Σαδαῖος, at its foot. Yatreda made Andromeda of Aethiopia in Lamu, Kenya, returning the Greek legend of the Aethiopian princess to an African setting. Sadéos is one of four Warriors in the cast. The video holds him almost still for thirty-seven seconds while the light and the water move.",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white video portrait with a still image; PNG, 2,160 × 3,840 pixels; MP4 video, 2,160 × 3,840 pixels, 37 seconds; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.080",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:edb394d0b845d6cd5407f090faf8345cc5e9b8dade6158ebf50374a064c2078e",
+    "payload_sha256": "sha256:8582207ac8125d819099c2b05cb82aaf18cd26c71b30660648b3d1b2b909d721",
     "preservation": {
       "fixity_sha256": "sha256:51d5be1537339bfb4216365e2caeef373c6e78172308d503ec43490b777bfd63",
       "observed_at": "2026-11-29T14:26:00Z",

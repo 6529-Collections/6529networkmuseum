@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf51b45f52b89b240ad24c14f032986f18e903efc53b4e1d6fdd6824eb19a801c"
+      "digest": "0xd9f0ea4bf0bab68f86ed967846a4884ce74fa295d89861967deaf20948cc8032"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work Frog Pond, Summer and credits Pelle Cass.",
+      "artist_statement": "Attribution to Pelle Cass: Wave proposal 1623969 names the artist for this work; the contract is named for the artist's series.",
       "documented_fact": "Date: Undated. No date in the token metadata or the cited sources.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "Children splash across a wide, shallow pool while adults stream along the paths around it, birds wheel through the air and a black dog strains at its lead in the foreground. The crowd is too dense for one moment. Pelle Cass made Frog Pond, Summer for Selected People, composites of a single place photographed over time, in which he keeps or leaves out what passes and changes nothing in the scene. The picture gathers a summer afternoon's worth of people into a single, crowded instant.",
@@ -109,7 +109,7 @@
     "medium": "Colour composite photograph; JPEG, 4,000 × 2,667 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.081",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:9fa4b2bfb32421aedd80b7a51d314ce4a3e406906e39564cb037cdc931672dec",
+    "payload_sha256": "sha256:acfcd817670e9bbed9b8e0ce52ce132f06d7a86df4c5b685d7c6afc2e281388e",
     "preservation": {
       "fixity_sha256": "sha256:4604a9f736c14d23106cc1ce358b40d44168d1ea902c7cfb658998e1aa27fe7e",
       "observed_at": "2026-11-29T14:26:00Z",

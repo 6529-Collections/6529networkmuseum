@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x685d08b7329028b21ea4ab5631b4dac8a940c5799f434f3f5686f46ab2da33ea"
+      "digest": "0x7bfada163fbe6db70a0da15ba1e2a92ae88371615f509ee02801b1712d0e2160"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work 27, 1986 and credits Bruce Gilden.",
+      "artist_statement": "Attribution to Bruce Gilden: The contract's name names the artist; the token description names the artist or is the artist's own statement; Wave proposal 1623969 names the artist for this work.",
       "documented_fact": "Date: 1986. The title gives 1986.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A man in a dinner jacket strides straight at the camera across a New York crosswalk, a cigar clamped in his teeth and a white envelope in his pocket. The flash holds him sharp while the street behind him streaks. At the left edge another pedestrian walks away, hands clasped behind his back. Bruce Gilden made the photograph in 1986 with a flash fired at close range. He describes his New York pictures as the energy, stress and speed of the city he comes from.",
@@ -109,7 +109,7 @@
     "medium": "Black-and-white photograph; JPEG, 1,979 × 3,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.093",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:a564810f6de989ea68aa99e9352d302f58070e612449a57ab3b219f51a05d0d5",
+    "payload_sha256": "sha256:c87a610dd61bf8df42919e62f43bf1240ccb6c9159a78ced08c60655275b6c81",
     "preservation": {
       "fixity_sha256": "sha256:c14a66ba144d8410ae93c41fec2174970c70bbe264dd3b7b60399b66fad6c199",
       "observed_at": "2026-11-29T14:26:00Z",

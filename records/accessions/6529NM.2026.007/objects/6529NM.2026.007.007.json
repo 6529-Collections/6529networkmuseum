@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb0f2b8e1e15e9d1304cf2479c9ef7293944264cdccea7962e8e616ff8a5fc57f"
+      "digest": "0x3eedd98133e6b34a15f3fd05eaff15a8a7d65915d28ec3cbb69697d042f3cc32"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -47,7 +47,7 @@
       "token_standard": "ERC-721"
     },
     "claims": {
-      "artist_statement": "The token metadata names the work 49/23 (#001) and credits Gregory Eddi Jones.",
+      "artist_statement": "Attribution to Gregory Eddi Jones: The contract's name names the artist; the token metadata names the artist.",
       "documented_fact": "Date: 2023. The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image.",
       "evidence_class": "A/B/C/E",
       "museum_interpretation": "A woman in a pale green dress walks along a shore toward the viewer, a stick in her right hand and a crown of yellow and silver on her head. Gregory Eddi Jones generated the figure with AI software and laid it over the contents page of a 1949 issue of Popular Photography, whose masthead and list of articles remain legible behind her. The token's traits call her The Fisher Queen and number the page 1, the first in 49/23. Her face carries the small distortions of a generated image, set against a magazine that taught its readers how to make a correct photograph.",
@@ -109,7 +109,7 @@
     "medium": "Digital collage: an AI-generated image laid over a 1949 magazine page; JPEG, 2,857 × 4,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.007",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:0ce885a44719197967eaf0eb3858889bee953a7835e0a2d1a3ea39d284c7f8f4",
+    "payload_sha256": "sha256:b794c61d947f2b683fa38ca3037bbe001a27dc174c635ff663b233dd4fbbe57b",
     "preservation": {
       "fixity_sha256": "sha256:7acd28f413fe93da994a659e74571e25a76c6acf312fe921cf7c4028261a2598",
       "observed_at": "2026-11-29T14:26:00Z",
