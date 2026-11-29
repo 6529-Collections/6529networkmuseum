@@ -1,6 +1,6 @@
 # Poulomi Basu: After Reportage
 
-Poulomi Basu stages what reportage cannot photograph and prints it beside the evidence, and she leaves out the explanation through which the press usually delivers such violence. *Centralia* takes its name from a mining town in Pennsylvania that emptied after an underground fire in the 1960s. Its subject is the decades-long war in the forests of central and eastern India between a Maoist guerrilla army, the Adivasi communities from which many of its fighters come, and the Indian state.[^1]
+Poulomi Basu stages what reportage cannot photograph and prints it beside the evidence, without the explanation through which the press usually reports violence. *Centralia* takes its name from a mining town in Pennsylvania that emptied after an underground fire in the 1960s. Its subject is the decades-long war in the forests of central and eastern India between a Maoist guerrilla army, the Adivasi communities from which many of its fighters come, and the Indian state.[^1]
 
 Over ten years Basu set her own photographs, some observed and some staged, against evidence gathered by local reporters and police investigators: video, case files and the biographies of women in the guerrilla ranks. The book, published in 2020, shared the jury prize of the Rencontres d’Arles Discovery Award and was shortlisted for the Deutsche Börse Photography Foundation Prize. Across her work the subject is violence against women and against land, and photography is one of her instruments, alongside film, virtual reality, installation and campaigning.[^2]
 

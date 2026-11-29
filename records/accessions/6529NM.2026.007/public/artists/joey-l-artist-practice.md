@@ -8,7 +8,7 @@ Joey L is a Canadian-born photographer and director based in Brooklyn, New York.
 
 Joey L first used a camera at ten, borrowing his father’s digital point-and-shoot, and has been hired by advertising clients since he was eighteen. He was born in 1989 in Lindsay, Ontario, and TIME’s 2010 feature on his Omo Valley portraits calls him Joey Lawrence. Advertising taught him to light: the National Geographic Channel, the History Channel, FX Networks, Summit Entertainment and Canon have hired him, and he teaches portrait lighting and portfolio-building in courses for CreativeLive. His commissions include the Lavazza calendar for 2016 and a year-long project for Corteva Agriscience in eight countries, and in 2015 he made the web series *Dudes with Cameras*.[^3]
 
-His portraits describe the sitter and the setting with equal precision, at the finish of an advertising photograph. His own statement for *ETHIOPIA* answers the objection that finish invites: it names the wealth inequality and conflict that the dignified register of the portraits leaves out of view, and presents the series as a record of what has withstood the politics of the day.[^4]
+His portraits describe the sitter and the setting with equal precision, at the finish of an advertising photograph. The obvious objection to that finish is that it makes hardship look handsome. His own statement for *ETHIOPIA* anticipates it: it names the wealth inequality and conflict that the dignified register of the portraits leaves out of view, and presents the series as a record of what has withstood the politics of the day.[^4]
 
 ## Return journeys
 
