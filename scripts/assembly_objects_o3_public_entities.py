@@ -181,7 +181,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: di
         "profile_type": "ARTIST",
         "authority": {"authority_status": "unavailable", "authority_record_ids": [UNIDENTIFIED_AGENT], "evidence_refs": slide_refs},
         "practice": {
-            "summary": "Three colour slides in the Collection, *Carousel Curated #1*, *#23* and *#60*, are by photographers who have not been identified. The notes issued with each slide give the original artist as \"Unknown\".",
+            "summary": "Three colour slides in the Collection, Carousel Curated #1, #23 and #60, are by photographers who have not been identified. The notes issued with each slide give the original artist as \"Unknown\".",
             "areas": ["photography", "colour slides"],
             "evidence_refs": [*slide_refs, *entry_refs],
         },
