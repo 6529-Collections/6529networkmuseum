@@ -1,0 +1,191 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xa31bf2a7c4c11e8a33de1b635fb56bf498ab9988eaf189ce6965da14c060ee69"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x9fd39d4ea4c02a52a248e9392181cbfd33ffaf31ed34837c4ca652468e24d4e4",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0122.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/alberto-rizzo",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b03-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0122",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Alberto Rizzo: Photograph and Line",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alberto-rizzo-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist credit in the published text of Rizzo Collection #5",
+        "observed_at": "2026-11-29T13:17:34Z",
+        "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:8721042c5f0fe193909af581ed217f91f3e4c12ab6d0e22abae69666de37e45c",
+    "preferred_label": "Alberto Rizzo",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0122"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Alberto Rizzo: Photograph and Line",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alberto-rizzo-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "J. Paul Getty Museum, Alberto Rizzo, Italian, 1931–2004",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.getty.edu/art/collection/person/105QKX"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q2831825, fashion photographer, died 9 October 2004 (gives 1932 as birth year)",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q2831825"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "J. Paul Getty Museum, Alberto Rizzo, Italian, 1931–2004",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.getty.edu/art/collection/person/105QKX"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q2831825, fashion photographer, died 9 October 2004 (gives 1932 as birth year)",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q2831825"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the published text of Rizzo Collection #5",
+              "observed_at": "2026-11-29T13:17:34Z",
+              "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Alberto Rizzo",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the published text of Rizzo Collection #5",
+              "observed_at": "2026-11-29T13:17:34Z",
+              "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Alberto Rizzo",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "fashion and beauty photography",
+          "darkroom composites"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Alberto Rizzo: Photograph and Line",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alberto-rizzo-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The J. Paul Getty Museum, Los Angeles: Noir 3",
+            "notes": "Public collection holding; 2019.112.2; also Noir 2 (2019.112.1) and Bonded Head: Fold (2019.112.4)",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://data.getty.edu/museum/collection/object/f7140643-858b-4fc1-be63-5dc84b58cbd1"
+          }
+        ],
+        "summary": "Alberto Rizzo photographed fashion for New York magazines from 1965 and drew on and cut up his pictures in the darkroom; from the 1980s he made series of street shadows and cut paper. Eye Shadow, a beauty page for Harper's Bazaar, sets a photographed eye inside a drawn face."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "alberto-rizzo",
+    "record_id": "6529NM-ART-0122",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0122",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0122",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Alberto Rizzo: Photograph and Line",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alberto-rizzo-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Artist credit in the published text of Rizzo Collection #5",
+          "observed_at": "2026-11-29T13:17:34Z",
+          "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0122",
+    "visibility": "public"
+  }
+}

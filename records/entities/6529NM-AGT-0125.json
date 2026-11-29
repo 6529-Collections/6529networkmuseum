@@ -1,0 +1,170 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x7b9807831988480b99f4b87a32082b317e049a3a1d93e30749ab01036fe48ed2"
+    },
+    "effectiveAt": 1795958243,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x030571da46969c075d1e7be3f5a2d578c509e26b0268d1ddab1075fb73154476",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0125.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b03-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T13:17:23Z",
+    "entity_id": "6529NM-AGT-0125",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
+        "observed_at": "2026-11-29T13:17:23Z",
+        "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T13:17:23Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:7e985bf4ddfd20b57c4929444847a6cc55404ab255212748426a5da38bdaba46",
+    "preferred_label": "Amanda Lopez",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Amanda Lopez, artist website, biography",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.amandalopezphoto.com/contact"
+          },
+          {
+            "evidence_class": "D",
+            "label": "National Museum of American History, Lowrider Mama, 2022.0040.19, credited to Amanda Lopez",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://n2t.net/ark:/65665/ng4300b8804-dc71-45e3-9a62-c9b0c17ff4db"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
+            "observed_at": "2026-11-29T13:17:23Z",
+            "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Amanda Lopez, artist website, biography",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.amandalopezphoto.com/contact"
+            },
+            {
+              "evidence_class": "D",
+              "label": "National Museum of American History, Lowrider Mama, 2022.0040.19, credited to Amanda Lopez",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://n2t.net/ark:/65665/ng4300b8804-dc71-45e3-9a62-c9b0c17ff4db"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
+              "observed_at": "2026-11-29T13:17:23Z",
+              "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Amanda Lopez",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
+              "observed_at": "2026-11-29T13:17:23Z",
+              "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Amanda Lopez",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "GEMA Spotlight, 2 April 2025",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://gema.org/news/photographer-amanda-lopez-uses-her-lens-to-portray-stories-less-told"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Amanda López",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0125",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
+          "observed_at": "2026-11-29T13:17:23Z",
+          "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T13:17:23Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0125",
+    "visibility": "public"
+  }
+}

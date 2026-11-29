@@ -4433,3 +4433,20 @@ artist's work in the format of `scripts/artist_public_collections.py`. The recor
 `6529NM-GOV-1623969`; the lot references follow once the lot records are on
 `main`. Work records and creator relations stay with the object streams.
 Details: `notes/wip/2026-11-29-assembly-artists-b02.md`.
+
+### 2026-11-29 - Assembly artists, batch B03
+
+Seven AGENT and seven ARTIST records (`6529NM-AGT-0120`..`0126`,
+`6529NM-ART-0120`..`0126`) and seven artist-practice studies under
+`records/accessions/6529NM.2026.007/public/artists/` for Guy Bourdin, Mona
+Kuhn, Alberto Rizzo, Amy Elkins, Delphine Diallo, Amanda Lopez and
+Kristin-Lee Moolman. The records come from `scripts/assembly_artists_b03.py`,
+the first module in the generator's `INDEPENDENT_ADDITIONS`: they stay
+`review_pending` while the reviewed graph keeps its 23 August binding, and the
+replay never promotes them. `--review-addition assembly_artists_b03` with
+`--reviewed` seals them after an independent review. No Work relations are
+written; `ARTIST_CREATES_WORK` belongs to the lot's object records.
+
+Open: independent review of the fourteen records and seven studies; the
+estate and the publisher of the Guy Bourdin release (Fellowship) have no
+agent records yet.
