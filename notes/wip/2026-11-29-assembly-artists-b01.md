@@ -62,7 +62,7 @@ institution's own collection page on 29 November 2026.
 | Gregory Crewdson | Nelson-Atkins Museum of Art | [Untitled (Twilight), 2001, printed 2012, 2022.36](https://art.nelson-atkins.org/objects/73902/untitled) |
 | Gregory Crewdson | Saint Louis Art Museum | [Untitled (Natural Wonder), 1993, printed 2011, 31:1994](https://www.slam.org/collection/objects/55269/) |
 | Gregory Crewdson | Princeton University Art Museum | [Untitled (Natural Wonder), 1994, 1995-122](https://artmuseum.princeton.edu/art/collections/objects/5886) |
-| Gregory Crewdson | Yale University Art Gallery | [Hover, gelatin silver print, 2008.105.3](https://artgallery.yale.edu/collections/objects/126784) |
+| Gregory Crewdson | Yale University Art Gallery | [Untitled, from the series Hover, gelatin silver print, 2008.105.3](https://artgallery.yale.edu/collections/objects/126784) |
 | Gregory Crewdson | Montreal Museum of Fine Arts | [Untitled (Birds around Home), 1997, 2001.3](https://mbam.qc.ca/en/works/35174) |
 | Gregory Crewdson | TBA21 (Thyssen-Bornemisza Art Contemporary) | [Dream House, 2002, twelve digital C-prints, 73.7 x 111.8 cm each](https://tba21.org/dream-house-2002) |
 | Julie Blackmon | Cleveland Museum of Art | [Before the Storm, from the series Domestic Vacations, 2007, inkjet print, 2008.46](https://www.clevelandart.org/art/2008.46) |
