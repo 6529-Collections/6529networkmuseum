@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x60828d054377cd2d963d7b70b32605a60443e43e53941534889aa149d971adf5"
+      "digest": "0xe97f78150a18382f9e8382c8181ed4c7d06c16c18e752ad01a28a021277f1986"
     },
     "effectiveAt": 1795980000,
     "recordType": "SIGNED_STATEMENT_AMENDMENT",
@@ -122,7 +122,7 @@
       "No valuation, tax or accounting claim is made about the gift."
     ],
     "observed_at": "2026-11-29T19:08:30Z",
-    "payload_sha256": "sha256:6a78b250f3c876b2eadb3b2330ce42543aef768b2a9c2336928e6219e915d48f",
+    "payload_sha256": "sha256:7689bc48868dde96c6dc5723eb127f2053b2d8b7c26cb47e5e41b2370b7a60d6",
     "payment": {
       "block_number": 26207180,
       "block_response_path": "evidence/signed-statements/madacollects-statement-of-gift-2026-11-29/raw/rpc/0004-gift-block-response.json",
@@ -187,7 +187,7 @@
         "statement": "| 16 October 2026, 19:25:47 | 0.5 ETH reaches the purchase wallet, block 26,207,180; MadaCollects had offered this amount. The sending address is unknown | funding package, balance checkpoints (A); purchase Wave serials 1528994 and 1533907 (B) |"
       },
       {
-        "current_statement": "| 29 November 2026, 14:35:24 | MadaCollects posts the link to a statement of gift, signed from the address that sent the 0.5 ETH and published on Etherscan. The signed text reads: \"I, MadaCollects, sent 0.5 ETH from this address to 0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2 in block 26207180 (16 October 2026), as a gift toward the purchase of Chromie Squiggle #6529 for the 6529 Network Museum. I kept no interest in the work.\" | Museum Wave serial 1719973 (B); [Etherscan](https://etherscan.io/verifySig/343927) (D); statement of gift package, signed text and signature (B) |",
+        "current_statement": "| 29 November 2026, 14:35:24 | MadaCollects posts a link to a statement of gift, signed from the address that sent the 0.5 ETH and published on Etherscan. The signed text reads: \"I, MadaCollects, sent 0.5 ETH from this address to 0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2 in block 26207180 (16 October 2026), as a gift toward the purchase of Chromie Squiggle #6529 for the 6529 Network Museum. I kept no interest in the work.\" | Museum Wave serial 1719973 (B); [Etherscan](https://etherscan.io/verifySig/343927) (D); statement of gift package, signed text and signature (B) |",
         "path": "records/accessions/6529NM.2026.006/public/source-and-chronology.md",
         "statement": null
       },

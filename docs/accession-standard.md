@@ -195,11 +195,11 @@ change the acquisition authorization. It is recorded in the lot folder as a
 
 Validation recovers the signer from the retained bytes and requires it to be
 the address that sent the payment. The retained transaction and receipt must
-show that payment, succeeded, into the purchasing wallet the acquisition
-authorization names, with the amount, block and time the amendment records,
-and the signed text must name that wallet and block. Validation also fails if
-any quoted statement is changed in its record, or if a corrected visitor page
-no longer carries its current wording.
+show that the payment succeeded and reached the purchasing wallet the
+acquisition authorization names, with the amount, block and time the amendment
+records. The signed text must name that wallet and block. Validation also
+fails if any quoted statement is changed in its record, or if a corrected
+visitor page no longer carries its current wording.
 
 ## Individual object record minimum
 
