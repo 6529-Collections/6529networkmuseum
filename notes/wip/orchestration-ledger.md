@@ -4163,6 +4163,16 @@ transition check from `3926d78f`, and the full validation set pass. A later
 commit applies the review binding to `6529NM-GOV-1282091`. Nothing has been
 pushed or deployed.
 
+### 2026-11-29 - Museum Wave decisions after the 1 August register
+
+A keyless public drops-API readback completed at `2026-11-29T12:52:58.143Z`
+reported serials `1282949` (decision time `2026-08-11T09:03:09.156Z`),
+`1310268` (`2026-08-21T21:42:09.935Z`), and `1069256`
+(`2026-08-10T03:30:07.380Z`) as `WINNER`. Records `6529NM-POL-005`,
+`6529NM-GOV-1282949`, and `6529NM-GOV-1310268` are constructed and await
+independent review. The register revision for serial `1069256` and the two
+collection preapprovals is unresolved. Nothing has been deployed.
+
 ### 2026-11-29 - Acquisition and program decisions, lot numbers, identifier blocks
 
 Keyless public drops-API readbacks completed at `2026-11-29T13:21:05.807Z`
@@ -4222,6 +4232,39 @@ Open: the public entity layer still presents the five Magnum works through
 their historical Wave images, and the Vera Molnár still lacks zoom and
 full-screen. Both need regenerated entity records through the reviewed
 publication flow (candidate, independent review, catalog activation).
+
+### 2026-11-29 - donor Deed of Gift recorded for lots .001-.003
+
+punk6529 signed a Deed of Gift on 29 November 2026 from
+`0x6daa633c23615a29471deafae351727867e7dad1`, the address that sent every work
+in lots `.001`, `.002`, `.003`, `.005` and `.007`. The deed is
+`6529NM-DEED-2026-11-29-01` in
+`evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/`: the 1,266 signed
+bytes (SHA-256 `0f65a591…c435038`) and the EIP-191 signature. The files are
+byte-identical to the copy on PR #71, which chose the folder. Three checks made
+that day matched: Foundry `cast wallet verify`, recovery with
+`scripts/eip191.py`, and the Etherscan page `verifySig/343925`.
+
+`records/accessions/6529NM.2026.00{1,2,3}/title-binding-amendment-2026-11-29.json`
+add the deed to the executed title bindings. Each supersedes its certificate's
+title-basis wording and keeps the certificate, the object records, the binding
+times and the transfers as they were. `scripts/validate.py` recovers the signer from the retained bytes and
+fails if a quoted historical statement changes. The amendments are
+`review_pending`.
+
+Open: independent review of the three amendments. PR #71 (`.005`) cites this
+folder. PR #84 (`.007`) keeps a second copy in `evidence/deed-of-gift-2026-11-29/`
+under `6529NM.2026.007.TITLE-01`; it should cite this folder instead.
+
+### 2026-11-29 - Visitor text for the 1282949 and 1310268 decisions
+
+The language review of #77 graded its visitor-facing text 3 of 10. The
+follow-up rewrites the `6529NM-POL-005` header as a standfirst and a Record
+section, gives `6529NM-GOV-1282949` and `6529NM-GOV-1310268` titles, and
+rewrites their authority effects and evidence labels. The governance decision
+schema gains an optional `title`. The adopted policy text and both proposal
+texts are unchanged. Detail is in
+`notes/wip/2026-11-29-museum-governance-decisions.md`.
 
 ### 2026-11-29 - Assembly artist batch B09
 
