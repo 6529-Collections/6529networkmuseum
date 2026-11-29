@@ -4,6 +4,8 @@ Status: **Coming**
 
 Twenty-one Rare Pepe cards, bought between 2 and 28 November 2026 with the artist proceeds of a Meme Card, *Permanent Pepe* by punk6529 (The Memes #551). Rare Pepes are cards that many artists issued as Counterparty assets on Bitcoin from 2016 to 2018. The cards are held as Emblem Vault tokens at the address that bought them. No adopted decision yet stands behind the choice of cards, and none has reached the Museum Safe.
 
+The cards reach back to the first months of the Rare Pepe Directory. Nine come from Series 1 of 2016, among them GOXPEPE and SHITCOINCARD, the second and third cards of that series. Their titles point to three subjects. Crypto's own history and losses: GOXPEPE, after the collapse of the Mt. Gox exchange, and DAOPEPEHACK, after the 2016 hack of The DAO. The history of painting: MONALISAPEPE, KANDINSKYPEP and PEPELCHTNSTN. American political imagery: GADSDENPEPE, LIBERTYPEPE and DEBATEPEPE. BOYSCLUBPEPE returns Pepe to Matt Furie's comic *Boy's Club*, where the character began.
+
 ## The Meme Card
 
 On 18 September 2026 the 6529 Network voted on the Main Stage to mint [*Permanent Pepe*](https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=a5835e6d-ddfa-454b-9ec9-470ec2a91eac) by punk6529; 105 voters cast 81,478,471 TDH for it. The Main Stage is the 6529 Wave where holders vote on Meme Card submissions, and TDH is the voting weight that holding 6529 NFTs earns. It was minted as The Memes #551 on 21 September 2026, 328 cards at 0.06529 ETH each. The card names the Museum as the payee of its artist proceeds.
