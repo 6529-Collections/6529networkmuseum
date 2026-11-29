@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc98fa2503d097d54d04d03d05e08c22484b58fbc0246d816b0fe5b1f45894892"
+      "digest": "0x71b736abefb8e4abeb784c1d04bb0acf447b9f15bd3f8efc9bcfb3be4396d0ba"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:aff2d5a9c5009f0a8ede0278f8535eeb8982219f339240f73efe8988a3e8fcc5",
+    "payload_sha256": "sha256:0226865ab3bc01fcef3d52cc5773fc5f862bd536d70f8c10173d2bf7a146a94f",
     "preferred_label": "Claudia Pawlak",
     "profile": {
       "agent_kind": "PERSON",
@@ -98,7 +98,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -163,7 +163,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },

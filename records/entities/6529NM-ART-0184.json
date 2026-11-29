@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x962eefaa8b4198230e224d2a5895076a683cdd6d3a1a3ac4bd47618611e9d021"
+      "digest": "0x57ca20c14015596e97534eb2d9dce605c9f2d890afdbc74868f251211cd3a7b1"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:80a649d63045c19ed5b70789a73e7c7888a4c985b93f2421bf9e552e71f764f8",
+    "payload_sha256": "sha256:7b430ad1402e2d936424bb2b19dc109af5cab10e9149f4521aa66ed7856a007d",
     "preferred_label": "Michelle Viljoen",
     "profile": {
       "authority": {
@@ -206,7 +206,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

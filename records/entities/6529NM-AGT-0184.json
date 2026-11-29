@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xae7a03e43a87ea3de64864058d70d68c9bc8882b5104f5c0c3f95a758ca598c4"
+      "digest": "0xeb6b8f63c5039d2a1cabde61e5196202ef19121b9a778c8793f28cd32ed4569f"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:7ad164e125cb8051f8f4cab7e5c410528379ed57260b26a6f5db9c263dafd78c",
+    "payload_sha256": "sha256:0c38ce96a991b567f22d954cd7f9001e610c751cc2c978bebbaae6df07a54256",
     "preferred_label": "Michelle Viljoen",
     "profile": {
       "agent_kind": "PERSON",
@@ -104,7 +104,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -156,7 +156,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },

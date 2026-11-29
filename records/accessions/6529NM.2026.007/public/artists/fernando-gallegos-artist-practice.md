@@ -12,7 +12,7 @@ He thinks of a photograph as a way to share a point of entry to a state of mind,
 
 Editing runs through the whole practice. Gallegos worked as Alejandro Cartagena's assistant while Cartagena made *Carpoolers*, the first book Gallegos edited and designed.[^6] He takes a book from concept through edit, sequence and layout to a finished physical dummy, then works with a trusted designer.[^5] His master's thesis analyses three photobooks he worked on: Melba Arellano's *Carretera Nacional*, Cartagena's *Santa Barbara Shame On Us* and Agustina Triquell's *Embalse*.[^4]
 
-## Exhibitions, books and releases
+## Books and exhibitions
 
 His exhibitions began in the two cities of his life, Hermosillo and Monterrey, and moved on to festivals abroad. His CV lists three solo exhibitions: *Jaula para aves* in Hermosillo in 2015, *Características de la distancia* in Monterrey in 2016 and *Contando cruces* in Hermosillo in 2017. It lists group exhibitions at Fotoseptiembre Sonora in 2013, GUATEPHOTO in Guatemala and BITUME Photofest in Gallipoli in 2015, and Kopeikin Gallery in Los Angeles in 2017; a residency at Nido Errante in Meliquina, Argentina, in 2015; and grants from PECDA Nuevo León (2013), PECDA Sonora (2015) and FONCA's Jóvenes Creadores programme (2019).[^2]
 

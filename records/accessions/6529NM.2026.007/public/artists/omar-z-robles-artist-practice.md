@@ -10,7 +10,7 @@ The dance photographs began in 2014 as self-portraits, Robles leaping in urban s
 
 He has photographed the street without dancers throughout, in series such as *Sunday's Best*, of residents of Harlem.[^9] He worked with Fujifilm's cameras as one of its X-Photographers in the later 2010s, took up 35mm film in 2019, and has since worked with Leica cameras on film and digitally.[^10] On his blog in 2017 he gave his reason for working outside: "I photograph on the streets because that is where the history happens."[^11]
 
-## Cities, Puerto Rico and the City Project
+## Puerto Rico and the City Project
 
 From 2016 Robles took the dance photographs to other cities, often with the support of tourism boards and camera makers: Havana in 2016, Mexico City in 2016 and 2017, Hong Kong, Santiago and Buenos Aires in 2017, Rio de Janeiro and Melbourne in 2018, and Valencia in 2019, the last on film.[^12] Puerto Rico has been his recurring subject. In February 2017 he photographed dancers there for *Coming Home*, and in February 2018, five months after Hurricane María, he returned to photograph dancers among the damage and recovery.[^13] *Planting Seeds in Hollow Spaces*, made in the winter of 2018–19, was published as a magazine in April 2019, and Leica published his photographs of Caguas in February 2020.[^14]
 

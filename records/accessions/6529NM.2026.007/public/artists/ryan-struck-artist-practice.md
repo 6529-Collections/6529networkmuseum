@@ -12,7 +12,7 @@ The television series began in 2013, a year after Hurricane Sandy.[^3] He told *
 
 His other subjects come from the same habit of noticing. He photographs surf and the coast of New Jersey and New York, the road from a camper van, and his grandmother.[^8]
 
-## Coast, road and infrared
+## Series, 2012–2024
 
 Many of his series start close to home, on the coast and transit lines of New Jersey and New York. He photographed the damage on the New Jersey shore after Hurricane Sandy in 2012.[^8] The television series, begun in 2013 and also titled *Rockaway TVs*, gathers sets photographed in New Jersey, New York, Pennsylvania, Massachusetts and Iceland; *Maekan* published it in October 2018.[^3] *In Transit* (2016) gathers street photographs made around New Jersey's transit system on 35mm and 120 film, and *Gram* is a series of 35mm portraits of his grandmother.[^8] His infrared work, later titled *World & Color*, ranges from Alaska, Iceland and Tofino to the Salton Sea, Panama and New Jersey.[^5] *Rockaway's Trash* (2019) photographs the trash cans of Rockaway Beach in Queens.[^8]
 
@@ -24,7 +24,7 @@ Struck registered ryanstruck.eth and opened his Foundation account on 12 Decembe
 
 *Small Set* belongs to *TV Series*, which Struck released himself on 29 March 2022. Fifteen photographs followed between March and early April and were first sold through OpenSea that April; a sixteenth, *Survivor*, was added in December 2023.[^12] *Booooooom* presented the release in May 2022.[^13] The series' *Channel 1* is, by its own note, the original television that started the project, photographed in 2013.[^12]
 
-*Small Set* was released on 30 March 2022.[^12] Its screen is the smallest thing in the frame. The house behind it is half renewed: the porch posts are raw new timber, the siding and shutters older, the yard unfinished, and the set sits at the threshold beside the tyre like the last of an old life waiting to be cleared. Struck photographs the scene level and from the front, so the small dark screen looks back at the viewer from the doorstep.[^1]
+*Small Set* was released on 30 March 2022.[^12] Its screen is the smallest thing in the frame. The house behind it is half renewed: the porch posts are raw new timber, the siding and shutters older, the yard unfinished, and the set sits at the threshold beside the tyre like the last of an old life waiting to be cleared. Struck photographs the scene level and from the front, so the small dark screen faces the camera from the doorstep.[^1]
 
 ## Sources
 

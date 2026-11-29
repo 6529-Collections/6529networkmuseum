@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x94058f156aff11edaed51bf72070feebac4cb66f857a6ae2e014e959cc456e6a"
+      "digest": "0x8f04b2407e2a0b7a27296a09b47338e2e609c41f17dadf37db00f57c08b27df9"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:36424d0fd8882de2cab76d62b13e14455226f905e819bf786c128920fcfae13b",
+    "payload_sha256": "sha256:b34ab87f4371ffc67dab88a5a82c2d11e5159615fb86cd12f1f5b58e23be920e",
     "preferred_label": "Claudia Pawlak",
     "profile": {
       "authority": {
@@ -213,7 +213,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

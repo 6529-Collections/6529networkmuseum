@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4b257356c303e2c6c1c4d56d48778c11a70b3ac5ec60e9928e10520bbb2b13f0"
+      "digest": "0x4f5e4b901aae41169aa94e7437bc02abb45d5a8b8f1ceb33e4c28a377f424d3f"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:5def2fb0f4db92a69e75d8d7c4bc69b63bd7fa52b5e4e1c1673ebec1670750c3",
+    "payload_sha256": "sha256:a735c15d8541b7fa78ffbeb15e6952353f76a187a3f61617a84f68e8e0506253",
     "preferred_label": "Ryan Struck",
     "profile": {
       "authority": {
@@ -195,7 +195,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

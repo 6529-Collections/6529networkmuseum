@@ -4,7 +4,7 @@ Claudia Pawlak's photographs test what a picture can be trusted to hold. Her ear
 
 Pawlak is a Canadian photographer based in Toronto. She grew up in Kingston, Ontario; her mother came from Poland.[^2] In 2015, as a final-year student at Holy Cross Catholic Secondary School in Kingston, she won the provincial gold medal for photography at Skills Ontario and went on to the national competition in Saskatoon. She had taken up photography two years earlier, built a home studio, and worked a great deal in portraiture and self-portraiture; that autumn she was to begin the photography degree at Ryerson University in Toronto.[^3] Her CV records a B.F.A. in Photography Studies and an M.A. in Arts Management and Leadership.[^4] During the master's degree she interned at the Canadian Museum of Nature, where she watched botanists photograph specimens in the research collection.[^5]
 
-## Film, family and the cyanotype
+## The family archive and the cyanotype
 
 Pawlak describes her aim as photography that holds the feelings places stir in her and tells a personal story of her ties to people and place.[^4] Most of her photographs are made on medium-format film, with a Yashica Mat 124G twin-lens camera or a Hasselblad 503cx, on Kodak Portra and similar stocks.[^6] The pictures she released in 2021 return to her mother and family, her childhood home and bedroom in Kingston, Lake Ontario in ice, lilacs in rural Ontario, and still lifes of flowers, fruit and her mother's doily.[^6]
 
