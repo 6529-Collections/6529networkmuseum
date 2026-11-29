@@ -12,7 +12,7 @@ The tokens arrived in 48 transactions between 09:00:35 and 11:10:35 UTC on 29 No
 
 Acceptance makes the group public as a group. A visitor can follow one photographer across several works, set Crewdson's studies beside the finished picture, read Cartagena's twenty-five found photographs as an archive, and see how photographs of every kind were issued, bought and held as NFTs. The Museum shows every work in the Collection.
 
-Title passed by a Deed of Gift that punk6529 signed on 29 November 2026 from the address that sent the works; the [accession certificate](accession-certificate.md) binds it to each delivery transfer. The gift also creates work. Each of the 160 works needs an object record, a technical record and a rights record, and each work's metadata and media need to be retained with fixity. Fifty-two tokens depend on OpenSea's metadata service. Copyright in each work stays with its holder, and each rights record states the holder and the terms that apply.
+Title passed by a Deed of Gift that punk6529 signed on 29 November 2026 from the address that sent the works; the [accession certificate](accession-certificate.md) binds it to each delivery transfer. Acceptance brings obligations: a catalogue record for each of the 160 works, each work's metadata and media kept with fixity, and care for the fifty-two tokens whose metadata OpenSea serves. Copyright in each work stays with its holder, and each work's rights record names the holder and the terms that apply.
 
 ## Publication details
 
