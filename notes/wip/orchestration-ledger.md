@@ -4421,3 +4421,32 @@ written. The .002 and .003 amendments join the publication inventory.
 Open: for .001-.003 the deed joins the institutional title declarations; PR #71
 describes the same deed as replacing the determination for .005. The two
 accounts should agree. The amendments still await independent review.
+
+### 2026-11-29 14:15 UTC - Assembly Collection accession
+
+Lot `6529NM.2026.007`, The Assembly Collection, Gift of punk6529: 160 tokens selected by Wave proposal 1623969
+(decided 6 November 2026, record `6529NM-GOV-1623969`) and received in 48 transactions on 29 November 2026. The change
+records the Wave readback (`6529NM-WAVE-OBS-2026-11-29-004`, proposal `6529NM-PG-2026-004`), formal acceptance
+(`6529NM.2026.007.GAA-01`), custody for all 160 tokens at finalized block 26,521,091, the Deed of Gift signed by the
+donor address (`6529NM-DEED-2026-11-29-01`, verified at 14:01:59 UTC), and accession certificate `6529NM-ACC-2026-007` with one executed title
+binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
+records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
+independent review is open.
+
+### 2026-11-29 - Lost Robbies adoption; selection decisions for lots .002 and .003
+
+A keyless public drops-API readback completed at `2026-11-29T15:17:06.523Z`
+reported serials `1069256` (drop `21b4ba5d-1015-4853-89a0-71eaf780199e`,
+decision time `2026-08-10T03:30:07.380Z`), `1276093` (drop
+`002bfa4f-8416-48bf-b35e-38f354e9a9f0`, `2026-08-08T09:51:10.179Z`), and
+`1296797` (drop `d09d3c3b-d354-4e39-9e1f-1e676e3cb62e`,
+`2026-08-15T09:40:04.359Z`) as `WINNER`. Serial `1069256` now has 27 raters and
+a rating of 93,673,163; the register snapshot recorded 18 raters and
+44,711,261 while the proposal was open. Its part digest is
+`sha256:681c5b65ebc313105c9c7f22b7d0240aef5086ba33b3d25fd397f5e26ea70914`, the
+register's `proposal_content_hash`.
+
+Records `6529NM-GOV-1069256-ADOPTION`, `6529NM-GOV-1276093`, and
+`6529NM-GOV-1296797` are constructed and await independent review. The
+approved collections register amendment for the original Lost Robbies is open.
+Nothing has been deployed.

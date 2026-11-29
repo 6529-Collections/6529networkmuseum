@@ -1,0 +1,85 @@
+{
+  "canonicalization": "Hash the payload object only as UTF-8 JSON with recursively lexicographically sorted object keys, source-order arrays, compact separators, preserved Unicode, and no trailing newline.",
+  "evidence_type": "WAVE_DROP_PUBLIC_SAFE_PROJECTION",
+  "exclusion_note": "Public-safe projection of a live drops-API read. The retained payload keeps only the allowlisted drop identity, Wave, status, rating, decision-time, and per-part digest and media fields. It excludes the author and rater profiles, mentioned users, reactions, boosts, viewer context, wallet addresses, and all other fields. The exact part text is retained separately under parts/. The raw response bytes are not retained; raw_response records their SHA-256 and size.",
+  "observed_at": "2026-11-29T15:17:06.522Z",
+  "package_id": "museum-wave-governance-2026-11-29-august-decisions",
+  "payload": {
+    "created_at": "2026-08-13T19:19:40.216Z",
+    "created_at_api_value": 1786648780216,
+    "drop_id": "d09d3c3b-d354-4e39-9e1f-1e676e3cb62e",
+    "drop_type": "WINNER",
+    "is_signed": true,
+    "parts": [
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-1.txt",
+        "content_sha256": "sha256:250564222e933601d90b642a8baedabf5f6fe4a9fce206a66aecbc703de2de34",
+        "content_utf16_code_units": 4415,
+        "content_utf8_bytes": 4430,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/png",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/a4025328-fdeb-446f-a593-020988420a25/vera-molnar-themes-and-variations-210.png"
+          }
+        ],
+        "part_id": 1
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-2.txt",
+        "content_sha256": "sha256:50a8dad7a5c4967694b3e2d6e3912dbb6edbcf24ab9a57ca4bdb52f4f2c763dd",
+        "content_utf16_code_units": 4293,
+        "content_utf8_bytes": 4304,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 2
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-3.txt",
+        "content_sha256": "sha256:15c8ea7c58a8994b7ad42cde8c703bae52eca34e38c1ae10186d67a0b695f1e4",
+        "content_utf16_code_units": 5626,
+        "content_utf8_bytes": 5642,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 3
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-4.txt",
+        "content_sha256": "sha256:c26cabaa20706307ea7d2a6176c45ef4dc4ef39884915421e2a146266a8eb8ff",
+        "content_utf16_code_units": 7266,
+        "content_utf8_bytes": 7306,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 4
+      }
+    ],
+    "parts_count": 4,
+    "raters_count": 23,
+    "rating": 140257872,
+    "realtime_rating": 140257872,
+    "serial_no": 1296797,
+    "title": "Proposed gift: Vera Molnár, Themes and Variations #210",
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+    "wave_name": "6529 Network Museum",
+    "winning_context": {
+      "decision_time": "2026-08-15T09:40:04.359Z",
+      "decision_time_api_value": 1786786804359,
+      "place": 1
+    }
+  },
+  "payload_sha256": "sha256:2d11b4503eb81923acd1408f309b4f58c856cc581beae9dccb8ff16c537e6aec",
+  "raw_response": {
+    "http_status": 200,
+    "media_type": "application/json",
+    "reason": "The response contains profile objects with wallet addresses.",
+    "retention": "not_retained",
+    "sha256": "sha256:2e558f5709ed4f97aabc1a9afaf79dde6c125fbaacfa243cb5751785531a5226",
+    "size": 36403
+  },
+  "source_url": "https://api.6529.io/api/drops/d09d3c3b-d354-4e39-9e1f-1e676e3cb62e"
+}

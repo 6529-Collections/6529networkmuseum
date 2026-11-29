@@ -759,3 +759,47 @@ and AP-ENT-0004 (reserved in the identifier blocks) for the visitor site; the
 transfer of the Rare Pepe vaults to the Museum Safe; a selection authority for
 each Rare Pepe card; confirmation of the Keys and Gates place 10 payee.
 
+## 2026-11-29 - The Assembly Collection accession
+
+Lot `6529NM.2026.007` holds 160 tokens, received, formally accepted and accessioned on 29 November 2026. Title passes
+by the donor's Deed of Gift (`6529NM.2026.007.TITLE-01`), signed from the delivering address and bound to each of the
+160 transfers in certificate `6529NM-ACC-2026-007`; the deed is the shared instrument `6529NM-DEED-2026-11-29-01` in
+`evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/`. Open gates, in order: object, technical and rights records for
+each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
+`notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
+
+
+## 2026-11-29 — Lost Robbies adoption and the selection decisions for lots .002 and .003
+
+A keyless public drops-API readback completed at `2026-11-29T15:17:06.523Z`
+reported three more Museum Wave proposals as `WINNER`. Each now has a
+review-pending `GOVERNANCE_DECISION` record in the form of the 29 November
+acquisition decisions.
+
+| Record | Proposal | Decision time (UTC) |
+|---|---|---|
+| `6529NM-GOV-1069256-ADOPTION` | Original Lost Robbies, collection preapproval | 2026-08-10 03:30:07 |
+| `6529NM-GOV-1276093` | *Conflict at Its Edges*, five Magnum Photos 75 photographs (candidate `6529NM-PG-2026-001`, lot `6529NM.2026.002`) | 2026-08-08 09:51:10 |
+| `6529NM-GOV-1296797` | Vera Molnár and Martin Grasser, *Themes and Variations* #210 (candidate `6529NM-PG-2026-002`, lot `6529NM.2026.003`) | 2026-08-15 09:40:04 |
+
+The governance register embeds `6529NM-GOV-1069256` as `PARTICIPATORY`, its
+status at the 1 August snapshot, and a second record under that ID fails
+validation as a duplicate. The adoption therefore has its own record ID. Its
+`decision_id` is the register row, its `source.status` is the live `WINNER`
+with the observation time, and the snapshot stays as it was observed. The
+proposal-content digest equals the one the register holds. The approved
+collections register still lists the original Lost Robbies under
+`not_approved_at_snapshot`; amending it remains open.
+
+Lots `.002` and `.003` held the Wave selection only as `WAVE_STATUS_OBSERVATION`
+records from 8 and 23 August, with no decision time. The new records give each
+selection its decision time and an authority effect. The live ratings and rater
+counts equal those observations. The lot records are unchanged. The evidence
+package is `evidence/waves/museum-wave-governance-2026-11-29-august-decisions/`.
+
+Like `6529NM-GOV-1282949` and `6529NM-GOV-1310268`, the three records carry a
+`title`, so a Decisions page is headed by the decision's subject. Their
+`authority_effect` opens on the date and the vote, as the page text. The
+6529.io frontend still reads decisions from `decisions.json` only, so it shows
+the Lost Robbies row as it stood at the 1 August snapshot until that register
+and the approved collections entry are amended or the site reads these records.
