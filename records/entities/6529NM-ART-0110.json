@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb24bb1a238af6653d9998671f3569cc2ffc5bbf61bc6551d3d7a743425ef9abd"
+      "digest": "0x5d7cf418a74602281e78d7f07a34b6e80453813eea67ba18f6d49f3649ae6d37"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:9a68bb928159c370f810653bd901839c57740c5a3d26837cc8d310210fbd3e4d",
+    "payload_sha256": "sha256:0481b31018fab66918697363d54c77dd81761ab6b8270de5c0e8f2cd6b303be2",
     "preferred_label": "Joel Meyerowitz",
     "profile": {
       "authority": {
@@ -139,9 +139,93 @@
             "label": "Joel Meyerowitz: From the Street to the Cape",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/joel-meyerowitz-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Art Institute of Chicago: Hartwig House, Truro, Cape Cod",
+            "notes": "Public collection holding; collection object page",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.artic.edu/artworks/58356"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Brooklyn Museum: Provincetown, Cape Cod",
+            "notes": "Public collection holding; 1994.179.2",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.brooklynmuseum.org/objects/153407"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Centre Pompidou, Musée national d'art moderne, Paris: Provincetown cape cod",
+            "notes": "Public collection holding; AM 1985-274",
+            "observed_at": "2026-11-29T16:03:23Z",
+            "uri": "https://www.centrepompidou.fr/en/ressources/oeuvre/cGX8dE"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Cleveland Museum of Art: Man on Champs Élysées",
+            "notes": "Public collection holding; 2021.202",
+            "observed_at": "2026-11-29T16:03:33Z",
+            "uri": "https://www.clevelandart.org/art/2021.202"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Harvard Art Museums, Cambridge, Massachusetts: Provincetown",
+            "notes": "Public collection holding; 2012.280",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://harvardartmuseums.org/collections/object/342927"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The J. Paul Getty Museum, Los Angeles: Steel on East Side of Site",
+            "notes": "Public collection holding; collection person page",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.getty.edu/art/collection/person/104Y7X"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Minneapolis Institute of Art: Truro, Cape Cod",
+            "notes": "Public collection holding; 78.14",
+            "observed_at": "2026-11-29T16:03:33Z",
+            "uri": "https://collections.artsmia.org/art/2527"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Museum of Modern Art, New York: Clothesline, Provincetown, Cape Cod",
+            "notes": "Public collection holding; collection object page; purchased 1977",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.moma.org/collection/works/46184"
+          },
+          {
+            "evidence_class": "D",
+            "label": "San Francisco Museum of Modern Art",
+            "notes": "Public collection holding; collection artist page",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.sfmoma.org/artist/Joel_Meyerowitz/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Victoria and Albert Museum, London: Cocktail Party, Wellfleet",
+            "notes": "Public collection holding; PH.1193-2022",
+            "observed_at": "2026-11-29T16:03:33Z",
+            "uri": "https://collections.vam.ac.uk/item/O1480858/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Walker Art Center, Minneapolis",
+            "notes": "Public collection holding; collection artist page",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.walkerart.org/collections/artist/joel-meyerowitz/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Whitney Museum of American Art, New York",
+            "notes": "Public collection holding; collection artist page",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://whitney.org/artists/3504"
           }
         ],
-        "summary": "Joel Meyerowitz photographed the streets of New York from 1962 and turned to colour and an eight-by-ten-inch view camera on Cape Cod in the summer of 1976, the work published as Cape Light in 1978. He photographed the site of the World Trade Center from September 2001 to May 2002, mainly with a four-by-five view camera."
+        "summary": "Joel Meyerowitz photographed the streets of New York from 1962, carrying colour and black-and-white film from the start. In the summer of 1976 he took an eight-by-ten-inch view camera to Cape Cod, and the colour photographs he made there were published as Cape Light in 1978. He photographed the site of the World Trade Center from September 2001 to May 2002, mainly with a four-by-five view camera."
       },
       "profile_type": "ARTIST"
     },

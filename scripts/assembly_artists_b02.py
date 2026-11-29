@@ -10,6 +10,8 @@ from __future__ import annotations
 
 from typing import Any
 
+from artist_public_collections import holding, holding_evidence, sort_key
+
 ACTOR = "claude-task:assembly-artists-b02-2026-11-29"
 AT = "2026-11-29T15:30:00Z"
 LOT = "6529NM.2026.007"
@@ -41,7 +43,7 @@ ARTISTS: tuple[dict[str, Any], ...] = (
         "artist_pages": (("Artist biography", "https://www.joelmeyerowitz.com/bio"),),
         "token_metadata": (("Token metadata, Truro, Massachusetts, 1976", "https://arweave.net/_PRAfl2704zbxftfJ4s228i8Nfswh10elS4A4M0_3yo", "2026-11-29T13:17:18Z"),),
         "areas": ["street photography", "colour photography", "large-format photography"],
-        "summary": "Joel Meyerowitz photographed the streets of New York from 1962 and turned to colour and an eight-by-ten-inch view camera on Cape Cod in the summer of 1976, the work published as Cape Light in 1978. He photographed the site of the World Trade Center from September 2001 to May 2002, mainly with a four-by-five view camera.",
+        "summary": "Joel Meyerowitz photographed the streets of New York from 1962, carrying colour and black-and-white film from the start. In the summer of 1976 he took an eight-by-ten-inch view camera to Cape Cod, and the colour photographs he made there were published as Cape Light in 1978. He photographed the site of the World Trade Center from September 2001 to May 2002, mainly with a four-by-five view camera.",
     },
     {
         "slug": "bruce-gilden",
@@ -120,6 +122,92 @@ ARTISTS: tuple[dict[str, Any], ...] = (
 )
 
 
+# Public collections holding each artist's work, in the format of
+# scripts/artist_public_collections.py: the institution's own collection page
+# for the artist or object, label for the visitor, object number or page kind
+# in the note, alphabetical by institution. Richard Renaldi and Sally Davies
+# have no holding with such a source.
+HOLDINGS_AT = "2026-11-29T16:03:33Z"
+POMPIDOU_AT = "2026-11-29T16:03:23Z"
+HOLDINGS: dict[str, list[dict[str, Any]]] = {
+    "joel-meyerowitz": [
+        holding("Art Institute of Chicago", None, "Hartwig House, Truro, Cape Cod", "collection object page",
+                "https://www.artic.edu/artworks/58356", WEB_AT),
+        holding("Brooklyn Museum", None, "Provincetown, Cape Cod", "1994.179.2",
+                "https://www.brooklynmuseum.org/objects/153407", WEB_AT),
+        holding("Centre Pompidou, Musée national d'art moderne", "Paris", "Provincetown cape cod", "AM 1985-274",
+                "https://www.centrepompidou.fr/en/ressources/oeuvre/cGX8dE", POMPIDOU_AT),
+        holding("The Cleveland Museum of Art", None, "Man on Champs Élysées", "2021.202",
+                "https://www.clevelandart.org/art/2021.202", HOLDINGS_AT),
+        holding("Harvard Art Museums", "Cambridge, Massachusetts", "Provincetown", "2012.280",
+                "https://harvardartmuseums.org/collections/object/342927", WEB_AT),
+        holding("The J. Paul Getty Museum", "Los Angeles", "Steel on East Side of Site", "collection person page",
+                "https://www.getty.edu/art/collection/person/104Y7X", WEB_AT),
+        holding("Minneapolis Institute of Art", None, "Truro, Cape Cod", "78.14",
+                "https://collections.artsmia.org/art/2527", HOLDINGS_AT),
+        holding("The Museum of Modern Art", "New York", "Clothesline, Provincetown, Cape Cod", "collection object page; purchased 1977",
+                "https://www.moma.org/collection/works/46184", WEB_AT),
+        holding("San Francisco Museum of Modern Art", None, None, "collection artist page",
+                "https://www.sfmoma.org/artist/Joel_Meyerowitz/", WEB_AT),
+        holding("Victoria and Albert Museum", "London", "Cocktail Party, Wellfleet", "PH.1193-2022",
+                "https://collections.vam.ac.uk/item/O1480858/", HOLDINGS_AT),
+        holding("Walker Art Center", "Minneapolis", None, "collection artist page",
+                "https://www.walkerart.org/collections/artist/joel-meyerowitz/", WEB_AT),
+        holding("Whitney Museum of American Art", "New York", None, "collection artist page",
+                "https://whitney.org/artists/3504", WEB_AT),
+    ],
+    "bruce-gilden": [
+        holding("The Cleveland Museum of Art", None, "Palermo Dogs", "2021.38",
+                "https://www.clevelandart.org/art/2021.38", HOLDINGS_AT),
+        holding("Harvard Art Museums", "Cambridge, Massachusetts", "New York City", "2.2002.584",
+                "https://harvardartmuseums.org/collections/object/159105", WEB_AT),
+        holding("The J. Paul Getty Museum", "Los Angeles", "Untitled, Milwaukee State Fair", "collection person page; 2015.95",
+                "https://www.getty.edu/art/collection/person/105KT6", WEB_AT),
+        holding("The Museum of Modern Art", "New York", "New York City", "collection object page",
+                "https://www.moma.org/collection/works/52158", WEB_AT),
+        holding("Victoria and Albert Museum", "London", "Haiti, 1988", "RPS.2166-2024",
+                "https://collections.vam.ac.uk/item/O1785498/", HOLDINGS_AT),
+    ],
+    "alec-soth": [
+        holding("Art Institute of Chicago", None, "Untitled 26, from the series Dog Days, Bogotá", "collection object page",
+                "https://www.artic.edu/artworks/198466", WEB_AT),
+        holding("The Cleveland Museum of Art", None, "Misty", "2007.235",
+                "https://www.clevelandart.org/art/2007.235", HOLDINGS_AT),
+        holding("The J. Paul Getty Museum", "Los Angeles", None, "collection person page; 2010.42, 2015.96",
+                "https://www.getty.edu/art/collection/person/105F24", WEB_AT),
+        holding("Minneapolis Institute of Art", None, "Charles, Vasa, Minnesota", "2007.110.2",
+                "https://collections.artsmia.org/art/105014", HOLDINGS_AT),
+        holding("The Museum of Modern Art", "New York", "Charles, Vasa, Minnesota", "collection object page",
+                "https://www.moma.org/collection/works/149860", WEB_AT),
+        holding("San Francisco Museum of Modern Art", None, "The Hewlett-Packard garage, Palo Alto", "collection artist page",
+                "https://www.sfmoma.org/artist/Alec_Soth/", WEB_AT),
+        holding("Walker Art Center", "Minneapolis", "Bogotá Funsaver", "collection artist page, 58 works on 29 November 2026",
+                "https://www.walkerart.org/collections/artist/alec-soth/", WEB_AT),
+        holding("Whitney Museum of American Art", "New York", "Charles, Vasa, MN", "collection artist page; 2004.20",
+                "https://whitney.org/artists/9258", WEB_AT),
+    ],
+    "laurent-chevalier": [
+        holding("The Metropolitan Museum of Art, Thomas J. Watson Library", None, "Enough", "library collection article, February 2023",
+                "https://www.metmuseum.org/perspectives/library-black-history-month-2023", WEB_AT),
+    ],
+    "pelle-cass": [
+        holding("Harvard Art Museums", "Cambridge, Massachusetts", "Untitled", "P1982.125",
+                "https://harvardartmuseums.org/collections/object/286064", WEB_AT),
+    ],
+}
+
+
+def _holdings(slug: str) -> list[dict[str, Any]]:
+    items = HOLDINGS.get(slug, [])
+    if items != sorted(items, key=sort_key):
+        raise ValueError(f"public-collection holdings for {slug} are not in institution order")
+    added = [holding_evidence(item) for item in items]
+    urls = [item["uri"] for item in added]
+    if len(urls) != len(set(urls)):
+        raise ValueError(f"repeated public-collection source for {slug}")
+    return added
+
+
 def _ev(label: str, uri: str, observed_at: str, evidence_class: str) -> dict[str, Any]:
     return {"label": label, "uri": uri, "observed_at": observed_at, "evidence_class": evidence_class}
 
@@ -186,7 +274,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], identity_indexes: di
             "profile_type": "ARTIST",
             "authority": {"authority_status": "established", "authority_record_ids": [agt_id], "evidence_refs": artist_evidence},
             "name_variants": variants,
-            "practice": {"summary": artist["summary"], "areas": artist["areas"], "evidence_refs": [study]},
+            "practice": {"summary": artist["summary"], "areas": artist["areas"], "evidence_refs": [study, *_holdings(artist["slug"])]},
         }, [agt_id, *references], artist_evidence, reviewed=reviewed)
         _place(records, relative, payload, finish)
 

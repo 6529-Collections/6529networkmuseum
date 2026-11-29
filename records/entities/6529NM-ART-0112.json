@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xfe1295c993ab5fa162049c57ae1d0c1600bbb6827327ab81d287608f049591a2"
+      "digest": "0x47c43546d42806edb9b112b3fd7f26fb91c2b1deed2f2d2c09a1ae3b6d2eca67"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:90e94d7bd2c641b9062a7a0ba1c91f379407cd7483b9b0f2c17e4aa76cf7bef4",
+    "payload_sha256": "sha256:a4eef97d2d4d99694bb3aca5293724abd42077c2ef66c497afb8529f86b376fb",
     "preferred_label": "Alec Soth",
     "profile": {
       "authority": {
@@ -139,6 +139,62 @@
             "label": "Alec Soth: The Photograph in Sequence",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alec-soth-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Art Institute of Chicago: Untitled 26, from the series Dog Days, Bogotá",
+            "notes": "Public collection holding; collection object page",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.artic.edu/artworks/198466"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Cleveland Museum of Art: Misty",
+            "notes": "Public collection holding; 2007.235",
+            "observed_at": "2026-11-29T16:03:33Z",
+            "uri": "https://www.clevelandart.org/art/2007.235"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The J. Paul Getty Museum, Los Angeles",
+            "notes": "Public collection holding; collection person page; 2010.42, 2015.96",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.getty.edu/art/collection/person/105F24"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Minneapolis Institute of Art: Charles, Vasa, Minnesota",
+            "notes": "Public collection holding; 2007.110.2",
+            "observed_at": "2026-11-29T16:03:33Z",
+            "uri": "https://collections.artsmia.org/art/105014"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Museum of Modern Art, New York: Charles, Vasa, Minnesota",
+            "notes": "Public collection holding; collection object page",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.moma.org/collection/works/149860"
+          },
+          {
+            "evidence_class": "D",
+            "label": "San Francisco Museum of Modern Art: The Hewlett-Packard garage, Palo Alto",
+            "notes": "Public collection holding; collection artist page",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.sfmoma.org/artist/Alec_Soth/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Walker Art Center, Minneapolis: Bogotá Funsaver",
+            "notes": "Public collection holding; collection artist page, 58 works on 29 November 2026",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.walkerart.org/collections/artist/alec-soth/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Whitney Museum of American Art, New York: Charles, Vasa, MN",
+            "notes": "Public collection holding; collection artist page; 2004.20",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://whitney.org/artists/9258"
           }
         ],
         "summary": "Alec Soth builds photographic projects as sequences and books, from Sleeping by the Mississippi (2004) onward. The Collection holds four photographs from Dog Days, Bogotá, made in Colombia in 2003."

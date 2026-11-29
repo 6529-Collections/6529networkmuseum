@@ -48,8 +48,10 @@ Wikidata and confirmed on the Getty ULAN full-display page, with a second fact e
 
 ## Public collections
 
-The ARTIST profile schema is closed and has no holdings field, so holdings went to the coordinator's
-`assembly/collections-B02.json` and into each study's sources. Each entry is an institution's own page, found the
+Each holding is a class-D practice evidence entry on the ARTIST record, in the format that #85 set in
+`docs/public-entity-ontology.md` and `scripts/artist_public_collections.py` (whose `holding`, `holding_evidence`
+and `sort_key` the B02 module reuses): 27 holdings, 12 for Joel Meyerowitz, 5 for Bruce Gilden, 8 for Alec Soth, 1
+for Laurent Chevalier and 1 for Pelle Cass. The studies name the major ones. Each is an institution's own page, found the
 same way for every artist: the Art Institute of Chicago, Cleveland Museum of Art, Minneapolis Institute of Art,
 Victoria and Albert Museum, and Smithsonian open APIs; the MoMA and Whitney open-access datasets on GitHub; the
 Getty collection search API; the Harvard Art Museums and SFMOMA collection pages; and the Walker Art Center artist
@@ -61,6 +63,10 @@ and holdings that only an artist CV states. No institution page was found for Ri
 
 ## Open
 
+- Three review scopes now replay separately under `--check-existing-review-state`: the #85 public-collection
+  amendments, the B02 records, and every earlier record.
+- Where a collection page sits behind a bot check now (MoMA, the Art Institute of Chicago), the holding keeps the title
+  observed at 14:00 and records the page kind instead of an object number.
 - Add the lot and gift-acceptance references and regenerate once the lot records (#84) are on `main`.
 - The test counts in `tests/test_public_entity_layer.py` and the totals in `docs/control-plane.md` will conflict
   with every parallel lot or batch; recompute them from the generator after each merge of `main`.

@@ -16,6 +16,7 @@ from typing import Any
 
 from Crypto.Hash import keccak
 
+import artist_public_collections
 from canonical import canonicalize
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -823,6 +824,7 @@ def build_records(
     reviewed_commit: str | None = None,
     reviewed_manifest_sha256: str | None = None,
     reviewed_manifest_keccak: str | None = None,
+    public_collections_review_arguments: dict[str, Any] | None = None,
     assembly_b02_review_arguments: dict[str, Any] | None = None,
 ) -> dict[str, dict[str, Any]]:
     vocab = load_json(VOCAB_PATH)
@@ -2031,6 +2033,9 @@ def build_records(
         ]
     )
     records[ca3_relative] = finish(ca3_record["payload"], ca3_relative)
+    # Sourced public-collection holdings amend existing ARTIST records in their
+    # own review scope, leaving every earlier review binding unchanged.
+    artist_public_collections.add_records(sys.modules[__name__], records, public_collections_review_arguments)
 
     if used_relation_keys != set(relation_indexes):
         raise ValueError(f"relation identity inventory mismatch: missing={sorted(set(relation_indexes) - used_relation_keys)}, unused={sorted(used_relation_keys - set(relation_indexes))}")
@@ -2219,10 +2224,25 @@ def main(argv: list[str] | None = None) -> int:
         pending_records = build_records(False, None)
         try:
             import assembly_artists_b02
-            b02_scope = {path: record for path, record in pending_records.items()
-                         if record["payload"]["constructor"]["id"] == assembly_artists_b02.ACTOR}
-            earlier_scope = {path: record for path, record in pending_records.items() if path not in b02_scope}
+            # Three review scopes: the public-collection amendments, the
+            # Assembly B02 artists, and every earlier record.
+            amended_scope = {
+                relative: record
+                for relative, record in pending_records.items()
+                if record["payload"]["constructor"]["id"] == artist_public_collections.ACTOR
+            }
+            b02_scope = {
+                relative: record
+                for relative, record in pending_records.items()
+                if record["payload"]["constructor"]["id"] == assembly_artists_b02.ACTOR
+            }
+            earlier_scope = {
+                relative: record
+                for relative, record in pending_records.items()
+                if relative not in amended_scope and relative not in b02_scope
+            }
             generation_arguments = infer_existing_review_arguments(earlier_scope)
+            generation_arguments["public_collections_review_arguments"] = infer_existing_review_arguments(amended_scope)
             generation_arguments["assembly_b02_review_arguments"] = infer_existing_review_arguments(b02_scope)
         except ValueError as exc:
             print(f"Public entity migration review-state replay refused: {exc}")

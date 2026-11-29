@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x58e7601a2fdbf7f1f53af81f6288cb6e8f532b8a77cdfd950f97bd7f3d2b4d98"
+      "digest": "0xfe0b10a62c30a6a7571ff5be218797510d87690d48ec80e011b577c14f423c4e"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:461c8dd5936ed2cb78c17eddc215b88e29bbdffa7e79e18e09e6872eb22d3717",
+    "payload_sha256": "sha256:93aad1c7ab5bb93748e24d04004c9a1aca2f108ff32a052b1d9adee3a5e6e74f",
     "preferred_label": "Bruce Gilden",
     "profile": {
       "authority": {
@@ -139,6 +139,41 @@
             "label": "Bruce Gilden: A Few Feet and a Flash",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/bruce-gilden-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Cleveland Museum of Art: Palermo Dogs",
+            "notes": "Public collection holding; 2021.38",
+            "observed_at": "2026-11-29T16:03:33Z",
+            "uri": "https://www.clevelandart.org/art/2021.38"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Harvard Art Museums, Cambridge, Massachusetts: New York City",
+            "notes": "Public collection holding; 2.2002.584",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://harvardartmuseums.org/collections/object/159105"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The J. Paul Getty Museum, Los Angeles: Untitled, Milwaukee State Fair",
+            "notes": "Public collection holding; collection person page; 2015.95",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.getty.edu/art/collection/person/105KT6"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Museum of Modern Art, New York: New York City",
+            "notes": "Public collection holding; collection object page",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.moma.org/collection/works/52158"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Victoria and Albert Museum, London: Haiti, 1988",
+            "notes": "Public collection holding; RPS.2166-2024",
+            "observed_at": "2026-11-29T16:03:33Z",
+            "uri": "https://collections.vam.ac.uk/item/O1785498/"
           }
         ],
         "summary": "Bruce Gilden photographs strangers on the street from a few feet away, often with a flash, in New York since the 1970s and in long projects in Haiti and Japan. The Museum holds 27, 1986, one of his New York street photographs."

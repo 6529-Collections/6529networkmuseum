@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x02fd31d271fd8b5e3fd2d747ad701310a8ca458208f006a7426084bf8a09e6af"
+      "digest": "0x5be2002f642cfcee9c0787c6497775141f361ba474abfb5c992f02f4c0c71d40"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:8c4164a097c0517f94d37b9c4cbb34c75fe317eb8c1a98db168f4204bc7fa50b",
+    "payload_sha256": "sha256:625608769bc2b6d76d555c0d36e1a5448bf59a301afd8dcb31bb143646a9ea14",
     "preferred_label": "Laurent Chevalier",
     "profile": {
       "authority": {
@@ -139,6 +139,13 @@
             "label": "Laurent Chevalier: Black New York on 35mm Film",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/laurent-chevalier-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Metropolitan Museum of Art, Thomas J. Watson Library: Enough",
+            "notes": "Public collection holding; library collection article, February 2023",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.metmuseum.org/perspectives/library-black-history-month-2023"
           }
         ],
         "summary": "Laurent Chevalier photographs Black life in New York on black-and-white film. Enough, made between 2014 and 2019, was published by Kris Graves Projects in 2020, with poems by Jamila Lysicott."

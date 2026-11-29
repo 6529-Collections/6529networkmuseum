@@ -6,13 +6,13 @@ Chevalier, a photographer and film director, lives and works in New York. He gre
 
 ## Models and method
 
-In 2020 Chevalier called Roy DeCarava his greatest inspiration, alongside Lorna Simpson and Robert Frank, and his statement for *Enough* adds Garry Winogrand.[^2][^3] DeCarava made a book with the poet Langston Hughes, and Chevalier has said that a photobook of his own was inspired by that collaboration.[^3] He works mostly in black and white and on film, with what he calls processes and media from the past, to archive for the future.[^1][^3] His exhibitions began in New York: the Wild Project gave him solo shows in 2016 and 2018, and he self-published a photobook, *The New Yorkers*, in 2017.[^4]
+In 2020 Chevalier called Roy DeCarava his greatest inspiration, alongside Lorna Simpson and Robert Frank, and his statement for *Enough* adds Garry Winogrand.[^2][^3] The debt to DeCarava shows in how Chevalier pairs pictures with words. DeCarava made a book with the poet Langston Hughes, Chevalier has said that a photobook of his own was inspired by that collaboration, and *Enough* sets its photographs beside Jamila Lysicott’s poems.[^1][^3] He works mostly in black and white and on film, with what he calls processes and media from the past, to archive for the future.[^1][^3] His exhibitions began in New York: the Wild Project gave him solo shows in 2016 and 2018, and he self-published a photobook, *The New Yorkers*, in 2017.[^4]
 
 ## *Enough* and after
 
 *Enough* was made between 2014 and 2019. Chevalier describes it as a story of New York and, in his words, “specifically a story of Blackness,” told through candid observation.[^1][^2] Kris Graves Projects published the book in 2020: 128 pages and sixty-six plates, with an essay by Cyrus Aaron and poems by Jamila Lysicott, in a first edition of 300 copies.[^1] Lysicott’s poems punctuate the sequence and give the photographs a second voice.
 
-*Between Two Shores* sets photographs made in Senegal beside photographs made on Martha’s Vineyard; in 2020 Chevalier described the series as a study of how identity is a spectrum.[^3] His other series include *“I Too”*, *Righteous Indignation*, and *The New Yorkers*, and his films include *I Am Not Ok* and *I, Too*.[^1]
+*Between Two Shores* sets photographs made in Senegal beside photographs made on Martha’s Vineyard; in 2020 Chevalier described the series as a study of how identity is a spectrum.[^3]
 
 ## Reception and collections
 
@@ -37,7 +37,7 @@ Published by the 6529 Network Museum on 29 November 2026. Research to 29 Novembe
 
 Suggested citation: 6529 Network Museum, “Laurent Chevalier: Black New York on 35mm Film,” 29 November 2026.
 
-[^1]: Laurent B. Chevalier, [about](https://www.laurentbchevalier.com/about) and [*Enough*](https://www.laurentbchevalier.com/enough): his working method, See In Black, the book’s format and credits, series and films.
+[^1]: Laurent B. Chevalier, [about](https://www.laurentbchevalier.com/about) and [*Enough*](https://www.laurentbchevalier.com/enough): his working method, See In Black, the book’s format and credits; his other series, among them *“I Too”*, *Righteous Indignation* and *The New Yorkers*, and his films *I Am Not Ok* and *I, Too*.
 [^2]: NFT metadata, [*Enough – #71*](https://ipfs.io/ipfs/QmaXAk7oTKeP8mTZHRrgzrAuXthy8DyKF9AfRfWB2XnMcR/42): the series statement, collection, season, and medium.
 [^3]: Photographic Center Northwest, [interview, 2020](https://pcnw.org/2020/an-interview-with-laurent-chevalier/): the Pacific Northwest, the University of Washington and the 2003 history of photography course, Roy DeCarava, Lorna Simpson, Robert Frank, the book inspired by DeCarava and Hughes, black and white, and *Between Two Shores*.
 [^4]: Laurent B. Chevalier, [artist CV](https://www.laurentbchevalier.com/s/Art-Resume.pdf): education, exhibitions from 2015 to 2020, and publications.
