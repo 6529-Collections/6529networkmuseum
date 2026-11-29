@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe9bd7c67ca0938c94b43305b198e449b3961a7e7d3d80d0b2b665abe07086062"
+      "digest": "0x4a6ceaa7c23079becc201a788bcf67091563f1ef387e0935c16763f55a411a09"
     },
     "effectiveAt": 1787348529,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,7 +19,7 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1310268.json"
   },
   "payload": {
-    "authority_effect": "Adopts Grifters by XCOPY as within the Museum's collecting scope, effective at the Wave decision time. Donations of original Grifters NFTs, the closed set of 666 minted in December 2021 through Async Art's Blueprints system, may be accepted without further collection-specific review, subject to the Museum's ordinary procedures for provenance, title, authenticity, custody, wallet security, legal compliance, donor acceptance, and artwork-specific review. The decision does not extend to XCOPY's other works or to PFP and avatar collections generally. Each proposed gift remains subject to the Museum Gifts, Acquisition Programs, and Funding Assets Policy (6529NM-POL-004, decision 6529NM-GOV-1282091). This decision does not itself accept, acquire, or accession any work or asset.",
+    "authority_effect": "On 21 August 2026 the 6529 Network voted in the Museum's Wave to bring Grifters by XCOPY within the Museum's collecting scope. Grifters is a closed set of 666 NFTs, minted in December 2021 through Async Art's Blueprints system. Gifts of original Grifters need no further review of the collection as a whole. Each gift still goes through the Museum's usual checks and any review of the work itself, and needs the vote on each gift that the Museum Gifts, Acquisition Programs, and Funding Assets Policy requires. The decision covers no other work by XCOPY and no other PFP or avatar collection.",
     "constructor": {
       "id": "claude-code-task:museum-governance-decisions-2026-11-29",
       "observed_at": "2026-11-29T13:30:00Z",
@@ -32,23 +32,23 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Public-safe projection of the Wave API readback: WINNER",
-        "notes": "drop_type WINNER; is_signed true as reported by the API (signature not verified); rating 74868028 and realtime_rating 74868028; raters_count 15; winning_context.decision_time 2026-08-21T21:42:09.935Z. The raw response (9766 bytes, sha256:9b952df053da0e85d29d56b5a17940339edbedd97c2840389e9ff9d34a57da75) contains profile objects and is not retained.",
+        "label": "Vote result from the Museum's Wave, read from the 6529 API on 29 November 2026; profiles and wallet addresses removed",
+        "notes": "15 voters; decided 21 August 2026 at 21:42 UTC.",
         "observed_at": "2026-11-29T12:52:57.448Z",
         "sha256": "sha256:e5a649bd3f97d374ceee19984f9aa3d37ab5b0f377f7e4d877b7324019acafef",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29/projections/drop-58360d73-7959-4dd9-b672-f77f0c644374.json"
       },
       {
         "evidence_class": "B",
-        "label": "Exact proposal text: parts[0].content as returned by the API",
-        "notes": "UTF-8 bytes of parts[0].content, 1964 bytes; the file digest is the proposal-content digest.",
+        "label": "Proposal text, exactly as the 6529 API returned it",
+        "notes": "1,964 bytes of UTF-8 text. Its SHA-256 is the digest the decision binds.",
         "observed_at": "2026-11-29T12:52:57.448Z",
         "sha256": "sha256:5bf32284f8519ad7ce10fd20955519b7039238b7087645338557eb7da0d2b24b",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29/parts/drop-58360d73-7959-4dd9-b672-f77f0c644374-part-1.txt"
       }
     ],
     "observed_at": "2026-11-29T12:52:57.448Z",
-    "payload_sha256": "sha256:86b1cb480a870529b720a60d7507d0f87e21edffc0c9c661297fdc1dc82cfe9f",
+    "payload_sha256": "sha256:a0672c871e2f26332c50928474cc1f47f7eec47d3907b28eaa535222e4c35017",
     "proposal_text_sha256": "sha256:5bf32284f8519ad7ce10fd20955519b7039238b7087645338557eb7da0d2b24b",
     "record_id": "6529NM-GOV-1310268",
     "record_status": "review_pending",
@@ -71,6 +71,7 @@
       "wave_serial": "1310268"
     },
     "subject_id": "6529NM-GOV-1310268",
+    "title": "Preapproval of gifts of Grifters by XCOPY",
     "visibility": "public"
   }
 }
