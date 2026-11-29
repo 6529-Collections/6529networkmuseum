@@ -48,7 +48,7 @@ Chain readings are at block 26,521,123 (29 November 2026, 13:10:47 UTC) and are 
 | 19 October 2026, 15:03:59 | The purchase wallet pays 3.01 ETH to that address, 1 hour 9 minutes 48 seconds after the receipt; transaction `0x8895c9e85bd2e38f1527d95ddd384a5734ac925631a0a66750909c0159ebb59e`, block 26,227,396. The address received exactly 3.01 ETH in that block | funding package (A) |
 | 20 to 21 October 2026 | RegularDad opens GitHub PR #75 with his manuscript; SquiggleDAO offers context on the project's history | purchase Wave serials 1555905, 1561884, 1561887 (B) |
 | 24 October 2026 | punk6529 describes the purchase on X (see below) | X (D) |
-| 5 and 6 November 2026 | sonoflasg opens PR #76, a contributor essay, object entry and chronology; RegularDad corrects "Derek Edws" to "Derek Edwards" | GitHub (B) |
+| 5 and 6 November 2026 | SonOfLasG opens PR #76, a contributor essay, object entry and chronology; RegularDad corrects "Derek Edws" to "Derek Edwards" | GitHub (B) |
 | 29 November 2026, 13:10:47 | Finalized owner of token 6529 is the Museum Safe; block 26,521,123. A census of the token's Transfer events from block 11,658,000 to that block, in 7,432 windows, finds the mint and the Museum receipt and nothing else | custody package (A) |
 | 29 November 2026, 14:00 | The Museum accepts and accessions the token as `6529NM.2026.006.01` | Acquisition Authorization `6529NM.2026.006.AQA-01`; Accession Certificate `6529NM-ACC-2026-006` |
 
@@ -56,7 +56,7 @@ Chain readings are at block 26,521,123 (29 November 2026, 13:10:47 UTC) and are 
 
 On 24 October 2026 punk6529 posted a ten-part thread on X, ["On Squiggle #6529"](https://x.com/punk6529/status/2113955384381583678). It states that RegularDad proposed the card; that 81 profiles voted with TDH and that 77 paid editions raised 2.51 ETH; that cheesebiz and bankons helped scout and connected SquiggleDAO, which suggested #6529; that the price was 3.01 ETH and MadaCollects added 0.5 ETH; that the seller wanted to stay anonymous, to keep the provenance free of intermediary transfers and to keep the vault secure, and sent the Squiggle to the Museum before payment; and that a second TDH vote chose ricardotakamura's *THE VAULT*, a long-exposure light painting made at Casa NUA in Brazil, for the card. It describes the Museum as a Safe vault "organized by TDH, owned by the network", and states that punk6529 took no part in any step.
 
-The Museum checked these statements against the chain and the Waves. The 81 voters, the 3.01 ETH price, the 0.5 ETH, the direct transfer before payment and the art vote match the records above. The 2.51 ETH matches the card payout of 2.513665 ETH, which equals half the mint price of 77 editions; the count of paid editions itself comes from the organizer and from this thread. The purchase Wave records scouting by cheesebiz, reno99, gpebbles and others; it does not record bankons by that name.
+The Museum checked these statements against the chain and the Waves. The 81 voters, the 3.01 ETH price, the 0.5 ETH, the direct transfer before payment and the art vote match the records above. The 2.51 ETH matches the card payout of 2.513665 ETH, which equals half the mint price of 77 editions; the count of paid editions itself comes from the organizer and from this thread. The purchase Wave records scouting by cheesebiz, reno99, gpebbles and others; punk6529's account adds bankons.
 
 ## Evidence
 
@@ -82,8 +82,8 @@ The holder's identity, the holder's reasons for selling, and any terms between t
 - Derek Edwards, ["On Chromie Squiggle"](https://www.artblocks.io/articles/on-chromie-squiggle), Art Blocks, 8 August 2025 (byline: Derek Edws).
 - Art Blocks, [token metadata](https://token.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529), [live generator](https://generator.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529), [storage documentation](https://docs.artblocks.io/protocol/on-chain-storage/).
 - Squiggle Foundation, [Chromie Squiggles NFT License](https://www.squigglefoundation.org/squigglelicense).
-- RegularDad, manuscript in [PR #75](https://github.com/6529-Collections/6529networkmuseum/pull/75), 21 October 2026; sonoflasg, contributor package in [PR #76](https://github.com/6529-Collections/6529networkmuseum/pull/76), 6 November 2026.
+- RegularDad, manuscript in [PR #75](https://github.com/6529-Collections/6529networkmuseum/pull/75), 21 October 2026; SonOfLasG, contributor package in [PR #76](https://github.com/6529-Collections/6529networkmuseum/pull/76), 6 November 2026.
 
 ## Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026. The chronology extends sonoflasg's chronology in PR #76 with the Main Stage thread, the purchase and art Waves, the funding transactions and the Transfer census.
+Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026. The chronology extends SonOfLasG's chronology in PR #76 with the Main Stage thread, the purchase and art Waves, the funding transactions and the Transfer census.

@@ -1,6 +1,6 @@
 # Chromie Squiggle #6529: a network-funded purchase
 
-*By sonoflasg, building on RegularDad's acquisition research and manuscript; edited for the Museum's record*
+*By SonOfLasG, building on RegularDad's acquisition research and manuscript; edited for the Museum's record*
 
 On 19 October 2026 a Chromie Squiggle that had stayed in its minting wallet since January 2021 moved, in one transfer, to the 6529 Network Museum's Safe. Seventy minutes later the agreed price of 3.01 ETH reached the address the seller had named. The token is #6529, a Ribbed Squiggle in which a thick grey line carries thin arcs of colour from green to violet. The Museum paid for it with the artist proceeds of Meme Card #550, a card proposed for this purpose, and with 0.5 ETH from a collector who had followed the search. SquiggleDAO found the work and dealt with its holder.[^1]
 
@@ -42,7 +42,14 @@ The Museum now holds a Squiggle with a two-event history, minted in January 2021
 
 ## Acquisition credits
 
-Proposed and coordinated by RegularDad (@aRegularDad), with the artist proceeds of Meme Card #550 and a supplementary 0.5 ETH from MadaCollects (@MadaCollects). Sale arranged by SquiggleDAO. Candidates scouted in the purchase Wave by cheesebiz, reno99, gpebbles and others; punk6529's account also credits bankons with scouting. The card's art was replaced after a second TDH vote by ricardotakamura's *THE VAULT*. Seller credited, at their request, as Anonymous Collector. Purchase price: 3.01 ETH.
+- **Proposer and purchasing agent:** RegularDad (@aRegularDad), who proposed Meme Card #550, coordinated the search and paid the seller.
+- **Scouts:** cheesebiz, bankons and SquiggleDAO; SquiggleDAO found the holder of #6529 and arranged the sale. reno99, gpebbles and kkostya also posted candidates in the purchase Wave.
+- **Gift:** MadaCollects (@MadaCollects), 0.5 ETH toward the price.
+- **Card art:** ricardotakamura, *THE VAULT*, chosen by a second TDH vote to replace the card's placeholder.
+- **Writers:** SonOfLasG (essay, object entry and chronology, PR #76) and RegularDad (manuscript and chain research, PR #75).
+- **Voters:** the [81 profiles](https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=21864547-9df2-46f0-9ef9-c6bf13814b5c) who voted the card onto the Main Stage with 60,979,208 TDH.
+- **Minters:** the [77 paid minters](https://6529.io/the-memes/550/distribution) of Meme Card #550, whose purchases raised 2.513665 ETH for the Museum.
+- **Seller:** credited, at their request, as Anonymous Collector. Purchase price: 3.01 ETH.
 
 ## Notes
 
@@ -57,13 +64,13 @@ Proposed and coordinated by RegularDad (@aRegularDad), with the artist proceeds 
 [^9]: SquiggleDAO, serial 1437286, 15 September 2026; the Wave API readback of the submission as WINNER, decision time 16 September 2026, 16:00 UTC, rating 60,979,208 from 81 raters (class B); the 6529 API record of Meme Card #550, mint date 18 September 2026, mint price 0.06529 ETH (class B).
 [^10]: Card payout transaction `0x96ea2e6b04e26b6a86f87039405ca6f75434b3364cec01451e7b919ca6e42e3a`, 21 September 2026, 2.513665 ETH from the wallet the 6529 profile system names 6529Deployer to the Museum Safe; Safe transaction `0x618d011c16eb54937dbfe568aa6185b95f904f976f0ebfd9904623e94cdfcea1`, 14 October 2026; the 0.5 ETH inflow at block 26,207,180, 16 October 2026, derived from balance checkpoints (class A). RegularDad's budget message, serial 1455346 (class B). The count of 77 paid editions is stated by the organizer and by punk6529; the Museum verified that the payout equals half the mint price of 77 editions.
 [^11]: Purchase Wave "Chromie Squiggle Purchase for Network Museum", opened 17 September 2026, serials 1444842, 1464352, 1464688, 1475383 and 1501004; its decision of 27 September 2026, serial 1459160, "@Regulardad and @[SquiggleDAO] Collaborate to find best option/price for the museum purchase." (class B).
-[^12]: Purchase Wave serials 1528982, 1528994, 1528997, 1528999, 1529001 and 1529003, 15 October 2026; serial 1531957, 16 October 2026 (class B). RegularDad's reply 1529003 answers SquiggleDAO's question 1528997 directly. sonoflasg's verification of this exchange in PR #76 established the full sequence. These are statements in the acquisition discussion, not an executed instrument.
+[^12]: Purchase Wave serials 1528982, 1528994, 1528997, 1528999, 1529001 and 1529003, 15 October 2026; serial 1531957, 16 October 2026 (class B). RegularDad's reply 1529003 answers SquiggleDAO's question 1528997 directly. SonOfLasG's verification of this exchange in PR #76 established the full sequence. These are statements in the acquisition discussion, not an executed instrument.
 [^13]: Purchase Wave serials 1531966, 1533814, 1533846, 1533870, 1543355 and 1547991, 16 to 19 October 2026 (class B).
 [^14]: Museum receipt transaction `0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6`, block 26,227,049, 19 October 2026, 13:54:11 UTC; payment transaction `0x8895c9e85bd2e38f1527d95ddd384a5734ac925631a0a66750909c0159ebb59e`, block 26,227,396, 15:03:59 UTC (class A). SquiggleDAO, serials 1548463, 1548804 and 1539756 (class B).
 [^15]: punk6529, ["On Squiggle #6529"](https://x.com/punk6529/status/2113955384381583678), X, 24 October 2026 (class D for the purchase narrative; the facts it states are checked against the chain and the Waves in [Sources and Chronology](source-and-chronology.md)).
 
 ## Publication details
 
-Contributor essay by sonoflasg, version 1 of 6 November 2026 (PR #76), building on RegularDad's manuscript of 21 October 2026 (PR #75). Edited and extended for the Museum's record, version 2, 29 November 2026: the procurement history from the Main Stage card, its thread and the purchase Wave, and the funding and payment transactions verified from the chain. Research cutoff: 29 November 2026.
+Contributor essay by SonOfLasG, version 1 of 6 November 2026 (PR #76), building on RegularDad's manuscript of 21 October 2026 (PR #75). Edited and extended for the Museum's record, version 2, 29 November 2026: the procurement history from the Main Stage card, its thread and the purchase Wave, and the funding and payment transactions verified from the chain. Research cutoff: 29 November 2026.
 
-Suggested citation: sonoflasg and the 6529 Network Museum, "Chromie Squiggle #6529: a network-funded purchase," accession `6529NM.2026.006`, version 2, 29 November 2026.
+Suggested citation: SonOfLasG and the 6529 Network Museum, "Chromie Squiggle #6529: a network-funded purchase," accession `6529NM.2026.006`, version 2, 29 November 2026.

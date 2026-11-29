@@ -22,7 +22,7 @@ Calderon favours showing a Squiggle live, so that visitors can find the click th
 
 [^1]: Erick Calderon, interviewed by Dhyandra Lawson, ["Erick Calderon's Chromie Squiggle 9,999"](https://unframed.lacma.org/2024/08/21/erick-calderon%E2%80%99s-chromie-squiggle-9999), LACMA *Unframed*, 21 August 2024 (class D; artist testimony).
 [^2]: SquiggleDAO in the purchase Wave, 21 October 2026, serial 1561884, `evidence/waves/chromie-squiggle-6529-procurement/raw/api/drops/1561884.json` (class D).
-[^3]: Malte Rauch interviews Snowfro, ["100 Untitled Spaces by Snowfro"](https://www.brightmoments.io/quarterly/snowfro), *Bright Moments Quarterly*, November 2022 (class D), as summarized in sonoflasg's contributor essay (PR #76).
+[^3]: Malte Rauch interviews Snowfro, ["100 Untitled Spaces by Snowfro"](https://www.brightmoments.io/quarterly/snowfro), *Bright Moments Quarterly*, November 2022 (class D), as summarized in SonOfLasG's contributor essay (PR #76).
 
 ## Publication details
 
