@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x45ed847900a1e797ad385e75db260efac459c4575e46ae55b90f429d9b2cd060"
+      "digest": "0x00cd87b1d25bcffa16942415d1a203bcf949b4451b6aedeb5476c28609f9708d"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -40,43 +40,37 @@
       {
         "evidence_class": "D",
         "label": "Library of Congress Name Authority File n2017069866",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://id.loc.gov/authorities/names/n2017069866.html"
       },
       {
         "evidence_class": "D",
         "label": "Wikidata Q56855485",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.wikidata.org/wiki/Q56855485"
       },
       {
         "evidence_class": "B",
         "label": "Library of Congress catalogue record, The Endings (2018)",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.loc.gov/item/2017055969/"
       },
       {
         "evidence_class": "B",
-        "label": "The Endings 431 token metadata, artist credit",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "label": "Token metadata, The Endings 431",
+        "observed_at": "2026-11-29T13:20:00Z",
         "uri": "https://etherscan.io/nft/0xea232fa18ec871df1caa0a7068d7b5127942f86e/431"
       },
       {
         "evidence_class": "B",
-        "label": "Assembly gift schedule, Museum Wave decision 1623969",
-        "observed_at": "2026-11-06T11:21:57.560Z",
-        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Museum Wave decision record 6529NM-GOV-1623969",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:fa28dcefa7d243045ae61c9e61ae901d7842e022cafc25f581fd5d091c9787da",
+    "payload_sha256": "sha256:fd1a748fb79f4a730608b7027aea42d8246e5b7971b7ca6785ff882deb04b0e8",
     "preferred_label": "Caitlin Cronenberg",
     "profile": {
       "authority": {
@@ -86,38 +80,38 @@
         "authority_status": "established",
         "evidence_refs": [
           {
+            "evidence_class": "E",
+            "label": "Caitlin Cronenberg artist-practice study",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/caitlin-cronenberg-artist-practice.md"
+          },
+          {
             "evidence_class": "D",
             "label": "Library of Congress Name Authority File n2017069866",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://id.loc.gov/authorities/names/n2017069866.html"
           },
           {
             "evidence_class": "D",
             "label": "Wikidata Q56855485",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.wikidata.org/wiki/Q56855485"
           },
           {
             "evidence_class": "B",
             "label": "Library of Congress catalogue record, The Endings (2018)",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.loc.gov/item/2017055969/"
           },
           {
             "evidence_class": "B",
-            "label": "The Endings 431 token metadata, artist credit",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Token metadata, The Endings 431",
+            "observed_at": "2026-11-29T13:20:00Z",
             "uri": "https://etherscan.io/nft/0xea232fa18ec871df1caa0a7068d7b5127942f86e/431"
           },
           {
             "evidence_class": "B",
-            "label": "Assembly gift schedule, Museum Wave decision 1623969",
-            "observed_at": "2026-11-06T11:21:57.560Z",
-            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-          },
-          {
-            "evidence_class": "B",
-            "label": "Museum Wave decision record 6529NM-GOV-1623969",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -129,19 +123,13 @@
             {
               "evidence_class": "B",
               "label": "Library of Congress catalogue record, The Endings (2018)",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.loc.gov/item/2017055969/"
             },
             {
               "evidence_class": "D",
-              "label": "Library of Congress Name Authority File n2017069866",
-              "observed_at": "2026-11-29T14:30:00Z",
-              "uri": "https://id.loc.gov/authorities/names/n2017069866.html"
-            },
-            {
-              "evidence_class": "D",
               "label": "Wikidata Q56855485",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.wikidata.org/wiki/Q56855485"
             }
           ],
@@ -153,15 +141,9 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "The Endings 431 token metadata, artist credit",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "label": "Token metadata, The Endings 431",
+              "observed_at": "2026-11-29T13:20:00Z",
               "uri": "https://etherscan.io/nft/0xea232fa18ec871df1caa0a7068d7b5127942f86e/431"
-            },
-            {
-              "evidence_class": "B",
-              "label": "Assembly gift schedule, Museum Wave decision 1623969",
-              "observed_at": "2026-11-06T11:21:57.560Z",
-              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
           ],
           "source_kind": "published_source",
@@ -173,7 +155,7 @@
             {
               "evidence_class": "D",
               "label": "Library of Congress Name Authority File n2017069866",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://id.loc.gov/authorities/names/n2017069866.html"
             }
           ],
@@ -199,7 +181,7 @@
           {
             "evidence_class": "B",
             "label": "Library of Congress catalogue record, The Endings (2018)",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.loc.gov/item/2017055969/"
           }
         ],
@@ -214,14 +196,14 @@
     "record_version": "1.0.0",
     "references": [
       "6529NM-AGT-0156",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AGT-0156",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -234,36 +216,30 @@
         {
           "evidence_class": "D",
           "label": "Library of Congress Name Authority File n2017069866",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://id.loc.gov/authorities/names/n2017069866.html"
         },
         {
           "evidence_class": "D",
           "label": "Wikidata Q56855485",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.wikidata.org/wiki/Q56855485"
         },
         {
           "evidence_class": "B",
           "label": "Library of Congress catalogue record, The Endings (2018)",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.loc.gov/item/2017055969/"
         },
         {
           "evidence_class": "B",
-          "label": "The Endings 431 token metadata, artist credit",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "label": "Token metadata, The Endings 431",
+          "observed_at": "2026-11-29T13:20:00Z",
           "uri": "https://etherscan.io/nft/0xea232fa18ec871df1caa0a7068d7b5127942f86e/431"
         },
         {
           "evidence_class": "B",
-          "label": "Assembly gift schedule, Museum Wave decision 1623969",
-          "observed_at": "2026-11-06T11:21:57.560Z",
-          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Museum Wave decision record 6529NM-GOV-1623969",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

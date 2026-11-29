@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe7b609e8516f048e53d6a4ef144c33d688f973ee33b046a2fad487228c979cb7"
+      "digest": "0x10cacbe98d6f4f0ece1e2a703945ccd319b41a2157e6ba4bff46b1c0c1996769"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -34,55 +34,37 @@
       {
         "evidence_class": "D",
         "label": "Library of Congress Name Authority File nr99029762",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://id.loc.gov/authorities/names/nr99029762.html"
       },
       {
         "evidence_class": "D",
         "label": "Wikidata Q94296259",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.wikidata.org/wiki/Q94296259"
       },
       {
         "evidence_class": "B",
-        "label": "Artist biography",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "label": "Hans Kemp, About",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.hanskemp.com/about/"
       },
       {
         "evidence_class": "B",
-        "label": "Bikes of Burden, artist's project page",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.hanskemp.com/bikes-of-burden/"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Bikes of Burden #1. Chicken and Ducks. token metadata",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "label": "Token metadata, Bikes of Burden #1. Chicken and Ducks.",
+        "observed_at": "2026-11-29T13:20:00Z",
         "uri": "https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/24110165408155573398908987562152031273205884089304227586706331057776777756673"
       },
       {
         "evidence_class": "B",
-        "label": "Assembly gift schedule, Museum Wave decision 1623969",
-        "observed_at": "2026-11-06T11:21:57.560Z",
-        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Museum Wave decision record 6529NM-GOV-1623969",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
-      },
-      {
-        "evidence_class": "E",
-        "label": "Hans Kemp artist-practice study",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/hans-kemp-artist-practice.md"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:d342db454d82f08c54a99017258ffcc92465e1867eb3b84947d0fc0418f8f2e2",
+    "payload_sha256": "sha256:d5978ff55ed3b8529a779dd9557a8b079391a941927e765d961993bc1d9febe3",
     "preferred_label": "Hans Kemp",
     "profile": {
       "agent_kind": "PERSON",
@@ -93,42 +75,30 @@
           {
             "evidence_class": "D",
             "label": "Library of Congress Name Authority File nr99029762",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://id.loc.gov/authorities/names/nr99029762.html"
           },
           {
             "evidence_class": "D",
             "label": "Wikidata Q94296259",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.wikidata.org/wiki/Q94296259"
           },
           {
             "evidence_class": "B",
-            "label": "Artist biography",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Hans Kemp, About",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.hanskemp.com/about/"
           },
           {
             "evidence_class": "B",
-            "label": "Bikes of Burden, artist's project page",
-            "observed_at": "2026-11-29T14:30:00Z",
-            "uri": "https://www.hanskemp.com/bikes-of-burden/"
-          },
-          {
-            "evidence_class": "B",
-            "label": "Bikes of Burden #1. Chicken and Ducks. token metadata",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Token metadata, Bikes of Burden #1. Chicken and Ducks.",
+            "observed_at": "2026-11-29T13:20:00Z",
             "uri": "https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/24110165408155573398908987562152031273205884089304227586706331057776777756673"
           },
           {
             "evidence_class": "B",
-            "label": "Assembly gift schedule, Museum Wave decision 1623969",
-            "observed_at": "2026-11-06T11:21:57.560Z",
-            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-          },
-          {
-            "evidence_class": "B",
-            "label": "Museum Wave decision record 6529NM-GOV-1623969",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -139,26 +109,14 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Artist biography",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "label": "Hans Kemp, About",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.hanskemp.com/about/"
-            },
-            {
-              "evidence_class": "B",
-              "label": "Bikes of Burden, artist's project page",
-              "observed_at": "2026-11-29T14:30:00Z",
-              "uri": "https://www.hanskemp.com/bikes-of-burden/"
-            },
-            {
-              "evidence_class": "D",
-              "label": "Library of Congress Name Authority File nr99029762",
-              "observed_at": "2026-11-29T14:30:00Z",
-              "uri": "https://id.loc.gov/authorities/names/nr99029762.html"
             },
             {
               "evidence_class": "D",
               "label": "Wikidata Q94296259",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.wikidata.org/wiki/Q94296259"
             }
           ],
@@ -170,15 +128,9 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Bikes of Burden #1. Chicken and Ducks. token metadata",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "label": "Token metadata, Bikes of Burden #1. Chicken and Ducks.",
+              "observed_at": "2026-11-29T13:20:00Z",
               "uri": "https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/24110165408155573398908987562152031273205884089304227586706331057776777756673"
-            },
-            {
-              "evidence_class": "B",
-              "label": "Assembly gift schedule, Museum Wave decision 1623969",
-              "observed_at": "2026-11-06T11:21:57.560Z",
-              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
           ],
           "source_kind": "published_source",
@@ -190,7 +142,7 @@
             {
               "evidence_class": "D",
               "label": "Library of Congress Name Authority File nr99029762",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://id.loc.gov/authorities/names/nr99029762.html"
             }
           ],
@@ -211,65 +163,45 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.0.0",
     "references": [
-      "6529NM-ART-0153",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-ART-0153",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "status_observation": {
       "evidence_refs": [
         {
           "evidence_class": "D",
           "label": "Library of Congress Name Authority File nr99029762",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://id.loc.gov/authorities/names/nr99029762.html"
         },
         {
           "evidence_class": "D",
           "label": "Wikidata Q94296259",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.wikidata.org/wiki/Q94296259"
         },
         {
           "evidence_class": "B",
-          "label": "Artist biography",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "label": "Hans Kemp, About",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.hanskemp.com/about/"
         },
         {
           "evidence_class": "B",
-          "label": "Bikes of Burden, artist's project page",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.hanskemp.com/bikes-of-burden/"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Bikes of Burden #1. Chicken and Ducks. token metadata",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "label": "Token metadata, Bikes of Burden #1. Chicken and Ducks.",
+          "observed_at": "2026-11-29T13:20:00Z",
           "uri": "https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/24110165408155573398908987562152031273205884089304227586706331057776777756673"
         },
         {
           "evidence_class": "B",
-          "label": "Assembly gift schedule, Museum Wave decision 1623969",
-          "observed_at": "2026-11-06T11:21:57.560Z",
-          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Museum Wave decision record 6529NM-GOV-1623969",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
-        },
-        {
-          "evidence_class": "E",
-          "label": "Hans Kemp artist-practice study",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/hans-kemp-artist-practice.md"
         }
       ],
       "observed_at": "2026-11-29T14:30:00Z",

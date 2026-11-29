@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcdf01b209b7d096e1598545951471bc7cd8136aaf54ebfe8c0dde374cee23dca"
+      "digest": "0x5dcc88f6c86f074e83c6efa97b0cb08e18399814d9b8483439feb36d1511ff09"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -34,49 +34,37 @@
       {
         "evidence_class": "D",
         "label": "Wikidata Q107193024",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.wikidata.org/wiki/Q107193024"
       },
       {
         "evidence_class": "B",
-        "label": "Artist biography",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "label": "Alejandro Cartagena, About",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://alejandrocartagena.com/about"
       },
       {
-        "evidence_class": "B",
-        "label": "SFMOMA artist collection record",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "evidence_class": "D",
+        "label": "SFMOMA, Alejandro Cartagena collection record",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.sfmoma.org/artist/Alejandro_Cartagena/"
       },
       {
         "evidence_class": "B",
-        "label": "Siblings #14 token metadata, The Alejandro Cartagena Archive",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "label": "Token metadata, Siblings #14, The Alejandro Cartagena Archive (OpenSea metadata service)",
+        "observed_at": "2026-11-29T13:20:00Z",
         "uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000001600000000001"
       },
       {
         "evidence_class": "B",
-        "label": "Assembly gift schedule, Museum Wave decision 1623969",
-        "observed_at": "2026-11-06T11:21:57.560Z",
-        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Museum Wave decision record 6529NM-GOV-1623969",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
-      },
-      {
-        "evidence_class": "E",
-        "label": "Alejandro Cartagena artist-practice study",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alejandro-cartagena-artist-practice.md"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a6491109e389c81a2dcd0b7ee3961e8bf25098baa55b0903ec80cd76ba24fdd7",
+    "payload_sha256": "sha256:c7bae41bb7b3f6498032087d8c54c2ce2022a1cb1fcf51e9adee60a468770919",
     "preferred_label": "Alejandro Cartagena",
     "profile": {
       "agent_kind": "PERSON",
@@ -87,36 +75,30 @@
           {
             "evidence_class": "D",
             "label": "Wikidata Q107193024",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.wikidata.org/wiki/Q107193024"
           },
           {
             "evidence_class": "B",
-            "label": "Artist biography",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Alejandro Cartagena, About",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://alejandrocartagena.com/about"
           },
           {
-            "evidence_class": "B",
-            "label": "SFMOMA artist collection record",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "evidence_class": "D",
+            "label": "SFMOMA, Alejandro Cartagena collection record",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.sfmoma.org/artist/Alejandro_Cartagena/"
           },
           {
             "evidence_class": "B",
-            "label": "Siblings #14 token metadata, The Alejandro Cartagena Archive",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Token metadata, Siblings #14, The Alejandro Cartagena Archive (OpenSea metadata service)",
+            "observed_at": "2026-11-29T13:20:00Z",
             "uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000001600000000001"
           },
           {
             "evidence_class": "B",
-            "label": "Assembly gift schedule, Museum Wave decision 1623969",
-            "observed_at": "2026-11-06T11:21:57.560Z",
-            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-          },
-          {
-            "evidence_class": "B",
-            "label": "Museum Wave decision record 6529NM-GOV-1623969",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -127,20 +109,14 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Artist biography",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "label": "Alejandro Cartagena, About",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://alejandrocartagena.com/about"
-            },
-            {
-              "evidence_class": "B",
-              "label": "SFMOMA artist collection record",
-              "observed_at": "2026-11-29T14:30:00Z",
-              "uri": "https://www.sfmoma.org/artist/Alejandro_Cartagena/"
             },
             {
               "evidence_class": "D",
               "label": "Wikidata Q107193024",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.wikidata.org/wiki/Q107193024"
             }
           ],
@@ -152,14 +128,14 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Siblings #14 token metadata, The Alejandro Cartagena Archive",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "label": "Token metadata, Siblings #14, The Alejandro Cartagena Archive (OpenSea metadata service)",
+              "observed_at": "2026-11-29T13:20:00Z",
               "uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000001600000000001"
             },
             {
               "evidence_class": "B",
-              "label": "Assembly gift schedule, Museum Wave decision 1623969",
-              "observed_at": "2026-11-06T11:21:57.560Z",
+              "label": "Museum Wave proposal 1623969, text and gift schedule",
+              "observed_at": "2026-11-29T13:21:05.128Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
           ],
@@ -181,59 +157,45 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.0.0",
     "references": [
-      "6529NM-ART-0150",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-ART-0150",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "status_observation": {
       "evidence_refs": [
         {
           "evidence_class": "D",
           "label": "Wikidata Q107193024",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.wikidata.org/wiki/Q107193024"
         },
         {
           "evidence_class": "B",
-          "label": "Artist biography",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "label": "Alejandro Cartagena, About",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://alejandrocartagena.com/about"
         },
         {
-          "evidence_class": "B",
-          "label": "SFMOMA artist collection record",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "evidence_class": "D",
+          "label": "SFMOMA, Alejandro Cartagena collection record",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.sfmoma.org/artist/Alejandro_Cartagena/"
         },
         {
           "evidence_class": "B",
-          "label": "Siblings #14 token metadata, The Alejandro Cartagena Archive",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "label": "Token metadata, Siblings #14, The Alejandro Cartagena Archive (OpenSea metadata service)",
+          "observed_at": "2026-11-29T13:20:00Z",
           "uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0xbcd11037513c18cc56f22b1da6263d344a237b1a000000000001600000000001"
         },
         {
           "evidence_class": "B",
-          "label": "Assembly gift schedule, Museum Wave decision 1623969",
-          "observed_at": "2026-11-06T11:21:57.560Z",
-          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Museum Wave decision record 6529NM-GOV-1623969",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
-        },
-        {
-          "evidence_class": "E",
-          "label": "Alejandro Cartagena artist-practice study",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alejandro-cartagena-artist-practice.md"
         }
       ],
       "observed_at": "2026-11-29T14:30:00Z",

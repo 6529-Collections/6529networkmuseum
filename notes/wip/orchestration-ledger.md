@@ -4203,8 +4203,11 @@ HugoFaz (`6529NM-AGT-0003`) with the role of Carousel Curated slide submitter
 and the name form "Hugo Faz", record version 1.1.0, with the prior projection
 pinned at commit `3926d78`.
 
-Construction lives in `scripts/assembly_artists_b06.py`, called once from
-`build_records`. Work records and `ARTIST_CREATES_WORK` relations belong to the
+The batch data lives in `scripts/assembly_artists/b06.py`, read by the shared
+Assembly artist generator in `build_records` (the `assembly_artists` package
+that batches B01 and B04 also use). AGENT and ARTIST records cite lot
+`6529NM.2026.007` as their source record, so they resolve once the lot shell is
+on `main`. Work records and `ARTIST_CREATES_WORK` relations belong to the
 object records for the lot; the batch adds no relations. The regenerated public
 graph (384 records) is in pending state and needs the exact-candidate review
 and reviewed promotion before publication. Collections that hold each

@@ -38,7 +38,7 @@ from migrate_public_entities import (  # noqa: E402
     verify_evidence_paths,
 )
 
-TEST_REVIEWED_AT = "2026-08-24T00:00:00Z"
+TEST_REVIEWED_AT = "2026-11-30T00:00:00Z"
 TEST_REVIEWED_COMMIT = "a" * 40
 TEST_REVIEWED_MANIFEST_SHA256 = "sha256:" + "b" * 64
 TEST_REVIEWED_MANIFEST_KECCAK = "0x" + "c" * 64
@@ -256,13 +256,13 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_exact_projection_counts_and_profile_counts(self) -> None:
         counts = Counter(payload["record_type"] for payload in self.payloads())
-        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 136, "PUBLIC_RELATION": 233, "WAVE_STATUS_OBSERVATION": 1}))
+        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 150, "PUBLIC_RELATION": 233, "WAVE_STATUS_OBSERVATION": 1}))
         entities = self.entities()
-        self.assertEqual(sum(payload["entity_type"] == "ARTIST" for payload in entities.values()), 23)
+        self.assertEqual(sum(payload["entity_type"] == "ARTIST" for payload in entities.values()), 30)
         self.assertEqual(sum(payload["entity_type"] == "ORGANIZATION" for payload in entities.values()), 2)
         self.assertEqual(sum(payload["entity_type"] == "PROJECT_OR_SERIES" for payload in entities.values()), 7)
         self.assertEqual(sum(payload["entity_type"] == "WORK" for payload in entities.values()), 29)
-        self.assertEqual(sum(payload["entity_type"] == "AGENT" for payload in entities.values()), 21)
+        self.assertEqual(sum(payload["entity_type"] == "AGENT" for payload in entities.values()), 28)
         self.assertEqual(sum(payload["entity_type"] == "MEDIA_REFERENCE" for payload in entities.values()), 40)
         self.assertEqual(sum(payload["entity_type"] == "ACQUISITION_PROGRAM" for payload in entities.values()), 2)
         self.assertEqual(sum(payload["entity_type"] == "RESEARCH_PUBLICATION" for payload in entities.values()), 3)
@@ -1139,8 +1139,8 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_control_plane_projection_totals_and_presentation_states_are_current(self) -> None:
         control_plane = (ROOT / "docs/control-plane.md").read_text(encoding="utf-8")
-        self.assertIn("136 `PUBLIC_ENTITY` records, 233 closed", control_plane)
-        self.assertIn("(370 generated records in total)", control_plane)
+        self.assertIn("150 `PUBLIC_ENTITY` records, 233 closed", control_plane)
+        self.assertIn("(384 generated records in total)", control_plane)
         self.assertIn("all 7 Casey Works have an official visual still", control_plane)
         self.assertIn("13 permanent Collection memberships", control_plane)
         self.assertIn("five accessioned Magnum", control_plane)

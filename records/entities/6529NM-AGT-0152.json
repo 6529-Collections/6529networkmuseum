@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x36d21c0b2654aabded837a2472c1b7ccab8fdebb50b070b2e16f50ad76b80270"
+      "digest": "0xf99143b8c7d3da4760a2075b6a836d8a9c35e9abdfc35989d9baea5c71e9bea7"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,38 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Carousel Curated, Obscura community project",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://broken-fisher-2f4.notion.site/Carousel-Curated-4d8fa5c7c1b041f8a5a67972e24c0e80"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Carousel Curated #16 token metadata, Original Artist and Artist attribute",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "label": "Token metadata, Carousel Curated #16 (Original Artist, Submitter, slide notes)",
+        "observed_at": "2026-11-29T13:20:00Z",
         "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
       },
       {
         "evidence_class": "B",
-        "label": "Assembly gift schedule, Museum Wave decision 1623969",
-        "observed_at": "2026-11-06T11:21:57.560Z",
-        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Museum Wave decision record 6529NM-GOV-1623969",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
-      },
-      {
-        "evidence_class": "E",
-        "label": "Silomar Godinho artist-practice study",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/silomar-godinho-artist-practice.md"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:c1f9accbd9a6cec9734c1f921d54ee55a7bf42c3111e9b3fafcb79ea48649af6",
+    "payload_sha256": "sha256:021a7e7cb35ed59a442804ee8cc84d855b835654e986a8de98556b97feca65da",
     "preferred_label": "Silomar Godinho",
     "profile": {
       "agent_kind": "PERSON",
@@ -74,25 +56,13 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Carousel Curated, Obscura community project",
-            "observed_at": "2026-11-29T14:30:00Z",
-            "uri": "https://broken-fisher-2f4.notion.site/Carousel-Curated-4d8fa5c7c1b041f8a5a67972e24c0e80"
-          },
-          {
-            "evidence_class": "B",
-            "label": "Carousel Curated #16 token metadata, Original Artist and Artist attribute",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Token metadata, Carousel Curated #16 (Original Artist, Submitter, slide notes)",
+            "observed_at": "2026-11-29T13:20:00Z",
             "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
           },
           {
             "evidence_class": "B",
-            "label": "Assembly gift schedule, Museum Wave decision 1623969",
-            "observed_at": "2026-11-06T11:21:57.560Z",
-            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-          },
-          {
-            "evidence_class": "B",
-            "label": "Museum Wave decision record 6529NM-GOV-1623969",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -103,9 +73,9 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Carousel Curated, Obscura community project",
-              "observed_at": "2026-11-29T14:30:00Z",
-              "uri": "https://broken-fisher-2f4.notion.site/Carousel-Curated-4d8fa5c7c1b041f8a5a67972e24c0e80"
+              "label": "Token metadata, Carousel Curated #16 (Original Artist, Submitter, slide notes)",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
             }
           ],
           "source_kind": "published_source",
@@ -116,15 +86,9 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Carousel Curated #16 token metadata, Original Artist and Artist attribute",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "label": "Token metadata, Carousel Curated #16 (Original Artist, Submitter, slide notes)",
+              "observed_at": "2026-11-29T13:20:00Z",
               "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
-            },
-            {
-              "evidence_class": "B",
-              "label": "Assembly gift schedule, Museum Wave decision 1623969",
-              "observed_at": "2026-11-06T11:21:57.560Z",
-              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
           ],
           "source_kind": "published_source",
@@ -144,47 +108,27 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.0.0",
     "references": [
-      "6529NM-ART-0152",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-ART-0152",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "status_observation": {
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Carousel Curated, Obscura community project",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://broken-fisher-2f4.notion.site/Carousel-Curated-4d8fa5c7c1b041f8a5a67972e24c0e80"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Carousel Curated #16 token metadata, Original Artist and Artist attribute",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "label": "Token metadata, Carousel Curated #16 (Original Artist, Submitter, slide notes)",
+          "observed_at": "2026-11-29T13:20:00Z",
           "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
         },
         {
           "evidence_class": "B",
-          "label": "Assembly gift schedule, Museum Wave decision 1623969",
-          "observed_at": "2026-11-06T11:21:57.560Z",
-          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Museum Wave decision record 6529NM-GOV-1623969",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
-        },
-        {
-          "evidence_class": "E",
-          "label": "Silomar Godinho artist-practice study",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/silomar-godinho-artist-practice.md"
         }
       ],
       "observed_at": "2026-11-29T14:30:00Z",

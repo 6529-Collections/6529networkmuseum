@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x80031987d5bb2ae75870fdc0a102f96fc6986843d50a05f0e7fe05bd8877b6af"
+      "digest": "0x48204bf43c39899300c9d154ab7150c346fa752963c403547931375012c54578"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -40,49 +40,37 @@
       {
         "evidence_class": "D",
         "label": "Getty ULAN 500337689",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://vocab.getty.edu/page/ulan/500337689"
       },
       {
         "evidence_class": "D",
         "label": "Wikidata Q99493098",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.wikidata.org/wiki/Q99493098"
       },
       {
         "evidence_class": "B",
-        "label": "Artist's site",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "label": "Luiz Braga, official site",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.luizbraga.com.br/"
       },
       {
         "evidence_class": "B",
-        "label": "Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Amazon Facades #31 token metadata, Artist field",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "label": "Token metadata, Amazon Facades #31 (Artist: Luiz Braga)",
+        "observed_at": "2026-11-29T13:20:00Z",
         "uri": "https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/15826926224869239857655383558262259138198887829202176581703316097017644580865"
       },
       {
         "evidence_class": "B",
-        "label": "Assembly gift schedule, Museum Wave decision 1623969",
-        "observed_at": "2026-11-06T11:21:57.560Z",
-        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Museum Wave decision record 6529NM-GOV-1623969",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:aa3dc31b950b95a9aa61944602075aa08bf7858a817c9eb11fabd13eefc1be4d",
+    "payload_sha256": "sha256:c624aaf2d9881f8bba2e1596a3e25f79a03a698af49402eacc4728f8e9e97c84",
     "preferred_label": "Luiz Braga",
     "profile": {
       "authority": {
@@ -92,44 +80,38 @@
         "authority_status": "established",
         "evidence_refs": [
           {
+            "evidence_class": "E",
+            "label": "Luiz Braga artist-practice study",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/luiz-braga-artist-practice.md"
+          },
+          {
             "evidence_class": "D",
             "label": "Getty ULAN 500337689",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500337689"
           },
           {
             "evidence_class": "D",
             "label": "Wikidata Q99493098",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.wikidata.org/wiki/Q99493098"
           },
           {
             "evidence_class": "B",
-            "label": "Artist's site",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Luiz Braga, official site",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.luizbraga.com.br/"
           },
           {
             "evidence_class": "B",
-            "label": "Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo",
-            "observed_at": "2026-11-29T14:30:00Z",
-            "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
-          },
-          {
-            "evidence_class": "B",
-            "label": "Amazon Facades #31 token metadata, Artist field",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Token metadata, Amazon Facades #31 (Artist: Luiz Braga)",
+            "observed_at": "2026-11-29T13:20:00Z",
             "uri": "https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/15826926224869239857655383558262259138198887829202176581703316097017644580865"
           },
           {
             "evidence_class": "B",
-            "label": "Assembly gift schedule, Museum Wave decision 1623969",
-            "observed_at": "2026-11-06T11:21:57.560Z",
-            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-          },
-          {
-            "evidence_class": "B",
-            "label": "Museum Wave decision record 6529NM-GOV-1623969",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -140,27 +122,15 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Artist's site",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "label": "Luiz Braga, official site",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.luizbraga.com.br/"
-            },
-            {
-              "evidence_class": "B",
-              "label": "Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo",
-              "observed_at": "2026-11-29T14:30:00Z",
-              "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
             },
             {
               "evidence_class": "D",
               "label": "Getty ULAN 500337689",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500337689"
-            },
-            {
-              "evidence_class": "D",
-              "label": "Wikidata Q99493098",
-              "observed_at": "2026-11-29T14:30:00Z",
-              "uri": "https://www.wikidata.org/wiki/Q99493098"
             }
           ],
           "source_kind": "published_source",
@@ -171,15 +141,9 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Amazon Facades #31 token metadata, Artist field",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "label": "Token metadata, Amazon Facades #31 (Artist: Luiz Braga)",
+              "observed_at": "2026-11-29T13:20:00Z",
               "uri": "https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/15826926224869239857655383558262259138198887829202176581703316097017644580865"
-            },
-            {
-              "evidence_class": "B",
-              "label": "Assembly gift schedule, Museum Wave decision 1623969",
-              "observed_at": "2026-11-06T11:21:57.560Z",
-              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
           ],
           "source_kind": "published_source",
@@ -191,7 +155,7 @@
             {
               "evidence_class": "D",
               "label": "Getty ULAN 500337689",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500337689"
             }
           ],
@@ -216,14 +180,14 @@
           },
           {
             "evidence_class": "B",
-            "label": "Artist's site",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Luiz Braga, official site",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.luizbraga.com.br/"
           },
           {
             "evidence_class": "B",
             "label": "Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
           }
         ],
@@ -238,14 +202,14 @@
     "record_version": "1.0.0",
     "references": [
       "6529NM-AGT-0154",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AGT-0154",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -258,42 +222,30 @@
         {
           "evidence_class": "D",
           "label": "Getty ULAN 500337689",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://vocab.getty.edu/page/ulan/500337689"
         },
         {
           "evidence_class": "D",
           "label": "Wikidata Q99493098",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.wikidata.org/wiki/Q99493098"
         },
         {
           "evidence_class": "B",
-          "label": "Artist's site",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "label": "Luiz Braga, official site",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.luizbraga.com.br/"
         },
         {
           "evidence_class": "B",
-          "label": "Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Amazon Facades #31 token metadata, Artist field",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "label": "Token metadata, Amazon Facades #31 (Artist: Luiz Braga)",
+          "observed_at": "2026-11-29T13:20:00Z",
           "uri": "https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/15826926224869239857655383558262259138198887829202176581703316097017644580865"
         },
         {
           "evidence_class": "B",
-          "label": "Assembly gift schedule, Museum Wave decision 1623969",
-          "observed_at": "2026-11-06T11:21:57.560Z",
-          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Museum Wave decision record 6529NM-GOV-1623969",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x40149a6c0a91859a0f8f35f3430263d5694e2587c6ad151dc169b9b028eb8772"
+      "digest": "0xa4462f01d939d81ed1b93c83584ee0040dba6ce4596332a89a8ddf5cfb5f069b"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -40,43 +40,31 @@
       {
         "evidence_class": "D",
         "label": "Wikidata Q6838790",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.wikidata.org/wiki/Q6838790"
       },
       {
         "evidence_class": "B",
-        "label": "Artist biography",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "label": "Mickey Smith, biography",
+        "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.mickeysmith.com/biography"
       },
       {
         "evidence_class": "B",
-        "label": "Obscura, TIME & AGAIN collection",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.obscura.io/collections/mickey-smith"
-      },
-      {
-        "evidence_class": "B",
-        "label": "TIME & AGAIN #24 token metadata, Artist attribute",
-        "observed_at": "2026-11-29T14:30:00Z",
+        "label": "Token metadata, TIME & AGAIN #24 by Mickey Smith",
+        "observed_at": "2026-11-29T13:20:00Z",
         "uri": "https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074"
       },
       {
         "evidence_class": "B",
-        "label": "Assembly gift schedule, Museum Wave decision 1623969",
-        "observed_at": "2026-11-06T11:21:57.560Z",
-        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Museum Wave decision record 6529NM-GOV-1623969",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:00fd38872a5e7f17ebcbaf449199031cc8b18d2be4ea6f5518fec88174802e7e",
+    "payload_sha256": "sha256:78c478955c0894bc12cd5fc34df353485acc2d913998c40f824ff25b5d103ebe",
     "preferred_label": "Mickey Smith",
     "profile": {
       "authority": {
@@ -86,38 +74,32 @@
         "authority_status": "established",
         "evidence_refs": [
           {
+            "evidence_class": "E",
+            "label": "Mickey Smith artist-practice study",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mickey-smith-artist-practice.md"
+          },
+          {
             "evidence_class": "D",
             "label": "Wikidata Q6838790",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.wikidata.org/wiki/Q6838790"
           },
           {
             "evidence_class": "B",
-            "label": "Artist biography",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Mickey Smith, biography",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.mickeysmith.com/biography"
           },
           {
             "evidence_class": "B",
-            "label": "Obscura, TIME & AGAIN collection",
-            "observed_at": "2026-11-29T14:30:00Z",
-            "uri": "https://www.obscura.io/collections/mickey-smith"
-          },
-          {
-            "evidence_class": "B",
-            "label": "TIME & AGAIN #24 token metadata, Artist attribute",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Token metadata, TIME & AGAIN #24 by Mickey Smith",
+            "observed_at": "2026-11-29T13:20:00Z",
             "uri": "https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074"
           },
           {
             "evidence_class": "B",
-            "label": "Assembly gift schedule, Museum Wave decision 1623969",
-            "observed_at": "2026-11-06T11:21:57.560Z",
-            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-          },
-          {
-            "evidence_class": "B",
-            "label": "Museum Wave decision record 6529NM-GOV-1623969",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -128,20 +110,14 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Artist biography",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "label": "Mickey Smith, biography",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.mickeysmith.com/biography"
-            },
-            {
-              "evidence_class": "B",
-              "label": "Obscura, TIME & AGAIN collection",
-              "observed_at": "2026-11-29T14:30:00Z",
-              "uri": "https://www.obscura.io/collections/mickey-smith"
             },
             {
               "evidence_class": "D",
               "label": "Wikidata Q6838790",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.wikidata.org/wiki/Q6838790"
             }
           ],
@@ -153,14 +129,14 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "TIME & AGAIN #24 token metadata, Artist attribute",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "label": "Token metadata, TIME & AGAIN #24 by Mickey Smith",
+              "observed_at": "2026-11-29T13:20:00Z",
               "uri": "https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074"
             },
             {
               "evidence_class": "B",
-              "label": "Assembly gift schedule, Museum Wave decision 1623969",
-              "observed_at": "2026-11-06T11:21:57.560Z",
+              "label": "Museum Wave proposal 1623969, text and gift schedule",
+              "observed_at": "2026-11-29T13:21:05.128Z",
               "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
             }
           ],
@@ -185,14 +161,14 @@
           },
           {
             "evidence_class": "B",
-            "label": "Artist biography",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Mickey Smith, biography",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.mickeysmith.com/biography"
           },
           {
             "evidence_class": "B",
-            "label": "Obscura, TIME & AGAIN collection",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "label": "Obscura, Mickey Smith, TIME & AGAIN",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.obscura.io/collections/mickey-smith"
           }
         ],
@@ -207,14 +183,14 @@
     "record_version": "1.0.0",
     "references": [
       "6529NM-AGT-0151",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AGT-0151",
-      "6529NM-GOV-1623969"
+      "6529NM.2026.007"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -227,36 +203,24 @@
         {
           "evidence_class": "D",
           "label": "Wikidata Q6838790",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.wikidata.org/wiki/Q6838790"
         },
         {
           "evidence_class": "B",
-          "label": "Artist biography",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "label": "Mickey Smith, biography",
+          "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.mickeysmith.com/biography"
         },
         {
           "evidence_class": "B",
-          "label": "Obscura, TIME & AGAIN collection",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.obscura.io/collections/mickey-smith"
-        },
-        {
-          "evidence_class": "B",
-          "label": "TIME & AGAIN #24 token metadata, Artist attribute",
-          "observed_at": "2026-11-29T14:30:00Z",
+          "label": "Token metadata, TIME & AGAIN #24 by Mickey Smith",
+          "observed_at": "2026-11-29T13:20:00Z",
           "uri": "https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074"
         },
         {
           "evidence_class": "B",
-          "label": "Assembly gift schedule, Museum Wave decision 1623969",
-          "observed_at": "2026-11-06T11:21:57.560Z",
-          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Museum Wave decision record 6529NM-GOV-1623969",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
