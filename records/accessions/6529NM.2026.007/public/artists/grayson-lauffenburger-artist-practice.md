@@ -6,8 +6,6 @@ Grayson Lauffenburger builds a portrait from as little as it can hold: one figur
 
 In his WHO WE ARE portrait of Ben Boama, a man is seen in profile at the right edge of a grey field. His face, hair, beard and high-collared jacket are almost lost in shadow; a thin line of light runs along the brow, the nose, the lips and the beard and gives the head its outline. The rest of the frame, two thirds of it, is empty grey.
 
-Lauffenburger makes commercial portraits and sports and lifestyle photographs.
-
 ## Down to bare bones
 
 Lauffenburger set out his principle in May 2022, in the text for his photograph *GEOMETRY*. “The strongest portraits,” he wrote, “are those that strip an image down to bare bones.” Minimalism, simplicity and geometric shapes, he wrote, have been major themes across his work. His portraits follow that rule: actors and athletes against plain walls, a single figure in an architectural frame, a skater on a concrete ramp. His sitters include the actors Sam Riley, Alexandra Maria Lara, Alexander Schubert and Julius Feldmeier and the boxer Emilio Alvarez.

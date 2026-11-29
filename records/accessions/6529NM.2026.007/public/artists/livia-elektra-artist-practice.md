@@ -26,7 +26,7 @@ For WHO WE ARE she photographed herself in São Paulo, her friend the painter Th
 
 The frame is vertical and the face sits in its upper half, turned three-quarters. Light comes from the left and falls off fast, so that the right side of the face is in shadow and merges into the black background. The foreground blur is the same amber as the light, and it forms a soft ring around the face, closing off the edges of the frame. The focus is shallow and placed on the near eye and the lips. The palette is reduced to black and a range of orange from deep brown to the brightest point on the cheek.
 
-Her caption explains why the sitter matters to her: Myllena is her only model who is not an artist. Dalla is a model and content creator who began investing in cryptocurrencies during the pandemic, and Elektra imagines bringing her into the NFT world, perhaps as a collector. The portrait gives an investor the treatment of a singer on an album cover, and its caption imagines her coming to NFTs as a collector.
+Her caption explains why the sitter matters to her: Myllena is her only model who is not an artist. Dalla is a model and content creator who began investing in cryptocurrencies during the pandemic, and Elektra imagines bringing her into the NFT world, perhaps as a collector. The portrait gives an investor the treatment of a singer on an album cover.
 
 ## Sources
 

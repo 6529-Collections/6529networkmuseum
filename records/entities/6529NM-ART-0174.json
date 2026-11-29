@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8ca9528a881ff689bb4c51d236a97fd84233920afe8edd5a2a215bf8c6512d7e"
+      "digest": "0x2484144d906a4ca0823dfbbf39fc74c0b48f021fb4fc23500b7b9fc0a981016b"
     },
-    "effectiveAt": 1795969140,
+    "effectiveAt": 1795970280,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": "/museum/network/artists/wim-van-cappellen",
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:19:00Z",
-    "effective_at": "2026-11-29T16:19:00Z",
+    "created_at": "2026-11-29T16:38:00Z",
+    "effective_at": "2026-11-29T16:38:00Z",
     "entity_id": "6529NM-ART-0174",
     "entity_status": "review_pending",
     "entity_type": "ARTIST",
@@ -34,7 +34,7 @@
       {
         "evidence_class": "E",
         "label": "6529 Network Museum, “Wim Van Cappellen: The Reporter's Return”",
-        "observed_at": "2026-11-29T16:19:00Z",
+        "observed_at": "2026-11-29T16:38:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/wim-van-cappellen-artist-practice.md"
       },
       {
@@ -56,9 +56,9 @@
         "uri": "https://www.wikidata.org/wiki/Q97000389"
       }
     ],
-    "observed_at": "2026-11-29T16:19:00Z",
+    "observed_at": "2026-11-29T16:38:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:56c3aaaef23c7004702fafc868080bfdec5b67b450ad06b52c82ad3954b26f35",
+    "payload_sha256": "sha256:5da6691a668147c19838e89bcd88006a03dba4f3b75a705a02b89ece1163e81e",
     "preferred_label": "Wim Van Cappellen",
     "profile": {
       "authority": {
@@ -70,7 +70,7 @@
           {
             "evidence_class": "E",
             "label": "6529 Network Museum, “Wim Van Cappellen: The Reporter's Return”",
-            "observed_at": "2026-11-29T16:19:00Z",
+            "observed_at": "2026-11-29T16:38:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/wim-van-cappellen-artist-practice.md"
           },
           {
@@ -150,7 +150,7 @@
           {
             "evidence_class": "E",
             "label": "6529 Network Museum, “Wim Van Cappellen: The Reporter's Return”",
-            "observed_at": "2026-11-29T16:19:00Z",
+            "observed_at": "2026-11-29T16:38:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/wim-van-cappellen-artist-practice.md"
           },
           {
@@ -209,7 +209,7 @@
         {
           "evidence_class": "E",
           "label": "6529 Network Museum, “Wim Van Cappellen: The Reporter's Return”",
-          "observed_at": "2026-11-29T16:19:00Z",
+          "observed_at": "2026-11-29T16:38:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/wim-van-cappellen-artist-practice.md"
         },
         {
@@ -231,7 +231,7 @@
           "uri": "https://www.wikidata.org/wiki/Q97000389"
         }
       ],
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0174",

@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4a41b370702a4e9a6649b4dfe820a0f7dcfa799191cc30c8743888d1deb459d7"
+      "digest": "0x2bed3fcf73235228cdcdf961a5305b7b5dc884ca0d985c5d74263a36815a665a"
     },
-    "effectiveAt": 1795969140,
+    "effectiveAt": 1795970280,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": null,
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:19:00Z",
-    "effective_at": "2026-11-29T16:19:00Z",
+    "created_at": "2026-11-29T16:38:00Z",
+    "effective_at": "2026-11-29T16:38:00Z",
     "entity_id": "6529NM-AGT-0175",
     "entity_status": "review_pending",
     "entity_type": "AGENT",
@@ -50,9 +50,9 @@
         "uri": "https://web.archive.org/web/20220201104936/http://www.mia-forrest.com/"
       }
     ],
-    "observed_at": "2026-11-29T16:19:00Z",
+    "observed_at": "2026-11-29T16:38:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:936ce81de03e221dffc3e052645c3ef024356d0e8c71d5bfc9dcda21e7a51b34",
+    "payload_sha256": "sha256:b6ce96517c6aff12f8d143d4d98d06a72b71d47a7208af80dfae0f7ac3d1e6a0",
     "preferred_label": "Mia Forrest",
     "profile": {
       "agent_kind": "PERSON",
@@ -154,7 +154,7 @@
           "uri": "https://web.archive.org/web/20220201104936/http://www.mia-forrest.com/"
         }
       ],
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-AGT-0175",

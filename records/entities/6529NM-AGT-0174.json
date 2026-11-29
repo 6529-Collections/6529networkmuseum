@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x061ae6be59040799d6ce36ba8bea0c3ce7697baf4a908a85679dec14ebac3c38"
+      "digest": "0xef31d54eb12a8ccd043ead370c51d01626c45c61dc6b486eb1a3155b6768df1d"
     },
-    "effectiveAt": 1795969140,
+    "effectiveAt": 1795970280,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": null,
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:19:00Z",
-    "effective_at": "2026-11-29T16:19:00Z",
+    "created_at": "2026-11-29T16:38:00Z",
+    "effective_at": "2026-11-29T16:38:00Z",
     "entity_id": "6529NM-AGT-0174",
     "entity_status": "review_pending",
     "entity_type": "AGENT",
@@ -50,9 +50,9 @@
         "uri": "https://www.wikidata.org/wiki/Q97000389"
       }
     ],
-    "observed_at": "2026-11-29T16:19:00Z",
+    "observed_at": "2026-11-29T16:38:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:0fafb71f2345cfb37295f5302456df246b71bf3e4e28ff0a2b6ee93daf5f8925",
+    "payload_sha256": "sha256:b13904f7d3b189cfbb68a174a0f8de0ec558f3d03b2a469f9ea739070656f8e7",
     "preferred_label": "Wim Van Cappellen",
     "profile": {
       "agent_kind": "PERSON",
@@ -167,7 +167,7 @@
           "uri": "https://www.wikidata.org/wiki/Q97000389"
         }
       ],
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-AGT-0174",

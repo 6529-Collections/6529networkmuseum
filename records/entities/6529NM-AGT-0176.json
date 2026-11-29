@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x87fd12a3527d78f9f0e4276e81089ae46ddf0a78c58db262d2fc1e5f41174600"
+      "digest": "0xaae69c138fd858406f0f4f922dee2645e08d6e3c95b16a1fb01bc5d0c9768042"
     },
-    "effectiveAt": 1795969140,
+    "effectiveAt": 1795970280,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": null,
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:19:00Z",
-    "effective_at": "2026-11-29T16:19:00Z",
+    "created_at": "2026-11-29T16:38:00Z",
+    "effective_at": "2026-11-29T16:38:00Z",
     "entity_id": "6529NM-AGT-0176",
     "entity_status": "review_pending",
     "entity_type": "AGENT",
@@ -56,9 +56,9 @@
         "uri": "https://www.wikidata.org/wiki/Q111838327"
       }
     ],
-    "observed_at": "2026-11-29T16:19:00Z",
+    "observed_at": "2026-11-29T16:38:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:4673669802b1591203d5168d16f8933c6b29a008328bbbb6d2504b5bfed70f6c",
+    "payload_sha256": "sha256:8a49092cec984d24fd21ceb5496b47e8d86e05860983af36757954442b2e82c6",
     "preferred_label": "Livia Elektra",
     "profile": {
       "agent_kind": "PERSON",
@@ -204,7 +204,7 @@
           "uri": "https://www.wikidata.org/wiki/Q111838327"
         }
       ],
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-AGT-0176",

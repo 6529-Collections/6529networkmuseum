@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1548b3de20976696526412590f7210dfd8f17eb63c6d193c9cb58bb8373e8de3"
+      "digest": "0xb5c2aaf817b6ab24db255e8b82e0e3b2b9e1b6b1b3947e5b4448a64e12a8f860"
     },
-    "effectiveAt": 1795969140,
+    "effectiveAt": 1795970280,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": null,
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:19:00Z",
-    "effective_at": "2026-11-29T16:19:00Z",
+    "created_at": "2026-11-29T16:38:00Z",
+    "effective_at": "2026-11-29T16:38:00Z",
     "entity_id": "6529NM-AGT-0171",
     "entity_status": "review_pending",
     "entity_type": "AGENT",
@@ -62,9 +62,9 @@
         "uri": "https://www.graysonlauffenburger.com/sk876"
       }
     ],
-    "observed_at": "2026-11-29T16:19:00Z",
+    "observed_at": "2026-11-29T16:38:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:b18958d199f86fd2705fcfd0fd3ab0fa92f5bd1a511f0d7d3e44e25d4192a9b8",
+    "payload_sha256": "sha256:cd4c2e8f72ff8215b10d2e759b0968b84435bfb1fa200dbf4209af73725e2fdd",
     "preferred_label": "Grayson Lauffenburger",
     "profile": {
       "agent_kind": "PERSON",
@@ -196,7 +196,7 @@
           "uri": "https://www.graysonlauffenburger.com/sk876"
         }
       ],
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-AGT-0171",

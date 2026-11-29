@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x132cb8157ec2d4ca06ab949d73f04b4ce1955ef3ea767fe9c3af4482708d313a"
+      "digest": "0x723fa30abfaf8c112d63ca8249ab42a17f2688c0b9d09db0e60d6ae898571bd0"
     },
-    "effectiveAt": 1795969140,
+    "effectiveAt": 1795970280,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": "/museum/network/artists/livia-elektra",
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:19:00Z",
-    "effective_at": "2026-11-29T16:19:00Z",
+    "created_at": "2026-11-29T16:38:00Z",
+    "effective_at": "2026-11-29T16:38:00Z",
     "entity_id": "6529NM-ART-0176",
     "entity_status": "review_pending",
     "entity_type": "ARTIST",
@@ -34,7 +34,7 @@
       {
         "evidence_class": "E",
         "label": "6529 Network Museum, “Livia Elektra: The Singer's Portraits”",
-        "observed_at": "2026-11-29T16:19:00Z",
+        "observed_at": "2026-11-29T16:38:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/livia-elektra-artist-practice.md"
       },
       {
@@ -62,9 +62,9 @@
         "uri": "https://www.wikidata.org/wiki/Q111838327"
       }
     ],
-    "observed_at": "2026-11-29T16:19:00Z",
+    "observed_at": "2026-11-29T16:38:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:00d7dbbeec0e3a544bef3bf710b8f4f8d8a2258fc3236b42e16ce0bdf557bedc",
+    "payload_sha256": "sha256:d6e4073a79cc4d6412cb894e7bb9f0d08575f90129ef4a14f6980aedcea8c6aa",
     "preferred_label": "Livia Elektra",
     "profile": {
       "authority": {
@@ -76,7 +76,7 @@
           {
             "evidence_class": "E",
             "label": "6529 Network Museum, “Livia Elektra: The Singer's Portraits”",
-            "observed_at": "2026-11-29T16:19:00Z",
+            "observed_at": "2026-11-29T16:38:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/livia-elektra-artist-practice.md"
           },
           {
@@ -181,7 +181,7 @@
           {
             "evidence_class": "E",
             "label": "6529 Network Museum, “Livia Elektra: The Singer's Portraits”",
-            "observed_at": "2026-11-29T16:19:00Z",
+            "observed_at": "2026-11-29T16:38:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/livia-elektra-artist-practice.md"
           },
           {
@@ -234,7 +234,7 @@
         {
           "evidence_class": "E",
           "label": "6529 Network Museum, “Livia Elektra: The Singer's Portraits”",
-          "observed_at": "2026-11-29T16:19:00Z",
+          "observed_at": "2026-11-29T16:38:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/livia-elektra-artist-practice.md"
         },
         {
@@ -262,7 +262,7 @@
           "uri": "https://www.wikidata.org/wiki/Q111838327"
         }
       ],
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0176",

@@ -22,7 +22,7 @@ His personal work divides into portraits and street photographs, and he calls bo
 
 *Simpler Days* (2021) is a series of sixteen street photographs made on film that year in Paris, Amsterdam, Rome and Naples, which he describes as normal daily events that all mean a lot to him. Single photographs from the same year, among them *memory lane*, a picture of Christmas in Hamburg, *let go* and *going home*, come from the same body of personal film work.
 
-Portraits of friends and models in Leipzig form the third strand. For WHO WE ARE, Obscura's portrait project of 2021 and 2022, he photographed two Leipzig sitters, the model Jasmin Stock and Lars Kupfer. Stock returns in his work: she is also the model of the *Sylk Swim* pictures made on Crete in 2023.
+He also makes portraits of friends and models in Leipzig. For WHO WE ARE, Obscura's portrait project of 2021 and 2022, he photographed two Leipzig sitters, the model Jasmin Stock and Lars Kupfer. Stock returns in his work: she is also the model of the *Sylk Swim* pictures made on Crete in 2023.
 
 ## In the Assembly Collection
 

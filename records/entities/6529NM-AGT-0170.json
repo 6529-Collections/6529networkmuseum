@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9073e2d777b37e8ccf5bc679e8b2ee48c3b9688e52c9d7414e4def8ebd4cc63b"
+      "digest": "0xfe59b1ca44b1a11deae87b5ce721b438f8fd124aaedc73f184f3375add26bf90"
     },
-    "effectiveAt": 1795969140,
+    "effectiveAt": 1795970280,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": null,
     "constructor": {
       "id": "claude-task:assembly-artists-b08-2026-11-29",
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:19:00Z",
-    "effective_at": "2026-11-29T16:19:00Z",
+    "created_at": "2026-11-29T16:38:00Z",
+    "effective_at": "2026-11-29T16:38:00Z",
     "entity_id": "6529NM-AGT-0170",
     "entity_status": "review_pending",
     "entity_type": "AGENT",
@@ -56,9 +56,9 @@
         "uri": "https://paragraph.com/@obscuradao/tea-soaked-madeleines-an-interview-with-josip-artukovi"
       }
     ],
-    "observed_at": "2026-11-29T16:19:00Z",
+    "observed_at": "2026-11-29T16:38:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:9976a84faf218b597b8e5b2ed906ba483bcedb6b39e6ee56e3f1e1666de86c60",
+    "payload_sha256": "sha256:b4b4e694ab8533c0b9f5770efe93e0245387ef8ecd51f7d535db5338c66302a3",
     "preferred_label": "Josip Artuković",
     "profile": {
       "agent_kind": "PERSON",
@@ -191,7 +191,7 @@
           "uri": "https://paragraph.com/@obscuradao/tea-soaked-madeleines-an-interview-with-josip-artukovi"
         }
       ],
-      "observed_at": "2026-11-29T16:19:00Z",
+      "observed_at": "2026-11-29T16:38:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-AGT-0170",

@@ -19,7 +19,7 @@ from __future__ import annotations
 
 LOT = "6529NM.2026.007"
 STUDY_ROOT = f"records/accessions/{LOT}/public/artists"
-CONSTRUCTED_AT = "2026-11-29T16:19:00Z"
+CONSTRUCTED_AT = "2026-11-29T16:38:00Z"
 WEB_AT = "2026-11-29T15:20:00Z"
 AUTHORITY_AT = "2026-11-29T14:40:00Z"
 
@@ -177,7 +177,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("mehdi-nazeri"),
-            "summary": "Mehdi Nazeri, an Iranian documentary photographer born in Bandar Abbas in 1988, stays with one story at a time in southern Iran, from the red ochre mine of Hormuz to the margins of Bandar Abbas. The Museum holds WHO WE ARE #179, his portrait of Aqil, a dancer and dress designer who lives on Hormuz, in a black turban against a pink wall.",
+            "summary": "Mehdi Nazeri, an Iranian documentary photographer born in Bandar Abbas in 1988, stays with each story over time in southern Iran, from the red ochre mine of Hormuz to the margins of Bandar Abbas. The Museum holds WHO WE ARE #179, his portrait of Aqil, a dancer and dress designer who lives on Hormuz, in a black turban against a pink wall.",
             "areas": ["documentary photography", "portraiture", "photography teaching"],
             "role_contexts": PHOTOGRAPHER_ROLES,
             "authority_sources": [NAZERI_WWA200_179, NAZERI_ABOUT, wikidata("Q33060537")],
