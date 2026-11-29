@@ -90,6 +90,10 @@ EXPLICIT_MANUSCRIPTS = (
 # table in scripts/accession_publication_units.py.
 ASSEMBLY_CONTROL_PATHS = (
     *REVIEW_BOUND_ACCESSION_RECORD_PATHS,
+    # Title binding amendments carry their own review state and are not
+    # promoted with a lot's direct records.
+    "records/accessions/6529NM.2026.002/title-binding-amendment-2026-11-29.json",
+    "records/accessions/6529NM.2026.003/title-binding-amendment-2026-11-29.json",
     "records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/machine/media-source-continuity-amendment.json",
     "schemas/common.schema.json",
     "schemas/controlled-vocabularies.json",

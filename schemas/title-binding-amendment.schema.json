@@ -72,6 +72,17 @@
       },
       "required": ["path", "pointer", "statement"],
       "unevaluatedProperties": false
+    },
+    "revisedPublicStatement": {
+      "type": "object",
+      "description": "A visitor page corrected so that it is true today. The page carries the current wording; the earlier wording is quoted here, or is null where a line was added.",
+      "properties": {
+        "path": {"type": "string", "pattern": "^records/[A-Za-z0-9._/-]+/public/[A-Za-z0-9._/-]+\\.md$"},
+        "statement": {"type": ["string", "null"], "minLength": 1},
+        "current_statement": {"type": "string", "minLength": 1}
+      },
+      "required": ["path", "statement", "current_statement"],
+      "unevaluatedProperties": false
     }
   },
   "allOf": [
@@ -90,10 +101,11 @@
         "title_bindings": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/bindingRow"}},
         "superseded_statements": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/supersededStatement"}},
         "preserved_statements": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/preservedStatement"}},
+        "revised_public_statements": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/revisedPublicStatement"}},
         "record_effect": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
         "non_claims": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
       },
-      "required": ["accession_lot_id", "supersedes", "supersession_reason", "prior_payload_sha256", "title_instrument", "title_bindings", "superseded_statements", "preserved_statements", "record_effect", "non_claims", "evidence_refs"]
+      "required": ["accession_lot_id", "supersedes", "supersession_reason", "prior_payload_sha256", "title_instrument", "title_bindings", "superseded_statements", "preserved_statements", "revised_public_statements", "record_effect", "non_claims", "evidence_refs"]
     }
   ],
   "unevaluatedProperties": false
