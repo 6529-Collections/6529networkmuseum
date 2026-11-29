@@ -1,7 +1,7 @@
 {
   "accession_id": "6529NM.2026.007",
   "built_at": "2026-11-29T15:30:00Z",
-  "method": "Artist names are given only where the attribution is certain (a token field or the contract names the artist) or high (two independent facts agree); other works read Unidentified, and the Carousel Curated slides read Anonymous photographer. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it. A year at the end of a title is the date, as is the metadata's year attribute; a dash means no date is recorded. Medium gives the source object where the token describes one, the file's format and pixel size as harvested, and the token standard.",
+  "method": "Artist names are given only where the attribution is certain (a token field or the contract names the artist) or high (two independent facts agree); other works read Unidentified, and the Carousel Curated slides read Anonymous photographer. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it; a title in square brackets is the Museum's description of a work whose own title is not recorded. A year at the end of a title is the date, as is the metadata's year attribute; a dash means no date is recorded. Medium gives the source object where the token describes one, the file's format and pixel size as harvested, and the token standard.",
   "record_type": "ASSEMBLY_COLLECTION_LIST_OF_WORKS",
   "sources": "Token metadata and media harvested on 29 November 2026 from each token's metadata URI; each row keeps the metadata URI and the SHA-256 of the metadata and of the first media file.",
   "works": [
@@ -1250,7 +1250,7 @@
       "metadata_uri": "https://arweave.net/vZ1HdPn078-3gvNXElg3_ij4BNP-CN9D5v-X4euDitI",
       "object_id": "6529NM.2026.007.096",
       "schedule_number": 96,
-      "title": "Title not recorded",
+      "title": "[Woman in a field before an empty goal]",
       "token_name": "Guy Bourdin Archives"
     },
     {

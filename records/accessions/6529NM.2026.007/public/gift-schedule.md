@@ -101,7 +101,7 @@ All works: Gift of punk6529, 2026.
 | 6529NM.2026.007.093 | Bruce Gilden | *27* | 1986 | Digital image (JPEG), 1,979 × 3,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.094 | Caitlin Cronenberg | *Slow Burn* | — | Digital image (JPEG), 4,256 × 2,832 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.095 | Guy Bourdin | *Ad Campaign* | 1975 | Digital image (JPEG), 4,000 × 2,672 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.096 | Guy Bourdin | Title not recorded | — | Digital image (JPEG), 4,000 × 2,962 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.096 | Guy Bourdin | [Woman in a field before an empty goal] | — | Digital image (JPEG), 4,000 × 2,962 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.097 | Ben Zank | *Bethells* | 2015 | Digital image (JPEG), 3,806 × 2,855 px; ERC-721 token on Ethereum; number 56 in an edition of 101 |
 | 6529NM.2026.007.098 | Lorenzo Meloni | *Paris, France* | 2016 | Digital image (JPEG), 4,000 × 5,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.099 | Sabiha Çimen | *Istanbul, Turkey* | 2018 | Digital image (JPEG), 6,847 × 6,923 px; ERC-721 token on Ethereum |
@@ -171,7 +171,7 @@ All works: Gift of punk6529, 2026.
 
 Every token came from the donor's address `0x6DAA633C23615a29471dEaFae351727867E7dAD1` to the Museum's address, networkmuseum.6529.eth (`0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c`), on 29 November 2026, in forty-eight transactions in Ethereum blocks 26,519,876 to 26,520,524. At block 26,521,091 the Museum owned each of the 106 ERC-721 tokens and held one unit of each of the fifty-four ERC-1155 tokens. [Receipts, logs and ownership reads](../../../../evidence/assembly-collection-custody/summary.json), each with its SHA-256.
 
-An artist is named where a token field or the contract names the artist, or where two independent facts agree; otherwise the list reads Unidentified. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it. A year at the end of a title is the date; a dash means no date is recorded. [The list's sources](../../../../evidence/assembly-collection-catalogue/list-of-works.json), with the metadata and media checksums for each work.
+An artist is named where a token field or the contract names the artist, or where two independent facts agree; otherwise the list reads Unidentified. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it; a title in square brackets is the Museum's description of a work whose own title is not recorded. A year at the end of a title is the date; a dash means no date is recorded. [The list's sources](../../../../evidence/assembly-collection-catalogue/list-of-works.json), with the metadata and media checksums for each work.
 
 | Object number | Token | Delivery transaction | Block | Log |
 |---|---|---|---|---|
