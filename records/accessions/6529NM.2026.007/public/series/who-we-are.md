@@ -1,6 +1,6 @@
 # *WHO WE ARE*
 
-*WHO WE ARE* is a group portrait of the NFT world in its first boom, made from the inside: photographers who belonged to that world photographed the people around them. Obscura, the photography platform, paid for it as a grant of $100,000 to 100 photographers and described its subjects as people "participating, building, and creating in Web3 and the NFT space in 2021." It issued a first chapter of 200 portraits between December 2021 and January 2022 and fifty more at the end of January. The Museum holds ten, by eight photographers, part of the Assembly Collection given by punk6529.
+*WHO WE ARE* is a group portrait of the NFT world of 2021, made from the inside: photographers who belonged to that world photographed the people around them. Obscura, the photography platform, paid for it as a grant of $100,000 to 100 photographers and described its subjects as people "participating, building, and creating in Web3 and the NFT space in 2021." It issued a first chapter of 200 portraits between December 2021 and January 2022 and fifty more at the end of January. The Museum holds ten, by eight photographers, part of the Assembly Collection given by punk6529.
 
 An eighty-eight-year-old woman in a red wool coat stands on a wet farm track in Kieldrecht, Belgium, a cane in one hand and a laptop under her arm, with fog over the fields behind her. She is Mia Van Rooy, photographed by her son, Wim Van Cappellen, one of Obscura's founders, in *WHO WE ARE #49* (6529NM.2026.007.087).
 
@@ -12,7 +12,7 @@ Obscura called the first chapter, *WHO WE ARE 200*, "the first chapter, capped a
 
 ## Sitters and captions
 
-Each portrait comes with a caption: the sitter, the photographer, the place and a short text. The texts change voice from token to token. Ben Boama speaks for himself about DeFi protocols. Van Cappellen writes about his mother. Livia Elektra introduces Myllena Dalla as “my only model who is not an artist.” The ten sitters include an investor, a worker at a virtual-reality platform, an art platform, a beekeeper, a model who has yet to buy an NFT, and the photographer Simon Roberts, whose *Polyarnye Nochi #4* (6529NM.2026.007.105) is also part of the Assembly Collection. Photographers sat for one another too. In the first chapter Lily Hatten photographs Mia Forrest and Amy Woodward, and both photograph her.
+Each portrait comes with a caption: the sitter, the photographer, the place and a short text. The texts change voice from portrait to portrait. Ben Boama speaks for himself about DeFi protocols. Van Cappellen writes about his mother. Livia Elektra introduces Myllena Dalla as “my only model who is not an artist.” The ten sitters include an investor, a worker at a virtual-reality platform, an art platform, a beekeeper, a model who has yet to buy an NFT, and the photographer Simon Roberts, whose *Polyarnye Nochi #4* (6529NM.2026.007.105) is also part of the Assembly Collection. Photographers sat for one another too. In the first chapter Lily Hatten photographs Mia Forrest and Amy Woodward, and both photograph her.
 
 ## The works in the Museum
 

@@ -1836,13 +1836,13 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/series/library-of-obsolescence.md",
-      "sha256": "sha256:e1eac7ed5b766c83467c9850452aa8ceb7b41b13247ad65cea3b60afcf99fe03",
-      "size": 6177
+      "sha256": "sha256:d39040d41bb3f4b548e57b31ffab84cd91de06db0f13e80ddaf49035b605ef08",
+      "size": 6189
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/series/magnum-photos-75-assembly.md",
-      "sha256": "sha256:fe2100dda0fd07228a3dd1b01f2165af6fa4f797a7e0c50415d11b4efc193e99",
+      "sha256": "sha256:59634fef9aa36a037a901448a0e66e7cba7c6d96d5b5a9b07a0e6b3217f58e46",
       "size": 5169
     },
     {
@@ -1860,8 +1860,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/series/southern-horror.md",
-      "sha256": "sha256:55ca2d727ca844bc5aa107fdd912a5d546e5e5cca740a1297a7fba52e9226fb7",
-      "size": 5536
+      "sha256": "sha256:68373c998a43320a52a6e77ecfda9621029e756fe5103abf5ac12d21a981f706",
+      "size": 5537
     },
     {
       "byte_mode": "lf-normalized",
@@ -1872,14 +1872,14 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/series/the-endings.md",
-      "sha256": "sha256:cf13f810bc3caf28dfe6619d603273bad66692823a085c33b27d209f862950d5",
-      "size": 5295
+      "sha256": "sha256:b66660d67559232caaa3333d39ea9b4c3f07d6b0731487cd8211769700a9385f",
+      "size": 5293
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/series/who-we-are.md",
-      "sha256": "sha256:f253bc10760be88f852404106834eac13a2907e882a6de41ac6d6a0b99fcf2a8",
-      "size": 7234
+      "sha256": "sha256:eb3ed49644f1108103d03d764f629e3eea98a11b5e08e244927da25b27e2a73a",
+      "size": 7230
     },
     {
       "byte_mode": "lf-normalized",
@@ -4839,11 +4839,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xaaec518dc9380322451b5a76a627ed01cd6b19d4c05690be8a3bba2973189759"
+        "digest": "0x48852b4c5a20addef666025120857195d66a024024a66009a6c48ad68ff1742b"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:0688435c99d0f9553baef1bbd4997bb7d2857b317c02dd2bc10177e034ca4c2e",
-      "size": 5194584
+      "sha256": "sha256:5240ed44bbca17110a355d78788a8ceefe556e61208d2eda98bea59edd9587ba",
+      "size": 5194591
     },
     {
       "byte_mode": "lf-normalized",
@@ -9057,9 +9057,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x14751bbc2a2b5119819932f11fc32e3b0e906152cb66fc92a436d7a5bc819c11"
+    "digest": "0x5df62506616bfee543dd412cfb8c49189d6ce9c2de09906c56c9b19515c482c0"
   },
-  "manifest_sha256": "sha256:106ac421effc3035382de656bc788cd03cb95c35591ba9e761b7e14192411d15",
+  "manifest_sha256": "sha256:83388dea68e243c2f5e0952a0f58a2a70fa5f1fc44d7b9f18c94e887473d502f",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

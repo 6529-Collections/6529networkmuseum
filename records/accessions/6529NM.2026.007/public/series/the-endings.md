@@ -6,7 +6,7 @@
 
 The book’s introduction, written by Cronenberg and Ennis, sets out their method. The two wrote a concept and backstory for each narrative, developed the character with each actor, and then “designed an environment for her with as much detail as we could.” Before each shoot they told the actors “to live in the space and not think about stopping to pose for the camera,” and accepted that not every frame would be sharp. The stories are fiction, “largely based on our own stories or the stories of our friends.” Short written summaries sit at the back of the book, apart from the pictures, so that readers meet the photographs first. Mary Harron wrote the foreword. The cast of 28 includes Julianne Moore, Keira Knightley, Tessa Thompson and Noomi Rapace.
 
-## From printed book to token
+## From printed book to NFT
 
 The single editions carry new titles and the summary of their story. Foundation's collection *The Endings* holds 24 of them, among them outtakes that the printed book left out. The caption of *Slow Burn* describes a young woman who turns reckless “in an attempt to numb the sadness” after losing the one she loved.
 

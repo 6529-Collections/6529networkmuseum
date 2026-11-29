@@ -10,7 +10,7 @@ Both places run through Smith's work before 2008. She showed *Forever Govern Ign
 
 ## Triptychs on the blockchain
 
-Smith writes in the token descriptions that libraries around the world are deaccessioning these volumes, and that her genesis collection gathers 20th-century titles, each in "a triptych of the same title." The three panels, she writes, "will be brought together and disbursed along the blockchain, referencing their movement in the physical world." The descriptions date the magazines: *LOOK*, published from 1937 to 1971; *EBONY*, from 1945 to the present. The description of her 2023 talk at CLAMP in New York notes that most of the periodicals she photographed have since been deaccessioned, leaving her pictures as their only record.
+Smith writes in the text that accompanies the NFTs that libraries around the world are deaccessioning these volumes, and that her genesis collection gathers 20th-century titles, each in "a triptych of the same title." The three panels, she writes, "will be brought together and disbursed along the blockchain, referencing their movement in the physical world." The descriptions date the magazines: *LOOK*, published from 1937 to 1971; *EBONY*, from 1945 to the present. The description of her 2023 talk at CLAMP in New York notes that most of the periodicals she photographed have since been deaccessioned, leaving her pictures as their only record.
 
 Smith issued the *LOOK* panels in December 2021 and the *EBONY* panels in January 2022. In February 2022 PhotoVerso reported that RAW DAO had acquired two triptychs from the series.
 

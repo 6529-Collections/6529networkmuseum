@@ -4,7 +4,7 @@ Kris Graves's *Southern Horror* surveys the memorials of the American South in t
 
 ## Four thousand miles of monuments
 
-Graves writes in the token descriptions that he and his friend Marshall Scheuttle drove about 4,000 miles across eight southern states "making photographs of every site we could find." His account ends on the state of those sites: "Some have been removed, most remain in place."
+Graves writes in his text for the series that he and his friend Marshall Scheuttle drove about 4,000 miles across eight southern states "making photographs of every site we could find." His account ends on the state of those sites: "Some have been removed, most remain in place."
 
 Graves, born in New York in 1982, works as an artist and as a publisher. He describes his subject as the subtleties of societal power and its effect on the built environment. Monuments recur across that work. His project *Privileged Mediocrity* includes pictures of the Lee Monument and the J.E.B. Stuart monuments in Richmond, of protests at Lee Circle, and of the Stone Mountain and Tuskegee Confederate monuments. His site lists *American Monuments* (2021) among his printed projects, and in 2022, the year of his residency at the Aurora Photo Center in Indianapolis, the centre showed his solo exhibition *A Southern Horror* with Tube Factory.
 
