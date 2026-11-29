@@ -79,7 +79,7 @@ class AccessionPublicationUnitTests(unittest.TestCase):
                 "records/programs/6529NM-AP-01/public/presentation-manifest.json",
                 *units.ACCESSION_PRESENTATION_MANIFEST_PATHS,
             ),
-            inventory.MEDIA_SOURCE_MANIFEST_PATHS,
+            inventory.media_source_manifest_paths(ROOT),
         )
         for path in (*VERA_DIRECT_RECORD_PATHS, *MAX_PAIN_DIRECT_RECORD_PATHS):
             self.assertTrue(catalog._is_public_graph_record_path(path), path)
@@ -130,8 +130,8 @@ class AccessionPublicationUnitTests(unittest.TestCase):
                 ),
                 encoding="utf-8",
             )
-            with patch.object(inventory, "ACCESSION_MEDIA_LOT_IDS", (lot,)):
-                self.assertEqual({derivative}, inventory._accession_media_paths(root))
+            # The inventory discovers every lot with a presentation manifest.
+            self.assertEqual({derivative}, inventory._accession_media_paths(root))
         record_paths = frozenset((*units.REVIEW_BOUND_ACCESSION_RECORD_PATHS, *unit.review_bound_record_paths))
         with patch.object(catalog, "REVIEW_BOUND_ACCESSION_RECORD_PATH_SET", record_paths):
             self.assertTrue(catalog._is_public_graph_record_path(f"records/accessions/{lot}/accession-certificate.json"))

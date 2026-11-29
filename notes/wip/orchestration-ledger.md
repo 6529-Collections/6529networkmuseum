@@ -4231,6 +4231,37 @@ same date. Pull request #73 adds `scripts/acquire_wave_governance_evidence.py`; 
 change adds the same file with `--wave-id` and `--multipart`, so #73 takes the
 version on `main` when it merges `main` in. Nothing has been deployed.
 
+### 2026-11-29 - the Museum displays every work it holds
+
+The owner directed on 29 November 2026 that the Museum displays every work in
+its collection, with public display derivatives, a public page and the standard
+affordances. Display rests on holding the work. Rights records state copyright
+and terms for reuse and credit; they are not a condition on display.
+
+The rule is in `RIGHTS.md` ("Display of the collection", cited as
+`6529NM-COLLECTION-DISPLAY-01`) and `AGENTS.md`. The accession and stewardship
+standards, the proposed-gift and program-media documents, the public entity
+ontology and the templates no longer treat display as a permission. The
+rights registry's Museum reading of display and online presentation is
+`ordinary` for every expression where it had been `contextual`.
+
+In the machinery, a rights status no longer removes zoom, full-screen or
+interactive affordances in `scripts/validate.py`. The publication inventory
+publishes every accession lot that has a presentation manifest, and a bad
+citation now fails the check instead of dropping the lot's media. A lot
+manifest cites the collection rule or a lot display record. The Keys and Gates
+media generator has no withheld state and requires a derivative for every
+selected work. `tests/test_collection_display_rule.py` keeps the rule in place.
+
+The publication record review stage (`prepared_for_contextual_museum_display_pending_review`
+before an independent review) remains: it reviews the record's accuracy, not
+whether a work may be shown.
+
+Open: the public entity layer still presents the five Magnum works through
+their historical Wave images, and the Vera Molnár still lacks zoom and
+full-screen. Both need regenerated entity records through the reviewed
+publication flow (candidate, independent review, catalog activation).
+
 ### 2026-11-29 - MAX PAIN renumbered to lot 6529NM.2026.004
 
 The owner numbered the 2026 lots by arrival in Museum custody: MAX PAIN
@@ -4247,7 +4278,7 @@ organizer's Wave message of 14 September 2026 ("for any future XCOPY
 purchases"). The earlier wording said the Museum had asked the organizer how
 to hold them; no such request was on record, so the question was put on
 pull request #74 on 29 November 2026. The essay's publication details cite
-pull request #72, and Shelby is credited as proposal organizer. The organizer's
+pull request #72, and Shelby is credited as organizer and purchasing agent. The organizer's
 X post of 7 September 2026 was re-read through X's embed service: it calls the
 token "the first XCOPY piece donated to the museum", and its 23 tagged handles
 and one untagged name match the credits. The record attributes that claim to the organizer and adds
@@ -4256,5 +4287,12 @@ only what the register shows: no earlier lot includes a work by XCOPY.
 Merging `main` brought in the register's `6529NM-GOV-1336667`, from the
 2026-11-29 readback, in place of this branch's record of the same decision. The
 2026-10-18 readback package stays as evidence that the accession records cite.
+
+After #79, `DISPLAY-01` cites the collection display rule (`RIGHTS.md`,
+"Display of the collection") as the basis for showing the work, and sets
+only how the flashing animation is shown. Its rights section states CC0 1.0
+as the license for reuse, not as a condition on display. The inventory now
+finds every lot with a presentation manifest, so the lot table's media list
+no longer feeds it.
 
 The second-person review of the lot stays open.

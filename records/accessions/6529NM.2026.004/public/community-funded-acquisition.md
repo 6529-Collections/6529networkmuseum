@@ -40,7 +40,7 @@ The Museum received edition 4188 in its wallet, `networkmuseum.6529.eth`, on 2 S
 
 ## Credits
 
-**Proposal organizer:** Shelby (@ShelbyCollects)
+**Organizer and purchasing agent:** Shelby (@ShelbyCollects)
 
 **Community acquisition group (25):** Shelby (@ShelbyCollects), Ruskin (@ruskin1819), johndoe8891 (@Johndoe8891), MadaCollects (@MadaCollects), Thor (@Punk8868), DGMD (@DGMD22), david (@punk8164), gpebbles, EzMonet (@ezmonet_momonet), RegularDad (@aRegularDad), punk6529 (@punk6529), Conviction (@ArtofConviction), chrisroc (@ChrizRoc), Cuttle (@0xCuttlefish), Tharwin (@Tharwiiin), SunRunner (@eksponensiell), AEZY (@eitzisart), pinkapewife (@pinkapewife), arsonic (@Ars0nic), HasanGoktepe (@hasangoktepe3d), meysvm (@Meysvm), calikauai (@Calikauai_eth), hittman (@hittman_), Voojdab (@Voojdab), Benji (@8888Benji).
 

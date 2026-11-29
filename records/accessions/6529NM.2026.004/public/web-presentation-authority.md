@@ -7,7 +7,7 @@ object_id: 6529NM.2026.004.01
 
 # Web presentation authority: *MAX PAIN* #4188/7394
 
-The Museum's public presentation is authorized to show a still poster made from the first frame of the token's GIF (frame 0 in the technical record) and, at a visitor's request, the eight-frame animation. Display the work square and uncropped. Display credit:
+The Museum displays this work as it displays every work it holds ([RIGHTS.md](../../../../RIGHTS.md#display-of-the-collection), "Display of the collection", `6529NM-COLLECTION-DISPLAY-01`): a still poster made from the first frame of the token's GIF (frame 0 in the technical record) and, at a visitor's request, the eight-frame animation. This record sets how the animation is shown, because it flashes. Display the work square and uncropped. Display credit:
 
 > XCOPY, *MAX PAIN #4188/7394*, 2022. Ethereum token `eip155:1/erc721:0xd1169e5349d1cb9941f3dcba135c8a4b9eacfdde/171000104188`. Acquired through a community-funded purchase organized by Shelby and authorized by the 6529 Network Museum Wave, 2026. CC0 1.0.
 
@@ -54,9 +54,9 @@ The source is the GIF the token names by IPFS hash `QmTcTzTPgCyvF933oeFvB4GkPgaX
 
 The GIF is the reference file. Still WebP derivatives of the first frame at 640, 1,280, and 2,400 pixels are display surrogates. An animated access copy must be the source GIF or a lossless copy of its frames; any lossy or resized animated copy requires its own flash measurement before use. The fixity, dimensions, transform, source relationship, alt text, rights statement, and display constraints of every derivative and of the animation are recorded in `presentation-manifest.json`. The reviewed alt text, long description, and motion note are in [Alt text](alt-text.md).
 
-## Rights basis
+## Rights
 
-XCOPY applied a CC0 dedication to all existing work on 1 August 2022, about four months after *MAX PAIN* was released.[^4] The artist's Legal & Privacy page states that XCOPY artworks are released under CC0 and may be used, remixed, reproduced, exhibited, or built upon without permission.[^5] The token metadata carries no license. The Museum asserts no copyright in the work. It records CC0 1.0 as the basis for reproducing, displaying, and describing the work, and for making access and preservation copies.
+XCOPY applied a CC0 dedication to all existing work on 1 August 2022, about four months after *MAX PAIN* was released.[^4] The artist's Legal & Privacy page states that XCOPY artworks are released under CC0 and may be used, remixed, reproduced, exhibited, or built upon without permission.[^5] The token metadata carries no license. The Museum asserts no copyright in the work. CC0 1.0 is the license that applies to reuse of the image and to the Museum's access and preservation copies; display rests on the Museum holding the work.
 
 The same page states that independent projects, exhibitions, and derivative works using XCOPY's work do not imply affiliation with or endorsement by XCOPY unless stated.[^5] The Museum's presentation is independent of the artist and implies no endorsement by XCOPY.
 

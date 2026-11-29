@@ -45,12 +45,12 @@ donation pathway. This is a limited administrative record, not a
 `STREAM_ACCESSION_V1` certificate. It must bind the exact object schedule,
 receipt, donor credit, consideration, governing decisions, and a public
 statement of the authority evidence and its limitations. It must also state
-permanent-collection intent without implying an unrestricted right to display,
-publish, reproduce, preserve, or transfer the work.
+permanent-collection intent without implying a right to reproduce, license, or
+transfer the work.
 
 Formal gift acceptance does not alone prove legal title, execute a
-`TITLE_BINDING`, complete condition or preservation work, authorize display,
-or move an object lifecycle state to `accessioned`. Until the executable
+`TITLE_BINDING`, complete condition or preservation work, or move an object
+lifecycle state to `accessioned`. Until the executable
 control-plane accession certificate is evidence-backed, the lot and its
 objects remain `received_onchain` / `not_complete`; the record must name the
 specific completion blockers and retain independent reviewer fields as pending.
@@ -152,7 +152,7 @@ The executable `ACCESSION` record keeps these events distinct and requires an
 off-chain title instrument plus an explicit custody path. A template or
 Markdown completion statement cannot satisfy the accession gate.
 
-Token ownership, legal title, copyright, display rights, and preservation rights are separate assertions.
+Token ownership, legal title, copyright, and preservation rights are separate assertions. The Museum displays every work it holds; see [Display of the collection](../RIGHTS.md#display-of-the-collection).
 
 ## Individual object record minimum
 
@@ -211,7 +211,7 @@ PREMIS object roles distinguish source capture, source/edit/print masters, displ
 
 ### Provenance, rights, and curatorial record
 
-Keep on-chain transfer history, legal-title history, and marketplace history separate. Record rights under `STREAM_RIGHTS_V1`, including basis and an explicit grant status for reproduction, publication, exhibition, print, derivative use, and AI training. Unknown rights are recorded as `unspecified`, not omitted.
+Keep on-chain transfer history, legal-title history, and marketplace history separate. Record rights under `STREAM_RIGHTS_V1`, including basis and an explicit grant status for reproduction, publication, exhibition, print, derivative use, and AI training. Unknown rights are recorded as `unspecified`, not omitted. These statuses describe the artist's grants and reuse by others. They do not govern the Museum's display of a work it holds.
 
 The controlled lifecycle state `acquired` records an approved administrative acquisition decision. It never, by itself, establishes legal title; `title_binding` requires its own evidence and may remain `pending` after custody receipt and formal gift acceptance.
 
@@ -223,7 +223,7 @@ Every factual claim carries evidence class A, B, C, D, or E as defined in `docs/
 
 ## Public and restricted layers
 
-Public records include object identity, chain facts, acquisition method, agreed donor credit, public transaction evidence, provenance, curatorial context, technical description, approved imagery, and preservation/display summary.
+Public records include object identity, chain facts, acquisition method, agreed donor credit, public transaction evidence, provenance, curatorial context, technical description, display imagery, and preservation/display summary.
 
 Restricted registrar material includes private donor contacts, legal instruments, internal minutes, tax/appraisal material, security architecture, signer/hardware details, private storage locations, and sensitive risk analysis. Public payloads refer to restricted instruments by hash and non-sensitive custodian reference only.
 
@@ -236,7 +236,7 @@ An accession is complete only when:
 - chain identity and transfer are independently verified;
 - the work is viewed and condition-checked;
 - metadata, code, dependencies, and mutability are assessed as applicable;
-- preservation and display records exist;
+- display derivatives, a public page, and preservation records exist;
 - rights are explicitly documented;
 - object and curatorial records are complete;
 - a second person has reviewed the record.

@@ -24,11 +24,7 @@ from typing import Any
 from Crypto.Hash import keccak
 from jsonschema import Draft202012Validator, FormatChecker
 
-from accession_publication_units import (
-    ACCESSION_MEDIA_LOT_IDS,
-    ACCESSION_PRESENTATION_MANIFEST_PATHS,
-    REVIEW_BOUND_ACCESSION_RECORD_PATHS,
-)
+from accession_publication_units import REVIEW_BOUND_ACCESSION_RECORD_PATHS
 from canonical import canonicalize
 
 
@@ -41,7 +37,11 @@ JCS_ID = "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
 MAX_BUNDLE_BYTES = 8_000_000
 TEXT_EXTENSIONS = {".json", ".md", ".txt", ".py", ".yml", ".yaml", ".svg", ".gitattributes", ".gitignore"}
 MEDIA_EXTENSIONS = {".webp", ".png", ".jpg", ".jpeg", ".gif", ".avif", ".pdf", ".svg"}
-PUBLIC_MEDIA_RIGHTS_STATUSES = {"cleared", "cleared_with_conditions"}
+# The Museum displays every work it holds (RIGHTS.md, "Display of the
+# collection"). A lot presentation manifest cites that rule or a lot record.
+COLLECTION_DISPLAY_RULE_ID = "6529NM-COLLECTION-DISPLAY-01"
+COLLECTION_DISPLAY_RULE_PATH = "RIGHTS.md"
+PUBLIC_MEDIA_BOUNDARIES = {"public_derivative", "historical_wave_proposal_context", "public_graphic"}
 EXCLUDED_PUBLIC_MARKDOWN = {
     # Superseded accessibility and delivery records remain in the source
     # repository but are not visitor manuscripts. The current accessibility
@@ -111,15 +111,34 @@ ASSEMBLY_CONTROL_PATHS = (
     "schemas/wave-status-observation.schema.json",
 )
 
-# Accessibility descriptions and the active responsive manifest are safe
-# visitor-facing controls. Delivery still fails closed: MEDIA_REFERENCE rights
-# activate each Work, and the manifest may supply only that Work's exact sibling
-# derivatives under the reviewed display authority.
-MEDIA_SOURCE_MANIFEST_PATHS = (
+# Accessibility descriptions and the responsive manifests are visitor-facing
+# controls. Every accession lot with a presentation manifest is published; a
+# program manifest supplies only each Work's exact sibling derivatives.
+PROGRAM_MEDIA_SOURCE_MANIFEST_PATHS = (
     "media/programs/6529NM-AP-01/accessibility.json",
     "records/programs/6529NM-AP-01/public/presentation-manifest.json",
-    *ACCESSION_PRESENTATION_MANIFEST_PATHS,
 )
+
+
+def accession_presentation_lots(root: Path) -> list[str]:
+    """Return every accession lot that has a public presentation manifest."""
+
+    accessions = root / "records" / "accessions"
+    return sorted(
+        path.parent.parent.name
+        for path in accessions.glob("*/public/presentation-manifest.json")
+        if path.is_file()
+    )
+
+
+def media_source_manifest_paths(root: Path) -> tuple[str, ...]:
+    return (
+        *PROGRAM_MEDIA_SOURCE_MANIFEST_PATHS,
+        *(
+            f"records/accessions/{accession_id}/public/presentation-manifest.json"
+            for accession_id in accession_presentation_lots(root)
+        ),
+    )
 
 EXCLUDED_LEGACY_CASEY_CONTROLS = {
     "records/accessions/6529NM.2026.001/media-presentation-amendment-2026-08-09.json",
@@ -298,9 +317,7 @@ def _active_media_repository_paths(root: Path) -> set[str]:
         if (
             not isinstance(media, dict)
             or media.get("visual") is not True
-            or media.get("publication_boundary") not in {"public_derivative", "historical_wave_proposal_context", "public_graphic"}
-            or not isinstance(media.get("rights"), dict)
-            or media["rights"].get("status") not in PUBLIC_MEDIA_RIGHTS_STATUSES
+            or media.get("publication_boundary") not in PUBLIC_MEDIA_BOUNDARIES
         ):
             continue
         locator = media.get("source_locator") if isinstance(media, dict) else None
@@ -351,33 +368,35 @@ def _accession_media_paths_for(root: Path, accession_id: str) -> set[str]:
     manifest_relative = f"records/accessions/{accession_id}/public/presentation-manifest.json"
     manifest = _load_record(root, manifest_relative)
     delivery = manifest.get("delivery")
-    authority_relative = f"records/accessions/{accession_id}/public/web-presentation-authority.md"
-    authority_path = require_file(root, authority_relative)
-    authority_lines = authority_path.read_text(encoding="utf-8").splitlines()
-    if len(authority_lines) < 3 or authority_lines[0] != "---":
-        return set()
-    try:
-        boundary = authority_lines.index("---", 1)
-    except ValueError:
-        return set()
-    authority: dict[str, str] = {}
-    for line in authority_lines[1:boundary]:
-        key, separator, value = line.partition(":")
-        if not separator or not key.strip() or key.strip() in authority:
-            return set()
-        authority[key.strip()] = value.strip()
-    if (
-        not isinstance(delivery, dict)
-        or delivery.get("status") not in {
-            "prepared_for_contextual_museum_display_pending_review",
-            "approved_for_contextual_museum_display",
-        }
-        or delivery.get("authority_path") != authority_relative
-        or authority.get("record_id") != f"{accession_id}.DISPLAY-01"
-        or authority.get("accession_lot_id", authority.get("accession_number")) != accession_id
-        or authority.get("status") != "active"
-    ):
-        return set()
+    if not isinstance(delivery, dict) or delivery.get("status") not in {
+        "prepared_for_contextual_museum_display_pending_review",
+        "approved_for_contextual_museum_display",
+    }:
+        raise InventoryError(f"{manifest_relative}: delivery status is not a Museum display status")
+    if delivery.get("authority_path") == COLLECTION_DISPLAY_RULE_PATH:
+        rule_text = require_file(root, COLLECTION_DISPLAY_RULE_PATH).read_text(encoding="utf-8")
+        if (
+            delivery.get("authority_record_id") != COLLECTION_DISPLAY_RULE_ID
+            or COLLECTION_DISPLAY_RULE_ID not in rule_text
+        ):
+            raise InventoryError(f"{manifest_relative}: collection display rule citation does not match RIGHTS.md")
+    else:
+        authority_relative = f"records/accessions/{accession_id}/public/web-presentation-authority.md"
+        authority_lines = require_file(root, authority_relative).read_text(encoding="utf-8").splitlines()
+        authority: dict[str, str] = {}
+        if len(authority_lines) >= 3 and authority_lines[0] == "---" and "---" in authority_lines[1:]:
+            boundary = authority_lines.index("---", 1)
+            for line in authority_lines[1:boundary]:
+                key, separator, value = line.partition(":")
+                if separator and key.strip():
+                    authority.setdefault(key.strip(), value.strip())
+        if (
+            delivery.get("authority_path") != authority_relative
+            or authority.get("record_id") != f"{accession_id}.DISPLAY-01"
+            or authority.get("accession_lot_id", authority.get("accession_number")) != accession_id
+            or authority.get("status") != "active"
+        ):
+            raise InventoryError(f"{manifest_relative}: lot display record citation does not match")
     paths: set[str] = set()
     for item in manifest.get("items", []):
         if not isinstance(item, dict):
@@ -418,7 +437,7 @@ def _accession_media_paths_for(root: Path, accession_id: str) -> set[str]:
 
 def _accession_media_paths(root: Path) -> set[str]:
     paths: set[str] = set()
-    for accession_id in ACCESSION_MEDIA_LOT_IDS:
+    for accession_id in accession_presentation_lots(root):
         paths.update(_accession_media_paths_for(root, accession_id))
     return paths
 
@@ -428,9 +447,8 @@ def _approved_responsive_program_media_paths(
 ) -> set[str]:
     """Expand an approved program image to its exact responsive derivative set.
 
-    The active MEDIA_REFERENCE remains the rights gate. The program manifest
-    may add only sibling derivatives of that same governed item, and only while
-    its reviewed display authority is the active delivery status.
+    The program manifest may add only sibling derivatives of an item whose
+    MEDIA_REFERENCE is published.
     """
 
     manifest_relative = "records/programs/6529NM-AP-01/media-manifest.json"
@@ -518,13 +536,12 @@ def _entries(root: Path) -> list[dict[str, Any]]:
     control_paths.update(schema_dependency_paths(root, control_paths))
     for relative in sorted(control_paths):
         add(_entry(relative, "public_assembly_control_document", "assembly_document"))
-    for relative in MEDIA_SOURCE_MANIFEST_PATHS:
+    for relative in media_source_manifest_paths(root):
         add(_entry(relative, "public_media_source_manifest", "assembly_document"))
 
-    # The manifest is an exact responsive inventory, while each active
-    # MEDIA_REFERENCE remains the rights gate for its Work. Once one governed
-    # derivative is active, the reviewed display authority admits only that
-    # item's declared sibling sizes; it cannot activate another Work.
+    # The manifest is an exact responsive inventory. Once one governed
+    # derivative is published, the manifest adds only that item's declared
+    # sibling sizes; it cannot add another Work's files.
     program_media_paths = _program_media_paths(root)
     all_media_paths = _active_media_repository_paths(root)
     responsive_paths = _approved_responsive_program_media_paths(root, all_media_paths)

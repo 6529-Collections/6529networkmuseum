@@ -4,6 +4,7 @@ Read `README.md`, `docs/record-model.md`, `docs/accession-standard.md`, and `doc
 
 Read `INDEX.md` before starting work. Before ending any substantive research or design turn, save conclusions and unresolved questions to a canonical file or dated `notes/wip/` file and update `INDEX.md`. Do not rely on task context as the only copy of working reasoning.
 
+- The Museum displays every work it holds. Give each held work public display derivatives and a public page with zoom, full-screen viewing, and a link to the token's media. Rights records state copyright and terms for reuse and credit. Never make display depend on them, hold a derivative back pending permission, or list display as an open question. See [RIGHTS.md](RIGHTS.md#display-of-the-collection).
 - Never infer accession from wallet custody, a transfer, an airdrop, or a Wave `WINNER` label.
 - Never infer governance adoption from a vote total; record the live API status and observation time.
 - Treat corrections as append-only amendments with `supersedes`; do not silently rewrite a historical assertion.
