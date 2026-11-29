@@ -411,19 +411,17 @@ def build() -> dict[str, bytes]:
 
 def object_entry(work: dict[str, object], oid: str, check: dict[str, object], metadata_capture: str) -> bytes:
     lines = [f"# {work['title']}", ""]
-    tombstone = [
-        ("Artist", str(work["creator"])),
-        ("Date", str(work["date"]["display"])),
-    ]
+    # The catalogue model's tombstone: artist, title (the heading), date, medium, object number, credit line.
+    artist = str(work["creator"])
     if work.get("photographer"):
-        tombstone.insert(1, ("Photographer", str(work["photographer"])))
-    if work.get("series_name"):
-        tombstone.append(("Series", str(work["series_name"])))
-    tombstone += [
-        ("Medium", str(work["medium"])),
-        ("Source image", f"{check['width']} × {check['height']} pixels"),
-        ("Edition", "Unique"),
-        ("Museum identifier", oid),
+        artist += f"; photographer {str(work['photographer']).lower()}"
+    kind = "(PNG)" if "(PNG)" in str(work["medium"]) else "(JPEG)"
+    medium = str(work["medium"]).replace(kind, f"{kind}, {int(check['width']):,} × {int(check['height']):,} px", 1)
+    tombstone = [
+        ("Artist", artist),
+        ("Date", str(work["date"]["display"])),
+        ("Medium", medium),
+        ("Object number", oid),
         ("Credit", CREDIT),
     ]
     lines += [f"**{name}:** {value}\\" for name, value in tombstone]
