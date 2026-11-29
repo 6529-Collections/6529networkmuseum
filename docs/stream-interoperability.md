@@ -276,6 +276,18 @@ authority claim, or an `accessioned` lifecycle assertion. It records the
 effective acceptance decision and its limitations while independent
 documentation QA remains pending.
 
+### Later title instruments
+
+`TITLE_BINDING_AMENDMENT` is a Museum-local envelope profile, schema ID
+`keccak256("MUSEUM_TITLE_BINDING_AMENDMENT_V1")` =
+`0x0b26d494054c2bc7a20bc263d02e1739d31155057ebeac45a1ee7ce0bd9e83df`. A
+`STREAM_ACCESSION_V1` title binding carries one instrument hash. When the donor
+signs a title instrument after the certificate, the amendment records the
+added instrument beside the original one and supersedes the certificate's
+title-basis statements. The certificate, its binding times and its transfers
+are unchanged. Stream has no field for a second instrument on a binding, so
+the amendment stays a separate Museum record.
+
 ## Shared provenance-entry format
 
 Human-facing provenance histories use the Stream manifest shape:
