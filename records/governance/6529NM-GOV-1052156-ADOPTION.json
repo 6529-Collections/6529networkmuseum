@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x07ffb170519646d686b6f512fc810a89f08e1e3c76e7bc38cac0659503b6d1b2"
+      "digest": "0xc05c6f076bdb0baa644fe83d0399b3a1d018036297e73de140c10d6a76841a1e"
     },
     "effectiveAt": 1780637115,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,13 +19,13 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1052156-ADOPTION.json"
   },
   "payload": {
-    "authority_effect": "On 5 June 2026 the 6529 Network voted to bring Art Blocks collections within the Collection's scope. The Museum may accept gifts of works from Art Blocks collections without a further vote on the collection; each gift still goes through the Museum's usual checks. Since 10 August 2026 each gift also needs its own vote under the Museum Gifts, Acquisition Programs, and Funding Assets Policy. Acquisition programs involving Art Blocks works may be pursued once they are approved, funded and carried out through the Museum's usual governance. Other on-chain generative art remains open to review through the Museum's ordinary processes.",
+    "authority_effect": "On 5 June 2026 the 6529 Network voted to bring Art Blocks collections within the Collection's scope. The Museum may accept gifts of works from Art Blocks collections without a further vote on the collection; each gift still goes through the Museum's usual checks. Since 10 August 2026 each gift also needs its own vote under the Museum Gifts, Acquisition Programs, and Funding Assets Policy. The Museum may also pursue acquisition programs for Art Blocks works; each must be approved, funded and carried out through the Museum's usual governance. Other on-chain generative art remains open to review through the Museum's ordinary processes.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
-      "observed_at": "2026-11-29T17:59:50Z",
+      "observed_at": "2026-11-29T18:15:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T17:59:50Z",
+    "created_at": "2026-11-29T18:15:00Z",
     "decision_id": "6529NM-GOV-1052156",
     "decision_status": "adopted",
     "effective_at": "2026-06-05T05:25:15.304Z",
@@ -48,7 +48,7 @@
       }
     ],
     "observed_at": "2026-11-29T17:57:48.411Z",
-    "payload_sha256": "sha256:927dd052278028d227b6146b8e7ee0990aefcb87b332f354f7bb5b0b9f77a8f1",
+    "payload_sha256": "sha256:e41260d8aad03f5042e880b2748dae25ee541940db72a50e62bf9ff71f1aaebc",
     "proposal_text_sha256": "sha256:44aa47ce4d4dfd3e4bd0e25db6d3855cd7fda743f7da8b789116678807efbb9e",
     "record_id": "6529NM-GOV-1052156-ADOPTION",
     "record_status": "review_pending",

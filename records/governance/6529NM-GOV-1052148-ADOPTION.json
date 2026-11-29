@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2ce73c6b7693a97ce33a7a7b8eb6bd527c0ebe3139ba43e4baa297f0784a67f6"
+      "digest": "0xc3b9f46fd72a5aabd2118da24f1a47f8483a897dd60e193ba7f2956296f5ffe1"
     },
     "effectiveAt": 1780625415,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,13 +19,13 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1052148-ADOPTION.json"
   },
   "payload": {
-    "authority_effect": "On 5 June 2026 the 6529 Network voted to bring Autoglyphs within the Collection's scope. The Museum may accept gifts of Autoglyphs without a further vote on the collection; each gift still goes through the Museum's usual checks. Since 10 August 2026 each gift also needs its own vote under the Museum Gifts, Acquisition Programs, and Funding Assets Policy. Acquisition programs involving Autoglyphs may be pursued once they are approved, funded and carried out through the Museum's usual governance. The decision excludes no other collection.",
+    "authority_effect": "On 5 June 2026 the 6529 Network voted to bring Autoglyphs within the Collection's scope. The Museum may accept gifts of Autoglyphs without a further vote on the collection; each gift still goes through the Museum's usual checks. Since 10 August 2026 each gift also needs its own vote under the Museum Gifts, Acquisition Programs, and Funding Assets Policy. The Museum may also pursue acquisition programs for Autoglyphs; each must be approved, funded and carried out through the Museum's usual governance. The decision excludes no other collection.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
-      "observed_at": "2026-11-29T17:59:50Z",
+      "observed_at": "2026-11-29T18:15:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T17:59:50Z",
+    "created_at": "2026-11-29T18:15:00Z",
     "decision_id": "6529NM-GOV-1052148",
     "decision_status": "adopted",
     "effective_at": "2026-06-05T02:10:15.875Z",
@@ -48,7 +48,7 @@
       }
     ],
     "observed_at": "2026-11-29T17:57:47.718Z",
-    "payload_sha256": "sha256:470e8940efab8128bac58b52cd6c08d8cd93c7bd8c6037ac83f1a6cee1e96d24",
+    "payload_sha256": "sha256:e062e2ecc7b791797ab3afdb04afca0c7d6352ea9f8a905bf8b78f2e7d22368d",
     "proposal_text_sha256": "sha256:a6f0d26db616f96304c23af13e4f685572ebe1228e05ae885814130637165383",
     "record_id": "6529NM-GOV-1052148-ADOPTION",
     "record_status": "review_pending",

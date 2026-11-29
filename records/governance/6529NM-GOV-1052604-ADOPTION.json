@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc5e2f0f194d34f6c19a17e407f964140c519c016f5c0899d5022d426960b7bed"
+      "digest": "0xc9179f81f8636acfa09a680f64293d152d2135e43b7a8daabe8f0fb600daa6b6"
     },
     "effectiveAt": 1780627574,
     "recordType": "GOVERNANCE_DECISION",
@@ -22,10 +22,10 @@
     "authority_effect": "On 5 June 2026 the 6529 Network voted to define the Museum's collecting scope as NFTs and blockchain-native digital objects of historical, artistic, cultural or technical significance. The proposal names eleven categories, from PFPs and generative art to protocol-native artifacts, and does not limit the scope to them. A category in scope does not oblige the Museum to accept any work in it: each work, collection and acquisition program still goes through curatorial review and the Museum's usual checks. Collections the Museum approves separately as safe harbors may be given without a further vote on the collection. Since 11 August 2026 a separate decision has paused the acquisition of works from 6529 projects, and while it is in force it overrides this scope.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
-      "observed_at": "2026-11-29T17:59:50Z",
+      "observed_at": "2026-11-29T18:15:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T17:59:50Z",
+    "created_at": "2026-11-29T18:15:00Z",
     "decision_id": "6529NM-GOV-1052604",
     "decision_status": "adopted",
     "effective_at": "2026-06-05T02:46:14.156Z",
@@ -48,7 +48,7 @@
       }
     ],
     "observed_at": "2026-11-29T17:57:50.489Z",
-    "payload_sha256": "sha256:ed3b38cfe6b1b5497116f2184cbb9c753791d53913ea848091e9d94f04c79c54",
+    "payload_sha256": "sha256:74c8ba096dd22b6c4930d6e3d93fb3f30165ec8d67c0e60b0128268dd5b305d9",
     "proposal_text_sha256": "sha256:0af692816198468f208ef26a6407d97975ef51251317002a77ec8083ca564521",
     "record_id": "6529NM-GOV-1052604-ADOPTION",
     "record_status": "review_pending",

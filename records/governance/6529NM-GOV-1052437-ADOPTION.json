@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x550966cd5800b552887df0215a1515a80267dd357b1d3e001a6ef8c6bb5557c2"
+      "digest": "0x3703cd1061eafec27193cdd9b8c785368ad1afa1d7535b45b9e3b0f77259b6da"
     },
     "effectiveAt": 1780573819,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,13 +19,13 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1052437-ADOPTION.json"
   },
   "payload": {
-    "authority_effect": "On 4 June 2026 the 6529 Network voted to bring the original CryptoPunks collection within the Collection's scope. The Museum may accept gifts of original CryptoPunks without a further vote on the collection; each gift still goes through the Museum's usual checks and any review of the work that Museum policy requires. Since 10 August 2026 each gift also needs its own vote under the Museum Gifts, Acquisition Programs, and Funding Assets Policy. The decision covers no other PFP collection, CryptoPunks derivative or avatar-based NFT project; those may be reviewed separately. Acquisition programs involving original CryptoPunks may be pursued once they are approved, funded and carried out through the Museum's usual governance.",
+    "authority_effect": "On 4 June 2026 the 6529 Network voted to bring the original CryptoPunks collection within the Collection's scope. The Museum may accept gifts of original CryptoPunks without a further vote on the collection; each gift still goes through the Museum's usual checks and any review of the work that Museum policy requires. Since 10 August 2026 each gift also needs its own vote under the Museum Gifts, Acquisition Programs, and Funding Assets Policy. The decision covers no other PFP collection, CryptoPunks derivative or avatar-based NFT project; those may be reviewed separately. The Museum may also pursue acquisition programs for original CryptoPunks; each must be approved, funded and carried out through the Museum's usual governance.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
-      "observed_at": "2026-11-29T17:59:50Z",
+      "observed_at": "2026-11-29T18:15:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T17:59:50Z",
+    "created_at": "2026-11-29T18:15:00Z",
     "decision_id": "6529NM-GOV-1052437",
     "decision_status": "adopted",
     "effective_at": "2026-06-04T11:50:19.818Z",
@@ -48,7 +48,7 @@
       }
     ],
     "observed_at": "2026-11-29T17:57:49.752Z",
-    "payload_sha256": "sha256:318e563ed1079c5e4b4a96b8cdb603bbcf965d4ae8799eebe5bfdbfba24b9831",
+    "payload_sha256": "sha256:c266246eecac5b8abbfa3cba5cfd92b992e4caede07e20e13fe8bac62e37bd0f",
     "proposal_text_sha256": "sha256:4735837fdba7310d18bcb46b7dedd4bbd45f51f811be5e041d1a9224fb39ca87",
     "record_id": "6529NM-GOV-1052437-ADOPTION",
     "record_status": "review_pending",

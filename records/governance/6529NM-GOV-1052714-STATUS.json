@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x16ee800b31791bc5c3e546362ca79b2c5b2faecf161b89695e66a8c00464caea"
+      "digest": "0x9a677b0cd753c7517b166833786fc274bf3aa7d76582d13f07ba524a859bf50f"
     },
     "effectiveAt": 1795975071,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,13 +19,13 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1052714-STATUS.json"
   },
   "payload": {
-    "authority_effect": "On 2 June 2026 a proposal in the Museum's Wave asked the 6529 Network to bring The Complaint Cards (not) by 6529 within the Collection's scope and to accept gifts of them, from 6529complaints.eth or others, without a further vote on the collection. The Network has not adopted it. When the 6529 API was read on 29 November 2026, the proposal had no decision and its status was participatory, with 20 voters.",
+    "authority_effect": "On 2 June 2026 a proposal in the Museum's Wave asked the 6529 Network to bring The Complaint Cards (not) by 6529 within the Collection's scope and to accept gifts of them, from 6529complaints.eth or others, without a further vote on the collection. The Network has not adopted it. When the 6529 API was read on 29 November 2026, the proposal had no decision; 20 people had voted on it.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
-      "observed_at": "2026-11-29T17:59:50Z",
+      "observed_at": "2026-11-29T18:15:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T17:59:50Z",
+    "created_at": "2026-11-29T18:15:00Z",
     "decision_id": "6529NM-GOV-1052714",
     "decision_status": "not_adopted",
     "effective_at": "2026-11-29T17:57:51.156Z",
@@ -48,7 +48,7 @@
       }
     ],
     "observed_at": "2026-11-29T17:57:51.156Z",
-    "payload_sha256": "sha256:089f9161f962b66f82fa06dddd48c12f6a99bc0b6a4e95c55dac1a7415f1c5da",
+    "payload_sha256": "sha256:8374a935dfaf2abe06c216e15fa2f1e7a7e69c6bfa0ed400b099b1af74ff9f77",
     "proposal_text_sha256": "sha256:32f702895b306f063186b117197d6e633438f3b6561a89865ffbfb889580bacb",
     "record_id": "6529NM-GOV-1052714-STATUS",
     "record_status": "review_pending",

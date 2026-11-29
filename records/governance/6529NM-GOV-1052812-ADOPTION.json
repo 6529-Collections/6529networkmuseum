@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x84eb79eb9ac3769592e4d3c152109813d615d514cb5f92b579983765f408b087"
+      "digest": "0xcd2d1a160a050c3263e2ad2b615aa980586bcfafd75789c985734c0cb9fb00fc"
     },
     "effectiveAt": 1780631775,
     "recordType": "GOVERNANCE_DECISION",
@@ -22,10 +22,10 @@
     "authority_effect": "On 5 June 2026 the 6529 Network adopted the Museum's Donation Acceptance Policy. It sets two routes for gifts: works from preapproved collections may be accepted without further authorization, and every other gift needs authorization before acceptance. A work joins the Collection only when it is accepted under the policy or another valid governance process, never because it was offered, airdropped or sent to a Museum wallet. Every gift is still checked before acceptance, and the Museum may refuse any gift, including one from a preapproved collection. The Museum Gifts, Acquisition Programs, and Funding Assets Policy, adopted on 10 August 2026, amends it where necessary and adds a vote on each gift.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
-      "observed_at": "2026-11-29T17:59:50Z",
+      "observed_at": "2026-11-29T18:15:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T17:59:50Z",
+    "created_at": "2026-11-29T18:15:00Z",
     "decision_id": "6529NM-GOV-1052812",
     "decision_status": "adopted",
     "effective_at": "2026-06-05T03:56:15.259Z",
@@ -48,7 +48,7 @@
       }
     ],
     "observed_at": "2026-11-29T17:57:51.848Z",
-    "payload_sha256": "sha256:a540fd86924be1c70c13640a2be470887dfbc4443730b15fadda7507ecaeddbc",
+    "payload_sha256": "sha256:424e8e55e3faada906763d29ea872608a9a4fae35e550ed2303d864f94210d01",
     "proposal_text_sha256": "sha256:50861873d524c35d3cf782904805f5fa742233367dc5ce2cd02d1f3a4f18165f",
     "record_id": "6529NM-GOV-1052812-ADOPTION",
     "record_status": "review_pending",
