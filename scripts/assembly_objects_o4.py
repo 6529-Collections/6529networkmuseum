@@ -790,7 +790,7 @@ def entry_markdown(n: int, lot: Lot) -> str:
     study = study_link(n)
     if study:
         record_links += f", [artist study]({study})"
-    lines.append(f"**Records:** {record_links}")
+    lines.append(f"**Documentation:** {record_links}")
     outside = [f"[{label}]({url})" for label, url, _cls in entry["sources"]]
     lines += ["", "Sources: token metadata" + ("; " + "; ".join(outside) if outside else "") + "."]
     return "\n".join(lines) + "\n"

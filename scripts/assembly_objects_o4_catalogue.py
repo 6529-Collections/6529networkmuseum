@@ -241,8 +241,8 @@ WORKS: dict[int, dict] = {
             "A woman sits on a draped stool, turned from the camera, her face in profile and in shadow. Her dark hair falls "
             "in one long wave past her shoulders and the seat, almost to the floor. The low studio light catches the "
             "texture of the hair more than any feature of her face, and the grey ground leaves nothing else to look at. "
-            "The work is titled *Luna* and comes from a group of tokens issued as *A Portrait Study of Hair*. The length "
-            "of the hair sets the composition, running the full height of the seated figure."
+            "*Luna* belongs to *A Portrait Study of Hair*, a group of portraits issued together. The length of the hair "
+            "sets the composition, running the full height of the seated figure."
         ),
         "alt": (
             "A woman with very long, dark, wavy hair sits on a draped stool against a grey studio backdrop, seen from "
