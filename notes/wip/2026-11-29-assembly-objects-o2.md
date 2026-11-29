@@ -57,8 +57,9 @@ Catalogue text (titles, dates, media, labels, alt text) lives in `scripts/assemb
 ## Open
 
 - `ARTIST_CREATES_WORK` needs the ARTIST entities from batches B01, B02, B03, B05, B07, B09 and B10.
-- `.011`, `.012`, `.017`: the photographer behind Foundation account `0x269d…b55a7` is not identified; the
-  relations point to the reserved `6529NM-ART-0194` until batch B10 settles it.
+- `.011`, `.012`, `.017` are Amy Woodward's (`6529NM-ART-0180`, batch B09): her Foundation profile, archived on
+  9 June 2023, names the issuing account `0x269D…55a7`, and her post of 15 October 2021 (archived) quotes it. The
+  reserved `6529NM-ART-0194` is not used.
 - Subjects for the media stream to weigh when sizing derivatives: children in `.017`, `.018`, `.020`, `.038`;
   adult nudity in `.012`, `.013`, `.014`, `.035`.
 - Independent review of every record.

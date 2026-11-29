@@ -268,8 +268,7 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
     title = str(work["title"])
     date = work["date"]  # type: ignore[assignment]
     artist_name = str(artist["name"])
-    unidentified = work["artist_key"] == catalogue.UNIDENTIFIED
-    creator_name = artist_name if not unidentified else f"Unidentified photographer (Foundation account {reading['token_creator']})"
+    creator_name = artist_name
     date_display = str(date["display"])  # type: ignore[index]
     credit = f"{artist_name}, {title}, {date_display}{'' if date_display.endswith('.') else '.'} The Assembly Collection, gift of punk6529, 2026."
     medium = f"{work['medium']}, {pixels(media)}"
@@ -279,8 +278,7 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
 
     # ---------------------------------------------------------------- rights
     holder = (
-        f"Copyright: {artist_name}." if not unidentified
-        else f"Copyright: the photographer who issued the token from Foundation account {reading['token_creator']}, not yet identified."
+        f"Copyright: {artist_name}."
     )
     licence = "The token metadata names no licence."
     gaa_quote = "The gift transferred the token; the gift acceptance authorization records that it does not transfer copyright."
@@ -345,7 +343,7 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
     }
 
     # ------------------------------------------------------------ technical
-    documentation = "amber" if unidentified else "green"
+    documentation = "green"
     assessments = {
         "contract": "amber",
         "dependencies": "amber",
@@ -430,7 +428,11 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
             "claim_type": "onchain_token_creator",
             "evidence_class": "A",
             "preferred_name": creator_name,
-            "source_refs": ["evidence/assembly-collection-objects-o2/summary.json", PROPOSAL_ID],
+            "source_refs": [
+                "evidence/assembly-collection-objects-o2/summary.json",
+                PROPOSAL_ID,
+                *(catalogue.WOODWARD_SOURCES if work["artist_key"] == "amy-woodward" else []),
+            ],
         }
     else:
         artist_claim = {
@@ -440,8 +442,6 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
             "source_refs": ["evidence/assembly-collection-objects-o2/summary.json", PROPOSAL_ID],
         }
     uncertainties = []
-    if unidentified:
-        uncertainties.append(f"The photographer who issued the token from Foundation account {reading['token_creator']} is not identified.")
     if date["status"] == "not_established":  # type: ignore[index]
         uncertainties.append("No source states when the photograph was made; the token was minted on " + long_date(mint["block_time"]) + ".")
     uncertainties.append(
@@ -555,7 +555,8 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
     contract_name = "Foundation" if reading["contract"] == FOUNDATION else "Quantum Art"
     sources = [f"[token metadata]({reading['token_uri']})"]
     for label, path in work.get("sources", []):  # type: ignore[union-attr]
-        sources.append(f"[{label[0].lower() + label[1:]}]({blob(str(path))})")
+        target = str(path) if str(path).startswith("https://") else blob(str(path))
+        sources.append(f"[{label[0].lower() + label[1:] if label.startswith('Gift') else label}]({target})")
     entry_lines = [
         f"# {title}",
         "",

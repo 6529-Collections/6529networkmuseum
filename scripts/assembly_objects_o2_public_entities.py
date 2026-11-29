@@ -57,7 +57,7 @@ CUSTODY = "evidence/assembly-collection-custody/summary.json"
 # REL 1750-1999 is batch O2's block; the media stream keeps 1940-1999.
 RELATION_BASE = {"ARTIST_CREATES_WORK": 1750, "ACCESSION_ADMITS_WORK": 1790, "COLLECTION_CONTAINS_WORK": 1830}
 ID_MAP_ARTISTS = {
-    "unidentified-foundation-creator": "6529NM-ART-0194",
+    "amy-woodward": "6529NM-ART-0180",
     "summer-wagner": "6529NM-ART-0105",
     "chadwick-tyler": "6529NM-ART-0192",
     "diana-sinclair": "6529NM-ART-0161",

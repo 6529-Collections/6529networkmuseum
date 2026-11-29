@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x35bc3d33cef52fd21a9c4627eff4f109740cc50e6059e0e62435152a6656cf08"
+      "digest": "0xfe3c3f2ac5d7b7fa391ecdb5546201d906f807dc56aff7121f0ba118847da75d"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -23,10 +23,12 @@
     "artist": {
       "claim_type": "onchain_token_creator",
       "evidence_class": "A",
-      "preferred_name": "Unidentified photographer (Foundation account 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7)",
+      "preferred_name": "Amy Woodward",
       "source_refs": [
         "evidence/assembly-collection-objects-o2/summary.json",
-        "6529NM-PG-2026-004"
+        "6529NM-PG-2026-004",
+        "https://web.archive.org/web/20230609182633/https://foundation.app/0x269D94E3EaE94b5845971d1e2699E8e7b7BD55a7",
+        "https://web.archive.org/web/20211015024112/https://twitter.com/amy___woodward/status/1448841338565238786"
       ]
     },
     "chain_identity": {
@@ -49,7 +51,7 @@
     "condition": {
       "behavior": "not_applicable",
       "dependencies": "amber",
-      "documentation": "amber",
+      "documentation": "green",
       "metadata": "amber",
       "method": "Condition check 6529NM.2026.007.COND.017.",
       "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Foundation's site shows a closure notice dated 27 April 2026 (status 200, title \"Foundation is offline\", read 29 November 2026). The contract stays on Ethereum and the metadata and media stay on IPFS, independent of the site.",
@@ -65,11 +67,11 @@
       "role": "constructor"
     },
     "created_at": "2026-11-29T14:30:00.000Z",
-    "creator": "Unidentified photographer (Foundation account 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7)",
-    "credit_line": "Unidentified photographer, Tani and her daughters, n.d. The Assembly Collection, gift of punk6529, 2026.",
+    "creator": "Amy Woodward",
+    "credit_line": "Amy Woodward, Tani and her daughters, n.d. The Assembly Collection, gift of punk6529, 2026.",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Unidentified photographer, Tani and her daughters, n.d. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Amy Woodward, Tani and her daughters, n.d. The Assembly Collection, gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
       "status": "ready"
@@ -88,7 +90,7 @@
     },
     "object_id": "6529NM.2026.007.017",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:a479d50e21c38b96ab1e331bdf74ee841a9f7430feec7784eaf50acbf476f58c",
+    "payload_sha256": "sha256:4b9170a122d110d68531f8993266ac647c0998d331389c69d3a22100114f1cab",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",
@@ -230,7 +232,6 @@
       "transfer_transaction": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384"
     },
     "uncertainties": [
-      "The photographer who issued the token from Foundation account 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7 is not identified.",
       "No source states when the photograph was made; the token was minted on 22 August 2021.",
       "The proxy admin can replace the contract's code."
     ],

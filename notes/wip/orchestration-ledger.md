@@ -4241,6 +4241,6 @@ now have object, technical and condition, and rights records, object entries wit
 entities `6529NM-W-0110`–`W-0123` and `W-0127`–`W-0143`, accessioned under `6529NM-ACC-2026-007`. The evidence
 package `evidence/assembly-collection-objects-o2/` holds the chain reads at finalized block 26,521,347, the 31
 metadata documents from IPFS, the 31 mint logs and the media hashes. The batch creates `6529NM-ACC-ENT-0006`, which
-the other object batches extend. Open: the artist entities from batches B01–B10, the photographer behind Foundation
-account `0x269d…b55a7` (`.011`, `.012`, `.017`), and independent review. Ledger:
+the other object batches extend. Objects `.011`, `.012` and `.017` are Amy Woodward's. Open: the artist entities from batches B01–B10 and
+independent review. Ledger:
 `notes/wip/2026-11-29-assembly-objects-o2.md`.

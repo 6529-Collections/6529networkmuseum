@@ -19,7 +19,13 @@ from __future__ import annotations
 PROPOSAL_ARTISTS = "records/proposed-gifts/6529NM-PG-2026-004/public/wave-storm/02-artists-and-groups.md"
 PROPOSAL_MOVING_IMAGES = "records/proposed-gifts/6529NM-PG-2026-004/public/wave-storm/03-documentary-archives-and-moving-images.md"
 
-UNIDENTIFIED = "unidentified-foundation-creator"
+# Foundation account 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7, which issued
+# .011, .012 and .017, is Amy Woodward's: her Foundation profile names that
+# account (archived 9 June 2023), and her post of 15 October 2021 quotes it.
+WOODWARD_SOURCES = [
+    "https://web.archive.org/web/20230609182633/https://foundation.app/0x269D94E3EaE94b5845971d1e2699E8e7b7BD55a7",
+    "https://web.archive.org/web/20211015024112/https://twitter.com/amy___woodward/status/1448841338565238786",
+]
 
 
 def _date(display: str | None, earliest: str | None = None, latest: str | None = None, basis: str | None = None, status: str = "established") -> dict[str, object]:
@@ -30,7 +36,7 @@ def _date(display: str | None, earliest: str | None = None, latest: str | None =
 
 WORKS: dict[int, dict[str, object]] = {
     11: {
-        "artist_key": UNIDENTIFIED,
+        "artist_key": "amy-woodward",
         "title": "Nymphaeaceae #1",
         "series": None,
         "date": _date(None),
@@ -39,17 +45,18 @@ WORKS: dict[int, dict[str, object]] = {
             "Water lilies float on a dark pond. Their broad pads, green mottled with rust, crowd the lower left of "
             "the frame, and a single closed bud, white streaked with orange, rises among them. The rest of the "
             "picture is water, black and still, holding broken reflections of the trees above. The title names the "
-            "water-lily family. The photograph was issued on Foundation as a single edition. *J in the shower #2* and "
-            "*Tani and her daughters*, also in the Assembly Collection, come from the same photographer."
+            "water-lily family. Woodward, a photographer from Australia, issued it on Foundation as a single edition. "
+            "*J in the shower #2* and *Tani and her daughters*, also hers, came to the Museum with it in the Assembly "
+            "Collection."
         ),
         "alt": (
             "Green lily pads mottled with rust float on dark water in the lower left, with one closed white-and-orange "
             "bud among them; the upper part of the frame is black water with faint reflections of trees."
         ),
-        "sources": [],
+        "sources": [("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
     },
     12: {
-        "artist_key": UNIDENTIFIED,
+        "artist_key": "amy-woodward",
         "title": "J in the shower #2",
         "series": None,
         "date": _date(None),
@@ -57,15 +64,15 @@ WORKS: dict[int, dict[str, object]] = {
         "label": (
             "A nude figure stands behind the hammered glass of a shower door. The glass breaks the body into soft, "
             "pebbled patches of pink and tan; dark curls frame the head, and a spot of red marks the mouth. Posture "
-            "and the warmth of skin come through the glass while every detail dissolves. The photograph treats a "
-            "private, daily moment as a study in concealment. It comes from the same photographer as *Nymphaeaceae "
-            "#1* and *Tani and her daughters*, also in the Assembly Collection."
+            "and the warmth of skin come through the glass while every detail dissolves. Woodward treats a private, "
+            "daily moment as a study in concealment. The Assembly Collection also holds her *Nymphaeaceae #1* and "
+            "*Tani and her daughters*."
         ),
         "alt": (
             "A nude figure with dark curly hair, seen through textured shower glass that breaks the body into blurred "
             "pink and tan patches; a touch of red marks the lips."
         ),
-        "sources": [],
+        "sources": [("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
     },
     13: {
         "artist_key": "summer-wagner",
@@ -148,7 +155,7 @@ WORKS: dict[int, dict[str, object]] = {
         "sources": [],
     },
     17: {
-        "artist_key": UNIDENTIFIED,
+        "artist_key": "amy-woodward",
         "title": "Tani and her daughters",
         "series": None,
         "date": _date(None),
@@ -157,14 +164,14 @@ WORKS: dict[int, dict[str, object]] = {
             "In a dark garden, a woman in a loose white blouse sits on a chair with her daughters wrapped around her. "
             "A curly-haired child on her lap presses close, another girl leans in from behind, and their hair hides "
             "every face. Sunlight falls through the leaves in patches, and orange cosmos flowers rise on long stems "
-            "in the foreground. The caption reads \"Tani and her daughters, in the flowers,\" and the photographer "
-            "names early motherhood and \"the whirring visual hum of domesticity\" as the subjects of the work."
+            "in the foreground. Woodward's caption reads \"Tani and her daughters, in the flowers,\" and she names "
+            "early motherhood and \"the whirring visual hum of domesticity\" as the subjects of her work."
         ),
         "alt": (
             "A woman in a white blouse sits in a shaded garden holding two young girls close, their faces hidden in "
             "each other's hair; the younger child sits on her lap, and orange flowers rise in the foreground."
         ),
-        "sources": [],
+        "sources": [("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
     },
     18: {
         "artist_key": "chadwick-tyler",
@@ -638,7 +645,7 @@ WORKS: dict[int, dict[str, object]] = {
 
 
 ARTISTS: dict[str, dict[str, str | None]] = {
-    UNIDENTIFIED: {"name": "Unidentified photographer", "id_map_key": "foundation-creator-0x269d"},
+    "amy-woodward": {"name": "Amy Woodward", "id_map_key": "amy-woodward"},
     "summer-wagner": {"name": "Summer Wagner", "id_map_key": "summer-wagner"},
     "chadwick-tyler": {"name": "Chadwick Tyler", "id_map_key": "chadwick-tyler"},
     "diana-sinclair": {"name": "Diana Sinclair", "id_map_key": "diana-sinclair"},

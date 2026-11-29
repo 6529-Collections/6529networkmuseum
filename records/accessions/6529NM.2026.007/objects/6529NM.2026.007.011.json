@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xebe19baefc0676158c54359d0703f3256cb0794a10b48b9be45b3902a2f32671"
+      "digest": "0x52d14b9180754e6760a02487f51c9b32c93b898d38963a6da1d3b64eb15f4bfe"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -23,10 +23,12 @@
     "artist": {
       "claim_type": "onchain_token_creator",
       "evidence_class": "A",
-      "preferred_name": "Unidentified photographer (Foundation account 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7)",
+      "preferred_name": "Amy Woodward",
       "source_refs": [
         "evidence/assembly-collection-objects-o2/summary.json",
-        "6529NM-PG-2026-004"
+        "6529NM-PG-2026-004",
+        "https://web.archive.org/web/20230609182633/https://foundation.app/0x269D94E3EaE94b5845971d1e2699E8e7b7BD55a7",
+        "https://web.archive.org/web/20211015024112/https://twitter.com/amy___woodward/status/1448841338565238786"
       ]
     },
     "chain_identity": {
@@ -49,7 +51,7 @@
     "condition": {
       "behavior": "not_applicable",
       "dependencies": "amber",
-      "documentation": "amber",
+      "documentation": "green",
       "metadata": "amber",
       "method": "Condition check 6529NM.2026.007.COND.011.",
       "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Foundation's site shows a closure notice dated 27 April 2026 (status 200, title \"Foundation is offline\", read 29 November 2026). The contract stays on Ethereum and the metadata and media stay on IPFS, independent of the site.",
@@ -65,11 +67,11 @@
       "role": "constructor"
     },
     "created_at": "2026-11-29T14:30:00.000Z",
-    "creator": "Unidentified photographer (Foundation account 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7)",
-    "credit_line": "Unidentified photographer, Nymphaeaceae #1, n.d. The Assembly Collection, gift of punk6529, 2026.",
+    "creator": "Amy Woodward",
+    "credit_line": "Amy Woodward, Nymphaeaceae #1, n.d. The Assembly Collection, gift of punk6529, 2026.",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Unidentified photographer, Nymphaeaceae #1, n.d. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Amy Woodward, Nymphaeaceae #1, n.d. The Assembly Collection, gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
       "status": "ready"
@@ -88,7 +90,7 @@
     },
     "object_id": "6529NM.2026.007.011",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:d3c4e40e6ec95a82449579811185b7927c888cb9b7ca1c2cdd31123cd0d4c2b3",
+    "payload_sha256": "sha256:99b5d62a2444dfba1631d84a213840954c7b382aa07c785cc3ce1482c68db8d7",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",
@@ -230,7 +232,6 @@
       "transfer_transaction": "0xc2a92ad25249754b9a3a0fdec4557792c140254969925c79e9923a88aa3524b9"
     },
     "uncertainties": [
-      "The photographer who issued the token from Foundation account 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7 is not identified.",
       "No source states when the photograph was made; the token was minted on 12 December 2021.",
       "The proxy admin can replace the contract's code."
     ],
