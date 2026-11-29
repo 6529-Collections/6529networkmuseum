@@ -871,22 +871,12 @@ def build_manifest(results: dict[int, dict[str, Any]], generated_at: str, actor_
             "overwrite_policy": "fail if an existing key does not contain the declared bytes",
         },
         "rights_boundary": {
-            "status": (
-                "The Museum displays every work it holds (RIGHTS.md, Display of the collection). Each work's "
-                "rights record states its copyright holder and its licence or platform terms."
-            ),
-            "source_originals": (
-                "Each work's token media stays the recorded source; these files are display copies made from it."
-            ),
+            "status": "Copyright as stated in each work's record",
+            "source_originals": "Each image is made from the media the work's token names; a video work is shown by its first frame.",
             "technical_transformation": (
-                "Proportion-preserving resize, sRGB conversion and WebP compression. A video work is shown by its "
-                "first frame and plays from its token media. No crop, watermark, retouching or other change to "
-                "the picture."
+                "Resized in proportion, converted to sRGB and saved as WebP; the picture is otherwise unchanged."
             ),
-            "no_general_reuse": (
-                "These display copies carry no download, commercial, derivative, licensing or AI-training "
-                "permission; reuse follows each work's rights record."
-            ),
+            "no_general_reuse": "Reuse of an image follows the copyright and terms in the work's record.",
         },
         "items": [manifest_item(row, ids[row["schedule_number"]], results[row["schedule_number"]]) for row in rows],
     }

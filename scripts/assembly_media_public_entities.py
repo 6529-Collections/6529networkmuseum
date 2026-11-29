@@ -36,6 +36,7 @@ DISPLAY_AFFORDANCES = [
 ]
 VIDEO_AFFORDANCES = ["alt_text", "play", "open_token_source", "copy_citation"]
 BOOK_AFFORDANCES = ["open_token_source", "copy_citation"]
+CREDIT_LINE = "The Assembly Collection, Gift of punk6529, 2026."
 CONTENT_ADDRESSED = ("ipfs://", "ar://", "https://arweave.net/")
 
 
@@ -137,7 +138,8 @@ def add_records(m, records, relation_indexes, used_relation_keys, review_argumen
             for creator in work_payload.get("profile", {}).get("creator_entity_ids", [])
             if f"records/entities/{creator}.json" in records
         ]
-        credit = f"{' and '.join(creators)}, {title}" if creators else title
+        named = f"{' and '.join(creators)}, {title}" if creators else title
+        credit = f"{named}. {CREDIT_LINE}"
         rights_ev = [ev("Work rights record", rights_path, "B"), rule_ev]
         alt = item["presentation"]["alt_text"]
         alt_ev = [ev("Object entry alt text", entry_path, "B")]
@@ -164,7 +166,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, review_argumen
             alt,
             "provided",
             work,
-            f"{credit}. Museum display image.",
+            credit,
             "cleared_with_conditions",
             "retrieved",
             refs,
@@ -192,8 +194,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, review_argumen
             accessibility_evidence_refs=alt_ev,
         )
         display_profile["media"]["rights"]["notes"] = (
-            "The Museum displays every work it holds (RIGHTS.md, Display of the collection). The work's rights "
-            "record states copyright and terms; reuse follows it."
+            "The work's rights record states its copyright holder and any licence or platform terms."
         )
         display_id = bound(number, "display", row["display_media_entity_id"])
         media_entity(display_id, f"{title}: display image", display_profile, refs, [manifest_ev, sources_ev])
@@ -240,7 +241,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, review_argumen
                 accessibility,
                 "provided" if accessibility else "not_applicable",
                 work,
-                f"{credit}. Token media.",
+                credit,
                 "cleared_with_conditions",
                 "retrieved" if addressed else "mutable_external",
                 refs,
