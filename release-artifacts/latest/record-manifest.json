@@ -1842,8 +1842,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/series/magnum-photos-75-assembly.md",
-      "sha256": "sha256:59634fef9aa36a037a901448a0e66e7cba7c6d96d5b5a9b07a0e6b3217f58e46",
-      "size": 5169
+      "sha256": "sha256:05284dec3a65e93ca4756c9edf0f7d3dfad5a3059a59d05eabbb9b1e555b9a7e",
+      "size": 5195
     },
     {
       "byte_mode": "lf-normalized",
@@ -4839,11 +4839,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x48852b4c5a20addef666025120857195d66a024024a66009a6c48ad68ff1742b"
+        "digest": "0x74d8a21469b6b19b7b31cb7ca0fd018bb6062d7107ab4227b56e2bb9ba93fa90"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:5240ed44bbca17110a355d78788a8ceefe556e61208d2eda98bea59edd9587ba",
-      "size": 5194591
+      "sha256": "sha256:6f5e1b7412a1a8071b04cabd6577b1b8db50cb460292ef638d399c4f9f3f6f62",
+      "size": 5194617
     },
     {
       "byte_mode": "lf-normalized",
@@ -9057,9 +9057,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x62c96e55a6eb91132cfe6639607f050e252eff1219a6d3ff159f44cb0939d725"
+    "digest": "0x28e8e7b918973821d64d6a379c92827720cba7e66b75aa19e4a63ba5039459c5"
   },
-  "manifest_sha256": "sha256:4af66eabe00d3358064a13ff6d00514d48ebf672c1a521b5db8e9b7770eea001",
+  "manifest_sha256": "sha256:a9dc3425fed40b54c60c8a63af67bb303e30b176cc33fe5512b5500137ee9c5b",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

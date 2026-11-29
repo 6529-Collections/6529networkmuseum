@@ -4,7 +4,7 @@ The five *Magnum Photos 75* photographs in the Assembly Collection widen the Mus
 
 ## The first curation
 
-Magnum Photos made *Magnum Photos 75* in 2022 as its first NFT collection, released to coincide with the agency's seventy-fifth anniversary. Each drop was chosen in dialogue with a picture editor, and the collection, in Magnum's words, "brings together works by 76 photographers taken across seven decades." Cartagena made the first selection. He wrote that he looked for "the ingredients that make certain images stand out from the rest."
+Magnum Photos made *Magnum Photos 75* in 2022 as its first NFT collection, released to coincide with the agency's seventy-fifth anniversary. Magnum curated its drops in dialogue with three picture editors from around the world, and the collection, in its words, "brings together works by 76 photographers taken across seven decades." Cartagena made the first selection. He wrote that he looked for "the ingredients that make certain images stand out from the rest."
 
 The Museum already held five photographs from the project, acquired in August 2026 as *Conflict at Its Edges*: Moisés Saman's photograph from Tripoli in 2011, from the first curation, and four from the second, by David Seymour, Larry Towell, Micha Bar-Am and Lorenzo Meloni. The Assembly five bring the Museum's holdings of the project to ten, six of them from Cartagena's selection. The earlier group reads through borders and armed conflict. The new one adds a religious ceremony, an embrace between friends, a portrait on an escalator, a wall seen from open ground and a May Day protest.
 
