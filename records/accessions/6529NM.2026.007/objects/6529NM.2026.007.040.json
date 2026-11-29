@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe060c7d2b0a244c885b398c2fa7e88b9b2e33bf9c150d23ad7304d0b416226d1"
+      "digest": "0xa215856e25c5f808664c3bc7ed162a92f0cca4b1ae2041c3c9486529918cbff3"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.040",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:2fc3ca828c86003870b1e12e014a6e1b022cb6557e447fd3e7ba9a78b1454502",
+    "payload_sha256": "sha256:8caa4fc46c2b1f87fe91aa031739c4aaac08221135f35468c5099048801c8ad6",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",
@@ -218,9 +218,9 @@
     "subject_id": "6529NM.2026.007.040",
     "title": "Charlie Romanofski",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520458,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x46658820c6ac825decdc673adead5bad8f9c83a310b21eb8f750b0ab5efa8d4f"
+      "digest": "0xe1ce4522b6dd466691e4429a47a0e078e26cf1af2f09c5804ea130e65247f067"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.013",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:86f2b9077a82eb60e6648eabe2500bbce1e632ded017889c7c25d8f8c356a5ed",
+    "payload_sha256": "sha256:0d33d03dde6d30a0c190e5a71007b42f9e90d5fc428f6f4336e54d9c19ced93e",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",
@@ -218,9 +218,9 @@
     "subject_id": "6529NM.2026.007.013",
     "title": "Druid's Prayer #1",
     "title_binding": {
-      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520121,
-      "bound_at": "2026-11-29T14:08:11.816Z",
+      "bound_at": "2026-11-29T14:01:59Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
       "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

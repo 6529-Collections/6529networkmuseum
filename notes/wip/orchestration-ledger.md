@@ -4233,28 +4233,6 @@ their historical Wave images, and the Vera Molnár still lacks zoom and
 full-screen. Both need regenerated entity records through the reviewed
 publication flow (candidate, independent review, catalog activation).
 
-### 2026-11-29 14:15 UTC - Assembly Collection accession
-
-Lot `6529NM.2026.007`, The Assembly Collection, Gift of punk6529: 160 tokens selected by Wave proposal 1623969
-(decided 6 November 2026, record `6529NM-GOV-1623969`) and received in 48 transactions on 29 November 2026. The change
-records the Wave readback (`6529NM-WAVE-OBS-2026-11-29-004`, proposal `6529NM-PG-2026-004`), formal acceptance
-(`6529NM.2026.007.GAA-01`), custody for all 160 tokens at finalized block 26,521,091, the Deed of Gift signed by the
-donor address and verified at 14:08:11 UTC, and accession certificate `6529NM-ACC-2026-007` with one executed title
-binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
-records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
-independent review is open.
-
-### 2026-11-29 - Assembly objects, batch O2 (Foundation and Quantum Art)
-
-Thirty-one works of lot `6529NM.2026.007`, objects `.011`–`.024` on Foundation and `.028`–`.044` on Quantum Art,
-now have object, technical and condition, and rights records, object entries with labels and alt text, and Work
-entities `6529NM-W-0110`–`W-0123` and `W-0127`–`W-0143`, accessioned under `6529NM-ACC-2026-007`. The evidence
-package `evidence/assembly-collection-objects-o2/` holds the chain reads at finalized block 26,521,347, the 31
-metadata documents from IPFS, the 31 mint logs and the media hashes. The batch creates `6529NM-ACC-ENT-0006`, which
-the other object batches extend. Objects `.011`, `.012` and `.017` are Amy Woodward's. Open: the artist entities from batches B01–B10 and
-independent review. Ledger:
-`notes/wip/2026-11-29-assembly-objects-o2.md`.
-
 ### 2026-11-29 - donor Deed of Gift recorded for lots .001-.003
 
 punk6529 signed a Deed of Gift on 29 November 2026 from
@@ -4293,3 +4271,25 @@ Added `docs/catalogue-model.md` on punk6529's direction. It replaces the primary
 of `docs/public-information-architecture.md` when the site adopts it, and maps the ontology's source entity
 types onto ten public kinds. No record, route or frontend changed. Open: the Getty AAT terms that classify
 acquisition and series sets in release 3; merging the separate ART and AGT records for one person.
+
+### 2026-11-29 14:15 UTC - Assembly Collection accession
+
+Lot `6529NM.2026.007`, The Assembly Collection, Gift of punk6529: 160 tokens selected by Wave proposal 1623969
+(decided 6 November 2026, record `6529NM-GOV-1623969`) and received in 48 transactions on 29 November 2026. The change
+records the Wave readback (`6529NM-WAVE-OBS-2026-11-29-004`, proposal `6529NM-PG-2026-004`), formal acceptance
+(`6529NM.2026.007.GAA-01`), custody for all 160 tokens at finalized block 26,521,091, the Deed of Gift signed by the
+donor address (`6529NM-DEED-2026-11-29-01`, verified at 14:01:59 UTC), and accession certificate `6529NM-ACC-2026-007` with one executed title
+binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
+records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
+independent review is open.
+
+### 2026-11-29 - Assembly objects, batch O2 (Foundation and Quantum Art)
+
+Thirty-one works of lot `6529NM.2026.007`, objects `.011`–`.024` on Foundation and `.028`–`.044` on Quantum Art,
+now have object, technical and condition, and rights records, object entries with labels and alt text, and Work
+entities `6529NM-W-0110`–`W-0123` and `W-0127`–`W-0143`, accessioned under `6529NM-ACC-2026-007`. The evidence
+package `evidence/assembly-collection-objects-o2/` holds the chain reads at finalized block 26,521,347, the 31
+metadata documents from IPFS, the 31 mint logs and the media hashes. The batch creates `6529NM-ACC-ENT-0006`, which
+the other object batches extend. Objects `.011`, `.012` and `.017` are Amy Woodward's. Open: the artist entities from batches B01–B10 and
+independent review. Ledger:
+`notes/wip/2026-11-29-assembly-objects-o2.md`.

@@ -654,15 +654,6 @@ affordances, and add zoom and full-screen viewing to the Vera Molnár still.
 These change reviewed entity records and go through the publication review
 flow.
 
-## 2026-11-29 - The Assembly Collection accession
-
-Lot `6529NM.2026.007` holds 160 tokens, received, formally accepted and accessioned on 29 November 2026. Title passes
-by the donor's Deed of Gift (`6529NM.2026.007.TITLE-01`), signed from the delivering address and bound to each of the
-160 transfers in certificate `6529NM-ACC-2026-007`; the verification is in `evidence/deed-of-gift-2026-11-29`, which
-covers lots `.001`, `.002`, `.003`, `.005` and `.007`. Open gates, in order: object, technical and rights records for
-each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
-`notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
-
 ## 2026-11-29 — Donor Deed of Gift for the earlier gifts
 
 On 29 November 2026 punk6529 signed a Deed of Gift for himself and as
@@ -686,3 +677,12 @@ acquisition and work state tracks with their evidence, the mapping to 6529 Prove
 and the website's navigation, page addresses, structured data and language gate. Order: bring the record
 current, publish release 3 from the mapping, rebuild the site on the ten kinds within the 6529.io release
 windows, then enforce the state model in the validator.
+
+## 2026-11-29 - The Assembly Collection accession
+
+Lot `6529NM.2026.007` holds 160 tokens, received, formally accepted and accessioned on 29 November 2026. Title passes
+by the donor's Deed of Gift (`6529NM.2026.007.TITLE-01`), signed from the delivering address and bound to each of the
+160 transfers in certificate `6529NM-ACC-2026-007`; the deed is the shared instrument `6529NM-DEED-2026-11-29-01` in
+`evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/`. Open gates, in order: object, technical and rights records for
+each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
+`notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
