@@ -1,0 +1,1258 @@
+{
+  "evidence_id": "6529NM-EVID-AP02-2026-11-29",
+  "program_id": "6529NM-AP-02",
+  "observed_at": "2026-11-29T13:32:39Z",
+  "network": "Ethereum mainnet",
+  "observation_block": {
+    "number": 26521155,
+    "hash": "0x84138ebf1d339957de0b4d6bf659693812ca683c90a5138fe4369df05576513b",
+    "timestamp": "2026-11-29T13:17:11Z",
+    "tag": "finalized"
+  },
+  "museum_address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+  "funding_card": {
+    "collection": "The Memes by 6529",
+    "contract": "0x33fd426905f149f8376e227d0c9d3340aad17af1",
+    "token_id": 551,
+    "name": "Permanent Pepe",
+    "mint_date": "2026-09-21T08:59:35.000Z",
+    "supply": 328,
+    "mint_price_eth": 0.06529
+  },
+  "proceeds_receipt": {
+    "tx_hash": "0x7c4eb40b8d09964e4f49886334edc2cd86b361329361c71276741063fe0fc519",
+    "block_number": 26039471,
+    "block_timestamp": "2026-09-23T10:05:23Z",
+    "from": "0x4b76837f8d8ad0a28590d06e53dcd44b6b7d4554",
+    "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+    "value_eth": "7.63893",
+    "status": "0x1"
+  },
+  "transfer_to_purchasing_address": {
+    "tx_hash": "0x38d7588dbac7e70d432fa85d1ba3461d39bc9b203c8135edb4668e1710d6a7be",
+    "block_number": 26316991,
+    "block_timestamp": "2026-11-01T02:40:47Z",
+    "submitted_by": "0xf5d60f1ad8b6d0343e0fce3f4ccb0a74204a0e93",
+    "status": "0x1",
+    "safe_executions_in_batch": [
+      {
+        "to": "0x6a63606c43de45ffa870610afe973235f29b83fc",
+        "value_eth": "7.63893",
+        "operation": 0,
+        "function": "transfer"
+      },
+      {
+        "to": "0x33fd426905f149f8376e227d0c9d3340aad17af1",
+        "value_eth": "0",
+        "operation": 0,
+        "function": "safeTransferFrom(address,address,uint256,uint256,bytes)",
+        "token_to": "0xcce5ad053b8a02c2ecaa8c00412ef9915339542f",
+        "token_id": 550,
+        "amount": 19
+      }
+    ]
+  },
+  "purchasing_address": "0x6a63606c43de45ffa870610afe973235f29b83fc",
+  "purchasing_address_balances_at_observation": {
+    "eth": "1.761264480402945805",
+    "weth": "1.915"
+  },
+  "museum_safe_eth_at_observation": "0.287101911687069084",
+  "emblem_vault_contract": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+  "purchases": [
+    {
+      "vault_title": "GOXPEPE | Series 1 Card 2",
+      "token_id": "88014535478221103049272765760467208581243947240286042494246635791679446985791",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/88014535478221103049272765760467208581243947240286042494246635791679446985791",
+      "received_at": "2026-11-02T03:48:23Z",
+      "receipt_tx_hash": "0x54d3f9fc4c1d9316f0126434e5c8f5ecb7c183450946c9f89c3374e749f79295",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "0.25",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "EARTHPEPE | Series 12 Card 7",
+      "token_id": "12200523807965217972205863829162252532238855956313076976290952019500205725116",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/12200523807965217972205863829162252532238855956313076976290952019500205725116",
+      "received_at": "2026-11-14T02:55:23Z",
+      "receipt_tx_hash": "0xd9b4780bb96c4f0dc3dff99088892514a543ec8ab97c98813a3308647708ddcd",
+      "paid_eth": "0.0099",
+      "paid_weth_incl_fees": "0",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "MONALISAPEPE | Series 4 Card 20",
+      "token_id": "81630319338534428322244328321266703106409569697894088230299324889595690548819",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/81630319338534428322244328321266703106409569697894088230299324889595690548819",
+      "received_at": "2026-11-14T02:56:47Z",
+      "receipt_tx_hash": "0x16d2e567e55c09c2358a8509cd11f5f50beaa01841e031d6758d8fafc5efe5f0",
+      "paid_eth": "0.15",
+      "paid_weth_incl_fees": "0",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "PEPEBOY | Series 1 Card 27",
+      "token_id": "105425261692943138469437170068249094775887003556715738575067742749288291971173",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/105425261692943138469437170068249094775887003556715738575067742749288291971173",
+      "received_at": "2026-11-14T03:03:47Z",
+      "receipt_tx_hash": "0xdc4895166fa3d3f82a1c4e8d659d59a0b98df8be6a88a54b3b883807a1a29151",
+      "paid_eth": "0.05",
+      "paid_weth_incl_fees": "0",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "SHITCOINCARD | Series 1 Card 3",
+      "token_id": "46933368577494822953705031965568275248625533550483267223705765649439017926126",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/46933368577494822953705031965568275248625533550483267223705765649439017926126",
+      "received_at": "2026-11-14T03:42:35Z",
+      "receipt_tx_hash": "0x68cbe3b33f3debca7df865ec1f40c31f12ac38680e65eeb8ab6efef8176b70cd",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "0.1",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "EINSTEINPEPE | Series 3 Card 14",
+      "token_id": "33107457242144910218328978840562043211127365702818514518240125997539158134901",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/33107457242144910218328978840562043211127365702818514518240125997539158134901",
+      "received_at": "2026-11-14T06:09:47Z",
+      "receipt_tx_hash": "0x429d3906cbf72a98a1edb104f8c27b188f1cff830aef51b0fb419e70a6cd052d",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "1",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "DAOPEPEHACK | Series 1 Card 22",
+      "token_id": "46636766373358559570065079847177393099489583799485056645638803400945664683016",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/46636766373358559570065079847177393099489583799485056645638803400945664683016",
+      "received_at": "2026-11-14T08:26:23Z",
+      "receipt_tx_hash": "0x4b9543eb5047725cb4cd5c7669dde229c73af0d28d37dd29e043705d879b25b9",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "0.125",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "PEPEPEARL | Series 27 Card 25",
+      "token_id": "26435179062837234498192774682918990336524160459589740286407496683957895479890",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/26435179062837234498192774682918990336524160459589740286407496683957895479890",
+      "received_at": "2026-11-15T00:46:35Z",
+      "receipt_tx_hash": "0x94bf24cb3d668b19b9f3f19f45084bad4ed9e6445bf377c3dbfdeb84d039c2cd",
+      "paid_eth": "0.149",
+      "paid_weth_incl_fees": "0",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "LIBERTYPEPE | Series 21 Card 27",
+      "token_id": "5103716618502447108582733559827567372600071078079007931229627968348183081490",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/5103716618502447108582733559827567372600071078079007931229627968348183081490",
+      "received_at": "2026-11-15T00:53:11Z",
+      "receipt_tx_hash": "0xa64cfffc8d2d067b34d22ff9ffbfaafd0372b3ab4c3b9053b9211212fdd7296b",
+      "paid_eth": "0.0175",
+      "paid_weth_incl_fees": "0",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "GADSDENPEPE | Series 2 Card 43",
+      "token_id": "11884100418220852149035266519289725236771899000206172794280119159581590614330",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/11884100418220852149035266519289725236771899000206172794280119159581590614330",
+      "received_at": "2026-11-15T00:55:47Z",
+      "receipt_tx_hash": "0x659e39536f3d247b53ef5bc024224435297f9e01c070b766743fbfae6441e63f",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "0.05",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "PEPELCHTNSTN | Series 27 Card 26",
+      "token_id": "107187003253362817313459492035147849431161919287494265973272828878902518971012",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/107187003253362817313459492035147849431161919287494265973272828878902518971012",
+      "received_at": "2026-11-15T00:59:35Z",
+      "receipt_tx_hash": "0x1a6cfc81dace87e92722f6985e7af985660966a263ba8c9599373778ab538d26",
+      "paid_eth": "0.151",
+      "paid_weth_incl_fees": "0",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "GOTHICPEPE | Series 12 Card 15",
+      "token_id": "72912590835947014566199289098589153053550866634534734196153147757708366471977",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/72912590835947014566199289098589153053550866634534734196153147757708366471977",
+      "received_at": "2026-11-15T05:27:59Z",
+      "receipt_tx_hash": "0x421231ac9be7379fb8e82e32475864843644dd5bc74a22795be09f0efbf6ff44",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "0.1",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "BARRYPEPE | Series 2 Card 12",
+      "token_id": "13688910955988072284451341961708933844887396342641295495198908952367935025331",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/13688910955988072284451341961708933844887396342641295495198908952367935025331",
+      "received_at": "2026-11-15T08:43:35Z",
+      "receipt_tx_hash": "0xa0b71e885d728b87be38f0c0b12252ce687599790b3e8835c5e102d21349fee8",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "1",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "BOYSCLUBPEPE | Series 10 Card 2",
+      "token_id": "50549420760227010912463672764697174190830505445682309645269766015171940208988",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/50549420760227010912463672764697174190830505445682309645269766015171940208988",
+      "received_at": "2026-11-15T09:18:47Z",
+      "receipt_tx_hash": "0xf1cab3d44a4f5992734c2195ab1470e2cf1a6a9188e65a464648b300d1186330",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "0.15",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "KANDINSKYPEP | Series 24 Card 16",
+      "token_id": "59540617074096856545904088282850634831991200438468472497811031999420614520750",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/59540617074096856545904088282850634831991200438468472497811031999420614520750",
+      "received_at": "2026-11-15T10:57:35Z",
+      "receipt_tx_hash": "0xe4ffecc57feedb27f4ffc8a76784f0218e9ad611ba60efd9aa433dcaac3dab0e",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "0.3",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "STILLPEPE | Series 1 Card 10",
+      "token_id": "65091523294922889994298499940152816552603389132657318176141672944387250316997",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/65091523294922889994298499940152816552603389132657318176141672944387250316997",
+      "received_at": "2026-11-15T14:34:35Z",
+      "receipt_tx_hash": "0x203a44b1a80bb9d54f3c21413441f5b7d5271e355d0398762f2d8b7bea622fce",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "0.1",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "DEBATEPEPE | Series 1 Card 43",
+      "token_id": "109537279351385280215619391655923883639477017015555875907779058462910758156773",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/109537279351385280215619391655923883639477017015555875907779058462910758156773",
+      "received_at": "2026-11-25T04:34:47Z",
+      "receipt_tx_hash": "0x2e08cd6208880695f5a5a7ade50f7d93974a9cb9fc5d8a3eef60f32af3603398",
+      "paid_eth": "0.019",
+      "paid_weth_incl_fees": "0",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "GURUPEPE | Series 1 Card 14",
+      "token_id": "40686216781001759526133008747625926385653687818475982808362029286740647047635",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/40686216781001759526133008747625926385653687818475982808362029286740647047635",
+      "received_at": "2026-11-25T04:35:35Z",
+      "receipt_tx_hash": "0xff281144fabee16de693d8c9543bf0d879526ac387dde842f5c05e3b1b6ef05c",
+      "paid_eth": "0.025",
+      "paid_weth_incl_fees": "0",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "BANEPEPE | Series 1 Card 30",
+      "token_id": "73560007365330060493330970373703497531984544702360432858585716732871015784911",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/73560007365330060493330970373703497531984544702360432858585716732871015784911",
+      "received_at": "2026-11-25T04:35:47Z",
+      "receipt_tx_hash": "0x1effaccf0b39c7be08f62c7ea6addc4a75f21e29f8a8d5aec5344b5d0a56e956",
+      "paid_eth": "0.068949",
+      "paid_weth_incl_fees": "0",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "PEPELIBRARY | Series 2 Card 13",
+      "token_id": "46099745210423256914418166355102404622504934856085755573897805976736070187280",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/46099745210423256914418166355102404622504934856085755573897805976736070187280",
+      "received_at": "2026-11-28T16:55:59Z",
+      "receipt_tx_hash": "0xc74bf3a7aaa41a04ea658c2fc147494cba1013cdf754143c0753b6a51f2c0c26",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "0.04",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    },
+    {
+      "vault_title": "HAIRPEPE | Series 1 Card 18",
+      "token_id": "99314121990303063733208406055303143026379940097002142115812449931897065968352",
+      "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/99314121990303063733208406055303143026379940097002142115812449931897065968352",
+      "received_at": "2026-11-28T17:04:11Z",
+      "receipt_tx_hash": "0xba7703081849da4268f844b6ab70d41a0d7209219788400ccfd3187a60ee6da0",
+      "paid_eth": "0",
+      "paid_weth_incl_fees": "0.12",
+      "balance_at_purchasing_address": 1,
+      "balance_at_museum_safe": 0
+    }
+  ],
+  "purchase_totals": {
+    "tokens": 21,
+    "eth": "0.640349",
+    "weth_incl_fees": "3.335",
+    "held_at_purchasing_address": 21,
+    "held_at_museum_safe": 0
+  },
+  "selection_wave": {
+    "wave_id": "9da0c424-238f-4842-8946-25dad828d4d1",
+    "name": "Rare Pepe Card Acquisition for Network Museum (Permanent Pepe)",
+    "author_handle": "DarrenSRS",
+    "created_at": "2026-10-30T08:25:26Z",
+    "observed_type": "CHAT",
+    "observed_decision_count": 0
+  },
+  "method": [
+    "Transactions, receipts, block headers, balances and token balances were read from an Ethereum JSON-RPC endpoint and retained under raw/.",
+    "The 1 November transaction is a MultiSendCallOnly batch of two Museum Safe executions; both were decoded.",
+    "Purchase receipts, prices and vault titles were taken from a public block-explorer index and the vault token metadata; each holding was then re-read on chain at the observation block."
+  ],
+  "limitations": [
+    "The purchasing address is not linked to a 6529 profile. Its control is not documented in this package.",
+    "Vault titles come from Emblem Vault token metadata. The underlying Counterparty assets were not independently verified.",
+    "Prices are what the purchasing address paid in each receipt transaction, including marketplace fees where paid in WETH.",
+    "No token in this package is in Museum custody. Nothing here is an acquisition record, title binding or accession."
+  ],
+  "raw_evidence": [
+    {
+      "path": "raw/balance/sha256-23cb6134638dc0d8cafdf0f3584db1466edc4d594c8828d4a652ca409b976ea9.json",
+      "kind": "balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBalance",
+        "params": [
+          "0x6a63606c43de45ffa870610afe973235f29b83fc",
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:123deeebfbe6b19939454189dbc473e17eee6b6e5d1101d4ef007546b2078c1a",
+      "sha256": "sha256:23cb6134638dc0d8cafdf0f3584db1466edc4d594c8828d4a652ca409b976ea9",
+      "size": 54
+    },
+    {
+      "path": "raw/balance/sha256-d2a0612695d5828700239a0f9fefca8aa49866813bb8f83a315f6f83a2a48ba4.json",
+      "kind": "balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBalance",
+        "params": [
+          "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:7b2143df6f3e9aec93fa0f481b747560bc5c1f7bc689bdb52a9151370f257898",
+      "sha256": "sha256:d2a0612695d5828700239a0f9fefca8aa49866813bb8f83a315f6f83a2a48ba4",
+      "size": 53
+    },
+    {
+      "path": "raw/block/sha256-bf247be6b9952eb1e2c1b29379da996efaa8cd215482534be0eef16e2b4aa264.json",
+      "kind": "block",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x18d54af",
+          false
+        ]
+      },
+      "request_sha256": "sha256:b03785c1f32b188897ddead2e9d8c265c9b9896afc8ea88a8e1723fe79fe4be7",
+      "sha256": "sha256:bf247be6b9952eb1e2c1b29379da996efaa8cd215482534be0eef16e2b4aa264",
+      "size": 10980
+    },
+    {
+      "path": "raw/block/sha256-ca536ee37f83d549442bd96dd0fff610dea4551c6376d946ee09fd891006ad89.json",
+      "kind": "block",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "0x19190bf",
+          false
+        ]
+      },
+      "request_sha256": "sha256:a78b87856857d8537e1786498e8a9f456f2591f18542d82298a8aa352aa32293",
+      "sha256": "sha256:ca536ee37f83d549442bd96dd0fff610dea4551c6376d946ee09fd891006ad89",
+      "size": 17242
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178cc296763375071d3d4d666ce3a401c6220ba49485433d7ab725e7cef2016e2c3f"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:c85cb4d70c62073290382ac2db565290dc74a567339e120b7956b626a76090f7",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c1af940738049fe9004af996d707c4e2f2e2b0f3971990073818d33a5d649d5bc"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:5e46a781d33c483581452cab13ef1d29a81db328525ab3126fb1d2089635cd92",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178cb4791f99bb0f537a9db3fbbd4b4acf80853d88a37569f190845a70ebfbe6fe53"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:59b6a9276ac51a5597e235a73a7289d47626d5f948bc41bdfbbacb133a26bb6d",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178ce914956317cc045c9ef491d7097a46f0f1b180552f62126769e5f5f5d05d3065"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:d106bc8569a61d6aae2e812e614e4998058f6ca6b666288057bf384b6cdcb6cc",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c67c358620050f846dd6d6b4323c8d3025d23268744792992ff0c1420bde7fdee"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:1ef71ef94987bd9555e3d74f7c72278f17166ebcf0ec45bfcc5d6e966eb3a3bf",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c493228205ca203adb3301f50d5c029e346b8740cde0440ee8683b6ad9b981075"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:bb80e6e0f8ab98d14fd59b91464ce0e5d8744d2ee2e3c365cd0f2b5489639cb1",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c671b796ecd6612a94f4c49cb2576b8c480d69313f8e568e865d2fe7edee66c08"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:2c8eaffcac17c18bc2775169c0e399d5803e8e57936b754d2787437cf422d61c",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c3a71c7f7be7644d8ec08630d086a3c04153c32a07cdfc0dbd8a4a7235ebac252"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:7c672f2843af3112112dcb1c9a4219f612aa92ce89d91062be5891db6cea2692",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c0b4899eaba266d3efb5f9f573850bc1865d93ef8460c8b984f15a9208ef83212"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:10202a304084b944c997b085174aa24a28450a37bd8e9f5ed22c1f26442c1a46",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c1a462997aaa0e2a9194cbc05535a53b328637ac344c39425339bd72e81eaf13a"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:cdbc0522b2375c7f2676d226f5dcaa857a206ba40eef6cdf856a4cecd8ecfeaa",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178cecf9b1a569485745e7c1a3b3d37a35e49f75363af21b97948d982d807bd57a84"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:7f51071356af29e4c97460617a54b3684e735791aa8918976a8a06ce3570e1ba",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178ca133105fe999968907df5fafbad2f412f5bd15b6fbaec456ad2974ede3466329"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:5fe232ffc24261e2e7a883acdb2c8c3340835a1f5243c87675df0766510b0554",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c1e43a62724421e0f803a8995b9997edb9cd2f815b88516d3bad43b18be3c70b3"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:22a8e8589f80de8793c83e940c027a6916974f7d1a776cdf12178476345b22c8",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c6fc1f54ff9a701bd0dc36d1c428c8feb94d7182899a05b813a23e1eefa42515c"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:fa8db51b9b2ec8b9a8ca3c11b07019bec6c03db63efc4003554a92bad1bb459c",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c83a2cb86ab6de4ca18fc17bd123aaabfed8fce7e2fb1bc306511bc18a92b2fae"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:02b19f5c1b9fad47023caace3eac34fef5e3c7779683c5dd6c28e1543e7293cf",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c8fe87f21a1a472a56f60e8ef3fb287569848fe9da262801eecf47d7f79b9e6c5"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:a5c6802092e1d1c94c667ceded2fbdccf5c4474b3af7823a2ab59688c012027f",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178cf22be72eff4b7cf68fa51df9b528bee875a2b49ffec6c8a68b595b63457279e5"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:58b7ab53cbcd5e89e721b4bcd9c2a2b06b0562edcaa9662122aad1ccc20ab87e",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c59f3952752abdf1b6b1c5f762a7ab6fcecdd0ff1fdb638a5ae8497e4974d71d3"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:4c4237f62ff12cee1a09dbf8e476e0dffbea062bfbedaea225cb23728afcfe29",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178ca2a17d1da414d3b116279a743cc78a1c55cab6e8dff98d1b6b541bb6c781e1cf"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:d4a012877005c56d03292ee231499a9f2d2e88246c53d97dd100586c6fa60836",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c65eb87f8cbd7001205473ea661f383f4c65a03f95dc61eaec05c0c3fe7353910"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:da0bbb9cd20ba6f06d6b945220237410221e2c4e5519b4fac8e70a06424828e1",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178cdb91cd115d936267102a0f51c3e4f306c6239359f6ee46b80a1228da82cc12e0"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:463b83320a85382a7be9fe41d9b3c6db2fbec30b9d2ef089c2e9e31ff75c8ae9",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fcc296763375071d3d4d666ce3a401c6220ba49485433d7ab725e7cef2016e2c3f"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:86c577f1a353957d147d3347231533e05b8d2f0072b7f91b5639aa7cc02a85dd",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc1af940738049fe9004af996d707c4e2f2e2b0f3971990073818d33a5d649d5bc"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:e9edd89386430f988497e15acadf857d5b959f53dbd2ac8a9b66a19ba299c8c4",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fcb4791f99bb0f537a9db3fbbd4b4acf80853d88a37569f190845a70ebfbe6fe53"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:67519b9a781da4999b96f6b2ce013c82d8a75d76e042ce2d034297a06afe7764",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fce914956317cc045c9ef491d7097a46f0f1b180552f62126769e5f5f5d05d3065"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:b6de6689ec8dd907c0b4aca56b2df981ea5d80327fec3e6ddcafed2983c6848d",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc67c358620050f846dd6d6b4323c8d3025d23268744792992ff0c1420bde7fdee"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:b13103bbc0b1dca02b60a8c4f0acbb200e5fe70e8a60899e4c0626769a42e07c",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc493228205ca203adb3301f50d5c029e346b8740cde0440ee8683b6ad9b981075"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:89a322e48b596c87cdccce7db352ddbdb88a23ee2b93ef4351b0d3d2921c2fb1",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc671b796ecd6612a94f4c49cb2576b8c480d69313f8e568e865d2fe7edee66c08"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:42342bdfbe15a4faa7d871a5f4e45063754f374fdc645eb8f06edc51f76ce8cc",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc3a71c7f7be7644d8ec08630d086a3c04153c32a07cdfc0dbd8a4a7235ebac252"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:fab180f95ef39bc1094143823b2732b26e74bef7ec362a6ea25dde168f113ccb",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc0b4899eaba266d3efb5f9f573850bc1865d93ef8460c8b984f15a9208ef83212"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:4b5903e3bd30c97ebb2972a04fc47aa129a58653f311ba604fa05f66841c2460",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc1a462997aaa0e2a9194cbc05535a53b328637ac344c39425339bd72e81eaf13a"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:fc68c5943531e96e03a8cac17f2329298f7fc87b8b0de9750246cad8b593f9ed",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fcecf9b1a569485745e7c1a3b3d37a35e49f75363af21b97948d982d807bd57a84"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:864cef6289fc91eb670c4eabda81348f5f9aedf6426354f2cf3433c339776f91",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fca133105fe999968907df5fafbad2f412f5bd15b6fbaec456ad2974ede3466329"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:790f6c433b69a948536e7270cba914286acec2e88c7a24fd5b26fbf3f3765466",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc1e43a62724421e0f803a8995b9997edb9cd2f815b88516d3bad43b18be3c70b3"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:3f9b1fd78eb7034fc2006d0a101d0eeed164dc270d3335809950f7eb4a7b9674",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc6fc1f54ff9a701bd0dc36d1c428c8feb94d7182899a05b813a23e1eefa42515c"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:cc5773e80b8ca409ff9e920290e3470fbaecb6cc33e79323177309def326069f",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc83a2cb86ab6de4ca18fc17bd123aaabfed8fce7e2fb1bc306511bc18a92b2fae"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:85883e18126ada8af5453b63d9f73808f7826bf75644f38032ab73ef587d3b10",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc8fe87f21a1a472a56f60e8ef3fb287569848fe9da262801eecf47d7f79b9e6c5"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:f3a7f777a78b6206c4020b951680ece94642866336c206c4bf7b1871bc926ac7",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fcf22be72eff4b7cf68fa51df9b528bee875a2b49ffec6c8a68b595b63457279e5"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:233f09a5a28bbe7aaafab2b60b77baba6c27c45f60d7260bb2f6fbaabfd1bb23",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc59f3952752abdf1b6b1c5f762a7ab6fcecdd0ff1fdb638a5ae8497e4974d71d3"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:a5d510eddb90a56301ab4628886d970f6a6e4ddaba6e356068bef40596b4e8bd",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fca2a17d1da414d3b116279a743cc78a1c55cab6e8dff98d1b6b541bb6c781e1cf"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:374d5dc3815c45f10e5a329bd837e17690ebe219f901aadbac086ac3ba13e957",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc65eb87f8cbd7001205473ea661f383f4c65a03f95dc61eaec05c0c3fe7353910"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:9be9e6d98979c29c3bf08522bd61a5406474e989e8220e0f074a7a7a09159ed5",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc1155-balance/sha256-db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af.json",
+      "kind": "erc1155-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x7e6027a6a84fc1f6db6782c523efe62c923e46ff",
+            "data": "0x00fdd58e0000000000000000000000006a63606c43de45ffa870610afe973235f29b83fcdb91cd115d936267102a0f51c3e4f306c6239359f6ee46b80a1228da82cc12e0"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:7386ae54c11495114706d2dc6e33bb298b84b0dbbb0f6be4c5ced215c88decb6",
+      "sha256": "sha256:db4796fef52c36f78989daa650510ae045136f8ce6ff5ea321cd80081e7ed2af",
+      "size": 102
+    },
+    {
+      "path": "raw/erc20-balance/sha256-d13b38b152ea8108ac9caf4603b13fbb190a28d5c8eafbb0cf43ce1f70562466.json",
+      "kind": "erc20-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+            "data": "0x70a082310000000000000000000000006a63606c43de45ffa870610afe973235f29b83fc"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:f300e362d04040973057d428d53edc6469598a180c199226c84392f3034653b9",
+      "sha256": "sha256:d13b38b152ea8108ac9caf4603b13fbb190a28d5c8eafbb0cf43ce1f70562466",
+      "size": 102
+    },
+    {
+      "path": "raw/meme-card/sha256-0ccdbd66675a080c0c5a898e0c89b16c79b9a3abc0a327d4b2191925155b7ebe.json",
+      "kind": "meme-card",
+      "request": {
+        "endpoint": "https://api.6529.io/api/nfts?contract=0x33FD426905F149f8376e227d0C9D3340AaD17aF1&id=551"
+      },
+      "request_sha256": "sha256:84197b427df1a3d958ea94029d5c335587a2985dffa9f05616f7d08842de0083",
+      "sha256": "sha256:0ccdbd66675a080c0c5a898e0c89b16c79b9a3abc0a327d4b2191925155b7ebe",
+      "size": 5124
+    },
+    {
+      "path": "raw/observation-block/sha256-c9e1e3623d87f64dce05d642161fb7af6144e7f257dbcd8b1731863cb52e0044.json",
+      "kind": "observation-block",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "finalized",
+          false
+        ]
+      },
+      "request_sha256": "sha256:6ea5001b7578d1175bacaee192bbf94c5f0f72c8fd529deb3fc1ff5f75aac20a",
+      "sha256": "sha256:c9e1e3623d87f64dce05d642161fb7af6144e7f257dbcd8b1731863cb52e0044",
+      "size": 21263
+    },
+    {
+      "path": "raw/receipt/sha256-410ded4b432d7ffbeaf4e3f64b35295145dbbec4688bd029e35ba94c671cb5fd.json",
+      "kind": "receipt",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0x7c4eb40b8d09964e4f49886334edc2cd86b361329361c71276741063fe0fc519"
+        ]
+      },
+      "request_sha256": "sha256:bdffd63d10a9c648b47a56085e1c27622a62e4174c2a15fa29ac7824a306427c",
+      "sha256": "sha256:410ded4b432d7ffbeaf4e3f64b35295145dbbec4688bd029e35ba94c671cb5fd",
+      "size": 1595
+    },
+    {
+      "path": "raw/receipt/sha256-b25519b8327ad037a4b7e1ec65a1f2c86800a27a1248d737f07f7bd224bfbb6b.json",
+      "kind": "receipt",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0x38d7588dbac7e70d432fa85d1ba3461d39bc9b203c8135edb4668e1710d6a7be"
+        ]
+      },
+      "request_sha256": "sha256:d1a2c1a411dfc7b967f8463e1c8956778d2f80fe00aae9ade8c605c907171268",
+      "sha256": "sha256:b25519b8327ad037a4b7e1ec65a1f2c86800a27a1248d737f07f7bd224bfbb6b",
+      "size": 2933
+    },
+    {
+      "path": "raw/transaction/sha256-6971e747b66628c10793818c485796e1b3b252b80aa2b745f05435775a3bd5b9.json",
+      "kind": "transaction",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0x7c4eb40b8d09964e4f49886334edc2cd86b361329361c71276741063fe0fc519"
+        ]
+      },
+      "request_sha256": "sha256:5bf5273cc45143ad379a9eacaa3b347deeb41cebf6ff032d29f809ceefe07588",
+      "sha256": "sha256:6971e747b66628c10793818c485796e1b3b252b80aa2b745f05435775a3bd5b9",
+      "size": 755
+    },
+    {
+      "path": "raw/transaction/sha256-7960f251d35cd0c99f76339594ffe438569cc9a833f77543462522964cb0c5f2.json",
+      "kind": "transaction",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0x38d7588dbac7e70d432fa85d1ba3461d39bc9b203c8135edb4668e1710d6a7be"
+        ]
+      },
+      "request_sha256": "sha256:6865f0e715afda296356c532482ec809a5c8ce1df433351ae2711a497be04b20",
+      "sha256": "sha256:7960f251d35cd0c99f76339594ffe438569cc9a833f77543462522964cb0c5f2",
+      "size": 3877
+    },
+    {
+      "path": "raw/wave-decisions/sha256-968dd6dd01f9238ba7fbf859663137b767c58ef99c87f412b77775bde8b16e9f.json",
+      "kind": "wave-decisions",
+      "request": {
+        "endpoint": "https://api.6529.io/api/waves/9da0c424-238f-4842-8946-25dad828d4d1/decisions?page_size=100"
+      },
+      "request_sha256": "sha256:e0edcb55949e6a310acb498b272d3535fa81b735ac31c4a903505dad2aeedab4",
+      "sha256": "sha256:968dd6dd01f9238ba7fbf859663137b767c58ef99c87f412b77775bde8b16e9f",
+      "size": 43
+    },
+    {
+      "path": "raw/wave/sha256-2219a0743b65baada4f05abaab283e143d5316ead2f878882be706ac42469c78.json",
+      "kind": "wave",
+      "request": {
+        "endpoint": "https://api.6529.io/api/waves/9da0c424-238f-4842-8946-25dad828d4d1"
+      },
+      "request_sha256": "sha256:1c4fa195b16663abbdeef724f5e0d1a7334f31b0d361c5bd5a0832528e22bc3c",
+      "sha256": "sha256:2219a0743b65baada4f05abaab283e143d5316ead2f878882be706ac42469c78",
+      "size": 9194
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xc587e5575094420be4019b2f1825ab3528b15b3ae61bf6696906314889a36fbe"
+    },
+    "effectiveAt": 1795959159,
+    "recordType": "ACCESSION_PROGRAM",
+    "schemaId": "0xefa681ad653c03480986e8abcd105fc7149d180f4bb5a5c808b1c5ce7a6ad6af",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x445c3af2dbad875e3eed9b3474ed9813fefe807b24701af2c218d92ede044c3c",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-02/program.json"
+  },
+  "payload": {
+    "record_id": "6529NM-AP-02",
+    "record_type": "ACCESSION_PROGRAM",
+    "schema_id": "0xefa681ad653c03480986e8abcd105fc7149d180f4bb5a5c808b1c5ce7a6ad6af",
+    "subject_id": "6529NM-AP-02",
+    "visibility": "public",
+    "record_version": "1.0.0",
+    "created_at": "2026-11-29T13:32:39Z",
+    "observed_at": "2026-11-29T13:32:39Z",
+    "effective_at": "2026-11-29T13:32:39Z",
+    "constructor": {
+      "id": "claude-task:museum-catchup-programs-2026-11-29",
+      "role": "constructor",
+      "observed_at": "2026-11-29T13:32:39Z"
+    },
+    "reviewer": null,
+    "record_status": "review_pending",
+    "review_status": "pending_independent_review",
+    "program_id": "6529NM-AP-02",
+    "title": "Permanent Pepe",
+    "subtitle": "Original Rare Pepe acquisition program funded by The Memes #551",
+    "status": "acquisition_in_progress",
+    "status_as_of": "2026-11-29T13:32:39Z",
+    "curatorial_premise": "pepes belong in museums.  in particular, our network museum, given they were a critical source of inspiration for the memes.",
+    "acquisition_method": "purchase",
+    "rights_requirement": "The authorizing card states no rights terms. A vault token conveys no copyright or reproduction right by itself; rights are reviewed for each card before accession.",
+    "selection_mechanism": "which cards and how many will be determined by that budget and a TDH-weighted vote in a dedicated Wave, open to all for 30 days after the mint closes.",
+    "benefit_work_model": "A Main Stage Meme Card whose artist proceeds are paid to the Museum Safe as the acquisition budget.",
+    "authorities_and_sources": {
+      "authorizing_decision": {
+        "governance_record_id": "6529NM-GOV-1430698",
+        "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077",
+        "wave_name": "Main Stage",
+        "drop_id": "a5835e6d-ddfa-454b-9ec9-470ec2a91eac",
+        "serial_no": 1430698,
+        "author_handle": "punk6529",
+        "decided_at": "2026-09-18T16:00:00Z",
+        "observed_rating_tdh": 81478471,
+        "observed_raters_count": 105,
+        "source_url": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=a5835e6d-ddfa-454b-9ec9-470ec2a91eac"
+      },
+      "program_terms_verbatim": {
+        "premise": "pepes belong in museums.  in particular, our network museum, given they were a critical source of inspiration for the memes.",
+        "proceeds": "100% of my artist proceeds from this mint will be paid directly to the 6529 Network Museum to acquire original Rare Pepe cards.",
+        "budget": "the acquisition budget is the final amount of artist ETH I receive.  ",
+        "selection": "which cards and how many will be determined by that budget and a TDH-weighted vote in a dedicated Wave, open to all for 30 days after the mint closes.",
+        "custody": "the cards will initially be held as Emblem Vault-wrapped tokens in the Museum Safe",
+        "designated_payee": {
+          "name": "6529 Network Museum",
+          "payment_address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+        }
+      },
+      "collection_scope_decision": {
+        "governance_record_id": "6529NM-GOV-1052401",
+        "title": "Original Rare Pepes donation preapproval",
+        "effect": "Places original Rare Pepes within collecting scope. It approves no exact card, price or purchase."
+      },
+      "observed_execution": {
+        "observed_at": "2026-11-29T13:32:39Z",
+        "observation_block": {
+          "number": 26521155,
+          "hash": "0x84138ebf1d339957de0b4d6bf659693812ca683c90a5138fe4369df05576513b",
+          "timestamp": "2026-11-29T13:17:11Z",
+          "tag": "finalized"
+        },
+        "selection_wave": {
+          "wave_id": "9da0c424-238f-4842-8946-25dad828d4d1",
+          "name": "Rare Pepe Card Acquisition for Network Museum (Permanent Pepe)",
+          "author_handle": "DarrenSRS",
+          "created_at": "2026-10-30T08:25:26Z",
+          "observed_type": "CHAT",
+          "observed_decision_count": 0,
+          "delegation_proposal": {
+            "serial_no": 1666422,
+            "drop_id": "49935d10-5e0d-4d42-b4b0-9817fcde8acc",
+            "author_handle": "DarrenSRS",
+            "created_at": "2026-11-13T15:01:21Z",
+            "observed_status": "No decision returned by the live API at observation; participants' posts report that it reached its threshold on 13 November 2026."
+          }
+        },
+        "transfer_to_purchasing_address": {
+          "amount_eth": "7.63893",
+          "tx_hash": "0x38d7588dbac7e70d432fa85d1ba3461d39bc9b203c8135edb4668e1710d6a7be",
+          "block_number": 26316991,
+          "executed_at": "2026-11-01T02:40:47Z",
+          "from": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+          "to": "0x6a63606c43de45ffa870610afe973235f29b83fc"
+        },
+        "purchasing_address": "0x6a63606c43de45ffa870610afe973235f29b83fc",
+        "purchases": [
+          {
+            "vault_title": "GOXPEPE | Series 1 Card 2",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/88014535478221103049272765760467208581243947240286042494246635791679446985791",
+            "received_at": "2026-11-02T03:48:23Z",
+            "receipt_tx_hash": "0x54d3f9fc4c1d9316f0126434e5c8f5ecb7c183450946c9f89c3374e749f79295",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "0.25",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "EARTHPEPE | Series 12 Card 7",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/12200523807965217972205863829162252532238855956313076976290952019500205725116",
+            "received_at": "2026-11-14T02:55:23Z",
+            "receipt_tx_hash": "0xd9b4780bb96c4f0dc3dff99088892514a543ec8ab97c98813a3308647708ddcd",
+            "paid_eth": "0.0099",
+            "paid_weth_incl_fees": "0",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "MONALISAPEPE | Series 4 Card 20",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/81630319338534428322244328321266703106409569697894088230299324889595690548819",
+            "received_at": "2026-11-14T02:56:47Z",
+            "receipt_tx_hash": "0x16d2e567e55c09c2358a8509cd11f5f50beaa01841e031d6758d8fafc5efe5f0",
+            "paid_eth": "0.15",
+            "paid_weth_incl_fees": "0",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "PEPEBOY | Series 1 Card 27",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/105425261692943138469437170068249094775887003556715738575067742749288291971173",
+            "received_at": "2026-11-14T03:03:47Z",
+            "receipt_tx_hash": "0xdc4895166fa3d3f82a1c4e8d659d59a0b98df8be6a88a54b3b883807a1a29151",
+            "paid_eth": "0.05",
+            "paid_weth_incl_fees": "0",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "SHITCOINCARD | Series 1 Card 3",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/46933368577494822953705031965568275248625533550483267223705765649439017926126",
+            "received_at": "2026-11-14T03:42:35Z",
+            "receipt_tx_hash": "0x68cbe3b33f3debca7df865ec1f40c31f12ac38680e65eeb8ab6efef8176b70cd",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "0.1",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "EINSTEINPEPE | Series 3 Card 14",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/33107457242144910218328978840562043211127365702818514518240125997539158134901",
+            "received_at": "2026-11-14T06:09:47Z",
+            "receipt_tx_hash": "0x429d3906cbf72a98a1edb104f8c27b188f1cff830aef51b0fb419e70a6cd052d",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "1",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "DAOPEPEHACK | Series 1 Card 22",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/46636766373358559570065079847177393099489583799485056645638803400945664683016",
+            "received_at": "2026-11-14T08:26:23Z",
+            "receipt_tx_hash": "0x4b9543eb5047725cb4cd5c7669dde229c73af0d28d37dd29e043705d879b25b9",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "0.125",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "PEPEPEARL | Series 27 Card 25",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/26435179062837234498192774682918990336524160459589740286407496683957895479890",
+            "received_at": "2026-11-15T00:46:35Z",
+            "receipt_tx_hash": "0x94bf24cb3d668b19b9f3f19f45084bad4ed9e6445bf377c3dbfdeb84d039c2cd",
+            "paid_eth": "0.149",
+            "paid_weth_incl_fees": "0",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "LIBERTYPEPE | Series 21 Card 27",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/5103716618502447108582733559827567372600071078079007931229627968348183081490",
+            "received_at": "2026-11-15T00:53:11Z",
+            "receipt_tx_hash": "0xa64cfffc8d2d067b34d22ff9ffbfaafd0372b3ab4c3b9053b9211212fdd7296b",
+            "paid_eth": "0.0175",
+            "paid_weth_incl_fees": "0",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "GADSDENPEPE | Series 2 Card 43",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/11884100418220852149035266519289725236771899000206172794280119159581590614330",
+            "received_at": "2026-11-15T00:55:47Z",
+            "receipt_tx_hash": "0x659e39536f3d247b53ef5bc024224435297f9e01c070b766743fbfae6441e63f",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "0.05",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "PEPELCHTNSTN | Series 27 Card 26",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/107187003253362817313459492035147849431161919287494265973272828878902518971012",
+            "received_at": "2026-11-15T00:59:35Z",
+            "receipt_tx_hash": "0x1a6cfc81dace87e92722f6985e7af985660966a263ba8c9599373778ab538d26",
+            "paid_eth": "0.151",
+            "paid_weth_incl_fees": "0",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "GOTHICPEPE | Series 12 Card 15",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/72912590835947014566199289098589153053550866634534734196153147757708366471977",
+            "received_at": "2026-11-15T05:27:59Z",
+            "receipt_tx_hash": "0x421231ac9be7379fb8e82e32475864843644dd5bc74a22795be09f0efbf6ff44",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "0.1",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "BARRYPEPE | Series 2 Card 12",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/13688910955988072284451341961708933844887396342641295495198908952367935025331",
+            "received_at": "2026-11-15T08:43:35Z",
+            "receipt_tx_hash": "0xa0b71e885d728b87be38f0c0b12252ce687599790b3e8835c5e102d21349fee8",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "1",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "BOYSCLUBPEPE | Series 10 Card 2",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/50549420760227010912463672764697174190830505445682309645269766015171940208988",
+            "received_at": "2026-11-15T09:18:47Z",
+            "receipt_tx_hash": "0xf1cab3d44a4f5992734c2195ab1470e2cf1a6a9188e65a464648b300d1186330",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "0.15",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "KANDINSKYPEP | Series 24 Card 16",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/59540617074096856545904088282850634831991200438468472497811031999420614520750",
+            "received_at": "2026-11-15T10:57:35Z",
+            "receipt_tx_hash": "0xe4ffecc57feedb27f4ffc8a76784f0218e9ad611ba60efd9aa433dcaac3dab0e",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "0.3",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "STILLPEPE | Series 1 Card 10",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/65091523294922889994298499940152816552603389132657318176141672944387250316997",
+            "received_at": "2026-11-15T14:34:35Z",
+            "receipt_tx_hash": "0x203a44b1a80bb9d54f3c21413441f5b7d5271e355d0398762f2d8b7bea622fce",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "0.1",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "DEBATEPEPE | Series 1 Card 43",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/109537279351385280215619391655923883639477017015555875907779058462910758156773",
+            "received_at": "2026-11-25T04:34:47Z",
+            "receipt_tx_hash": "0x2e08cd6208880695f5a5a7ade50f7d93974a9cb9fc5d8a3eef60f32af3603398",
+            "paid_eth": "0.019",
+            "paid_weth_incl_fees": "0",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "GURUPEPE | Series 1 Card 14",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/40686216781001759526133008747625926385653687818475982808362029286740647047635",
+            "received_at": "2026-11-25T04:35:35Z",
+            "receipt_tx_hash": "0xff281144fabee16de693d8c9543bf0d879526ac387dde842f5c05e3b1b6ef05c",
+            "paid_eth": "0.025",
+            "paid_weth_incl_fees": "0",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "BANEPEPE | Series 1 Card 30",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/73560007365330060493330970373703497531984544702360432858585716732871015784911",
+            "received_at": "2026-11-25T04:35:47Z",
+            "receipt_tx_hash": "0x1effaccf0b39c7be08f62c7ea6addc4a75f21e29f8a8d5aec5344b5d0a56e956",
+            "paid_eth": "0.068949",
+            "paid_weth_incl_fees": "0",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "PEPELIBRARY | Series 2 Card 13",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/46099745210423256914418166355102404622504934856085755573897805976736070187280",
+            "received_at": "2026-11-28T16:55:59Z",
+            "receipt_tx_hash": "0xc74bf3a7aaa41a04ea658c2fc147494cba1013cdf754143c0753b6a51f2c0c26",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "0.04",
+            "custody_at_observation": "purchasing_address"
+          },
+          {
+            "vault_title": "HAIRPEPE | Series 1 Card 18",
+            "caip19": "eip155:1/erc1155:0x7e6027a6a84fc1f6db6782c523efe62c923e46ff/99314121990303063733208406055303143026379940097002142115812449931897065968352",
+            "received_at": "2026-11-28T17:04:11Z",
+            "receipt_tx_hash": "0xba7703081849da4268f844b6ab70d41a0d7209219788400ccfd3187a60ee6da0",
+            "paid_eth": "0",
+            "paid_weth_incl_fees": "0.12",
+            "custody_at_observation": "purchasing_address"
+          }
+        ],
+        "purchase_totals": {
+          "cards": 21,
+          "eth": "0.640349",
+          "weth_incl_fees": "3.335",
+          "held_at_purchasing_address": 21,
+          "held_at_museum_safe": 0
+        },
+        "unspent_at_purchasing_address": {
+          "eth": "1.761264480402945805",
+          "weth": "1.915"
+        }
+      }
+    },
+    "rules": {
+      "acquisition": {
+        "funding_card": {
+          "collection": "The Memes by 6529",
+          "token_id": 551,
+          "caip19_contract": "eip155:1/erc1155:0x33fd426905f149f8376e227d0c9d3340aad17af1",
+          "mint_date": "2026-09-21T08:59:35.000Z",
+          "supply": 328,
+          "mint_price_eth": 0.06529
+        },
+        "proceeds_received": {
+          "amount_eth": "7.63893",
+          "received_at": "2026-09-23T10:05:23Z",
+          "tx_hash": "0x7c4eb40b8d09964e4f49886334edc2cd86b361329361c71276741063fe0fc519",
+          "block_number": 26039471,
+          "from": "0x4b76837f8d8ad0a28590d06e53dcd44b6b7d4554",
+          "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+          "status": "verified_on_chain"
+        },
+        "budget_eth": "7.63893",
+        "budget_basis": "The card sets the budget as the final artist ETH received. The record takes the single receipt above as that amount.",
+        "custody_terms": "the cards will initially be held as Emblem Vault-wrapped tokens in the Museum Safe"
+      }
+    },
+    "registrar_gate": {
+      "required_before_acquisition_or_accession": [
+        "a recorded selection authority for each card, from the dedicated Wave or an adopted delegation",
+        "identity of each vault and its underlying Counterparty asset",
+        "transfer of each vault token to the Museum Safe and a custody receipt",
+        "title documentation bound to each transfer",
+        "rights, technical, condition and preservation records",
+        "an accession record for each card",
+        "second-person review"
+      ],
+      "current_collection_register_effect": "None. No card bought under this program is an accession register entry."
+    },
+    "non_claims": [
+      "The proceeds receipt funds the program. It is not an acquisition.",
+      "The purchases are held at the purchasing address, not the Museum Safe. Purchase is not custody, title or accession.",
+      "The record does not establish who controls the purchasing address.",
+      "The record does not treat the delegation proposal as an adopted decision."
+    ],
+    "evidence_refs": [
+      {
+        "label": "Permanent Pepe program evidence package",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/permanent-pepe-program/summary.json",
+        "sha256": "sha256:d6c5a5f55f9f36bcbf739bdf8c487b3249f353791cdd36872b0caed3313a8662",
+        "observed_at": "2026-11-29T13:32:39Z",
+        "evidence_class": "A"
+      },
+      {
+        "label": "Main Stage card Permanent Pepe (serial 1430698)",
+        "uri": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=a5835e6d-ddfa-454b-9ec9-470ec2a91eac",
+        "sha256": "not_available_local",
+        "observed_at": "2026-11-29T13:32:39Z",
+        "evidence_class": "B"
+      },
+      {
+        "label": "Rare Pepe selection Wave",
+        "uri": "https://6529.io/waves/9da0c424-238f-4842-8946-25dad828d4d1",
+        "sha256": "not_available_local",
+        "observed_at": "2026-11-29T13:32:39Z",
+        "evidence_class": "B"
+      }
+    ],
+    "record_links": {
+      "program_text": "records/programs/6529NM-AP-02/README.md",
+      "evidence_package": "evidence/permanent-pepe-program/summary.json"
+    },
+    "payload_sha256": "sha256:aeb8067120611227e67dea92e6bcb84bd4e02f4b815e02a9128e32443cce75f1"
+  }
+}

@@ -2,10 +2,13 @@
 
 ## 6529 Network Museum Accession Program 01
 
-**Current status:** selection complete. The Museum records sixteen outcomes as
-`selected_unminted`: selected by the Keys and Gates program, not yet recorded as
-minted or accessioned. Minting, acquisition, custody, rights verification, and
-accession remain unverified.
+**Current status:** selection and payment complete; minting pending. The
+Museum records sixteen outcomes as `selected_unminted`: selected by the Keys and
+Gates program, paid for, and not yet minted or accessioned. The Museum Safe paid
+the 0.5 ETH purchase price for each of the sixteen places on 16 September 2026;
+the payee is verified for fifteen. Minting, title, custody, rights verification,
+and accession remain open. See the [funding and artist payment
+amendment](../../records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md).
 
 Program ID: `6529NM-AP-01`
 
@@ -50,9 +53,11 @@ personal data, doxxing vectors, or vulnerable situations. An artist’s
 conditional CC0 statement is preserved in the source record, but it is not by
 itself an effective Museum rights grant.
 
-The benefit work is a Meme Card. The program terms state a purchase price of
-`0.5 ETH` per acquired work and a total quantity determined by the number of
-Meme Cards minted. The program note says that, if a selected work is
+The benefit work is a Meme Card. The Main Stage card *Keys and Gates* by
+6529er (serial 943899) was decided on 6 May 2026 and minted as The Memes #493
+on 8 May. The Museum Safe received 8.128605 ETH of artist proceeds on 9 May. The
+program terms state a purchase price of `0.5 ETH` per acquired work and a total
+quantity determined by the number of Meme Cards minted. The program note says that, if a selected work is
 unavailable or does not meet the terms at acquisition, the allocation rolls to
 the next eligible work in rank order. If a program fact differs between the
 program note and the Meme Card, the program note says that the Meme Card
@@ -264,9 +269,9 @@ Those steps are not complete in the current Keys and Gates record.
 
 The planned custody reference is `networkmuseum.6529.eth`; it is a reference in
 the program terms, not evidence that any selected work is held there. The
-current records also do not establish a contract, token, mint transaction,
-purchase transaction, title binding, custody receipt, or accession number for
-any selected work.
+purchase price was paid on 16 September 2026. Payment does not pass title. The
+current records do not establish a contract, token, mint transaction, title
+binding, custody receipt, or accession number for any selected work.
 
 ## Records and source limits
 
@@ -277,6 +282,11 @@ any selected work.
 - [Individual outcome records](../../records/programs/6529NM-AP-01/outcomes/) —
   verbatim artist submissions, source media URLs, selection evidence, rights
   and consent representations, fixity, and unresolved fields.
+- [Funding and artist payment
+  amendment](../../records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md)
+  — the funding card, the proceeds received, the sixteen payments and the
+  current status, with the [chain evidence
+  package](../../evidence/keys-and-gates-artist-payments/summary.json).
 - [Research evidence inventory](../../notes/research/keys-and-gates-evidence.md)
   — source observations, Wave configuration, direct-drop evidence, and status
   boundaries.

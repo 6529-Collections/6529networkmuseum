@@ -4129,3 +4129,14 @@ record occurrences. Bootstrap validation (911 JSON files), deterministic
 entity replay (370 records), publication inventory and bundle checks, Vera
 media validation, release-manifest validation, and the complete Museum/Casey
 validator all pass on the correction branch.
+
+### 2026-11-29 14:00 UTC - program catch-up (Keys and Gates, Permanent Pepe, Terraforms)
+
+Recorded the Keys and Gates funding and artist payments as an append-only
+amendment, and added review-pending program records `6529NM-AP-02` (Permanent
+Pepe) and `6529NM-AP-03` (Terraforms) with evidence packages captured at
+finalized block 26,521,155. No contract, token, custody event or accession
+number is assigned to any Keys and Gates outcome. No Rare Pepe vault or
+Terraforms parcel is in Museum custody. Public entities for the two new
+programs are not generated yet.
+

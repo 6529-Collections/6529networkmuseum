@@ -515,3 +515,25 @@ qualification. It must now receive exact-head independent review, hosted PR
 gates, and merge. A direct reviewed child B and immutable catalog activation C
 must follow before frontend PR #3695 is rebound. No catalog activation is
 inferred here.
+
+## 2026-11-29 — Program records: Keys and Gates payment, Permanent Pepe, Terraforms
+
+Keys and Gates (`6529NM-AP-01`): selection and payment are complete and minting
+is pending. An append-only amendment records the funding card (The Memes #493),
+the 8.128605 ETH receipt of 9 May 2026, and the sixteen 0.5 ETH payments the
+Museum Safe made on 16 September 2026. Fifteen payees match the artists' 6529
+profile wallets; the payment for place 10 is not confirmed. The outcomes stay
+`selected_unminted` until the 6529Stream mint.
+
+Permanent Pepe (`6529NM-AP-02`) and Terraforms (`6529NM-AP-03`) are new
+review-pending `ACCESSION_PROGRAM` envelope records. Permanent Pepe received
+7.63893 ETH on 23 September; twenty-one Rare Pepe vaults were bought from 2 to
+28 November and are held at a purchasing address, not the Museum Safe.
+Terraforms is authorized by decision 1661405 with five named parcels; its
+funding card has not been decided.
+
+Open: second-person review of both new records; public entities AP-ENT-0003
+and AP-ENT-0004 (reserved in the identifier blocks) for the visitor site; the
+transfer of the Rare Pepe vaults to the Museum Safe; a selection authority for
+each Rare Pepe card; confirmation of the Keys and Gates place 10 payee.
+

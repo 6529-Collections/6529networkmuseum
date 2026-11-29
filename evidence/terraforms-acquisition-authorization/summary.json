@@ -1,0 +1,241 @@
+{
+  "evidence_id": "6529NM-EVID-AP03-2026-11-29",
+  "program_id": "6529NM-AP-03",
+  "observed_at": "2026-11-29T13:32:06Z",
+  "network": "Ethereum mainnet",
+  "observation_block": {
+    "number": 26521155,
+    "hash": "0x84138ebf1d339957de0b4d6bf659693812ca683c90a5138fe4369df05576513b",
+    "timestamp": "2026-11-29T13:17:11Z",
+    "tag": "finalized"
+  },
+  "museum_address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+  "authorizing_decision": {
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+    "drop_id": "9228008e-dee5-4f81-89bd-72016166c6ff",
+    "serial_no": 1661405,
+    "author_handle": "SonOfLasG",
+    "created_at": "2026-11-12T11:21:49Z",
+    "observed_drop_type": "WINNER",
+    "decision_time": "2026-11-16T17:44:57Z",
+    "place": 1,
+    "rating": 72534451,
+    "raters_count": 17,
+    "content_sha256": "sha256:6577c854895f11fabae971d100bf956dc36865f6e9964a6f12bd9fd03e313d04",
+    "content_hash_basis": "UTF-8 bytes of the drop parts' content joined by two newlines"
+  },
+  "funding_card_submission": {
+    "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077",
+    "drop_id": "722b96dd-b9df-45de-87bd-6c40a4a4facb",
+    "serial_no": 1680030,
+    "author_handle": "SonOfLasG",
+    "title": "Character Set",
+    "created_at": "2026-11-16T22:42:08Z",
+    "observed_drop_type": "PARTICIPATORY",
+    "observed_rank": 1,
+    "observed_rating": 66175063,
+    "observed_raters_count": 54,
+    "payment_info": {
+      "payment_address": "0x118d6f5d61a9d881d452510f29c703abe9d80cdc",
+      "has_designated_payee": false,
+      "designated_payee_name": ""
+    }
+  },
+  "terraforms_contract": "0x4e1f41613c9084fdb9e34e11fae9412427480e56",
+  "named_parcels": [
+    {
+      "token_id": 8910,
+      "name": "Arc",
+      "set": "Binary",
+      "caip19": "eip155:1/erc721:0x4e1f41613c9084fdb9e34e11fae9412427480e56/8910",
+      "owner_at_observation": "0x3833a533f811a20b30b9694e8045ea575c0ae1f6",
+      "owner_is_museum": false
+    },
+    {
+      "token_id": 5760,
+      "name": "Kairo",
+      "set": "Binary",
+      "caip19": "eip155:1/erc721:0x4e1f41613c9084fdb9e34e11fae9412427480e56/5760",
+      "owner_at_observation": "0x3833a533f811a20b30b9694e8045ea575c0ae1f6",
+      "owner_is_museum": false
+    },
+    {
+      "token_id": 1627,
+      "name": "Dhampir",
+      "set": "Binary",
+      "caip19": "eip155:1/erc721:0x4e1f41613c9084fdb9e34e11fae9412427480e56/1627",
+      "owner_at_observation": "0x8790aa2c89aece345bd8fe757bf8a675ea31af3c",
+      "owner_is_museum": false
+    },
+    {
+      "token_id": 8519,
+      "name": "Riso",
+      "set": "Meadow",
+      "caip19": "eip155:1/erc721:0x4e1f41613c9084fdb9e34e11fae9412427480e56/8519",
+      "owner_at_observation": "0x3833a533f811a20b30b9694e8045ea575c0ae1f6",
+      "owner_is_museum": false
+    },
+    {
+      "token_id": 2740,
+      "name": "Calyx",
+      "set": "Meadow",
+      "caip19": "eip155:1/erc721:0x4e1f41613c9084fdb9e34e11fae9412427480e56/2740",
+      "owner_at_observation": "0x3833a533f811a20b30b9694e8045ea575c0ae1f6",
+      "owner_is_museum": false
+    }
+  ],
+  "museum_safe_terraforms_balance": 0,
+  "method": [
+    "The decision and the funding-card submission were read from the 6529 public API and retained under raw/.",
+    "Parcel owners and the Museum Safe's Terraforms balance were read on chain at the observation block."
+  ],
+  "limitations": [
+    "A WINNER decision authorizes the acquisition plan. It is not a purchase, payment, transfer, custody receipt or accession.",
+    "The funding card had not been decided at observation; its rank and rating are a live reading, not a result."
+  ],
+  "raw_evidence": [
+    {
+      "path": "raw/erc721-balance/sha256-d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a.json",
+      "kind": "erc721-balance",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x4e1f41613c9084fdb9e34e11fae9412427480e56",
+            "data": "0x70a08231000000000000000000000000becfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:f8e7cf21cd602910355f3b961493612feaf3cb10a2bd6df8e635ff658bb0dd53",
+      "sha256": "sha256:d6270a96c74e698681cb7c0012a25d17a018228bca3a631fd19a384e561ca22a",
+      "size": 102
+    },
+    {
+      "path": "raw/main-stage-drop/sha256-92993b2e79467b1555a5353d94e6ea0a08b94cda96bdfc5d4076ef26f000d78e.json",
+      "kind": "main-stage-drop",
+      "request": {
+        "endpoint": "https://api.6529.io/api/drops/722b96dd-b9df-45de-87bd-6c40a4a4facb"
+      },
+      "request_sha256": "sha256:542ca692ad766f91468ae1bf7575899c04551960e48a54a0002400fc2b99f7c6",
+      "sha256": "sha256:92993b2e79467b1555a5353d94e6ea0a08b94cda96bdfc5d4076ef26f000d78e",
+      "size": 27757
+    },
+    {
+      "path": "raw/observation-block/sha256-c9e1e3623d87f64dce05d642161fb7af6144e7f257dbcd8b1731863cb52e0044.json",
+      "kind": "observation-block",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "finalized",
+          false
+        ]
+      },
+      "request_sha256": "sha256:6ea5001b7578d1175bacaee192bbf94c5f0f72c8fd529deb3fc1ff5f75aac20a",
+      "sha256": "sha256:c9e1e3623d87f64dce05d642161fb7af6144e7f257dbcd8b1731863cb52e0044",
+      "size": 21263
+    },
+    {
+      "path": "raw/owner-of/sha256-848b2524f1b13d67cea41e4b5e0cef9c1cb8e71e57e713d7485fee1ee5ab6af3.json",
+      "kind": "owner-of",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x4e1f41613c9084fdb9e34e11fae9412427480e56",
+            "data": "0x6352211e000000000000000000000000000000000000000000000000000000000000065b"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:70ac933a3200caf80f1292e33583615d875e509c954043972834df183db8622a",
+      "sha256": "sha256:848b2524f1b13d67cea41e4b5e0cef9c1cb8e71e57e713d7485fee1ee5ab6af3",
+      "size": 102
+    },
+    {
+      "path": "raw/owner-of/sha256-8830c95fd15112e3633189f261df6f3098ced4bf5f86ea4fc70d947167d7fc92.json",
+      "kind": "owner-of",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x4e1f41613c9084fdb9e34e11fae9412427480e56",
+            "data": "0x6352211e00000000000000000000000000000000000000000000000000000000000022ce"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:da16fb586b31a20d8113d314d910717ef00f484f56b207c643fe23e7f333a025",
+      "sha256": "sha256:8830c95fd15112e3633189f261df6f3098ced4bf5f86ea4fc70d947167d7fc92",
+      "size": 102
+    },
+    {
+      "path": "raw/owner-of/sha256-8830c95fd15112e3633189f261df6f3098ced4bf5f86ea4fc70d947167d7fc92.json",
+      "kind": "owner-of",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x4e1f41613c9084fdb9e34e11fae9412427480e56",
+            "data": "0x6352211e0000000000000000000000000000000000000000000000000000000000001680"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:05334b9b351790b8272b83eebaa9eb0aabb012266a688207ef2e64fdf3d91954",
+      "sha256": "sha256:8830c95fd15112e3633189f261df6f3098ced4bf5f86ea4fc70d947167d7fc92",
+      "size": 102
+    },
+    {
+      "path": "raw/owner-of/sha256-8830c95fd15112e3633189f261df6f3098ced4bf5f86ea4fc70d947167d7fc92.json",
+      "kind": "owner-of",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x4e1f41613c9084fdb9e34e11fae9412427480e56",
+            "data": "0x6352211e0000000000000000000000000000000000000000000000000000000000002147"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:3c23bc516188447abb958d748c22720ac9dea9615bdacad7100b9187e388a9b7",
+      "sha256": "sha256:8830c95fd15112e3633189f261df6f3098ced4bf5f86ea4fc70d947167d7fc92",
+      "size": 102
+    },
+    {
+      "path": "raw/owner-of/sha256-8830c95fd15112e3633189f261df6f3098ced4bf5f86ea4fc70d947167d7fc92.json",
+      "kind": "owner-of",
+      "request": {
+        "endpoint": "https://rpc1.6529.io",
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x4e1f41613c9084fdb9e34e11fae9412427480e56",
+            "data": "0x6352211e0000000000000000000000000000000000000000000000000000000000000ab4"
+          },
+          "0x194ae43"
+        ]
+      },
+      "request_sha256": "sha256:e0710034dcca88b7b627ce47e762c53ec12e1c7a602dbfbfc7b3e745379a4f0e",
+      "sha256": "sha256:8830c95fd15112e3633189f261df6f3098ced4bf5f86ea4fc70d947167d7fc92",
+      "size": 102
+    },
+    {
+      "path": "raw/wave-decisions/sha256-016d5295d0ecc3e23efe9ad03080640087a838a19a84e9b80e987c6c1a9c7b3a.json",
+      "kind": "wave-decisions",
+      "request": {
+        "endpoint": "https://api.6529.io/api/waves/5f207393-5418-4a75-8738-e40edb44a94d/decisions?page_size=100"
+      },
+      "request_sha256": "sha256:bafc5e442544f32a199473b19f93ff9d2ce5f33b7b4c46177a5c0f6db3d84b38",
+      "sha256": "sha256:016d5295d0ecc3e23efe9ad03080640087a838a19a84e9b80e987c6c1a9c7b3a",
+      "size": 329067
+    }
+  ]
+}
