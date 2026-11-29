@@ -4265,6 +4265,13 @@ rewrites their authority effects and evidence labels. The governance decision
 schema gains an optional `title`. The adopted policy text and both proposal
 texts are unchanged. Detail is in
 `notes/wip/2026-11-29-museum-governance-decisions.md`.
+## 2026-11-29 — Catalogue model standard
+
+Added `docs/catalogue-model.md` on punk6529's direction. It replaces the primary navigation and route table
+of `docs/public-information-architecture.md` when the site adopts it, and maps the ontology's source entity
+types onto ten public kinds. No record, route or frontend changed. Open: the Getty AAT terms that classify
+acquisition and series sets in release 3; merging the separate ART and AGT records for one person.
+
 
 ### 2026-11-29 - Assembly artist batch B09
 
