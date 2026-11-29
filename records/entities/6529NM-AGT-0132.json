@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x29a13f02621697d2c1ce7b81e511708790db889a050e8ba544d78927da19df42"
+      "digest": "0x7dec5f34fce900d9f4e4e42520ce4c46a6794d68dc1d5fbda93ec7581ef8e2f9"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:4317f2411258f3083704d1c5049c0a6aadaccb145a4db173def19feacf5de1bd",
+    "payload_sha256": "sha256:a4339ac0ad698747c60a64a26fcfe5e22cbe405c68f5524991770510039efb63",
     "preferred_label": "Bieke Depoorter",
     "profile": {
       "agent_kind": "PERSON",
@@ -141,8 +141,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+        "photographer"
       ]
     },
     "public_slug": null,

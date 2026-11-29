@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2d9b3622fbaed9517b6d7db78ef19a269e5ac9804893c5edab3848a1d5fc7628"
+      "digest": "0xc770e0193247a2659eb1e13b8455236f158a86e4cb180bcf07074a0952529215"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -64,7 +64,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:6442bdbce505baf8415bdce333ba3a45c60f3be047f5e01d6030f82ad3494418",
+    "payload_sha256": "sha256:40bb0c902fb0e1b71bbef8c311fb59759c3aa022ba7423124f4d5e6c9e8c1722",
     "preferred_label": "Ara Güler",
     "profile": {
       "agent_kind": "PERSON",
@@ -166,8 +166,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+        "photographer"
       ]
     },
     "public_slug": null,

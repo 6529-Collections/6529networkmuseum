@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5f91472919efaf37c54522276d084710155a419df5903a279c382717b53d5e7c"
+      "digest": "0x3c53c8c89e830f02caea2bd98759ac476124229c867bf11a3b18c410b7a18f11"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:782242421905036951fbeabb6561a063481937d150b06fec520843267ce1acd7",
+    "payload_sha256": "sha256:3233f9e1d93e18efe651f75330b3f902e93e368a097657f922adcdf010b8deee",
     "preferred_label": "Stephan Gladieu",
     "profile": {
       "agent_kind": "PERSON",
@@ -129,8 +129,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+        "photographer"
       ]
     },
     "public_slug": null,

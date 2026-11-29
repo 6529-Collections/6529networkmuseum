@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe330e1899e91972a4272cff4874165fe4c03852b2126413f99aaca438fed304d"
+      "digest": "0xdf2cea95ac738931ebda3f5d73a9dbf4da56d42d8c8405ccd69733efea6a5457"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:b490e631443b3dd81e172ebfa25f67c1b2b69e9877a40263bf7fcc2b87e5bf3b",
+    "payload_sha256": "sha256:ad333065f09f168901d1c9fcee019088aad6cfcc9eed4bcc3914f1ae9efc96a2",
     "preferred_label": "Sabiha Çimen",
     "profile": {
       "agent_kind": "PERSON",
@@ -116,8 +116,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+        "photographer"
       ]
     },
     "public_slug": null,

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5e14ac13abc9b760fcb476a796fe11d476659c0843edc53b92ea7438a657b3dc"
+      "digest": "0x9c9d054f390e871bcb80f5e9cf9c23af4e5f9bc0902afc104edfc5914ade2004"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Proposed gift object label",
+        "label": "Object label for Palmyra, Syria, 6529.io, 6 August 2026",
         "observed_at": "2026-08-06T13:19:30.726Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
       },
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:d9ef90010cb5669d5f4ed8a11f5389fbe77b425a7dfd1dfb1e5ed6afcd99892d",
+    "payload_sha256": "sha256:db86f257e171dcdebd3bdeb781d57d63026ca534984777ccce4abfed59ac98d8",
     "preferred_label": "Lorenzo Meloni",
     "profile": {
       "agent_kind": "PERSON",
@@ -62,7 +62,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Proposed gift object label",
+            "label": "Object label for Palmyra, Syria, 6529.io, 6 August 2026",
             "observed_at": "2026-08-06T13:19:30.726Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
           },
@@ -110,8 +110,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "proposed work creator label",
-        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+        "photographer"
       ]
     },
     "public_slug": null,
@@ -134,7 +133,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Proposed gift object label",
+          "label": "Object label for Palmyra, Syria, 6529.io, 6 August 2026",
           "observed_at": "2026-08-06T13:19:30.726Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
         }

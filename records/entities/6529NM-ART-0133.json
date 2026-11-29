@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9d2348377d5aa44928aa81cd5a878c4bc9c2dcaba408a1b378d77978e2ced1ee"
+      "digest": "0x5da604f5ac3d6a6ca28ce214a78b3c1fab571b73a0f0a234cbbe58d18bd81dee"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Alessandra Sanguinetti: The Long Look, 6529 Network Museum, 2026",
+        "label": "Alessandra Sanguinetti: The Cousins and the Wall, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alessandra-sanguinetti-artist-practice.md"
       },
@@ -64,7 +64,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:ff44803c155b03e4caf2af950acb087bb478f421de3cae4f9aeaeb35ca541b94",
+    "payload_sha256": "sha256:43d1303a87827e9a27c9b2fdf009292d3fda17840bc03cd80ecaf5fb5568cc67",
     "preferred_label": "Alessandra Sanguinetti",
     "profile": {
       "authority": {
@@ -75,7 +75,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Alessandra Sanguinetti: The Long Look, 6529 Network Museum, 2026",
+            "label": "Alessandra Sanguinetti: The Cousins and the Wall, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alessandra-sanguinetti-artist-practice.md"
           },
@@ -156,12 +156,12 @@
         "areas": [
           "documentary photography",
           "portraiture",
-          "family and time"
+          "long-term series"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Alessandra Sanguinetti: The Long Look, 6529 Network Museum, 2026",
+            "label": "Alessandra Sanguinetti: The Cousins and the Wall, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alessandra-sanguinetti-artist-practice.md"
           },
@@ -178,7 +178,7 @@
             "uri": "https://www.sfmoma.org/artist/Alessandra_Sanguinetti/"
           }
         ],
-        "summary": "Alessandra Sanguinetti, born in New York in 1968 and raised in Argentina, follows the same people over decades, among them two cousins photographed from childhood into adulthood. Magnum 75 #27, in the Museum, sets the separation wall at Abu Dis in 2004 against two girls crossing the ground beneath it."
+        "summary": "Alessandra Sanguinetti works over years and decades with the same people and places, from the countryside south of Buenos Aires to two cousins photographed from childhood into adulthood. Her 2004 photograph at Abu Dis sets the separation wall against two children crossing the cleared ground beneath it."
       },
       "profile_type": "ARTIST"
     },
@@ -202,7 +202,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Alessandra Sanguinetti: The Long Look, 6529 Network Museum, 2026",
+          "label": "Alessandra Sanguinetti: The Cousins and the Wall, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alessandra-sanguinetti-artist-practice.md"
         },

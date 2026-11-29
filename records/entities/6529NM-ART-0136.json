@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x62759458bd89409e974719c0af57e2d9b0184fd33197b878ee9d4dc5f4090c70"
+      "digest": "0xf4cd0ad83e563f67737a5e5332942143c64924560f12c8a409f116953d8c6eb6"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Stephan Gladieu: The Posed Portrait as Document, 6529 Network Museum, 2026",
+        "label": "Stephan Gladieu: Posed in Pyongyang, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
       },
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:86132afdeb695919a37e4a107766dc448ca81f885181ece7dfe64b630757eacf",
+    "payload_sha256": "sha256:b7298ee370084d86bfb8b80f6d1217a6a233395754771ec5e150bd26f71a677e",
     "preferred_label": "Stephan Gladieu",
     "profile": {
       "authority": {
@@ -69,7 +69,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Stephan Gladieu: The Posed Portrait as Document, 6529 Network Museum, 2026",
+            "label": "Stephan Gladieu: Posed in Pyongyang, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
           },
@@ -144,12 +144,12 @@
         "areas": [
           "portrait photography",
           "documentary photography",
-          "collective identity"
+          "group portraits"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Stephan Gladieu: The Posed Portrait as Document, 6529 Network Museum, 2026",
+            "label": "Stephan Gladieu: Posed in Pyongyang, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
           },
@@ -166,7 +166,7 @@
             "uri": "https://www.stephangladieu.fr/article-08-fr/"
           }
         ],
-        "summary": "Stephan Gladieu, a French photographer born in 1969, moved from reportage to posed portraits that present people as members of a group. Pyongyang Sci-Tech Complex I, in the Museum, shows North Korean schoolchildren beside a model fighter jet in 2017."
+        "summary": "Stephan Gladieu, a self-taught French photographer born in 1969, moved from reportage to posed portraits of people in the uniform, costume or setting of the group they belong to. The Museum holds Pyongyang Sci-Tech Complex I (2017), six schoolchildren posed around a model fighter jet in Pyongyang."
       },
       "profile_type": "ARTIST"
     },
@@ -190,7 +190,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Stephan Gladieu: The Posed Portrait as Document, 6529 Network Museum, 2026",
+          "label": "Stephan Gladieu: Posed in Pyongyang, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
         },

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xac85995037f5897d613604c281c77ac26f257e6299737702eba05f261e9fa905"
+      "digest": "0x3c033eb09db87956a81b9d6aaf9631cbdf2815467887b726f0390a1cc47ee521"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:cdff8a94bfc7a75e57fb63b6d2beb7ec2a66a5de7bf5bf3d354906afaac837b0",
+    "payload_sha256": "sha256:2459d839a51ce158bbc27684ed9cc1509168193fe2a9f3521feaa17544359dab",
     "preferred_label": "Simon Roberts",
     "profile": {
       "agent_kind": "PERSON",
@@ -128,8 +128,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+        "photographer"
       ]
     },
     "public_slug": null,

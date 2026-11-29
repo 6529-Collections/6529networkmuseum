@@ -2003,8 +2003,23 @@ def build_records(
                     "areas": amendment["areas"],
                     "evidence_refs": unique_evidence(profile["practice"]["evidence_refs"], practice_refs),
                 }
+            if "role_contexts" in amendment:
+                profile["role_contexts"] = list(amendment["role_contexts"])
             if "add_role_contexts" in amendment:
                 profile["role_contexts"] = list(dict.fromkeys([*profile["role_contexts"], *amendment["add_role_contexts"]]))
+            relabels = amendment.get("relabel_evidence", {})
+            if relabels:
+                def relabel(value: Any) -> Any:
+                    if isinstance(value, dict):
+                        updated = {key: relabel(child) for key, child in value.items()}
+                        if "evidence_class" in updated and updated.get("label") in relabels:
+                            updated["label"] = relabels[updated["label"]]
+                        return updated
+                    if isinstance(value, list):
+                        return [relabel(child) for child in value]
+                    return value
+                payload = relabel(payload)
+                profile = payload["profile"]
             profile["name_variants"] = [*profile["name_variants"], *assembly_name_variants(amendment.get("add_name_variants", []))]
             payload["references"] = sorted({*payload["references"], *amendment["add_source_record_ids"]})
             payload["source_record_ids"] = sorted({*payload["source_record_ids"], *amendment["add_source_record_ids"]})

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x278a497b909f43723e868971384f01599acf501611283684f68768b7b243a1ab"
+      "digest": "0x27371be2e677cdb830a14e9695da87ceacb05ad93bb57bddc490df07ad45637b"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Ara Güler: The City as Record, 6529 Network Museum, 2026",
+        "label": "Ara Güler: Visual Historian of Istanbul, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
       },
@@ -70,7 +70,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:ec6c9db63c8eea4989455c3123f056ce273ce7a7e956f255f230dd74880ae309",
+    "payload_sha256": "sha256:a0265918d3ea3d0b1d77e3690346d7f11079f7b77bf283a1de2423f36cf1f27d",
     "preferred_label": "Ara Güler",
     "profile": {
       "authority": {
@@ -81,7 +81,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Ara Güler: The City as Record, 6529 Network Museum, 2026",
+            "label": "Ara Güler: Visual Historian of Istanbul, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
           },
@@ -180,14 +180,13 @@
       "practice": {
         "areas": [
           "photojournalism",
-          "Istanbul",
           "portraiture",
           "architecture and archaeology"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Ara Güler: The City as Record, 6529 Network Museum, 2026",
+            "label": "Ara Güler: Visual Historian of Istanbul, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
           },
@@ -204,7 +203,7 @@
             "uri": "https://www.magnumphotos.com/newsroom/ara-guler-1928-2018/"
           }
         ],
-        "summary": "Ara Güler, born in Istanbul in 1928 to Armenian parents, photographed the city and Anatolia for the Turkish and international press from 1950 and called himself a visual historian. Magnum 75 #29, in the Museum, looks down on eight Mevlevi dancers turning in Istanbul in 1986."
+        "summary": "Ara Güler photographed Istanbul and Anatolia for the Turkish and international press from 1950 and called himself a visual historian. The Museum holds his 1986 photograph of eight Mevlevi dancers in Istanbul, seen from above as a ring of white skirts on a dark floor."
       },
       "profile_type": "ARTIST"
     },
@@ -228,7 +227,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Ara Güler: The City as Record, 6529 Network Museum, 2026",
+          "label": "Ara Güler: Visual Historian of Istanbul, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
         },

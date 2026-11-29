@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8450b66648e827c2ba76f3f19e9e06cb01cf4d60be43dcf36c15f5afeca7ad53"
+      "digest": "0x5434fd5c7a72e58e8bf4a37dfb756763aea74e733a3df7bb17d3d90cd27a7fde"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -45,7 +45,7 @@
       },
       {
         "evidence_class": "E",
-        "label": "Lorenzo Meloni: Conflict as Material History, 6529 Network Museum, 2026",
+        "label": "Lorenzo Meloni: Palmyra and Paris, 2016, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/lorenzo-meloni-artist-practice.md"
       },
@@ -64,7 +64,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:765efde7438c22e0ad3e27bacd7e6c1b0b06a0636661895c3b3c157edb1ed747",
+    "payload_sha256": "sha256:6e078d37f8aee7d9b60eae039877eb4759b69cec93397d466e612b6bf80b9c9a",
     "preferred_label": "Lorenzo Meloni",
     "profile": {
       "authority": {
@@ -87,7 +87,7 @@
           },
           {
             "evidence_class": "E",
-            "label": "Lorenzo Meloni: Conflict as Material History, 6529 Network Museum, 2026",
+            "label": "Lorenzo Meloni: Palmyra and Paris, 2016, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/lorenzo-meloni-artist-practice.md"
           },
@@ -149,9 +149,8 @@
       "practice": {
         "areas": [
           "documentary photography",
-          "architecture and conflict",
-          "ruins and historical memory",
-          "civic unrest"
+          "war photography",
+          "photobooks"
         ],
         "evidence_refs": [
           {
@@ -162,7 +161,7 @@
           },
           {
             "evidence_class": "E",
-            "label": "Lorenzo Meloni: Conflict as Material History, 6529 Network Museum, 2026",
+            "label": "Lorenzo Meloni: Palmyra and Paris, 2016, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/lorenzo-meloni-artist-practice.md"
           },
@@ -173,7 +172,7 @@
             "uri": "https://www.magnumphotos.com/photographer/lorenzo-meloni/"
           }
         ],
-        "summary": "Lorenzo Meloni, an Italian photographer born in 1983, photographs conflict through what it leaves in places and materials, from the cities of the war against the Islamic State to the objects that survive them. The Museum holds two of his photographs of 2016: a soldier in the ruins of Palmyra, and a protester walking out of a blue haze in Paris on 1 May."
+        "summary": "Lorenzo Meloni, an Italian photographer based in Paris, photographed the wars in Iraq, Syria and Libya from 2013 to 2019 and gathered the work in We Don't Say Goodbye (2022). The Museum holds two of his photographs from 2016: a soldier among the ruins of Palmyra five days after its recapture, and a hooded protester walking out of a blue haze in Paris on 1 May."
       },
       "profile_type": "ARTIST"
     },

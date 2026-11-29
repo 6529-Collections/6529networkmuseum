@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xed6ed050d7bae17876125c1f9fdbfa63fbfb25c0f1e1b3495e5a8af10716de06"
+      "digest": "0xa5c73cb21fbcf77874a6f4b4ff7ba47640cbda8650875bc2eb74d3793cb2af72"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Bieke Depoorter: The Encounter and Its Terms, 6529 Network Museum, 2026",
+        "label": "Bieke Depoorter: The Photographer’s Authority, 6529 Network Museum, 2026",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/bieke-depoorter-artist-practice.md"
       },
@@ -64,7 +64,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:4b6a256c47bd2d24cb5bfd454a87c09b9d7e3e4231acbd765a4375d8135f0f55",
+    "payload_sha256": "sha256:8ee913d6d0e73da5f1127b0a2935e89ec396dfd804b32e56c124da553b84b71f",
     "preferred_label": "Bieke Depoorter",
     "profile": {
       "authority": {
@@ -75,7 +75,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Bieke Depoorter: The Encounter and Its Terms, 6529 Network Museum, 2026",
+            "label": "Bieke Depoorter: The Photographer’s Authority, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/bieke-depoorter-artist-practice.md"
           },
@@ -156,12 +156,12 @@
         "areas": [
           "documentary photography",
           "portraiture",
-          "collaboration and authorship"
+          "photobooks"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Bieke Depoorter: The Encounter and Its Terms, 6529 Network Museum, 2026",
+            "label": "Bieke Depoorter: The Photographer’s Authority, 6529 Network Museum, 2026",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/bieke-depoorter-artist-practice.md"
           },
@@ -172,7 +172,7 @@
             "uri": "https://www.magnumphotos.com/photographer/bieke-depoorter/"
           }
         ],
-        "summary": "Bieke Depoorter, born in Belgium in 1986, builds her work from chance encounters and shares its authorship with the people she photographs. Magnum 75 #53, in the Museum, is a portrait of Agata made in Paris in 2017, the year their three-year collaboration began."
+        "summary": "Bieke Depoorter builds her work from chance encounters and the relationships that follow, and since As It May Be (2017) has handed part of its authorship to the people she photographs. The Museum holds her 2017 portrait of Agata Kay on a Paris metro escalator, from the first year of their three-year collaboration."
       },
       "profile_type": "ARTIST"
     },
@@ -196,7 +196,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Bieke Depoorter: The Encounter and Its Terms, 6529 Network Museum, 2026",
+          "label": "Bieke Depoorter: The Photographer’s Authority, 6529 Network Museum, 2026",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/bieke-depoorter-artist-practice.md"
         },

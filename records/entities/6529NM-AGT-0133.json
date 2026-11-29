@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x415cf278547b6cff2ca0101a5d988594ea4c575007d798323dda94890d1794d4"
+      "digest": "0x7084ee2013b9f5227773b80c63bef546f6f15d3ecc28d53ac8920da7ba8d4254"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:5be1c8969595beb664b4ee0b4de2e2be03621aece4d1553367800827dd537b5e",
+    "payload_sha256": "sha256:09fc7e27b04e18005a95b56a26ca70e942a092f1225f55ab7052d289a61348c9",
     "preferred_label": "Alessandra Sanguinetti",
     "profile": {
       "agent_kind": "PERSON",
@@ -141,8 +141,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+        "photographer"
       ]
     },
     "public_slug": null,
