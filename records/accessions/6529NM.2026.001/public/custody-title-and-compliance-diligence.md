@@ -16,11 +16,11 @@ This is a post-accession diligence record. It supplements the original receipt, 
 
 ## Title and institutional authority
 
-The governing title instrument is the public [Title, Rights, and Accession Review](title-rights-and-accession-review.md), identified as `6529NM.2026.001.TITLE-01` and fixed at SHA-256 `aab01e90b585b7722b2b0e2af6df0e04290406523369a540c94dece09ff700d5`.
+When this review was made, on 2 August 2026, the Museum's title rested on its reviewed title declaration, the [Title, Rights, and Accession Review](title-rights-and-accession-review.md). The Museum did not require a deed for this kind of gift, and none was on record. On 29 November 2026 punk6529 signed a deed of gift for the seven works, and the Museum's title now also rests on the deed.
 
 The Museum's final determination is substantive and specific. Punk6529 made a full and intentional gift of the seven scheduled tokens and every donor-held interest transferable with them, without consideration or retained donor interest. The donor delivered those seven tokens in one successful Ethereum transaction. The Museum accepted the gift under its adopted Art Blocks preapproval and Donation Acceptance Policy, bound the transfer to each accessioned object, and completed accession. The declaration, completed delivery, formal acceptance, and public institutional title instrument are sufficient for the Museum's recorded gift mode.
 
-No donor-signed deed or separate private title annex is represented as existing. The Museum did not require one for this acceptance mode. The `restricted_registrar_annex` in the accession lot is an unused optional private-record stub. Its `instrument_status: not_recorded` means that no separate restricted annex was recorded; it does not describe `TITLE-01`, contradict the executed public title bindings, or create an uncompleted title gate.
+No private title annex was recorded for the lot, and title does not depend on one.
 
 Token title and copyright remain separate. The gift transferred the tokens and the donor's transferable interests; it did not transfer Casey REAS's copyright. The Museum's reviewed exhibition, publication, documentation, preservation, adaptation, migration, accessibility, and research uses remain subject to each object's recorded CC BY-NC 4.0 conditions, legal exceptions or limitations, or later permission. Commercial copyright use is not approved.
 
@@ -59,3 +59,5 @@ The review cannot establish the absence of every approval-for-all operator, priv
 The registrar should reverify custody before any transfer, loan, exhibition that depends on live token control, or material catalogue refresh. Sanctions and counterparty diligence should be repeated for future acquisitions or transfers and whenever a new material fact appears. Any title claim, sanctions match, unexpected approval, custody mismatch, or key-security concern should trigger immediate registrar review.
 
 The complete evidence package is fixed by [manifest.json](../../../../evidence/casey-reas-diligence/manifest.json), SHA-256 `5ff2fc3f7d312c889fc05c0fe8f1a79a18880ed84da4cd43b4b7b64c0b204510`. The custody acquisition, raw-response semantic verifier, and manifest builder are public, deterministic, and non-transactional. They do not transfer assets, grant approvals, or sign with a wallet.
+
+**Record:** title declaration `6529NM.2026.001.TITLE-01`, SHA-256 `aab01e90b585b7722b2b0e2af6df0e04290406523369a540c94dece09ff700d5`; deed of gift `6529NM-DEED-2026-11-29-01`

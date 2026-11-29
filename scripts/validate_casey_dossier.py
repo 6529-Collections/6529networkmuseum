@@ -929,7 +929,7 @@ def validate_post_accession_diligence(root: Path) -> list[str]:
 
     public_markers = (
         "requires a title downgrade, custody hold, deaccession review, or new display restriction",
-        "or create an uncompleted title gate",
+        "title does not depend on one",
         "every `ownerOf` call returned that Museum address",
         "every token-specific `getApproved` call returned the zero address",
         "no exact OFAC digital-currency-address match was observed",
