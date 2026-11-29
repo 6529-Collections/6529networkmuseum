@@ -1713,44 +1713,44 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/alejandro-cartagena-artist-practice.md",
-      "sha256": "sha256:0ad9f9cc09825cec5b69fc2d7c66c7a356d6f09c0d678be19d2dced4d3ec956c",
-      "size": 9688
+      "sha256": "sha256:8846c499caee1a99b0db498af0583d5524d8a4c89a65b404153c2b66a4dcea49",
+      "size": 9549
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/caitlin-cronenberg-artist-practice.md",
-      "sha256": "sha256:0cf8fbaccc163e70c695fbdaa1b163e7e997dff6e4b761a0ab918c287d87b694",
-      "size": 7834
+      "sha256": "sha256:fe7e7ae0eaae23ac1ac4540a80143b1bf87d29b3d0a619e62eb5efdf88485b83",
+      "size": 7566
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/hans-kemp-artist-practice.md",
-      "sha256": "sha256:62487f0eaa71aeb6efabeecda7eb1ae29a46f1c49998ec6550887391c94bd0a8",
-      "size": 6895
+      "sha256": "sha256:2b5cc6e5fc6a6184280b13063820a182708123c970263e1fe843019c62239bdb",
+      "size": 6823
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/luiz-braga-artist-practice.md",
-      "sha256": "sha256:1cc4d4b93dd4738e5142bafa6621221858aa8bdacfc26d9de4f2a93614aca9b6",
-      "size": 8274
+      "sha256": "sha256:c1dc110007bdfce0677cf3b54b8b9286b00ca102bc7e4f296ae82e7d345c355d",
+      "size": 8103
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/mickey-smith-artist-practice.md",
-      "sha256": "sha256:e53ce801436422ad62a022940f832a30f2edeb431211f98a472b301a0b6939cf",
-      "size": 9261
+      "sha256": "sha256:a67bda61ecda28b85f58ac2e2ba07e31e7b248e6b3648307c8ec77cad675c66b",
+      "size": 9262
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/silomar-godinho-artist-practice.md",
-      "sha256": "sha256:b128d4ab0d840eb7042b4a616a9640ab38ac740350eaec0e021f968c96440f84",
-      "size": 5724
+      "sha256": "sha256:f9249211db992e130b1ee0ff1a0233bcfda528e017f8feb610eb817c1e5f5c09",
+      "size": 5549
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/trevor-traynor-artist-practice.md",
-      "sha256": "sha256:0a85068912cae7de833e6ec733c40dcc56e941d359b4ebab2d6c0b982b431d93",
-      "size": 7180
+      "sha256": "sha256:5e097793a76e54bdb278cded6649604a1ed814cc56e0ac7fff70d711a7978898",
+      "size": 6886
     },
     {
       "byte_mode": "lf-normalized",
@@ -4783,11 +4783,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x06f549a834bb05b63413a2f25ccee22aa88a9b1ffb5a772de2411216af022dcf"
+        "digest": "0x7d7690a4da76e716b17c83f2dd02eecd893c87da69a2081b9e066c3cc2269a83"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:c9212c02654e03812f9af472f63f282e3cba1f6763060f203d0ce648c56a8825",
-      "size": 5019750
+      "sha256": "sha256:a3dd5f54711802ca1ed854c3ee4d89b90b14a0c8509197b7d361870d9c7fb9ba",
+      "size": 5018628
     },
     {
       "byte_mode": "lf-normalized",
@@ -8989,9 +8989,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x8c0e966d12543b98aee68a8c1758840e471e1caedd142c3bebf8053d9040ad9e"
+    "digest": "0xf33d12ce542f001acc45e5f6f7db14d8118f09902c578592d07a9bc08ac489a4"
   },
-  "manifest_sha256": "sha256:0ff94391a3fd8f2b49b7bcaf53eee483321606a9d9376673a058850ddeaab168",
+  "manifest_sha256": "sha256:14af89a9069041b1218788d58cb2bd7474f207ef5c153098d03f8037ebf09338",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

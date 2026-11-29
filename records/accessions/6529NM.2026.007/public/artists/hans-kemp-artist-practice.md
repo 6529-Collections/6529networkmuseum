@@ -18,7 +18,7 @@ His other books turn from the street to place and ritual. They include *Hoi An �
 
 ## In the Assembly gift
 
-Kemp issued 130 *Bikes of Burden* photographs as unique NFTs on OpenSea, his first NFT collection. According to the token text, the collection draws on pictures made in Vietnam in 2003 and in 2010–2011. The Museum holds *Bikes of Burden #1. Chicken and Ducks.*, a scan of a positive slide made in Ho Chi Minh City. Kemp writes in the token text that he chose this image for the cover of his *Bikes of Burden* book.
+Kemp issued 130 *Bikes of Burden* photographs as unique NFTs on OpenSea, his first NFT collection, drawn from pictures made in Vietnam in 2003 and in 2010–2011. The Museum holds *Bikes of Burden #1. Chicken and Ducks.*, scanned from a positive slide made in Ho Chi Minh City. Kemp chose this image for the cover of his *Bikes of Burden* book.
 
 A rider in a conical hat, with a red scarf tied across the face, steers a red motorbike along a city street, dressed in a white shirt, striped trousers and rubber boots. Bunches of live brown chickens hang head-down from the rear rack and around the handlebars, and a bundle of white ducks hangs beside the rider's knee. The load is wider than the rider and almost hides the machine. Behind runs a grass median with clipped shrubs, then a row of shopfronts with signs for Sanyo, National, Panasonic and Electrolux, softened by the movement of the camera. The photograph holds the series' central idea in one frame. A market load, a vehicle and the skill of the person balancing them read as a single object moving through the city.
 
