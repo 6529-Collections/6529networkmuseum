@@ -1,0 +1,206 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xdcf6cf40ac5d93478f029f4228378722a00db6b922b1f0341a49051e73deca69"
+    },
+    "effectiveAt": 1795959126,
+    "recordType": "ACCESSION_PROGRAM",
+    "schemaId": "0xefa681ad653c03480986e8abcd105fc7149d180f4bb5a5c808b1c5ce7a6ad6af",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x1378b665b44a24f0e603c55ec9256f1fbeddc13f841771a182ae5cbac090f892",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-03/program.json"
+  },
+  "payload": {
+    "record_id": "6529NM-AP-03",
+    "record_type": "ACCESSION_PROGRAM",
+    "schema_id": "0xefa681ad653c03480986e8abcd105fc7149d180f4bb5a5c808b1c5ce7a6ad6af",
+    "subject_id": "6529NM-AP-03",
+    "visibility": "public",
+    "record_version": "1.0.0",
+    "created_at": "2026-11-29T13:32:06Z",
+    "observed_at": "2026-11-29T13:32:06Z",
+    "effective_at": "2026-11-29T13:32:06Z",
+    "constructor": {
+      "id": "claude-task:museum-catchup-programs-2026-11-29",
+      "role": "constructor",
+      "observed_at": "2026-11-29T13:32:06Z"
+    },
+    "reviewer": null,
+    "record_status": "review_pending",
+    "review_status": "pending_independent_review",
+    "program_id": "6529NM-AP-03",
+    "references": [
+      "6529NM-GOV-1661405"
+    ],
+    "title": "Terraforms by Mathcastles: Binary and Meadow",
+    "subtitle": "Two sets of Terraforms parcels, grouped by collectors, to be bought with the artist proceeds of a Meme Card",
+    "status": "acquisition_in_progress",
+    "status_as_of": "2026-11-29T13:32:06Z",
+    "curatorial_premise": "SonOfLasG proposed the two sets for comparison. In Binary, zeros and ones become marks in a moving landscape; Meadow suggests wind passing through grass. Collectors defined both groupings.",
+    "acquisition_method": "purchase",
+    "rights_requirement": "The authorizing proposal states no rights terms. Holding a parcel conveys no copyright or reproduction right by itself; rights are reviewed for each parcel before accession.",
+    "selection_mechanism": "Named in the authorizing proposal: three Binary parcels and two Meadow parcels from one seller, and one biome 60 parcel still to be sourced to complete Meadow. An Antenna-on parcel is optional if funds permit. If proceeds are insufficient, the acquisition is reduced, with complete sets first.",
+    "benefit_work_model": "A Meme Card by the proposer whose artist proceeds fund the purchase; the card had been submitted to Main Stage and not decided at observation.",
+    "authorities_and_sources": {
+      "authorizing_decision": {
+        "governance_record_id": "6529NM-GOV-1661405",
+        "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+        "wave_name": "6529 Network Museum",
+        "drop_id": "9228008e-dee5-4f81-89bd-72016166c6ff",
+        "serial_no": 1661405,
+        "author_handle": "SonOfLasG",
+        "created_at": "2026-11-12T11:21:49Z",
+        "observed_drop_type": "WINNER",
+        "decided_at": "2026-11-16T17:44:57Z",
+        "observed_rating_tdh": 72534451,
+        "observed_raters_count": 17,
+        "content_sha256": "sha256:6577c854895f11fabae971d100bf956dc36865f6e9964a6f12bd9fd03e313d04",
+        "source_url": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?serialNo=1661405"
+      },
+      "program_terms_from_proposal": {
+        "funding": "I propose to dedicate all primary proceeds payable to me from the card, after platform deductions, to the acquisition and documented execution costs.",
+        "planning_allowance": "The current planning allowance for TerraformsOTC’s five parcels is approximately **1.25–1.35 ETH**. This is not a fixed quote or reservation.",
+        "execution": "I would coordinate payment, with sellers transferring the acquired parcels directly to the Museum’s verified receiving wallet, subject to its acceptance and accession procedures. If proceeds are insufficient, we would reduce the acquisition while prioritising complete sets. Any surplus would be offered to the Museum as unrestricted funding."
+      },
+      "observed_execution": {
+        "observed_at": "2026-11-29T13:32:06Z",
+        "observation_block": {
+          "number": 26521155,
+          "hash": "0x84138ebf1d339957de0b4d6bf659693812ca683c90a5138fe4369df05576513b",
+          "timestamp": "2026-11-29T13:17:11Z",
+          "tag": "finalized"
+        },
+        "museum_safe_terraforms_balance": 0,
+        "payments": [],
+        "transfers": []
+      }
+    },
+    "rules": {
+      "acquisition": {
+        "named_parcels": [
+          {
+            "set": "Binary",
+            "name": "Arc",
+            "token_id": 8910,
+            "caip19": "eip155:1/erc721:0x4e1f41613c9084fdb9e34e11fae9412427480e56/8910",
+            "status": "authorized_not_acquired",
+            "owner_is_museum_at_observation": false
+          },
+          {
+            "set": "Binary",
+            "name": "Kairo",
+            "token_id": 5760,
+            "caip19": "eip155:1/erc721:0x4e1f41613c9084fdb9e34e11fae9412427480e56/5760",
+            "status": "authorized_not_acquired",
+            "owner_is_museum_at_observation": false
+          },
+          {
+            "set": "Binary",
+            "name": "Dhampir",
+            "token_id": 1627,
+            "caip19": "eip155:1/erc721:0x4e1f41613c9084fdb9e34e11fae9412427480e56/1627",
+            "status": "authorized_not_acquired",
+            "owner_is_museum_at_observation": false
+          },
+          {
+            "set": "Meadow",
+            "name": "Riso",
+            "token_id": 8519,
+            "caip19": "eip155:1/erc721:0x4e1f41613c9084fdb9e34e11fae9412427480e56/8519",
+            "status": "authorized_not_acquired",
+            "owner_is_museum_at_observation": false
+          },
+          {
+            "set": "Meadow",
+            "name": "Calyx",
+            "token_id": 2740,
+            "caip19": "eip155:1/erc721:0x4e1f41613c9084fdb9e34e11fae9412427480e56/2740",
+            "status": "authorized_not_acquired",
+            "owner_is_museum_at_observation": false
+          }
+        ],
+        "parcels_to_source": [
+          {
+            "set": "Meadow",
+            "description": "one biome 60 parcel to complete Meadow",
+            "status": "being_sourced"
+          },
+          {
+            "set": "optional",
+            "description": "one Antenna-on parcel if funds permit",
+            "status": "optional"
+          }
+        ],
+        "funding": {
+          "route": "Artist proceeds of a Meme Card by the proposer",
+          "funding_card_submission": {
+            "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077",
+            "drop_id": "722b96dd-b9df-45de-87bd-6c40a4a4facb",
+            "serial_no": 1680030,
+            "title": "Character Set",
+            "author_handle": "SonOfLasG",
+            "created_at": "2026-11-16T22:42:08Z",
+            "observed_drop_type": "PARTICIPATORY",
+            "observed_rank": 1,
+            "observed_rating_tdh": 66175063,
+            "observed_raters_count": 54,
+            "status": "submitted_not_decided"
+          },
+          "proceeds_received": null
+        }
+      }
+    },
+    "registrar_gate": {
+      "required_before_acquisition_or_accession": [
+        "funding card decided and minted, and proceeds received",
+        "price confirmed for each parcel and payment evidence",
+        "transfer of each parcel to the Museum Safe and a custody receipt",
+        "title documentation bound to each transfer",
+        "rights, technical, condition and preservation records",
+        "an accession record for each parcel",
+        "second-person review"
+      ],
+      "current_collection_register_effect": "None. No parcel is held by the Museum or entered in the accession register."
+    },
+    "non_claims": [
+      "The WINNER decision authorizes the acquisition plan. It is not a purchase, payment, transfer, custody receipt or accession.",
+      "The planning allowance is the proposer's estimate, not a price agreed for the record."
+    ],
+    "evidence_refs": [
+      {
+        "label": "Chain and 6529 API evidence for the authorization, read on 29 November 2026 at finalized block 26,521,155",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/terraforms-acquisition-authorization/summary.json",
+        "sha256": "sha256:6fc7bddffaa378f9195c1f1f71846b6a1567e64c7da4bb4b8da41ef72630055f",
+        "observed_at": "2026-11-29T13:32:06Z",
+        "evidence_class": "A"
+      },
+      {
+        "label": "Proposal text of Museum Wave drop serial 1661405, exactly as the 6529 API returned it on 29 November 2026",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?serialNo=1661405",
+        "sha256": "sha256:6577c854895f11fabae971d100bf956dc36865f6e9964a6f12bd9fd03e313d04",
+        "observed_at": "2026-11-29T13:32:06Z",
+        "evidence_class": "B"
+      },
+      {
+        "label": "The Hypercastle on 6529 Wave, where SonOfLasG organized the acquisition: drops 1624913, 1653803, 1659705, 1669559, 1679675 and 1680083, read on 29 November 2026",
+        "uri": "https://6529.io/waves/a9787a1e-306a-4dc7-bc30-1ce35f857e86",
+        "sha256": "not_available_local",
+        "observed_at": "2026-11-29T13:32:06Z",
+        "evidence_class": "B"
+      }
+    ],
+    "record_links": {
+      "program_text": "records/programs/6529NM-AP-03/README.md",
+      "evidence_package": "evidence/terraforms-acquisition-authorization/summary.json"
+    },
+    "payload_sha256": "sha256:fe03253fee505c0625dec667f39e40487803097f8aff25a22382a306e791dcf7"
+  }
+}

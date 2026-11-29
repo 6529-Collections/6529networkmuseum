@@ -1,71 +1,94 @@
 {
   "$schema": "../../schemas/accession-register.schema.json",
+  "record_control": {
+    "constructor": {
+      "actor_id": "claude-task:salgado-lot-renumbering-2026-11-29",
+      "constructed_at": "2026-11-29T16:47:34Z",
+      "role": "constructor"
+    },
+    "record_status": "constructed",
+    "review": null,
+    "revision": 7
+  },
+  "register_id": "6529NM-ACCESSION-REGISTER",
+  "snapshot_at": "2026-11-29T16:47:34Z",
   "amendment_history": [
     {
+      "revision": 1,
+      "superseded_at": "2026-08-01T22:55:00Z",
       "prior_payload_sha256": "sha256:b45b4ddf1d1cb81f63d9174d8a3928de9fa72a6899395f62e26d5a9c9838b76f",
       "prior_review_commit": "63eb40c39644559ab435b7fd8a2d75f9a6c30204",
       "reason": "Superseded current-view register entry to record the user-authorized formal gift acceptance separately from pending Stream accession completion; the reviewed revision-one commitment remains identified here.",
-      "revision": 1,
-      "superseded_at": "2026-08-01T22:55:00Z",
       "supersedes": "sha256:b45b4ddf1d1cb81f63d9174d8a3928de9fa72a6899395f62e26d5a9c9838b76f"
     },
     {
-      "prior_payload_sha256": "sha256:ec046435a6e33e5d0e5290d72cc2344b9087bef6ac2f4ed0e51c5b3594327149",
-      "prior_review_commit": "1abf5a81a080f3fdbc7f74fcf06647ed12336170",
-      "reason": "Replaced the intake-stage view with the completed Casey REAS accession, reviewed title and rights determinations, technical and curatorial decisions, and concrete continuing stewardship actions.",
       "revision": 2,
       "superseded_at": "2026-08-02T06:30:00Z",
-      "supersedes": "sha256:ec046435a6e33e5d0e5290d72cc2344b9087bef6ac2f4ed0e51c5b3594327149"
+      "supersedes": "sha256:ec046435a6e33e5d0e5290d72cc2344b9087bef6ac2f4ed0e51c5b3594327149",
+      "prior_payload_sha256": "sha256:ec046435a6e33e5d0e5290d72cc2344b9087bef6ac2f4ed0e51c5b3594327149",
+      "prior_review_commit": "1abf5a81a080f3fdbc7f74fcf06647ed12336170",
+      "reason": "Replaced the intake-stage view with the completed Casey REAS accession, reviewed title and rights determinations, technical and curatorial decisions, and concrete continuing stewardship actions."
     },
     {
-      "prior_payload_sha256": "sha256:0bd254e59ae0dfb60018914c8df55ab7aa76317ac9dfc520737430f5f731409f",
-      "prior_review_commit": "514cb18aee37b0d04c3eeb59703b411ea34f6bf9",
-      "reason": "Appended the completed five-work Magnum Photos 75 gift accession after finalized transfer and custody evidence bound all five objects to the Museum address.",
       "revision": 3,
       "superseded_at": "2026-08-12T22:24:36.387Z",
-      "supersedes": "sha256:0bd254e59ae0dfb60018914c8df55ab7aa76317ac9dfc520737430f5f731409f"
+      "supersedes": "sha256:0bd254e59ae0dfb60018914c8df55ab7aa76317ac9dfc520737430f5f731409f",
+      "prior_payload_sha256": "sha256:0bd254e59ae0dfb60018914c8df55ab7aa76317ac9dfc520737430f5f731409f",
+      "prior_review_commit": "514cb18aee37b0d04c3eeb59703b411ea34f6bf9",
+      "reason": "Appended the completed five-work Magnum Photos 75 gift accession after finalized transfer and custody evidence bound all five objects to the Museum address."
     },
     {
-      "prior_payload_sha256": "sha256:f3d5829c06bbd0617caefc028d17f7eb2f33efd19e3f31f3e0f4d83cc09cb3ac",
-      "prior_review_commit": "a5b64f7eb586a5a07024b56a0604d8b8ae0ea574",
-      "reason": "Appended the completed gift accession of Themes and Variations #210 after the Museum Wave selection, formal acceptance, transfer, and finalized custody evidence.",
       "revision": 4,
       "superseded_at": "2026-08-23T09:46:57.326Z",
-      "supersedes": "sha256:f3d5829c06bbd0617caefc028d17f7eb2f33efd19e3f31f3e0f4d83cc09cb3ac"
+      "supersedes": "sha256:f3d5829c06bbd0617caefc028d17f7eb2f33efd19e3f31f3e0f4d83cc09cb3ac",
+      "prior_payload_sha256": "sha256:f3d5829c06bbd0617caefc028d17f7eb2f33efd19e3f31f3e0f4d83cc09cb3ac",
+      "prior_review_commit": "a5b64f7eb586a5a07024b56a0604d8b8ae0ea574",
+      "reason": "Appended the completed gift accession of Themes and Variations #210 after the Museum Wave selection, formal acceptance, transfer, and finalized custody evidence."
     },
     {
-      "prior_payload_sha256": "sha256:ef5af4a3a10824b30b828a4d4038a6c1dca2d005c6357eaf220896eefebd634d",
-      "prior_snapshot_path": "evidence/salgado-amazonia-admission/register-revision-5.json",
-      "prior_source_commit": "4939941ae69d5edf0eec86712186add1666ab410",
-      "reason": "Append the independently reviewed Salgado six-work gift. Revision five was constructed with no recorded reviewer; its exact source snapshot is preserved without inventing a prior review.",
       "revision": 5,
-      "superseded_at": "2026-09-13T22:41:23.205Z",
-      "supersedes": "sha256:ef5af4a3a10824b30b828a4d4038a6c1dca2d005c6357eaf220896eefebd634d"
+      "superseded_at": "2026-10-18T12:15:00Z",
+      "supersedes": "sha256:ef5af4a3a10824b30b828a4d4038a6c1dca2d005c6357eaf220896eefebd634d",
+      "prior_payload_sha256": "sha256:ef5af4a3a10824b30b828a4d4038a6c1dca2d005c6357eaf220896eefebd634d",
+      "prior_review_commit": "2545700a6eebecae51af6877e1dfcc82ead6ee7b",
+      "reason": "Appended the community-funded purchase accession of XCOPY, MAX PAIN #4188/7394, after the Museum Wave purchase authorization, the executing agent's purchase, Museum receipt, finalized custody evidence, and formal acceptance."
     },
     {
-      "prior_payload_sha256": "sha256:4cb7e8002de60ea042e49f3c89cdf580b52d65fd6a3fe4071b3e44858fb68fea",
-      "prior_review_commit": "c8165b5dff7e8a3a3a15601f057215c941d971fa",
-      "reason": "Renumber the Salgado gift from 6529NM.2026.004 to 6529NM.2026.005, its place in order of custody receipt, before first publication; record the donor's deed of gift of 29 November 2026, on which title now also rests; record the 29 November 2026 custody observation and the open independent review.",
+      "prior_payload_sha256": "sha256:09186091fb4a0c677718d7742a9e8590555da15006798a194a21cd81c6a73696",
+      "prior_review_commit": "0b48ab99305915b29ce5a3c71b38d471e95282d3",
+      "reason": "Append the Salgado gift as 6529NM.2026.005, received on 13 September 2026 and numbered in order of custody receipt (prepared in draft as 6529NM.2026.004); record the 29 November 2026 custody observation and the donor's deed of gift of 29 November 2026, on which title now also rests; one completion limit, independent review.",
       "revision": 6,
-      "superseded_at": "2026-11-29T14:03:38Z",
-      "supersedes": "sha256:4cb7e8002de60ea042e49f3c89cdf580b52d65fd6a3fe4071b3e44858fb68fea"
+      "superseded_at": "2026-11-29T16:47:34Z",
+      "supersedes": "sha256:09186091fb4a0c677718d7742a9e8590555da15006798a194a21cd81c6a73696"
     }
   ],
   "lots": [
     {
-      "accession_certificate_record": "6529NM-ACC-2026-001",
       "accession_lot_id": "6529NM.2026.001",
-      "accession_status": "accessioned",
-      "completion_limits": [],
-      "custody": {
-        "address": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
-        "chain_id": "eip155:1",
-        "ens": "networkmuseum.6529.eth",
-        "evidence_class": "A",
-        "observed_at": "2026-08-01T14:58:31.905115Z"
-      },
+      "preferred_title": "Casey Reas donation from punk6529",
+      "object_count": 7,
       "donation_status": "formally_accepted",
+      "accession_status": "accessioned",
+      "formal_acceptance_status": "formally_accepted",
+      "gift_acceptance_authorization_record": "6529NM.2026.001.GAA-01",
       "donor_public_credit": "Gift of punk6529",
+      "custody": {
+        "ens": "networkmuseum.6529.eth",
+        "chain_id": "eip155:1",
+        "address": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+        "observed_at": "2026-08-01T14:58:31.905115Z",
+        "evidence_class": "A"
+      },
+      "receipt_event": {
+        "transaction_hash": "0xbdde33b32d4b70335b10cbd37c0b00a027844f14c900d82aa4f75b7a7b390498",
+        "block_number": 25660311,
+        "block_time": "2026-08-01T13:25:47Z",
+        "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+        "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+        "transfer_count": 7,
+        "receipt_status": "0x1",
+        "evidence_class": "A"
+      },
       "evidence_refs": [
         "records/accessions/6529NM.2026.001/accession-certificate.json",
         "records/accessions/6529NM.2026.001/public/title-rights-and-accession-review.md",
@@ -73,44 +96,96 @@
         "records/accessions/6529NM.2026.001/public/curatorial-accession-review.md",
         "notes/research/casey-reas-onchain-evidence.md"
       ],
-      "formal_acceptance_status": "formally_accepted",
-      "gift_acceptance_authorization_record": "6529NM.2026.001.GAA-01",
-      "object_count": 7,
+      "completion_limits": [],
+      "accession_certificate_record": "6529NM-ACC-2026-001",
       "ongoing_stewardship_actions": [
         "Self-contained generator and dependency capture",
         "Two-environment render and interaction verification",
         "Rights-compliant documentation-byte retention",
         "Replica, fixity, recovery, custody, and provenance maintenance"
-      ],
-      "preferred_title": "Casey Reas donation from punk6529",
-      "receipt_event": {
-        "block_number": 25660311,
-        "block_time": "2026-08-01T13:25:47Z",
-        "evidence_class": "A",
-        "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
-        "receipt_status": "0x1",
-        "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
-        "transaction_hash": "0xbdde33b32d4b70335b10cbd37c0b00a027844f14c900d82aa4f75b7a7b390498",
-        "transfer_count": 7
-      }
+      ]
     },
     {
-      "accession_certificate_record": "6529NM-ACC-2026-002",
       "accession_lot_id": "6529NM.2026.002",
+      "preferred_title": "Conflict at Its Edges, five photographs from Magnum Photos 75",
+      "object_count": 5,
+      "donation_status": "formally_accepted",
       "accession_status": "accessioned",
-      "completion_limits": [],
+      "formal_acceptance_status": "formally_accepted",
+      "gift_acceptance_authorization_record": "6529NM.2026.002.GAA-01",
+      "donor_public_credit": "Gift of punk6529",
       "custody": {
-        "address": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
-        "chain_id": "eip155:1",
         "ens": "networkmuseum.6529.eth",
-        "evidence_class": "A",
+        "chain_id": "eip155:1",
+        "address": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+        "observed_at": "2026-08-12T22:24:36.387Z",
         "finalized_block": 25741809,
         "finalized_block_hash": "0x8581c55db52accfd3750ec3af9972430fd4717f3486ac51bc7c1e0b00c335731",
-        "observed_at": "2026-08-12T22:24:36.387Z",
-        "token_count": 5
+        "token_count": 5,
+        "evidence_class": "A"
       },
-      "donation_status": "formally_accepted",
-      "donor_public_credit": "Gift of punk6529",
+      "receipt_events": [
+        {
+          "transaction_hash": "0xa7c3ac876453a9b5af10b53402a284e6f14d66a29df197e4b148c3c23970836c",
+          "block_number": 25741708,
+          "block_time": "2026-08-12T21:48:11Z",
+          "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+          "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+          "transfer_count": 1,
+          "receipt_status": "0x1",
+          "evidence_class": "A",
+          "token_id": 127,
+          "log_index": 696
+        },
+        {
+          "transaction_hash": "0xe4af0f51779cf14b18297aa922876029640734c102395c02f0d054c55e630b8d",
+          "block_number": 25741724,
+          "block_time": "2026-08-12T21:51:23Z",
+          "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+          "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+          "transfer_count": 1,
+          "receipt_status": "0x1",
+          "evidence_class": "A",
+          "token_id": 145,
+          "log_index": 229
+        },
+        {
+          "transaction_hash": "0x0ff08ed5fb29cc8e83dd50191e1156615ad23d584e05c9d1803af39151ecb33d",
+          "block_number": 25741718,
+          "block_time": "2026-08-12T21:50:11Z",
+          "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+          "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+          "transfer_count": 1,
+          "receipt_status": "0x1",
+          "evidence_class": "A",
+          "token_id": 97,
+          "log_index": 430
+        },
+        {
+          "transaction_hash": "0x9fbef477914c51b2d4e3ae13f791d36499a5ac0516e7ce13a0b40531bc833e74",
+          "block_number": 25741721,
+          "block_time": "2026-08-12T21:50:47Z",
+          "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+          "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+          "transfer_count": 1,
+          "receipt_status": "0x1",
+          "evidence_class": "A",
+          "token_id": 44,
+          "log_index": 207
+        },
+        {
+          "transaction_hash": "0x443e02349d0b5538fd33acb392edbb6ce63a6479917b3be0d71cd5069cdaaa07",
+          "block_number": 25741705,
+          "block_time": "2026-08-12T21:47:35Z",
+          "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+          "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+          "transfer_count": 1,
+          "receipt_status": "0x1",
+          "evidence_class": "A",
+          "token_id": 104,
+          "log_index": 385
+        }
+      ],
       "evidence_refs": [
         "records/accessions/6529NM.2026.002/accession-certificate.json",
         "records/accessions/6529NM.2026.002/public/title-rights-and-accession-review.md",
@@ -119,98 +194,45 @@
         "evidence/magnum-75-custody/summary.json",
         "records/proposed-gifts/6529NM-PG-2026-001/public/status-amendments/2026-08-12-accession-completed.md"
       ],
-      "formal_acceptance_status": "formally_accepted",
-      "gift_acceptance_authorization_record": "6529NM.2026.002.GAA-01",
-      "object_count": 5,
+      "completion_limits": [],
+      "accession_certificate_record": "6529NM-ACC-2026-002",
       "ongoing_stewardship_actions": [
         "Retain the source metadata and credited display bytes with fixity.",
         "Maintain rights-compliant display and attribution.",
         "Enrich provenance and preservation records as new evidence becomes available."
-      ],
-      "preferred_title": "Conflict at Its Edges, five photographs from Magnum Photos 75",
-      "receipt_events": [
-        {
-          "block_number": 25741708,
-          "block_time": "2026-08-12T21:48:11Z",
-          "evidence_class": "A",
-          "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
-          "log_index": 696,
-          "receipt_status": "0x1",
-          "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
-          "token_id": 127,
-          "transaction_hash": "0xa7c3ac876453a9b5af10b53402a284e6f14d66a29df197e4b148c3c23970836c",
-          "transfer_count": 1
-        },
-        {
-          "block_number": 25741724,
-          "block_time": "2026-08-12T21:51:23Z",
-          "evidence_class": "A",
-          "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
-          "log_index": 229,
-          "receipt_status": "0x1",
-          "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
-          "token_id": 145,
-          "transaction_hash": "0xe4af0f51779cf14b18297aa922876029640734c102395c02f0d054c55e630b8d",
-          "transfer_count": 1
-        },
-        {
-          "block_number": 25741718,
-          "block_time": "2026-08-12T21:50:11Z",
-          "evidence_class": "A",
-          "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
-          "log_index": 430,
-          "receipt_status": "0x1",
-          "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
-          "token_id": 97,
-          "transaction_hash": "0x0ff08ed5fb29cc8e83dd50191e1156615ad23d584e05c9d1803af39151ecb33d",
-          "transfer_count": 1
-        },
-        {
-          "block_number": 25741721,
-          "block_time": "2026-08-12T21:50:47Z",
-          "evidence_class": "A",
-          "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
-          "log_index": 207,
-          "receipt_status": "0x1",
-          "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
-          "token_id": 44,
-          "transaction_hash": "0x9fbef477914c51b2d4e3ae13f791d36499a5ac0516e7ce13a0b40531bc833e74",
-          "transfer_count": 1
-        },
-        {
-          "block_number": 25741705,
-          "block_time": "2026-08-12T21:47:35Z",
-          "evidence_class": "A",
-          "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
-          "log_index": 385,
-          "receipt_status": "0x1",
-          "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
-          "token_id": 104,
-          "transaction_hash": "0x443e02349d0b5538fd33acb392edbb6ce63a6479917b3be0d71cd5069cdaaa07",
-          "transfer_count": 1
-        }
       ]
     },
     {
-      "accession_certificate_record": "6529NM-ACC-2026-003",
       "accession_lot_id": "6529NM.2026.003",
+      "preferred_title": "Vera Molnár and Martin Grasser, Themes and Variations #210",
+      "object_count": 1,
+      "donation_status": "formally_accepted",
       "accession_status": "accessioned",
-      "completion_limits": [
-        "independent_review",
-        "runtime_capture_in_second_environment"
-      ],
+      "formal_acceptance_status": "formally_accepted",
+      "gift_acceptance_authorization_record": "6529NM.2026.003.GAA-01",
+      "donor_public_credit": "Gift of punk6529",
       "custody": {
-        "address": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
-        "chain_id": "eip155:1",
         "ens": "networkmuseum.6529.eth",
-        "evidence_class": "A",
+        "chain_id": "eip155:1",
+        "address": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+        "observed_at": "2026-08-23T09:46:57.326Z",
         "finalized_block": 25816984,
         "finalized_block_hash": "0x4f478846f35928cf4ead31161b54ffc601e9a9a519e035c73767aa3284b119d5",
-        "observed_at": "2026-08-23T09:46:57.326Z",
-        "token_count": 1
+        "token_count": 1,
+        "evidence_class": "A"
       },
-      "donation_status": "formally_accepted",
-      "donor_public_credit": "Gift of punk6529",
+      "receipt_event": {
+        "transaction_hash": "0x618603d9f21dc09a4a7b2d6b6b242cc337127e8052116d0ee28c6c25f012a5cd",
+        "block_number": 25816958,
+        "block_time": "2026-08-23T09:27:59Z",
+        "from": "0x6DAA633C23615a29471deafae351727867E7dAD1",
+        "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+        "transfer_count": 1,
+        "receipt_status": "0x1",
+        "evidence_class": "A",
+        "token_id": 210,
+        "log_index": 315
+      },
       "evidence_refs": [
         "records/accessions/6529NM.2026.003/accession-certificate.json",
         "evidence/vera-molnar-210-custody/summary.json",
@@ -218,27 +240,77 @@
         "evidence/vera-molnar-210-technical/summary.json",
         "records/accessions/6529NM.2026.003/public/presentation-manifest.json"
       ],
-      "formal_acceptance_status": "formally_accepted",
-      "gift_acceptance_authorization_record": "6529NM.2026.003.GAA-01",
-      "object_count": 1,
+      "completion_limits": [
+        "independent_review",
+        "runtime_capture_in_second_environment"
+      ],
+      "accession_certificate_record": "6529NM-ACC-2026-003",
       "ongoing_stewardship_actions": [
         "Retain source responses, on-chain script records, and fixity.",
         "Maintain credited noncommercial display under CC BY-NC 4.0.",
         "Repeat runtime capture across supported environments and preserve dated results."
-      ],
-      "preferred_title": "Vera Molnár and Martin Grasser, Themes and Variations #210",
+      ]
+    },
+    {
+      "accession_lot_id": "6529NM.2026.004",
+      "preferred_title": "XCOPY, MAX PAIN #4188/7394",
+      "object_count": 1,
+      "acquisition_method": "purchase",
+      "acquisition_status": "formally_accepted",
+      "accession_status": "accessioned",
+      "formal_acceptance_status": "formally_accepted",
+      "acquisition_authorization_record": "6529NM.2026.004.AQA-01",
+      "accession_certificate_record": "6529NM-ACC-2026-004",
+      "public_credit": "Purchase organized by Shelby, with funds raised from members of the 6529 Network, 2026",
+      "funding_basis_summary": "Equal shares of the final acquisition cost committed by the affirmative voters on Museum Wave proposal 1336667 and sent to the organizer's acquisition wallet; contributors hold no ownership interest.",
+      "consideration_summary": {
+        "asset": "eip155:1/slip44:60",
+        "amount_wei": "458999999900000000",
+        "payment_transaction": "0xdf8b07004bfed397920355ac80991a9dd592c896ca77b1fadb5655f8c85aa4d6",
+        "payer_role": "executing_agent",
+        "evidence_class": "A"
+      },
+      "custody": {
+        "ens": "networkmuseum.6529.eth",
+        "chain_id": "eip155:1",
+        "address": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+        "observed_at": "2026-10-18T08:05:44.157Z",
+        "finalized_block": 26218064,
+        "finalized_block_hash": "0xfaa4f2991b8c1ff2aee75bf889a15b72913e6ee98e967b5c762ed4bb4d8051c7",
+        "token_count": 1,
+        "evidence_class": "A"
+      },
       "receipt_event": {
-        "block_number": 25816958,
-        "block_time": "2026-08-23T09:27:59Z",
-        "evidence_class": "A",
-        "from": "0x6DAA633C23615a29471deafae351727867E7dAD1",
-        "log_index": 315,
-        "receipt_status": "0x1",
+        "transaction_hash": "0xe7511598bbdabd1d4ff1c5bb7e6d1f9157a413fbcf305f0392cc30c92252ea03",
+        "block_number": 25889990,
+        "block_time": "2026-09-02T13:45:23Z",
+        "from": "0xe84576bd68882e037d8e4df484ad9a15e2b855bc",
         "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
-        "token_id": 210,
-        "transaction_hash": "0x618603d9f21dc09a4a7b2d6b6b242cc337127e8052116d0ee28c6c25f012a5cd",
-        "transfer_count": 1
-      }
+        "transfer_count": 1,
+        "receipt_status": "0x1",
+        "evidence_class": "A",
+        "token_id": 171000104188,
+        "log_index": 955
+      },
+      "evidence_refs": [
+        "records/accessions/6529NM.2026.004/accession-certificate.json",
+        "records/accessions/6529NM.2026.004/acquisition-authorization.json",
+        "evidence/xcopy-max-pain-4188-custody/summary.json",
+        "evidence/xcopy-max-pain-4188-sources/manifest.json",
+        "evidence/xcopy-max-pain-4188-technical/summary.json",
+        "evidence/xcopy-max-pain-4188-funding/summary.json",
+        "evidence/xcopy-max-pain-4188-display/manifest.json",
+        "records/accessions/6529NM.2026.004/public/presentation-manifest.json"
+      ],
+      "completion_limits": [
+        "independent_review",
+        "flash_review_of_animation_size_limit"
+      ],
+      "ongoing_stewardship_actions": [
+        "Retain the token image GIF, metadata, and fixity, and replicate the IPFS objects outside the Nifty Gateway CDN.",
+        "Show the animation only under the display authority's limits: poster first, no larger than min(512px, 100%), never enlarged or full screen, and only the poster under reduced motion.",
+        "Keep the residual funds received on 2026-09-14 outside this accession until the organizer's answer and any required decision are recorded."
+      ]
     },
     {
       "accession_certificate_record": "6529NM-ACC-2026-005",
@@ -288,17 +360,5 @@
         "transfer_count": 6
       }
     }
-  ],
-  "record_control": {
-    "constructor": {
-      "actor_id": "claude-task:salgado-lot-renumbering-2026-11-29",
-      "constructed_at": "2026-11-29T14:03:38Z",
-      "role": "constructor"
-    },
-    "record_status": "constructed",
-    "review": null,
-    "revision": 7
-  },
-  "register_id": "6529NM-ACCESSION-REGISTER",
-  "snapshot_at": "2026-11-29T14:03:38Z"
+  ]
 }
