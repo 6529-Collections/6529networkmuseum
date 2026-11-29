@@ -741,70 +741,40 @@ def repository_file(repository_root: Path, relative: Any, top_levels: frozenset[
     return candidate
 
 
-def validate_title_binding_amendment(payload: dict[str, Any], repository_root: Path = REPO_ROOT) -> list[str]:
-    """Bind a later title instrument to an executed ACCESSION without rewriting it.
+def check_signed_message(
+    label: str, field: str, instrument: dict[str, Any], repository_root: Path, issues: list[str]
+) -> tuple[bytes | None, dict[Path, Any]]:
+    """Check a signed message retained under evidence/ and the manifest that lists it.
 
-    The amendment must restate every executed binding unchanged, carry a
-    signature that recovers to the address each work was transferred from, and
-    quote every superseded or preserved statement exactly as it still stands.
+    The retained bytes must match the recorded digest and size, recover to the
+    recorded signer, and appear in the evidence manifest with the same digest.
+    Returns the message bytes, or None, and the manifest's resolved file digests.
     """
-    if payload.get("record_type") != TITLE_BINDING_AMENDMENT_TYPE:
-        return []
-    label = TITLE_BINDING_AMENDMENT_TYPE
-    issues: list[str] = []
-    lot_id = payload.get("accession_lot_id")
-    if not isinstance(lot_id, str) or not re.fullmatch(r"6529NM\.\d{4}\.\d{3}", lot_id):
-        return [f"{label} accession_lot_id must identify an accession lot"]
-    if payload.get("subject_id") != lot_id:
-        issues.append(f"{label} subject_id must equal accession_lot_id")
-    if not str(payload.get("record_id", "")).startswith(f"{lot_id}.TITLE-AMD-"):
-        issues.append(f"{label} record_id must belong to accession lot {lot_id}")
-    certificate_relative = f"records/accessions/{lot_id}/accession-certificate.json"
-    certificate_file = repository_file(repository_root, certificate_relative)
-    try:
-        certificate = load_json(certificate_file)["payload"] if certificate_file else None
-    except (OSError, ValueError, KeyError, TypeError, DuplicateJsonKeyError):
-        certificate = None
-    if not isinstance(certificate, dict) or certificate.get("record_type") != "ACCESSION" or certificate.get("accession_number") != lot_id:
-        return issues + [f"{label} requires the ACCESSION certificate at {certificate_relative}"]
-    if payload.get("supersedes") != certificate.get("record_id"):
-        issues.append(f"{label} must supersede the accession certificate {certificate.get('record_id')}")
-
-    instrument = payload.get("title_instrument") if isinstance(payload.get("title_instrument"), dict) else {}
     signer = instrument.get("signer_address")
-    reference = str(instrument.get("reference", ""))
-    if ".TITLE-" in reference and not reference.startswith(f"{lot_id}.TITLE-"):
-        issues.append(f"{label} title_instrument.reference must belong to accession lot {lot_id}")
+    message: bytes | None = None
     message_file = repository_file(repository_root, instrument.get("message_path"), frozenset({"evidence"}))
     if message_file is None:
-        issues.append(f"{label} title_instrument.message_path must name a retained evidence file")
+        issues.append(f"{label} {field}.message_path must name a retained evidence file")
     else:
         message = message_file.read_bytes()
         if "sha256:" + hashlib.sha256(message).hexdigest() != instrument.get("message_sha256"):
-            issues.append(f"{label} title_instrument.message_sha256 does not match the retained message bytes")
+            issues.append(f"{label} {field}.message_sha256 does not match the retained message bytes")
         if len(message) != instrument.get("message_size"):
-            issues.append(f"{label} title_instrument.message_size does not match the retained message bytes")
+            issues.append(f"{label} {field}.message_size does not match the retained message bytes")
         try:
             recovered = recover_address(message, str(instrument.get("signature")))
         except SignatureError as exc:
-            issues.append(f"{label} title_instrument.signature is invalid: {exc}")
+            issues.append(f"{label} {field}.signature is invalid: {exc}")
         else:
             if recovered != signer:
-                issues.append(f"{label} title_instrument.signature recovers {recovered}, not signer_address {signer}")
-        lot_statement = instrument.get("lot_statement")
-        try:
-            message_lines = message.decode("utf-8").split("\n")
-        except UnicodeDecodeError:
-            message_lines = []
-            issues.append(f"{label} retained message is not UTF-8")
-        if not isinstance(lot_statement, str) or not lot_statement.startswith(f"{lot_id} - ") or lot_statement not in message_lines:
-            issues.append(f"{label} title_instrument.lot_statement must be the signed line that names {lot_id}")
+                issues.append(f"{label} {field}.signature recovers {recovered}, not signer_address {signer}")
+    listed: dict[Path, Any] = {}
     manifest_file = repository_file(repository_root, instrument.get("evidence_manifest_path"), frozenset({"evidence"}))
     if manifest_file is None:
-        issues.append(f"{label} title_instrument.evidence_manifest_path must name a retained evidence manifest")
+        issues.append(f"{label} {field}.evidence_manifest_path must name a retained evidence manifest")
     else:
         if "sha256:" + hashlib.sha256(manifest_file.read_bytes()).hexdigest() != instrument.get("evidence_manifest_sha256"):
-            issues.append(f"{label} title_instrument.evidence_manifest_sha256 does not match the evidence manifest")
+            issues.append(f"{label} {field}.evidence_manifest_sha256 does not match the evidence manifest")
         try:
             manifest_entries = load_json(manifest_file).get("entries", [])
         except (OSError, ValueError, AttributeError, DuplicateJsonKeyError):
@@ -817,32 +787,18 @@ def validate_title_binding_amendment(payload: dict[str, Any], repository_root: P
         expected_digest = str(instrument.get("message_sha256", "")).removeprefix("sha256:")
         if message_file is None or listed.get(message_file) != expected_digest:
             issues.append(f"{label} evidence manifest must list the signed message with the same SHA-256")
+    return message, listed
 
-    certificate_bindings = certificate.get("title_bindings") if isinstance(certificate.get("title_bindings"), list) else []
-    bindings_by_object = {binding.get("object_id"): binding for binding in certificate_bindings if isinstance(binding, dict)}
-    rows = payload.get("title_bindings") if isinstance(payload.get("title_bindings"), list) else []
-    row_ids = [row.get("object_id") for row in rows if isinstance(row, dict)]
-    if len(row_ids) != len(rows) or len(set(row_ids)) != len(row_ids) or set(row_ids) != set(bindings_by_object):
-        issues.append(f"{label} must restate exactly one binding for each object in {certificate.get('record_id')}")
-    for row in rows:
-        if not isinstance(row, dict) or row.get("object_id") not in bindings_by_object:
-            continue
-        object_id = row["object_id"]
-        binding = bindings_by_object[object_id]
-        for field in TITLE_BINDING_RESTATED_FIELDS:
-            if row.get(field) != binding.get(field):
-                issues.append(f"{label} {object_id}.{field} must equal the executed binding in {certificate.get('record_id')}")
-        if row.get("added_instrument_sha256") != instrument.get("message_sha256"):
-            issues.append(f"{label} {object_id}.added_instrument_sha256 must equal title_instrument.message_sha256")
-        if not isinstance(binding.get("from"), str) or binding["from"].lower() != signer:
-            issues.append(f"{label} {object_id} was not transferred from the instrument's signer_address")
 
-    required_statements = {(certificate_relative, f"/title_bindings/{index}/basis") for index in range(len(certificate_bindings))}
-    if isinstance(certificate.get("source"), dict) and "title_basis" in certificate["source"]:
-        required_statements.add((certificate_relative, "/source/title_basis"))
-    for object_id in bindings_by_object:
-        required_statements.add((f"records/accessions/{lot_id}/objects/{object_id}.json", "/title_binding/basis"))
-    covered_statements: set[tuple[str, str]] = set()
+def check_quoted_statements(payload: dict[str, Any], label: str, repository_root: Path, issues: list[str]) -> set[tuple[Any, Any]]:
+    """Check an amendment's quoted statements against the records and pages they quote.
+
+    A superseded statement must still stand, unchanged, in its record and state
+    a different current wording; a preserved statement must still stand as
+    written; a revised visitor page must carry its current wording and no
+    longer carry the earlier one. Returns the (path, pointer) pairs superseded.
+    """
+    covered_statements: set[tuple[Any, Any]] = set()
 
     def stated_value(entry: dict[str, Any], kind: str) -> tuple[Any, Any] | None:
         target_file = repository_file(repository_root, entry.get("path"), frozenset({"records"}))
@@ -877,8 +833,6 @@ def validate_title_binding_amendment(payload: dict[str, Any], repository_root: P
         if entry.get("current_statement") == entry.get("statement"):
             issues.append(f"{label} superseded statement at {entry.get('path')}{entry.get('pointer')} must state its current wording")
         covered_statements.add((entry.get("path"), entry.get("pointer")))
-    for path, pointer in sorted(required_statements - covered_statements):
-        issues.append(f"{label} must supersede the title-basis statement at {path}{pointer}")
     for entry in payload.get("preserved_statements", []) if isinstance(payload.get("preserved_statements"), list) else []:
         if not isinstance(entry, dict):
             continue
@@ -903,6 +857,195 @@ def validate_title_binding_amendment(payload: dict[str, Any], repository_root: P
         earlier = entry.get("statement")
         if isinstance(earlier, str) and earlier in text:
             issues.append(f"{label} visitor page {entry.get('path')} still carries the earlier statement this amendment revised")
+    return covered_statements
+
+
+def validate_title_binding_amendment(payload: dict[str, Any], repository_root: Path = REPO_ROOT) -> list[str]:
+    """Bind a later title instrument to an executed ACCESSION without rewriting it.
+
+    The amendment must restate every executed binding unchanged, carry a
+    signature that recovers to the address each work was transferred from, and
+    quote every superseded or preserved statement exactly as it still stands.
+    """
+    if payload.get("record_type") != TITLE_BINDING_AMENDMENT_TYPE:
+        return []
+    label = TITLE_BINDING_AMENDMENT_TYPE
+    issues: list[str] = []
+    lot_id = payload.get("accession_lot_id")
+    if not isinstance(lot_id, str) or not re.fullmatch(r"6529NM\.\d{4}\.\d{3}", lot_id):
+        return [f"{label} accession_lot_id must identify an accession lot"]
+    if payload.get("subject_id") != lot_id:
+        issues.append(f"{label} subject_id must equal accession_lot_id")
+    if not str(payload.get("record_id", "")).startswith(f"{lot_id}.TITLE-AMD-"):
+        issues.append(f"{label} record_id must belong to accession lot {lot_id}")
+    certificate_relative = f"records/accessions/{lot_id}/accession-certificate.json"
+    certificate_file = repository_file(repository_root, certificate_relative)
+    try:
+        certificate = load_json(certificate_file)["payload"] if certificate_file else None
+    except (OSError, ValueError, KeyError, TypeError, DuplicateJsonKeyError):
+        certificate = None
+    if not isinstance(certificate, dict) or certificate.get("record_type") != "ACCESSION" or certificate.get("accession_number") != lot_id:
+        return issues + [f"{label} requires the ACCESSION certificate at {certificate_relative}"]
+    if payload.get("supersedes") != certificate.get("record_id"):
+        issues.append(f"{label} must supersede the accession certificate {certificate.get('record_id')}")
+
+    instrument = payload.get("title_instrument") if isinstance(payload.get("title_instrument"), dict) else {}
+    signer = instrument.get("signer_address")
+    reference = str(instrument.get("reference", ""))
+    if ".TITLE-" in reference and not reference.startswith(f"{lot_id}.TITLE-"):
+        issues.append(f"{label} title_instrument.reference must belong to accession lot {lot_id}")
+    message, _listed = check_signed_message(label, "title_instrument", instrument, repository_root, issues)
+    if message is not None:
+        lot_statement = instrument.get("lot_statement")
+        try:
+            message_lines = message.decode("utf-8").split("\n")
+        except UnicodeDecodeError:
+            message_lines = []
+            issues.append(f"{label} retained message is not UTF-8")
+        if not isinstance(lot_statement, str) or not lot_statement.startswith(f"{lot_id} - ") or lot_statement not in message_lines:
+            issues.append(f"{label} title_instrument.lot_statement must be the signed line that names {lot_id}")
+
+    certificate_bindings = certificate.get("title_bindings") if isinstance(certificate.get("title_bindings"), list) else []
+    bindings_by_object = {binding.get("object_id"): binding for binding in certificate_bindings if isinstance(binding, dict)}
+    rows = payload.get("title_bindings") if isinstance(payload.get("title_bindings"), list) else []
+    row_ids = [row.get("object_id") for row in rows if isinstance(row, dict)]
+    if len(row_ids) != len(rows) or len(set(row_ids)) != len(row_ids) or set(row_ids) != set(bindings_by_object):
+        issues.append(f"{label} must restate exactly one binding for each object in {certificate.get('record_id')}")
+    for row in rows:
+        if not isinstance(row, dict) or row.get("object_id") not in bindings_by_object:
+            continue
+        object_id = row["object_id"]
+        binding = bindings_by_object[object_id]
+        for field in TITLE_BINDING_RESTATED_FIELDS:
+            if row.get(field) != binding.get(field):
+                issues.append(f"{label} {object_id}.{field} must equal the executed binding in {certificate.get('record_id')}")
+        if row.get("added_instrument_sha256") != instrument.get("message_sha256"):
+            issues.append(f"{label} {object_id}.added_instrument_sha256 must equal title_instrument.message_sha256")
+        if not isinstance(binding.get("from"), str) or binding["from"].lower() != signer:
+            issues.append(f"{label} {object_id} was not transferred from the instrument's signer_address")
+
+    required_statements = {(certificate_relative, f"/title_bindings/{index}/basis") for index in range(len(certificate_bindings))}
+    if isinstance(certificate.get("source"), dict) and "title_basis" in certificate["source"]:
+        required_statements.add((certificate_relative, "/source/title_basis"))
+    for object_id in bindings_by_object:
+        required_statements.add((f"records/accessions/{lot_id}/objects/{object_id}.json", "/title_binding/basis"))
+    covered_statements = check_quoted_statements(payload, label, repository_root, issues)
+    for path, pointer in sorted(required_statements - covered_statements):
+        issues.append(f"{label} must supersede the title-basis statement at {path}{pointer}")
+    return issues
+
+
+SIGNED_STATEMENT_AMENDMENT_TYPE = "SIGNED_STATEMENT_AMENDMENT"
+# The acquisition authorization statement each kind of signed statement
+# replaces in the current view.
+SIGNED_STATEMENT_REQUIRED_POINTERS = {"statement_of_gift": ("/funding_basis/statement",)}
+
+
+def load_rpc_result(repository_root: Path, relative: Any) -> tuple[Path | None, Any]:
+    """Return a retained JSON-RPC response file under evidence/ and its result."""
+    response_file = repository_file(repository_root, relative, frozenset({"evidence"}))
+    if response_file is None:
+        return None, None
+    try:
+        response = load_json(response_file)
+    except (OSError, ValueError, DuplicateJsonKeyError):
+        return response_file, None
+    return response_file, response.get("result") if isinstance(response, dict) else None
+
+
+def validate_signed_statement_amendment(payload: dict[str, Any], repository_root: Path = REPO_ROOT) -> list[str]:
+    """Bind a statement signed after accession to the transfer it describes.
+
+    The signature must recover, from the retained bytes, to the address that
+    sent the payment; the retained transaction and receipt must show that
+    payment, into the wallet the acquisition authorization names, as the
+    amendment records it; and every superseded statement must still stand in
+    the acquisition authorization as quoted.
+    """
+    if payload.get("record_type") != SIGNED_STATEMENT_AMENDMENT_TYPE:
+        return []
+    label = SIGNED_STATEMENT_AMENDMENT_TYPE
+    issues: list[str] = []
+    lot_id = payload.get("accession_lot_id")
+    if not isinstance(lot_id, str) or not re.fullmatch(r"6529NM\.\d{4}\.\d{3}", lot_id):
+        return [f"{label} accession_lot_id must identify an accession lot"]
+    if payload.get("subject_id") != lot_id:
+        issues.append(f"{label} subject_id must equal accession_lot_id")
+    if not str(payload.get("record_id", "")).startswith(f"{lot_id}.STMT-AMD-"):
+        issues.append(f"{label} record_id must belong to accession lot {lot_id}")
+    authorization_relative = f"records/accessions/{lot_id}/acquisition-authorization.json"
+    authorization_file = repository_file(repository_root, authorization_relative)
+    try:
+        authorization = load_json(authorization_file)["payload"] if authorization_file else None
+    except (OSError, ValueError, KeyError, TypeError, DuplicateJsonKeyError):
+        authorization = None
+    if not isinstance(authorization, dict) or authorization.get("record_type") != "ACQUISITION_AUTHORIZATION" or authorization.get("subject_id") != lot_id:
+        return issues + [f"{label} requires the ACQUISITION_AUTHORIZATION at {authorization_relative}"]
+    if payload.get("supersedes") != authorization.get("record_id"):
+        issues.append(f"{label} must supersede the acquisition authorization {authorization.get('record_id')}")
+
+    statement = payload.get("signed_statement") if isinstance(payload.get("signed_statement"), dict) else {}
+    signer = statement.get("signer_address")
+    if not str(statement.get("reference", "")).startswith(f"{lot_id}.STMT-"):
+        issues.append(f"{label} signed_statement.reference must belong to accession lot {lot_id}")
+    message, listed = check_signed_message(label, "signed_statement", statement, repository_root, issues)
+
+    payment = payload.get("payment") if isinstance(payload.get("payment"), dict) else {}
+    if payment.get("from") != signer:
+        issues.append(f"{label} payment.from must equal signed_statement.signer_address")
+    executing_agent = authorization.get("executing_agent") if isinstance(authorization.get("executing_agent"), dict) else {}
+    if payment.get("to") != executing_agent.get("address"):
+        issues.append(f"{label} payment.to must be the purchasing wallet named in {authorization.get('record_id')}")
+    if message is not None:
+        text = message.decode("utf-8", errors="replace")
+        for field in ("to", "block_number"):
+            if str(payment.get(field)) not in text:
+                issues.append(f"{label} the signed text must name payment.{field} {payment.get(field)}")
+    transaction_file, transaction = load_rpc_result(repository_root, payment.get("transaction_response_path"))
+    receipt_file, receipt = load_rpc_result(repository_root, payment.get("receipt_response_path"))
+    block_file, block = load_rpc_result(repository_root, payment.get("block_response_path"))
+    for kind, response_file, result in (("transaction", transaction_file, transaction), ("receipt", receipt_file, receipt), ("block", block_file, block)):
+        if not isinstance(result, dict):
+            issues.append(f"{label} payment.{kind}_response_path must name a retained JSON-RPC {kind} response")
+        elif response_file is None or listed.get(response_file) != hashlib.sha256(response_file.read_bytes()).hexdigest():
+            issues.append(f"{label} evidence manifest must list the {kind} response with its SHA-256")
+    if isinstance(transaction, dict):
+        try:
+            observed = {
+                "transaction_hash": str(transaction.get("hash", "")).lower(),
+                "from": str(transaction.get("from", "")).lower(),
+                "to": str(transaction.get("to", "")).lower(),
+                "value_wei": str(int(str(transaction.get("value")), 16)),
+                "block_number": int(str(transaction.get("blockNumber")), 16),
+            }
+        except ValueError:
+            observed = {}
+            issues.append(f"{label} retained transaction response is malformed")
+        for field, value in observed.items():
+            if payment.get(field) != value:
+                issues.append(f"{label} payment.{field} does not match the retained transaction")
+    if isinstance(receipt, dict):
+        if str(receipt.get("transactionHash", "")).lower() != payment.get("transaction_hash"):
+            issues.append(f"{label} retained receipt is for another transaction")
+        if receipt.get("status") != payment.get("receipt_status") or receipt.get("status") != "0x1":
+            issues.append(f"{label} retained receipt must show the payment succeeded")
+    if isinstance(block, dict):
+        try:
+            block_number = int(str(block.get("number")), 16)
+            block_time = datetime.fromtimestamp(int(str(block.get("timestamp")), 16), timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        except ValueError:
+            block_number, block_time = None, None
+        if block_number != payment.get("block_number") or block_time != payment.get("block_time"):
+            issues.append(f"{label} payment.block_number and block_time must match the retained block")
+        if payment.get("transaction_hash") not in [str(item).lower() for item in block.get("transactions", []) if isinstance(item, str)]:
+            issues.append(f"{label} retained block does not include the payment transaction")
+
+    required_statements = {
+        (authorization_relative, pointer) for pointer in SIGNED_STATEMENT_REQUIRED_POINTERS.get(str(statement.get("kind")), ())
+    }
+    covered_statements = check_quoted_statements(payload, label, repository_root, issues)
+    for path, pointer in sorted(required_statements - covered_statements):
+        issues.append(f"{label} must supersede the statement at {path}{pointer}")
     return issues
 
 
@@ -2250,6 +2393,7 @@ def validate_semantics(record: dict[str, Any], vocabularies: dict[str, Any], ide
     issues.extend(validate_gift_acceptance_authorization(payload))
     issues.extend(validate_acquisition_authorization(payload))
     issues.extend(validate_title_binding_amendment(payload, repository_root))
+    issues.extend(validate_signed_statement_amendment(payload, repository_root))
     issues.extend(validate_visual_observation(payload))
     provenance_schedule = payload.get("provenance_schedule") if record_type == "ACCESSION_LOT" else payload if record_type == "transaction_provenance_schedule" else None
     if isinstance(provenance_schedule, dict):
@@ -3394,6 +3538,7 @@ def validate_records(root: Path) -> list[str]:
                     allowed_cross_type = supersession_pair in {
                         ("MEDIA_DESCRIPTION_AMENDMENT", "WAVE_PUBLICATION_OBSERVATION"),
                         (TITLE_BINDING_AMENDMENT_TYPE, "ACCESSION"),
+                        (SIGNED_STATEMENT_AMENDMENT_TYPE, "ACQUISITION_AUTHORIZATION"),
                     }
                     if superseded.get("payload", {}).get("record_type") != payload.get("record_type") and not allowed_cross_type:
                         issues.append(f"{relative}: supersedes must point to the same record_type")

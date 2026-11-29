@@ -32,7 +32,7 @@ The number was one reason for the choice. It plays no part in the drawing: Snowf
 
 ## How the sale was made
 
-The holder wanted to stay anonymous, would not sign documents, and wanted no intermediate transfer in the token's history. RegularDad offered two routes: the holder could send the token straight to the Museum and be paid from his purchase wallet, or list it for that wallet to buy, which would add a transfer to the provenance. SquiggleDAO and RegularDad agreed on the direct route.[^13] On 14 October the Museum's wallet had sent the card's 2.513665 ETH to that purchase wallet, and on 16 October 0.5 ETH reached it, matching MadaCollects's offer. The address that sent it is unknown.[^10]
+The holder wanted to stay anonymous, would not sign documents, and wanted no intermediate transfer in the token's history. RegularDad offered two routes: the holder could send the token straight to the Museum and be paid from his purchase wallet, or list it for that wallet to buy, which would add a transfer to the provenance. SquiggleDAO and RegularDad agreed on the direct route.[^13] On 14 October the Museum's wallet had sent the card's 2.513665 ETH to that purchase wallet, and on 16 October MadaCollects sent the same wallet the 0.5 ETH offered the day before.[^10] On 29 November 2026, from the address that sent it, MadaCollects signed a statement that the 0.5 ETH was a gift toward the purchase and that MadaCollects kept no interest in the work.[^16]
 
 On 19 October, at 13:54 UTC, the holder sent #6529 to the Museum's wallet, before any payment. SquiggleDAO then gave the address for the payment, and at 15:03 UTC the purchase wallet paid 3.01 ETH to it. The holder asked to be credited as Anonymous Collector.[^14] On 24 October punk6529 described the purchase on X as decided at every step by the network, and stated that he had taken no part in it.[^15]
 
@@ -44,7 +44,7 @@ The Museum's Squiggle has changed hands once: it went from the wallet that minte
 
 - **Proposer and purchasing agent:** RegularDad (@aRegularDad), who proposed Meme Card #550, coordinated the search and paid the seller.
 - **Scouts:** cheesebiz, bankons and SquiggleDAO; SquiggleDAO found the holder of #6529 and arranged the sale. reno99, gpebbles and kkostya also posted candidates in the purchase discussion.
-- **Contribution:** MadaCollects (@MadaCollects), 0.5 ETH toward the price.
+- **Donor:** MadaCollects (@MadaCollects), who gave 0.5 ETH toward the price.
 - **Card art:** ricardotakamura, *THE VAULT*, chosen by a second TDH vote to replace the card's placeholder.
 - **Writers:** SonOfLasG (essay, object entry and chronology, 6 November 2026) and RegularDad (manuscript and chain research, 21 October 2026).
 - **Voters:** the [81 voters](https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=21864547-9df2-46f0-9ef9-c6bf13814b5c) who placed the card first on the Main Stage, with 60,979,208 TDH.
@@ -62,15 +62,16 @@ The Museum's Squiggle has changed hands once: it went from the wallet that minte
 [^7]: Erick Calderon, interviewed by Dhyandra Lawson, ["Erick Calderon's Chromie Squiggle 9,999"](https://unframed.lacma.org/2024/08/21/erick-calderon%E2%80%99s-chromie-squiggle-9999), LACMA *Unframed*, 21 August 2024. Calderon speaks of display and preservation in general.
 [^8]: RegularDad, "Chromie Squiggle Museum Acquisition", submission to the Main Stage on 6529.io, 6 September 2026, with its card image; lapislight's question and RegularDad's reply, replies to the submission on 6529.io, 11 September 2026.
 [^9]: SquiggleDAO, reply to the submission on 6529.io, 15 September 2026; the Main Stage result of 16 September 2026, 16:00 UTC, read on 6529.io on 29 November 2026; 6529.io, [Meme Card #550](https://6529.io/the-memes/550), minted 18 September 2026 at 0.06529 ETH each.
-[^10]: The Ethereum transactions of 21 September 2026 (the card's proceeds, sent from the 6529Deployer wallet to the Museum's wallet) and 14 October 2026 (the Museum's wallet to the purchase wallet), and the purchase wallet's balance before and after 16 October 2026, read 29 November 2026; RegularDad, message in the purchase discussion on 6529.io, 21 September 2026. The count of 77 paid editions is RegularDad's and punk6529's; the payout equals half the mint price of 77 editions.
+[^10]: The Ethereum transactions of 21 September 2026 (the card's proceeds, sent from the 6529Deployer wallet to the Museum's wallet) and 14 October 2026 (the Museum's wallet to the purchase wallet), and the transaction of 16 October 2026 that sent MadaCollects's 0.5 ETH to the purchase wallet, read 29 November 2026; RegularDad, message in the purchase discussion on 6529.io, 21 September 2026. The count of 77 paid editions is RegularDad's and punk6529's; the payout equals half the mint price of 77 editions.
 [^11]: Messages in the purchase discussion on 6529.io ("Chromie Squiggle Purchase for Network Museum"), 17 September to 8 October 2026, including those of kkostya (21 September), reno99 (23 September and 14 October), gpebbles (29 September) and cheesebiz (30 September and 8 October), and the discussion's vote of 27 September 2026: "@Regulardad and @[SquiggleDAO] Collaborate to find best option/price for the museum purchase."
 [^12]: SquiggleDAO, MadaCollects, Shelby and RegularDad, messages in the purchase discussion on 6529.io, 15 October 2026, 21:26–21:31 UTC; SquiggleDAO, 16 October 2026. SonOfLasG established the order of the exchange. The replies state the participants' intent; no instrument binds the Museum to them.
 [^13]: SquiggleDAO and RegularDad, messages in the purchase discussion on 6529.io, 16 to 19 October 2026.
 [^14]: The Ethereum transactions of 19 October 2026: the token's transfer to the Museum at 13:54:11 UTC and the payment at 15:03:59 UTC; SquiggleDAO, messages in the purchase discussion on 6529.io, 17 and 19 October 2026.
 [^15]: punk6529, ["On Squiggle #6529"](https://x.com/punk6529/status/2113955384381583678), X, 24 October 2026. Its figures are compared with the chain and the purchase discussion in [Sources and chronology](source-and-chronology.md).
+[^16]: MadaCollects, statement of gift, signed with the address that sent the 0.5 ETH (madacollects.eth), [published on Etherscan](https://etherscan.io/verifySig/343927) and posted in the 6529 Network Museum's discussion on 6529.io, 29 November 2026. The signed text is given in [Sources and chronology](source-and-chronology.md).
 
 ## Publication details
 
-By SonOfLasG, first published 6 November 2026, drawing on RegularDad's manuscript of 21 October 2026. Revised by the 6529 Network Museum on 29 November 2026, with the history of the card and the purchase discussion, and the payments read from the chain. Research to 29 November 2026.
+By SonOfLasG, first published 6 November 2026, drawing on RegularDad's manuscript of 21 October 2026. Revised by the 6529 Network Museum on 29 November 2026, with the history of the card and the purchase discussion, the payments read from the chain, and MadaCollects's statement of gift. Research to 29 November 2026.
 
 Suggested citation: SonOfLasG and the 6529 Network Museum, "The purchase of Chromie Squiggle #6529," accession 6529NM.2026.006, 29 November 2026.

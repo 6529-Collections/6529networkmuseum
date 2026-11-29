@@ -18,6 +18,10 @@ evidence/salgado-amazonia-*/** binary
 # Signed title instruments: the signature covers the exact message bytes.
 evidence/title-instruments/** binary
 
+# Signed statements by funders and purchasing agents, with the chain readings
+# that check them: the signature covers the exact message bytes.
+evidence/signed-statements/** binary
+
 # Governance readbacks keep profile-free API responses and exact proposal part
 # text byte-for-byte. Generated projections, summary, and manifest remain LF text.
 evidence/waves/museum-wave-governance-*/raw/** binary

@@ -303,6 +303,17 @@ title-basis statements. The certificate, its binding times and its transfers
 are unchanged. Stream has no field for a second instrument on a binding, so
 the amendment stays a separate Museum record.
 
+### Statements signed by funders
+
+`SIGNED_STATEMENT_AMENDMENT` is a Museum-local envelope profile, schema ID
+`keccak256("MUSEUM_SIGNED_STATEMENT_AMENDMENT_V1")` =
+`0x99e319c6214849ac8fef0c0496f0200f8b86f60a169ff357dabc8a90a96c6c77`. It
+records a statement signed after accession by a person who sent funds for a
+purchase, binds it to the payment's transaction, and supersedes funding
+statements of the `ACQUISITION_AUTHORIZATION`. Stream's acquisition profile
+has no field for a funder's signed statement, so the amendment stays a
+separate Museum record.
+
 ## Shared provenance-entry format
 
 Human-facing provenance histories use the Stream manifest shape:
