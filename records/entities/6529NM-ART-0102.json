@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x356be35dc72fd7c5c95a74a90a684adf0de91af483578a630d43c34bb0bb5b73"
+      "digest": "0xa242438631cb06992e43313a57867ab33bf5cb618eebb1deef732c77445004c9"
     },
-    "effectiveAt": 1795968000,
+    "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": "/museum/network/artists/daniel-gordon",
     "constructor": {
       "id": "claude-task:assembly-artists-b01-2026-11-29",
-      "observed_at": "2026-11-29T16:00:00Z",
+      "observed_at": "2026-11-29T14:55:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:00:00Z",
-    "effective_at": "2026-11-29T16:00:00Z",
+    "created_at": "2026-11-29T14:55:00Z",
+    "effective_at": "2026-11-29T14:55:00Z",
     "entity_id": "6529NM-ART-0102",
     "entity_status": "review_pending",
     "entity_type": "ARTIST",
@@ -34,7 +34,7 @@
       {
         "evidence_class": "E",
         "label": "Daniel Gordon artist-practice study",
-        "observed_at": "2026-11-29T16:00:00Z",
+        "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
       },
       {
@@ -44,9 +44,9 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
-    "observed_at": "2026-11-29T16:00:00Z",
+    "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:71cda5b55b4c167cc9cd4d0974f2c596caf9369f95a3414914e858d049a33bab",
+    "payload_sha256": "sha256:d57675d7134abfab74867ad51cb4e7b4c81370b014b7a34bbdc26aae8e39116e",
     "preferred_label": "Daniel Gordon",
     "profile": {
       "authority": {
@@ -58,7 +58,7 @@
           {
             "evidence_class": "E",
             "label": "Daniel Gordon artist-practice study",
-            "observed_at": "2026-11-29T16:00:00Z",
+            "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
           },
           {
@@ -70,31 +70,31 @@
           {
             "evidence_class": "B",
             "label": "Kasmin Gallery, Daniel Gordon",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.kasmingallery.com/artists/12/works/"
           },
           {
             "evidence_class": "B",
             "label": "Aperture, Daniel Gordon: Houseplants",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://store.aperture.org/products/daniel-gordon-houseplants"
           },
           {
             "evidence_class": "D",
             "label": "New York Public Library, Photographers' Identities Catalog 281235, American, born 1980",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://pic.nypl.org/constituents/281235.json"
           },
           {
             "evidence_class": "D",
             "label": "Getty ULAN 500293806, American photographer and collagist, born 1980 in Boston",
-            "observed_at": "2026-11-29T14:15:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500293806"
           },
           {
             "evidence_class": "D",
             "label": "Wikidata Q5217313, born 1980, Bard College and Yale School of Art, ULAN 500293806",
-            "observed_at": "2026-11-29T14:15:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.wikidata.org/wiki/Q5217313"
           }
         ]
@@ -105,7 +105,7 @@
             {
               "evidence_class": "B",
               "label": "Kasmin Gallery, Daniel Gordon",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.kasmingallery.com/artists/12/works/"
             },
             {
@@ -137,7 +137,7 @@
             {
               "evidence_class": "D",
               "label": "Getty ULAN 500293806, American photographer and collagist, born 1980 in Boston",
-              "observed_at": "2026-11-29T14:15:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500293806"
             }
           ],
@@ -156,25 +156,25 @@
           {
             "evidence_class": "E",
             "label": "Daniel Gordon artist-practice study",
-            "observed_at": "2026-11-29T16:00:00Z",
+            "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
           },
           {
             "evidence_class": "B",
             "label": "Kasmin Gallery, Daniel Gordon",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.kasmingallery.com/artists/12/works/"
           },
           {
             "evidence_class": "B",
             "label": "Aperture, Daniel Gordon: Houseplants",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://store.aperture.org/products/daniel-gordon-houseplants"
           },
           {
             "evidence_class": "D",
             "label": "Public collection: Hood Museum of Art, Dartmouth, Hanover, New Hampshire; Still Life with Shadows and Pears, 2012, 2018.37.128",
-            "observed_at": "2026-11-29T15:40:00Z",
+            "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://hoodmuseum.dartmouth.edu/objects/2018.37.128"
           }
         ],
@@ -203,7 +203,7 @@
         {
           "evidence_class": "E",
           "label": "Daniel Gordon artist-practice study",
-          "observed_at": "2026-11-29T16:00:00Z",
+          "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
         },
         {
@@ -213,7 +213,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
       ],
-      "observed_at": "2026-11-29T16:00:00Z",
+      "observed_at": "2026-11-29T14:55:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0102",

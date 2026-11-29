@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcaac068afa06066bb6945d2f70b9f1dbba7f62b4bea4e5e76cdb5a60f41e0f29"
+      "digest": "0x3c1311787f2fb8cc828d365a202e3e86e8e18b96917007ad34e08b165db46210"
     },
-    "effectiveAt": 1795968000,
+    "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": null,
     "constructor": {
       "id": "claude-task:assembly-artists-b01-2026-11-29",
-      "observed_at": "2026-11-29T16:00:00Z",
+      "observed_at": "2026-11-29T14:55:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:00:00Z",
-    "effective_at": "2026-11-29T16:00:00Z",
+    "created_at": "2026-11-29T14:55:00Z",
+    "effective_at": "2026-11-29T14:55:00Z",
     "entity_id": "6529NM-AGT-0104",
     "entity_status": "review_pending",
     "entity_type": "AGENT",
@@ -40,13 +40,13 @@
       {
         "evidence_class": "E",
         "label": "Matthew Porter artist-practice study",
-        "observed_at": "2026-11-29T16:00:00Z",
+        "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
       }
     ],
-    "observed_at": "2026-11-29T16:00:00Z",
+    "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:0d5bd3c0b6b911a8bd6c649e4d8aa5a9a9ddc16b93ef8e7f8e5085abb005e187",
+    "payload_sha256": "sha256:e93413218b046aebd7ed99fb8fd48d4e20828d15029c3eca58a084afe96e1fef",
     "preferred_label": "Matthew Porter",
     "profile": {
       "agent_kind": "PERSON",
@@ -57,19 +57,19 @@
           {
             "evidence_class": "D",
             "label": "Verse, The Heights by Matthew Porter",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://verse.works/series/the-heights-by-matthew-porter"
           },
           {
             "evidence_class": "B",
             "label": "Aperture, Matthew Porter: The Heights",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://store.aperture.org/products/matthew-porter-the-heights"
           },
           {
             "evidence_class": "B",
             "label": "Xippas, Matthew Porter",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.xippas.com/artists/matthew-porter/"
           },
           {
@@ -81,13 +81,13 @@
           {
             "evidence_class": "D",
             "label": "Getty ULAN 500524788, American photographer, born 1975 in State College",
-            "observed_at": "2026-11-29T14:15:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500524788"
           },
           {
             "evidence_class": "D",
             "label": "Wikidata Q133617292, born 1975 in State College, photographer",
-            "observed_at": "2026-11-29T14:15:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.wikidata.org/wiki/Q133617292"
           },
           {
@@ -104,13 +104,13 @@
             {
               "evidence_class": "B",
               "label": "Aperture, Matthew Porter: The Heights",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://store.aperture.org/products/matthew-porter-the-heights"
             },
             {
               "evidence_class": "D",
               "label": "Verse, The Heights by Matthew Porter",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://verse.works/series/the-heights-by-matthew-porter"
             }
           ],
@@ -136,7 +136,7 @@
             {
               "evidence_class": "D",
               "label": "Getty ULAN 500524788, American photographer, born 1975 in State College",
-              "observed_at": "2026-11-29T14:15:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500524788"
             }
           ],
@@ -177,11 +177,11 @@
         {
           "evidence_class": "E",
           "label": "Matthew Porter artist-practice study",
-          "observed_at": "2026-11-29T16:00:00Z",
+          "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
         }
       ],
-      "observed_at": "2026-11-29T16:00:00Z",
+      "observed_at": "2026-11-29T14:55:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-AGT-0104",

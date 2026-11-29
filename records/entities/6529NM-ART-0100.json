@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa367f785fc470341e8ab7d5d2bf19a3b3250904b740b3e46d44bad57e75ef6c8"
+      "digest": "0xfa05b44663696e0d1ade8fead12d60927810031cdc38c5bcfc005cf410eb2e30"
     },
-    "effectiveAt": 1795968000,
+    "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": "/museum/network/artists/gregory-crewdson",
     "constructor": {
       "id": "claude-task:assembly-artists-b01-2026-11-29",
-      "observed_at": "2026-11-29T16:00:00Z",
+      "observed_at": "2026-11-29T14:55:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:00:00Z",
-    "effective_at": "2026-11-29T16:00:00Z",
+    "created_at": "2026-11-29T14:55:00Z",
+    "effective_at": "2026-11-29T14:55:00Z",
     "entity_id": "6529NM-ART-0100",
     "entity_status": "review_pending",
     "entity_type": "ARTIST",
@@ -34,7 +34,7 @@
       {
         "evidence_class": "E",
         "label": "Gregory Crewdson artist-practice study",
-        "observed_at": "2026-11-29T16:00:00Z",
+        "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
       },
       {
@@ -44,9 +44,9 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
-    "observed_at": "2026-11-29T16:00:00Z",
+    "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c35d88aa1d9b02bcb4d449d7ac30bd26d0338b4bc3af1448ad0a95722af0feb5",
+    "payload_sha256": "sha256:85f3aa60683f79154c2fba9575e20187dc1f5114170e27420d60631088da84df",
     "preferred_label": "Gregory Crewdson",
     "profile": {
       "authority": {
@@ -58,7 +58,7 @@
           {
             "evidence_class": "E",
             "label": "Gregory Crewdson artist-practice study",
-            "observed_at": "2026-11-29T16:00:00Z",
+            "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
           },
           {
@@ -70,25 +70,25 @@
           {
             "evidence_class": "B",
             "label": "Templon, Gregory Crewdson artist page and CV",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.templon.com/artists/gregory-crewdson/"
           },
           {
             "evidence_class": "B",
             "label": "SUNY Purchase, Gregory Crewdson alumni profile",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.purchase.edu/live/profiles/3359-gregory-crewdson-85"
           },
           {
             "evidence_class": "D",
             "label": "Getty ULAN 500128025, American photographer, born 1962 in Brooklyn",
-            "observed_at": "2026-11-29T14:15:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500128025"
           },
           {
             "evidence_class": "D",
             "label": "Wikidata Q1347062, born 26 September 1962, photographer, ULAN 500128025",
-            "observed_at": "2026-11-29T14:15:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.wikidata.org/wiki/Q1347062"
           }
         ]
@@ -105,7 +105,7 @@
             {
               "evidence_class": "B",
               "label": "Templon, Gregory Crewdson artist page and CV",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.templon.com/artists/gregory-crewdson/"
             }
           ],
@@ -131,7 +131,7 @@
             {
               "evidence_class": "D",
               "label": "Getty ULAN 500128025, American photographer, born 1962 in Brooklyn",
-              "observed_at": "2026-11-29T14:15:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500128025"
             }
           ],
@@ -150,73 +150,73 @@
           {
             "evidence_class": "E",
             "label": "Gregory Crewdson artist-practice study",
-            "observed_at": "2026-11-29T16:00:00Z",
+            "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
           },
           {
             "evidence_class": "B",
             "label": "Gregory Crewdson, Dream House 20th Anniversary #1",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://gregorycrewdson.substack.com/p/dream-house-20th-anniversary-1"
           },
           {
             "evidence_class": "D",
             "label": "Avant Arte, Gregory Crewdson: 25 years of Twilight",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://avantarte.com/insights/articles/gregory-crewdson-25-years-of-twilight"
           },
           {
             "evidence_class": "B",
             "label": "Templon, Gregory Crewdson artist page and CV",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.templon.com/artists/gregory-crewdson/"
           },
           {
             "evidence_class": "D",
             "label": "Public collection: Whitney Museum of American Art, New York; 19 works, 1993 to 2021-22",
-            "observed_at": "2026-11-29T15:40:00Z",
+            "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://whitney.org/artists/4138"
           },
           {
             "evidence_class": "D",
             "label": "Public collection: The Metropolitan Museum of Art, New York; Untitled, 1988, 1991.1173",
-            "observed_at": "2026-11-29T15:40:00Z",
+            "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://www.metmuseum.org/art/collection/search/266458"
           },
           {
             "evidence_class": "D",
             "label": "Public collection: Nelson-Atkins Museum of Art, Kansas City; Untitled (Twilight), 2001, 2022.36",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://art.nelson-atkins.org/objects/73902/untitled"
           },
           {
             "evidence_class": "D",
             "label": "Public collection: Saint Louis Art Museum, St. Louis; Untitled (Natural Wonder), 1993, 31:1994",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.slam.org/collection/objects/55269/"
           },
           {
             "evidence_class": "D",
             "label": "Public collection: Princeton University Art Museum, Princeton; Untitled (Natural Wonder), 1994, 1995-122",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://artmuseum.princeton.edu/art/collections/objects/5886"
           },
           {
             "evidence_class": "D",
             "label": "Public collection: Yale University Art Gallery, New Haven; Hover, 2008.105.3",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://artgallery.yale.edu/collections/objects/126784"
           },
           {
             "evidence_class": "D",
             "label": "Public collection: Montreal Museum of Fine Arts, Montreal; Untitled (Birds around Home), 1997, 2001.3",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://mbam.qc.ca/en/works/35174"
           },
           {
             "evidence_class": "D",
             "label": "Public collection: TBA21 Thyssen-Bornemisza Art Contemporary, Vienna; Dream House, 2002, twelve digital C-prints",
-            "observed_at": "2026-11-29T15:40:00Z",
+            "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://tba21.org/dream-house-2002"
           }
         ],
@@ -245,7 +245,7 @@
         {
           "evidence_class": "E",
           "label": "Gregory Crewdson artist-practice study",
-          "observed_at": "2026-11-29T16:00:00Z",
+          "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
         },
         {
@@ -255,7 +255,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
       ],
-      "observed_at": "2026-11-29T16:00:00Z",
+      "observed_at": "2026-11-29T14:55:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0100",

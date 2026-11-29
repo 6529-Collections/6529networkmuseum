@@ -24,7 +24,7 @@ from __future__ import annotations
 from typing import Any
 
 ACTOR = "claude-task:assembly-artists-b01-2026-11-29"
-CONSTRUCTED_AT = "2026-11-29T16:00:00Z"
+CONSTRUCTED_AT = "2026-11-29T14:55:00Z"
 LOT = "6529NM.2026.007"
 DECISION_ID = "6529NM-GOV-1623969"
 DECISION_PATH = f"records/governance/{DECISION_ID}.json"
@@ -33,10 +33,10 @@ ROLE_CONTEXT = "creator of works in The Assembly Collection, lot 6529NM.2026.007
 
 # Observation times: token metadata as harvested for the lot, the decision
 # readback, authority files, web sources, and collection pages.
-WEB_AT = "2026-11-29T14:30:00Z"
-AUTHORITY_AT = "2026-11-29T14:15:00Z"
+WEB_AT = "2026-11-29T14:00:00Z"
+AUTHORITY_AT = "2026-11-29T14:00:00Z"
 DECISION_AT = "2026-11-29T13:21:05.128Z"
-HOLDINGS_RECHECKED_AT = "2026-11-29T15:40:00Z"
+HOLDINGS_RECHECKED_AT = "2026-11-29T14:05:00Z"
 
 Source = tuple[str, str, str, str]  # label, uri, observed_at, evidence class
 

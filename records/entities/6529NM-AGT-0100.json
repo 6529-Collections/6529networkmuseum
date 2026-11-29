@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x481622d2ea33361a21be16ba2994e407b3897e807c452f48e820b20a98ddb791"
+      "digest": "0x778edb8f097e8323cc6f85ac2097aa4ffbb231c285121989849d7456b956c8f7"
     },
-    "effectiveAt": 1795968000,
+    "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": null,
     "constructor": {
       "id": "claude-task:assembly-artists-b01-2026-11-29",
-      "observed_at": "2026-11-29T16:00:00Z",
+      "observed_at": "2026-11-29T14:55:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:00:00Z",
-    "effective_at": "2026-11-29T16:00:00Z",
+    "created_at": "2026-11-29T14:55:00Z",
+    "effective_at": "2026-11-29T14:55:00Z",
     "entity_id": "6529NM-AGT-0100",
     "entity_status": "review_pending",
     "entity_type": "AGENT",
@@ -40,13 +40,13 @@
       {
         "evidence_class": "E",
         "label": "Gregory Crewdson artist-practice study",
-        "observed_at": "2026-11-29T16:00:00Z",
+        "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
       }
     ],
-    "observed_at": "2026-11-29T16:00:00Z",
+    "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:7df4358e7da7977e3b1802e63c5cf2c702833141350b02a117047321e7a209e9",
+    "payload_sha256": "sha256:887e4f2bc39cf8ddf161cbb3202bcb9c7db1924bb9f1bb4b1e768756f59c95dd",
     "preferred_label": "Gregory Crewdson",
     "profile": {
       "agent_kind": "PERSON",
@@ -63,25 +63,25 @@
           {
             "evidence_class": "B",
             "label": "Templon, Gregory Crewdson artist page and CV",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.templon.com/artists/gregory-crewdson/"
           },
           {
             "evidence_class": "B",
             "label": "SUNY Purchase, Gregory Crewdson alumni profile",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.purchase.edu/live/profiles/3359-gregory-crewdson-85"
           },
           {
             "evidence_class": "D",
             "label": "Getty ULAN 500128025, American photographer, born 1962 in Brooklyn",
-            "observed_at": "2026-11-29T14:15:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500128025"
           },
           {
             "evidence_class": "D",
             "label": "Wikidata Q1347062, born 26 September 1962, photographer, ULAN 500128025",
-            "observed_at": "2026-11-29T14:15:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.wikidata.org/wiki/Q1347062"
           },
           {
@@ -104,7 +104,7 @@
             {
               "evidence_class": "B",
               "label": "Templon, Gregory Crewdson artist page and CV",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.templon.com/artists/gregory-crewdson/"
             }
           ],
@@ -130,7 +130,7 @@
             {
               "evidence_class": "D",
               "label": "Getty ULAN 500128025, American photographer, born 1962 in Brooklyn",
-              "observed_at": "2026-11-29T14:15:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500128025"
             }
           ],
@@ -171,11 +171,11 @@
         {
           "evidence_class": "E",
           "label": "Gregory Crewdson artist-practice study",
-          "observed_at": "2026-11-29T16:00:00Z",
+          "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
         }
       ],
-      "observed_at": "2026-11-29T16:00:00Z",
+      "observed_at": "2026-11-29T14:55:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-AGT-0100",

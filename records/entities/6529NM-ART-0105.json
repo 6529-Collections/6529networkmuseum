@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8d20b4edcba817246453a2223321fc3ae43efda5c4c94e28970d620fab2571f9"
+      "digest": "0xc392020a19fb85f2cb37de0888d22d9b3fc2aca3e1c467278ac432c8bd336020"
     },
-    "effectiveAt": 1795968000,
+    "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -22,11 +22,11 @@
     "canonical_route": "/museum/network/artists/summer-wagner",
     "constructor": {
       "id": "claude-task:assembly-artists-b01-2026-11-29",
-      "observed_at": "2026-11-29T16:00:00Z",
+      "observed_at": "2026-11-29T14:55:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T16:00:00Z",
-    "effective_at": "2026-11-29T16:00:00Z",
+    "created_at": "2026-11-29T14:55:00Z",
+    "effective_at": "2026-11-29T14:55:00Z",
     "entity_id": "6529NM-ART-0105",
     "entity_status": "review_pending",
     "entity_type": "ARTIST",
@@ -34,7 +34,7 @@
       {
         "evidence_class": "E",
         "label": "Summer Wagner artist-practice study",
-        "observed_at": "2026-11-29T16:00:00Z",
+        "observed_at": "2026-11-29T14:55:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
       },
       {
@@ -44,9 +44,9 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
-    "observed_at": "2026-11-29T16:00:00Z",
+    "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:df4f86c024e8616d4e7b9626ba541c5bd5a30acd87925680d09b80ab5b3383cc",
+    "payload_sha256": "sha256:952e1cbb6d399933ba087b1d28391685decd3050f4f744c1cd5f76bd91b00451",
     "preferred_label": "Summer Wagner",
     "profile": {
       "authority": {
@@ -58,7 +58,7 @@
           {
             "evidence_class": "E",
             "label": "Summer Wagner artist-practice study",
-            "observed_at": "2026-11-29T16:00:00Z",
+            "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
           },
           {
@@ -70,19 +70,19 @@
           {
             "evidence_class": "B",
             "label": "Summer Wagner, about",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.summergwagner.com/aboutsummerwagner"
           },
           {
             "evidence_class": "B",
             "label": "Summer Wagner, collections",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.summergwagner.com/summerwagnercollections"
           },
           {
             "evidence_class": "D",
             "label": "It's Nice That, Summer Wagner, 4 December 2024",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.itsnicethat.com/articles/summer-wagner-photography-discover-041224"
           }
         ]
@@ -93,13 +93,13 @@
             {
               "evidence_class": "B",
               "label": "Summer Wagner, about",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.summergwagner.com/aboutsummerwagner"
             },
             {
               "evidence_class": "B",
               "label": "Summer Wagner, collections",
-              "observed_at": "2026-11-29T14:30:00Z",
+              "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.summergwagner.com/summerwagnercollections"
             }
           ],
@@ -131,25 +131,25 @@
           {
             "evidence_class": "E",
             "label": "Summer Wagner artist-practice study",
-            "observed_at": "2026-11-29T16:00:00Z",
+            "observed_at": "2026-11-29T14:55:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
           },
           {
             "evidence_class": "B",
             "label": "Summer Wagner, about",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.summergwagner.com/aboutsummerwagner"
           },
           {
             "evidence_class": "B",
             "label": "Summer Wagner, collections",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.summergwagner.com/summerwagnercollections"
           },
           {
             "evidence_class": "D",
             "label": "It's Nice That, Summer Wagner, 4 December 2024",
-            "observed_at": "2026-11-29T14:30:00Z",
+            "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.itsnicethat.com/articles/summer-wagner-photography-discover-041224"
           }
         ],
@@ -178,7 +178,7 @@
         {
           "evidence_class": "E",
           "label": "Summer Wagner artist-practice study",
-          "observed_at": "2026-11-29T16:00:00Z",
+          "observed_at": "2026-11-29T14:55:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
         },
         {
@@ -188,7 +188,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
       ],
-      "observed_at": "2026-11-29T16:00:00Z",
+      "observed_at": "2026-11-29T14:55:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0105",
