@@ -1770,8 +1770,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/ella-barnes-artist-practice.md",
-      "sha256": "sha256:8e5a2f2bf817a873a67713cf762251fb1d71cd4ba29849bbbba13f61622af755",
-      "size": 9406
+      "sha256": "sha256:2c707e7719d367c08256e6987babda0eae27cdc820fa90948c7958bbe5c4ad95",
+      "size": 9419
     },
     {
       "byte_mode": "lf-normalized",
@@ -4844,11 +4844,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xbe33350e5f88e64579aa0a486b081cec3a97c889c676f42fa80e8fc73ed721ba"
+        "digest": "0x3f19459c2a6a606bd5ef2153ceeaffad41d9ab12342524602b1f9ed577d87560"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:cb200565f2863ab70ca8d8081269486ea2cc51aabd7289e88bc3ec3fb45ea9ee",
-      "size": 5254586
+      "sha256": "sha256:2e37cee0173cfc96f5cea2f90e21f5d9eabd08bb4596c66c51c5ebc3cd710710",
+      "size": 5254599
     },
     {
       "byte_mode": "lf-normalized",
@@ -9067,9 +9067,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x6b5b7d38449c600f787eccfc54de86c2de60b88b068d8c2ea684584c356d98b9"
+    "digest": "0xffaf2cc8a155688acb2fb1a7aca1ac66367eb132acd37a308dc6c152d14efbd5"
   },
-  "manifest_sha256": "sha256:561aec090dd28a45e3085c2a97e6db4c1b2bf6bcc89858d67a31fe0d743b697d",
+  "manifest_sha256": "sha256:4022a4a2e20546e1bad081734295d883febdabba9607420f8a4cfe895dbe7cfc",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
