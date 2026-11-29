@@ -8,9 +8,9 @@ Gordon set out the method in March 2009, when *Portrait Studio* had just opened 
 
 The project began without a plan. Partway through, Gordon saw an artist-and-muse relationship forming in the way he treated his subjects in the studio, and he took inspiration from Alfred Stieglitz and Georgia O'Keeffe and from Dr. Frankenstein, whose method of "slamming together body parts" he likened to his own. Onestar Press published *Portrait Studio* as a book in 2009, in 250 numbered copies, to accompany the Zurich show. In it, Gordon writes, he is "playing with the trope of an artist and his muse."
 
-## Presented by Assembly
+## Assembly's release
 
-Davis Burns and Lavalette launched Assembly in March 2021 as a gallery, agency and creative studio for photography, and through its platform, Assembly Curated, presented curated releases by photographers. Assembly's text for *Portrait Studio* describes Gordon photographing "sculptures made with images collaged from Google image search," and portraits that "do not depict a single person." The release went live on OpenSea on 29 September 2021 with thirty-six works. The Museum's two are numbers 1 and 28.
+Assembly, launched in March 2021 as a gallery, agency and creative studio for photography, presented curated releases by photographers through its platform, Assembly Curated. Its text for *Portrait Studio* describes Gordon photographing "sculptures made with images collaged from Google image search," and portraits that "do not depict a single person." The Museum's two are numbers 1 and 28 of the thirty-six.
 
 ## The works in the Museum
 

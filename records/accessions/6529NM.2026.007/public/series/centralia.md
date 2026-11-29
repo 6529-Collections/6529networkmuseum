@@ -4,11 +4,11 @@ Poulomi Basu's *Centralia* sets staged scenes beside reporters' footage and poli
 
 ## Files and staged scenes
 
-The series takes its name from Centralia, a mining town in Pennsylvania that its residents left in the 1960s after an underground fire. The Victoria and Albert Museum, which bought a print from the series, records that Basu connects the end of mining there with its expansion in India and the violence against people and land that comes with it. The war she photographed sets a guerrilla army and Indigenous communities against the Indian state.
+The series takes its name from Centralia, a mining town in Pennsylvania that its residents left in the 1960s after an underground fire. The Victoria and Albert Museum, which holds a print from the series, records that Basu connects the end of mining there with its expansion in India and the violence against people and land that comes with it. The war she photographed sets a guerrilla army and Indigenous communities against the Indian state.
 
-CNN reported that the project began when Basu found her late father's photographs and the papers of his arrest for supporting the Naxalite guerrillas. Over ten years she gathered video reports by local journalists, police investigations, and biographies of women fighters who had been killed. She set this material beside her own photographs, staged portraits and double exposures among them, and calls the result "docu-fiction." The Rencontres d'Arles gave the work its Louis Roederer Discovery Award in 2020, and the book, with ninety-six colour photographs, was shortlisted for the Deutsche Börse Photography Foundation Prize in 2021.
+CNN reported that the project began when Basu found her late father's photographs and the papers of his arrest for supporting the Naxalite guerrillas. Over ten years she gathered video reports by local journalists, police investigations, and biographies of women fighters who had been killed. She set this material beside her own photographs, staged portraits and double exposures among them, and calls the result "docu-fiction." At the Rencontres d'Arles in 2020 the work shared the jury prize of the Louis Roederer Discovery Award, and the book, with ninety-six colour photographs, was shortlisted for the Deutsche Börse Photography Foundation Prize in 2021.
 
-## Presented by Assembly
+## Assembly's release
 
 Assembly, a gallery and agency for photography that Shane Lavalette co-founded and directed from 2021, issued the photographs under the title *Centralia by Poulomi Basu*. Its text repeats the art historian Emilia Terracciano's description of the series as a "hallucinatory reflection," and it pledged a portion of the proceeds to PARI Network, for grassroots work that helps Dalit women tell their own stories. Basu numbers the photographs within the series; the Victoria and Albert Museum's print is titled *#2, from the series ‘Centralia’*.
 

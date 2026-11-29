@@ -1,10 +1,10 @@
 # *The In-Between*
 
-Summer Wagner's *The In-Between* stages bodies in the landscapes of one summer and names each picture for a threshold, and the two photographs from its *Druid's Prayer* group in the Museum set nude figures into soil and water in gestures of devotion. Wagner made the twenty-four photographs between June and September 2021 and released them on Foundation on 10 and 11 October 2021, her first body of work published as NFTs. Three of them form *Druid's Prayer*. The Museum holds *Druid's Prayer #1* (6529NM.2026.007.013) and *Druid's Prayer #2* (6529NM.2026.007.014), part of the Assembly Collection given by punk6529.
+Summer Wagner's *The In-Between* stages bodies in the landscapes of one summer and opens each caption on a threshold, and the two photographs from its *Druid's Prayer* group in the Museum set nude figures into soil and water in gestures of devotion. Wagner made the twenty-four photographs between June and September 2021 and released them on Foundation on 10 and 11 October 2021, her first body of work published as NFTs. Three of them form *Druid's Prayer*. The Museum holds *Druid's Prayer #1* (6529NM.2026.007.013) and *Druid's Prayer #2* (6529NM.2026.007.014), part of the Assembly Collection given by punk6529.
 
 ## A summer of staged scenes
 
-Wagner is based in Los Angeles and comes from the Rust Belt of the American Midwest. She studied film production in college, and during the pandemic a borrowed camera brought her back to making pictures. She began by staging scenes alone, often with herself as the subject. She works in real places with "mostly practical effects," long exposures and colour grading in Lightroom. She likes, she has said, "to capture real people and real places subtly making them feel surreal." On her website she calls *The In-Between* her first NFT collection and writes that it "captures the beginning of my relationship to the camera, the Midwest, and the worlds that I continue to build today."
+Wagner is based in Los Angeles and comes from the Rust Belt of the American Midwest. She studied film production in college, and during the pandemic a borrowed camera brought her back to making pictures. She began by staging scenes alone, often with herself as the subject. She works in real places with "mostly practical effects," long exposures and colour grading in Lightroom. She likes, she has said, "to capture real people and real places subtly making them feel surreal." On her website she calls *The In-Between* her first "NFT collection" and writes that it "captures the beginning of my relationship to the camera, the Midwest, and the worlds that I continue to build today."
 
 ## Twenty-four thresholds
 
@@ -24,7 +24,7 @@ The two pictures take the shared caption in turn. In *#1* the hands press into s
 
 ### Artist sources
 
-[Summer Wagner, *The In-Between*, with the link to the collection on Foundation](https://www.summergwagner.com/the-in-between); [Summer Wagner, About](https://www.summergwagner.com/aboutsummerwagner); [Summer Wagner, Collections](https://www.summergwagner.com/summerwagnercollections).
+[Summer Wagner, *The In-Between*, with the link to the series on Foundation](https://www.summergwagner.com/the-in-between); [Summer Wagner, About](https://www.summergwagner.com/aboutsummerwagner); [Summer Wagner, Collections](https://www.summergwagner.com/summerwagnercollections).
 
 ### Press
 

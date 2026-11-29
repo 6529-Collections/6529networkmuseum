@@ -1,6 +1,6 @@
 # *TIME & AGAIN*
 
-Mickey Smith's *TIME & AGAIN* follows written records as they pass from paper to microfilm to the screen, and the picture in the Museum lays the frame of a microfiche over a stack of paper files. Smith, who has photographed libraries, books and archives for more than two decades, made the series in 2022 for her commission in the first season of Obscura Foundry, which Obscura announced on 18 March 2022. Obscura issued its twenty-five works that spring as single-edition NFTs, and Smith also printed each as an archival pigment print in an edition of three. The Museum holds *TIME & AGAIN #24 by Mickey Smith* (6529NM.2026.007.052), part of the Assembly Collection given by punk6529.
+Mickey Smith's *TIME & AGAIN* follows written records as they pass from paper to microfilm to the screen, and the picture in the Museum lays the frame of a microfiche over a stack of paper files. Smith, who has photographed libraries, books and archives for more than two decades, made the series in 2022 for her commission in the first season of Obscura Foundry, which Obscura announced on 18 March 2022. Obscura issued its twenty-five works that spring as single-edition NFTs, and Smith also printed each as an archival pigment print in an edition of three. The Museum holds *TIME & AGAIN #24* (6529NM.2026.007.052), part of the Assembly Collection given by punk6529.
 
 ## The library as a picture of memory
 
@@ -10,7 +10,7 @@ The title comes from a text that Lawrence Weiner wrote for the Japanese conceptu
 
 ## A Foundry commission
 
-Obscura's Foundry commission went in its first season to five emerging and mid-career photographers, each with a mentorship programme and a curatorial partnership, and collectors bought the season's passes before any picture was shown. When Obscura looked back on the season in June 2022, it chose #9 and #25 to represent *TIME & AGAIN*. From 1 August to 27 November 2022 the series was on view with the four other commissions at the European Cultural Centre in Venice, during the NFT Art Biennale.
+Obscura says its Foundry commission went in its first season to five emerging and mid-career photographers, each with what it calls a mentorship programme and a curatorial partnership. Collectors bought the season's passes before any picture was shown. When Obscura looked back on the season in June 2022, it chose #9 and #25 to represent *TIME & AGAIN*. From 1 August to 27 November 2022 the series was on view with the four other commissions at the European Cultural Centre in Venice, during the NFT Art Biennale.
 
 ## The photograph in the Museum
 

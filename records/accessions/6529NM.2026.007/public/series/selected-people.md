@@ -30,7 +30,7 @@ The light is bright and even across the whole picture, and the people on the gro
 
 ### Platform records
 
-[Foundation, *Selected People* collection page, archived 28 September 2023](https://web.archive.org/web/20230928235139/https://foundation.app/collection/sppc); [Blockscout, creation of the *Selected People* collection through Foundation's collection factory, 7 December 2021](https://eth.blockscout.com/tx/0xab415704c733fe38e5d502b8f071f74d8e20181c64adfb048bca9331484cc239).
+[Foundation, *Selected People* page, archived 28 September 2023](https://web.archive.org/web/20230928235139/https://foundation.app/collection/sppc); [Blockscout, creation of the *Selected People* contract through Foundation, 7 December 2021](https://eth.blockscout.com/tx/0xab415704c733fe38e5d502b8f071f74d8e20181c64adfb048bca9331484cc239).
 
 ### Token records
 

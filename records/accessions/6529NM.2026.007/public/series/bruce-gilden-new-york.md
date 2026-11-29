@@ -26,7 +26,7 @@ Flash and a slow shutter share the frame. The flash holds the man's face and shi
 
 ### Platform records
 
-[Foundation, *Bruce Gilden New York* collection page, with Gilden's text for the release, archived 24 January 2022](https://web.archive.org/web/20220124232210/https://foundation.app/collection/bgnyc); [Blockscout, creation of the *Bruce Gilden New York* collection through Foundation's collection factory, 6 January 2022](https://eth.blockscout.com/tx/0x56ad39def7e09ec5f521845065f14935c5d14c655d209beb58e74cfd479b08c6).
+[Foundation, *Bruce Gilden New York* page, with Gilden's text for the release, archived 24 January 2022](https://web.archive.org/web/20220124232210/https://foundation.app/collection/bgnyc); [Blockscout, creation of the *Bruce Gilden New York* contract through Foundation, 6 January 2022](https://eth.blockscout.com/tx/0x56ad39def7e09ec5f521845065f14935c5d14c655d209beb58e74cfd479b08c6).
 
 ### Token records
 

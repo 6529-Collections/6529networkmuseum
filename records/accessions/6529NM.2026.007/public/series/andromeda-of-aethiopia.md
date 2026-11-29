@@ -1,12 +1,12 @@
 # *Andromeda of Aethiopia*
 
-Yatreda's *Andromeda of Aethiopia* returns the Greek legend of a royal family of Aethiopia to an African coast and casts it as slow, nearly still motion portraits; the work in the Museum shows one of its four warriors. Yatreda, a family collective of Ethiopian artists led by Kiya Tadele, made the series in 2022 with the Kenyan artists Kevo Abbra and Sylvia Owalla, on location in Lamu, Kenya. Volume II was released on Nifty Gateway on 1 September 2022 as a pack of 500 editioned works. The Museum holds *Sadéos #36/75* (6529NM.2026.007.080), part of the Assembly Collection given by punk6529.
+Yatreda's *Andromeda of Aethiopia* returns the Greek legend of a royal family of Aethiopia to an African coast and casts it as slow, nearly still motion portraits; the work in the Museum shows one of its four warriors. Yatreda, a family collective of Ethiopian artists led by Kiya Tadele, made the series in 2022 with the Kenyan artists Kevo Abbra and Sylvia Owalla, on location in Lamu, Kenya. Its second volume, which holds the Museum's work, was released on Nifty Gateway on 1 September 2022 as a set of 500 editioned works. The Museum holds *Sadéos #36/75* (6529NM.2026.007.080), part of the Assembly Collection given by punk6529.
 
 ## The legend and its cast
 
 The legend belongs to a royal family of Aethiopia: King Cepheus, Queen Cassiopeia and their daughter Andromeda, with the sea monster Cetus and the hero Perseus. Other works in the series name its episodes, from *The Sacrifice of Andromeda* to *Cetus Turned to Stone*, and the collective writes that it reads the legend "the way the ancient storytellers intended," with handcrafted costumes and sets. Tadele has described the method behind all of the collective's films. Everything is done in camera, in natural light, and the footage is shot in slow motion at 59.94 frames per second and played on a 29.97 timeline, so that each gesture moves at half speed.
 
-Volume II divides the cast into ranks, and the ranks set the size of each edition. The demigod and the monster, Perseus and Cetus, come in editions of 25; the royal family, Cepheus, Cassiopeia and Andromeda, in editions of 50; and the four warriors, Kérichos, Sadéos, Dalion and Avléos, in editions of 75. Of the 500 works, 185 were reserved for earlier Yatreda collectors. Collectors who assembled the complete cast were sent a further work, *Andromeda Constellation*, in an edition of 13.
+Volume II divides the cast into ranks, and the ranks set the size of each edition. The demigod and the monster, Perseus and Cetus, come in editions of 25; the royal family, Cepheus, Cassiopeia and Andromeda, in editions of 50; and the four warriors, Kérichos, Sadéos, Dalion and Avléos, in editions of 75.
 
 ## The work in the Museum
 

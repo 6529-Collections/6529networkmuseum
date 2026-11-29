@@ -30,7 +30,7 @@ Each of the three stands on the island's own ground, on rock, shore or dune, und
 
 ### Platform records
 
-[Foundation, *28 Hats For Lamu* collection page, archived 11 April 2022](https://web.archive.org/web/20220411064906/https://foundation.app/collection/28hatsfl?tab=artworks); [Foundation, *28 Hats For Lamu* collection description, archived 3 July 2022](https://web.archive.org/web/20220703172458/https://foundation.app/collection/28hatsfl?tab=description); [Etherscan, *28 Hats For Lamu*, creation transaction through Foundation: Collection Factory, 28 February 2022](https://etherscan.io/tx/0x809357bb2de8ec42c4e2a25fefe721744ac5835638d87aec062435c5b00dc8d1); [Blockscout, *28 Hats For Lamu*, token list](https://eth.blockscout.com/token/0x63a4dcba940201a0a6f83f72c262b13df227341d).
+[Foundation, *28 Hats For Lamu* page, archived 11 April 2022](https://web.archive.org/web/20220411064906/https://foundation.app/collection/28hatsfl?tab=artworks); [Foundation, *28 Hats For Lamu* description, archived 3 July 2022](https://web.archive.org/web/20220703172458/https://foundation.app/collection/28hatsfl?tab=description); [Etherscan, *28 Hats For Lamu*, creation transaction through Foundation: Collection Factory, 28 February 2022](https://etherscan.io/tx/0x809357bb2de8ec42c4e2a25fefe721744ac5835638d87aec062435c5b00dc8d1); [Blockscout, *28 Hats For Lamu*, token list](https://eth.blockscout.com/token/0x63a4dcba940201a0a6f83f72c262b13df227341d).
 
 ### Token records
 

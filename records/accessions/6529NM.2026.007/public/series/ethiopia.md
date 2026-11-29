@@ -1,6 +1,6 @@
 # *Ethiopia*
 
-Joey L's *Ethiopia* photographs people from every region of the country in the places where they live and work, and *Ethiopia - Ahemed at Dallol* (6529NM.2026.007.039) sets one of them in the strangest of those places, the sulphur springs of the Afar Region. Joey L, the professional name of the Canadian-born photographer and director Joey Lawrence, made the pictures over thirteen years and signed his statement for the series in Addis Ababa in November 2021. Quantum Art released its seventy-five photographs on 18 November 2021. The Museum holds *Ethiopia - Ahemed at Dallol*, part of the Assembly Collection given by punk6529.
+Joey L's *Ethiopia* photographs people from every region of the country in the places where they live and work, and *Ahemed at Dallol* (6529NM.2026.007.039) sets one of them in the strangest of those places, the sulphur springs of the Afar Region. Joey L, a Canadian-born photographer and director whom *TIME* called Joey Lawrence in 2010, made the pictures over thirteen years and signed his statement for the series in Addis Ababa in November 2021. Quantum Art released its seventy-five photographs on 18 November 2021. The Museum holds *Ahemed at Dallol*, part of the Assembly Collection given by punk6529.
 
 ## Thirteen years, every region
 

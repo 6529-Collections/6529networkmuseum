@@ -1,6 +1,6 @@
 # *Bushes and Succulents*
 
-Mona Kuhn's *Bushes and Succulents* sets solarized photographs of women beside colour photographs of succulents, and the two works in the Museum, the thirty-second of each kind, show the pairing whole: a kneeling nude outlined in silver light and a rosette of leaves seen from above. Kuhn, who lives in Los Angeles, made the series during a drought there; it was shown in February 2018 and published by Stanley/Barker as a book that year. Quantum Art released *Bushes and Succulents* as 92 NFTs on 9 December 2021, in its first season. The Museum holds *Bushes and Succulents - Bushes #32* (6529NM.2026.007.035) and *Bushes and Succulents - Succulents #32* (6529NM.2026.007.034), part of the Assembly Collection given by punk6529.
+Mona Kuhn's *Bushes and Succulents* sets solarized photographs of women beside colour photographs of succulents, and the two works in the Museum, the thirty-second of each kind, show the pairing whole: a kneeling nude outlined in silver light and a rosette of leaves seen from above. Kuhn, who lives in Los Angeles, made the series during a drought there; it was shown in February 2018 and published by Stanley/Barker as a book that year. Quantum Art released *Bushes and Succulents* as ninety-two NFTs on 9 December 2021, in its first season. The Museum holds *Bushes #32* (6529NM.2026.007.035) and *Succulents #32* (6529NM.2026.007.034), part of the Assembly Collection given by punk6529.
 
 ## Plants in a drought, women in the darkroom
 
@@ -8,15 +8,15 @@ Kuhn told *Musée Magazine* that the work began when she was invited to an annua
 
 For the women she went back to the darkroom. Her statement for the series describes solarization as a darkroom process that "unites photography with sketching," and says that it brings out human imperfections in "the metallic brilliance of the skin." Man Ray made the effect famous, and Kuhn credits its discovery to Lee Miller. "It was crucial for me to collaborate with women of various ages, ethnic backgrounds and body shapes," she writes. The statement also likens the series to Georgia O'Keeffe's flower paintings: the eye wanders along its lines, "not knowing exactly what you are looking at."
 
-## Shown, printed and released
+## Exhibitions and the book
 
 The Ravestijn Gallery showed *Bushes & Succulents* at PHOTOFAIRS San Francisco from 23 to 25 February 2018, and Stanley/Barker Editions published the book that year. Jackson Fine Art in Atlanta exhibited the series from 25 January to 6 April 2019, with prints of both kinds dated 2018. The release on Quantum Art numbers the *Bushes* and the *Succulents* separately, and the Museum holds number 32 of each.
 
 ## The works in the Museum
 
-*Bushes and Succulents - Bushes #32* (6529NM.2026.007.035) is an upright black-and-white photograph. A woman with a shaved head kneels on one knee before a grey backdrop. Her right elbow rests on her raised right knee and her hand lifts beside her head, the fingers loosely curled, while her gaze falls to one side. Solarization has turned the skin a dark metallic grey and drawn a bright line along her arm, her side, her hip and her thighs, wherever the body meets the backdrop. Her eyelids and lips are rimmed with white, and her toenails shine. The figure reads as a photograph and as a drawing at once.
+*Bushes #32* (6529NM.2026.007.035) is an upright black-and-white photograph. A woman with a shaved head kneels on one knee before a grey backdrop. Her right elbow rests on her raised right knee and her hand lifts beside her head, the fingers loosely curled, while her gaze falls to one side. Solarization has turned the skin a dark metallic grey and drawn a bright line along her arm, her side, her hip and her thighs, wherever the body meets the backdrop. Her eyelids and lips are rimmed with white, and her toenails shine. The figure reads as a photograph and as a drawing at once.
 
-*Bushes and Succulents - Succulents #32* (6529NM.2026.007.034) is in colour and looks straight down into a single rosette. Narrow grey-green leaves, each with a pale midline and a coat of fine hairs, radiate from the centre to the edges of the frame. At the centre the young leaves curl into loose tendrils. The focus holds the middle, the outer leaves soften, and nothing gives the size of the plant.
+*Succulents #32* (6529NM.2026.007.034) is in colour and looks straight down into a single rosette. Narrow grey-green leaves, each with a pale midline and a coat of fine hairs, radiate from the centre to the edges of the frame. At the centre the young leaves curl into loose tendrils. The focus holds the middle, the outer leaves soften, and nothing gives the size of the plant.
 
 The two pictures share a structure, a dense centre with lines running out from it. In the plant the lines are leaves. In the nude they are the silver contours that the darkroom drew around the body.
 

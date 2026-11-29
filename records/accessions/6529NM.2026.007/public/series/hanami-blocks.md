@@ -1,18 +1,18 @@
 # *Hanami Blocks*
 
-Gregory Eddi Jones's *Hanami Blocks* carries stock photographs of cherry blossom from the screen into ink and back again, and the picture in the Museum sets the blossom behind a stack of glowing frames with a blank panel at its centre. Jones, an artist born in Syracuse, New York, in 1986 and based between Philadelphia and New York, made the twenty-five pictures in early 2022 for his commission in the first season of Obscura Foundry, which Obscura announced on 18 March 2022. Obscura issued the series that spring as single-edition NFTs. The Museum holds *Hanami Blocks #14 by Gregory Eddi Jones* (6529NM.2026.007.053), part of the Assembly Collection given by punk6529.
+Gregory Eddi Jones's *Hanami Blocks* carries stock photographs of cherry blossom from the screen into ink and back again, and the picture in the Museum sets the blossom behind a stack of glowing frames with a blank panel at its centre. Jones, an artist born in Syracuse, New York, in 1986 and based between Philadelphia and New York, made the twenty-five pictures in early 2022 for his commission in the first season of Obscura Foundry, which Obscura announced on 18 March 2022. Obscura issued the series that spring as single-edition NFTs. The Museum holds *Hanami Blocks #14* (6529NM.2026.007.053), part of the Assembly Collection given by punk6529.
 
 ## From screen to ink and back
 
 Jones began the series, he told Obscura, as "a simple exercise to help offset seasonal depression" during the short days of a north-eastern winter. He wanted cheerful pictures, and they led him to stock photographs of cherry blossom, bright pink against blue sky. He edits a source image on the computer, prints it onto paper that does not absorb ink, lets the ink dry, scans the print and edits it again, and the picture changes at each stage. His statement for the series calls the method one "of equal parts rules and chance."
 
-Hanami is the Japanese custom of gathering with friends and family under cherry trees in full bloom. Jones sets that pursuit of bliss beside the "utopian promises" made for each new technology, and he uses the word for a shared moment in front of a glowing screen. "Blocks" points to generative art projects such as Art Blocks. Jones agreed with his interviewer that the series is in dialogue with them, and asked, "Isn't the computer screen itself the greatest photograph of them all?"
+Hanami is the Japanese custom of gathering with friends and family under cherry trees in full bloom. Jones sets that pursuit of bliss beside the "utopian promises" made for each new technology, and he uses the word for a shared moment in front of a glowing screen. "Blocks" points to generative art projects such as Art Blocks. When his interviewer linked the series to them, Jones agreed, and asked, "Isn't the computer screen itself the greatest photograph of them all?"
 
 ## Twenty-five variations
 
 Jones sees the twenty-five as "all the same image, just with different variations," or as stills from an imagined moving image. His statement describes a form made for the screen, "sharing properties of windows and frames emanating with inner glows." He wanted the series to feel like "a kind of sacred object."
 
-Obscura's Foundry commission went in its first season to five emerging and mid-career photographers, each with a mentorship programme and a curatorial partnership. The five series were shown together at the European Cultural Centre in Venice from August to November 2022.
+Obscura says its Foundry commission went in its first season to five emerging and mid-career photographers, each with what it calls a mentorship programme and a curatorial partnership. The five series were shown together at the European Cultural Centre in Venice from August to November 2022.
 
 ## The photograph in the Museum
 

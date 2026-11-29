@@ -22,7 +22,7 @@ The text for the release calls each picture a freeze-frame, "a hypothetical film
 
 [Matthew Porter, website](https://www.matthewporterphoto.com/); [Matthew Porter, CV](https://www.matthewporterphoto.com/Porter-CV.pdf); [Aperture, *Matthew Porter: The Heights*](https://store.aperture.org/products/matthew-porter-the-heights); [Dashwood Books, Matthew Porter, *The Heights*](https://www.dashwoodbooks.com/pages/books/18636/matthew-porter/the-heights?soldItem=true); [Meer, “Matthew Porter” (*Skyline Vista*, M+B, 6 April to 11 May 2019)](https://www.meer.com/en/52799-matthew-porter).
 
-### Press and collections
+### Press and museums
 
 [Rosecrans Baldwin, “High Lonesome,” interview with Matthew Porter, *The Morning News*, 15 December 2008](https://themorningnews.org/gallery/high-lonesome); [Ecurie, “The art of Matthew Porter,” 27 November 2019](https://www.ecurie.co.uk/blog/2019/11/27/the-art-of-matthew-porter); [The Metropolitan Museum of Art, Matthew Porter, *110 Junction*, 2012.274](https://www.metmuseum.org/art/collection/search/302427).
 

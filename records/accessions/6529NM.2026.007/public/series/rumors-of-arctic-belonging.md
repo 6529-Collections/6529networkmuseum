@@ -1,6 +1,6 @@
 # *Rumors of Arctic Belonging*
 
-Kiliii Yuyan's *Rumors of Arctic Belonging* answers the frozen Arctic of European explorers' paintings with the everyday North he knows from its villages, boats and ice, and the photograph in the Museum finds that North in a captive falcon on its perch in Nome, Alaska. Yuyan writes that his ancestry as a Native Siberian makes him both an insider and an outsider in the Arctic. Quantum Art released the series as 75 NFTs on 16 December 2021, in its first season. The Museum holds *Rumors of Arctic Belonging - Captive Gyrfalcon, Nome, Alaska* (6529NM.2026.007.033), part of the Assembly Collection given by punk6529.
+Kiliii Yuyan's *Rumors of Arctic Belonging* answers the frozen Arctic of European explorers' paintings with the everyday North he knows from its villages, boats and ice, and the photograph in the Museum finds that North in a captive falcon on its perch in Nome, Alaska. Yuyan writes that his ancestry as a Native Siberian makes him both an insider and an outsider in the Arctic. Quantum Art released the series as seventy-five NFTs on 16 December 2021, in its first season. The Museum holds *Captive Gyrfalcon, Nome, Alaska* (6529NM.2026.007.033), part of the Assembly Collection given by punk6529.
 
 ## Skin boats and seal oil
 
@@ -10,7 +10,7 @@ The series on Yuyan's website moves across that North. Its titles include *Confl
 
 ## The photograph in the Museum
 
-*Rumors of Arctic Belonging - Captive Gyrfalcon, Nome, Alaska* (6529NM.2026.007.033) is upright and muted. The falcon stands on a round wooden perch topped with green artificial turf and fixed to a wall of weathered plywood. Its body is turned at an angle to the camera and its head toward the left, showing the hooked beak, the yellow ring around the eye and the dark cap. Grey wings barred with white fold over a pale breast spotted with dark marks. A leather strap hangs from its leg past the edge of the perch, and a curved board overhangs the top of the frame. The grain and knots of the plywood repeat the pattern of the feathers.
+*Captive Gyrfalcon, Nome, Alaska* (6529NM.2026.007.033) is upright and muted. The falcon stands on a round wooden perch topped with green artificial turf and fixed to a wall of weathered plywood. Its body is turned at an angle to the camera and its head toward the left, showing the hooked beak, the yellow ring around the eye and the dark cap. Grey wings barred with white fold over a pale breast spotted with dark marks. A leather strap hangs from its leg past the edge of the perch, and a curved board overhangs the top of the frame. The grain and knots of the plywood repeat the pattern of the feathers.
 
 In June 2019 Yuyan travelled with researchers of the Peregrine Fund to gyrfalcon nests on the Seward Peninsula, near Nome, and National Geographic published his pictures in a story on the world's largest falcon and the warming Arctic. One of them shows a gyrfalcon in Nome in the care of a local falconer, John Earthman. The bird in the Museum's picture is a captive of the same town. It puts the question of the series into one animal: an Arctic falcon living among the people of an Arctic town, with a leather strap at its leg.
 

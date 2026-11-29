@@ -1,6 +1,6 @@
 # *New Yorkers*
 
-Sally Davies's *New Yorkers* photographs people of the city at home among the things they have gathered, and *New Yorkers - Charlie Romanofski* (6529NM.2026.007.040) shows how much of a person one small room can hold. Davies, who has photographed the streets of Manhattan for three decades, made most of the portraits in 2019 and early 2020, and Ammonite Press published them as a book in 2021. Quantum Art released seventy-eight portraits from the series on 11 November 2021. The Museum holds *New Yorkers - Charlie Romanofski*, part of the Assembly Collection given by punk6529.
+Sally Davies's *New Yorkers* photographs people of the city at home among the things they have gathered, and *Charlie Romanofski* (6529NM.2026.007.040) shows how much of a person one small room can hold. Davies, who has photographed the streets of Manhattan for three decades, made most of the portraits in 2019 and early 2020, and Ammonite Press published them as a book in 2021. Quantum Art released seventy-eight portraits from the series on 11 November 2021. The Museum holds *Charlie Romanofski*, part of the Assembly Collection given by punk6529.
 
 ## From the street to the apartment
 

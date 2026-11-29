@@ -1,6 +1,6 @@
 # *POINT OF ENTRY*
 
-Fernando Gallegos's *POINT OF ENTRY* photographs the night streets of Monterrey, Mexico, as places where something waits just beyond what stands in front of the camera, and the picture in the Museum turns a concrete post in the weeds into a monument. Gallegos, a photographer and photobook editor born in 1987, made the twenty-five photographs late at night for his commission in the first season of Obscura Foundry, which Obscura announced on 18 March 2022. Obscura issued the series that spring as single-edition NFTs. The Museum holds *POINT OF ENTRY #13 by Fernando Gallegos* (6529NM.2026.007.051), part of the Assembly Collection given by punk6529.
+Fernando Gallegos's *POINT OF ENTRY* photographs the night streets of Monterrey, Mexico, as places where something waits just beyond what stands in front of the camera, and the picture in the Museum turns a concrete post in the weeds into a monument. Gallegos, a photographer and photobook editor born in 1987, made the twenty-five photographs late at night for his commission in the first season of Obscura Foundry, which Obscura announced on 18 March 2022. Obscura issued the series that spring as single-edition NFTs. The Museum holds *POINT OF ENTRY #13* (6529NM.2026.007.051), part of the Assembly Collection given by punk6529.
 
 ## Night in the awkward city
 
@@ -10,7 +10,7 @@ The title comes from his idea of what a photograph does. In an interview with Ob
 
 ## A Foundry commission
 
-Obscura's Foundry commission went in its first season to five emerging and mid-career photographers, each with a mentorship programme and a curatorial partnership, and collectors bought the season's passes before any picture was shown. Gallegos said he was "test running this new model for the creation of grants for art production." The five series were shown together at the European Cultural Centre in Venice from August to November 2022.
+Obscura says its Foundry commission went in its first season to five emerging and mid-career photographers, each with what it calls a mentorship programme and a curatorial partnership. Collectors bought the season's passes before any picture was shown. Gallegos said he was "test running this new model for the creation of grants for art production." The five series were shown together at the European Cultural Centre in Venice from August to November 2022.
 
 ## The photograph in the Museum
 

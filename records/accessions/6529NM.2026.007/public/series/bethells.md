@@ -16,7 +16,7 @@ The red hair is the strongest colour in a grey picture. Zank keeps the face in v
 
 ### Artist sources
 
-[OpenSea, Zank Editions (collection *Bethells*), captured 1 July 2022, Internet Archive](http://web.archive.org/web/20220701113409/https://opensea.io/collection/bethells); [Ben Zank, website](https://www.benzank.com).
+[OpenSea, Zank Editions (*Bethells*), captured 1 July 2022, Internet Archive](http://web.archive.org/web/20220701113409/https://opensea.io/collection/bethells); [Ben Zank, website](https://www.benzank.com).
 
 ### Press
 

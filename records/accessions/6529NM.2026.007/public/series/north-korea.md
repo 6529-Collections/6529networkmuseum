@@ -1,6 +1,6 @@
 # *North Korea*
 
-Stephan Gladieu's *North Korea* poses North Koreans frontally in the places where they study and work, so that each portrait shows a person as one part of a group; the picture in the Museum stands six schoolchildren around a model fighter jet. Gladieu, a photographer born in 1969 who lives and works in Paris, made the series on five trips over three years; his captions date the pictures from June 2017 to June 2018 and place them in Pyongyang, Sariwon and Wonsan. Rhapsody Curated released seventy-three of the photographs as single-edition NFTs on 28 September 2022. The Museum holds *Pyongyang Sci-Tech Complex I* (6529NM.2026.007.160), part of the Assembly Collection given by punk6529.
+Stephan Gladieu's *North Korea* poses North Koreans frontally in the places where they study and work, so that each portrait shows a person as one part of a group; the picture in the Museum stands six schoolchildren around a model fighter jet. Gladieu, a photographer born in 1969 who lives and works in Paris, made the series, Rhapsody Curated says, on five trips over three years; his captions date the pictures from June 2017 to June 2018 and place them in Pyongyang, Sariwon and Wonsan. Rhapsody Curated released seventy-three of the photographs as single-edition NFTs on 28 September 2022. The Museum holds *Pyongyang Sci-Tech Complex I* (6529NM.2026.007.160), part of the Assembly Collection given by punk6529.
 
 ## The repetition of one
 
@@ -22,7 +22,7 @@ The light is even across the whole room, and every figure is equally sharp. Most
 
 ### Platform sources
 
-[Rhapsody Curated, home page, Season 1: *Humanities*, North Korea release of 28 September 2022, captured 27 September 2022, Internet Archive](http://web.archive.org/web/20220927180636/https://rhapsodycurated.com/); [Rhapsody Curated, *North Korea* by Stephan Gladieu, collection page, captured 9 December 2023, Internet Archive](http://web.archive.org/web/20231209173613/https://www.rhapsodycurated.com/curated-collections/north-korea); [Rhapsody Curated, “North Korea by Stephan Gladieu,” 8 February 2023, captured 22 February 2024, Internet Archive](http://web.archive.org/web/20240222215314/https://www.rhapsodycurated.com/articles/north-korea).
+[Rhapsody Curated, home page, Season 1: *Humanities*, North Korea release of 28 September 2022, captured 27 September 2022, Internet Archive](http://web.archive.org/web/20220927180636/https://rhapsodycurated.com/); [Rhapsody Curated, *North Korea* by Stephan Gladieu, release page, captured 9 December 2023, Internet Archive](http://web.archive.org/web/20231209173613/https://www.rhapsodycurated.com/curated-collections/north-korea); [Rhapsody Curated, “North Korea by Stephan Gladieu,” 8 February 2023, captured 22 February 2024, Internet Archive](http://web.archive.org/web/20240222215314/https://www.rhapsodycurated.com/articles/north-korea).
 
 ### Contract records
 

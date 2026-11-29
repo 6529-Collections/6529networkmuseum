@@ -4,9 +4,9 @@ Omar Z. Robles's *City* gathers twenty-five street photographs made between 2012
 
 ## Questions for the street
 
-Robles began as an apprentice of Marcel Marceau in Paris and was mentored as a photographer by newspapers that included the *Chicago Tribune*'s *Hoy* and *Metro San Juan*. In New York and many other cities he set dancers against rough urban settings, and he took up street photography alongside that work.
+Robles began as an apprentice of Marcel Marceau in Paris and, his site says, was mentored by media outlets such as the *Chicago Tribune*'s *Hoy* and *Metro San Juan*. In New York and many other cities he set dancers against rough urban settings, and he took up street photography alongside that work.
 
-*City* opens with a sentence Robles heard often as a child: "You ask too many questions!" His statement for the series says that the curiosity never left him. "My camera has become the repository of the questions, riddles, and enigmas of my life," he writes, and he calls the city, its streets and its people his "richest source of wisdom." He describes the City Project as a series of street photography collections that uncover the everyday plots and emotions of New York City. *City-TEXTURED*, *City-Dads* and *City-Contours* belong to it as well.
+*City* opens with a sentence Robles heard often as a child: "You ask too many questions!" His statement for the series says that the curiosity never left him. "My camera has become the repository of the questions, riddles, and enigmas of my life," he writes, and he calls the city, its streets and its people his "richest source of wisdom." He describes the City Project as a series of street photography releases that uncover the everyday plots and emotions of New York City. *City-TEXTURED*, *City-Dads* and *City-Contours* belong to it as well.
 
 Each photograph in *City* has a short title and the date it was taken. *Hero*, of 20 May 2012, is the earliest and *Mirror*, of 19 October 2021, the latest. Twenty of the twenty-five date from 2013 to 2015, among them *Fedora*, *Reading* and *Showtime*. *Baller* and *Mirror* were made three days apart in October 2021.
 
@@ -26,7 +26,7 @@ In his dance photographs Robles sets a trained gesture against the city. Here th
 
 ### Platform records
 
-[Foundation, *City* collection page, archived 2 December 2021](https://web.archive.org/web/20211202073614/https://foundation.app/collection/ozrcity); [Blockscout, creation of the *City* collection through Foundation's collection factory by omarzrobles.eth, 30 November 2021](https://eth.blockscout.com/tx/0xda3f535a7aa6bcd043bed0c0873ad13db3fc40398c663f329fa2c88d54bebb79).
+[Foundation, *City* page, archived 2 December 2021](https://web.archive.org/web/20211202073614/https://foundation.app/collection/ozrcity); [Blockscout, creation of the *City* contract through Foundation by omarzrobles.eth, 30 November 2021](https://eth.blockscout.com/tx/0xda3f535a7aa6bcd043bed0c0873ad13db3fc40398c663f329fa2c88d54bebb79).
 
 ### Token records
 

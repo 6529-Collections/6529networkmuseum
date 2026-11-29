@@ -22,7 +22,7 @@ Sel's caption names the place: Karabash, near the industrial centre of Chelyabin
 
 ### Platform records
 
-[Foundation, *Lost Diaries* collection page, with Sel's text for the release, archived 21 July 2022](https://web.archive.org/web/20220721104424/https://foundation.app/collection/diaries-d8a8); [Foundation, *Children of the poisoned pond*, archived 7 September 2022](https://web.archive.org/web/20220907211623/https://foundation.app/@AhmetSel/diaries-d8a8/5); [Blockscout, creation of the *Lost Diaries* collection through Foundation's collection factory, 21 July 2022](https://eth.blockscout.com/tx/0xa833f968e695f924e26cc03478da701d48409d0d1760dfebe85ffc018262f0c4).
+[Foundation, *Lost Diaries* page, with Sel's text for the release, archived 21 July 2022](https://web.archive.org/web/20220721104424/https://foundation.app/collection/diaries-d8a8); [Foundation, *Children of the poisoned pond*, archived 7 September 2022](https://web.archive.org/web/20220907211623/https://foundation.app/@AhmetSel/diaries-d8a8/5); [Blockscout, creation of the *Lost Diaries* contract through Foundation, 21 July 2022](https://eth.blockscout.com/tx/0xa833f968e695f924e26cc03478da701d48409d0d1760dfebe85ffc018262f0c4).
 
 ### Token records
 

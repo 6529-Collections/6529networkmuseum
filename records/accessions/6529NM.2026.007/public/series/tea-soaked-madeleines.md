@@ -1,6 +1,6 @@
 # *Tea Soaked Madeleines*
 
-Josip Artuković's *Tea Soaked Madeleines* photographs his family and the things in its house as carriers of an inherited past, and the picture in the Museum gives that past to a teaspoon held up in two hands. Artuković, a photographer who grew up in the countryside of eastern Croatia, made the series in Croatia in 2021 and 2022. Its twenty-five black-and-white photographs were his commission in the first season of Obscura Foundry, which Obscura announced on 18 March 2022 and issued that spring as single-edition NFTs. The Museum holds *Tea Soaked Madeleines #6 by Josip Artuković* (6529NM.2026.007.050), part of the Assembly Collection given by punk6529.
+Josip Artuković's *Tea Soaked Madeleines* photographs his family and the things in its house as carriers of an inherited past, and the picture in the Museum gives that past to a teaspoon held up in two hands. Artuković, a photographer who grew up in the countryside of eastern Croatia, made the series in Croatia in 2021 and 2022. Its twenty-five black-and-white photographs were his commission in the first season of Obscura Foundry, which Obscura announced on 18 March 2022 and issued that spring as single-edition NFTs. The Museum holds *Tea Soaked Madeleines #6* (6529NM.2026.007.050), part of the Assembly Collection given by punk6529.
 
 ## Proust's madeleine
 
@@ -10,7 +10,7 @@ He began with pictures already in his mind. The commission's time limit, he said
 
 ## A Foundry commission
 
-Obscura's Foundry commission went in its first season to five emerging and mid-career photographers, each with a mentorship programme and a curatorial partnership. Collectors bought the season's passes before any picture was shown. When Obscura looked back on the season in June 2022, it chose #6 and #13 to represent *Tea Soaked Madeleines*, and from August to November the five series were shown together at the European Cultural Centre in Venice.
+Obscura says its Foundry commission went in its first season to five emerging and mid-career photographers, each with what it calls a mentorship programme and a curatorial partnership. Collectors bought the season's passes before any picture was shown. When Obscura looked back on the season in June 2022, it chose #6 and #13 to represent *Tea Soaked Madeleines*, and from August to November the five series were shown together at the European Cultural Centre in Venice.
 
 ## The photograph in the Museum
 

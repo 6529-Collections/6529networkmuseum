@@ -26,7 +26,7 @@ As the camera moves, the room turns behind him: a pale wall, a barred window, pl
 
 ### Contract records
 
-[Etherscan, contract “Strong Hair ጠንካራ ፀጉር” (STRONG)](https://etherscan.io/address/0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18); [Blockscout, contract creation through Foundation's collection factory, 10 February 2022](https://eth.blockscout.com/tx/0x7c555a8512e786bedfe5c9ce0fe5354b7936f99956fd43513ca60bfe862e1dc9); [Etherscan, Foundation: Collection Factory](https://etherscan.io/address/0x3B612a5B49e025a6e4bA4eE4FB1EF46D13588059).
+[Etherscan, contract “Strong Hair ጠንካራ ፀጉር” (STRONG)](https://etherscan.io/address/0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18); [Blockscout, contract creation through Foundation's contract factory, 10 February 2022](https://eth.blockscout.com/tx/0x7c555a8512e786bedfe5c9ce0fe5354b7936f99956fd43513ca60bfe862e1dc9); [Etherscan, Foundation: Collection Factory](https://etherscan.io/address/0x3B612a5B49e025a6e4bA4eE4FB1EF46D13588059).
 
 ### Token records
 

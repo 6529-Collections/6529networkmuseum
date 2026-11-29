@@ -1,6 +1,6 @@
 # *Bikes of Burden*
 
-Hans Kemp's *Bikes of Burden* photographs the motorbikes that carry Vietnam's goods through its cities from another motorbike riding alongside, and the picture in the Museum, the cover of his book, holds a rider, a machine and a load of live poultry sharp against a blurred street. Kemp began the series in 2000, and the book *Bikes of Burden* came out in 2003. In 2021 he issued 130 of its photographs as single-edition NFTs on OpenSea, his first NFT release. The Museum holds *Bikes of Burden #1. Chicken and Ducks.* (6529NM.2026.007.152), part of the Assembly Collection given by punk6529.
+Hans Kemp's *Bikes of Burden* photographs the motorbikes that carry Vietnam's goods through its cities from another motorbike riding alongside, and the picture in the Museum, the cover of his book, holds a rider, a machine and a load of live poultry sharp against a blurred street. Kemp began the series in 2000, and the book *Bikes of Burden* came out in 2003. In 2021 he issued 130 of its photographs as single-edition NFTs on OpenSea, his first NFT release. The Museum holds *Bikes of Burden #1. Chicken and Ducks* (6529NM.2026.007.152), part of the Assembly Collection given by punk6529.
 
 ## From the pillion seat
 
@@ -8,13 +8,13 @@ In 2000 a client asked Kemp, then living in Vietnam, to photograph motorbikes ca
 
 The book held 146 photographs and has sold more than 100,000 copies in English, German, French and Japanese editions. In 2007 the series was part of the Asian Art Biennial at the National Taiwan Museum of Fine Arts, which then acquired twelve large prints. An expanded edition added thirty-six newer pictures under the heading *Bikes of Burden – Reloaded*.
 
-## A first collection
+## A first release
 
 Kemp's text for the release describes 130 images taken in Vietnam in 2003 and in 2010–2011. He told Feature Shoot that by the spring of 2021, unable to travel during the pandemic, he had learned of the crypto art space from a friend, and that *Bikes of Burden* "was the obvious choice for the first collection."
 
 ## The photograph in the Museum
 
-*Bikes of Burden #1. Chicken and Ducks.* (6529NM.2026.007.152) was made in Ho Chi Minh City and scanned from a colour slide. A rider in a conical hat, with a red scarf tied over nose and mouth, sits upright on a red motorbike in a white shirt with rolled sleeves, blue-and-white striped trousers and rubber boots. Bunches of live brown hens hang head-down over the rear rack and on both sides of the handlebars, and a pair of white ducks hangs beside the rider's knee. The load is wider than the rider and almost hides the bike; a sack beneath it nearly touches the road. Kemp moved at the rider's speed, so the rider and the birds stay sharp while the grass verge, the clipped shrubs and the shopfronts behind, with their signs for Sanyo, National Panasonic and Electrolux, streak sideways. Kemp chose this picture for the cover of his *Bikes of Burden* book.
+*Bikes of Burden #1. Chicken and Ducks* (6529NM.2026.007.152) was made in Ho Chi Minh City and scanned from a colour slide. A rider in a conical hat, with a red scarf tied over nose and mouth, sits upright on a red motorbike in a white shirt with rolled sleeves, blue-and-white striped trousers and rubber boots. Bunches of live brown hens hang head-down over the rear rack and on both sides of the handlebars, and a pair of white ducks hangs beside the rider's knee. The load is wider than the rider and almost hides the bike; a sack beneath it nearly touches the road. Kemp moved at the rider's speed, so the rider and the birds stay sharp while the grass verge, the clipped shrubs and the shopfronts behind, with their signs for Sanyo, National Panasonic and Electrolux, streak sideways. Kemp chose this picture for the cover of his *Bikes of Burden* book.
 
 ## Sources
 

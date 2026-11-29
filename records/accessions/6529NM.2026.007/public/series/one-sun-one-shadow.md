@@ -4,7 +4,7 @@ Shane Lavalette's *One Sun, One Shadow* approaches the American South through it
 
 ## A commission and a book
 
-Lavalette is an American photographer, born in 1987. He formed his relationship with the South chiefly through its traditional music, which the text for the release names as "old time, blues, and gospel." He made that history his way into the region, and the photographs look for the connection between the music and the landscape it came from. The High Museum's prints by Lavalette carry titles such as *River Baptism*, *Praying Hands*, *Bill on His Porch* and *Spit in the Swamp*.
+Lavalette, an American photographer born in 1987, came to the South chiefly through its traditional music, which the text for the release names as "old time, blues, and gospel." He is also a co-founder of Assembly, the gallery and agency that later held the works of the Assembly Collection. The High Museum's prints by Lavalette carry titles such as *River Baptism*, *Praying Hands*, *Bill on His Porch* and *Spit in the Swamp*.
 
 The book extends the commission. Lavalette published it in 2016 as a clothbound volume of 124 pages. Its text is by the artist and poet Tim Davis, who writes that "they are quiet pictures that build to a boisterous whole." Photo-eye named it one of the best books of the year, the text for the release adds, and it was shortlisted for the Kassel Photobook Award and for the Author Book Award at the Rencontres d'Arles.
 
@@ -28,7 +28,7 @@ A loose length of the same yellow rope lies in loops across the lawn in the fore
 
 ### Platform records
 
-[Foundation, *One Sun, One Shadow* collection page, archived 6 December 2021](https://web.archive.org/web/20211206165154/https://foundation.app/collection/osos); [Foundation, *One Sun, One Shadow #28*, archived 11 January 2022](https://web.archive.org/web/20220111165929/https://foundation.app/@shanelavalette/osos/34); [Blockscout, creation of the *One Sun, One Shadow* collection through Foundation's collection factory, 1 December 2021](https://eth.blockscout.com/tx/0xf7f236333a78137ce234d9b9ae850841ec4397642209e456f24438d95108b698).
+[Foundation, *One Sun, One Shadow* page, archived 6 December 2021](https://web.archive.org/web/20211206165154/https://foundation.app/collection/osos); [Foundation, *One Sun, One Shadow #28*, archived 11 January 2022](https://web.archive.org/web/20220111165929/https://foundation.app/@shanelavalette/osos/34); [Blockscout, creation of the *One Sun, One Shadow* contract through Foundation, 1 December 2021](https://eth.blockscout.com/tx/0xf7f236333a78137ce234d9b9ae850841ec4397642209e456f24438d95108b698).
 
 ### Token records
 

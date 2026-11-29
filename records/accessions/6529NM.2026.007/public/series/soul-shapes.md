@@ -28,7 +28,7 @@ The apex and the upper edges are crisp. Lower down the edges blur, where light w
 
 ### Platform records
 
-[Foundation, *Soul Shapes* collection page, archived 3 March 2023](https://web.archive.org/web/20230303163924/https://foundation.app/collection/soulshapes); [Verse, *Soul Shapes* by Ella Barnes](https://verse.works/series/soul-shapes-by-ella-barnes); [Blockscout, creation of the *Soul Shapes* collection through Foundation's collection factory, 20 December 2021](https://eth.blockscout.com/tx/0xe27d803a7d09cc068f6b406f2f8d3a9f9d3a2398d29b0d4e45703779392a1844).
+[Foundation, *Soul Shapes* page, archived 3 March 2023](https://web.archive.org/web/20230303163924/https://foundation.app/collection/soulshapes); [Verse, *Soul Shapes* by Ella Barnes](https://verse.works/series/soul-shapes-by-ella-barnes); [Blockscout, creation of the *Soul Shapes* contract through Foundation, 20 December 2021](https://eth.blockscout.com/tx/0xe27d803a7d09cc068f6b406f2f8d3a9f9d3a2398d29b0d4e45703779392a1844).
 
 ### Token records
 
