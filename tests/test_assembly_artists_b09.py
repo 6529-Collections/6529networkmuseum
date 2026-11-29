@@ -22,7 +22,7 @@ def closing_headings(has_holdings: bool) -> list[str]:
         "## In the Assembly Collection",
         "## Sources",
         "### Artist and gallery sources",
-        *(["### Collections and reference files"] if has_holdings else []),
+        *(["### Collections"] if has_holdings else []),
         "### The works",
         "### Publication details",
     ]

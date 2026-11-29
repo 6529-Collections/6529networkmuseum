@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2098d3be75624c264ee0f4caabdecec721b0666ee9307564dd9f2b7f39bb4009"
+      "digest": "0xcd0cc0fcee25057b47328ec6b15f7e9135a54285d7687d354276411e66394945"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:4990aa1f093f12fb34cf5c81fd1ce1016e9f2d879f67a07572479dcb51da5cea",
+    "payload_sha256": "sha256:ff053abca7ef739b90b285536dcbf5bf7e2938e86f3ffe84917b19c8e9f139a6",
     "preferred_label": "Amy Woodward",
     "profile": {
       "authority": {
@@ -72,6 +72,12 @@
             "label": "Amy Woodward, Info and CV",
             "observed_at": "2026-11-29T14:45:00Z",
             "uri": "https://www.amywoodward.com.au/info"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Dazed, Sophie Axon, 27 September 2022, calling her an Australian photographer",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.dazeddigital.com/art-photography/article/57057/1/amy-woodward-s-portraits-capture-the-intimate-realities-of-early-motherhood"
           },
           {
             "evidence_class": "B",
@@ -172,7 +178,7 @@
           },
           {
             "evidence_class": "D",
-            "label": "Dazed, Sophie Axon, 27 September 2022",
+            "label": "Dazed, Sophie Axon, 27 September 2022, calling her an Australian photographer",
             "observed_at": "2026-11-29T14:45:00Z",
             "uri": "https://www.dazeddigital.com/art-photography/article/57057/1/amy-woodward-s-portraits-capture-the-intimate-realities-of-early-motherhood"
           },
@@ -189,7 +195,7 @@
             "uri": "https://web.archive.org/web/20220223172832/https://www.mga.org.au/exhibition/view/exhibition/271"
           }
         ],
-        "summary": "Amy Woodward, an Australian photographer born in country Victoria in 1989, photographs pregnancy, birth and the first years of a family from inside that life, in natural light and at close range. The Museum holds three of her Foundation works of 2021 and her portrait of the beekeeper Nathan Laird for Obscura's WHO WE ARE (2022)."
+        "summary": "Amy Woodward, an Australian photographer born in country Victoria in 1989, photographs pregnancy, birth and the first years of a family from inside that life, in natural light and at close range. The Museum holds three of her photographs of 2021, Tani and her daughters, J in the shower #2 and Nymphaeaceae #1, and WHO WE ARE #7 (2022), her portrait of the beekeeper Nathan Laird."
       },
       "profile_type": "ARTIST"
     },

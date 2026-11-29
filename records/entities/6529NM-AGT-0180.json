@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5b8c2468680d862622b897f7b711cf619928d46269796d16525fc8c303257c50"
+      "digest": "0xa955d9d17ae9d00d83f9a7a496843aaa2d7f549c0d3b161e8aaba31a4f541873"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:e5a4d9152cc59721bfe7c67d1d15ebc14c2f2d16e269431ef89c503d4348177e",
+    "payload_sha256": "sha256:b0c64286097afa02a3eaac4221835755c5f6e69001ab0ed9e9a673d4b2dd84e2",
     "preferred_label": "Amy Woodward",
     "profile": {
       "agent_kind": "PERSON",
@@ -65,6 +65,12 @@
             "label": "Amy Woodward, Info and CV",
             "observed_at": "2026-11-29T14:45:00Z",
             "uri": "https://www.amywoodward.com.au/info"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Dazed, Sophie Axon, 27 September 2022, calling her an Australian photographer",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.dazeddigital.com/art-photography/article/57057/1/amy-woodward-s-portraits-capture-the-intimate-realities-of-early-motherhood"
           },
           {
             "evidence_class": "B",
@@ -146,7 +152,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+        "Photographer"
       ]
     },
     "public_slug": null,
