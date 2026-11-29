@@ -78,6 +78,25 @@ Markdown completion statement cannot satisfy the accession gate.
 
 Token ownership, legal title, copyright, and preservation rights are separate assertions. The Museum displays every work it holds; see [Display of the collection](../RIGHTS.md#display-of-the-collection).
 
+### Title instruments signed after accession
+
+A title instrument signed after the certificate, such as a donor's deed of
+gift, does not change the certificate. It is recorded in the lot folder as a
+`TITLE_BINDING_AMENDMENT` that names the certificate in `supersedes`. The
+amendment:
+
+- restates every executed binding with its transfer, binding time and original
+  instrument hash unchanged, and adds the new instrument's hash;
+- quotes each title-basis statement it replaces, in the certificate and in each
+  object record, beside its current wording;
+- quotes earlier statements that the new instrument postdates, such as a
+  record that no donor-signed deed existed, and keeps them as written;
+- cites the instrument's exact bytes retained under `evidence/`.
+
+For a signed message, validation recovers the signer from the retained bytes
+and requires it to equal the address each work was transferred from.
+Validation also fails if any quoted statement is changed in its record.
+
 ## Individual object record minimum
 
 ### Museum and art-historical identity
