@@ -416,7 +416,7 @@ WORKS: dict[int, dict[str, object]] = {
             "barred and speckled and a leather jess hanging from one leg. The bird turns its head to the left, and "
             "the board above frames it like a sitter in a portrait. The title places it in captivity at Nome, Alaska. "
             "Yuyan made the photograph for *Rumors of Arctic Belonging*, his picture of a \"multi-chromatic Far "
-            "North.\" He writes that his Native Siberian ancestry lets him know the Arctic \"both as an insider and an "
+            "North.\" Of Native Siberian ancestry, he writes that he experiences the Arctic \"both as an insider and an "
             "outsider.\""
         ),
         "alt": (
@@ -556,9 +556,8 @@ WORKS: dict[int, dict[str, object]] = {
             "Charlie Romanofski sits in an office chair in his East Village apartment, one hand at his chin, "
             "looking to one side. A plaid shirt hangs open over a grey T-shirt. Behind him a map of the "
             "United States is pinned to dark green, textured walls beside a cast-iron radiator, and a coffee cup "
-            "stands on the table in front. Davies photographed him there on 15 July 2015 for *New Yorkers*, her "
-            "portraits of people at home, which followed some thirty years of photographing the streets of "
-            "Manhattan."
+            "stands on the table in front. Davies, who has photographed the streets of Manhattan for some thirty "
+            "years, made the portrait there on 15 July 2015 for *New Yorkers*, her series of people at home."
         ),
         "alt": (
             "An older man in a black cap and open plaid shirt sits in an office chair with his hand at his chin, in a "
