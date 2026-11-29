@@ -4,7 +4,7 @@ Belgian, born Antwerp; lives in Kieldrecht
 
 Wim Van Cappellen brings the means of news photography to the people closest to him: a real place, the weather as he finds it, and a light of his own to set a person apart from the scene. He spent the 1990s on assignment in other people's crises and the following years selling other photographers' pictures. When he returned to the camera, he turned it on his own country and on his mother.
 
-His WHO WE ARE portrait shows her, Mia Van Rooy, eighty-eight years old, in a red wool coat on a wet path beside a flooded ditch, leaning on a wooden cane. Under her other arm she holds a silver laptop. Behind her, fields fade into fog, a row of bare trees thins into grey, and a pale sun hangs low in the mist. He made the portrait in the Belgian village of Kieldrecht for WHO WE ARE, Obscura's project of portraits of people in web3.
+His WHO WE ARE portrait shows her, Mia Van Rooy, eighty-eight years old, in a red wool coat on a wet path beside a flooded ditch, leaning on a wooden cane. In her other hand she holds a silver laptop upright against her coat. Behind her, fields fade into fog, a row of bare trees thins into grey, and a pale sun hangs low in the mist. He made the portrait in the Belgian village of Kieldrecht for WHO WE ARE, Obscura's project of portraits of people in web3.
 
 ## REA and Reporters
 
