@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1e45e025a67e1460849f595659c63199b539fb1ac028f1dac134873a18e9b9c3"
+      "digest": "0x72e31413e6f9c064adf919549515823688f32dee0a049a3c0f0a8850ace03c33"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:e5268f99807cda16f0eb87c5faf002cd56844d5deea59469d6b538f22fe4a989",
+    "payload_sha256": "sha256:b800221559bbaff9811448e17aea4dc5ea3622ab075399805ae60a92dd338763",
     "preferred_label": "Robin Friend",
     "profile": {
       "authority": {
@@ -145,13 +145,6 @@
             "label": "Robin Friend, About",
             "observed_at": "2026-11-29T14:28:07Z",
             "uri": "https://robinfriend.co.uk/about"
-          },
-          {
-            "evidence_class": "D",
-            "label": "Victoria and Albert Museum, London: Bastard Countryside (book, Loose Joints, 2018), National Art Library",
-            "notes": "Public collection holding; National Art Library 38041019007707; object page; book, Loose Joints, London, 2018",
-            "observed_at": "2026-11-29T14:28:08Z",
-            "uri": "https://collections.vam.ac.uk/item/O1611591/"
           }
         ],
         "summary": "Robin Friend, a British-Australian photographer born in London in 1983, spent fifteen years on Bastard Countryside, fifty large-format photographs of land marked by industry and debris, and then photographed the crowds and firelight of Bonfire Night in Lewes for Apiary. The Museum holds Bastard Countryside #13 Skull and four photographs from Apiary."

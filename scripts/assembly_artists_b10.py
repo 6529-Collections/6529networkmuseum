@@ -65,9 +65,9 @@ ARTISTS = [
             ('Foundation, Bastard Countryside #13 Skull',) + wayback('20210811111645', 'https://foundation.app/@robinfriend/bastard-countryside-13-skull-65252') + ('B', 'Creator robinfriend; mint transaction 0x9cd101ec480d444313505a91226ed09ca773c7d94bdd6d2e7fcdc61e80aaa31e.'),
             ('Wikidata, Robin Friend (Q109442608)', 'https://www.wikidata.org/wiki/Q109442608', '2026-11-29T14:28:08Z', 'D', 'British-Australian photographer, born 1983 in London; matches the artist\'s own description as a British Australian photographer.'),
         ],
-        'holdings': [
-            ('Victoria and Albert Museum, London: Bastard Countryside (book, Loose Joints, 2018), National Art Library', 'https://collections.vam.ac.uk/item/O1611591/', '2026-11-29T14:28:08Z', 'D', 'Public collection holding; National Art Library 38041019007707; object page; book, Loose Joints, London, 2018'),
-        ],
+        # The V&A's Bastard Countryside is a National Art Library book, a library
+        # holding, not a holding of his photographs; the study still cites it.
+        'holdings': [],
     },
     {
         'slug': 'shane-lavalette',

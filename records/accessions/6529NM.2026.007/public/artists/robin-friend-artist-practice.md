@@ -50,7 +50,7 @@ The four *Apiary* works, #1, #12, #24 and #41, are square black-and-white photog
 - [Foundation, *Bastard Countryside #13 Skull*, 11 August 2021 (Internet Archive)](https://web.archive.org/web/20210811111645/https://foundation.app/@robinfriend/bastard-countryside-13-skull-65252)
 - [Foundation, APIARY, 2 December 2021 (Internet Archive)](https://web.archive.org/web/20211202015126/https://foundation.app/@robinfriend/rfa/10)
 
-### Collections
+### Libraries
 
 - [Victoria and Albert Museum, National Art Library, *Bastard countryside* (Loose Joints, 2018)](https://collections.vam.ac.uk/item/O1611591/)
 

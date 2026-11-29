@@ -59,7 +59,7 @@ class AssemblyArtistsB03Tests(unittest.TestCase):
             self.assertTrue(all(ref["evidence_class"] == "D" for ref in holdings))
             counts[row["key"]] = len(holdings)
         self.assertEqual(counts, {
-            "guy-bourdin": 3, "mona-kuhn": 1, "alberto-rizzo": 1, "amy-elkins": 0,
+            "guy-bourdin": 4, "mona-kuhn": 2, "alberto-rizzo": 2, "amy-elkins": 0,
             "delphine-diallo": 1, "amanda-lopez": 1, "kristin-lee-moolman": 0,
         })
 

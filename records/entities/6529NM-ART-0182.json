@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8ad3007fc7642290b1af5eb5a4e337c34cd7a6d768a64dfb5fa2cb733e0585fe"
+      "digest": "0xfcc5de3b665e0691e9a91220f45723c2a96ea73ebebcc99f222003562f6fffc3"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7a4a4610b2372e528d1f9e31c99d3a32e9e24c0b8b0d1a54bace02b7ebe8b8a5",
+    "payload_sha256": "sha256:f6b0256c3921f3ca87fc73686c1f5de429bf8259e4602ac8b789c2c5ae466eef",
     "preferred_label": "Gregory Eddi Jones",
     "profile": {
       "authority": {
@@ -187,13 +187,6 @@
             "label": "Obscura, Introducing the Obscura Foundry Commission, 18 March 2022",
             "observed_at": "2026-11-29T14:45:00Z",
             "uri": "https://paragraph.com/@obscuradao/introducing-the-obscura-foundry-commission"
-          },
-          {
-            "evidence_class": "D",
-            "label": "Victoria and Albert Museum, London: Flowers for Donald and Countries glorious",
-            "notes": "Public collection holding; 38041019000496",
-            "observed_at": "2026-11-29T15:05:00Z",
-            "uri": "https://collections.vam.ac.uk/item/O1786572/"
           }
         ],
         "summary": "Gregory Eddi Jones, born in Syracuse, New York, in 1986, makes photographs without a camera, reworking pictures already in circulation by hand and by software. The Museum holds four of his works: three from 49/23 (2023), images made with an AI model laid over pages of Popular Photography from 1949, and Hanami Blocks #14 (2022), cherry blossom seen through receding white frames."

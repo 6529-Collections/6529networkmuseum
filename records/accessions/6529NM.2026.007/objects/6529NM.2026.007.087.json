@@ -5,7 +5,7 @@
     "subjectId": "0x50519e2b9491095d58871d446658e69e37a0e33e75b864f404272f1d195330d4",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xa73a4dc506287328758a13d91175f63e8ac39ca1672e962ab660bbc72dc7d3b4",
+      "digest": "0xebf67db752025916d79d3279f03729cfd7cc7480f14a1bfff09017f485c46a65",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.087.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:b060fc4cf5060d49bb2f6d825d417f7e92d6aa09c616ee64370be3fee93dd648",
+    "payload_sha256": "sha256:30efcb34b3036f0d6d097fc5c78f5678fb4fa662d95e768f4fdb4bf41f51ff15",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -302,7 +302,8 @@
     },
     "evidence_grade": "A/B/C",
     "uncertainties": [
-      "The contract lets its owner or registry change the token URI; the retained metadata bytes and their hash record the document at accession."
+      "The contract lets its owner or registry change the token URI; the retained metadata bytes and their hash record the document at accession.",
+      "Date (2022): the token metadata gives the year 2022, and the entry follows it. The camera data in the image file record 28 February 2020 (DateTimeOriginal 2020:02:28 17:20:08, Fujifilm X-T4); the same file records an edit on 16 January 2022. The token was minted on 27 January 2022."
     ],
     "source_refs": [
       "6529NM-PG-2026-004",

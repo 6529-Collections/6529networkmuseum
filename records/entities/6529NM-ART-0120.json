@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdb9131b7a9e80cbc6b0d74693d393b06b457bf0e14daa0c94799d271c68e90ca"
+      "digest": "0x5f27f45e484c8c27edfcdbe555959bca5e5a478ccb79169a176b15cdfea066bf"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:44f85c7c3b82414d2509a5dcdcad1198ebeac0125c70aab77868a3b03bcadaba",
+    "payload_sha256": "sha256:c50dfd577c730160b7b37a1418b5c84bde5b29085049ab24d1836cc8b61959e1",
     "preferred_label": "Guy Bourdin",
     "profile": {
       "authority": {
@@ -177,6 +177,13 @@
             "notes": "Public collection holding; 2011.67.1",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.getty.edu/art/collection/object/109HRW"
+          },
+          {
+            "evidence_class": "D",
+            "label": "San Francisco Museum of Modern Art: Charles Jourdan, Spring 1975",
+            "notes": "Public collection holding; 2004.809",
+            "observed_at": "2026-11-29T20:33:00Z",
+            "uri": "https://www.sfmoma.org/artwork/2004.809/"
           },
           {
             "evidence_class": "D",

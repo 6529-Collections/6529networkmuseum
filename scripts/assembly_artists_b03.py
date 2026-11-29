@@ -215,10 +215,15 @@ ARTISTS: list[dict[str, Any]] = [
 # institution, the city where its name does not give it, and the work's title;
 # the object number or page type goes in the note. Alphabetical by institution.
 HOLDINGS_AT = "2026-11-29T14:00:00Z"
+# Holdings named in the biographies of Assembly's catalogue and found on the
+# institution's own collection page, fetched again between 20:28 and 20:33 UTC.
+CATALOGUE_HOLDINGS_AT = "2026-11-29T20:33:00Z"
 HOLDINGS: dict[str, list[dict[str, Any]]] = {
     "guy-bourdin": [
         apc.holding("The J. Paul Getty Museum", "Los Angeles", "Charles Jourdan advertisement", "2011.67.1",
                     "https://www.getty.edu/art/collection/object/109HRW", HOLDINGS_AT),
+        apc.holding("San Francisco Museum of Modern Art", None, "Charles Jourdan, Spring 1975", "2004.809",
+                    "https://www.sfmoma.org/artwork/2004.809/", CATALOGUE_HOLDINGS_AT),
         apc.holding("Tate", None, "Untitled (Solange Gèze, Artist's Wife)", "collection artist page, 27 works on 29 November 2026",
                     "https://www.tate.org.uk/art/artists/guy-bourdin-13592", HOLDINGS_AT),
         apc.holding("Victoria and Albert Museum", "London", "Cracks on a surface", "PH.303-1985",
@@ -227,10 +232,14 @@ HOLDINGS: dict[str, list[dict[str, Any]]] = {
     "mona-kuhn": [
         apc.holding("The J. Paul Getty Museum", "Los Angeles", "Realm", "2025.96.1; 13 objects on 29 November 2026, among them Portrait 37 (2013.15)",
                     "https://www.getty.edu/art/collection/object/1V51J5", HOLDINGS_AT),
+        apc.holding("Los Angeles County Museum of Art", None, "Group", "M.2010.183.2.18",
+                    "https://collections.lacma.org/object/158450", CATALOGUE_HOLDINGS_AT),
     ],
     "alberto-rizzo": [
         apc.holding("The J. Paul Getty Museum", "Los Angeles", "Noir 3", "2019.112.2; also Noir 2 (2019.112.1) and Bonded Head: Fold (2019.112.4)",
                     "https://data.getty.edu/museum/collection/object/f7140643-858b-4fc1-be63-5dc84b58cbd1", HOLDINGS_AT),
+        apc.holding("Victoria and Albert Museum", "London", "Harper's Bazaar cover image, 1970", "E.170-2015",
+                    "https://collections.vam.ac.uk/item/O1313310/", CATALOGUE_HOLDINGS_AT),
     ],
     "amy-elkins": [],
     "delphine-diallo": [

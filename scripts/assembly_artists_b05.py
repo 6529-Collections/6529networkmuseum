@@ -146,6 +146,8 @@ ARTISTS: list[dict[str, Any]] = [
         ],
         "holdings": [
             _holding('The Cleveland Museum of Art: American Monuments', '2021.106', 'https://www.clevelandart.org/art/2021.106', '2026-11-29T14:05:00Z'),
+            # Named in the biography in Assembly's catalogue; the Getty's collection data, read at 20:29 UTC.
+            _holding('The J. Paul Getty Museum, Los Angeles: Self-portrait at Stonewall Jackson Shrine, Woodford, Virginia', '2021.64.8; negative 2020, print 2021; 16 works by Graves on 29 November 2026', 'https://www.getty.edu/art/collection/object/10NKHQ', '2026-11-29T20:29:00Z'),
         ],
         "authority_links": [
             _source("Wikidata Q85104376", "https://www.wikidata.org/wiki/Q85104376", "D",

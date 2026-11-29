@@ -44,10 +44,6 @@ In #14 pink blossom and pale blue sky fill the square. Over them a sequence of w
 
 [Gregory Eddi Jones, Info](https://www.gregoryeddijones.com/info); [Gregory Eddi Jones, *49/23*](https://www.gregoryeddijones.com/49-23); [Gregory Eddi Jones, *Promise Land*](https://www.gregoryeddijones.com/promise-land); [*C4 Journal*, Paula Gortázar, *49/23*: an interview, 14 September 2023](https://c4journal.com/49-23-an-interview-with-gregory-eddi-jones/); [*British Journal of Photography*, Marigold Warner, 16 June 2021](https://www.1854.photography/2021/06/gregory-eddi-jones-promise-land/); [*Yield*, Mike Rippy, 24 June 2022](https://www.yieldmagazine.org/content/interview-with-amir-gregory-eddi-jones); [Obscura, *Hanami Blocks*: an interview, 23 March 2022](https://paragraph.com/@obscuradao/hanami-blocks-an-interview-with-gregory-eddi-jones); [Assembly, *49/23*, archived May 2023](https://web.archive.org/web/20230529030754/https://nft.assembly.art/collections/49-23).
 
-### Collections
-
-[Victoria and Albert Museum, London: *Flowers for Donald and Countries glorious*](https://collections.vam.ac.uk/item/O1786572/), 2018, photobook, 38041019000496.
-
 ### The works
 
 [*49/23*, token metadata](https://ipfs.io/ipfs/QmaLywrksz23TvAKmd7KJP9fzCuDPa7o3pHJCixuBjgRp5/0); [*49/23 by Gregory Eddi Jones*, contract](https://etherscan.io/address/0x18b9dcf27425da53b83848cfa2c760c9156aaa0b); [*49/23*, release page, archived 27 March 2023](https://web.archive.org/web/20230327235158/https://www.4923.io/); [*Hanami Blocks #14*, token metadata](https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/2/14); [Obscura, *Hanami Blocks*](https://obscura.io/foundry/gregory-eddi-jones).

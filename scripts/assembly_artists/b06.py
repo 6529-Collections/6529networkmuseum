@@ -98,6 +98,8 @@ KEMP_BIKES = source("Hans Kemp, Bikes of Burden", "https://www.hanskemp.com/bike
 BRAGA_TOKEN = source("Token metadata, Amazon Facades #31 (Artist: Luiz Braga)", "https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/15826926224869239857655383558262259138198887829202176581703316097017644580865", TOKEN_AT, "B")
 BRAGA_SITE = source("Luiz Braga, official site", "https://www.luizbraga.com.br/", WEB_AT, "B")
 BRAGA_HOLDINGS = [
+    # Named in the biography in Assembly's catalogue; MASP's collection page, fetched at 20:31 UTC.
+    holding("Museu de Arte de São Paulo Assis Chateaubriand", "A preferida", "MASP.01768; analogue photograph, 1987, gift of Pirelli, 1992", "https://masp.org.br/acervo/obra/a-preferida", "2026-11-29T20:31:00Z"),
     holding("Museu de Arte Moderna de São Paulo", "Rosa no arraial", "credit line \"Coleção MAM São Paulo\" on the museum's site search page; no collection-record page found", "https://mam.org.br/?s=luiz+braga", "2026-11-29T14:05:00Z"),
 ]
 BRAGA_TOMIE = source("Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo", "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo", WEB_AT, "B")

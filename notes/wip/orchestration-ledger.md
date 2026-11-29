@@ -4732,3 +4732,14 @@ with a browser check to a plain request at 19:01 UTC, and the only Shelby post
 about it in the Museum Wave (reply serial 1719963, 14:31:40 UTC) carries the
 link without the text or the signature. Nothing is recorded for Shelby until
 the exact text and signature are available. RegularDad (.006) has not signed.
+
+## Assembly catalogue reconciliation, 29 November 2026
+
+Lot .007 compared with the catalogue Assembly supplied with the gift
+([note](2026-11-29-assembly-catalogue-reconciliation.md)). Corrected: .096 title and
+date, the A Southern Horror and Ondas series, the .037 and .096 labels, the .087
+date note, the Reuben Wu summary, the list of works; thirteen public-collection
+holdings added and three library-book entries removed. The catalogue is described in
+evidence/assembly-collection-catalogue/donor-catalogue.json and cited on the lot
+statement. Open: http-only Portland Art Museum holdings, institutions behind bot
+checks, the B02/B05/B10 authority literals.

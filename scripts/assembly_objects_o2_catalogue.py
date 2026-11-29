@@ -501,8 +501,9 @@ WORKS: dict[int, dict[str, object]] = {
         "medium": "Photograph; JPEG",
         "label": (
             "Three lit windows in the bay of a grey clapboard house look into three rooms at dusk. On the left a "
-            "white curtain blows outward. In the centre a man in a flat cap sets down a glass beside a wine bottle "
-            "and a red-shaded lamp, while a woman's bare legs stretch across the floor below him. On the right a "
+            "white curtain blows outward. In the centre a man in a flat cap leans over a side table and puts his hand "
+            "to a wine bottle, beside a glass and a red-shaded lamp, while a woman's bare legs stretch across the floor "
+            "below him. On the right a "
             "Siamese cat lies on a blue settee beneath a portrait of a woman. Blackmon stages her photographs in her "
             "hometown of Springfield, Missouri, and the lit windows here recall Edward Hopper, one of the painters "
             "her pictures quote."

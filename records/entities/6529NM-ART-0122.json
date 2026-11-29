@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa31bf2a7c4c11e8a33de1b635fb56bf498ab9988eaf189ce6965da14c060ee69"
+      "digest": "0x77af0140abb537464821b04b2d0f7b784c2dc2a9fe4e382847721e5877996ae1"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:8721042c5f0fe193909af581ed217f91f3e4c12ab6d0e22abae69666de37e45c",
+    "payload_sha256": "sha256:2c01bd34e0a0053c9c89166f8f20fd3cb0fc5db79e21f8c78e2b156e8df75b2d",
     "preferred_label": "Alberto Rizzo",
     "profile": {
       "authority": {
@@ -139,6 +139,13 @@
             "notes": "Public collection holding; 2019.112.2; also Noir 2 (2019.112.1) and Bonded Head: Fold (2019.112.4)",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://data.getty.edu/museum/collection/object/f7140643-858b-4fc1-be63-5dc84b58cbd1"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Victoria and Albert Museum, London: Harper's Bazaar cover image, 1970",
+            "notes": "Public collection holding; E.170-2015",
+            "observed_at": "2026-11-29T20:33:00Z",
+            "uri": "https://collections.vam.ac.uk/item/O1313310/"
           }
         ],
         "summary": "Alberto Rizzo photographed fashion for New York magazines from 1965 and drew on and cut up his pictures in the darkroom; from the 1980s he made series of street shadows and cut paper. Eye Shadow, a beauty page for Harper's Bazaar, sets a photographed eye inside a drawn face."

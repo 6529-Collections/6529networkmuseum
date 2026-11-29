@@ -126,9 +126,13 @@ ARTISTS: tuple[dict[str, Any], ...] = (
 # scripts/artist_public_collections.py: the institution's own collection page
 # for the artist or object, label for the visitor, object number or page kind
 # in the note, alphabetical by institution. Richard Renaldi and Sally Davies
-# have no holding with such a source.
+# have no holding with such a source. Laurent Chevalier's book Enough is in
+# museum libraries, which hold the book, not his photographs.
 HOLDINGS_AT = "2026-11-29T16:03:33Z"
 POMPIDOU_AT = "2026-11-29T16:03:23Z"
+# Holdings named in the biographies of Assembly's catalogue and found on the
+# institution's own collection page, fetched again at 20:30 UTC.
+CATALOGUE_HOLDINGS_AT = "2026-11-29T20:30:00Z"
 HOLDINGS: dict[str, list[dict[str, Any]]] = {
     "joel-meyerowitz": [
         holding("Art Institute of Chicago", None, "Hartwig House, Truro, Cape Cod", "collection object page",
@@ -175,6 +179,8 @@ HOLDINGS: dict[str, list[dict[str, Any]]] = {
                 "https://www.clevelandart.org/art/2007.235", HOLDINGS_AT),
         holding("The J. Paul Getty Museum", "Los Angeles", None, "collection person page; 2010.42, 2015.96",
                 "https://www.getty.edu/art/collection/person/105F24", WEB_AT),
+        holding("Los Angeles County Museum of Art", None, "Charles, Vasa, MN", "M.2003.131.7",
+                "https://collections.lacma.org/object/125039", CATALOGUE_HOLDINGS_AT),
         holding("Minneapolis Institute of Art", None, "Charles, Vasa, Minnesota", "2007.110.2",
                 "https://collections.artsmia.org/art/105014", HOLDINGS_AT),
         holding("The Museum of Modern Art", "New York", "Charles, Vasa, Minnesota", "collection object page",
@@ -186,11 +192,9 @@ HOLDINGS: dict[str, list[dict[str, Any]]] = {
         holding("Whitney Museum of American Art", "New York", "Charles, Vasa, MN", "collection artist page; 2004.20",
                 "https://whitney.org/artists/9258", WEB_AT),
     ],
-    "laurent-chevalier": [
-        holding("The Metropolitan Museum of Art, Thomas J. Watson Library", None, "Enough (book, Kris Graves Projects, 2020)", "library collection article, February 2023",
-                "https://www.metmuseum.org/perspectives/library-black-history-month-2023", WEB_AT),
-    ],
     "pelle-cass": [
+        holding("Addison Gallery of American Art", "Andover, Massachusetts", "Red House", "1983.8",
+                "https://addison.andover.edu/search-the-collection/?embark_query=/objects-1/info/7565?records=60&sort=0&objectName=Red%20House", CATALOGUE_HOLDINGS_AT),
         holding("Harvard Art Museums", "Cambridge, Massachusetts", "Untitled", "P1982.125",
                 "https://harvardartmuseums.org/collections/object/286064", WEB_AT),
     ],

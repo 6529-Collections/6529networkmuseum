@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xef05900ac95310ceeeacc358141ebdb26ead6f34ab488d1f6645920cc1845b9f"
+      "digest": "0x422c47462c0da27cd24d83eb25d061eb37cd0d44463e0d5cdb8ea944aadd580f"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -64,7 +64,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:08fa28a0f4bfe5920398db1a9bbc6eab3dfc5f9ced0f08c5f53f99aab5677e6a",
+    "payload_sha256": "sha256:e5e37c85b8b65054b18152cd5354275211760e8a1fa31713ce4f273b406ebb0c",
     "preferred_label": "Simon Roberts",
     "profile": {
       "authority": {
@@ -163,6 +163,13 @@
             "label": "Simon Roberts, Polyarnye Nochi plate list",
             "observed_at": "2026-11-29T13:55:00Z",
             "uri": "https://www.simoncroberts.com/wp-content/uploads/2018/03/Polyarnye-Nochi-Plates-1.pdf"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Deutsche Börse Photography Foundation, Frankfurt am Main: Deflated Crocodile, Yekaterinburg, Urals, Russia, 2005",
+            "notes": "Public collection holding; collection artist page, 12 c-prints made in Russia in 2004 and 2005",
+            "observed_at": "2026-11-29T20:31:00Z",
+            "uri": "https://www.deutscheboersephotographyfoundation.org/en/collect/artists/simon-roberts.php"
           },
           {
             "evidence_class": "D",

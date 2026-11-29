@@ -1,0 +1,31 @@
+{
+  "accession_id": "6529NM.2026.007",
+  "record_type": "ASSEMBLY_COLLECTION_DONOR_CATALOGUE",
+  "title": "The Assembly Collection",
+  "author": "Assembly",
+  "description": "The catalogue Assembly supplied with the gift: a PDF of 77 pages, file name TheAssemblyCollection.pdf. Page 1 gives an overview and the roster of artists and portfolios; pages 2 to 76 each show one or more works by an artist or a portfolio, with title, series, medium, mint year and edition, a biography and the image of the work; page 77 carries only the logo.",
+  "supplied": "Supplied with the gift by punk6529, the donor, on 29 November 2026.",
+  "evidence_class": "D",
+  "rights": "The catalogue's text is by Assembly and the artists. It is not reproduced in this repository; Museum records quote only titles and short phrases, with attribution.",
+  "retention": {
+    "custodian": "punk6529",
+    "pdf_in_repository": false,
+    "pdf_sha256": "not_available_local",
+    "compared_copy": "A transcription of the PDF in page order made by punk6529, with a description of the image on each page: 982 lines, SHA-256 932c3b14850b6d427fd9832ea29c084a001a3109263d872d2e84acfdc2940647. It is held with the PDF, outside this repository."
+  },
+  "use": "On 29 November 2026 the Museum compared the catalogue, work by work and artist by artist, with the lot's object, series and artist records: titles, series, medium, mint year, edition, attribution, the works shown and the institutions its biographies name. Token metadata and chain records settle any disagreement, then the artist's or the platform's own pages; the catalogue is used where nothing better exists. Collections named in the biographies are recorded only from the institution's own collection page.",
+  "findings": [
+    "The catalogue shows 158 of the 160 works in the lot; it does not show 6529NM.2026.007.104 or 6529NM.2026.007.160.",
+    "It names the artists of 6529NM.2026.007.010, .011, .012, .017, .060 and .109 as the lot's records do.",
+    "Where its series, mint year, edition or attribution differs from the token metadata or the chain, the records follow the token and the chain."
+  ],
+  "corroborates_attribution": [
+    "6529NM.2026.007.010",
+    "6529NM.2026.007.011",
+    "6529NM.2026.007.012",
+    "6529NM.2026.007.017",
+    "6529NM.2026.007.060",
+    "6529NM.2026.007.109"
+  ],
+  "observed_at": "2026-11-29T19:52:24Z"
+}

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x485ee1af3691d7b2d3f0d2554b68e3943cfb7d4263dc715efddcd0df29e96b10"
+      "digest": "0xf81c9cc7dc410cf8ccc7c281af7782b3e694b3a6731fd54a96f65c968e963688"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7b5306db1fd28a944bb437df5bc6e6c9b62923502ae2d375ae81583908bcf522",
+    "payload_sha256": "sha256:c28440cc97b257e4886641cf8b47e9fe524b93b8985337e69c9d3cb405f2674e",
     "preferred_label": "Mona Kuhn",
     "profile": {
       "authority": {
@@ -139,6 +139,13 @@
             "notes": "Public collection holding; 2025.96.1; 13 objects on 29 November 2026, among them Portrait 37 (2013.15)",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.getty.edu/art/collection/object/1V51J5"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Los Angeles County Museum of Art: Group",
+            "notes": "Public collection holding; M.2010.183.2.18",
+            "observed_at": "2026-11-29T20:33:00Z",
+            "uri": "https://collections.lacma.org/object/158450"
           }
         ],
         "summary": "Mona Kuhn photographs the nude in natural light, with friends she has known for years, and publishes her series as books. In Bushes & Succulents (2017–18) she set solarized photographs of women beside colour photographs of succulents; the gift holds one of each."

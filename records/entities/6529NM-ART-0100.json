@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9b8e91eb36efe146cad721df71ab2ba2fb5480285d52f5f6c086073695511dd8"
+      "digest": "0x1f7af04ad8959e38f0e18f61e2074e498ec54c93b347a66992a9dbaafc8b4675"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:92b19b07f84eeaf84a33a826263bb071297b3b390828eece3b534c186c18064c",
+    "payload_sha256": "sha256:a6f469c85064c2d8e225e50784d699b86929da66efd80f816ea1a69c8615a08c",
     "preferred_label": "Gregory Crewdson",
     "profile": {
       "authority": {
@@ -173,6 +173,13 @@
           },
           {
             "evidence_class": "D",
+            "label": "Los Angeles County Museum of Art: Untitled",
+            "notes": "Public collection holding; AC1999.71.1",
+            "observed_at": "2026-11-29T20:35:00Z",
+            "uri": "https://collections.lacma.org/object/85521"
+          },
+          {
+            "evidence_class": "D",
             "label": "The Metropolitan Museum of Art, New York: Untitled",
             "notes": "Public collection holding; 1991.1173",
             "observed_at": "2026-11-29T14:05:00Z",
@@ -205,6 +212,13 @@
             "notes": "Public collection holding; 31:1994",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.slam.org/collection/objects/55269/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "San Francisco Museum of Modern Art: Untitled, from the series Twilight",
+            "notes": "Public collection holding; 99.601",
+            "observed_at": "2026-11-29T20:35:00Z",
+            "uri": "https://www.sfmoma.org/artwork/99.601/"
           },
           {
             "evidence_class": "D",

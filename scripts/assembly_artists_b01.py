@@ -37,6 +37,9 @@ WEB_AT = "2026-11-29T14:00:00Z"
 AUTHORITY_AT = "2026-11-29T14:00:00Z"
 DECISION_AT = "2026-11-29T13:21:05.128Z"
 HOLDINGS_RECHECKED_AT = "2026-11-29T14:05:00Z"
+# Holdings named in the biographies of Assembly's catalogue and found on the
+# institution's own collection page, fetched again between 20:28 and 20:35 UTC.
+CATALOGUE_HOLDINGS_AT = "2026-11-29T20:35:00Z"
 HOLDING_NOTE = "Public collection holding"
 
 Source = tuple[str, str, str, str]  # label, uri, observed_at, evidence class
@@ -153,6 +156,8 @@ ARTISTS: list[dict[str, Any]] = [
             holding("The Nelson-Atkins Museum of Art", "Kansas City", "Untitled", "2022.36", "https://art.nelson-atkins.org/objects/73902/untitled"),
             holding("Whitney Museum of American Art", "New York", None, "collection artist page, 19 works on 29 November 2026", "https://whitney.org/artists/4138", HOLDINGS_RECHECKED_AT),
             holding("Yale University Art Gallery", "New Haven", "Untitled, from the series Hover", "2008.105.3", "https://artgallery.yale.edu/collections/objects/126784"),
+            holding("Los Angeles County Museum of Art", None, "Untitled", "AC1999.71.1", "https://collections.lacma.org/object/85521", CATALOGUE_HOLDINGS_AT),
+            holding("San Francisco Museum of Modern Art", None, "Untitled, from the series Twilight", "99.601", "https://www.sfmoma.org/artwork/99.601/", CATALOGUE_HOLDINGS_AT),
         ],
     },
     {
@@ -182,6 +187,8 @@ ARTISTS: list[dict[str, Any]] = [
             holding("The Cleveland Museum of Art", None, "Before the Storm", "2008.46", "https://www.clevelandart.org/art/2008.46", HOLDINGS_RECHECKED_AT),
             holding("The Nelson-Atkins Museum of Art", "Kansas City", "Birds at Home", "2008.13.2", "https://art.nelson-atkins.org/objects/54432/birds-at-home"),
             holding("The Nelson-Atkins Museum of Art", "Kansas City", "Cherry", "2018.69.4", "https://art.nelson-atkins.org/objects/71354/cherry"),
+            holding("Henry Art Gallery", "Seattle", "Powerade, from the series Domestic Vacations", "2020.256", "https://collections.henryart.org/en/collection/item/31538/", CATALOGUE_HOLDINGS_AT),
+            holding("Kemper Museum of Contemporary Art", "Kansas City", "PC", "2008.12.01", "https://www.kemperart.org/collection/pc", CATALOGUE_HOLDINGS_AT),
         ],
     },
     {
@@ -210,6 +217,7 @@ ARTISTS: list[dict[str, Any]] = [
         "practice_sources": [GORDON_KASMIN, GORDON_APERTURE],
         "holdings": [
             holding("Hood Museum of Art, Dartmouth", "Hanover, New Hampshire", "Still Life with Shadows and Pears", "2018.37.128", "https://hoodmuseum.dartmouth.edu/objects/2018.37.128", HOLDINGS_RECHECKED_AT),
+            holding("Solomon R. Guggenheim Museum", "New York", "Still Life with Fish and Forsythia", "2015.63", "https://www.guggenheim.org/artwork/34672", CATALOGUE_HOLDINGS_AT),
         ],
     },
     {

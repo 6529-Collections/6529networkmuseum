@@ -131,7 +131,7 @@ ARTISTS: list[dict[str, Any]] = [
             ("Obscura, Aeroglyph Variations", "https://obscura.io/curated/reuben-wu", "B"),
             ("Wikidata Q11301458, photographer, member of Ladytron", "https://www.wikidata.org/wiki/Q11301458", "D"),
         ],
-        "summary": "Reuben Wu lights remote landscapes with lamps carried by drones and records the lit land and the light's path in long exposures. His Aeroglyph Variations (2022) keep one view of a sandstone pillar in New Mexico while the hour and the lines of light above it change.",
+        "summary": "Reuben Wu lights remote landscapes with lamps carried by drones and records the lit land and the light's path in long exposures. His Aeroglyph Variations, photographed in December 2021, keep one view of a sandstone pillar in New Mexico while the hour and the lines of light above it change.",
         "areas": ["landscape photography", "drone-carried light", "long exposure", "serial photography"],
     },
     {
