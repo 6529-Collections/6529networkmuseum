@@ -152,6 +152,7 @@ Status vocabulary:
 
 | File | Status | Contents |
 |---|---|---|
+| [`notes/wip/2026-11-29-assembly-curatorial.md`](notes/wip/2026-11-29-assembly-curatorial.md) | active curatorial ledger | Assembly Collection series decisions, platform organizations, Curated Acquisition `6529NM-CA-2026-007`, relation ID allocation and open items |
 | [`notes/wip/2026-11-29-assembly-collection-lot-shell.md`](notes/wip/2026-11-29-assembly-collection-lot-shell.md) | active accession ledger | Assembly Collection lot shell and accession: evidence runs, the Deed of Gift verification, record choices, open gates, and the layout and ID blocks for the artist, object and media work that follows |
 | [`notes/wip/2026-08-23-vera-molnar-accession-and-release.md`](notes/wip/2026-08-23-vera-molnar-accession-and-release.md) | active accession and release ledger | Accepted Vera Molnár gift, exact token and receipt evidence, accession/package scope, art-led frontend quality contract, six-hour deadline, and source-to-production gates |
 | [`notes/wip/2026-08-23-vera-molnar-curatorial-research-draft.md`](notes/wip/2026-08-23-vera-molnar-curatorial-research-draft.md) | WIP research source | Primary-source artist, project, acquisition, object, chronology, and claim-register research retained behind the finished public manuscripts |
