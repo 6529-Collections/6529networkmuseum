@@ -1,0 +1,226 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0d2040c22cc6908366ef79a91ce0d08194783c7101f00e8a67bbbaa6aa58853d"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x0a1dc39c7e46e9924d2d0e20b61f66093287b566dc2225113d3d9a458c733278",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0155.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/trevor-traynor",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b06-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0155",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Trevor Traynor artist-practice study",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/trevor-traynor-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "NEWSSTANDS, artist's project page",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.trevortraynor.com/newsstandsxyz"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Made You Look, artist's biography and exhibitions",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.trevortraynor.com/madeyoulookphotos"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Newsstand 068 token metadata, Photographer attribute",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://etherscan.io/nft/0xb40d894215584dbf1577207762ef161e12db630d/67"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Assembly gift schedule, Museum Wave decision 1623969",
+        "observed_at": "2026-11-06T11:21:57.560Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:df8b68f6ef1ecceef41985f2e9c0412d1e47b49cfdbceaa513d07db417ccbec3",
+    "preferred_label": "Trevor Traynor",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0155"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "NEWSSTANDS, artist's project page",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.trevortraynor.com/newsstandsxyz"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Made You Look, artist's biography and exhibitions",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.trevortraynor.com/madeyoulookphotos"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Newsstand 068 token metadata, Photographer attribute",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://etherscan.io/nft/0xb40d894215584dbf1577207762ef161e12db630d/67"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Assembly gift schedule, Museum Wave decision 1623969",
+            "observed_at": "2026-11-06T11:21:57.560Z",
+            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "NEWSSTANDS, artist's project page",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.trevortraynor.com/newsstandsxyz"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Made You Look, artist's biography and exhibitions",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.trevortraynor.com/madeyoulookphotos"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Trevor Traynor",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Newsstand 068 token metadata, Photographer attribute",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://etherscan.io/nft/0xb40d894215584dbf1577207762ef161e12db630d/67"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Assembly gift schedule, Museum Wave decision 1623969",
+              "observed_at": "2026-11-06T11:21:57.560Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Trevor Traynor",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "photography",
+          "street photography",
+          "serial photography",
+          "print culture"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Trevor Traynor artist-practice study",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/trevor-traynor-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "NEWSSTANDS, artist's project page",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.trevortraynor.com/newsstandsxyz"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Made You Look, artist's biography and exhibitions",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.trevortraynor.com/madeyoulookphotos"
+          }
+        ],
+        "summary": "Trevor Traynor is an American photographer and director who works in long series on hip-hop culture, transit architecture and the city. NEWSSTANDS photographs news kiosks and their operators from one frontal position in more than twenty cities; the Assembly gift holds Newsstand 068, made in Barcelona in 2012."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "trevor-traynor",
+    "record_id": "6529NM-ART-0155",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0155"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0155"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Trevor Traynor artist-practice study",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/trevor-traynor-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "NEWSSTANDS, artist's project page",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.trevortraynor.com/newsstandsxyz"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Made You Look, artist's biography and exhibitions",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.trevortraynor.com/madeyoulookphotos"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Newsstand 068 token metadata, Photographer attribute",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://etherscan.io/nft/0xb40d894215584dbf1577207762ef161e12db630d/67"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Assembly gift schedule, Museum Wave decision 1623969",
+          "observed_at": "2026-11-06T11:21:57.560Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0155",
+    "visibility": "public"
+  }
+}

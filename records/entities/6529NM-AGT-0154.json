@@ -1,0 +1,260 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x60ab8cb4a4b52c378a126ba7df5add8bd8172c915561eb50a1a68fd2df5bee6b"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x88f5e1f4f148daf4f372b2714fb105129845f72e1c325d8d14b4d58057600ee4",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0154.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b06-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-AGT-0154",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "D",
+        "label": "Getty ULAN 500337689",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500337689"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q99493098",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q99493098"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist's site",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.luizbraga.com.br/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Amazon Facades #31 token metadata, Artist field",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/15826926224869239857655383558262259138198887829202176581703316097017644580865"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Assembly gift schedule, Museum Wave decision 1623969",
+        "observed_at": "2026-11-06T11:21:57.560Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Luiz Braga artist-practice study",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/luiz-braga-artist-practice.md"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:7d66be579b08c29c06126b93515a5688b51805bb47458e68a5b67d3592b4384a",
+    "preferred_label": "Luiz Braga",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500337689",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500337689"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q99493098",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q99493098"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist's site",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.luizbraga.com.br/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Amazon Facades #31 token metadata, Artist field",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/15826926224869239857655383558262259138198887829202176581703316097017644580865"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Assembly gift schedule, Museum Wave decision 1623969",
+            "observed_at": "2026-11-06T11:21:57.560Z",
+            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist's site",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.luizbraga.com.br/"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500337689",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500337689"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q99493098",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q99493098"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Luiz Braga",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Amazon Facades #31 token metadata, Artist field",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/15826926224869239857655383558262259138198887829202176581703316097017644580865"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Assembly gift schedule, Museum Wave decision 1623969",
+              "observed_at": "2026-11-06T11:21:57.560Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Luiz Braga",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500337689",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500337689"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Luiz Otávio Salameh Braga",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0154",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0154"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0154"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "D",
+          "label": "Getty ULAN 500337689",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500337689"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q99493098",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q99493098"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Artist's site",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.luizbraga.com.br/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Amazon Facades #31 token metadata, Artist field",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://eth.blockscout.com/api/v2/tokens/0x495f947276749ce646f68ac8c248420045cb7b5e/instances/15826926224869239857655383558262259138198887829202176581703316097017644580865"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Assembly gift schedule, Museum Wave decision 1623969",
+          "observed_at": "2026-11-06T11:21:57.560Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        },
+        {
+          "evidence_class": "E",
+          "label": "Luiz Braga artist-practice study",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/luiz-braga-artist-practice.md"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0154",
+    "visibility": "public"
+  }
+}

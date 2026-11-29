@@ -505,7 +505,7 @@ class PublicEntityLayerTests(unittest.TestCase):
             self.assertEqual(work["public_slug"], expected_slug)
             self.assertEqual(work["canonical_route"], f"/museum/network/works/{expected_slug}")
         artists = {payload["entity_id"]: payload for payload in entities.values() if payload["entity_type"] == "ARTIST"}
-        self.assertEqual(len(artists), 23)
+        self.assertEqual(len(artists), 30)
         self.assertNotIn("artist-", " ".join(payload["public_slug"] for payload in artists.values()))
         expected_artist_slugs = {row["entity_id"]: row["public_slug"] for row in self.inventory["public_slug_inventory"] if row["entity_type"] == "ARTIST"}
         self.assertEqual({key: value["public_slug"] for key, value in artists.items()}, expected_artist_slugs)
@@ -746,7 +746,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         )["payload"]
         corrections = amendment["presentation_corrections"]
 
-        self.assertEqual(len(entities), 136)
+        self.assertEqual(len(entities), 150)
         self.assertEqual(len(relations), 233)
         self.assertEqual(
             len([entity for entity in entities.values() if entity["entity_type"] == "MEDIA_REFERENCE"]),
@@ -1125,7 +1125,7 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_review_pending_candidate_state_is_not_archived_and_cannot_be_final(self) -> None:
         candidate = build_records()
         candidate_entities = [record["payload"] for record in candidate.values() if record["payload"].get("record_type") == "PUBLIC_ENTITY"]
-        self.assertEqual(len(candidate_entities), 136)
+        self.assertEqual(len(candidate_entities), 150)
         self.assertTrue(all(payload["entity_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["record_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["reviewer"] is None for payload in candidate_entities))

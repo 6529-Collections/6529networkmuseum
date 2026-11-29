@@ -4129,3 +4129,25 @@ record occurrences. Bootstrap validation (911 JSON files), deterministic
 entity replay (370 records), publication inventory and bundle checks, Vera
 media validation, release-manifest validation, and the complete Museum/Casey
 validator all pass on the correction branch.
+
+### 2026-11-29 14:30 UTC - Assembly artist authority, batch B06
+
+Batch B06 of The Assembly Collection (lot 6529NM.2026.007, Museum Wave decision
+1623969) adds AGENT and ARTIST records and an artist-practice study for seven
+artists: Alejandro Cartagena (`6529NM-AGT-0150` / `6529NM-ART-0150`), Mickey
+Smith (`0151`), Silomar Godinho (`0152`, the named original photographer of
+Carousel Curated #16; the gift's three other Carousel slides have unknown
+makers), Hans Kemp (`0153`), Luiz Braga (`0154`), Trevor Traynor (`0155`) and
+Caitlin Cronenberg (`0156`). Studies are under
+`records/accessions/6529NM.2026.007/public/artists/`. The batch also amends
+HugoFaz (`6529NM-AGT-0003`) with the role of Carousel Curated slide submitter
+and the name form "Hugo Faz", record version 1.1.0, with the prior projection
+pinned at commit `3926d78`.
+
+Construction lives in `scripts/assembly_artists_b06.py`, called once from
+`build_records`. Work records and `ARTIST_CREATES_WORK` relations belong to the
+object records for the lot; the batch adds no relations. The regenerated public
+graph (384 records) is in pending state and needs the exact-candidate review
+and reviewed promotion before publication. Collections that hold each
+artist's work, each checked on the institution's own page, are listed in the
+shared batch notes.

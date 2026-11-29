@@ -198,7 +198,14 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-002", "entity_id": "6529NM-AGT-0019"},
       {"source_key": "6529NM-PG-2026-001.OBJ-003", "entity_id": "6529NM-AGT-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-AGT-0021"},
-      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"}
+      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"},
+      {"source_key": "6529NM.2026.007:artist:alejandro-cartagena", "entity_id": "6529NM-AGT-0150"},
+      {"source_key": "6529NM.2026.007:artist:mickey-smith", "entity_id": "6529NM-AGT-0151"},
+      {"source_key": "6529NM.2026.007:artist:silomar-godinho", "entity_id": "6529NM-AGT-0152"},
+      {"source_key": "6529NM.2026.007:artist:hans-kemp", "entity_id": "6529NM-AGT-0153"},
+      {"source_key": "6529NM.2026.007:artist:luiz-braga", "entity_id": "6529NM-AGT-0154"},
+      {"source_key": "6529NM.2026.007:artist:trevor-traynor", "entity_id": "6529NM-AGT-0155"},
+      {"source_key": "6529NM.2026.007:artist:caitlin-cronenberg", "entity_id": "6529NM-AGT-0156"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -223,7 +230,14 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-ART-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-ART-0021"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001.Vera-Molnár", "entity_id": "6529NM-ART-0022"},
-      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"}
+      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"},
+      {"source_key": "6529NM.2026.007:artist:alejandro-cartagena", "entity_id": "6529NM-ART-0150"},
+      {"source_key": "6529NM.2026.007:artist:mickey-smith", "entity_id": "6529NM-ART-0151"},
+      {"source_key": "6529NM.2026.007:artist:silomar-godinho", "entity_id": "6529NM-ART-0152"},
+      {"source_key": "6529NM.2026.007:artist:hans-kemp", "entity_id": "6529NM-ART-0153"},
+      {"source_key": "6529NM.2026.007:artist:luiz-braga", "entity_id": "6529NM-ART-0154"},
+      {"source_key": "6529NM.2026.007:artist:trevor-traynor", "entity_id": "6529NM-ART-0155"},
+      {"source_key": "6529NM.2026.007:artist:caitlin-cronenberg", "entity_id": "6529NM-ART-0156"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -449,6 +463,13 @@
     {"entity_id": "6529NM-RP-0003", "entity_type": "RESEARCH_PUBLICATION", "preferred_label": "Conflict at Its Edges", "public_slug": "conflict-at-its-edges", "canonical_route": "/museum/network/research/conflict-at-its-edges"},
     {"entity_id": "6529NM-ART-0022", "entity_type": "ARTIST", "preferred_label": "Vera Molnár", "public_slug": "vera-molnar", "canonical_route": "/museum/network/artists/vera-molnar"},
     {"entity_id": "6529NM-ART-0023", "entity_type": "ARTIST", "preferred_label": "Martin Grasser", "public_slug": "martin-grasser", "canonical_route": "/museum/network/artists/martin-grasser"},
-    {"entity_id": "6529NM-PRJ-0007", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Themes and Variations", "public_slug": "themes-and-variations", "canonical_route": "/museum/network/projects/themes-and-variations"}
+    {"entity_id": "6529NM-PRJ-0007", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Themes and Variations", "public_slug": "themes-and-variations", "canonical_route": "/museum/network/projects/themes-and-variations"},
+    {"entity_id": "6529NM-ART-0150", "entity_type": "ARTIST", "preferred_label": "Alejandro Cartagena", "public_slug": "alejandro-cartagena", "canonical_route": "/museum/network/artists/alejandro-cartagena"},
+    {"entity_id": "6529NM-ART-0151", "entity_type": "ARTIST", "preferred_label": "Mickey Smith", "public_slug": "mickey-smith", "canonical_route": "/museum/network/artists/mickey-smith"},
+    {"entity_id": "6529NM-ART-0152", "entity_type": "ARTIST", "preferred_label": "Silomar Godinho", "public_slug": "silomar-godinho", "canonical_route": "/museum/network/artists/silomar-godinho"},
+    {"entity_id": "6529NM-ART-0153", "entity_type": "ARTIST", "preferred_label": "Hans Kemp", "public_slug": "hans-kemp", "canonical_route": "/museum/network/artists/hans-kemp"},
+    {"entity_id": "6529NM-ART-0154", "entity_type": "ARTIST", "preferred_label": "Luiz Braga", "public_slug": "luiz-braga", "canonical_route": "/museum/network/artists/luiz-braga"},
+    {"entity_id": "6529NM-ART-0155", "entity_type": "ARTIST", "preferred_label": "Trevor Traynor", "public_slug": "trevor-traynor", "canonical_route": "/museum/network/artists/trevor-traynor"},
+    {"entity_id": "6529NM-ART-0156", "entity_type": "ARTIST", "preferred_label": "Caitlin Cronenberg", "public_slug": "caitlin-cronenberg", "canonical_route": "/museum/network/artists/caitlin-cronenberg"}
   ]
 }

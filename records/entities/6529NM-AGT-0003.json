@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0e81ad859223bda861eaa7c95df74f77ccf3a529c78f60618a49e0cf93caab38"
+      "digest": "0x769ddddd0b54d89d74e1bc9172a23865295beb15eeb6bc9de4c2406f7988fa08"
     },
-    "effectiveAt": 1785596615,
+    "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,14 +21,14 @@
   "payload": {
     "canonical_route": null,
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-code-task:assembly-artists-b06-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-01T15:03:35Z",
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
     "entity_id": "6529NM-AGT-0003",
-    "entity_status": "published",
+    "entity_status": "review_pending",
     "entity_type": "AGENT",
     "evidence_refs": [
       {
@@ -42,11 +42,29 @@
         "label": "Keys and Gates outcome",
         "observed_at": "2026-08-01T15:03:35Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-011.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Carousel Curated #16 token metadata, Submitter attribute",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Silomar Godinho artist-practice study",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/silomar-godinho-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Superseded HugoFaz agent projection",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/records/entities/6529NM-AGT-0003.json"
       }
     ],
-    "observed_at": "2026-08-01T15:03:35Z",
+    "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:d3db69d96250b1ab87e8fb86976b8b4a2ff808efcfa571a5a79ddbad88b2255f",
+    "payload_sha256": "sha256:d8012342420d718d55a799436197034b2be4cda26312dad6685c12d24505f1b1",
     "preferred_label": "HugoFaz",
     "profile": {
       "agent_kind": "PERSON",
@@ -81,36 +99,45 @@
           "source_kind": "wave",
           "value": "HugoFaz",
           "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Name in the artist's Keys and Gates statement",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-002.json"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Carousel Curated #16 token metadata, Submitter attribute",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Hugo Faz",
+          "variant_role": "alternate"
         }
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "submitting artist label"
+        "submitting artist label",
+        "Carousel Curated slide submitter"
       ]
     },
     "public_slug": null,
     "record_id": "6529NM-AGT-0003",
-    "record_status": "reviewed",
+    "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-AP-01",
       "6529NM-AP-01-OUT-002",
       "6529NM-AP-01-OUT-011"
     ],
-    "review_status": "reviewed",
-    "reviewer": {
-      "id": "codex-reviewer:museum-publication-2026-08-23-independent",
-      "outcome": "approved",
-      "reviewed_at": "2026-08-23T15:10:17.867Z",
-      "reviewed_commit": "3eab50914a90c079fe0383624e760fc0a954e709",
-      "reviewed_manifest_keccak": "0xd3b728ca1bdbbf99602d626df93b6903bbacf624f2ef71e064412654e71cf313",
-      "reviewed_manifest_sha256": "sha256:f672c3503baa823cf4af5eac3bf0513b6b25de6e2674902273cb778f4e771080",
-      "reviewer_ids": [
-        "codex-reviewer:museum-publication-2026-08-23-independent"
-      ],
-      "role": "reviewer"
-    },
+    "review_status": "pending_independent_review",
+    "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AP-01",
@@ -121,19 +148,19 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Keys and Gates outcome",
-          "observed_at": "2026-08-01T15:03:35Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-002.json"
+          "label": "Carousel Curated #16 token metadata, Submitter attribute",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
         },
         {
-          "evidence_class": "B",
-          "label": "Keys and Gates outcome",
-          "observed_at": "2026-08-01T15:03:35Z",
-          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-011.json"
+          "evidence_class": "E",
+          "label": "Silomar Godinho artist-practice study",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/silomar-godinho-artist-practice.md"
         }
       ],
-      "observed_at": "2026-08-01T15:03:35Z",
-      "status_label": "published"
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
     },
     "subject_id": "6529NM-AGT-0003",
     "visibility": "public"

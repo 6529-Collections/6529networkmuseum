@@ -1,0 +1,237 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x85a8d2e6403dbbe5d16ab432c8910f4379f49ec44dc9c38b1337320174bb1870"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x86849649d4e527e1b3f8f39e2fdf3ba52a181b0de4b90b58b32c9314e08a9321",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0156.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b06-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-AGT-0156",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "D",
+        "label": "Library of Congress Name Authority File n2017069866",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://id.loc.gov/authorities/names/n2017069866.html"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q56855485",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q56855485"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Library of Congress catalogue record, The Endings (2018)",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.loc.gov/item/2017055969/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The Endings 431 token metadata, artist credit",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://etherscan.io/nft/0xea232fa18ec871df1caa0a7068d7b5127942f86e/431"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Assembly gift schedule, Museum Wave decision 1623969",
+        "observed_at": "2026-11-06T11:21:57.560Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Caitlin Cronenberg artist-practice study",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/caitlin-cronenberg-artist-practice.md"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:9199b8e511879f7c0d319b9ff7bde3e1eaa6d0424dd04e39de9db0d24b07985c",
+    "preferred_label": "Caitlin Cronenberg",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "D",
+            "label": "Library of Congress Name Authority File n2017069866",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://id.loc.gov/authorities/names/n2017069866.html"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q56855485",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q56855485"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Library of Congress catalogue record, The Endings (2018)",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.loc.gov/item/2017055969/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "The Endings 431 token metadata, artist credit",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://etherscan.io/nft/0xea232fa18ec871df1caa0a7068d7b5127942f86e/431"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Assembly gift schedule, Museum Wave decision 1623969",
+            "observed_at": "2026-11-06T11:21:57.560Z",
+            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Library of Congress catalogue record, The Endings (2018)",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.loc.gov/item/2017055969/"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Library of Congress Name Authority File n2017069866",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://id.loc.gov/authorities/names/n2017069866.html"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q56855485",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q56855485"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Caitlin Cronenberg",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "The Endings 431 token metadata, artist credit",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://etherscan.io/nft/0xea232fa18ec871df1caa0a7068d7b5127942f86e/431"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Assembly gift schedule, Museum Wave decision 1623969",
+              "observed_at": "2026-11-06T11:21:57.560Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Caitlin Cronenberg",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Library of Congress Name Authority File n2017069866",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://id.loc.gov/authorities/names/n2017069866.html"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Cronenberg, Caitlin, 1984-",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer",
+        "film director"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0156",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0156"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0156"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "D",
+          "label": "Library of Congress Name Authority File n2017069866",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://id.loc.gov/authorities/names/n2017069866.html"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q56855485",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q56855485"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Library of Congress catalogue record, The Endings (2018)",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.loc.gov/item/2017055969/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The Endings 431 token metadata, artist credit",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://etherscan.io/nft/0xea232fa18ec871df1caa0a7068d7b5127942f86e/431"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Assembly gift schedule, Museum Wave decision 1623969",
+          "observed_at": "2026-11-06T11:21:57.560Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        },
+        {
+          "evidence_class": "E",
+          "label": "Caitlin Cronenberg artist-practice study",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/caitlin-cronenberg-artist-practice.md"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0156",
+    "visibility": "public"
+  }
+}
