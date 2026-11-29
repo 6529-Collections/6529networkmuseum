@@ -227,7 +227,14 @@
       {"source_key": "6529NM.2026.007:artist:ben-zank", "entity_id": "6529NM-AGT-0103"},
       {"source_key": "6529NM.2026.007:artist:matthew-porter", "entity_id": "6529NM-AGT-0104"},
       {"source_key": "6529NM.2026.007:artist:summer-wagner", "entity_id": "6529NM-AGT-0105"},
-      {"source_key": "6529NM.2026.007:artist:maria-lax", "entity_id": "6529NM-AGT-0106"}
+      {"source_key": "6529NM.2026.007:artist:maria-lax", "entity_id": "6529NM-AGT-0106"},
+      {"source_key": "6529NM.2026.007:artist:joel-meyerowitz", "entity_id": "6529NM-AGT-0110"},
+      {"source_key": "6529NM.2026.007:artist:bruce-gilden", "entity_id": "6529NM-AGT-0111"},
+      {"source_key": "6529NM.2026.007:artist:alec-soth", "entity_id": "6529NM-AGT-0112"},
+      {"source_key": "6529NM.2026.007:artist:richard-renaldi", "entity_id": "6529NM-AGT-0113"},
+      {"source_key": "6529NM.2026.007:artist:sally-davies", "entity_id": "6529NM-AGT-0114"},
+      {"source_key": "6529NM.2026.007:artist:laurent-chevalier", "entity_id": "6529NM-AGT-0115"},
+      {"source_key": "6529NM.2026.007:artist:pelle-cass", "entity_id": "6529NM-AGT-0116"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -260,7 +267,14 @@
       {"source_key": "6529NM.2026.007:artist:ben-zank", "entity_id": "6529NM-ART-0103"},
       {"source_key": "6529NM.2026.007:artist:matthew-porter", "entity_id": "6529NM-ART-0104"},
       {"source_key": "6529NM.2026.007:artist:summer-wagner", "entity_id": "6529NM-ART-0105"},
-      {"source_key": "6529NM.2026.007:artist:maria-lax", "entity_id": "6529NM-ART-0106"}
+      {"source_key": "6529NM.2026.007:artist:maria-lax", "entity_id": "6529NM-ART-0106"},
+      {"source_key": "6529NM.2026.007:artist:joel-meyerowitz", "entity_id": "6529NM-ART-0110"},
+      {"source_key": "6529NM.2026.007:artist:bruce-gilden", "entity_id": "6529NM-ART-0111"},
+      {"source_key": "6529NM.2026.007:artist:alec-soth", "entity_id": "6529NM-ART-0112"},
+      {"source_key": "6529NM.2026.007:artist:richard-renaldi", "entity_id": "6529NM-ART-0113"},
+      {"source_key": "6529NM.2026.007:artist:sally-davies", "entity_id": "6529NM-ART-0114"},
+      {"source_key": "6529NM.2026.007:artist:laurent-chevalier", "entity_id": "6529NM-ART-0115"},
+      {"source_key": "6529NM.2026.007:artist:pelle-cass", "entity_id": "6529NM-ART-0116"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -503,6 +517,13 @@
     {"entity_id": "6529NM-ART-0103", "entity_type": "ARTIST", "preferred_label": "Ben Zank", "public_slug": "ben-zank", "canonical_route": "/museum/network/artists/ben-zank"},
     {"entity_id": "6529NM-ART-0104", "entity_type": "ARTIST", "preferred_label": "Matthew Porter", "public_slug": "matthew-porter", "canonical_route": "/museum/network/artists/matthew-porter"},
     {"entity_id": "6529NM-ART-0105", "entity_type": "ARTIST", "preferred_label": "Summer Wagner", "public_slug": "summer-wagner", "canonical_route": "/museum/network/artists/summer-wagner"},
-    {"entity_id": "6529NM-ART-0106", "entity_type": "ARTIST", "preferred_label": "Maria Lax", "public_slug": "maria-lax", "canonical_route": "/museum/network/artists/maria-lax"}
+    {"entity_id": "6529NM-ART-0106", "entity_type": "ARTIST", "preferred_label": "Maria Lax", "public_slug": "maria-lax", "canonical_route": "/museum/network/artists/maria-lax"},
+    {"entity_id": "6529NM-ART-0110", "entity_type": "ARTIST", "preferred_label": "Joel Meyerowitz", "public_slug": "joel-meyerowitz", "canonical_route": "/museum/network/artists/joel-meyerowitz"},
+    {"entity_id": "6529NM-ART-0111", "entity_type": "ARTIST", "preferred_label": "Bruce Gilden", "public_slug": "bruce-gilden", "canonical_route": "/museum/network/artists/bruce-gilden"},
+    {"entity_id": "6529NM-ART-0112", "entity_type": "ARTIST", "preferred_label": "Alec Soth", "public_slug": "alec-soth", "canonical_route": "/museum/network/artists/alec-soth"},
+    {"entity_id": "6529NM-ART-0113", "entity_type": "ARTIST", "preferred_label": "Richard Renaldi", "public_slug": "richard-renaldi", "canonical_route": "/museum/network/artists/richard-renaldi"},
+    {"entity_id": "6529NM-ART-0114", "entity_type": "ARTIST", "preferred_label": "Sally Davies", "public_slug": "sally-davies", "canonical_route": "/museum/network/artists/sally-davies"},
+    {"entity_id": "6529NM-ART-0115", "entity_type": "ARTIST", "preferred_label": "Laurent Chevalier", "public_slug": "laurent-chevalier", "canonical_route": "/museum/network/artists/laurent-chevalier"},
+    {"entity_id": "6529NM-ART-0116", "entity_type": "ARTIST", "preferred_label": "Pelle Cass", "public_slug": "pelle-cass", "canonical_route": "/museum/network/artists/pelle-cass"}
   ]
 }

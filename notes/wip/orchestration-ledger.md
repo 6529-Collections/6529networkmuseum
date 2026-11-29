@@ -4345,7 +4345,6 @@ of `docs/public-information-architecture.md` when the site adopts it, and maps t
 types onto ten public kinds. No record, route or frontend changed. Open: the Getty AAT terms that classify
 acquisition and series sets in release 3; merging the separate ART and AGT records for one person.
 
-
 ### 2026-11-29 - public collections holding the Museum's artists
 
 The ARTIST records for Casey Reas, Vera Molnár, David Seymour (Chim), Larry
@@ -4420,3 +4419,17 @@ scope of the public entity generator: the fourteen records are review-pending
 and no earlier reviewed record changes. Public collections are class-D practice
 evidence in the ARTIST records. Details and open items:
 `notes/wip/2026-11-29-assembly-artists-b01.md`.
+
+### 2026-11-29 - Assembly artists, batch B02
+
+AGENT and ARTIST records `6529NM-AGT-0110`–`0116` and `6529NM-ART-0110`–`0116`
+for Joel Meyerowitz, Bruce Gilden, Alec Soth, Richard Renaldi, Sally Davies,
+Laurent Chevalier, and Pelle Cass, built by `scripts/assembly_artists_b02.py`
+and bound through the identity inventory, with one artist-practice study each
+in `records/accessions/6529NM.2026.007/public/artists/`. The fourteen records
+form their own review scope and are review-pending; every earlier record keeps
+its review binding. Each ARTIST record lists the public collections holding the
+artist's work in the format of `scripts/artist_public_collections.py`. The records cite decision
+`6529NM-GOV-1623969`; the lot references follow once the lot records are on
+`main`. Work records and creator relations stay with the object streams.
+Details: `notes/wip/2026-11-29-assembly-artists-b02.md`.

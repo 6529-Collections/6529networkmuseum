@@ -1,0 +1,203 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xd6181f7484f0a3da13aadad419b88bfcf63cea053a077f856b9769679b1bc457"
+    },
+    "effectiveAt": 1795966200,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x0a3a99a2417df28205a1e96245018fc798c2c24c22a5691a01959c099ac80cee",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0116.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/pelle-cass",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b02-2026-11-29",
+      "observed_at": "2026-11-29T15:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:30:00Z",
+    "effective_at": "2026-11-29T15:30:00Z",
+    "entity_id": "6529NM-ART-0116",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Pelle Cass: A Place Gathered over Time",
+        "observed_at": "2026-11-29T15:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pelle-cass-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist CV",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://pellecass.com/cv"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Getty ULAN 500081266",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500081266"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q133628903",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q133628903"
+      }
+    ],
+    "observed_at": "2026-11-29T15:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:d0ffd706763b75eb0beefd547e10ae16ce83e003dc977c57b2c6a8ad5ab49f8f",
+    "preferred_label": "Pelle Cass",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0116"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Pelle Cass: A Place Gathered over Time",
+            "observed_at": "2026-11-29T15:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pelle-cass-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist CV",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://pellecass.com/cv"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500081266",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500081266"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q133628903",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q133628903"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Frog Pond, Summer",
+              "observed_at": "2026-11-29T13:17:48Z",
+              "uri": "https://ipfs.io/ipfs/Qmcv7yTDRayVt8mL6bhmtA5AzRFqaYpemSsLWKHCF7k9ui/metadata.json"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist CV",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://pellecass.com/cv"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Pelle Cass",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500081266",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500081266"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Cass, Pelle",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "composite photography",
+          "street photography"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Pelle Cass: A Place Gathered over Time",
+            "observed_at": "2026-11-29T15:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pelle-cass-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Harvard Art Museums, Cambridge, Massachusetts: Untitled",
+            "notes": "Public collection holding; P1982.125",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://harvardartmuseums.org/collections/object/286064"
+          }
+        ],
+        "summary": "Pelle Cass makes composite photographs from many exposures of one place, keeping some figures and leaving out the rest without altering any. He has worked this way since Selected People, begun in 2008, and turned the method on sport in Crowded Fields (2017–2019)."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "pelle-cass",
+    "record_id": "6529NM-ART-0116",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0116",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0116",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Pelle Cass: A Place Gathered over Time",
+          "observed_at": "2026-11-29T15:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pelle-cass-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Artist CV",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://pellecass.com/cv"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Getty ULAN 500081266",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500081266"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q133628903",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q133628903"
+        }
+      ],
+      "observed_at": "2026-11-29T15:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0116",
+    "visibility": "public"
+  }
+}
