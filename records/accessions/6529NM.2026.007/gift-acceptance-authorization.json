@@ -1,0 +1,2648 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x99e535c593b2d1fa0954bd1be3a7f1fd9cb662acb7566d5b173e6b3fd70f264c"
+    },
+    "effectiveAt": 1795959000,
+    "recordType": "GIFT_ACCEPTANCE_AUTHORIZATION",
+    "schemaId": "0x7510665c925fc6035d6639597770cd6604376c7ab589e876ae5a40dc88d2778c",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x0b607663fe6b929b812b1d3dbd60e5b67b9d1f2f8ad67d0da0f6237760ad3b69",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
+  },
+  "payload": {
+    "acquisition_method": "donation",
+    "assets": [
+      {
+        "caip19": "eip155:1/erc721:0x13871d86f4b1641caee7540439de13c5725e6d31/200049",
+        "contract": "0x13871d86f4b1641caee7540439de13c5725e6d31",
+        "custody_receipt_log": 31,
+        "object_id": "6529NM.2026.007.001",
+        "title": "Aeroglyph Variations #49 by Reuben Wu",
+        "token_id": "200049"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x13871d86f4b1641caee7540439de13c5725e6d31/200032",
+        "contract": "0x13871d86f4b1641caee7540439de13c5725e6d31",
+        "custody_receipt_log": 33,
+        "object_id": "6529NM.2026.007.002",
+        "title": "Aeroglyph Variations #32 by Reuben Wu",
+        "token_id": "200032"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x13871d86f4b1641caee7540439de13c5725e6d31/200028",
+        "contract": "0x13871d86f4b1641caee7540439de13c5725e6d31",
+        "custody_receipt_log": 35,
+        "object_id": "6529NM.2026.007.003",
+        "title": "Aeroglyph Variations #28 by Reuben Wu",
+        "token_id": "200028"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x16cf0e4e8d9cad11d7544a33e6467fe6eab988f3/7",
+        "contract": "0x16cf0e4e8d9cad11d7544a33e6467fe6eab988f3",
+        "custody_receipt_log": 423,
+        "object_id": "6529NM.2026.007.004",
+        "title": "Buscando a Bolívar - Bolivia#03",
+        "token_id": "7"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x18b9dcf27425da53b83848cfa2c760c9156aaa0b/2",
+        "contract": "0x18b9dcf27425da53b83848cfa2c760c9156aaa0b",
+        "custody_receipt_log": 461,
+        "object_id": "6529NM.2026.007.005",
+        "title": "49/23 (#003)",
+        "token_id": "2"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x18b9dcf27425da53b83848cfa2c760c9156aaa0b/1",
+        "contract": "0x18b9dcf27425da53b83848cfa2c760c9156aaa0b",
+        "custody_receipt_log": 756,
+        "object_id": "6529NM.2026.007.006",
+        "title": "49/23 (#002)",
+        "token_id": "1"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x18b9dcf27425da53b83848cfa2c760c9156aaa0b/0",
+        "contract": "0x18b9dcf27425da53b83848cfa2c760c9156aaa0b",
+        "custody_receipt_log": 462,
+        "object_id": "6529NM.2026.007.007",
+        "title": "49/23 (#001)",
+        "token_id": "0"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b/6",
+        "contract": "0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b",
+        "custody_receipt_log": 156,
+        "object_id": "6529NM.2026.007.008",
+        "title": "Opening",
+        "token_id": "6"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8/34",
+        "contract": "0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8",
+        "custody_receipt_log": 753,
+        "object_id": "6529NM.2026.007.009",
+        "title": "One Sun, One Shadow #28",
+        "token_id": "34"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x2aad4a68336b4200483354ea91602cb9c14d9b98/5",
+        "contract": "0x2aad4a68336b4200483354ea91602cb9c14d9b98",
+        "custody_receipt_log": 464,
+        "object_id": "6529NM.2026.007.010",
+        "title": "Children of the poisoned pond",
+        "token_id": "5"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/118019",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 926,
+        "object_id": "6529NM.2026.007.011",
+        "title": "Nymphaeaceae #1",
+        "token_id": "118019"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/107673",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 104,
+        "object_id": "6529NM.2026.007.012",
+        "title": "J in the shower #2",
+        "token_id": "107673"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/96688",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 116,
+        "object_id": "6529NM.2026.007.013",
+        "title": "Druid's Prayer #1",
+        "token_id": "96688"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/96686",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 334,
+        "object_id": "6529NM.2026.007.014",
+        "title": "Druid's Prayer #2",
+        "token_id": "96686"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/78183",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 106,
+        "object_id": "6529NM.2026.007.015",
+        "title": "God's People 0075 (2021)",
+        "token_id": "78183"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/77388",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 110,
+        "object_id": "6529NM.2026.007.016",
+        "title": "God's People 0072 (2021)",
+        "token_id": "77388"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/75801",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 108,
+        "object_id": "6529NM.2026.007.017",
+        "title": "Tani and her daughters",
+        "token_id": "75801"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/72018",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 928,
+        "object_id": "6529NM.2026.007.018",
+        "title": "God's People 0067 (2015)",
+        "token_id": "72018"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 340,
+        "object_id": "6529NM.2026.007.019",
+        "title": "𝙍𝙚𝙞𝙢𝙖𝙜𝙞𝙣𝙞𝙣𝙜 𝘽𝙡𝙖𝙘𝙠 𝙂𝙤𝙡𝙙",
+        "token_id": "71666"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71439",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 114,
+        "object_id": "6529NM.2026.007.020",
+        "title": "God's People 0034 (2018)",
+        "token_id": "71439"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/65252",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 102,
+        "object_id": "6529NM.2026.007.021",
+        "title": "Bastard Countryside #13 Skull",
+        "token_id": "65252"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/45314",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 112,
+        "object_id": "6529NM.2026.007.022",
+        "title": "Impulse - Self Portrait",
+        "token_id": "45314"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 338,
+        "object_id": "6529NM.2026.007.023",
+        "title": "water makes us wet",
+        "token_id": "33877"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/24006",
+        "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+        "custody_receipt_log": 336,
+        "object_id": "6529NM.2026.007.024",
+        "title": "Crystal Scum",
+        "token_id": "24006"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x44d32c95704216a23f3716bd98b70c248af27dfa/4",
+        "contract": "0x44d32c95704216a23f3716bd98b70c248af27dfa",
+        "custody_receipt_log": 171,
+        "object_id": "6529NM.2026.007.025",
+        "title": "Baller",
+        "token_id": "4"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4635b5a4da92a75a2b456f41ce67ec7b984b88ce/26",
+        "contract": "0x4635b5a4da92a75a2b456f41ce67ec7b984b88ce",
+        "custody_receipt_log": 342,
+        "object_id": "6529NM.2026.007.026",
+        "title": "Vivian, Provincetown, Massachusetts, 1976",
+        "token_id": "26"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4635b5a4da92a75a2b456f41ce67ec7b984b88ce/25",
+        "contract": "0x4635b5a4da92a75a2b456f41ce67ec7b984b88ce",
+        "custody_receipt_log": 340,
+        "object_id": "6529NM.2026.007.027",
+        "title": "Truro, Massachusetts, 1976",
+        "token_id": "25"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/150024",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 219,
+        "object_id": "6529NM.2026.007.028",
+        "title": "Guadalupe - Sacred Crown",
+        "token_id": "150024"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/120042",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 421,
+        "object_id": "6529NM.2026.007.029",
+        "title": "Enough - Enough 71",
+        "token_id": "120042"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/110044",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 389,
+        "object_id": "6529NM.2026.007.030",
+        "title": "Divine - Samsara",
+        "token_id": "110044"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/110028",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 509,
+        "object_id": "6529NM.2026.007.031",
+        "title": "Divine - Live and Love No. 2",
+        "token_id": "110028"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/110016",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 387,
+        "object_id": "6529NM.2026.007.032",
+        "title": "Divine - Malick Sidibe's Camera",
+        "token_id": "110016"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/90013",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 216,
+        "object_id": "6529NM.2026.007.033",
+        "title": "Rumors of Arctic Belonging - Captive Gyrfalcon, Nome, Alaska",
+        "token_id": "90013"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/80053",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 940,
+        "object_id": "6529NM.2026.007.034",
+        "title": "Bushes and Succulents - Succulents #32",
+        "token_id": "80053"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/80041",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 307,
+        "object_id": "6529NM.2026.007.035",
+        "title": "Bushes and Succulents - Bushes #32",
+        "token_id": "80041"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/70032",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 221,
+        "object_id": "6529NM.2026.007.036",
+        "title": "Touching Strangers - Jane, Teressa, Robert, and Thomas",
+        "token_id": "70032"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/60059",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 526,
+        "object_id": "6529NM.2026.007.037",
+        "title": "Homegrown - Night Windows",
+        "token_id": "60059"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/60006",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 118,
+        "object_id": "6529NM.2026.007.038",
+        "title": "Homegrown - Weeds",
+        "token_id": "60006"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/40022",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 1134,
+        "object_id": "6529NM.2026.007.039",
+        "title": "Ethiopia - Ahemed at Dallol",
+        "token_id": "40022"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/30058",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 418,
+        "object_id": "6529NM.2026.007.040",
+        "title": "New Yorkers - Charlie Romanofski",
+        "token_id": "30058"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/20011",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 309,
+        "object_id": "6529NM.2026.007.041",
+        "title": "Privileged Mediocrity - The Arm of Stonewall Jackson",
+        "token_id": "20011"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/10072",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 523,
+        "object_id": "6529NM.2026.007.042",
+        "title": "Rizzo Collection #5",
+        "token_id": "10072"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/322",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 938,
+        "object_id": "6529NM.2026.007.043",
+        "title": "2021_0113",
+        "token_id": "322"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/115",
+        "contract": "0x46ac8540d698167fcbb9e846511beb8cf8af9bd8",
+        "custody_receipt_log": 311,
+        "object_id": "6529NM.2026.007.044",
+        "title": "Anxious Pleasures - 2021_0221",
+        "token_id": "115"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4866f5e34ae43987b93a929152eb3b95902bb0ca/56",
+        "contract": "0x4866f5e34ae43987b93a929152eb3b95902bb0ca",
+        "custody_receipt_log": 409,
+        "object_id": "6529NM.2026.007.045",
+        "title": "Dream House, 2002, [House] 8 x 10 Black and White Polaroid Study [No. 2]",
+        "token_id": "56"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4866f5e34ae43987b93a929152eb3b95902bb0ca/55",
+        "contract": "0x4866f5e34ae43987b93a929152eb3b95902bb0ca",
+        "custody_receipt_log": 411,
+        "object_id": "6529NM.2026.007.046",
+        "title": "Dream House, 2002, [House] 8 x 10 Black and White Polaroid Study [No. 1]",
+        "token_id": "55"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4866f5e34ae43987b93a929152eb3b95902bb0ca/54",
+        "contract": "0x4866f5e34ae43987b93a929152eb3b95902bb0ca",
+        "custody_receipt_log": 415,
+        "object_id": "6529NM.2026.007.047",
+        "title": "Dream House, 2002, [House] 8 x 10 Contact Print [No. 2]",
+        "token_id": "54"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4866f5e34ae43987b93a929152eb3b95902bb0ca/53",
+        "contract": "0x4866f5e34ae43987b93a929152eb3b95902bb0ca",
+        "custody_receipt_log": 413,
+        "object_id": "6529NM.2026.007.048",
+        "title": "Dream House, 2002, [House] 8 x 10 Contact Print [No. 1]",
+        "token_id": "53"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4866f5e34ae43987b93a929152eb3b95902bb0ca/52",
+        "contract": "0x4866f5e34ae43987b93a929152eb3b95902bb0ca",
+        "custody_receipt_log": 417,
+        "object_id": "6529NM.2026.007.049",
+        "title": "Untitled, 2002",
+        "token_id": "52"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100106",
+        "contract": "0x4f47eb80e0c6b47766fae58be5fbeafe9505e134",
+        "custody_receipt_log": 23,
+        "object_id": "6529NM.2026.007.050",
+        "title": "Tea Soaked Madeleines #6 by Josip Artuković",
+        "token_id": "100106"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100088",
+        "contract": "0x4f47eb80e0c6b47766fae58be5fbeafe9505e134",
+        "custody_receipt_log": 27,
+        "object_id": "6529NM.2026.007.051",
+        "title": "POINT OF ENTRY #13 by Fernando Gallegos",
+        "token_id": "100088"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074",
+        "contract": "0x4f47eb80e0c6b47766fae58be5fbeafe9505e134",
+        "custody_receipt_log": 21,
+        "object_id": "6529NM.2026.007.052",
+        "title": "TIME & AGAIN #24 by Mickey Smith",
+        "token_id": "100074"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100039",
+        "contract": "0x4f47eb80e0c6b47766fae58be5fbeafe9505e134",
+        "custody_receipt_log": 25,
+        "object_id": "6529NM.2026.007.053",
+        "title": "Hanami Blocks #14 by Gregory Eddi Jones",
+        "token_id": "100039"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100002",
+        "contract": "0x4f47eb80e0c6b47766fae58be5fbeafe9505e134",
+        "custody_receipt_log": 29,
+        "object_id": "6529NM.2026.007.054",
+        "title": "In Translation #2 by Claudia Pawlak",
+        "token_id": "100002"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4f8786ed85baa21d7b0072c939db18e32116862c/36",
+        "contract": "0x4f8786ed85baa21d7b0072c939db18e32116862c",
+        "custody_receipt_log": 532,
+        "object_id": "6529NM.2026.007.055",
+        "title": "THE DANCE from the series THE AFRONAUTS",
+        "token_id": "36"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4f8786ed85baa21d7b0072c939db18e32116862c/31",
+        "contract": "0x4f8786ed85baa21d7b0072c939db18e32116862c",
+        "custody_receipt_log": 531,
+        "object_id": "6529NM.2026.007.056",
+        "title": "THE PARADE from the series THE AFRONAUTS",
+        "token_id": "31"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4f8786ed85baa21d7b0072c939db18e32116862c/24",
+        "contract": "0x4f8786ed85baa21d7b0072c939db18e32116862c",
+        "custody_receipt_log": 530,
+        "object_id": "6529NM.2026.007.057",
+        "title": "JAMBO from the series THE AFRONAUTS",
+        "token_id": "24"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4f8786ed85baa21d7b0072c939db18e32116862c/17",
+        "contract": "0x4f8786ed85baa21d7b0072c939db18e32116862c",
+        "custody_receipt_log": 529,
+        "object_id": "6529NM.2026.007.058",
+        "title": "YINQABA from the series THE AFRONAURS",
+        "token_id": "17"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x4f8786ed85baa21d7b0072c939db18e32116862c/1",
+        "contract": "0x4f8786ed85baa21d7b0072c939db18e32116862c",
+        "custody_receipt_log": 533,
+        "object_id": "6529NM.2026.007.059",
+        "title": "HAMBA from THE AFRONAUTS",
+        "token_id": "1"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd/4",
+        "contract": "0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd",
+        "custody_receipt_log": 162,
+        "object_id": "6529NM.2026.007.060",
+        "title": "Luna",
+        "token_id": "4"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x63a4dcba940201a0a6f83f72c262b13df227341d/28",
+        "contract": "0x63a4dcba940201a0a6f83f72c262b13df227341d",
+        "custody_receipt_log": 138,
+        "object_id": "6529NM.2026.007.061",
+        "title": "Abubakar Ali, Lamu, 2020",
+        "token_id": "28"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x63a4dcba940201a0a6f83f72c262b13df227341d/23",
+        "contract": "0x63a4dcba940201a0a6f83f72c262b13df227341d",
+        "custody_receipt_log": 140,
+        "object_id": "6529NM.2026.007.062",
+        "title": "Hassan Mohammed, Lamu, 2020",
+        "token_id": "23"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x63a4dcba940201a0a6f83f72c262b13df227341d/1",
+        "contract": "0x63a4dcba940201a0a6f83f72c262b13df227341d",
+        "custody_receipt_log": 136,
+        "object_id": "6529NM.2026.007.063",
+        "title": "Maxwell Kiptoon, Lamu, 2020",
+        "token_id": "1"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/21",
+        "contract": "0x76501fde1ccb70b2cf4bc25209562b6e4373abb2",
+        "custody_receipt_log": 315,
+        "object_id": "6529NM.2026.007.064",
+        "title": "oceanographic sensors",
+        "token_id": "21"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/18",
+        "contract": "0x76501fde1ccb70b2cf4bc25209562b6e4373abb2",
+        "custody_receipt_log": 591,
+        "object_id": "6529NM.2026.007.065",
+        "title": "History",
+        "token_id": "18"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/4",
+        "contract": "0x76501fde1ccb70b2cf4bc25209562b6e4373abb2",
+        "custody_receipt_log": 755,
+        "object_id": "6529NM.2026.007.066",
+        "title": "mixotroph",
+        "token_id": "4"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839/190",
+        "contract": "0x8f793086437a5aa2204ea18c9afeb9d7023ad839",
+        "custody_receipt_log": 257,
+        "object_id": "6529NM.2026.007.067",
+        "title": "WHO WE ARE #29",
+        "token_id": "190"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839/121",
+        "contract": "0x8f793086437a5aa2204ea18c9afeb9d7023ad839",
+        "custody_receipt_log": 267,
+        "object_id": "6529NM.2026.007.068",
+        "title": "WHO WE ARE #95",
+        "token_id": "121"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839/108",
+        "contract": "0x8f793086437a5aa2204ea18c9afeb9d7023ad839",
+        "custody_receipt_log": 271,
+        "object_id": "6529NM.2026.007.069",
+        "title": "WHO WE ARE #108",
+        "token_id": "108"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839/22",
+        "contract": "0x8f793086437a5aa2204ea18c9afeb9d7023ad839",
+        "custody_receipt_log": 265,
+        "object_id": "6529NM.2026.007.070",
+        "title": "WHO WE ARE #179",
+        "token_id": "22"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x96a851a8318ec8183067953f68eaeabff7b4ec38/43",
+        "contract": "0x96a851a8318ec8183067953f68eaeabff7b4ec38",
+        "custody_receipt_log": 313,
+        "object_id": "6529NM.2026.007.071",
+        "title": "Apiary #1",
+        "token_id": "43"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x96a851a8318ec8183067953f68eaeabff7b4ec38/32",
+        "contract": "0x96a851a8318ec8183067953f68eaeabff7b4ec38",
+        "custody_receipt_log": 751,
+        "object_id": "6529NM.2026.007.072",
+        "title": "Apiary #12",
+        "token_id": "32"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x96a851a8318ec8183067953f68eaeabff7b4ec38/20",
+        "contract": "0x96a851a8318ec8183067953f68eaeabff7b4ec38",
+        "custody_receipt_log": 1045,
+        "object_id": "6529NM.2026.007.073",
+        "title": "Apiary #24",
+        "token_id": "20"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x96a851a8318ec8183067953f68eaeabff7b4ec38/3",
+        "contract": "0x96a851a8318ec8183067953f68eaeabff7b4ec38",
+        "custody_receipt_log": 1047,
+        "object_id": "6529NM.2026.007.074",
+        "title": "Apiary #41",
+        "token_id": "3"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/37",
+        "contract": "0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c",
+        "custody_receipt_log": 88,
+        "object_id": "6529NM.2026.007.075",
+        "title": "Dog Days, Bogotá #37",
+        "token_id": "37"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/19",
+        "contract": "0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c",
+        "custody_receipt_log": 86,
+        "object_id": "6529NM.2026.007.076",
+        "title": "Dog Days, Bogotá #19",
+        "token_id": "19"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/12",
+        "contract": "0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c",
+        "custody_receipt_log": 90,
+        "object_id": "6529NM.2026.007.077",
+        "title": "Dog Days, Bogotá #12",
+        "token_id": "12"
+      },
+      {
+        "caip19": "eip155:1/erc721:0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/6",
+        "contract": "0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c",
+        "custody_receipt_log": 1132,
+        "object_id": "6529NM.2026.007.078",
+        "title": "Dog Days, Bogotá #6",
+        "token_id": "6"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xa0adfbe931b3afedf92bb0e1a9de4e36a3947344/7",
+        "contract": "0xa0adfbe931b3afedf92bb0e1a9de4e36a3947344",
+        "custody_receipt_log": 169,
+        "object_id": "6529NM.2026.007.079",
+        "title": "Small Set",
+        "token_id": "7"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xa2830b0519ab246a52a85ba09cf0f11f36b105db/461",
+        "contract": "0xa2830b0519ab246a52a85ba09cf0f11f36b105db",
+        "custody_receipt_log": 758,
+        "object_id": "6529NM.2026.007.080",
+        "title": "Sadéos #36/75",
+        "token_id": "461"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xb2f4146e76649ec8f4119117c39b1029e000e4cb/19",
+        "contract": "0xb2f4146e76649ec8f4119117c39b1029e000e4cb",
+        "custody_receipt_log": 190,
+        "object_id": "6529NM.2026.007.081",
+        "title": "Frog Pond, Summer",
+        "token_id": "19"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xb40d894215584dbf1577207762ef161e12db630d/67",
+        "contract": "0xb40d894215584dbf1577207762ef161e12db630d",
+        "custody_receipt_log": 170,
+        "object_id": "6529NM.2026.007.082",
+        "title": "Newsstand 068",
+        "token_id": "67"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/60",
+        "contract": "0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7",
+        "custody_receipt_log": 349,
+        "object_id": "6529NM.2026.007.083",
+        "title": "Carousel Curated #60",
+        "token_id": "60"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/23",
+        "contract": "0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7",
+        "custody_receipt_log": 351,
+        "object_id": "6529NM.2026.007.084",
+        "title": "Carousel Curated #23",
+        "token_id": "23"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16",
+        "contract": "0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7",
+        "custody_receipt_log": 353,
+        "object_id": "6529NM.2026.007.085",
+        "title": "Carousel Curated #16",
+        "token_id": "16"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/1",
+        "contract": "0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7",
+        "custody_receipt_log": 355,
+        "object_id": "6529NM.2026.007.086",
+        "title": "Carousel Curated #1",
+        "token_id": "1"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/49",
+        "contract": "0xc293085ef1a17440eea6fc8053a50134233c9118",
+        "custody_receipt_log": 255,
+        "object_id": "6529NM.2026.007.087",
+        "title": "WHO WE ARE #49",
+        "token_id": "49"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/41",
+        "contract": "0xc293085ef1a17440eea6fc8053a50134233c9118",
+        "custody_receipt_log": 273,
+        "object_id": "6529NM.2026.007.088",
+        "title": "WHO WE ARE #41",
+        "token_id": "41"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/34",
+        "contract": "0xc293085ef1a17440eea6fc8053a50134233c9118",
+        "custody_receipt_log": 261,
+        "object_id": "6529NM.2026.007.089",
+        "title": "WHO WE ARE #34",
+        "token_id": "34"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/29",
+        "contract": "0xc293085ef1a17440eea6fc8053a50134233c9118",
+        "custody_receipt_log": 259,
+        "object_id": "6529NM.2026.007.090",
+        "title": "WHO WE ARE #29",
+        "token_id": "29"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/10",
+        "contract": "0xc293085ef1a17440eea6fc8053a50134233c9118",
+        "custody_receipt_log": 269,
+        "object_id": "6529NM.2026.007.091",
+        "title": "WHO WE ARE #10",
+        "token_id": "10"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/7",
+        "contract": "0xc293085ef1a17440eea6fc8053a50134233c9118",
+        "custody_receipt_log": 263,
+        "object_id": "6529NM.2026.007.092",
+        "title": "WHO WE ARE #7",
+        "token_id": "7"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xc5524c0f0c6670824db1221b4229d4317c28697f/24",
+        "contract": "0xc5524c0f0c6670824db1221b4229d4317c28697f",
+        "custody_receipt_log": 187,
+        "object_id": "6529NM.2026.007.093",
+        "title": "27, 1986",
+        "token_id": "24"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xcc204338a4ef643d7956d2ec713a283c7ebda314/17",
+        "contract": "0xcc204338a4ef643d7956d2ec713a283c7ebda314",
+        "custody_receipt_log": 180,
+        "object_id": "6529NM.2026.007.094",
+        "title": "Slow Burn",
+        "token_id": "17"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xd0b67acc0e5918192b158c1647dad5782e6f4fb5/47",
+        "contract": "0xd0b67acc0e5918192b158c1647dad5782e6f4fb5",
+        "custody_receipt_log": 169,
+        "object_id": "6529NM.2026.007.095",
+        "title": "Ad Campaign, 1975",
+        "token_id": "47"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xd0b67acc0e5918192b158c1647dad5782e6f4fb5/46",
+        "contract": "0xd0b67acc0e5918192b158c1647dad5782e6f4fb5",
+        "custody_receipt_log": 322,
+        "object_id": "6529NM.2026.007.096",
+        "title": "Guy Bourdin Archives",
+        "token_id": "46"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xd7a0921faa9222af1ced7a567c4381a4df8abf9c/56",
+        "contract": "0xd7a0921faa9222af1ced7a567c4381a4df8abf9c",
+        "custody_receipt_log": 854,
+        "object_id": "6529NM.2026.007.097",
+        "title": "Bethells #56/101",
+        "token_id": "56"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91/67",
+        "contract": "0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91",
+        "custody_receipt_log": 518,
+        "object_id": "6529NM.2026.007.098",
+        "title": "Magnum 75 #67 by Lorenzo Meloni. Paris, France. 2016",
+        "token_id": "67"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91/55",
+        "contract": "0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91",
+        "custody_receipt_log": 73,
+        "object_id": "6529NM.2026.007.099",
+        "title": "Magnum 75 #55 by Sabiha Çimen. Istanbul, Turkey. 2018",
+        "token_id": "55"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91/53",
+        "contract": "0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91",
+        "custody_receipt_log": 49,
+        "object_id": "6529NM.2026.007.100",
+        "title": "Magnum 75 #53 by Bieke Depoorter. Paris, France. 2017",
+        "token_id": "53"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91/29",
+        "contract": "0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91",
+        "custody_receipt_log": 51,
+        "object_id": "6529NM.2026.007.101",
+        "title": "Magnum 75 #29 by Ara Güler. Istanbul, Turkey. 1986",
+        "token_id": "29"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91/27",
+        "contract": "0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91",
+        "custody_receipt_log": 528,
+        "object_id": "6529NM.2026.007.102",
+        "title": "Magnum 75 #27 by Alessandra Sanguinetti. Abu Dis, West Bank. 2004",
+        "token_id": "27"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xe99be7734fea33738a13347bb1448bf32569b45b/26",
+        "contract": "0xe99be7734fea33738a13347bb1448bf32569b45b",
+        "custody_receipt_log": 214,
+        "object_id": "6529NM.2026.007.103",
+        "title": "Heavenly Fire #11",
+        "token_id": "26"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xea232fa18ec871df1caa0a7068d7b5127942f86e/431",
+        "contract": "0xea232fa18ec871df1caa0a7068d7b5127942f86e",
+        "custody_receipt_log": 160,
+        "object_id": "6529NM.2026.007.104",
+        "title": "The Endings 431",
+        "token_id": "431"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xfb4f066701aa2cfa2bbad5ba94d88278070e3e21/9",
+        "contract": "0xfb4f066701aa2cfa2bbad5ba94d88278070e3e21",
+        "custody_receipt_log": 158,
+        "object_id": "6529NM.2026.007.105",
+        "title": "Polyarnye Nochi #4",
+        "token_id": "9"
+      },
+      {
+        "caip19": "eip155:1/erc721:0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18/89",
+        "contract": "0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18",
+        "custody_receipt_log": 73,
+        "object_id": "6529NM.2026.007.106",
+        "title": "STRONG HAIR : 089 : ፹፱",
+        "token_id": "89"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x159af9a06273e6fc8f9d16e45bc2ddb4980ca709/1",
+        "contract": "0x159af9a06273e6fc8f9d16e45bc2ddb4980ca709",
+        "custody_receipt_log": 166,
+        "object_id": "6529NM.2026.007.107",
+        "title": "Pasado, Presente, Futuro",
+        "token_id": "1"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/109783743562104113267455418004326105291658827415131225335944952236337835016193",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 524,
+        "object_id": "6529NM.2026.007.108",
+        "title": "The Heights #21",
+        "token_id": "109783743562104113267455418004326105291658827415131225335944952236337835016193"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/108114342104392653736314500859474189257367411327069604905681252831391247237121",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 801,
+        "object_id": "6529NM.2026.007.109",
+        "title": "COMMUNICATION BREAKDOWN",
+        "token_id": "108114342104392653736314500859474189257367411327069604905681252831391247237121"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/90759427057310509927547570395708714779512351118091613108582219572742820200449",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 580,
+        "object_id": "6529NM.2026.007.110",
+        "title": "Urban Anomalies #68",
+        "token_id": "90759427057310509927547570395708714779512351118091613108582219572742820200449"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487833127273365505",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 365,
+        "object_id": "6529NM.2026.007.111",
+        "title": "Siblings #14",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487833127273365505"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487810037529182209",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 370,
+        "object_id": "6529NM.2026.007.112",
+        "title": "Group of friends #79",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487810037529182209"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487790246319882241",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 354,
+        "object_id": "6529NM.2026.007.113",
+        "title": "Group of friends #61",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487790246319882241"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487788047296626689",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 368,
+        "object_id": "6529NM.2026.007.114",
+        "title": "Group of friends #59",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487788047296626689"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487786947784998913",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 348,
+        "object_id": "6529NM.2026.007.115",
+        "title": "Group of friends #58",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487786947784998913"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487780350715232257",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 364,
+        "object_id": "6529NM.2026.007.116",
+        "title": "Group of friends #52",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487780350715232257"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487766057064071169",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 366,
+        "object_id": "6529NM.2026.007.117",
+        "title": "Portraits of Women #81",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487766057064071169"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487759459994304513",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 349,
+        "object_id": "6529NM.2026.007.118",
+        "title": "Portraits of Women #75",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487759459994304513"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487751763412910081",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 351,
+        "object_id": "6529NM.2026.007.119",
+        "title": "Portraits of Women #68",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487751763412910081"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487738569273376769",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 357,
+        "object_id": "6529NM.2026.007.120",
+        "title": "Portraits of Women #56",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487738569273376769"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487719877575704577",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 363,
+        "object_id": "6529NM.2026.007.121",
+        "title": "Portraits of Men #61",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487719877575704577"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487718778064076801",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 347,
+        "object_id": "6529NM.2026.007.122",
+        "title": "Portraits of Men #60",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487718778064076801"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487704484412915713",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 359,
+        "object_id": "6529NM.2026.007.123",
+        "title": "Group of friends #42",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487704484412915713"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487701185878032385",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 533,
+        "object_id": "6529NM.2026.007.124",
+        "title": "Group of friends #39",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487701185878032385"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487691290273382401",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 369,
+        "object_id": "6529NM.2026.007.125",
+        "title": "Group of friends #30",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487691290273382401"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487686892226871297",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 361,
+        "object_id": "6529NM.2026.007.126",
+        "title": "Group of friends #26",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487686892226871297"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487684693203615745",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 362,
+        "object_id": "6529NM.2026.007.127",
+        "title": "Group of friends #24",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487684693203615745"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487682494180360193",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 353,
+        "object_id": "6529NM.2026.007.128",
+        "title": "Group of friends #22",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487682494180360193"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487631916645482497",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 352,
+        "object_id": "6529NM.2026.007.129",
+        "title": "Portraits of Men #34",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487631916645482497"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487581339110604801",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 358,
+        "object_id": "6529NM.2026.007.130",
+        "title": "Babies #9",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487581339110604801"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487542856203632641",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 367,
+        "object_id": "6529NM.2026.007.131",
+        "title": "Landscapes #5",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487542856203632641"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487532960598982657",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 355,
+        "object_id": "6529NM.2026.007.132",
+        "title": "Religion #3",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487532960598982657"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487486781110616065",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 356,
+        "object_id": "6529NM.2026.007.133",
+        "title": "Portraits of Women #23",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487486781110616065"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487480184040849409",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 350,
+        "object_id": "6529NM.2026.007.134",
+        "title": "Portraits of Women #44",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487480184040849409"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/85404198489486396724060314394832428214923176451789289033749487473586971082753",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 360,
+        "object_id": "6529NM.2026.007.135",
+        "title": "Portraits of Women #17",
+        "token_id": "85404198489486396724060314394832428214923176451789289033749487473586971082753"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/80141737210111839928667523403933295145384279437019335330195524798370386280449",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 188,
+        "object_id": "6529NM.2026.007.136",
+        "title": "Centralia #7",
+        "token_id": "80141737210111839928667523403933295145384279437019335330195524798370386280449"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/69238379012082582326815842151744673974432907131388900053180832194722231484417",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 167,
+        "object_id": "6529NM.2026.007.137",
+        "title": "SK876_02",
+        "token_id": "69238379012082582326815842151744673974432907131388900053180832194722231484417"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/55440886487937580274167437341387519678257013986126543852077000322837850882049",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 419,
+        "object_id": "6529NM.2026.007.138",
+        "title": "From The Other Side #13",
+        "token_id": "55440886487937580274167437341387519678257013986126543852077000322837850882049"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/55440886487937580274167437341387519678257013986126543852077000321738339254273",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 217,
+        "object_id": "6529NM.2026.007.139",
+        "title": "From The Other Side #12",
+        "token_id": "55440886487937580274167437341387519678257013986126543852077000321738339254273"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/51430487788820197343020025154844353038983273941295603153863920618937736232961",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 183,
+        "object_id": "6529NM.2026.007.140",
+        "title": "Serce Matki #8",
+        "token_id": "51430487788820197343020025154844353038983273941295603153863920618937736232961"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/51430487788820197343020025154844353038983273941295603153863920614539689721857",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 175,
+        "object_id": "6529NM.2026.007.141",
+        "title": "Serce Matki #5",
+        "token_id": "51430487788820197343020025154844353038983273941295603153863920614539689721857"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/51430487788820197343020025154844353038983273941295603153863920613440178094081",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 176,
+        "object_id": "6529NM.2026.007.142",
+        "title": "Serce Matki #4",
+        "token_id": "51430487788820197343020025154844353038983273941295603153863920613440178094081"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271721013483667457",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 258,
+        "object_id": "6529NM.2026.007.143",
+        "title": "EBONY #1",
+        "token_id": "36197147622123511760594798167177565161250978647955794052619271721013483667457"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271719913972039681",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 254,
+        "object_id": "6529NM.2026.007.144",
+        "title": "EBONY #2",
+        "token_id": "36197147622123511760594798167177565161250978647955794052619271719913972039681"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271718814460411905",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 257,
+        "object_id": "6529NM.2026.007.145",
+        "title": "EBONY #3",
+        "token_id": "36197147622123511760594798167177565161250978647955794052619271718814460411905"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271710018367389697",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 256,
+        "object_id": "6529NM.2026.007.146",
+        "title": "LOOK #1",
+        "token_id": "36197147622123511760594798167177565161250978647955794052619271710018367389697"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271708918855761921",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 255,
+        "object_id": "6529NM.2026.007.147",
+        "title": "LOOK #2",
+        "token_id": "36197147622123511760594798167177565161250978647955794052619271708918855761921"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271707819344134145",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 253,
+        "object_id": "6529NM.2026.007.148",
+        "title": "LOOK #3",
+        "token_id": "36197147622123511760594798167177565161250978647955794052619271707819344134145"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/28410794678939122859492626871196116087705428262137093470030241727332925571073",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 177,
+        "object_id": "6529NM.2026.007.149",
+        "title": "35",
+        "token_id": "28410794678939122859492626871196116087705428262137093470030241727332925571073"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/28410794678939122859492626871196116087705428262137093470030241719636344176641",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 171,
+        "object_id": "6529NM.2026.007.150",
+        "title": "12",
+        "token_id": "28410794678939122859492626871196116087705428262137093470030241719636344176641"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/28410794678939122859492626871196116087705428262137093470030241708641227898881",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 178,
+        "object_id": "6529NM.2026.007.151",
+        "title": "19",
+        "token_id": "28410794678939122859492626871196116087705428262137093470030241708641227898881"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/24110165408155573398908987562152031273205884089304227586706331057776777756673",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 549,
+        "object_id": "6529NM.2026.007.152",
+        "title": "Bikes of Burden #1. Chicken and Ducks.",
+        "token_id": "24110165408155573398908987562152031273205884089304227586706331057776777756673"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/15826926224869239857655383558262259138198887829202176581703316097017644580865",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 182,
+        "object_id": "6529NM.2026.007.153",
+        "title": "Amazon Facades #31",
+        "token_id": "15826926224869239857655383558262259138198887829202176581703316097017644580865"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/15826926224869239857655383558262259138198887829202176581703316088221551558657",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 181,
+        "object_id": "6529NM.2026.007.154",
+        "title": "Amazon Facades #23",
+        "token_id": "15826926224869239857655383558262259138198887829202176581703316088221551558657"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/10691109686083431502166818963425883962656955232587770388242978806451524337665",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 54,
+        "object_id": "6529NM.2026.007.155",
+        "title": "Southern Horror #139",
+        "token_id": "10691109686083431502166818963425883962656955232587770388242978806451524337665"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/10691109686083431502166818963425883962656955232587770388242978756973501087745",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 222,
+        "object_id": "6529NM.2026.007.156",
+        "title": "Southern Horror #94",
+        "token_id": "10691109686083431502166818963425883962656955232587770388242978756973501087745"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/10691109686083431502166818963425883962656955232587770388242978739381315043329",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 53,
+        "object_id": "6529NM.2026.007.157",
+        "title": "Southern Horror #78",
+        "token_id": "10691109686083431502166818963425883962656955232587770388242978739381315043329"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858889467274985473",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 1014,
+        "object_id": "6529NM.2026.007.158",
+        "title": "Portrait Studio #28",
+        "token_id": "6484179830931259573376771265931460699144932255994859023856858889467274985473"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521",
+        "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+        "custody_receipt_log": 1013,
+        "object_id": "6529NM.2026.007.159",
+        "title": "Portrait Studio #1",
+        "token_id": "6484179830931259573376771265931460699144932255994859023856858859780461035521"
+      },
+      {
+        "caip19": "eip155:1/erc1155:0x65946acd2c19e9d392e53144a9ab9cf68efcc86c/26",
+        "contract": "0x65946acd2c19e9d392e53144a9ab9cf68efcc86c",
+        "custody_receipt_log": 1012,
+        "object_id": "6529NM.2026.007.160",
+        "title": "North Korea by Stephan Gladieu - Reveal Token",
+        "token_id": "26"
+      }
+    ],
+    "authorization_id": "6529NM.2026.007.GAA-01",
+    "authorization_kind": "gift_acceptance_and_accession_authorization",
+    "authorization_status": "formally_accepted",
+    "completion_blockers": [
+      "object_records_6529NM.2026.007.001_to_160",
+      "rights_records",
+      "technical_and_condition_review",
+      "preservation_records",
+      "display_media_derivatives",
+      "independent_review"
+    ],
+    "completion_boundary": {
+      "accession_status": "not_complete",
+      "condition": "pending",
+      "current_state": "accessioned",
+      "external_work_accession_certificate": "executed",
+      "independent_review": "pending",
+      "preservation": "pending",
+      "rights": "pending",
+      "title_binding": "executed"
+    },
+    "consideration": {
+      "statement": "The Museum paid nothing for the gift.",
+      "status": "none"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-lot-shell-2026-11-29",
+      "observed_at": "2026-11-29T13:30:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T13:30:00.000Z",
+    "custody_receipts": [
+      {
+        "block_number": 26519876,
+        "block_time": "2026-11-29T09:00:35Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 118,
+            "object_id": "6529NM.2026.007.038"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xd6e31804485684b84deb9c50af15d246d393c40acd6fa63e022f040fffaec0a9",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520008,
+        "block_time": "2026-11-29T09:26:59Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 73,
+            "object_id": "6529NM.2026.007.106"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x522873186f60392fd8d7b5e5fa6f1cc79b8e8b4fa4cea800e3499e30bc529ff8",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520019,
+        "block_time": "2026-11-29T09:29:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 509,
+            "object_id": "6529NM.2026.007.031"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x4128f087673785fb687807c8c4748f0ffd22d1f786770d90dd98de61b45b2593",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520030,
+        "block_time": "2026-11-29T09:31:23Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 86,
+            "object_id": "6529NM.2026.007.076"
+          },
+          {
+            "log_index": 88,
+            "object_id": "6529NM.2026.007.075"
+          },
+          {
+            "log_index": 90,
+            "object_id": "6529NM.2026.007.077"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x7426702730ef7f862ba7c1bf890471196f05ed8eda6c0000ac1b48492f441546",
+        "transfer_count": 3
+      },
+      {
+        "block_number": 26520058,
+        "block_time": "2026-11-29T09:36:59Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 322,
+            "object_id": "6529NM.2026.007.096"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xb10d4a3ae3259ede8af947dd0a1eafe91d0c64f37f6d9156fd13180c8772ea73",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520067,
+        "block_time": "2026-11-29T09:38:47Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 340,
+            "object_id": "6529NM.2026.007.027"
+          },
+          {
+            "log_index": 342,
+            "object_id": "6529NM.2026.007.026"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x4916739c1cd5eacfae1fb4948848705042e2d97983b8622f6098e515a15d3379",
+        "transfer_count": 2
+      },
+      {
+        "block_number": 26520074,
+        "block_time": "2026-11-29T09:40:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 549,
+            "object_id": "6529NM.2026.007.152"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x44f715edb8dda1892fc7e3b894d71b7c8f285fa61ab6b3d5a23b6101b20db736",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520110,
+        "block_time": "2026-11-29T09:47:23Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 409,
+            "object_id": "6529NM.2026.007.045"
+          },
+          {
+            "log_index": 411,
+            "object_id": "6529NM.2026.007.046"
+          },
+          {
+            "log_index": 413,
+            "object_id": "6529NM.2026.007.048"
+          },
+          {
+            "log_index": 415,
+            "object_id": "6529NM.2026.007.047"
+          },
+          {
+            "log_index": 417,
+            "object_id": "6529NM.2026.007.049"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999",
+        "transfer_count": 5
+      },
+      {
+        "block_number": 26520121,
+        "block_time": "2026-11-29T09:49:35Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 102,
+            "object_id": "6529NM.2026.007.021"
+          },
+          {
+            "log_index": 104,
+            "object_id": "6529NM.2026.007.012"
+          },
+          {
+            "log_index": 106,
+            "object_id": "6529NM.2026.007.015"
+          },
+          {
+            "log_index": 108,
+            "object_id": "6529NM.2026.007.017"
+          },
+          {
+            "log_index": 110,
+            "object_id": "6529NM.2026.007.016"
+          },
+          {
+            "log_index": 112,
+            "object_id": "6529NM.2026.007.022"
+          },
+          {
+            "log_index": 114,
+            "object_id": "6529NM.2026.007.020"
+          },
+          {
+            "log_index": 116,
+            "object_id": "6529NM.2026.007.013"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x77f323ea1b8c4f4d6107cb71886c356227b8b8e4403f14cb5d6326ff9c6c3384",
+        "transfer_count": 8
+      },
+      {
+        "block_number": 26520129,
+        "block_time": "2026-11-29T09:51:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 171,
+            "object_id": "6529NM.2026.007.025"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xcb5bd6a6456d92edb06c410385ddc7e8ac43c00a92df60ebfe79a7de8e67ec8e",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520144,
+        "block_time": "2026-11-29T09:54:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 1045,
+            "object_id": "6529NM.2026.007.073"
+          },
+          {
+            "log_index": 1047,
+            "object_id": "6529NM.2026.007.074"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xce9b6a79222d03d603241e29439aa1d0d5098d74d81ec53f9e9d8a240123e89f",
+        "transfer_count": 2
+      },
+      {
+        "block_number": 26520155,
+        "block_time": "2026-11-29T09:56:23Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 938,
+            "object_id": "6529NM.2026.007.043"
+          },
+          {
+            "log_index": 940,
+            "object_id": "6529NM.2026.007.034"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x18480e9d3bb3b9bc62d207aa49814638a5f271586d85693e4ddb8bb77b8e7458",
+        "transfer_count": 2
+      },
+      {
+        "block_number": 26520164,
+        "block_time": "2026-11-29T09:58:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 307,
+            "object_id": "6529NM.2026.007.035"
+          },
+          {
+            "log_index": 309,
+            "object_id": "6529NM.2026.007.041"
+          },
+          {
+            "log_index": 311,
+            "object_id": "6529NM.2026.007.044"
+          },
+          {
+            "log_index": 313,
+            "object_id": "6529NM.2026.007.071"
+          },
+          {
+            "log_index": 315,
+            "object_id": "6529NM.2026.007.064"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x35b682bef3ddc433cdfa4a3cf7953f4cc6fc8f4085686ce3652da60c9052a8a2",
+        "transfer_count": 5
+      },
+      {
+        "block_number": 26520173,
+        "block_time": "2026-11-29T09:59:59Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 334,
+            "object_id": "6529NM.2026.007.014"
+          },
+          {
+            "log_index": 336,
+            "object_id": "6529NM.2026.007.024"
+          },
+          {
+            "log_index": 338,
+            "object_id": "6529NM.2026.007.023"
+          },
+          {
+            "log_index": 340,
+            "object_id": "6529NM.2026.007.019"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba",
+        "transfer_count": 4
+      },
+      {
+        "block_number": 26520191,
+        "block_time": "2026-11-29T10:03:35Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 529,
+            "object_id": "6529NM.2026.007.058"
+          },
+          {
+            "log_index": 530,
+            "object_id": "6529NM.2026.007.057"
+          },
+          {
+            "log_index": 531,
+            "object_id": "6529NM.2026.007.056"
+          },
+          {
+            "log_index": 532,
+            "object_id": "6529NM.2026.007.055"
+          },
+          {
+            "log_index": 533,
+            "object_id": "6529NM.2026.007.059"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x0c53230f853c41ae10cf8d059dd3608da56c2553639d8e17881b2abceddc3ac7",
+        "transfer_count": 5
+      },
+      {
+        "block_number": 26520201,
+        "block_time": "2026-11-29T10:05:47Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 926,
+            "object_id": "6529NM.2026.007.011"
+          },
+          {
+            "log_index": 928,
+            "object_id": "6529NM.2026.007.018"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xc2a92ad25249754b9a3a0fdec4557792c140254969925c79e9923a88aa3524b9",
+        "transfer_count": 2
+      },
+      {
+        "block_number": 26520217,
+        "block_time": "2026-11-29T10:08:59Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 349,
+            "object_id": "6529NM.2026.007.083"
+          },
+          {
+            "log_index": 351,
+            "object_id": "6529NM.2026.007.084"
+          },
+          {
+            "log_index": 353,
+            "object_id": "6529NM.2026.007.085"
+          },
+          {
+            "log_index": 355,
+            "object_id": "6529NM.2026.007.086"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xf9ac767e6a5af2803a7a56ae33f825b2b5bb7ca565243c2c7b2840360cfc8d56",
+        "transfer_count": 4
+      },
+      {
+        "block_number": 26520232,
+        "block_time": "2026-11-29T10:12:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 255,
+            "object_id": "6529NM.2026.007.087"
+          },
+          {
+            "log_index": 257,
+            "object_id": "6529NM.2026.007.067"
+          },
+          {
+            "log_index": 259,
+            "object_id": "6529NM.2026.007.090"
+          },
+          {
+            "log_index": 261,
+            "object_id": "6529NM.2026.007.089"
+          },
+          {
+            "log_index": 263,
+            "object_id": "6529NM.2026.007.092"
+          },
+          {
+            "log_index": 265,
+            "object_id": "6529NM.2026.007.070"
+          },
+          {
+            "log_index": 267,
+            "object_id": "6529NM.2026.007.068"
+          },
+          {
+            "log_index": 269,
+            "object_id": "6529NM.2026.007.091"
+          },
+          {
+            "log_index": 271,
+            "object_id": "6529NM.2026.007.069"
+          },
+          {
+            "log_index": 273,
+            "object_id": "6529NM.2026.007.088"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4",
+        "transfer_count": 10
+      },
+      {
+        "block_number": 26520247,
+        "block_time": "2026-11-29T10:15:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 21,
+            "object_id": "6529NM.2026.007.052"
+          },
+          {
+            "log_index": 23,
+            "object_id": "6529NM.2026.007.050"
+          },
+          {
+            "log_index": 25,
+            "object_id": "6529NM.2026.007.053"
+          },
+          {
+            "log_index": 27,
+            "object_id": "6529NM.2026.007.051"
+          },
+          {
+            "log_index": 29,
+            "object_id": "6529NM.2026.007.054"
+          },
+          {
+            "log_index": 31,
+            "object_id": "6529NM.2026.007.001"
+          },
+          {
+            "log_index": 33,
+            "object_id": "6529NM.2026.007.002"
+          },
+          {
+            "log_index": 35,
+            "object_id": "6529NM.2026.007.003"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xbda9603c06315bced52e30f4f2d28f3899f678e8a9f87daeeb463c469be8b03b",
+        "transfer_count": 8
+      },
+      {
+        "block_number": 26520257,
+        "block_time": "2026-11-29T10:17:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 175,
+            "object_id": "6529NM.2026.007.141"
+          },
+          {
+            "log_index": 176,
+            "object_id": "6529NM.2026.007.142"
+          },
+          {
+            "log_index": 177,
+            "object_id": "6529NM.2026.007.149"
+          },
+          {
+            "log_index": 178,
+            "object_id": "6529NM.2026.007.151"
+          },
+          {
+            "log_index": 180,
+            "object_id": "6529NM.2026.007.094"
+          },
+          {
+            "log_index": 181,
+            "object_id": "6529NM.2026.007.154"
+          },
+          {
+            "log_index": 182,
+            "object_id": "6529NM.2026.007.153"
+          },
+          {
+            "log_index": 183,
+            "object_id": "6529NM.2026.007.140"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a",
+        "transfer_count": 8
+      },
+      {
+        "block_number": 26520378,
+        "block_time": "2026-11-29T10:41:23Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 347,
+            "object_id": "6529NM.2026.007.122"
+          },
+          {
+            "log_index": 348,
+            "object_id": "6529NM.2026.007.115"
+          },
+          {
+            "log_index": 349,
+            "object_id": "6529NM.2026.007.118"
+          },
+          {
+            "log_index": 350,
+            "object_id": "6529NM.2026.007.134"
+          },
+          {
+            "log_index": 351,
+            "object_id": "6529NM.2026.007.119"
+          },
+          {
+            "log_index": 352,
+            "object_id": "6529NM.2026.007.129"
+          },
+          {
+            "log_index": 353,
+            "object_id": "6529NM.2026.007.128"
+          },
+          {
+            "log_index": 354,
+            "object_id": "6529NM.2026.007.113"
+          },
+          {
+            "log_index": 355,
+            "object_id": "6529NM.2026.007.132"
+          },
+          {
+            "log_index": 356,
+            "object_id": "6529NM.2026.007.133"
+          },
+          {
+            "log_index": 357,
+            "object_id": "6529NM.2026.007.120"
+          },
+          {
+            "log_index": 358,
+            "object_id": "6529NM.2026.007.130"
+          },
+          {
+            "log_index": 359,
+            "object_id": "6529NM.2026.007.123"
+          },
+          {
+            "log_index": 360,
+            "object_id": "6529NM.2026.007.135"
+          },
+          {
+            "log_index": 361,
+            "object_id": "6529NM.2026.007.126"
+          },
+          {
+            "log_index": 362,
+            "object_id": "6529NM.2026.007.127"
+          },
+          {
+            "log_index": 363,
+            "object_id": "6529NM.2026.007.121"
+          },
+          {
+            "log_index": 364,
+            "object_id": "6529NM.2026.007.116"
+          },
+          {
+            "log_index": 365,
+            "object_id": "6529NM.2026.007.111"
+          },
+          {
+            "log_index": 366,
+            "object_id": "6529NM.2026.007.117"
+          },
+          {
+            "log_index": 367,
+            "object_id": "6529NM.2026.007.131"
+          },
+          {
+            "log_index": 368,
+            "object_id": "6529NM.2026.007.114"
+          },
+          {
+            "log_index": 369,
+            "object_id": "6529NM.2026.007.125"
+          },
+          {
+            "log_index": 370,
+            "object_id": "6529NM.2026.007.112"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+        "transfer_count": 24
+      },
+      {
+        "block_number": 26520384,
+        "block_time": "2026-11-29T10:42:35Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 580,
+            "object_id": "6529NM.2026.007.110"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x7dd16eb744a512d35d8e4e94d702b2c99f5849f0b764d0a6e6e4e6875d2cb993",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520387,
+        "block_time": "2026-11-29T10:43:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 53,
+            "object_id": "6529NM.2026.007.157"
+          },
+          {
+            "log_index": 54,
+            "object_id": "6529NM.2026.007.155"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xa2bee70f59c03680263857d0d8de0daa422d9d3652b79441fa05e656be428d85",
+        "transfer_count": 2
+      },
+      {
+        "block_number": 26520392,
+        "block_time": "2026-11-29T10:44:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 461,
+            "object_id": "6529NM.2026.007.005"
+          },
+          {
+            "log_index": 462,
+            "object_id": "6529NM.2026.007.007"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x101003e333d31f48065fabd6bf2413356ebaa4e0c1fe36a8be07f6bd8404f55e",
+        "transfer_count": 2
+      },
+      {
+        "block_number": 26520395,
+        "block_time": "2026-11-29T10:44:47Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 169,
+            "object_id": "6529NM.2026.007.095"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x44dafdcf39a8304b157a0f81d417e713ef59905d59ec2c5fd19119ad13690e7f",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520399,
+        "block_time": "2026-11-29T10:45:35Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 387,
+            "object_id": "6529NM.2026.007.032"
+          },
+          {
+            "log_index": 389,
+            "object_id": "6529NM.2026.007.030"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xa9c63a81dd2bc90683daa0ccbac340dc7d96ce7f4aa58e06382fd72c470ca89c",
+        "transfer_count": 2
+      },
+      {
+        "block_number": 26520406,
+        "block_time": "2026-11-29T10:46:59Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 253,
+            "object_id": "6529NM.2026.007.148"
+          },
+          {
+            "log_index": 254,
+            "object_id": "6529NM.2026.007.144"
+          },
+          {
+            "log_index": 255,
+            "object_id": "6529NM.2026.007.147"
+          },
+          {
+            "log_index": 256,
+            "object_id": "6529NM.2026.007.146"
+          },
+          {
+            "log_index": 257,
+            "object_id": "6529NM.2026.007.145"
+          },
+          {
+            "log_index": 258,
+            "object_id": "6529NM.2026.007.143"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x883893cc5e7c5c1bae1902099d27109c92b65091bf0eaafb1682b2939b103dca",
+        "transfer_count": 6
+      },
+      {
+        "block_number": 26520415,
+        "block_time": "2026-11-29T10:48:47Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 533,
+            "object_id": "6529NM.2026.007.124"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x3dd3551454e8c1417f8933d49112bac2230e5dad52d0ca0dc91f0c143fd4cd3d",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520421,
+        "block_time": "2026-11-29T10:49:59Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 136,
+            "object_id": "6529NM.2026.007.063"
+          },
+          {
+            "log_index": 138,
+            "object_id": "6529NM.2026.007.061"
+          },
+          {
+            "log_index": 140,
+            "object_id": "6529NM.2026.007.062"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xee0c13b71b21fd613a9c6579c37043add9320eab0f1c1a0d075d8c289f931075",
+        "transfer_count": 3
+      },
+      {
+        "block_number": 26520428,
+        "block_time": "2026-11-29T10:51:23Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 214,
+            "object_id": "6529NM.2026.007.103"
+          },
+          {
+            "log_index": 216,
+            "object_id": "6529NM.2026.007.033"
+          },
+          {
+            "log_index": 217,
+            "object_id": "6529NM.2026.007.139"
+          },
+          {
+            "log_index": 219,
+            "object_id": "6529NM.2026.007.028"
+          },
+          {
+            "log_index": 221,
+            "object_id": "6529NM.2026.007.036"
+          },
+          {
+            "log_index": 222,
+            "object_id": "6529NM.2026.007.156"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x519f77762719ec61cd7738a517f2eae9efe4fccaf224ae3b0b3154f2870b1e3f",
+        "transfer_count": 6
+      },
+      {
+        "block_number": 26520439,
+        "block_time": "2026-11-29T10:53:35Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 528,
+            "object_id": "6529NM.2026.007.102"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x14b095f3eedddf71061a3b9eeb642a49147b2ec34677425c0230ed768aacfd25",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520441,
+        "block_time": "2026-11-29T10:53:59Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 51,
+            "object_id": "6529NM.2026.007.101"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x798a592992fb7dbbfbaf7610c18fecc18bbc8e81bcd9b64ed478f92d932b9113",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520444,
+        "block_time": "2026-11-29T10:54:35Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 49,
+            "object_id": "6529NM.2026.007.100"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x2051f9123040e022e80cc8c2868e566b9d3fe996ed6579956dff674967b6bfe2",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520446,
+        "block_time": "2026-11-29T10:54:59Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 73,
+            "object_id": "6529NM.2026.007.099"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xd83d518a5a720e3d82be7bb6568caca16af3254e4162ba65ff8c33bd9c189269",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520449,
+        "block_time": "2026-11-29T10:55:35Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 518,
+            "object_id": "6529NM.2026.007.098"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xc205175534d75827288490007d55f10ba929b4b2735f1a0b7ec38ad95b362e0b",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520453,
+        "block_time": "2026-11-29T10:56:23Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 751,
+            "object_id": "6529NM.2026.007.072"
+          },
+          {
+            "log_index": 753,
+            "object_id": "6529NM.2026.007.009"
+          },
+          {
+            "log_index": 755,
+            "object_id": "6529NM.2026.007.066"
+          },
+          {
+            "log_index": 756,
+            "object_id": "6529NM.2026.007.006"
+          },
+          {
+            "log_index": 758,
+            "object_id": "6529NM.2026.007.080"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327",
+        "transfer_count": 5
+      },
+      {
+        "block_number": 26520458,
+        "block_time": "2026-11-29T10:57:23Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 418,
+            "object_id": "6529NM.2026.007.040"
+          },
+          {
+            "log_index": 419,
+            "object_id": "6529NM.2026.007.138"
+          },
+          {
+            "log_index": 421,
+            "object_id": "6529NM.2026.007.029"
+          },
+          {
+            "log_index": 423,
+            "object_id": "6529NM.2026.007.004"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x8b9269a6eb489e36a2916694ea7babd71b3304fbef6d3796c058757c4108317a",
+        "transfer_count": 4
+      },
+      {
+        "block_number": 26520468,
+        "block_time": "2026-11-29T10:59:23Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 166,
+            "object_id": "6529NM.2026.007.107"
+          },
+          {
+            "log_index": 167,
+            "object_id": "6529NM.2026.007.137"
+          },
+          {
+            "log_index": 169,
+            "object_id": "6529NM.2026.007.079"
+          },
+          {
+            "log_index": 170,
+            "object_id": "6529NM.2026.007.082"
+          },
+          {
+            "log_index": 171,
+            "object_id": "6529NM.2026.007.150"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x105f201b19c8a28eea2d4b1fef7fc01f886fee89dda50b1fdb5b0767c493fd75",
+        "transfer_count": 5
+      },
+      {
+        "block_number": 26520475,
+        "block_time": "2026-11-29T11:00:47Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 1013,
+            "object_id": "6529NM.2026.007.159"
+          },
+          {
+            "log_index": 1014,
+            "object_id": "6529NM.2026.007.158"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x4802412bb4891a28fbc0185875beda765ad7e1624a0ea0f9f4723f243fccaebc",
+        "transfer_count": 2
+      },
+      {
+        "block_number": 26520480,
+        "block_time": "2026-11-29T11:01:47Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 1132,
+            "object_id": "6529NM.2026.007.078"
+          },
+          {
+            "log_index": 1134,
+            "object_id": "6529NM.2026.007.039"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xdd376a7a52d44a92e8b310c5a880a6f8e7a64f28e52f4079cac0130ba7c3d7fa",
+        "transfer_count": 2
+      },
+      {
+        "block_number": 26520484,
+        "block_time": "2026-11-29T11:02:35Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 854,
+            "object_id": "6529NM.2026.007.097"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x0722fbe09c55ce5da152e050b4f6bb18cd1304678b1e388537cc24914904f405",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520487,
+        "block_time": "2026-11-29T11:03:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 1012,
+            "object_id": "6529NM.2026.007.160"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x32c34e13f2962f7498df33e73d9a166a0248e07f58c40414e6610318a49ba2a0",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520490,
+        "block_time": "2026-11-29T11:03:47Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 801,
+            "object_id": "6529NM.2026.007.109"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xdc97a44b641d0e2d92c36ba921bc1c8a90e223ceb9a575afa7ea3f48f5acef62",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520496,
+        "block_time": "2026-11-29T11:04:59Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 464,
+            "object_id": "6529NM.2026.007.010"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xfaf43afe9930be8513298c25fbca8536e7e00f9a1e6f8f785ec92b6c85cc8dd3",
+        "transfer_count": 1
+      },
+      {
+        "block_number": 26520500,
+        "block_time": "2026-11-29T11:05:47Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 523,
+            "object_id": "6529NM.2026.007.042"
+          },
+          {
+            "log_index": 524,
+            "object_id": "6529NM.2026.007.108"
+          },
+          {
+            "log_index": 526,
+            "object_id": "6529NM.2026.007.037"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x5d4e7fc6e7294d6864f59004eb818b55f75d74f27c12c026afeec06cb2f0262e",
+        "transfer_count": 3
+      },
+      {
+        "block_number": 26520508,
+        "block_time": "2026-11-29T11:07:23Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 187,
+            "object_id": "6529NM.2026.007.093"
+          },
+          {
+            "log_index": 188,
+            "object_id": "6529NM.2026.007.136"
+          },
+          {
+            "log_index": 190,
+            "object_id": "6529NM.2026.007.081"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x576e380f3f2c3c112a969ba09c9e136071a0b01e99b85ccef32d85d3178702c1",
+        "transfer_count": 3
+      },
+      {
+        "block_number": 26520519,
+        "block_time": "2026-11-29T11:09:35Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 156,
+            "object_id": "6529NM.2026.007.008"
+          },
+          {
+            "log_index": 158,
+            "object_id": "6529NM.2026.007.105"
+          },
+          {
+            "log_index": 160,
+            "object_id": "6529NM.2026.007.104"
+          },
+          {
+            "log_index": 162,
+            "object_id": "6529NM.2026.007.060"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x99435f01e63151edd7bc202e293be0ffc83bdd3fdef37f8c990586cbe59709e3",
+        "transfer_count": 4
+      },
+      {
+        "block_number": 26520524,
+        "block_time": "2026-11-29T11:10:35Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "logs": [
+          {
+            "log_index": 591,
+            "object_id": "6529NM.2026.007.065"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xf5e83afb960edd6ef1b312f5c0d1d7436160851e81e69aa18efd50773ed14a3e",
+        "transfer_count": 1
+      }
+    ],
+    "donor_authority_declaration": {
+      "authentication": "The adopted proposal, the donor's statement in the Museum Wave (serial 1623999) and the delivery of every scheduled token from the donor address corroborate one another.",
+      "limitations": [
+        "Token custody is separate from copyright, which stays with each work's rights holder.",
+        "Title passes by the donor's signed Deed of Gift, 6529NM.2026.007.TITLE-01, bound to each delivery transfer in accession certificate 6529NM-ACC-2026-007.",
+        "Earlier owners of each token, before the donor, are not traced."
+      ],
+      "source_type": "user_supplied_donor_and_authority_fact",
+      "statement": "punk6529 offered the 160 tokens listed in proposal 1623969 as one unrestricted gift, credited \"Gift of punk6529, 2026\", and delivered them from the donor's address to the Museum's in forty-eight transactions on 29 November 2026."
+    },
+    "donor_public_credit": "Gift of punk6529, 2026",
+    "effective_at": "2026-11-29T13:30:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Result of the vote and the five parts of the proposal, read from the public Wave record on 29 November 2026",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "sha256": "sha256:a8984de7256dcbad42f6a1c19ee7b7624608a14a68b50da0f709b8470cb696d7",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-wave/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Delivery receipts for all 160 tokens, and the Museum's holdings at block 26,521,091",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Deed of Gift signed by punk6529, with the check of its signature",
+        "observed_at": "2026-11-29T14:01:59Z",
+        "sha256": "sha256:b7c4046433f0b07db0d886481d8fa53eb7f887fbed7bab7e3f4b555d58f34338",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json"
+      }
+    ],
+    "formal_acceptance_date": "2026-11-29T13:30:00.000Z",
+    "governing_basis": [
+      {
+        "basis_type": "wave_governance_decision",
+        "decision_id": "6529NM-WAVE-OBS-2026-11-29-004",
+        "drop_id": "0092c0c3-8e89-467d-b890-5995423b5aac",
+        "effect_basis": "direct_wave_observation",
+        "governance_effect": "adopted",
+        "governance_effect_basis": "The Wave API records the exact proposal as WINNER, decided at 2026-11-06T11:21:57.560Z.",
+        "governance_record_ref": "6529NM-WAVE-OBS-2026-11-29-004",
+        "live_api_field": "drop_type",
+        "live_api_observed_at": "2026-11-29T13:24:43.051Z",
+        "live_api_status": "WINNER",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "observed_wave_status": "WINNER",
+        "source_uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac",
+        "title": "Proposed gift: The Assembly Collection",
+        "wave_serial": 1623969
+      }
+    ],
+    "institutional_decision_authority": {
+      "authority_basis": "user_authorized_institutional_decision",
+      "decision_status": "formally_accepted",
+      "documentation_qa_status": "pending_independent_review",
+      "effective_at": "2026-11-29T13:30:00.000Z",
+      "publication_semantics": "The Museum formally accepts the gift through this record. Accession certificate 6529NM-ACC-2026-007 binds the donor's signed Deed of Gift, 6529NM.2026.007.TITLE-01, to each delivery transfer."
+    },
+    "non_claims": [
+      "Copyright stays with each work's holder.",
+      "Open: object, rights, technical, preservation and display records.",
+      "The Museum gives no valuation of the gift."
+    ],
+    "observed_at": "2026-11-29T14:15:00.000Z",
+    "outcome": "formally_accepted_gift_and_accession_authorization",
+    "payload_sha256": "sha256:46d0dc730424f52cf046cb3379f0e281187179cde4fe0687d7d143335a09a39c",
+    "permanent_collection_intent": "The Museum accepts the 160 scheduled tokens for the permanent Collection as one gift, to be catalogued, displayed, studied and preserved as individual works within the Assembly Collection.",
+    "record_id": "6529NM.2026.007.GAA-01",
+    "record_status": "review_pending",
+    "record_type": "GIFT_ACCEPTANCE_AUTHORIZATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-PG-2026-004",
+      "6529NM-WAVE-OBS-2026-11-29-004",
+      "6529NM-GOV-1623969",
+      "6529NM-ACC-2026-007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x7510665c925fc6035d6639597770cd6604376c7ab589e876ae5a40dc88d2778c",
+    "source": {
+      "source_record_ids": [
+        "6529NM-PG-2026-004",
+        "6529NM-WAVE-OBS-2026-11-29-004",
+        "6529NM-GOV-1623969"
+      ]
+    },
+    "subject_id": "6529NM.2026.007",
+    "visibility": "public"
+  }
+}
