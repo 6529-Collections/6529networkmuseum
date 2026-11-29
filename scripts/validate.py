@@ -870,6 +870,19 @@ def validate_title_binding_amendment(payload: dict[str, Any], repository_root: P
         matches = (statement in value) if entry.get("pointer") is None and isinstance(value, str) else value == statement
         if not isinstance(statement, str) or not matches:
             issues.append(f"{label} preserved statement no longer matches {entry.get('path')}; the historical text must stay as written")
+    for entry in payload.get("revised_public_statements", []) if isinstance(payload.get("revised_public_statements"), list) else []:
+        if not isinstance(entry, dict):
+            continue
+        page = repository_file(repository_root, entry.get("path"), frozenset({"records"}))
+        if page is None or "/public/" not in str(entry.get("path")):
+            issues.append(f"{label} revised public statement path is not a visitor page: {entry.get('path')!r}")
+            continue
+        text = page.read_text(encoding="utf-8")
+        if not isinstance(entry.get("current_statement"), str) or entry["current_statement"] not in text:
+            issues.append(f"{label} visitor page {entry.get('path')} must carry the current statement quoted in this amendment")
+        earlier = entry.get("statement")
+        if isinstance(earlier, str) and earlier in text:
+            issues.append(f"{label} visitor page {entry.get('path')} still carries the earlier statement this amendment revised")
     return issues
 
 

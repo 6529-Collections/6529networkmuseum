@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x47c5a2726674c8ff5c2efa9104fe85baee2c2fd08baeeb122348169470a69c05"
+      "digest": "0x46de095b695ac45dca4b8c0574cbb25a24ab8d54b45ac30cd6880071f7aa6cf0"
     },
-    "effectiveAt": 1795961897,
+    "effectiveAt": 1795965389,
     "recordType": "TITLE_BINDING_AMENDMENT",
     "schemaId": "0x0b26d494054c2bc7a20bc263d02e1739d31155057ebeac45a1ee7ce0bd9e83df",
     "signatureHash": {
@@ -26,11 +26,11 @@
       "role": "constructor"
     },
     "created_at": "2026-11-29T14:18:17Z",
-    "effective_at": "2026-11-29T14:18:17Z",
+    "effective_at": "2026-11-29T15:16:29Z",
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Deed of Gift, signed message bytes",
+        "label": "Deed of Gift: signed text",
         "notes": "Repository path evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signed-message.txt. Signer recovered from these bytes on 2026-11-29 with Foundry cast 1.7.1 (14:12:29Z) and scripts/eip191.py (14:12:46Z).",
         "observed_at": "2026-11-29T14:12:46Z",
         "sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
@@ -38,7 +38,7 @@
       },
       {
         "evidence_class": "B",
-        "label": "Deed of Gift signature, signer and cast verification",
+        "label": "Deed of Gift: signature, signer and verification",
         "notes": "Repository path evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json.",
         "observed_at": "2026-11-29T14:12:46Z",
         "sha256": "sha256:b7c4046433f0b07db0d886481d8fa53eb7f887fbed7bab7e3f4b555d58f34338",
@@ -46,7 +46,7 @@
       },
       {
         "evidence_class": "C",
-        "label": "Deed of Gift evidence manifest",
+        "label": "Deed of Gift: file list with checksums",
         "notes": "Repository path evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/manifest.json.",
         "observed_at": "2026-11-29T14:12:46Z",
         "sha256": "sha256:109f5827c8a3273077aa97464aa9a4eade2790039f610fd450c8de652e34ab16",
@@ -54,8 +54,8 @@
       },
       {
         "evidence_class": "D",
-        "label": "Etherscan verified signature page",
-        "notes": "Third-party publication by the signer. The page showed the same address, message and signature; its HTML was not retained.",
+        "label": "Etherscan: verified signature",
+        "notes": "Published by the signer. The page showed the same address, text and signature; its HTML was not kept.",
         "observed_at": "2026-11-29T14:09:05Z",
         "sha256": "not_available_local",
         "uri": "https://etherscan.io/verifySig/343925"
@@ -69,26 +69,26 @@
       }
     ],
     "non_claims": [
-      "The deed does not redate the title passage, which stays recorded at 2026-08-12T22:24:36.387Z.",
-      "The deed covers interests held by punk6529, 6529 Holdings LLC and its subsidiaries. It does not address interests that anyone else may claim.",
-      "The authority to sign for 6529 Holdings LLC and its subsidiaries is the signatory's statement in the deed. The Museum has not examined company records.",
-      "Token title and copyright are separate. The deed changes no rights record."
+      "Title passage stays dated 12 August 2026, 22:24 UTC.",
+      "The deed gives only the interests held by punk6529, 6529 Holdings LLC and its subsidiaries.",
+      "punk6529's authority to sign for 6529 Holdings LLC and its subsidiaries rests on his statement in the deed; the Museum has not examined the company's records.",
+      "Copyright stays as recorded in each work's rights statement."
     ],
     "observed_at": "2026-11-29T14:12:46Z",
-    "payload_sha256": "sha256:8f84fe8c83754592759cb3a1da3415f0c1dfd44ac08eea07955003805d35aa63",
+    "payload_sha256": "sha256:0d63a8598635b8e9c1745f1251d681129bb015f1855577a4ac36854affba0764",
     "preserved_statements": [],
     "prior_payload_sha256": "sha256:a7df53b94c9f375f58d6bd870effbe4bd6f0b418d37d3479074e81fdbc49cdc8",
     "record_effect": [
-      "The title bindings of the 5 works stay executed. Their transfers, bound_at times and original instrument hashes are unchanged.",
-      "Each binding is now also supported by the Deed of Gift, SHA-256 0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038.",
-      "6529NM-ACC-2026-002 and the 5 object records are not changed. Their earlier title-basis statements stay as written; the current wording is given in this amendment.",
-      "Accession date, custody, rights, condition and display records are unchanged.",
-      "This amendment awaits independent review."
+      "The deed of gift (SHA-256 0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038) is added to the title record of each of the five works.",
+      "Each work keeps its recorded transfer, time of title passage and original title declaration.",
+      "The accession certificate 6529NM-ACC-2026-002 and the five object records keep their original wording; the wording that now applies is quoted beside each original in this record.",
+      "The visitor pages listed in this record now give the account that is true today; their earlier wording is quoted here.",
+      "Accession date, custody, rights, condition and display records are unchanged."
     ],
     "record_id": "6529NM.2026.002.TITLE-AMD-01",
     "record_status": "review_pending",
     "record_type": "TITLE_BINDING_AMENDMENT",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM.2026.002",
       "6529NM-ACC-2026-002",
@@ -96,88 +96,120 @@
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
+    "revised_public_statements": [
+      {
+        "current_statement": "When the gift was accepted on 12 August 2026, the Museum's title rested on\npunk6529's offer of a full gift and the Museum maintainer's instruction to\naccession it; the five delivery receipts on Ethereum record the transfers.\nOn 29 November 2026 punk6529 signed a deed of gift for the five photographs,\nfrom the address that sent them. The gift passed the tokens and punk6529's\ntransferable interest in them. The photographs remain All Rights Reserved;\ncopyright stays with the holders credited on each.",
+        "path": "records/accessions/6529NM.2026.002/public/gift-acceptance-authorization.md",
+        "statement": "The title basis is the donor's full-gift offer together with the Museum\nmaintainer's completion instruction, corroborated by the five on-chain delivery\nreceipts. The public record does not cite a separate private instrument. The\nphotographs remain All Rights Reserved; the gift transfers the tokenized\nobjects and the donor's transferable interest, not copyright."
+      },
+      {
+        "current_statement": "**Provenance:** Gift of punk6529, 2026; deed of gift signed 29 November 2026",
+        "path": "records/accessions/6529NM.2026.002/public/6529NM.2026.002.01.md",
+        "statement": null
+      },
+      {
+        "current_statement": "**Provenance:** Gift of punk6529, 2026; deed of gift signed 29 November 2026",
+        "path": "records/accessions/6529NM.2026.002/public/6529NM.2026.002.02.md",
+        "statement": null
+      },
+      {
+        "current_statement": "**Provenance:** Gift of punk6529, 2026; deed of gift signed 29 November 2026",
+        "path": "records/accessions/6529NM.2026.002/public/6529NM.2026.002.03.md",
+        "statement": null
+      },
+      {
+        "current_statement": "**Provenance:** Gift of punk6529, 2026; deed of gift signed 29 November 2026",
+        "path": "records/accessions/6529NM.2026.002/public/6529NM.2026.002.04.md",
+        "statement": null
+      },
+      {
+        "current_statement": "**Provenance:** Gift of punk6529, 2026; deed of gift signed 29 November 2026",
+        "path": "records/accessions/6529NM.2026.002/public/6529NM.2026.002.05.md",
+        "statement": null
+      }
+    ],
     "schema_id": "0x0b26d494054c2bc7a20bc263d02e1739d31155057ebeac45a1ee7ce0bd9e83df",
     "subject_id": "6529NM.2026.002",
     "superseded_statements": [
       {
-        "current_statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "current_statement": "punk6529 offered the token as a full gift and the Museum's maintainer instructed that it be accessioned; the transfer receipt for this token records its delivery. Together they pass punk6529's transferable interest in the token to the Museum. On 29 November 2026 punk6529 signed a deed of gift for the work (6529NM-DEED-2026-11-29-01), from the address that sent it.",
         "path": "records/accessions/6529NM.2026.002/accession-certificate.json",
         "pointer": "/title_bindings/0/basis",
         "record_id": "6529NM-ACC-2026-002",
         "statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object."
       },
       {
-        "current_statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "current_statement": "punk6529 offered the token as a full gift and the Museum's maintainer instructed that it be accessioned; the transfer receipt for this token records its delivery. Together they pass punk6529's transferable interest in the token to the Museum. On 29 November 2026 punk6529 signed a deed of gift for the work (6529NM-DEED-2026-11-29-01), from the address that sent it.",
         "path": "records/accessions/6529NM.2026.002/accession-certificate.json",
         "pointer": "/title_bindings/1/basis",
         "record_id": "6529NM-ACC-2026-002",
         "statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object."
       },
       {
-        "current_statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "current_statement": "punk6529 offered the token as a full gift and the Museum's maintainer instructed that it be accessioned; the transfer receipt for this token records its delivery. Together they pass punk6529's transferable interest in the token to the Museum. On 29 November 2026 punk6529 signed a deed of gift for the work (6529NM-DEED-2026-11-29-01), from the address that sent it.",
         "path": "records/accessions/6529NM.2026.002/accession-certificate.json",
         "pointer": "/title_bindings/2/basis",
         "record_id": "6529NM-ACC-2026-002",
         "statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object."
       },
       {
-        "current_statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "current_statement": "punk6529 offered the token as a full gift and the Museum's maintainer instructed that it be accessioned; the transfer receipt for this token records its delivery. Together they pass punk6529's transferable interest in the token to the Museum. On 29 November 2026 punk6529 signed a deed of gift for the work (6529NM-DEED-2026-11-29-01), from the address that sent it.",
         "path": "records/accessions/6529NM.2026.002/accession-certificate.json",
         "pointer": "/title_bindings/3/basis",
         "record_id": "6529NM-ACC-2026-002",
         "statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object."
       },
       {
-        "current_statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "current_statement": "punk6529 offered the token as a full gift and the Museum's maintainer instructed that it be accessioned; the transfer receipt for this token records its delivery. Together they pass punk6529's transferable interest in the token to the Museum. On 29 November 2026 punk6529 signed a deed of gift for the work (6529NM-DEED-2026-11-29-01), from the address that sent it.",
         "path": "records/accessions/6529NM.2026.002/accession-certificate.json",
         "pointer": "/title_bindings/4/basis",
         "record_id": "6529NM-ACC-2026-002",
         "statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object."
       },
       {
-        "current_statement": "Donor full-gift offer plus Museum maintainer completion instruction, and the donor's Deed of Gift signed on 29 November 2026 (6529NM-DEED-2026-11-29-01).",
+        "current_statement": "punk6529's offer of a full gift, the Museum maintainer's instruction to accession it, and punk6529's deed of gift of 29 November 2026 (6529NM-DEED-2026-11-29-01).",
         "path": "records/accessions/6529NM.2026.002/accession-certificate.json",
         "pointer": "/source/title_basis",
         "record_id": "6529NM-ACC-2026-002",
         "statement": "Donor full-gift offer plus Museum maintainer completion instruction."
       },
       {
-        "current_statement": "pass_based_on_full_gift_institutional_title_declaration_and_donor_deed_of_gift",
+        "current_statement": "Passed: full gift, title declaration and deed of gift",
         "path": "records/accessions/6529NM.2026.002/accession-certificate.json",
         "pointer": "/review_outcomes/title",
         "record_id": "6529NM-ACC-2026-002",
         "statement": "pass_based_on_full_gift_and_institutional_title_declaration"
       },
       {
-        "current_statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "current_statement": "punk6529 offered the token as a full gift and the Museum's maintainer instructed that it be accessioned; the transfer receipt for this token records its delivery. Together they pass punk6529's transferable interest in the token to the Museum. On 29 November 2026 punk6529 signed a deed of gift for the work (6529NM-DEED-2026-11-29-01), from the address that sent it.",
         "path": "records/accessions/6529NM.2026.002/objects/6529NM.2026.002.01.json",
         "pointer": "/title_binding/basis",
         "record_id": "6529NM.2026.002.01",
         "statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object."
       },
       {
-        "current_statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "current_statement": "punk6529 offered the token as a full gift and the Museum's maintainer instructed that it be accessioned; the transfer receipt for this token records its delivery. Together they pass punk6529's transferable interest in the token to the Museum. On 29 November 2026 punk6529 signed a deed of gift for the work (6529NM-DEED-2026-11-29-01), from the address that sent it.",
         "path": "records/accessions/6529NM.2026.002/objects/6529NM.2026.002.02.json",
         "pointer": "/title_binding/basis",
         "record_id": "6529NM.2026.002.02",
         "statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object."
       },
       {
-        "current_statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "current_statement": "punk6529 offered the token as a full gift and the Museum's maintainer instructed that it be accessioned; the transfer receipt for this token records its delivery. Together they pass punk6529's transferable interest in the token to the Museum. On 29 November 2026 punk6529 signed a deed of gift for the work (6529NM-DEED-2026-11-29-01), from the address that sent it.",
         "path": "records/accessions/6529NM.2026.002/objects/6529NM.2026.002.03.json",
         "pointer": "/title_binding/basis",
         "record_id": "6529NM.2026.002.03",
         "statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object."
       },
       {
-        "current_statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "current_statement": "punk6529 offered the token as a full gift and the Museum's maintainer instructed that it be accessioned; the transfer receipt for this token records its delivery. Together they pass punk6529's transferable interest in the token to the Museum. On 29 November 2026 punk6529 signed a deed of gift for the work (6529NM-DEED-2026-11-29-01), from the address that sent it.",
         "path": "records/accessions/6529NM.2026.002/objects/6529NM.2026.002.04.json",
         "pointer": "/title_binding/basis",
         "record_id": "6529NM.2026.002.04",
         "statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object."
       },
       {
-        "current_statement": "The donor's full-gift offer and the Museum maintainer's completion instruction, corroborated by the exact transfer receipt for this token, bind the donor's transferable token interest to this accession object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "current_statement": "punk6529 offered the token as a full gift and the Museum's maintainer instructed that it be accessioned; the transfer receipt for this token records its delivery. Together they pass punk6529's transferable interest in the token to the Museum. On 29 November 2026 punk6529 signed a deed of gift for the work (6529NM-DEED-2026-11-29-01), from the address that sent it.",
         "path": "records/accessions/6529NM.2026.002/objects/6529NM.2026.002.05.json",
         "pointer": "/title_binding/basis",
         "record_id": "6529NM.2026.002.05",
@@ -185,7 +217,7 @@
       }
     ],
     "supersedes": "6529NM-ACC-2026-002",
-    "supersession_reason": "On 29 November 2026 the donor signed a Deed of Gift from the address that transferred these works. The title bindings stay executed as recorded; their stated basis now also includes the deed.",
+    "supersession_reason": "On 29 November 2026 punk6529 signed a deed of gift from the address that sent these works to the Museum. The deed is added to each work's title record; the dates and transfers of the gift stay as recorded.",
     "title_bindings": [
       {
         "added_instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",

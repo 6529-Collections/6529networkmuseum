@@ -16,11 +16,11 @@ This is a post-accession diligence record. It supplements the original receipt, 
 
 ## Title and institutional authority
 
-The governing title instrument is the public [Title, Rights, and Accession Review](title-rights-and-accession-review.md), identified as `6529NM.2026.001.TITLE-01` and fixed at SHA-256 `aab01e90b585b7722b2b0e2af6df0e04290406523369a540c94dece09ff700d5`.
+At this review, on 2 August 2026, the Museum's title rested on its public [Title, Rights, and Accession Review](title-rights-and-accession-review.md) (`6529NM.2026.001.TITLE-01`, SHA-256 `aab01e90b585b7722b2b0e2af6df0e04290406523369a540c94dece09ff700d5`). On 29 November 2026 punk6529 signed a deed of gift for the seven works, from the address that sent them; the Museum's title now rests on both.
 
 The Museum's final determination is substantive and specific. Punk6529 made a full and intentional gift of the seven scheduled tokens and every donor-held interest transferable with them, without consideration or retained donor interest. The donor delivered those seven tokens in one successful Ethereum transaction. The Museum accepted the gift under its adopted Art Blocks preapproval and Donation Acceptance Policy, bound the transfer to each accessioned object, and completed accession. The declaration, completed delivery, formal acceptance, and public institutional title instrument are sufficient for the Museum's recorded gift mode.
 
-No donor-signed deed or separate private title annex is represented as existing. The Museum did not require one for this acceptance mode. The `restricted_registrar_annex` in the accession lot is an unused optional private-record stub. Its `instrument_status: not_recorded` means that no separate restricted annex was recorded; it does not describe `TITLE-01`, contradict the executed public title bindings, or create an uncompleted title gate.
+When this review was made, on 2 August 2026, no deed of gift signed by the donor was on record, and the Museum did not require one for this kind of gift. punk6529 signed one on 29 November 2026. The lot's optional private title annex is unused: no annex was recorded, and title does not depend on one.
 
 Token title and copyright remain separate. The gift transferred the tokens and the donor's transferable interests; it did not transfer Casey REAS's copyright. The Museum's reviewed exhibition, publication, documentation, preservation, adaptation, migration, accessibility, and research uses remain subject to each object's recorded CC BY-NC 4.0 conditions, legal exceptions or limitations, or later permission. Commercial copyright use is not approved.
 

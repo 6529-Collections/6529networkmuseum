@@ -89,13 +89,17 @@ amendment:
   instrument hash unchanged, and adds the new instrument's hash;
 - quotes each title-basis statement it replaces, in the certificate and in each
   object record, beside its current wording;
-- quotes earlier statements that the new instrument postdates, such as a
-  record that no donor-signed deed existed, and keeps them as written;
+- quotes earlier statements in records that the new instrument postdates,
+  such as a record that no donor-signed deed existed, and keeps them as
+  written;
+- corrects each visitor page that the new instrument makes untrue, so that
+  the page reads correctly today, and quotes the page's earlier wording;
 - cites the instrument's exact bytes retained under `evidence/`.
 
 For a signed message, validation recovers the signer from the retained bytes
 and requires it to equal the address each work was transferred from.
-Validation also fails if any quoted statement is changed in its record.
+Validation also fails if any quoted statement is changed in its record, or
+if a corrected visitor page no longer carries its current wording.
 
 ## Individual object record minimum
 

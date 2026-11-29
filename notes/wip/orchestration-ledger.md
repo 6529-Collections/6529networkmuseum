@@ -4255,3 +4255,23 @@ fails if a quoted historical statement changes. The amendments are
 Open: independent review of the three amendments. PR #71 (`.005`) cites this
 folder. PR #84 (`.007`) keeps a second copy in `evidence/deed-of-gift-2026-11-29/`
 under `6529NM.2026.007.TITLE-01`; it should cite this folder instead.
+
+### 2026-11-29 - deed of gift on the .001-.003 visitor pages
+
+The language review of #91 found two visitor pages that the deed made untrue:
+the .001 custody, title and compliance diligence page, which said no
+donor-signed deed existed, and the .002 gift acceptance page, which gave the
+title basis without the deed. Both now say what is true today, and the .003
+object entry gains provenance and record lines. The seven .001 and five .002
+object entries each gain a provenance line; the .001 line is added in the
+Casey manuscripts under `notes/wip/casey-curatorial-drafts/objects/` and
+rendered by `promote_casey_publications.py`.
+
+The three amendments (`record_version` 1.1.0) take the review's wording and
+quote each page's earlier wording in `revised_public_statements`; validation
+requires each page to carry its current wording. Statements in records stay as
+written. The .002 and .003 amendments join the publication inventory.
+
+Open: for .001-.003 the deed joins the institutional title declarations; PR #71
+describes the same deed as replacing the determination for .005. The two
+accounts should agree. The amendments still await independent review.
