@@ -70,6 +70,13 @@ class TransformTests(unittest.TestCase):
         self.assertEqual(media.public_widths(1280), [640, 1280])
         self.assertEqual(media.public_widths(1000), [640, 1000])
 
+    def test_alt_text_is_read_as_plain_text(self) -> None:
+        self.assertEqual(
+            media.plain_text("A print of *The Afronauts*, a [series](https://example.org) by `de Middel`"),
+            "A print of The Afronauts, a series by de Middel",
+        )
+        self.assertEqual(media.plain_text("file_name_kept and 3*4*5"), "file_name_kept and 3*4*5")
+
     def test_colour_and_alpha_are_normalized_to_srgb(self) -> None:
         transform = media.load_transform_module()
         with self.subTest("untagged grayscale"):

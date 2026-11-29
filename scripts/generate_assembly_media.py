@@ -584,6 +584,21 @@ ALT_LINE = re.compile(r"^\*\*Alt text:?\*\*:?\s*(?P<text>\S.*?)\s*$", re.MULTILI
 ALT_HEADING = re.compile(r"^#{2,3}\s+Alt text\s*$", re.MULTILINE | re.IGNORECASE)
 
 
+MARKDOWN_LINK = re.compile(r"\[([^\]]+)\]\([^)]+\)")
+MARKDOWN_EMPHASIS = re.compile(r"(?<![\w*`])(\*\*|\*|__|_|`)(?=\S)(.+?)(?<=\S)\1(?![\w*`])")
+
+
+def plain_text(value: str) -> str:
+    """Alt text is read aloud: drop Markdown links, emphasis and code marks."""
+
+    text = MARKDOWN_LINK.sub(r"\1", value.strip())
+    previous = None
+    while previous != text:
+        previous = text
+        text = MARKDOWN_EMPHASIS.sub(r"\2", text)
+    return " ".join(text.split())
+
+
 def object_entry_path(number: int) -> Path:
     return PUBLIC_ROOT / f"{object_id(number)}.md"
 
@@ -605,9 +620,7 @@ def alt_text(number: int) -> str:
     found = list(dict.fromkeys(found))
     if len(found) != 1:
         raise AssemblyMediaError(f"{display(path)} must give exactly one alt text, found {len(found)}")
-    value = found[0].strip()
-    if value.startswith(("*", "`")):
-        value = value.strip("*` ")
+    value = plain_text(found[0])
     if len(value) < 20:
         raise AssemblyMediaError(f"alt text is too short in {display(path)}")
     return value
