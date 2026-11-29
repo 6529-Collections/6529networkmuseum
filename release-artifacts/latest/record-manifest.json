@@ -9284,8 +9284,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "tests/test_max_pain_media.py",
-      "sha256": "sha256:c9f981bc76424c2d366497853a6680142005d116075a2ad59d293e82753fed0d",
-      "size": 17325
+      "sha256": "sha256:9105a467e6a98098aba13b3948a958a6f3f949086f0bab44cd46f60442e1d9ac",
+      "size": 17353
     },
     {
       "byte_mode": "lf-normalized",
@@ -9409,9 +9409,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xfd0c9db7ede8bd1fce92f4ccb2d3f87a68f7e0e581e845100fdb281429500f12"
+    "digest": "0xedcbbbb70b4f2ec12e1bd3fda75eadcf54e20deac20b79044b802edb9b534504"
   },
-  "manifest_sha256": "sha256:47fbf128cef2033beb6db19e6aea4b7b35ae090b8168d4b38288f217090dd7de",
+  "manifest_sha256": "sha256:963858f2a49a05b2705f282b9e9ad80e35ec96a9a27e94a3ba6de7b1b6900dbe",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
