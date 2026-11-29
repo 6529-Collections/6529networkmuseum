@@ -1,0 +1,222 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xd921bb83a97be0bea6659de74477c838cd0189016c45496adc29cd4a17040e65"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x1ec3c335711e6d0b1869611fff3a93233cb86ba14c4d687c8128d57c1f4a4db1",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0136.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/stephan-gladieu",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b04-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0136",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Stephan Gladieu artist-practice study",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+        "observed_at": "2026-11-29T13:18:05Z",
+        "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Stephan Gladieu biography",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.stephangladieu.fr/bio/"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q109467063",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q109467063"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:206d1810c137b3fd6e8b9e68ccfd7fe83e7f99f0be266a38c4316b6cc5d95abb",
+    "preferred_label": "Stephan Gladieu",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0136"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Stephan Gladieu artist-practice study",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+            "observed_at": "2026-11-29T13:18:05Z",
+            "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Stephan Gladieu biography",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.stephangladieu.fr/bio/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q109467063",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q109467063"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+              "observed_at": "2026-11-29T13:18:05Z",
+              "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Stephan Gladieu biography",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://www.stephangladieu.fr/bio/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Stephan Gladieu",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+              "observed_at": "2026-11-29T13:18:05Z",
+              "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Stephan Gladieu",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q109467063",
+              "observed_at": "2026-11-29T13:45:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q109467063"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Stéphan Gladieu",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "portrait photography",
+          "documentary photography",
+          "collective identity"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Stephan Gladieu artist-practice study",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Stephan Gladieu biography",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.stephangladieu.fr/bio/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Stephan Gladieu, North Koreans portraits",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.stephangladieu.fr/article-08-fr/"
+          }
+        ],
+        "summary": "Stephan Gladieu is a self-taught French photographer who moved from reportage to posed portraits that present people as members of a collective. His North Korean portraits of 2017 and 2018 place workers and students in the sites where they work and study."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "stephan-gladieu",
+    "record_id": "6529NM-ART-0136",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0136",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0136",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Stephan Gladieu artist-practice study",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Pyongyang Sci-Tech Complex I",
+          "observed_at": "2026-11-29T13:18:05Z",
+          "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Stephan Gladieu biography",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://www.stephangladieu.fr/bio/"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q109467063",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q109467063"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0136",
+    "visibility": "public"
+  }
+}

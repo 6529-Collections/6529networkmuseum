@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc74725995251bedfffe5df262191fa7e32fa107996dea1ebe2ae3d81148e9207"
+      "digest": "0xd63e093fcce89e283fd7f76a76de8e92f7db3874f3f5640f842c531f799ab38f"
     },
-    "effectiveAt": 1786022370,
+    "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,14 +21,14 @@
   "payload": {
     "canonical_route": null,
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-task:assembly-artists-b04-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-06T13:19:30.726Z",
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
     "entity_id": "6529NM-AGT-0022",
-    "entity_status": "published",
+    "entity_status": "review_pending",
     "entity_type": "AGENT",
     "evidence_refs": [
       {
@@ -36,23 +36,47 @@
         "label": "Proposed gift object label",
         "observed_at": "2026-08-06T13:19:30.726Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Magnum Photos 75 #67",
+        "observed_at": "2026-11-29T13:17:54Z",
+        "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Magnum Photos, Lorenzo Meloni profile",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.magnumphotos.com/photographer/lorenzo-meloni/"
       }
     ],
-    "observed_at": "2026-08-06T13:19:30.726Z",
+    "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:5bceb2914a6f6d35313b2b1efa28602d87630c9df14b3f0cc515236865ca3330",
+    "payload_sha256": "sha256:43680e49a17bb105f086ba33f8a3aed1657b98b8741a635372b15ed41fc071bc",
     "preferred_label": "Lorenzo Meloni",
     "profile": {
       "agent_kind": "PERSON",
       "authority": {
         "authority_record_ids": [],
-        "authority_status": "source_label_only",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "B",
             "label": "Proposed gift object label",
             "observed_at": "2026-08-06T13:19:30.726Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Magnum Photos 75 #67",
+            "observed_at": "2026-11-29T13:17:54Z",
+            "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Magnum Photos, Lorenzo Meloni profile",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.magnumphotos.com/photographer/lorenzo-meloni/"
           }
         ]
       },
@@ -69,37 +93,42 @@
           "source_kind": "proposal",
           "value": "Lorenzo Meloni",
           "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Magnum Photos 75 #67",
+              "observed_at": "2026-11-29T13:17:54Z",
+              "uri": "https://arweave.net/W2gbMc65iyvb8ohDNR4Gffs_tvY472why2i3z7gx9fo"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Lorenzo Meloni",
+          "variant_role": "source_label"
         }
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "proposed work creator label"
+        "proposed work creator label",
+        "creator of a work in lot 6529NM.2026.007"
       ]
     },
     "public_slug": null,
     "record_id": "6529NM-AGT-0022",
-    "record_status": "reviewed",
+    "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
-      "6529NM-PG-2026-001"
+      "6529NM-PG-2026-001",
+      "6529NM.2026.007"
     ],
-    "review_status": "reviewed",
-    "reviewer": {
-      "id": "codex-reviewer:museum-publication-2026-08-23-independent",
-      "outcome": "approved",
-      "reviewed_at": "2026-08-23T15:10:17.867Z",
-      "reviewed_commit": "3eab50914a90c079fe0383624e760fc0a954e709",
-      "reviewed_manifest_keccak": "0xd3b728ca1bdbbf99602d626df93b6903bbacf624f2ef71e064412654e71cf313",
-      "reviewed_manifest_sha256": "sha256:f672c3503baa823cf4af5eac3bf0513b6b25de6e2674902273cb778f4e771080",
-      "reviewer_ids": [
-        "codex-reviewer:museum-publication-2026-08-23-independent"
-      ],
-      "role": "reviewer"
-    },
+    "review_status": "pending_independent_review",
+    "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-PG-2026-001"
+      "6529NM-PG-2026-001",
+      "6529NM.2026.007"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -110,8 +139,8 @@
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
         }
       ],
-      "observed_at": "2026-08-06T13:19:30.726Z",
-      "status_label": "published"
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
     },
     "subject_id": "6529NM-AGT-0022",
     "visibility": "public"

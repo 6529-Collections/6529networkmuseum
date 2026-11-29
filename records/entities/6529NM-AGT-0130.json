@@ -1,0 +1,226 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x16b984b15a73337f3bb539257473e06a1af4f65fc59052cd3a890011133efc9f"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xc9c543f72df9a5bcdd7f83aab9d16bbe246d7b3b49beb9e8b6c499c7df6a552f",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0130.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b04-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-AGT-0130",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Magnum Photos 75 #29",
+        "observed_at": "2026-11-29T13:17:56Z",
+        "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Ara Güler Museum biography",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://aragulermuzesi.com/tr/ara-guler"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Magnum Photos, Ara Güler, 1928-2018",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.magnumphotos.com/newsroom/ara-guler-1928-2018/"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Getty ULAN 500115259",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500115259"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q623586",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q623586"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:2db655ff07c991f9c99b945ff68989bac009a389daa2f4cef9320005076b0db9",
+    "preferred_label": "Ara Güler",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Magnum Photos 75 #29",
+            "observed_at": "2026-11-29T13:17:56Z",
+            "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Ara Güler Museum biography",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://aragulermuzesi.com/tr/ara-guler"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Magnum Photos, Ara Güler, 1928-2018",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.magnumphotos.com/newsroom/ara-guler-1928-2018/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500115259",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500115259"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q623586",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q623586"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Magnum Photos 75 #29",
+              "observed_at": "2026-11-29T13:17:56Z",
+              "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Ara Güler Museum biography",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://aragulermuzesi.com/tr/ara-guler"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Ara Güler",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Magnum Photos 75 #29",
+              "observed_at": "2026-11-29T13:17:56Z",
+              "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Ara Güler",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500115259",
+              "observed_at": "2026-11-29T13:45:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500115259"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Güler, Ara",
+          "variant_role": "alternate"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Victoria and Albert Museum, E.118-2002",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://collections.vam.ac.uk/item/O233943/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Guler, Ara",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer",
+        "creator of a work in lot 6529NM.2026.007"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0130",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Magnum Photos 75 #29",
+          "observed_at": "2026-11-29T13:17:56Z",
+          "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Ara Güler Museum biography",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://aragulermuzesi.com/tr/ara-guler"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Magnum Photos, Ara Güler, 1928-2018",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://www.magnumphotos.com/newsroom/ara-guler-1928-2018/"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Getty ULAN 500115259",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500115259"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q623586",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q623586"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0130",
+    "visibility": "public"
+  }
+}

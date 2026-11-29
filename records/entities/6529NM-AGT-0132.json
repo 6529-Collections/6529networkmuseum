@@ -1,0 +1,195 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xe0fc8e22f03e353458d9009eef58b6b731a1ac33d65f73ee6b13d869558213bb"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xdfd644d871c4fd9a017508a5d86812141162de6dbfb56fb1825d325dc197218d",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0132.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b04-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-AGT-0132",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Magnum Photos 75 #53",
+        "observed_at": "2026-11-29T13:17:56Z",
+        "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Magnum Photos, Bieke Depoorter profile",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.magnumphotos.com/photographer/bieke-depoorter/"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Getty ULAN 500698725",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500698725"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q26772601",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q26772601"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:2b3c88631d307cb5d67099df4f5ce46f04f5a5911121cae0497a3460032ad07c",
+    "preferred_label": "Bieke Depoorter",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Magnum Photos 75 #53",
+            "observed_at": "2026-11-29T13:17:56Z",
+            "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Magnum Photos, Bieke Depoorter profile",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.magnumphotos.com/photographer/bieke-depoorter/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500698725",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500698725"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q26772601",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q26772601"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Magnum Photos 75 #53",
+              "observed_at": "2026-11-29T13:17:56Z",
+              "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Magnum Photos, Bieke Depoorter profile",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://www.magnumphotos.com/photographer/bieke-depoorter/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Bieke Depoorter",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Magnum Photos 75 #53",
+              "observed_at": "2026-11-29T13:17:56Z",
+              "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Bieke Depoorter",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500698725",
+              "observed_at": "2026-11-29T13:45:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500698725"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Depoorter, Bieke",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer",
+        "creator of a work in lot 6529NM.2026.007"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0132",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Magnum Photos 75 #53",
+          "observed_at": "2026-11-29T13:17:56Z",
+          "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Magnum Photos, Bieke Depoorter profile",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://www.magnumphotos.com/photographer/bieke-depoorter/"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Getty ULAN 500698725",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500698725"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q26772601",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q26772601"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0132",
+    "visibility": "public"
+  }
+}
