@@ -35,9 +35,7 @@ high-resolution download to visitors.
    object is created or implied by this profile.
 
 The roles must not collapse into one `image_url` field. The public interface
-uses only an approved presentation surrogate by default; the source locator
-remains provenance data unless a later, explicit display/open-source authority
-creates a separate approved affordance.
+uses the presentation surrogates; the source locator remains provenance data.
 
 ## Deterministic transform
 
@@ -61,8 +59,8 @@ Profile: `6529NM_WEB_PRESENTATION_WEBP_V2_Q82_M6_FIXED_ICC`.
 `scripts/generate_program_media.py` generates approved derivatives from a
 local source directory and fails rather than replacing different bytes at an
 existing content-addressed path. Its active-state check requires the exact
-width allowlist, the display-authority record, the complete derivative entries,
-and the corresponding local WebP files. The checker verifies byte fixity,
+width allowlist, the cited program display record, the complete derivative
+entries, and the corresponding local WebP files. The checker verifies byte fixity,
 WebP structure, pixel geometry, ICC
 presence, source/outcome agreement, rights-status agreement, accessibility
 text, selected-work membership, and the exact authority-bound width inventory
@@ -70,7 +68,7 @@ without a network request.
 
 ## Delivery contract
 
-Authority-approved presentation files use immutable CloudFront keys:
+Presentation files use immutable CloudFront keys:
 
 ```text
 museum/programs/{program_id}/{record_id}/{source_sha256}/{transform_profile}/{width}.webp
@@ -83,8 +81,7 @@ Cache-Control: public, max-age=31536000, immutable
 Content-Disposition: inline
 ```
 
-Publishing is additive and active for the authorized Keys and Gates
-presentation set. A
+Publishing is additive and active for the Keys and Gates presentation set. A
 publisher checks the target namespace before upload,
 stores the declared SHA-256 as object metadata, requests an S3 SHA-256 checksum,
 and must not overwrite an existing key whose bytes or metadata differ. The
@@ -104,8 +101,9 @@ The program grid uses `srcset` and `sizes` so the browser selects the smallest
 declared derivative appropriate to the rendered image. Work pages use the same
 responsive set without cropping and reserve the declared aspect ratio to
 prevent layout shift. OUT-004 and OUT-011 are limited to their 640 pixel
-surrogates. A submitted source URL or historical derivative does not authorize
-visitor display outside the active manifest and display-authority record.
+surrogates, a measure for the subjects of those two images. Visitors see the
+derivatives in the active manifest; a submitted source URL stays provenance
+data.
 
 Every item has a concise visual description in
 `media/programs/6529NM-AP-01/accessibility.json`. All sixteen descriptions were
@@ -129,9 +127,11 @@ expose delivery-origin identifiers.
 
 ## Rights and record boundary
 
-The outcome record's `rights_effective_status` remains controlling. Derivation
-and delivery do not activate a conditional CC0 declaration or grant downstream
-reuse rights. The media manifest remains deliberately `constructed`; rights,
+The outcome record's `rights_effective_status` governs reuse. Derivation and
+delivery do not activate a conditional CC0 declaration or grant downstream
+reuse rights. The Keys and Gates works are program selections the Museum does
+not yet hold; once received, each is displayed like every work the Museum holds
+([rights map](../RIGHTS.md#display-of-the-collection)). The media manifest remains deliberately `constructed`; rights,
 source, acquisition, accessibility, and presentation remain distinct records.
 
 The current live evidence still supports `selected_unminted`: the sixteen works
@@ -157,8 +157,7 @@ review, and then update the frontend projection.
   derivative, and rights boundaries as separate controls;
 - determine whether and under what authority submitted source bytes may enter a
   Museum preservation package;
-- add IIIF Presentation 3 resources only after the applicable rights and
-  preservation roles are recorded;
+- add IIIF Presentation 3 resources for deep zoom;
 - migrate the delivery origin to a private, versioned store with origin access
   control when the infrastructure change can be reviewed and rehearsed without
   changing public media identity.

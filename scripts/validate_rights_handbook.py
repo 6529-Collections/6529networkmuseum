@@ -176,6 +176,18 @@ def validate(root: Path = ROOT) -> list[str]:
         if actual != expected:
             issues.append(f"{expression_id}: Museum-practice posture drifted from the reviewed model")
 
+    # The Museum displays every work it holds (RIGHTS.md, "Display of the
+    # collection"). Its reading of display and online presentation is never a
+    # case-by-case review or a separate basis, whatever the license says about reuse.
+    for expression_id, expression in by_id.items():
+        matrix = expression.get("museum_practice_matrix", {})
+        if not isinstance(matrix, dict):
+            continue
+        for action in ("display_the_work", "publish_online"):
+            reading = matrix.get(action)
+            if isinstance(reading, dict) and reading.get("status") not in {"ordinary", "ordinary_with_terms", "purpose_limited"}:
+                issues.append(f"{expression_id}: the Museum displays every work it holds; {action} cannot be {reading.get('status')}")
+
     for expression_id in (
         "rightsstatements-inc",
         "rightsstatements-inc-ow-eu",

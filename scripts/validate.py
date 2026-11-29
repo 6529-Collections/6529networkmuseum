@@ -37,11 +37,11 @@ TYPED_REFERENCE_TARGET_TYPE_MATRIX = {
     ("manifestation", "authoritative_record"): {"VISUAL_OBSERVATION"},
     ("manifestation", "governed_typed_registry"): {"ERC721_TOKEN_MANIFESTATION"},
 }
-METADATA_ONLY_MEDIA_AFFORDANCES = {"alt_text", "open_wave_proposal_context", "copy_citation"}
-MEDIA_RENDER_OR_DELIVERY_AFFORDANCES = {
-    "view", "thumbnail", "hero", "play", "interact_sandboxed", "zoom", "fullscreen", "download",
-    "open_token_source", "open_repository_path",
-}
+# The Museum displays every work it holds (RIGHTS.md, "Display of the
+# collection"). A rights status records copyright and reuse terms; it never
+# removes a display affordance. Only download, a reuse affordance, depends on it.
+REUSE_AFFORDANCE_RIGHTS_STATUSES = {"cleared", "cleared_with_conditions"}
+VISUAL_AFFORDANCES = {"thumbnail", "hero", "zoom", "fullscreen"}
 
 
 class DuplicateJsonKeyError(ValueError):
@@ -937,16 +937,7 @@ def validate_public_media(media: Any, label: str) -> list[str]:
             ensure_ascii=False,
         ):
             issues.append(f"{label}: Keys and Gates contextual derivatives must cite their display authority")
-    if rights_status in {"restricted", "unknown"} and not contextual_wave_presentation:
-        if media.get("visual") is not False:
-            issues.append(f"{label}: {rights_status} media must be metadata-only with visual false")
-        if not isinstance(locator, dict) or locator.get("uri") is not None or locator.get("repository_path") is not None:
-            issues.append(f"{label}: {rights_status} media must have a null source_locator (uri and repository_path)")
-        if media.get("token_source_locator") is not None:
-            issues.append(f"{label}: {rights_status} media must have a null token_source_locator")
-        if isinstance(affordances, list) and not set(affordances).issubset(METADATA_ONLY_MEDIA_AFFORDANCES):
-            issues.append(f"{label}: {rights_status} media may expose metadata-only affordances only")
-    if not has_source_locator and rights_status not in {"restricted", "unknown"}:
+    if not has_source_locator:
         issues.append(f"{label}: source_locator must contain a URI or repository_path")
     visual = media.get("visual")
     if visual is True:
@@ -1084,19 +1075,16 @@ def validate_public_media(media: Any, label: str) -> list[str]:
             issues.append(f"{label}: historical Wave proposal media cannot expose download, zoom, fullscreen, or play by default")
         if any(item in affordances for item in {"open_token_source", "open_repository_path"}):
             issues.append(f"{label}: historical Wave media cannot expose token or repository source affordances")
-    if rights_status in {"restricted", "unknown"} and not contextual_wave_presentation and any(item in affordances for item in MEDIA_RENDER_OR_DELIVERY_AFFORDANCES):
-        issues.append(f"{label}: {rights_status} media cannot expose visual delivery, download, zoom, fullscreen, token, or repository source opening")
-    if "download" in affordances and rights_status not in {"cleared", "cleared_with_conditions"}:
-        issues.append(f"{label}: download requires cleared or cleared_with_conditions rights")
+    if "download" in affordances and rights_status not in REUSE_AFFORDANCE_RIGHTS_STATUSES:
+        issues.append(f"{label}: download is a reuse affordance and requires cleared or cleared_with_conditions rights")
     if "interact_sandboxed" in affordances and (
         media.get("media_type") != "text/html"
         or visual is not True
-        or rights_status not in {"cleared", "cleared_with_conditions"}
         or source_status != "mutable_external"
     ):
-        issues.append(f"{label}: interact_sandboxed requires visual mutable-external text/html with cleared rights")
-    if any(item in affordances for item in {"zoom", "fullscreen"}) and (visual is not True or rights_status not in {"cleared", "cleared_with_conditions"}):
-        issues.append(f"{label}: zoom/fullscreen requires visual media with cleared rights")
+        issues.append(f"{label}: interact_sandboxed requires visual mutable-external text/html")
+    if visual is not True and any(item in affordances for item in VISUAL_AFFORDANCES):
+        issues.append(f"{label}: thumbnail, hero, zoom, and fullscreen require visual media")
     return issues
 
 
