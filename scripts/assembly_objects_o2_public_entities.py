@@ -46,6 +46,9 @@ COLLECTION = "6529NM-C-0001"
 INSTITUTION = "6529NM-I-0001"
 GIFT_PROGRAM = "6529NM-AP-ENT-0001"
 CONSTRUCTOR_ID = "claude-task:assembly-objects-o2-2026-11-29"
+# The scope this module's records are reviewed in (see SCOPED_EXTENSIONS in
+# migrate_public_entities.py).
+ACTOR = CONSTRUCTOR_ID
 CONSTRUCTED_AT = "2026-11-29T14:30:00.000Z"
 ACCESSIONED_AT = "2026-11-29T14:15:00.000Z"
 SCHEDULE = [*range(11, 25), *range(28, 45)]
@@ -93,6 +96,16 @@ def artist_id(n: int) -> str:
     return ID_MAP_ARTISTS[str(catalogue.WORKS[n]["artist_key"])]
 
 
+def record_ids() -> list[str]:
+    """Entities this scope adds to the graph; the shared accession entity is counted once across scopes."""
+
+    return [*(work_id(n) for n in SCHEDULE), ACCESSION_ENTITY]
+
+
+def relation_ids() -> list[str]:
+    return [relation_id for relation_id, _key in relation_rows()]
+
+
 def relation_rows() -> list[tuple[str, str]]:
     rows = []
     for index, n in enumerate(SCHEDULE):
@@ -127,10 +140,18 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
     technical_ref = ev("Chain, metadata, mint and media readings for objects .011-.024 and .028-.044", EVIDENCE, evidence_summary["observed_at"], "A")
 
     def finish(relative: str, payload: dict[str, Any], *, new: bool = True) -> None:
-        if new:
-            if relative in records:
-                raise ValueError(f"duplicate Assembly O2 projection: {relative}")
-            payload.update(created_at=CONSTRUCTED_AT, constructor={"id": CONSTRUCTOR_ID, "role": "constructor", "observed_at": CONSTRUCTED_AT})
+        # Every record this scope writes or amends carries the scope's
+        # constructor, so its review state is replayed with this scope.
+        if new and relative in records:
+            raise ValueError(f"duplicate Assembly O2 projection: {relative}")
+        payload.update(created_at=CONSTRUCTED_AT, constructor={"id": CONSTRUCTOR_ID, "role": "constructor", "observed_at": CONSTRUCTED_AT})
+        if not args.get("reviewed"):
+            payload["reviewer"] = None
+            payload["record_status"] = "review_pending"
+            payload["review_status"] = "pending_independent_review"
+            if payload.get("record_type") == "PUBLIC_ENTITY":
+                payload["entity_status"] = "review_pending"
+                payload["status_observation"]["status_label"] = "review_pending"
         records[relative] = m.finalize(payload, relative, **args)
 
     def relation(relation_type: str, source: str, target: str, qualifier: dict[str, Any], refs: list[str], evidence_refs: list[dict[str, Any]]) -> None:
@@ -213,7 +234,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
         profile["admitted_work_entity_ids"] = sorted(set(profile["admitted_work_entity_ids"]) | set(works))
         payload["references"] = sorted(set(payload["references"]) | set(works))
         payload["source_record_ids"] = sorted(set(payload["source_record_ids"]) | set(works))
-        records[accession_path] = m.finalize(payload, accession_path, **args)
+        finish(accession_path, payload, new=False)
     else:
         if m.resolve_identity_ids(identity_inventory, "ACCESSION", [LOT_ID]) != [ACCESSION_ENTITY]:
             raise ValueError(f"identity inventory does not bind {LOT_ID} to {ACCESSION_ENTITY}")
@@ -240,7 +261,10 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
         payload["profile"]["evidence_refs"].append(certificate_ref)
     payload["references"] = sorted(set(payload["references"]) | {LOT_ID, CERTIFICATE_ID})
     payload["source_record_ids"] = sorted(set(payload["source_record_ids"]) | {LOT_ID, CERTIFICATE_ID})
-    records[collection_path] = m.finalize(payload, collection_path, **args)
+    payload["observed_at"] = CONSTRUCTED_AT
+    payload["effective_at"] = CONSTRUCTED_AT
+    payload["status_observation"]["observed_at"] = CONSTRUCTED_AT
+    finish(collection_path, payload, new=False)
 
 
 # --- Inventory rows ----------------------------------------------------------

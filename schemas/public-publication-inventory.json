@@ -46,6 +46,7 @@
       "policies/donation-acceptance.md",
       "policies/founding-and-operating-principles.md",
       "policies/general-nft-collecting-scope.md",
+      "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
       "records/accessions/6529NM.2026.001/accession-certificate.json",
       "records/accessions/6529NM.2026.001/accession-statement.json",
       "records/accessions/6529NM.2026.001/gift-acceptance-authorization.json",
@@ -816,7 +817,7 @@
   },
   "counts": {
     "approved_public_media": 63,
-    "public_assembly_control_document": 131,
+    "public_assembly_control_document": 132,
     "public_curatorial_manuscript": 171,
     "public_entity_record": 168,
     "public_media_source_manifest": 4,
@@ -1550,6 +1551,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
       "path": "policies/general-nft-collecting-scope.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
+      "path": "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
       "required_in_catalog": true
     },
     {
@@ -6874,8 +6882,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0x759af8edc6da691c88987171d394aa3ae7652620a617f7a3580106c48f87b48e",
-    "body_sha256": "sha256:3e0741b7c5403e8304cdbd22bea32b31f06e8b37edb47cf80d52d4ad8136d2d9",
+    "body_keccak256": "0x89ceda5830eb08032f2877623213562da3e85a7b434eaff77fcf31bf96038730",
+    "body_sha256": "sha256:686923fdccb4e2096dd617d55fdf81c92d4532bd0f89778f9fd44657993d80ef",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",
@@ -6979,7 +6987,8 @@
       "policies/README.md",
       "policies/donation-acceptance.md",
       "policies/founding-and-operating-principles.md",
-      "policies/general-nft-collecting-scope.md"
+      "policies/general-nft-collecting-scope.md",
+      "policies/museum-gifts-acquisition-programs-and-funding-assets.md"
     ]
   },
   "scope": "visitor_publication_corpus"

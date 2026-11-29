@@ -548,7 +548,6 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
     }
 
     # ---------------------------------------------------------------- entry
-    work_id = context.id_map_works[number]
     series = work.get("series")
     title_line = f"*{title}*, {date_display}"
     if series:
@@ -557,16 +556,15 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
     sources = [f"[token metadata]({reading['token_uri']})"]
     for label, path in work.get("sources", []):  # type: ignore[union-attr]
         sources.append(f"[{label[0].lower() + label[1:]}]({blob(str(path))})")
-    sources.append(f"[technical evidence]({blob('evidence/assembly-collection-objects-o2/summary.json')})")
     entry_lines = [
         f"# {title}",
         "",
-        f"**{creator_name if unidentified else artist_name}**  ",
+        f"**{artist_name}**  ",
         f"{title_line}  ",
         f"{medium}  ",
         f"Ethereum token (ERC-721) on {contract_name}, token {reading['token_id']}, minted {long_date(mint['block_time'])}  ",
         "The Assembly Collection. Gift of punk6529, 2026  ",
-        f"Object number {object_id} · Work {work_id}",
+        f"Object number {object_id}",
         "",
         str(work["label"]),
         "",
@@ -574,9 +572,6 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
         "",
         f"**Token:** `{reading['caip19']}`  ",
         *([f"**Token name:** {reading['metadata']['name']}  "] if title != reading["metadata"]["name"] else []),
-        f"**Records:** [object]({blob(f'records/accessions/{LOT_ID}/objects/{object_id}.json')}), "
-        f"[technical and condition]({blob(f'records/accessions/{LOT_ID}/technical/{object_id}.json')}), "
-        f"[rights]({blob(f'records/accessions/{LOT_ID}/rights/{rights_id}.json')})  ",
         "**Sources:** " + ", ".join(sources) + ".",
         "",
     ]

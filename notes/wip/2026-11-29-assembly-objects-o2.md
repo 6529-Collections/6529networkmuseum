@@ -11,7 +11,7 @@ record is review pending.
 | Evidence | `python scripts/acquire_assembly_objects_o2_evidence.py --harvest <tokens.json> --media-root <originals>` | `evidence/assembly-collection-objects-o2/` |
 | Records | `python scripts/build_assembly_objects_o2.py` (`--check`) | objects, technical, rights, object entries |
 | Inventories | `python scripts/assembly_objects_o2_public_entities.py --inventories` | identity, alias, typed-reference and relation rows, once each |
-| Entities | `python scripts/migrate_public_entities.py` | 31 Works, 93 relations, `ACC-ENT-0006`, Collection amendment |
+| Entities | `python scripts/migrate_public_entities.py --preserve-existing-review-state` | 31 Works, 93 relations, `ACC-ENT-0006`, Collection amendment, in the batch's own review scope |
 
 Catalogue text (titles, dates, media, labels, alt text) lives in `scripts/assembly_objects_o2_catalogue.py`.
 
@@ -44,8 +44,12 @@ Catalogue text (titles, dates, media, labels, alt text) lives in `scripts/assemb
   with the token.
 - Lifecycle as the lot records and batch O3: offered 4 Nov 22:01:14.933, authorized 29 Nov 13:24:43.051,
   acquired and received 13:30:00, accessioned 14:15:00; title bindings copied from the certificate.
-- Entities: `6529NM-ACC-ENT-0006` is created by whichever object batch runs first and extended by the others;
-  the Collection's `admitted_work_entity_ids` is extended the same way. W-OBS IDs are `0099+n`. Relations
+- Entities: the module is a scoped extension (`SCOPED_EXTENSIONS` in `migrate_public_entities.py`, as the artist
+  batches use), so the reviewed base graph keeps its review binding and this batch's records, with the Collection
+  record it amends, are reviewed as their own scope. `6529NM-ACC-ENT-0006` is created by whichever object batch
+  runs first and extended by the others; the Collection's `admitted_work_entity_ids` is extended the same way.
+  The first run of a new scope that amends a reviewed record needs that record's committed file out of the way
+  so the replay sees one pending scope. W-OBS IDs are `0099+n`. Relations
   1750–1780 (creator), 1790–1820 (accession), 1830–1860 (Collection); the media stream keeps 1940–1999.
 - Series, platform organizations and the Curated Acquisition belong to the curatorial module; media
   references to the media module.
