@@ -47,6 +47,7 @@
       "policies/founding-and-operating-principles.md",
       "policies/general-nft-collecting-scope.md",
       "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
+      "policies/temporary-exclusion-of-6529-origin-collections.md",
       "records/accessions/6529NM.2026.001/accession-certificate.json",
       "records/accessions/6529NM.2026.001/accession-statement.json",
       "records/accessions/6529NM.2026.001/gift-acceptance-authorization.json",
@@ -657,7 +658,7 @@
   },
   "counts": {
     "approved_public_media": 63,
-    "public_assembly_control_document": 134,
+    "public_assembly_control_document": 135,
     "public_curatorial_manuscript": 134,
     "public_entity_record": 136,
     "public_media_source_manifest": 4,
@@ -1398,6 +1399,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
       "path": "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
+      "path": "policies/temporary-exclusion-of-6529-origin-collections.md",
       "required_in_catalog": true
     },
     {
@@ -5602,8 +5610,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0x7fa1d009a0e453669519c026fbac2f6c7b36c906e775c8800a1ff7eaec0fb7a1",
-    "body_sha256": "sha256:68f8bbb5a202bdf00ee17ee74fbfccfb56d7dbd90fa3710a4ac892a3ec1d0fa4",
+    "body_keccak256": "0x7bb6ccb098516e05e36214b8a2ee9d4af727bb535173e830beaef616cb0a17ad",
+    "body_sha256": "sha256:ed0298a568fd41e61384759d483d0fd9fc3840d7a8360e2ddb5df2aba39dd13b",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",
@@ -5709,7 +5717,8 @@
       "policies/donation-acceptance.md",
       "policies/founding-and-operating-principles.md",
       "policies/general-nft-collecting-scope.md",
-      "policies/museum-gifts-acquisition-programs-and-funding-assets.md"
+      "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
+      "policies/temporary-exclusion-of-6529-origin-collections.md"
     ]
   },
   "scope": "visitor_publication_corpus"
