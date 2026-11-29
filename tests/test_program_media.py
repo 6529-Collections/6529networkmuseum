@@ -170,10 +170,16 @@ class ProgramMediaTests(unittest.TestCase):
             with self.assertRaisesRegex(media.ProgramMediaError, "aspect ratio differs"):
                 media.verify_manifest()
 
-    def test_withheld_manifest_has_no_derivatives_or_authority(self) -> None:
+    def test_every_selected_work_is_shown(self) -> None:
         accessibility = json.loads(self.accessibility_path.read_text(encoding="utf-8"))
         accessibility["items"][0]["public_widths"] = []
         self.accessibility_path.write_text(json.dumps(accessibility), encoding="utf-8")
+        with self.patched_paths(), self.assertRaisesRegex(
+            media.ProgramMediaError, "every selected work is shown"
+        ):
+            self.generate()
+
+    def test_manifest_cites_program_display_record_by_default(self) -> None:
         with self.patched_paths():
             manifest = media.generate_manifest(
                 self.source_root,
@@ -181,13 +187,11 @@ class ProgramMediaTests(unittest.TestCase):
                 "2026-08-04T00:00:01Z",
                 "codex-task:test-constructor",
             )
-            self.write_manifest(manifest)
-            count, total_bytes = media.verify_manifest()
 
-        self.assertEqual(media.WITHHELD_DELIVERY_STATUS, manifest["delivery"]["status"])
-        self.assertIsNone(manifest["delivery"]["authority_record_id"])
-        self.assertEqual([], manifest["items"][0]["presentation"]["derivatives"])
-        self.assertEqual((0, 0), (count, total_bytes))
+        self.assertEqual(media.APPROVED_DELIVERY_STATUS, manifest["delivery"]["status"])
+        self.assertEqual(
+            media.PROGRAM_DISPLAY_RECORD_ID, manifest["delivery"]["authority_record_id"]
+        )
 
     def test_restricted_width_manifest_generates_only_allowed_variant(self) -> None:
         accessibility = json.loads(self.accessibility_path.read_text(encoding="utf-8"))
