@@ -187,7 +187,7 @@ HOLDINGS: dict[str, list[dict[str, Any]]] = {
                 "https://whitney.org/artists/9258", WEB_AT),
     ],
     "laurent-chevalier": [
-        holding("The Metropolitan Museum of Art", None, "Enough (book, Kris Graves Projects, 2020), Thomas J. Watson Library", "library collection article, February 2023",
+        holding("The Metropolitan Museum of Art, Thomas J. Watson Library", None, "Enough (book, Kris Graves Projects, 2020)", "library collection article, February 2023",
                 "https://www.metmuseum.org/perspectives/library-black-history-month-2023", WEB_AT),
     ],
     "pelle-cass": [

@@ -1758,8 +1758,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/alec-soth-artist-practice.md",
-      "sha256": "sha256:ca737ec6b8a6322869bc6eec5e65ec859c6a87bce211351038c4ad6ea0bec3af",
-      "size": 13811
+      "sha256": "sha256:2095ac35e09125c837118f09309a3e2eedef322574361aa910c2c7824f1480e2",
+      "size": 14542
     },
     {
       "byte_mode": "lf-normalized",
@@ -1770,8 +1770,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/joel-meyerowitz-artist-practice.md",
-      "sha256": "sha256:4c21037edc41e8081d91b2a24c06000275976526c28ff35b5c9e93aee569b52a",
-      "size": 12925
+      "sha256": "sha256:40831286ac37c630341cc834c09547713a3fa8828379355319677ece2711aabb",
+      "size": 13409
     },
     {
       "byte_mode": "lf-normalized",
@@ -2495,10 +2495,10 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xdb992bdd8bd98ce2dd462f815850e7c5e2eaa56f4da5130c1f76f50c48766abb"
+        "digest": "0x4dcfe5afeae5967025624531ab12f391a2cacc53d430146eae6eab6c2075ed7e"
       },
       "path": "records/entities/6529NM-ART-0115.json",
-      "sha256": "sha256:8b882916e042531e7a228f4129547bdef7ab97620817a4f8ee9320501a596fb2",
+      "sha256": "sha256:a21da6a99cfa00655946696fa4d64b8b8bd3249c4555118bda79f73a4de94473",
       "size": 8137
     },
     {
@@ -4850,11 +4850,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x536ef92b4d0fd6b199ace418c68e2642b4fd9602580a4f7dcb397c71a597bd85"
+        "digest": "0xfcf6ae8b139b1fd33034febb351e738cd99aa1d406c3f703f48e9d31dced7f56"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:ee1793e466c46ed0a5084cdf149f4c00fa0c8ded2c8e1c541a54f4d58d9487b0",
-      "size": 5272679
+      "sha256": "sha256:1095b98f67e2ca0c7fb5c1189fa7c432418097e49374d67010ebb0ccb8922eca",
+      "size": 5273898
     },
     {
       "byte_mode": "lf-normalized",
@@ -8180,7 +8180,7 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/assembly_artists_b02.py",
-      "sha256": "sha256:3ec720b87d0885663e164845bba3f9d663447b33a61e3b316da04cf0e1389d8e",
+      "sha256": "sha256:11a09fd020023691adb11ea31254087c2a11a48fe48eafce9b029dd520f4bbda",
       "size": 17906
     },
     {
@@ -9079,9 +9079,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x61f5257016558f84f3904e735577745b066595debdad6d93108757aeca0cd5af"
+    "digest": "0xcc58cdbab95f2a298cdc10794a4659fdbe4b3a6f2e6bf1f8fb94d83416881676"
   },
-  "manifest_sha256": "sha256:34d002c84d878df856094d6aec221c9e26240781aabe5dbc7c947096fb887392",
+  "manifest_sha256": "sha256:3e5a683659c1e602c5816e2f984db4405a7bf6eb3a163608c9ff797c6da2860b",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
