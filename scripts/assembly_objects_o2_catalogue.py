@@ -22,6 +22,10 @@ PROPOSAL_MOVING_IMAGES = "records/proposed-gifts/6529NM-PG-2026-004/public/wave-
 # Foundation account 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7, which issued
 # .011, .012 and .017, is Amy Woodward's: her Foundation profile names that
 # account (archived 9 June 2023), and her post of 15 October 2021 quotes it.
+# Her own site gives her birth in country Victoria and her home on the Sunshine
+# Coast, Australia; the Foundation profile calls her a photographic artist
+# from Australia.
+WOODWARD_SITE = "https://www.amywoodward.com.au/info"
 WOODWARD_SOURCES = [
     "https://web.archive.org/web/20230609182633/https://foundation.app/0x269D94E3EaE94b5845971d1e2699E8e7b7BD55a7",
     "https://web.archive.org/web/20211015024112/https://twitter.com/amy___woodward/status/1448841338565238786",
@@ -54,7 +58,7 @@ WORKS: dict[int, dict[str, object]] = {
             "one closed white-and-orange bud among them; the upper part of the frame is black water with faint "
             "reflections of trees."
         ),
-        "sources": [("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
+        "sources": [("Amy Woodward, Info and CV", WOODWARD_SITE), ("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
     },
     12: {
         "artist_key": "amy-woodward",
@@ -73,7 +77,7 @@ WORKS: dict[int, dict[str, object]] = {
             "Colour photograph of a nude figure with dark curly hair seen through textured shower glass, which breaks "
             "the body into blurred pink and tan patches; a touch of red marks the lips."
         ),
-        "sources": [("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
+        "sources": [("Amy Woodward, Info and CV", WOODWARD_SITE), ("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
     },
     13: {
         "artist_key": "summer-wagner",
@@ -173,7 +177,7 @@ WORKS: dict[int, dict[str, object]] = {
             "Colour photograph of a woman in a white blouse in a shaded garden, holding two young girls whose faces "
             "are hidden in each other's hair; the younger sits on her lap, and orange flowers rise in the foreground."
         ),
-        "sources": [("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
+        "sources": [("Amy Woodward, Info and CV", WOODWARD_SITE), ("Amy Woodward's Foundation profile, archived 9 June 2023", WOODWARD_SOURCES[0])],
     },
     18: {
         "artist_key": "chadwick-tyler",
@@ -679,7 +683,7 @@ STUDIES = {
         "summer-wagner", "chadwick-tyler", "diana-sinclair", "robin-friend", "misha-de-ridder",
         "devendra-banhart", "amanda-lopez", "laurent-chevalier", "delphine-diallo", "kiliii-yuyan",
         "mona-kuhn", "richard-renaldi", "julie-blackmon", "joey-l", "sally-davies", "kris-graves",
-        "alberto-rizzo", "amy-elkins",
+        "alberto-rizzo", "amy-elkins", "amy-woodward", "claudia-pawlak",
     )
 }
 

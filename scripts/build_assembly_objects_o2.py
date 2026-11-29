@@ -432,7 +432,7 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
             "source_refs": [
                 "evidence/assembly-collection-objects-o2/summary.json",
                 PROPOSAL_ID,
-                *(catalogue.WOODWARD_SOURCES if work["artist_key"] == "amy-woodward" else []),
+                *([*catalogue.WOODWARD_SOURCES, catalogue.WOODWARD_SITE] if work["artist_key"] == "amy-woodward" else []),
             ],
         }
     else:

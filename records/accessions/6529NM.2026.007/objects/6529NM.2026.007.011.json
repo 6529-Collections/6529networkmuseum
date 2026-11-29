@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xfa81512e406739d894ed34923d9fd08bf516f9ee98193a63e17442fa5dc85297"
+      "digest": "0x3fe72bf288148502acc8044d3985e02525738788fbbaf36e101b87d58d4b5412"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -28,7 +28,8 @@
         "evidence/assembly-collection-objects-o2/summary.json",
         "6529NM-PG-2026-004",
         "https://web.archive.org/web/20230609182633/https://foundation.app/0x269D94E3EaE94b5845971d1e2699E8e7b7BD55a7",
-        "https://web.archive.org/web/20211015024112/https://twitter.com/amy___woodward/status/1448841338565238786"
+        "https://web.archive.org/web/20211015024112/https://twitter.com/amy___woodward/status/1448841338565238786",
+        "https://www.amywoodward.com.au/info"
       ]
     },
     "chain_identity": {
@@ -90,7 +91,7 @@
     },
     "object_id": "6529NM.2026.007.011",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:c0afa9483b17810bf5693d8c7d43b0e6f28ad275ae0dc40f0f890aa7a44eabfc",
+    "payload_sha256": "sha256:8ed603b3e38ea9e963484eb1d35ddf991197ea818b43864859620a932a2980d1",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",
