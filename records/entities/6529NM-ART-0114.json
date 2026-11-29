@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb10dcd7f621b28db707fd5902329106208a3e09a851dd951ae6dbbc82cdef921"
+      "digest": "0x005ba44cb1f98b4fd7e1cdcfdb7f2db1568f3c0cc8a7ecdda2e40a8a86a37f8a"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Sally Davies artist-practice study",
+        "label": "Sally Davies: New Yorkers at Home",
         "observed_at": "2026-11-29T15:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sally-davies-artist-practice.md"
       },
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:fa76d169444c030d5104e2c3d4ff649a6d5968e12c659ab684cabd3b0571416a",
+    "payload_sha256": "sha256:81ede745557b97a745c3be345d69728ffcea0a36f2c50b95a19c85f82ea8a4f4",
     "preferred_label": "Sally Davies",
     "profile": {
       "authority": {
@@ -63,7 +63,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Sally Davies artist-practice study",
+            "label": "Sally Davies: New Yorkers at Home",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sally-davies-artist-practice.md"
           },
@@ -86,7 +86,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, New Yorkers - Charlie Romanofski",
+              "label": "Token metadata, New Yorkers – Charlie Romanofski",
               "observed_at": "2026-11-29T13:17:33Z",
               "uri": "https://ipfs.io/ipfs/QmYPYrcYTqdaodeUBUYnGHfpVXzZYfA79LUfu4HhPy78G3/58"
             },
@@ -111,12 +111,12 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Sally Davies artist-practice study",
+            "label": "Sally Davies: New Yorkers at Home",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sally-davies-artist-practice.md"
           }
         ],
-        "summary": "Sally Davies, a painter and photographer, has photographed the streets of Manhattan since moving to New York in 1983. New Yorkers portrays the city's residents in their homes."
+        "summary": "Sally Davies, a painter and photographer who grew up in Canada, moved to New York in 1983 and has photographed the Lower East Side and the East Village for decades. In New Yorkers she photographs the city's residents at home, among the things they have gathered."
       },
       "profile_type": "ARTIST"
     },
@@ -140,7 +140,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Sally Davies artist-practice study",
+          "label": "Sally Davies: New Yorkers at Home",
           "observed_at": "2026-11-29T15:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sally-davies-artist-practice.md"
         },

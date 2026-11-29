@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xce6268cf172c452420dbac71a916dbf7fa583fc32a08b222bdb4a1a95d8bf3cc"
+      "digest": "0xc0cf91cbfab7ee4884834cba8b446e5069460f0ba41059451e79a49e9133f79a"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Richard Renaldi artist-practice study",
+        "label": "Richard Renaldi: Strangers Before the View Camera",
         "observed_at": "2026-11-29T15:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/richard-renaldi-artist-practice.md"
       },
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:9d050b0cf04e2a1c76f9585f2d08668e1d6806c78fd04f37dc60355af4fc4f33",
+    "payload_sha256": "sha256:e736eb77d4d44e583bc1238577f49ec49399f4b3a9d9c99199ea27ae3e26053a",
     "preferred_label": "Richard Renaldi",
     "profile": {
       "authority": {
@@ -69,7 +69,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Richard Renaldi artist-practice study",
+            "label": "Richard Renaldi: Strangers Before the View Camera",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/richard-renaldi-artist-practice.md"
           },
@@ -98,7 +98,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Touching Strangers - Jane, Teressa, Robert, and Thomas",
+              "label": "Token metadata, Touching Strangers – Jane, Teressa, Robert, and Thomas",
               "observed_at": "2026-11-29T13:17:33Z",
               "uri": "https://ipfs.io/ipfs/QmdayAi9fFxnWW78CDseNFAQ8zKgy3ema97392KE2FWwTp/32"
             },
@@ -117,17 +117,17 @@
       "practice": {
         "areas": [
           "portraiture",
-          "large-format view camera photography"
+          "large-format photography"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Richard Renaldi artist-practice study",
+            "label": "Richard Renaldi: Strangers Before the View Camera",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/richard-renaldi-artist-practice.md"
           }
         ],
-        "summary": "Richard Renaldi makes portraits with an eight-by-ten-inch view camera of people he meets in public. In Touching Strangers, begun in 2007, he poses strangers together in physical contact."
+        "summary": "Richard Renaldi photographs people he meets in public with an eight-by-ten-inch view camera. In Touching Strangers, begun in 2007, he poses strangers together in physical contact, often in the poses people keep for family and partners."
       },
       "profile_type": "ARTIST"
     },
@@ -151,7 +151,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Richard Renaldi artist-practice study",
+          "label": "Richard Renaldi: Strangers Before the View Camera",
           "observed_at": "2026-11-29T15:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/richard-renaldi-artist-practice.md"
         },

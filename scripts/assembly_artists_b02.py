@@ -33,17 +33,19 @@ def _source_key(slug: str) -> str:
 ARTISTS: tuple[dict[str, Any], ...] = (
     {
         "slug": "joel-meyerowitz",
+        "study_title": "Joel Meyerowitz: From the Street to the Cape",
         "label": "Joel Meyerowitz",
         "ulan": ("500017876", "Meyerowitz, Joel"),
         "wikidata": "Q322577",
         "alternates": (),
         "artist_pages": (("Artist biography", "https://www.joelmeyerowitz.com/bio"),),
         "token_metadata": (("Token metadata, Truro, Massachusetts, 1976", "https://arweave.net/_PRAfl2704zbxftfJ4s228i8Nfswh10elS4A4M0_3yo", "2026-11-29T13:17:18Z"),),
-        "areas": ["street photography", "colour photography", "large-format view camera photography"],
-        "summary": "Joel Meyerowitz moved from street photography in New York to large-format colour, most fully in the Cape Cod photographs of 1976 published as Cape Light in 1978. Colour and light carry the whole frame in his work, from the European road photographs of the 1960s to the World Trade Center archive of 2001 and 2002.",
+        "areas": ["street photography", "colour photography", "large-format photography"],
+        "summary": "Joel Meyerowitz photographed the streets of New York from 1962 and turned to colour and an eight-by-ten-inch view camera on Cape Cod in the summer of 1976, the work published as Cape Light in 1978. He photographed the site of the World Trade Center from September 2001 to May 2002, mainly with a four-by-five view camera.",
     },
     {
         "slug": "bruce-gilden",
+        "study_title": "Bruce Gilden: A Few Feet and a Flash",
         "label": "Bruce Gilden",
         "ulan": ("500344149", "Gilden, Bruce"),
         "wikidata": "Q991646",
@@ -51,10 +53,11 @@ ARTISTS: tuple[dict[str, Any], ...] = (
         "artist_pages": (("Artist biography", "https://www.brucegilden.com/about"),),
         "token_metadata": (("Token metadata, 27, 1986", "https://ipfs.io/ipfs/Qmf4DtFvanfe5ntg31yXiB7qb63r5E8pDA4YyQKs6e883C/metadata.json", "2026-11-29T13:17:52Z"),),
         "areas": ["street photography", "portraiture", "flash photography"],
-        "summary": "Bruce Gilden photographs strangers on the street at close range, often with flash, in long projects on New York, Haiti, Japan, and Britain. The Collection's photograph of 1986 comes from his New York street work.",
+        "summary": "Bruce Gilden photographs strangers on the street from a few feet away, often with a flash, in New York since the 1970s and in long projects in Haiti and Japan. The Museum holds 27, 1986, one of his New York street photographs.",
     },
     {
         "slug": "alec-soth",
+        "study_title": "Alec Soth: The Photograph in Sequence",
         "label": "Alec Soth",
         "ulan": ("500122638", "Soth, Alec"),
         "wikidata": "Q979236",
@@ -66,41 +69,45 @@ ARTISTS: tuple[dict[str, Any], ...] = (
     },
     {
         "slug": "richard-renaldi",
+        "study_title": "Richard Renaldi: Strangers Before the View Camera",
         "label": "Richard Renaldi",
         "ulan": None,
         "wikidata": "Q30323553",
         "authority_extra": (("George Eastman Museum, Richard Renaldi: Manhattan Sunday", "https://eastman.org/richard-renaldi-manhattan-sunday"),),
         "alternates": (),
         "artist_pages": (("Aperture author biography", "https://store.aperture.org/products/touching-strangers"),),
-        "token_metadata": (("Token metadata, Touching Strangers - Jane, Teressa, Robert, and Thomas", "https://ipfs.io/ipfs/QmdayAi9fFxnWW78CDseNFAQ8zKgy3ema97392KE2FWwTp/32", "2026-11-29T13:17:33Z"),),
-        "areas": ["portraiture", "large-format view camera photography"],
-        "summary": "Richard Renaldi makes portraits with an eight-by-ten-inch view camera of people he meets in public. In Touching Strangers, begun in 2007, he poses strangers together in physical contact.",
+        "token_metadata": (("Token metadata, Touching Strangers – Jane, Teressa, Robert, and Thomas", "https://ipfs.io/ipfs/QmdayAi9fFxnWW78CDseNFAQ8zKgy3ema97392KE2FWwTp/32", "2026-11-29T13:17:33Z"),),
+        "areas": ["portraiture", "large-format photography"],
+        "summary": "Richard Renaldi photographs people he meets in public with an eight-by-ten-inch view camera. In Touching Strangers, begun in 2007, he poses strangers together in physical contact, often in the poses people keep for family and partners.",
     },
     {
         "slug": "sally-davies",
+        "study_title": "Sally Davies: New Yorkers at Home",
         "label": "Sally Davies",
         "ulan": None,
         "wikidata": "Q3945647",
         "alternates": (),
         "artist_pages": (("Artist biography", "https://www.sallydaviesphoto.com/content.html?page=1"),),
-        "token_metadata": (("Token metadata, New Yorkers - Charlie Romanofski", "https://ipfs.io/ipfs/QmYPYrcYTqdaodeUBUYnGHfpVXzZYfA79LUfu4HhPy78G3/58", "2026-11-29T13:17:33Z"),),
+        "token_metadata": (("Token metadata, New Yorkers – Charlie Romanofski", "https://ipfs.io/ipfs/QmYPYrcYTqdaodeUBUYnGHfpVXzZYfA79LUfu4HhPy78G3/58", "2026-11-29T13:17:33Z"),),
         "areas": ["street photography", "portraiture", "painting"],
-        "summary": "Sally Davies, a painter and photographer, has photographed the streets of Manhattan since moving to New York in 1983. New Yorkers portrays the city's residents in their homes.",
+        "summary": "Sally Davies, a painter and photographer who grew up in Canada, moved to New York in 1983 and has photographed the Lower East Side and the East Village for decades. In New Yorkers she photographs the city's residents at home, among the things they have gathered.",
     },
     {
         "slug": "laurent-chevalier",
+        "study_title": "Laurent Chevalier: Black New York on 35mm Film",
         "label": "Laurent Chevalier",
         "ulan": None,
         "wikidata": None,
         "authority_extra": (("The Metropolitan Museum of Art, Watson Library, Enough by Laurent B. Chevalier", "https://www.metmuseum.org/perspectives/library-black-history-month-2023"),),
         "alternates": (("Laurent B. Chevalier", "published_source", "Artist website", "https://www.laurentbchevalier.com/about", "B"),),
-        "artist_pages": (("Artist biography", "https://www.laurentbchevalier.com/about"), ("Enough, 2014-2019", "https://www.laurentbchevalier.com/enough")),
-        "token_metadata": (("Token metadata, Enough - #71", "https://ipfs.io/ipfs/QmaXAk7oTKeP8mTZHRrgzrAuXthy8DyKF9AfRfWB2XnMcR/42", "2026-11-29T13:17:24Z"),),
-        "areas": ["street photography", "black-and-white film photography", "film"],
-        "summary": "Laurent Chevalier photographs Black life in New York on black-and-white film, in the tradition of Roy DeCarava. Enough, made between 2014 and 2019, was published as his monograph in 2020.",
+        "artist_pages": (("Artist biography", "https://www.laurentbchevalier.com/about"), ("Laurent B. Chevalier, Enough, 2014–2019", "https://www.laurentbchevalier.com/enough")),
+        "token_metadata": (("Token metadata, Enough – #71", "https://ipfs.io/ipfs/QmaXAk7oTKeP8mTZHRrgzrAuXthy8DyKF9AfRfWB2XnMcR/42", "2026-11-29T13:17:24Z"),),
+        "areas": ["street photography", "black-and-white film photography", "filmmaking"],
+        "summary": "Laurent Chevalier photographs Black life in New York on black-and-white film. Enough, made between 2014 and 2019, was published by Kris Graves Projects in 2020, with poems by Jamila Lysicott.",
     },
     {
         "slug": "pelle-cass",
+        "study_title": "Pelle Cass: A Place Gathered over Time",
         "label": "Pelle Cass",
         "ulan": ("500081266", "Cass, Pelle"),
         "wikidata": "Q133628903",
@@ -108,7 +115,7 @@ ARTISTS: tuple[dict[str, Any], ...] = (
         "artist_pages": (("Artist CV", "https://pellecass.com/cv"),),
         "token_metadata": (("Token metadata, Frog Pond, Summer", "https://ipfs.io/ipfs/Qmcv7yTDRayVt8mL6bhmtA5AzRFqaYpemSsLWKHCF7k9ui/metadata.json", "2026-11-29T13:17:48Z"),),
         "areas": ["composite photography", "street photography"],
-        "summary": "Pelle Cass makes composite photographs from many exposures of one place, keeping some figures and leaving out the rest without altering any. Selected People, begun in 2008, and Crowded Fields, begun in 2017, are his main series.",
+        "summary": "Pelle Cass makes composite photographs from many exposures of one place, keeping some figures and leaving out the rest without altering any. He has worked this way since Selected People, begun in 2008, and turned the method on sport in Crowded Fields (2017–2019).",
     },
 )
 
@@ -137,7 +144,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], identity_indexes: di
         art_id = identity_indexes["ARTIST"][key]
         agt_id = identity_indexes["AGENT"][key]
         study_path = f"{STUDY_ROOT}/{artist['slug']}-artist-practice.md"
-        study = m.evidence(f"{artist['label']} artist-practice study", study_path, AT, "E")
+        study = m.evidence(artist["study_title"], study_path, AT, "E")
         pages = [_ev(label, uri, WEB_AT, "B") for label, uri in artist["artist_pages"]]
         tokens = [_ev(label, uri, observed, "B") for label, uri, observed in artist["token_metadata"]]
         authority_links = _authority_links(m, artist)
@@ -169,7 +176,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], identity_indexes: di
             "agent_kind": "PERSON",
             "authority": {"authority_status": "established", "authority_record_ids": [], "evidence_refs": agent_evidence},
             "name_variants": variants,
-            "role_contexts": ["photographer", f"creator of works in accession {LOT}"],
+            "role_contexts": ["photographer", "artist in the Assembly Collection"],
         }, references, agent_evidence, reviewed=reviewed)
         _place(records, relative, payload, finish)
 

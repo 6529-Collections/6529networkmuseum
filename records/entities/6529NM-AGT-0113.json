@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3582ded2dd193ec8717b017a13ba30777b61116bea947b83956f14ea1e85519f"
+      "digest": "0xa5c9ccdc7e73bb3e11b27dea5ab115de18ff72d6b4e4abe333b50379a1615564"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -39,7 +39,7 @@
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata, Touching Strangers - Jane, Teressa, Robert, and Thomas",
+        "label": "Token metadata, Touching Strangers – Jane, Teressa, Robert, and Thomas",
         "observed_at": "2026-11-29T13:17:33Z",
         "uri": "https://ipfs.io/ipfs/QmdayAi9fFxnWW78CDseNFAQ8zKgy3ema97392KE2FWwTp/32"
       },
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:4b60db3b53d6521c3c013fc2945855b769616c6e1b104d1fb85ea6320cd8b014",
+    "payload_sha256": "sha256:05e421d61c31fe759d1fefbeaa7d5d674197aad6aa082ef7b607d1ea2c3c502e",
     "preferred_label": "Richard Renaldi",
     "profile": {
       "agent_kind": "PERSON",
@@ -74,7 +74,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Touching Strangers - Jane, Teressa, Robert, and Thomas",
+            "label": "Token metadata, Touching Strangers – Jane, Teressa, Robert, and Thomas",
             "observed_at": "2026-11-29T13:17:33Z",
             "uri": "https://ipfs.io/ipfs/QmdayAi9fFxnWW78CDseNFAQ8zKgy3ema97392KE2FWwTp/32"
           },
@@ -97,7 +97,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Touching Strangers - Jane, Teressa, Robert, and Thomas",
+              "label": "Token metadata, Touching Strangers – Jane, Teressa, Robert, and Thomas",
               "observed_at": "2026-11-29T13:17:33Z",
               "uri": "https://ipfs.io/ipfs/QmdayAi9fFxnWW78CDseNFAQ8zKgy3ema97392KE2FWwTp/32"
             },
@@ -116,7 +116,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "creator of works in accession 6529NM.2026.007"
+        "artist in the Assembly Collection"
       ]
     },
     "public_slug": null,
@@ -143,7 +143,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata, Touching Strangers - Jane, Teressa, Robert, and Thomas",
+          "label": "Token metadata, Touching Strangers – Jane, Teressa, Robert, and Thomas",
           "observed_at": "2026-11-29T13:17:33Z",
           "uri": "https://ipfs.io/ipfs/QmdayAi9fFxnWW78CDseNFAQ8zKgy3ema97392KE2FWwTp/32"
         },

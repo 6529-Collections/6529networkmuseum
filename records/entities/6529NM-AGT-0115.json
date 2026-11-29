@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6d888fae96229debd3ac546a5a29ed3b63fda97bf90743522f906cc4868a9ebc"
+      "digest": "0x6c43573c0a4a23dea0690c2c1bdae0ed5a22e260ad97bbbe63760405ff2172a5"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -39,13 +39,13 @@
       },
       {
         "evidence_class": "B",
-        "label": "Enough, 2014-2019",
+        "label": "Laurent B. Chevalier, Enough, 2014–2019",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.laurentbchevalier.com/enough"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata, Enough - #71",
+        "label": "Token metadata, Enough – #71",
         "observed_at": "2026-11-29T13:17:24Z",
         "uri": "https://ipfs.io/ipfs/QmaXAk7oTKeP8mTZHRrgzrAuXthy8DyKF9AfRfWB2XnMcR/42"
       },
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:004b8d60e2cb1a33bf005834606b37faab33dea3d5c617e53991c8d7fa025902",
+    "payload_sha256": "sha256:907161de175d44e133c11532fe6aea9ba91b01ae5fa58735e29efabf21ec448b",
     "preferred_label": "Laurent Chevalier",
     "profile": {
       "agent_kind": "PERSON",
@@ -74,13 +74,13 @@
           },
           {
             "evidence_class": "B",
-            "label": "Enough, 2014-2019",
+            "label": "Laurent B. Chevalier, Enough, 2014–2019",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.laurentbchevalier.com/enough"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, Enough - #71",
+            "label": "Token metadata, Enough – #71",
             "observed_at": "2026-11-29T13:17:24Z",
             "uri": "https://ipfs.io/ipfs/QmaXAk7oTKeP8mTZHRrgzrAuXthy8DyKF9AfRfWB2XnMcR/42"
           },
@@ -97,7 +97,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Enough - #71",
+              "label": "Token metadata, Enough – #71",
               "observed_at": "2026-11-29T13:17:24Z",
               "uri": "https://ipfs.io/ipfs/QmaXAk7oTKeP8mTZHRrgzrAuXthy8DyKF9AfRfWB2XnMcR/42"
             },
@@ -129,7 +129,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "creator of works in accession 6529NM.2026.007"
+        "artist in the Assembly Collection"
       ]
     },
     "public_slug": null,
@@ -156,13 +156,13 @@
         },
         {
           "evidence_class": "B",
-          "label": "Enough, 2014-2019",
+          "label": "Laurent B. Chevalier, Enough, 2014–2019",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.laurentbchevalier.com/enough"
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata, Enough - #71",
+          "label": "Token metadata, Enough – #71",
           "observed_at": "2026-11-29T13:17:24Z",
           "uri": "https://ipfs.io/ipfs/QmaXAk7oTKeP8mTZHRrgzrAuXthy8DyKF9AfRfWB2XnMcR/42"
         },

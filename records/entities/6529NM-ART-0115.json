@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7e71180cceabc00b7fac95b874bf60deca0e23bb2e8ee5df6c2bdf91fe7bdb41"
+      "digest": "0x02fd31d271fd8b5e3fd2d747ad701310a8ca458208f006a7426084bf8a09e6af"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Laurent Chevalier artist-practice study",
+        "label": "Laurent Chevalier: Black New York on 35mm Film",
         "observed_at": "2026-11-29T15:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/laurent-chevalier-artist-practice.md"
       },
@@ -45,7 +45,7 @@
       },
       {
         "evidence_class": "B",
-        "label": "Enough, 2014-2019",
+        "label": "Laurent B. Chevalier, Enough, 2014–2019",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://www.laurentbchevalier.com/enough"
       },
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d060719cb6a113ba286be320c16598dade32d1aafa601a9609916bb97bfe8e8f",
+    "payload_sha256": "sha256:8c4164a097c0517f94d37b9c4cbb34c75fe317eb8c1a98db168f4204bc7fa50b",
     "preferred_label": "Laurent Chevalier",
     "profile": {
       "authority": {
@@ -69,7 +69,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Laurent Chevalier artist-practice study",
+            "label": "Laurent Chevalier: Black New York on 35mm Film",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/laurent-chevalier-artist-practice.md"
           },
@@ -81,7 +81,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Enough, 2014-2019",
+            "label": "Laurent B. Chevalier, Enough, 2014–2019",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.laurentbchevalier.com/enough"
           },
@@ -98,7 +98,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, Enough - #71",
+              "label": "Token metadata, Enough – #71",
               "observed_at": "2026-11-29T13:17:24Z",
               "uri": "https://ipfs.io/ipfs/QmaXAk7oTKeP8mTZHRrgzrAuXthy8DyKF9AfRfWB2XnMcR/42"
             },
@@ -131,17 +131,17 @@
         "areas": [
           "street photography",
           "black-and-white film photography",
-          "film"
+          "filmmaking"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Laurent Chevalier artist-practice study",
+            "label": "Laurent Chevalier: Black New York on 35mm Film",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/laurent-chevalier-artist-practice.md"
           }
         ],
-        "summary": "Laurent Chevalier photographs Black life in New York on black-and-white film, in the tradition of Roy DeCarava. Enough, made between 2014 and 2019, was published as his monograph in 2020."
+        "summary": "Laurent Chevalier photographs Black life in New York on black-and-white film. Enough, made between 2014 and 2019, was published by Kris Graves Projects in 2020, with poems by Jamila Lysicott."
       },
       "profile_type": "ARTIST"
     },
@@ -165,7 +165,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Laurent Chevalier artist-practice study",
+          "label": "Laurent Chevalier: Black New York on 35mm Film",
           "observed_at": "2026-11-29T15:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/laurent-chevalier-artist-practice.md"
         },
@@ -177,7 +177,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Enough, 2014-2019",
+          "label": "Laurent B. Chevalier, Enough, 2014–2019",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://www.laurentbchevalier.com/enough"
         },

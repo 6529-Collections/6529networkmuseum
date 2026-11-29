@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x70c49304eda3ecebdcc59daf7fb1b22650aebd1da0854588fe5fce2720e811b6"
+      "digest": "0x379b6de004efc4602f1f901b899c40cc63d8d23ba972045956a4c6cbdf4d389c"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -39,7 +39,7 @@
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata, New Yorkers - Charlie Romanofski",
+        "label": "Token metadata, New Yorkers – Charlie Romanofski",
         "observed_at": "2026-11-29T13:17:33Z",
         "uri": "https://ipfs.io/ipfs/QmYPYrcYTqdaodeUBUYnGHfpVXzZYfA79LUfu4HhPy78G3/58"
       },
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:fbeeadd6d86af847c7132ecd47cb9c0d1549173106eb68ef2fd79b4234dca43b",
+    "payload_sha256": "sha256:bb61be895d4237275fd9cff3f445a99add504f4014936aa50d4f7bb58173e19f",
     "preferred_label": "Sally Davies",
     "profile": {
       "agent_kind": "PERSON",
@@ -68,7 +68,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata, New Yorkers - Charlie Romanofski",
+            "label": "Token metadata, New Yorkers – Charlie Romanofski",
             "observed_at": "2026-11-29T13:17:33Z",
             "uri": "https://ipfs.io/ipfs/QmYPYrcYTqdaodeUBUYnGHfpVXzZYfA79LUfu4HhPy78G3/58"
           },
@@ -85,7 +85,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata, New Yorkers - Charlie Romanofski",
+              "label": "Token metadata, New Yorkers – Charlie Romanofski",
               "observed_at": "2026-11-29T13:17:33Z",
               "uri": "https://ipfs.io/ipfs/QmYPYrcYTqdaodeUBUYnGHfpVXzZYfA79LUfu4HhPy78G3/58"
             },
@@ -104,7 +104,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "creator of works in accession 6529NM.2026.007"
+        "artist in the Assembly Collection"
       ]
     },
     "public_slug": null,
@@ -131,7 +131,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata, New Yorkers - Charlie Romanofski",
+          "label": "Token metadata, New Yorkers – Charlie Romanofski",
           "observed_at": "2026-11-29T13:17:33Z",
           "uri": "https://ipfs.io/ipfs/QmYPYrcYTqdaodeUBUYnGHfpVXzZYfA79LUfu4HhPy78G3/58"
         },

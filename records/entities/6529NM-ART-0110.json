@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd2e88a492a76763c3b1503b0d33fa998b7fa6351b3a11ef62c74c4eef46fa9ec"
+      "digest": "0xb24bb1a238af6653d9998671f3569cc2ffc5bbf61bc6551d3d7a743425ef9abd"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Joel Meyerowitz artist-practice study",
+        "label": "Joel Meyerowitz: From the Street to the Cape",
         "observed_at": "2026-11-29T15:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/joel-meyerowitz-artist-practice.md"
       },
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b6f1091782a9fd10b6c8cf0358c2762d0e4dde23e80591ce830e09bed4d7a6a9",
+    "payload_sha256": "sha256:9a68bb928159c370f810653bd901839c57740c5a3d26837cc8d310210fbd3e4d",
     "preferred_label": "Joel Meyerowitz",
     "profile": {
       "authority": {
@@ -69,7 +69,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Joel Meyerowitz artist-practice study",
+            "label": "Joel Meyerowitz: From the Street to the Cape",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/joel-meyerowitz-artist-practice.md"
           },
@@ -131,17 +131,17 @@
         "areas": [
           "street photography",
           "colour photography",
-          "large-format view camera photography"
+          "large-format photography"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Joel Meyerowitz artist-practice study",
+            "label": "Joel Meyerowitz: From the Street to the Cape",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/joel-meyerowitz-artist-practice.md"
           }
         ],
-        "summary": "Joel Meyerowitz moved from street photography in New York to large-format colour, most fully in the Cape Cod photographs of 1976 published as Cape Light in 1978. Colour and light carry the whole frame in his work, from the European road photographs of the 1960s to the World Trade Center archive of 2001 and 2002."
+        "summary": "Joel Meyerowitz photographed the streets of New York from 1962 and turned to colour and an eight-by-ten-inch view camera on Cape Cod in the summer of 1976, the work published as Cape Light in 1978. He photographed the site of the World Trade Center from September 2001 to May 2002, mainly with a four-by-five view camera."
       },
       "profile_type": "ARTIST"
     },
@@ -165,7 +165,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Joel Meyerowitz artist-practice study",
+          "label": "Joel Meyerowitz: From the Street to the Cape",
           "observed_at": "2026-11-29T15:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/joel-meyerowitz-artist-practice.md"
         },

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa41470b7e4616c6741b2dd2298b743c34ff295848de9b82620634744bb1518f0"
+      "digest": "0x6c8b9930c6ed228f65913d57a5123097503e8dbfa1cee53839d6d85a0326992f"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:8924e05771590d988112488568bc009b3b6968f1ad8dee860308aae236272b06",
+    "payload_sha256": "sha256:8c97212323cbfdc0a6a7d6fe7b579c6d377aac9f1e3e92ab25560a36cc789fa1",
     "preferred_label": "Alec Soth",
     "profile": {
       "agent_kind": "PERSON",
@@ -129,7 +129,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "creator of works in accession 6529NM.2026.007"
+        "artist in the Assembly Collection"
       ]
     },
     "public_slug": null,
