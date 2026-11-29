@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6aae3a27f265bb0be772d0fe6b7f7667c4b28c890052cea1a687300fee58794e"
+      "digest": "0xf032b68b0bb0ef6cfcd12941bbcad28db25e156f41dc343b6a1acd21d555b47a"
     },
     "effectiveAt": 1795962360,
     "recordType": "RIGHTS_STATEMENT",
@@ -19,7 +19,7 @@
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.079.json"
   },
   "payload": {
-    "basis": "Copyright stays with the rights holder; the gift transfers the token and the donor's interest in it, and no copyright. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). The token metadata states: License: © Ryan Struck; Copyright: © Ryan Struck 2022 All Rights Reserved; This NFT cannot be printed or copied in any physical medium.. The contract reports an ERC-2981 royalty of 10% to 0x38483d6e85e0fb044b3079209d93b289c2157ccd.",
+    "basis": "Copyright stays with the rights holder; the gift transfers the token and the donor's interest in it, and no copyright. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). The token metadata states: License: © Ryan Struck; Copyright: © Ryan Struck 2022 All Rights Reserved; This NFT cannot be printed or copied in any physical medium. The contract reports an ERC-2981 royalty of 10% to 0x38483d6e85e0fb044b3079209d93b289c2157ccd.",
     "constructor": {
       "id": "claude-task:assembly-objects-o4-2026-11-29",
       "observed_at": "2026-11-29T14:40:00.000Z",
@@ -125,7 +125,7 @@
     },
     "object_id": "6529NM.2026.007.079",
     "observed_at": "2026-11-29T14:26:00Z",
-    "payload_sha256": "sha256:42a21af5875c6909934027aa99a7ed0161705538876c07e6bc94c56c2afd086d",
+    "payload_sha256": "sha256:dace2085fb36f13931fa1d11a9a46e2177145fb09f3781497a018b675359488b",
     "record_id": "6529NM.2026.007.RIGHTS.079",
     "record_status": "review_pending",
     "record_type": "RIGHTS_STATEMENT",

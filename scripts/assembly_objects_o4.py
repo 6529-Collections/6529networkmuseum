@@ -257,9 +257,13 @@ def rights_holder(n: int, source: dict[str, Any]) -> str:
     statements = rights_statement_text(source)
     if n in (95, 96):
         return "The Guy Bourdin Estate (token metadata: © The Guy Bourdin Estate 2022; Licensed by Louise Alexander Gallery)"
-    if statements:
+    fields = {row["field"] for row in source["metadata"]["rights_statements"]}
+    if fields - {"properties.licence"}:
         return f"{creator_name(n)} (token metadata: {'; '.join(statements)})"
-    return f"{creator_name(n)}; the token metadata states no copyright or licence terms"
+    if statements:
+        licence = next(row["value"] for row in source["metadata"]["rights_statements"] if row["field"] == "properties.licence")
+        return f"Not stated in the token metadata, which links a licence document at {licence}"
+    return "Not stated in the token metadata"
 
 
 # ---------------------------------------------------------------------------
@@ -686,7 +690,7 @@ def rights_record(n: int, lot: Lot) -> dict[str, Any]:
         f"copyright. The Museum displays every work it holds ({DISPLAY_RULE})."
     )
     if statements:
-        basis += " The token metadata states: " + "; ".join(statements) + "."
+        basis += " The token metadata states: " + "; ".join(value.rstrip(".") for value in statements) + "."
     else:
         basis += " The token metadata carries no copyright or licence statement."
     if source["royalty"]["receiver"] and source["contract"]["erc2981"]:
