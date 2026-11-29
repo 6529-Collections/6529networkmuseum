@@ -1,5 +1,7 @@
 # Kristin-Lee Moolman: Portraits in Costume
 
+South African, born in the Karoo; based in Johannesburg
+
 Kristin-Lee Moolman makes fashion portraits with stylists, and she gives the full-length pose of the fashion photograph to her friends and to sitters from outside fashion. *28 Hats for Lamu* (2020), made with the stylist Louise Ford, photographs islanders on Lamu, off the coast of Kenya, wearing hats made for a local contest from waste and found materials.[^1][^2] In *Maxwell Kiptoon, Lamu, 2020* a man stands in the white sand of a dune under a pale overcast sky, bare-chested, in grey trousers and a belt. From a wig piled on his head, long ropes of plastic bottle tops in blue, green, orange and red fall over his shoulders and coil in his hands and on the sand. The wig was made from thousands of bottle tops gathered from the beach over five months.[^3]
 
 Moolman is a South African photographer and filmmaker based in Johannesburg.[^4][^5]
@@ -24,7 +26,7 @@ For *Mokoro* (2022) Moolman and Ford photographed and filmed the women of Waremb
 
 ## The works in the gift
 
-The three portraits came to the Museum in 2026 with The Assembly Collection, gift of punk6529.[^13] They belong to a release of twenty-eight photographs from the project, published on Ethereum through the Foundation platform in February 2022. The descriptions, written in the photographer's first person, credit Ford as stylist.[^14][^3]
+Twenty-eight photographs from the project were published on Ethereum through the Foundation platform in February 2022.[^13] Moolman's authorship rests on the credits of 1 Granary and Dazed; the descriptions published with the works are written in the photographer's first person and credit Ford as stylist.[^1][^2][^3] The three portraits came to the Museum in 2026 with The Assembly Collection, gift of punk6529.[^14]
 
 In *Abubakar Ali, Lamu, 2020* the sitter stands on a barnacled rock at the water's edge, in a pale checked suit and sandals. His hat, by Rose Nakami, is a spray of shredded blue, green and clear plastic bottles studded with bottle caps, and it covers his eyes. The sea and sky are almost the same grey, and the hat is the most colourful thing in the frame.[^3]
 
@@ -46,8 +48,8 @@ Maxwell Kiptoon faces the camera directly, and the ropes of bottle tops tie the 
 [^10]: Ted Stansfield, "Shooting fashion in the suburbs of Soweto", Dazed, 15 March 2016, <https://www.dazeddigital.com/fashion/article/30378/1/shooting-fashion-in-the-suburbs-of-soweto>.
 [^11]: Ashleigh Kane, on Ibrahim Kamara, Kristin-Lee Moolman and *Coachie*, Dazed, 8 August 2017, <https://www.dazeddigital.com/art-photography/article/36992/1/ibrahim-kamara-kristin-lee-moolman-16th-century-art-royalty-coachie>.
 [^12]: Nelson C J, on Thebe Magugu and Kristin-Lee Moolman's film, Dazed, 25 March 2021, <https://www.dazeddigital.com/fashion/article/52308/1/thebe-magugu-kristin-lee-moolman-south-africa-queer-fashion-film-spirituality>.
-[^13]: 6529 Network Museum, decision of 6 November 2026 to accept The Assembly Collection, gift of punk6529, <https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac>.
-[^14]: Etherscan, creation of the "28 Hats For Lamu" collection on Foundation, 28 February 2022, <https://etherscan.io/tx/0x809357bb2de8ec42c4e2a25fefe721744ac5835638d87aec062435c5b00dc8d1>; the collection of twenty-eight works, <https://etherscan.io/token/0x63a4dcba940201a0a6f83f72c262b13df227341d>.
+[^13]: Etherscan, creation of the "28 Hats For Lamu" collection on Foundation, 28 February 2022, <https://etherscan.io/tx/0x809357bb2de8ec42c4e2a25fefe721744ac5835638d87aec062435c5b00dc8d1>; the collection of twenty-eight works, <https://etherscan.io/token/0x63a4dcba940201a0a6f83f72c262b13df227341d>.
+[^14]: 6529 Network Museum, decision of 6 November 2026 selecting The Assembly Collection as a proposed gift from punk6529, <https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac>. The Museum accepted the gift on 29 November 2026, when the works arrived.
 
 ## Sources
 

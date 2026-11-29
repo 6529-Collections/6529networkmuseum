@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb8d8ecb2e55b4974d30e8ec4aa1f16d275198277d51712f9f5cc958bea517d42"
+      "digest": "0x6c0b893ec9f27e2c3b086617b1ecc6840ed8ee44872b2c3de8b2b575ddbe5cf7"
     },
     "effectiveAt": 1795958242,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T13:17:22Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:25ae0db2e1990d4b4bc013cf30c9d2178aa08d507dcc813997f06c0a5af7dd3a",
+    "payload_sha256": "sha256:dcc4ad75e4a2f98c9f1a15994fb68db89fac89b7045e7e7bf0c6d3d42a20d655",
     "preferred_label": "Delphine Diallo",
     "profile": {
       "agent_kind": "PERSON",
@@ -157,7 +157,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

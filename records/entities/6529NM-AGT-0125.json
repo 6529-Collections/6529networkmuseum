@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0aab9b28fc6ddbb5ed63b74376c17a8fe9ae60c2822ec10403e59974cc4c002a"
+      "digest": "0x7b9807831988480b99f4b87a32082b317e049a3a1d93e30749ab01036fe48ed2"
     },
     "effectiveAt": 1795958243,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T13:17:23Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:2604884cef0d9e57c44f3bd77de4e0d3e01d95834014b43aa6746f214b4a5567",
+    "payload_sha256": "sha256:7e985bf4ddfd20b57c4929444847a6cc55404ab255212748426a5da38bdaba46",
     "preferred_label": "Amanda Lopez",
     "profile": {
       "agent_kind": "PERSON",
@@ -156,7 +156,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

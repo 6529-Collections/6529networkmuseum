@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x145e851c4a09e55e75a335bb22017685fa7d1e09c86b59d07ff5f957eee75569"
+      "digest": "0x047e479e73e84217743ce9b62a0ff374cb25ac221ced003047e1da298dca0bd5"
     },
     "effectiveAt": 1795958254,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T13:17:34Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:273433f26ac4e488dd7c8513c674a7d8a46836eacd628364485451f532140564",
+    "payload_sha256": "sha256:a931f65f3d5eebe4a5e37813bbbe22c1492cd24d893d5b178bf4a90f9e2550eb",
     "preferred_label": "Alberto Rizzo",
     "profile": {
       "agent_kind": "PERSON",
@@ -143,7 +143,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

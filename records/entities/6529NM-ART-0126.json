@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x35258de64715213c3b79a99856a283530aacc85e829901f454b2f5af4beafd84"
+      "digest": "0x4ec83b133c3df35c1f6206b1e522bd062eca86bd4fd8fee8d2639820f40cb04b"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -51,14 +51,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:683f575307c8ab84ce0a00fe18d3a7442297a77df2460160c9da6d93492c7fbc",
+    "payload_sha256": "sha256:3b0c6f95bc69a57bc0f6fbbce9e1e3f1c19f4d00ecb18321040dbc290840e606",
     "preferred_label": "Kristin-Lee Moolman",
     "profile": {
       "authority": {
@@ -175,7 +175,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

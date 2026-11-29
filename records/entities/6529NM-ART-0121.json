@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2c59e21dda6a0210bc1b09f9efe764eac298acf3bae7efbd7e4c41edf4ebe69f"
+      "digest": "0x0b01b3663f3dfa9082451148df2726f30eeca7094e62fc1e44b194f0ea37deb9"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -45,14 +45,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d73b459b972f9bbb21d40ffdff9a49f69b64dc588e561c549ac346bbd57e02a7",
+    "payload_sha256": "sha256:d864d46cbfadbfb7a3d5e5ab047ebe38af254147a1830f77af4bf2d0e92c16bb",
     "preferred_label": "Mona Kuhn",
     "profile": {
       "authority": {
@@ -170,7 +170,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

@@ -1,5 +1,7 @@
 # Amy Elkins: The Daily Self-Portrait
 
+American, born Venice, California, 1979; based in Northern California
+
 Amy Elkins has made portraits under conditions that prevented contact. From 2009 she made portraits of men serving life and death sentences whom she knew only by letter; in 2020, alone in lockdown, she made one of herself every day for 377 days and printed each as a cyanotype, by sunlight on cotton.[^1][^2] In *2021_0113* she stands against a pale wall, turned three-quarters away. A bunched length of dark cloth hides half her face and rises above her head, one hand arches over her hair, and a trailing stem of round leaves hangs across her shoulder.[^2]
 
 ## Formation
@@ -18,7 +20,7 @@ From 2009 she corresponded with men serving life and death sentences in the Unit
 
 The first portrait is dated 30 March 2020, a day of headache and fear of infection; the last, 10 April 2021, the day of her second vaccination.[^2] At first she covered as much of her face and body as possible, with potholders, tinfoil, dish towels and bedsheets, then with Amazon packaging and takeout bags. Over the year, by her account, the subject moved from fear of the virus to boredom, grief and fatigue.[^2] Each day she took several pictures in one costume, chose one and posted the cyanotype online with a line of text and the day count. "The 'live audience' felt like it held me accountable," she told Lenscratch. She has explained the title: "My daily anxious pleasure was the making of this work."[^7]
 
-By day 170 the series had its title, and SOMArts published it with Elkins's 2020 Murphy & Cadogan award.[^5] It was first exhibited in 2021, in a group exhibition at the Thomas Welton Stanford Art Gallery.[^8] Kris Graves Projects published all 377 plates as a book in 2022, with texts by Joy Sullivan and Elkins.[^9][^10]
+The series was public while she made it. By day 170 it had its title, and SOMArts published it with Elkins's 2020 Murphy & Cadogan award.[^5] It was first exhibited in 2021, in a group exhibition at the Thomas Welton Stanford Art Gallery, and Kris Graves Projects published all 377 plates as a book in 2022, with texts by Joy Sullivan and Elkins.[^8][^9][^10]
 
 The cyanotype has stayed in her work. *Mourning Songs of Salt and Silt* (2022 onward) consists of cyanotypes on cotton, sixty by eighty-four inches, made with her father's ashes, ocean water, fresh water, sand and silt. The Marjorie Barrick Museum of Art at the University of Nevada, Las Vegas, showed the series from 20 February to 13 June 2026.[^11][^8]
 
@@ -45,7 +47,7 @@ Both date from the project's last three months, which Elkins associates with the
 [^9]: Amy Elkins, *Anxious Pleasures* (book), <https://www.amyelkins.com/anxious-pleasures-book>.
 [^10]: Douglas Stockdale, "Amy Elkins – Anxious Pleasures", PhotoBook Journal, 6 October 2023, <https://photobookjournal.com/2023/10/06/amy-elkins-anxious-pleasures/>.
 [^11]: Amy Elkins, *Mourning Songs of Salt and Silt*, <https://www.amyelkins.com/of-salt-and-silt>.
-[^12]: 6529 Network Museum, decision of 6 November 2026 to accept The Assembly Collection, gift of punk6529, <https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac>.
+[^12]: 6529 Network Museum, decision of 6 November 2026 selecting The Assembly Collection as a proposed gift from punk6529, <https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac>. The Museum accepted the gift on 29 November 2026, when the works arrived.
 [^13]: Ellyn Kail, "Inside Quantum Art, The Photography Platform Making Art History on the Blockchain", Feature Shoot, 3 March 2022, <https://www.featureshoot.com/2022/03/inside-quantum-art-the-photography-platform-making-art-history-the-blockchain>.
 [^14]: Titles as published on Quantum Art, "Anxious Pleasures - 2021_0113" and "Anxious Pleasures - 2021_0221", <ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/322> and <ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115>.
 

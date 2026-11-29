@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcf0097cadae63a1b980905b8adc5f39d275141ca73635464c6cc115abe5005ac"
+      "digest": "0x97644c55159f1012e42e6f1be6e4f7143bf8e649c8db4c498ba6a4af46cef72b"
     },
     "effectiveAt": 1795958275,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T13:17:55Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:c0ed9dbca4d7a64f31cc8529365e0dd262377be983fcf838e622b07e98e6759a",
+    "payload_sha256": "sha256:42664c39c1e8298a91da1b108f10a0f56d8097caea4157616035ca29828ab114",
     "preferred_label": "Guy Bourdin",
     "profile": {
       "agent_kind": "PERSON",
@@ -181,7 +181,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

@@ -151,10 +151,10 @@ ARTISTS: list[dict[str, Any]] = [
         "variants": [
             ("Delphine Diaw Diallo", "alternate", [_web("africanah.org, Delphine Diaw Diallo, Highness Project, 19 August 2015", "https://africanah.org/?p=11396", "D")]),
         ],
-        "summary": "Delphine Diallo makes portraits of women as an exchange, a long conversation followed by a picture she gives back to the sitter, often set in collage among images of myth and history. The gift holds three works from Divine, made between 2015 and 2021.",
+        "summary": "Delphine Diallo, a French and Senegalese photographer based in Brooklyn, photographs women after long conversations with them and often sets the portraits in collage among masks, carved heads and old studio portraits. The gift holds three works from Divine, made between 2015 and 2021: Samsara, Live and Love No. 2 and Malick Sidibe's Camera.",
         "areas": ["portraiture", "collage"],
         "study": "delphine-diallo-artist-practice.md",
-        "study_title": "Delphine Diallo: The Portrait as a Gift",
+        "study_title": "Delphine Diallo: Portrait and Collage",
     },
     {
         "key": "amanda-lopez",
@@ -229,7 +229,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], identity_inventory: 
         payload["constructor"] = {"id": CONSTRUCTOR_ID, "role": "constructor", "observed_at": CONSTRUCTED_AT}
         records[relative] = m.finalize(payload, relative, **args)
 
-    governance = m.evidence("Decision of 6 November 2026 accepting The Assembly Collection", GOVERNANCE_PATH, WEB_OBSERVED_AT, "B")
+    governance = m.evidence("Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift", GOVERNANCE_PATH, WEB_OBSERVED_AT, "B")
     for row in ARTISTS:
         source_key = SOURCE_KEY_PREFIX + row["key"]
         for entity_type, field in (("AGENT", "agent"), ("ARTIST", "artist")):

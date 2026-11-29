@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xef6123278763d747d44384a5e285e0ad14a393ee8cb3af23c4d1bfd69c7908f3"
+      "digest": "0x4cadbf2a6f668ca79cffe8b2cc9c67885ab15a1e4a2bfc5599f25c84bd919860"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Delphine Diallo: The Portrait as a Gift",
+        "label": "Delphine Diallo: Portrait and Collage",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/delphine-diallo-artist-practice.md"
       },
@@ -45,14 +45,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b1c99ed36be106bd0ca7fb6190374aa680b2d18b5229dba05ec84ffeb563af4a",
+    "payload_sha256": "sha256:069eb2a55307854524c5fb0c7af720abf6cc2e48b6fa588a957fe22bc2904b4a",
     "preferred_label": "Delphine Diallo",
     "profile": {
       "authority": {
@@ -63,7 +63,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Delphine Diallo: The Portrait as a Gift",
+            "label": "Delphine Diallo: Portrait and Collage",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/delphine-diallo-artist-practice.md"
           },
@@ -142,12 +142,12 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Delphine Diallo: The Portrait as a Gift",
+            "label": "Delphine Diallo: Portrait and Collage",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/delphine-diallo-artist-practice.md"
           }
         ],
-        "summary": "Delphine Diallo makes portraits of women as an exchange, a long conversation followed by a picture she gives back to the sitter, often set in collage among images of myth and history. The gift holds three works from Divine, made between 2015 and 2021."
+        "summary": "Delphine Diallo, a French and Senegalese photographer based in Brooklyn, photographs women after long conversations with them and often sets the portraits in collage among masks, carved heads and old studio portraits. The gift holds three works from Divine, made between 2015 and 2021: Samsara, Live and Love No. 2 and Malick Sidibe's Camera."
       },
       "profile_type": "ARTIST"
     },
@@ -171,7 +171,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Delphine Diallo: The Portrait as a Gift",
+          "label": "Delphine Diallo: Portrait and Collage",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/delphine-diallo-artist-practice.md"
         },
@@ -183,7 +183,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb636b4dccb250328f3c8ed325ac3303183feb533d5d6cd7c14872561cb44f456"
+      "digest": "0xd36e44b2010718aec5bf21f76be3514c4ccca9fc7b45c572bfda0dee2e701907"
     },
     "effectiveAt": 1795958255,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T13:17:35Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:516809947515eccd067d71e83e7e03eae3dff10dd2c55a95a24d1d8e1e2598c0",
+    "payload_sha256": "sha256:e72cf803a15a6681bc6c4c3afe9cd518e9ba12b36147be78e21b55d0b982bd2a",
     "preferred_label": "Amy Elkins",
     "profile": {
       "agent_kind": "PERSON",
@@ -131,7 +131,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
+          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
