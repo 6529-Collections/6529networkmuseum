@@ -1,10 +1,14 @@
 """Public collections that hold work by artists already in the Museum.
 
 Each holding is sourced to the institution's own collection page for the
-artist or object, or to its published acquisition announcement. The holding
-enters the ARTIST record as practice evidence (class D), the field the
-Assembly artist batches use for collection pages. Artists with no sourced
-holding are left unchanged.
+artist or object, or to its published acquisition announcement. It enters the
+ARTIST record as practice evidence (class D), the field the Assembly artist
+batches use for collection pages. The label is the line a visitor reads: the
+institution's published name, the city where the name does not give it, and
+the title of the work the source shows. The holder's object number, the kind
+of page and any count go in the evidence note, which opens with
+"Public collection holding". Each list is in alphabetical order of
+institution. Artists with no sourced holding are left unchanged.
 
 The amended ARTIST records form their own review scope: they carry this
 module's constructor and stay review-pending until reviewed, while every other
@@ -20,185 +24,167 @@ ACTOR = "claude-task:artist-public-collections-2026-11-29"
 CONSTRUCTED_AT = "2026-11-29T14:15:00Z"
 RECORD_VERSION = "1.1.0"
 EVIDENCE_CLASS = "D"
+NOTE_PREFIX = "Public collection holding"
 
-# entity_id -> [(institution, city, what the page shows, url, observed_at)]
-HOLDINGS: dict[str, list[tuple[str, str, str, str, str]]] = {
+
+def holding(
+    institution: str,
+    city: str | None,
+    title: str | None,
+    record: str | None,
+    url: str,
+    observed_at: str,
+) -> dict[str, Any]:
+    """One holding: city is None where the institution's name gives it."""
+
+    return {"institution": institution, "city": city, "title": title, "record": record, "url": url, "observed_at": observed_at}
+
+
+REAS_AT = "2026-11-29T13:54:53Z"
+REAS_AT_2 = "2026-11-29T14:03:08Z"
+MOLNAR_AT = "2026-11-29T13:54:37Z"
+MOLNAR_AT_2 = "2026-11-29T14:04:12Z"
+MAGNUM_AT = "2026-11-29T13:54:59Z"
+MAGNUM_AT_2 = "2026-11-29T14:03:00Z"
+
+HOLDINGS: dict[str, list[dict[str, Any]]] = {
     # Casey Reas
-    '6529NM-ART-0001': [
-        ('San Francisco Museum of Modern Art', 'San Francisco', 'collection artist page, RGB-052-010-120-557-610 and RGB-156-010-120-432-577, 2017.328-.329',
-         'https://www.sfmoma.org/artist/Casey_Reas/',
-         '2026-11-29T13:54:53Z'),
-        ("Centre Pompidou, Musée national d'art moderne", 'Paris', 'Process 8, AM 2013-1-23',
-         'https://www.centrepompidou.fr/en/ressources/oeuvre/cgbq9d',
-         '2026-11-29T13:54:53Z'),
-        ('Los Angeles County Museum of Art', 'Los Angeles', 'The John Ferraro Building, Los Angeles Department of Water and Power, M.2014.39.1',
-         'https://collections.lacma.org/object/189846',
-         '2026-11-29T13:54:53Z'),
-        ('Whitney Museum of American Art', 'New York', 'UltraConcentrated, 2017.239',
-         'https://whitney.org/collection/works/58054',
-         '2026-11-29T13:54:53Z'),
-        ('Buffalo AKG Art Museum', 'Buffalo', 'METASOTO, 2022:92',
-         'https://buffaloakg.org/artworks/202292-metasoto',
-         '2026-11-29T13:54:53Z'),
-        ('Victoria and Albert Museum', 'London', 'Process 18 (Software 3), E.297:1-2011',
-         'https://collections.vam.ac.uk/item/O1225404/',
-         '2026-11-29T14:03:08Z'),
-        ('Mary and Leigh Block Museum of Art, Northwestern University', 'Evanston', 'Process 6 (Image 3), 2007.22.4',
-         'https://www.blockmuseum.northwestern.edu/projects/quarantine-staff-picks.html',
-         '2026-11-29T14:03:08Z'),
-        ('Landmarks, The University of Texas at Austin', 'Austin', 'A Mathematical Theory of Communication, Landmarks commission 2014',
-         'https://landmarks.utexas.edu/artist/casey-reas',
-         '2026-11-29T14:03:08Z'),
+    "6529NM-ART-0001": [
+        holding("Buffalo AKG Art Museum", None, "METASOTO", "2022:92",
+                "https://buffaloakg.org/artworks/202292-metasoto", REAS_AT),
+        holding("Centre Pompidou, Musée national d'art moderne", "Paris", "Process 8", "AM 2013-1-23",
+                "https://www.centrepompidou.fr/en/ressources/oeuvre/cgbq9d", REAS_AT),
+        holding("Landmarks, The University of Texas at Austin", None, "A Mathematical Theory of Communication", "Landmarks commission, 2014",
+                "https://landmarks.utexas.edu/artist/casey-reas", REAS_AT_2),
+        holding("Los Angeles County Museum of Art", None, "The John Ferraro Building, Los Angeles Department of Water and Power", "M.2014.39.1",
+                "https://collections.lacma.org/object/189846", REAS_AT),
+        holding("San Francisco Museum of Modern Art", None, "RGB-052-010-120-557-610 and RGB-156-010-120-432-577", "collection artist page; 2017.328, 2017.329",
+                "https://www.sfmoma.org/artist/Casey_Reas/", REAS_AT),
+        holding("Victoria and Albert Museum", "London", "Process 18 (Software 3)", "E.297:1-2011",
+                "https://collections.vam.ac.uk/item/O1225404/", REAS_AT_2),
+        holding("Whitney Museum of American Art", "New York", "UltraConcentrated", "2017.239",
+                "https://whitney.org/collection/works/58054", REAS_AT),
     ],
     # David Seymour (Chim)
-    '6529NM-ART-0017': [
-        ('International Center of Photography', 'New York', 'collection constituent page, 2,301 items',
-         'https://www.icp.org/browse/archive/constituents/chim-david-seymour',
-         '2026-11-29T13:54:59Z'),
-        ('George Eastman Museum', 'Rochester', 'collection person page, 166 works',
-         'https://collections.eastman.org/people/54616/chim-david-seymour',
-         '2026-11-29T13:54:59Z'),
-        ('National Gallery of Art', 'Washington, DC', 'collection artist page, portfolio 2008.122.38.1-12',
-         'https://www.nga.gov/artists/31211-david-seymour',
-         '2026-11-29T13:54:59Z'),
-        ('Library of Congress', 'Washington, DC', 'acquisition announcement, David "Chim" Seymour photograph collection',
-         'https://blogs.loc.gov/picturethis/2023/06/vatican-city-israel-and-other-new-additions-to-the-david-chim-seymour-photograph-collection/',
-         '2026-11-29T13:54:59Z'),
-        ('Amgueddfa Cymru, Museum Wales', 'Cardiff', 'First child (Miriam Trito) born in the settlement of Alma, Israel, NMW A 55589',
-         'https://museum.wales/collections/online/object/f906b3a6-354e-3f0b-a48c-ef178588cfd9',
-         '2026-11-29T13:54:59Z'),
-        ('The Metropolitan Museum of Art', 'New York', 'The Blackboard, Poland, 59.559.70',
-         'https://www.metmuseum.org/art/collection/search/270155',
-         '2026-11-29T13:54:59Z'),
-        ('Harvard Art Museums', 'Cambridge, MA', 'Untitled (Greek orphans sleeping amidst bedding and hanging laundry), P2004.27',
-         'https://www.harvardartmuseums.org/collections/object/55144',
-         '2026-11-29T13:54:59Z'),
-        ('The Cleveland Museum of Art', 'Cleveland', 'Paul Vaillant-Couturier at the tribute to Romain Rolland, 2018.529',
-         'https://www.clevelandart.org/art/2018.529',
-         '2026-11-29T13:54:59Z'),
-        ('Los Angeles County Museum of Art', 'Los Angeles', 'Spanish Civil War, Barcelona, M.91.359.6',
-         'https://collections.lacma.org/object/96807',
-         '2026-11-29T13:54:59Z'),
-        ('Minneapolis Institute of Art', 'Minneapolis', 'The first male child born in the Italian immigrant settlement, Alma, Israel, 93.75.1.8',
-         'https://search.artsmia.org/id/4642',
-         '2026-11-29T14:03:00Z'),
-        ('Victoria and Albert Museum', 'London', 'Eliezer Tritto and his daughter Myriam, Alma, Israel, E.3788-2007',
-         'https://collections.vam.ac.uk/item/O86054/',
-         '2026-11-29T14:03:00Z'),
+    "6529NM-ART-0017": [
+        holding("Amgueddfa Cymru – Museum Wales", "Cardiff", "First child (Miriam Trito) born in the settlement of Alma, Israel", "NMW A 55589",
+                "https://museum.wales/collections/online/object/f906b3a6-354e-3f0b-a48c-ef178588cfd9", MAGNUM_AT),
+        holding("The Cleveland Museum of Art", None, "Paul Vaillant-Couturier at the tribute to Romain Rolland", "2018.529",
+                "https://www.clevelandart.org/art/2018.529", MAGNUM_AT),
+        holding("George Eastman Museum", "Rochester", None, "collection person page, 166 works on 29 November 2026",
+                "https://collections.eastman.org/people/54616/chim-david-seymour", MAGNUM_AT),
+        holding("Harvard Art Museums", "Cambridge, Massachusetts", "Untitled (Greek orphans sleeping amidst bedding and hanging laundry)", "P2004.27",
+                "https://www.harvardartmuseums.org/collections/object/55144", MAGNUM_AT),
+        holding("International Center of Photography", "New York", None, "collection constituent page, 2,301 items on 29 November 2026",
+                "https://www.icp.org/browse/archive/constituents/chim-david-seymour", MAGNUM_AT),
+        holding("Library of Congress", "Washington, DC", "David “Chim” Seymour photograph collection", "acquisition announcement",
+                "https://blogs.loc.gov/picturethis/2023/06/vatican-city-israel-and-other-new-additions-to-the-david-chim-seymour-photograph-collection/", MAGNUM_AT),
+        holding("Los Angeles County Museum of Art", None, "Spanish Civil War, Barcelona", "M.91.359.6",
+                "https://collections.lacma.org/object/96807", MAGNUM_AT),
+        holding("The Metropolitan Museum of Art", None, "The Blackboard, Poland", "59.559.70",
+                "https://www.metmuseum.org/art/collection/search/270155", MAGNUM_AT),
+        holding("Minneapolis Institute of Art", None, "The first male child born in the Italian immigrant settlement, Alma, Israel", "93.75.1.8",
+                "https://search.artsmia.org/id/4642", MAGNUM_AT_2),
+        holding("National Gallery of Art", "Washington, DC", None, "collection artist page; portfolio 2008.122.38.1-12",
+                "https://www.nga.gov/artists/31211-david-seymour", MAGNUM_AT),
+        holding("Victoria and Albert Museum", "London", "Eliezer Tritto and his daughter Myriam, Alma, Israel", "E.3788-2007",
+                "https://collections.vam.ac.uk/item/O86054/", MAGNUM_AT_2),
     ],
     # Larry Towell
-    '6529NM-ART-0018': [
-        ('Museum London', 'London, Ontario', 'Jenin Refugee Camp, West Bank, May 2002, 019.A.078',
-         'https://collection.museumlondon.ca/objects/58482/jenin-refugee-camp-west-bank-may-2002',
-         '2026-11-29T13:54:59Z'),
-        ('Montreal Museum of Fine Arts', 'Montreal', 'Rafah Refugee Camp, Gaza, 2011.297',
-         'https://www.mbam.qc.ca/en/works/59068/',
-         '2026-11-29T13:54:59Z'),
-        ('Amgueddfa Cymru, Museum Wales', 'Cardiff', 'Ann Towell, NMW A 55646',
-         'https://museum.wales/collections/online/object/f3a5366e-38bb-375a-9fe7-f2173cf50499',
-         '2026-11-29T13:54:59Z'),
-        ('J. Paul Getty Museum', 'Los Angeles', 'La Batea Colony, Zacatecas, Mexico, 2010.4.3',
-         'https://www.getty.edu/art/collection/object/109E64',
-         '2026-11-29T13:54:59Z'),
-        ('Museum of Fine Arts, Houston', 'Houston', 'Untitled, from here is new york, 2005.551',
-         'https://emuseum.mfah.org/objects/77539/untitled',
-         '2026-11-29T13:54:59Z'),
+    "6529NM-ART-0018": [
+        holding("Amgueddfa Cymru – Museum Wales", "Cardiff", "Ann Towell lies in the grass to rest on a spring day in front of an abandoned pioneer house and barn in rural Ontario", "NMW A 55646",
+                "https://museum.wales/collections/online/object/f3a5366e-38bb-375a-9fe7-f2173cf50499", MAGNUM_AT),
+        holding("The J. Paul Getty Museum", "Los Angeles", "La Batea Colony, Zacatecas, Mexico", "2010.4.3",
+                "https://www.getty.edu/art/collection/object/109E64", MAGNUM_AT),
+        holding("The Montreal Museum of Fine Arts", None, "Rafah Refugee Camp, Gaza", "2011.297",
+                "https://www.mbam.qc.ca/en/works/59068/", MAGNUM_AT),
+        holding("Museum London", "London, Ontario", "Jenin Refugee Camp, West Bank, May 2002", "019.A.078",
+                "https://collection.museumlondon.ca/objects/58482/jenin-refugee-camp-west-bank-may-2002", MAGNUM_AT),
+        holding("The Museum of Fine Arts, Houston", None, "Untitled, from here is new york", "2005.551",
+                "https://emuseum.mfah.org/objects/77539/untitled", MAGNUM_AT),
     ],
     # Micha Bar-Am
-    '6529NM-ART-0019': [
-        ('International Center of Photography', 'New York', 'collection constituent page, 132 items',
-         'https://www.icp.org/browse/archive/constituents/micha-bar-am',
-         '2026-11-29T14:03:00Z'),
-        ('The Cleveland Museum of Art', 'Cleveland', 'The Western Wall, Fisheye View, Jerusalem, 2025.362',
-         'https://www.clevelandart.org/art/2025.362',
-         '2026-11-29T14:03:00Z'),
-        ('Minneapolis Institute of Art', 'Minneapolis', 'First Soldier at the Wall, Six Day War, 98.265.6.1',
-         'https://search.artsmia.org/id/11157',
-         '2026-11-29T14:03:00Z'),
+    "6529NM-ART-0019": [
+        holding("The Cleveland Museum of Art", None, "The Western Wall–Fisheye View, Jerusalem", "2025.362",
+                "https://www.clevelandart.org/art/2025.362", MAGNUM_AT_2),
+        holding("International Center of Photography", "New York", None, "collection constituent page, 132 items on 29 November 2026",
+                "https://www.icp.org/browse/archive/constituents/micha-bar-am", MAGNUM_AT_2),
+        holding("Minneapolis Institute of Art", None, "First Soldier at the Wall, Six Day War", "98.265.6.1",
+                "https://search.artsmia.org/id/11157", MAGNUM_AT_2),
     ],
     # Vera Molnár
-    '6529NM-ART-0022': [
-        ("Centre Pompidou, Musée national d'art moderne", 'Paris', 'Quatre éléments distribués au hasard, AM 2008-189',
-         'https://www.centrepompidou.fr/fr/ressources/oeuvre/cez6op',
-         '2026-11-29T13:54:37Z'),
-        ('Los Angeles County Museum of Art', 'Los Angeles', 'A la recherche de Paul Klee, M.2020.3',
-         'https://collections.lacma.org/object/253843',
-         '2026-11-29T13:54:37Z'),
-        ('Victoria and Albert Museum', 'London', '(Des)Ordres, E.271-2011',
-         'https://collections.vam.ac.uk/item/O1193781/',
-         '2026-11-29T13:54:37Z'),
-        ('Tate', 'London', 'collection artist page, Transformations 1-21, T15545',
-         'https://www.tate.org.uk/art/artists/vera-molnar-29208',
-         '2026-11-29T13:54:37Z'),
-        ('The Museum of Modern Art', 'New York', 'Molndrian',
-         'https://www.moma.org/collection/works/417832',
-         '2026-11-29T13:54:37Z'),
-        ('National Gallery of Art', 'Washington, DC', 'collection artist page, Interruptions, 2018.38.1',
-         'https://www.nga.gov/artists/49303-vera-molnar',
-         '2026-11-29T13:54:37Z'),
-        ('The Morgan Library & Museum', 'New York', 'Interruptions, 2017.353',
-         'https://www.themorgan.org/drawings/item/405692',
-         '2026-11-29T13:54:37Z'),
-        ('Museum of Fine Arts, Houston', 'Houston', 'hypertransformation of 20 concentric squares',
-         'https://emuseum.mfah.org/objects/139837/hypertransformation-of-20-concentric-squares',
-         '2026-11-29T13:54:37Z'),
-        ('Buffalo AKG Art Museum', 'Buffalo', 'collection artist page, (Dés)Ordre, P2023:48',
-         'https://buffaloakg.org/person/vera-molnar',
-         '2026-11-29T13:54:37Z'),
-        ('Museum of Fine Arts, Budapest', 'Budapest', 'Letter from my Mother I, K.89.3',
-         'https://mfab.hu/artworks/23378',
-         '2026-11-29T13:54:37Z'),
-        ('Hungarian National Gallery', 'Budapest', 'Montagne Sainte-Victoire Divided into Twenty-Five Squares, 2008.3.B',
-         'https://en.mng.hu/artworks/20205/',
-         '2026-11-29T14:04:12Z'),
-        ('Ludwig Museum, Museum of Contemporary Art', 'Budapest', 'Deporté du Sillon, acquired 2022',
-         'https://www.ludwigmuseum.hu/en/node/28577',
-         '2026-11-29T13:54:37Z'),
-        ('mumok, Museum moderner Kunst Stiftung Ludwig Wien', 'Vienna', 'Transformations, MD 321/0',
-         'https://www.mumok.at/en/online-collection/detail/transformations-31145',
-         '2026-11-29T13:54:37Z'),
-        ('Museum Ritter', 'Waldenbuch', 'collection artist page, 9 carrés dispersés par le vent du large',
-         'https://www.museum-ritter.de/en/inhalt/collection/works-in-the-collection/artists-m-r/vera-molnar.html',
-         '2026-11-29T13:54:37Z'),
-        ('Sainsbury Centre, University of East Anglia', 'Norwich', 'Twenty-five Squares, 31319C',
-         'https://sainsburymuseum.com/art-and-objects/31319c-twenty-five-squares/',
-         '2026-11-29T14:04:12Z'),
-        ('ZKM | Center for Art and Media Karlsruhe', 'Karlsruhe', 'person page, artist of the collection',
-         'https://zkm.de/en/person/vera-molnar',
-         '2026-11-29T14:04:12Z'),
-        ('Bibliothèque nationale de France', 'Paris', '800 rectangles à géométrie variable, Département des Estampes et de la photographie',
-         'https://catalogue.bnf.fr/ark:/12148/cb40534980w',
-         '2026-11-29T14:04:12Z'),
-        ('Paksi Képtár, Paksi Városi Múzeum', 'Paks', '1924-ben születtem 2/2 B, PVM.PK.2009.7.2',
-         'https://to.hu.museum-digital.org/object/185154',
-         '2026-11-29T14:04:12Z'),
-        ('Frac Bretagne', 'Rennes', 'collection page, 13 works by the artist',
-         'https://www.fracbretagne.fr/en/the-collection/',
-         '2026-11-29T14:04:12Z'),
-        ('Kunstmuseum Reutlingen', 'Reutlingen', 'collection artist index',
-         'https://www.kunstmuseum-reutlingen.de/de/Sammlung/Kuenstlerinnen-und-Kuenstler',
-         '2026-11-29T14:04:12Z'),
-        ('Museum Haus Konstruktiv', 'Zurich', 'collection artist page, Parcours à angles droits',
-         'https://www.hauskonstruktiv.ch/en/artists/vera-molnar',
-         '2026-11-29T14:04:12Z'),
-        ('Museum für Konkrete Kunst und Design', 'Ingolstadt', 'Stiftung für Konkrete Kunst und Design collection page, Hypertransformations',
-         'https://mkkd-ingolstadt.de/stiftung/vera-moln%C3%A1r',
-         '2026-11-29T14:04:12Z'),
+    "6529NM-ART-0022": [
+        holding("Bibliothèque nationale de France, Département des Estampes et de la photographie", "Paris", "800 rectangles à géométrie variable", "catalogue record",
+                "https://catalogue.bnf.fr/ark:/12148/cb40534980w", MOLNAR_AT_2),
+        holding("Buffalo AKG Art Museum", None, "(Dés)Ordre", "collection artist page; P2023:48",
+                "https://buffaloakg.org/person/vera-molnar", MOLNAR_AT),
+        holding("Centre Pompidou, Musée national d'art moderne", "Paris", "Quatre éléments distribués au hasard", "AM 2008-189",
+                "https://www.centrepompidou.fr/fr/ressources/oeuvre/cez6op", MOLNAR_AT),
+        holding("Frac Bretagne", "Rennes", None, "collection page, 13 works by the artist on 29 November 2026",
+                "https://www.fracbretagne.fr/en/the-collection/", MOLNAR_AT_2),
+        holding("Hungarian National Gallery", "Budapest", "Montagne Sainte-Victoire Divided into Twenty-Five Squares", "2008.3.B",
+                "https://en.mng.hu/artworks/20205/", MOLNAR_AT_2),
+        holding("Kunstmuseum Reutlingen", None, None, "collection artist index",
+                "https://www.kunstmuseum-reutlingen.de/de/Sammlung/Kuenstlerinnen-und-Kuenstler", MOLNAR_AT_2),
+        holding("Los Angeles County Museum of Art", None, "A la recherche de Paul Klee", "M.2020.3",
+                "https://collections.lacma.org/object/253843", MOLNAR_AT),
+        holding("Ludwig Museum – Museum of Contemporary Art", "Budapest", "Deporté du Sillon", "acquired 2022",
+                "https://www.ludwigmuseum.hu/en/node/28577", MOLNAR_AT),
+        holding("The Morgan Library & Museum", "New York", "Interruptions", "2017.353",
+                "https://www.themorgan.org/drawings/item/405692", MOLNAR_AT),
+        holding("mumok – Museum moderner Kunst Stiftung Ludwig Wien", "Vienna", "Transformations", "MD 321/0",
+                "https://www.mumok.at/en/online-collection/detail/transformations-31145", MOLNAR_AT),
+        holding("Museum Haus Konstruktiv", "Zurich", "Parcours à angles droits", "collection artist page",
+                "https://www.hauskonstruktiv.ch/en/artists/vera-molnar", MOLNAR_AT_2),
+        holding("Museum of Fine Arts, Budapest", None, "Letter from my Mother I", "K.89.3",
+                "https://mfab.hu/artworks/23378", MOLNAR_AT),
+        holding("The Museum of Fine Arts, Houston", None, "hypertransformation of 20 concentric squares", None,
+                "https://emuseum.mfah.org/objects/139837/hypertransformation-of-20-concentric-squares", MOLNAR_AT),
+        holding("The Museum of Modern Art", "New York", "Molndrian", None,
+                "https://www.moma.org/collection/works/417832", MOLNAR_AT),
+        holding("Museum Ritter", "Waldenbuch", "9 carrés dispersés par le vent du large", "collection artist page",
+                "https://www.museum-ritter.de/en/inhalt/collection/works-in-the-collection/artists-m-r/vera-molnar.html", MOLNAR_AT),
+        holding("National Gallery of Art", "Washington, DC", "Interruptions", "collection artist page; 2018.38.1",
+                "https://www.nga.gov/artists/49303-vera-molnar", MOLNAR_AT),
+        holding("Paksi Képtár, Paksi Városi Múzeum", "Paks", "1924-ben születtem 2/2 B", "PVM.PK.2009.7.2",
+                "https://to.hu.museum-digital.org/object/185154", MOLNAR_AT_2),
+        holding("Sainsbury Centre, University of East Anglia", "Norwich", "Twenty-five Squares", "31319C",
+                "https://sainsburymuseum.com/art-and-objects/31319c-twenty-five-squares/", MOLNAR_AT_2),
+        holding("Stiftung für Konkrete Kunst und Design, Museum für Konkrete Kunst und Design", "Ingolstadt", "Hypertransformations", "foundation collection page",
+                "https://mkkd-ingolstadt.de/stiftung/vera-moln%C3%A1r", MOLNAR_AT_2),
+        holding("Tate", None, "Transformations 1-21", "collection artist page; T15545",
+                "https://www.tate.org.uk/art/artists/vera-molnar-29208", MOLNAR_AT),
+        holding("Victoria and Albert Museum", "London", "(Des)Ordres", "E.271-2011",
+                "https://collections.vam.ac.uk/item/O1193781/", MOLNAR_AT),
+        holding("ZKM | Center for Art and Media Karlsruhe", None, None, "person page: artist of the collection",
+                "https://zkm.de/en/person/vera-molnar", MOLNAR_AT_2),
     ],
 }
 
 
-def holding_evidence(institution: str, city: str, detail: str, url: str, observed_at: str) -> dict[str, Any]:
+def sort_key(item: dict[str, Any]) -> str:
+    name = item["institution"]
+    return (name[4:] if name.startswith("The ") else name).casefold()
+
+
+def holding_evidence(item: dict[str, Any]) -> dict[str, Any]:
+    label = item["institution"]
+    if item["city"]:
+        label += f", {item['city']}"
+    if item["title"]:
+        label += f": {item['title']}"
+    notes = NOTE_PREFIX if not item["record"] else f"{NOTE_PREFIX}; {item['record']}"
     return {
-        "label": f"Public collection: {institution}, {city}; {detail}",
-        "uri": url,
-        "observed_at": observed_at,
+        "label": label,
+        "uri": item["url"],
+        "observed_at": item["observed_at"],
         "evidence_class": EVIDENCE_CLASS,
+        "notes": notes,
     }
 
 
 def add_records(m: Any, records: dict[str, dict[str, Any]], review_arguments: dict[str, Any] | None = None) -> None:
-    """Amend each ARTIST record in place with its sourced public-collection holdings."""
+    """Amend each ARTIST record with its sourced public-collection holdings."""
 
     args = review_arguments or {"reviewed": False, "reviewer_id": None}
     reviewed = bool(args.get("reviewed"))
@@ -209,7 +195,9 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], review_arguments: di
         payload = copy.deepcopy(records[relative]["payload"])
         if payload.get("entity_type") != "ARTIST":
             raise ValueError(f"public-collection amendment target {entity_id} is not an ARTIST")
-        added = [holding_evidence(*holding) for holding in holdings]
+        if holdings != sorted(holdings, key=sort_key):
+            raise ValueError(f"public-collection holdings for {entity_id} are not in institution order")
+        added = [holding_evidence(item) for item in holdings]
         urls = [item["uri"] for item in added]
         if len(urls) != len(set(urls)):
             raise ValueError(f"repeated public-collection source for {entity_id}")

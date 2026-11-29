@@ -28,21 +28,25 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
         for entity_id, holdings in collections.HOLDINGS.items():
             payload = records[f"records/entities/{entity_id}.json"]["payload"]
             self.assertEqual(payload["entity_type"], "ARTIST")
-            refs = [ref for ref in payload["profile"]["practice"]["evidence_refs"] if ref["label"].startswith("Public collection: ")]
-            self.assertEqual([ref["uri"] for ref in refs], [holding[3] for holding in holdings])
-            for ref, (institution, city, _detail, url, observed_at) in zip(refs, holdings):
+            refs = [ref for ref in payload["profile"]["practice"]["evidence_refs"] if ref.get("notes", "").startswith(collections.NOTE_PREFIX)]
+            self.assertEqual([ref["uri"] for ref in refs], [item["url"] for item in holdings])
+            self.assertEqual(holdings, sorted(holdings, key=collections.sort_key))
+            for ref, item in zip(refs, holdings):
                 self.assertEqual(ref["evidence_class"], "D")
-                self.assertTrue(ref["label"].startswith(f"Public collection: {institution}, {city}; "))
-                self.assertTrue(url.startswith("https://"))
-                self.assertLess(observed_at, collections.CONSTRUCTED_AT)
-            self.assertEqual(len({holding[0] for holding in holdings}), len(holdings))
+                self.assertTrue(ref["label"].startswith(item["institution"]))
+                self.assertNotIn("Public collection", ref["label"])
+                if item["title"]:
+                    self.assertTrue(ref["label"].endswith(f": {item['title']}"))
+                self.assertTrue(item["url"].startswith("https://"))
+                self.assertLess(item["observed_at"], collections.CONSTRUCTED_AT)
+            self.assertEqual(len({item["institution"] for item in holdings}), len(holdings))
             elsewhere = [
                 *payload["evidence_refs"],
                 *payload["status_observation"]["evidence_refs"],
                 *payload["profile"]["authority"]["evidence_refs"],
                 *(ref for variant in payload["profile"]["name_variants"] for ref in variant["evidence_refs"]),
             ]
-            self.assertFalse([ref for ref in elsewhere if ref["label"].startswith("Public collection: ")])
+            self.assertFalse([ref for ref in elsewhere if ref.get("notes", "").startswith(collections.NOTE_PREFIX)])
 
     def test_only_amended_artists_leave_the_earlier_review_binding(self) -> None:
         payloads = committed_payloads()

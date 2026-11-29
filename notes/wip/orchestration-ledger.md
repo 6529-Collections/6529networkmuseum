@@ -4227,7 +4227,7 @@ publication flow (candidate, independent review, catalog activation).
 
 The ARTIST records for Casey Reas, Vera Molnár, David Seymour (Chim), Larry
 Towell and Micha Bar-Am now list the museums and public collections that hold
-their work: 49 holdings, each a class-D practice evidence reference to the
+their work: 48 holdings, each a class-D practice evidence reference to the
 institution's own collection page or acquisition announcement
 (`scripts/artist_public_collections.py`). The five amended records carry their
 own constructor and are review-pending; every other record keeps its

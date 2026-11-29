@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa09e2ebb2def8d83e7d2454cbf135b4ce69409baa07b2469c64233b8eac6fd28"
+      "digest": "0x2ecf5739bc99ad2f258b8f2ff077fdefda6dc3ed82e7212d920e6e9ff715b4a3"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:521cdf25cb72e6466bec228df59af0fe7250527950548e32769639e33a7a849c",
+    "payload_sha256": "sha256:52a8197651ef9c9e0ca37cf31ca02d464f94a2f8a47e38daaf09483a6cd198a6",
     "preferred_label": "Micha Bar-Am",
     "profile": {
       "authority": {
@@ -112,19 +112,22 @@
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: International Center of Photography, New York; collection constituent page, 132 items",
-            "observed_at": "2026-11-29T14:03:00Z",
-            "uri": "https://www.icp.org/browse/archive/constituents/micha-bar-am"
-          },
-          {
-            "evidence_class": "D",
-            "label": "Public collection: The Cleveland Museum of Art, Cleveland; The Western Wall, Fisheye View, Jerusalem, 2025.362",
+            "label": "The Cleveland Museum of Art: The Western Wall–Fisheye View, Jerusalem",
+            "notes": "Public collection holding; 2025.362",
             "observed_at": "2026-11-29T14:03:00Z",
             "uri": "https://www.clevelandart.org/art/2025.362"
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: Minneapolis Institute of Art, Minneapolis; First Soldier at the Wall, Six Day War, 98.265.6.1",
+            "label": "International Center of Photography, New York",
+            "notes": "Public collection holding; collection constituent page, 132 items on 29 November 2026",
+            "observed_at": "2026-11-29T14:03:00Z",
+            "uri": "https://www.icp.org/browse/archive/constituents/micha-bar-am"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Minneapolis Institute of Art: First Soldier at the Wall, Six Day War",
+            "notes": "Public collection holding; 98.265.6.1",
             "observed_at": "2026-11-29T14:03:00Z",
             "uri": "https://search.artsmia.org/id/11157"
           }

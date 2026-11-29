@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb8ea68503c4be4c2ff666ed1ac15aa32ede5108227d1d152b2164f90a9d7c0be"
+      "digest": "0xbe52401d65da5cf96f4414410bc02711d7d971e18099cef357395f972d4bfac0"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d74d7263c40b37aa273ecf450071c4050fc3943ecc7a1bb19456ae2c5f68422f",
+    "payload_sha256": "sha256:94635808df676e3816ccbff8c2f288326eb6d11a0e041dcd9bff6f7bd7ab49db",
     "preferred_label": "Larry Towell",
     "profile": {
       "authority": {
@@ -112,31 +112,36 @@
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: Museum London, London, Ontario; Jenin Refugee Camp, West Bank, May 2002, 019.A.078",
-            "observed_at": "2026-11-29T13:54:59Z",
-            "uri": "https://collection.museumlondon.ca/objects/58482/jenin-refugee-camp-west-bank-may-2002"
-          },
-          {
-            "evidence_class": "D",
-            "label": "Public collection: Montreal Museum of Fine Arts, Montreal; Rafah Refugee Camp, Gaza, 2011.297",
-            "observed_at": "2026-11-29T13:54:59Z",
-            "uri": "https://www.mbam.qc.ca/en/works/59068/"
-          },
-          {
-            "evidence_class": "D",
-            "label": "Public collection: Amgueddfa Cymru, Museum Wales, Cardiff; Ann Towell, NMW A 55646",
+            "label": "Amgueddfa Cymru – Museum Wales, Cardiff: Ann Towell lies in the grass to rest on a spring day in front of an abandoned pioneer house and barn in rural Ontario",
+            "notes": "Public collection holding; NMW A 55646",
             "observed_at": "2026-11-29T13:54:59Z",
             "uri": "https://museum.wales/collections/online/object/f3a5366e-38bb-375a-9fe7-f2173cf50499"
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: J. Paul Getty Museum, Los Angeles; La Batea Colony, Zacatecas, Mexico, 2010.4.3",
+            "label": "The J. Paul Getty Museum, Los Angeles: La Batea Colony, Zacatecas, Mexico",
+            "notes": "Public collection holding; 2010.4.3",
             "observed_at": "2026-11-29T13:54:59Z",
             "uri": "https://www.getty.edu/art/collection/object/109E64"
           },
           {
             "evidence_class": "D",
-            "label": "Public collection: Museum of Fine Arts, Houston, Houston; Untitled, from here is new york, 2005.551",
+            "label": "The Montreal Museum of Fine Arts: Rafah Refugee Camp, Gaza",
+            "notes": "Public collection holding; 2011.297",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://www.mbam.qc.ca/en/works/59068/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Museum London, London, Ontario: Jenin Refugee Camp, West Bank, May 2002",
+            "notes": "Public collection holding; 019.A.078",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://collection.museumlondon.ca/objects/58482/jenin-refugee-camp-west-bank-may-2002"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Museum of Fine Arts, Houston: Untitled, from here is new york",
+            "notes": "Public collection holding; 2005.551",
             "observed_at": "2026-11-29T13:54:59Z",
             "uri": "https://emuseum.mfah.org/objects/77539/untitled"
           }
