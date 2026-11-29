@@ -1713,32 +1713,32 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md",
-      "sha256": "sha256:164e785217ee9d8c0da9f7c83071d33efe21995abe97c1f6c1ea136ccdf802eb",
-      "size": 11006
+      "sha256": "sha256:09f302f5268870d87b24be6741e84a794f57220318f0a7938d34ffd690a10df4",
+      "size": 10821
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md",
-      "sha256": "sha256:82df948c152cc9424d588d0ea7c44ea4daa9680d528ecabea6b066f83e132f86",
-      "size": 11792
+      "sha256": "sha256:98ab9c694d9bf51354a7b39d0a2b6fa3466c82be7d3442a8edbed8e934a378b4",
+      "size": 11799
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md",
-      "sha256": "sha256:22adcabd353711492bec178dc05e9d71240309a6540d27edf40ab6ff66800584",
-      "size": 17152
+      "sha256": "sha256:bf0e76d77f21e49a1e8186c4979f33555f78b5ccdaa53df4f0cc00ee6ad8b7a3",
+      "size": 17135
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/julie-blackmon-artist-practice.md",
-      "sha256": "sha256:dbba3dabe21ee7d876537623ba0bb5f46a2a478ca311bc20d4d3baf6705e61c6",
-      "size": 14562
+      "sha256": "sha256:c9109c488b99c858ac5a695c7f535c6ca9837d807a3fa78702b96186905d8eba",
+      "size": 14571
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md",
-      "sha256": "sha256:77945180b01a814a1b25e1f8e9816bade96de18adee9afccef3b2af898a56bbd",
-      "size": 11139
+      "sha256": "sha256:607de2b5932500f6c836a4ef12382489da09186dc7c6d476426b4e1d26b34ac0",
+      "size": 11131
     },
     {
       "byte_mode": "lf-normalized",
@@ -4783,11 +4783,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x9a417c02e8aac68d9e0dfe2d741b61735628b6ed5432e3ba9b2efdc5a23d3ef3"
+        "digest": "0x473862abe5ffc377dd30d1bd4629d065c71d3d20ff00641ef2bb974c0f57590d"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:0849d64416dac6bfc290a277cbefcfc32c5d808ec200c0fec83df67aaa39b89b",
-      "size": 5253223
+      "sha256": "sha256:95c4c432adbc973377bdb245a24bc6fe7be15b04132702f401abcfdf1525a8d4",
+      "size": 5253029
     },
     {
       "byte_mode": "lf-normalized",
@@ -8983,9 +8983,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xb19d76e84c958144bd5f365eea4a14be5d748759dcafa5aea33215e6f4af7fa7"
+    "digest": "0x93745ad76225cd4035feb2de38b7ecc6d78e1dd8d290af2864425c44d113831b"
   },
-  "manifest_sha256": "sha256:30b96f5d1fb70099796140e1a3706bfb0da10e6eb46b1b1db234a8158cd9b756",
+  "manifest_sha256": "sha256:bef4fb1677f3759af367911bdbccff668af7a12a7c72fff0845568c7b90a9a04",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

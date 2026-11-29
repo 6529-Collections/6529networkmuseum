@@ -20,7 +20,7 @@ Lax's later work keeps to folklore, place and night. In 2021 she received a one-
 
 The picture is one of the project's quiet images. It shows no light in the sky. The light is inside the car, and the person it falls on is turned away, absorbed, the face blurred by condensation. The snow, the old car and the darkness place the scene in the north in winter; the green light inside the cabin makes the ordinary car strange without explaining why. The picture holds the project's subject in one ordinary scene: something unexplained, seen from outside and left without an answer.
 
-*Some Kind of Heavenly Fire* was released as NFTs on Foundation in December 2021, thirty-two pictures titled *Heavenly Fire #1* to *#32*.[^19] *Heavenly Fire #11* was issued on 12 December 2021 with Lax's statement for the project as its text.[^20] Copyright in the photograph remains with the artist.
+*Some Kind of Heavenly Fire* was released as NFTs on Foundation in December 2021, in pictures titled *Heavenly Fire #1* to *#32*.[^19] *Heavenly Fire #11* was issued on 12 December 2021 with Lax's statement for the project as its text.[^20] Copyright in the photograph remains with the artist.
 
 ## Sources
 

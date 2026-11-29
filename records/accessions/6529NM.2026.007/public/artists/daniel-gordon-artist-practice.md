@@ -2,7 +2,7 @@
 
 Daniel Gordon photographs sculptures made of photographs. He prints pictures found on the internet, cuts them apart, builds heads, figures and still lifes from the pieces and photographs what he has built, with every seam left in view. In *Portrait Studio #1* a face looks straight out of a red ground. Its eyes do not match: the left is blue and set in a cut-out of orange skin, the right is green under a row of separate lashes. The nose is a single large photograph of a nose, pasted over a patch of pale blue paper; the mouth is a pink pair of lips torn at one corner; an ear sits high on a field of yellow. Strips of blue printed hair fall from the top of the head, and white paper shows wherever the prints have torn.[^1]
 
-Gordon was born in Boston in 1980, grew up in San Francisco and lives and works in Brooklyn. He took his BA at Bard College in 2004 and his MFA at the Yale School of Art in 2006.[^2] Since 2013 he has taught as a critic in photography at Yale.[^3]
+Gordon was born in Boston in 1980, grew up in San Francisco and lives and works in Brooklyn. He took his BA at Bard College in 2004 and his MFA at the Yale School of Art in 2006.[^2] He has taught as a critic in photography at the Yale School of Art.[^3]
 
 ## Practice and development
 

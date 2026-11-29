@@ -8,7 +8,7 @@ Zank was born in the Bronx in 1991, grew up in New York City and lives there.[^2
 
 Zank's practice took shape in a year of self-portraits. He began a 365 project, one picture a day, on 15 April 2012, and has said that at the start he did not consider himself a photographer.[^5] The project fixed two habits that have lasted. He works on location and has no studio, starting from a place and improvising the picture there, and he hides the face. At first the figure was usually his own body. He has said he grew tired of his own face, and that a hidden face leaves room for the viewer.[^6] Friends later took his place, and some titles on his site name the sitter.[^7]
 
-The pictures are staged with simple means: props, tape, smoke or fog. He said in 2015 that he does as little as possible after the shot, and in a 2016 interview that he retouches most of his photographs extensively.[^8] He has said that he is colour-blind.[^9] Feature Shoot compares the pictures to the paintings of René Magritte, and the comparison holds where an object takes the place of a face.[^10]
+The pictures are staged with simple means: props, tape, smoke or fog. He has said that he puts most of his photographs through extensive retouching.[^8] He has said that he is colour-blind.[^9] Feature Shoot compares the pictures to the paintings of René Magritte, and the comparison holds where an object takes the place of a face.[^10]
 
 By 2017 Zank was publishing almost exclusively on Instagram, and he has called his presence on social media a large and important factor in his work.[^11] Around 2015 and 2016 he lived in New Zealand, where he made a series of portraits that Ignant described as concerned with isolation and the wish to reach another person.[^12]
 
@@ -53,7 +53,7 @@ Suggested citation: 6529 Network Museum, “Ben Zank: Hidden Faces in Ordinary P
 [^5]: [Bloom](https://blog.bloom.io/from-kanye-west-to-surrealism-our-interview-with-fine-art-photographer-ben-zank/). Feature Shoot dates the daily self-portraits to 2013: [Feature Shoot, 2022](https://featureshoot.com/?p=148098).
 [^6]: Location and improvisation: [Phlearn, 2020](https://phlearn.com/?p=1236558); [*The Harvard Crimson*, 2020](https://www.thecrimson.com/article/2020/12/8/portrait-of-an-artist-zank/). The face: [Feature Shoot, 2022](https://featureshoot.com/?p=148098); [Phlearn, 2020](https://phlearn.com/?p=1236558).
 [^7]: [Feature Shoot, 2022](https://featureshoot.com/?p=148098); [Ben Zank, website](https://www.benzank.com).
-[^8]: Props and smoke: [Bloom](https://blog.bloom.io/from-kanye-west-to-surrealism-our-interview-with-fine-art-photographer-ben-zank/); [Dodho, 24 September 2018](https://www.dodho.com/?p=83684). Post-production: [Bloom](https://blog.bloom.io/from-kanye-west-to-surrealism-our-interview-with-fine-art-photographer-ben-zank/); [*Metal Magazine*](https://metalmagazine.eu/post/ben-zank-a-surreal-visual-experience).
+[^8]: Props and smoke: [Bloom](https://blog.bloom.io/from-kanye-west-to-surrealism-our-interview-with-fine-art-photographer-ben-zank/); [Dodho, 24 September 2018](https://www.dodho.com/?p=83684). Retouching: [*Metal Magazine*](https://metalmagazine.eu/post/ben-zank-a-surreal-visual-experience).
 [^9]: [Phlearn, 2020](https://phlearn.com/?p=1236558).
 [^10]: [Feature Shoot, 2022](https://featureshoot.com/?p=148098).
 [^11]: [*Colossal*, 28 June 2017](https://www.thisiscolossal.com/2017/06/the-playfully-surreal-photography-of-ben-zank/); [*The Harvard Crimson*, 2020](https://www.thecrimson.com/article/2020/12/8/portrait-of-an-artist-zank/).
