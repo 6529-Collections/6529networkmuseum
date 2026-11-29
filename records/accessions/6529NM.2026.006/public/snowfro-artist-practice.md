@@ -19,7 +19,6 @@ Calderon favours showing a Squiggle live, so that visitors can find the click th
 ## Public collections
 
 - Los Angeles County Museum of Art: [*Chromie Squiggle 9,999*](https://collections.lacma.org/object/278760)[^5]
-- The Museum of Modern Art, New York: [*[fact: verify the title MoMA's page shows]*](https://www.moma.org/collection/works/505095)[^5]
 - Toledo Museum of Art: [*Chromie Squiggle #1458*](https://infiniteimages.toledomuseum.org/?p=297)[^5]
 
 ## Works in the Collection
@@ -32,7 +31,7 @@ Calderon favours showing a Squiggle live, so that visitors can find the click th
 [^2]: Snowfro, interviewed by Malte Rauch, ["100 Untitled Spaces by Snowfro"](https://www.brightmoments.io/quarterly/snowfro), *Bright Moments Quarterly*, November 2022.
 [^3]: SquiggleDAO, message in the purchase discussion on 6529.io, 21 October 2026.
 [^4]: Los Angeles County Museum of Art, [collection record for *Chromie Squiggle 9,999*](https://collections.lacma.org/object/278760), read 29 November 2026.
-[^5]: Public collection holding. Los Angeles County Museum of Art: gift of Erick Calderon, 2024. The Museum of Modern Art: [fact: verify the credit line and year on MoMA's page]. Toledo Museum of Art: purchased with funds from the Libbey Endowment, gift of Edward Drummond Libbey, by exchange, 2025.
+[^5]: Public collection holding. Los Angeles County Museum of Art: gift of Erick Calderon, 2024. Toledo Museum of Art: purchased with funds from the Libbey Endowment, gift of Edward Drummond Libbey, by exchange, 2025.
 
 ## Publication details
 

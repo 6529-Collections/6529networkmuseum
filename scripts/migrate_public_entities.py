@@ -1620,7 +1620,7 @@ def build_records(
         squiggle_evidence("Snowfro artist profile", squiggle_paths["artist"], "E"),
         squiggle_evidence("On-chain project details", SQUIGGLE_TECHNICAL_SUMMARY_PATH, "A"),
     ]
-    # Public collections holding Snowfro's work, in the form of
+    # Public collections holding Snowfro's work, read from each museum's own page, in the form of
     # artist_public_collections: class D, the label a visitor reads, the
     # holder's number and page type in a note opening "Public collection holding".
     squiggle_artist_holdings = [
@@ -1628,8 +1628,6 @@ def build_records(
         for item in (
             artist_public_collections.holding("Los Angeles County Museum of Art", None, "Chromie Squiggle 9,999", "M.2024.109",
                                               "https://collections.lacma.org/object/278760", "2026-11-29T13:55:25Z"),
-            artist_public_collections.holding("The Museum of Modern Art", "New York", None, "collection object page",
-                                              "https://www.moma.org/collection/works/505095", "2026-11-29T13:55:25Z"),
             artist_public_collections.holding("Toledo Museum of Art", None, "Chromie Squiggle #1458", "2025.18; page of the exhibition Infinite Images: The Art of Algorithms",
                                               "https://infiniteimages.toledomuseum.org/?p=297", "2026-11-29T13:55:25Z"),
         )
@@ -1655,7 +1653,7 @@ def build_records(
         "profile_type": "ARTIST",
         "authority": {"authority_status": "established", "authority_record_ids": [], "evidence_refs": squiggle_artist_evidence},
         "practice": {
-            "summary": "Snowfro, the artist Erick Calderon, born in Mexico City in 1981 and working in Houston, wrote Chromie Squiggle, a short p5.js program that draws a coloured line from a token's hash, and built Art Blocks, the platform on which it was released as project 0 in November 2020 and on which a collector's mint supplies the hash. Squiggles are in the collections of the Los Angeles County Museum of Art, the Museum of Modern Art and the Toledo Museum of Art.",
+            "summary": "Snowfro, the artist Erick Calderon, born in Mexico City in 1981 and working in Houston, wrote Chromie Squiggle, a short p5.js program that draws a coloured line from a token's hash, and built Art Blocks, the platform on which it was released as project 0 in November 2020 and on which a collector's mint supplies the hash. Squiggles are in the collections of the Los Angeles County Museum of Art and the Toledo Museum of Art.",
             "areas": ["generative art", "creative coding", "on-chain software", "platform building"],
             "evidence_refs": [*squiggle_artist_evidence, *squiggle_artist_holdings],
         },
