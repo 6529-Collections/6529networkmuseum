@@ -32,8 +32,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": ".github/workflows/museum-validation.yml",
-      "sha256": "sha256:8f5a348294838cbf4dfcb880944ebffc590bf8a8f321436cb0e8529cbcf103f4",
-      "size": 13271
+      "sha256": "sha256:fa63ea581f7146d25c2bc3512ddd6aa058ede827bd6da025e59f60e49fa469ea",
+      "size": 13476
     },
     {
       "byte_mode": "lf-normalized",
@@ -39233,9 +39233,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x2aa85be749286ac161fe88816d58cc453793f81e1956dbaf09d0e2c8eea977a2"
+    "digest": "0x62a513992b931bf24d3291ec0bf9b81fd8cbd1fe1878e7036e3761a5a1c43493"
   },
-  "manifest_sha256": "sha256:9e88a06ddb616d269872e4c1fa0901c5b7f87fd03c70689a693607b96cd3c0c3",
+  "manifest_sha256": "sha256:abc97a068475490834571f857ae6eb17995ca518252064284aa20ab91643020e",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
