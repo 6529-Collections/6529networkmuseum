@@ -228,5 +228,5 @@ process notes stay in the records and never reach a page.
 1. Bring the record current: decisions, policies, acquisitions .004 to .007, programs.
 2. Publish Provenance release 3 from this mapping.
 3. Rebuild the site's navigation and page templates on the ten kinds, with redirects, structured data and
-   the sitemap, after the frontend freeze ends on 1 December 2026.
+   the sitemap. Frontend merges and deploys follow the 6529.io release windows.
 4. Enforce the state model in `scripts/bootstrap_validate.py` once the open record PRs have merged.

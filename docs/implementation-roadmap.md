@@ -522,5 +522,5 @@ inferred here.
 Collection, Acquisition, Series, Exhibition, Work, Artist, Essay, Tool), one home for each text, the decision,
 acquisition and work state tracks with their evidence, the mapping to 6529 Provenance families for release 3,
 and the website's navigation, page addresses, structured data and language gate. Order: bring the record
-current, publish release 3 from the mapping, rebuild the site after the frontend freeze ends on 1 December
-2026, then enforce the state model in the validator.
+current, publish release 3 from the mapping, rebuild the site on the ten kinds within the 6529.io release
+windows, then enforce the state model in the validator.
