@@ -66,7 +66,7 @@ ARTISTS = [
             ('Wikidata, Robin Friend (Q109442608)', 'https://www.wikidata.org/wiki/Q109442608', '2026-11-29T14:28:08Z', 'D', 'British-Australian photographer, born 1983 in London; matches the artist\'s own description as a British Australian photographer.'),
         ],
         'holdings': [
-            ('Victoria and Albert Museum, National Art Library, Bastard countryside (Loose Joints, 2018)', 'https://collections.vam.ac.uk/item/O1611591/', '2026-11-29T14:28:08Z', 'D', 'Public collection holding: book, accession 38041019007707.'),
+            ('Victoria and Albert Museum, London: Bastard countryside', 'https://collections.vam.ac.uk/item/O1611591/', '2026-11-29T14:28:08Z', 'D', 'Public collection holding; National Art Library 38041019007707; object page; book, Loose Joints, London, 2018'),
         ],
     },
     {
@@ -91,8 +91,8 @@ ARTISTS = [
             ('High Museum of Art, Kaylen Swinging, 2012.27.18', 'https://high.org/collection/kaylen-swinging/', '2026-11-29T14:16:48Z', 'D', 'Collection record: Shane Lavalette (American, born 1987), 2010, pigmented inkjet print, commissioned for the Picturing the South series. Observed in a browser.'),
         ],
         'holdings': [
-            ('High Museum of Art, Kaylen Swinging, 2012.27.18', 'https://high.org/collection/kaylen-swinging/', '2026-11-29T14:16:48Z', 'D', 'Public collection holding: pigmented inkjet print, 2010, the photograph of One Sun, One Shadow #28. Observed in a browser.'),
-            ('High Museum of Art, One Sun, One Shadow, 2021.105.1', 'https://high.org/collection/one-sun-one-shadow/', '2026-11-29T14:16:48Z', 'D', 'Public collection holding: offset printed book in wood slipcase, 2016, gift of the artist. Observed in a browser.'),
+            ('High Museum of Art, Atlanta: Kaylen Swinging', 'https://high.org/collection/kaylen-swinging/', '2026-11-29T14:16:48Z', 'D', 'Public collection holding; 2012.27.18; object page, observed in a browser; pigmented inkjet print, 2010, the photograph of One Sun, One Shadow #28'),
+            ('High Museum of Art, Atlanta: One Sun, One Shadow', 'https://high.org/collection/one-sun-one-shadow/', '2026-11-29T14:16:48Z', 'D', 'Public collection holding; 2021.105.1; object page, observed in a browser; offset printed book in wood slipcase, 2016, gift of the artist'),
         ],
     },
     {
