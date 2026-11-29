@@ -2,7 +2,8 @@
 
 **Prepared:** 13 September 2026; deed of gift added 29 November 2026\
 **Donor:** punk6529\
-**Credit:** Gift of punk6529, 2026; deed of gift signed 29 November 2026\
+**Credit:** Gift of punk6529, 2026\
+**Provenance:** Gift of punk6529, 2026; deed of gift signed 29 November 2026\
 **Object schedule:** *Amazônia* tokens 226, 1117, 2059, 2216, 2768 and 4697
 
 ## Gift and title
@@ -18,9 +19,9 @@ delivery. That determination stands as recorded. On 29 November 2026 punk6529
 signed a deed of gift, for himself and as authorized signatory of 6529
 Holdings LLC and its subsidiaries, from the address that sent the six tokens.
 It gives the Museum, outright and without restriction, all right, title and
-interest in the six works, and names the transaction that delivered them. The
-Museum's title now also rests on the deed, which closes the one item that
-awaited the donor's signature. The
+interest that he and 6529 Holdings hold in the six works, and names the
+transaction that delivered them. The
+Museum's title now also rests on the deed. The
 [accession certificate](../accession-certificate.json) records both.
 
 The six tokens arrived on 13 September 2026 at 20:15 UTC in

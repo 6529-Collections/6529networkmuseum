@@ -58,8 +58,9 @@ As for lots .001–.003, the 13 September title determination stands as
 recorded: it remains the instrument in the certificate's title passage and in
 the six object title bindings. Title now also rests on the deed of gift
 (`6529NM-DEED-2026-11-29-01`), which each binding names and the title passage
-cites; the deed closes the owner-execution gate. Visitor pages carry the credit
-"Gift of punk6529, 2026; deed of gift signed 29 November 2026".
+cites. Entries carry the credit "Gift of punk6529, 2026" and, as for lots
+.001–.003, a provenance line "Gift of punk6529, 2026; deed of gift signed
+29 November 2026".
 
 ## Register
 

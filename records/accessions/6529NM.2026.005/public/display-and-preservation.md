@@ -26,7 +26,7 @@ the gift credit.
 - Public copies carry no camera or location data; the original files keep it
   in private storage.
 - Each photograph appears with the artist, its caption, the year, the token
-  number and the credit "Gift of punk6529, 2026; deed of gift signed 29 November 2026. © Sebastião Salgado". The
+  number and the credit "Gift of punk6529, 2026. © Sebastião Salgado". The
   Museum's descriptive titles are marked as the Museum's, apart from the
   edition's titles.
 - Alt text describes what is visible. Communities are named as the captions

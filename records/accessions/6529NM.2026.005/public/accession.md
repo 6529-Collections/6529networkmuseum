@@ -15,8 +15,8 @@ the deed of gift punk6529 signed on 29 November 2026.
 
 The Museum may show, publish and teach with the photographs, describe them
 for visitors who cannot see them, and keep faithful copies for their care.
-Copyright is separate from the gift. Credit: Gift of punk6529, 2026; deed of
-gift signed 29 November 2026. © Sebastião Salgado.
+Copyright is separate from the gift. Credit: Gift of punk6529, 2026.
+© Sebastião Salgado.
 
 The source files decode, and both archive copies have been restored and used
 to rebuild the display images byte for byte. The Museum continues to check the
