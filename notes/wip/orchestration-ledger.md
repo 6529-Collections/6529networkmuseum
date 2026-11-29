@@ -4201,6 +4201,15 @@ text is preserved unchanged in the contributor's commit `5d241715` on pull
 request #72 (`777ac81c` before the rebase and
 `ea1e4b77f107131b3dfe91b6bded1d60e81c798b` on branch
 `max-pain-4188-accession`). That commit is not altered.
+### 2026-11-29 - Museum Wave decisions after the 1 August register
+
+A keyless public drops-API readback completed at `2026-11-29T12:52:58.143Z`
+reported serials `1282949` (decision time `2026-08-11T09:03:09.156Z`),
+`1310268` (`2026-08-21T21:42:09.935Z`), and `1069256`
+(`2026-08-10T03:30:07.380Z`) as `WINNER`. Records `6529NM-POL-005`,
+`6529NM-GOV-1282949`, and `6529NM-GOV-1310268` are constructed and await
+independent review. The register revision for serial `1069256` and the two
+collection preapprovals is unresolved. Nothing has been deployed.
 
 ### 2026-11-29 - Acquisition and program decisions, lot numbers, identifier blocks
 

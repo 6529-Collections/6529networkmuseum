@@ -3,7 +3,7 @@
   "bundle_id": "6529NM_PUBLIC_VISITOR_CORPUS_BUNDLE_V1",
   "bundle_version": "1.0.0",
   "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-  "content_bytes": 4622186,
+  "content_bytes": 4625501,
   "entries": [
     {
       "byte_mode": "lf-normalized",
@@ -311,11 +311,11 @@
     },
     {
       "byte_mode": "lf-normalized",
-      "content": "# Policies and governing sources\n\n- `founding-and-operating-principles.md` transcribes the permanent institutional note. It is a founding reference, not represented here as a Wave `WINNER` proposal.\n- `general-nft-collecting-scope.md` is the exact adopted collecting-scope proposal.\n- [`donation-acceptance.md`](donation-acceptance.md) is the exact adopted donation policy, with Markdown-only heading normalization.\n- [`museum-gifts-acquisition-programs-and-funding-assets.md`](museum-gifts-acquisition-programs-and-funding-assets.md) is the exact adopted Museum Gifts, Acquisition Programs, and Funding Assets Policy (`6529NM-POL-004`, decision `6529NM-GOV-1282091`). Its Section 14 amends the donation policy and related decisions only where necessary. The donation policy file is retained unchanged.\n- Collection-specific preapprovals are recorded separately in `records/collections/approved-collections.json` and must not be silently folded into the donation policy.\n\nFuture amendments retain the prior file and add an explicit superseding policy/decision record.\n",
-      "file_size": 1068,
+      "content": "# Policies and governing sources\n\n- `founding-and-operating-principles.md` transcribes the permanent institutional note. It is a founding reference, not represented here as a Wave `WINNER` proposal.\n- `general-nft-collecting-scope.md` is the exact adopted collecting-scope proposal.\n- [`donation-acceptance.md`](donation-acceptance.md) is the exact adopted donation policy, with Markdown-only heading normalization.\n- [`museum-gifts-acquisition-programs-and-funding-assets.md`](museum-gifts-acquisition-programs-and-funding-assets.md) is the exact adopted Museum Gifts, Acquisition Programs, and Funding Assets Policy (`6529NM-POL-004`, decision `6529NM-GOV-1282091`). Its Section 14 amends the donation policy and related decisions only where necessary. The donation policy file is retained unchanged.\n- [`temporary-exclusion-of-6529-origin-collections.md`](temporary-exclusion-of-6529-origin-collections.md) is the exact adopted Temporary Exclusion of 6529-Origin Collections from Museum Accession (`6529NM-POL-005`, decision `6529NM-GOV-1282949`). During its term it controls over the general collecting scope.\n- Collection-specific preapprovals are recorded separately in `records/collections/approved-collections.json` and must not be silently folded into the donation policy.\n\nFuture amendments retain the prior file and add an explicit superseding policy/decision record.\n",
+      "file_size": 1379,
       "jcs_keccak256": null,
       "path": "policies/README.md",
-      "sha256": "sha256:d0f017d035a800cb6ab15018c1b664b4170810c4890ba33fc737c16ecd0c0438"
+      "sha256": "sha256:1d0a5779b03f4d0c5137423578f6bfd00f3054985b713be8bf7fc5d7ada60c98"
     },
     {
       "byte_mode": "lf-normalized",
@@ -348,6 +348,14 @@
       "jcs_keccak256": null,
       "path": "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
       "sha256": "sha256:a08b904dc0b139c362dd5a6cb72e9c98b4f15520c91ca262bc3a76a01b4bb832"
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content": "# Temporary Exclusion of 6529-Origin Collections from Museum Accession\n\nRecord ID: `6529NM-POL-005`\nGovernance decision: `6529NM-GOV-1282949`\nWave serial: `1282949`\nDrop: `b6766ce4-c6c3-4be4-ac13-81784cbfc649`\nStatus observed 2026-11-29T12:52:56.762Z: `WINNER`\nWave decision time: `2026-08-11T09:03:09.156Z`\nProposal-content SHA-256: `sha256:ee25100f3d3288c7c733fc212997cc65ae336ec62a8419c377853eca81b6f9e6`\n\nThe following is the adopted proposal text. The heading above is its first line. Only this metadata block has been inserted; every other line is unchanged.\n\n## Resolution\n\nIf adopted, this resolution establishes the following rule.\n\n### 1. Covered collections\n\nThrough December 31, 2027, the 6529 Network Museum shall not acquire or accession works from:\n\n- Meme Cards;\n- 6529 Gradients;\n- NextGen collections;\n- Meme Lab; or\n- ReMemes.\n\nThe rule applies to gifts, purchases, acquisition programs, transfers, and unsolicited transfers.\n\n### 2. Duration and rollover\n\nThe Museum Wave may reconsider this rule during the fourth quarter of 2027 and during the fourth quarter of each later year. If no adopted proposal changes or ends the rule before December 31, it renews automatically on January 1 for one further calendar year.\n\nAny exception during an active term requires a separate adopted proposal.\n\n### 3. Institutional purpose\n\nThe covered collections already have substantial 6529 websites, archives, scholarship, audiences, and holdings. Reproducing that work inside the Museum would add limited public value.\n\nThe Museum's immediate task is to build an outward-looking collection of digital and network art. Its independence and external credibility are better served by engaging artists, practices, and histories beyond the projects produced within the 6529 ecosystem. Beginning with 6529-origin works would make the Museum appear self-referential and would do little to demonstrate its curatorial range.\n\nThis resolution is a decision about institutional sequence, focus, and credibility. It makes no judgment about the artistic quality or historical importance of the covered collections.\n\n### 4. Research and institutional history\n\nThe Museum may study and cite the covered collections when they are relevant to the history of 6529, TDH governance, network culture, or digital art. Research or citation does not place a work in the Museum Collection.\n\n### 5. Funding and acquisition programs\n\nThis resolution does not alter the use of Meme Cards as a TDH-approved funding or authorization mechanism for outward-looking Museum acquisition programs. Existing valid program authorizations, including Keys and Gates, remain in force according to their adopted terms.\n\n### 6. Relationship to other decisions\n\nThis specific, time-limited rule controls over any general Museum collecting scope during its active term. It does not remove any work formally accessioned before adoption. Future inclusion of a covered collection during an active term requires a new explicit adopted decision.\n",
+      "file_size": 3004,
+      "jcs_keccak256": null,
+      "path": "policies/temporary-exclusion-of-6529-origin-collections.md",
+      "sha256": "sha256:eb9cdf894f86dd77eb50221bcee07b2e3f5ece9721c6db3e84911251708e57c7"
     },
     {
       "byte_mode": "lf-normalized",
@@ -5382,8 +5390,8 @@
       "sha256": "sha256:8f55fa497d436c56f7b3335a668ac09122a039eb146d3d5912ea970fda9e8e03"
     }
   ],
-  "entry_count": 672,
-  "source_inventory_body_keccak256": "0xef82be53edb5b6b7779a08706505ff982226ea3356f9c6438e01d76650250139",
-  "source_inventory_body_sha256": "sha256:c7ef33bba0b284aba5e5900b87160b644edc8d73a0551d7f5510b2d128c48435",
+  "entry_count": 673,
+  "source_inventory_body_keccak256": "0x70507eba23ca5630fc9e28292460b8304ddf27556aca2c9602de4f52a6da0db1",
+  "source_inventory_body_sha256": "sha256:4298fbb12439eceb2f0515e16d7414fac27f75325160535b4a648e449e6e6eab",
   "source_inventory_path": "schemas/public-publication-inventory.json"
 }

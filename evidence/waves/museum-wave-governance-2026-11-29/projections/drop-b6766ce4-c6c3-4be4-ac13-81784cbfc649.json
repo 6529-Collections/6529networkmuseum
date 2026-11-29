@@ -1,0 +1,49 @@
+{
+  "canonicalization": "Hash the payload object only as UTF-8 JSON with recursively lexicographically sorted object keys, source-order arrays, compact separators, preserved Unicode, and no trailing newline.",
+  "evidence_type": "WAVE_DROP_PUBLIC_SAFE_PROJECTION",
+  "exclusion_note": "Public-safe projection of a live drops-API read. The retained payload keeps only the allowlisted drop identity, Wave, status, rating, decision-time, and per-part digest and media fields. It excludes the author and rater profiles, mentioned users, reactions, boosts, viewer context, wallet addresses, and all other fields. The exact part text is retained separately under parts/. The raw response bytes are not retained; raw_response records their SHA-256 and size.",
+  "observed_at": "2026-11-29T12:52:56.762Z",
+  "package_id": "museum-wave-governance-2026-11-29",
+  "payload": {
+    "created_at": "2026-08-08T17:50:43.514Z",
+    "created_at_api_value": 1786211443514,
+    "drop_id": "b6766ce4-c6c3-4be4-ac13-81784cbfc649",
+    "drop_type": "WINNER",
+    "is_signed": true,
+    "parts": [
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-b6766ce4-c6c3-4be4-ac13-81784cbfc649-part-1.txt",
+        "content_sha256": "sha256:ee25100f3d3288c7c733fc212997cc65ae336ec62a8419c377853eca81b6f9e6",
+        "content_utf16_code_units": 2509,
+        "content_utf8_bytes": 2509,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "parts_count": 1,
+    "raters_count": 18,
+    "rating": 89052682,
+    "realtime_rating": 89052682,
+    "serial_no": 1282949,
+    "title": "Temporary Exclusion of 6529-Origin Collections from Museum Accession",
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+    "wave_name": "6529 Network Museum",
+    "winning_context": {
+      "decision_time": "2026-08-11T09:03:09.156Z",
+      "decision_time_api_value": 1786438989156,
+      "place": 1
+    }
+  },
+  "payload_sha256": "sha256:d69405768233bde33c85e146ac092536aabc139abe948ed3e506bee7fc4d5656",
+  "raw_response": {
+    "http_status": 200,
+    "media_type": "application/json",
+    "reason": "The response contains profile objects with wallet addresses.",
+    "retention": "not_retained",
+    "sha256": "sha256:f8369d73b631bb54e41b03d29fad0676a587d5e1322637d760e758264547a7e2",
+    "size": 9715
+  },
+  "source_url": "https://api.6529.io/api/drops/b6766ce4-c6c3-4be4-ac13-81784cbfc649"
+}
