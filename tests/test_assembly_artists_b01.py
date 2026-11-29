@@ -81,6 +81,8 @@ class AssemblyArtistsB01Tests(unittest.TestCase):
 
     def test_earlier_review_scope_is_unchanged(self) -> None:
         records = migration.build_records(False, None)
+        collections_actor = migration.artist_public_collections.ACTOR
+        records = {relative: record for relative, record in records.items() if record["payload"]["constructor"]["id"] != collections_actor}
         arguments = migration.infer_scoped_review_arguments(records)
         self.assertTrue(arguments["reviewed"])
         self.assertEqual(arguments["scoped_review_arguments"][batch.ACTOR], {"reviewed": False, "reviewer_id": None})

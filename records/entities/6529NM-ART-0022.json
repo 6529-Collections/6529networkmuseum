@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3b64e5121378b3a91b78d1504b0a07f11ea03f24e382ab35bd442fad2ac48021"
+      "digest": "0x4c7359d9a26565d485519a69b1d5c065da360ddc20a128c4abdd5e61a52df4a9"
     },
-    "effectiveAt": 1787478417,
+    "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,14 +21,14 @@
   "payload": {
     "canonical_route": "/museum/network/artists/vera-molnar",
     "constructor": {
-      "id": "codex-task:vera-molnar-accession-2026-08-23",
-      "observed_at": "2026-08-23T09:46:57.326Z",
+      "id": "claude-task:artist-public-collections-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-23T09:46:57.326Z",
-    "effective_at": "2026-08-23T09:46:57.326Z",
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
     "entity_id": "6529NM-ART-0022",
-    "entity_status": "published",
+    "entity_status": "review_pending",
     "entity_type": "ARTIST",
     "evidence_refs": [
       {
@@ -44,9 +44,9 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-002/public/scholarship/dossiers/source-and-chronology.md"
       }
     ],
-    "observed_at": "2026-08-23T09:46:57.326Z",
+    "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:3ba6f19ba5d12a8a54bef11d3fdb57c67ac009dffec60ef94e010f40f6e45f76",
+    "payload_sha256": "sha256:6c733667ed74266194490185ac34ba586814818089ef64718d0d64c3729a05a3",
     "preferred_label": "Vera Molnár",
     "profile": {
       "authority": {
@@ -101,34 +101,176 @@
             "label": "Vera Molnár source and chronology",
             "observed_at": "2026-08-23T09:46:57.326Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-002/public/scholarship/dossiers/source-and-chronology.md"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Vera Molnár artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.003/public/vera-molnar-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Bibliothèque nationale de France, Département des Estampes et de la photographie, Paris: 800 rectangles à géométrie variable",
+            "notes": "Public collection holding; catalogue record",
+            "observed_at": "2026-11-29T14:04:12Z",
+            "uri": "https://catalogue.bnf.fr/ark:/12148/cb40534980w"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Buffalo AKG Art Museum: (Dés)Ordre",
+            "notes": "Public collection holding; collection artist page; P2023:48",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://buffaloakg.org/person/vera-molnar"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Centre Pompidou, Musée national d'art moderne, Paris: Quatre éléments distribués au hasard",
+            "notes": "Public collection holding; AM 2008-189",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://www.centrepompidou.fr/fr/ressources/oeuvre/cez6op"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Frac Bretagne, Rennes",
+            "notes": "Public collection holding; collection page, 13 works by the artist on 29 November 2026",
+            "observed_at": "2026-11-29T14:04:12Z",
+            "uri": "https://www.fracbretagne.fr/en/the-collection/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Hungarian National Gallery, Budapest: Montagne Sainte-Victoire Divided into Twenty-Five Squares",
+            "notes": "Public collection holding; 2008.3.B",
+            "observed_at": "2026-11-29T14:04:12Z",
+            "uri": "https://en.mng.hu/artworks/20205/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Kunstmuseum Reutlingen",
+            "notes": "Public collection holding; collection artist index",
+            "observed_at": "2026-11-29T14:04:12Z",
+            "uri": "https://www.kunstmuseum-reutlingen.de/de/Sammlung/Kuenstlerinnen-und-Kuenstler"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Los Angeles County Museum of Art: A la recherche de Paul Klee",
+            "notes": "Public collection holding; M.2020.3",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://collections.lacma.org/object/253843"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Ludwig Museum – Museum of Contemporary Art, Budapest: Deporté du Sillon",
+            "notes": "Public collection holding; acquired 2022",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://www.ludwigmuseum.hu/en/node/28577"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Morgan Library & Museum, New York: Interruptions",
+            "notes": "Public collection holding; 2017.353",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://www.themorgan.org/drawings/item/405692"
+          },
+          {
+            "evidence_class": "D",
+            "label": "mumok – Museum moderner Kunst Stiftung Ludwig Wien, Vienna: Transformations",
+            "notes": "Public collection holding; MD 321/0",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://www.mumok.at/en/online-collection/detail/transformations-31145"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Museum Haus Konstruktiv, Zurich: Parcours à angles droits",
+            "notes": "Public collection holding; collection artist page",
+            "observed_at": "2026-11-29T14:04:12Z",
+            "uri": "https://www.hauskonstruktiv.ch/en/artists/vera-molnar"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Museum of Fine Arts, Budapest: Letter from my Mother I",
+            "notes": "Public collection holding; K.89.3",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://mfab.hu/artworks/23378"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Museum of Fine Arts, Houston: hypertransformation of 20 concentric squares",
+            "notes": "Public collection holding",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://emuseum.mfah.org/objects/139837/hypertransformation-of-20-concentric-squares"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Museum of Modern Art, New York: Molndrian",
+            "notes": "Public collection holding",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://www.moma.org/collection/works/417832"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Museum Ritter, Waldenbuch: 9 carrés dispersés par le vent du large",
+            "notes": "Public collection holding; collection artist page",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://www.museum-ritter.de/en/inhalt/collection/works-in-the-collection/artists-m-r/vera-molnar.html"
+          },
+          {
+            "evidence_class": "D",
+            "label": "National Gallery of Art, Washington, DC: Interruptions",
+            "notes": "Public collection holding; collection artist page; 2018.38.1",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://www.nga.gov/artists/49303-vera-molnar"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Paksi Képtár, Paksi Városi Múzeum, Paks: 1924-ben születtem 2/2 B",
+            "notes": "Public collection holding; PVM.PK.2009.7.2",
+            "observed_at": "2026-11-29T14:04:12Z",
+            "uri": "https://to.hu.museum-digital.org/object/185154"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Sainsbury Museum and Art Centre, University of East Anglia, Norwich: Twenty-five Squares",
+            "notes": "Public collection holding; 31319C",
+            "observed_at": "2026-11-29T14:04:12Z",
+            "uri": "https://sainsburymuseum.com/art-and-objects/31319c-twenty-five-squares/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Tate: Transformations 1-21",
+            "notes": "Public collection holding; collection artist page; T15545",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://www.tate.org.uk/art/artists/vera-molnar-29208"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Victoria and Albert Museum, London: (Des)Ordres",
+            "notes": "Public collection holding; E.271-2011",
+            "observed_at": "2026-11-29T13:54:37Z",
+            "uri": "https://collections.vam.ac.uk/item/O1193781/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "ZKM | Center for Art and Media Karlsruhe",
+            "notes": "Public collection holding; person page: artist of the collection",
+            "observed_at": "2026-11-29T14:04:12Z",
+            "uri": "https://zkm.de/en/person/vera-molnar"
           }
         ],
-        "summary": "Vera Molnár made geometric abstraction through drawing, plotting, and code. She used rules to set a field in motion, then allowed repetition, error, and variation to alter what the system could produce."
+        "summary": "Vera Molnár made geometric drawings by hand, among them Quatre éléments distribués au hasard of 1959, and from 1968 with a computer and a plotter, as in A la recherche de Paul Klee of 1970. She set a rule, repeated it, and let error and chance vary the result. Her titles name the operation: Interruptions, Transformations."
       },
       "profile_type": "ARTIST"
     },
     "public_slug": "vera-molnar",
     "record_id": "6529NM-ART-0022",
-    "record_status": "reviewed",
+    "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-PG-2026-002",
       "6529NM.2026.003.01"
     ],
-    "review_status": "reviewed",
-    "reviewer": {
-      "id": "claude-reviewer:museum-governance-2026-10-18-independent",
-      "outcome": "approved",
-      "reviewed_at": "2026-10-18T09:39:49Z",
-      "reviewed_commit": "9dd1c3e9ae7c0d8c77071b0b109a2cdc9bb7095f",
-      "reviewed_manifest_keccak": "0x64a95512f8901579e36a6d443e534e6335dcf04cb75c2916115a003c7b30cc02",
-      "reviewed_manifest_sha256": "sha256:74eea95ef31da7f314f1d1d9935b2e4d0775010dde8ceab0205c27918dcdd866",
-      "reviewer_ids": [
-        "claude-reviewer:museum-governance-2026-10-18-independent"
-      ],
-      "role": "reviewer"
-    },
+    "review_status": "pending_independent_review",
+    "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-PG-2026-002",
@@ -149,8 +291,8 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-002/public/scholarship/dossiers/source-and-chronology.md"
         }
       ],
-      "observed_at": "2026-08-23T09:46:57.326Z",
-      "status_label": "published"
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0022",
     "visibility": "public"
