@@ -4337,6 +4337,7 @@ rewrites their authority effects and evidence labels. The governance decision
 schema gains an optional `title`. The adopted policy text and both proposal
 texts are unchanged. Detail is in
 `notes/wip/2026-11-29-museum-governance-decisions.md`.
+
 ## 2026-11-29 — Catalogue model standard
 
 Added `docs/catalogue-model.md` on punk6529's direction. It replaces the primary navigation and route table
@@ -4377,6 +4378,36 @@ number is assigned to any Keys and Gates outcome. No Rare Pepe vault or
 Terraforms parcel is in Museum custody. Public entities for the two new
 programs are not generated yet.
 
+### 2026-11-29 - deed of gift on the .001-.003 visitor pages
+
+The language review of #91 found two visitor pages that the deed made untrue:
+the .001 custody, title and compliance diligence page, which said no
+donor-signed deed existed, and the .002 gift acceptance page, which gave the
+title basis without the deed. Both now say what is true today, and the .003
+object entry gains provenance and record lines. The seven .001 and five .002
+object entries each gain a provenance line; the .001 line is added in the
+Casey manuscripts under `notes/wip/casey-curatorial-drafts/objects/` and
+rendered by `promote_casey_publications.py`.
+
+The three amendments (`record_version` 1.1.0) take the review's wording and
+quote each page's earlier wording in `revised_public_statements`; validation
+requires each page to carry its current wording. Statements in records stay as
+written. The .002 and .003 amendments join the publication inventory.
+
+Open: for .001-.003 the deed joins the institutional title declarations; PR #71
+describes the same deed as replacing the determination for .005. The two
+accounts should agree. The amendments still await independent review.
+
+### 2026-11-29 14:15 UTC - Assembly Collection accession
+
+Lot `6529NM.2026.007`, The Assembly Collection, Gift of punk6529: 160 tokens selected by Wave proposal 1623969
+(decided 6 November 2026, record `6529NM-GOV-1623969`) and received in 48 transactions on 29 November 2026. The change
+records the Wave readback (`6529NM-WAVE-OBS-2026-11-29-004`, proposal `6529NM-PG-2026-004`), formal acceptance
+(`6529NM.2026.007.GAA-01`), custody for all 160 tokens at finalized block 26,521,091, the Deed of Gift signed by the
+donor address (`6529NM-DEED-2026-11-29-01`, verified at 14:01:59 UTC), and accession certificate `6529NM-ACC-2026-007` with one executed title
+binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
+records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
+independent review is open.
 
 ### 2026-11-29 - Record texts shown on the rebuilt 6529.io Museum
 

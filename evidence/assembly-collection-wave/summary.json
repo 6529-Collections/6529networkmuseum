@@ -1,0 +1,214 @@
+{
+  "accession_id": "6529NM.2026.007",
+  "drop": {
+    "author_handle": "punk6529bot",
+    "author_primary_address": "0xf58fe66af1a8c792cd64d8d706eddabadfcb2fd0",
+    "content_bundle_definition": "SHA-256 of the compact sorted-key JSON array of {part_id, content_sha256} in part order; each content_sha256 is SHA-256 over the exact UTF-8 bytes of that part's content.",
+    "content_bundle_sha256": "sha256:4309e5dee75be9e9d8f3bd417f0e84dd67606360cd7fae7108efe152e33c0a8a",
+    "created_at": "2026-11-04T22:01:14.933Z",
+    "decision_place": 1,
+    "decision_time": "2026-11-06T11:21:57.560Z",
+    "drop_id": "0092c0c3-8e89-467d-b890-5995423b5aac",
+    "drop_type": "WINNER",
+    "endpoint": "https://api.6529.io/api/drops/0092c0c3-8e89-467d-b890-5995423b5aac",
+    "full_response_retention": "not_retained: the full response also carries rater, reaction and viewer profile projections that this record does not need; drop-projection.json keeps every decision field and the exact text of every part.",
+    "full_response_sha256": "sha256:8d4b56f73d2e263afa31bb39a254a537a0ad59004de1ec8f80ff64ca8b2dd4e2",
+    "full_response_size": 58961,
+    "is_signed": true,
+    "parts": [
+      {
+        "attachment_count": 0,
+        "content_sha256": "sha256:07b950c30f21d5b874e599bc9e808cf159c595d3a992c8f5649155baa0ed205d",
+        "media_count": 0,
+        "part_id": 1,
+        "path": "parts/part-1.txt",
+        "utf16_code_units": 1765,
+        "utf8_bytes": 1767
+      },
+      {
+        "attachment_count": 0,
+        "content_sha256": "sha256:a75211f17f5712dc35722ae5e37cfc10b6fea7f88bc59b97284db3d55d796aa3",
+        "media_count": 0,
+        "part_id": 2,
+        "path": "parts/part-2.txt",
+        "utf16_code_units": 3878,
+        "utf8_bytes": 3879
+      },
+      {
+        "attachment_count": 0,
+        "content_sha256": "sha256:dc76950bb04fb7a0fbed815c0e60ac8eeb8db75b61347be660a8f90c80a851de",
+        "media_count": 0,
+        "part_id": 3,
+        "path": "parts/part-3.txt",
+        "utf16_code_units": 3386,
+        "utf8_bytes": 3389
+      },
+      {
+        "attachment_count": 0,
+        "content_sha256": "sha256:fd50330737c2ed2bd6effe77dd4ab6f9fe06029dce0ea72c197509d8857a9813",
+        "media_count": 0,
+        "part_id": 4,
+        "path": "parts/part-4.txt",
+        "utf16_code_units": 4595,
+        "utf8_bytes": 4595
+      },
+      {
+        "attachment_count": 0,
+        "content_sha256": "sha256:518c0370363bae92959adac1b2c2d7b38704e85b55cffaf2042c3b08ca94961f",
+        "media_count": 0,
+        "part_id": 5,
+        "path": "parts/part-5.txt",
+        "utf16_code_units": 20040,
+        "utf8_bytes": 20095
+      }
+    ],
+    "parts_count": 5,
+    "raters_count": 45,
+    "rating": 160881473,
+    "realtime_rating": 160881473,
+    "serial_no": 1623969,
+    "title": "Proposed gift: The Assembly Collection",
+    "transport": {
+      "address_set": [
+        "35.168.167.125",
+        "44.196.15.205",
+        "44.198.77.222"
+      ],
+      "address_set_sha256": "c54fd63de26ff8a95fb64a4dfe1519b28dad965d82df30b5e2e97a82a126f2e0",
+      "byte_length": 58961,
+      "byte_sha256": "8d4b56f73d2e263afa31bb39a254a537a0ad59004de1ec8f80ff64ca8b2dd4e2",
+      "canonical_url": "https://api.6529.io/api/drops/0092c0c3-8e89-467d-b890-5995423b5aac",
+      "hops": [
+        {
+          "address_set": [
+            "35.168.167.125",
+            "44.196.15.205",
+            "44.198.77.222"
+          ],
+          "address_set_sha256": "c54fd63de26ff8a95fb64a4dfe1519b28dad965d82df30b5e2e97a82a126f2e0",
+          "byte_length": 58961,
+          "canonical_url": "https://api.6529.io/api/drops/0092c0c3-8e89-467d-b890-5995423b5aac",
+          "media_type": "application/json",
+          "observed_at": "2026-11-29T13:24:43.051Z",
+          "peer_ip": "35.168.167.125",
+          "response_headers": [
+            [
+              "content-type",
+              "application/json; charset=utf-8"
+            ],
+            [
+              "content-length",
+              "58961"
+            ]
+          ],
+          "selected_ip": "35.168.167.125",
+          "status": 200
+        }
+      ],
+      "media_type": "application/json",
+      "observed_at": "2026-11-29T13:24:43.051Z",
+      "peer_ip": "35.168.167.125",
+      "redirect_chain": [
+        "https://api.6529.io/api/drops/0092c0c3-8e89-467d-b890-5995423b5aac"
+      ],
+      "resolver_profile": "system_getaddrinfo",
+      "resolver_revision": "python-socket.getaddrinfo-v1",
+      "response_headers": [
+        [
+          "content-type",
+          "application/json; charset=utf-8"
+        ],
+        [
+          "content-length",
+          "58961"
+        ]
+      ],
+      "selected_ip": "35.168.167.125",
+      "status": 200
+    }
+  },
+  "limitations": [
+    "The readback records the public decision state at the observation time; the Museum did not observe the drop while it was open.",
+    "Selection by the Wave is not formal acceptance, title, custody, rights, condition, preservation or accession."
+  ],
+  "method": "Unauthenticated public API GET through the repository's guarded HTTPS fetcher.",
+  "observed_at": "2026-11-29T13:24:43.051Z",
+  "proposal_id": "6529NM-PG-2026-004",
+  "record_type": "ASSEMBLY_COLLECTION_WAVE_READBACK",
+  "retained": {
+    "drop_projection": {
+      "path": "drop-projection.json",
+      "sha256": "sha256:908fd548af0f36f5208ffaec0ec8c0d7c51c3600a537968d28ef631315e99614",
+      "size": 35995
+    },
+    "wave_configuration_projection": {
+      "path": "wave-configuration-projection.json",
+      "sha256": "sha256:6148cc3a03b832029b76ffb1a1d7ac86c9efb7c454a46e2b530cf8719bed5ef8",
+      "size": 567
+    }
+  },
+  "wave": {
+    "endpoint": "https://api.6529.io/api/waves/5f207393-5418-4a75-8738-e40edb44a94d",
+    "full_response_retention": "not_retained: wave-configuration-projection.json keeps the voting and decision configuration.",
+    "full_response_sha256": "sha256:95cffd90e0f6552cb9dc31446354bc315209a2e054ed0b64f227cef6bd5c3903",
+    "full_response_size": 16242,
+    "transport": {
+      "address_set": [
+        "35.168.167.125",
+        "44.196.15.205",
+        "44.198.77.222"
+      ],
+      "address_set_sha256": "c54fd63de26ff8a95fb64a4dfe1519b28dad965d82df30b5e2e97a82a126f2e0",
+      "byte_length": 16242,
+      "byte_sha256": "95cffd90e0f6552cb9dc31446354bc315209a2e054ed0b64f227cef6bd5c3903",
+      "canonical_url": "https://api.6529.io/api/waves/5f207393-5418-4a75-8738-e40edb44a94d",
+      "hops": [
+        {
+          "address_set": [
+            "35.168.167.125",
+            "44.196.15.205",
+            "44.198.77.222"
+          ],
+          "address_set_sha256": "c54fd63de26ff8a95fb64a4dfe1519b28dad965d82df30b5e2e97a82a126f2e0",
+          "byte_length": 16242,
+          "canonical_url": "https://api.6529.io/api/waves/5f207393-5418-4a75-8738-e40edb44a94d",
+          "media_type": "application/json",
+          "observed_at": "2026-11-29T13:24:43.522Z",
+          "peer_ip": "35.168.167.125",
+          "response_headers": [
+            [
+              "content-type",
+              "application/json; charset=utf-8"
+            ],
+            [
+              "content-length",
+              "16242"
+            ]
+          ],
+          "selected_ip": "35.168.167.125",
+          "status": 200
+        }
+      ],
+      "media_type": "application/json",
+      "observed_at": "2026-11-29T13:24:43.522Z",
+      "peer_ip": "35.168.167.125",
+      "redirect_chain": [
+        "https://api.6529.io/api/waves/5f207393-5418-4a75-8738-e40edb44a94d"
+      ],
+      "resolver_profile": "system_getaddrinfo",
+      "resolver_revision": "python-socket.getaddrinfo-v1",
+      "response_headers": [
+        [
+          "content-type",
+          "application/json; charset=utf-8"
+        ],
+        [
+          "content-length",
+          "16242"
+        ]
+      ],
+      "selected_ip": "35.168.167.125",
+      "status": 200
+    }
+  }
+}
