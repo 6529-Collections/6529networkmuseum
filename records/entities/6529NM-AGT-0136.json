@@ -1,0 +1,176 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x3c53c8c89e830f02caea2bd98759ac476124229c867bf11a3b18c410b7a18f11"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x6b3f50d9dd2617542923939575eae1952595368f9cbd5bacb8b8396eef00731c",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0136.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b04-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-AGT-0136",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Text issued with Pyongyang Sci-Tech Complex I",
+        "observed_at": "2026-11-29T13:18:05Z",
+        "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Stephan Gladieu biography",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.stephangladieu.fr/bio/"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata, Q109467063",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q109467063"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:3233f9e1d93e18efe651f75330b3f902e93e368a097657f922adcdf010b8deee",
+    "preferred_label": "Stephan Gladieu",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Text issued with Pyongyang Sci-Tech Complex I",
+            "observed_at": "2026-11-29T13:18:05Z",
+            "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Stephan Gladieu biography",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.stephangladieu.fr/bio/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata, Q109467063",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q109467063"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Pyongyang Sci-Tech Complex I",
+              "observed_at": "2026-11-29T13:18:05Z",
+              "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Stephan Gladieu biography",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://www.stephangladieu.fr/bio/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Stephan Gladieu",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Pyongyang Sci-Tech Complex I",
+              "observed_at": "2026-11-29T13:18:05Z",
+              "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Stephan Gladieu",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Wikidata, Q109467063",
+              "observed_at": "2026-11-29T13:45:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q109467063"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Stéphan Gladieu",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0136",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Text issued with Pyongyang Sci-Tech Complex I",
+          "observed_at": "2026-11-29T13:18:05Z",
+          "uri": "ipfs://bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu/26.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Stephan Gladieu biography",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://www.stephangladieu.fr/bio/"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata, Q109467063",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q109467063"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0136",
+    "visibility": "public"
+  }
+}

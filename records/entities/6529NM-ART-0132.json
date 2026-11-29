@@ -1,0 +1,234 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xa5c73cb21fbcf77874a6f4b4ff7ba47640cbda8650875bc2eb74d3793cb2af72"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xef2dce00c4d26252a7a8f6dc34c5c307d33056ae1747324d892e20cc2b89bab8",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0132.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/bieke-depoorter",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b04-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0132",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Bieke Depoorter: The Photographer’s Authority, 6529 Network Museum, 2026",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/bieke-depoorter-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Text issued with Magnum 75 #53",
+        "observed_at": "2026-11-29T13:17:56Z",
+        "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Magnum Photos, Bieke Depoorter profile",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.magnumphotos.com/photographer/bieke-depoorter/"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Getty Union List of Artist Names, 500698725",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500698725"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata, Q26772601",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q26772601"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:8ee913d6d0e73da5f1127b0a2935e89ec396dfd804b32e56c124da553b84b71f",
+    "preferred_label": "Bieke Depoorter",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0132"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Bieke Depoorter: The Photographer’s Authority, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/bieke-depoorter-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Text issued with Magnum 75 #53",
+            "observed_at": "2026-11-29T13:17:56Z",
+            "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Magnum Photos, Bieke Depoorter profile",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.magnumphotos.com/photographer/bieke-depoorter/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty Union List of Artist Names, 500698725",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500698725"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata, Q26772601",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q26772601"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Magnum 75 #53",
+              "observed_at": "2026-11-29T13:17:56Z",
+              "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Magnum Photos, Bieke Depoorter profile",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://www.magnumphotos.com/photographer/bieke-depoorter/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Bieke Depoorter",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Magnum 75 #53",
+              "observed_at": "2026-11-29T13:17:56Z",
+              "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Bieke Depoorter",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty Union List of Artist Names, 500698725",
+              "observed_at": "2026-11-29T13:45:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500698725"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Depoorter, Bieke",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "documentary photography",
+          "portraiture",
+          "photobooks"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Bieke Depoorter: The Photographer’s Authority, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/bieke-depoorter-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Magnum Photos, Bieke Depoorter profile",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.magnumphotos.com/photographer/bieke-depoorter/"
+          }
+        ],
+        "summary": "Bieke Depoorter builds her work from chance encounters and the relationships that follow, and since As It May Be (2017) has handed part of its authorship to the people she photographs. The Museum holds her 2017 portrait of Agata Kay on a Paris metro escalator, from the first year of their three-year collaboration."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "bieke-depoorter",
+    "record_id": "6529NM-ART-0132",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0132",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0132",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Bieke Depoorter: The Photographer’s Authority, 6529 Network Museum, 2026",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/bieke-depoorter-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Text issued with Magnum 75 #53",
+          "observed_at": "2026-11-29T13:17:56Z",
+          "uri": "https://arweave.net/6VtqEY2tE_Oq6ex2fOzGiuIveJgTJyRSjV_yg_GxuDA"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Magnum Photos, Bieke Depoorter profile",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://www.magnumphotos.com/photographer/bieke-depoorter/"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Getty Union List of Artist Names, 500698725",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500698725"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata, Q26772601",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q26772601"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0132",
+    "visibility": "public"
+  }
+}

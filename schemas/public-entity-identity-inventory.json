@@ -241,7 +241,13 @@
       {"source_key": "assembly-collection:artist:amy-elkins", "entity_id": "6529NM-AGT-0123"},
       {"source_key": "assembly-collection:artist:delphine-diallo", "entity_id": "6529NM-AGT-0124"},
       {"source_key": "assembly-collection:artist:amanda-lopez", "entity_id": "6529NM-AGT-0125"},
-      {"source_key": "assembly-collection:artist:kristin-lee-moolman", "entity_id": "6529NM-AGT-0126"}
+      {"source_key": "assembly-collection:artist:kristin-lee-moolman", "entity_id": "6529NM-AGT-0126"},
+      {"source_key": "6529NM.2026.007:artist:ara-guler", "entity_id": "6529NM-AGT-0130"},
+      {"source_key": "6529NM.2026.007:artist:sabiha-cimen", "entity_id": "6529NM-AGT-0131"},
+      {"source_key": "6529NM.2026.007:artist:bieke-depoorter", "entity_id": "6529NM-AGT-0132"},
+      {"source_key": "6529NM.2026.007:artist:alessandra-sanguinetti", "entity_id": "6529NM-AGT-0133"},
+      {"source_key": "6529NM.2026.007:artist:simon-roberts", "entity_id": "6529NM-AGT-0135"},
+      {"source_key": "6529NM.2026.007:artist:stephan-gladieu", "entity_id": "6529NM-AGT-0136"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -288,7 +294,13 @@
       {"source_key": "assembly-collection:artist:amy-elkins", "entity_id": "6529NM-ART-0123"},
       {"source_key": "assembly-collection:artist:delphine-diallo", "entity_id": "6529NM-ART-0124"},
       {"source_key": "assembly-collection:artist:amanda-lopez", "entity_id": "6529NM-ART-0125"},
-      {"source_key": "assembly-collection:artist:kristin-lee-moolman", "entity_id": "6529NM-ART-0126"}
+      {"source_key": "assembly-collection:artist:kristin-lee-moolman", "entity_id": "6529NM-ART-0126"},
+      {"source_key": "6529NM.2026.007:artist:ara-guler", "entity_id": "6529NM-ART-0130"},
+      {"source_key": "6529NM.2026.007:artist:sabiha-cimen", "entity_id": "6529NM-ART-0131"},
+      {"source_key": "6529NM.2026.007:artist:bieke-depoorter", "entity_id": "6529NM-ART-0132"},
+      {"source_key": "6529NM.2026.007:artist:alessandra-sanguinetti", "entity_id": "6529NM-ART-0133"},
+      {"source_key": "6529NM.2026.007:artist:simon-roberts", "entity_id": "6529NM-ART-0135"},
+      {"source_key": "6529NM.2026.007:artist:stephan-gladieu", "entity_id": "6529NM-ART-0136"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -545,6 +557,12 @@
     {"entity_id": "6529NM-ART-0123", "entity_type": "ARTIST", "preferred_label": "Amy Elkins", "public_slug": "amy-elkins", "canonical_route": "/museum/network/artists/amy-elkins"},
     {"entity_id": "6529NM-ART-0124", "entity_type": "ARTIST", "preferred_label": "Delphine Diallo", "public_slug": "delphine-diallo", "canonical_route": "/museum/network/artists/delphine-diallo"},
     {"entity_id": "6529NM-ART-0125", "entity_type": "ARTIST", "preferred_label": "Amanda Lopez", "public_slug": "amanda-lopez", "canonical_route": "/museum/network/artists/amanda-lopez"},
-    {"entity_id": "6529NM-ART-0126", "entity_type": "ARTIST", "preferred_label": "Kristin-Lee Moolman", "public_slug": "kristin-lee-moolman", "canonical_route": "/museum/network/artists/kristin-lee-moolman"}
+    {"entity_id": "6529NM-ART-0126", "entity_type": "ARTIST", "preferred_label": "Kristin-Lee Moolman", "public_slug": "kristin-lee-moolman", "canonical_route": "/museum/network/artists/kristin-lee-moolman"},
+    {"entity_id": "6529NM-ART-0130", "entity_type": "ARTIST", "preferred_label": "Ara Güler", "public_slug": "ara-guler", "canonical_route": "/museum/network/artists/ara-guler"},
+    {"entity_id": "6529NM-ART-0131", "entity_type": "ARTIST", "preferred_label": "Sabiha Çimen", "public_slug": "sabiha-cimen", "canonical_route": "/museum/network/artists/sabiha-cimen"},
+    {"entity_id": "6529NM-ART-0132", "entity_type": "ARTIST", "preferred_label": "Bieke Depoorter", "public_slug": "bieke-depoorter", "canonical_route": "/museum/network/artists/bieke-depoorter"},
+    {"entity_id": "6529NM-ART-0133", "entity_type": "ARTIST", "preferred_label": "Alessandra Sanguinetti", "public_slug": "alessandra-sanguinetti", "canonical_route": "/museum/network/artists/alessandra-sanguinetti"},
+    {"entity_id": "6529NM-ART-0135", "entity_type": "ARTIST", "preferred_label": "Simon Roberts", "public_slug": "simon-roberts", "canonical_route": "/museum/network/artists/simon-roberts"},
+    {"entity_id": "6529NM-ART-0136", "entity_type": "ARTIST", "preferred_label": "Stephan Gladieu", "public_slug": "stephan-gladieu", "canonical_route": "/museum/network/artists/stephan-gladieu"}
   ]
 }

@@ -751,3 +751,11 @@ review-pending in their own review scope: seven new AGENT and ARTIST pairs
 (`0100` to `0106`) and seven artist-practice studies. Work records and `ARTIST_CREATES_WORK` relations come
 with the object batches. The construction note is
 `notes/wip/2026-11-29-assembly-artists-b01.md`.
+
+## 2026-11-29 — Assembly artist batch B04
+
+The artist records for the B04 batch of lot `6529NM.2026.007` are constructed
+review-pending: six new AGENT and ARTIST pairs (`0130` to `0133`, `0135`,
+`0136`), the amendment of Lorenzo Meloni's `ART-0021` and `AGT-0022`, and seven
+artist-practice studies. Work records and `ARTIST_CREATES_WORK` relations come
+`notes/wip/2026-11-29-assembly-artists-b04.md`.

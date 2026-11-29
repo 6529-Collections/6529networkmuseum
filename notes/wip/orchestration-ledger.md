@@ -4450,3 +4450,18 @@ written; `ARTIST_CREATES_WORK` belongs to the lot's object records.
 Open: independent review of the fourteen records and seven studies; the
 estate and the publisher of the Guy Bourdin release (Fellowship) have no
 agent records yet.
+
+### 2026-11-29 - Assembly artist batch B04
+
+Batch B04 of lot `6529NM.2026.007` adds AGENT and ARTIST records `0130` to
+`0133`, `0135` and `0136` (Ara Güler, Sabiha Çimen, Bieke Depoorter,
+Alessandra Sanguinetti, Simon Roberts, Stephan Gladieu) and amends Lorenzo
+Meloni's `ART-0021` and `AGT-0022` to version 1.1.0 for his second work. Seven
+artist-practice studies share one structure under
+`records/accessions/6529NM.2026.007/public/artists/`. The records come from
+`scripts/assembly_artists/b04.py` through the public entity generator, which
+now reads one data module per artist batch. The fourteen B04 records form their
+own review-pending scope, and every earlier record keeps its review binding, as
+in the public-collection amendment. The records cite lot
+`6529NM.2026.007` and resolve once the lot-shell records are on `main`.
+Details and open sources: `notes/wip/2026-11-29-assembly-artists-b04.md`.

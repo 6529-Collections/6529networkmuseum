@@ -1,0 +1,234 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xef05900ac95310ceeeacc358141ebdb26ead6f34ab488d1f6645920cc1845b9f"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x3daaa0b6c8d2135f5f66e2fa7211ef3eb9aa0d494dec33e80d98885a5830fc4d",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0135.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/simon-roberts",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b04-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0135",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Simon Roberts: Russia Before England, 6529 Network Museum, 2026",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/simon-roberts-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Simon Roberts, Polyarnye Nochi plate list",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.simoncroberts.com/wp-content/uploads/2018/03/Polyarnye-Nochi-Plates-1.pdf"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Simon Roberts, biography and curriculum vitae",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.simoncroberts.com/information/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Text issued with Polyarnye Nochi #4",
+        "observed_at": "2026-11-29T13:18:01Z",
+        "uri": "ipfs://QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata, Q7519664",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q7519664"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:08fa28a0f4bfe5920398db1a9bbc6eab3dfc5f9ced0f08c5f53f99aab5677e6a",
+    "preferred_label": "Simon Roberts",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0135"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Simon Roberts: Russia Before England, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/simon-roberts-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Simon Roberts, Polyarnye Nochi plate list",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.simoncroberts.com/wp-content/uploads/2018/03/Polyarnye-Nochi-Plates-1.pdf"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Simon Roberts, biography and curriculum vitae",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.simoncroberts.com/information/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Text issued with Polyarnye Nochi #4",
+            "observed_at": "2026-11-29T13:18:01Z",
+            "uri": "ipfs://QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata, Q7519664",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q7519664"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Simon Roberts, biography and curriculum vitae",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://www.simoncroberts.com/information/"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Simon Roberts, Polyarnye Nochi plate list",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://www.simoncroberts.com/wp-content/uploads/2018/03/Polyarnye-Nochi-Plates-1.pdf"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Simon Roberts",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Victoria and Albert Museum, Brighton West Pier, 2011",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://collections.vam.ac.uk/item/O1418641/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Roberts, Simon",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "landscape photography",
+          "documentary photography",
+          "large-format photography"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Simon Roberts: Russia Before England, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/simon-roberts-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Simon Roberts, biography and curriculum vitae",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.simoncroberts.com/information/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Simon Roberts, Polyarnye Nochi plate list",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.simoncroberts.com/wp-content/uploads/2018/03/Polyarnye-Nochi-Plates-1.pdf"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Victoria and Albert Museum, London: Brighton West Pier",
+            "notes": "Public collection holding; E.10-2019",
+            "observed_at": "2026-11-29T13:50:00Z",
+            "uri": "https://collections.vam.ac.uk/item/O1418641/"
+          }
+        ],
+        "summary": "Simon Roberts, a British photographer born in 1974, photographs landscape as a place made and used by the people in it, usually with a large-format camera from a raised position. The Museum holds Polyarnye Nochi #4, an abandoned truck in the snow at Kola Bay, from the series he made in Russia in December 2004 and January 2005."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "simon-roberts",
+    "record_id": "6529NM-ART-0135",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0135",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0135",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Simon Roberts: Russia Before England, 6529 Network Museum, 2026",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/simon-roberts-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Simon Roberts, Polyarnye Nochi plate list",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://www.simoncroberts.com/wp-content/uploads/2018/03/Polyarnye-Nochi-Plates-1.pdf"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Simon Roberts, biography and curriculum vitae",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://www.simoncroberts.com/information/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Text issued with Polyarnye Nochi #4",
+          "observed_at": "2026-11-29T13:18:01Z",
+          "uri": "ipfs://QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata, Q7519664",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q7519664"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0135",
+    "visibility": "public"
+  }
+}

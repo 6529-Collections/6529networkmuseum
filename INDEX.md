@@ -231,6 +231,8 @@ Status vocabulary:
 | [`notes/wip/2026-08-09-casey-media-presentation-correction.md`](notes/wip/2026-08-09-casey-media-presentation-correction.md) | active append-only release correction | Seven official Casey stills, sandboxed live generators, exact Work/media ordering, per-object rights/accessibility bindings, mutable-source fixity boundary, and required A/B/C continuation |
 | [`notes/wip/2026-11-29-assembly-artists-b01.md`](notes/wip/2026-11-29-assembly-artists-b01.md) | review-pending construction note | Assembly artist batch B01: AGENT and ARTIST records `0100` to `0106` for Gregory Crewdson, Julie Blackmon, Daniel Gordon, Ben Zank, Matthew Porter, Summer Wagner, and Maria Lax, the authority rule, attribution sources, verified public collections, and open items |
 | [`records/accessions/6529NM.2026.007/public/artists/`](records/accessions/6529NM.2026.007/public/artists/) | review-pending scholarship | Artist-practice studies for the B01 artists of lot `6529NM.2026.007`, one structure for all seven |
+| [`notes/wip/2026-11-29-assembly-artists-b04.md`](notes/wip/2026-11-29-assembly-artists-b04.md) | review-pending construction note | Assembly artist batch B04: AGENT and ARTIST records for Ara Güler, Sabiha Çimen, Bieke Depoorter, Alessandra Sanguinetti, Simon Roberts, and Stephan Gladieu, the amendment of Lorenzo Meloni's records, the authority rule, the per-batch generator modules, and the sources not yet checked |
+| [`records/accessions/6529NM.2026.007/public/artists/`](records/accessions/6529NM.2026.007/public/artists/) | review-pending scholarship | Artist-practice studies for the seven B04 artists of lot `6529NM.2026.007`, one structure for all seven |
 
 ## Generative analysis tooling
 

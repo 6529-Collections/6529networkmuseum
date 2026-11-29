@@ -1,0 +1,209 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xadfe4a8133951ed9fc2a963bf6956a7df472ab0bb8da2a6f92006536233ecf80"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xe88b6361326583afdfe0f1abbc7b29078590f8fb43cf04a331450b0f3ffea9cb",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0131.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/sabiha-cimen",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b04-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0131",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Sabiha Çimen: Girlhood in the Qur’an School, 6529 Network Museum, 2026",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sabiha-cimen-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Text issued with Magnum 75 #55",
+        "observed_at": "2026-11-29T13:17:55Z",
+        "uri": "https://arweave.net/Ep0wT8MIVQmBJwpOpgPMmIP_ivJAx-5XN1A9nAgZmJA"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Magnum Photos, Sabiha Çimen profile",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.magnumphotos.com/photographer/sabiha-cimen/"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata, Q98214261",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q98214261"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:ce8987e6fe51062530845e739b049c33fabbcdc29b9c6d24127544713c98a7f8",
+    "preferred_label": "Sabiha Çimen",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0131"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Sabiha Çimen: Girlhood in the Qur’an School, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sabiha-cimen-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Text issued with Magnum 75 #55",
+            "observed_at": "2026-11-29T13:17:55Z",
+            "uri": "https://arweave.net/Ep0wT8MIVQmBJwpOpgPMmIP_ivJAx-5XN1A9nAgZmJA"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Magnum Photos, Sabiha Çimen profile",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.magnumphotos.com/photographer/sabiha-cimen/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata, Q98214261",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q98214261"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Magnum 75 #55",
+              "observed_at": "2026-11-29T13:17:55Z",
+              "uri": "https://arweave.net/Ep0wT8MIVQmBJwpOpgPMmIP_ivJAx-5XN1A9nAgZmJA"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Magnum Photos, Sabiha Çimen profile",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://www.magnumphotos.com/photographer/sabiha-cimen/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Sabiha Çimen",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Magnum 75 #55",
+              "observed_at": "2026-11-29T13:17:55Z",
+              "uri": "https://arweave.net/Ep0wT8MIVQmBJwpOpgPMmIP_ivJAx-5XN1A9nAgZmJA"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Sabiha Çimen",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "documentary photography",
+          "portraiture",
+          "Qur'an schools"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Sabiha Çimen: Girlhood in the Qur’an School, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sabiha-cimen-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Magnum Photos, Sabiha Çimen profile",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.magnumphotos.com/photographer/sabiha-cimen/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "World Press Photo 2020, Hafız: Guardians of the Qur'an",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.worldpressphoto.org/collection/photo-contest/2020/sabiha-cimen/5"
+          }
+        ],
+        "summary": "Sabiha Çimen, a self-taught photographer born in Istanbul in 1986, studied at a Qur'an school for girls from 1998 to 2001 and returned to such schools from 2017 to 2021 to photograph Hafız, living about a fortnight at each. The Museum holds her 2018 photograph of Nehir embracing a friend at a picnic."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "sabiha-cimen",
+    "record_id": "6529NM-ART-0131",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0131",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0131",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Sabiha Çimen: Girlhood in the Qur’an School, 6529 Network Museum, 2026",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/sabiha-cimen-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Text issued with Magnum 75 #55",
+          "observed_at": "2026-11-29T13:17:55Z",
+          "uri": "https://arweave.net/Ep0wT8MIVQmBJwpOpgPMmIP_ivJAx-5XN1A9nAgZmJA"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Magnum Photos, Sabiha Çimen profile",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://www.magnumphotos.com/photographer/sabiha-cimen/"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata, Q98214261",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q98214261"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0131",
+    "visibility": "public"
+  }
+}
