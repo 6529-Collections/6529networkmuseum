@@ -39,9 +39,9 @@ def cartagena(n, title, category_text, label, alt, date=None):
         "creator": "Alejandro Cartagena",
         "photographer": "Unidentified",
         "series": "PRJ-0205",
-        "series_name": "20th Century Photographs from The Alejandro Cartagena Archive",
+        "series_name": "20th Century Photographs",
         "date": date or TWENTIETH_CENTURY,
-        "medium": "Found gelatin silver print, digitized; PNG file associated with an ERC-1155 token",
+        "medium": "Found gelatin silver print, digitized; digital image (PNG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": label,
         "alt": alt,
         "sources": [CARTAGENA_EASTMAN] if "landfill" in label else [],
@@ -58,7 +58,7 @@ WORKS = [
         "creator": "Matthew Porter",
         "series_name": "The Heights",
         "date": NOT_ESTABLISHED,
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A Mercury Cougar hangs in the evening sky above a Los Angeles street, level with the streetlights and the wires strung from a wooden pole. Low sun warms the houses and palms at left, and beside the pole a yellow sign warns of a stop ahead. Matthew Porter makes the pictures in The Heights by suspending model cars on strings in the studio and photographing hilly streets at sunset as backdrops. The car takes the same warm light as the houses below it. Aperture published The Heights as a book in 2019."
         ),
@@ -76,11 +76,11 @@ WORKS = [
         "n": 109,
         "title": "COMMUNICATION BREAKDOWN",
         "artist": "samedixs",
-        "creator": "samedixs.eth",
+        "creator": "Unidentified (samedixs.eth)",
         "date": NOT_ESTABLISHED,
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
-            "The top of a brick building fills the lower half of a square frame against a flat blue sky. Its upper storey is clad in diagonal stripes of orange, blue, red, yellow, white and navy, and the six square windows below are framed in white, red, blue and orange. A white utility pole rises through the middle of the facade. Wires run from the pole's crossarm up and out of the frame, thin dark lines against the painted stripes. The artist, samedixs.eth, titled it COMMUNICATION BREAKDOWN."
+            "The top of a brick building fills the lower half of a square frame against a flat blue sky. Its upper storey is clad in diagonal stripes of orange, blue, red, yellow, white and navy, and the six square windows below are framed in white, red, blue and orange. A white utility pole rises through the middle of the facade. Wires run from the pole's crossarm up and out of the frame, thin dark lines against the painted stripes. The account samedixs.eth issued it under the title COMMUNICATION BREAKDOWN."
         ),
         "alt": (
             "Square colour photograph of the top of a red brick building against a bright blue sky. The upper storey is painted with bold diagonal stripes in orange, blue, red, yellow, white and navy. Six square windows below have coloured frames. A white utility pole stands in front of the building, its wires running up out of the frame."
@@ -95,7 +95,7 @@ WORKS = [
         "creator": "Ben Zank",
         "series_name": "Urban Anomalies",
         "date": {"display": "2021", "status": "established", "earliest": "2021-01-01", "latest": "2021-12-31", "basis": "The token metadata titles the photograph Growth Plan, 2021."},
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A figure in a tweed jacket stands in a sidewalk tree pit, wrapped in the broad leaves of a plant topped with red flowers. A strip of forehead shows between the leaves, and a red sock shows above one shoe. A tan brick wall with two windows runs flat behind. Ben Zank titled the picture Growth Plan, 2021, and captioned it: “I have a plan. I'm just not telling you what it is.” Zank stages his photographs as small performances in ordinary streets. Urban Anomalies gathers about a decade of these pictures, the earliest from 2013."
         ),
@@ -241,7 +241,7 @@ WORKS = [
         "creator": "Poulomi Basu",
         "series_name": "Centralia",
         "date": {"display": "2010–2020", "status": "approximate", "earliest": "2010-01-01", "latest": "2020-12-31", "basis": "Photoworks dates the Centralia project 2010–2020; the token gives no date for this photograph."},
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A ridge of broken earth and rock rises into a sky thick with brown haze. Smoke drifts from its slopes, and a dirt road curves through the cut ground below. Poulomi Basu made Centralia in India between 2010 and 2020. The series follows a hidden war between a guerrilla army, an Indigenous people and the Indian state, and it moves between documentary and fiction. Here the subject is the ground itself, stripped and smoking. Dewi Lewis Publishing issued Centralia as a book in 2020, and Assembly released it as NFTs in January 2022."
         ),
@@ -263,7 +263,7 @@ WORKS = [
         "creator": "Grayson Lauffenburger",
         "series_name": "SK876",
         "date": NOT_ESTABLISHED,
-        "medium": "Black-and-white photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Black-and-white photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A boy holds a skateboard behind his head with both hands, its wheels sticking out on either side like the ends of a yoke. He looks straight into the lens. The deck graphic reads Jamaica, and his T-shirt carries a champions' print for an Eastern Division. The square black-and-white photograph sets him against a white ground inside a thick black border. SK876 is Grayson Lauffenburger's series of skateboarding photographs."
         ),
@@ -280,7 +280,7 @@ WORKS = [
         "creator": "Michelle Viljoen",
         "series_name": "From The Other Side",
         "date": NOT_ESTABLISHED,
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "Late sun throws leaf shadows across a pair of carved wooden doors. A notice behind the glass gives the hours of a civil court and its small claims sitting. In the left panel a carved bearded figure hauls on a rope; at the centre, behind the glass, two hands grip the brass bars of the door from inside. Of the person inside, only the hands and dark sleeves show. Michelle Viljoen photographs people through windows and glass doors, and From The Other Side gathers five years of such pictures from Cape Town, New York City, London and Japan."
         ),
@@ -297,7 +297,7 @@ WORKS = [
         "creator": "Michelle Viljoen",
         "series_name": "From The Other Side",
         "date": NOT_ESTABLISHED,
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "An older man in a plaid shirt sits with his back to the street, reading papers at a shop window. The glass carries reflections of parked cars and part of the shop's lettering, and a takeaway cup stands on the ledge outside. The photographer stands on the street side, and the window stays between viewer and sitter. Michelle Viljoen released From The Other Side as thirty photographs drawn from five years of work in Cape Town, New York City, London and Japan."
         ),
@@ -315,7 +315,7 @@ WORKS = [
         "series": "PRJ-0212",
         "series_name": "Serce Matki",
         "date": {"display": "2019", "status": "established", "earliest": "2019-01-01", "latest": "2019-12-31", "basis": "The token metadata dates the Serce Matki body of work to 2019."},
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A Polish workplace identity card issued in Ostróda in January 1990 lies open on green and cream ceramic tiles, its photograph showing a young woman with permed hair. Beside it is a handwritten English exercise in which “very happy” is turned into negatives and questions. Claudia Pawlak made Serce Matki (Mother's Heart) in 2019 from the letters and documents of her mother's life in Poland, and from portraits of the women of the family. The title comes from a Polish children's rhyme that puts a mother's heart above roses and pansies."
         ),
@@ -333,7 +333,7 @@ WORKS = [
         "series": "PRJ-0212",
         "series_name": "Serce Matki",
         "date": {"display": "2019", "status": "established", "earliest": "2019-01-01", "latest": "2019-12-31", "basis": "The token metadata dates the Serce Matki body of work to 2019."},
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A photo-lab envelope lies on a brown carpet. Tucked into it is a wedding card printed MŁODEJ PARZE, to the young couple, showing a bride and groom about to kiss; laid over the couple is an instant photograph of a woman posing in a polka-dot swimsuit beside a potted palm. Claudia Pawlak built Serce Matki from her mother's archive of letters, photographs and documents from Poland, looking for her mother's life outside motherhood. Here a wedding card and a snapshot of a woman at ease share one envelope."
         ),
@@ -351,7 +351,7 @@ WORKS = [
         "series": "PRJ-0212",
         "series_name": "Serce Matki",
         "date": {"display": "2019", "status": "established", "earliest": "2019-01-01", "latest": "2019-12-31", "basis": "The token metadata dates the Serce Matki body of work to 2019."},
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A woman sits against a stone wall in low sun, eyes closed, in a metallic rose-gold jacket and a flowered scarf. The shadow of a hand falls across her forehead and eyes. Dry grass fills the slope behind her. Serce Matki includes portraits of Claudia Pawlak, her mother and her sister, made in 2019, and follows a mother and a daughter as they move from dependence to separate lives. The sun makes the rose-gold jacket shine like foil."
         ),
@@ -369,7 +369,7 @@ WORKS = [
         "series": "PRJ-0207",
         "series_name": "Library of Obsolescence",
         "date": {"display": "2008", "status": "established", "earliest": "2008-01-01", "latest": "2008-12-31", "basis": "The token metadata records the photograph as made at Carleton College Gould Library in 2008."},
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "Two bound volumes of EBONY stand on a library shelf against black, their cloth spines lettered in white. The nearer spine is sharp; the one behind falls out of focus. Mickey Smith photographed them in 2008 at the Gould Library of Carleton College in Northfield, Minnesota, untouched and lit as she found them. For nearly two decades she has photographed bound periodicals in public libraries as the volumes are withdrawn. EBONY #1 is the first of three images that form the EBONY triptych in Library of Obsolescence, her NFT collection of 2021."
         ),
@@ -387,7 +387,7 @@ WORKS = [
         "series": "PRJ-0207",
         "series_name": "Library of Obsolescence",
         "date": {"display": "2008", "status": "established", "earliest": "2008-01-01", "latest": "2008-12-31", "basis": "The token metadata records the photograph as made at Carleton College Gould Library in 2008."},
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "Four volumes of EBONY stand side by side, their black cloth spines lettered in white at slightly different heights. Mickey Smith made the photograph in 2008 at Carleton College's Gould Library in Northfield, Minnesota. She photographs the stacks as the last reader left them, with no added light, and treats the spines of withdrawn periodicals as markers of their moment. EBONY, published since 1945, appears here as a run of bound years. EBONY #2 is the second image of the EBONY triptych in her Library of Obsolescence."
         ),
@@ -405,7 +405,7 @@ WORKS = [
         "series": "PRJ-0207",
         "series_name": "Library of Obsolescence",
         "date": {"display": "2008", "status": "established", "earliest": "2008-01-01", "latest": "2008-12-31", "basis": "The token metadata records the photograph as made at Carleton College Gould Library in 2008."},
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "Two spines fill the frame. The left one carries EBONY high and large; the right, darker and taller, carries it lower and smaller, its cloth worn along the top. The two lettering styles sit side by side on one shelf. Mickey Smith photographed the volumes in 2008 at the Gould Library of Carleton College in Minnesota. EBONY #3 completes her EBONY triptych in Library of Obsolescence, her NFT collection of 2021."
         ),
@@ -423,7 +423,7 @@ WORKS = [
         "series": "PRJ-0207",
         "series_name": "Library of Obsolescence",
         "date": {"display": "2008", "status": "established", "earliest": "2008-01-01", "latest": "2008-12-31", "basis": "The token metadata records the photograph as made at the Miller Nichols Library, Kansas City, in 2008."},
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "Five bound volumes of LOOK stand in a row, the cloth of their spines worn to maroon and tan. The title is lettered in white at a different size and height on each, and the leftmost volume is cut by the frame to its last two letters. Mickey Smith photographed them in 2008 at the Miller Nichols Library in Kansas City, Missouri. LOOK appeared from 1937 to 1971. Smith photographs such volumes as libraries withdraw them from their stacks. LOOK #1 opens the LOOK triptych of her Library of Obsolescence."
         ),
@@ -441,7 +441,7 @@ WORKS = [
         "series": "PRJ-0207",
         "series_name": "Library of Obsolescence",
         "date": {"display": "2008", "status": "established", "earliest": "2008-01-01", "latest": "2008-12-31", "basis": "The token metadata records the photograph as made at the Miller Nichols Library, Kansas City, in 2008."},
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "Three maroon spines stand close together. Two carry LOOK in gold, one in white, and the cloth at their heads has buckled and frayed with use. Mickey Smith made the photograph in 2008 at the Miller Nichols Library in Kansas City, Missouri, without touching the books or adding light. LOOK ran from 1937 to 1971, and its bound volumes now leave library shelves as collections are thinned. The image is the second of the LOOK triptych in Library of Obsolescence, her first NFT collection, from 2021."
         ),
@@ -459,7 +459,7 @@ WORKS = [
         "series": "PRJ-0207",
         "series_name": "Library of Obsolescence",
         "date": {"display": "2008", "status": "established", "earliest": "2008-01-01", "latest": "2008-12-31", "basis": "The token metadata records the photograph as made at the Miller Nichols Library, Kansas City, in 2008."},
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "Four maroon volumes of LOOK, lettered in white at nearly the same height, line up beside a lighter brown spine at left that shows only the last letters of the title. The cloth is worn at the edges and dented at the tops. Mickey Smith photographed the row in 2008 at the Miller Nichols Library in Kansas City, Missouri. With LOOK #1 and LOOK #2 it completes a triptych. Smith meant the three images to be dispersed and brought together again, as bound volumes are when libraries let them go."
         ),
@@ -475,7 +475,7 @@ WORKS = [
         "artist": "michael-christopher-brown",
         "creator": "Michael Christopher Brown",
         "date": NOT_ESTABLISHED,
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A shirtless young man with his hair in a bun leans into a young woman in a narrow kitchen and kisses her; she closes her eyes and holds a hand to her hair. A louvred window and a wall painted bright blue frame them, and the counter behind is crowded with bottles and jugs. Michael Christopher Brown titled the photograph 35 and captioned it with one word, Party. Another guest's bare shoulder and red hair at the right edge put the camera inside the party."
         ),
@@ -491,7 +491,7 @@ WORKS = [
         "artist": "michael-christopher-brown",
         "creator": "Michael Christopher Brown",
         "date": NOT_ESTABLISHED,
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "Night has turned sea and sky the same deep blue. On the horizon a tall sailing ship glows with deck lights, its reflection a faint streak on the water. Most of the frame is empty, and the ship is the only fixed point in it. Michael Christopher Brown titled the photograph 12 and captioned it with the place: the Straits of Florida, the stretch of sea between Florida and Cuba. The ship's lights are the only warm colour in the frame."
         ),
@@ -507,7 +507,7 @@ WORKS = [
         "artist": "michael-christopher-brown",
         "creator": "Michael Christopher Brown",
         "date": NOT_ESTABLISHED,
-        "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "At dusk, rough stone walls rise on both sides of a sandy ditch. A nude woman with red hair stands on the rocks at the foot of the right-hand wall, her face turned to the stone; far off, another figure crosses the sand. The walls take up most of the frame and the woman is small against them. Michael Christopher Brown titled the photograph 19 and captioned it El Morro. Above the far wall the sky still holds a band of pale orange."
         ),
@@ -524,7 +524,7 @@ WORKS = [
         "creator": "Hans Kemp",
         "series_name": "Bikes of Burden",
         "date": {"display": "2003 or 2010–2011", "status": "approximate", "earliest": "2003-01-01", "latest": "2011-12-31", "basis": "The token metadata states that the Bikes of Burden photographs were taken in Vietnam in 2003 and in 2010–2011."},
-        "medium": "Scanned positive film; JPEG file associated with an ERC-1155 token",
+        "medium": "Scanned positive film; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A woman in a conical hat and a red face scarf rides a motorbike through Ho Chi Minh City, the bike hung on both sides with live chickens and white ducks. The camera pans with her, so the grass verge behind her streaks while she stays sharp. Hans Kemp made the Bikes of Burden photographs of loads carried by motorbike in Vietnam in 2003 and in 2010 and 2011, and published them in a book of the same name. He chose this picture for its cover."
         ),
@@ -541,7 +541,7 @@ WORKS = [
         "creator": "Luiz Braga",
         "series_name": "Amazon Facades",
         "date": NOT_ESTABLISHED,
-        "medium": "Digital photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Digital photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A two-storey wooden house painted lime green stands between weathered neighbours, its balcony arches and posts picked out in orange-red. Laundry hangs in the upper rooms and satellite dishes sit on the roof. Below, a silver car is parked behind a railing of crossed bars. Luiz Braga, born in Belém in 1956 and trained as an architect, is known for the vivid colour of his photographs of Amazonian ports and town edges. He photographs this house straight on from the street, so its painted front fills the centre of the frame."
         ),
@@ -558,7 +558,7 @@ WORKS = [
         "creator": "Luiz Braga",
         "series_name": "Amazon Facades",
         "date": NOT_ESTABLISHED,
-        "medium": "Digital photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Digital photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A small wooden porch is painted terracotta, with two green doors outlined in white and red and a balustrade of cut white boards tipped in orange. A scalloped tile eave runs across the top, and wooden benches face each other on the boards of the porch. Above the roof, two satellite dishes tilt to the sky. Luiz Braga, a photographer from Belém, is known for the equatorial light and saturated colour of his pictures of the Amazon. Even daylight falls on the terracotta walls and green doors of the porch."
         ),
@@ -576,7 +576,7 @@ WORKS = [
         "series": "PRJ-0211",
         "series_name": "Southern Horror",
         "date": {"display": "2020", "status": "established", "earliest": "2020-01-01", "latest": "2020-12-31", "basis": "F-Stop Magazine dates A Southern Horror, part of Privileged Mediocrity, to 2020."},
-        "medium": "Black-and-white photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Black-and-white photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "Grey sheeting has been tied over tall upright forms and low stone plinths in a paved plaza outside the Retirement Systems of Alabama on Dexter Avenue in Montgomery. A worker in a hard hat and reflective vest walks among the covered shapes, and lettering cut into the wall behind is half hidden. Kris Graves made the photograph in 2020 on a journey of some 4,000 miles across eight southern states with Marshall Scheuttle. National Geographic had commissioned him to photograph the memorials and monuments of the antebellum South."
         ),
@@ -594,7 +594,7 @@ WORKS = [
         "series": "PRJ-0211",
         "series_name": "Southern Horror",
         "date": {"display": "2020", "status": "established", "earliest": "2020-01-01", "latest": "2020-12-31", "basis": "F-Stop Magazine dates A Southern Horror, part of Privileged Mediocrity, to 2020."},
-        "medium": "Black-and-white photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Black-and-white photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A small white obelisk numbered 13 stands on a mown lawn in front of a rounded shrub, a saltire emblem carved below the number. It is one of twenty-five concrete markers that the Jefferson County Camp of the United Confederate Veterans placed in 1910 at the sites of Civil War skirmishes and battles; this one stands in Summit Point, West Virginia. Graves photographs it head on, in black and white, small at the centre of a quiet frame. In Southern Horror he records Confederate memorials across the South, most of them still in place."
         ),
@@ -612,7 +612,7 @@ WORKS = [
         "series": "PRJ-0211",
         "series_name": "Southern Horror",
         "date": {"display": "2020", "status": "established", "earliest": "2020-01-01", "latest": "2020-12-31", "basis": "F-Stop Magazine dates A Southern Horror, part of Privileged Mediocrity, to 2020; the monument was dedicated in August 2020."},
-        "medium": "Black-and-white photograph; JPEG file associated with an ERC-1155 token",
+        "medium": "Black-and-white photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "Five bronze women in long skirts and brimmed hats walk together carrying banners, the trees of a park behind them. The figures form the Tennessee Woman Suffrage Monument in Centennial Park, dedicated in August 2020. Kris Graves photographed it that year, on the drive through eight southern states that produced Southern Horror. Among the Confederate markers and statues of the series, this new monument honours the campaign for women's right to vote."
         ),
@@ -629,7 +629,7 @@ WORKS = [
         "creator": "Daniel Gordon",
         "series_name": "Portrait Studio",
         "date": NOT_ESTABLISHED,
-        "medium": "Photograph of a constructed paper sculpture; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph of a constructed paper sculpture; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A figure lies across a red wooden floor, its face built from cut-out photographs: one eye rimmed in red, another lower down, glossy lips, and long black hair that frays into loose wisps. An older hand, cut from another picture, rests on the chest. A band of rainbow colour runs along the top of the frame. Daniel Gordon builds temporary sculptures from printed images found online and photographs them. Portrait Studio, released by Assembly in September 2021, gathers portraits from more than a decade of this work."
         ),
@@ -646,7 +646,7 @@ WORKS = [
         "creator": "Daniel Gordon",
         "series_name": "Portrait Studio",
         "date": NOT_ESTABLISHED,
-        "medium": "Photograph of a constructed paper sculpture; JPEG file associated with an ERC-1155 token",
+        "medium": "Photograph of a constructed paper sculpture; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
             "A face made of paper fragments looks straight out against a red ground. The two eyes come from different photographs, one blue under orange shadow, one green with heavy lashes; the nose, lips and ear come from others again, set into planes of yellow and green. Blue-grey strands of printed hair frame the head. Daniel Gordon builds these heads as sculptures from images found through online searches and photographs them in the studio. The seams and torn edges stay visible, and the portrait shows how it was made."
         ),

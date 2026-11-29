@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf685952fb316e96c36d407786a1873bf0e699da408dd8ed462cc7d554629bb0b"
+      "digest": "0x86445814d39cfe500206962be30126564e2aec699b8130cb50f7e28a08e4a73f"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T15:30:00Z",
     "creator": "Mickey Smith",
-    "credit_line": "Gift of punk6529",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Mickey Smith, LOOK #1. Gift of punk6529.",
+      "credit_line": "Mickey Smith, LOOK #1. Gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:14:30Z",
       "status": "ready"
@@ -106,7 +106,7 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+    "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
     "metadata_snapshot": {
       "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
       "keccak256": "0x6319c32616b8b69b518b341b00469be55c2fae26f25c1c25bd96d9971ac7da16",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.146",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:e7f72eb42aff9a18668e60c9a8435949c0bdfa51083d810f96ce85f0e602d214",
+    "payload_sha256": "sha256:04b230dc33fa13b6beb69cd487625ff8a4c8abd1076430ae7dc00768807d5d1e",
     "preservation": {
       "fixity_sha256": "sha256:d33d578f2a21f0c54f9457b9dc1b5893cf7011c81e1b782446ba3fb9f30f13c0",
       "observed_at": "2026-11-29T14:14:30Z",

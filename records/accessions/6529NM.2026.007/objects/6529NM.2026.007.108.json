@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x70f7335f170cba58ac9c3b13811be56bc11739d949bf5c09cc9f4f90bcbd1ba8"
+      "digest": "0x4f3c54533910246f8940a27c0bfc0afe7d984e3b64ca70ede1db4bc7c60e2f16"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T15:30:00Z",
     "creator": "Matthew Porter",
-    "credit_line": "Gift of punk6529",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Matthew Porter, The Heights #21. Gift of punk6529.",
+      "credit_line": "Matthew Porter, The Heights #21. Gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:13:42Z",
       "status": "ready"
@@ -106,7 +106,7 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+    "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
     "metadata_snapshot": {
       "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
       "keccak256": "0x3b38bf1a6d996987b742b47e5f968d13937000b31fb7190f8ca5c3c2a3674e66",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.108",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:abf9e2bd03eb96bbb34901f7027778b4bdde4a0013ae6be0bf35a358d7d8e082",
+    "payload_sha256": "sha256:482afc2714d1ef1e8f46bea619c0c276db6548bebe507fb466f4386302dc1edb",
     "preservation": {
       "fixity_sha256": "sha256:0847acafd3a24bdf139bfea5ec4626142696a75798a2444e6a5c0510481c4c56",
       "observed_at": "2026-11-29T14:13:42Z",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa786361b3d1ce0727d684a87f02cc47cb6d06e23a10b1766d29e114887ca0826"
+      "digest": "0xc0595698fdbcb9968088b4e5141b58e234d85dff674a2400453c4bfe25dafd35"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T15:30:00Z",
     "creator": "Alejandro Cartagena",
-    "credit_line": "Gift of punk6529",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Alejandro Cartagena, Religion #3. Gift of punk6529.",
+      "credit_line": "Alejandro Cartagena, Religion #3. Gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:14:14Z",
       "status": "ready"
@@ -106,7 +106,7 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "medium": "Found gelatin silver print, digitized; PNG file associated with an ERC-1155 token",
+    "medium": "Found gelatin silver print, digitized; digital image (PNG); ERC-1155 token on OpenSea's shared contract, Ethereum",
     "metadata_snapshot": {
       "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
       "keccak256": "0xad046d53a677346dec2f88e36afdfb6a2a6f36fd459b20745b0c88f22cc2792e",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.132",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:0f7158e3e8b354c094b114c18002c76417ab6b49db1227cbd7220b66fa2ba67b",
+    "payload_sha256": "sha256:ecf8edbc7585e28d9c6a37f679688db283c3191de644a808e2e53d03901fe831",
     "preservation": {
       "fixity_sha256": "sha256:a4fec1119099534fd15e264e5517380a53df40815f8d463d860671df7737615f",
       "observed_at": "2026-11-29T14:14:14Z",

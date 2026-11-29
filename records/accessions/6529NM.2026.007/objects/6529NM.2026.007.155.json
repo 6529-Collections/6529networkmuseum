@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0337b04bced61f58afd73094d3825d6ea1536b79d478af57480c27aa4ed549f4"
+      "digest": "0x83f5d3219df82a3d782b65c25ff524fc30754159629afb207cff56503fd90f24"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T15:30:00Z",
     "creator": "Kris Graves",
-    "credit_line": "Gift of punk6529",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Kris Graves, Southern Horror #139. Gift of punk6529.",
+      "credit_line": "Kris Graves, Southern Horror #139. Gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:15:02Z",
       "status": "ready"
@@ -106,7 +106,7 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "medium": "Black-and-white photograph; JPEG file associated with an ERC-1155 token",
+    "medium": "Black-and-white photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
     "metadata_snapshot": {
       "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
       "keccak256": "0x1502005577bee7024d455b0ded8da87056d06ecbccf256a749d907dd97d6950f",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.155",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:8fda9a01ec245fb996baea751f8d005b686dc643cbea274e0a40b176bb1f9fbe",
+    "payload_sha256": "sha256:043eeb9e237b30f576329f9e5489b2416f3b6fb183881b4278ccfdce29a93d90",
     "preservation": {
       "fixity_sha256": "sha256:c06b3d6d3f8f9737e28b32d184ecd55ccd481a6537c2364734eb84fe52c3f2e7",
       "observed_at": "2026-11-29T14:15:02Z",

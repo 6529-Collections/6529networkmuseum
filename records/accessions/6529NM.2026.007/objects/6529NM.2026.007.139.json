@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xeb6232e51552cdac9575d4a43e024114ca1b0060c2becaa0307ca1c3a68566ce"
+      "digest": "0xb58fe0e609b6aad14e3a2600b716a6ca6dcd94c674e87a1c26b76a18108b951c"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T15:30:00Z",
     "creator": "Michelle Viljoen",
-    "credit_line": "Gift of punk6529",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Michelle Viljoen, From The Other Side #12. Gift of punk6529.",
+      "credit_line": "Michelle Viljoen, From The Other Side #12. Gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:14:22Z",
       "status": "ready"
@@ -106,7 +106,7 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "medium": "Photograph; JPEG file associated with an ERC-1155 token",
+    "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
     "metadata_snapshot": {
       "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
       "keccak256": "0xc24a86f5f6320f5a4e430e3f8488fb909850b7a45db9894eaa8726e8b6122035",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.139",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:3ce36b2730b73d953c72538c27f2b3407380232e14c083d6045978ffed8703bb",
+    "payload_sha256": "sha256:94ce9bd92618d223d2bd2a89b1f644ab697c4680fa82bb792bc1e4668b076eff",
     "preservation": {
       "fixity_sha256": "sha256:b537b0116347929be8680a193666d078a4c2d3df09f0115f2243abd4e0c18ee0",
       "observed_at": "2026-11-29T14:14:22Z",

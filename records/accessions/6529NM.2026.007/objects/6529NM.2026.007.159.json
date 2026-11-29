@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6f4676aec98ce62110725079f6cf61a427c375bfaa78d91ebd4dcfaea13cef6c"
+      "digest": "0x52bdd5ce5ea1d6fa3127484c3666fbbe4ec51588f2d089f6a8d5d06e8b66568e"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T15:30:00Z",
     "creator": "Daniel Gordon",
-    "credit_line": "Gift of punk6529",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Daniel Gordon, Portrait Studio #1. Gift of punk6529.",
+      "credit_line": "Daniel Gordon, Portrait Studio #1. Gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:15:07Z",
       "status": "ready"
@@ -106,7 +106,7 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "medium": "Photograph of a constructed paper sculpture; JPEG file associated with an ERC-1155 token",
+    "medium": "Photograph of a constructed paper sculpture; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
     "metadata_snapshot": {
       "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
       "keccak256": "0x5142f7c8634f60ee2c87829c4cc6bc3d2a8165175021db7a131263a8630a41ca",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.159",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:c95c47d8ef1a1f62b030bbe35a833957cf606b4b14d9e65d9acf81e5cb9a2c2e",
+    "payload_sha256": "sha256:69d9d2d686baf5a826023a57702090da7f55c3e6c7708e378274c3b47464176f",
     "preservation": {
       "fixity_sha256": "sha256:940f1ef77d7e53417920c25138f1e8c4b175b6cba0fe5116e1fb1300a782063b",
       "observed_at": "2026-11-29T14:15:07Z",

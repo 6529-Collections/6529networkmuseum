@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x60b24a93c7e9313faad012a128ba6633e67165619dccd5438e07945a1af6212a"
+      "digest": "0x98e491210286577e25562be43ea4c7a1b32c052bbb25d11754d5c3d3636d888d"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T15:30:00Z",
     "creator": "Hans Kemp",
-    "credit_line": "Gift of punk6529",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Hans Kemp, Bikes of Burden #1. Chicken and Ducks.. Gift of punk6529.",
+      "credit_line": "Hans Kemp, Bikes of Burden #1. Chicken and Ducks.. Gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:14:58Z",
       "status": "ready"
@@ -106,7 +106,7 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "medium": "Scanned positive film; JPEG file associated with an ERC-1155 token",
+    "medium": "Scanned positive film; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
     "metadata_snapshot": {
       "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
       "keccak256": "0x20e518c324c4a8e1bc5bf55c37ae410285aa8e2b7a21662f1f4521c47cd8201b",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.152",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:3889103f4bcae3d37baa995d3ad7bb7b145f270f7313682f707cdf00aea8420a",
+    "payload_sha256": "sha256:fdc757228bc29d26e2d67dc397169346812067d460677590bdea9b210047cc93",
     "preservation": {
       "fixity_sha256": "sha256:650813dd677493f6df9ad78d7070cf7318b11fa63b82cbeab09e7b8d22897f91",
       "observed_at": "2026-11-29T14:14:58Z",

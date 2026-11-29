@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0b313d3a8c65c27b299e9609bfeb67686bb2d60d276ad9af258797952e28fbfd"
+      "digest": "0xba0776e0eb4c89dd1f3f2776e0e56adec8e595f5ade43f38edd2eb6f120a6bf9"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T15:30:00Z",
     "creator": "Alejandro Cartagena",
-    "credit_line": "Gift of punk6529",
+    "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Alejandro Cartagena, Group of friends #79. Gift of punk6529.",
+      "credit_line": "Alejandro Cartagena, Group of friends #79. Gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:13:47Z",
       "status": "ready"
@@ -106,7 +106,7 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "medium": "Found gelatin silver print, digitized; PNG file associated with an ERC-1155 token",
+    "medium": "Found gelatin silver print, digitized; digital image (PNG); ERC-1155 token on OpenSea's shared contract, Ethereum",
     "metadata_snapshot": {
       "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
       "keccak256": "0x244dacb1109a1b1bcf878e314b4623a04be15b6c5211fdd44f9d1a0df035852a",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.112",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:05ed08696d36382849f87cbf536ffffa01e6d3f3256bc4839f2381d307d674fe",
+    "payload_sha256": "sha256:74d47b1214e55cd9f2b093fb90b3aeb55d8da6085d222b365151bef58cb00401",
     "preservation": {
       "fixity_sha256": "sha256:d7c4516e18a533b22098b0c112dd71a6c74a153e4178034b9dcc1564f2ee8f8e",
       "observed_at": "2026-11-29T14:13:47Z",

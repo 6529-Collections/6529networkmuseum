@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9e3c41d2384bb57cf75f7917ddc4a6b59197c2bbcae7818cd26f67dba9b1be90"
+      "digest": "0xbdc2e724e07778d3063680365c7f74ff5f00cf1be58dec28c0ce79eda5e51ea3"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -35,14 +35,14 @@
         "evidence_class": "E",
         "label": "Object entry",
         "observed_at": "2026-11-29T15:30:00Z",
-        "sha256": "sha256:23a62ff074fbd8cc9acdafe7941355f568e6a72b012c47b838be96e85c7f66e7",
+        "sha256": "sha256:8f64c78452fe61469bf43f79baf007ac71f37eaa7f813e45bc00ee3b50ce2c14",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.130.md"
       },
       {
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T15:30:00Z",
-        "sha256": "sha256:4973e540319c897900cfc277bf8c83dd2d3fa85f7edfd435eb66c179b371e4f2",
+        "sha256": "sha256:ad47f8c8799da9ddcbfcde4162bc989c11bb19749c88f457cdb976e74bc871a9",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.130.json"
       },
       {
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:811240df36fb66869551e5d3f43f934de2a215f50d9143b5c37d062ce216fbce",
+    "payload_sha256": "sha256:293162105f18e620ea64cfc03f837cf9b9a5fea266056e2187ce20b65291b0dd",
     "preferred_label": "Alejandro Cartagena, Babies #9",
     "profile": {
       "accession_entity_ids": [
@@ -96,7 +96,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T15:30:00Z",
-              "sha256": "sha256:4973e540319c897900cfc277bf8c83dd2d3fa85f7edfd435eb66c179b371e4f2",
+              "sha256": "sha256:ad47f8c8799da9ddcbfcde4162bc989c11bb19749c88f457cdb976e74bc871a9",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.130.json"
             }
           ],
@@ -116,7 +116,7 @@
             "evidence_class": "E",
             "label": "Object entry",
             "observed_at": "2026-11-29T15:30:00Z",
-            "sha256": "sha256:23a62ff074fbd8cc9acdafe7941355f568e6a72b012c47b838be96e85c7f66e7",
+            "sha256": "sha256:8f64c78452fe61469bf43f79baf007ac71f37eaa7f813e45bc00ee3b50ce2c14",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.130.md"
           },
           {
@@ -152,14 +152,14 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:23a62ff074fbd8cc9acdafe7941355f568e6a72b012c47b838be96e85c7f66e7",
+          "sha256": "sha256:8f64c78452fe61469bf43f79baf007ac71f37eaa7f813e45bc00ee3b50ce2c14",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.130.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:4973e540319c897900cfc277bf8c83dd2d3fa85f7edfd435eb66c179b371e4f2",
+          "sha256": "sha256:ad47f8c8799da9ddcbfcde4162bc989c11bb19749c88f457cdb976e74bc871a9",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.130.json"
         },
         {
@@ -194,7 +194,7 @@
         }
       ],
       "manifestation_references": [],
-      "medium": "Found gelatin silver print, digitized; PNG file associated with an ERC-1155 token",
+      "medium": "Found gelatin silver print, digitized; digital image (PNG); ERC-1155 token on OpenSea's shared contract, Ethereum",
       "mint_fact": {
         "as_of": "2026-11-29T14:15:07.030Z",
         "evidence_refs": [
@@ -255,14 +255,14 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:23a62ff074fbd8cc9acdafe7941355f568e6a72b012c47b838be96e85c7f66e7",
+          "sha256": "sha256:8f64c78452fe61469bf43f79baf007ac71f37eaa7f813e45bc00ee3b50ce2c14",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.130.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:4973e540319c897900cfc277bf8c83dd2d3fa85f7edfd435eb66c179b371e4f2",
+          "sha256": "sha256:ad47f8c8799da9ddcbfcde4162bc989c11bb19749c88f457cdb976e74bc871a9",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.130.json"
         },
         {
