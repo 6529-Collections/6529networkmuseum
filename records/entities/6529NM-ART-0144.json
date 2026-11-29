@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x56aab1929d5a3a0408bbfc5e88014471959d7249c256a786e97b384aad6cf2fb"
+      "digest": "0x03fefbec3784450cc863dd8f74d21f4ccf8b05f7144f24cfa5b2dc352783756e"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -59,14 +59,14 @@
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:a8cc6d416ea3edf515f89f2bf38ce4ef27381a4608bdd21390d8e5fffc7f8947",
+    "payload_sha256": "sha256:b4e66b00d8cecc9e890e594e1caa8a83d9b8c6bec5556023c4bea7995e1d2ebd",
     "preferred_label": "Kiliii Yuyan",
     "profile": {
       "authority": {
         "authority_record_ids": [
           "6529NM-AGT-0144"
         ],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "E",

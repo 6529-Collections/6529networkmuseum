@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x08ae96d109c6d9fd9c0ce51369070eddd6d6e9095065154e883a6687adadfabb"
+      "digest": "0xb0465ccd35f1f148dc7fcb39be3360268a8e41f7ca14d46b4b6dd4330b4cf570"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -46,14 +46,14 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:202bc528fbe8f11eb80b2a1356b65a6e74ab9fd464ea750ed0b8baa3284fd94f",
+    "payload_sha256": "sha256:e7c285f1c5ea372005c2f0544c0442997eebef8ba14ca658a930de2b3bc67207",
     "preferred_label": "Chadwick Tyler",
     "profile": {
       "authority": {
         "authority_record_ids": [
           "6529NM-AGT-0192"
         ],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "E",

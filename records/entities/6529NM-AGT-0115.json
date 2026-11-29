@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6c43573c0a4a23dea0690c2c1bdae0ed5a22e260ad97bbbe63760405ff2172a5"
+      "digest": "0x1322a29d82bf4f2085c81aad283b88481af4362b1c409870fdfef04a5f326f55"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -58,13 +58,13 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:907161de175d44e133c11532fe6aea9ba91b01ae5fa58735e29efabf21ec448b",
+    "payload_sha256": "sha256:e977027eb7ac85c5052c6f7b9654cdf173050ee5aebbb07280f119177672aaa1",
     "preferred_label": "Laurent Chevalier",
     "profile": {
       "agent_kind": "PERSON",
       "authority": {
         "authority_record_ids": [],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "B",

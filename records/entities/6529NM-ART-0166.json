@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x46b6c84871abea31516c83de5af5d0805c5dccdc8b7151e4ec32bf5b379be4fd"
+      "digest": "0x4e4a28f11d1a42123e810dd7bed693b1a66e14db6494be2bd202a75f3891db1a"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,14 +46,14 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:13e97c43de8eaa94c84386493f8e23193a33e9b7dd97bbc504e7cccae73c8332",
+    "payload_sha256": "sha256:c4a4c20ce6bf393dfcd916d42ea3e86d7a3af208ed23e1fd6ff3d880b36c3a5a",
     "preferred_label": "Ella Barnes",
     "profile": {
       "authority": {
         "authority_record_ids": [
           "6529NM-AGT-0166"
         ],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "E",

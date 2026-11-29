@@ -164,7 +164,7 @@ ARTISTS: list[dict[str, Any]] = [
         "agent": "6529NM-AGT-0125",
         "artist": "6529NM-ART-0125",
         "agent_kind": "PERSON",
-        "authority_status": "established",
+        "authority_status": "provisional",
         "preferred_source_kind": "artist_statement",
         "role_contexts": ["photographer"],
         "token_label": {

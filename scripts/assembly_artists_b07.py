@@ -34,7 +34,7 @@ ARTISTS: list[dict[str, Any]] = [
         "agent_kind": "COLLECTIVE",
         "label": "Yatreda",
         "slug": "yatreda",
-        "authority_status": "established",
+        "authority_status": "provisional",
         "names": [
             ("Yatreda", "preferred", "artist_statement", [("Yatreda biography", "https://yatreda.com/bio", "B")]),
             ("ያጥሬዳ", "alternate", "artist_statement", [("Yatreda biography", "https://yatreda.com/bio", "B")]),
@@ -55,7 +55,7 @@ ARTISTS: list[dict[str, Any]] = [
         "agent_kind": "PERSON",
         "label": "Diana Sinclair",
         "slug": "diana-sinclair",
-        "authority_status": "established",
+        "authority_status": "provisional",
         "names": [
             ("Diana Sinclair", "preferred", "artist_statement", [("Diana Sinclair, Info", "https://dianasinclair.com/info/", "B"), ("PLATO artist page", "https://www.platogallery.com/diana-sinclair", "D")]),
             ("Diana Sinclair", "source_label", "wave", [("Museum Wave decision 1623969", DECISION_PATH, "B")]),
@@ -163,7 +163,7 @@ ARTISTS: list[dict[str, Any]] = [
         "agent_kind": "PERSON",
         "label": "Ella Barnes",
         "slug": "ella-barnes",
-        "authority_status": "established",
+        "authority_status": "provisional",
         "names": [
             ("Ella Barnes", "preferred", "artist_statement", [("Ella Barnes, About", "https://www.ellabarnesart.com/about", "B"), ("Verse, Soul Shapes by Ella Barnes", "https://verse.works/series/soul-shapes-by-ella-barnes", "D")]),
         ],

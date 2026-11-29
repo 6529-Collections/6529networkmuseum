@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7c5347020422518915e22292abe6e991c7c42feec097fc3b3b2fd92813d18b0d"
+      "digest": "0xcd4effc360d04a7d2363fdaa3e1d4d2bfc389429dc001060f3900014107119ce"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -68,13 +68,13 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:d1a2f2bd75450f26a560994a1521a08e128d28106ce100ae7c4e21e4422dbd6d",
+    "payload_sha256": "sha256:9879ac53469b9a3d27275eb449874f4429c2c9586389c90f9fe0475fc8cba12d",
     "preferred_label": "Eman Ali",
     "profile": {
       "agent_kind": "PERSON",
       "authority": {
         "authority_record_ids": [],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "B",

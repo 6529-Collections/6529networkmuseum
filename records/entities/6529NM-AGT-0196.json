@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xeacca397224ac5ea97199ea93c272bc6626faaa6eaa886599515a3ec86bf7b6c"
+      "digest": "0x46744f8c50b3fa135dd24d03dee7682437631aa45e6bb7eac283ecd132d2b056"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -68,13 +68,13 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:dc0c25c0f1fac2b63c9502d67575bcb42c598618ad5c330fee11f8eb7324ff73",
+    "payload_sha256": "sha256:8d9d9cbaed14f879a423738b1b675f62a2d4523951089e59b5730f524780b3ca",
     "preferred_label": "Yener Torun",
     "profile": {
       "agent_kind": "PERSON",
       "authority": {
         "authority_record_ids": [],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "B",

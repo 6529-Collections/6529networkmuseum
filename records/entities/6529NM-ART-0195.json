@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x006878ab86f7d671bdc95f743be7d6942e7942540273beff7053b80a37248d32"
+      "digest": "0x5987ea606ad36fe54a57762cddb5daa01304b110808159bf8799b4667abeb636"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -46,14 +46,14 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:791fd071b4c776c559f67c276d65c06bc4d5c89626799df4b9c752043c4d2d36",
+    "payload_sha256": "sha256:09f21c2ee9d63ad394f1dc94c590c8f36bef524aee30589b1f64595bccbda2dd",
     "preferred_label": "Eman Ali",
     "profile": {
       "authority": {
         "authority_record_ids": [
           "6529NM-AGT-0195"
         ],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "E",

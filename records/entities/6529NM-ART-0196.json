@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbf84b3d19b5db030dc5bfec97ccebb8d51c567eb76bfa073b263405e2a12906e"
+      "digest": "0xc5312a1e4924b1fa8f68ffe8c48b10de0072416de4c3094e5d6d3c80f73388f5"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -46,14 +46,14 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c705d027df64b0142c5170b614703e3e79493ad4e900a333cb25513ef17dcc7b",
+    "payload_sha256": "sha256:65b3ff411edf4c519a5282eadc9ab03e0b0b7119b8477429ff3de0453613f9f7",
     "preferred_label": "Yener Torun",
     "profile": {
       "authority": {
         "authority_record_ids": [
           "6529NM-AGT-0196"
         ],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "E",

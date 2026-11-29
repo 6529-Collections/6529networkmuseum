@@ -987,6 +987,56 @@ def assembly_constructor_ids() -> frozenset[str]:
     return frozenset(constructors)
 
 
+def is_authority_file(ref: dict[str, Any]) -> bool:
+    uri = str(ref.get("uri", "")).lower()
+    return "vocab.getty.edu" in uri or "/ulan" in uri or "wikidata.org" in uri
+
+
+def apply_assembly_authority_rule(records: dict[str, dict[str, Any]]) -> list[str]:
+    """One authority-status rule for every Assembly artist.
+
+    An artist is ``established`` only when an agency or artist source names
+    them and a Getty ULAN or Wikidata entry matches on a second fact; otherwise
+    ``provisional``. The batches applied this differently, so an Assembly
+    ARTIST (and its AGENT) marked established without a ULAN or Wikidata
+    authority among its evidence becomes provisional. Other statuses stay.
+    Returns the ARTIST IDs that changed.
+    """
+
+    changed: list[str] = []
+    for relative in sorted(records):
+        payload = records[relative]["payload"]
+        if payload.get("entity_type") != "ARTIST" or not is_assembly_record(payload):
+            continue
+        authority = payload["profile"]["authority"]
+        agents = [f"records/entities/{agent_id}.json" for agent_id in authority.get("authority_record_ids", []) if f"records/entities/{agent_id}.json" in records]
+        refs = list(authority.get("evidence_refs", []))
+        for agent in agents:
+            refs.extend(records[agent]["payload"]["profile"]["authority"].get("evidence_refs", []))
+        files = [ref for ref in refs if is_authority_file(ref)]
+        others = [ref for ref in refs if not is_authority_file(ref)]
+        if authority.get("authority_status") != "established" or (files and others):
+            continue
+        for target in [relative, *agents]:
+            updated = json.loads(json.dumps(records[target]["payload"]))
+            if updated["profile"]["authority"].get("authority_status") != "established":
+                continue
+            updated["profile"]["authority"]["authority_status"] = "provisional"
+            reviewer = updated.get("reviewer") if updated.get("record_status") == "reviewed" else None
+            if reviewer:
+                records[target] = finalize(
+                    updated, target, True, reviewer["id"],
+                    reviewed_at=reviewer["reviewed_at"],
+                    reviewed_commit=reviewer["reviewed_commit"],
+                    reviewed_manifest_sha256=reviewer["reviewed_manifest_sha256"],
+                    reviewed_manifest_keccak=reviewer["reviewed_manifest_keccak"],
+                )
+            else:
+                records[target] = finalize(updated, target, False, None)
+        changed.append(payload["entity_id"])
+    return changed
+
+
 def is_assembly_record(payload: dict[str, Any]) -> bool:
     """Return whether an Assembly module constructed (or last amended) this record."""
 
@@ -2540,6 +2590,7 @@ def build_records(
         add_assembly_module(module)
     if not shared:
         share_assembly_lot_records()
+    apply_assembly_authority_rule(records)
     generated_entities = [record["payload"] for relative, record in records.items() if relative.startswith("records/entities/")]
     actual_entity_types = {payload["entity_type"] for payload in generated_entities}
     if actual_entity_types != set(IDENTITY_BINDING_ENTITY_TYPES):

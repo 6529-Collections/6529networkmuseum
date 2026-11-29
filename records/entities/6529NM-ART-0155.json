@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xba0f5bf2e1ac29cbe3ba86973e8a879f41ee6e6ddea3a5d271f6f2f4e65bb58a"
+      "digest": "0x33f303fa675a596438c2f4bbcec03424267b36cee177a4ce9eb32a4209502dde"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -64,14 +64,14 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:aeb77885089ba93169ac3fc1c0e5ab45e4818532665b7d8fbc6797426467f188",
+    "payload_sha256": "sha256:1c9484f3f6d37eae41a8522bf0dc21558e3ddaa061fb21cf8fa540ace8aaf013",
     "preferred_label": "Trevor Traynor",
     "profile": {
       "authority": {
         "authority_record_ids": [
           "6529NM-AGT-0155"
         ],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "E",

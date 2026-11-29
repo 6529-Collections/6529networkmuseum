@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9da3298498d7c48edaedbf41ac8c4e075a440f646bc499367e4e1ed28cdb9788"
+      "digest": "0x926060366b9fc676765d76c5153cb8a80df6db5893db33c1512a6bc654559018"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,13 +46,13 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:583323523fc716e03cb6d82d6f6519909dcc94b1a8d3c42ce81c75c831e585bc",
+    "payload_sha256": "sha256:483d31c5fa5a27394f20ee9fcca068e6d68eb51469e20f393f1b2f53390aa92b",
     "preferred_label": "Diana Sinclair",
     "profile": {
       "agent_kind": "PERSON",
       "authority": {
         "authority_record_ids": [],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "B",

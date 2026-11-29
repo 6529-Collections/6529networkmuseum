@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa00261c48046be9b51c98298080b726d5665e9896d61a89c93e518c10ca535eb"
+      "digest": "0x5e3defb9dfc7cd6c09486df8918834fb7d41cdffbf9377e59bbccaa48c7b83a4"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -52,14 +52,14 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:165b964c5020cb5cff5f6799853cf934feb53fb85e34d793a0fc8c2d5b008ebd",
+    "payload_sha256": "sha256:531a60591920688b2613cb85f89d2812cdd659e3e48f25c63e6fd5b1f726fe9d",
     "preferred_label": "Amanda Lopez",
     "profile": {
       "authority": {
         "authority_record_ids": [
           "6529NM-AGT-0125"
         ],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "E",

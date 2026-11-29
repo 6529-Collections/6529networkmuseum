@@ -222,7 +222,7 @@ BATCH = {
             "agent_id": "6529NM-AGT-0155",
             "artist_id": "6529NM-ART-0155",
             "agent_kind": "PERSON",
-            "authority_status": "established",
+            "authority_status": "provisional",
             "study": study("trevor-traynor"),
             "summary": "Trevor Traynor, an American photographer and director, has photographed news kiosks and their operators for NEWSSTANDS since 2012, always from the same frontal position, in more than twenty cities, alongside long series on hip-hop and on subway stations. The Museum holds Newsstand 068, made in Barcelona in 2012.",
             "areas": ["photography", "street photography", "serial photography", "print culture"],

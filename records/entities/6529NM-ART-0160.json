@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0b21ec7ac5d268277117e848c52c7d401a37382bb14005d698b7349cd1d80938"
+      "digest": "0x3e794089de3fa91571fa36cb743cc13bdd1f8284eb322735f7cea254a3fb6e57"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,14 +46,14 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:733e496672af8bef6759b8082c0668f61d24d00fc219acaa1fde9748274da14c",
+    "payload_sha256": "sha256:4319df5cf7023c8935fc22b427f80c0ad93e4c1494061c2776b372d4703894b2",
     "preferred_label": "Yatreda",
     "profile": {
       "authority": {
         "authority_record_ids": [
           "6529NM-AGT-0160"
         ],
-        "authority_status": "established",
+        "authority_status": "provisional",
         "evidence_refs": [
           {
             "evidence_class": "E",
