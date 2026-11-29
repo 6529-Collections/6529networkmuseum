@@ -1,6 +1,6 @@
 # Daniel Gordon: Faces Made of Pictures
 
-A face looks straight out of a red ground. Its eyes do not match: the left is blue and set in a cut-out of orange skin, the right is green under a row of separate lashes. The nose is a single large photograph of a nose, pasted over a patch of pale blue paper; the mouth is a pink pair of lips torn at one corner; an ear sits high on a field of yellow. Strips of blue printed hair fall from the top of the head, and white paper shows wherever the prints have torn. Daniel Gordon built this head from printed images and photographed it. *Portrait Studio #1* is a photograph of a sculpture made of photographs.[^1]
+Daniel Gordon photographs sculptures made of photographs. He prints pictures found on the internet, cuts them apart, builds heads, figures and still lifes from the pieces and photographs what he has built, with every seam left in view. In *Portrait Studio #1* a face looks straight out of a red ground. Its eyes do not match: the left is blue and set in a cut-out of orange skin, the right is green under a row of separate lashes. The nose is a single large photograph of a nose, pasted over a patch of pale blue paper; the mouth is a pink pair of lips torn at one corner; an ear sits high on a field of yellow. Strips of blue printed hair fall from the top of the head, and white paper shows wherever the prints have torn.[^1]
 
 Gordon was born in Boston in 1980, grew up in San Francisco and lives and works in Brooklyn. He took his BA at Bard College in 2004 and his MFA at the Yale School of Art in 2006.[^2] Since 2013 he has taught as a critic in photography at Yale.[^3]
 
@@ -24,13 +24,11 @@ The Hood Museum of Art at Dartmouth holds *Still Life with Shadows and Pears* (2
 
 ## The works in this gift
 
-Assembly, the Houston gallery and agency founded by Shane Lavalette and Ashlyn Davis Burns, released *Portrait Studio* as thirty-six NFTs on OpenSea's shared storefront in September 2021. Its text describes portraits spanning more than a decade of Gordon's career, sculptures made from images collaged from Google image search, and calls them a collective reflection of our virtual selves.[^19] The two works in the gift are numbers 1 and 28 of that release.
-
 *Portrait Studio #1* is frontal and flat. The head fills the frame, and its parts keep the colour and scale of their sources: the nose is far too large, the eyes come from two different faces, and the skin is yellow, green, pale blue and flesh in turn. Gordon's construction does not blend these sources. Each part is cut along its own edge and pasted down where it falls, so the face reads as a face and as a list of borrowed parts at once.
 
 *Portrait Studio #28* turns the same method toward depth and light. A head lies on its side on a red wooden floor, its glossy black hair spread out in stiff strands. The face is pieced together from two different eyes, one ringed in red, a cheek and an open mouth with pink lips, and a hand printed from a photograph of an older person's hand presses against the shoulder. A band of spectral colour crosses the wall above. The torn edges and glue marks catch the light. Where *#1* is a mask, *#28* is a figure in a room, lit and photographed as a body would be.
 
-The two works show the method Gordon later carried into his still lifes: found images assembled by hand into an object that exists to be photographed. In this collection they stand beside Crewdson's built sets as another way of constructing a photograph before the exposure. Copyright in the photographs remains with the artist.
+The two works show the method Gordon later carried into his still lifes: found images assembled by hand into an object that exists to be photographed. In this collection they stand beside Crewdson's built sets as another way of constructing a photograph before the exposure. Assembly, the Houston gallery and agency founded by Shane Lavalette and Ashlyn Davis Burns, released *Portrait Studio* as thirty-six NFTs on OpenSea in September 2021, presenting portraits from more than a decade of Gordon's career; the two works in the gift are numbers 1 and 28 of that release.[^19] Copyright in the photographs remains with the artist.
 
 ## Sources
 

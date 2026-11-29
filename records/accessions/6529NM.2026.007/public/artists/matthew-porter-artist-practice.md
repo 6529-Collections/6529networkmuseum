@@ -1,6 +1,6 @@
 # Matthew Porter: The Car in Mid-Air
 
-A street climbs to the crest of a hill in Los Angeles in the last light of the day. Palms stand against a clear sky, a wooden utility pole carries two streetlights and a tangle of wires, and a yellow sign warns of a stop ahead. Above the road, level with the lamps, a Mercury Cougar hangs in the air with its rear toward the camera, wheels down, as if it had left the top of the hill a moment before. The low sun lights the car, the pole and the houses in the same warm orange. Matthew Porter's *The Heights #21* fixes the instant of a car chase that never took place.[^1]
+Matthew Porter makes photographs that look like frames from films nobody shot. In his long-running flying-car series, American muscle cars hang in mid-air above the hills of San Francisco and Los Angeles, each the stilled climax of a car chase built from a scale model and a real street. In *The Heights #21* a street climbs to the crest of a hill in Los Angeles in the last light of the day. Palms stand against a clear sky, a wooden utility pole carries two streetlights and a tangle of wires, and a yellow sign warns of a stop ahead. Above the road, level with the lamps, a Mercury Cougar hangs in the air with its rear toward the camera, wheels down, as if it had left the top of the hill a moment before. The low sun lights the car, the pole and the houses in the same warm orange.[^1]
 
 Porter was born in 1975 in State College, Pennsylvania, and lives and works in Brooklyn. He took his BA at Bard College in 1998 and his MFA in the Bard College and International Center of Photography programme in 2006.[^2] He has taught part-time at Parsons School of Design.[^3]
 
@@ -18,15 +18,13 @@ Aperture published *The Heights* in 2019, twenty-five pictures of airborne cars 
 
 His recent work has moved between the series and new tools. In 2023 he released *sunshine noir*, eighty works made from location shots and studio set-ups.[^14] *Bright sun sours*, his seventh solo exhibition with M+B (2024–25), showed eight photographs printed on adhesive and mounted directly on the wall.[^15] M+B showed new pictures in the series as *Flying Cars* in the summer of 2026.[^16]
 
-The Metropolitan Museum of Art holds his *110 Junction* (2010, printed 2012), and the release text of *The Heights* records a picture from the series in the Met's collection.[^17]
+The Metropolitan Museum of Art holds *110 Junction* (2010, printed 2012), one of his car pictures.[^17]
 
 ## The work in this gift
 
-*The Heights* appeared as NFTs on 4 October 2021, on OpenSea's shared storefront contract. The text released with it describes a portfolio of thirty-two images of old-school cars captured in mid-air, each a freeze-frame from a hypothetical pulp-fiction chase scene, and records the 2019 Aperture book and the Metropolitan Museum's holding.[^18] The token's metadata names the car and the city: a Mercury Cougar in Los Angeles.[^19]
-
 The picture's construction is legible once it is known. The car is lit by the same low sun as the street, and it hangs at the height where the eye expects only wires and lamps. The camera looks straight up the road toward the crest, and the picture holds the interval between take-off and landing. Nothing in the frame moves. The utility pole, the sign and the palms are as still as the car, which is the condition of a photograph and the opposite of the film scene the picture recalls.
 
-In this collection the picture sits beside the staged work of Gregory Crewdson, whose productions build a scene at the scale of a street, and of Daniel Gordon, who builds his subjects from printed images. Porter's method shares something with each: a set made for the camera, and a subject that is itself a model. Copyright in the photograph remains with the artist.
+In this collection the picture sits beside the staged work of Gregory Crewdson, whose productions build a scene at the scale of a street, and of Daniel Gordon, who builds his subjects from printed images. Porter's method shares something with each: a set made for the camera, and a subject that is itself a model. *The Heights* appeared as NFTs on OpenSea on 4 October 2021, with a text that describes thirty-two images of old-school cars caught in mid-air, each a freeze-frame from a hypothetical pulp-fiction chase scene.[^18] Copyright in the photograph remains with the artist.
 
 ## Sources
 
@@ -40,7 +38,7 @@ In this collection the picture sits beside the staged work of Gregory Crewdson, 
 
 ### Work sources
 
-[Verse, *The Heights* by Matthew Porter](https://verse.works/series/the-heights-by-matthew-porter); token metadata, *The Heights #21*, OpenSea Shared Storefront.
+[Verse, *The Heights* by Matthew Porter](https://verse.works/series/the-heights-by-matthew-porter); the text issued with *The Heights #21* on OpenSea.
 
 ### Publication details
 
@@ -48,7 +46,7 @@ Published by the 6529 Network Museum, version 1, 29 November 2026. Research cuto
 
 Suggested citation: 6529 Network Museum, “Matthew Porter: The Car in Mid-Air,” version 1, 29 November 2026.
 
-[^1]: Museum observation of *The Heights #21*, 29 November 2026; token metadata (“Mercury Cougar, Los Angeles.”).
+[^1]: Museum observation of *The Heights #21*, 29 November 2026; the text issued with the work (“Mercury Cougar, Los Angeles.”).
 [^2]: [The Metropolitan Museum of Art, object record](https://collectionapi.metmuseum.org/public/collection/v1/objects/302427); [Xippas](https://www.xippas.com/artists/matthew-porter/); [CXA](https://cxainc.com/artist/matthew-porter/biography/); [MACK](https://mackbooks.co.uk/products/archipelago-br-matthew-porter).
 [^3]: [MACK](https://mackbooks.co.uk/products/archipelago-br-matthew-porter).
 [^4]: [The Morning News, 2008](https://themorningnews.org/gallery/high-lonesome).
@@ -65,5 +63,4 @@ Suggested citation: 6529 Network Museum, “Matthew Porter: The Car in Mid-Air,�
 [^15]: [Meer, *Bright sun sours*](https://www.meer.com/en/85818-bright-sun-sours).
 [^16]: [All About Photo, *Flying Cars*](https://www.all-about-photo.com/photography-exhibition/4438/matthew-porter-flying-cars).
 [^17]: [The Metropolitan Museum of Art, 2012.274](https://www.metmuseum.org/art/collection/search/302427); [Verse, *The Heights*](https://verse.works/series/the-heights-by-matthew-porter).
-[^18]: [Verse, *The Heights*](https://verse.works/series/the-heights-by-matthew-porter).
-[^19]: Token metadata, *The Heights #21* (traits Car: Mercury Cougar; City/State: Los Angeles). The token metadata does not name the artist; the attribution rests on the release published under his name and on Museum Wave decision 1623969.
+[^18]: [Verse, *The Heights*](https://verse.works/series/the-heights-by-matthew-porter). The text issued with *The Heights #21* gives the car and the city (fields Car: Mercury Cougar; City/State: Los Angeles). It names no artist; the attribution rests on the release published under Porter's name on Verse and on the proposal through which the gift came to the Museum.

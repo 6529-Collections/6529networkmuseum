@@ -1,6 +1,6 @@
 # Maria Lax: Lights over Pudasjärvi
 
-A rust-red car stands in the dark with snow on its roof and on the ledge of its rear window. Through the fogged glass of the front window a figure leans forward, head bowed, lit from inside by a cold green-blue light; a small red light glows behind. The frame is square and the focus soft, and the night around the car is black. Maria Lax made *Heavenly Fire #11* for *Some Kind of Heavenly Fire*, her account of the UFO sightings reported around her hometown in northern Finland.[^1]
+Maria Lax photographs the unexplained as the people who saw it remember it. Her night pictures of northern Finland, lit with coloured light and long exposures, sit beside her grandfather's book, family albums and old newspapers in *Some Kind of Heavenly Fire*, her account of the UFO sightings reported around her hometown. In *Heavenly Fire #11* a rust-red car stands in the dark with snow on its roof and on the ledge of its rear window. Through the fogged glass of the front window a figure leans forward, head bowed, lit from inside by a cold green-blue light; a small red light glows behind. The frame is square and the focus soft, and the night around the car is black.[^1]
 
 Lax was born in Oulu in 1987 and grew up in Pudasjärvi, a small town in northern Finland. She has lived in London for more than a decade and also works in Ireland.[^2] She studied international politics and strategy, and before photography she had planned to join the Finnish Army and serve as a peacekeeper. She later trained in cinematography.[^3]
 
@@ -18,11 +18,9 @@ Lax's later work keeps to folklore, place and night. In 2021 she received a one-
 
 ## The work in this gift
 
-*Some Kind of Heavenly Fire* was released as NFTs through a Foundation collection contract of the same name, created on 7 December 2021. The works were minted between 7 and 14 December and titled *Heavenly Fire #1* to *#32*, each a single token.[^19] *Heavenly Fire #11* was minted on 12 December 2021 and offered in a Foundation auction the same day. Its description is Lax's statement for the project, the text PhMuseum also publishes with the series.[^20]
-
 The picture is one of the project's quiet images. It shows no light in the sky. The light is inside the car, and the person it falls on is turned away, absorbed, the face blurred by condensation. The snow, the old car and the darkness place the scene in the north in winter; the green light inside the cabin makes the ordinary car strange without explaining why. The picture holds the project's subject in one ordinary scene: something unexplained, seen from outside and left without an answer.
 
-Open Doors Gallery in London offers a print titled *Heavenly Fire #11* in a 3:2 format; the token's image is square.[^21] Copyright in the photograph remains with the artist.
+*Some Kind of Heavenly Fire* was released as NFTs on Foundation in December 2021, thirty-two pictures titled *Heavenly Fire #1* to *#32*.[^19] *Heavenly Fire #11* was issued on 12 December 2021 with Lax's statement for the project as its text.[^20] Copyright in the photograph remains with the artist.
 
 ## Sources
 
@@ -36,7 +34,7 @@ No Getty ULAN or Wikidata record. No public collection record found.
 
 ### Work sources
 
-[*Heavenly Fire #11*, token 26](https://etherscan.io/nft/0xe99be7734fea33738a13347bb1448bf32569b45b/26); [contract *Some Kind of Heavenly Fire*](https://etherscan.io/address/0xe99be7734fea33738a13347bb1448bf32569b45b); [transfers of token 26](https://eth.blockscout.com/api/v2/tokens/0xe99be7734fea33738a13347bb1448bf32569b45b/instances/26/transfers); [token metadata, IPFS](https://ipfs.io/ipfs/QmVS4RKHHfPJGSJKvSYU8Wk4cR4N7Rg7S2FrbgUvA4wbz8/metadata.json).
+[*Heavenly Fire #11*](https://etherscan.io/nft/0xe99be7734fea33738a13347bb1448bf32569b45b/26); [contract *Some Kind of Heavenly Fire*](https://etherscan.io/address/0xe99be7734fea33738a13347bb1448bf32569b45b); [transfers of *Heavenly Fire #11*](https://eth.blockscout.com/api/v2/tokens/0xe99be7734fea33738a13347bb1448bf32569b45b/instances/26/transfers); [token metadata, IPFS](https://ipfs.io/ipfs/QmVS4RKHHfPJGSJKvSYU8Wk4cR4N7Rg7S2FrbgUvA4wbz8/metadata.json).
 
 ### Publication details
 
@@ -44,17 +42,17 @@ Published by the 6529 Network Museum, version 1, 29 November 2026. Research cuto
 
 Suggested citation: 6529 Network Museum, “Maria Lax: Lights over Pudasjärvi,” version 1, 29 November 2026.
 
-[^1]: Museum observation of *Heavenly Fire #11*, 29 November 2026; token metadata.
+[^1]: Museum observation of *Heavenly Fire #11*, 29 November 2026. Open Doors Gallery in London offers a print titled *Heavenly Fire #11* in a 3:2 format; the image issued as an NFT is square: [Open Doors Gallery](https://opendoors.gallery/artworks/maria-lax/some-kind-of-heavenly-fire/heavenly-fire-11).
 [^2]: [Fujifilm, 2021](https://www.fujifilm-x.com/en-ca/gfx-challenge-grant-program/year-2021/regional-grant-award/maria-lax/); [*Internazionale*, 29 May 2020](https://www.internazionale.it/foto/2020/05/29/cieli-misteriosi-lax-ufo); [MPB, 2022](https://www.mpb.com/en-us/content/interviews/colour-light-with-photographer-maria-lax); [Open Doors Gallery, *The Other Crowd*](https://opendoors.gallery/?p=15752).
 [^3]: [MPB, 2022](https://www.mpb.com/en-us/content/interviews/colour-light-with-photographer-maria-lax); [*Colossal*, 18 April 2022](https://www.thisiscolossal.com/2022/04/maria-lax-photographs/).
 [^4]: [MPB, 2022](https://www.mpb.com/en-us/content/interviews/colour-light-with-photographer-maria-lax); [*Adventure Journal*](https://www.adventure-journal.com/?p=1697).
-[^5]: *Wired*, 29 October 2015, read at [mirror](https://wirednews.pages.dev/2015/10/maria-lax-ufo-instagram); [*Adventure Journal*](https://www.adventure-journal.com/?p=1697); [Open Doors Gallery, *Some Kind of Heavenly Fire*](https://opendoors.gallery/artists/maria-lax/some-kind-of-heavenly-fire); token metadata. Sources differ on the project's start: PhMuseum gives 2013 on its exhibition page and 2015–2019 on its project page, and Lax told MPB she began in 2016.
+[^5]: *Wired*, 29 October 2015, read at [mirror](https://wirednews.pages.dev/2015/10/maria-lax-ufo-instagram); [*Adventure Journal*](https://www.adventure-journal.com/?p=1697); [Open Doors Gallery, *Some Kind of Heavenly Fire*](https://opendoors.gallery/artists/maria-lax/some-kind-of-heavenly-fire); the text issued with *Heavenly Fire #11*. Sources differ on the project's start: PhMuseum gives 2013 on its exhibition page and 2015–2019 on its project page, and Lax told MPB she began in 2016.
 [^6]: *Wired*, 2015, [mirror](https://wirednews.pages.dev/2015/10/maria-lax-ufo-instagram).
 [^7]: [*Aesthetica*, 3 November 2020](https://aestheticamagazine.com/?p=530887).
 [^8]: [*Colossal*, 2022](https://www.thisiscolossal.com/2022/04/maria-lax-photographs/); [MPB, 2022](https://www.mpb.com/en-us/content/interviews/colour-light-with-photographer-maria-lax).
 [^9]: [MPB, 2022](https://www.mpb.com/en-us/content/interviews/colour-light-with-photographer-maria-lax).
 [^10]: [*Internazionale*, 2020](https://www.internazionale.it/foto/2020/05/29/cieli-misteriosi-lax-ufo).
-[^11]: [Setanta Books](https://www.setantabooks.com/en-us/collections/maria-lax); token metadata; [Open Doors Gallery, *Some Kind of Heavenly Fire*](https://opendoors.gallery/artists/maria-lax/some-kind-of-heavenly-fire).
+[^11]: [Setanta Books](https://www.setantabooks.com/en-us/collections/maria-lax); the text issued with *Heavenly Fire #11*; [Open Doors Gallery, *Some Kind of Heavenly Fire*](https://opendoors.gallery/artists/maria-lax/some-kind-of-heavenly-fire).
 [^12]: [Open Doors Gallery](https://opendoors.gallery/artists/maria-lax); [Setanta Books](https://www.setantabooks.com/en-us/collections/maria-lax); [Setanta Books, dark green cover edition](https://www.setantabooks.com/products/some-kind-of-heavenly-fire-dark-green-cover).
 [^13]: [Open Doors Gallery](https://opendoors.gallery/artists/maria-lax); [Setanta Books](https://www.setantabooks.com/en-us/collections/maria-lax).
 [^14]: [Galerie Huit Arles](https://www.galeriehuitarles.com/maria-lax); [Open Doors Gallery](https://opendoors.gallery/artists/maria-lax); [Open Doors Gallery, *The Other Crowd*](https://opendoors.gallery/?p=15752).
@@ -63,5 +61,4 @@ Suggested citation: 6529 Network Museum, “Maria Lax: Lights over Pudasjärvi,�
 [^17]: [Open Doors Gallery, *The Other Crowd*](https://opendoors.gallery/?p=15752); [Setanta Books, *Stray Sod*](https://setantabooks.com/products/stray-sod).
 [^18]: [Channel 4, 14 June 2023](https://www.channel4.com/press/news/channel-4-unveils-ground-breaking-new-series-idents-reflect-modern-britain); [shots, Maria Lax](https://awards.shots.net/artist/maria-lax).
 [^19]: [Contract, Etherscan](https://etherscan.io/address/0xe99be7734fea33738a13347bb1448bf32569b45b); [contract transactions](https://etherscan.io/txs?a=0xe99be7734fea33738a13347bb1448bf32569b45b&p=1); [token list, Blockscout](https://eth.blockscout.com/api/v2/tokens/0xe99be7734fea33738a13347bb1448bf32569b45b/instances). The contract was created through Foundation's collection factory.
-[^20]: [Transfers of token 26](https://eth.blockscout.com/api/v2/tokens/0xe99be7734fea33738a13347bb1448bf32569b45b/instances/26/transfers); [auction listing](https://etherscan.io/tx/0x0890442fac0a0a2792edde35fc5764dbfd4c8921cb90614eb10aaa9495d37000); token metadata; [PhMuseum](https://phmuseum.com/projects/some-kind-of-heavenly-fire).
-[^21]: [Open Doors Gallery, *Heavenly Fire #11*](https://opendoors.gallery/artworks/maria-lax/some-kind-of-heavenly-fire/heavenly-fire-11).
+[^20]: [Transfers of *Heavenly Fire #11*](https://eth.blockscout.com/api/v2/tokens/0xe99be7734fea33738a13347bb1448bf32569b45b/instances/26/transfers); [auction listing](https://etherscan.io/tx/0x0890442fac0a0a2792edde35fc5764dbfd4c8921cb90614eb10aaa9495d37000); token metadata; [PhMuseum](https://phmuseum.com/projects/some-kind-of-heavenly-fire).

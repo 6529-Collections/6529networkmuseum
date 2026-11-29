@@ -1,6 +1,6 @@
 # Ben Zank: Hidden Faces in Ordinary Places
 
-A man stands in the tree pit of a city sidewalk, in front of a tan brick wall with two windows. From the waist up he has vanished into a canna plant: broad green leaves cover his chest and head, and red flower spikes rise where his face would be. Only his tweed jacket, his hands, his trousers and his brown shoes show. Ben Zank titled the picture *Growth Plan* and gave it one line of text: “I have a plan. I'm just not telling you what it is.”[^1]
+Ben Zank takes the face away from his figures. A plant, an object or the ground itself stands in its place, and an ordinary street or beach becomes the setting for a person cut off from whoever looks at them. In *Growth Plan* a man stands in the tree pit of a city sidewalk, in front of a tan brick wall with two windows. From the waist up he has vanished into a canna plant: broad green leaves cover his chest and head, and red flower spikes rise where his face would be. Only his tweed jacket, his hands, his trousers and his brown shoes show. Zank gave the picture one line of text: “I have a plan. I'm just not telling you what it is.”[^1]
 
 Zank was born in the Bronx in 1991, grew up in New York City and lives there.[^2] He majored in journalism and took two college photography classes.[^3] He began to photograph at eighteen with his grandmother's Pentax ME Super.[^4]
 
@@ -8,7 +8,7 @@ Zank was born in the Bronx in 1991, grew up in New York City and lives there.[^2
 
 Zank's practice took shape in a year of self-portraits. He began a 365 project, one picture a day, on 15 April 2012, and has said that at the start he did not consider himself a photographer.[^5] The project fixed two habits that have lasted. He works on location and has no studio, starting from a place and improvising the picture there, and he hides the face. At first the figure was usually his own body. He has said he grew tired of his own face, and that a hidden face leaves room for the viewer.[^6] Friends later took his place, and some titles on his site name the sitter.[^7]
 
-The pictures are staged with simple means: props, tape, smoke or fog. Accounts of his post-production differ. In 2015 he said his aim was to do less, while a 2016 interview quotes him describing extensive retouching.[^8] He has said that he is colour-blind.[^9] Feature Shoot compares the pictures to the paintings of René Magritte.[^10]
+The pictures are staged with simple means: props, tape, smoke or fog. He said in 2015 that he does as little as possible after the shot, and in a 2016 interview that he retouches most of his photographs extensively.[^8] He has said that he is colour-blind.[^9] Feature Shoot compares the pictures to the paintings of René Magritte, and the comparison holds where an object takes the place of a face.[^10]
 
 By 2017 Zank was publishing almost exclusively on Instagram, and he has called his presence on social media a large and important factor in his work.[^11] Around 2015 and 2016 he lived in New Zealand, where he made a series of portraits that Ignant described as concerned with isolation and the wish to reach another person.[^12]
 
@@ -16,15 +16,15 @@ By 2017 Zank was publishing almost exclusively on Instagram, and he has called h
 
 After the 365 project, *Alterego* (from 2015) gathered pictures Zank has described as his current and past emotions: being in control, being powerless, stuck, being free again.[^13] *Urban Anomalies* gathers pictures from nearly a decade of work; This Is Paper described its subject as shared feelings of isolation and loneliness. He has said it took him ten years to see that he was making a series, and that he would not have compiled it without the blockchain and NFTs.[^14] *Stranger Together*, made in Marfa, Texas, in 2021 with the photographer Brooke DiDonato, was released as twenty works on Foundation.[^15]
 
-His first book, *Nothing to See Here*, was published by Aliens in Residence in Brooklyn in 2024, with sixty-two colour photographs and an essay by Jon Feinstein.[^16] In 2025 the Festival Cargo Les Photographiques in Saint-Nazaire showed his work outdoors, and in 2026 *Colossal* published a new series of strangers photographed in their own homes.[^17] His site lists exhibitions in New York, France, Seoul, Berlin and Shanghai and clients including Adobe and Arc'teryx.[^18]
+His first book, *Nothing to See Here*, was published by Aliens in Residence in Brooklyn in 2024, with sixty-two colour photographs and an essay by Jon Feinstein.[^16] In 2025 the Festival Cargo Les Photographiques in Saint-Nazaire showed his work outdoors, and in 2026 *Colossal* published a new series of strangers photographed in their own homes.[^17] He has exhibited in New York, Seoul, Berlin, Shanghai and France, and has made commissioned work for Adobe and Arc'teryx.[^18]
 
 ## The works in this gift
 
-*Urban Anomalies #68*, *Growth Plan*, dates from 2021, the year Zank began to release the collection on OpenSea's shared storefront contract. The token's first on-chain transfer is dated 3 May 2022.[^19] The picture follows the series' method closely. The setting is anonymous and real: a brick wall, a strip of sidewalk, a kerb. The figure stands still and upright, dressed for an ordinary day, and the plant takes his head. The tree pit is the only soil in the frame, and the man stands in it as if planted. The caption makes the joke explicit and keeps the secret.
+*Urban Anomalies #68*, *Growth Plan* (2021), follows the series' method closely. The setting is anonymous and real: a brick wall, a strip of sidewalk, a kerb. The figure stands still and upright, dressed for an ordinary day, and the plant takes his head. The tree pit is the only soil in the frame, and the man stands in it as if planted. The caption makes the joke explicit and keeps the secret.
 
-*Bethells #56/101* is earlier and quieter. Its metadata gives the caption “Elena, New Zealand, 2015” and the date of the exposure, 21 November 2015, made on a Canon EOS 5D Mark III with a 50mm lens.[^20] A woman's head rises from a plain of dark grey sand, her eyes closed, red hair spread around her face; the rest of her body is buried. The sand fills the frame to the top, with no horizon and no sky. The picture dates from his time in New Zealand, and it makes the isolation of those portraits literal: a person in a landscape with nothing else in it. A picture titled *Elena Bethells* appears in the *Alterego* set as C41 Magazine published it in 2018.[^21]
+*Bethells #56/101* is earlier and quieter. Its caption reads “Elena, New Zealand, 2015”, and the camera data date the exposure to 21 November 2015.[^19] A woman's head rises from a plain of dark grey sand, her eyes closed, red hair spread around her face; the rest of her body is buried. The sand fills the frame to the top, with no horizon and no sky. The picture dates from his time in New Zealand, and it makes the isolation of those portraits literal: a person in a landscape with nothing else in it. A picture titled *Elena Bethells* appears in the *Alterego* set as C41 Magazine published it in 2018.[^20]
 
-Zank issued *Bethells* in an edition of 101 on his own contract, *BEN ZANK*, built on Manifold's creator-contract code. The contract was deployed on 30 June 2022, and all 101 tokens were minted in a single transaction the same day.[^22] Copyright in the photographs remains with the artist.
+Zank began to release *Urban Anomalies* as NFTs on OpenSea in August 2021.[^21] He issued *Bethells* himself on 30 June 2022, as an edition of 101.[^22] Copyright in the photographs remains with the artist.
 
 ## Sources
 
@@ -46,7 +46,7 @@ Published by the 6529 Network Museum, version 1, 29 November 2026. Research cuto
 
 Suggested citation: 6529 Network Museum, “Ben Zank: Hidden Faces in Ordinary Places,” version 1, 29 November 2026.
 
-[^1]: Museum observation of *Urban Anomalies #68*, 29 November 2026; token metadata.
+[^1]: Museum observation of *Urban Anomalies #68*, 29 November 2026; the text issued with the work.
 [^2]: [Ben Zank, book](https://www.benzank.com/book); [*The Harvard Crimson*, 2020](https://www.thecrimson.com/article/2020/12/8/portrait-of-an-artist-zank/); [*Colossal*, 20 March 2026](https://www.thisiscolossal.com/2026/03/ben-zank-surreal-portraits/).
 [^3]: [*The Harvard Crimson*, 2020](https://www.thecrimson.com/article/2020/12/8/portrait-of-an-artist-zank/); [Bloom](https://blog.bloom.io/from-kanye-west-to-surrealism-our-interview-with-fine-art-photographer-ben-zank/); [Ignant, about 2013](https://www.ignant.com/?p=77661).
 [^4]: [*The Harvard Crimson*, 2020](https://www.thecrimson.com/article/2020/12/8/portrait-of-an-artist-zank/); [*Metal Magazine*](https://metalmagazine.eu/post/ben-zank-a-surreal-visual-experience).
@@ -60,11 +60,11 @@ Suggested citation: 6529 Network Museum, “Ben Zank: Hidden Faces in Ordinary P
 [^12]: [Ignant, 25 September 2015](https://www.ignant.com/2015/09/25/surreal-portraits-exploring-isolation-by-ben-zank/); [Bored Panda, 20 October 2015](https://www.boredpanda.com/surreal-self-portrait-photography-ben-zank).
 [^13]: [Dodho, 2018](https://www.dodho.com/?p=83684); [C41 Magazine, 27 April 2018](https://www.c41magazine.com/ben-zank-alterego/).
 [^14]: [This Is Paper, 2021](https://www.thisispaper.com/mag/urban-anomalies-ben-zank); [Feature Shoot, 2022](https://featureshoot.com/?p=148098).
-[^15]: [Token metadata, *Stranger Together*](https://eth.blockscout.com/api/v2/tokens/0xf7811BC5b33C10E32A28C8d728e9913d67ec8623/instances); [contract](https://etherscan.io/address/0xf7811BC5b33C10E32A28C8d728e9913d67ec8623).
+[^15]: [Texts issued with *Stranger Together*](https://eth.blockscout.com/api/v2/tokens/0xf7811BC5b33C10E32A28C8d728e9913d67ec8623/instances); [contract](https://etherscan.io/address/0xf7811BC5b33C10E32A28C8d728e9913d67ec8623).
 [^16]: [Aliens in Residence, *Nothing to See Here*](https://aliensinresidence.co/products/ben-zank-nothing-to-see-here); [Creative Boom, 17 January 2024](https://www.creativeboom.com/work/photographer-ben-zank-question-norms-through-hyper-staged-compositions-and-performance-art/).
 [^17]: [*Colossal*, 2026](https://www.thisiscolossal.com/2026/03/ben-zank-surreal-portraits/).
 [^18]: [Ben Zank, press and exhibitions](https://www.benzank.com/press).
-[^19]: The earliest original mint date recorded for the collection is 29 August 2021, in the metadata of the later *Urban Anomalies* contract listed on his [SuperRare profile](https://superrare.com/benzank): [Blockscout](https://eth.blockscout.com/api/v2/tokens/0xD137F304c963C993D24aad56AdC80Eb4a9E3a89A/instances). First transfer: [Etherscan](https://etherscan.io/tx/0xe5261a175731b191fb343daf923927a992b43b4f14c2da5cdfe6b9c6f3a5d5e2). The token ID encodes the same creator address that deployed the *BEN ZANK* contract.
-[^20]: Token metadata, *Bethells #56/101*.
-[^21]: Museum observation of *Bethells #56/101*, 29 November 2026; [C41 Magazine, 2018](https://www.c41magazine.com/ben-zank-alterego/); [Dodho, 2018](https://www.dodho.com/?p=83684).
+[^19]: The text issued with *Bethells #56/101*, including the camera data.
+[^20]: Museum observation of *Bethells #56/101*, 29 November 2026; [C41 Magazine, 2018](https://www.c41magazine.com/ben-zank-alterego/); [Dodho, 2018](https://www.dodho.com/?p=83684).
+[^21]: The earliest original mint date recorded for the collection is 29 August 2021, in the metadata of the later *Urban Anomalies* contract listed on his [SuperRare profile](https://superrare.com/benzank): [Blockscout](https://eth.blockscout.com/api/v2/tokens/0xD137F304c963C993D24aad56AdC80Eb4a9E3a89A/instances). First transfer: [Etherscan](https://etherscan.io/tx/0xe5261a175731b191fb343daf923927a992b43b4f14c2da5cdfe6b9c6f3a5d5e2). The token ID encodes the same creator address that deployed the *BEN ZANK* contract.
 [^22]: [Contract source, Etherscan](https://etherscan.io/address/0xd7a0921faA9222af1cEd7A567c4381A4df8abF9c); [deployment, 30 June 2022](https://etherscan.io/tx/0x8607164c8e21266e2fd2272749bbbbbf8f16fb48b028412a5146a0b4e0ee603f); [batch mint, 30 June 2022](https://etherscan.io/tx/0x0f1e277f55ccecde36331370f0cd0ec23b976ac4e3c3a3ef24c21c85aed540d2).
