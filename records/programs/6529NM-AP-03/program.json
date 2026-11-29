@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2c3c3dd64b18ba5fec3ee7666db3d2eda4c58711087b9f3765a96ca87c02de5a"
+      "digest": "0xe3e47f982b5623214f84a98c7e7d123b620db3dacc86bc01cb57b0628d697ed3"
     },
     "effectiveAt": 1795959126,
     "recordType": "ACCESSION_PROGRAM",
@@ -37,6 +37,9 @@
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
     "program_id": "6529NM-AP-03",
+    "references": [
+      "6529NM-GOV-1661405"
+    ],
     "title": "Terraforms by Mathcastles: Binary and Meadow",
     "subtitle": "Meme Card funded acquisition of two collector-defined Terraforms sets",
     "status": "selection_complete",
@@ -191,6 +194,6 @@
       "program_text": "records/programs/6529NM-AP-03/README.md",
       "evidence_package": "evidence/terraforms-acquisition-authorization/summary.json"
     },
-    "payload_sha256": "sha256:b8353b15fb6a410cb3a17aa20bea6f6808d44b7b701957636013740f43c58af8"
+    "payload_sha256": "sha256:5b5d344b34ed415b44cb2e16aa6fc5890f95b583bccdb97397df26fa402f1ba2"
   }
 }

@@ -3,6 +3,7 @@
 **Program ID:** `6529NM-AP-03`  
 **Status:** authorized, parcels selected, funding pending; observed 29 November 2026 at finalized block 26,521,155 (13:17:11 UTC)  
 **Machine record:** [`program.json`](program.json), review pending  
+**Authorizing decision:** [`6529NM-GOV-1661405`](../../governance/6529NM-GOV-1661405.json)  
 **Evidence:** [authorization evidence package](../../../evidence/terraforms-acquisition-authorization/summary.json)
 
 The Museum Wave has authorized the purchase of two collector-defined Terraforms sets, Binary and Meadow, with the artist proceeds of a Meme Card. The card has not been decided. No parcel has been bought, paid for or transferred.

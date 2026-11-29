@@ -3,6 +3,7 @@
 **Program ID:** `6529NM-AP-02`  
 **Status:** acquisition in progress, observed 29 November 2026 at finalized block 26,521,155 (13:17:11 UTC)  
 **Machine record:** [`program.json`](program.json), review pending  
+**Authorizing decision:** [`6529NM-GOV-1430698`](../../governance/6529NM-GOV-1430698.json)  
 **Evidence:** [program evidence package](../../../evidence/permanent-pepe-program/summary.json)
 
 The program uses the artist proceeds of one Meme Card to buy original Rare Pepe cards for the Museum. Twenty-one cards have been bought. None is yet in Museum custody, and none is accessioned.
