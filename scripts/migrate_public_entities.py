@@ -17,6 +17,7 @@ from typing import Any
 from Crypto.Hash import keccak
 
 from canonical import canonicalize
+import assembly_objects_o4
 
 ROOT = Path(__file__).resolve().parent.parent
 ENTITIES_DIR = ROOT / "records" / "entities"
@@ -1911,6 +1912,8 @@ def build_records(
         rights_id = casey_media_corrections[object_id]["rights_record_id"]
         add_relation(f"6529NM-REL-{relation_number:04d}", "ENTITY_HAS_MEDIA", work_id, casey_still_media_ids_by_object[object_id], {"media_context": "primary", "display_order": 1}, CASEY_MEDIA_AT, [object_id, rights_id, "6529NM.2026.001.VO-01", CASEY_MEDIA_AMENDMENT_ID], [source_evidence("Append-only Casey primary still relation", CASEY_MEDIA_AMENDMENT_ID, CASEY_MEDIA_AT)])
         relation_number += 1
+    # Assembly batch O4 Works: an independently constructed, review-pending addition.
+    assembly_objects_o4.add_records(sys.modules[__name__], records, relation_indexes, used_relation_keys, identity_inventory)
     generated_entities = [record["payload"] for relative, record in records.items() if relative.startswith("records/entities/")]
     actual_entity_types = {payload["entity_type"] for payload in generated_entities}
     if actual_entity_types != set(IDENTITY_BINDING_ENTITY_TYPES):
@@ -2073,6 +2076,10 @@ def infer_existing_review_arguments(
     pending_paths: list[str] = []
     reviewed_bindings: list[tuple[str, str, str, str, str]] = []
     for relative in sorted(records):
+        # Assembly batch O4 is constructed after the reviewed graph and stays
+        # review pending; replay never promotes it with the earlier review.
+        if Path(relative).stem in assembly_objects_o4.CONSTRUCTED_RECORD_IDS:
+            continue
         source = root / relative
         if not source.is_file():
             continue
