@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x98606f49906e5147f45e59634fc411436a89d28d6c0da436ad0a0561101f3694"
+      "digest": "0xee48903bd5df12736ccde37ccd1ecb46ee2f247ae6e125d5deb116fbb810bf0f"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -52,7 +52,7 @@
       "documentation": "green",
       "metadata": "amber",
       "method": "Condition check 6529NM.2026.007.COND.034.",
-      "narrative": "The token, its metadata and its media are intact. The media file decodes completely and matches the bytes named by the metadata. Quantum Art's metadata points to https://quantum.art; the token, its metadata and its media do not depend on that site: the contract stays on Ethereum and the files stay on IPFS.",
+      "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Quantum Art's metadata links to https://quantum.art. The contract stays on Ethereum and the metadata and media stay on IPFS, independent of that site.",
       "observed_at": "2026-11-29T14:12:57.396Z",
       "protocol_state": "ERC-721 token with IPFS metadata and IPFS media; still image",
       "rendering": "green",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Mona Kuhn",
-    "credit_line": "Mona Kuhn, Succulents #32, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Mona Kuhn, Succulents #32, n.d. The Assembly Collection, gift of punk6529, 2026.",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Mona Kuhn, Succulents #32, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Mona Kuhn, Succulents #32, n.d. The Assembly Collection, gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
       "status": "ready"
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.034",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:3c4c8c33717e036d7c02c65e9fe7f2f7230bd7fe956c67f18264eb9397ee60f9",
+    "payload_sha256": "sha256:3a6caf746016a28b5005eae9d41c77eac4262b3311268ada5f0d173b6bdd4e90",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

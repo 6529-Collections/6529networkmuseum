@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4f8fdc618d6705db6c1f7a131ded4948141130448cc0f9146cad1ac25db37ed4"
+      "digest": "0xebe19baefc0676158c54359d0703f3256cb0794a10b48b9be45b3902a2f32671"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -52,7 +52,7 @@
       "documentation": "amber",
       "metadata": "amber",
       "method": "Condition check 6529NM.2026.007.COND.011.",
-      "narrative": "The token, its metadata and its media are intact. The media file decodes completely and matches the bytes named by the metadata. Foundation's site has shown a closure notice dated 27 April 2026 since then (status 200, title \"Foundation is offline\", read 29 November 2026). The token, its metadata and its media do not depend on the site: the contract stays on Ethereum and the files stay on IPFS.",
+      "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Foundation's site shows a closure notice dated 27 April 2026 (status 200, title \"Foundation is offline\", read 29 November 2026). The contract stays on Ethereum and the metadata and media stay on IPFS, independent of the site.",
       "observed_at": "2026-11-29T14:12:57.396Z",
       "protocol_state": "ERC-721 token with IPFS metadata and IPFS media; still image",
       "rendering": "green",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Unidentified photographer (Foundation account 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7)",
-    "credit_line": "Unidentified photographer, Nymphaeaceae #1, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Unidentified photographer, Nymphaeaceae #1, n.d. The Assembly Collection, gift of punk6529, 2026.",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Unidentified photographer, Nymphaeaceae #1, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Unidentified photographer, Nymphaeaceae #1, n.d. The Assembly Collection, gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
       "status": "ready"
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.011",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:e8b8dbabfdc172b0c84e7db65965b48ce372353661558f542c78fed9557f84fa",
+    "payload_sha256": "sha256:d3c4e40e6ec95a82449579811185b7927c888cb9b7ca1c2cdd31123cd0d4c2b3",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

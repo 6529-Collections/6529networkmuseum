@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x460c0a2cb4df5990931c538ea237a73aae7302c6166e1a8a6c354134aadeaa8c"
+      "digest": "0xd614232f589b3ab5ffe8fa238272a31baff196698f6c9e452dbe871d408ef248"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -52,7 +52,7 @@
       "documentation": "green",
       "metadata": "amber",
       "method": "Condition check 6529NM.2026.007.COND.022.",
-      "narrative": "The token, its metadata and its media are intact. The media file decodes completely and matches the bytes named by the metadata. Foundation's site has shown a closure notice dated 27 April 2026 since then (status 200, title \"Foundation is offline\", read 29 November 2026). The token, its metadata and its media do not depend on the site: the contract stays on Ethereum and the files stay on IPFS.",
+      "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Foundation's site shows a closure notice dated 27 April 2026 (status 200, title \"Foundation is offline\", read 29 November 2026). The contract stays on Ethereum and the metadata and media stay on IPFS, independent of the site.",
       "observed_at": "2026-11-29T14:12:57.396Z",
       "protocol_state": "ERC-721 token with IPFS metadata and IPFS media; still image",
       "rendering": "green",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Claudia Pawlak",
-    "credit_line": "Claudia Pawlak, Impulse - Self Portrait, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Claudia Pawlak, Impulse - Self Portrait, n.d. The Assembly Collection, gift of punk6529, 2026.",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Claudia Pawlak, Impulse - Self Portrait, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Claudia Pawlak, Impulse - Self Portrait, n.d. The Assembly Collection, gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
       "status": "ready"
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.022",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:7b5b68e3ca1423adedf4b18c5f44b69a9c1691c66eaf198c8137c5e0e4192fa9",
+    "payload_sha256": "sha256:0f0f0bc89fcde8cc0c42b0b960adbaaeb60658cfdd4f55d9d2af2f258711e81f",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6fdb63031c90fa49057191bc0eed36eb160eaac7574963024876ab5c0757c26f"
+      "digest": "0x39b99426de801228a9cd7b4338539f48767d211b694a1be96be95c02671df973"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -52,7 +52,7 @@
       "documentation": "green",
       "metadata": "amber",
       "method": "Condition check 6529NM.2026.007.COND.037.",
-      "narrative": "The token, its metadata and its media are intact. The media file decodes completely and matches the bytes named by the metadata. Quantum Art's metadata points to https://quantum.art; the token, its metadata and its media do not depend on that site: the contract stays on Ethereum and the files stay on IPFS.",
+      "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Quantum Art's metadata links to https://quantum.art. The contract stays on Ethereum and the metadata and media stay on IPFS, independent of that site.",
       "observed_at": "2026-11-29T14:12:57.396Z",
       "protocol_state": "ERC-721 token with IPFS metadata and IPFS media; still image",
       "rendering": "green",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Julie Blackmon",
-    "credit_line": "Julie Blackmon, Night Windows, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Julie Blackmon, Night Windows, n.d. The Assembly Collection, gift of punk6529, 2026.",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Julie Blackmon, Night Windows, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Julie Blackmon, Night Windows, n.d. The Assembly Collection, gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
       "status": "ready"
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.037",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:bfcb3771ae90c3069e1863367894787ce34e69927233751c0ee275f8fec1f767",
+    "payload_sha256": "sha256:31cac93dc261a6a4329d3fda3e7cac1f472df0baed99371c343834c87aae783d",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

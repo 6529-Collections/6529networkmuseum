@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd467c8cfc5479d6cd5b114159e3e599a137a5ca8d847618c9a1c0f49da05ae63"
+      "digest": "0x9ef70ea991bdc52e9c195560b9dd5b8744143d5f94be99f2c934a1017eb1db34"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -52,7 +52,7 @@
       "documentation": "green",
       "metadata": "amber",
       "method": "Condition check 6529NM.2026.007.COND.019.",
-      "narrative": "The token, its metadata and its media are intact. The media file decodes completely and matches the bytes named by the metadata. Foundation's site has shown a closure notice dated 27 April 2026 since then (status 200, title \"Foundation is offline\", read 29 November 2026). The token, its metadata and its media do not depend on the site: the contract stays on Ethereum and the files stay on IPFS.",
+      "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Foundation's site shows a closure notice dated 27 April 2026 (status 200, title \"Foundation is offline\", read 29 November 2026). The contract stays on Ethereum and the metadata and media stay on IPFS, independent of the site.",
       "observed_at": "2026-11-29T14:12:57.396Z",
       "protocol_state": "ERC-721 token with IPFS metadata and IPFS media; moving image",
       "rendering": "green",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Diana Sinclair",
-    "credit_line": "Diana Sinclair, Reimagining Black Gold, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Diana Sinclair, Reimagining Black Gold, n.d. The Assembly Collection, gift of punk6529, 2026.",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Diana Sinclair, Reimagining Black Gold, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Diana Sinclair, Reimagining Black Gold, n.d. The Assembly Collection, gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
       "status": "ready"
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.019",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:d052641c3fa01e5778c02433a0f1445fa9aa11d7552165ed44db4bd63b357ca8",
+    "payload_sha256": "sha256:8b381caab0fe6b2f542c46c409812c98b343c41e04bb60332e78ba405994a32f",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

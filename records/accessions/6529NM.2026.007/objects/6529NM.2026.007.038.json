@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4d95a25aaeab8f7d06c8980e2894d8fe3c221dc6ff580e447331f23708b9ee80"
+      "digest": "0x8b058b3c34e4fe67ca6af2b789f500c7d25d2c1e4158aaf7f64bad00e94cd9a6"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -52,7 +52,7 @@
       "documentation": "green",
       "metadata": "amber",
       "method": "Condition check 6529NM.2026.007.COND.038.",
-      "narrative": "The token, its metadata and its media are intact. The media file decodes completely and matches the bytes named by the metadata. Quantum Art's metadata points to https://quantum.art; the token, its metadata and its media do not depend on that site: the contract stays on Ethereum and the files stay on IPFS.",
+      "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Quantum Art's metadata links to https://quantum.art. The contract stays on Ethereum and the metadata and media stay on IPFS, independent of that site.",
       "observed_at": "2026-11-29T14:12:57.396Z",
       "protocol_state": "ERC-721 token with IPFS metadata and IPFS media; still image",
       "rendering": "green",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Julie Blackmon",
-    "credit_line": "Julie Blackmon, Weeds, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Julie Blackmon, Weeds, n.d. The Assembly Collection, gift of punk6529, 2026.",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Julie Blackmon, Weeds, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Julie Blackmon, Weeds, n.d. The Assembly Collection, gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
       "status": "ready"
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.038",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:76e5956b4d4fced9a05a8e53bf949e8f38df4c9b0201652a0ca9aad06c64330c",
+    "payload_sha256": "sha256:5df06bc419dd1aa73cdf22aa83535852ce46ffc70eb9107057ca79a9caac0d0a",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

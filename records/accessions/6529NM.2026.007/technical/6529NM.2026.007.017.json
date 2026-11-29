@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1b1bfca13f2ec18080e6621447716d4d408534118731f3f7e088f0aa00a63bc0"
+      "digest": "0x3922afb1c48d004570958fbd947d5de31f20ba65d44c0b249af289ae8dc1ecf0"
     },
     "effectiveAt": 1795962600,
     "recordType": "CONDITION_REPORT",
@@ -77,8 +77,8 @@
     "method": "Read tokenURI, royaltyInfo and tokenCreator, the contract code and its EIP-1967 slots at finalized block 26,521,347; fetched the metadata from IPFS through https://ipfs.filebase.io/ipfs/ and kept it byte for byte; found the mint by bisecting ownerOf over archive state and kept the Transfer log from the zero address; hashed and decoded the Museum's copy of the media retrieved from IPFS by the harvest of 29 November 2026; looked at the whole image on 29 November 2026.",
     "object_id": "6529NM.2026.007.017",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "outcome": "Good condition. Media: image/jpeg, 4,847 × 6,059 pixels, 12,859,659 bytes, RGB; embedded ICC profile; decodes completely; SHA-256 c2b30617395bba74ec11e8ade1a492a48b48cb2e7d794d1195533cd963d5b223. Metadata: 498 bytes, SHA-256 1c5f168f1daf424b913894b238018b69611152d38fdaa27a6f58d486ccf9701b, identical to the harvest's copy. Minted in block 13,073,385 on 22 August 2021 to 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7 (transaction 0x783600c9d97bb322179df6092dca6c567cb25a10f0c069d0ac3e321da7fd7914). tokenCreator(75801) returns 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7, which also receives the 10% royalty. Foundation's site has shown a closure notice dated 27 April 2026 since then (status 200, title \"Foundation is offline\", read 29 November 2026). The token, its metadata and its media do not depend on the site: the contract stays on Ethereum and the files stay on IPFS. Dependencies: IPFS retrieval through public gateways; the Museum keeps its own copies of the metadata and media.",
-    "payload_sha256": "sha256:507cbf3eb48b624e371ddb6cefcbc86c6c72e509e0ee637bb44b4fdcb0b28ba3",
+    "outcome": "Good condition. Media: image/jpeg, 4,847 × 6,059 pixels, 12,859,659 bytes, RGB; embedded ICC profile; decodes completely; SHA-256 c2b30617395bba74ec11e8ade1a492a48b48cb2e7d794d1195533cd963d5b223. Metadata: 498 bytes, SHA-256 1c5f168f1daf424b913894b238018b69611152d38fdaa27a6f58d486ccf9701b, identical to the harvest's copy. Minted in block 13,073,385 on 22 August 2021 to 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7 (transaction 0x783600c9d97bb322179df6092dca6c567cb25a10f0c069d0ac3e321da7fd7914). tokenCreator(75801) returns 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7, which also receives the 10% royalty. Foundation's site shows a closure notice dated 27 April 2026 (status 200, title \"Foundation is offline\", read 29 November 2026). The contract stays on Ethereum and the metadata and media stay on IPFS, independent of the site. Dependencies: IPFS retrieval through public gateways; the Museum keeps its own copies of the metadata and media.",
+    "payload_sha256": "sha256:52ad71da42e36c8e1c5f9429b93764d8445e44359b4b3b3cffc3e57fdbb1ddf6",
     "protocol_state": "ERC-721 token 75801 on Foundation's shared ERC-721 contract 0x3b3ee1931dc30c1957379fac9aba94d1c48a5405 (FND), an EIP-1967 proxy. Its implementation 0xe7c29cba93ef8017c7824dd0f25923c38d08065c (19,198 bytes) can be replaced through the proxy's upgradeTo function by the admin contract 0x72de36c8ebeacb6100c36249552e35feff0ee099, owned by 0x63badeb1eec77db1d1257d5581c22ff598d84b1f. Token URI ipfs://QmXXLqHxZf7Xv8CaZdTXr6BMFQnSPo3GTD7YvE8NHTjNbC/metadata.json (IPFS). Metadata fields: description, image, name. Media ipfs://QmczTtRhMjJgq5pgTKYMQUH82xLyk4MCxpshSYKn7CkaYk/nft.jpg (IPFS), named in the metadata field image.",
     "record_id": "6529NM.2026.007.COND.017",
     "record_status": "review_pending",

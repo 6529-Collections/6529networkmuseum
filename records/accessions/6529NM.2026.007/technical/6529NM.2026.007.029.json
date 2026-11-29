@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0631540403d44509920362f69880d2385ebe192043ea28f1a41394ec8116ae73"
+      "digest": "0x736f710c699319391ed60a8a8a7a164a27c0eee4a254af3990f26f985bd04347"
     },
     "effectiveAt": 1795962600,
     "recordType": "CONDITION_REPORT",
@@ -77,8 +77,8 @@
     "method": "Read tokenURI, royaltyInfo, the contract code and its EIP-1967 slots at finalized block 26,521,347; fetched the metadata from IPFS through https://ipfs.filebase.io/ipfs/ and kept it byte for byte; found the mint by bisecting ownerOf over archive state and kept the Transfer log from the zero address; hashed and decoded the Museum's copy of the media retrieved from IPFS by the harvest of 29 November 2026; looked at the whole image on 29 November 2026.",
     "object_id": "6529NM.2026.007.029",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "outcome": "Good condition. Media: image/jpeg, 4,500 × 3,008 pixels, 7,649,654 bytes, RGB; embedded ICC profile; decodes completely; SHA-256 160534badc150f337b9f943521f5b55faa8e0ba273f6d0e85b8d21902c89dd39. Metadata: 1,289 bytes, SHA-256 c635a1d8040e5fe9932902ac97574c4a798ad0df29c8c2fef5c386abf46977bd, identical to the harvest's copy. Minted in block 13,953,187 on 6 January 2022 to 0x5eba7b3966fa048ef4a029e13ef11d054cae1b12 (transaction 0x7613c6d85d509af7d51d442996e6e5a4242d2dff49508eb0a3c578da33899944). The token metadata names the artist and the artist address 0xE51Bc6ce860e4012Da49bb12973E121ebf34F171; royaltyInfo pays 7.5% to the platform address 0xe0faf18f33c307ca812b80c771ad3c9e5f043fe9. Quantum Art's metadata points to https://quantum.art; the token, its metadata and its media do not depend on that site: the contract stays on Ethereum and the files stay on IPFS. Dependencies: IPFS retrieval through public gateways; the Museum keeps its own copies of the metadata and media.",
-    "payload_sha256": "sha256:a175f61b6db3e78205d0084fd419cc24ccd08f6767f9eccd2ed3a1dcbeec0c0f",
+    "outcome": "Good condition. Media: image/jpeg, 4,500 × 3,008 pixels, 7,649,654 bytes, RGB; embedded ICC profile; decodes completely; SHA-256 160534badc150f337b9f943521f5b55faa8e0ba273f6d0e85b8d21902c89dd39. Metadata: 1,289 bytes, SHA-256 c635a1d8040e5fe9932902ac97574c4a798ad0df29c8c2fef5c386abf46977bd, identical to the harvest's copy. Minted in block 13,953,187 on 6 January 2022 to 0x5eba7b3966fa048ef4a029e13ef11d054cae1b12 (transaction 0x7613c6d85d509af7d51d442996e6e5a4242d2dff49508eb0a3c578da33899944). The token metadata names the artist and the artist address 0xE51Bc6ce860e4012Da49bb12973E121ebf34F171; royaltyInfo pays 7.5% to the platform address 0xe0faf18f33c307ca812b80c771ad3c9e5f043fe9. Quantum Art's metadata links to https://quantum.art. The contract stays on Ethereum and the metadata and media stay on IPFS, independent of that site. Dependencies: IPFS retrieval through public gateways; the Museum keeps its own copies of the metadata and media.",
+    "payload_sha256": "sha256:173757310dda7dc4365aeea706d1c170be4e3bfd6360ee53dee0d839cf6339ae",
     "protocol_state": "ERC-721 token 120042 on Quantum Art's ERC-721 contract 0x46ac8540d698167fcbb9e846511beb8cf8af9bd8 (QART), with its own code (23,931 bytes; no EIP-1967 proxy) and owner 0xc40a8b5a93e7e597b1ee60ac89d1ca0841f43132. The code contains the setBaseURI(string) selector, so the owner can repoint token URIs. Token URI ipfs://QmaXAk7oTKeP8mTZHRrgzrAuXthy8DyKF9AfRfWB2XnMcR/42 (IPFS). Metadata fields: artist_address, attributes, collection_name, description, external_url, image, name. Media ipfs://Qma44TgMoehaAa4ae4Bgv2fReyDavyeFSVxv5j6XiDH14G/61e19ffb41ad7b72b6cf93bc.jpg (IPFS), named in the metadata field image.",
     "record_id": "6529NM.2026.007.COND.029",
     "record_status": "review_pending",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x777702cf9ba651d2dd46abd045fece236fec27ea0207a4381e2f331ac7e0a797"
+      "digest": "0x9731de722e3af6d6f2058f8ae58f9f63a1c5c7b10260b1e069edeafcb3a840a3"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -52,7 +52,7 @@
       "documentation": "amber",
       "metadata": "amber",
       "method": "Condition check 6529NM.2026.007.COND.012.",
-      "narrative": "The token, its metadata and its media are intact. The media file decodes completely and matches the bytes named by the metadata. Foundation's site has shown a closure notice dated 27 April 2026 since then (status 200, title \"Foundation is offline\", read 29 November 2026). The token, its metadata and its media do not depend on the site: the contract stays on Ethereum and the files stay on IPFS.",
+      "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Foundation's site shows a closure notice dated 27 April 2026 (status 200, title \"Foundation is offline\", read 29 November 2026). The contract stays on Ethereum and the metadata and media stay on IPFS, independent of the site.",
       "observed_at": "2026-11-29T14:12:57.396Z",
       "protocol_state": "ERC-721 token with IPFS metadata and IPFS media; still image",
       "rendering": "green",
@@ -66,10 +66,10 @@
     },
     "created_at": "2026-11-29T14:30:00.000Z",
     "creator": "Unidentified photographer (Foundation account 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7)",
-    "credit_line": "Unidentified photographer, J in the shower #2, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+    "credit_line": "Unidentified photographer, J in the shower #2, n.d. The Assembly Collection, gift of punk6529, 2026.",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Unidentified photographer, J in the shower #2, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+      "credit_line": "Unidentified photographer, J in the shower #2, n.d. The Assembly Collection, gift of punk6529, 2026.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:30:00.000Z",
       "status": "ready"
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.012",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:a1800364df0c7d5af231fa3a3c3aba6361b3e539250dffe1a896a99a28e95d5d",
+    "payload_sha256": "sha256:e88dabe72db122d2e89b015be17eb3865cc37cdd3c00a52f0324694c91a634b2",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

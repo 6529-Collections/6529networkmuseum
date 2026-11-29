@@ -197,9 +197,9 @@ def platform_terms(reading: dict[str, Any], evidence: dict[str, Any]) -> dict[st
                 f"{reading['royalty_basis_points'] / 100:g}% royalty."
             ),
             "service_text": (
-                "Foundation's site has shown a closure notice dated 27 April 2026 since then (status 200, title "
-                "\"Foundation is offline\", read 29 November 2026). The token, its metadata and its media do not "
-                "depend on the site: the contract stays on Ethereum and the files stay on IPFS."
+                "Foundation's site shows a closure notice dated 27 April 2026 (status 200, title \"Foundation is "
+                "offline\", read 29 November 2026). The contract stays on Ethereum and the metadata and media stay "
+                "on IPFS, independent of the site."
             ),
         }
     return {
@@ -215,8 +215,8 @@ def platform_terms(reading: dict[str, Any], evidence: dict[str, Any]) -> dict[st
             f"royaltyInfo pays {reading['royalty_basis_points'] / 100:g}% to the platform address {reading['royalty_receiver']}."
         ),
         "service_text": (
-            "Quantum Art's metadata points to https://quantum.art; the token, its metadata and its media do not depend "
-            "on that site: the contract stays on Ethereum and the files stay on IPFS."
+            "Quantum Art's metadata links to https://quantum.art. The contract stays on Ethereum and the metadata "
+            "and media stay on IPFS, independent of that site."
         ),
     }
 
@@ -229,7 +229,10 @@ def media_text(media: dict[str, Any]) -> str:
             "embedded ICC profile" if image["icc_profile_embedded"] else "no embedded ICC profile",
         ]
         if image.get("exif_camera"):
-            parts.append(f"EXIF camera {image['exif_camera']}")
+            # EXIF gives make and model, and the model often repeats the make.
+            words = str(image["exif_camera"]).split()
+            repeat = next((index for index in range(1, len(words)) if words[index].lower() == words[0].lower()), None)
+            parts.append("EXIF device " + " ".join(words[repeat:] if repeat else words))
         if image.get("exif_date_time_original"):
             parts.append(f"EXIF capture time {image['exif_date_time_original']}")
         return "; ".join(parts) + "; decodes completely"
@@ -268,7 +271,7 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
     unidentified = work["artist_key"] == catalogue.UNIDENTIFIED
     creator_name = artist_name if not unidentified else f"Unidentified photographer (Foundation account {reading['token_creator']})"
     date_display = str(date["display"])  # type: ignore[index]
-    credit = f"{artist_name}, {title}, {date_display}. The Assembly Collection, gift of punk6529, 2026."
+    credit = f"{artist_name}, {title}, {date_display}{'' if date_display.endswith('.') else '.'} The Assembly Collection, gift of punk6529, 2026."
     medium = f"{work['medium']}, {pixels(media)}"
     metadata = reading["metadata"]
     raw_metadata = EVIDENCE_DIR / metadata["raw"]
@@ -446,8 +449,7 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
         else "The contract owner can repoint token URIs with setBaseURI."
     )
     condition_narrative = (
-        f"The token, its metadata and its media are intact. The media file decodes completely and matches the bytes "
-        f"named by the metadata. {terms['service_text']}"
+        f"The token, its metadata and its media are intact, and the media file decodes completely. {terms['service_text']}"
     )
     rights_grants = {
         key: {"basis": value["basis"], "evidence_ref": rights_id, "grant_status": value["grant_status"], "observed_at": CONSTRUCTED_AT}
