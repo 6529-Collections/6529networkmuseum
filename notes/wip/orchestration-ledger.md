@@ -4351,6 +4351,7 @@ Lot `6529NM.2026.007`, The Assembly Collection, Gift of punk6529: 160 tokens sel
 records the Wave readback (`6529NM-WAVE-OBS-2026-11-29-004`, proposal `6529NM-PG-2026-004`), formal acceptance
 (`6529NM.2026.007.GAA-01`), custody for all 160 tokens at finalized block 26,521,091, the Deed of Gift signed by the
 donor address (`6529NM-DEED-2026-11-29-01`, verified at 14:01:59 UTC), and accession certificate `6529NM-ACC-2026-007` with one executed title
+donor address and verified at 14:08:11 UTC, and accession certificate `6529NM-ACC-2026-007` with one executed title
 binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
 records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
 independent review is open.
@@ -4606,3 +4607,10 @@ implementation (no upgrade function, empty EIP-1967 admin slot). `scripts/assemb
 adds 37 accessioned Works with their artist, accession and Collection relations, the shared accession entity
 `6529NM-ACC-ENT-0006` and an Unidentified photographer (`6529NM-ART-0157`) for .083, .084 and .086. Open: series and
 Curated Acquisition links come from the curatorial change; media from the media change; independent review.
+
+### 2026-11-29 15:00 UTC - Assembly objects, batch O4
+
+Batch O4 of lot `6529NM.2026.007` (40 works, Works `W-0103` to `W-0259` by schedule number) adds object, technical,
+rights and object-entry records, the source observation `evidence/assembly-collection-objects-o4/`, and the Work
+entities with their creator, accession and Collection relations (REL 2250–2369). It needs the ARTIST entities of
+batches B01–B07, B09 and B10 on `main` before it validates. Ledger: `notes/wip/2026-11-29-assembly-objects-o4.md`.

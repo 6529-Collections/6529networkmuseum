@@ -799,3 +799,15 @@ Object batch O3 (37 objects: Obscura, Dream House, The Afronauts, WHO WE ARE, Ca
 has its object, technical and rights records, object entries and evidence package
 (`evidence/assembly-collection-objects-o3`), and 37 Works in the public graph. The three Carousel Curated slides
 with unknown photographers (.083, .084, .086) are credited to a shared Unidentified photographer, `6529NM-ART-0157`.
+160 transfers in certificate `6529NM-ACC-2026-007`; the verification is in `evidence/deed-of-gift-2026-11-29`, which
+covers lots `.001`, `.002`, `.003`, `.005` and `.007`. Open gates, in order: object, technical and rights records for
+
+## 2026-11-29 - Assembly objects, batch O4
+
+Forty works of lot `6529NM.2026.007` now have object, technical and condition, and rights records and an object
+entry each: the works on the twenty-six contracts outside the platform groups, among them Alec Soth's four *Dog Days,
+Bogotá* photographs, Joel Meyerowitz's two 1976 Cape Cod photographs, Robin Friend's four *Apiary* works and
+Caitlin Cronenberg's *The Endings 431*. Their Works are accessioned into the Collection under
+`6529NM-ACC-ENT-0006`. The condition check found the harvested copy of .096 incomplete (the source is intact), the
+gateway named by every URL of .104 disabled, and the Arweave data of .107 lost. Details and open items:
+`notes/wip/2026-11-29-assembly-objects-o4.md`.

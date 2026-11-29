@@ -1,0 +1,298 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xa3cbb4e5aa53ad371bbefb2ea24fd88cfb8e39e2450fca03051440aeb7de39ae"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x283eb5b3d07af3b5dac9dc097586722bacdd7cd867f3ac5da6a10a43b8a21ea0",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-W-0126.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/works/6529NM-W-0126",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o4-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00.000Z",
+    "effective_at": "2026-11-29T14:15:00.000Z",
+    "entity_id": "6529NM-W-0126",
+    "entity_status": "review_pending",
+    "entity_type": "WORK",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Object entry",
+        "observed_at": "2026-11-29T14:40:00.000Z",
+        "sha256": "sha256:dca12ab58375ca9f956c971a49730d97ee034cf59f73d37319a34e850077173b",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.027.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Object record",
+        "observed_at": "2026-11-29T14:40:00.000Z",
+        "sha256": "sha256:9ef0b4ad4c4116262e77f7da12ab27ba2f884fa9fa7641ee06d5a953c213d5c2",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.027.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Accession certificate",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
+        "observed_at": "2026-11-29T14:26:00Z",
+        "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:40:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:8757ee497fe3ff90f1339944dc657f30f1bb2efb8795a86196f2059a0c43f8e9",
+    "preferred_label": "Truro, Massachusetts, 1976",
+    "profile": {
+      "accession_entity_ids": [
+        "6529NM-ACC-ENT-0006"
+      ],
+      "acquisition_entity_ids": [],
+      "collection_membership": {
+        "accession_entity_ids": [
+          "6529NM-ACC-ENT-0006"
+        ],
+        "collection_entity_id": "6529NM-C-0001",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Accession certificate",
+            "observed_at": "2026-11-29T14:15:00.000Z",
+            "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+          }
+        ],
+        "source_record_ids": [
+          "6529NM.2026.007",
+          "6529NM-ACC-2026-007"
+        ],
+        "status": "permanent_collection"
+      },
+      "component_references": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Object record",
+              "observed_at": "2026-11-29T14:40:00.000Z",
+              "sha256": "sha256:9ef0b4ad4c4116262e77f7da12ab27ba2f884fa9fa7641ee06d5a953c213d5c2",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.027.json"
+            }
+          ],
+          "record_id": "6529NM.2026.007.027",
+          "reference_type": "component",
+          "registry_id": null,
+          "source_record_id": "6529NM.2026.007.027",
+          "target_kind": "authoritative_record",
+          "target_type": "WORK_DESCRIPTION"
+        }
+      ],
+      "creation_date": {
+        "display": "12 July 1976",
+        "earliest": "1976-07-12",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Token metadata",
+            "notes": "The artist's note in the token description is dated 12 July; the title and Year trait give 1976.",
+            "observed_at": "2026-11-29T13:17:18Z",
+            "uri": "https://arweave.net/_PRAfl2704zbxftfJ4s228i8Nfswh10elS4A4M0_3yo"
+          }
+        ],
+        "latest": "1976-07-12",
+        "status": "established"
+      },
+      "creator_entity_ids": [
+        "6529NM-ART-0110"
+      ],
+      "current_museum_relation": {
+        "as_of": "2026-11-29T14:15:00.000Z",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Accession certificate",
+            "observed_at": "2026-11-29T14:15:00.000Z",
+            "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+          }
+        ],
+        "museum_entity_id": "6529NM-I-0001",
+        "relation_status": "permanent_collection"
+      },
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Object entry",
+          "observed_at": "2026-11-29T14:40:00.000Z",
+          "sha256": "sha256:dca12ab58375ca9f956c971a49730d97ee034cf59f73d37319a34e850077173b",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.027.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Object record",
+          "observed_at": "2026-11-29T14:40:00.000Z",
+          "sha256": "sha256:9ef0b4ad4c4116262e77f7da12ab27ba2f884fa9fa7641ee06d5a953c213d5c2",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.027.json"
+        },
+        {
+          "evidence_class": "C",
+          "label": "Token metadata and media, with their digests, 29 November 2026",
+          "observed_at": "2026-11-29T14:26:00Z",
+          "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+        }
+      ],
+      "identity_boundary": "Truro, Massachusetts, 1976, held by the Museum as ERC-721 token 25 on Ethereum.",
+      "lifecycle_observations": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Accession certificate",
+              "observed_at": "2026-11-29T14:15:00.000Z",
+              "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+            }
+          ],
+          "notes": "Accessioned with The Assembly Collection, gift of punk6529.",
+          "observation_id": "6529NM-W-OBS-0126",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "source_record_ids": [
+            "6529NM-ACC-2026-007",
+            "6529NM.2026.007.027"
+          ],
+          "source_status": "accessioned",
+          "status": "accessioned_into_permanent_collection"
+        }
+      ],
+      "manifestation_references": [
+        {
+          "caip19": "eip155:1/erc721:0x4635b5a4da92a75a2b456f41ce67ec7b984b88ce/25",
+          "evidence_refs": [
+            {
+              "evidence_class": "A",
+              "label": "Delivery and custody of the 160 works in the gift",
+              "observed_at": "2026-11-29T13:23:44.467Z",
+              "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+            }
+          ],
+          "record_id": "6529NM.2026.007.027.TOKEN",
+          "reference_type": "manifestation",
+          "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",
+          "source_record_id": "6529NM.2026.007.027",
+          "source_status": "verified",
+          "target_kind": "governed_typed_registry",
+          "target_type": "ERC721_TOKEN_MANIFESTATION"
+        }
+      ],
+      "medium": "Colour photograph from an 8 × 10 inch negative; digital image (JPEG), 4,000 × 3,169 px",
+      "mint_fact": {
+        "as_of": "2026-11-29T13:23:44.467Z",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Delivery and custody of the 160 works in the gift",
+            "observed_at": "2026-11-29T13:23:44.467Z",
+            "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+          }
+        ],
+        "notes": "Minted before the gift; held by the Museum since 29 November 2026.",
+        "status": "verified"
+      },
+      "profile_type": "WORK",
+      "program_entity_ids": [
+        "6529NM-AP-ENT-0001"
+      ],
+      "project_or_series_entity_ids": [],
+      "title": "Truro, Massachusetts, 1976",
+      "work_lifecycle_status": "accessioned"
+    },
+    "public_slug": "6529NM-W-0126",
+    "record_id": "6529NM-W-0126",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ACC-ENT-0006",
+      "6529NM-AP-ENT-0001",
+      "6529NM-ART-0110",
+      "6529NM-C-0001",
+      "6529NM.2026.007",
+      "6529NM.2026.007.027",
+      "6529NM.2026.007.GAA-01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ACC-ENT-0006",
+      "6529NM-AP-ENT-0001",
+      "6529NM-ART-0110",
+      "6529NM-C-0001",
+      "6529NM.2026.007",
+      "6529NM.2026.007.027",
+      "6529NM.2026.007.GAA-01"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Object entry",
+          "observed_at": "2026-11-29T14:40:00.000Z",
+          "sha256": "sha256:dca12ab58375ca9f956c971a49730d97ee034cf59f73d37319a34e850077173b",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.027.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Object record",
+          "observed_at": "2026-11-29T14:40:00.000Z",
+          "sha256": "sha256:9ef0b4ad4c4116262e77f7da12ab27ba2f884fa9fa7641ee06d5a953c213d5c2",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.027.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+        },
+        {
+          "evidence_class": "C",
+          "label": "Token metadata and media, with their digests, 29 November 2026",
+          "observed_at": "2026-11-29T14:26:00Z",
+          "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:40:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-W-0126",
+    "visibility": "public"
+  }
+}
