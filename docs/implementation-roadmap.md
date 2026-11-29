@@ -743,3 +743,11 @@ by the donor's Deed of Gift (`6529NM.2026.007.TITLE-01`), signed from the delive
 `evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/`. Open gates, in order: object, technical and rights records for
 each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
 `notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
+
+## 2026-11-29 — Assembly artist batch B01
+
+The artist records for the B01 batch of lot `6529NM.2026.007` are constructed
+review-pending in their own review scope: seven new AGENT and ARTIST pairs
+(`0100` to `0106`) and seven artist-practice studies. Work records and `ARTIST_CREATES_WORK` relations come
+with the object batches. The construction note is
+`notes/wip/2026-11-29-assembly-artists-b01.md`.

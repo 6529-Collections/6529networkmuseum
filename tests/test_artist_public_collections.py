@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import artist_public_collections as collections  # noqa: E402
-from migrate_public_entities import build_records  # noqa: E402
+from migrate_public_entities import build_records, scoped_extension_modules  # noqa: E402
 
 
 def committed_payloads() -> dict[str, dict]:
@@ -57,10 +57,12 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
             self.assertEqual(payloads[relative]["record_status"], "review_pending")
             self.assertEqual(payloads[relative]["record_version"], collections.RECORD_VERSION)
             self.assertIsNone(payloads[relative]["reviewer"])
+        # Separately reviewed scopes (scripts/assembly_artists_b*.py) carry their own state.
+        scoped = {extension.ACTOR for extension in scoped_extension_modules()}
         bindings = {
             json.dumps(payload["reviewer"], sort_keys=True)
             for relative, payload in payloads.items()
-            if relative not in amended
+            if relative not in amended and payload["constructor"]["id"] not in scoped
         }
         # The earlier scope shares one binding: the reviewed one, or none while
         # a later accession (such as 6529NM.2026.004) holds the graph pending.

@@ -1,0 +1,223 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x71d5ff464d0d88c4bfc3ec90dad4d182245514dd30f87daf7337c2f0d5e1c13d"
+    },
+    "effectiveAt": 1795964100,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xdeef1739d3af79cb6e99ca22bb329f1cc89c9079101032d9fb7eab995194ee3f",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0102.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/daniel-gordon",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b01-2026-11-29",
+      "observed_at": "2026-11-29T14:55:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:55:00Z",
+    "effective_at": "2026-11-29T14:55:00Z",
+    "entity_id": "6529NM-ART-0102",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Daniel Gordon: Faces Made of Pictures, 6529 Network Museum, 2026",
+        "observed_at": "2026-11-29T14:55:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:55:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:1dc771a73bbf291644292a2f19d322a4a11c26f1fd37549683ee0ad4f2c3e155",
+    "preferred_label": "Daniel Gordon",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0102"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Daniel Gordon: Faces Made of Pictures, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Text issued with Portrait Studio #1",
+            "observed_at": "2026-11-29T13:18:03Z",
+            "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Kasmin Gallery, Daniel Gordon",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.kasmingallery.com/artists/12/works/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Aperture, Daniel Gordon: Houseplants",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://store.aperture.org/products/daniel-gordon-houseplants"
+          },
+          {
+            "evidence_class": "D",
+            "label": "New York Public Library, Photographers' Identities Catalog 281235, American, born 1980",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://pic.nypl.org/constituents/281235.json"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500293806, American photographer and collagist, born 1980 in Boston",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500293806"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q5217313, born 1980, Bard College and Yale School of Art, ULAN 500293806",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q5217313"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Kasmin Gallery, Daniel Gordon",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.kasmingallery.com/artists/12/works/"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Portrait Studio #1",
+              "observed_at": "2026-11-29T13:18:03Z",
+              "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Daniel Gordon",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Portrait Studio #1",
+              "observed_at": "2026-11-29T13:18:03Z",
+              "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Daniel Gordon",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500293806, American photographer and collagist, born 1980 in Boston",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500293806"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Gordon, Daniel",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "constructed photography",
+          "collage",
+          "portraiture and still life"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Daniel Gordon: Faces Made of Pictures, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:55:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Kasmin Gallery, Daniel Gordon",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.kasmingallery.com/artists/12/works/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Aperture, Daniel Gordon: Houseplants",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://store.aperture.org/products/daniel-gordon-houseplants"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Hood Museum of Art, Dartmouth, Hanover, New Hampshire: Still Life with Shadows and Pears",
+            "notes": "Public collection holding; 2018.37.128",
+            "observed_at": "2026-11-29T14:05:00Z",
+            "uri": "https://hoodmuseum.dartmouth.edu/objects/2018.37.128"
+          }
+        ],
+        "summary": "Daniel Gordon, born in Boston in 1980, prints images found online, cuts and assembles them into paper heads, figures and still lifes, and photographs what he has built with every seam in view. Portrait Studio, begun about 2008, applied the method to the portrait; by 2013 still life had joined the portrait and has since become his principal subject."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "daniel-gordon",
+    "record_id": "6529NM-ART-0102",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0102",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0102",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Daniel Gordon: Faces Made of Pictures, 6529 Network Museum, 2026",
+          "observed_at": "2026-11-29T14:55:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:55:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0102",
+    "visibility": "public"
+  }
+}

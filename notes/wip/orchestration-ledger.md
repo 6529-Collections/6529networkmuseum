@@ -4408,3 +4408,15 @@ donor address (`6529NM-DEED-2026-11-29-01`, verified at 14:01:59 UTC), and acces
 binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
 records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
 independent review is open.
+
+### 2026-11-29 - Assembly artist batch B01
+
+Batch B01 of lot `6529NM.2026.007` adds AGENT and ARTIST records `0100` to
+`0106` (Gregory Crewdson, Julie Blackmon, Daniel Gordon, Ben Zank, Matthew
+Porter, Summer Wagner, Maria Lax). Seven artist-practice studies share one
+structure under `records/accessions/6529NM.2026.007/public/artists/`. The
+records come from `scripts/assembly_artists_b01.py`, a separately reviewed
+scope of the public entity generator: the fourteen records are review-pending
+and no earlier reviewed record changes. Public collections are class-D practice
+evidence in the ARTIST records. Details and open items:
+`notes/wip/2026-11-29-assembly-artists-b01.md`.
