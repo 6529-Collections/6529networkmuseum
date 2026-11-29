@@ -1803,8 +1803,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/assembly-collection.md",
-      "sha256": "sha256:848577f04bf95751d39843017052f36587dc8914ad297219f84b6ce97a6ad92d",
-      "size": 8895
+      "sha256": "sha256:df073110f4596afbb93d5e8e140f739c5e6b2201fa8df27e9d3c62f53a72749f",
+      "size": 8911
     },
     {
       "byte_mode": "lf-normalized",
@@ -4782,11 +4782,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x8c9865c9fd2d81f437b9b2b08e07e901d16c3ae5d00d433d61a29a48407aca5e"
+        "digest": "0x3bbac59a315279b1a20b183cd4c98759a5586de598232bf666864f479524b0d2"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:2a60d79626b39a112848bef17f315ea4a1585b87a4526bc6b470333831d25f48",
-      "size": 5150309
+      "sha256": "sha256:81039c2e9ffc28f021d9e4d6e787a11cc1c0a4575198e943afc22986d6f2cff4",
+      "size": 5150325
     },
     {
       "byte_mode": "lf-normalized",
@@ -9011,9 +9011,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x0a12a3393f1cad0faf60d6344c1ffd2c0b9113b7aadb249b5b240e7aa0a6f204"
+    "digest": "0x6a97ca5f4f612d7dda72db1de0f8aa1aca63157b3b874ec5a4ad65a5e275396d"
   },
-  "manifest_sha256": "sha256:c98e0c7de6867245c2061a8f27fddcd717a6ea893004cd0507db556b3d3d2bde",
+  "manifest_sha256": "sha256:384b273033cc8462416917f3a3148f98fac49a7fe32921dc1214b7c04717342c",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
