@@ -656,11 +656,13 @@ flow.
 
 ## 2026-11-29 — Program records: Keys and Gates payment, Permanent Pepe, Terraforms
 
-Keys and Gates (`6529NM-AP-01`): selection and payment are complete and minting
-is pending. An append-only amendment records the funding card (The Memes #493),
+Keys and Gates (`6529NM-AP-01`): selection is complete, fifteen of the sixteen
+payments are tied to the artists, and minting is pending. An append-only amendment records the funding card (The Memes #493),
 the 8.128605 ETH receipt of 9 May 2026, and the sixteen 0.5 ETH payments the
 Museum Safe made on 16 September 2026. Fifteen payees match the artists' 6529
-profile wallets; the payment for place 10 is not confirmed. The outcomes stay
+profile wallets. The place 10 payee is on no artist's profile, has no ENS name
+or 6529 profile, and is not named in the Wave; the Museum cannot tie it to
+Minalisa and does not record *Checkpoint* as paid. The outcomes stay
 `selected_unminted` until the 6529Stream mint.
 
 Permanent Pepe (`6529NM-AP-02`) and Terraforms (`6529NM-AP-03`) are new

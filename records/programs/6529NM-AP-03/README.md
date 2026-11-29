@@ -10,7 +10,7 @@ SonOfLasG, who organized the acquisition, starts from the characters: "Many peop
 
 On 16 November 2026 at 17:44:57 UTC the 6529 Network Museum Wave adopted [SonOfLasG's proposal](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?serialNo=1661405) of 12 November to buy the two sets. It ranked first, with 72,534,451 TDH from 17 voters. The Museum Wave is the 6529 Wave where holders vote on the Museum's collecting decisions, and TDH is the voting weight that holding 6529 NFTs earns. Decision: **Adopted**.
 
-SonOfLasG wrote the same evening that the vote approved the principle, and that the full program terms would go into the Meme Card: the eligible works, the budget formula, how the final pick is made, top-ups, custody, and what happens if funds fall short (serial 1679675).
+The vote approved the purchase in principle. That evening SonOfLasG wrote that the Meme Card would set the full terms: the eligible works, the budget formula, how the final pick is made, top-ups, custody, and what happens if funds fall short (serial 1679675). The card, submitted that night, says the terms are set out in full in a plan attached to it.
 
 SonOfLasG's proposal gives the reason for these two sets:
 
@@ -46,4 +46,4 @@ Before a parcel enters the Collection it needs the funding, an agreed price and 
 
 Acquisition organized by SonOfLasG. Parcels offered, and advice given, by TerraformsOTC.
 
-Record as of 29 November 2026, Ethereum block 26,521,155 (13:17:11 UTC). Program ID `6529NM-AP-03`. Terraforms contract `0x4e1f41613c9084fdb9e34e11fae9412427480e56`, created on 17 December 2021 in transaction `0xeee0fe6ee67db5be40104b8af684ef0c8fae83f7ef74345d933a15f870a9622c` (block 13,823,015); the contract draws each parcel. Decision [`6529NM-GOV-1661405`](../../governance/6529NM-GOV-1661405.json), Museum Wave drop serial 1661405. The serials cited above are drops in the Wave [Hypercastle on 6529](https://6529.io/waves/a9787a1e-306a-4dc7-bc30-1ce35f857e86), which SonOfLasG opened on 4 November 2026. [Program record](program.json) and [evidence](../../../evidence/terraforms-acquisition-authorization/summary.json).
+Record as of 29 November 2026, Ethereum block 26,521,155 (13:17:11 UTC). Program ID `6529NM-AP-03`. Terraforms contract `0x4e1f41613c9084fdb9e34e11fae9412427480e56`, created on 17 December 2021 in transaction `0xeee0fe6ee67db5be40104b8af684ef0c8fae83f7ef74345d933a15f870a9622c` (block 13,823,015); the contract draws each parcel. Decision [`6529NM-GOV-1661405`](../../governance/6529NM-GOV-1661405.json), Museum Wave drop serial 1661405. Serials 1653803, 1659705, 1669559 and 1679675 are drops in the Wave [Hypercastle on 6529](https://6529.io/waves/a9787a1e-306a-4dc7-bc30-1ce35f857e86), which SonOfLasG opened on 4 November 2026. [Program record](program.json) and [evidence](../../../evidence/terraforms-acquisition-authorization/summary.json).

@@ -8,7 +8,7 @@ Status: **Coming**
 
 Sixteen photographs selected in 2026 for the [Keys and Gates acquisition](curated-acquisition.md). The [institutional record](institutional-record.md) keeps the evidence for each step toward accession.
 
-The photographs are [paid for](funding-and-artist-payment-amendment-2026-11-29.md) and not yet minted. On 16 September 2026 the Museum Safe paid 0.5 ETH for each; fifteen payments are matched to the artist's own wallet.
+The photographs are not yet minted. Fifteen are [paid for](funding-and-artist-payment-amendment-2026-11-29.md): on 16 September 2026 the Museum Safe sent 0.5 ETH for each of the sixteen, and fifteen payments reached the artist's own wallet. The payment for *Checkpoint* went to an address the Museum cannot tie to the artist.
 
 Record: Curated Acquisition `6529NM-CA-2026-002`; Acquisition Program `6529NM-AP-01`, with its [program record](../program.json), [outcome records](../outcomes/) and [Wave](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427).
 

@@ -56,8 +56,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:b47f9e43b9c443107dc887dc5ae23a883f8e58a9992b1c149183310195e103bc",
-      "size": 65832
+      "sha256": "sha256:dd455e4a7b78d36656518e108924abf70e4ab7aafb5bfbfdbddb121483e1f581",
+      "size": 66051
     },
     {
       "byte_mode": "lf-normalized",
@@ -222,8 +222,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/implementation-roadmap.md",
-      "sha256": "sha256:acee65652310c6eefd705c525b093618a8e5071a5efde63a85548c0e752d2508",
-      "size": 43258
+      "sha256": "sha256:f76e07250d61d70f56744e42a4c3e2ae082aa02e4842fe3a1c7f3a6a58906736",
+      "size": 43448
     },
     {
       "byte_mode": "lf-normalized",
@@ -263,8 +263,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/programs/keys-and-gates.md",
-      "sha256": "sha256:88845ffd4f466642e385bd3d4a31f62c7e706b4198126fec2fb1f955df5c83fc",
-      "size": 16184
+      "sha256": "sha256:ab0c06f12acea08d9b1dba71581c2c4bc980e87a20db58cc1921523035882510",
+      "size": 16268
     },
     {
       "byte_mode": "lf-normalized",
@@ -3754,8 +3754,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-01/public/README.md",
-      "sha256": "sha256:17346b1ab0b0d3e4c6ba46fe6f76b5b42909e494ba57d4f2e06b92e93b529f2a",
-      "size": 5118
+      "sha256": "sha256:a3a5583a888ac416de18abb3c8585426f1299adc86f2bc45ec62de969caf30a4",
+      "size": 5224
     },
     {
       "byte_mode": "lf-normalized",
@@ -3904,8 +3904,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md",
-      "sha256": "sha256:0703ec1ca2906859088d45d9793f84e27c3eae559cf1ac6eea66fa4ec3c96df9",
-      "size": 6318
+      "sha256": "sha256:4e865bd1dd0a838f791431ba5fc986c61ed0d4e45763ad13e58d301f0fb5683d",
+      "size": 6742
     },
     {
       "byte_mode": "lf-normalized",
@@ -4111,8 +4111,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-03/README.md",
-      "sha256": "sha256:6b06b4d743b1e87dd4dc8d6634d9ba2e56f7359e0cdbcad8f2298ceba7939aae",
-      "size": 5435
+      "sha256": "sha256:fc695f76867061276e0b051c16a6d13b1acec89be208650c3e187d9e01e61f4d",
+      "size": 5537
     },
     {
       "byte_mode": "lf-normalized",
@@ -4128,8 +4128,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/README.md",
-      "sha256": "sha256:f7560765f1948bd46e13c9d0f4faff057c6df67100fae238e2e5db09994d8149",
-      "size": 1034
+      "sha256": "sha256:6e8fd3323f528b10e2e1bbaf471add9b8629d3805e2b56b9a77d457e3286624d",
+      "size": 1103
     },
     {
       "byte_mode": "lf-normalized",
@@ -4655,11 +4655,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xe0bef2cbcb111d9e00ba549f2525d93ab6a335e4bc431f8108f4a65bc9049b6c"
+        "digest": "0xf877d3b677e0a25e9ce7a7b70d931c1f56d8b2753c21d922a5a8a7eaf7961174"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:fa74e580ea5a671fb3aa7ba50a66e8a020999f11f18444013132a6d782081b27",
-      "size": 5043783
+      "sha256": "sha256:ff4ed5e5392bec8e03623fd8bbff7a4b6f3796aca1192e11e5f114ce95acd12a",
+      "size": 5044398
     },
     {
       "byte_mode": "lf-normalized",
@@ -8843,9 +8843,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xf760b5ef63035d4ff2fc49fcc129f3a59d4c08c18da394926201eeeae663e384"
+    "digest": "0xf134babe2021cd995e50b107b2e5e26c525a85d9129773305e3e9f61b98d7748"
   },
-  "manifest_sha256": "sha256:e11c7ed9def1bef1fab4fed32204147c896a76eff01ec183308294de8eb65441",
+  "manifest_sha256": "sha256:4e711b8ea9c1fcce59a82441648c9ab3642202cc55d956b644378937767e8517",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

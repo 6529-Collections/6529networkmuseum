@@ -5,10 +5,11 @@
 Status: **Coming**
 
 The 6529 Network chose these sixteen photographs in a vote that closed on 9 July
-2026. On 16 September 2026 the Museum Safe [paid 0.5 ETH for
-each](../../records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md),
-and fifteen of the payments are matched to the artist's own wallet. The
-photographs join the Collection when they are minted and accessioned.
+2026. On 16 September 2026 the Museum Safe [sent 0.5 ETH for each
+place](../../records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md).
+Fifteen payments reached the artist's own wallet; the payment for *Checkpoint*
+went to an address the Museum cannot tie to the artist. The photographs join
+the Collection when they are minted and accessioned.
 
 Program ID: `6529NM-AP-01`
 
@@ -271,8 +272,8 @@ Those steps are not complete in the current Keys and Gates record.
 
 The planned custody reference is `networkmuseum.6529.eth`; it is a reference in
 the program terms, not evidence that any selected work is held there. The
-Museum paid for the photographs on 16 September 2026, and payment does not pass
-title. None has yet been minted, so none has a token, a custody receipt or an
+Museum paid for fifteen of the photographs on 16 September 2026, and payment
+does not pass title. None has yet been minted, so none has a token, a custody receipt or an
 accession number.
 
 ## Records and source limits
