@@ -65,6 +65,6 @@ Status: documentation-only draft template. This is a public-safe projection targ
 ## Public language check
 
 - Does the page distinguish selection, custody, acquisition, and accession? `[yes/no]`
-- Does it distinguish token ownership from copyright and display/reproduction rights? `[yes/no]`
+- Does it distinguish token ownership from copyright and reproduction rights? `[yes/no]`
 - Does it avoid market, value, liquidity, deductibility, or investment claims? `[yes/no]`
 - Does it identify uncertainty rather than fill gaps with inference? `[yes/no]`
