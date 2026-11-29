@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe200bcb52b0f9ebc12c6d20bf40580bf5c9175a6d4e2239bc620f5e64315826c"
+      "digest": "0x0f1791524634f61282f361674e8793738a2e7c1cebbc4a0dc03a45aeb95572f3"
     },
     "effectiveAt": 1795961700,
     "recordType": "ACCESSION",
@@ -39,7 +39,7 @@
         "evidence_refs": [
           {
             "evidence_class": "A",
-            "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+            "label": "Delivery receipts for all 160 tokens, and the Museum's holdings at block 26,521,091",
             "observed_at": "2026-11-29T13:23:44.467Z",
             "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
@@ -55,7 +55,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Public Wave API WINNER readback with the exact text of all five parts",
+            "label": "Result of the vote and the five parts of the proposal, read from the public Wave record on 29 November 2026",
             "observed_at": "2026-11-29T13:24:43.051Z",
             "sha256": "sha256:a8984de7256dcbad42f6a1c19ee7b7624608a14a68b50da0f709b8470cb696d7",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-wave/summary.json"
@@ -85,7 +85,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Deed of Gift signed by the donor address, with its EIP-191 signature verification",
+            "label": "Deed of Gift signed by punk6529, with the check of its signature",
             "observed_at": "2026-11-29T14:08:11.816Z",
             "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json"
@@ -1229,7 +1229,7 @@
         "evidence_refs": [
           {
             "evidence_class": "A",
-            "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+            "label": "Delivery receipts for all 160 tokens, and the Museum's holdings at block 26,521,091",
             "observed_at": "2026-11-29T13:23:44.467Z",
             "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
@@ -1255,21 +1255,21 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Public Wave API WINNER readback with the exact text of all five parts",
+        "label": "Result of the vote and the five parts of the proposal, read from the public Wave record on 29 November 2026",
         "observed_at": "2026-11-29T13:24:43.051Z",
         "sha256": "sha256:a8984de7256dcbad42f6a1c19ee7b7624608a14a68b50da0f709b8470cb696d7",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-wave/summary.json"
       },
       {
         "evidence_class": "A",
-        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "label": "Delivery receipts for all 160 tokens, and the Museum's holdings at block 26,521,091",
         "observed_at": "2026-11-29T13:23:44.467Z",
         "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
       },
       {
         "evidence_class": "B",
-        "label": "Deed of Gift signed by the donor address, with its EIP-191 signature verification",
+        "label": "Deed of Gift signed by punk6529, with the check of its signature",
         "observed_at": "2026-11-29T14:08:11.816Z",
         "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json"
@@ -1444,7 +1444,7 @@
       "publish display derivatives for every work",
       "complete independent review of the lot"
     ],
-    "payload_sha256": "sha256:4f7a44a4f03ccaabef2b9ff28ba70c5f4dabbf5cf9ec3955e92abc01e482f10c",
+    "payload_sha256": "sha256:e0dc868470260b359a5fb709127060e34b996eeb6688294f4430b2847fd02b23",
     "record_id": "6529NM-ACC-2026-007",
     "record_status": "review_pending",
     "record_type": "ACCESSION",
@@ -1455,16 +1455,16 @@
       "6529NM-GOV-1623969"
     ],
     "review_outcomes": {
-      "condition_and_technical": "pending object technical records",
-      "curatorial": "collection statement written; object entries pending",
-      "display": "every work is displayed; derivatives in preparation",
-      "identity_and_custody": "pass at finalized block 26521091",
-      "independent_review": "pending",
-      "institutional_authority": "formally accepted under 6529NM.2026.007.GAA-01",
-      "preservation": "pending",
-      "provenance": "delivery from the donor verified for all 160 tokens; earlier ownership pending object records",
-      "rights": "pending object rights records",
-      "title": "pass by the donor's signed Deed of Gift, bound to each delivery transfer"
+      "condition_and_technical": "Not examined.",
+      "curatorial": "Collection statement published 29 November 2026. No entries for single works.",
+      "display": "No display images.",
+      "identity_and_custody": "All 160 tokens held by the Museum at finalized block 26,521,091.",
+      "independent_review": "Not reviewed.",
+      "institutional_authority": "Formally accepted on 29 November 2026.",
+      "preservation": "No preservation record.",
+      "provenance": "Delivery from the donor confirmed for all 160 tokens. Earlier owners not traced.",
+      "rights": "No rights records.",
+      "title": "Passed by the donor's signed Deed of Gift, tied to each delivery."
     },
     "review_status": "pending_independent_review",
     "reviewer": null,
