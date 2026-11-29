@@ -3,7 +3,7 @@
   "bundle_id": "6529NM_PUBLIC_VISITOR_CORPUS_BUNDLE_V1",
   "bundle_version": "1.0.0",
   "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-  "content_bytes": 4590136,
+  "content_bytes": 4590189,
   "entries": [
     {
       "byte_mode": "lf-normalized",
@@ -4943,11 +4943,11 @@
     },
     {
       "byte_mode": "lf-normalized",
-      "content": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"$id\": \"https://6529networkmuseum.org/schemas/governance-decision-v1.json\",\n  \"allOf\": [\n    {\"$ref\": \"https://6529networkmuseum.org/schemas/common-v1.json#/$defs/commonPayload\"},\n    {\n      \"type\": \"object\",\n      \"properties\": {\n        \"record_type\": {\"const\": \"GOVERNANCE_DECISION\"},\n        \"schema_id\": {\"const\": \"0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206\"},\n        \"decision_id\": {\"type\": \"string\", \"pattern\": \"^6529NM-GOV-\\\\d+$\"},\n        \"decision_status\": {\"type\": \"string\", \"enum\": [\"adopted\", \"not_adopted\", \"active\", \"superseded\", \"observed\"]},\n        \"source\": {\n          \"type\": \"object\",\n          \"properties\": {\n            \"uri\": {\"type\": \"string\", \"pattern\": \"^https://[^\\\\s]+$\"},\n            \"wave_serial\": {\"type\": \"string\", \"pattern\": \"^\\\\d+$\"},\n            \"drop_id\": {\"type\": \"string\", \"format\": \"uuid\"},\n            \"status\": {\"type\": \"string\", \"enum\": [\"WINNER\", \"PARTICIPATORY\", \"OPEN\", \"CLOSED\", \"UNKNOWN\"]},\n            \"status_observed_at\": {\"type\": \"string\", \"format\": \"date-time\"},\n            \"status_evidence_uri\": {\"type\": \"string\", \"pattern\": \"^https://[^\\\\s]+$\"}\n          },\n          \"required\": [\"uri\", \"wave_serial\", \"status\", \"status_observed_at\", \"status_evidence_uri\"],\n          \"unevaluatedProperties\": false\n        },\n        \"authority_effect\": {\"type\": \"string\", \"minLength\": 1},\n        \"proposal_text_sha256\": {\"type\": \"string\", \"pattern\": \"^sha256:[0-9a-f]{64}$\"}\n      },\n      \"required\": [\"decision_id\", \"decision_status\", \"source\", \"authority_effect\"]\n    }\n  ]\n}\n",
-      "file_size": 1616,
-      "jcs_keccak256": "0x4c0be3a8e2e818287916df57af921e81766148529281c73dcb6c62838116bfb2",
+      "content": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"$id\": \"https://6529networkmuseum.org/schemas/governance-decision-v1.json\",\n  \"allOf\": [\n    {\"$ref\": \"https://6529networkmuseum.org/schemas/common-v1.json#/$defs/commonPayload\"},\n    {\n      \"type\": \"object\",\n      \"properties\": {\n        \"record_type\": {\"const\": \"GOVERNANCE_DECISION\"},\n        \"schema_id\": {\"const\": \"0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206\"},\n        \"decision_id\": {\"type\": \"string\", \"pattern\": \"^6529NM-GOV-\\\\d+$\"},\n        \"decision_status\": {\"type\": \"string\", \"enum\": [\"adopted\", \"not_adopted\", \"active\", \"superseded\", \"observed\"]},\n        \"source\": {\n          \"type\": \"object\",\n          \"properties\": {\n            \"uri\": {\"type\": \"string\", \"pattern\": \"^https://[^\\\\s]+$\"},\n            \"wave_serial\": {\"type\": \"string\", \"pattern\": \"^\\\\d+$\"},\n            \"drop_id\": {\"type\": \"string\", \"format\": \"uuid\"},\n            \"status\": {\"type\": \"string\", \"enum\": [\"WINNER\", \"PARTICIPATORY\", \"OPEN\", \"CLOSED\", \"UNKNOWN\"]},\n            \"status_observed_at\": {\"type\": \"string\", \"format\": \"date-time\"},\n            \"status_evidence_uri\": {\"type\": \"string\", \"pattern\": \"^https://[^\\\\s]+$\"}\n          },\n          \"required\": [\"uri\", \"wave_serial\", \"status\", \"status_observed_at\", \"status_evidence_uri\"],\n          \"unevaluatedProperties\": false\n        },\n        \"title\": {\"type\": \"string\", \"minLength\": 1},\n        \"authority_effect\": {\"type\": \"string\", \"minLength\": 1},\n        \"proposal_text_sha256\": {\"type\": \"string\", \"pattern\": \"^sha256:[0-9a-f]{64}$\"}\n      },\n      \"required\": [\"decision_id\", \"decision_status\", \"source\", \"authority_effect\"]\n    }\n  ]\n}\n",
+      "file_size": 1669,
+      "jcs_keccak256": "0x7572facba739202692019eda89324085ed2cfe544533e17dd69225b6d2fa3309",
       "path": "schemas/governance-decision.schema.json",
-      "sha256": "sha256:260dc93b6033b236e33ef9aa902a3ebcf99610ce308f07ec5c819e97172dd8bd"
+      "sha256": "sha256:eaf2788d2ef0bf6b8c57a75663bebb65a1f52c622574e11b4e0d5c20eebb33e4"
     },
     {
       "byte_mode": "lf-normalized",

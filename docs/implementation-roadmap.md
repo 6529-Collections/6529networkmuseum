@@ -697,3 +697,8 @@ records from 8 and 23 August, with no decision time. The new records give each
 selection its decision time and an authority effect. The live ratings and rater
 counts equal those observations. The lot records are unchanged. The evidence
 package is `evidence/waves/museum-wave-governance-2026-11-29-august-decisions/`.
+
+The three records are the first to carry the optional `title` that the
+governance decision schema now admits, so a Decisions page can be headed by
+its subject rather than its ID. Their `authority_effect` opens on the date and
+the vote, as the page text.

@@ -23,6 +23,7 @@
           "required": ["uri", "wave_serial", "status", "status_observed_at", "status_evidence_uri"],
           "unevaluatedProperties": false
         },
+        "title": {"type": "string", "minLength": 1},
         "authority_effect": {"type": "string", "minLength": 1},
         "proposal_text_sha256": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"}
       },
