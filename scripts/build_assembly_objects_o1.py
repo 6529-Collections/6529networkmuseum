@@ -415,6 +415,8 @@ def object_entry(work: dict[str, object], oid: str, check: dict[str, object], me
         ("Artist", str(work["creator"])),
         ("Date", str(work["date"]["display"])),
     ]
+    if work.get("photographer"):
+        tombstone.insert(1, ("Photographer", str(work["photographer"])))
     if work.get("series_name"):
         tombstone.append(("Series", str(work["series_name"])))
     tombstone += [

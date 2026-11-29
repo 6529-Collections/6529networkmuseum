@@ -37,6 +37,7 @@ def cartagena(n, title, category_text, label, alt, date=None):
         "title": title,
         "artist": "alejandro-cartagena",
         "creator": "Alejandro Cartagena",
+        "photographer": "Unidentified",
         "series": "PRJ-0205",
         "series_name": "20th Century Photographs from The Alejandro Cartagena Archive",
         "date": date or TWENTIETH_CENTURY,
@@ -59,10 +60,10 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A Mercury Cougar hangs in the evening sky above a Los Angeles street, level with the streetlights and the wires strung from a wooden pole. Low sun warms the houses and palms at left, and below the car a yellow sign warns of a stop ahead. Matthew Porter makes the pictures in The Heights by suspending model cars on strings in the studio and photographing hilly streets at sunset as backdrops. The car is caught at the top of its arc, and the quiet street gives no sign of where it will land. Aperture published The Heights as a book in 2019."
+            "A Mercury Cougar hangs in the evening sky above a Los Angeles street, level with the streetlights and the wires strung from a wooden pole. Low sun warms the houses and palms at left, and beside the pole a yellow sign warns of a stop ahead. Matthew Porter makes the pictures in The Heights by suspending model cars on strings in the studio and photographing hilly streets at sunset as backdrops. The car takes the same warm light as the houses below it, and the model settles into the street. Aperture published The Heights as a book in 2019."
         ),
         "alt": (
-            "Colour photograph of a dark red 1960s Mercury Cougar floating in a pale evening sky above a sloping residential street. A wooden utility pole with two streetlights and many wires stands at centre right, with a yellow stop-ahead sign below it. Palm trees and houses lit orange by the low sun line the street."
+            "Colour photograph of a dark red Mercury Cougar floating in a pale evening sky above a sloping residential street. A wooden utility pole with two streetlights and many wires stands at centre right, with a yellow stop-ahead sign below it. Palm trees and houses lit orange by the low sun line the street."
         ),
         "sources": [
             ("Ecurie, The art of Matthew Porter", "https://ecurie.co.uk/blog/2019/11/27/the-art-of-matthew-porter"),
@@ -79,10 +80,10 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "The top of a brick building fills the lower half of a square frame against a flat blue sky. Its upper storey is clad in diagonal stripes of orange, blue, red, yellow, white and navy, and the six square windows below are framed in white, red, blue and orange. A white utility pole rises through the middle of the facade, and its wires cut away toward the top edge. The title sets that thin tangle of lines against a wall painted to be read from far off. The artist works under the name samedixs.eth."
+            "The top of a brick building fills the lower half of a square frame against a flat blue sky. Its upper storey is clad in diagonal stripes of orange, blue, red, yellow, white and navy, and the six square windows below are framed in white, red, blue and orange. A white utility pole rises through the middle of the facade, and its wires cut away toward the top edge. Wires run from the pole's crossarm up and out of the frame, thin dark lines against the painted stripes. The artist works under the name samedixs.eth."
         ),
         "alt": (
-            "Square colour photograph of the top of a red brick building against a bright blue sky. The upper storey is painted with bold diagonal stripes in orange, blue, red, yellow and white. Six square windows below have coloured frames. A white utility pole stands in front of the building, its wires running up out of the frame."
+            "Square colour photograph of the top of a red brick building against a bright blue sky. The upper storey is painted with bold diagonal stripes in orange, blue, red, yellow, white and navy. Six square windows below have coloured frames. A white utility pole stands in front of the building, its wires running up out of the frame."
         ),
         "sources": [],
         "documentation": "amber",
@@ -96,7 +97,7 @@ WORKS = [
         "date": {"display": "2021", "status": "established", "earliest": "2021-01-01", "latest": "2021-12-31", "basis": "The token metadata titles the photograph Growth Plan, 2021."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A figure in a tweed jacket stands in a sidewalk tree pit, wrapped in the broad leaves of a plant topped with red flowers. A strip of forehead shows between the leaves, and a red sock shows above one shoe. A tan brick wall with two windows runs flat behind. Zank titled the picture Growth Plan, 2021, and gave it one line in which he keeps the plan to himself. Ben Zank stages bodies in ordinary streets and rooms so that a person and a place trade roles. Urban Anomalies gathers about a decade of these photographs, the earliest from 2013."
+            "A figure in a tweed jacket stands in a sidewalk tree pit, wrapped in the broad leaves of a plant topped with red flowers. A strip of forehead shows between the leaves, and a red sock shows above one shoe. A tan brick wall with two windows runs flat behind. Ben Zank titled the picture Growth Plan, 2021, and captioned it: “I have a plan. I'm just not telling you what it is.” Zank stages his photographs as small performances in ordinary streets. Urban Anomalies gathers about a decade of these pictures, the earliest from 2013."
         ),
         "alt": (
             "Colour photograph of a person in a tweed jacket standing in a small square of earth on a city sidewalk, almost hidden inside a large green plant with red flowers. Part of the forehead shows between the leaves. Behind is a tan brick wall with two windows."
@@ -109,27 +110,27 @@ WORKS = [
     },
     cartagena(
         111, "Siblings #14", "found photos of siblings in Mexico",
-        "Two girls in long white robes and veils stand side by side before a stone wall, hands folded in front of them. The younger looks straight at the camera; her taller sister turns her eyes down. A pale vertical band crosses the right side of the print and cuts the wall in two. Alejandro Cartagena found this gelatin silver print in Mexico City, where he gathers discarded photographs at open-air flea markets and street markets. He sorts the archive into kinds of picture and numbers each one; this belongs to his Siblings.",
+        "Two girls in long white robes and veils stand side by side before a stone wall, hands folded in front of them. The younger looks straight at the camera; her taller sister turns her eyes down. A pale vertical band crosses the right side of the print and cuts the wall in two. Alejandro Cartagena gathers discarded photographs like this gelatin silver print at open-air flea markets and street markets in Mexico City. In his archive it is number 14 of his found photographs of siblings.",
         "Black-and-white photograph with a deckled border of two young girls in long white robes and white veils standing close together in front of a stone building. A pale vertical streak runs down the right side of the image.",
     ),
     cartagena(
         112, "Group of friends #79", "found portraits of groups of friends in Mexico",
-        "Four young women sit together in the shade of a stone arcade, with flowers massed beside them. One wears a beaded cap and an embroidered blouse, another a pale shawl, a third a flat cap and a heavy knitted jacket; the fourth, in a ribbon headband, turns away. Their clothes mix costume with everyday dress. Cartagena collects photographs like this one at flea markets and street markets in Mexico City and digitizes each print whole. Groups of friends are one of the archive's recurring subjects.",
+        "Four young women sit together in the shade of a stone arcade, with flowers massed beside them. One wears a beaded cap and an embroidered blouse, another a pale shawl, a third a flat cap and a heavy knitted jacket; the fourth, in a ribbon headband, turns away. Their clothes mix costume with everyday dress. Cartagena collects photographs like this one at flea markets and street markets in Mexico City. Groups of friends are one of the archive's recurring subjects.",
         "Faded black-and-white photograph of four young women seated close together under a stone arcade, one in a beaded cap, one in a white shawl, one in a flat cap and sweater, and one in a ribbon headband. Flowers stand at the left.",
     ),
     cartagena(
         113, "Group of friends #61", "found portraits of groups of friends in Mexico",
-        "A man in a fedora and a double-breasted suit stands between two women in long dark coats with fur collars and cuffs. They pose on a wide paved square crossed by tram rails; behind them rise lamp standards and the columned front of a neoclassical building. All three face the camera squarely, dressed for an outing in the city. Cartagena's practice in photography began in an archive, and he treats found prints like this one as links between present-day Mexico and its past. He found the photograph in a Mexico City market.",
+        "A man in a fedora and a double-breasted suit stands between two women in long dark coats with fur collars and cuffs. They pose on a wide paved square crossed by tram rails; behind them rise lamp standards and the columned front of a neoclassical building. All three face the camera squarely, dressed for an outing in the city. Cartagena's practice in photography began in an archive, and he treats found prints like this one as links between present-day Mexico and its past.",
         "Sepia photograph of a man in a hat and suit standing between two women in long dark coats with fur collars on a paved city square. A neoclassical building with columns and ornate street lamps is behind them.",
     ),
     cartagena(
         114, "Group of friends #59", "found portraits of groups of friends in Mexico",
-        "Two women stand before the carved stone doorway of a church. The woman at left smiles and holds a baby wrapped in a white knitted hood and coat. The woman at right, her hair raised in a tall beehive, wears a striped cardigan over a sweater patterned with running horses and holds a handbag at her waist. Passers-by cross the plaza behind them. Cartagena found the print in a Mexico City market and added it to his archive of found photographs.",
+        "Two women stand before the carved stone doorway of a church. The woman at left smiles and holds a baby wrapped in a white knitted hood and coat. The woman at right, her hair raised in a tall beehive, wears a striped cardigan over a sweater patterned with running horses and holds a handbag at her waist. Passers-by cross the plaza behind them. In Cartagena's archive the picture sits among his groups of friends.",
         "Black-and-white photograph of two women standing in front of a carved church doorway. The woman on the left holds a baby in a white knitted hood; the woman on the right has a tall beehive hairstyle, a striped cardigan and a handbag.",
     ),
     cartagena(
         115, "Group of friends #58", "found portraits of groups of friends in Mexico",
-        "Adults and children crowd around a table, the older women at the back, a row of small boys in front, one girl with a bandage over her eye. A woven image of the Last Supper hangs on the wall behind them, and tall gladioli rise at the right. Some faces turn to the camera, others to each other. The print has yellowed and its corners are worn. In this archive Cartagena sorts found photographs into kinds of picture, from studio portraits to gatherings like this one.",
+        "Adults and children crowd around a table; near the front, a girl with a bandage over one eye looks straight at the camera. A woven image of the Last Supper hangs on the wall behind them, and tall gladioli rise at the right. Most faces turn to the camera. The print has yellowed and its corners are worn. In this archive Cartagena sorts found photographs into kinds of picture, from studio portraits to gatherings like this one.",
         "Yellowed photograph of a large group of adults and children gathered close together at a table. A tapestry of the Last Supper hangs on the wall behind them, and tall flowers stand at the right.",
     ),
     cartagena(
@@ -139,12 +140,12 @@ WORKS = [
     ),
     cartagena(
         117, "Portraits of Women #81", "found portraits of 20th century women in Mexico",
-        "A middle-aged woman with dark, waved hair looks out from a soft, mottled studio background. The focus holds on her face and falls away at the shoulders of her dark dress, where a brooch catches the light. The print is cracked at the corners and trimmed unevenly along the top. Cartagena describes the series as found portraits of twentieth-century women in Mexico. Cartagena digitizes each print whole, with its cracks and stains.",
+        "A middle-aged woman with dark, waved hair looks out from a soft, mottled studio background. The focus holds on her face and falls away at the shoulders of her dark dress, where a brooch catches the light. The print is cracked at the corners and trimmed unevenly along the top. Cartagena describes the series as found portraits of twentieth-century women in Mexico. The cracked corners and the uneven top edge stay in the picture.",
         "Sepia studio portrait of a middle-aged woman with dark wavy hair and a dark dress with a brooch, against a blurred mottled background. The print is creased at the corners and cut unevenly at the top.",
     ),
     cartagena(
         118, "Portraits of Women #75", "found portraits of 20th century women in Mexico",
-        "A woman with bobbed dark hair and small drop earrings faces the camera squarely. Her dark blouse carries a bold pattern of pale chevrons that fan out from the neckline. The lighting is even and frontal, close to that of an identity photograph, and her expression gives little away. Cartagena found the print in Mexico City, where he searches open-air markets for discarded photographs. In his archive it joins the portraits of women.",
+        "A woman with bobbed dark hair and small drop earrings faces the camera squarely. Her dark blouse carries a bold pattern of pale chevrons that fan out from the neckline. The lighting is even and frontal, close to that of an identity photograph, and her expression gives little away. Cartagena searches open-air markets in Mexico City for discarded photographs like this one. In his archive it joins the portraits of women.",
         "Black-and-white head-and-shoulders portrait of a woman with short dark hair and earrings, facing the camera, wearing a dark blouse with a large pale zigzag pattern around the neckline.",
     ),
     cartagena(
@@ -154,33 +155,33 @@ WORKS = [
     ),
     cartagena(
         120, "Portraits of Women #56", "found portraits of 20th century women in Mexico",
-        "A young woman with long dark hair swept back from her face smiles and looks off to the right. A small pendant hangs at the neckline of her dark V-neck dress. The studio has given her an even grey background and soft light that models the face. Cartagena found the print in a Mexico City market. His archive keeps commissioned portraits like this one after they have been thrown away, and returns them to view one at a time.",
+        "A young woman with long dark hair swept back from her face smiles and looks off to the right. A small pendant hangs at the neckline of her dark V-neck dress. Her hair rises high at the crown and falls loose behind her shoulders. The studio has given her an even grey background and soft light that models the face. Cartagena describes his archive as a rescue of images like this one.",
         "Black-and-white studio portrait of a smiling young woman with long dark hair swept back, wearing a dark V-neck dress and a pendant necklace, looking to the right against a grey background.",
     ),
     cartagena(
         121, "Portraits of Men #61", "found portraits of men in Mexico",
-        "A man in a dark fedora and overcoat looks past the camera, his face lit hard from one side. Below the collar the image fades into the cream of the paper, a vignette printed into the photograph. The print is trimmed at a slight angle. This portrait belongs to the found portraits of men in Cartagena's archive. He collects such prints at flea markets and street markets in Mexico City and keeps them as he finds them.",
+        "A man in a dark fedora and overcoat looks past the camera, his face lit hard from one side. Below the collar the image fades into the cream of the paper, a vignette printed into the photograph. The print is trimmed at a slight angle. This portrait belongs to the found portraits of men in Cartagena's archive. He collects such prints at flea markets and street markets in Mexico City.",
         "Sepia head-and-shoulders portrait of a man in a dark fedora, overcoat and tie, looking to the side, his face strongly lit from the left. The image fades out into the cream paper at the bottom.",
     ),
     cartagena(
         122, "Portraits of Men #60", "found portraits of men in Mexico",
-        "A boy in a double-breasted suit and a patterned bow tie sits for a studio portrait, hands in his lap. A painted backdrop with a Greek key border stands behind him. The print is set in an embossed card mount with a wave pattern; pink stains spread across its lower corners, and a crack runs through the upper right. Cartagena placed the boy, dressed in a man's suit, among his portraits of men. He found the print in a Mexico City market.",
+        "A boy in a double-breasted suit and a patterned bow tie sits for a studio portrait, hands in his lap. A painted backdrop with a Greek key border stands behind him. The print is set in an embossed card mount with a wave pattern; pink stains spread across its lower corners, and a crack runs through the upper right. Cartagena placed the boy, dressed in a man's suit, among his portraits of men.",
         "Sepia studio portrait of a boy in a double-breasted suit and bow tie, set in a cream embossed card mount with pink stains at the lower corners.",
     ),
     cartagena(
         123, "Group of friends #42", "found portraits of groups of friends in Mexico",
-        "Ten men and boys pose on a broad stretch of sand and stones, five boys crouching in front and five men standing behind, two of them in wide-brimmed hats. A line of trees closes the horizon. The group is small in the frame, and most of the print is given to the open ground around them. The print is creased and cracked. Cartagena found it in Mexico City and added it to his archive of twentieth-century photographs.",
+        "Ten men and boys pose on a broad stretch of sand and stones, five boys crouching in front and five men standing behind, two of them in wide-brimmed hats. A line of trees closes the horizon. The group is small in the frame, and most of the print is given to the open ground around them. The print is creased and cracked. In Cartagena's archive of twentieth-century photographs it is one of his groups of friends.",
         "Faded black-and-white photograph of five men standing and five boys crouching on a wide expanse of sand and stones, small in the frame, with a line of trees on the horizon.",
     ),
     cartagena(
         124, "Group of friends #39", "found portraits of groups of friends in Mexico",
-        "Young men in uniforms and paper caps stand behind four young women seated at a table covered with a cloth. One man raises a cigarette to his mouth; another grins. Calendars for the insurer Protección Mutua hang on the wall, one showing a woman on a swing. The room is plain and the flash is strong. Cartagena collects photographs like this one at street markets in Mexico City and treats them as records of ordinary life in the twentieth century.",
+        "Young men in uniforms and paper caps stand behind four young women seated at a table covered with a cloth. One man raises a cigarette to his mouth; another grins. Calendars for the insurer Protección Mutua hang on the wall, one showing a woman on a swing. The room is plain and the flash is strong. Cartagena collects photographs like this one at street markets in Mexico City.",
         "Black-and-white photograph of five young men in uniforms and caps standing behind four young women seated at a table with a white cloth. Calendars advertising Protección Mutua hang on the wall behind them.",
     ),
     cartagena(
         125, "Group of friends #30", "found portraits of groups of friends in Mexico",
-        "Two men climb a steep ridge high above ranges of mountains that fade into haze. One stands upright on the slope; the other crouches lower down beside a dark outcrop. Patches of snow streak the rock, and the farthest peaks almost dissolve into the sky. The photograph records an outing among friends and holds its own as a landscape. Cartagena found the print in Mexico City and gave it a place among his groups of friends.",
-        "Black-and-white photograph of two men on a steep rocky mountain ridge with patches of snow, seen partly in silhouette, with hazy ranges of mountains stretching into the distance.",
+        "Five people rest on a steep ridge high above ranges of mountains that fade into haze. A man stands at left above a crouching companion; three more sit against a dark outcrop at right, one in a pale headscarf. Pale patches streak the slope, and the farthest peaks almost dissolve into the sky. The photograph records an outing among friends and holds its own as a landscape. Cartagena gave it a place among his groups of friends.",
+        "Black-and-white photograph of five people on a steep rocky mountain ridge, one man standing, one crouching and three seated against a rock, with hazy ranges of mountains stretching into the distance.",
     ),
     cartagena(
         126, "Group of friends #26", "found portraits of groups of friends in Mexico",
@@ -189,18 +190,18 @@ WORKS = [
     ),
     cartagena(
         127, "Group of friends #24", "found portraits of groups of friends in Mexico",
-        "Four men share a small table crowded with bottles and food wrapped in paper, under potted plants in a courtyard. The man at left, in a white shirt, smiles at the camera with a bottle in his hand; beside him sits a man in a suit and tie, and at right two older men in hats. The print has faded to a warm sepia, and its white border is deckled. Cartagena keeps faded prints like this one as he finds them; the archive, he writes, is central to his relationship with photography.",
+        "Four men share a small table crowded with bottles and food wrapped in paper, under potted plants in a courtyard. The man at left, in a white shirt and a chain bracelet, smiles at the camera; beside him sits a man in a suit and tie, and at right two older men in hats. The print has faded to a warm sepia, and its white border is deckled. The archive, Cartagena writes, is central to his relationship with photography.",
         "Faded sepia photograph with a deckled white border of four men around a small table of bottles and food among potted plants. One man in a white shirt smiles at the camera.",
     ),
     cartagena(
         128, "Group of friends #22", "found portraits of groups of friends in Mexico",
-        "A small group of friends has climbed onto a boulder above a waterfall, the water blurred white as it pours past the rock. The figures sit and stand among trees near the top of the frame, tiny against the stone. The print has a cool blue-green tone, and the date 1-14-37 is written in ink along its upper margin. Cartagena found the photograph in Mexico City and added it to his archive of twentieth-century photographs.",
+        "A small group of friends has climbed onto a boulder above a waterfall, the water blurred white as it pours past the rock. The figures sit and stand among trees near the top of the frame, tiny against the stone. The print has a cool blue-green tone, and the date 1-14-37 is written in ink along its upper margin. The inscription is the only date the photograph carries.",
         "Blue-toned photograph of a small group of people sitting and standing on top of a large rock beside a waterfall, surrounded by trees. A handwritten date, 1-14-37, is inked on the top margin.",
         date={"display": "1937 (inscribed 1-14-37)", "status": "approximate", "earliest": "1937-01-01", "latest": "1937-12-31", "basis": "The print is inscribed 1-14-37 in ink on its upper margin; the inscription is read from the retained original."},
     ),
     cartagena(
         129, "Portraits of Men #34", "found portraits of men in Mexico",
-        "A young man with short dark hair looks directly at the camera in an oval head-and-shoulders portrait. He wears a dark jacket, a striped shirt and a patterned tie. The print is cut to the oval, and the fine, regular texture of its paper shows across his face. A few dark spots mark the forehead and the top of the oval. Cartagena found the portrait in Mexico City; it belongs to his series of found portraits of men.",
+        "A young man with short dark hair looks directly at the camera in an oval head-and-shoulders portrait. He wears a dark jacket, a striped shirt and a patterned tie. The print is cut to the oval, and the fine, regular texture of its paper shows across his face. A few dark spots mark the forehead and the top of the oval. It belongs to Cartagena's series of found portraits of men in Mexico.",
         "Oval black-and-white portrait of a young man with short dark hair, a dark jacket, striped shirt and patterned tie, looking straight at the camera. The paper has a fine dotted texture.",
     ),
     cartagena(
@@ -210,22 +211,22 @@ WORKS = [
     ),
     cartagena(
         131, "Landscapes #5", "found photos of landscapes in Mexico",
-        "Steep cliffs close a mountain valley under a clouded sky, the slopes below dark with scrub. The foreground is out of focus. The print is small, and its edges are torn away at the corners. Cartagena found it in Mexico City. Among the portraits and group pictures of his archive, the landscapes record places someone travelled to and photographed; he describes them as found photographs of landscapes in Mexico.",
-        "Black-and-white photograph of a mountain valley with steep rocky cliffs under a cloudy sky, printed small on paper with torn, ragged corners.",
+        "Steep cliffs close a mountain valley under a clouded sky, the slopes below dark with scrub. Cloud fills the upper third of the frame. The foreground is out of focus, and the print's edges are torn away at the corners. Cartagena files it among his found photographs of landscapes in Mexico. Of the twenty-five Cartagena photographs in the Collection, it is the only one without people.",
+        "Black-and-white photograph of a mountain valley with steep rocky cliffs under a cloudy sky, on paper with torn, ragged corners.",
     ),
     cartagena(
         132, "Religion #3", "found photos depicting religious rituals from Mexico",
-        "A girl in a white dress and veil, with flowers in her hair, kneels at a prie-dieu, hands joined in prayer, beside a long candle tied with a ribbon. The painted backdrop shows Christ holding a chalice and offering her the host, so that the studio stages her First Communion as a meeting with him. Water stains mark the backdrop at right. Cartagena gathers photographs of religious rituals in Mexico under the title Religion.",
+        "A girl in a white dress and veil, with flowers in her hair, kneels at a prie-dieu, hands joined in prayer, beside a long candle tied with a ribbon. The painted backdrop shows Christ holding a chalice and offering her the host, so that the studio stages her First Communion as a meeting with him. A water stain on the print leaves a brown ring at right. Cartagena gathers photographs of religious rituals in Mexico under the title Religion.",
         "Sepia studio photograph of a girl in a white dress, veil and flower crown kneeling at a prayer stool with her hands joined. A painted backdrop behind her shows Christ holding a chalice and offering her the communion wafer.",
     ),
     cartagena(
         133, "Portraits of Women #23", "found portraits of 20th century women in Mexico",
-        "A young woman with long dark curls parted at the centre looks out with a steady, unsmiling gaze. Light falls evenly across her face; a high-necked blouse with small embroidered dots rises to her chin. A small tear breaks the right edge of the print. Cartagena found the portrait in a Mexico City market and placed it among his found portraits of twentieth-century women.",
+        "A young woman with long dark curls parted at the centre looks out with a steady, unsmiling gaze. Light falls evenly across her face; a high-necked blouse with small embroidered dots rises to her chin. A small tear breaks the right edge of the print. Her dark hair falls past her shoulders and fills both edges of the frame. Cartagena placed the portrait among his found portraits of twentieth-century women.",
         "Black-and-white portrait of a young woman with long dark curly hair parted in the middle and a high-necked dotted blouse, looking straight at the camera. A small tear marks the right edge.",
     ),
     cartagena(
         134, "Portraits of Women #44", "found portraits of 20th century women in Mexico",
-        "A woman with elaborately pinned curls, pearl earrings and a thick knotted necklace looks straight out from a studio portrait. Her striped blouse is cut in bold diagonals. Damage has spread across the right half of the print: the emulsion has flaked and stained into patches of rust and white from the shoulder to the top edge. Cartagena keeps such damage in his digitizations, and here it splits the sitter's image down the middle.",
+        "A woman with elaborately pinned curls, pearl earrings and a thick knotted necklace looks straight out from a studio portrait. Her striped blouse is cut in bold diagonals. Damage has spread along the right side of the print: the emulsion has flaked and stained into patches of rust and white from the shoulder to the top edge. The flaking stops at the edge of her face, which stays clear.",
         "Black-and-white portrait of a woman with pinned-up curls, pearl earrings, a knotted necklace and a striped blouse. The right side of the print is badly damaged, with flaking, rust-coloured stains and white losses.",
     ),
     cartagena(
@@ -250,6 +251,7 @@ WORKS = [
         "sources": [
             ("Photoworks, Centralia 2010–2020", "https://photoworks.org.uk/loc/centralia-2010-2020"),
             ("Dewi Lewis Publishing, Centralia", "https://www.dewilewis.com/products/centralia"),
+            ("Poulomi Basu, About", "https://www.poulomibasu.com/about"),
             ("Centralia by Poulomi Basu on Verse", "https://verse.works/series/centralia-by-poulomi-basu"),
         ],
         "documentation": "green",
@@ -280,10 +282,10 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "Late sun throws leaf shadows across a pair of carved wooden doors. A notice behind the glass gives the hours of a civil court and its small claims sitting. In the left panel a carved figure swings a pick; at the centre, behind the glass, two hands grip the brass bars of the door from inside. The hands are all that is shown of the person. Michelle Viljoen photographs people through windows and glass doors, and From The Other Side gathers five years of such pictures from Cape Town, New York City, London and Japan."
+            "Late sun throws leaf shadows across a pair of carved wooden doors. A notice behind the glass gives the hours of a civil court and its small claims sitting. In the left panel a carved bearded figure hauls on a rope; at the centre, behind the glass, two hands grip the brass bars of the door from inside. Of the person inside, only the hands and dark sleeves show. Michelle Viljoen photographs people through windows and glass doors, and From The Other Side gathers five years of such pictures from Cape Town, New York City, London and Japan."
         ),
         "alt": (
-            "Colour photograph of red-brown carved wooden doors with glass panels in dappled sunlight. A court notice is taped inside the glass, a carved figure with a pick decorates the left panel, and two hands hold the brass door bars from inside."
+            "Colour photograph of red-brown carved wooden doors with glass panels in dappled sunlight. A court notice is taped inside the glass, a carved figure hauling a rope decorates the left panel, and two hands hold the brass door bars from inside."
         ),
         "sources": [],
         "documentation": "amber",
@@ -333,7 +335,7 @@ WORKS = [
         "date": {"display": "2019", "status": "established", "earliest": "2019-01-01", "latest": "2019-12-31", "basis": "The token metadata dates the Serce Matki body of work to 2019."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A photo-lab envelope lies on a brown carpet. Tucked into it is a wedding card printed MŁODEJ PARZE, to the young couple, showing a bride and groom about to kiss; laid over the couple is an instant photograph of a woman posing in a polka-dot swimsuit beside a potted palm. Pawlak built Serce Matki from her mother's archive of letters, photographs and documents from Poland, looking for her mother's life outside motherhood. Here a wedding card and a snapshot of a young woman at ease share one envelope."
+            "A photo-lab envelope lies on a brown carpet. Tucked into it is a wedding card printed MŁODEJ PARZE, to the young couple, showing a bride and groom about to kiss; laid over the couple is an instant photograph of a woman posing in a polka-dot swimsuit beside a potted palm. Claudia Pawlak built Serce Matki from her mother's archive of letters, photographs and documents from Poland, looking for her mother's life outside motherhood. Here a wedding card and a snapshot of a woman at ease share one envelope."
         ),
         "alt": (
             "Square colour photograph, from above, of a white photo envelope on brown carpet holding a wedding card of a bride and groom with the words Młodej Parze, and an instant photo of a woman in a polka-dot swimsuit laid on top."
@@ -351,7 +353,7 @@ WORKS = [
         "date": {"display": "2019", "status": "established", "earliest": "2019-01-01", "latest": "2019-12-31", "basis": "The token metadata dates the Serce Matki body of work to 2019."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A woman sits against a stone wall in low sun, eyes closed, in a metallic rose-gold jacket and a flowered scarf. The shadow of a hand falls across her forehead and eyes. Dry grass fills the slope behind her. Serce Matki includes portraits of Claudia Pawlak, her mother and her sister, made in 2019, and follows a mother and a daughter as they move from dependence to separate lives. The hand's shadow rests on the sitter's face without touching it."
+            "A woman sits against a stone wall in low sun, eyes closed, in a metallic rose-gold jacket and a flowered scarf. The shadow of a hand falls across her forehead and eyes. Dry grass fills the slope behind her. Serce Matki includes portraits of Claudia Pawlak, her mother and her sister, made in 2019, and follows a mother and a daughter as they move from dependence to separate lives. The shadow's fingers lie across her brow and closed eyes."
         ),
         "alt": (
             "Square colour photograph of a woman with shoulder-length brown hair sitting against a stone wall in sunlight, eyes closed, wearing a shiny rose-gold jacket and a floral scarf. The shadow of a hand falls across her eyes. Dry grass is behind her."
@@ -387,7 +389,7 @@ WORKS = [
         "date": {"display": "2008", "status": "established", "earliest": "2008-01-01", "latest": "2008-12-31", "basis": "The token metadata records the photograph as made at Carleton College Gould Library in 2008."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "Four volumes of EBONY stand side by side, their black cloth spines lettered in white at slightly different heights, a record of separate bindings. Mickey Smith made the photograph in 2008 at Carleton College's Gould Library in Northfield, Minnesota. She photographs the stacks as the last reader left them, with no added light, and treats the spines of withdrawn periodicals as markers of their moment. EBONY, published since 1945, appears here as a run of bound years. EBONY #2 is the second image of the EBONY triptych in her Library of Obsolescence."
+            "Four volumes of EBONY stand side by side, their black cloth spines lettered in white at slightly different heights. Mickey Smith made the photograph in 2008 at Carleton College's Gould Library in Northfield, Minnesota. She photographs the stacks as the last reader left them, with no added light, and treats the spines of withdrawn periodicals as markers of their moment. EBONY, published since 1945, appears here as a run of bound years. EBONY #2 is the second image of the EBONY triptych in her Library of Obsolescence."
         ),
         "alt": (
             "Colour photograph of four black cloth book spines in a row, each lettered EBONY in white at a slightly different height, against a black background."
@@ -405,7 +407,7 @@ WORKS = [
         "date": {"display": "2008", "status": "established", "earliest": "2008-01-01", "latest": "2008-12-31", "basis": "The token metadata records the photograph as made at Carleton College Gould Library in 2008."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "Two spines fill the frame. The left one carries EBONY high and large; the right, darker and taller, carries it lower and smaller, its cloth worn along the top. The two lettering styles sit side by side on one shelf. Smith photographed the volumes in 2008 at the Gould Library of Carleton College in Minnesota. EBONY #3 completes her EBONY triptych in Library of Obsolescence, the NFT collection she released in October 2021."
+            "Two spines fill the frame. The left one carries EBONY high and large; the right, darker and taller, carries it lower and smaller, its cloth worn along the top. The two lettering styles sit side by side on one shelf. Mickey Smith photographed the volumes in 2008 at the Gould Library of Carleton College in Minnesota. EBONY #3 completes her EBONY triptych in Library of Obsolescence, her NFT collection of 2021."
         ),
         "alt": (
             "Colour photograph of two black cloth book spines against black. The left spine has EBONY lettered large and high; the right spine, worn at the top, has EBONY lettered smaller and lower."
@@ -441,7 +443,7 @@ WORKS = [
         "date": {"display": "2008", "status": "established", "earliest": "2008-01-01", "latest": "2008-12-31", "basis": "The token metadata records the photograph as made at the Miller Nichols Library, Kansas City, in 2008."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "Three maroon spines stand close together. Two carry LOOK in gold, one in white, and the cloth at their heads has buckled and frayed with use. Smith made the photograph in 2008 at the Miller Nichols Library in Kansas City, Missouri, without touching the books or adding light. LOOK ran from 1937 to 1971, and its bound volumes now leave library shelves as collections are thinned. The image is the second of the LOOK triptych in Library of Obsolescence, Smith's first NFT collection, released in October 2021."
+            "Three maroon spines stand close together. Two carry LOOK in gold, one in white, and the cloth at their heads has buckled and frayed with use. Mickey Smith made the photograph in 2008 at the Miller Nichols Library in Kansas City, Missouri, without touching the books or adding light. LOOK ran from 1937 to 1971, and its bound volumes now leave library shelves as collections are thinned. The image is the second of the LOOK triptych in Library of Obsolescence, her first NFT collection, from 2021."
         ),
         "alt": (
             "Colour photograph of three worn maroon cloth book spines against black, two lettered LOOK in gold and one lettered LOOK in white."
@@ -459,7 +461,7 @@ WORKS = [
         "date": {"display": "2008", "status": "established", "earliest": "2008-01-01", "latest": "2008-12-31", "basis": "The token metadata records the photograph as made at the Miller Nichols Library, Kansas City, in 2008."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "Four maroon volumes of LOOK, lettered in white at nearly the same height, line up beside a lighter brown spine at left that shows only the last letters of the title. The cloth is worn at the edges and dented at the tops. Mickey Smith photographed the row in 2008 at the Miller Nichols Library in Kansas City, Missouri. With LOOK #1 and LOOK #2 it completes a triptych. Smith released each image as a separate token so that the set would travel apart on the blockchain, as the volumes themselves do when libraries let them go."
+            "Four maroon volumes of LOOK, lettered in white at nearly the same height, line up beside a lighter brown spine at left that shows only the last letters of the title. The cloth is worn at the edges and dented at the tops. Mickey Smith photographed the row in 2008 at the Miller Nichols Library in Kansas City, Missouri. With LOOK #1 and LOOK #2 it completes a triptych. Smith meant the three images to be dispersed and brought together again, as bound volumes are when libraries let them go."
         ),
         "alt": (
             "Colour photograph of four maroon cloth book spines lettered LOOK in white and a lighter brown spine at the left, against a black background."
@@ -475,7 +477,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A shirtless young man with his hair in a bun leans into a young woman in a narrow kitchen and kisses her; she closes her eyes and holds a hand to her hair. A louvred window, a wall painted bright blue and a counter crowded with bottles and jugs surround them; another guest's bare shoulder and red hair fill the right edge. Brown titled the photograph 35 and captioned it with one word, Party. Michael Christopher Brown works close to his subjects, and here the camera stands among the guests at arm's length from the couple."
+            "A shirtless young man with his hair in a bun leans into a young woman in a narrow kitchen and kisses her; she closes her eyes and holds a hand to her hair. A louvred window and a wall painted bright blue frame them, and the counter behind is crowded with bottles and jugs. Michael Christopher Brown titled the photograph 35 and captioned it with one word, Party. Another guest's bare shoulder and red hair at the right edge put the camera inside the party."
         ),
         "alt": (
             "Colour photograph of a shirtless young man with his hair in a bun kissing a woman in a small kitchen with a louvred window, a bright blue wall and a counter full of bottles. Another person's shoulder and red hair are at the right edge."
@@ -491,7 +493,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "Night has turned sea and sky the same deep blue. On the horizon a tall sailing ship glows with deck lights, its reflection a faint streak on the water. Most of the frame is empty, and the ship is the only fixed point in it. Michael Christopher Brown titled the photograph 12 and captioned it with the place: the Straits of Florida, the stretch of sea between Florida and Cuba. It belongs with two other numbered photographs by Brown in the Collection, 35 and 19."
+            "Night has turned sea and sky the same deep blue. On the horizon a tall sailing ship glows with deck lights, its reflection a faint streak on the water. Most of the frame is empty, and the ship is the only fixed point in it. Michael Christopher Brown titled the photograph 12 and captioned it with the place: the Straits of Florida, the stretch of sea between Florida and Cuba. The ship's lights are the only warm colour in the frame."
         ),
         "alt": (
             "Colour photograph of a dark blue night sea and sky with a small brightly lit sailing ship with several masts on the horizon, its lights reflected faintly in the water."
@@ -541,7 +543,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Digital photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A two-storey wooden house painted lime green stands between weathered neighbours, its balcony arches and posts picked out in orange-red. Laundry hangs in the upper rooms and satellite dishes sit on the roof. Below, a silver car is parked behind a railing of crossed bars. Luiz Braga, born in Belém in 1956 and trained as an architect, is known for the vivid colour of his photographs of Amazonian ports and town edges. In Amazon Facades he photographs vernacular houses straight on, as designs."
+            "A two-storey wooden house painted lime green stands between weathered neighbours, its balcony arches and posts picked out in orange-red. Laundry hangs in the upper rooms and satellite dishes sit on the roof. Below, a silver car is parked behind a railing of crossed bars. Luiz Braga, born in Belém in 1956 and trained as an architect, is known for the vivid colour of his photographs of Amazonian ports and town edges. He photographs this house straight on from the street, so its painted front fills the centre of the frame."
         ),
         "alt": (
             "Colour photograph of a two-storey wooden house painted lime green with orange-red trim and arched balcony openings, between older weathered wooden houses. Satellite dishes are on the roof and a silver car is parked underneath behind a patterned railing."
@@ -558,7 +560,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Digital photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A small wooden porch is painted terracotta, with two green doors outlined in white and red and a balustrade of cut white boards tipped in orange. A scalloped tile eave runs across the top, and wooden benches face each other on the boards of the porch. Above the roof, two satellite dishes tilt to the sky. Luiz Braga, a photographer from Belém, is known for the equatorial light and saturated colour of his pictures of the Amazon. Here the colour belongs to the house, chosen by the people who built and painted it."
+            "A small wooden porch is painted terracotta, with two green doors outlined in white and red and a balustrade of cut white boards tipped in orange. A scalloped tile eave runs across the top, and wooden benches face each other on the boards of the porch. Above the roof, two satellite dishes tilt to the sky. Luiz Braga, a photographer from Belém, is known for the equatorial light and saturated colour of his pictures of the Amazon. Even daylight falls on the terracotta walls and green doors of the porch."
         ),
         "alt": (
             "Colour photograph of a small wooden porch painted terracotta with green panelled doors, a white and orange cut-board balustrade, a scalloped tiled eave and wooden benches on either side. Satellite dishes rise above the roof."
@@ -597,7 +599,7 @@ WORKS = [
             "A small white obelisk numbered 13 stands on a mown lawn in front of a rounded shrub, a saltire emblem carved below the number. It is one of twenty-five concrete markers that the Jefferson County Camp of the United Confederate Veterans placed in 1910 at the sites of Civil War skirmishes and battles; this one stands in Summit Point, West Virginia. Graves photographs it head on, in black and white, small at the centre of a quiet frame. In Southern Horror he records Confederate memorials across the South, most of them still in place."
         ),
         "alt": (
-            "Black-and-white photograph of a small white stone obelisk marked 13 with a carved X-shaped emblem, standing on a lawn in front of a large rounded bush with trees behind."
+            "Black-and-white photograph of a small white concrete obelisk marked 13 with a carved X-shaped emblem, standing on a lawn in front of a large rounded bush with trees behind."
         ),
         "sources": [GRAVES_FSTOP],
         "documentation": "green",
@@ -646,7 +648,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph of a constructed paper sculpture; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A face made of paper fragments looks straight out against a red ground. The two eyes come from different photographs, one blue under orange shadow, one green with heavy lashes; the nose, lips and ear come from others again, set into planes of yellow and green. Blue-grey strands of printed hair frame the head. Gordon builds these heads as sculptures from images found through online searches and photographs them in the studio. The seams and torn edges stay visible, and the portrait shows how it was made."
+            "A face made of paper fragments looks straight out against a red ground. The two eyes come from different photographs, one blue under orange shadow, one green with heavy lashes; the nose, lips and ear come from others again, set into planes of yellow and green. Blue-grey strands of printed hair frame the head. Daniel Gordon builds these heads as sculptures from images found through online searches and photographs them in the studio. The seams and torn edges stay visible, and the portrait shows how it was made."
         ),
         "alt": (
             "Colour photograph of a frontal face built from torn paper photographs against a red background: two mismatched eyes, a separate nose, pink lips and an ear, set in yellow and green fragments and framed by blue-grey hair."
