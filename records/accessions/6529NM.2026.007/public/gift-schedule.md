@@ -1,8 +1,8 @@
 # Gift schedule: The Assembly Collection
 
-The gift is the 160 tokens listed in the fifth part of Museum Wave proposal 1623969, one unit of each, in the order the proposal gives them. Each object number follows that order: schedule item 1 is `6529NM.2026.007.001`, item 160 is `6529NM.2026.007.160`. Titles appear as the proposal printed them; the object records set the catalogue title for each work.
+The gift is the 160 tokens listed in the fifth part of Museum Wave proposal 1623969, one unit of each, in the order the proposal gives them. Each work's number follows that order, from `6529NM.2026.007.001` to `6529NM.2026.007.160`, and its title is given as the proposal printed it.
 
-Every token reached the Museum address `0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c` (networkmuseum.6529.eth) from the donor address `0x6DAA633C23615a29471dEaFae351727867E7dAD1` on 29 November 2026, between blocks `26,519,876` and `26,520,524`, in 48 transactions. Each row gives the transaction and the log that delivered the token. At finalized block `26,521,091`, hash `0xe2cb37443f0dd688941f607fb19cd622d547010bc176e428ae83b303df5dd7b7`, the Museum held all 160: `ownerOf` returned the Museum address for each of the 106 ERC-721 tokens, and the Museum's `balanceOf` was 1 and the donor's 0 for each of the 54 ERC-1155 tokens.
+Every token came from the donor's address `0x6DAA633C23615a29471dEaFae351727867E7dAD1` to the Museum's address `0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c` (networkmuseum.6529.eth) on 29 November 2026, in 48 transactions between Ethereum blocks `26,519,876` and `26,520,524`. Each row names the transaction and the log entry that delivered the work. At block `26,521,091` the Museum held all 160: it owned each of the 106 ERC-721 tokens and held one unit of each of the 54 ERC-1155 tokens.
 
 | Object | Title in the proposal | Token | Delivery transaction | Block | Log |
 |---|---|---|---|---|---|
@@ -167,4 +167,4 @@ Every token reached the Museum address `0xbECfa2bA5a782D11E1a0e821E8F2e30b668417
 | `6529NM.2026.007.159` | Portrait Studio #1 | `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521` | `0x4802412bb4891a28fbc0185875beda765ad7e1624a0ea0f9f4723f243fccaebc` | 26,520,475 | 1013 |
 | `6529NM.2026.007.160` | North Korea by Stephan Gladieu - Reveal Token | `eip155:1/erc1155:0x65946acd2c19e9d392e53144a9ab9cf68efcc86c/26` | `0x32c34e13f2962f7498df33e73d9a166a0248e07f58c40414e6610318a49ba2a0` | 26,520,487 | 1012 |
 
-The receipts, logs and state reads are retained in `evidence/assembly-collection-custody`; its summary lists every response with its SHA-256.
+The receipts, logs and ownership reads are kept in `evidence/assembly-collection-custody`, each with its SHA-256.

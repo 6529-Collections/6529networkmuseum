@@ -1752,38 +1752,38 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/accession-certificate.md",
-      "sha256": "sha256:d14bfd6275d7985564d40682a0fec07bf88c95b2b6ff05a80f2fbb3c23ba1938",
-      "size": 1720
+      "sha256": "sha256:5a1489e344dd8b6ae5da08ca72c7cfe531c44288bc1186998fa365d1ee51b281",
+      "size": 1539
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/assembly-collection.md",
-      "sha256": "sha256:0678dd7b1ea9b82c3f2b407a734891a79e799afbbfbb7744f0bf68ee5aff63b3",
-      "size": 7250
+      "sha256": "sha256:d23ff7f59204409e271be806085d1ce8485cf1a86891fcfdee1545dfc0ce0cb4",
+      "size": 9066
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/gift-acceptance-authorization.md",
-      "sha256": "sha256:595de7b12a277d123e2ad80739346590b3072c8be4866482f9d3da892b5c69d3",
-      "size": 1299
+      "sha256": "sha256:176c25c888cccb8855ed011ba1947a29d74238cd36682c0f76121c77fbb43600",
+      "size": 1048
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/gift-and-acquisition.md",
-      "sha256": "sha256:4c9101b20410db09fd46944898877655cee9d439f0ec13d7e4cd0028f39d7752",
-      "size": 3546
+      "sha256": "sha256:1dac0d6201920e85736640e243a377d8cf6362ec4364386d773356bacff604c2",
+      "size": 3054
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/gift-schedule.md",
-      "sha256": "sha256:d93a9968ef30241e95fcb5f178f209c71e5972a7b63d5334b989692e2a72b8f6",
-      "size": 38616
+      "sha256": "sha256:2862da12250f80df13ca2af125eee17dac99382e0ff95a6bb0bc20b6c54e98dd",
+      "size": 38374
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/source-and-chronology.md",
-      "sha256": "sha256:8036ea4e87ab1ce84b89b941cc1b8468582f2b9b02b62ee388d15d14cab10085",
-      "size": 4380
+      "sha256": "sha256:47ac96f10412b7055c758852ba050379d72ead6ea54dedeb70d871e3e82f2f70",
+      "size": 3638
     },
     {
       "byte_mode": "lf-normalized",
@@ -4715,11 +4715,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x10d4e4d210710a1d0a5fbc824c02107bd41b1dc26f1c87c37eeab2cb5eb6533d"
+        "digest": "0x5abb65bf76b9b80265b5c9ef4b8982757c2a3d88b7a1e0bb97569d388831d364"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:5e5faf477d721225b08cecc15f39c08ec0642b35365db4d30c5495b26deb5f52",
-      "size": 5091464
+      "sha256": "sha256:4347d4a9bcc99f1e9e47b9c11f6b346a3e314ecda4f43767911367538e1cbdb0",
+      "size": 5091389
     },
     {
       "byte_mode": "lf-normalized",
@@ -8040,8 +8040,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/build_assembly_lot_shell.py",
-      "sha256": "sha256:47f68430e0e980d125c16a27adb936b289aa0d748989ba7b454d0094980c85eb",
-      "size": 34329
+      "sha256": "sha256:94ac9e847c4455c478b7aabeec4b925acf4e66b31ac1c1bdf5b474f3ddc81256",
+      "size": 34117
     },
     {
       "byte_mode": "lf-normalized",
@@ -8927,9 +8927,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xe945fcead1ee921d7d8b7f8e129ff0c0595be04e7dfa4eccf36fa82d1a03ea3a"
+    "digest": "0x6e560e8079326140eafefb93feca3a7281d69ec21332c66641eb19e8ef79048e"
   },
-  "manifest_sha256": "sha256:b8451753200745d8ce645a59409fd146064e0255cd1b570606956d7589559a87",
+  "manifest_sha256": "sha256:23f56720bfe6e56699125cca3524c412c4847da4a2a179b553b1466902270132",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

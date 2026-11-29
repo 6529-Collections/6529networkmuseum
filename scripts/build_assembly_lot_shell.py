@@ -650,9 +650,9 @@ def gift_schedule(custody: dict[str, Any]) -> bytes:
     lines = [
         "# Gift schedule: The Assembly Collection",
         "",
-        "The gift is the 160 tokens listed in the fifth part of Museum Wave proposal 1623969, one unit of each, in the order the proposal gives them. Each object number follows that order: schedule item 1 is `6529NM.2026.007.001`, item 160 is `6529NM.2026.007.160`. Titles appear as the proposal printed them; the object records set the catalogue title for each work.",
+        "The gift is the 160 tokens listed in the fifth part of Museum Wave proposal 1623969, one unit of each, in the order the proposal gives them. Each work's number follows that order, from `6529NM.2026.007.001` to `6529NM.2026.007.160`, and its title is given as the proposal printed it.",
         "",
-        f"Every token reached the Museum address `{MUSEUM_ADDRESS_CHECKSUM}` (networkmuseum.6529.eth) from the donor address `{DONOR_ADDRESS_CHECKSUM}` on 29 November 2026, between blocks `{custody['delivery_window']['first_block']:,}` and `{custody['delivery_window']['last_block']:,}`, in {len(custody['transactions'])} transactions. Each row gives the transaction and the log that delivered the token. At finalized block `{custody['finalized_block']['number']:,}`, hash `{custody['finalized_block']['hash']}`, the Museum held all 160: `ownerOf` returned the Museum address for each of the {custody['counts']['erc721_tokens']} ERC-721 tokens, and the Museum's `balanceOf` was 1 and the donor's 0 for each of the {custody['counts']['erc1155_tokens']} ERC-1155 tokens.",
+        f"Every token came from the donor's address `{DONOR_ADDRESS_CHECKSUM}` to the Museum's address `{MUSEUM_ADDRESS_CHECKSUM}` (networkmuseum.6529.eth) on 29 November 2026, in {len(custody['transactions'])} transactions between Ethereum blocks `{custody['delivery_window']['first_block']:,}` and `{custody['delivery_window']['last_block']:,}`. Each row names the transaction and the log entry that delivered the work. At block `{custody['finalized_block']['number']:,}` the Museum held all 160: it owned each of the {custody['counts']['erc721_tokens']} ERC-721 tokens and held one unit of each of the {custody['counts']['erc1155_tokens']} ERC-1155 tokens.",
         "",
         "| Object | Title in the proposal | Token | Delivery transaction | Block | Log |",
         "|---|---|---|---|---|---|",
@@ -663,7 +663,7 @@ def gift_schedule(custody: dict[str, Any]) -> bytes:
         )
     lines += [
         "",
-        "The receipts, logs and state reads are retained in `evidence/assembly-collection-custody`; its summary lists every response with its SHA-256.",
+        "The receipts, logs and ownership reads are kept in `evidence/assembly-collection-custody`, each with its SHA-256.",
         "",
     ]
     return "\n".join(lines).encode("utf-8")
