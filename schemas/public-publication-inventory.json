@@ -336,6 +336,7 @@
       "records/entities/6529NM-RP-0001.json",
       "records/entities/6529NM-RP-0002.json",
       "records/entities/6529NM-RP-0003.json",
+      "records/entities/6529NM-RP-0005.json",
       "records/entities/6529NM-W-0001.json",
       "records/entities/6529NM-W-0002.json",
       "records/entities/6529NM-W-0003.json",
@@ -373,6 +374,7 @@
       "records/entities/6529NM-W-0035.json",
       "records/entities/6529NM-W-0036.json",
       "records/entities/6529NM-W-0060.json",
+      "records/essays/public/the-collection-in-museum-standards.md",
       "records/institutional-practice/a-field-of-practice.md",
       "records/institutional-practice/adjacent-chain-native-practice.md",
       "records/institutional-practice/profiles/acmi.md",
@@ -826,8 +828,8 @@
   "counts": {
     "approved_public_media": 87,
     "public_assembly_control_document": 172,
-    "public_curatorial_manuscript": 177,
-    "public_entity_record": 166,
+    "public_curatorial_manuscript": 178,
+    "public_entity_record": 167,
     "public_media_source_manifest": 7,
     "public_relation_record": 287,
     "wave_observation": 1
@@ -3763,6 +3765,13 @@
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
+      "path": "records/entities/6529NM-RP-0005.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
       "path": "records/entities/6529NM-W-0001.json",
       "required_in_catalog": true
     },
@@ -4016,6 +4025,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-W-0060.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/essays/public/the-collection-in-museum-standards.md",
       "required_in_catalog": true
     },
     {
@@ -7114,8 +7130,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0x67787155df469c12c4f9be061e6531180becddc02ddb0dd9381451001d1c7d72",
-    "body_sha256": "sha256:047f1718afeba683243354a0912602235910dcbc60822c17579dd1ff92fe17fb",
+    "body_keccak256": "0xa63c6ebc1246562379894bf9f3d9ed6c11775c7836c3e82976a311208b600b0e",
+    "body_sha256": "sha256:925f2358fa951e8913294145724c8764d8c3e1257b564d48d82f130f67bea2c0",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",

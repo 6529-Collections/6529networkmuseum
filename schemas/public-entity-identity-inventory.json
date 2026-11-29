@@ -1136,6 +1136,10 @@
       {
         "source_key": "conflict-at-its-edges",
         "entity_id": "6529NM-RP-0003"
+      },
+      {
+        "source_key": "the-collection-in-museum-standards",
+        "entity_id": "6529NM-RP-0005"
       }
     ],
     "MEDIA_REFERENCE": [
@@ -2029,6 +2033,13 @@
       "preferred_label": "Amazônia",
       "public_slug": "amazonia",
       "canonical_route": "/museum/network/projects/amazonia"
+    },
+    {
+      "entity_id": "6529NM-RP-0005",
+      "entity_type": "RESEARCH_PUBLICATION",
+      "preferred_label": "The Collection in Museum Standards",
+      "public_slug": "the-collection-in-museum-standards",
+      "canonical_route": "/museum/network/research/the-collection-in-museum-standards"
     }
   ]
 }

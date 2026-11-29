@@ -246,6 +246,16 @@ SQUIGGLE_LIVE_ALT = (
     "thin coloured arcs inside it."
 )
 
+# The Collection in Museum Standards, an essay on the standards the Museum's
+# record uses. It belongs to no single work or acquisition, so it is a
+# RESEARCH_PUBLICATION of its own. RP-0004 stays reserved by the Salgado module.
+STANDARDS_ESSAY_CONSTRUCTOR_ID = "claude-code-task:museum-standards-essay-2026-11-29"
+STANDARDS_ESSAY_AT = "2026-11-29T19:18:45Z"
+STANDARDS_ESSAY_SLUG = "the-collection-in-museum-standards"
+STANDARDS_ESSAY_TITLE = "The Collection in Museum Standards"
+STANDARDS_ESSAY_PATH = f"records/essays/public/{STANDARDS_ESSAY_SLUG}.md"
+STANDARDS_ESSAY_CONSTRUCTED_RECORD_IDS = {"6529NM-RP-0005"}
+
 # Per-accession data used by source resolution and record construction. A new
 # accession adds rows here; it never adds lot literals to the resolver code.
 #
@@ -299,6 +309,7 @@ ACCESSION_CONSTRUCTION_SCOPES: tuple[tuple[str, str, frozenset[str]], ...] = (
     (VERA_CONSTRUCTOR_ID, VERA_AT, frozenset(VERA_CONSTRUCTED_RECORD_IDS)),
     (MAX_PAIN_CONSTRUCTOR_ID, MAX_PAIN_AT, frozenset(MAX_PAIN_CONSTRUCTED_RECORD_IDS)),
     (SQUIGGLE_CONSTRUCTOR_ID, SQUIGGLE_AT, frozenset(SQUIGGLE_CONSTRUCTED_RECORD_IDS)),
+    (STANDARDS_ESSAY_CONSTRUCTOR_ID, STANDARDS_ESSAY_AT, frozenset(STANDARDS_ESSAY_CONSTRUCTED_RECORD_IDS)),
 )
 MAGNUM_WORK_PUBLICATION_PATHS = {
     "6529NM-PG-2026-001.OBJ-001": f"{MAGNUM_SCHOLARSHIP_ROOT}/works/01-david-seymour-127.md",
@@ -2404,6 +2415,14 @@ def build_records(
         rights_id = casey_media_corrections[object_id]["rights_record_id"]
         add_relation(f"6529NM-REL-{relation_number:04d}", "ENTITY_HAS_MEDIA", work_id, casey_still_media_ids_by_object[object_id], {"media_context": "primary", "display_order": 1}, CASEY_MEDIA_AT, [object_id, rights_id, "6529NM.2026.001.VO-01", CASEY_MEDIA_AMENDMENT_ID], [source_evidence("Append-only Casey primary still relation", CASEY_MEDIA_AMENDMENT_ID, CASEY_MEDIA_AT)])
         relation_number += 1
+    standards_essay = fixed_id("RESEARCH_PUBLICATION", STANDARDS_ESSAY_SLUG)
+    standards_essay_subjects = [collection, "6529NM-W-0024", "6529NM-W-0001", "6529NM-ART-0017", casey_artist, magnum_org]
+    standards_essay_evidence = [evidence("Published essay", STANDARDS_ESSAY_PATH, STANDARDS_ESSAY_AT, "E")]
+    add_entity(standards_essay, "RESEARCH_PUBLICATION", STANDARDS_ESSAY_TITLE, STANDARDS_ESSAY_SLUG, f"/museum/network/research/{STANDARDS_ESSAY_SLUG}", STANDARDS_ESSAY_AT, {
+        "profile_type": "RESEARCH_PUBLICATION", "publication_kind": "collection_essay", "title": STANDARDS_ESSAY_TITLE, "publication_date": "2026-11-29", "version": "1.0.0",
+        "author_entity_ids": [institution], "subject_entity_ids": standards_essay_subjects,
+        "publication_document_uri": github_uri(STANDARDS_ESSAY_PATH), "evidence_refs": standards_essay_evidence,
+    }, standards_essay_subjects, standards_essay_evidence)
     salgado_public_entities.add_records(
         sys.modules[__name__], records, relation_indexes, used_relation_keys,
         identity_inventory,

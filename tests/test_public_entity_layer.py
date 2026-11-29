@@ -257,7 +257,7 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_exact_projection_counts_and_profile_counts(self) -> None:
         counts = Counter(payload["record_type"] for payload in self.payloads())
-        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 166, "PUBLIC_RELATION": 287, "WAVE_STATUS_OBSERVATION": 1}))
+        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 167, "PUBLIC_RELATION": 287, "WAVE_STATUS_OBSERVATION": 1}))
         entities = self.entities()
         self.assertEqual(sum(payload["entity_type"] == "ARTIST" for payload in entities.values()), 26)
         self.assertEqual(sum(payload["entity_type"] == "ORGANIZATION" for payload in entities.values()), 2)
@@ -266,7 +266,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         self.assertEqual(sum(payload["entity_type"] == "AGENT" for payload in entities.values()), 21)
         self.assertEqual(sum(payload["entity_type"] == "MEDIA_REFERENCE" for payload in entities.values()), 50)
         self.assertEqual(sum(payload["entity_type"] == "ACQUISITION_PROGRAM" for payload in entities.values()), 2)
-        self.assertEqual(sum(payload["entity_type"] == "RESEARCH_PUBLICATION" for payload in entities.values()), 3)
+        self.assertEqual(sum(payload["entity_type"] == "RESEARCH_PUBLICATION" for payload in entities.values()), 4)
         self.assertEqual(len(self.relations()), 287)
         sample = next(iter(entities.values()))
         self.assertEqual(sample["reviewer"]["reviewed_at"], TEST_REVIEWED_AT)
@@ -321,6 +321,20 @@ class PublicEntityLayerTests(unittest.TestCase):
             changed.write_text(json.dumps(value), encoding="utf8")
             with self.assertRaises(ValueError):
                 infer_existing_review_arguments(earlier, root=root)
+
+    def test_museum_standards_essay_is_its_own_publication(self) -> None:
+        publication = self.entities()["6529NM-RP-0005"]
+        self.assertEqual(publication["preferred_label"], "The Collection in Museum Standards")
+        self.assertEqual(publication["canonical_route"], "/museum/network/research/the-collection-in-museum-standards")
+        self.assertEqual(publication["constructor"]["id"], migration.STANDARDS_ESSAY_CONSTRUCTOR_ID)
+        profile = publication["profile"]
+        self.assertEqual(profile["publication_kind"], "collection_essay")
+        self.assertEqual(profile["author_entity_ids"], ["6529NM-I-0001"])
+        self.assertTrue(profile["publication_document_uri"].endswith("/" + migration.STANDARDS_ESSAY_PATH))
+        self.assertTrue((ROOT / migration.STANDARDS_ESSAY_PATH).is_file())
+        for subject in profile["subject_entity_ids"]:
+            self.assertIn(subject, self.entities())
+        self.assertNotIn("6529NM-RP-0004", self.entities())
 
     def test_keys_and_gates_research_publication_is_governed_and_explicitly_bound(self) -> None:
         entities = self.entities()
@@ -802,7 +816,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         )["payload"]
         corrections = amendment["presentation_corrections"]
 
-        self.assertEqual(len(entities), 166)
+        self.assertEqual(len(entities), 167)
         self.assertEqual(len(relations), 287)
         self.assertEqual(
             len([entity for entity in entities.values() if entity["entity_type"] == "MEDIA_REFERENCE"]),
@@ -1182,7 +1196,7 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_review_pending_candidate_state_is_not_archived_and_cannot_be_final(self) -> None:
         candidate = build_records()
         candidate_entities = [record["payload"] for record in candidate.values() if record["payload"].get("record_type") == "PUBLIC_ENTITY"]
-        self.assertEqual(len(candidate_entities), 166)
+        self.assertEqual(len(candidate_entities), 167)
         self.assertTrue(all(payload["entity_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["record_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["reviewer"] is None for payload in candidate_entities))
@@ -1297,7 +1311,7 @@ class PublicEntityLayerTests(unittest.TestCase):
             "INSTITUTION": {"6529NM-I-0001"},
             "COLLECTION": {"6529NM-C-0001"},
             "ACCESSION": {"6529NM-ACC-ENT-0001", "6529NM-ACC-ENT-0002", "6529NM-ACC-ENT-0003", "6529NM-ACC-ENT-0004", "6529NM-ACC-ENT-0005", "6529NM-ACC-ENT-0007"},
-            "RESEARCH_PUBLICATION": {"6529NM-RP-0001", "6529NM-RP-0002", "6529NM-RP-0003"},
+            "RESEARCH_PUBLICATION": {"6529NM-RP-0001", "6529NM-RP-0002", "6529NM-RP-0003", "6529NM-RP-0005"},
         }
         indexes = identity_binding_indexes(self.inventory)
         for entity_type, expected_ids in expected_static.items():
