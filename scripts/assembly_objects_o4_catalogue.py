@@ -50,17 +50,17 @@ WORKS: dict[int, dict] = {
     },
     5: {
         'creator': 'Gregory Eddi Jones',
+        'artist_line': 'Gregory Eddi Jones (born 1986)',
         'artist_id': '6529NM-ART-0182',
         'date': ('2023', '2023-01-01', '2023-12-31', 'established', "The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image."),
         'series': '49/23',
         'medium': 'Digital collage, an AI-generated image over a page from a 1949 photography magazine',
         'label': (
             'A rabbit in a black top hat and bow tie stares out from a black ground. Gregory Eddi Jones made the '
-            'animal with an AI image generator and laid it over page 7 of an August 1949 photography magazine, '
-            'where an advertisement offers colour prints from a laboratory in Albany, New York. The old type shows '
-            'through the fur. Each work in *49/23* lays an image generated in 2023 over a page from a 1949 '
-            'photography magazine. The advertisement promises faithful colour; the portrait above it shows an '
-            'animal that never stood before a lens.'
+            'animal with an AI image generator in 2023 and, for *49/23*, laid it over page 7 of an August 1949 '
+            'photography magazine, where an advertisement offers colour prints from a laboratory in Albany, New '
+            'York. The old type shows through the fur. The advertisement promises faithful colour; the portrait '
+            'above it shows an animal that never stood before a lens.'
         ),
         'alt': (
             'Digital collage: a white-and-black rabbit wearing a tall black top hat and a black bow tie, against '
@@ -75,6 +75,7 @@ WORKS: dict[int, dict] = {
     },
     6: {
         'creator': 'Gregory Eddi Jones',
+        'artist_line': 'Gregory Eddi Jones (born 1986)',
         'artist_id': '6529NM-ART-0182',
         'date': ('2023', '2023-01-01', '2023-12-31', 'established', "The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image."),
         'series': '49/23',
@@ -99,6 +100,7 @@ WORKS: dict[int, dict] = {
     },
     7: {
         'creator': 'Gregory Eddi Jones',
+        'artist_line': 'Gregory Eddi Jones (born 1986)',
         'artist_id': '6529NM-ART-0182',
         'date': ('2023', '2023-01-01', '2023-12-31', 'established', "The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image."),
         'series': '49/23',
@@ -159,8 +161,7 @@ WORKS: dict[int, dict] = {
             '*One Sun, One Shadow*, a series commissioned by the High Museum of Art in Atlanta for its exhibition '
             "*Picturing the South* and later published as a monograph. The token's description says Lavalette came "
             'to the American South through its traditional music, and the series looks for that music in the '
-            'landscape. Here the landscape is a backyard, the girl hanging upside down in front of a heap of '
-            'charred brush.'
+            'landscape. Here that landscape is a backyard.'
         ),
         'alt': (
             'Colour photograph: a girl with long brown hair hangs upside down from a rope swing with a wooden plank'
@@ -472,9 +473,9 @@ WORKS: dict[int, dict] = {
         'label': (
             'A full moon hangs at the centre of a black sky, ringed by drifting cloud. *Apiary #1* is the first '
             "picture in Robin Friend's series on Lewes, a small town in southern England known for its frenzied Guy"
-            " Fawkes Night celebrations. Friend's statement asks whose side the viewer is on, on a night that marks"
-            ' a failed plot of more than four hundred years ago and that, he writes, tests present-day ideas of '
-            'democracy and belonging. The moon sets the hour for the pictures that follow it.'
+            " Fawkes Night celebrations. Friend's statement asks whose side the viewer is on. The night marks a "
+            'failed plot of more than four hundred years ago and, he writes, tests present-day ideas of democracy '
+            'and belonging. The moon sets the hour for the pictures that follow it.'
         ),
         'alt': (
             'Black-and-white photograph of a full moon in the centre of a dark night sky, surrounded by thin, dark '
@@ -615,8 +616,7 @@ WORKS: dict[int, dict] = {
             'A young man in the green uniform of the Colombian national police plays the clarinet, his eyes lowered'
             ' behind thin wire glasses. He sits outdoors against a wall of brick and breeze block, with dark leaves'
             ' crowding in at the left and red flowers rising at the right. Alec Soth made the portrait in Bogotá in'
-            ' 2003 for *Dog Days, Bogotá*. Soth shows the policeman playing, his eyes lowered, between the dark '
-            'leaves and the red flowers.'
+            ' 2003, while he was in the city to adopt his daughter, for *Dog Days, Bogotá*.'
         ),
         'alt': (
             'Colour photograph: a young man in a dark green police uniform with a Colombian flag patch plays a '
@@ -671,7 +671,7 @@ WORKS: dict[int, dict] = {
             'the gravel in front sit a tyre and a small old television set, its screen facing the road. Ryan Struck'
             ' writes that he was driving through Pennsylvania when the tiny screen caught the edge of his vision. '
             'It is part of his *TV Series*. The television is the smallest thing in the frame, and Struck makes it '
-            'the subject all the same, its screen turned to the road.'
+            'the subject all the same.'
         ),
         'alt': (
             'Colour photograph: a single-storey white house with red shutters and a brown shingled roof behind raw '
@@ -874,8 +874,8 @@ WORKS: dict[int, dict] = {
         'label': (
             "A woman's head rises from a plain of dark grey sand, eyes closed, red hair spread around her face; the"
             ' rest of her body is buried. The sand fills the frame to the top edge, with no horizon and no sky. Ben'
-            ' Zank made the photograph in New Zealand on 21 November 2015; the sitter is Elena. The staging is '
-            'simple, sand and a single figure, and the sand closes over everything but her head.'
+            ' Zank made the photograph in New Zealand on 21 November 2015; the sitter is Elena. Zank stages the '
+            'picture with nothing but sand and a single figure.'
         ),
         'alt': (
             "Colour photograph: a woman's head with long red hair emerges from dark grey sand, her eyes closed and "

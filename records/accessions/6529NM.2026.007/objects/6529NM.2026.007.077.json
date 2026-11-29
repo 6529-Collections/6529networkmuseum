@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa82108871ea593a31a69f6a6b3118e926a8ad571b4e43200c0cf94bb0b76a87d"
+      "digest": "0x03292d0a4a16f31c83b717284805e147140015230f4163eeee883f12476c6613"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -50,7 +50,7 @@
       "artist_statement": "Attribution to Alec Soth: The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
       "documented_fact": "Date: 2003. Alec Soth dates Dog Days, Bogotá to 2003; the Art Institute of Chicago dates a print from the series 2003.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "A young man in the green uniform of the Colombian national police plays the clarinet, his eyes lowered behind thin wire glasses. He sits outdoors against a wall of brick and breeze block, with dark leaves crowding in at the left and red flowers rising at the right. Alec Soth made the portrait in Bogotá in 2003 for Dog Days, Bogotá. Soth shows the policeman playing, his eyes lowered, between the dark leaves and the red flowers.",
+      "museum_interpretation": "A young man in the green uniform of the Colombian national police plays the clarinet, his eyes lowered behind thin wire glasses. He sits outdoors against a wall of brick and breeze block, with dark leaves crowding in at the left and red flowers rising at the right. Alec Soth made the portrait in Bogotá in 2003, while he was in the city to adopt his daughter, for Dog Days, Bogotá.",
       "technical_observation": "A young man in a Colombian police uniform playing a clarinet before a brick wall with plants and red flowers; square format. The JPEG file decodes in full at 2,000 × 2,000 pixels. The image digest equals the one the token metadata declares."
     },
     "condition": {
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; digital image (JPEG), 2,000 × 2,000 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.077",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:85a5d087031bd30851ec74bef58ed40321a4e319b9b81cdaa82e4318d9b4fe01",
+    "payload_sha256": "sha256:afca103d827802f1f48027b734b32a656703e1200c7b19f15e01ce686fcf649c",
     "preservation": {
       "fixity_sha256": "sha256:606e39ce0fea3a651567bac302b3e9d59e838e6342696c18c033c8b64b7667d3",
       "observed_at": "2026-11-29T14:26:00Z",
