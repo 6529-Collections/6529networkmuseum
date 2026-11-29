@@ -1,0 +1,288 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x566e56ba9a06ce8b91eaf6e83ff9646e759b25160dc4d8214ebef5ba289999be"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xf5c26cd9381aad279db3f550c3da6aafa72e42584a22ee8707043f5e32e0eff3",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-W-0150.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/works/6529NM-W-0150",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o3-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "effective_at": "2026-11-29T14:15:00.000Z",
+    "entity_id": "6529NM-W-0150",
+    "entity_status": "review_pending",
+    "entity_type": "WORK",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Object entry",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.051.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Object record",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.051.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Accession certificate",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Condition report and provenance, 29 November 2026",
+        "observed_at": "2026-11-29T14:23:32.751Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:70cf1d46f66dddb83e58b1b85360a2a53fb898c5cbf75ca39c0641affa349fbf",
+    "preferred_label": "POINT OF ENTRY #13",
+    "profile": {
+      "accession_entity_ids": [
+        "6529NM-ACC-ENT-0006"
+      ],
+      "acquisition_entity_ids": [],
+      "collection_membership": {
+        "accession_entity_ids": [
+          "6529NM-ACC-ENT-0006"
+        ],
+        "collection_entity_id": "6529NM-C-0001",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Accession certificate",
+            "observed_at": "2026-11-29T14:15:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+          }
+        ],
+        "source_record_ids": [
+          "6529NM.2026.007",
+          "6529NM-ACC-2026-007",
+          "6529NM.2026.007.051"
+        ],
+        "status": "permanent_collection"
+      },
+      "component_references": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Object record",
+              "observed_at": "2026-11-29T14:30:00.000Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.051.json"
+            }
+          ],
+          "record_id": "6529NM.2026.007.051",
+          "reference_type": "component",
+          "registry_id": null,
+          "source_record_id": "6529NM.2026.007.051",
+          "source_status": "verified",
+          "target_kind": "authoritative_record",
+          "target_type": "WORK_DESCRIPTION"
+        }
+      ],
+      "creation_date": {
+        "display": "2022",
+        "earliest": "2022-01-01",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Object record",
+            "observed_at": "2026-11-29T14:30:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.051.json"
+          }
+        ],
+        "latest": "2022-04-11",
+        "status": "established"
+      },
+      "creator_entity_ids": [
+        "6529NM-ART-0183"
+      ],
+      "current_museum_relation": {
+        "as_of": "2026-11-29T14:15:00.000Z",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Accession certificate",
+            "observed_at": "2026-11-29T14:15:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+          }
+        ],
+        "museum_entity_id": "6529NM-I-0001",
+        "relation_status": "permanent_collection"
+      },
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Object entry",
+          "observed_at": "2026-11-29T14:30:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.051.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Object record",
+          "observed_at": "2026-11-29T14:30:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.051.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+        },
+        {
+          "evidence_class": "C",
+          "label": "Condition report and provenance, 29 November 2026",
+          "observed_at": "2026-11-29T14:23:32.751Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
+        }
+      ],
+      "identity_boundary": "ERC-721 token 100088 on Ethereum, Obscura Foundry, minted 11 April 2022",
+      "lifecycle_observations": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Accession certificate",
+              "observed_at": "2026-11-29T14:15:00.000Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+            }
+          ],
+          "notes": "Given by punk6529 and accessioned on 29 November 2026.",
+          "observation_id": "6529NM-W-OBS-0150",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "source_record_ids": [
+            "6529NM-ACC-2026-007",
+            "6529NM.2026.007.051"
+          ],
+          "source_status": "accessioned",
+          "status": "accessioned"
+        }
+      ],
+      "manifestation_references": [
+        {
+          "caip19": "eip155:1/erc721:0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100088",
+          "evidence_refs": [
+            {
+              "evidence_class": "C",
+              "label": "Condition report and provenance, 29 November 2026",
+              "observed_at": "2026-11-29T14:23:32.751Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
+            }
+          ],
+          "record_id": "6529NM.2026.007.051.TOKEN",
+          "reference_type": "manifestation",
+          "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",
+          "source_record_id": "6529NM.2026.007.051",
+          "source_status": "verified",
+          "target_kind": "governed_typed_registry",
+          "target_type": "ERC721_TOKEN_MANIFESTATION"
+        }
+      ],
+      "medium": "Black-and-white digital photograph, made with flash at night; JPEG, 4,000 × 4,000 pixels; ERC-721 token on Ethereum",
+      "mint_fact": {
+        "as_of": "2026-11-29T14:23:32.751Z",
+        "evidence_refs": [
+          {
+            "evidence_class": "C",
+            "label": "Condition report and provenance, 29 November 2026",
+            "observed_at": "2026-11-29T14:23:32.751Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
+          }
+        ],
+        "notes": "Minted on 11 April 2022.",
+        "status": "verified"
+      },
+      "profile_type": "WORK",
+      "program_entity_ids": [
+        "6529NM-AP-ENT-0001"
+      ],
+      "project_or_series_entity_ids": [],
+      "title": "POINT OF ENTRY #13",
+      "work_lifecycle_status": "accessioned"
+    },
+    "public_slug": "6529NM-W-0150",
+    "record_id": "6529NM-W-0150",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ACC-ENT-0006",
+      "6529NM-AP-ENT-0001",
+      "6529NM-ART-0183",
+      "6529NM-C-0001",
+      "6529NM.2026.007",
+      "6529NM.2026.007.051",
+      "6529NM.2026.007.GAA-01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ACC-ENT-0006",
+      "6529NM-AP-ENT-0001",
+      "6529NM-ART-0183",
+      "6529NM-C-0001",
+      "6529NM.2026.007",
+      "6529NM.2026.007.051",
+      "6529NM.2026.007.GAA-01"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Object entry",
+          "observed_at": "2026-11-29T14:30:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.051.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Object record",
+          "observed_at": "2026-11-29T14:30:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.051.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+        },
+        {
+          "evidence_class": "C",
+          "label": "Condition report and provenance, 29 November 2026",
+          "observed_at": "2026-11-29T14:23:32.751Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-W-0150",
+    "visibility": "public"
+  }
+}

@@ -4592,3 +4592,17 @@ metadata documents from IPFS, the 31 mint logs and the media hashes. The batch c
 the other object batches extend. Objects `.011`, `.012` and `.017` are Amy Woodward's. Open: the artist entities from batches B01–B10 and
 independent review. Ledger:
 `notes/wip/2026-11-29-assembly-objects-o2.md`.
+
+### 2026-11-29 15:00 UTC - Assembly objects, batch O3
+
+Thirty-seven objects of lot `6529NM.2026.007` (Obscura Curated .001-.003, Gregory Crewdson: Dream House
+.045-.049, Obscura Foundry .050-.054, The Afronauts .055-.059, WHO WE ARE 200 .067-.070, Carousel Curated
+.083-.086, WHO WE ARE .087-.092, Magnum Photos 75 .098-.102) have object, technical (condition) and rights
+records and object entries with labels and alt text. `evidence/assembly-collection-objects-o3` keeps the contract
+code and EIP-1967 slots, token URIs, metadata bytes, Blockscout transfer histories and mint receipts at finalized
+block 26,521,411 (`scripts/acquire_assembly_objects_o3_evidence.py`); all 37 metadata documents match the harvest
+and all 25 digests the metadata declares match the retained media. The four Manifold contracts have a fixed
+implementation (no upgrade function, empty EIP-1967 admin slot). `scripts/assembly_objects_o3_public_entities.py`
+adds 37 accessioned Works with their artist, accession and Collection relations, the shared accession entity
+`6529NM-ACC-ENT-0006` and an Unidentified photographer (`6529NM-ART-0157`) for .083, .084 and .086. Open: series and
+Curated Acquisition links come from the curatorial change; media from the media change; independent review.

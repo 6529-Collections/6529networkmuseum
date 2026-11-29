@@ -795,3 +795,7 @@ Ahmet Sel, .060 is Eman Ali, .109 is Yener Torun, and .011, .012 and .017 are
 Amy Woodward, recorded with batch B09. The records stay pending independent
 review. Work records and creator relations follow with the object records.
 Evidence and open items: `notes/wip/2026-11-29-assembly-artists-b10.md`.
+Object batch O3 (37 objects: Obscura, Dream House, The Afronauts, WHO WE ARE, Carousel Curated and Magnum Photos 75)
+has its object, technical and rights records, object entries and evidence package
+(`evidence/assembly-collection-objects-o3`), and 37 Works in the public graph. The three Carousel Curated slides
+with unknown photographers (.083, .084, .086) are credited to a shared Unidentified photographer, `6529NM-ART-0157`.
