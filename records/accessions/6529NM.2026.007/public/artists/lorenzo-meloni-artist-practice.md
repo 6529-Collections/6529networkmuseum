@@ -12,11 +12,11 @@ Meloni’s war photography follows events into their aftermath. *The Collapse of
 
 The book *We Don’t Say Goodbye* (GOST Books, 2022) gathers photographs made between 2013 and 2019 in Iraq, Syria, and Libya. GOST describes a sequence interrupted by objects and writing recovered from the rubble of war. *Time* named it one of the twenty best photobooks of 2022.
 
-His recent work moves away from the front line. *Revelation*, an ongoing project, turns to the infrastructure of contemporary life.
+His recent work, the ongoing project *Revelation*, moves away from the front line.
 
 ## Series and books
 
-The conflict projects of 2013 to 2019, in Kobanê, Palmyra, Sirte, and Mosul, were shown first as news stories and festival exhibitions and then reassembled in *We Don’t Say Goodbye*. Outside the book he has photographed the war in Yemen and the spillover of the Syrian war into Lebanon.
+The conflict work appeared first as news stories and festival exhibitions, before the book gathered it. Outside the book he has photographed the war in Yemen and the spillover of the Syrian war into Lebanon.
 
 ## In the Assembly Collection
 

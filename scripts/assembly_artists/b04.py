@@ -230,6 +230,10 @@ BATCH = {
             "practice_sources": [MELONI_MAGNUM],
             "add_name_variants": [label("Lorenzo Meloni", MELONI_TOKEN)],
             "add_source_record_ids": [LOT],
+            "relabel_evidence": {
+                "Proposed gift artist label": "Object label for Palmyra, Syria, 6529.io, 6 August 2026",
+                "Museum artist research profile": "Lorenzo Meloni, in Conflict at Its Edges, 6529 Network Museum, 9 August 2026",
+            },
         },
     },
 }

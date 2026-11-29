@@ -2,7 +2,7 @@
 
 *Argentine-American, born New York 1968*
 
-Alessandra Sanguinetti photographs the same people over decades, above all the cousins Guille and Belinda, and measures their lives against the places they live in. At Abu Dis she applies that measure to a political structure. In her photograph a concrete wall of tall grey slabs bends across the upper half of the frame, cutting off a hillside of pale stone houses, water tanks, and cypress trees. Below it lies a wide expanse of bare, scraped earth and broken rock. Near the centre, small against the ground, two girls in pink walk side by side, and they give the wall its scale. Sanguinetti made the picture in the West Bank in 2004, the year the International Court of Justice gave its advisory opinion on the wall.
+Alessandra Sanguinetti photographs the same people over decades, above all the cousins Guille and Belinda, and measures their lives against the places they live in. At Abu Dis she applies that measure to a political structure. In her photograph a concrete wall of tall grey slabs bends across the upper half of the frame, cutting off a hillside of pale stone houses, water tanks, and cypress trees. Below it lies a wide expanse of bare, scraped earth and broken rock. Near the centre, small against the ground, two girls in pink walk side by side, and they give the wall its scale. Sanguinetti made the picture in the West Bank in 2004.
 
 Sanguinetti was born in New York in 1968 and lived in Argentina from 1970 until 2003. She studied anthropology at the University of Buenos Aires and enrolled in the general studies programme at the International Center of Photography in New York in 1993. She joined Magnum Photos in 2007, became a full member in 2010, and lives in San Francisco.
 

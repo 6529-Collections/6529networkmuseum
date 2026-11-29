@@ -16,7 +16,7 @@ The later projects turn the question of authorship back on the photographer. In 
 
 Magnum lists six books: *Ou Menya*, *I Am About to Call It a Day*, *As It May Be*, *Sète #15*, *Agata*, and *Blinked Myself Awake*. Three of them hand their subjects a share of the work: their comments on the prints in *As It May Be*, roles in staged scenes in *Sète #15*, and in *Agata* three years of one woman’s company.
 
-The Museum’s photograph belongs to *Agata*. Depoorter met Agata at a strip club in Paris in 2017, and the two worked together for three years; Jody Quon, in Aperture’s account of the book, observed that a professional project became a friendship. Depoorter published the book herself in Ghent in 2021, through Des Palais, the publishing house she had founded with the artist Tom Callemin in 2020, and designed it with Ramon Pez. It runs in chronological order, and its Japanese binding has perforated folds that the reader tears open to reach a second account inside them. It was shortlisted for the Paris Photo–Aperture Foundation PhotoBook Awards in 2021.
+The Museum’s photograph belongs to *Agata*. Depoorter met Agata at a strip club in Paris in 2017, and the two worked together for three years; Jody Quon, in Aperture’s account of the book, observed that a professional project became a friendship. Depoorter published the book herself in Ghent in 2021, through Des Palais, the publishing house she had founded with the artist Tom Callemin in 2020, and designed it with Ramon Pez. It runs in chronological order, and its Japanese binding has perforated folds that the reader tears open to reach pages hidden inside them. It was shortlisted for the Paris Photo–Aperture Foundation PhotoBook Awards in 2021.
 
 ## In the Assembly Collection
 
