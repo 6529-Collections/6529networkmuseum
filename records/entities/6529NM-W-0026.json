@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0fdeb4d5387c5649ab7746b0c5a66de3a9a01385236ac83b9ae7e4a9640c125e"
+      "digest": "0x90436e5a3dce1996a0cc854d284a98081ba7c96c8fd87a10fadae71bc1bd4b4d"
     },
     "effectiveAt": 1786573476,
     "recordType": "PUBLIC_ENTITY",
@@ -61,7 +61,7 @@
     ],
     "observed_at": "2026-08-12T22:24:36.387Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:f8c19d725495a7a13c8d31ad776c826c3dee861c1e0f52c47578e18d37112dc2",
+    "payload_sha256": "sha256:8f56390cf275abcb10159b74f6c2a15fd8ad36a83663db3aaa861301bae5a42c",
     "preferred_label": "Demonstration, Western Wall, Jerusalem",
     "profile": {
       "accession_entity_ids": [
@@ -293,7 +293,7 @@
           "target_type": "ERC721_TOKEN_MANIFESTATION"
         }
       ],
-      "medium": "photograph",
+      "medium": "Photograph; digital image (JPEG), 5,000 × 3,292 px; ERC-721 token on Ethereum",
       "mint_fact": {
         "as_of": "2026-08-12T22:24:36.387Z",
         "evidence_refs": [

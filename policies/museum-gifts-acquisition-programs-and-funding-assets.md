@@ -1,14 +1,10 @@
 # Museum Gifts, Acquisition Programs, and Funding Assets Policy
 
-Record ID: `6529NM-POL-004`
-Governance decision: `6529NM-GOV-1282091`
-Wave serial: `1282091`
-Drop: `6387c484-c602-4a2f-8d8b-456395cf077f`
-Status observed 2026-10-18T08:28:48.748Z: `WINNER`
-Wave decision time: `2026-08-10T09:55:07.644Z`
-Proposal-content SHA-256: `sha256:ce4962072ddd0cbfacb7a071be51ae779c4cae40410851e6386e49ca405becb2`
+Every gift of art to the 6529 Network Museum, from a preapproved collection or not, needs a vote of the 6529 Network on that exact gift before the Museum accepts it. An acquisition program the Network has authorized needs no second vote on the works it selects. Unrestricted gifts of ETH, USDC or USDT on Ethereum may be accepted without a vote; restricted funding needs the Network's approval first, and donors convert any other token before giving it unless the Network approves an exception. A transfer the Museum did not ask for is not a gift. It amends the [Donation Acceptance Policy](donation-acceptance.md) only where these rules require.
 
-The following is the adopted proposal text. The heading above is its first line. Only this metadata block has been inserted; every other line is unchanged.
+Adopted on 10 August 2026 by vote in the Museum's Wave, with 21 voters.
+
+## Adopted text
 
 ## Question
 
@@ -236,3 +232,12 @@ An acquisition program poses a different question. Once TDH has authorized the p
 Funding gifts pose another question. Unrestricted ETH or approved stablecoins can support the Museum without imposing a curatorial decision. Restricted money creates an institutional commitment and therefore needs approval. Nonstandard tokens create trading, execution, compliance, and expectation risks that the Museum should avoid unless it adopts a narrow conversion mandate in advance.
 
 These distinctions keep curatorial authority with TDH while keeping ordinary treasury administration mechanical, reviewable, and limited.
+
+## Record
+
+- Policy 6529NM-POL-004; decision 6529NM-GOV-1282091
+- Museum Wave proposal 1282091, drop 6387c484-c602-4a2f-8d8b-456395cf077f
+- Decided 10 August 2026, 09:55 UTC. Status read from the 6529 API on 18 October 2026: adopted.
+- Votes in the Museum's Wave are weighted by TDH, the 6529 Network's governance measure, derived from holdings of 6529 NFTs.
+- SHA-256 of the adopted text: ce4962072ddd0cbfacb7a071be51ae779c4cae40410851e6386e49ca405becb2
+- The title and everything under "Adopted text" are the adopted text, unedited.

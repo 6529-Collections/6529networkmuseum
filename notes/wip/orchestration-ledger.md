@@ -4377,3 +4377,28 @@ number is assigned to any Keys and Gates outcome. No Rare Pepe vault or
 Terraforms parcel is in Museum custody. Public entities for the two new
 programs are not generated yet.
 
+
+### 2026-11-29 - Record texts shown on the rebuilt 6529.io Museum
+
+Applied section B of the language review of the Museum rebuild to the record
+texts release 2 shows. Corrected three untrue statements: the Keys and Gates
+acquisition text now states the 16 September 2026 payments from the
+payment amendment; the Magnum Photos study says the Museum shows the five
+photographs, under the rights map's display rule; the Casey Reas artist study
+names REAS Studio, Los Angeles, as publisher of *Process Compendium 2004-2010*
+(the book's colophon). The Keys and Gates work pages, program text and essay,
+the .002 and .003 object pages, the Casey Reas drafts, the institutional
+practice essays and the three adopted policy pages follow the review; adopted
+policy texts are unchanged and the funding policy test still checks its text
+byte for byte. Work medium strings in the public entities now name the
+material first.
+
+Open: the Themes and Variations #210 vote shows as 23 August on release 2
+because the only record of that vote there is the Wave observation of
+23 August; PR #101's `6529NM-GOV-1296797` carries the decision time
+(15 August 2026, 09:40:04 UTC). Release 2 publishes twelve documents as policies,
+of which the Network adopted two; the other two adopted policies are missing
+from it. The document kind is set by the release builder. The reviewed Keys and Gates alt text for OUT-013 reads
+"NO / WHERE / TU", against "NO / WHERE / TO" in amendment 002, and the OUT-014
+alt text says the camera looks up toward sky, where the image looks down into
+the spillway funnel.

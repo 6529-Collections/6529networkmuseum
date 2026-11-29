@@ -21,7 +21,7 @@ Changes enter the published record after evidence review, deterministic
 validation, and maintainer approval. The process keeps each revision
 attributable and gives the network a direct way to improve the Museum. Start with
 [`CONTRIBUTING.md`](CONTRIBUTING.md), or read
-[`The record outlives the interface`](docs/open-museum.md).
+[The Museum's public record](docs/open-museum.md).
 
 The stated Fall 2026 goal is to give every admitted Museum record—from governance
 decisions and policies to accessions, provenance, rights, preservation events,
@@ -29,7 +29,7 @@ and later corrections—an on-chain commitment and append-only lineage in a
 custom contract. Larger documents and media may remain on content-addressed
 storage. The website will present the collection from that durable record.
 Contract design is in progress; deployment and activation remain pending. See
-[`From public repository to on-chain Museum record`](docs/onchain-transition.md).
+[Moving the record on chain](docs/onchain-transition.md).
 
 ## Canonical areas
 

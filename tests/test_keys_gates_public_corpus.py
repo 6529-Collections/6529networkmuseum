@@ -229,11 +229,18 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
 
     def test_wave_source_link_uses_canonical_program_uuid(self) -> None:
         program_note = (REPO_ROOT / "docs/programs/keys-and-gates.md").read_text(encoding="utf-8")
+        # Since the language review of 29 November 2026 the program text links
+        # the Wave once and each work page carries its own drop link.
+        self.assertIn("https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427)", program_note)
+        work_page = (
+            REPO_ROOT / "records/programs/6529NM-AP-01/public/works/morning-glory.md"
+        ).read_text(encoding="utf-8")
         self.assertIn(
             "https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=dc75fe32-f3c2-49db-9069-d9975b5964f3",
-            program_note,
+            work_page,
         )
-        self.assertNotIn("https://6529.io/waves/4ff0223b-", program_note)
+        for text in (program_note, work_page):
+            self.assertNotIn("https://6529.io/waves/4ff0223b-", text)
 
     def test_historical_accessibility_amendment_is_append_only_and_pending(self) -> None:
         amendment = (

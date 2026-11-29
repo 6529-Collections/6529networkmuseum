@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa2721f27fc56fdf77382aed54d7d61474a830b68ce71c4ce520264ecb98f1010"
+      "digest": "0x192e9ddc1a5bf48b5b7897e92eb77b8da050be5b4570bfddc1a9c0554d12bd27"
     },
     "effectiveAt": 1786573476,
     "recordType": "PUBLIC_ENTITY",
@@ -61,7 +61,7 @@
     ],
     "observed_at": "2026-08-12T22:24:36.387Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:e3da851e2bd81afe12b355529c418f077ed246283cfac228012da271a7b9d442",
+    "payload_sha256": "sha256:0dd993c5ba1af4e2842c2681f8b15eade2527920a2eb0ca1ea6799d86ee7bf85",
     "preferred_label": "Palmyra, Syria",
     "profile": {
       "accession_entity_ids": [
@@ -293,7 +293,7 @@
           "target_type": "ERC721_TOKEN_MANIFESTATION"
         }
       ],
-      "medium": "photograph",
+      "medium": "Photograph; digital image (JPEG), 5,964 × 4,768 px; ERC-721 token on Ethereum",
       "mint_fact": {
         "as_of": "2026-08-12T22:24:36.387Z",
         "evidence_refs": [

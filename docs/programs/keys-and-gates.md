@@ -1,6 +1,4 @@
-# Keys and Gates — photographs of access, control, and exit
-
-## 6529 Network Museum Accession Program 01
+# The Keys and Gates open call
 
 Status: **Coming**
 
@@ -11,11 +9,7 @@ Fifteen payments reached the artist's own wallet; the payment for *Checkpoint*
 went to an address the Museum cannot tie to the artist. The photographs join
 the Collection when they are minted and accessioned.
 
-Program ID: `6529NM-AP-01`
-
-Program Wave: [Keys and Gates](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427)
-
-Description drop: [serial 972000](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=71c798bc-629d-46f2-8610-507a91be4f57)
+The call and the vote ran in the [Keys and Gates Wave](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427) on 6529.io.
 
 A gate can be an object, a law, a reservation, a password, a body, or a story
 about who may pass. Keys and Gates brings together sixteen selected
@@ -24,12 +18,6 @@ luminous door; a bathtub moving against traffic; a herd directed across open
 land; a former wall whose control survives in memory; a key inside a ruined
 room; a path stopped by a small sign. Together, the photographs follow access
 as it is granted, priced, watched, inherited, withheld, or quietly refused.
-
-The program sought original 1/1 photographs about access, exclusion,
-permission, surveillance, custody, autonomy, and exit. The selected works
-remain program outcomes. They are not holdings until the Museum completes the
-separate acquisition, rights, custody, technical, preservation, and accession
-records required for a collection object.
 
 ## The program
 
@@ -66,35 +54,16 @@ the next eligible work in rank order. If a program fact differs between the
 program note and the Meme Card, the program note says that the Meme Card
 controls.
 
-## What the selection means
+## The vote
 
-On the Museum’s 2026-08-01 observation, the live program Wave returned sixteen
-submissions as `WINNER`, with selection places 1 through 16 and a voting cutoff
-of `2026-07-09T12:00:00Z`. The current Museum record retains those outcomes as
-`selected_unminted`.
+Voting in the Keys and Gates Wave closed on 9 July 2026, and the 6529 Network
+placed sixteen photographs first to sixteenth. None is minted yet: the Museum
+has still to choose between a 6529Stream contract of its own and a
+subcollection on the main 6529Stream deployment.
 
-`WINNER` is selection evidence only. It does not establish a mint, purchase,
-title passage, legal rights grant, custody receipt, token identity, technical
-verification, preservation completion, display readiness, or accession.
-
-The mint route remains undecided between a dedicated 6529Stream instance and a
-subcollection on the main 6529Stream deployment. The current outcome records
-therefore do not publish a contract address, deployment transaction, token ID,
-CAIP-19 citation, or custody receipt.
-
-The order below follows the recorded selection place. It is not a statement of
-artistic value. The descriptions are editorial summaries; the [individual
-outcome records](../../records/programs/6529NM-AP-01/outcomes/) preserve each
-artist submission verbatim, together with its source media reference,
-selection evidence, rights and consent representation, source fixity, and
-unresolved acquisition fields.
-
-## Selected photographs
+## The sixteen photographs, in the order of the vote
 
 ### 01 — *Take the Key!* — GulYildiz
-
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-001.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=c3283930-101e-4e3a-b921-57d81649ca81)
 
 A solitary figure stands before a light-filled, patterned door in a dark stone
 interior. The image places an old architecture of restricted knowledge beside
@@ -105,9 +74,6 @@ removes the excuse of the gatekeeper.
 
 ### 02 — *the Artist in the Open Sea* — HugoFaz
 
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-002.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=35efbf4c-2633-4b14-aa6a-82ea7660b6b9)
-
 A man rows a bathtub through rush-hour traffic. His small, slow vessel cuts
 across a system built for speed and shared lanes. The absurd object becomes a
 picture of an artist moving through a market that rewards volume and direction:
@@ -115,30 +81,18 @@ he is the only person in the scene visibly choosing his route.
 
 ### 03 — *Managed Freedom* — nasimghanizadeh
 
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-003.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=b47b7d58-6276-45ba-b707-ec0f623e39e2)
-
 A herd of horses moves across the open landscape of Kayseri. No fence appears,
 but riders, training, hierarchy, and collective movement shape the route. The
-empty field becomes a borderland where freedom is negotiated rather than
-given. The photograph links movement across the land to migration, refusal,
+empty field becomes a borderland where freedom is negotiated. The photograph links movement across the land to migration, refusal,
 shelter, and the quiet act of leaving.
 
 ### 04 — *No Key, Only Light* — intrepid
 
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-004.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=57c49f95-7854-4a2a-ba2c-d448bc7827fc)
-
-The artist’s submission describes the figures as “my children” and represents
-that a private release exists. In the historical 640px review copy, the figures
-appear as distant silhouettes from behind. No consent instrument is retained or
-independently verified in the Museum record. The fort’s public history supplies
-the architectural context.
+Two figures, seen from behind as silhouettes, face a doorway at the end of a
+rough stone passage at Fort Frederick in Grenada; the passage narrows toward
+white daylight. The artist identifies them as the artist’s children.
 
 ### 05 — *Residual Barrier* — ikertje
-
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-005.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=52631c54-fcce-46e7-b88c-5100de46734c)
 
 A concrete wall in Berlin no longer closes a passage, but its surface still
 holds the memory of the division it enforced. Graffiti accumulates over the
@@ -147,18 +101,12 @@ presence. The threshold has opened; the structure has not become neutral.
 
 ### 06 — *The Hostile Gate* — GIANT
 
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-006.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=73ecf8fc-9bde-492d-a624-39d0dd547587)
-
 A refrigerator door becomes a gate in the artist’s account of appetite, weight,
 and the daily management of the body. Opening it means surrendering control;
 leaving it shut prolongs the struggle. The ordinary appliance becomes a private
-cage and a threshold governed by survival rather than architecture.
+cage and a threshold governed by survival.
 
 ### 07 — *the cost of open* — priyanka
-
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-007.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=f24313f0-b335-4c16-9052-3a689f82f188)
 
 Moraine Lake remains a public landscape, but access is now mediated by
 reservations, ticketing, and scheduled shuttles after years of congestion and
@@ -168,18 +116,12 @@ and a place in the system.
 
 ### 08 — *Dichotomy.* — Rakesh
 
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-008.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=aa257b16-4309-48b6-9033-1e3d7fb9016d)
-
 An aerial line separates an ordered palm garden inside a jail from a residential
 neighbourhood beyond. One side is cultivated confinement; the other is
 unplanned movement. The photograph asks whether custody can look like order
 and freedom like a different kind of enclosure.
 
 ### 09 — *Now Is Our Time* — pandelic
-
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-009.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=a9e1af00-7ac7-4b7d-a39e-31c7a662ee28)
 
 The words “NOW IS OUR TIME” remain on a wall at Berlin’s RAW-Gelände. The
 photograph records the site during its autonomous-cultural period, before later
@@ -189,9 +131,6 @@ it possible begin to disappear.
 
 ### 10 — *Checkpoint* — Minalisa
 
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-010.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=d68542bc-f05e-4f23-ae8b-fac730cd4b7b)
-
 The submission treats the body as a checkpoint. Law, fabric, and public gaze
 decide where a woman may go and how she may be seen. The location is withheld.
 The photograph names the moment when a private boundary retreats and an
@@ -199,19 +138,10 @@ experience that has been managed by others becomes visible.
 
 ### 11 — *Sina Beizavi in Brazil* — HugoFaz
 
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-011.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=52b6f536-3ebc-4bf5-b7da-2ed775df7ad3)
-
-The submission places the sitter at Casa NUA in São Paulo, holding a small
-object in an ornate room. The submitted title supplies the public name “Sina
-Beizavi”; the public description uses “the sitter” and adds no identity or
-biographical inference. Consent and venue/rights review remain open; no
-consent instrument is retained in the Museum record.
+At Casa NUA in São Paulo, a sitter in an ornate gold chair and bright sandals
+holds a small dark booklet.
 
 ### 12 — *Rusted* — Teyhu
-
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-012.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=7d3a31f8-41bf-4fc5-8756-ed67eccdcc96)
 
 A solitary figure holding keys stands inside a ruined interior in Iran. Openings
 multiply through crumbling walls; the keys suggest entry, approval, or a way
@@ -221,9 +151,6 @@ exclude.
 
 ### 13 — *Nowhere To Esc.* — arsonic
 
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-013.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=51982d19-395a-4eaa-866c-8e89aa952cbb)
-
 An ant is enclosed inside the key marked Esc. The button promises cancel,
 leave, stop, and go back, but the trapped body cannot use it. The photograph
 brings a digital command into the physical world and makes an exit visible
@@ -231,30 +158,18 @@ while withholding its function.
 
 ### 14 — *Morning Glory* — Zoku
 
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-014.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=dc75fe32-f3c2-49db-9069-d9975b5964f3)
-
-The artist’s submission identifies San Roque Dam in Córdoba and describes an
-automatic spillway response to rising reservoir pressure, including
-flood-control and water-storage functions. Instituto Nacional del Agua material
-supports a 1944 dam phase; it does not independently establish the pictured
-component, automation, or operating conditions.
+A dark funnel fills the frame, its curved wall streaked with white lines of
+water pouring toward a black opening. The artist identifies it as the spillway
+of San Roque Dam in Córdoba, which takes the excess water when the reservoir
+rises above a set level.
 
 ### 15 — *মুক্তিযুদ্ধ - Fight for Freedom* — shamspranto
 
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-015.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=8ac2b1b8-64f9-48ef-b41b-04ee3a9ba3ab)
-
 Two women look through separate train windows. A torn poster recalls the
-Bangladesh Liberation War, while its provenance and relation to that history
-remain unresolved. The separate windows place the passengers in a shared
-vehicle with divided sightlines; the artist’s historical framing remains
-attributed to the submission.
+Bangladesh Liberation War, as the artist identifies it. The separate windows
+place the passengers in a shared vehicle with divided sightlines.
 
 ### 16 — *No Access* — Veerendra
-
-[Outcome record](../../records/programs/6529NM-AP-01/outcomes/OUT-016.json) ·
-[Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=13407a59-3b86-4a04-b68e-87e818ed3766)
 
 A handmade miniature house rests beneath an open night sky. A narrow path leads
 toward it, then stops at a simple gate and warning sign. The small scale turns
@@ -262,37 +177,20 @@ restriction into a quiet arrangement: distance, suggestion, and a sign are
 enough to make a landscape feel controlled. Focus stacking preserves the
 constructed world’s tactile depth.
 
-## Before a work can enter the collection
+## Record
 
-A selected photograph can become a Museum object only after the Museum can
-identify the work, confirm the artist’s authority and CC0/consent basis,
-document the acquisition and custody path, resolve rights and title, complete
-technical and preservation review, and create a separate accession record.
-Those steps are not complete in the current Keys and Gates record.
-
-The planned custody reference is `networkmuseum.6529.eth`; it is a reference in
-the program terms, not evidence that any selected work is held there. The
-Museum paid for fifteen of the photographs on 16 September 2026, and payment
-does not pass title. None has yet been minted, so none has a token, a custody receipt or an
-accession number.
-
-## Records and source limits
-
-- [Program record](../../records/programs/6529NM-AP-01/program.json) — rules,
-  curatorial frame, selection evidence, acquisition terms, and registrar gates.
-- [Selected-work index](../../records/programs/6529NM-AP-01/selected-works.json) —
-  sixteen outcomes retained as `selected_unminted`.
-- [Individual outcome records](../../records/programs/6529NM-AP-01/outcomes/) —
-  verbatim artist submissions, source media URLs, selection evidence, rights
-  and consent representations, fixity, and unresolved fields.
-- [Funding and payments](../../records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md)
-  — the Meme Card that funded the program and the payments of 16 September
+- Acquisition Program 6529NM-AP-01, Keys and Gates, described in Wave drop
+  [serial 972000](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=71c798bc-629d-46f2-8610-507a91be4f57).
+- The program terms name networkmuseum.6529.eth, the Museum Safe, to hold the
+  works. Payment does not pass title: none of the photographs has yet a token,
+  a custody receipt or an accession number.
+- [Program record](../../records/programs/6529NM-AP-01/program.json): rules,
+  selection and acquisition terms.
+- [The sixteen photographs](../../records/programs/6529NM-AP-01/selected-works.json)
+  and their [submissions](../../records/programs/6529NM-AP-01/outcomes/), as
+  the artists sent them, with each photograph's Wave drop.
+- [Funding and payments](../../records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md):
+  the Meme Card that funded the program and the payments of 16 September
   2026, with the [transactions](../../evidence/keys-and-gates-artist-payments/summary.json).
-- [Research evidence inventory](../../notes/research/keys-and-gates-evidence.md)
-  — source observations, Wave configuration, direct-drop evidence, and status
-  boundaries.
-
-The outcome records preserve each submitted media URL and MIME type. The
-current Museum record does not claim that the image bytes are archived in this
-repository. A source URL is not a Museum preservation copy, and a live source
-page is not evidence of minting, custody, or accession.
+- [Research evidence](../../notes/research/keys-and-gates-evidence.md): the
+  Wave's configuration and the drops as read.

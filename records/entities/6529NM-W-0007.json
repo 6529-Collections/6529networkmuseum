@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc5c9bceae066863b7d557c2c19b04b1f365e0e8583a4d6838bab9ad792ff30e5"
+      "digest": "0xe47f644fc2c2a4aa499ac2eb288e6b70599632e28448a301f15fbf9afd6e50ba"
     },
     "effectiveAt": 1785652200,
     "recordType": "PUBLIC_ENTITY",
@@ -50,7 +50,7 @@
     ],
     "observed_at": "2026-08-02T06:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:0fa85b2c3405bcc16c1787c146a646464b83207a2cf0ec69e3e2e7bc8b57e823",
+    "payload_sha256": "sha256:f79081b199181479cab64a96ea3842d380a7725c2851ad44823e3e6661535c7c",
     "preferred_label": "Ex Nihilo (Cosmos) #248",
     "profile": {
       "accession_entity_ids": [
@@ -198,7 +198,7 @@
           "target_type": "VISUAL_OBSERVATION"
         }
       ],
-      "medium": "On-chain generative software associated with an ERC-721 token on Ethereum; Art Blocks records a token hash. Determinism of live behavior has not yet been independently verified.",
+      "medium": "Generative program (p5.js), stored on Ethereum and drawn live in a browser; ERC-721 token",
       "mint_fact": {
         "as_of": "2026-08-02T06:30:00Z",
         "evidence_refs": [

@@ -8,7 +8,7 @@ On 1 August 2026, punk6529 gave the 6529 Network Museum seven works by Casey Rea
 
 On 1 August 2026, at 13:25 UTC, seven Art Blocks works by Casey Reas arrived in a single transaction at networkmuseum.6529.eth, the Museum's address. Three came from *CENTURY* and one each from *Pre-Process*, *Phototaxis*, *923 EMPTY ROOMS*, and *Ex Nihilo (Cosmos)*.[^1]
 
-The transfer established delivery, not accession. Wallet custody can result from a gift, loan, mistaken transfer, airdrop, or operational movement. The Museum separately documented donor authority, title, rights, provenance, technical condition, and the basis for acceptance. It formally accepted punk6529's full gift effective at 22:55 UTC on 1 August and accessioned the seven works into the permanent collection on 2 August 2026.[^2]
+The transfer established delivery. Wallet custody can result from a gift, loan, mistaken transfer, airdrop, or operational movement. The Museum separately documented donor authority, title, rights, provenance, technical condition, and the basis for acceptance. It formally accepted punk6529's full gift effective at 22:55 UTC on 1 August and accessioned the seven works into the permanent collection on 2 August 2026.[^2]
 
 The public credit is “Gift of punk6529.” The donor transferred the seven tokens and the donor's full transferable interest in them without consideration and retained no ownership interest. The gift did not transfer Casey Reas's copyright. Token title and intellectual-property rights remain separate facts.[^3]
 
@@ -60,7 +60,7 @@ Preserving these distinctions gives interpretation a firmer ground.
 
 The transfer changed the works' institutional life. Once privately held, they became part of a permanent collection maintained for public benefit. Accession created a continuing obligation to document, preserve, interpret, and exhibit them.
 
-The Museum must maintain exact identity, title history, custody evidence, rights information, and technical records. It must preserve the difference among token, code, live generator, official static output, and Museum-created documentation. It must exhibit the works at a scale and duration adequate to their behavior. It must disclose when a fallback image or video is a surrogate rather than the complete live work. It must revise errors through visible amendments rather than quietly rewriting the past.
+The Museum must maintain exact identity, title history, custody evidence, rights information, and technical records. It must preserve the difference among token, code, live generator, official static output, and Museum-created documentation. It must exhibit the works at a scale and duration adequate to their behavior. It must say when a fallback image or video stands in for the live work. It must correct errors through visible amendments.
 
 This responsibility is particularly demanding because the works are executable. A durable token does not make a browser runtime durable. Source code may depend on libraries, network routes, fonts, color behavior, or hardware assumptions. A generator can remain reachable while its output changes. A still can survive while the capacity for movement and interaction disappears.
 

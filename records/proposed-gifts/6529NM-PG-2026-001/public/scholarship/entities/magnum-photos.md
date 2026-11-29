@@ -24,7 +24,7 @@ The token records carry All Rights Reserved notices for the photographers and Ma
 
 The public records reviewed to 9 August 2026 contain no statement that Magnum Photos, the curators Alejandro Cartagena and Azu Nwagbogu, or any of the five photographers endorsed the group.
 
-Published 9 August 2026. Research to 9 August 2026. [Publication record and suggested citation](../publication-record.md)
+Published 9 August 2026; revised 29 November 2026. Research to 9 August 2026. [Publication record and suggested citation](../publication-record.md)
 
 [^1]: Magnum Photos, [“Magnum Photos”](https://store.magnumphotos.com/pages/magnum-photos), Magnum Photos Store; Magnum Photos Store, [David Seymour collection profile](https://store.magnumphotos.com/collections/david-seymour).
 [^2]: Magnum Photos, [“Submissions — Join the Cooperative”](https://www.magnumphotos.com/about-magnum/submissions).

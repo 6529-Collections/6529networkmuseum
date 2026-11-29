@@ -400,7 +400,7 @@ Across twenty-five years, Reas has returned to a stubborn proposition: an image 
 
 Reas is, above all, a maker of pictures with formal intensity. His systems become specific arrangements of line, color, density, rhythm, scale, interruption, and duration. Conceptual availability alone cannot redeem an unconvincing image. The pictures must hold.
 
-That intensity invites criticism: density can harden into manner, technical histories can be mistaken for artistic arguments, and institutional innovation can be celebrated without asking whom it serves. The formal relations remain available to be seen and tested against that scrutiny.
+That intensity is open to criticism: density can harden into manner, technical histories can be mistaken for artistic arguments, and institutional innovation can be celebrated without asking whom it serves. The formal relations remain available to be seen and tested against that scrutiny.
 
 Reas's authorship resides in the chosen rule, excluded possibility, source image, code revision, parameter range, material translation, sequence, interface, edition, and display. He relinquishes local command while retaining responsibility, building structures whose events can exceed his foresight.
 

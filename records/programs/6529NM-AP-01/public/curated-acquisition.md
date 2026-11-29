@@ -33,3 +33,5 @@ HugoFaz has two photographs in the group: *the Artist in the Open Sea* and *Sina
 ## Record
 
 Curated Acquisition 6529NM-CA-2026-002, in Acquisition Program 6529NM-AP-01: sixteen photographs by fifteen artists, chosen by vote in the Keys and Gates Wave.
+
+The payments of 16 September 2026 and the checks on each payee are in [Keys and Gates: funding and payments to the artists](funding-and-artist-payment-amendment-2026-11-29.md).

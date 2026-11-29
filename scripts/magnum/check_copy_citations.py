@@ -90,7 +90,7 @@ def check_current_language(path: Path, text: str, errors: list[str]) -> None:
 
 
 PUBLICATION_FOOT = re.compile(
-    r"^Published 9 August 2026\. Research to 9 August 2026\."
+    r"^Published 9 August 2026(?:; revised \d{1,2} [A-Z][a-z]+ \d{4})?\. Research to 9 August 2026\."
     r".*\]\((?:\.\./)*publication-record\.md\)",
     re.MULTILINE,
 )
