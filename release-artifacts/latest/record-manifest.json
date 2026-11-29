@@ -56,8 +56,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:5fe959ed9179f906a38623d43ad2af6f7f8eca42f2f4018effede680c09135c0",
-      "size": 66653
+      "sha256": "sha256:3f8e5629ea9648463c326458249f322144a6e4776c1e4e5fd0f2e5e700c0d803",
+      "size": 67207
     },
     {
       "byte_mode": "lf-normalized",
@@ -82,6 +82,12 @@
       "path": "docs/casey-accession-control.md",
       "sha256": "sha256:97d166a72d654b70a88afa0429a9ebb24fbb33d1c5dc1612c11dc6036321cd13",
       "size": 7661
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "path": "docs/catalogue-model.md",
+      "sha256": "sha256:0069e64edaa490e34686a2112d0c01fc8d597c5b6b0c4ae6b4cf391522b1cf88",
+      "size": 13555
     },
     {
       "byte_mode": "lf-normalized",
@@ -222,8 +228,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/implementation-roadmap.md",
-      "sha256": "sha256:1e9e688bfc97d3ad29c153c0b5f886b5db37875b91a56346e6abafb80295bd0b",
-      "size": 43494
+      "sha256": "sha256:f97d862183c9035180ba29484b1a014b58f24aeedda5e757edc0f6ef907bf4a0",
+      "size": 44120
     },
     {
       "byte_mode": "lf-normalized",
@@ -1752,8 +1758,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/alessandra-sanguinetti-artist-practice.md",
-      "sha256": "sha256:f522dc1b1f90d21ffb8588cf05473f2a9148209c80ad674164ff32a728a43901",
-      "size": 5314
+      "sha256": "sha256:b9127b9430fbc5bb83b785c29d3b463959e3be9175cb3bac43158024bbdc2093",
+      "size": 5231
     },
     {
       "byte_mode": "lf-normalized",
@@ -1764,14 +1770,14 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/bieke-depoorter-artist-practice.md",
-      "sha256": "sha256:df0ae8b04bf73c4379a738d167aee048db71ffb50ae11f69bf3cffdcd1802c8a",
-      "size": 5410
+      "sha256": "sha256:dd74d53a780b88b5190e93f0f4f3574d2ea4f18174bb58c0e54563b9eb73e5b2",
+      "size": 5406
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/lorenzo-meloni-artist-practice.md",
-      "sha256": "sha256:35f1bac091b6a5640f57440128f02b9c3924bc965a9e57a8071316899ddb5bba",
-      "size": 4526
+      "sha256": "sha256:850c86f7c794b7328fcb5906a81658aed0fe89b41313782b1e98c43438cbbdd4",
+      "size": 4395
     },
     {
       "byte_mode": "lf-normalized",
@@ -2390,11 +2396,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x7363f3469315a80ffda5f8c48e5f27599b18565b806f4e67c7de898d7f1d04f1"
+        "digest": "0x0857c7bc1719505f6d7df4f5fdfee7cbb981202408c478d62fbee6e2b3b517d2"
       },
       "path": "records/entities/6529NM-ART-0021.json",
-      "sha256": "sha256:05691fd0cc2eaa33e510f20d3f466b85e22142c1a27d420e3e10095f680df413",
-      "size": 9165
+      "sha256": "sha256:77e9ba38796a31a97433e9dca915e24938dd03c8c58e96b1b5703fbdd50f9db8",
+      "size": 9436
     },
     {
       "byte_mode": "lf-normalized",
@@ -4822,11 +4828,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x14a43ae63bb3ef6e374726b020f00d76243654ee2e508ff78f2b0dd0972d90ee"
+        "digest": "0xa5ed703d4df70a6a773803b89b228b14ae7e73b2aaf264eb955d85e3d63040a8"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:e2db2519d2c17f919c2d54408d51c1a29ecc67917c528ccf9bad034483ec3fe5",
-      "size": 5015217
+      "sha256": "sha256:e586e14fc2603d770407993a5b54fa7919f5d6e37636f532202a5f555b0d11fd",
+      "size": 5015270
     },
     {
       "byte_mode": "lf-normalized",
@@ -8152,8 +8158,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/assembly_artists/b04.py",
-      "sha256": "sha256:fe752dc0237c9fd6132a0d0f981bd781fa1a9f5dd83b091bfbb3d7af06c37f9e",
-      "size": 14537
+      "sha256": "sha256:9d5cd9ab2ba14bb65a446a437b9d06894e62a0a2e9a3a7ae71be8d91c965863d",
+      "size": 14821
     },
     {
       "byte_mode": "lf-normalized",
@@ -9045,9 +9051,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x0903fd50f6c1e1173544f3e0fb5e53399a1c135d9b7f98e6be579bd0e9ec87ed"
+    "digest": "0x36d2a1f7fe6764b09da80e1c659b83a80601c3d718ad9b016391596d4fdf28bc"
   },
-  "manifest_sha256": "sha256:e3999da3e94b1a69084849de10f1c5e2bf5e83a3095b3f676cfba37812778cdc",
+  "manifest_sha256": "sha256:f47321e57f4dc9dee62c0fd4c6e84da89933da859d0c588693a409c64e70a59e",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5434fd5c7a72e58e8bf4a37dfb756763aea74e733a3df7bb17d3d90cd27a7fde"
+      "digest": "0x4cc0759f0f90b25f7e6d52eb482e61f93fc986ddd85dbb84104a0103c7643c8e"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,13 +33,13 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Proposed gift artist label",
+        "label": "Object label for Palmyra, Syria, 6529.io, 6 August 2026",
         "observed_at": "2026-08-06T13:19:30.726Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
       },
       {
         "evidence_class": "B",
-        "label": "Museum artist research profile",
+        "label": "Lorenzo Meloni, in Conflict at Its Edges, 6529 Network Museum, 9 August 2026",
         "observed_at": "2026-08-09T00:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/lorenzo-meloni.md"
       },
@@ -64,7 +64,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:6e078d37f8aee7d9b60eae039877eb4759b69cec93397d466e612b6bf80b9c9a",
+    "payload_sha256": "sha256:c57ac6f317d4bad0365ab7878042b17c1a691fa010af624e5cb251afc4f8d768",
     "preferred_label": "Lorenzo Meloni",
     "profile": {
       "authority": {
@@ -75,13 +75,13 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Proposed gift artist label",
+            "label": "Object label for Palmyra, Syria, 6529.io, 6 August 2026",
             "observed_at": "2026-08-06T13:19:30.726Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
           },
           {
             "evidence_class": "B",
-            "label": "Museum artist research profile",
+            "label": "Lorenzo Meloni, in Conflict at Its Edges, 6529 Network Museum, 9 August 2026",
             "observed_at": "2026-08-09T00:00:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/lorenzo-meloni.md"
           },
@@ -155,7 +155,7 @@
         "evidence_refs": [
           {
             "evidence_class": "B",
-            "label": "Museum artist research profile",
+            "label": "Lorenzo Meloni, in Conflict at Its Edges, 6529 Network Museum, 9 August 2026",
             "observed_at": "2026-08-09T00:00:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/lorenzo-meloni.md"
           },
@@ -200,13 +200,13 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Proposed gift artist label",
+          "label": "Object label for Palmyra, Syria, 6529.io, 6 August 2026",
           "observed_at": "2026-08-06T13:19:30.726Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
         },
         {
           "evidence_class": "B",
-          "label": "Museum artist research profile",
+          "label": "Lorenzo Meloni, in Conflict at Its Edges, 6529 Network Museum, 9 August 2026",
           "observed_at": "2026-08-09T00:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/lorenzo-meloni.md"
         }
