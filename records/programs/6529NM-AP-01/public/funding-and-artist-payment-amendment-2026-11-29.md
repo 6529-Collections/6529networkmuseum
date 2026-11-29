@@ -53,6 +53,6 @@ Payment does not pass title. Before a photograph enters the Collection it needs 
 | Payments B | 16 September 2026, 23:57:59 | `0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181` | 25,993,471 |
 | Payments C | 16 September 2026, 23:59:23 | `0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b` | 25,993,478 |
 
-Museum Safe `0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c`; the three payments were submitted by its owner `0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d`.
+Museum Safe `0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c`; the three payments were submitted by one of its owners, `0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d`.
 
 Record as of 29 November 2026, Ethereum block 26,521,155 (13:17:11 UTC). Record ID `6529NM-AP-01-FUNDING-PAYMENT-2026-11-29-001`, issued 29 November 2026. It amends the [program record](../program.json) of 1 August 2026; the [outcome records](../outcomes/) keep the selection. Funding card: Main Stage drop 943899, decided 6 May 2026 at 16:00 UTC; decision [`6529NM-GOV-943899`](../../../governance/6529NM-GOV-943899.json). [Transactions and wallet checks](../../../../evidence/keys-and-gates-artist-payments/summary.json).

@@ -3876,8 +3876,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md",
-      "sha256": "sha256:f6436db421fdff64cebf83c9a11e58eb5bb258fe06b1b99d5986c35a41049574",
-      "size": 6255
+      "sha256": "sha256:6d92aceedf43a125dc32ed61038daf664915dd2e77830cfdd7c44dc5835cd927",
+      "size": 6264
     },
     {
       "byte_mode": "lf-normalized",
@@ -4066,8 +4066,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-02/README.md",
-      "sha256": "sha256:726d875c5d7ac23583a194f29ff537af13c68ef55074faa9dd00a4a9081ab018",
-      "size": 6678
+      "sha256": "sha256:1760b1fc9bba29ad9c6e639d77471616bc885cf51fc46cec28c4f337ba95d678",
+      "size": 6694
     },
     {
       "byte_mode": "lf-normalized",
@@ -4083,8 +4083,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-03/README.md",
-      "sha256": "sha256:55f3921f8baf9f469154c662edea4f4e755f442d619a4d38f79123f451c7be7d",
-      "size": 3807
+      "sha256": "sha256:a4adb9e234398c07c3baf113d10a93834c06ab07c4c2dcc3929d49a4efa47e51",
+      "size": 3921
     },
     {
       "byte_mode": "lf-normalized",
@@ -4627,11 +4627,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x59c2a8ae591b696a96442f42b3c486ad32797b216bc1abaa85fdf6ad5daacc5c"
+        "digest": "0x35634d22c341bfdb0987d7dc599bc3635e1769ca21d07f91b7ce2c7d5583d47d"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:1e2d2966114001c4212844f22230a0ff168746862b473db46fbab92c4271aa0b",
-      "size": 5040215
+      "sha256": "sha256:cee132e4090b8516351fb549c717437f98ca3675faa470e0b6df5408ed1b4693",
+      "size": 5040224
     },
     {
       "byte_mode": "lf-normalized",
@@ -8815,9 +8815,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x9e5b87d034af6ff55adf2ee1c1f5463ff54a6bc23c9c243462c47121ed7555bb"
+    "digest": "0xec04e59e93aaa9c5c743f77a0a0b88bc7a902ed176cca6cc22ee557654f7551b"
   },
-  "manifest_sha256": "sha256:cbdb1b8b9d2b268575fe75c40722631b5c8308c3bf50d89ae85927d964736df4",
+  "manifest_sha256": "sha256:d87f818b81903541df8975d02d85d535208b7fa952e23745293a59328b38e00d",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

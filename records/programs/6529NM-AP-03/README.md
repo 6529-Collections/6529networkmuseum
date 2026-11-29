@@ -2,7 +2,7 @@
 
 Status: **Coming**
 
-Five parcels from Terraforms by Mathcastles, and a sixth still to be found, in two sets that collectors grouped: Binary and Meadow. Terraforms, released on Ethereum in 2021, is a generative work made entirely on chain: each parcel is an animated landscape built from characters and drawn by the contract itself. On 16 November 2026 a vote in the 6529 Network Museum Wave approved buying them with the artist proceeds of SonOfLasG's Meme Card *Character Set*. That card has not yet been chosen for minting, and no parcel has been bought or transferred.
+Five parcels from Terraforms by Mathcastles, and a sixth still to be found, in two sets that collectors grouped: Binary and Meadow. Terraforms, released on Ethereum in 2021, is a generative work made entirely on chain: each parcel is an animated landscape built from characters and drawn by the contract itself. On 16 November 2026 a vote in the 6529 Network Museum Wave approved buying them with the artist proceeds of a Meme Card by SonOfLasG, since submitted as *Character Set*. That card has not yet been chosen for minting, and no parcel has been bought or transferred.
 
 ## The decision
 
@@ -24,7 +24,7 @@ SonOfLasG's proposal gives the reason for these two sets:
 | Meadow | A biome 60 parcel, still to be found | none yet |
 | Optional, if funds allow | An Antenna-on parcel | none chosen |
 
-All five named parcels come from one seller, TerraformsOTC, who has agreed in writing to how their prices will be set, according to the proposal. On 29 November 2026 the Museum Safe held no Terraforms parcel.
+According to the proposal, TerraformsOTC has agreed in writing to how prices will be set for the three Binary parcels and for the two Meadow parcels that TerraformsOTC holds. On 29 November 2026 four of the five named parcels were at one address and Dhampir at another; the Museum Safe held no Terraforms parcel.
 
 ## Funding and terms
 
@@ -34,7 +34,7 @@ The proposal sets out how the purchase is to be paid for and carried out:
 
 The proposal puts the five named parcels at about 1.25–1.35 ETH, a planning figure; no price is fixed and no parcel is reserved. The price is to be set again once the funds arrive, from the seller's estimator, recent sales and listings. Sellers are to send the parcels directly to the Museum's receiving wallet. If the proceeds fall short, complete sets are bought first. Any surplus is to be offered to the Museum as unrestricted funding.
 
-The money is to come from SonOfLasG's Meme Card *Character Set* (Main Stage serial 1680030), a sequence of 272 characters drawn from the Terraforms animation ranges. Its text pledges the artist proceeds to this purchase if the card is minted. On 29 November 2026 it ranked first on the Main Stage, the 6529 Wave where holders vote on Meme Card submissions, and had not been chosen. Its proceeds go to SonOfLasG's own address; the Museum is not named as payee.
+The money is to come from SonOfLasG's Meme Card *Character Set* (Main Stage serial 1680030), a sequence of 272 characters drawn from the Terraforms animation ranges. Its text pledges the artist proceeds to this purchase if the card is minted. On 29 November 2026 it ranked first on the Main Stage, the 6529 Wave where holders vote on Meme Card submissions, and had not been chosen. The card names no designated payee; the Museum is not its payee.
 
 ## Record
 
