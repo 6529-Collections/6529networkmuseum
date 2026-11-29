@@ -767,7 +767,7 @@ WORKS: dict[int, dict] = {
     104: {
         "creator": "Caitlin Cronenberg",
         "artist_id": "6529NM-ART-0156",
-        "date": ("Book first published 2018", "2018-01-01", None, "approximate", "The token description dates the printed book to 2018 (Chronicle Books)."),
+        "date": ("2018 (printed book)", "2018-01-01", None, "approximate", "The token description dates the printed book to 2018 (Chronicle Books)."),
         "series": "The Endings",
         "medium": "Interactive photobook in HTML, with 635 linked image and video files",
         "edition": "431 of 500",
@@ -776,15 +776,15 @@ WORKS: dict[int, dict] = {
             "dress seated on a bed, her hands pressed to her ears, with the title in gold above her and a gold seal "
             "numbered 431/500. A click turns each page. Caitlin Cronenberg and the art director Jessica Ennis made *The "
             "Endings* as staged stories of love and loss, performed by actors and first published by Chronicle Books in "
-            "2018. This edition adds behind-the-scenes pages and a linked table of contents, and its 635 pictures, page "
-            "images and films load from a dedicated IPFS gateway named for the book."
+            "2018. This edition adds behind-the-scenes pages and a linked table of contents, and it assembles the book "
+            "from 635 pictures, page images and films stored on IPFS."
         ),
         "alt": (
             "Cover of an interactive photobook: a red-haired woman in a black lace dress sits on a bed with her hands at the "
             "back of her head, below the gold title THE ENDINGS; a gold seal reads 431/500 and the credit reads By Caitlin "
             "Cronenberg and Jessica Ennis."
         ),
-        "observed": "The cover image shows a red-haired woman on a bed under the title THE ENDINGS with a gold seal 431/500; the HTML book references 635 page, image and video files.",
+        "observed": "The cover image shows a red-haired woman on a bed under the title THE ENDINGS with a gold seal 431/500; the HTML book names 635 page, image and video files.",
         "sources": [
             ("Library of Congress, *The Endings* catalogue record", "https://www.loc.gov/item/2017055969/", "D"),
         ],

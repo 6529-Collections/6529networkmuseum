@@ -50,6 +50,20 @@ REFETCH_96 = {
     "url": "https://arweave.net/VBhzhpxrUIhMg1ipeVGS9usK_ZUQrsUbjMAWUYWHupk",
     "fetched_at": "2026-11-29T13:57:00Z",
 }
+# The book's token URI, its HTML page and the files it loads all name the
+# dedicated gateway theendings.mypinata.cloud.  Read on 29 November 2026, the
+# gateway answered HTTP 403 with this body for the token URI and the page.
+GATEWAY_CHECK_104 = {
+    "checked_at": "2026-11-29T14:25:26Z",
+    "host": "theendings.mypinata.cloud",
+    "urls": [
+        "https://theendings.mypinata.cloud/ipfs/QmNbxQnGs8WsgwQQYw75QBGZThLqcRi9wHRE31zGHQkXYn/431",
+        "https://theendings.mypinata.cloud/ipfs/QmQj1u7mksFznTMcaMuCDF5ugrwF5fiabF7xUkj7CMvbdy/TheEndings431.html",
+    ],
+    "http_status": 403,
+    "body": "Account has been disabled. - ERR_ID:00022",
+    "harvest_route": "The harvest read the same IPFS CIDs through gateway.pinata.cloud on 29 November 2026.",
+}
 # Playback of the two videos, read in a Chromium media element on
 # 29 November 2026 (duration in seconds, and the decoded frame size).
 VIDEO_PLAYBACK = {
@@ -126,7 +140,7 @@ def contract_code(description: str) -> dict[str, Any]:
     if clone:
         return {"kind": "eip1167_clone", "implementation": clone.group(1), "logic_upgradeable": False, "description": description}
     if proxy:
-        return {"kind": "eip1967_proxy", "implementation": proxy.group(1), "logic_upgradeable": True, "description": description}
+        return {"kind": "eip1967_proxy", "implementation": proxy.group(1), "logic_upgradeable": None, "description": description.split(";")[0]}
     if own:
         return {"kind": "own_code", "runtime_bytes": int(own.group(1)), "logic_upgradeable": False, "description": description}
     raise ValueError(f"unrecognized contract code description: {description}")
@@ -272,6 +286,12 @@ def build(harvest: Path, media_root: Path, refetch_96: Path, observed_at: str) -
     counts: dict[str, int] = {}
     for row in dependencies:
         counts[row["content_type"]] = counts.get(row["content_type"], 0) + 1
+    endings["gateway_check"] = GATEWAY_CHECK_104
+    endings["findings"].append(
+        "The dedicated gateway named in the token URI, the HTML page and every dependency URL refused requests on "
+        "29 November 2026 (HTTP 403, account disabled). The book does not open from its own URLs. The same CIDs were "
+        "read through another IPFS gateway, and the Museum holds the page and all 635 files with their digests."
+    )
     endings["dependencies"] = {
         "path": "the-endings-431-dependencies.json",
         "count": len(dependencies),

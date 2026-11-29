@@ -14,10 +14,11 @@ once issued, the accession certificate with its title bindings), from the O4
 source observation in ``evidence/assembly-collection-objects-o4/`` and from
 the catalogue text in ``assembly_objects_o4_catalogue.py``.
 
-``add_records`` adds the forty Work entities and their ``ARTIST_CREATES_WORK``
-relations to the public entity migration.  Series, the Curated Acquisition and
-the accession entity link their Works in the curatorial module, which runs
-after this one.
+``add_records`` adds the forty Work entities, accessioned into the permanent
+Collection, with their ``ARTIST_CREATES_WORK``, ``ACCESSION_ADMITS_WORK`` and
+``COLLECTION_CONTAINS_WORK`` relations, and extends the shared accession entity
+``6529NM-ACC-ENT-0006`` and the Collection.  Series and the Curated
+Acquisition link the Works in the curatorial module, which runs after this one.
 
 Usage:
 
@@ -47,15 +48,13 @@ LOT_DIR = ROOT / "records" / "accessions" / LOT_ID
 BATCH_TOKENS = tuple(sorted(WORKS))
 CONSTRUCTOR_ID = "claude-task:assembly-objects-o4-2026-11-29"
 # Construction of this batch's records began after the condition check.
-CONSTRUCTED_AT = "2026-11-29T14:30:00.000Z"
+CONSTRUCTED_AT = "2026-11-29T14:40:00.000Z"
 GAA_ID = f"{LOT_ID}.GAA-01"
 CERTIFICATE_ID = "6529NM-ACC-2026-007"
 WAVE_OBSERVATION_ID = "6529NM-WAVE-OBS-2026-11-29-004"
 GOVERNANCE_DECISION_ID = "6529NM-GOV-1623969"
 PROPOSAL_ID = "6529NM-PG-2026-004"
 WAVE_URL = "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-# The Museum Wave decided proposal 1623969 at this time (Wave API WINNER readback).
-DECIDED_AT = "2026-11-06T11:21:57.560Z"
 MUSEUM_ADDRESS = "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
 DONOR_ADDRESS = "0x6daa633c23615a29471deafae351727867e7dad1"
 INSTITUTION = "6529NM-I-0001"
@@ -80,7 +79,7 @@ SCHEMA_IDS = {
 DISPLAY_RULE = "6529NM-COLLECTION-DISPLAY-01"
 CONTRACT_KIND = {
     "eip1167_clone": "an EIP-1167 minimal clone whose implementation cannot change",
-    "eip1967_proxy": "an EIP-1967 proxy whose implementation its admin can upgrade",
+    "eip1967_proxy": "an EIP-1967 proxy",
     "own_code": "a contract with its own runtime code and no proxy",
 }
 
@@ -215,6 +214,8 @@ def media_description(n: int, source: dict[str, Any]) -> str:
             parts.append(text)
     if n == 107:
         parts = [parts[1] + " (OpenSea's stored copy)"]
+    if n == 104:
+        parts = ["HTML page", "cover image " + parts[0]]
     return "; ".join(parts)
 
 
@@ -223,10 +224,14 @@ def token_line(source: dict[str, Any]) -> str:
     return f"Ethereum {standard} token"
 
 
-def credit_line(n: int, lot: Lot) -> str:
+def date_label(n: int) -> str:
     entry = WORKS[n]
+    return "n.d." if entry["date"][3] == "not_established" else entry["date"][0]
+
+
+def credit_line(n: int, lot: Lot) -> str:
     title = title_of(n, lot)
-    return f"{creator_name(n)}, {title}, {entry['date'][0]}. The Assembly Collection, gift of punk6529, 2026."
+    return f"{creator_name(n)}, {title}, {date_label(n)}. The Assembly Collection, gift of punk6529, 2026."
 
 
 def title_of(n: int, lot: Lot) -> str:
@@ -238,7 +243,7 @@ def rights_statement_text(source: dict[str, Any]) -> list[str]:
     out = []
     for row in source["metadata"]["rights_statements"]:
         if row["field"] == "properties.licence":
-            out.append(f"licence document linked in the metadata, {row['value']}")
+            out.append(f"Licence document linked in the metadata: {row['value']}")
         elif row["field"] == "attributes.Copyright" and not row["value"].startswith("©"):
             out.append(f"Copyright: {row['value']}")
         elif row["field"] == "attributes.License":
@@ -279,6 +284,9 @@ def condition(n: int, source: dict[str, Any]) -> dict[str, str]:
         "behavior": "green" if video else ("amber" if html else "not_applicable"),
         "documentation": documentation,
     }
+    if n == 104:
+        # The gateway every URL of the book names refused requests on 29 November 2026.
+        values.update(metadata="amber", dependencies="red", rendering="red", behavior="red")
     return values
 
 
@@ -327,7 +335,11 @@ def condition_narrative(n: int, source: dict[str, Any]) -> str:
         playback = media.get("playback", {})
         parts.append(f"The MP4 plays in a browser media element: {thousands(playback.get('width', 0))} × {thousands(playback.get('height', 0))} pixels, {playback.get('duration_seconds')} seconds.")
     if n == 104:
-        parts.append("All 635 files the book loads were retrieved and hashed; the book depends on the gateway that serves them.")
+        parts.append(
+            "All 635 files the book loads were retrieved by CID through another IPFS gateway and hashed. The gateway named in "
+            "the token URI, the page and every file URL, theendings.mypinata.cloud, answered HTTP 403 (account disabled) on "
+            "29 November 2026, so the book does not open from its own URLs."
+        )
     if source.get("declared_image") and source["declared_image"]["harvested_copy_matches"]:
         parts.append("The image digest equals the one the token metadata declares.")
     if n == 107:
@@ -341,7 +353,10 @@ def condition_outcome(n: int, values: dict[str, str]) -> str:
     if n == 96:
         return "Token, metadata and media verified at their source. Display derivatives must be made from the complete copy."
     if n == 104:
-        return "Token and metadata verified; the book renders from its HTML page and 635 retrieved files served by one dedicated gateway."
+        return (
+            "Token verified and every file held with its digest. The book does not open from its published URLs: the "
+            "gateway they name is disabled. Display needs the Museum's copies served by CID."
+        )
     if "amber" in values.values():
         return "Token, metadata and media verified; the record names each dependency that is outside content-addressed storage."
     return "Token, metadata and media verified; the work displays from content-addressed files."
@@ -510,7 +525,7 @@ def rights_grants(n: int, source: dict[str, Any], observed_at: str, rights_id: s
 def state_history(n: int, lot: Lot) -> list[dict[str, Any]]:
     history = [
         {"state": "offered", "observed_at": lot.offered_at, "evidence_refs": [PROPOSAL_ID]},
-        {"state": "authorized", "observed_at": DECIDED_AT, "evidence_refs": [GOVERNANCE_DECISION_ID, WAVE_OBSERVATION_ID]},
+        {"state": "authorized", "observed_at": lot.wave["observed_at"], "evidence_refs": [GOVERNANCE_DECISION_ID, WAVE_OBSERVATION_ID]},
         {"state": "acquired", "observed_at": lot.accepted_at, "evidence_refs": [GAA_ID]},
         {"state": "received_onchain", "observed_at": lot.accepted_at, "evidence_refs": [GAA_ID]},
     ]
@@ -533,9 +548,9 @@ def uncertainties(n: int, source: dict[str, Any]) -> list[str]:
     if source["metadata"]["secondary_source"]:
         items.append("The metadata at the token's Arweave address returned 404 from arweave.net and six other nodes on 29 November 2026; the record uses OpenSea's cache.")
     if source["contract"]["code"]["kind"] == "eip1967_proxy":
-        items.append("The contract is an upgradeable proxy; its admin can change the logic that returns the token URI.")
+        items.append("The contract is an EIP-1967 proxy; whether its implementation can be replaced, and who can reset token URIs, was not tested for this batch.")
     if n == 104:
-        items.append("The HTML book loads its files from one dedicated gateway, theendings.mypinata.cloud; the files are on IPFS by CID, and the Museum holds copies with digests.")
+        items.append("Whether the files stay pinned on IPFS after the dedicated gateway theendings.mypinata.cloud was disabled is unknown; the Museum holds copies with digests.")
     if n == 80:
         items.append("The token's image and animation URLs point to Nifty Gateway's media host, not to IPFS; the metadata's image_hash names the IPFS copy of the video.")
     return items
@@ -725,7 +740,7 @@ def entry_markdown(n: int, lot: Lot) -> str:
     lines = [f"# {title}", ""]
     tombstone = [
         f"**{creator_name(n)}**" + (" (Ava Silvery)" if n in (64, 65, 66) else ""),
-        f"*{title}*, {entry['date'][0]}",
+        f"*{title}*, {date_label(n)}",
     ]
     if entry.get("series") and entry["series"] != title:
         tombstone.append(f"From *{entry['series']}*")
@@ -738,7 +753,7 @@ def entry_markdown(n: int, lot: Lot) -> str:
     lines.append("  \n".join(tombstone))
     lines += ["", entry["label"], "", f"**Alt text:** {entry['alt']}", ""]
     rights = rights_statement_text(source)
-    rights_line = "; ".join(rights) if rights else "No copyright or licence statement in the token metadata"
+    rights_line = ("; ".join(rights) + " (token metadata)") if rights else "The token metadata carries no copyright or licence statement"
     record_links = (
         f"[object record](../objects/{oid}.json), [technical and condition record](../technical/{oid}.json), "
         f"[rights record](../rights/{LOT_ID}.RIGHTS.{n:03d}.json)"
@@ -747,7 +762,7 @@ def entry_markdown(n: int, lot: Lot) -> str:
     if study:
         record_links += f", [artist study]({study})"
     lines.append(f"**Records:** {record_links}  ")
-    lines.append(f"**Rights:** {rights_line}. Copyright stays with the rights holder; the Museum displays every work it holds.  ")
+    lines.append(f"**Rights:** {rights_line}. The gift does not transfer copyright.  ")
     metadata_uri = source["metadata"]["token_uri"]
     lines.append(f"**Token metadata:** [{metadata_uri}]({gateway(metadata_uri)})" + (" (unavailable; OpenSea's cache was read)" if source["metadata"]["secondary_source"] else "") + "  ")
     media_uri = media["source_uri"]
@@ -809,70 +824,155 @@ def main(argv: list[str] | None = None) -> int:
 # Public entities
 
 
-CONSTRUCTED_RECORD_IDS = {
-    *(work_id(n) for n in BATCH_TOKENS),
-    *(f"6529NM-REL-{REL_FIRST + index:04d}" for index in range(len(BATCH_TOKENS))),
-}
+ACCESSION_ENTITY = "6529NM-ACC-ENT-0006"
+COLLECTION = "6529NM-C-0001"
+# O4 relation block 2250-2499; the media stream keeps 2440-2499.
+RELATION_BASE = {"ARTIST_CREATES_WORK": 2250, "ACCESSION_ADMITS_WORK": 2290, "COLLECTION_CONTAINS_WORK": 2330}
 
 
 def relation_keys() -> list[tuple[str, str]]:
-    return [
-        (f"6529NM-REL-{REL_FIRST + index:04d}", f"ARTIST_CREATES_WORK|{WORKS[n]['artist_id']}|{work_id(n)}")
-        for index, n in enumerate(BATCH_TOKENS)
-    ]
+    rows = []
+    for index, n in enumerate(BATCH_TOKENS):
+        sources = {
+            "ARTIST_CREATES_WORK": WORKS[n]["artist_id"],
+            "ACCESSION_ADMITS_WORK": ACCESSION_ENTITY,
+            "COLLECTION_CONTAINS_WORK": COLLECTION,
+        }
+        for relation_type, base in RELATION_BASE.items():
+            rows.append((f"6529NM-REL-{base + index:04d}", f"{relation_type}|{sources[relation_type]}|{work_id(n)}"))
+    return rows
+
+
+def _array_end(text: str, key: str) -> int:
+    """Return the index of the closing bracket of the JSON array under ``key``."""
+
+    cursor = text.index(f'"{key}"')
+    cursor = text.index("[", cursor)
+    depth = 0
+    in_string = False
+    escaped = False
+    for index in range(cursor, len(text)):
+        char = text[index]
+        if in_string:
+            if escaped:
+                escaped = False
+            elif char == "\\":
+                escaped = True
+            elif char == '"':
+                in_string = False
+            continue
+        if char == '"':
+            in_string = True
+        elif char in "[{":
+            depth += 1
+        elif char in "]}":
+            depth -= 1
+            if depth == 0:
+                return index
+    raise ValueError(f"unterminated array {key}")
+
+
+def _append(text: str, key: str, blocks: list[str]) -> str:
+    """Append preformatted elements to a JSON array without reformatting the file."""
+
+    if not blocks:
+        return text
+    close = _array_end(text, key)
+    last = text.rindex("}", 0, close) + 1
+    return text[:last] + "".join("," + block for block in blocks) + text[last:]
 
 
 def update_inventories() -> None:
-    """Add this batch's identity, typed-reference and relation rows, once each."""
+    """Add this batch's identity, typed-reference and relation rows, once each.
+
+    The rows are appended as text so that the rest of each governed file keeps
+    its formatting and parallel batches merge cleanly.
+    """
 
     identity_path = ROOT / "schemas" / "public-entity-identity-inventory.json"
     relation_path = ROOT / "schemas" / "public-relation-identity-inventory.json"
     sources = load(PATHS["sources"])
     by_object = {row["object_id"]: row for row in sources["objects"]}
-    identity = json.loads(identity_path.read_text(encoding="utf-8"))
+    text = identity_path.read_text(encoding="utf-8")
+    identity = json.loads(text)
     bindings = identity["identity_bindings"]
     works = {row["entity_id"] for row in bindings["WORK"]}
     observations = {row["entity_id"] for row in bindings["WORK_LIFECYCLE_OBSERVATION"]}
     typed = {row["target_id"] for row in identity["typed_reference_registry"]}
+    work_rows, observation_rows, typed_rows = [], [], []
     for n in BATCH_TOKENS:
         oid = object_id(n)
         if work_id(n) not in works:
-            bindings["WORK"].append({"source_key": oid, "entity_id": work_id(n)})
+            work_rows.append(f'\n      {{"source_key": "{oid}", "entity_id": "{work_id(n)}"}}')
         if observation_id(n) not in observations:
-            bindings["WORK_LIFECYCLE_OBSERVATION"].append({"source_key": f"{work_id(n)}:accession_review_in_progress", "entity_id": observation_id(n)})
+            observation_rows.append(f'\n      {{"source_key":"{work_id(n)}:accessioned","entity_id":"{observation_id(n)}"}}')
         caip19 = by_object[oid]["caip19"]
         if caip19.split("/")[1].startswith("erc721:") and f"{oid}.TOKEN" not in typed:
-            identity["typed_reference_registry"].append({
-                "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",
-                "target_id": f"{oid}.TOKEN",
-                "reference_type": "manifestation",
-                "target_type": "ERC721_TOKEN_MANIFESTATION",
-                "authoritative_record_id": oid,
-                "authoritative_record_type": "WORK_DESCRIPTION",
-                "caip19": caip19,
-            })
-    bindings["WORK"].sort(key=lambda row: row["entity_id"])
-    bindings["WORK_LIFECYCLE_OBSERVATION"].sort(key=lambda row: row["entity_id"])
-    identity_path.write_text(json.dumps(identity, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    relations = json.loads(relation_path.read_text(encoding="utf-8"))
-    present = {row["relation_id"] for row in relations["relation_bindings"]}
+            typed_rows.append(
+                "\n    {\n"
+                '      "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",\n'
+                f'      "target_id": "{oid}.TOKEN",\n'
+                '      "reference_type": "manifestation",\n'
+                '      "target_type": "ERC721_TOKEN_MANIFESTATION",\n'
+                f'      "authoritative_record_id": "{oid}",\n'
+                '      "authoritative_record_type": "WORK_DESCRIPTION",\n'
+                f'      "caip19": "{caip19}"\n'
+                "    }"
+            )
+    aliases = {row["alias"] for row in identity["work_aliases"]}
+    alias_rows = [
+        f'\n    {{"alias": "{object_id(n)}", "canonical_entity_id": "{work_id(n)}", "alias_kind": "accession_object"}}'
+        for n in BATCH_TOKENS
+        if object_id(n) not in aliases
+    ]
+    accession_rows = []
+    if LOT_ID not in {row["source_key"] for row in bindings["ACCESSION"]}:
+        accession_rows.append(f'\n      {{"source_key": "{LOT_ID}", "entity_id": "{ACCESSION_ENTITY}"}}')
+    text = _append(text, "work_aliases", alias_rows)
+    text = _append(text, "typed_reference_registry", typed_rows)
+    # The WORK, WORK_LIFECYCLE_OBSERVATION and ACCESSION arrays sit inside identity_bindings.
+    head, tail = text.split('"identity_bindings"', 1)
+    tail = _append(tail, "WORK", work_rows)
+    tail = _append(tail, "WORK_LIFECYCLE_OBSERVATION", observation_rows)
+    tail = _append(tail, "ACCESSION", accession_rows)
+    text = head + '"identity_bindings"' + tail
+    json.loads(text)
+    identity_path.write_bytes(text.encode("utf-8"))
+    text = relation_path.read_text(encoding="utf-8")
+    present = {row["relation_id"] for row in json.loads(text)["relation_bindings"]}
+    blocks = []
     for relation_id, key in relation_keys():
         if relation_id not in present:
-            relations["relation_bindings"].append({"relation_id": relation_id, "source_key": key})
-    relations["relation_bindings"].sort(key=lambda row: row["relation_id"])
-    relation_path.write_text(json.dumps(relations, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            blocks.append(
+                "\n                              {\n"
+                f'                                  "relation_id":  "{relation_id}",\n'
+                f'                                  "source_key":  "{key}"\n'
+                "                              }"
+            )
+    text = _append(text, "relation_bindings", blocks)
+    json.loads(text)
+    relation_path.write_bytes(text.encode("utf-8"))
     print("Assembly O4 inventory rows present")
 
 
 def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str], used_relation_keys: set[str], identity_inventory: dict[str, Any]) -> None:
-    """Add the forty O4 Work entities and their creator relations, review pending."""
+    """Add the forty O4 Works and their relations, and amend the shared accession and Collection.
+
+    ``6529NM-ACC-ENT-0006`` is shared by the four Assembly object batches: the
+    module creates it when no batch has yet, and otherwise adds its Works to the
+    existing record, so the batches can run in any order.  It extends the
+    Collection's ``admitted_work_entity_ids`` the same way.
+    """
 
     lot = Lot()
+    if not lot.accessioned:
+        raise ValueError("Assembly O4 Works need accession certificate 6529NM-ACC-2026-007")
+    accessioned_at = lot.accessioned_at
     observed = lot.sources["observed_at"]
-    gaa_ref = evidence("Gift acceptance authorization", PATHS["gaa"], lot.accepted_at, "B")
+    certificate_ref = evidence("Accession certificate 6529NM-ACC-2026-007", PATHS["certificate"], accessioned_at, "B")
+    statement_ref = evidence("Accession statement 6529NM.2026.007", f"records/accessions/{LOT_ID}/accession-statement.json", accessioned_at, "B")
     custody_ref = evidence("Delivery receipts and custody at one finalized block for all 160 scheduled tokens", PATHS["custody"], lot.custody_observed_at, "A")
     sources_ref = evidence("Metadata and media digests, decoding and dependencies for batch O4", PATHS["sources"], observed, "C")
-    wave_ref = evidence("Wave decision 1623969 readback", PATHS["wave_observation"], lot.wave["observed_at"], "B")
 
     def finish(relative: str, payload: dict[str, Any]) -> None:
         if relative in records:
@@ -886,51 +986,110 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
             payload["status_observation"]["observed_at"] = CONSTRUCTED_AT
         records[relative] = m.finalize(payload, relative, False, None)
 
-    for index, n in enumerate(BATCH_TOKENS):
+    def relation(relation_type: str, source: str, target: str, qualifier: dict[str, Any], refs: list[str], evidence_refs: list[dict[str, Any]]) -> None:
+        key = m.semantic_relation_key(relation_type, source, target, qualifier)
+        if key in used_relation_keys or key not in relation_indexes:
+            raise ValueError(f"missing or repeated Assembly O4 relation binding: {key}")
+        used_relation_keys.add(key)
+        relative, payload = m.relation(relation_indexes[key], relation_type, source, target, qualifier, accessioned_at, refs, evidence_refs)
+        finish(relative, payload)
+
+    works = [work_id(n) for n in BATCH_TOKENS]
+    for n in BATCH_TOKENS:
         entry = WORKS[n]
         oid = object_id(n)
         wid = work_id(n)
+        aid = entry["artist_id"]
         source = lot.source_objects[oid]
+        if m.resolve_identity_ids(identity_inventory, "WORK", [oid]) != [wid]:
+            raise ValueError(f"{oid}: identity inventory does not bind {wid}")
         object_ref = evidence("Object record", f"records/accessions/{LOT_ID}/objects/{oid}.json", CONSTRUCTED_AT, "B")
         entry_ref = evidence("Object entry", f"records/accessions/{LOT_ID}/public/{oid}.md", CONSTRUCTED_AT, "E")
         date_display, earliest, latest, status, basis = entry["date"]
-        date_refs = [evidence("Token metadata", gateway(source["metadata"]["token_uri"]) if not source["metadata"]["secondary_source"] else gateway(source["metadata"]["fetched_from"]), source["metadata"]["fetched_at"].replace("+00:00", "Z"), "D" if source["metadata"]["secondary_source"] else "B", notes=basis)]
-        date_refs += [evidence(label.replace("*", ""), url, CONSTRUCTED_AT, cls) for label, url, cls in entry["sources"] if status != "not_established"]
-        references = [LOT_ID, oid, GAA_ID, entry["artist_id"], WAVE_OBSERVATION_ID]
+        metadata = source["metadata"]
+        date_refs = [evidence(
+            "Token metadata" + (" (OpenSea's cache)" if metadata["secondary_source"] else ""),
+            gateway(metadata["fetched_from"] if metadata["secondary_source"] else metadata["token_uri"]),
+            metadata["fetched_at"].replace("+00:00", "Z"),
+            "D" if metadata["secondary_source"] else "B",
+            notes=basis,
+        )]
+        if status != "not_established":
+            date_refs += [evidence(label.replace("*", ""), url, CONSTRUCTED_AT, cls) for label, url, cls in entry["sources"]]
         manifestations = []
         if source["token_standard"] == "ERC-721":
             manifestations.append(m.governed_typed_reference(identity_inventory, "manifestation", f"{oid}.TOKEN", oid, [custody_ref], source_status="verified"))
         profile = {
             "profile_type": "WORK",
             "title": title_of(n, lot),
-            "creator_entity_ids": [entry["artist_id"]],
+            "creator_entity_ids": [aid],
             "creation_date": {"display": date_display, "status": status, "earliest": earliest, "latest": latest, "evidence_refs": date_refs},
             "medium": entry["medium"],
-            "work_lifecycle_status": "accession_review_in_progress",
-            "current_museum_relation": {"museum_entity_id": INSTITUTION, "relation_status": "selected_by_museum_wave", "as_of": lot.accepted_at, "evidence_refs": [gaa_ref, wave_ref]},
-            "mint_fact": {"status": "verified", "as_of": lot.custody_observed_at, "evidence_refs": [custody_ref], "notes": f"The token exists on Ethereum and was held by the Museum at finalized block {lot.finalized_block}."},
-            "collection_membership": {"status": "not_in_collection", "collection_entity_id": None, "accession_entity_ids": [], "source_record_ids": [LOT_ID, oid], "evidence_refs": [gaa_ref, object_ref]},
+            "work_lifecycle_status": "accessioned",
+            "current_museum_relation": {"museum_entity_id": INSTITUTION, "relation_status": "permanent_collection", "as_of": accessioned_at, "evidence_refs": [certificate_ref]},
+            "mint_fact": {
+                "status": "verified",
+                "as_of": lot.custody_observed_at,
+                "evidence_refs": [custody_ref],
+                "notes": f"The token exists on Ethereum and was held by the Museum at finalized block {lot.finalized_block}; minting preceded the gift.",
+            },
+            "collection_membership": {"status": "permanent_collection", "collection_entity_id": COLLECTION, "accession_entity_ids": [ACCESSION_ENTITY], "source_record_ids": [LOT_ID, CERTIFICATE_ID], "evidence_refs": [certificate_ref]},
             "project_or_series_entity_ids": [],
             "acquisition_entity_ids": [],
             "program_entity_ids": [GIFT_PROGRAM],
-            "accession_entity_ids": [],
+            "accession_entity_ids": [ACCESSION_ENTITY],
             "lifecycle_observations": [m.lifecycle_observation(
-                observation_id(n), "accession_review_in_progress", "accession_review_in_progress", lot.accepted_at,
-                [GAA_ID, WAVE_OBSERVATION_ID], "Formally accepted as part of the Assembly gift and received at networkmuseum.6529.eth.", [gaa_ref, custody_ref],
+                observation_id(n), "accessioned_into_permanent_collection", "accessioned", accessioned_at,
+                [CERTIFICATE_ID, oid], "Accessioned with The Assembly Collection, gift of punk6529.", [certificate_ref],
             )],
             "component_references": [m.authoritative_typed_reference("component", oid, "WORK_DESCRIPTION", [object_ref])],
             "manifestation_references": manifestations,
             "identity_boundary": "The photograph, its token, the Museum's title, its copyright and the accession are separate records.",
             "evidence_refs": [entry_ref, object_ref, sources_ref],
         }
-        relative, payload = m.entity(wid, "WORK", title_of(n, lot), wid, f"/museum/network/works/{wid}", lot.accepted_at, profile, references, [object_ref, entry_ref, custody_ref, sources_ref])
+        references = [LOT_ID, oid, GAA_ID, CERTIFICATE_ID, aid, ACCESSION_ENTITY, COLLECTION, GIFT_PROGRAM]
+        relative, payload = m.entity(wid, "WORK", title_of(n, lot), wid, f"/museum/network/works/{wid}", accessioned_at, profile, references, [entry_ref, object_ref, certificate_ref, sources_ref])
         finish(relative, payload)
-        key = m.semantic_relation_key("ARTIST_CREATES_WORK", entry["artist_id"], wid, {})
-        if key in used_relation_keys or key not in relation_indexes:
-            raise ValueError(f"missing or repeated Assembly O4 relation binding: {key}")
-        used_relation_keys.add(key)
-        relative, payload = m.relation(relation_indexes[key], "ARTIST_CREATES_WORK", entry["artist_id"], wid, {"role": "creator"}, lot.accepted_at, [oid, GAA_ID], [object_ref, sources_ref])
+        relation("ARTIST_CREATES_WORK", aid, wid, {"role": "creator"}, [oid, GAA_ID], [object_ref, sources_ref])
+        relation("ACCESSION_ADMITS_WORK", ACCESSION_ENTITY, wid, {"accession_object_id": oid}, [CERTIFICATE_ID, LOT_ID, oid], [certificate_ref, custody_ref])
+        relation("COLLECTION_CONTAINS_WORK", COLLECTION, wid, {"collection_membership_status": "permanent_collection"}, [CERTIFICATE_ID, oid], [certificate_ref])
+
+    # The shared accession entity: create it, or add this batch's Works.
+    accession_path = f"records/entities/{ACCESSION_ENTITY}.json"
+    if accession_path in records:
+        payload = records.pop(accession_path)["payload"]
+        profile = payload["profile"]
+        profile["admitted_work_entity_ids"] = sorted(set(profile["admitted_work_entity_ids"]) | set(works))
+        payload["references"] = sorted(set(payload["references"]) | set(works))
+        payload["source_record_ids"] = sorted(set(payload["source_record_ids"]) | set(works))
+        records[accession_path] = m.finalize(payload, accession_path, False, None)
+    else:
+        if m.resolve_identity_ids(identity_inventory, "ACCESSION", [LOT_ID]) != [ACCESSION_ENTITY]:
+            raise ValueError(f"identity inventory does not bind {LOT_ID} to {ACCESSION_ENTITY}")
+        profile = {
+            "profile_type": "ACCESSION",
+            "accession_number": LOT_ID,
+            "accession_status": "complete",
+            "admitted_work_entity_ids": sorted(works),
+            "source_accession_record_id": LOT_ID,
+            "evidence_refs": [statement_ref, certificate_ref, custody_ref],
+        }
+        relative, payload = m.entity(ACCESSION_ENTITY, "ACCESSION", f"The Assembly Collection accession {LOT_ID}", None, None, accessioned_at, profile, [CERTIFICATE_ID, LOT_ID, GAA_ID, *works], [statement_ref, certificate_ref, custody_ref])
         finish(relative, payload)
+
+    # The Collection lists every Work it contains.
+    collection_path = f"records/entities/{COLLECTION}.json"
+    payload = records.pop(collection_path)["payload"]
+    payload["profile"]["admitted_work_entity_ids"] = list(dict.fromkeys([*payload["profile"]["admitted_work_entity_ids"], *works]))
+    if payload["record_version"] == "1.0.0":
+        payload["record_version"] = "1.1.0"
+    if certificate_ref not in payload["evidence_refs"]:
+        payload["evidence_refs"].append(certificate_ref)
+    if certificate_ref not in payload["profile"]["evidence_refs"]:
+        payload["profile"]["evidence_refs"].append(certificate_ref)
+    payload["references"] = sorted(set(payload["references"]) | {LOT_ID, CERTIFICATE_ID})
+    payload["source_record_ids"] = sorted(set(payload["source_record_ids"]) | {LOT_ID, CERTIFICATE_ID})
+    records[collection_path] = m.finalize(payload, collection_path, False, None)
 
 
 if __name__ == "__main__":

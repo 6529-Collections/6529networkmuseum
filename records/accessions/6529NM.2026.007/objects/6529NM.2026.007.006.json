@@ -1,0 +1,261 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x15f250f81b8ab4b60bd14282fc08b4ce8e390dbee2f4fe2d995a8883b5d6746f"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "WORK_DESCRIPTION",
+    "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x464414dfe3bc51c326e01e9a035a7884f7d8e30b9cb04e1ce96ef922e305d2e6",
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.006.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.007",
+    "artist": {
+      "claim_type": "source_credit",
+      "evidence_class": "B",
+      "preferred_name": "Gregory Eddi Jones",
+      "source_refs": [
+        "6529NM.2026.007.GAA-01",
+        "6529NM-ART-0182"
+      ]
+    },
+    "chain_identity": {
+      "acquisition_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327",
+      "caip19": "eip155:1/erc721:0x18b9dcf27425da53b83848cfa2c760c9156aaa0b/1",
+      "chain_id": 1,
+      "contract": "0x18b9dcf27425da53b83848cfa2c760c9156aaa0b",
+      "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "custody_block": 26521091,
+      "custody_receipt_block": 26520453,
+      "custody_receipt_log": 756,
+      "custody_receipt_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327",
+      "custody_status": "verified",
+      "custody_verified_at": "2026-11-29T13:23:44.467Z",
+      "metadata_sha256": "sha256:212a82de8145bc6451759d5260f89c420be7949bb19a20f9f2b29086607413e0",
+      "metadata_uri": "https://ipfs.io/ipfs/QmaLywrksz23TvAKmd7KJP9fzCuDPa7o3pHJCixuBjgRp5/1",
+      "token_id": "1",
+      "token_standard": "ERC-721"
+    },
+    "claims": {
+      "artist_statement": "The token metadata names the work 49/23 (#002) and credits Gregory Eddi Jones.",
+      "documented_fact": "Date: 2023. The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image.",
+      "evidence_class": "A/B/C/E",
+      "museum_interpretation": "A jointed robotic hand, white with black hinges, rises against a pale panel that shades from pink to blue. Behind it runs page 5 of a 1949 photography magazine: instructions for washing prints and the start of a chapter on trouble-shooting, with small example pictures captioned by cause and cure. Gregory Eddi Jones generated the hand with AI software and set it over the page for 49/23, his 2023 series of collages on vintage photography magazines; the token names its subject Hand of God. The page teaches an amateur to find the faults in a print. The hand above it was made without any of the steps the page describes.",
+      "technical_observation": "A generated robotic hand on a pink-to-blue translucent panel over a 1949 magazine page (page 5) on print washing and trouble-shooting. The JPEG file decodes in full at 2,857 × 4,000 pixels."
+    },
+    "condition": {
+      "behavior": "not_applicable",
+      "dependencies": "not_applicable",
+      "documentation": "green",
+      "metadata": "green",
+      "method": "Read the Assembly harvest of 29 November 2026 (token URIs, metadata and media fetched once through IPFS, Arweave and HTTP gateways), re-hashed every retained file, decoded each image in full with Pillow, read MP4 duration and frame size from the container, and played both videos in a browser media element.",
+      "narrative": "A generated robotic hand on a pink-to-blue translucent panel over a 1949 magazine page (page 5) on print washing and trouble-shooting. The JPEG file decodes in full at 2,857 × 4,000 pixels.",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "protocol_state": "ERC-721 token 1 on contract 0x18b9dcf27425da53b83848cfa2c760c9156aaa0b (49/23 by Gregory Eddi Jones), an EIP-1167 minimal clone whose implementation cannot change (implementation 0x288465d323a173949c2eb86f0360b4024b1b50dc). Token URI ipfs://QmaLywrksz23TvAKmd7KJP9fzCuDPa7o3pHJCixuBjgRp5/1; metadata on IPFS, content-addressed. Media: JPEG, 2,857 × 4,000 pixels.",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o4-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00.000Z",
+    "creator": "Gregory Eddi Jones",
+    "credit_line": "Gregory Eddi Jones, 49/23 (#002), 2023. The Assembly Collection, gift of punk6529, 2026.",
+    "current_state": "accessioned",
+    "display": {
+      "credit_line": "Gregory Eddi Jones, 49/23 (#002), 2023. The Assembly Collection, gift of punk6529, 2026.",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "status": "ready"
+    },
+    "effective_at": "2026-11-29T14:15:00.000Z",
+    "evidence_grade": "A/B/C/E",
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "observed_at": "2026-11-29T14:26:00Z",
+        "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata",
+        "notes": "SHA-256 of the bytes read: sha256:212a82de8145bc6451759d5260f89c420be7949bb19a20f9f2b29086607413e0",
+        "observed_at": "2026-11-29T13:16:54Z",
+        "uri": "https://ipfs.io/ipfs/QmaLywrksz23TvAKmd7KJP9fzCuDPa7o3pHJCixuBjgRp5/1"
+      }
+    ],
+    "medium": "Digital collage: an AI-generated image laid over a 1949 magazine page; JPEG, 2,857 × 4,000 pixels; Ethereum ERC-721 token",
+    "object_id": "6529NM.2026.007.006",
+    "observed_at": "2026-11-29T14:40:00.000Z",
+    "payload_sha256": "sha256:75220e0b8fb7def8e0b62ea6da819736af7383424bdead04fd7cd06bad3d1022",
+    "preservation": {
+      "fixity_sha256": "sha256:e3a8f4895b41a55aab6248f10971cf5383ccfa99a2350ae18cfb9163defba40f",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "package_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json",
+      "render_environment": "Any current image viewer or web browser.",
+      "status": "in_progress"
+    },
+    "record_id": "6529NM.2026.007.006",
+    "record_status": "review_pending",
+    "record_type": "WORK_DESCRIPTION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-GOV-1623969",
+      "6529NM-WAVE-OBS-2026-11-29-004",
+      "6529NM.2026.007",
+      "6529NM.2026.007.COND.006",
+      "6529NM.2026.007.GAA-01",
+      "6529NM.2026.007.RIGHTS.006"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible display derivatives on the Museum's own pages.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.006",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "ai_training": {
+        "basis": "No training or dataset use is granted.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.006",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "derivative_use": {
+        "basis": "No derivative right is granted; copyright stays with the rights holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.006",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). Holding the token carries its display, as on the platforms where the work is shown.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.006",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "migration_emulation": {
+        "basis": "A still image needs no migration or emulation to be shown.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.006",
+        "grant_status": "not_applicable",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "preservation": {
+        "basis": "Preservation copies of the token's metadata and media, held with their digests for continued display.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.006",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "print": {
+        "basis": "The token terms grant no print right; prints belong to the copyright holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.006",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "publication": {
+        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). Holding the token carries its display, as on the platforms where the work is shown. The work's page and catalogue entry carry the credit line.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.006",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "reproduction": {
+        "basis": "Limited to the Museum's display derivatives and documentation copies; a derivative gives a visitor no reuse right.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.006",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      }
+    },
+    "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "source": {
+      "source_record_ids": [
+        "6529NM-ACC-2026-007",
+        "6529NM-PG-2026-004",
+        "6529NM-WAVE-OBS-2026-11-29-004",
+        "6529NM.2026.007.GAA-01"
+      ]
+    },
+    "source_refs": [
+      "evidence/assembly-collection-objects-o4/summary.json",
+      "evidence/assembly-collection-custody/summary.json"
+    ],
+    "state_history": [
+      {
+        "evidence_refs": [
+          "6529NM-PG-2026-004"
+        ],
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "state": "offered"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-GOV-1623969",
+          "6529NM-WAVE-OBS-2026-11-29-004"
+        ],
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "state": "authorized"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "acquired"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "received_onchain"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-ACC-2026-007",
+          "6529NM.2026.007.RIGHTS.006",
+          "6529NM.2026.007.COND.006"
+        ],
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "state": "accessioned"
+      }
+    ],
+    "state_history_semantics": "Lifecycle times record when the Museum entered each state. The delivery transaction and its block, and the custody read at finalized block 26521091, are kept in chain_identity and the custody evidence.",
+    "subject_id": "6529NM.2026.007.006",
+    "title": "49/23 (#002)",
+    "title_binding": {
+      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "block_number": 26520453,
+      "bound_at": "2026-11-29T14:08:11.816Z",
+      "custodian_reference": "networkmuseum.6529.eth",
+      "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "object_id": "6529NM.2026.007.006",
+      "status": "executed",
+      "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
+    },
+    "visibility": "public"
+  }
+}

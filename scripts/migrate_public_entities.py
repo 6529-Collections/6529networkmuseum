@@ -179,6 +179,8 @@ IDENTITY_BINDING_ENTITY_TYPES = (
     "MEDIA_REFERENCE",
 )
 IDENTITY_BINDING_AUXILIARY_TYPES = ("WORK_LIFECYCLE_OBSERVATION",)
+# Constructor IDs of the lot 6529NM.2026.007 batch modules (objects, artists, curatorial, media).
+ASSEMBLY_CONSTRUCTOR_PREFIX = "claude-task:assembly-"
 IDENTITY_BINDING_TYPES = (*IDENTITY_BINDING_ENTITY_TYPES, *IDENTITY_BINDING_AUXILIARY_TYPES)
 
 
@@ -2076,10 +2078,6 @@ def infer_existing_review_arguments(
     pending_paths: list[str] = []
     reviewed_bindings: list[tuple[str, str, str, str, str]] = []
     for relative in sorted(records):
-        # Assembly batch O4 is constructed after the reviewed graph and stays
-        # review pending; replay never promotes it with the earlier review.
-        if Path(relative).stem in assembly_objects_o4.CONSTRUCTED_RECORD_IDS:
-            continue
         source = root / relative
         if not source.is_file():
             continue
@@ -2090,6 +2088,15 @@ def infer_existing_review_arguments(
         payload = record.get("payload") if isinstance(record, dict) else None
         if not isinstance(payload, dict):
             raise ValueError(f"existing generated record has no payload: {relative}")
+        # Lot 6529NM.2026.007 (The Assembly Collection) projections are built by
+        # independently constructed batch modules after the reviewed graph. They
+        # stay review pending; replay never promotes them with the earlier review.
+        constructor = payload.get("constructor") if isinstance(payload.get("constructor"), dict) else {}
+        if (
+            payload.get("record_status") == "review_pending"
+            and str(constructor.get("id", "")).startswith(ASSEMBLY_CONSTRUCTOR_PREFIX)
+        ):
+            continue
         record_status = payload.get("record_status")
         review_status = payload.get("review_status")
         reviewer = payload.get("reviewer")

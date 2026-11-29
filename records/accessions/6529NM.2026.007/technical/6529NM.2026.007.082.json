@@ -1,0 +1,120 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb32c8a0adfe1368566131f0814134a7473e2a9ac025412e9ee24e1737414ac1e"
+    },
+    "effectiveAt": 1795962360,
+    "recordType": "CONDITION_REPORT",
+    "schemaId": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xa103850066ca2bf1a23df769f716dfa5115a4bab6caeca7789353a4d6708c3ff",
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.082.json"
+  },
+  "payload": {
+    "assessments": {
+      "behavior": "not_applicable",
+      "contract": "green",
+      "dependencies": "not_applicable",
+      "documentation": "green",
+      "media_fixity": "green",
+      "metadata": "green",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o4-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00.000Z",
+    "effective_at": "2026-11-29T14:26:00Z",
+    "events": [
+      {
+        "authority_reference": "6529NM.2026.007.GAA-01",
+        "event_id": "6529NM.2026.007.COND.082.EVENT.condition_assessment.26521091",
+        "event_type": "condition_assessment",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+            "observed_at": "2026-11-29T13:23:44.467Z",
+            "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+          },
+          {
+            "evidence_class": "C",
+            "label": "Metadata and media digests, decoding and dependencies for batch O4",
+            "observed_at": "2026-11-29T14:26:00Z",
+            "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata",
+            "notes": "SHA-256 of the bytes read: sha256:bdeaf40bc97e48c7495fe7576148952a555488e4589d1b3552b061cc05cd519d",
+            "observed_at": "2026-11-29T13:17:49Z",
+            "uri": "https://ipfs.io/ipfs/QmVZvg1QLzsNwXGJwUE3XEuwKkK3qnVUdvXuikJMLq1k71/67"
+          }
+        ],
+        "occurred_at": "2026-11-29T14:26:00Z"
+      }
+    ],
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "observed_at": "2026-11-29T14:26:00Z",
+        "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata",
+        "notes": "SHA-256 of the bytes read: sha256:bdeaf40bc97e48c7495fe7576148952a555488e4589d1b3552b061cc05cd519d",
+        "observed_at": "2026-11-29T13:17:49Z",
+        "uri": "https://ipfs.io/ipfs/QmVZvg1QLzsNwXGJwUE3XEuwKkK3qnVUdvXuikJMLq1k71/67"
+      }
+    ],
+    "method": "Read the Assembly harvest of 29 November 2026 (token URIs, metadata and media fetched once through IPFS, Arweave and HTTP gateways), re-hashed every retained file, decoded each image in full with Pillow, read MP4 duration and frame size from the container, and played both videos in a browser media element.",
+    "object_id": "6529NM.2026.007.082",
+    "observed_at": "2026-11-29T14:26:00Z",
+    "outcome": "Token, metadata and media verified; the work displays from content-addressed files.",
+    "payload_sha256": "sha256:8def9840e6152bc1bf916cd0819c06a76319497edd81e91fc6c1f9ea515e11da",
+    "protocol_state": "ERC-721 token 67 on contract 0xb40d894215584dbf1577207762ef161e12db630d (NEWSSTANDS), an EIP-1167 minimal clone whose implementation cannot change (implementation 0x288465d323a173949c2eb86f0360b4024b1b50dc). Token URI ipfs://QmVZvg1QLzsNwXGJwUE3XEuwKkK3qnVUdvXuikJMLq1k71/67; metadata on IPFS, content-addressed. Media: JPEG, 1,800 × 1,800 pixels.",
+    "record_id": "6529NM.2026.007.COND.082",
+    "record_status": "review_pending",
+    "record_type": "CONDITION_REPORT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.082"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.007.082",
+        "6529NM.2026.007.GAA-01"
+      ]
+    },
+    "subject_id": "6529NM.2026.007.COND.082",
+    "visibility": "public"
+  }
+}

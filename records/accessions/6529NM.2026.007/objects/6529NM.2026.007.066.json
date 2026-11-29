@@ -1,0 +1,261 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0640ed09d1b0aef9d61de59fb05363b49f80e04d09664835a79fea4f2c9cd91a"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "WORK_DESCRIPTION",
+    "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x52a568bc52d75cd9767aead9dbf548da81ea5e5e6f5c52d87edaa8fc6c3db63d",
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.066.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.007",
+    "artist": {
+      "claim_type": "source_credit",
+      "evidence_class": "B",
+      "preferred_name": "Akosua Viktoria Adu-Sanyah",
+      "source_refs": [
+        "6529NM.2026.007.GAA-01",
+        "6529NM-ART-0165"
+      ]
+    },
+    "chain_identity": {
+      "acquisition_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327",
+      "caip19": "eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/4",
+      "chain_id": 1,
+      "contract": "0x76501fde1ccb70b2cf4bc25209562b6e4373abb2",
+      "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "custody_block": 26521091,
+      "custody_receipt_block": 26520453,
+      "custody_receipt_log": 755,
+      "custody_receipt_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327",
+      "custody_status": "verified",
+      "custody_verified_at": "2026-11-29T13:23:44.467Z",
+      "metadata_sha256": "sha256:0f9a88e76cf8cfb88ec334d6cba72d8223509e159311217569b2d119c1a66f0c",
+      "metadata_uri": "https://arweave.net/mgjb2keGbQgS1ntfPsC0ZzeI4kswPXxHtuMIxkfvLVY",
+      "token_id": "4",
+      "token_standard": "ERC-721"
+    },
+    "claims": {
+      "artist_statement": "The token metadata names the work mixotroph and credits Akosua Viktoria Adu-Sanyah.",
+      "documented_fact": "Date: c. 2020. Behold The Ocean dates the expedition to December 2020 and January 2021.",
+      "evidence_class": "A/B/C/E",
+      "museum_interpretation": "A circle of grey light holds a single cell drawn out into a long, thin horn, with smaller oval organisms in loose chains around it. Akosua Viktoria Adu-Sanyah photographed the sample through a microscope during the climate research she followed in southern Chile. The caption gives coordinates in those waters, 53° south, and names the subject a dinoflagellate, one of the plankton that ocean acidification favours; some of these organisms release neurotoxins in harmful algal blooms. At this scale the organism behind a toxic bloom is a delicate drawing in grey.",
+      "technical_observation": "A circular microscope field with a horned single cell at centre and chains of small oval cells. The PNG file decodes in full at 1,920 × 1,441 pixels. The image digest equals the one the token metadata declares."
+    },
+    "condition": {
+      "behavior": "not_applicable",
+      "dependencies": "not_applicable",
+      "documentation": "green",
+      "metadata": "green",
+      "method": "Read the Assembly harvest of 29 November 2026 (token URIs, metadata and media fetched once through IPFS, Arweave and HTTP gateways), re-hashed every retained file, decoded each image in full with Pillow, read MP4 duration and frame size from the container, and played both videos in a browser media element.",
+      "narrative": "A circular microscope field with a horned single cell at centre and chains of small oval cells. The PNG file decodes in full at 1,920 × 1,441 pixels. The image digest equals the one the token metadata declares.",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "protocol_state": "ERC-721 token 4 on contract 0x76501fde1ccb70b2cf4bc25209562b6e4373abb2 (Ava Silvery), a contract with its own runtime code and no proxy (21,060 bytes). Token URI https://arweave.net/mgjb2keGbQgS1ntfPsC0ZzeI4kswPXxHtuMIxkfvLVY; metadata on Arweave, content-addressed. Media: PNG, 1,920 × 1,441 pixels.",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o4-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00.000Z",
+    "creator": "Akosua Viktoria Adu-Sanyah",
+    "credit_line": "Akosua Viktoria Adu-Sanyah, mixotroph, c. 2020. The Assembly Collection, gift of punk6529, 2026.",
+    "current_state": "accessioned",
+    "display": {
+      "credit_line": "Akosua Viktoria Adu-Sanyah, mixotroph, c. 2020. The Assembly Collection, gift of punk6529, 2026.",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "status": "ready"
+    },
+    "effective_at": "2026-11-29T14:15:00.000Z",
+    "evidence_grade": "A/B/C/E",
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "Delivery receipts and custody at one finalized block for all 160 scheduled tokens",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "observed_at": "2026-11-29T14:26:00Z",
+        "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata",
+        "notes": "SHA-256 of the bytes read: sha256:0f9a88e76cf8cfb88ec334d6cba72d8223509e159311217569b2d119c1a66f0c",
+        "observed_at": "2026-11-29T13:17:44Z",
+        "uri": "https://arweave.net/mgjb2keGbQgS1ntfPsC0ZzeI4kswPXxHtuMIxkfvLVY"
+      }
+    ],
+    "medium": "Black-and-white photograph through a microscope; PNG, 1,920 × 1,441 pixels; Ethereum ERC-721 token",
+    "object_id": "6529NM.2026.007.066",
+    "observed_at": "2026-11-29T14:40:00.000Z",
+    "payload_sha256": "sha256:d10922d1779c3fc81584af213688b3449a6821585b431cddca6396c3199e61c2",
+    "preservation": {
+      "fixity_sha256": "sha256:605c5198f2fa8052c6d2146ce7a20f716ac437c17fe0b0242fff690e4393b996",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "package_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json",
+      "render_environment": "Any current image viewer or web browser.",
+      "status": "in_progress"
+    },
+    "record_id": "6529NM.2026.007.066",
+    "record_status": "review_pending",
+    "record_type": "WORK_DESCRIPTION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-GOV-1623969",
+      "6529NM-WAVE-OBS-2026-11-29-004",
+      "6529NM.2026.007",
+      "6529NM.2026.007.COND.066",
+      "6529NM.2026.007.GAA-01",
+      "6529NM.2026.007.RIGHTS.066"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible display derivatives on the Museum's own pages.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.066",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "ai_training": {
+        "basis": "No training or dataset use is granted.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.066",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "derivative_use": {
+        "basis": "No derivative right is granted; copyright stays with the rights holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.066",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). Holding the token carries its display, as on the platforms where the work is shown.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.066",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "migration_emulation": {
+        "basis": "A still image needs no migration or emulation to be shown.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.066",
+        "grant_status": "not_applicable",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "preservation": {
+        "basis": "Preservation copies of the token's metadata and media, held with their digests for continued display.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.066",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "print": {
+        "basis": "The token terms grant no print right; prints belong to the copyright holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.066",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "publication": {
+        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). Holding the token carries its display, as on the platforms where the work is shown. The work's page and catalogue entry carry the credit line.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.066",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "reproduction": {
+        "basis": "Limited to the Museum's display derivatives and documentation copies; a derivative gives a visitor no reuse right.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.066",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      }
+    },
+    "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "source": {
+      "source_record_ids": [
+        "6529NM-ACC-2026-007",
+        "6529NM-PG-2026-004",
+        "6529NM-WAVE-OBS-2026-11-29-004",
+        "6529NM.2026.007.GAA-01"
+      ]
+    },
+    "source_refs": [
+      "evidence/assembly-collection-objects-o4/summary.json",
+      "evidence/assembly-collection-custody/summary.json"
+    ],
+    "state_history": [
+      {
+        "evidence_refs": [
+          "6529NM-PG-2026-004"
+        ],
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "state": "offered"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-GOV-1623969",
+          "6529NM-WAVE-OBS-2026-11-29-004"
+        ],
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "state": "authorized"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "acquired"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "received_onchain"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-ACC-2026-007",
+          "6529NM.2026.007.RIGHTS.066",
+          "6529NM.2026.007.COND.066"
+        ],
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "state": "accessioned"
+      }
+    ],
+    "state_history_semantics": "Lifecycle times record when the Museum entered each state. The delivery transaction and its block, and the custody read at finalized block 26521091, are kept in chain_identity and the custody evidence.",
+    "subject_id": "6529NM.2026.007.066",
+    "title": "mixotroph",
+    "title_binding": {
+      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "block_number": 26520453,
+      "bound_at": "2026-11-29T14:08:11.816Z",
+      "custodian_reference": "networkmuseum.6529.eth",
+      "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "object_id": "6529NM.2026.007.066",
+      "status": "executed",
+      "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "transfer_transaction": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327"
+    },
+    "visibility": "public"
+  }
+}

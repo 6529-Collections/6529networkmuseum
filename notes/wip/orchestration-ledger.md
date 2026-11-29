@@ -4200,3 +4200,10 @@ donor address and verified at 14:08:11 UTC, and accession certificate `6529NM-AC
 binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
 records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
 independent review is open.
+
+### 2026-11-29 15:00 UTC - Assembly objects, batch O4
+
+Batch O4 of lot `6529NM.2026.007` (40 works, Works `W-0103` to `W-0259` by schedule number) adds object, technical,
+rights and object-entry records, the source observation `evidence/assembly-collection-objects-o4/`, and the Work
+entities with their creator, accession and Collection relations (REL 2250–2369). It needs the ARTIST entities of
+batches B01–B07, B09 and B10 on `main` before it validates. Ledger: `notes/wip/2026-11-29-assembly-objects-o4.md`.

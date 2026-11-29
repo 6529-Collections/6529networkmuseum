@@ -1,0 +1,150 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xfecca59776bf9e2b5e7a30ca9ec08d769b4b963a8aff12801b9ad0483215ddd2"
+    },
+    "effectiveAt": 1795962360,
+    "recordType": "RIGHTS_STATEMENT",
+    "schemaId": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xb7da11e718a094046c6cd19058b62c9d6bba3b560a32f0c442211e1563b0059e",
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.082.json"
+  },
+  "payload": {
+    "basis": "Copyright stays with the rights holder; the gift transfers the token and the donor's interest in it, and no copyright. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). The token metadata carries no copyright or licence statement. The contract reports an ERC-2981 royalty of 10% to 0x164c3df08784171e0c4b61b7682263371f1eeb74.",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o4-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00.000Z",
+    "effective_at": "2026-11-29T14:26:00Z",
+    "events": [
+      {
+        "authority_reference": "6529NM.2026.007.GAA-01",
+        "event_id": "6529NM.2026.007.RIGHTS.082.EVENT.rights_assertion.26521091",
+        "event_type": "rights_assertion",
+        "evidence_refs": [
+          {
+            "evidence_class": "C",
+            "label": "Metadata and media digests, decoding and dependencies for batch O4",
+            "observed_at": "2026-11-29T14:26:00Z",
+            "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata",
+            "notes": "SHA-256 of the bytes read: sha256:bdeaf40bc97e48c7495fe7576148952a555488e4589d1b3552b061cc05cd519d",
+            "observed_at": "2026-11-29T13:17:49Z",
+            "uri": "https://ipfs.io/ipfs/QmVZvg1QLzsNwXGJwUE3XEuwKkK3qnVUdvXuikJMLq1k71/67"
+          }
+        ],
+        "occurred_at": "2026-11-29T14:26:00Z"
+      }
+    ],
+    "evidence_refs": [
+      {
+        "evidence_class": "C",
+        "label": "Metadata and media digests, decoding and dependencies for batch O4",
+        "observed_at": "2026-11-29T14:26:00Z",
+        "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata",
+        "notes": "SHA-256 of the bytes read: sha256:bdeaf40bc97e48c7495fe7576148952a555488e4589d1b3552b061cc05cd519d",
+        "observed_at": "2026-11-29T13:17:49Z",
+        "uri": "https://ipfs.io/ipfs/QmVZvg1QLzsNwXGJwUE3XEuwKkK3qnVUdvXuikJMLq1k71/67"
+      }
+    ],
+    "grants": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible display derivatives on the Museum's own pages.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.082",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "ai_training": {
+        "basis": "No training or dataset use is granted.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.082",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "derivative_use": {
+        "basis": "No derivative right is granted; copyright stays with the rights holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.082",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). Holding the token carries its display, as on the platforms where the work is shown.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.082",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "migration_emulation": {
+        "basis": "A still image needs no migration or emulation to be shown.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.082",
+        "grant_status": "not_applicable",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "preservation": {
+        "basis": "Preservation copies of the token's metadata and media, held with their digests for continued display.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.082",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "print": {
+        "basis": "The token terms grant no print right; prints belong to the copyright holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.082",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "publication": {
+        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). Holding the token carries its display, as on the platforms where the work is shown. The work's page and catalogue entry carry the credit line.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.082",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "reproduction": {
+        "basis": "Limited to the Museum's display derivatives and documentation copies; a derivative gives a visitor no reuse right.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.082",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      }
+    },
+    "object_id": "6529NM.2026.007.082",
+    "observed_at": "2026-11-29T14:26:00Z",
+    "payload_sha256": "sha256:f0e4f7d92b4992ef1e9b6eb62e67075bcbc206fa8159ce5d7188f2fb7cd7acc9",
+    "record_id": "6529NM.2026.007.RIGHTS.082",
+    "record_status": "review_pending",
+    "record_type": "RIGHTS_STATEMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.082"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights_holder_reference": "Trevor Traynor; the token metadata states no copyright or licence terms",
+    "schema_id": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.007.082",
+        "6529NM.2026.007.GAA-01"
+      ]
+    },
+    "subject_id": "6529NM.2026.007.RIGHTS.082",
+    "visibility": "public"
+  }
+}

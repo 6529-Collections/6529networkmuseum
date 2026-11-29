@@ -613,3 +613,13 @@ by the donor's Deed of Gift (`6529NM.2026.007.TITLE-01`), signed from the delive
 covers lots `.001`, `.002`, `.003`, `.005` and `.007`. Open gates, in order: object, technical and rights records for
 each work; display derivatives for every work; independent review. The record layout and reserved IDs are in
 `notes/wip/2026-11-29-assembly-collection-lot-shell.md`.
+
+## 2026-11-29 - Assembly objects, batch O4
+
+Forty works of lot `6529NM.2026.007` now have object, technical and condition, and rights records and an object
+entry each: the works on the twenty-six contracts outside the platform groups, among them Alec Soth's four *Dog Days,
+Bogotá* photographs, Joel Meyerowitz's two 1976 Cape Cod photographs, Robin Friend's four *Apiary* works and
+Caitlin Cronenberg's *The Endings 431*. Their Works are accessioned into the Collection under
+`6529NM-ACC-ENT-0006`. The condition check found the harvested copy of .096 incomplete (the source is intact), the
+gateway named by every URL of .104 disabled, and the Arweave data of .107 lost. Details and open items:
+`notes/wip/2026-11-29-assembly-objects-o4.md`.
