@@ -4272,6 +4272,29 @@ of `docs/public-information-architecture.md` when the site adopts it, and maps t
 types onto ten public kinds. No record, route or frontend changed. Open: the Getty AAT terms that classify
 acquisition and series sets in release 3; merging the separate ART and AGT records for one person.
 
+
+### 2026-11-29 - public collections holding the Museum's artists
+
+The ARTIST records for Casey Reas, Vera Molnár, David Seymour (Chim), Larry
+Towell and Micha Bar-Am now list the museums and public collections that hold
+their work: 47 holdings, each a class-D practice evidence reference to the
+institution's own collection page or acquisition announcement
+(`scripts/artist_public_collections.py`). Their practice summaries are
+rewritten from the artist studies and the cited pages after the PR #85 language
+review. The five amended records carry their
+own constructor and are review-pending; every other record keeps its
+existing review binding, and `--check-existing-review-state` replays the two
+scopes separately.
+
+No sourced holding was found for Martin Grasser, Moisés Saman, Lorenzo Meloni
+or the fifteen Keys and Gates artists, and their records are unchanged.
+Sebastião Salgado (29 holdings) and Snowfro (3) have no ARTIST record on main
+yet; their holdings belong in those records when the Salgado and Chromie
+Squiggle accessions land. XCOPY has none.
+
+Open: the five records need independent review and a catalog activation before
+the site shows the holdings.
+
 ### 2026-11-29 - Assembly artist batch B08: the WHO WE ARE photographers
 
 Seven artists from lot `6529NM.2026.007` received AGENT and ARTIST records
@@ -4285,6 +4308,11 @@ public collection holding was found. Details, authority basis and the
 repeated-token-name cautions are in
 `notes/wip/2026-11-29-assembly-artists-b08.md`.
 
-Open: the new records are review-pending and need the independent review and
-catalog activation that the rest of the lot needs. The records cite lot
-`6529NM.2026.007`, which resolves once the lot-shell records are on `main`.
+The Assembly artist records form their own review scope in the generator, as
+the public-collection amendments of #85 do: they are review-pending, and every
+earlier record keeps its review binding. `--check-existing-review-state`
+replays the earlier, public-collection and Assembly scopes separately.
+
+Open: the fourteen new records need the independent review and catalog
+activation that the rest of the lot needs. They cite lot `6529NM.2026.007`,
+which resolves once the lot-shell records are on `main`.

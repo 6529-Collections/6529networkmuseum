@@ -40,6 +40,18 @@ photographer, both stated by his own site; its 1961 birth year, from the NYPL
 Photographers' Identities Catalog, is not confirmed by an artist source and is
 not used. No ULAN record exists for any of the seven.
 
+## Review scope
+
+The generator finalizes every Assembly artist batch record (new AGENT and
+ARTIST records and amendments, identified by the batch constructor) in its own
+review scope, as #85 does for the public-collection amendments. The fourteen
+B08 records are review-pending; every earlier record keeps the review binding
+it has on `main`. `scripts/migrate_public_entities.py --check
+--check-existing-review-state` replays the earlier, public-collection and
+Assembly scopes separately, and `tests/test_artist_public_collections.py`
+leaves the Assembly scope out of its single-binding check. To regenerate,
+pass the earlier binding with `--reviewed` and its five arguments.
+
 ## Catalogue cautions
 
 - Two contracts carry the same token names. *WHO WE ARE #29* is Till Janz by
