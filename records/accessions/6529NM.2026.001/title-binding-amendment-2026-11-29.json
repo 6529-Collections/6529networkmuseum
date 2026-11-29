@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5897bb594f338891526ac0422553023ce4168a4b3681869df033aab29adb6aff"
+      "digest": "0xcdf2b5f8b0f57727476aceb56a416c62e16767416ce6f7cdc58d1ae304c0aac8"
     },
-    "effectiveAt": 1795965389,
+    "effectiveAt": 1795968216,
     "recordType": "TITLE_BINDING_AMENDMENT",
     "schemaId": "0x0b26d494054c2bc7a20bc263d02e1739d31155057ebeac45a1ee7ce0bd9e83df",
     "signatureHash": {
@@ -26,7 +26,7 @@
       "role": "constructor"
     },
     "created_at": "2026-11-29T14:18:17Z",
-    "effective_at": "2026-11-29T15:16:29Z",
+    "effective_at": "2026-11-29T16:03:36Z",
     "evidence_refs": [
       {
         "evidence_class": "B",
@@ -76,7 +76,7 @@
       "For interests anyone else may hold, the risk the Museum accepted at accession (6529NM-ACC-2026-001) stands."
     ],
     "observed_at": "2026-11-29T14:12:46Z",
-    "payload_sha256": "sha256:a0a88e9eed8ceec94429cf067a9b07b8e029ffdfe83b604617351cb3d7df5489",
+    "payload_sha256": "sha256:271daa396efd4ff0dedee5f09d4291fa636c891aacef3d675b381655f585a9f6",
     "preserved_statements": [
       {
         "path": "records/accessions/6529NM.2026.001/post-accession-diligence.json",
@@ -89,7 +89,7 @@
       "The deed of gift (SHA-256 0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038) is added to the title record of each of the seven works.",
       "Each work keeps its recorded transfer, time of title passage and original title declaration.",
       "The accession certificate 6529NM-ACC-2026-001 and the seven object records keep their original wording; the wording that now applies is quoted beside each original in this record.",
-      "The visitor pages listed in this record now give the account that is true today; their earlier wording is quoted here.",
+      "Each visitor page listed in this record now names the deed; any wording it replaced is quoted beside the new.",
       "Accession date, custody, rights, condition and display records are unchanged."
     ],
     "record_id": "6529NM.2026.001.TITLE-AMD-01",
@@ -105,12 +105,12 @@
     "reviewer": null,
     "revised_public_statements": [
       {
-        "current_statement": "At this review, on 2 August 2026, the Museum's title rested on its public [Title, Rights, and Accession Review](title-rights-and-accession-review.md) (`6529NM.2026.001.TITLE-01`, SHA-256 `aab01e90b585b7722b2b0e2af6df0e04290406523369a540c94dece09ff700d5`). On 29 November 2026 punk6529 signed a deed of gift for the seven works, from the address that sent them; the Museum's title now rests on both.",
+        "current_statement": "When this review was made, on 2 August 2026, the Museum's title rested on its reviewed title declaration, the [Title, Rights, and Accession Review](title-rights-and-accession-review.md). The Museum did not require a deed for this kind of gift, and none was on record. On 29 November 2026 punk6529 signed a deed of gift for the seven works, and the Museum's title now also rests on the deed.",
         "path": "records/accessions/6529NM.2026.001/public/custody-title-and-compliance-diligence.md",
         "statement": "The governing title instrument is the public [Title, Rights, and Accession Review](title-rights-and-accession-review.md), identified as `6529NM.2026.001.TITLE-01` and fixed at SHA-256 `aab01e90b585b7722b2b0e2af6df0e04290406523369a540c94dece09ff700d5`."
       },
       {
-        "current_statement": "When this review was made, on 2 August 2026, no deed of gift signed by the donor was on record, and the Museum did not require one for this kind of gift. punk6529 signed one on 29 November 2026. The lot's optional private title annex is unused: no annex was recorded, and title does not depend on one.",
+        "current_statement": "No private title annex was recorded for the lot, and title does not depend on one.",
         "path": "records/accessions/6529NM.2026.001/public/custody-title-and-compliance-diligence.md",
         "statement": "No donor-signed deed or separate private title annex is represented as existing. The Museum did not require one for this acceptance mode. The `restricted_registrar_annex` in the accession lot is an unused optional private-record stub. Its `instrument_status: not_recorded` means that no separate restricted annex was recorded; it does not describe `TITLE-01`, contradict the executed public title bindings, or create an uncompleted title gate."
       },
@@ -147,6 +147,11 @@
       {
         "current_statement": "- **Provenance:** Gift of punk6529, 2026; deed of gift signed 29 November 2026",
         "path": "records/accessions/6529NM.2026.001/public/6529NM.2026.001.07.md",
+        "statement": null
+      },
+      {
+        "current_statement": "**Record:** title declaration `6529NM.2026.001.TITLE-01`, SHA-256 `aab01e90b585b7722b2b0e2af6df0e04290406523369a540c94dece09ff700d5`; deed of gift `6529NM-DEED-2026-11-29-01`",
+        "path": "records/accessions/6529NM.2026.001/public/custody-title-and-compliance-diligence.md",
         "statement": null
       }
     ],

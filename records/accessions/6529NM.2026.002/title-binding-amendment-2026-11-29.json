@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x46de095b695ac45dca4b8c0574cbb25a24ab8d54b45ac30cd6880071f7aa6cf0"
+      "digest": "0x686acd669d99ac9d8e79bd9900ebf95efaabc9220de75cb39e1c25426b6e1e0e"
     },
-    "effectiveAt": 1795965389,
+    "effectiveAt": 1795968216,
     "recordType": "TITLE_BINDING_AMENDMENT",
     "schemaId": "0x0b26d494054c2bc7a20bc263d02e1739d31155057ebeac45a1ee7ce0bd9e83df",
     "signatureHash": {
@@ -26,7 +26,7 @@
       "role": "constructor"
     },
     "created_at": "2026-11-29T14:18:17Z",
-    "effective_at": "2026-11-29T15:16:29Z",
+    "effective_at": "2026-11-29T16:03:36Z",
     "evidence_refs": [
       {
         "evidence_class": "B",
@@ -75,14 +75,14 @@
       "Copyright stays as recorded in each work's rights statement."
     ],
     "observed_at": "2026-11-29T14:12:46Z",
-    "payload_sha256": "sha256:0d63a8598635b8e9c1745f1251d681129bb015f1855577a4ac36854affba0764",
+    "payload_sha256": "sha256:e0a2821f301c09ea3e4ed1dc235ab21bbb8e21fe3992f7f0075e495093cfa6a4",
     "preserved_statements": [],
     "prior_payload_sha256": "sha256:a7df53b94c9f375f58d6bd870effbe4bd6f0b418d37d3479074e81fdbc49cdc8",
     "record_effect": [
       "The deed of gift (SHA-256 0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038) is added to the title record of each of the five works.",
       "Each work keeps its recorded transfer, time of title passage and original title declaration.",
       "The accession certificate 6529NM-ACC-2026-002 and the five object records keep their original wording; the wording that now applies is quoted beside each original in this record.",
-      "The visitor pages listed in this record now give the account that is true today; their earlier wording is quoted here.",
+      "Each visitor page listed in this record now names the deed; any wording it replaced is quoted beside the new.",
       "Accession date, custody, rights, condition and display records are unchanged."
     ],
     "record_id": "6529NM.2026.002.TITLE-AMD-01",
@@ -98,7 +98,7 @@
     "reviewer": null,
     "revised_public_statements": [
       {
-        "current_statement": "When the gift was accepted on 12 August 2026, the Museum's title rested on\npunk6529's offer of a full gift and the Museum maintainer's instruction to\naccession it; the five delivery receipts on Ethereum record the transfers.\nOn 29 November 2026 punk6529 signed a deed of gift for the five photographs,\nfrom the address that sent them. The gift passed the tokens and punk6529's\ntransferable interest in them. The photographs remain All Rights Reserved;\ncopyright stays with the holders credited on each.",
+        "current_statement": "When the Museum accepted the gift on 12 August 2026, its title rested on\npunk6529's offer of a full gift and the Museum maintainer's instruction to\naccession it. The five delivery receipts on Ethereum record the transfers.\nThe gift passed the tokens and punk6529's transferable interest in them.\nOn 29 November 2026 punk6529 signed a deed of gift for the five photographs,\nand the Museum's title now also rests on the deed. The photographs remain All\nRights Reserved; copyright stays with the holders credited on each.",
         "path": "records/accessions/6529NM.2026.002/public/gift-acceptance-authorization.md",
         "statement": "The title basis is the donor's full-gift offer together with the Museum\nmaintainer's completion instruction, corroborated by the five on-chain delivery\nreceipts. The public record does not cite a separate private instrument. The\nphotographs remain All Rights Reserved; the gift transfers the tokenized\nobjects and the donor's transferable interest, not copyright."
       },
