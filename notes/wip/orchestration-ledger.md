@@ -4162,3 +4162,13 @@ at `2026-10-18T09:39:49Z`. Reviewed B is
 transition check from `3926d78f`, and the full validation set pass. A later
 commit applies the review binding to `6529NM-GOV-1282091`. Nothing has been
 pushed or deployed.
+
+### 2026-11-29 - Museum Wave decisions after the 1 August register
+
+A keyless public drops-API readback completed at `2026-11-29T12:52:58.143Z`
+reported serials `1282949` (decision time `2026-08-11T09:03:09.156Z`),
+`1310268` (`2026-08-21T21:42:09.935Z`), and `1069256`
+(`2026-08-10T03:30:07.380Z`) as `WINNER`. Records `6529NM-POL-005`,
+`6529NM-GOV-1282949`, and `6529NM-GOV-1310268` are constructed and await
+independent review. The register revision for serial `1069256` and the two
+collection preapprovals is unresolved. Nothing has been merged or deployed.

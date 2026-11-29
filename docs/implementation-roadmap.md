@@ -549,3 +549,18 @@ Reviewed B `17bb167cc948666e527feb2ffb7287de980cbb42` and catalog C
 policy text. The decision record `6529NM-GOV-1282091` carries the same review
 binding. Merge, frontend binding, and deployment remain open. The other
 follow-ups listed in the previous entry are unchanged.
+
+## 2026-11-29 — Museum Wave decisions after the 1 August register
+
+A public drops-API readback at `2026-11-29T12:52:58.143Z` reported Museum Wave
+proposal serials `1282949`, `1310268`, and `1069256` as `WINNER`. The
+governance register records proposals present at its 1 August snapshot only.
+This change adds the exact policy text of serial `1282949` as
+`policies/temporary-exclusion-of-6529-origin-collections.md` (`6529NM-POL-005`),
+the review-pending decision records `6529NM-GOV-1282949` and
+`6529NM-GOV-1310268`, and the public-safe evidence package
+`evidence/waves/museum-wave-governance-2026-11-29/`. Serial `1069256` remains
+recorded in the register as `PARTICIPATORY` at snapshot, and Grifters by XCOPY
+and the original Lost Robbies are not entered in the approved collections
+register; `notes/wip/2026-11-29-museum-governance-decisions.md` records why.
+Independent review, merge, and the register revision remain open.
