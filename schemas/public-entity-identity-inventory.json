@@ -247,7 +247,14 @@
       {"source_key": "6529NM.2026.007:artist:bieke-depoorter", "entity_id": "6529NM-AGT-0132"},
       {"source_key": "6529NM.2026.007:artist:alessandra-sanguinetti", "entity_id": "6529NM-AGT-0133"},
       {"source_key": "6529NM.2026.007:artist:simon-roberts", "entity_id": "6529NM-AGT-0135"},
-      {"source_key": "6529NM.2026.007:artist:stephan-gladieu", "entity_id": "6529NM-AGT-0136"}
+      {"source_key": "6529NM.2026.007:artist:stephan-gladieu", "entity_id": "6529NM-AGT-0136"},
+      {"source_key": "6529NM.2026.007:artist:cristina-de-middel", "entity_id": "6529NM-AGT-0140"},
+      {"source_key": "6529NM.2026.007:artist:poulomi-basu", "entity_id": "6529NM-AGT-0141"},
+      {"source_key": "6529NM.2026.007:artist:kris-graves", "entity_id": "6529NM-AGT-0142"},
+      {"source_key": "6529NM.2026.007:artist:michael-christopher-brown", "entity_id": "6529NM-AGT-0143"},
+      {"source_key": "6529NM.2026.007:artist:kiliii-yuyan", "entity_id": "6529NM-AGT-0144"},
+      {"source_key": "6529NM.2026.007:artist:joey-l", "entity_id": "6529NM-AGT-0145"},
+      {"source_key": "6529NM.2026.007:artist:pietro-paolini", "entity_id": "6529NM-AGT-0146"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -300,7 +307,14 @@
       {"source_key": "6529NM.2026.007:artist:bieke-depoorter", "entity_id": "6529NM-ART-0132"},
       {"source_key": "6529NM.2026.007:artist:alessandra-sanguinetti", "entity_id": "6529NM-ART-0133"},
       {"source_key": "6529NM.2026.007:artist:simon-roberts", "entity_id": "6529NM-ART-0135"},
-      {"source_key": "6529NM.2026.007:artist:stephan-gladieu", "entity_id": "6529NM-ART-0136"}
+      {"source_key": "6529NM.2026.007:artist:stephan-gladieu", "entity_id": "6529NM-ART-0136"},
+      {"source_key": "6529NM.2026.007:artist:cristina-de-middel", "entity_id": "6529NM-ART-0140"},
+      {"source_key": "6529NM.2026.007:artist:poulomi-basu", "entity_id": "6529NM-ART-0141"},
+      {"source_key": "6529NM.2026.007:artist:kris-graves", "entity_id": "6529NM-ART-0142"},
+      {"source_key": "6529NM.2026.007:artist:michael-christopher-brown", "entity_id": "6529NM-ART-0143"},
+      {"source_key": "6529NM.2026.007:artist:kiliii-yuyan", "entity_id": "6529NM-ART-0144"},
+      {"source_key": "6529NM.2026.007:artist:joey-l", "entity_id": "6529NM-ART-0145"},
+      {"source_key": "6529NM.2026.007:artist:pietro-paolini", "entity_id": "6529NM-ART-0146"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -563,6 +577,13 @@
     {"entity_id": "6529NM-ART-0132", "entity_type": "ARTIST", "preferred_label": "Bieke Depoorter", "public_slug": "bieke-depoorter", "canonical_route": "/museum/network/artists/bieke-depoorter"},
     {"entity_id": "6529NM-ART-0133", "entity_type": "ARTIST", "preferred_label": "Alessandra Sanguinetti", "public_slug": "alessandra-sanguinetti", "canonical_route": "/museum/network/artists/alessandra-sanguinetti"},
     {"entity_id": "6529NM-ART-0135", "entity_type": "ARTIST", "preferred_label": "Simon Roberts", "public_slug": "simon-roberts", "canonical_route": "/museum/network/artists/simon-roberts"},
-    {"entity_id": "6529NM-ART-0136", "entity_type": "ARTIST", "preferred_label": "Stephan Gladieu", "public_slug": "stephan-gladieu", "canonical_route": "/museum/network/artists/stephan-gladieu"}
+    {"entity_id": "6529NM-ART-0136", "entity_type": "ARTIST", "preferred_label": "Stephan Gladieu", "public_slug": "stephan-gladieu", "canonical_route": "/museum/network/artists/stephan-gladieu"},
+    {"entity_id": "6529NM-ART-0140", "entity_type": "ARTIST", "preferred_label": "Cristina de Middel", "public_slug": "cristina-de-middel", "canonical_route": "/museum/network/artists/cristina-de-middel"},
+    {"entity_id": "6529NM-ART-0141", "entity_type": "ARTIST", "preferred_label": "Poulomi Basu", "public_slug": "poulomi-basu", "canonical_route": "/museum/network/artists/poulomi-basu"},
+    {"entity_id": "6529NM-ART-0142", "entity_type": "ARTIST", "preferred_label": "Kris Graves", "public_slug": "kris-graves", "canonical_route": "/museum/network/artists/kris-graves"},
+    {"entity_id": "6529NM-ART-0143", "entity_type": "ARTIST", "preferred_label": "Michael Christopher Brown", "public_slug": "michael-christopher-brown", "canonical_route": "/museum/network/artists/michael-christopher-brown"},
+    {"entity_id": "6529NM-ART-0144", "entity_type": "ARTIST", "preferred_label": "Kiliii Yuyan", "public_slug": "kiliii-yuyan", "canonical_route": "/museum/network/artists/kiliii-yuyan"},
+    {"entity_id": "6529NM-ART-0145", "entity_type": "ARTIST", "preferred_label": "Joey L", "public_slug": "joey-l", "canonical_route": "/museum/network/artists/joey-l"},
+    {"entity_id": "6529NM-ART-0146", "entity_type": "ARTIST", "preferred_label": "Pietro Paolini", "public_slug": "pietro-paolini", "canonical_route": "/museum/network/artists/pietro-paolini"}
   ]
 }

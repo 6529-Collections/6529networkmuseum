@@ -4465,3 +4465,13 @@ own review-pending scope, and every earlier record keeps its review binding, as
 in the public-collection amendment. The records cite lot
 `6529NM.2026.007` and resolve once the lot-shell records are on `main`.
 Details and open sources: `notes/wip/2026-11-29-assembly-artists-b04.md`.
+
+### 2026-11-29 14:20 UTC - Assembly artists, batch B05
+
+Constructed seven AGENT and seven ARTIST entities (`6529NM-AGT-0140`..`0146`,
+`6529NM-ART-0140`..`0146`) and seven artist-practice studies for accession
+`6529NM.2026.007`: Cristina de Middel, Poulomi Basu, Kris Graves, Michael
+Christopher Brown, Kiliii Yuyan, Joey L and Pietro Paolini. The records are a
+review-pending addition built by `scripts/assembly_artists_b05.py`; the earlier
+graph keeps its 2026-08-23 review binding. Notes:
+`notes/wip/2026-11-29-assembly-artists-b05.md`.

@@ -1,0 +1,214 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x93cad791f8ee97e2a448b4eaf50a922602056e473e252e15d33e180e37977d50"
+    },
+    "effectiveAt": 1795962000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x4f6b0ba84b38d24d7d7fa7fb8ba13105622b0dea3066343385af76cf05f3fb4e",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0145.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/joey-l",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b05-2026-11-29",
+      "observed_at": "2026-11-29T14:20:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:20:00Z",
+    "effective_at": "2026-11-29T14:20:00Z",
+    "entity_id": "6529NM-ART-0145",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Joey L artist-practice study",
+        "observed_at": "2026-11-29T14:20:00Z",
+        "sha256": "sha256:33e07a6ba5ef63d29b81cad66621f11a548e4376c4365aefe327e2aaeaf95a6d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/joey-l-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Sudest57 photographer page",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://sudest57.com/en/photographers/joey-l-photographer/"
+      },
+      {
+        "evidence_class": "D",
+        "label": "CreativeLive instructor page",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.creativelive.com/instructor/joey-l"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      }
+    ],
+    "observed_at": "2026-11-29T14:20:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:25de8352c7d8b19c6e40c2f533138366d662ba4d10e6df256172d2a8c09adfc8",
+    "preferred_label": "Joey L",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0145"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Joey L artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:33e07a6ba5ef63d29b81cad66621f11a548e4376c4365aefe327e2aaeaf95a6d",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/joey-l-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q6214445",
+            "notes": "Label Joey Lawrence with alias Joey L; matched by Canadian nationality, occupation photographer and official website joeyl.com. No Getty ULAN record found.",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q6214445"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of Ethiopia – Ahemed at Dallol",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Joey L",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Sudest57 photographer page",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://sudest57.com/en/photographers/joey-l-photographer/"
+            },
+            {
+              "evidence_class": "D",
+              "label": "CreativeLive instructor page",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.creativelive.com/instructor/joey-l"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Joey L.",
+          "variant_role": "alternate"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+              "observed_at": "2026-11-29T13:24:43.051Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "wave",
+          "value": "Joey Lawrence",
+          "variant_role": "alternate"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q6214445",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q6214445"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Joey Lawrence",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "portrait photography",
+          "documentary photography",
+          "film"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Joey L artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:33e07a6ba5ef63d29b81cad66621f11a548e4376c4365aefe327e2aaeaf95a6d",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/joey-l-artist-practice.md"
+          }
+        ],
+        "summary": "Joey L, a Canadian-born photographer and director based in Brooklyn, has photographed in Ethiopia since he was a teenager, in portraits and in a short film made with Daasanach and Hamar people. The Museum holds Ahemed at Dallol, his photograph of a navigator crossing the sulphur springs of Dallol in Ethiopia’s Afar Region."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "joey-l",
+    "record_id": "6529NM-ART-0145",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0145"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0145"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Joey L artist-practice study",
+          "observed_at": "2026-11-29T14:20:00Z",
+          "sha256": "sha256:33e07a6ba5ef63d29b81cad66621f11a548e4376c4365aefe327e2aaeaf95a6d",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/joey-l-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Sudest57 photographer page",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://sudest57.com/en/photographers/joey-l-photographer/"
+        },
+        {
+          "evidence_class": "D",
+          "label": "CreativeLive instructor page",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.creativelive.com/instructor/joey-l"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+          "observed_at": "2026-11-29T13:24:43.051Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        }
+      ],
+      "observed_at": "2026-11-29T14:20:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0145",
+    "visibility": "public"
+  }
+}

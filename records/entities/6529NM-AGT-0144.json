@@ -1,0 +1,190 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x92f52d2f156c59a2f69959528c05a6d63a0ec04c2dca1373090cecf2e633e58c"
+    },
+    "effectiveAt": 1795962000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x8b823f31d195ad272f21e239cc9ebf80edf58e2fa56682e1f803c8d378d07d19",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0144.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b05-2026-11-29",
+      "observed_at": "2026-11-29T14:20:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:20:00Z",
+    "effective_at": "2026-11-29T14:20:00Z",
+    "entity_id": "6529NM-AGT-0144",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "D",
+        "label": "National Geographic Society, explorer profile",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.nationalgeographic.com/impact/article/kiliii-yuyan-explorer-story"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Amon Carter Museum of American Art, artist page",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.cartermuseum.org/artists/kiliii-yuyan"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      }
+    ],
+    "observed_at": "2026-11-29T14:20:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:72209f093fb9167a3575de4d2c7a98bb4f55cdc711fdd5b0a83fff8df1ccbbf8",
+    "preferred_label": "Kiliii Yuyan",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "D",
+            "label": "National Geographic Society, explorer profile",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.nationalgeographic.com/impact/article/kiliii-yuyan-explorer-story"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Amon Carter Museum of American Art, artist page",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.cartermuseum.org/artists/kiliii-yuyan"
+          },
+          {
+            "evidence_class": "B",
+            "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+            "observed_at": "2026-11-29T13:24:43.051Z",
+            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Amon Carter Museum of American Art, artist page",
+            "notes": "Birth year 1979 and heritage as published by the museum. No Wikidata item or Getty ULAN record found.",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.cartermuseum.org/artists/kiliii-yuyan"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist website",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.kiliii.com/sitemap.xml"
+            },
+            {
+              "evidence_class": "B",
+              "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+              "observed_at": "2026-11-29T13:24:43.051Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Kiliii Yuyan",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of Rumors of Arctic Belonging – Captive Gyrfalcon, Nome, Alaska",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "ipfs://QmVZicoUGtAv47hcYD7hyWGRLBUeumb17okcqBPGNvRPeq/13"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Kiliii Yuyan",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "National Geographic Society, explorer profile",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.nationalgeographic.com/impact/article/kiliii-yuyan-explorer-story"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Amon Carter Museum of American Art, artist page",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.cartermuseum.org/artists/kiliii-yuyan"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Kiliii Yüyan",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "artist",
+        "photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0144",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0144"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0144"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "D",
+          "label": "National Geographic Society, explorer profile",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.nationalgeographic.com/impact/article/kiliii-yuyan-explorer-story"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Amon Carter Museum of American Art, artist page",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.cartermuseum.org/artists/kiliii-yuyan"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network’s vote of 6 November 2026 for the gift of The Assembly Collection; the proposal names the artist",
+          "observed_at": "2026-11-29T13:24:43.051Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        }
+      ],
+      "observed_at": "2026-11-29T14:20:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0144",
+    "visibility": "public"
+  }
+}
