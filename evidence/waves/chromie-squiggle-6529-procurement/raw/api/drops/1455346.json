@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:46:56.967Z",
+  "projection": {
+    "author_handle": "RegularDad",
+    "created_at": 1789998872452,
+    "created_at_iso": "2026-09-21T13:54:32.452Z",
+    "drop_type": "CHAT",
+    "id": "9c4bcbc2-598c-4e9b-a575-735fb55e366e",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "Our budget is 2.513 ETH. Will post about it later",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1455346,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 5927,
+  "response_sha256": "sha256:e801f29b0e4f0ff54d51911ee6e314a7a2186e3d70dbefc83624e9bcc0a7ab5d",
+  "source_url": "https://api.6529.io/api/drops/9c4bcbc2-598c-4e9b-a575-735fb55e366e"
+}

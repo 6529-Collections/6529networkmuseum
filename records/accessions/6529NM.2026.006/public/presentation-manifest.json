@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../../schemas/accession-media-presentation-v2.schema.json",
+  "record_control": {
+    "revision": 1,
+    "record_status": "constructed",
+    "constructor": {
+      "actor_id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
+      "role": "constructor",
+      "constructed_at": "2026-11-29T15:00:00Z"
+    },
+    "review": null
+  },
+  "record_type": "ACCESSION_MEDIA_PRESENTATION",
+  "schema_profile": "6529NM_ACCESSION_MEDIA_PRESENTATION_V2",
+  "accession_lot_id": "6529NM.2026.006",
+  "generated_at": "2026-11-29T15:00:00Z",
+  "transform": {
+    "profile": "6529NM_WEB_PRESENTATION_WEBP_V2_Q82_M6_FIXED_ICC",
+    "implementation": "Pillow 12.3.0",
+    "format": "image/webp",
+    "quality": 82,
+    "method": 6,
+    "widths": [
+      640,
+      1280,
+      2400
+    ],
+    "resize_filter": "Lanczos",
+    "upscale": false,
+    "orientation": "EXIF transpose before resize",
+    "colour_management": "embedded profiles converted to sRGB; untagged sources treated as sRGB; alpha retained",
+    "icc_profile_sha256": "sha256:4ed6f6f05df0d17516662c5fe06ac90e14e0c1936abd15a491b57998c56aef86",
+    "metadata": "source metadata stripped; output sRGB ICC profile retained"
+  },
+  "delivery": {
+    "status": "prepared_for_contextual_museum_display_pending_review",
+    "authority_record_id": "6529NM.2026.006.DISPLAY-01",
+    "authority_path": "records/accessions/6529NM.2026.006/public/web-presentation-authority.md",
+    "cdn_base_url": "https://d3lqz0a4bldqgf.cloudfront.net",
+    "cache_control": "public, max-age=31536000, immutable",
+    "key_profile": "museum/accessions/{accession_lot_id}/{work_entity_id}/{source_sha256}/{transform_profile}/{width}.webp",
+    "overwrite_policy": "fail if an existing key does not contain the declared bytes"
+  },
+  "rights_boundary": {
+    "status": "Chromie Squiggles NFT License: the artist holds the intellectual property; the Museum, as owner of the token, displays and reproduces the work non-commercially, uncropped and unaltered, with credit",
+    "source_originals": "The official Art Blocks still remains the recorded source image, and the on-chain script with the token hash remains the work; these surrogates replace neither.",
+    "technical_transformation": "Proportion-preserving resize of the whole image, sRGB normalization and WebP compression for browser delivery; no crop, recolouring, watermark or retouching.",
+    "no_general_reuse": "No permission is granted to others; the licence's terms govern any use beyond the Museum's own display and publication."
+  },
+  "items": [
+    {
+      "work_entity_id": "6529NM-W-0060",
+      "media_reference_entity_id": "6529NM-MED-0070",
+      "source": {
+        "role": "fixity_verified_token_source",
+        "url": "https://artblocks-mainnet.s3.amazonaws.com/6529.png",
+        "mime_type": "image/png",
+        "sha256": "sha256:50fb2aed310f256fbdad49120441e208171e2e325b035ef15be1eeb71e6db5a5",
+        "byte_size": 436548,
+        "pixel_width": 2400,
+        "pixel_height": 1600,
+        "exif_orientation_applied": false,
+        "colour_profile_status": "untagged_assumed_srgb"
+      },
+      "presentation": {
+        "role": "web_presentation_surrogate",
+        "alt_text": "Generative drawing: a thick grey line loops across a white field to a violet dot at upper right, with thin green and blue arcs inside the grey.",
+        "alt_text_status": "reviewed_accessibility_description",
+        "public_widths": [
+          640,
+          1280,
+          2400
+        ],
+        "derivatives": [
+          {
+            "width": 640,
+            "height": 427,
+            "mime_type": "image/webp",
+            "sha256": "sha256:245c02e4ba34e2ecc71d8524efb09798238943f27d6d9be671ce58244bc28de4",
+            "byte_size": 9404,
+            "repository_path": "media/accessions/6529NM.2026.006/6529NM-W-0060/50fb2aed310f256fbdad49120441e208171e2e325b035ef15be1eeb71e6db5a5/webp-v2-q82-m6-fixed-icc/640.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.006/6529NM-W-0060/50fb2aed310f256fbdad49120441e208171e2e325b035ef15be1eeb71e6db5a5/webp-v2-q82-m6-fixed-icc/640.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 1280,
+            "height": 853,
+            "mime_type": "image/webp",
+            "sha256": "sha256:5747f0e5d49ff377a25e0bd458440c35d626b788feaa247e7da122714b32f9b1",
+            "byte_size": 27878,
+            "repository_path": "media/accessions/6529NM.2026.006/6529NM-W-0060/50fb2aed310f256fbdad49120441e208171e2e325b035ef15be1eeb71e6db5a5/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.006/6529NM-W-0060/50fb2aed310f256fbdad49120441e208171e2e325b035ef15be1eeb71e6db5a5/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 2400,
+            "height": 1600,
+            "mime_type": "image/webp",
+            "sha256": "sha256:48d5cca16f21250b5c8b61dfaf77c92867fe0b0215cf60db0b4d242eae2a8cb6",
+            "byte_size": 72744,
+            "repository_path": "media/accessions/6529NM.2026.006/6529NM-W-0060/50fb2aed310f256fbdad49120441e208171e2e325b035ef15be1eeb71e6db5a5/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.006/6529NM-W-0060/50fb2aed310f256fbdad49120441e208171e2e325b035ef15be1eeb71e6db5a5/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "observed_at": "2026-11-29T14:46:54.608Z",
+  "projection": {
+    "author_handle": "RegularDad",
+    "created_at": 1789672175376,
+    "created_at_iso": "2026-09-17T19:09:35.376Z",
+    "id": "49f96d04-e6a2-49b3-9694-432d563d7b34",
+    "name": "Chromie Squiggle Purchase for Network Museum ",
+    "serial_no": 11391,
+    "voting_credit_type": "TDH",
+    "voting_period": {
+      "max": 1790481540000,
+      "min": 1790136000000
+    },
+    "wave_type": "RANK"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 15598,
+  "response_sha256": "sha256:64810fb223f29400b995e59950141abfc4d5ae8bec8d24210f35f2cdbdf2518b",
+  "source_url": "https://api.6529.io/api/waves/49f96d04-e6a2-49b3-9694-432d563d7b34"
+}
