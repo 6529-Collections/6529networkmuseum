@@ -551,14 +551,20 @@ class PublicEntityLayerTests(unittest.TestCase):
             self.assertEqual(profile["observed_at"], expected_at)
             self.assertEqual(profile["effective_at"], expected_at)
             labels = {item["label"] for item in profile["evidence_refs"]}
-            self.assertTrue(
-                any(
-                    label.startswith("Original proposed-gift")
-                    or label == "Proposed gift artist label"
-                    for label in labels
+            if profile["entity_id"] == "6529NM-ART-0021":
+                # The B04 amendment relabels the same August evidence by the
+                # object label's date and the August study's title.
+                self.assertIn("Object label for Palmyra, Syria, 6529.io, 6 August 2026", labels)
+                self.assertIn("Lorenzo Meloni, in Conflict at Its Edges, 6529 Network Museum, 9 August 2026", labels)
+            else:
+                self.assertTrue(
+                    any(
+                        label.startswith("Original proposed-gift")
+                        or label == "Proposed gift artist label"
+                        for label in labels
+                    )
                 )
-            )
-            self.assertTrue(any("research profile" in label.lower() for label in labels))
+                self.assertTrue(any("research profile" in label.lower() for label in labels))
             evidence_text = json.dumps(profile["evidence_refs"])
             self.assertIn(proposal_uri, evidence_text)
             self.assertIn(migration.PROPOSAL_AT, evidence_text)
