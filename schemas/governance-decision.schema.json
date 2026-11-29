@@ -10,6 +10,7 @@
         "schema_id": {"const": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206"},
         "decision_id": {"type": "string", "pattern": "^6529NM-GOV-\\d+$"},
         "decision_status": {"type": "string", "enum": ["adopted", "not_adopted", "active", "superseded", "observed"]},
+        "title": {"type": "string", "minLength": 1},
         "source": {
           "type": "object",
           "properties": {
