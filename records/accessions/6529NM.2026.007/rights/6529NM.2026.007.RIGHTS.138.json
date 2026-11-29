@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x29daa9f0a59806880341ddd6dd4ee0cb4b866aa8c56fd261b7e8d5b92e9f8720"
+      "digest": "0xa9a02d02fb351f4fd9ac9dadfdb765efdd5be4f52ef7d6b8139a7bd272ebaa14"
     },
     "effectiveAt": 1795966200,
     "recordType": "RIGHTS_STATEMENT",
@@ -44,7 +44,7 @@
             "evidence_class": "B",
             "label": "Gift acceptance authorization",
             "observed_at": "2026-11-29T13:30:00.000Z",
-            "sha256": "sha256:0c3341c239689627464eac82156d2eebd263858af427307188ba227a9142f7a5",
+            "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
           }
         ],
@@ -63,7 +63,7 @@
         "evidence_class": "B",
         "label": "Gift acceptance authorization",
         "observed_at": "2026-11-29T13:30:00.000Z",
-        "sha256": "sha256:0c3341c239689627464eac82156d2eebd263858af427307188ba227a9142f7a5",
+        "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
@@ -74,13 +74,13 @@
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "ai_training": {
-        "basis": "The token metadata and platform terms state no licence for AI training.",
-        "grant_status": "unspecified",
+        "basis": "No licence for AI training is recorded; copyright stays with the artist.",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "derivative_use": {
-        "basis": "The token metadata and platform terms state no licence for derivative works.",
-        "grant_status": "unspecified",
+        "basis": "No licence for derivative works is recorded; copyright stays with the artist.",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "exhibition": {
@@ -99,8 +99,8 @@
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "print": {
-        "basis": "The token metadata and platform terms state no print licence.",
-        "grant_status": "unspecified",
+        "basis": "No print licence is recorded; copyright stays with the artist.",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "publication": {
@@ -116,7 +116,7 @@
     },
     "object_id": "6529NM.2026.007.138",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:7c1e13140adfdb2b0bc74c43388d1a43d679129dc7dc24c6f2425489cf19b566",
+    "payload_sha256": "sha256:ef5909a11b80fcfc7ae190249983109903a21b7bad38c97413d20e2733775348",
     "record_id": "6529NM.2026.007.RIGHTS.138",
     "record_status": "review_pending",
     "record_type": "RIGHTS_STATEMENT",

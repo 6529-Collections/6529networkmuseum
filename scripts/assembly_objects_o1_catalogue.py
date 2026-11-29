@@ -79,7 +79,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "The top of a brick building fills the lower half of a square frame against a flat blue sky. Its upper storey is clad in diagonal stripes of orange, blue, red, yellow, white and navy, and the six square windows below are framed in white, red, blue and orange. A white utility pole rises through the middle of the facade, and its wires cut away toward the top edge. The title sets that thin tangle of lines against a wall painted to be read from far off. The photograph was minted on the OpenSea Shared Storefront by the account samedixs.eth."
+            "The top of a brick building fills the lower half of a square frame against a flat blue sky. Its upper storey is clad in diagonal stripes of orange, blue, red, yellow, white and navy, and the six square windows below are framed in white, red, blue and orange. A white utility pole rises through the middle of the facade, and its wires cut away toward the top edge. The title sets that thin tangle of lines against a wall painted to be read from far off. The artist works under the name samedixs.eth."
         ),
         "alt": (
             "Square colour photograph of the top of a red brick building against a bright blue sky. The upper storey is painted with bold diagonal stripes in orange, blue, red, yellow and white. Six square windows below have coloured frames. A white utility pole stands in front of the building, its wires running up out of the frame."
@@ -96,7 +96,7 @@ WORKS = [
         "date": {"display": "2021", "status": "established", "earliest": "2021-01-01", "latest": "2021-12-31", "basis": "The token metadata titles the photograph Growth Plan, 2021."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A figure in a tweed jacket stands in a sidewalk tree pit, wrapped in the broad leaves of a plant topped with red flowers. A strip of forehead shows between the leaves, and a red sock shows above one shoe. A tan brick wall with two windows runs flat behind. The token titles the picture Growth Plan, 2021, and adds one line in which the artist keeps the plan to himself. Ben Zank stages bodies in ordinary streets and rooms so that a person and a place trade roles. Urban Anomalies gathers about a decade of these photographs, the earliest from 2013."
+            "A figure in a tweed jacket stands in a sidewalk tree pit, wrapped in the broad leaves of a plant topped with red flowers. A strip of forehead shows between the leaves, and a red sock shows above one shoe. A tan brick wall with two windows runs flat behind. Zank titled the picture Growth Plan, 2021, and gave it one line in which he keeps the plan to himself. Ben Zank stages bodies in ordinary streets and rooms so that a person and a place trade roles. Urban Anomalies gathers about a decade of these photographs, the earliest from 2013."
         ),
         "alt": (
             "Colour photograph of a person in a tweed jacket standing in a small square of earth on a city sidewalk, almost hidden inside a large green plant with red flowers. Part of the forehead shows between the leaves. Behind is a tan brick wall with two windows."
@@ -114,7 +114,7 @@ WORKS = [
     ),
     cartagena(
         112, "Group of friends #79", "found portraits of groups of friends in Mexico",
-        "Four young women sit together in the shade of a stone arcade, with flowers massed beside them. One wears a beaded cap and an embroidered blouse, another a pale shawl, a third a flat cap and a heavy knitted jacket; the fourth, in a ribbon headband, turns away. Their clothes mix costume with everyday dress. Cartagena collects photographs like this one at flea markets and street markets in Mexico City, digitizes each print and releases it as a single token. Groups of friends are one of the archive's recurring subjects.",
+        "Four young women sit together in the shade of a stone arcade, with flowers massed beside them. One wears a beaded cap and an embroidered blouse, another a pale shawl, a third a flat cap and a heavy knitted jacket; the fourth, in a ribbon headband, turns away. Their clothes mix costume with everyday dress. Cartagena collects photographs like this one at flea markets and street markets in Mexico City and digitizes each print whole. Groups of friends are one of the archive's recurring subjects.",
         "Faded black-and-white photograph of four young women seated close together under a stone arcade, one in a beaded cap, one in a white shawl, one in a flat cap and sweater, and one in a ribbon headband. Flowers stand at the left.",
     ),
     cartagena(
@@ -124,7 +124,7 @@ WORKS = [
     ),
     cartagena(
         114, "Group of friends #59", "found portraits of groups of friends in Mexico",
-        "Two women stand before the carved stone doorway of a church. The woman at left smiles and holds a baby wrapped in a white knitted hood and coat. The woman at right, her hair raised in a tall beehive, wears a striped cardigan over a sweater patterned with running horses and holds a handbag at her waist. Passers-by cross the plaza behind them. Cartagena found the print in a Mexico City market and released it, digitized, as a single token in his archive of found photographs.",
+        "Two women stand before the carved stone doorway of a church. The woman at left smiles and holds a baby wrapped in a white knitted hood and coat. The woman at right, her hair raised in a tall beehive, wears a striped cardigan over a sweater patterned with running horses and holds a handbag at her waist. Passers-by cross the plaza behind them. Cartagena found the print in a Mexico City market and added it to his archive of found photographs.",
         "Black-and-white photograph of two women standing in front of a carved church doorway. The woman on the left holds a baby in a white knitted hood; the woman on the right has a tall beehive hairstyle, a striped cardigan and a handbag.",
     ),
     cartagena(
@@ -139,7 +139,7 @@ WORKS = [
     ),
     cartagena(
         117, "Portraits of Women #81", "found portraits of 20th century women in Mexico",
-        "A middle-aged woman with dark, waved hair looks out from a soft, mottled studio background. The focus holds on her face and falls away at the shoulders of her dark dress, where a brooch catches the light. The print is cracked at the corners and trimmed unevenly along the top. The token describes the series as found portraits of twentieth-century women in Mexico. Cartagena digitizes each print whole, with its cracks and stains.",
+        "A middle-aged woman with dark, waved hair looks out from a soft, mottled studio background. The focus holds on her face and falls away at the shoulders of her dark dress, where a brooch catches the light. The print is cracked at the corners and trimmed unevenly along the top. Cartagena describes the series as found portraits of twentieth-century women in Mexico. Cartagena digitizes each print whole, with its cracks and stains.",
         "Sepia studio portrait of a middle-aged woman with dark wavy hair and a dark dress with a brooch, against a blurred mottled background. The print is creased at the corners and cut unevenly at the top.",
     ),
     cartagena(
@@ -149,7 +149,7 @@ WORKS = [
     ),
     cartagena(
         119, "Portraits of Women #68", "found portraits of 20th century women in Mexico",
-        "A woman in a dark dress and a long pearl necklace sits in a high-backed wicker chair whose scrolls spread behind her like a fan. One arm rests on the chair, the other in her lap. A painted landscape backdrop and a bare floor complete the studio. The photograph is mounted on a card cut with an ornamental crest along its top edge. Cartagena digitized the print with its mount and released it as a single token in his archive of found photographs from Mexico.",
+        "A woman in a dark dress and a long pearl necklace sits in a high-backed wicker chair whose scrolls spread behind her like a fan. One arm rests on the chair, the other in her lap. A painted landscape backdrop and a bare floor complete the studio. The photograph is mounted on a card cut with an ornamental crest along its top edge. Cartagena digitized the print together with its mount, so the cut crest stays part of the picture.",
         "Black-and-white full-length studio portrait of a woman in a dark dress and pearl necklace seated in an ornate wicker chair, mounted on a grey card with a decorative cut-out crest at the top.",
     ),
     cartagena(
@@ -169,7 +169,7 @@ WORKS = [
     ),
     cartagena(
         123, "Group of friends #42", "found portraits of groups of friends in Mexico",
-        "Ten men and boys pose on a broad stretch of sand and stones, five boys crouching in front and five men standing behind, two of them in wide-brimmed hats. A line of trees closes the horizon. The group is small in the frame, and most of the print is given to the open ground around them. The print is creased and cracked. Cartagena found it in Mexico City and released it as a single token in his archive of twentieth-century photographs.",
+        "Ten men and boys pose on a broad stretch of sand and stones, five boys crouching in front and five men standing behind, two of them in wide-brimmed hats. A line of trees closes the horizon. The group is small in the frame, and most of the print is given to the open ground around them. The print is creased and cracked. Cartagena found it in Mexico City and added it to his archive of twentieth-century photographs.",
         "Faded black-and-white photograph of five men standing and five boys crouching on a wide expanse of sand and stones, small in the frame, with a line of trees on the horizon.",
     ),
     cartagena(
@@ -194,7 +194,7 @@ WORKS = [
     ),
     cartagena(
         128, "Group of friends #22", "found portraits of groups of friends in Mexico",
-        "A small group of friends has climbed onto a boulder above a waterfall, the water blurred white as it pours past the rock. The figures sit and stand among trees near the top of the frame, tiny against the stone. The print has a cool blue-green tone, and the date 1-14-37 is written in ink along its upper margin. Cartagena found the photograph in Mexico City and released it as part of his archive of twentieth-century photographs.",
+        "A small group of friends has climbed onto a boulder above a waterfall, the water blurred white as it pours past the rock. The figures sit and stand among trees near the top of the frame, tiny against the stone. The print has a cool blue-green tone, and the date 1-14-37 is written in ink along its upper margin. Cartagena found the photograph in Mexico City and added it to his archive of twentieth-century photographs.",
         "Blue-toned photograph of a small group of people sitting and standing on top of a large rock beside a waterfall, surrounded by trees. A handwritten date, 1-14-37, is inked on the top margin.",
         date={"display": "1937 (inscribed 1-14-37)", "status": "approximate", "earliest": "1937-01-01", "latest": "1937-12-31", "basis": "The print is inscribed 1-14-37 in ink on its upper margin; the inscription is read from the retained original."},
     ),
@@ -205,12 +205,12 @@ WORKS = [
     ),
     cartagena(
         130, "Babies #9", "found photos of babies in Mexico",
-        "A baby with dark curls laughs, mouth open, eyes turned to something at the left of the camera. The studio has vignetted the image so that the head and shoulders float on cream paper. Fine scratches cross the print. Babies is one of the categories in Cartagena's archive of found photographs; the token describes them as found photos of babies in Mexico.",
+        "A baby with dark curls laughs, mouth open, eyes turned to something at the left of the camera. The studio has vignetted the image so that the head and shoulders float on cream paper. The face sits in the upper half of a broad, plain sheet. Fine scratches cross the print. Babies is one of the categories in Cartagena's archive, which he describes as found photographs of babies in Mexico.",
         "Sepia vignetted studio portrait of a laughing baby with dark curly hair, looking to the left, fading into a large area of cream paper.",
     ),
     cartagena(
         131, "Landscapes #5", "found photos of landscapes in Mexico",
-        "Steep cliffs close a mountain valley under a clouded sky, the slopes below dark with scrub. The foreground is out of focus. The print is small, and its edges are torn away at the corners. Cartagena found it in Mexico City. Among the portraits and group pictures of his archive, the landscapes record places someone travelled to and photographed; the token describes them as found photos of landscapes in Mexico.",
+        "Steep cliffs close a mountain valley under a clouded sky, the slopes below dark with scrub. The foreground is out of focus. The print is small, and its edges are torn away at the corners. Cartagena found it in Mexico City. Among the portraits and group pictures of his archive, the landscapes record places someone travelled to and photographed; he describes them as found photographs of landscapes in Mexico.",
         "Black-and-white photograph of a mountain valley with steep rocky cliffs under a cloudy sky, printed small on paper with torn, ragged corners.",
     ),
     cartagena(
@@ -242,7 +242,7 @@ WORKS = [
         "date": {"display": "2010–2020", "status": "approximate", "earliest": "2010-01-01", "latest": "2020-12-31", "basis": "Photoworks dates the Centralia project 2010–2020; the token gives no date for this photograph."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A ridge of broken earth and rock rises into a sky thick with brown haze. Smoke drifts from its slopes, and a dirt road curves through the cut ground below. Poulomi Basu made Centralia in India between 2010 and 2020. The series follows a hidden war between a guerrilla army, an Indigenous people and the Indian state, and it moves between documentary and staged fiction. Here the subject is the ground itself, stripped and smoking. Dewi Lewis Publishing issued Centralia as a book in 2020, and Assembly released it as NFTs in January 2022."
+            "A ridge of broken earth and rock rises into a sky thick with brown haze. Smoke drifts from its slopes, and a dirt road curves through the cut ground below. Poulomi Basu made Centralia in India between 2010 and 2020. The series follows a hidden war between a guerrilla army, an Indigenous people and the Indian state, and it moves between documentary and fiction. Here the subject is the ground itself, stripped and smoking. Dewi Lewis Publishing issued Centralia as a book in 2020, and Assembly released it as NFTs in January 2022."
         ),
         "alt": (
             "Colour photograph of a barren ridge of broken grey and brown earth with smoke rising from its slopes under a hazy brown sky. A dirt road winds through the excavated landscape below."
@@ -263,7 +263,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Black-and-white photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A boy holds a skateboard behind his head with both hands, its wheels sticking out on either side like the ends of a yoke. He looks straight into the lens. The deck graphic reads Jamaica, and his T-shirt carries a champions' print for an Eastern Division. The square black-and-white photograph sets him against a white ground inside a thick black border. SK876 is Grayson Lauffenburger's series of skateboarding photographs, and this is the second of its tokens."
+            "A boy holds a skateboard behind his head with both hands, its wheels sticking out on either side like the ends of a yoke. He looks straight into the lens. The deck graphic reads Jamaica, and his T-shirt carries a champions' print for an Eastern Division. The square black-and-white photograph sets him against a white ground inside a thick black border. SK876 is Grayson Lauffenburger's series of skateboarding photographs."
         ),
         "alt": (
             "Square black-and-white photograph of a boy holding a skateboard horizontally behind his head with both hands, looking directly at the camera, against a white background inside a thick black border. His T-shirt reads Eastern Division Champions."
@@ -315,7 +315,7 @@ WORKS = [
         "date": {"display": "2019", "status": "established", "earliest": "2019-01-01", "latest": "2019-12-31", "basis": "The token metadata dates the Serce Matki body of work to 2019."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A Polish workplace identity card issued in Ostróda in January 1990 lies open on green and cream ceramic tiles, its photograph showing a young woman with permed hair. Beside it is a handwritten English exercise in which very happy is turned into negatives and questions. Claudia Pawlak made Serce Matki (Mother's Heart) in 2019 from the letters and documents of her mother's life in Poland, and from portraits of the women of the family. The title comes from a Polish children's rhyme that puts a mother's heart above roses and pansies."
+            "A Polish workplace identity card issued in Ostróda in January 1990 lies open on green and cream ceramic tiles, its photograph showing a young woman with permed hair. Beside it is a handwritten English exercise in which “very happy” is turned into negatives and questions. Claudia Pawlak made Serce Matki (Mother's Heart) in 2019 from the letters and documents of her mother's life in Poland, and from portraits of the women of the family. The title comes from a Polish children's rhyme that puts a mother's heart above roses and pansies."
         ),
         "alt": (
             "Square colour photograph, from above, of an open Polish identity card with a photograph of a young woman and red stamps, and a handwritten English grammar exercise on white paper, laid on green and cream patterned tiles."
@@ -405,7 +405,7 @@ WORKS = [
         "date": {"display": "2008", "status": "established", "earliest": "2008-01-01", "latest": "2008-12-31", "basis": "The token metadata records the photograph as made at Carleton College Gould Library in 2008."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "Two spines fill the frame. The left one carries EBONY high and large; the right, darker and taller, carries it lower and smaller, its cloth worn along the top. The two lettering styles sit side by side on one shelf. Smith photographed the volumes in 2008 at the Gould Library of Carleton College in Minnesota. EBONY #3 completes her EBONY triptych in Library of Obsolescence, the NFT collection she released in October 2021, where each image was issued as its own token."
+            "Two spines fill the frame. The left one carries EBONY high and large; the right, darker and taller, carries it lower and smaller, its cloth worn along the top. The two lettering styles sit side by side on one shelf. Smith photographed the volumes in 2008 at the Gould Library of Carleton College in Minnesota. EBONY #3 completes her EBONY triptych in Library of Obsolescence, the NFT collection she released in October 2021."
         ),
         "alt": (
             "Colour photograph of two black cloth book spines against black. The left spine has EBONY lettered large and high; the right spine, worn at the top, has EBONY lettered smaller and lower."
@@ -475,7 +475,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A shirtless young man with his hair in a bun leans into a young woman in a narrow kitchen and kisses her; she closes her eyes and holds a hand to her hair. A louvred window, a wall painted bright blue and a counter crowded with bottles and jugs surround them; another guest's bare shoulder and red hair fill the right edge. The token titles the photograph 35 and describes it in one word, Party. Michael Christopher Brown works close to his subjects, and here the camera stands among the guests at arm's length from the couple."
+            "A shirtless young man with his hair in a bun leans into a young woman in a narrow kitchen and kisses her; she closes her eyes and holds a hand to her hair. A louvred window, a wall painted bright blue and a counter crowded with bottles and jugs surround them; another guest's bare shoulder and red hair fill the right edge. Brown titled the photograph 35 and captioned it with one word, Party. Michael Christopher Brown works close to his subjects, and here the camera stands among the guests at arm's length from the couple."
         ),
         "alt": (
             "Colour photograph of a shirtless young man with his hair in a bun kissing a woman in a small kitchen with a louvred window, a bright blue wall and a counter full of bottles. Another person's shoulder and red hair are at the right edge."
@@ -491,7 +491,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "Night has turned sea and sky the same deep blue. On the horizon a tall sailing ship glows with deck lights, its reflection a faint streak on the water. Most of the frame is empty, and the ship is the only fixed point in it. The token titles the photograph 12 and names the place: the Straits of Florida, the stretch of sea between Florida and Cuba. Michael Christopher Brown released it on the OpenSea Shared Storefront with two other numbered photographs, 35 and 19."
+            "Night has turned sea and sky the same deep blue. On the horizon a tall sailing ship glows with deck lights, its reflection a faint streak on the water. Most of the frame is empty, and the ship is the only fixed point in it. Michael Christopher Brown titled the photograph 12 and captioned it with the place: the Straits of Florida, the stretch of sea between Florida and Cuba. It belongs with two other numbered photographs by Brown in the Collection, 35 and 19."
         ),
         "alt": (
             "Colour photograph of a dark blue night sea and sky with a small brightly lit sailing ship with several masts on the horizon, its lights reflected faintly in the water."
@@ -507,7 +507,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "At dusk, rough stone walls rise on both sides of a sandy ditch. A nude woman with red hair stands on the rocks at the foot of the right-hand wall, her face turned to the stone; far off, another figure crosses the sand. The walls take up most of the frame and the woman is small against them. The token titles the photograph 19 and names the place El Morro. Michael Christopher Brown minted it with 35 and 12 on the OpenSea Shared Storefront."
+            "At dusk, rough stone walls rise on both sides of a sandy ditch. A nude woman with red hair stands on the rocks at the foot of the right-hand wall, her face turned to the stone; far off, another figure crosses the sand. The walls take up most of the frame and the woman is small against them. Michael Christopher Brown titled the photograph 19 and captioned it El Morro. The rock face, blue in the last of the daylight, fills more of the picture than the sky."
         ),
         "alt": (
             "Colour photograph at dusk of tall, rough stone fortress walls on either side of a sandy ditch. A small nude woman with red hair stands on the rocks at the base of the right-hand wall, and a distant figure walks on the sand."

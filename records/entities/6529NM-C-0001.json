@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf610c4ceeb1b3507b890a804c1a6eb4fe957134347f57fca55c27801c760ed70"
+      "digest": "0x38d47c7ed4e461600b84c1622457f97a33374efc3e78020d8520253e351e8000"
     },
-    "effectiveAt": 1785652200,
+    "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,14 +21,14 @@
   "payload": {
     "canonical_route": "/museum/network/collection",
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-task:assembly-objects-o1-2026-11-29",
+      "observed_at": "2026-11-29T15:30:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-02T06:30:00Z",
+    "created_at": "2026-11-29T15:30:00Z",
+    "effective_at": "2026-11-29T15:30:00Z",
     "entity_id": "6529NM-C-0001",
-    "entity_status": "published",
+    "entity_status": "review_pending",
     "entity_type": "COLLECTION",
     "evidence_refs": [
       {
@@ -42,11 +42,18 @@
         "label": "Magnum accession certificate",
         "observed_at": "2026-08-12T22:24:36.387Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.002/accession-certificate.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Accession certificate 6529NM-ACC-2026-007",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
       }
     ],
-    "observed_at": "2026-08-02T06:30:00Z",
+    "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:fae6bd353037168bced334d67f12ee584601cdae21fce7dc7c463ceb441763ab",
+    "payload_sha256": "sha256:b22ae9e456f2d9d2cca3819d2bb2eee1dd860847c0e485faf2f320c77583cdb3",
     "preferred_label": "6529 Network Museum permanent Collection",
     "profile": {
       "admitted_work_entity_ids": [
@@ -62,7 +69,59 @@
         "6529NM-W-0026",
         "6529NM-W-0027",
         "6529NM-W-0028",
-        "6529NM-W-0029"
+        "6529NM-W-0029",
+        "6529NM-W-0207",
+        "6529NM-W-0208",
+        "6529NM-W-0209",
+        "6529NM-W-0210",
+        "6529NM-W-0211",
+        "6529NM-W-0212",
+        "6529NM-W-0213",
+        "6529NM-W-0214",
+        "6529NM-W-0215",
+        "6529NM-W-0216",
+        "6529NM-W-0217",
+        "6529NM-W-0218",
+        "6529NM-W-0219",
+        "6529NM-W-0220",
+        "6529NM-W-0221",
+        "6529NM-W-0222",
+        "6529NM-W-0223",
+        "6529NM-W-0224",
+        "6529NM-W-0225",
+        "6529NM-W-0226",
+        "6529NM-W-0227",
+        "6529NM-W-0228",
+        "6529NM-W-0229",
+        "6529NM-W-0230",
+        "6529NM-W-0231",
+        "6529NM-W-0232",
+        "6529NM-W-0233",
+        "6529NM-W-0234",
+        "6529NM-W-0235",
+        "6529NM-W-0236",
+        "6529NM-W-0237",
+        "6529NM-W-0238",
+        "6529NM-W-0239",
+        "6529NM-W-0240",
+        "6529NM-W-0241",
+        "6529NM-W-0242",
+        "6529NM-W-0243",
+        "6529NM-W-0244",
+        "6529NM-W-0245",
+        "6529NM-W-0246",
+        "6529NM-W-0247",
+        "6529NM-W-0248",
+        "6529NM-W-0249",
+        "6529NM-W-0250",
+        "6529NM-W-0251",
+        "6529NM-W-0252",
+        "6529NM-W-0253",
+        "6529NM-W-0254",
+        "6529NM-W-0255",
+        "6529NM-W-0256",
+        "6529NM-W-0257",
+        "6529NM-W-0258"
       ],
       "collection_kind": "permanent_collection",
       "evidence_refs": [
@@ -77,6 +136,13 @@
           "label": "Magnum accession certificate",
           "observed_at": "2026-08-12T22:24:36.387Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.002/accession-certificate.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate 6529NM-ACC-2026-007",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         }
       ],
       "institution_entity_id": "6529NM-I-0001",
@@ -85,36 +151,29 @@
     },
     "public_slug": null,
     "record_id": "6529NM-C-0001",
-    "record_status": "reviewed",
+    "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ACC-2026-001",
       "6529NM-ACC-2026-002",
+      "6529NM-ACC-2026-007",
       "6529NM-I-0001",
       "6529NM.2026.001",
-      "6529NM.2026.002"
+      "6529NM.2026.002",
+      "6529NM.2026.007"
     ],
-    "review_status": "reviewed",
-    "reviewer": {
-      "id": "claude-reviewer:museum-governance-2026-10-18-independent",
-      "outcome": "approved",
-      "reviewed_at": "2026-10-18T09:39:49Z",
-      "reviewed_commit": "9dd1c3e9ae7c0d8c77071b0b109a2cdc9bb7095f",
-      "reviewed_manifest_keccak": "0x64a95512f8901579e36a6d443e534e6335dcf04cb75c2916115a003c7b30cc02",
-      "reviewed_manifest_sha256": "sha256:74eea95ef31da7f314f1d1d9935b2e4d0775010dde8ceab0205c27918dcdd866",
-      "reviewer_ids": [
-        "claude-reviewer:museum-governance-2026-10-18-independent"
-      ],
-      "role": "reviewer"
-    },
+    "review_status": "pending_independent_review",
+    "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-ACC-2026-001",
       "6529NM-ACC-2026-002",
+      "6529NM-ACC-2026-007",
       "6529NM-I-0001",
       "6529NM.2026.001",
-      "6529NM.2026.002"
+      "6529NM.2026.002",
+      "6529NM.2026.007"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -129,10 +188,17 @@
           "label": "Magnum accession certificate",
           "observed_at": "2026-08-12T22:24:36.387Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.002/accession-certificate.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate 6529NM-ACC-2026-007",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
         }
       ],
-      "observed_at": "2026-08-02T06:30:00Z",
-      "status_label": "published"
+      "observed_at": "2026-11-29T15:30:00Z",
+      "status_label": "review_pending"
     },
     "subject_id": "6529NM-C-0001",
     "visibility": "public"

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7871a7b8c265cfd69aafc8daef8417a93a6f78de4925f9cf60a750d24354cfce"
+      "digest": "0x2969230d7deba014444ccb1fb7678ad46b08271341a91ab895a15c3fe457c8dc"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -67,7 +67,7 @@
     "created_at": "2026-11-29T15:30:00Z",
     "creator": "Luiz Braga",
     "credit_line": "Gift of punk6529",
-    "current_state": "received_onchain",
+    "current_state": "accessioned",
     "display": {
       "credit_line": "Luiz Braga, Amazon Facades #31. Gift of punk6529.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
@@ -102,7 +102,7 @@
         "evidence_class": "B",
         "label": "Gift acceptance authorization",
         "observed_at": "2026-11-29T13:30:00.000Z",
-        "sha256": "sha256:0c3341c239689627464eac82156d2eebd263858af427307188ba227a9142f7a5",
+        "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.153",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:8841eb404862e161dd8e7ec47dc799d3d267d7ba888849fcce4eec136076ebbf",
+    "payload_sha256": "sha256:fa61ad97fb31e671b9cb702add7de657317d4d6ce471761195d7565346cb4f2f",
     "preservation": {
       "fixity_sha256": "sha256:95491d1460232b28dba8497f4df3fb6b8e1f1342d21befa95a49595a042b3e2b",
       "observed_at": "2026-11-29T14:15:00Z",
@@ -131,6 +131,7 @@
     "record_type": "WORK_DESCRIPTION",
     "record_version": "1.0.0",
     "references": [
+      "6529NM-ACC-2026-007",
       "6529NM-WAVE-OBS-2026-11-29-004",
       "6529NM.2026.007",
       "6529NM.2026.007.COND.153",
@@ -147,15 +148,15 @@
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "ai_training": {
-        "basis": "The token metadata and platform terms state no licence for AI training.",
+        "basis": "No licence for AI training is recorded; copyright stays with the artist.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.153",
-        "grant_status": "unspecified",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "derivative_use": {
-        "basis": "The token metadata and platform terms state no licence for derivative works.",
+        "basis": "No licence for derivative works is recorded; copyright stays with the artist.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.153",
-        "grant_status": "unspecified",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "exhibition": {
@@ -177,9 +178,9 @@
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "print": {
-        "basis": "The token metadata and platform terms state no print licence.",
+        "basis": "No print licence is recorded; copyright stays with the artist.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.153",
-        "grant_status": "unspecified",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "publication": {
@@ -199,6 +200,7 @@
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
+        "6529NM-ACC-2026-007",
         "6529NM-WAVE-OBS-2026-11-29-004",
         "6529NM-PG-2026-004"
       ]
@@ -236,27 +238,34 @@
         ],
         "observed_at": "2026-11-29T13:30:00.000Z",
         "state": "received_onchain"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-ACC-2026-007"
+        ],
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "state": "accessioned"
       }
     ],
     "state_history_semantics": "Lifecycle observed_at values record when the Museum verified and entered each state. The token reached the Museum earlier, at 2026-11-29T10:17:11Z in transaction 0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a, recorded in chain_identity and the custody evidence.",
     "subject_id": "6529NM.2026.007.153",
     "title": "Amazon Facades #31",
     "title_binding": {
-      "basis": "Title instrument 6529NM.2026.007.TITLE-01 is awaiting the donor's execution; it will bind the donor's interest in this token to the delivery transaction recorded here.",
+      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
       "block_number": 26520257,
-      "bound_at": null,
+      "bound_at": "2026-11-29T14:08:11.816Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
-      "instrument_sha256": null,
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
       "object_id": "6529NM.2026.007.153",
-      "status": "pending",
+      "status": "executed",
       "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
       "transfer_transaction": "0xd7adb4bf087bf45221bf0a834b885e774b182677100e1bc452a6415096ede23a"
     },
     "uncertainties": [
       "OpenSea's API serves the metadata and can change it; the Museum keeps the captures of 29 November 2026.",
       "The image file is served from OpenSea's CDN; the Museum keeps a copy identified by its SHA-256.",
-      "Date: The token metadata and the sources consulted give no date for this photograph."
+      "Date (n.d.): The token metadata and the sources consulted give no date for this photograph."
     ],
     "visibility": "public"
   }

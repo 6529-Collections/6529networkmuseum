@@ -4233,3 +4233,12 @@ donor address and verified at 14:08:11 UTC, and accession certificate `6529NM-AC
 binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
 records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
 independent review is open.
+
+### 2026-11-29 15:30 UTC - Assembly objects O1 (OpenSea Shared Storefront)
+
+Objects `6529NM.2026.007.108` to `.159`, Works `6529NM-W-0207` to `6529NM-W-0258`: object, technical and rights records
+and object entries, built by `scripts/build_assembly_objects_o1.py`; storefront evidence in
+`evidence/assembly-collection-opensea-storefront` (contract code, `uri(id)` and `totalSupply(id)` at block 26,521,091,
+metadata at the contract's URI byte-identical to the harvest for all 52, decode check of each original). The Works join
+the permanent Collection through `6529NM-ACC-ENT-0006`. Series and the Curated Acquisition follow in the curatorial
+change; independent review is open. Notes: `notes/wip/2026-11-29-assembly-objects-o1.md`.

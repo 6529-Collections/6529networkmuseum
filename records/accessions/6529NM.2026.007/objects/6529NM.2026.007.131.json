@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x74183afc56948fa1dbf2f67acbfcd4cefd6b1378a6a895bc80bc9ca2777d5855"
+      "digest": "0x0a39d476e5a91e5d61681ba8b96f3f4697b60c0d791a168c2beddcb563e8ad80"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -67,7 +67,7 @@
     "created_at": "2026-11-29T15:30:00Z",
     "creator": "Alejandro Cartagena",
     "credit_line": "Gift of punk6529",
-    "current_state": "received_onchain",
+    "current_state": "accessioned",
     "display": {
       "credit_line": "Alejandro Cartagena, Landscapes #5. Gift of punk6529.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
@@ -102,7 +102,7 @@
         "evidence_class": "B",
         "label": "Gift acceptance authorization",
         "observed_at": "2026-11-29T13:30:00.000Z",
-        "sha256": "sha256:0c3341c239689627464eac82156d2eebd263858af427307188ba227a9142f7a5",
+        "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.131",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:cc898ef0bbbac8918767f5e9db4f57fc6439a49c63dfffcbff00eb3bdeca3ef2",
+    "payload_sha256": "sha256:9d3b94e5096b98b10a592f2ffb5eb6135fe5b8224f3a87f9303d0045124f7dce",
     "preservation": {
       "fixity_sha256": "sha256:dbd0bcbad673c33dd3fe19aeb30f3fd5cbdf48f307adb9b9feba0ed3d1f2e3e7",
       "observed_at": "2026-11-29T14:14:13Z",
@@ -131,6 +131,7 @@
     "record_type": "WORK_DESCRIPTION",
     "record_version": "1.0.0",
     "references": [
+      "6529NM-ACC-2026-007",
       "6529NM-WAVE-OBS-2026-11-29-004",
       "6529NM.2026.007",
       "6529NM.2026.007.COND.131",
@@ -147,15 +148,15 @@
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "ai_training": {
-        "basis": "The token metadata and platform terms state no licence for AI training.",
+        "basis": "No licence for AI training is recorded; copyright stays with the artist.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.131",
-        "grant_status": "unspecified",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "derivative_use": {
-        "basis": "The token metadata and platform terms state no licence for derivative works.",
+        "basis": "No licence for derivative works is recorded; copyright stays with the artist.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.131",
-        "grant_status": "unspecified",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "exhibition": {
@@ -177,9 +178,9 @@
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "print": {
-        "basis": "The token metadata and platform terms state no print licence.",
+        "basis": "No print licence is recorded; copyright stays with the artist.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.131",
-        "grant_status": "unspecified",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "publication": {
@@ -199,6 +200,7 @@
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
+        "6529NM-ACC-2026-007",
         "6529NM-WAVE-OBS-2026-11-29-004",
         "6529NM-PG-2026-004"
       ]
@@ -236,27 +238,34 @@
         ],
         "observed_at": "2026-11-29T13:30:00.000Z",
         "state": "received_onchain"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-ACC-2026-007"
+        ],
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "state": "accessioned"
       }
     ],
     "state_history_semantics": "Lifecycle observed_at values record when the Museum verified and entered each state. The token reached the Museum earlier, at 2026-11-29T10:41:23Z in transaction 0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6, recorded in chain_identity and the custody evidence.",
     "subject_id": "6529NM.2026.007.131",
     "title": "Landscapes #5",
     "title_binding": {
-      "basis": "Title instrument 6529NM.2026.007.TITLE-01 is awaiting the donor's execution; it will bind the donor's interest in this token to the delivery transaction recorded here.",
+      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
       "block_number": 26520378,
-      "bound_at": null,
+      "bound_at": "2026-11-29T14:08:11.816Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
-      "instrument_sha256": null,
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
       "object_id": "6529NM.2026.007.131",
-      "status": "pending",
+      "status": "executed",
       "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
       "transfer_transaction": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6"
     },
     "uncertainties": [
       "OpenSea's API serves the metadata and can change it; the Museum keeps the captures of 29 November 2026.",
       "The image file is served from OpenSea's CDN; the Museum keeps a copy identified by its SHA-256.",
-      "Date: Cartagena presents the archive as 20th Century Photographs; the token describes a found print from Mexico."
+      "Date (20th century): Cartagena presents the archive as 20th Century Photographs; the token describes a found print from Mexico."
     ],
     "visibility": "public"
   }

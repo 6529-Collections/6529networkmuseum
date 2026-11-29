@@ -34,6 +34,8 @@ LOT = "6529NM.2026.007"
 LOT_DIR = f"records/accessions/{LOT}"
 GAA_ID = f"{LOT}.GAA-01"
 GAA_PATH = f"{LOT_DIR}/gift-acceptance-authorization.json"
+CERTIFICATE_ID = "6529NM-ACC-2026-007"
+CERTIFICATE_PATH = f"{LOT_DIR}/accession-certificate.json"
 WAVE_OBS_PATH = "records/proposed-gifts/6529NM-PG-2026-004/wave-status-observation.json"
 CUSTODY_PATH = "evidence/assembly-collection-custody/summary.json"
 STOREFRONT_DIR = "evidence/assembly-collection-opensea-storefront"
@@ -165,6 +167,9 @@ def file_description(check: dict[str, object]) -> str:
 
 def build() -> dict[str, bytes]:
     gaa = load(GAA_PATH)["payload"]
+    certificate = load(CERTIFICATE_PATH)["payload"]
+    bindings = {binding["object_id"]: binding for binding in certificate["title_bindings"]}
+    accessioned_at = certificate["effective_at"]
     wave = load(WAVE_OBS_PATH)["payload"]
     custody = load(CUSTODY_PATH)
     storefront = load(STOREFRONT_PATH)
@@ -194,6 +199,9 @@ def build() -> dict[str, bytes]:
         oid = object_id(number)
         asset = assets[oid]
         receipt, log = receipts[oid]
+        binding = bindings[oid]
+        if binding["status"] != "executed" or binding["transfer_transaction"] != receipt["transaction_hash"]:
+            raise ValueError(f"{oid}: the certificate's title binding does not match the delivery transaction")
         chain = custody_objects[oid]
         tech = technical[oid]
         check = tech["museum_media_check"]
@@ -282,9 +290,9 @@ def build() -> dict[str, bytes]:
             "accessibility": ("granted", "Alt text, descriptions and accessible derivatives belong to the Museum's display of the work."),
             "preservation": ("granted", "The Museum keeps the original file and makes preservation copies of the works it holds."),
             "migration_emulation": ("not_applicable", "A static image needs no emulation."),
-            "print": ("unspecified", "The token metadata and platform terms state no print licence."),
-            "derivative_use": ("unspecified", "The token metadata and platform terms state no licence for derivative works."),
-            "ai_training": ("unspecified", "The token metadata and platform terms state no licence for AI training."),
+            "print": ("denied", "No print licence is recorded; copyright stays with the artist."),
+            "derivative_use": ("denied", "No licence for derivative works is recorded; copyright stays with the artist."),
+            "ai_training": ("denied", "No licence for AI training is recorded; copyright stays with the artist."),
         }
         grants = {
             name: {"grant_status": status, "basis": basis, "observed_at": storefront_observed, "evidence_ref": DISPLAY_RULE if status == "granted" else rights_id}
@@ -310,7 +318,7 @@ def build() -> dict[str, bytes]:
         date = work["date"]
         display_credit = f"{work['creator']}, {work['title']}. {CREDIT}."
         delivery_time = chain["block_time"]
-        record = common("WORK_DESCRIPTION", oid, storefront_observed, sorted({LOT, GAA_ID, wave["observation_id"], rights_id, condition_id}), [GAA_ID, wave["observation_id"], "6529NM-PG-2026-004"])
+        record = common("WORK_DESCRIPTION", oid, storefront_observed, sorted({LOT, GAA_ID, CERTIFICATE_ID, wave["observation_id"], rights_id, condition_id}), [GAA_ID, CERTIFICATE_ID, wave["observation_id"], "6529NM-PG-2026-004"])
         record.update({
             "object_id": oid,
             "accession_lot_id": LOT,
@@ -345,18 +353,7 @@ def build() -> dict[str, bytes]:
                 "raw_capture_sha256": tech["metadata"]["contract_uri_sha256"],
                 "sha256": tech["metadata"]["contract_uri_sha256"],
             },
-            "title_binding": {
-                "object_id": oid,
-                "status": "pending",
-                "instrument_sha256": None,
-                "custodian_reference": "networkmuseum.6529.eth",
-                "transfer_transaction": receipt["transaction_hash"],
-                "block_number": receipt["block_number"],
-                "from": DONOR,
-                "to": MUSEUM,
-                "bound_at": None,
-                "basis": f"Title instrument {LOT}.TITLE-01 is awaiting the donor's execution; it will bind the donor's interest in this token to the delivery transaction recorded here.",
-            },
+            "title_binding": binding,
             "rights": {name: {"grant_status": grant["grant_status"], "basis": grant["basis"], "observed_at": grant["observed_at"], "evidence_ref": grant["evidence_ref"]} for name, grant in grants.items()},
             "condition": {
                 "token": assessments["token"],
@@ -371,12 +368,13 @@ def build() -> dict[str, bytes]:
                 "narrative": outcome,
                 "observed_at": check["checked_at"],
             },
-            "current_state": "received_onchain",
+            "current_state": "accessioned",
             "state_history": [
                 {"state": "offered", "observed_at": offered_at, "evidence_refs": ["6529NM-PG-2026-004"]},
                 {"state": "authorized", "observed_at": wave_observed, "evidence_refs": [wave["observation_id"]]},
                 {"state": "acquired", "observed_at": accepted_at, "evidence_refs": [GAA_ID]},
                 {"state": "received_onchain", "observed_at": accepted_at, "evidence_refs": [GAA_ID]},
+                {"state": "accessioned", "observed_at": accessioned_at, "evidence_refs": [CERTIFICATE_ID]},
             ],
             "state_history_semantics": (
                 "Lifecycle observed_at values record when the Museum verified and entered each state. The token reached the "
@@ -400,7 +398,7 @@ def build() -> dict[str, bytes]:
             "uncertainties": [
                 "OpenSea's API serves the metadata and can change it; the Museum keeps the captures of 29 November 2026.",
                 "The image file is served from OpenSea's CDN; the Museum keeps a copy identified by its SHA-256.",
-            ] + ([f"Date: {date['basis']}"] if date["status"] != "established" else []),
+            ] + ([f"Date ({date['display']}): {date['basis']}"] if date["status"] != "established" else []),
             "source_refs": sorted({STOREFRONT_PATH, CUSTODY_PATH, metadata_capture}),
             "evidence_refs": [storefront_ref, custody_ref, metadata_ref, gaa_ref],
         })
@@ -422,7 +420,7 @@ def object_entry(work: dict[str, object], oid: str, check: dict[str, object], me
     tombstone += [
         ("Medium", str(work["medium"])),
         ("Source image", f"{check['width']} × {check['height']} pixels"),
-        ("Edition", "Unique; token supply 1"),
+        ("Edition", "Unique"),
         ("Museum identifier", oid),
         ("Credit", CREDIT),
     ]

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0330f63f9bf010683d42ff9d0c1997206937e2c130d42b7a6d1c805b9b373b71"
+      "digest": "0x465d1d684ab60bb1c2b1248930bc58842cb94c3c2359743abd1e144af30f9fb9"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -67,7 +67,7 @@
     "created_at": "2026-11-29T15:30:00Z",
     "creator": "Poulomi Basu",
     "credit_line": "Gift of punk6529",
-    "current_state": "received_onchain",
+    "current_state": "accessioned",
     "display": {
       "credit_line": "Poulomi Basu, Centralia #7. Gift of punk6529.",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
@@ -102,7 +102,7 @@
         "evidence_class": "B",
         "label": "Gift acceptance authorization",
         "observed_at": "2026-11-29T13:30:00.000Z",
-        "sha256": "sha256:0c3341c239689627464eac82156d2eebd263858af427307188ba227a9142f7a5",
+        "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.136",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:6e602ac64b79a4a60565d76f86b1b531f6dd14428bb9903e4f9528833d41bb18",
+    "payload_sha256": "sha256:bf88bdd195c40bf89d2e5b815afa1f45846e27f21df397422727dd07a96cc35c",
     "preservation": {
       "fixity_sha256": "sha256:ff58078c1e31898ae91f5bf466813a14e7fa584c1dd99f56db544592378ad774",
       "observed_at": "2026-11-29T14:14:19Z",
@@ -131,6 +131,7 @@
     "record_type": "WORK_DESCRIPTION",
     "record_version": "1.0.0",
     "references": [
+      "6529NM-ACC-2026-007",
       "6529NM-WAVE-OBS-2026-11-29-004",
       "6529NM.2026.007",
       "6529NM.2026.007.COND.136",
@@ -147,15 +148,15 @@
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "ai_training": {
-        "basis": "The token metadata and platform terms state no licence for AI training.",
+        "basis": "No licence for AI training is recorded; copyright stays with the artist.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.136",
-        "grant_status": "unspecified",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "derivative_use": {
-        "basis": "The token metadata and platform terms state no licence for derivative works.",
+        "basis": "No licence for derivative works is recorded; copyright stays with the artist.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.136",
-        "grant_status": "unspecified",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "exhibition": {
@@ -177,9 +178,9 @@
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "print": {
-        "basis": "The token metadata and platform terms state no print licence.",
+        "basis": "No print licence is recorded; copyright stays with the artist.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.136",
-        "grant_status": "unspecified",
+        "grant_status": "denied",
         "observed_at": "2026-11-29T14:15:07.030Z"
       },
       "publication": {
@@ -199,6 +200,7 @@
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
+        "6529NM-ACC-2026-007",
         "6529NM-WAVE-OBS-2026-11-29-004",
         "6529NM-PG-2026-004"
       ]
@@ -236,27 +238,34 @@
         ],
         "observed_at": "2026-11-29T13:30:00.000Z",
         "state": "received_onchain"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-ACC-2026-007"
+        ],
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "state": "accessioned"
       }
     ],
     "state_history_semantics": "Lifecycle observed_at values record when the Museum verified and entered each state. The token reached the Museum earlier, at 2026-11-29T11:07:23Z in transaction 0x576e380f3f2c3c112a969ba09c9e136071a0b01e99b85ccef32d85d3178702c1, recorded in chain_identity and the custody evidence.",
     "subject_id": "6529NM.2026.007.136",
     "title": "Centralia #7",
     "title_binding": {
-      "basis": "Title instrument 6529NM.2026.007.TITLE-01 is awaiting the donor's execution; it will bind the donor's interest in this token to the delivery transaction recorded here.",
+      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
       "block_number": 26520508,
-      "bound_at": null,
+      "bound_at": "2026-11-29T14:08:11.816Z",
       "custodian_reference": "networkmuseum.6529.eth",
       "from": "0x6daa633c23615a29471deafae351727867e7dad1",
-      "instrument_sha256": null,
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
       "object_id": "6529NM.2026.007.136",
-      "status": "pending",
+      "status": "executed",
       "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
       "transfer_transaction": "0x576e380f3f2c3c112a969ba09c9e136071a0b01e99b85ccef32d85d3178702c1"
     },
     "uncertainties": [
       "OpenSea's API serves the metadata and can change it; the Museum keeps the captures of 29 November 2026.",
       "The image file is served from OpenSea's CDN; the Museum keeps a copy identified by its SHA-256.",
-      "Date: Photoworks dates the Centralia project 2010–2020; the token gives no date for this photograph."
+      "Date (2010–2020): Photoworks dates the Centralia project 2010–2020; the token gives no date for this photograph."
     ],
     "visibility": "public"
   }
