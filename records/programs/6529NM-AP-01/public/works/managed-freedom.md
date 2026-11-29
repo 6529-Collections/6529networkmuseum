@@ -2,8 +2,7 @@
 
 Nasim Ghanizadeh (nasimghanizadeh)  
 *Managed Freedom*, 2023  
-Digital photograph, 6720 × 4480 px  
-Chosen third of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Digital photograph, 6720 × 4480 px
 
 A white horse rears up with its rider behind a herd of brown horses, horse and rider outlined against a pale, clouded sky. The herd fills the foreground in overlapping bodies, and beyond it a flat plain runs to low, hazy mountains. Nasim Ghanizadeh made the photograph handheld, while moving across rough ground, in Kayseri, Turkey, in 2023. The rearing horse breaks the level line of the herd’s backs. No fence crosses the plain; the artist finds the control in the riders and in the herd’s training, and calls freedom something “constantly negotiated within systems of control.” In July 2026 the 6529 Network placed it third of the sixteen photographs chosen in the Keys and Gates open call.
 

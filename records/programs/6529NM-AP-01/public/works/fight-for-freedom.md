@@ -2,8 +2,7 @@
 
 Shams Pranto (shamspranto)  
 *মুক্তিযুদ্ধ - Fight for Freedom*, 2020  
-Photographic collage made in Photoshop, 2800 × 4000 px  
-Chosen fifteenth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Photographic collage made in Photoshop, 2800 × 4000 px
 
 Two women lean from separate windows in the side of a weathered teal train crossed by yellow stripes. The woman on the left, in a flowered headscarf, looks along the carriage. The woman on the right hides her face in an orange head covering, one hand raised to her head and the other resting on the sill. Below them a torn poster appears on the side of the carriage. Shams Pranto made the image in Dhaka in 2020 and assembled it as a collage in Photoshop. The Bangla word of the title, মুক্তিযুদ্ধ, names the Liberation War of 1971, and the artist identifies the poster as a Liberation War poster. Freedom, the artist writes, “is claimed, daily, at every threshold you dare to lean through.” Each woman meets that threshold in her own way, one face shown and one withheld. In July 2026 the 6529 Network placed it fifteenth of the sixteen photographs chosen in the Keys and Gates open call.
 

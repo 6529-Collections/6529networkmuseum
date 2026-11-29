@@ -2,8 +2,7 @@
 
 Eric Pan (pandelic)  
 *Now Is Our Time*, 2011  
-Black-and-white digital photograph, 3008 × 2000 px  
-Chosen ninth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Black-and-white digital photograph, 3008 × 2000 px
 
 Across an empty yard, in black and white, a long wall with barred, arched windows carries the words “NOW IS OUR TIME.” in capitals on a pale panel. Tall lamp posts stand in the yard, murals and graffiti cover the building to the left, and heavy cloud fills the upper half of the frame. Eric Pan photographed the wall on 1 July 2011 at the RAW-Gelände in Berlin’s Friedrichshain, a former railway repair works later given over to cultural use. The artist places the photograph in the site’s squat years, four years before a new owner bought most of it in 2015. The slogan was painted for a present that has since passed, and the photograph keeps it. In July 2026 the 6529 Network placed it ninth of the sixteen photographs chosen in the Keys and Gates open call.
 

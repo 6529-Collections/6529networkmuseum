@@ -2,10 +2,9 @@
 
 Gül Yıldız (GulYildiz)  
 *Take the Key!*  
-Digital photograph, 3243 × 4864 px  
-Chosen first of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Digital photograph, 3243 × 4864 px
 
-A lone figure stands in a stone hall before a tall screen of blue geometric lattice. Sunlight passes through the screen and lays its pattern in long bands across the floor, so the barrier that blocks the view also lights the hall. The figure is small against the architecture, and what lies beyond the screen shows only as light. Gül Yıldız made the photograph in Cologne with a Fujifilm camera and a 10–24 mm lens. The artist links the doorway to knowledge and authority, and the key of the title to self-custody, the holding of one’s own digital keys. In July 2026 the 6529 Network placed it first of the sixteen photographs chosen in the Keys and Gates open call.
+A lone figure stands in a stone hall before a tall screen of blue geometric lattice. Sunlight passes through the screen and lays its pattern in long bands across the floor, so the barrier that blocks the view also lights the hall. The figure is small against the architecture, and what lies beyond the screen shows only as light. Gül Yıldız made the photograph in Cologne with a Fujifilm camera and a 10–24 mm lens. The artist links doors and keys to knowledge and authority, and the key of the title to self-custody, the holding of one’s own digital keys. In July 2026 the 6529 Network placed it first of the sixteen photographs chosen in the Keys and Gates open call.
 
 ## Browse
 

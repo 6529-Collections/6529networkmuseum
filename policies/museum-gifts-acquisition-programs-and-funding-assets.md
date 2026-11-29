@@ -1,6 +1,6 @@
 # Museum Gifts, Acquisition Programs, and Funding Assets Policy
 
-Every gift of art to the 6529 Network Museum, from a preapproved collection or not, needs a vote of the 6529 Network on that exact gift before the Museum accepts it. An acquisition program the Network has authorized needs no second vote on the works it selects. Unrestricted gifts of ETH, USDC or USDT on Ethereum may be accepted without a vote; restricted funding needs the Network's approval first, and donors convert any other token before giving it unless the Network approves an exception. A transfer the Museum did not ask for is not a gift. It amends the [Donation Acceptance Policy](donation-acceptance.md) only where these rules require.
+Every gift of art to the 6529 Network Museum, from a preapproved collection or not, needs a vote of the 6529 Network on that exact gift before the Museum accepts it. An acquisition program the Network has authorized needs no second vote on the works it selects. Unrestricted gifts of ETH, USDC or USDT on Ethereum may be accepted without a vote; restricted funding needs the Network's approval first, and donors convert any other token before giving it unless the Network approves an exception. An unsolicited transfer is not an accepted gift. The policy amends the [Donation Acceptance Policy](donation-acceptance.md) only where these rules require.
 
 Adopted on 10 August 2026 by vote in the Museum's Wave, with 21 voters.
 
@@ -237,7 +237,7 @@ These distinctions keep curatorial authority with TDH while keeping ordinary tre
 
 - Policy 6529NM-POL-004; decision 6529NM-GOV-1282091
 - Museum Wave proposal 1282091, drop 6387c484-c602-4a2f-8d8b-456395cf077f
-- Decided 10 August 2026, 09:55 UTC. Status read from the 6529 API on 18 October 2026: adopted.
+- Decided 10 August 2026, 09:55 UTC. On 18 October 2026 the 6529 API returned the proposal's status as `WINNER`; the Museum records it as adopted.
 - Votes in the Museum's Wave are weighted by TDH, the 6529 Network's governance measure, derived from holdings of 6529 NFTs.
 - SHA-256 of the adopted text: ce4962072ddd0cbfacb7a071be51ae779c4cae40410851e6386e49ca405becb2
 - The title and everything under "Adopted text" are the adopted text, unedited.

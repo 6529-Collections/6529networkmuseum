@@ -2,8 +2,7 @@
 
 Veerendra  
 *No Access*  
-Digital photograph of a handmade miniature, focus-stacked, 4896 × 3917 px  
-Chosen sixteenth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Digital photograph of a handmade miniature, focus-stacked, 4896 × 3917 px
 
 A small white house with a red roof stands on a grassy hill under a sky full of stars, a lamp lit at its door. A path climbs to it from a wooden gate at the foot of the hill, where a lantern burns beside a posted sign and a dark figure stands. Veerendra built the scene as a handmade miniature and photographed it with focus stacking, merging exposures focused at different depths. Every plane is sharp, from the gate to the house, so the house is clear in every detail and still out of reach. The artist describes a boundary made by suggestion and distance, in a scene that grows uneasy the longer it is watched. In July 2026 the 6529 Network placed it sixteenth of the sixteen photographs chosen in the Keys and Gates open call.
 

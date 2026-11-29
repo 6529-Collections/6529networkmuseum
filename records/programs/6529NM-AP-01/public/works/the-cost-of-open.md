@@ -2,8 +2,7 @@
 
 Priyanka Patel (priyanka)  
 *the cost of open*, 2024  
-Digital photograph, 10080 × 5670 px  
-Chosen seventh of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Digital photograph, 10080 × 5670 px
 
 Turquoise water fills the lower third of the frame, dark forest lines the shore, and the snow-dusted Valley of the Ten Peaks rises under a blue sky. No road, wall or checkpoint appears in the view. Priyanka Patel photographed Moraine Lake in Canada in 2024. The title points to what the frame leaves out. Before 2023, the artist writes, visitors queued through the night for one of the few parking places. Parks Canada then closed the road to private vehicles and replaced them with a timed shuttle that must be booked. The landscape stays open to the public, and the artist asks: “who can actually afford to go?” The photograph shows the view at its most open and keeps every condition of entry outside the frame. In July 2026 the 6529 Network placed it seventh of the sixteen photographs chosen in the Keys and Gates open call.
 

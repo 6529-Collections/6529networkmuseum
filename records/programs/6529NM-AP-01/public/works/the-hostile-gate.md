@@ -4,8 +4,7 @@
 
 Artem Humilevskiy (GIANT)  
 *The Hostile Gate*, 2020  
-Digital photograph, 3804 × 2536 px  
-Chosen sixth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Digital photograph, 3804 × 2536 px
 
 Shirtless, the artist leans against an open refrigerator, head resting on its edge and one hand holding the door, and looks straight at the camera. Colourful magnets cover the door, and the lit shelves inside hold a few jars and bottles. Artem Humilevskiy made the photograph in Mykolaiv, Ukraine, on 16 April 2020, for GIANT, an ongoing self-portrait project. For someone fighting a constant calorie deficit, the artist writes, the refrigerator door is “the most hostile gate.” Opening it means giving up control; keeping it shut means staying in a daily battle with hunger. The photograph holds the pause between the two, the door open and nothing yet taken. In July 2026 the 6529 Network placed it sixth of the sixteen photographs chosen in the Keys and Gates open call.
 

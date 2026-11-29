@@ -168,6 +168,10 @@ questions.
 
 ## Revision history
 
+- `1.1.5` — 2026-11-29: moved the edition fields to the foot, removed the
+  contents line and the sentences that described the study itself, and
+  rewrote the selection method; the study's institutions, sources, and
+  conclusions are unchanged.
 - `1.1.4` — 2026-08-15: copy-edited the public Research edition for direct
   museum language; the study's institutions, sources, and conclusions are
   unchanged.
@@ -187,4 +191,4 @@ questions.
   service notice.
 - `1.0.0` — 2026-08-04: initial comparative study.
 
-Published 4 August 2026; revised 15 August 2026. Research to 4 August 2026.
+Published 4 August 2026; revised 15 August and 29 November 2026. Research to 4 August 2026.

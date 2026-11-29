@@ -2,8 +2,7 @@
 
 intrepid  
 *No Key, Only Light*  
-Digital photograph, 4160 × 4160 px  
-Chosen fourth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Digital photograph, 4160 × 4160 px
 
 Two figures, seen from behind as silhouettes, face a doorway at the end of a rough stone passage at Fort Frederick in Grenada. The passage narrows toward the doorway, and the daylight beyond it burns to white. The artist identifies them as the artist’s children. In the artist’s account, the family had spent four months confined to their sailboat during the pandemic before Grenada let them land. Here the children are on land at last, inside a fort begun by the French in 1779 and completed in 1783. The artist ties the fort to a colonial system of defence and surveillance. The photograph sets the family’s release inside a military building, and the white doorway carries the relief. In July 2026 the 6529 Network placed it fourth of the sixteen photographs chosen in the Keys and Gates open call.
 

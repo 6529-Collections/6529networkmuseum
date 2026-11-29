@@ -135,7 +135,7 @@ class MuseumGiftsFundingPolicyRecordTests(unittest.TestCase):
         for line in (
             "- Policy 6529NM-POL-004; decision 6529NM-GOV-1282091",
             f"- Museum Wave proposal 1282091, drop {DROP_ID}",
-            "- Decided 10 August 2026, 09:55 UTC. Status read from the 6529 API on 18 October 2026: adopted.",
+            "- Decided 10 August 2026, 09:55 UTC. On 18 October 2026 the 6529 API returned the proposal's status as `WINNER`; the Museum records it as adopted.",
             f"- SHA-256 of the adopted text: {CONTENT_SHA256}",
             "- " + TRANSCRIPTION_NOTE,
         ):

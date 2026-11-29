@@ -46,11 +46,12 @@ EXPECTED_ALTS = {
     ),
     f"{PROGRAM_ID}-OUT-012": "A person stands framed by successive arched doorways inside a heavily damaged building.",
     f"{PROGRAM_ID}-OUT-013": (
-        "Black keyboard keys spell NO / WHERE / TU on a white surface, while the Esc "
+        "Black keyboard keys spell NO / WHERE / TO on a white surface, while the Esc "
         "key sits apart below beside a small ant."
     ),
     f"{PROGRAM_ID}-OUT-014": (
-        "The camera looks upward through a dark, fluted circular structure toward a small opening of sky."
+        "A dark funnel fills the frame; fine white lines of water pour across its curved wall toward a "
+        "black opening, and a slab of pale concrete cuts in at the lower right."
     ),
     f"{PROGRAM_ID}-OUT-015": (
         "Two people lean from the windows of a weathered teal train; one wears a bright orange head covering."
@@ -368,17 +369,19 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
                 # Identity and consent cautions are stated once, in the Record.
                 self.assertIn("the Museum holds no copy", record, work)
                 self.assertNotIn("consent", label.lower(), work)
-            # The tombstone gives the place in the vote from selected-works.json;
-            # every line but the last ends in a hard line break, so no two
-            # lines run together.
-            self.assertEqual(4, len(tombstone), work)
+            # The tombstone gives artist, title and medium; every line but the
+            # last ends in a hard line break, so no two lines run together. The
+            # label ends on the place in the vote from selected-works.json (the
+            # re-review of 29 November 2026 cut the repeat from the tombstone).
+            self.assertEqual(3, len(tombstone), work)
             for line in tombstone[:-1]:
                 self.assertTrue(line.endswith("  "), (work, line))
             self.assertTrue(tombstone[1].startswith(text.split("\n", 1)[0][2:]), work)
-            self.assertEqual(
-                f"Chosen {ORDINALS[places[alias] - 1]} of sixteen by the 6529 Network "
-                "in the Keys and Gates open call, 2026",
-                tombstone[3],
+            self.assertTrue(
+                label.rstrip().endswith(
+                    f"In July 2026 the 6529 Network placed it {ORDINALS[places[alias] - 1]} of the "
+                    "sixteen photographs chosen in the Keys and Gates open call."
+                ),
                 work,
             )
             # The status word comes from the website. The page prints no

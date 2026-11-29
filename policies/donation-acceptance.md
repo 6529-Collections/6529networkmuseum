@@ -187,7 +187,7 @@ The result is a donation policy that is open enough for a decentralized network 
 
 - Policy 6529NM-POL-003; decision 6529NM-GOV-1052812
 - Museum Wave proposal 1052812, drop 86e43beb-b55d-42f0-9eea-a3c115b08abc
-- Decided 5 June 2026, 03:56 UTC. Status read from the 6529 API on 1 August 2026: adopted.
+- Decided 5 June 2026, 03:56 UTC. On 1 August 2026 the 6529 API returned the proposal's status as `WINNER`; the Museum records it as adopted.
 - Votes in the Museum's Wave are weighted by TDH, the 6529 Network's governance measure, derived from holdings of 6529 NFTs.
 - SHA-256 of the adopted text: 50861873d524c35d3cf782904805f5fa742233367dc5ce2cd02d1f3a4f18165f
 - Headings set in Markdown; the words and numbered requirements are as adopted.

@@ -4429,7 +4429,8 @@ because the only record of that vote there is the Wave observation of
 23 August; PR #101's `6529NM-GOV-1296797` carries the decision time
 (15 August 2026, 09:40:04 UTC). Release 2 publishes twelve documents as policies,
 of which the Network adopted two; the other two adopted policies are missing
-from it. The document kind is set by the release builder. The reviewed Keys and Gates alt text for OUT-013 reads
-"NO / WHERE / TU", against "NO / WHERE / TO" in amendment 002, and the OUT-014
-alt text says the camera looks up toward sky, where the image looks down into
-the spillway funnel.
+from it. The document kind is set by the release builder. The Keys and Gates descriptions of OUT-013 (now
+"NO / WHERE / TO", as amendment 003 records) and OUT-014 (the view looks down
+into the spillway funnel) are corrected in `accessibility.json` and in revision
+5 of the program media manifest; the two corrections await independent
+review.

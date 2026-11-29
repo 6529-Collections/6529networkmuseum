@@ -4,8 +4,7 @@
 
 Hugo Faz (HugoFaz)  
 *Sina Beizavi in Brazil*, 2026  
-Digital photograph, 6000 × 4000 px  
-Chosen eleventh of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Digital photograph, 6000 × 4000 px
 
 The sitter lies back across an ornate gold chair in a dark room, nude except for glasses and bright sandals, one arm hanging toward the floor with a small dark booklet in the hand. Gilded carving and bare skin catch the light. Hugo Faz directed and shot the photograph at Casa NUA in São Paulo on 5 July 2026; the submission describes the sandals as a welcome gift from the artist. The chair and the sandals stage a welcome, and the booklet brings into the room the kind of paper a person shows to cross a border, held loosely, almost let go. In July 2026 the 6529 Network placed it eleventh of the sixteen photographs chosen in the Keys and Gates open call.
 

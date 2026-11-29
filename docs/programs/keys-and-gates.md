@@ -65,26 +65,23 @@ subcollection on the main 6529Stream deployment.
 
 ### 01 — *Take the Key!* — GulYildiz
 
-A solitary figure stands before a light-filled, patterned door in a dark stone
-interior. The image places an old architecture of restricted knowledge beside
-the idea of a personal digital key. Light promises passage; the walls retain
-the weight of authority. The submission connects the threshold to ownership
-and responsibility: a key can move control toward the individual, but it also
-removes the excuse of the gatekeeper.
+A lone figure stands in a stone hall before a tall screen of blue geometric
+lattice. Sunlight passes through the screen and lays its pattern in long bands
+across the floor, so the barrier that blocks the view also lights the hall. The
+artist links doors and keys to knowledge and authority, and the key of the
+title to self-custody.
 
 ### 02 — *the Artist in the Open Sea* — HugoFaz
 
-A man rows a bathtub through rush-hour traffic. His small, slow vessel cuts
-across a system built for speed and shared lanes. The absurd object becomes a
-picture of an artist moving through a market that rewards volume and direction:
-he is the only person in the scene visibly choosing his route.
+Seen from above, a person sits in a small blue tub in the middle of a city
+road, sharp among passing cars blurred into pale streaks. Hugo Faz casts the
+figure in the tub as the artist in a marketplace built for speed and volume.
 
 ### 03 — *Managed Freedom* — nasimghanizadeh
 
-A herd of horses moves across the open landscape of Kayseri. No fence appears,
-but riders, training, hierarchy, and collective movement shape the route. The
-empty field becomes a borderland where freedom is negotiated. The photograph links movement across the land to migration, refusal,
-shelter, and the quiet act of leaving.
+A white horse rears up with its rider behind a herd of brown horses on a plain
+in Kayseri. No fence crosses the plain; the artist finds the control in the
+riders and in the herd’s training.
 
 ### 04 — *No Key, Only Light* — intrepid
 
@@ -94,47 +91,44 @@ white daylight. The artist identifies them as the artist’s children.
 
 ### 05 — *Residual Barrier* — ikertje
 
-A concrete wall in Berlin no longer closes a passage, but its surface still
-holds the memory of the division it enforced. Graffiti accumulates over the
-barrier, turning an instrument of state separation into an informal archive of
-presence. The threshold has opened; the structure has not become neutral.
+A weathered concrete wall in Berlin fills the lower two-thirds of the frame,
+its surface layered with faded graffiti. In the artist’s account the wall has
+outlived its function and still shapes memory and behaviour after movement has
+been restored.
 
 ### 06 — *The Hostile Gate* — GIANT
 
-A refrigerator door becomes a gate in the artist’s account of appetite, weight,
-and the daily management of the body. Opening it means surrendering control;
-leaving it shut prolongs the struggle. The ordinary appliance becomes a private
-cage and a threshold governed by survival.
+Shirtless, the artist leans against an open refrigerator and looks straight at
+the camera. For someone fighting a constant calorie deficit, the artist writes,
+the refrigerator door is “the most hostile gate.”
 
 ### 07 — *the cost of open* — priyanka
 
-Moraine Lake remains a public landscape, but access is now mediated by
-reservations, ticketing, and scheduled shuttles after years of congestion and
-environmental strain. The photograph sits inside that policy change: a gate
-used to protect a common place can also make the visit depend on money, time,
-and a place in the system.
+Turquoise water, dark forest and the snow-dusted Valley of the Ten Peaks fill
+the frame at Moraine Lake in Canada, and no road, wall or checkpoint appears.
+The artist writes that Parks Canada closed the road to private vehicles and
+replaced them with a timed shuttle that must be booked, and asks: “who can
+actually afford to go?”
 
 ### 08 — *Dichotomy.* — Rakesh
 
-An aerial line separates an ordered palm garden inside a jail from a residential
-neighbourhood beyond. One side is cultivated confinement; the other is
-unplanned movement. The photograph asks whether custody can look like order
-and freedom like a different kind of enclosure.
+An aerial line separates ordered rows of palms, which the artist identifies as
+a jail facility, from a residential neighbourhood beyond. Rakesh Pulapa made
+the photograph from a drone over Rajahmundry, India, in 2017.
 
 ### 09 — *Now Is Our Time* — pandelic
 
-The words “NOW IS OUR TIME” remain on a wall at Berlin’s RAW-Gelände. The
-photograph records the site during its autonomous-cultural period, before later
-commercialization began to change the place. The sentence is both declaration
-and trace: a temporary claim to a site survives after the conditions that made
-it possible begin to disappear.
+Across an empty yard, a long wall with barred, arched windows carries the words
+“NOW IS OUR TIME.” at the RAW-Gelände in Berlin, photographed in black and
+white on 1 July 2011. The artist places the photograph in the site’s squat
+years, before a new owner bought most of it in 2015.
 
 ### 10 — *Checkpoint* — Minalisa
 
-The submission treats the body as a checkpoint. Law, fabric, and public gaze
-decide where a woman may go and how she may be seen. The location is withheld.
-The photograph names the moment when a private boundary retreats and an
-experience that has been managed by others becomes visible.
+A bare torso shows through an opening in black fabric; sheer black cloth hides
+the head. The artist writes of a country that decides what a woman’s body
+wears, where it goes and how it is seen, until “the body itself becomes a
+checkpoint.” The location is withheld.
 
 ### 11 — *Sina Beizavi in Brazil* — HugoFaz
 
@@ -143,18 +137,15 @@ holds a small dark booklet.
 
 ### 12 — *Rusted* — Teyhu
 
-A solitary figure holding keys stands inside a ruined interior in Iran. Openings
-multiply through crumbling walls; the keys suggest entry, approval, or a way
-out. The artist calls them rusted rather than golden, shifting the image from
-triumph to fatigue and the decision to leave structures that exhaust and
-exclude.
+Through a broken arch, a figure in dark clothes stands in a ruined room in
+Iran, holding keys. The artist describes them as rusted iron keys, and many
+promised paths to freedom as illusions.
 
 ### 13 — *Nowhere To Esc.* — arsonic
 
-An ant is enclosed inside the key marked Esc. The button promises cancel,
-leave, stop, and go back, but the trapped body cannot use it. The photograph
-brings a digital command into the physical world and makes an exit visible
-while withholding its function.
+Black keycaps spell NO / WHERE / TO on a white surface, and the Esc key sits
+apart on the row below; a small ant stands off to its right. Esc, the artist
+writes, “means cancel, leave, stop, go back”; the ant is too small to press it.
 
 ### 14 — *Morning Glory* — Zoku
 
@@ -165,24 +156,24 @@ rises above a set level.
 
 ### 15 — *মুক্তিযুদ্ধ - Fight for Freedom* — shamspranto
 
-Two women look through separate train windows. A torn poster recalls the
-Bangladesh Liberation War, as the artist identifies it. The separate windows
+Two women look through separate train windows. Below them is a torn poster,
+which the artist identifies as a Liberation War poster. The separate windows
 place the passengers in a shared vehicle with divided sightlines.
 
 ### 16 — *No Access* — Veerendra
 
-A handmade miniature house rests beneath an open night sky. A narrow path leads
-toward it, then stops at a simple gate and warning sign. The small scale turns
-restriction into a quiet arrangement: distance, suggestion, and a sign are
-enough to make a landscape feel controlled. Focus stacking preserves the
-constructed world’s tactile depth.
+A small white house with a red roof stands on a grassy hill under a starry sky,
+and a path climbs to it from a wooden gate where a lantern burns beside a
+posted sign. Veerendra built the scene as a handmade miniature and photographed
+it with focus stacking, so every plane is sharp and the house is still out of
+reach.
 
 ## Record
 
 - Acquisition Program 6529NM-AP-01, Keys and Gates, described in Wave drop
   [serial 972000](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=71c798bc-629d-46f2-8610-507a91be4f57).
 - The program terms name networkmuseum.6529.eth, the Museum Safe, to hold the
-  works. Payment does not pass title: none of the photographs has yet a token,
+  works. Payment does not pass title. None of the photographs yet has a token,
   a custody receipt or an accession number.
 - [Program record](../../records/programs/6529NM-AP-01/program.json): rules,
   selection and acquisition terms.

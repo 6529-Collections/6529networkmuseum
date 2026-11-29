@@ -4,8 +4,7 @@
 
 Minalisa  
 *Checkpoint*, 2026  
-Digital photograph, 4160 × 6240 px  
-Chosen tenth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Digital photograph, 4160 × 6240 px
 
 A bare torso shows through an opening in black fabric. Sheer black cloth hides the head, and a long black sheath covers the body from the waist down. Creased black cloth fills the rest of the frame, so the skin of the torso is the only lit, exposed surface. Minalisa made the photograph in 2026 and does not say where. The artist writes of a country that decides what a woman’s body wears, where it goes and how it is seen, until “the body itself becomes a checkpoint.” The fabric does the checkpoint’s work in the frame: it sets how much of the body can be seen and keeps the face out of view. In July 2026 the 6529 Network placed it tenth of the sixteen photographs chosen in the Keys and Gates open call.
 

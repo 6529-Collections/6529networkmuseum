@@ -18,7 +18,7 @@ Magnum Photos 75 issued historical photographs as tokens on Ethereum, each with 
 
 Punk6529 chose the five for the gift: four tokens from the Magnum Photos 75 curation marked 2/3 and Moisés Saman’s from the curation marked 1/3.[^6]
 
-The token records carry All Rights Reserved notices for the photographers and Magnum. The gift transferred the tokens without a copyright or reproduction grant, and Magnum’s terms for its NFTs separate owning a token from owning copyright in the photograph.[^7] The Museum shows the five photographs in full, as it shows every work it holds; the notices govern reuse and credit, not display.[^8]
+The token records carry All Rights Reserved notices for the photographers and Magnum. The gift transferred the tokens without a copyright or reproduction grant, and Magnum’s terms for its NFTs separate owning a token from owning copyright in the photograph.[^7] The Museum shows the five photographs in full, as it displays every work in its collection; the notices govern reuse and credit.[^8]
 
 ## Record note
 

@@ -2,8 +2,7 @@
 
 Teyhu  
 *Rusted*, 2026  
-Digital photograph, 5168 × 3648 px  
-Chosen twelfth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Digital photograph, 5168 × 3648 px
 
 Through a broken arch, past fallen plaster, exposed brick and a short flight of steps, a figure in dark clothes stands in a ruined room before two arched windows, holding keys. Each opening frames the next. Teyhu made the photograph in Iran in 2026 and calls it a self-portrait. The artist describes them as rusted iron keys, and many promised paths to freedom as illusions. No door is left in the frame for them to open. The figure holds them all the same, a burden carried through the ruin. In July 2026 the 6529 Network placed it twelfth of the sixteen photographs chosen in the Keys and Gates open call.
 

@@ -2,8 +2,7 @@
 
 Zoku  
 *Morning Glory*, 2026  
-Digital photograph, 2670 × 1878 px  
-Chosen fourteenth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Digital photograph, 2670 × 1878 px
 
 A great dark funnel fills the frame, its curved wall streaked with fine white lines where water pours across it toward a black opening in the lower half of the picture. A slab of pale concrete cuts in at the lower right. Zoku made the photograph with a smartphone on 12 May 2026 and identifies the structure as the spillway funnel of San Roque Dam in Córdoba, Argentina. In the artist’s account the funnel needs no gates and no operator. When the reservoir rises above a set level, the artist writes, the excess water spills into it, as it has since the dam was expanded in 1944. The photograph shows that control only through its effect, a mass of white threads of water drawn toward one dark centre. In July 2026 the 6529 Network placed it fourteenth of the sixteen photographs chosen in the Keys and Gates open call.
 

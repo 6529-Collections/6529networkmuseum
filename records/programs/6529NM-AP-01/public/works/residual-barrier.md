@@ -2,8 +2,7 @@
 
 IKERTJE (ikertje)  
 *Residual Barrier*, 2011  
-Digital photograph, 3780 × 2452 px  
-Chosen fifth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Digital photograph, 3780 × 2452 px
 
 A weathered concrete wall fills the lower two-thirds of the frame under a pale, empty sky. Its dark coping runs straight across, its slabs are chipped and broken in places, and faded graffiti covers the surface in layers. IKERTJE photographed it in Berlin in 2011, then raised the contrast and sharpness in Photoshop and removed a small building so that the wall stands alone. The edit makes the barrier the whole subject. In the artist’s account the wall has outlived its function: built to decide who could pass, it still shapes memory and behaviour after movement has been restored. Later hands have painted over its surface, and the concrete carries their marks along with its old purpose. In July 2026 the 6529 Network placed it fifth of the sixteen photographs chosen in the Keys and Gates open call.
 

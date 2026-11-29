@@ -2,8 +2,7 @@
 
 Rakesh Pulapa (Rakesh)  
 *Dichotomy.*, 2017  
-Aerial digital photograph, 2952 × 3888 px  
-Chosen eighth of sixteen by the 6529 Network in the Keys and Gates open call, 2026
+Aerial digital photograph, 2952 × 3888 px
 
 Seen straight down from a drone, a line runs from the top of the frame to the bottom, almost ruler-straight. To the left, flat roofs, streets and a few trees pack together. To the right, the crowns of palm trees repeat in ordered rows. Rakesh Pulapa made the photograph over Rajahmundry, India, in 2017. The artist identifies the ordered side as a jail facility and the other as a residential neighbourhood. From above, the side the artist calls a jail has the calm of a garden, and the free side reads as crowding. The height of the drone erases the people on both sides and leaves the boundary as a single stroke. In the artist’s words, “the line between them is the only honest thing in the frame.” In July 2026 the 6529 Network placed it eighth of the sixteen photographs chosen in the Keys and Gates open call.
 
