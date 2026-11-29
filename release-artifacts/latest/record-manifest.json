@@ -3937,8 +3937,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md",
-      "sha256": "sha256:4e865bd1dd0a838f791431ba5fc986c61ed0d4e45763ad13e58d301f0fb5683d",
-      "size": 6742
+      "sha256": "sha256:9595668bdb99f74d65b7731ae40decc4f9ff6c33d8b901956f088ec58f87b226",
+      "size": 6746
     },
     {
       "byte_mode": "lf-normalized",
@@ -4688,11 +4688,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x2a6ce0cba46ebcd2a8c22362664b067fa40807b02a35bf1f88489a6d81b981ae"
+        "digest": "0x3b34b61770ac785be62aee7c8685e843efed7057604111da84f0d185d0e16b66"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:d2b30053cdb47425b97a3007ed5d60feda81353c03b2963936006c2bbe317cc9",
-      "size": 5076586
+      "sha256": "sha256:26153a48f907cfc4efe0991038174bcee75110e3a87983e1dcf605ba67f2c9e8",
+      "size": 5076590
     },
     {
       "byte_mode": "lf-normalized",
@@ -8899,9 +8899,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x6df7dc5d23b8c9019f7504f5d36471a805c640e28e7fc5f12a2ca99ac6a3f289"
+    "digest": "0x3800a6076d2191ce1f5d48d3f74a3dc417b41eb7c2a3ea0407ec08b052568c9f"
   },
-  "manifest_sha256": "sha256:5f84d10e0aa05b39ad8a40a8c00600914f3ab0ca008a5e7e1c4825f710748977",
+  "manifest_sha256": "sha256:9297679c71a42b852d206c2424f39fc3f31d62e2978a8d12debaf7e89ea2af0f",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
