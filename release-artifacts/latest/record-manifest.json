@@ -1707,44 +1707,44 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/akosua-viktoria-adu-sanyah-artist-practice.md",
-      "sha256": "sha256:e9642d3945192b21253b3fb164a72d16fca8e3d348e801bc11b24c8d20c9fd2f",
-      "size": 10428
+      "sha256": "sha256:cb92de34ed895c29dafd2830a9d1e5128803946e1022af0d49f1139937870cf3",
+      "size": 10160
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/devendra-banhart-artist-practice.md",
-      "sha256": "sha256:a793ab3ae263bfc8e4b4c38ad393ee54611e3c0854a9bf4a2cbfd5520daf7cc9",
-      "size": 10893
+      "sha256": "sha256:606f4f4c11d2ae2f3ed6680c0cf9bf969771fa9ba9871438740557a9d49fd268",
+      "size": 10761
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/diana-sinclair-artist-practice.md",
-      "sha256": "sha256:1933d03fd5d807f5b2636a1c6d2a59a856b3cfc3a22409fbe1bb8f664a7b73b5",
-      "size": 10132
+      "sha256": "sha256:6f7931b54c3f87ae3c5c338428546fa0a540c4b7a39665b87d6a1cecdc1cc4ef",
+      "size": 10084
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/ella-barnes-artist-practice.md",
-      "sha256": "sha256:22f5f47cff7b24026eddac68953694183de59ca090d8f4500b5c582286e4db87",
-      "size": 8475
+      "sha256": "sha256:9edb7a51626834f74e6aeabaa6c301f66731a9273778349d4fed8bb9067d4eb2",
+      "size": 9502
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/misha-de-ridder-artist-practice.md",
-      "sha256": "sha256:f240122eb4abc7afbe8c81f258bf55d7b3da6b64335dfcc5812a7870e5208467",
-      "size": 10006
+      "sha256": "sha256:95561257a8702ab3715ebef22f7a0553be7c8195cf0d095d3a3324bbf46709ef",
+      "size": 9932
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/reuben-wu-artist-practice.md",
-      "sha256": "sha256:94131d0f0a054cde7adf8b229eda289853ae7020acd9cd4a471e3715785835bd",
-      "size": 10743
+      "sha256": "sha256:b730ebc7c451cffc84f2b977e49cc8fd00d1fac90b71b10864e18f59ae71c3e4",
+      "size": 10722
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/yatreda-artist-practice.md",
-      "sha256": "sha256:ab752379de198af62ab4aa754f34cb2943abc7952ce7992e71692897cded6df3",
-      "size": 12591
+      "sha256": "sha256:df07c88332bf4142f7a8ccb1061b2075d20f95e28e02f2c61dc62412221320d1",
+      "size": 12524
     },
     {
       "byte_mode": "lf-normalized",
@@ -4766,11 +4766,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xee12f1494091299aa6c4a10f755c19ae21f25bbc97d40725c423bb4991b11779"
+        "digest": "0x229e55767c4ec990a47999e0047c73bfb0ac224e77b7b6e782f7d996bffd8a6d"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:b2b8db461c413aac305eca77714eca0e5960b4aa68533ca64b272e2c7061905d",
-      "size": 5203757
+      "sha256": "sha256:4bede8cb140d95008cdcfcbdd90230b81ccd8357b6b7537674781dc650f3048c",
+      "size": 5204176
     },
     {
       "byte_mode": "lf-normalized",
@@ -8960,9 +8960,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x0f0e9766792b4a0fb9106ff0290e11b620105d0ef2c254b16552b1d228fc8d19"
+    "digest": "0xf336ffe34f7fc810bca145b48eb301cee901a6f0ad7e7acfa7a71e3d72f2ef6c"
   },
-  "manifest_sha256": "sha256:533684c0a000047fb30db48096b94778b05c85ff2b31502e0663f76aa5850145",
+  "manifest_sha256": "sha256:e1650c9b6ac8b1d9683f3d72763f898c8b39ac50c450adac66cd703df4f744fd",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

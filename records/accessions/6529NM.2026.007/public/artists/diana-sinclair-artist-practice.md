@@ -1,14 +1,14 @@
 # Diana Sinclair: Water, Gold and the Returning Series
 
-Diana Sinclair’s first photographic series begins in water. In August 2020, in one of her first photo shoots, she photographed a young Black man standing thigh-deep in water with translucent yellow fabric over his head and sunlight on his body. She named the series *I Am the Black Gold of the Sun*, after a song her mother had introduced to her.[^1] Water has stayed at the centre of her work since: as a place of self-recognition in that first series, and later as a history of exclusion in her research into the segregation of swimming pools.[^2][^3]
+Diana Sinclair’s first photographic series begins in water. In August 2020, in one of her first photo shoots, she photographed a young Black man standing thigh-deep in water with translucent yellow fabric over his head and sunlight on his body. She named the series *I Am the Black Gold of the Sun*, after a song her mother had introduced to her.[^1] Water has stayed at the centre of her work since: as a place of self-recognition in that first series, and later as a history of exclusion in her research into the segregation of swimming pools. She spent seven years as a competitive swimmer.[^2][^3]
 
-Sinclair was born in 2004 in Greenwich, Connecticut, and lives and works in Jersey City, New Jersey.[^3] She describes herself as an artist and designer working in the New York metropolitan area, with a practice that spans visual art, fashion, sound and creative production. Her work draws on Black diaspora histories, Caribbean visual traditions and Afrosurrealism.[^4] She was a 2021 YoungArts National Finalist in Photography.[^4] She spent seven years as a competitive swimmer.[^3]
+Sinclair was born in 2004 in Greenwich, Connecticut, and lives and works in Jersey City, New Jersey.[^3] She describes herself as an artist and designer working in the New York metropolitan area, with a practice that spans visual art, fashion, sound and creative production. Her work draws on Black diaspora histories, Caribbean visual traditions and Afrosurrealism.[^4] She was a 2021 YoungArts National Finalist in Photography.[^4]
 
 ## Formation and method
 
 Sinclair began exploring NFTs in February 2021, at seventeen.[^1] Her first works on Foundation, minted in March and April 2021, were photographs accompanied by short texts about self-perception and self-acceptance.[^5] Within months she was organising as well as making. For Juneteenth 2021 she curated *The Digital Diaspora*, an exhibition of work by Black NFT artists from six countries shown on screens across New York City, in collaboration with Foundation and the nonprofit Towards Utopia; the auction proceeds went to G.L.I.T.S.[^1] Fortune listed her that year among the fifty most influential figures in NFTs and recorded that she had co-founded Herstory DAO, which collects the work of marginalised creators.[^6]
 
-Her early moving-image work joins camera footage to software processes. *Generational Healing*, published by TIME’s TIMEPieces in September 2021, layered video with digital rotoscoping and a random effects generator.[^7] The text of the work in the Museum gives its media as “photography, generative”, the same combination.[^8]
+Her early moving-image work joins camera footage to software processes. *Generational Healing*, published by TIME’s TIMEPieces in September 2021, layered video with digital rotoscoping and a random effects generator.[^7] The text of *Reimagining Black Gold* gives its media as “photography, generative”.[^8]
 
 ## Bodies of work
 
@@ -20,11 +20,11 @@ Her work then moved into public space and physical media. *Reflections*, a commi
 
 ## In the Assembly Collection
 
-*𝙍𝙚𝙞𝙢𝙖𝙜𝙞𝙣𝙞𝙣𝙜 𝘽𝙡𝙖𝙘𝙠 𝙂𝙤𝙡𝙙* (*Reimagining Black Gold*) returns to the series with which Sinclair began. Its text reads: “revisiting the series that i first began with, reimagining the artwork as i am now.”[^8] Sinclair minted it on Foundation on 13 August 2021, four and a half months after *Touch the Sun* had closed the series, and it sold at a Foundation reserve auction two days later.[^13][^6] The title is set in Unicode’s mathematical sans-serif bold italic letters, used here as display type.[^15]
+*𝙍𝙚𝙞𝙢𝙖𝙜𝙞𝙣𝙞𝙣𝙜 𝘽𝙡𝙖𝙘𝙠 𝙂𝙤𝙡𝙙* (*Reimagining Black Gold*) returns to the series with which Sinclair began. Its text reads: “revisiting the series that i first began with, reimagining the artwork as i am now.”[^8] Sinclair minted it on Foundation on 13 August 2021, four and a half months after *Touch the Sun* had closed the series, from the wallet that Fortune lists as hers, and it sold at a Foundation reserve auction two days later.[^13][^6] The title is set in Unicode’s mathematical sans-serif bold italic letters, used here as display type.[^14]
 
-The work is a short loop, 9.9 seconds long at 4096 × 2670 pixels, with an audio track.[^14] A figure stands in dark water up to the shoulders, head bowed so that a full crown of curly hair hides the face. Both hands grip the head, and the fingers gleam gold in the light. Around the figure the surface of the water ripples in dark teal, and the loop returns to its first frame without a visible break. The title photograph of the first series showed a figure standing in water in sunlight. The reimagined work brings the figure lower into the water and closer to the camera, and carries the gold of the title onto the skin.
+The work is a short loop, 9.9 seconds long at 4096 × 2670 pixels, with an audio track.[^15] A figure stands in dark water up to the shoulders, head bowed so that a full crown of curly hair hides the face. Both hands grip the head, and the fingers gleam gold in the light. Around the figure the surface of the water ripples in dark teal, and the loop returns to its first frame without a visible break. The photograph of August 2020 showed a man standing thigh-deep in water in sunlight.[^1] The reimagined work brings the figure lower into the water and closer to the camera, and carries the gold of the title onto the skin.
 
-The work stands at a turning point in Sinclair’s practice. It looks back to the photographs of 2020 with the video and generative means she was using in 2021. It also anticipates the water, immersion and blue of her later cyanotypes and installations.
+Made in 2021 with video and generative means, the work returns to the photographs of 2020. Water and blue return again in the cyanotypes and pool-tile sculpture of *Threaded Blue*.[^3]
 
 ## Sources
 
@@ -59,5 +59,5 @@ Suggested citation: 6529 Network Museum, “Diana Sinclair: Water, Gold and the 
 [^11]: MK Manoylov, [“NFT artist Diana Sinclair headlines Christie’s new NFT platform, signs with UTA”](https://www.theblock.co/post/173219/uta-signs-on-nft-artist-diana-sinclair-the-hollywood-reporter), The Block, 27 September 2022.
 [^12]: Daniel Cassady, [“Christie’s launching new platform”](https://www.theartnewspaper.com/2022/09/27/christies-new-platform-christies-3-point-0-blockchain), The Art Newspaper, 27 September 2022.
 [^13]: Ethereum records for `eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666`: [token history](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666) and [transfers](https://eth.blockscout.com/api/v2/tokens/0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405/instances/71666/transfers).
-[^14]: Duration, frame size and tracks read by the Museum from the token-linked video file, 29 November 2026.
-[^15]: Unicode Consortium, [Mathematical Alphanumeric Symbols code chart](https://www.unicode.org/charts/PDF/U1D400.pdf).
+[^14]: Unicode Consortium, [Mathematical Alphanumeric Symbols code chart](https://www.unicode.org/charts/PDF/U1D400.pdf).
+[^15]: Duration, frame size and tracks read by the Museum from the token-linked video file, 29 November 2026.
