@@ -516,6 +516,30 @@ gates, and merge. A direct reviewed child B and immutable catalog activation C
 must follow before frontend PR #3695 is rebound. No catalog activation is
 inferred here.
 
+## 2026-11-05 — Salgado normal accession pages
+
+The narrow local integration follows the Magnum acquisition/work pattern and reuses the completed six-work accession. See [implementation and review record](../notes/wip/2026-11-05-salgado-normal-pages.md) for exact bases, historical source lineage, scope and pending checks. No new research or archive project is included.
+
+### Salgado local review completion — 5 November 2026
+
+The ordinary acquisition and six work pages are implemented and captured at three widths, with concise labels and the normal collection/artist/project links. Source, focused frontend and deterministic checks pass; the broader unrelated mutation suite remains incomplete. Specific CDN upload approval and ordinary publication integration remain outstanding. See the [dated review record](../notes/wip/2026-11-05-salgado-normal-pages.md#local-review-completed--5-november-2026).
+
+### Salgado display delivery — 5 November 2026
+
+Explicit approval for the eighteen approved display WebPs is recorded. All eighteen files are uploaded and verified through the existing Museum CDN. See the [activation amendment](../notes/wip/2026-11-05-salgado-normal-pages.md#display-delivery-activated--5-november-2026). Source/publication integration and website release remain pending.
+
+5 November 2026: Salgado visitor-copy cleanup approved and staging/production requested. No deployment yet; the existing catalogue protocol requires additional metadata renewal, which automatic approval review rejected pending explicit approval. Current status: notes/wip/2026-11-05-salgado-normal-pages.md.
+
+### Salgado lot number and open items — 29 November 2026
+
+The lot is 6529NM.2026.005, in order of custody receipt; MAX PAIN #4188/7394 is
+6529NM.2026.004. Custody was re-observed at finalized block 26521123 and the
+Wave decision time (30 August 2026) read back. Title rests on the 13 September
+determination and now also on the donor's deed of gift of 29 November 2026.
+Open: second-person review. The eighteen display files need copying to
+the `6529NM.2026.005` CDN keys before the website reads this edition. See the
+[renumbering record](../notes/wip/2026-11-29-salgado-lot-renumbering.md).
+
 ## 2026-10-18 — Museum gifts, acquisition programs, and funding assets policy
 
 A public drops-API readback at `2026-10-18T08:28:48.748Z` reported Museum Wave

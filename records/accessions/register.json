@@ -1,17 +1,17 @@
 {
   "$schema": "../../schemas/accession-register.schema.json",
   "record_control": {
-    "revision": 8,
-    "record_status": "constructed",
     "constructor": {
-      "actor_id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
-      "role": "constructor",
-      "constructed_at": "2026-11-29T15:00:00Z"
+      "actor_id": "claude-task:salgado-lot-renumbering-2026-11-29",
+      "constructed_at": "2026-11-29T17:52:57Z",
+      "role": "constructor"
     },
-    "review": null
+    "record_status": "constructed",
+    "review": null,
+    "revision": 9
   },
   "register_id": "6529NM-ACCESSION-REGISTER",
-  "snapshot_at": "2026-11-29T15:00:00Z",
+  "snapshot_at": "2026-11-29T17:52:57Z",
   "amendment_history": [
     {
       "revision": 1,
@@ -68,6 +68,14 @@
       "prior_payload_sha256": "sha256:f0a49c072e4d9251dbab01b39a22eeb4609c3ca236cd981675b06227244a914d",
       "prior_review_commit": "9383489168f2b883d22f47f97ad8b88f6b5af41f",
       "reason": "Appended the network-funded purchase accession of Snowfro, Chromie Squiggle #6529, after Main Stage decision 1400081, the holder's direct delivery to the Museum Safe, the payment, finalized custody evidence, and formal acceptance."
+    },
+    {
+      "prior_payload_sha256": "sha256:01d7d467f462eacb8bcec763347802a20099830c8fca129c6cfb7cb9e58a6655",
+      "prior_review_commit": "c523e249b0052a3c1274b338bd24b9cfe56cce91",
+      "reason": "Append the Salgado gift as 6529NM.2026.005, received on 13 September 2026 and numbered in order of custody receipt (prepared in draft as 6529NM.2026.004); record the 29 November 2026 custody observation and the donor's deed of gift of 29 November 2026, on which title now also rests; one completion limit, independent review.",
+      "revision": 8,
+      "superseded_at": "2026-11-29T17:52:57Z",
+      "supersedes": "sha256:01d7d467f462eacb8bcec763347802a20099830c8fca129c6cfb7cb9e58a6655"
     }
   ],
   "lots": [
@@ -319,6 +327,54 @@
         "Show the animation only under the display authority's limits: poster first, no larger than min(512px, 100%), never enlarged or full screen, and only the poster under reduced motion.",
         "Keep the residual funds received on 2026-09-14 outside this accession until the organizer's answer and any required decision are recorded."
       ]
+    },
+    {
+      "accession_certificate_record": "6529NM-ACC-2026-005",
+      "accession_lot_id": "6529NM.2026.005",
+      "accession_status": "accessioned",
+      "completion_limits": [
+        "independent_review"
+      ],
+      "custody": {
+        "address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "chain_id": "eip155:1",
+        "ens": "networkmuseum.6529.eth",
+        "evidence_class": "A",
+        "finalized_block": 26521123,
+        "finalized_block_hash": "0x5ede042b87c443bf1b22d7df378603193d3557752b88b8a4c0cd993a3c22e933",
+        "observed_at": "2026-11-29T13:26:23.906Z",
+        "token_count": 6
+      },
+      "donation_status": "formally_accepted",
+      "donor_public_credit": "Gift of punk6529",
+      "evidence_refs": [
+        "records/accessions/6529NM.2026.005/accession-certificate.json",
+        "records/accessions/6529NM.2026.005/public/README.md",
+        "evidence/salgado-amazonia-admission/admission-amendment.json",
+        "records/governance/6529NM-GOV-1344468.json",
+        "evidence/salgado-amazonia-custody-2026-11-29/summary.json",
+        "evidence/salgado-amazonia-decision-2026-11-29/manifest.json",
+        "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json"
+      ],
+      "formal_acceptance_status": "formally_accepted",
+      "gift_acceptance_authorization_record": "6529NM.2026.005.GAA-01",
+      "object_count": 6,
+      "ongoing_stewardship_actions": [
+        "Archive each later edition of the catalogue.",
+        "Check the files and both archive copies.",
+        "Show the photographs whole, with credit and alt text; check custody and who can change the metadata."
+      ],
+      "preferred_title": "Amazônia: Forest, Water, and Community",
+      "receipt_event": {
+        "block_number": 25970845,
+        "block_time": "2026-09-13T20:15:35Z",
+        "evidence_class": "A",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808",
+        "transfer_count": 6
+      }
     },
     {
       "accession_lot_id": "6529NM.2026.006",

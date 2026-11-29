@@ -1,0 +1,353 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x4580dc80baf98489e94ecfe82900eeadb139ecc45a002514a660e6dfc14036fa"
+    },
+    "effectiveAt": 1789339283,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x211845a7d54cbade4a082abe8f3bfba24b0c8add5d7ca16cf78008681018b3ad",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0024.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/sebastiao-salgado",
+    "constructor": {
+      "id": "codex-task:01a087a1-5e64-7280-b5f8-82d0df4ec066",
+      "observed_at": "2026-11-05T09:08:50Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-05T09:08:50Z",
+    "effective_at": "2026-09-13T22:41:23.205Z",
+    "entity_id": "6529NM-ART-0024",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Sebastião Salgado artist study",
+        "observed_at": "2026-11-05T09:08:50Z",
+        "sha256": "sha256:e0024eed857a59414df72bf51673daf3d89befbcc8812fbc5103debf9daadbca",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/sebastiao-salgado.md"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Source files and metadata",
+        "observed_at": "2026-09-13T22:41:23.205Z",
+        "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
+      }
+    ],
+    "observed_at": "2026-11-05T09:08:50Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:30e696932f709f03e887b2613e98888e09c689402d71b4ac48ddac4e322d3ee1",
+    "preferred_label": "Sebastião Salgado",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Sebastião Salgado artist study",
+            "observed_at": "2026-11-05T09:08:50Z",
+            "sha256": "sha256:e0024eed857a59414df72bf51673daf3d89befbcc8812fbc5103debf9daadbca",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/sebastiao-salgado.md"
+          },
+          {
+            "evidence_class": "C",
+            "label": "Source files and metadata",
+            "observed_at": "2026-09-13T22:41:23.205Z",
+            "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "C",
+              "label": "Source files and metadata",
+              "observed_at": "2026-09-13T22:41:23.205Z",
+              "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Sebastião Salgado",
+          "variant_role": "preferred"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "photography",
+          "documentary photography",
+          "landscape"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Sebastião Salgado artist study",
+            "observed_at": "2026-11-05T09:08:50Z",
+            "sha256": "sha256:e0024eed857a59414df72bf51673daf3d89befbcc8812fbc5103debf9daadbca",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/sebastiao-salgado.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Amgueddfa Cymru – Museum Wales, Cardiff: Brasil",
+            "notes": "Public collection holding; NMW A 55268",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://museum.wales/collections/online/object/119e432f-599f-3f87-a5f2-e2abc8721d40/Brasil/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Art Institute of Chicago",
+            "notes": "Public collection holding; object page; check by hand: the page refused automated reading on 29 November 2026",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://www.artic.edu/artworks/118872/serra-pelada-state-of-para-brazil"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Centre Pompidou, Musée national d'art moderne, Paris: La Mine d'or de Serra Pelada, Etat de Para, Brésil",
+            "notes": "Public collection holding; AM 2014-250",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://www.centrepompidou.fr/en/ressources/oeuvre/ck4jKpe"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Chrysler Museum of Art, Norfolk, Virginia",
+            "notes": "Public collection holding; object page; check by hand: the page refused automated reading on 29 November 2026",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://chrysler.emuseum.com/objects/31049/partial-view-of-the-climbing-ladders-and-other-activities-in"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Cleveland Museum of Art: Gold Serra Pelada, State of Parà, Brazil",
+            "notes": "Public collection holding; 1995.83",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://www.clevelandart.org/art/1995.83"
+          },
+          {
+            "evidence_class": "D",
+            "label": "George Eastman Museum, Rochester",
+            "notes": "Public collection holding; collection person page; check by hand: the page refused automated reading on 29 November 2026",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://collections.eastman.org/people/52527/sebastiao-salgado/objects"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Hood Museum of Art, Dartmouth College, Hanover, New Hampshire: Brasil (Hand, Serra Pelada)",
+            "notes": "Public collection holding; PH.2002.59",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://hoodmuseum.dartmouth.edu/objects/ph.2002.59"
+          },
+          {
+            "evidence_class": "D",
+            "label": "International Center of Photography, New York",
+            "notes": "Public collection holding; collection constituent page, 40 items on 29 November 2026",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://www.icp.org/browse/archive/constituents/sebasti%C3%A3o-salgado"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The J. Paul Getty Museum, Los Angeles: Burundi",
+            "notes": "Public collection holding; 2009.33.6",
+            "observed_at": "2026-11-29T14:11:45Z",
+            "uri": "https://www.getty.edu/art/collection/object/109DZW"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The John and Mable Ringling Museum of Art, Sarasota",
+            "notes": "Public collection holding; collection artist page, 8 works on 29 November 2026",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://emuseum.ringling.org/people/7068/sebastiao-salgado/objects"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Library of Congress, Washington, DC",
+            "notes": "Public collection holding; catalogue record; check by hand: the page refused automated reading on 29 November 2026",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://www.loc.gov/item/2004681541/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Los Angeles County Museum of Art: Untitled (Sin título)",
+            "notes": "Public collection holding; M.91.78.1",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://collections.lacma.org/object/97030"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Lowe Art Museum, University of Miami, Coral Gables: Cast of Thousands, Serra Pelada, Brazil",
+            "notes": "Public collection holding; collection artist page, 1 work on 29 November 2026",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://emuseum.as.miami.edu/people/4590/sebastiao-salgado/objects"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Minneapolis Institute of Art: Serra Pelada Gold Mine, Brazil",
+            "notes": "Public collection holding; 2005.98.5",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://search.artsmia.org/id/97738"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Museum of Fine Arts, Houston",
+            "notes": "Public collection holding; collection artist page; check by hand: the page refused automated reading on 29 November 2026",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://emuseum.mfah.org/people/4596/sebastiao-salgado/objects"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Museum of Modern Art, New York",
+            "notes": "Public collection holding; object page; check by hand: the page refused automated reading on 29 November 2026",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://www.moma.org/collection/works/55635"
+          },
+          {
+            "evidence_class": "D",
+            "label": "National Gallery of Art, Washington, DC",
+            "notes": "Public collection holding; collection artist page; check by hand: the page refused automated reading on 29 November 2026",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://www.nga.gov/artists/41514-sebastiao-salgado"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The National Museum of Modern Art, Tokyo",
+            "notes": "Public collection holding; collection artist page; check by hand: the page refused automated reading on 29 November 2026",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://www.momat.go.jp/en/artists/bsa002"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Nelson-Atkins Museum of Art, Kansas City: Serra Pelada, Brasil and Mexico (Dog in Cemetery)",
+            "notes": "Public collection holding; collection artist page; 2005.27.2936, 2005.27.2937",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://art.nelson-atkins.org/people/objects/10115"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Philadelphia Museum of Art: Gold Mining, Serra Pelada, Pará, Brazil",
+            "notes": "Public collection holding; object page",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://www.philamuseum.org/objects/92978"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Raclin Murphy Museum of Art, University of Notre Dame, Notre Dame, Indiana: Serra Pelada, Brazil",
+            "notes": "Public collection holding; 2009.047.031",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://marble.nd.edu/item/9ec81cc7-d8e8-47ad-94a3-7bfd5829c7fa"
+          },
+          {
+            "evidence_class": "D",
+            "label": "RISD Museum, Providence",
+            "notes": "Public collection holding; object page; check by hand: the page refused automated reading on 29 November 2026",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://risdmuseum.org/art-design/collection/moment-rest-serra-pelada-mine-1991103"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Samuel P. Harn Museum of Art, University of Florida, Gainesville",
+            "notes": "Public collection holding; object page; check by hand: the page refused automated reading on 29 November 2026",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://harn.emuseum.com/objects/1725/capping-a-wellhead-kuwait"
+          },
+          {
+            "evidence_class": "D",
+            "label": "San Francisco Museum of Modern Art: Untitled, Serra Pelada, Brazil",
+            "notes": "Public collection holding; 90.273",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://www.sfmoma.org/artwork/90.273"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Science Museum Group, London: Clump of jauari palm trees on the banks of the Jaú River. Jaú National Park, State of Amazonas, Brazil",
+            "notes": "Public collection holding; 2026-182",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://collection.sciencemuseumgroup.org.uk/objects/co8913946/clump-of-jauari-palm-trees-on-the-banks-of-the-jau-river-jau-national-park-state-of-amazonas-brazil-2019-by-sebastiao-salgado"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Spencer Museum of Art, University of Kansas, Lawrence, Kansas",
+            "notes": "Public collection holding; collection artist page",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://spencerart.ku.edu/art/collections-online/artist/19459"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Tate: The Gold Mine, Brazil and Mining, Brazil",
+            "notes": "Public collection holding; collection artist page",
+            "observed_at": "2026-11-29T13:55:08Z",
+            "uri": "https://www.tate.org.uk/art/artists/sebastiao-salgado-12051"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Tokyo Photographic Art Museum: Serra Pelada (Climbing man and another's hand)",
+            "notes": "Public collection holding; 20005947",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://collection.topmuseum.jp/Publish/detailPage/40197/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Victoria and Albert Museum, London: Full view of the Serra Pelada Gold Mine, Brazil",
+            "notes": "Public collection holding; PH.747-1987",
+            "observed_at": "2026-11-29T14:00:38Z",
+            "uri": "https://collections.vam.ac.uk/item/O128830/"
+          }
+        ],
+        "summary": "Brazilian photographer, born in Aimorés in 1944, died in Paris in 2025. He worked in long black-and-white series published as books, among them Workers (1993), Migrations (2000), Genesis (2013) and Amazônia (2021)."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "sebastiao-salgado",
+    "record_id": "6529NM-ART-0024",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.1.1",
+    "references": [
+      "6529NM-ACC-2026-005",
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ACC-2026-005",
+      "6529NM.2026.005",
+      "6529NM.2026.005.GAA-01"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Sebastião Salgado artist study",
+          "observed_at": "2026-11-05T09:08:50Z",
+          "sha256": "sha256:e0024eed857a59414df72bf51673daf3d89befbcc8812fbc5103debf9daadbca",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/public/sebastiao-salgado.md"
+        },
+        {
+          "evidence_class": "C",
+          "label": "Source files and metadata",
+          "observed_at": "2026-09-13T22:41:23.205Z",
+          "sha256": "sha256:289d67ab2f5e2b98cdc1d449385d440d681112734e3e3625371f5baa82404374",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-sources/manifest.json"
+        }
+      ],
+      "observed_at": "2026-11-05T09:08:50Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0024",
+    "visibility": "public"
+  }
+}

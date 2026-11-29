@@ -1,0 +1,394 @@
+{
+  "$schema": "../../../../schemas/accession-media-presentation-v2.schema.json",
+  "record_control": {
+    "revision": 1,
+    "record_status": "constructed",
+    "constructor": {
+      "actor_id": "claude-task:salgado-lot-renumbering-2026-11-29",
+      "role": "constructor",
+      "constructed_at": "2026-11-29T13:24:46Z"
+    },
+    "review": null
+  },
+  "record_type": "ACCESSION_MEDIA_PRESENTATION",
+  "schema_profile": "6529NM_ACCESSION_MEDIA_PRESENTATION_V2",
+  "accession_lot_id": "6529NM.2026.005",
+  "generated_at": "2026-11-29T13:24:46Z",
+  "transform": {
+    "profile": "6529NM_WEB_PRESENTATION_WEBP_V2_Q82_M6_FIXED_ICC",
+    "implementation": "Pillow 12.3.0",
+    "format": "image/webp",
+    "quality": 82,
+    "method": 6,
+    "widths": [
+      640,
+      1280,
+      2400
+    ],
+    "resize_filter": "Lanczos",
+    "upscale": false,
+    "orientation": "EXIF orientation respected; all six retained JPEGs have orientation 1",
+    "colour_management": "embedded Adobe RGB (1998) profiles converted to fixed sRGB before resize",
+    "icc_profile_sha256": "sha256:4ed6f6f05df0d17516662c5fe06ac90e14e0c1936abd15a491b57998c56aef86",
+    "metadata": "EXIF and XMP stripped; output fixed sRGB ICC retained"
+  },
+  "delivery": {
+    "status": "prepared_for_contextual_museum_display_pending_review",
+    "authority_record_id": "6529NM.2026.005.DISPLAY-01",
+    "authority_path": "records/accessions/6529NM.2026.005/public/web-presentation-authority.md",
+    "cdn_base_url": "https://d3lqz0a4bldqgf.cloudfront.net",
+    "cache_control": "public, max-age=31536000, immutable",
+    "key_profile": "museum/accessions/{accession_lot_id}/{work_entity_id}/{source_sha256}/{transform_profile}/{width}.webp",
+    "overwrite_policy": "fail if an existing key does not contain the declared bytes"
+  },
+  "rights_boundary": {
+    "status": "Credited Museum display. Copyright stays with the rights holders.",
+    "source_originals": "The exact retained JPEGs remain source objects. The public payload contains only the reviewed WebPs; source originals and their embedded metadata remain in restricted preservation storage.",
+    "technical_transformation": "Full-frame colour conversion, proportion-preserving Lanczos resize and WebP compression; no crop, retouching, watermark or alteration of depicted content.",
+    "no_general_reuse": "Ordinary Museum use does not grant a general third-party reproduction, commercial-use, sublicensing or model-training licence."
+  },
+  "items": [
+    {
+      "work_entity_id": "6529NM-W-0030",
+      "media_reference_entity_id": "6529NM-MED-0054",
+      "source": {
+        "role": "fixity_verified_token_source",
+        "url": "https://gateway.arweave.net/_7c4wFvmKkTqCrvJSwr3h4W-NkPO7AoDxKxqqzftxsc",
+        "mime_type": "image/jpeg",
+        "sha256": "sha256:e0f0424be7d6c837ebf4d649f42ad0bac32c1b20f2f51376d3fb24032bd4f281",
+        "byte_size": 6498886,
+        "pixel_width": 3543,
+        "pixel_height": 2362,
+        "exif_orientation_applied": false,
+        "colour_profile_status": "embedded_profile_converted_to_srgb"
+      },
+      "presentation": {
+        "role": "web_presentation_surrogate",
+        "alt_text": "Black-and-white photograph of dense forest: slender pale tree trunks rise through drooping palm fronds, with dark gaps between the plants and no sky.",
+        "alt_text_status": "reviewed_accessibility_description",
+        "public_widths": [
+          640,
+          1280,
+          2400
+        ],
+        "derivatives": [
+          {
+            "width": 640,
+            "height": 427,
+            "mime_type": "image/webp",
+            "sha256": "sha256:94dcea0acb0698e86a2ae0ba72e0c5fe32f088d8d01bd152bfda21450a1f5ffb",
+            "byte_size": 109112,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0030/e0f0424be7d6c837ebf4d649f42ad0bac32c1b20f2f51376d3fb24032bd4f281/webp-v2-q82-m6-fixed-icc/640.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0030/e0f0424be7d6c837ebf4d649f42ad0bac32c1b20f2f51376d3fb24032bd4f281/webp-v2-q82-m6-fixed-icc/640.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 1280,
+            "height": 853,
+            "mime_type": "image/webp",
+            "sha256": "sha256:be435f7a85ae533547226127d580c5f87a6db3bceef952413a317a4c1b8df721",
+            "byte_size": 447100,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0030/e0f0424be7d6c837ebf4d649f42ad0bac32c1b20f2f51376d3fb24032bd4f281/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0030/e0f0424be7d6c837ebf4d649f42ad0bac32c1b20f2f51376d3fb24032bd4f281/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 2400,
+            "height": 1600,
+            "mime_type": "image/webp",
+            "sha256": "sha256:29ee0015b4f10ce28679e3b16d693faed7446364791d1cc1227520debbeb20fe",
+            "byte_size": 1475760,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0030/e0f0424be7d6c837ebf4d649f42ad0bac32c1b20f2f51376d3fb24032bd4f281/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0030/e0f0424be7d6c837ebf4d649f42ad0bac32c1b20f2f51376d3fb24032bd4f281/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    },
+    {
+      "work_entity_id": "6529NM-W-0031",
+      "media_reference_entity_id": "6529NM-MED-0055",
+      "source": {
+        "role": "fixity_verified_token_source",
+        "url": "https://gateway.arweave.net/1QbDQjxKDFBIbQJOGBuVBoGTbmtQaD60wm5yEPBqyq4",
+        "mime_type": "image/jpeg",
+        "sha256": "sha256:7b3d738ed098d1622658141782a28d1dc4e23d8e864ed74bbea50b03afdf28be",
+        "byte_size": 6031140,
+        "pixel_width": 3543,
+        "pixel_height": 2362,
+        "exif_orientation_applied": false,
+        "colour_profile_status": "embedded_profile_converted_to_srgb"
+      },
+      "presentation": {
+        "role": "web_presentation_surrogate",
+        "alt_text": "Black-and-white photograph of a dark ridge in front of a long, flat-topped cliff, with bright clouds above and a hazy forest plain to the left.",
+        "alt_text_status": "reviewed_accessibility_description",
+        "public_widths": [
+          640,
+          1280,
+          2400
+        ],
+        "derivatives": [
+          {
+            "width": 640,
+            "height": 427,
+            "mime_type": "image/webp",
+            "sha256": "sha256:7dee1980b0615d3bd724d04dd555cb6a1eea7e2c889cff2df861566a93c97d16",
+            "byte_size": 46104,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0031/7b3d738ed098d1622658141782a28d1dc4e23d8e864ed74bbea50b03afdf28be/webp-v2-q82-m6-fixed-icc/640.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0031/7b3d738ed098d1622658141782a28d1dc4e23d8e864ed74bbea50b03afdf28be/webp-v2-q82-m6-fixed-icc/640.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 1280,
+            "height": 853,
+            "mime_type": "image/webp",
+            "sha256": "sha256:13b2db44ef3c098ab9a7b21e9d05675c9eb3535a1185b3c5ef60a0675342ed2d",
+            "byte_size": 198972,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0031/7b3d738ed098d1622658141782a28d1dc4e23d8e864ed74bbea50b03afdf28be/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0031/7b3d738ed098d1622658141782a28d1dc4e23d8e864ed74bbea50b03afdf28be/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 2400,
+            "height": 1600,
+            "mime_type": "image/webp",
+            "sha256": "sha256:d5aaca1e12387198d9ef762becba4257e94515c395c8357397b5e67c3e75f006",
+            "byte_size": 958170,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0031/7b3d738ed098d1622658141782a28d1dc4e23d8e864ed74bbea50b03afdf28be/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0031/7b3d738ed098d1622658141782a28d1dc4e23d8e864ed74bbea50b03afdf28be/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    },
+    {
+      "work_entity_id": "6529NM-W-0032",
+      "media_reference_entity_id": "6529NM-MED-0056",
+      "source": {
+        "role": "fixity_verified_token_source",
+        "url": "https://gateway.arweave.net/2jN_18O_6og0LOeSIfS9DLhbxvQ2Yq-b_VBK6aa59-Q",
+        "mime_type": "image/jpeg",
+        "sha256": "sha256:29ecd8ee4657f93c2978be0a3e14db813d12efecf606b00c7eda15185870e2f6",
+        "byte_size": 4950437,
+        "pixel_width": 3543,
+        "pixel_height": 2362,
+        "exif_orientation_applied": false,
+        "colour_profile_status": "embedded_profile_converted_to_srgb"
+      },
+      "presentation": {
+        "role": "web_presentation_surrogate",
+        "alt_text": "Black-and-white aerial photograph of tall bright clouds over forest, with pale curtains of rain near the horizon and broad cloud shadows on the trees.",
+        "alt_text_status": "reviewed_accessibility_description",
+        "public_widths": [
+          640,
+          1280,
+          2400
+        ],
+        "derivatives": [
+          {
+            "width": 640,
+            "height": 427,
+            "mime_type": "image/webp",
+            "sha256": "sha256:21fb44afa279d2dd971bf65987b0b92b53d05122f8f842021186863e4cca303a",
+            "byte_size": 56526,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0032/29ecd8ee4657f93c2978be0a3e14db813d12efecf606b00c7eda15185870e2f6/webp-v2-q82-m6-fixed-icc/640.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0032/29ecd8ee4657f93c2978be0a3e14db813d12efecf606b00c7eda15185870e2f6/webp-v2-q82-m6-fixed-icc/640.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 1280,
+            "height": 853,
+            "mime_type": "image/webp",
+            "sha256": "sha256:3e167ca316d11466266b6b8a65d12d03b9dbff9cdfbded3f5a66b5e9ae47d8fb",
+            "byte_size": 195770,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0032/29ecd8ee4657f93c2978be0a3e14db813d12efecf606b00c7eda15185870e2f6/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0032/29ecd8ee4657f93c2978be0a3e14db813d12efecf606b00c7eda15185870e2f6/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 2400,
+            "height": 1600,
+            "mime_type": "image/webp",
+            "sha256": "sha256:ce0f165a29162aedeaee7a9a1e0af15e9a2937964e694b6173042817ef1c414e",
+            "byte_size": 606048,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0032/29ecd8ee4657f93c2978be0a3e14db813d12efecf606b00c7eda15185870e2f6/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0032/29ecd8ee4657f93c2978be0a3e14db813d12efecf606b00c7eda15185870e2f6/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    },
+    {
+      "work_entity_id": "6529NM-W-0033",
+      "media_reference_entity_id": "6529NM-MED-0057",
+      "source": {
+        "role": "fixity_verified_token_source",
+        "url": "https://gateway.arweave.net/SW1rfYkuKKj-CnqAk0rWzezdSaULjsrmeFzvIG08QLI",
+        "mime_type": "image/jpeg",
+        "sha256": "sha256:ba579adb2c267310d2e44ef7bc0c2d41bc77e9cc747f19cbcb75be2f3e642e7e",
+        "byte_size": 12374504,
+        "pixel_width": 3543,
+        "pixel_height": 5315,
+        "exif_orientation_applied": false,
+        "colour_profile_status": "embedded_profile_converted_to_srgb"
+      },
+      "presentation": {
+        "role": "web_presentation_surrogate",
+        "alt_text": "Black-and-white vertical portrait of a young person looking at the camera, a dark painted band across the eyes, dots on the cheeks and pale strands over the forehead and beside the face, on a dark background.",
+        "alt_text_status": "reviewed_accessibility_description",
+        "public_widths": [
+          640,
+          1280,
+          2400
+        ],
+        "derivatives": [
+          {
+            "width": 640,
+            "height": 960,
+            "mime_type": "image/webp",
+            "sha256": "sha256:33c1a995e83e2cb79f89a50e0093b0dc60a5e71980a285f903f10053be31bd56",
+            "byte_size": 80898,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0033/ba579adb2c267310d2e44ef7bc0c2d41bc77e9cc747f19cbcb75be2f3e642e7e/webp-v2-q82-m6-fixed-icc/640.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0033/ba579adb2c267310d2e44ef7bc0c2d41bc77e9cc747f19cbcb75be2f3e642e7e/webp-v2-q82-m6-fixed-icc/640.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 1280,
+            "height": 1920,
+            "mime_type": "image/webp",
+            "sha256": "sha256:581cf037268851c2e6188a671a3819ee4903abba872e7a534d8b769356f39982",
+            "byte_size": 349428,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0033/ba579adb2c267310d2e44ef7bc0c2d41bc77e9cc747f19cbcb75be2f3e642e7e/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0033/ba579adb2c267310d2e44ef7bc0c2d41bc77e9cc747f19cbcb75be2f3e642e7e/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 2400,
+            "height": 3600,
+            "mime_type": "image/webp",
+            "sha256": "sha256:6963684765227af5d02185b3b4d8c3bc20c40f340e0ff739ec6fc1e8623c1cff",
+            "byte_size": 1890058,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0033/ba579adb2c267310d2e44ef7bc0c2d41bc77e9cc747f19cbcb75be2f3e642e7e/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0033/ba579adb2c267310d2e44ef7bc0c2d41bc77e9cc747f19cbcb75be2f3e642e7e/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    },
+    {
+      "work_entity_id": "6529NM-W-0034",
+      "media_reference_entity_id": "6529NM-MED-0058",
+      "source": {
+        "role": "fixity_verified_token_source",
+        "url": "https://gateway.arweave.net/ypmEOfNKJ-HndUjsKIzEtlGygZ0hgx5f5QvT-3K3kNk",
+        "mime_type": "image/jpeg",
+        "sha256": "sha256:8f31c3934909f5faf24f4a29c8debf9fa1be79d908fcb8182622117a5a24a7f9",
+        "byte_size": 6728880,
+        "pixel_width": 3543,
+        "pixel_height": 2362,
+        "exif_orientation_applied": false,
+        "colour_profile_status": "embedded_profile_converted_to_srgb"
+      },
+      "presentation": {
+        "role": "web_presentation_surrogate",
+        "alt_text": "Black-and-white aerial photograph of a pale river winding in tight bends through dark forest that fills the frame.",
+        "alt_text_status": "reviewed_accessibility_description",
+        "public_widths": [
+          640,
+          1280,
+          2400
+        ],
+        "derivatives": [
+          {
+            "width": 640,
+            "height": 427,
+            "mime_type": "image/webp",
+            "sha256": "sha256:38c6011b2ec600c904443f68b44b926859355f737ac5a8a6abbcb6629144bf56",
+            "byte_size": 93508,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0034/8f31c3934909f5faf24f4a29c8debf9fa1be79d908fcb8182622117a5a24a7f9/webp-v2-q82-m6-fixed-icc/640.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0034/8f31c3934909f5faf24f4a29c8debf9fa1be79d908fcb8182622117a5a24a7f9/webp-v2-q82-m6-fixed-icc/640.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 1280,
+            "height": 853,
+            "mime_type": "image/webp",
+            "sha256": "sha256:3f380c486db86789508d26ec3fdbac8f01d8e81814698b52b765ca1e7a6619cb",
+            "byte_size": 378886,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0034/8f31c3934909f5faf24f4a29c8debf9fa1be79d908fcb8182622117a5a24a7f9/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0034/8f31c3934909f5faf24f4a29c8debf9fa1be79d908fcb8182622117a5a24a7f9/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 2400,
+            "height": 1600,
+            "mime_type": "image/webp",
+            "sha256": "sha256:27cf0aa7d41355c3838a919ae8739d61cb94e1b84e034ad86af821e9e5000fd3",
+            "byte_size": 1354326,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0034/8f31c3934909f5faf24f4a29c8debf9fa1be79d908fcb8182622117a5a24a7f9/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0034/8f31c3934909f5faf24f4a29c8debf9fa1be79d908fcb8182622117a5a24a7f9/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    },
+    {
+      "work_entity_id": "6529NM-W-0035",
+      "media_reference_entity_id": "6529NM-MED-0059",
+      "source": {
+        "role": "fixity_verified_token_source",
+        "url": "https://gateway.arweave.net/-0lfP3N4qYvHKU1JGD4qxiA3Iv652is3kE2nF8zJXjc",
+        "mime_type": "image/jpeg",
+        "sha256": "sha256:b351555579a65ae81aaf4cf72c15ce186d120cea5709a07e34e68ee47d2f207d",
+        "byte_size": 5887952,
+        "pixel_width": 3543,
+        "pixel_height": 2362,
+        "exif_orientation_applied": false,
+        "colour_profile_status": "embedded_profile_converted_to_srgb"
+      },
+      "presentation": {
+        "role": "web_presentation_surrogate",
+        "alt_text": "Black-and-white photograph of a person in a broad feather headdress at right, holding a dark carved object upright, with people standing farther back in a forest clearing.",
+        "alt_text_status": "reviewed_accessibility_description",
+        "public_widths": [
+          640,
+          1280,
+          2400
+        ],
+        "derivatives": [
+          {
+            "width": 640,
+            "height": 427,
+            "mime_type": "image/webp",
+            "sha256": "sha256:e8fe7bdc5a509723f020c838d81e09fb6b850ea750664911226acd510a365dd7",
+            "byte_size": 111436,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0035/b351555579a65ae81aaf4cf72c15ce186d120cea5709a07e34e68ee47d2f207d/webp-v2-q82-m6-fixed-icc/640.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0035/b351555579a65ae81aaf4cf72c15ce186d120cea5709a07e34e68ee47d2f207d/webp-v2-q82-m6-fixed-icc/640.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 1280,
+            "height": 853,
+            "mime_type": "image/webp",
+            "sha256": "sha256:53f394065270638984a9f81575e9942846b5cf20282a018bbb446845e7b72479",
+            "byte_size": 380382,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0035/b351555579a65ae81aaf4cf72c15ce186d120cea5709a07e34e68ee47d2f207d/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0035/b351555579a65ae81aaf4cf72c15ce186d120cea5709a07e34e68ee47d2f207d/webp-v2-q82-m6-fixed-icc/1280.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          },
+          {
+            "width": 2400,
+            "height": 1600,
+            "mime_type": "image/webp",
+            "sha256": "sha256:ba8e523968a4a83d46728dd4c670ab05de850b75c9249bc233fb188a6ac16811",
+            "byte_size": 1055292,
+            "repository_path": "media/accessions/6529NM.2026.005/6529NM-W-0035/b351555579a65ae81aaf4cf72c15ce186d120cea5709a07e34e68ee47d2f207d/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.005/6529NM-W-0035/b351555579a65ae81aaf4cf72c15ce186d120cea5709a07e34e68ee47d2f207d/webp-v2-q82-m6-fixed-icc/2400.webp",
+            "cache_control": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    }
+  ]
+}

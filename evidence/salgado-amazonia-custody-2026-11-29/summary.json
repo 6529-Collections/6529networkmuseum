@@ -1,0 +1,217 @@
+{
+  "record_id": "6529NM.2026.005.CUSTODY-EVIDENCE-02",
+  "record_type": "SALGADO_AMAZONIA_CUSTODY_OBSERVATION",
+  "purpose": "Dated re-observation of Museum custody of the six Amazônia tokens and of their 13 September 2026 delivery transaction.",
+  "observed_at": "2026-11-29T13:26:23.906Z",
+  "completed_at": "2026-11-29T13:26:24.294Z",
+  "network": "Ethereum mainnet",
+  "chain_id": "eip155:1",
+  "rpc_endpoint": "https://rpc1.6529.io",
+  "contract": "0xf1f036cebb4b64f138e4f57754edbceb64fb80fc",
+  "collection_name": "Amazonia - Sebastiao Salgado",
+  "museum_address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+  "ens": {
+    "name": "networkmuseum.6529.eth",
+    "resolver": "0xf29100983e058b709f3d539b0c765937b804ac15",
+    "resolved_address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+    "resolver_evidence": {
+      "request_path": "requests/ens-resolver.json",
+      "request_sha256": "sha256:1b3f99983a5be1b010306d247aae9fc6501299fa5e4e2d8c65cef664896bdc24",
+      "response_path": "raw/ens-resolver.json",
+      "response_sha256": "sha256:61e60ff94dbdae035164153081b0beb6ce3e2a41c68314ae5a4c7a9a9efc7c09",
+      "started_at": "2026-11-29T13:26:24.169Z",
+      "completed_at": "2026-11-29T13:26:24.203Z"
+    },
+    "address_evidence": {
+      "request_path": "requests/ens-address.json",
+      "request_sha256": "sha256:dac3977ea9f30b463a9d849affd3187f56a64557f73dea43842d225f14c89e69",
+      "response_path": "raw/ens-address.json",
+      "response_sha256": "sha256:2d511f501ddb06591825daae0b2a092b7f8fed3ac75f253bb2b8080034c698c8",
+      "started_at": "2026-11-29T13:26:24.203Z",
+      "completed_at": "2026-11-29T13:26:24.235Z"
+    }
+  },
+  "finalized_block": {
+    "number": 26521123,
+    "hash": "0x5ede042b87c443bf1b22d7df378603193d3557752b88b8a4c0cd993a3c22e933",
+    "timestamp": "2026-11-29T13:10:47Z",
+    "evidence": {
+      "request_path": "requests/finalized-block.json",
+      "request_sha256": "sha256:56134912ce87b5b78c4a615c69ad453e4a4f6207b40d75f08232ccfbf13142b4",
+      "response_path": "raw/finalized-block.json",
+      "response_sha256": "sha256:010f71a7caccdde37e2731c21c526632454383c556968f6ef6d1c28ce7624104",
+      "started_at": "2026-11-29T13:26:23.906Z",
+      "completed_at": "2026-11-29T13:26:23.986Z"
+    }
+  },
+  "state_selector": {
+    "blockHash": "0x5ede042b87c443bf1b22d7df378603193d3557752b88b8a4c0cd993a3c22e933",
+    "requireCanonical": true
+  },
+  "objects": [
+    {
+      "object_id": "6529NM.2026.005.01",
+      "token_id": 226,
+      "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/226",
+      "owner": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "owner_matches_museum": true,
+      "evidence": {
+        "request_path": "requests/owner-226.json",
+        "request_sha256": "sha256:015fd9957e0ee143defaaa9151d23673c31fc814ed22c3ce36d8579d2ceb2d94",
+        "response_path": "raw/owner-226.json",
+        "response_sha256": "sha256:ab23740d078e80e9169315dd90e0548d0e1e10abc8ef0cbb5cca5e0e6fc16d87",
+        "started_at": "2026-11-29T13:26:23.987Z",
+        "completed_at": "2026-11-29T13:26:24.013Z"
+      }
+    },
+    {
+      "object_id": "6529NM.2026.005.02",
+      "token_id": 1117,
+      "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/1117",
+      "owner": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "owner_matches_museum": true,
+      "evidence": {
+        "request_path": "requests/owner-1117.json",
+        "request_sha256": "sha256:e06b03073c3f2cd78ee499ba7c8d32ac8a816eb4312ff086d62ddb3c40ec9d93",
+        "response_path": "raw/owner-1117.json",
+        "response_sha256": "sha256:d38f697d8600b014d0946d046cd8aa3bfe73df3cb2997fcd7138cc5a8eb150c8",
+        "started_at": "2026-11-29T13:26:24.016Z",
+        "completed_at": "2026-11-29T13:26:24.044Z"
+      }
+    },
+    {
+      "object_id": "6529NM.2026.005.03",
+      "token_id": 2059,
+      "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/2059",
+      "owner": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "owner_matches_museum": true,
+      "evidence": {
+        "request_path": "requests/owner-2059.json",
+        "request_sha256": "sha256:885ad1016a867ade314ca2f920e9ff33e67d6834ccf5a0d4ff61b4229e6e2e93",
+        "response_path": "raw/owner-2059.json",
+        "response_sha256": "sha256:d19b6ca4b886d05dbaac57e2d8445b8204629baa9f7baad25e3370082e941d91",
+        "started_at": "2026-11-29T13:26:24.045Z",
+        "completed_at": "2026-11-29T13:26:24.074Z"
+      }
+    },
+    {
+      "object_id": "6529NM.2026.005.04",
+      "token_id": 2216,
+      "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/2216",
+      "owner": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "owner_matches_museum": true,
+      "evidence": {
+        "request_path": "requests/owner-2216.json",
+        "request_sha256": "sha256:df46cb3bc64da1361309350d9d70836cd951226e7572ec7ec56fbbaf1fe95510",
+        "response_path": "raw/owner-2216.json",
+        "response_sha256": "sha256:fc471d3252c7795195aa1e83747cb02919ba9bbc92fc911911061d3240b36bea",
+        "started_at": "2026-11-29T13:26:24.076Z",
+        "completed_at": "2026-11-29T13:26:24.107Z"
+      }
+    },
+    {
+      "object_id": "6529NM.2026.005.05",
+      "token_id": 2768,
+      "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/2768",
+      "owner": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "owner_matches_museum": true,
+      "evidence": {
+        "request_path": "requests/owner-2768.json",
+        "request_sha256": "sha256:b529f00fe7c2afd7b6d17b1e38ff13308bf3210e0c910159a9a17bca29459a55",
+        "response_path": "raw/owner-2768.json",
+        "response_sha256": "sha256:e8ca97d4503004b1463a26b14248bac6792f6c80b35ea98041c172c28a05d292",
+        "started_at": "2026-11-29T13:26:24.107Z",
+        "completed_at": "2026-11-29T13:26:24.139Z"
+      }
+    },
+    {
+      "object_id": "6529NM.2026.005.06",
+      "token_id": 4697,
+      "caip19": "eip155:1/erc721:0xf1f036cebb4b64f138e4f57754edbceb64fb80fc/4697",
+      "owner": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "owner_matches_museum": true,
+      "evidence": {
+        "request_path": "requests/owner-4697.json",
+        "request_sha256": "sha256:a61caee5a54441e7202b70cf8d042b76f215e205bcaa7f21221e8dbba53494d9",
+        "response_path": "raw/owner-4697.json",
+        "response_sha256": "sha256:09e32c8e6f9255eb83f97a622874f560e17407dbacaedf53b8617e0ed94c8199",
+        "started_at": "2026-11-29T13:26:24.140Z",
+        "completed_at": "2026-11-29T13:26:24.168Z"
+      }
+    }
+  ],
+  "delivery_transaction": {
+    "transaction_hash": "0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808",
+    "block_number": 25970845,
+    "block_hash": "0x336de0c8456bffb1d54a93bb0ee4f3881894de9aaa1b55e36c3e245679677b3c",
+    "block_time": "2026-09-13T20:15:35Z",
+    "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+    "to": "0x0000000000c2d145a2526bd8c716263bfebe1a72",
+    "receipt_status": "0x1",
+    "transfer_logs": [
+      {
+        "log_index": 1121,
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "token_id": 226
+      },
+      {
+        "log_index": 1129,
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "token_id": 1117
+      },
+      {
+        "log_index": 1125,
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "token_id": 2059
+      },
+      {
+        "log_index": 1123,
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "token_id": 2216
+      },
+      {
+        "log_index": 1131,
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "token_id": 2768
+      },
+      {
+        "log_index": 1127,
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "token_id": 4697
+      }
+    ],
+    "receipt_evidence": {
+      "request_path": "requests/transfer-receipt.json",
+      "request_sha256": "sha256:e944dac8da3c542f27147222fd68228faad844e68efee2ad48450a5d90e9dc22",
+      "response_path": "raw/transfer-receipt.json",
+      "response_sha256": "sha256:0633439b979a4ed86030563a14cf9583b001d4c85cdb217bf4a362fb6dc290dc",
+      "started_at": "2026-11-29T13:26:24.236Z",
+      "completed_at": "2026-11-29T13:26:24.265Z"
+    },
+    "block_evidence": {
+      "request_path": "requests/transfer-block.json",
+      "request_sha256": "sha256:94fdb0784af07ab7bc8a25552092dafa762ab99a38bce0e0980c39fca6451646",
+      "response_path": "raw/transfer-block.json",
+      "response_sha256": "sha256:c6fba46e7689a2d0197f4bceb300f8fd7793121cdffabf644e2d336060af1f3b",
+      "started_at": "2026-11-29T13:26:24.267Z",
+      "completed_at": "2026-11-29T13:26:24.293Z"
+    }
+  },
+  "assertions": {
+    "all_ownerOf_reads_match_museum": true,
+    "all_reads_share_one_finalized_block_hash": true,
+    "ens_name_resolves_to_museum_address": true,
+    "transfer_receipt_successful": true,
+    "transfer_logs_cover_exactly_the_six_tokens_from_donor_to_museum": true
+  },
+  "limitations": [
+    "This package observes on-chain custody at one finalized block and the delivery receipt only.",
+    "Custody does not by itself establish legal title, accession, rights or condition; those remain separate records."
+  ]
+}
