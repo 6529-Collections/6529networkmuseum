@@ -57,7 +57,7 @@ from validate import (  # noqa: E402
 
 
 # Assembly Collection artist batches add AGENT and ARTIST records to the
-# graph that was reviewed in August; the counts below are that graph plus them.
+# published, reviewed graph; the counts below are that graph plus them.
 ASSEMBLY_AGENTS = sum(sum(1 for record_id in module.CONSTRUCTED_RECORD_IDS if "-AGT-" in record_id) for module in migration.ASSEMBLY_ARTIST_MODULES)
 ASSEMBLY_ARTISTS = sum(sum(1 for record_id in module.CONSTRUCTED_RECORD_IDS if "-ART-" in record_id) for module in migration.ASSEMBLY_ARTIST_MODULES)
 PUBLIC_ENTITY_COUNT = 136 + ASSEMBLY_AGENTS + ASSEMBLY_ARTISTS

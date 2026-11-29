@@ -4241,6 +4241,6 @@ Branch `assembly-artists-b10` adds six AGENT and six ARTIST records, generated b
 the chain and archived Foundation and OpenSea pages: .010 Ahmet Sel, .060 Eman
 Ali, .109 Yener Torun (minted by the Samedixs project wallet); .011, .012, .017
 Amy Woodward (batch B09). `6529NM-ART/AGT-0194` unused. The new records are
-`review_pending`; the August graph keeps its binding, and replay skips the
+`review_pending`; the published graph keeps its binding, and replay skips the
 pending additions. Merge after the lot shell (#84). Detail:
 `notes/wip/2026-11-29-assembly-artists-b10.md`.

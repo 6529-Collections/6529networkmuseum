@@ -87,7 +87,7 @@ that need the whole repository or need to compare values:
   `PUBLIC_RELATION` records, and one append-only `WAVE_STATUS_OBSERVATION`
   (382 generated records in total). The twelve AGENT and ARTIST records of
   Assembly artist batch B10 are later additions that stay pending independent
-  review while the August graph keeps its review binding. Six withdrawn draft relation assertions
+  review while the published graph keeps its review binding. Six withdrawn draft relation assertions
   retain append-only identity tombstones and their identifiers cannot be
   reused.
   The graph gate covers 21 Artist entities, 2 Organization entities, 6
