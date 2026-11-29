@@ -515,3 +515,12 @@ qualification. It must now receive exact-head independent review, hosted PR
 gates, and merge. A direct reviewed child B and immutable catalog activation C
 must follow before frontend PR #3695 is rebound. No catalog activation is
 inferred here.
+
+## 2026-11-29 — Catalogue model
+
+[`docs/catalogue-model.md`](catalogue-model.md) sets the ten kinds of public thing (Decision, Policy,
+Collection, Acquisition, Series, Exhibition, Work, Artist, Essay, Tool), one home for each text, the decision,
+acquisition and work state tracks with their evidence, the mapping to 6529 Provenance families for release 3,
+and the website's navigation, page addresses, structured data and language gate. Order: bring the record
+current, publish release 3 from the mapping, rebuild the site after the frontend freeze ends on 1 December
+2026, then enforce the state model in the validator.
