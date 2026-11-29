@@ -1,0 +1,145 @@
+{
+  "canonicalization": "Hash the payload object only as UTF-8 JSON with recursively lexicographically sorted object keys, source-order arrays, compact separators, preserved Unicode, and no trailing newline.",
+  "evidence_type": "WAVE_DROP_PUBLIC_SAFE_PROJECTION",
+  "exclusion_note": "Public-safe projection of a live drops-API read. The retained payload keeps only the allowlisted drop identity, Wave, status, rating, decision-time, and per-part digest and media fields. It excludes the author and rater profiles, mentioned users, reactions, boosts, viewer context, wallet addresses, and all other fields. The exact part text is retained separately under parts/. The raw response bytes are not retained; raw_response records their SHA-256 and size.",
+  "observed_at": "2026-11-29T15:17:05.831Z",
+  "package_id": "museum-wave-governance-2026-11-29-august-decisions",
+  "payload": {
+    "created_at": "2026-08-06T13:19:28.882Z",
+    "created_at_api_value": 1786022368882,
+    "drop_id": "002bfa4f-8416-48bf-b35e-38f354e9a9f0",
+    "drop_type": "WINNER",
+    "is_signed": true,
+    "parts": [
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-1.txt",
+        "content_sha256": "sha256:e735f85395398e97077dad532d14b69fef650f60b05dddd931bd26dfab490a3e",
+        "content_utf16_code_units": 6513,
+        "content_utf8_bytes": 6563,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/png",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/f8006332-4f8a-4556-b0df-3c43eec16334/conflict-at-its-edges-cover.png"
+          }
+        ],
+        "part_id": 1
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-2.txt",
+        "content_sha256": "sha256:c57190e0f57313153bd2f2817370e3ff259e12ca37b3a10b1e4bc7eca1b0513c",
+        "content_utf16_code_units": 2909,
+        "content_utf8_bytes": 2921,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/d498d837-3331-4650-a30e-27ca18d53521/magnum-75-127.jpg"
+          }
+        ],
+        "part_id": 2
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-3.txt",
+        "content_sha256": "sha256:e6440e460470e7a47bd9e2a184398bf0b95ab36db130b3cfc84716ed6aa66f31",
+        "content_utf16_code_units": 3210,
+        "content_utf8_bytes": 3222,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/3e2fbdea-cf3c-4949-b3d2-f081cb12de00/magnum-75-145.jpg"
+          }
+        ],
+        "part_id": 3
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-4.txt",
+        "content_sha256": "sha256:edb682412450b6fb22e1ac72853c2930944d3dcfa0fb22fc78ed4026cb8dc094",
+        "content_utf16_code_units": 3377,
+        "content_utf8_bytes": 3389,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/2146f5f7-9352-47e6-bf60-cba46e52c07f/magnum-75-97.jpg"
+          }
+        ],
+        "part_id": 4
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-5.txt",
+        "content_sha256": "sha256:0d47741f7399e86ff1abf184b6000c978b0b90051abc962863b3f572f4eef886",
+        "content_utf16_code_units": 3100,
+        "content_utf8_bytes": 3115,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/5d6d9bf0-7ff3-4afd-ac69-c6b34079fbf9/magnum-75-44.jpg"
+          }
+        ],
+        "part_id": 5
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-6.txt",
+        "content_sha256": "sha256:1a069afa6164389e8482e2d72bd7a49f30d0df355e1a6f5f2c07983705bfa22f",
+        "content_utf16_code_units": 3091,
+        "content_utf8_bytes": 3097,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_7ee51a67-07b7-4c91-87ed-464c56446c43/4526b19e-76df-493b-86ac-105782c061ea/magnum-75-104.jpg"
+          }
+        ],
+        "part_id": 6
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-7.txt",
+        "content_sha256": "sha256:97672880e617004bd7094495b0bf759f5d16bb71f0316c5696c5e9d96e3b38d7",
+        "content_utf16_code_units": 13377,
+        "content_utf8_bytes": 13407,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 7
+      }
+    ],
+    "parts_count": 7,
+    "raters_count": 29,
+    "rating": 121603214,
+    "realtime_rating": 121603214,
+    "serial_no": 1276093,
+    "title": "Conflict at Its Edges",
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+    "wave_name": "6529 Network Museum",
+    "winning_context": {
+      "decision_time": "2026-08-08T09:51:10.179Z",
+      "decision_time_api_value": 1786182670179,
+      "place": 1
+    }
+  },
+  "payload_sha256": "sha256:3b9012c37b6fe8054e84754e48dfa70c72c92ae3f0ea3814d0493e931c8d6f2e",
+  "raw_response": {
+    "http_status": 200,
+    "media_type": "application/json",
+    "reason": "The response contains profile objects with wallet addresses.",
+    "retention": "not_retained",
+    "sha256": "sha256:146833cd1d1e18a256f64099e2cda7593e8488643794c97f30b5eb96952f252b",
+    "size": 47806
+  },
+  "source_url": "https://api.6529.io/api/drops/002bfa4f-8416-48bf-b35e-38f354e9a9f0"
+}
