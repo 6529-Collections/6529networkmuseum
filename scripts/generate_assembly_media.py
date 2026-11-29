@@ -1054,6 +1054,87 @@ def verify(*, check_alt_text: bool = True) -> tuple[int, int, int]:
     return len(items), len(expected_paths), total
 
 
+# ---------------------------------------------------------------- identity bindings
+
+ENTITY_INVENTORY_MARKER = '"}\n    ],\n    "WORK_LIFECYCLE_OBSERVATION": ['
+RELATION_INVENTORY_MARKER = '\n                          ],\n    "retired_relation_ids":'
+
+
+def bind_identities() -> tuple[int, int]:
+    """Add the media and relation identity bindings to the two inventories.
+
+    Rows are inserted as text in each inventory's existing layout, so the diff
+    holds only the new rows. Running it again adds nothing.
+    """
+
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import assembly_media_public_entities as entities  # noqa: PLC0415
+
+    media_rows: list[tuple[str, str]] = []
+    relation_rows: list[tuple[str, str]] = []
+    for number, row in sorted(allocation().items()):
+        work = row["work_entity_id"]
+        media_rows.append((entities.media_source_key(number, "display"), row["display_media_entity_id"]))
+        relation_rows.append((row["display_relation_id"], f"ENTITY_HAS_MEDIA|{work}|{row['display_media_entity_id']}"))
+        if row["token_media_entity_id"]:
+            media_rows.append((entities.media_source_key(number, row["token_media_kind"]), row["token_media_entity_id"]))
+            relation_rows.append(
+                (row["token_media_relation_id"], f"ENTITY_HAS_MEDIA|{work}|{row['token_media_entity_id']}")
+            )
+
+    path = ROOT / "schemas" / "public-entity-identity-inventory.json"
+    text = path.read_text(encoding="utf-8")
+    inventory = json.loads(text)
+    existing = {row["source_key"]: row["entity_id"] for row in inventory["identity_bindings"]["MEDIA_REFERENCE"]}
+    taken = set(existing.values())
+    new_media = []
+    for key, media_id in sorted(media_rows, key=lambda pair: pair[1]):
+        if existing.get(key) == media_id:
+            continue
+        if key in existing or media_id in taken:
+            raise AssemblyMediaError(f"media identity binding conflict: {key} / {media_id}")
+        new_media.append((key, media_id))
+    if new_media:
+        if text.count(ENTITY_INVENTORY_MARKER) != 1:
+            raise AssemblyMediaError("unexpected layout in public-entity-identity-inventory.json")
+        rows = "".join(
+            ',\n      {"source_key":"' + key + '","entity_id":"' + media_id + '"}' for key, media_id in new_media
+        )
+        text = text.replace(ENTITY_INVENTORY_MARKER, '"}' + rows + ENTITY_INVENTORY_MARKER[2:], 1)
+        json.loads(text)
+        path.write_text(text, encoding="utf-8", newline="")
+
+    path = ROOT / "schemas" / "public-relation-identity-inventory.json"
+    text = path.read_text(encoding="utf-8")
+    inventory = json.loads(text)
+    by_key = {row["source_key"]: row["relation_id"] for row in inventory["relation_bindings"]}
+    used_ids = {row["relation_id"] for row in inventory["relation_bindings"]} | {
+        row["relation_id"] for row in inventory.get("retired_relation_ids", [])
+    }
+    new_relations = []
+    for relation_id, key in sorted(relation_rows):
+        if by_key.get(key) == relation_id:
+            continue
+        if key in by_key or relation_id in used_ids:
+            raise AssemblyMediaError(f"relation identity binding conflict: {key} / {relation_id}")
+        new_relations.append((relation_id, key))
+    if new_relations:
+        if text.count(RELATION_INVENTORY_MARKER) != 1:
+            raise AssemblyMediaError("unexpected layout in public-relation-identity-inventory.json")
+        indent = " " * 30
+        rows = "".join(
+            ",\n" + indent + "{\n"
+            + indent + '    "relation_id":  "' + relation_id + '",\n'
+            + indent + '    "source_key":  "' + key + '"\n'
+            + indent + "}"
+            for relation_id, key in new_relations
+        )
+        text = text.replace(RELATION_INVENTORY_MARKER, rows + RELATION_INVENTORY_MARKER, 1)
+        json.loads(text)
+        path.write_text(text, encoding="utf-8", newline="")
+    return len(new_media), len(new_relations)
+
+
 # ---------------------------------------------------------------- command line
 
 
@@ -1065,6 +1146,7 @@ def main(argv: list[str] | None = None) -> int:
     mode.add_argument("--derivatives-only", action="store_true", help="write derivatives, no manifest")
     mode.add_argument("--write", action="store_true")
     mode.add_argument("--promote-reviewed", action="store_true")
+    mode.add_argument("--bind-identities", action="store_true", help="add the MED and relation identity bindings")
     parser.add_argument("--harvest", type=Path, help="tokens.json from the 29 November harvest")
     parser.add_argument("--dependencies", type=Path, help="The Endings dependency list from the harvest")
     parser.add_argument("--source-dir", type=Path, help="the media store folder for the lot")
@@ -1079,6 +1161,10 @@ def main(argv: list[str] | None = None) -> int:
         if args.check:
             works, files, total = verify()
             print(f"Assembly presentation manifest is current: {works} works, {files} derivatives, {total} bytes")
+            return 0
+        if args.bind_identities:
+            media_count, relation_count = bind_identities()
+            print(f"added {media_count} media and {relation_count} relation identity bindings")
             return 0
         if args.build_evidence:
             if not (args.harvest and args.dependencies and args.source_dir):
