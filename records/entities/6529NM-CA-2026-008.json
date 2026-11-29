@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x09c61c3fafd314410afaad7cea2270dfd863399dedaaaa6e8d61aa13b2236045"
+      "digest": "0xe9cde4dd75950754354fe25857c81d3fee649e7889ba9a580ef11560ec77ff7a"
     },
     "effectiveAt": 1795964400,
     "recordType": "PUBLIC_ENTITY",
@@ -19,7 +19,7 @@
     "uri": "https://6529networkmuseum.org/records/entities/6529NM-CA-2026-008.json"
   },
   "payload": {
-    "canonical_route": "/museum/network/acquisitions/a-network-funded-purchase-of-chromie-squiggle-6529",
+    "canonical_route": "/museum/network/acquisitions/the-purchase-of-chromie-squiggle-6529",
     "constructor": {
       "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
       "observed_at": "2026-11-29T15:00:00Z",
@@ -52,8 +52,8 @@
     ],
     "observed_at": "2026-11-29T15:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:6be4877718d6fad94c73d6c6bbaa322f159256f51b71dd6753f7644b39d15da5",
-    "preferred_label": "A Network-Funded Purchase of Chromie Squiggle #6529",
+    "payload_sha256": "sha256:8a93b84b98acff1b270fc282886c2a1784ed072082028add666559c28826cd5e",
+    "preferred_label": "The purchase of Chromie Squiggle #6529",
     "profile": {
       "acquisition_method": "purchase",
       "collection_effect": "permanent_collection",
@@ -96,7 +96,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Web presentation authority",
+              "label": "Display rules",
               "observed_at": "2026-11-29T15:00:00Z",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/web-presentation-authority.md"
             },
@@ -258,13 +258,13 @@
       "source_work_record_ids": [
         "6529NM.2026.006.01"
       ],
-      "thesis": "A Meme Card proposed for the purpose raised the money, a Wave searched for a Squiggle within budget, and SquiggleDAO found a holder willing to sell #6529, a Ribbed Squiggle held by its minter since January 2021. The holder sent it straight to the Museum before payment, which kept its provenance to two transfers.",
-      "title": "A Network-Funded Purchase of Chromie Squiggle #6529",
+      "thesis": "In October 2026 the Museum bought Snowfro's Chromie Squiggle #6529, a Ribbed Squiggle held by its minter since January 2021, with the proceeds of Meme Card #550, proposed for the purpose by RegularDad, and a contribution from MadaCollects. After a public search on 6529.io for a Squiggle within budget, SquiggleDAO found the holder, who sent the work straight to the Museum before payment, so its provenance has two transfers: the mint and the transfer to the Museum.",
+      "title": "The purchase of Chromie Squiggle #6529",
       "work_entity_ids": [
         "6529NM-W-0060"
       ]
     },
-    "public_slug": "a-network-funded-purchase-of-chromie-squiggle-6529",
+    "public_slug": "the-purchase-of-chromie-squiggle-6529",
     "record_id": "6529NM-CA-2026-008",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
