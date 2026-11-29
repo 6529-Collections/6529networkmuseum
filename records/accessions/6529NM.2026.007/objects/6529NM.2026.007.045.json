@@ -1,0 +1,313 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "recordType": "WORK_DESCRIPTION",
+    "subjectId": "0x3f4f18fda6892158f3b02cdbc972c5176aea78891e8915ee17329737ce4d5da3",
+    "contentHash": {
+      "algorithm": 1,
+      "digest": "0xf354080c0a61b0f01d621441fd62e9cad21456c910606c4ba3ee1a6fde893053",
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
+    },
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.045.json",
+    "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "signatureHash": {
+      "algorithm": 2,
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
+    },
+    "effectiveAt": 1795962600
+  },
+  "payload": {
+    "record_id": "6529NM.2026.007.045",
+    "record_type": "WORK_DESCRIPTION",
+    "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "subject_id": "6529NM.2026.007.045",
+    "visibility": "public",
+    "record_version": "1.0.0",
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "observed_at": "2026-11-29T14:30:00.000Z",
+    "effective_at": "2026-11-29T14:30:00.000Z",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o3-2026-11-29",
+      "role": "constructor",
+      "observed_at": "2026-11-29T14:30:00.000Z"
+    },
+    "reviewer": null,
+    "record_status": "review_pending",
+    "review_status": "pending_independent_review",
+    "payload_sha256": "sha256:b24c8a5e30c69b015f656897009c661d6f306296aea5e156630465b4c0a06fee",
+    "source": {
+      "source_record_ids": [
+        "6529NM-PG-2026-004",
+        "6529NM-WAVE-OBS-2026-11-29-004",
+        "6529NM.2026.007.GAA-01",
+        "6529NM-ACC-2026-007"
+      ]
+    },
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.GAA-01",
+      "6529NM-ACC-2026-007",
+      "6529NM.2026.007.RIGHTS.045",
+      "6529NM.2026.007.COND.045",
+      "6529NM-WAVE-OBS-2026-11-29-004"
+    ],
+    "evidence_refs": [
+      {
+        "label": "Delivery receipts and custody of the 160 tokens at finalized block 26,521,091",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "evidence_class": "A",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8"
+      },
+      {
+        "label": "Delivery transaction receipt",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/raw/receipts/sha256-f001a6cca8f3e31bbb92c2b1fc0393bc436a80f1c835a551d125e290fa8c7af0.json",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "evidence_class": "A",
+        "sha256": "sha256:f001a6cca8f3e31bbb92c2b1fc0393bc436a80f1c835a551d125e290fa8c7af0"
+      },
+      {
+        "label": "Accession certificate 6529NM-ACC-2026-007",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "evidence_class": "B",
+        "sha256": "sha256:0ce8e754f92f95a1bbf4b1d76a25f4a3ef849f7dc319badcc4c916b81d5b9bda"
+      },
+      {
+        "label": "Gift acceptance authorization 6529NM.2026.007.GAA-01",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json",
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "evidence_class": "B",
+        "sha256": "sha256:3d3e084d65f55dfe8f79521cfbc643d87c805dcaf49715195ed2f7100da1ee99"
+      },
+      {
+        "label": "Museum Wave WINNER readback for proposal 1623969",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-004/wave-status-observation.json",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "evidence_class": "B",
+        "sha256": "sha256:ce69b665e8a0d0754cd6f51d14caf31a9afa800ee6e36d6ebcb65f94387e6fdd"
+      },
+      {
+        "label": "Deed of Gift signed by punk6529, with the check of its signature",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json",
+        "observed_at": "2026-11-29T14:01:59Z",
+        "evidence_class": "B",
+        "sha256": "sha256:b7c4046433f0b07db0d886481d8fa53eb7f887fbed7bab7e3f4b555d58f34338"
+      },
+      {
+        "label": "Gift schedule, proposal part 5",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-004/public/wave-storm/05-gift-schedule.md",
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "evidence_class": "B",
+        "sha256": "sha256:518c0370363bae92959adac1b2c2d7b38704e85b55cffaf2042c3b08ca94961f"
+      },
+      {
+        "label": "Technical and provenance evidence for batch O3 at finalized block 26,521,411",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json",
+        "observed_at": "2026-11-29T14:23:32.751Z",
+        "evidence_class": "C",
+        "sha256": "sha256:c682e98431b2107fb0e3c78efb761275be32016d074ca9b05308675d9bba6491"
+      },
+      {
+        "label": "Token metadata, retained bytes",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-bf5c70d12fc080098479d3d4c7c059f100180a7392ba9b2159264f804810b8e0.json",
+        "observed_at": "2026-11-29T14:21:42.860Z",
+        "evidence_class": "B",
+        "sha256": "sha256:bf5c70d12fc080098479d3d4c7c059f100180a7392ba9b2159264f804810b8e0"
+      },
+      {
+        "label": "Object entry",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.045.md",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_class": "E"
+      }
+    ],
+    "accession_lot_id": "6529NM.2026.007",
+    "object_id": "6529NM.2026.007.045",
+    "title": "[House] 8 x 10 Black and White Polaroid Study [No. 2]",
+    "creator": "Gregory Crewdson",
+    "medium": "Black-and-white Polaroid print, 8 × 10 in., digitized; JPEG, 4,000 × 3,096 pixels; ERC-721 token on Ethereum",
+    "credit_line": "The Assembly Collection, Gift of punk6529, 2026",
+    "artist": {
+      "claim_type": "source_credit",
+      "evidence_class": "B",
+      "preferred_name": "Gregory Crewdson",
+      "source_refs": [
+        "6529NM-PG-2026-004",
+        "https://arweave.net/Xzfd2PToP5crxLuLM1vK94MeJTWfYIHMv3c9dtmOoPs"
+      ]
+    },
+    "chain_identity": {
+      "caip19": "eip155:1/erc721:0x4866f5e34ae43987b93a929152eb3b95902bb0ca/56",
+      "chain_id": 1,
+      "contract": "0x4866f5e34ae43987b93a929152eb3b95902bb0ca",
+      "token_id": "56",
+      "token_standard": "ERC-721",
+      "mint_transaction": "0x8d6370066cd80f013853603ff1e121427555726f37e4019c67d9181280ff4b7d",
+      "acquisition_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999",
+      "custody_receipt_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999",
+      "custody_receipt_block": 26520110,
+      "custody_receipt_log": 409,
+      "metadata_uri": "https://arweave.net/Xzfd2PToP5crxLuLM1vK94MeJTWfYIHMv3c9dtmOoPs",
+      "metadata_sha256": "sha256:bf5c70d12fc080098479d3d4c7c059f100180a7392ba9b2159264f804810b8e0",
+      "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "custody_status": "verified",
+      "custody_verified_at": "2026-11-29T13:23:44.467Z",
+      "custody_block": 26521091
+    },
+    "title_binding": {
+      "object_id": "6529NM.2026.007.045",
+      "status": "executed",
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "custodian_reference": "networkmuseum.6529.eth",
+      "transfer_transaction": "0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999",
+      "block_number": 26520110,
+      "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+      "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "bound_at": "2026-11-29T14:01:59Z",
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum."
+    },
+    "rights": {
+      "exhibition": {
+        "grant_status": "granted",
+        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.045"
+      },
+      "publication": {
+        "grant_status": "granted",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.045"
+      },
+      "reproduction": {
+        "grant_status": "granted",
+        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Gregory Crewdson.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.045"
+      },
+      "accessibility": {
+        "grant_status": "granted",
+        "basis": "The Museum publishes alt text and a description with the work.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.045"
+      },
+      "print": {
+        "grant_status": "denied",
+        "basis": "Copyright rests with Gregory Crewdson. The Museum does not make, sell or license prints.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.045"
+      },
+      "derivative_use": {
+        "grant_status": "denied",
+        "basis": "Copyright rests with Gregory Crewdson. The Museum makes no adaptations of the work.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.045"
+      },
+      "ai_training": {
+        "grant_status": "denied",
+        "basis": "Copyright rests with Gregory Crewdson. The Museum does not license the work for model training.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.045"
+      },
+      "preservation": {
+        "grant_status": "granted",
+        "basis": "The Museum keeps the token's metadata and media files with their SHA-256 hashes.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.045"
+      },
+      "migration_emulation": {
+        "grant_status": "not_applicable",
+        "basis": "A static JPEG needs no migration or emulation to display.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.045"
+      }
+    },
+    "condition": {
+      "token": "green",
+      "metadata": "amber",
+      "script": "not_applicable",
+      "dependencies": "not_applicable",
+      "rendering": "green",
+      "behavior": "not_applicable",
+      "documentation": "green",
+      "protocol_state": "ERC-721 token 56 on Gregory Crewdson: Dream House (Gregory Crewdson: Dream House, GCDH), EIP-1967 proxy, 807 bytes of runtime code. Metadata: https://arweave.net/Xzfd2PToP5crxLuLM1vK94MeJTWfYIHMv3c9dtmOoPs (Arweave), 1873 bytes, sha256:bf5c70d12fc080098479d3d4c7c059f100180a7392ba9b2159264f804810b8e0. Manifold creator contract: an EIP-1967 proxy fixed to ERC721CreatorImplementation 0xe4e4…9e5a. The proxy has no upgrade function and its EIP-1967 admin slot is empty; the owner 0x5f72…1fb1 and any admins can reset token URIs (setTokenURI, setBaseTokenURI, setTokenURIPrefix). The Arweave documents themselves cannot change. Static JPEG media; no script and no runtime dependency.",
+      "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
+      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: Black-and-white Polaroid with a white border: a long single-storey house at dusk with two lit windows, a dark lawn, a curving road and power lines.",
+      "observed_at": "2026-11-29T14:30:00.000Z"
+    },
+    "claims": {
+      "artist_statement": "The token description presents Dream House as staged scenes of domestic American life made with film actors, including Philip Seymour Hoffman, Tilda Swinton and Gwyneth Paltrow.",
+      "documented_fact": "The token metadata names the work \"Dream House, 2002, [House] 8 x 10 Black and White Polaroid Study [No. 2]\". Minted on 5 August 2022 to 0x562829508ad81a45bf621be99c130807906d626c in transaction 0x8d6370066cd80f013853603ff1e121427555726f37e4019c67d9181280ff4b7d (block 15,283,704, log 762); 4 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Ownership on Ethereum: 2022-08-05 minted to 0x562829508ad81a45bf621be99c130807906d626c; 2022-08-10 to 0xf9ff406304e9075d93a2328ce4550b87e0757a10; 2025-01-08 to 0x0371a2b84ec5718617d83fc434f4cf0f90f421e4; 2025-01-22 to 0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f; 2026-11-04 to 0x6daa633c23615a29471deafae351727867e7dad1; 2026-11-29 to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c. Date basis: Token metadata: Dream House, Year 2002.",
+      "evidence_class": "B",
+      "museum_interpretation": "A black-and-white Polaroid shows a long, low house at dusk. Two windows are lit and the lawn has gone black; a pale road curves across the foreground under two power lines. It is one of four studies released with Gregory Crewdson's *Untitled*, 2002, the exterior photograph from *Dream House*, in a set of five: the final image, two contact prints and two Polaroids. Beside the final picture, the study shows the same house at a darker moment, with the power lines that the final frame leaves out.",
+      "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 4,000 × 3,096 px JPEG (RGB, 5,090,875 bytes, sha256:35245d61dd30353b47cba7cce36f55ef5bd8c0fdf0ab3992aedc45306a601c1f). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
+    },
+    "current_state": "accessioned",
+    "state_history": [
+      {
+        "state": "offered",
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "evidence_refs": [
+          "6529NM-PG-2026-004"
+        ]
+      },
+      {
+        "state": "authorized",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "evidence_refs": [
+          "6529NM-WAVE-OBS-2026-11-29-004",
+          "6529NM-GOV-1623969"
+        ]
+      },
+      {
+        "state": "acquired",
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ]
+      },
+      {
+        "state": "received_onchain",
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ]
+      },
+      {
+        "state": "accessioned",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "evidence_refs": [
+          "6529NM-ACC-2026-007",
+          "6529NM.2026.007.RIGHTS.045",
+          "6529NM.2026.007.COND.045"
+        ]
+      }
+    ],
+    "state_history_semantics": "Each state is dated when the Museum entered it. The token reached the Museum earlier, at 2026-11-29T09:47:23Z in transaction 0xd5efee45bba93744f4e5192efd6994ca31530325e15d95997814491afd0c0999 (block 26,520,110, log 409); chain_identity keeps that receipt.",
+    "preservation": {
+      "status": "in_progress",
+      "package_uri": "https://arweave.net/qkaW4MF03qGDpov7zmq8hJEA-JsKfNWuMUNg3_0tlas",
+      "fixity_sha256": "sha256:35245d61dd30353b47cba7cce36f55ef5bd8c0fdf0ab3992aedc45306a601c1f",
+      "render_environment": "Static JPEG; any current browser displays it. The Museum keeps the metadata bytes in its evidence package and the media files with their SHA-256 hashes.",
+      "observed_at": "2026-11-29T14:30:00.000Z"
+    },
+    "display": {
+      "status": "ready",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
+      "credit_line": "The Assembly Collection, Gift of punk6529, 2026. © Gregory Crewdson",
+      "observed_at": "2026-11-29T14:30:00.000Z"
+    },
+    "evidence_grade": "A/B/C",
+    "uncertainties": [
+      "The contract lets its owner or registry change the token URI; the retained metadata bytes and their hash record the document at accession."
+    ],
+    "source_refs": [
+      "6529NM-PG-2026-004",
+      "evidence/assembly-collection-objects-o3",
+      "evidence/assembly-collection-custody"
+    ]
+  }
+}

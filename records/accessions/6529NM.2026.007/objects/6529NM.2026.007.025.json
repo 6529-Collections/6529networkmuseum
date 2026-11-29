@@ -1,0 +1,261 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x186dea183a0e9b27bfa60b1bfc6283c29d0e0b0c2bb1c50217334572f96e8d65"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "WORK_DESCRIPTION",
+    "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x197fed121bf83ef05ae4bd3e906e96cb3ebbb03b7dcacc36513f31ed8fd27bee",
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.025.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.007",
+    "artist": {
+      "claim_type": "source_credit",
+      "evidence_class": "B",
+      "preferred_name": "Omar Z. Robles",
+      "source_refs": [
+        "6529NM.2026.007.GAA-01",
+        "6529NM-ART-0185"
+      ]
+    },
+    "chain_identity": {
+      "acquisition_transaction": "0xcb5bd6a6456d92edb06c410385ddc7e8ac43c00a92df60ebfe79a7de8e67ec8e",
+      "caip19": "eip155:1/erc721:0x44d32c95704216a23f3716bd98b70c248af27dfa/4",
+      "chain_id": 1,
+      "contract": "0x44d32c95704216a23f3716bd98b70c248af27dfa",
+      "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "custody_block": 26521091,
+      "custody_receipt_block": 26520129,
+      "custody_receipt_log": 171,
+      "custody_receipt_transaction": "0xcb5bd6a6456d92edb06c410385ddc7e8ac43c00a92df60ebfe79a7de8e67ec8e",
+      "custody_status": "verified",
+      "custody_verified_at": "2026-11-29T13:23:44.467Z",
+      "metadata_sha256": "sha256:77e7998c715fc039d339ed22825ada9b0aa1db0a5742912378bc0e82fa1d8731",
+      "metadata_uri": "https://ipfs.io/ipfs/QmXgPf8AAS4WNuox8jXxJhDx7RiCyaf7gF1L1WJvSirnm4/metadata.json",
+      "token_id": "4",
+      "token_standard": "ERC-721"
+    },
+    "claims": {
+      "artist_statement": "Attribution to Omar Z. Robles: The contract owner's ENS name is the artist's; the contract's symbol abbreviates the artist and series.",
+      "documented_fact": "Date: 16 October 2021. The token description dates the photograph 16 October 2021.",
+      "evidence_class": "A/B/C/E",
+      "museum_interpretation": "A young man rides a bicycle through a crosswalk, shirtless, a backpack on his shoulders and a basketball balanced on his head. He grins toward the camera. Behind him the pedestrian signal counts down from seven, and the people at the corner wait at the kerb. Omar Z. Robles made the photograph on 16 October 2021 for City, a series in which, he writes, the street and the strangers on it hold his questions and supply his answers. Robles took the picture with seven seconds left on the signal and the ball still balanced on the rider's head.",
+      "technical_observation": "A shirtless cyclist balancing a basketball on his head in a crosswalk; countdown signal at 7; pedestrians at a corner shop. The JPEG file decodes in full at 4,980 × 3,984 pixels."
+    },
+    "condition": {
+      "behavior": "not_applicable",
+      "dependencies": "not_applicable",
+      "documentation": "green",
+      "metadata": "green",
+      "method": "Read the Assembly harvest of 29 November 2026 (token URIs, metadata and media fetched once through IPFS, Arweave and HTTP gateways), re-hashed every retained file, decoded each image in full with Pillow, read MP4 duration and frame size from the container, and played both videos in a browser media element.",
+      "narrative": "A shirtless cyclist balancing a basketball on his head in a crosswalk; countdown signal at 7; pedestrians at a corner shop. The JPEG file decodes in full at 4,980 × 3,984 pixels.",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "protocol_state": "ERC-721 token 4 on contract 0x44d32c95704216a23f3716bd98b70c248af27dfa (City), an EIP-1167 minimal clone whose implementation cannot change (implementation 0x331c421106619d4217d41c3e073b1e64f4974563). Token URI ipfs://QmXgPf8AAS4WNuox8jXxJhDx7RiCyaf7gF1L1WJvSirnm4/metadata.json; metadata on IPFS, content-addressed. Media: JPEG, 4,980 × 3,984 pixels.",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o4-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00.000Z",
+    "creator": "Omar Z. Robles",
+    "credit_line": "Gift of punk6529, 2026",
+    "current_state": "accessioned",
+    "display": {
+      "credit_line": "Gift of punk6529, 2026",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "status": "ready"
+    },
+    "effective_at": "2026-11-29T14:15:00.000Z",
+    "evidence_grade": "A/B/C/E",
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "Delivery and custody of the 160 works in the gift",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Token metadata and media, with their digests, 29 November 2026",
+        "observed_at": "2026-11-29T14:26:00Z",
+        "sha256": "sha256:11f4db65a1c5bf5e0fdffeffd7450c10a65f7666a6562847e143cc4d5ce1b270",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata",
+        "notes": "SHA-256 of the bytes read: sha256:77e7998c715fc039d339ed22825ada9b0aa1db0a5742912378bc0e82fa1d8731",
+        "observed_at": "2026-11-29T13:17:23Z",
+        "uri": "https://ipfs.io/ipfs/QmXgPf8AAS4WNuox8jXxJhDx7RiCyaf7gF1L1WJvSirnm4/metadata.json"
+      }
+    ],
+    "medium": "Black-and-white photograph; digital image (JPEG), 4,980 × 3,984 px; ERC-721 token on Ethereum",
+    "object_id": "6529NM.2026.007.025",
+    "observed_at": "2026-11-29T14:40:00.000Z",
+    "payload_sha256": "sha256:6bcc0532f417b4085bbfa2ffee30cacbcd1dc469651df7ec6dac337c566be227",
+    "preservation": {
+      "fixity_sha256": "sha256:5fe34545e54e1abf687dca27e6455a91433c3f9980a90a10dcc5f33e163e58b3",
+      "observed_at": "2026-11-29T14:26:00Z",
+      "package_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o4/summary.json",
+      "render_environment": "Any current image viewer or web browser.",
+      "status": "in_progress"
+    },
+    "record_id": "6529NM.2026.007.025",
+    "record_status": "review_pending",
+    "record_type": "WORK_DESCRIPTION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-GOV-1623969",
+      "6529NM-WAVE-OBS-2026-11-29-004",
+      "6529NM.2026.007",
+      "6529NM.2026.007.COND.025",
+      "6529NM.2026.007.GAA-01",
+      "6529NM.2026.007.RIGHTS.025"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible display derivatives on the Museum's own pages.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.025",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "ai_training": {
+        "basis": "No training or dataset use is granted.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.025",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "derivative_use": {
+        "basis": "No derivative right is granted; copyright stays with the rights holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.025",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01).",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.025",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "migration_emulation": {
+        "basis": "A still image needs no migration or emulation to be shown.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.025",
+        "grant_status": "not_applicable",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "preservation": {
+        "basis": "Preservation copies of the token's metadata and media, held with their digests for continued display.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.025",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "print": {
+        "basis": "No print right is granted; print rights stay with the copyright holder.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.025",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "publication": {
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01). The work's page and catalogue entry carry the credit line.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.025",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      },
+      "reproduction": {
+        "basis": "Limited to the Museum's display derivatives and documentation copies; a derivative gives a visitor no reuse right.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.025",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:26:00Z"
+      }
+    },
+    "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "source": {
+      "source_record_ids": [
+        "6529NM-ACC-2026-007",
+        "6529NM-PG-2026-004",
+        "6529NM-WAVE-OBS-2026-11-29-004",
+        "6529NM.2026.007.GAA-01"
+      ]
+    },
+    "source_refs": [
+      "evidence/assembly-collection-objects-o4/summary.json",
+      "evidence/assembly-collection-custody/summary.json"
+    ],
+    "state_history": [
+      {
+        "evidence_refs": [
+          "6529NM-PG-2026-004"
+        ],
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "state": "offered"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-GOV-1623969",
+          "6529NM-WAVE-OBS-2026-11-29-004"
+        ],
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "state": "authorized"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "acquired"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "received_onchain"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-ACC-2026-007",
+          "6529NM.2026.007.RIGHTS.025",
+          "6529NM.2026.007.COND.025"
+        ],
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "state": "accessioned"
+      }
+    ],
+    "state_history_semantics": "Lifecycle times record when the Museum entered each state. The delivery transaction and its block, and the custody read at finalized block 26521091, are kept in chain_identity and the custody evidence.",
+    "subject_id": "6529NM.2026.007.025",
+    "title": "Baller",
+    "title_binding": {
+      "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
+      "block_number": 26520129,
+      "bound_at": "2026-11-29T14:01:59Z",
+      "custodian_reference": "networkmuseum.6529.eth",
+      "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "object_id": "6529NM.2026.007.025",
+      "status": "executed",
+      "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "transfer_transaction": "0xcb5bd6a6456d92edb06c410385ddc7e8ac43c00a92df60ebfe79a7de8e67ec8e"
+    },
+    "visibility": "public"
+  }
+}

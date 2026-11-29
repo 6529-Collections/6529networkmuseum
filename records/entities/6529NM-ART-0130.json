@@ -1,0 +1,278 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x7aa1d7740f168df7445ed5c74f2d042750be6e5343e845b8b56ed48699dec81b"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x28fc6efc1cf9dbc531fc962830dc03d9f5f85038b49c8ca8c276f5128732e0f5",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0130.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/ara-guler",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b04-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0130",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Ara Güler: Visual Historian of Istanbul, 6529 Network Museum, 2026",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Text issued with Magnum 75 #29",
+        "observed_at": "2026-11-29T13:17:56Z",
+        "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Ara Güler Museum biography",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://aragulermuzesi.com/tr/ara-guler"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Magnum Photos, Ara Güler, 1928-2018",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.magnumphotos.com/newsroom/ara-guler-1928-2018/"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Getty Union List of Artist Names, 500115259",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500115259"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata, Q623586",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q623586"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:03298945faa2b6634b3034667ab063b0039a217692724d44333ed0bc4ae09eeb",
+    "preferred_label": "Ara Güler",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0130"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Ara Güler: Visual Historian of Istanbul, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Text issued with Magnum 75 #29",
+            "observed_at": "2026-11-29T13:17:56Z",
+            "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Ara Güler Museum biography",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://aragulermuzesi.com/tr/ara-guler"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Magnum Photos, Ara Güler, 1928-2018",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.magnumphotos.com/newsroom/ara-guler-1928-2018/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty Union List of Artist Names, 500115259",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500115259"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata, Q623586",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q623586"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Magnum 75 #29",
+              "observed_at": "2026-11-29T13:17:56Z",
+              "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Ara Güler Museum biography",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://aragulermuzesi.com/tr/ara-guler"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Ara Güler",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Text issued with Magnum 75 #29",
+              "observed_at": "2026-11-29T13:17:56Z",
+              "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Ara Güler",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty Union List of Artist Names, 500115259",
+              "observed_at": "2026-11-29T13:45:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500115259"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Güler, Ara",
+          "variant_role": "alternate"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Victoria and Albert Museum, Coffee House at Kartal, Turkey, 1956",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://collections.vam.ac.uk/item/O233943/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Guler, Ara",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "photojournalism",
+          "portraiture",
+          "architecture and archaeology"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Ara Güler: Visual Historian of Istanbul, 6529 Network Museum, 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Ara Güler Museum biography",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://aragulermuzesi.com/tr/ara-guler"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Magnum Photos, Ara Güler, 1928-2018",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.magnumphotos.com/newsroom/ara-guler-1928-2018/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Victoria and Albert Museum, London: Coffee House at Kartal, Turkey, 1956",
+            "notes": "Public collection holding; E.118-2002",
+            "observed_at": "2026-11-29T13:50:00Z",
+            "uri": "https://collections.vam.ac.uk/item/O233943/"
+          }
+        ],
+        "summary": "Ara Güler photographed Istanbul and Anatolia for the Turkish and international press from 1950 and called himself a visual historian. The Museum holds his 1986 photograph of eight Mevlevi dancers in Istanbul, seen from above as a ring of white skirts on a dark floor."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "ara-guler",
+    "record_id": "6529NM-ART-0130",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0130",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0130",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Ara Güler: Visual Historian of Istanbul, 6529 Network Museum, 2026",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Text issued with Magnum 75 #29",
+          "observed_at": "2026-11-29T13:17:56Z",
+          "uri": "https://arweave.net/GtCj_hrCBwM5T8wpk9LO9iB4pjV4G3xUHlkob-Lrupo"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Ara Güler Museum biography",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://aragulermuzesi.com/tr/ara-guler"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Magnum Photos, Ara Güler, 1928-2018",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://www.magnumphotos.com/newsroom/ara-guler-1928-2018/"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Getty Union List of Artist Names, 500115259",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500115259"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata, Q623586",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q623586"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0130",
+    "visibility": "public"
+  }
+}

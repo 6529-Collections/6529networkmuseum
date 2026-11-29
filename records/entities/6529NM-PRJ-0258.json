@@ -1,0 +1,128 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x69dc02842c86b7bde33e9be08c642122d6ab8fcc75fcc704bf37b25c1f580053"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x716db3b519ef55f91d0c7702692d140626eef180623c5cdebfb25b906702a394",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-PRJ-0258.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/projects/from-the-other-side",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "entity_id": "6529NM-PRJ-0258",
+    "entity_status": "review_pending",
+    "entity_type": "PROJECT_OR_SERIES",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "From The Other Side, series essay",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/from-the-other-side.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:ba3c1af9e9d5a5d4c97e97c05f42aa405b6acce5f0541ef5013c122565f92300",
+    "preferred_label": "From The Other Side",
+    "profile": {
+      "agent_entity_ids": [
+        "6529NM-ART-0184"
+      ],
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "From The Other Side, series essay",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/from-the-other-side.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+        }
+      ],
+      "ownership_boundary": "The Museum holds two of its works, given by punk6529 in 2026 with the Assembly Collection.",
+      "profile_type": "PROJECT_OR_SERIES",
+      "project_relation_basis": "artist_defined",
+      "project_type": "series",
+      "scope_statement": "Michelle Viljoen's photographs of strangers seen through windows, released on OpenSea in 2021. The Museum holds two.",
+      "source_record_ids": [
+        "6529NM.2026.007.138",
+        "6529NM.2026.007.139"
+      ],
+      "work_entity_ids": [
+        "6529NM-W-0237",
+        "6529NM-W-0238"
+      ]
+    },
+    "public_slug": "from-the-other-side",
+    "record_id": "6529NM-PRJ-0258",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ART-0184",
+      "6529NM-W-0237",
+      "6529NM-W-0238",
+      "6529NM.2026.007.138",
+      "6529NM.2026.007.139"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ART-0184",
+      "6529NM-W-0237",
+      "6529NM-W-0238",
+      "6529NM.2026.007.138",
+      "6529NM.2026.007.139"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "From The Other Side, series essay",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/from-the-other-side.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-PRJ-0258",
+    "visibility": "public"
+  }
+}

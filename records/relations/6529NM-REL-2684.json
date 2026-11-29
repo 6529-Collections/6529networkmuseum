@@ -1,0 +1,63 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xd1c9476f034a7635105698bc60bf0f63dc960621c128d1391037cdddabca95d9"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xec98fa6f0a9c1131a1c1b15c14844d81af05c49c2b648a52e8d5161b49f7211d",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-2684.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Series essay",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/alejandro-cartagena-archive.md"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "payload_sha256": "sha256:a92c252d3d278d699636a859d71f0dd2c2d2b350a264f5a6e9f7eaf03b02c188",
+    "qualifier": {},
+    "record_id": "6529NM-REL-2684",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-PRJ-0205",
+      "6529NM-W-0210",
+      "6529NM.2026.007.111"
+    ],
+    "relation_id": "6529NM-REL-2684",
+    "relation_type": "PROJECT_CONTEXTUALIZES_WORK",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-PRJ-0205",
+    "source_record_ids": [
+      "6529NM.2026.007.111"
+    ],
+    "subject_id": "6529NM-REL-2684",
+    "target_entity_id": "6529NM-W-0210",
+    "visibility": "public"
+  }
+}

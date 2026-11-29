@@ -763,7 +763,7 @@ class PublicationCatalogTests(unittest.TestCase):
             "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",
             "scope": "visitor_publication_corpus",
             "assembler": {"required_paths": [entry["path"] for entry in entries if entry["delivery_role"] == "assembly_document"], "activation_mode": "atomic", "bundle_path": "records/publication/visitor-corpus-bundle-v1.json"},
-            "bundle": {"path": "records/publication/visitor-corpus-bundle-v1.json", "schema": "https://6529networkmuseum.org/schemas/public-publication-bundle-v1.json", "required_in_catalog": True, "activation_mode": "atomic", "max_serialized_bytes": 8000000},
+            "bundle": {"path": "records/publication/visitor-corpus-bundle-v1.json", "schema": "https://6529networkmuseum.org/schemas/public-publication-bundle-v1.json", "required_in_catalog": True, "activation_mode": "atomic", "max_serialized_bytes": 32000000},
             "entries": entries,
             "counts": dict(sorted(counts.items())),
             "required_source_sets": {"fixture_required_paths": ["docs/page.md"]},

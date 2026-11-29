@@ -1,0 +1,181 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xdd9d12fae3aeb718ddb499979dadb5c485b2345e707aa0bbbc7f5fc79eecab29"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x35e3ff29204966f3e8c3856b7bca1d83789cc95dd8a7b3577a4543547ed366d4",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0163.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/devendra-banhart",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b07-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
+    "entity_id": "6529NM-ART-0163",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Devendra Banhart artist-practice study",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/devendra-banhart-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:15:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:ae1be482672038da4630006d3f01964ddc67d0382b3c2e790aff3bf9c9ac9d38",
+    "preferred_label": "Devendra Banhart",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0163"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Devendra Banhart artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/devendra-banhart-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q223443, born 1981 in Houston, draftsperson",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q223443"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Serralves, born 1981 in Houston",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://serralves.pt/en/ciclo-serralves/2011-devendra-banhart-offering-cloud-of-scattered-genitalia"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Foundation token eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/24006 and the minting wallet's Foundation transfers",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://eth.blockscout.com/api/v2/addresses/0x27af2b4c00b8db10a0a7025dedbd31d2b83eb813/token-transfers?type=ERC-721&token=0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Serralves exhibition page",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://serralves.pt/en/ciclo-serralves/2011-devendra-banhart-offering-cloud-of-scattered-genitalia"
+            },
+            {
+              "evidence_class": "D",
+              "label": "SFMOMA artist record",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.sfmoma.org/artist/Devendra_Banhart/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Devendra Banhart",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Museum Wave decision 1623969",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+            }
+          ],
+          "source_kind": "wave",
+          "value": "Devendra Banhart",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "drawing and painting",
+          "poetry",
+          "music",
+          "animated image with sound"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Devendra Banhart artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/devendra-banhart-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "San Francisco Museum of Modern Art: Banded King Snake and Thunder Maiden",
+            "notes": "Public collection holding; 2007.181",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.sfmoma.org/artwork/2007.181/"
+          }
+        ],
+        "summary": "Devendra Banhart, born in Houston in 1981, has drawn and painted beside his music for more than two decades, borrowing forms from thangka painting and ukiyo-e prints. Crystal Scum (2021), in the Museum, animates a photograph of a mat of algae and sets it to a score."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "devendra-banhart",
+    "record_id": "6529NM-ART-0163",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0163",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0163",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Devendra Banhart artist-practice study",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/devendra-banhart-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0163",
+    "visibility": "public"
+  }
+}

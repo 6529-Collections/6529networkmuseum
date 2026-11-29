@@ -1,0 +1,159 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xbc50aa4fd95553e21ffe76a638cb4e0016d9c6f1e6b25443e847a87f929aabfb"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xcc9f0cdc59cdcba930cbe6c9d88262c779122c0dee0ae2f1aea20fee706a4023",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ORG-0128.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/organizations/rhapsody-curated",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "entity_id": "6529NM-ORG-0128",
+    "entity_status": "review_pending",
+    "entity_type": "ORGANIZATION",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Rhapsody Curated, home page, archived 27 September 2022",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://web.archive.org/web/20220927180636/https://rhapsodycurated.com/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Rhapsody Curated, About, archived 9 December 2023",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://web.archive.org/web/20231209173905/https://www.rhapsodycurated.com/about"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Rhapsody Curated, North Korea by Stephan Gladieu, archived 9 December 2023",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://web.archive.org/web/20231209173613/https://www.rhapsodycurated.com/curated-collections/north-korea"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:ec4c5d031db4b3f3538b04b096f99fdc65172013741cafa393de97eaa9362c61",
+    "preferred_label": "Rhapsody Curated",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Rhapsody Curated, home page, archived 27 September 2022",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://web.archive.org/web/20220927180636/https://rhapsodycurated.com/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Rhapsody Curated, About, archived 9 December 2023",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://web.archive.org/web/20231209173905/https://www.rhapsodycurated.com/about"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Rhapsody Curated, North Korea by Stephan Gladieu, archived 9 December 2023",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://web.archive.org/web/20231209173613/https://www.rhapsodycurated.com/curated-collections/north-korea"
+          }
+        ]
+      },
+      "history_summary": "Rhapsody Curated is a platform for photography NFTs based at the Initial Labo photography hub in Boulogne-Billancourt. It releases photographic series in what it calls curated seasons. Its first season, Humanities, presented Bruno Mouron and Pascal Rostain's Autopsy, Floriane de Lassée's How Much Can You Carry? and Stephan Gladieu's North Korea, and it released seventy-three photographs from North Korea on 28 September 2022.",
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Rhapsody Curated, home page, archived 27 September 2022",
+              "observed_at": "2026-11-29T17:00:00.000Z",
+              "uri": "https://web.archive.org/web/20220927180636/https://rhapsodycurated.com/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Rhapsody Curated",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Rhapsody Curated, home page, archived 27 September 2022",
+              "observed_at": "2026-11-29T17:00:00.000Z",
+              "uri": "https://web.archive.org/web/20220927180636/https://rhapsodycurated.com/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Rhapsody",
+          "variant_role": "alternate"
+        }
+      ],
+      "organization_kind": "platform",
+      "profile_type": "ORGANIZATION",
+      "roles": [
+        "photography NFT platform",
+        "publisher of seasons of photographic series"
+      ]
+    },
+    "public_slug": "rhapsody-curated",
+    "record_id": "6529NM-ORG-0128",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007.160"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007.160"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Rhapsody Curated, home page, archived 27 September 2022",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://web.archive.org/web/20220927180636/https://rhapsodycurated.com/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Rhapsody Curated, About, archived 9 December 2023",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://web.archive.org/web/20231209173905/https://www.rhapsodycurated.com/about"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Rhapsody Curated, North Korea by Stephan Gladieu, archived 9 December 2023",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://web.archive.org/web/20231209173613/https://www.rhapsodycurated.com/curated-collections/north-korea"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ORG-0128",
+    "visibility": "public"
+  }
+}

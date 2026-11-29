@@ -1,0 +1,122 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x4581a00d3008df6313a265c8aea8062597d9dbb244bb435b7a0311ad5a64865d"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xb508dbf5bb8aca138fafcd1ee4935b53d439682240e34a24a30830b30502ce73",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-PRJ-0253.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/projects/the-heights",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "entity_id": "6529NM-PRJ-0253",
+    "entity_status": "review_pending",
+    "entity_type": "PROJECT_OR_SERIES",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "The Heights, series essay",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/the-heights.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:82ae401ab4f1c43799d4288dd11398ac4e2e3bc0eef38997085820dcb6bbca38",
+    "preferred_label": "The Heights",
+    "profile": {
+      "agent_entity_ids": [
+        "6529NM-ART-0104"
+      ],
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "The Heights, series essay",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/the-heights.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+        }
+      ],
+      "ownership_boundary": "The Museum holds one of its works, given by punk6529 in 2026 with the Assembly Collection.",
+      "profile_type": "PROJECT_OR_SERIES",
+      "project_relation_basis": "artist_defined",
+      "project_type": "series",
+      "scope_statement": "Matthew Porter's composite photographs of cars caught in mid-air over city streets, released on OpenSea in October 2021. The Museum holds one.",
+      "source_record_ids": [
+        "6529NM.2026.007.108"
+      ],
+      "work_entity_ids": [
+        "6529NM-W-0207"
+      ]
+    },
+    "public_slug": "the-heights",
+    "record_id": "6529NM-PRJ-0253",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ART-0104",
+      "6529NM-W-0207",
+      "6529NM.2026.007.108"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ACC-2026-007",
+      "6529NM-ART-0104",
+      "6529NM-W-0207",
+      "6529NM.2026.007.108"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "The Heights, series essay",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/the-heights.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession certificate, The Assembly Collection, 29 November 2026",
+          "observed_at": "2026-11-29T14:15:00.000Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-PRJ-0253",
+    "visibility": "public"
+  }
+}

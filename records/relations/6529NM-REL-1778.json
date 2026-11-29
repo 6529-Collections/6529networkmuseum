@@ -1,0 +1,75 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x891055a2f90d87f209a4f04ca1dbdd0d5c33cb6d2bd25b5e5e17a827dc2dd980"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xa259405b180ea09581ad0373f5117d4b988045fbdf673c8669c41db935ce88d9",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-1778.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o2-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "effective_at": "2026-11-29T14:30:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Object record",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "sha256": "sha256:d34d324f705b1bd7cad977207e57e20cc65d4ce34b8840dbab4f2d41afd4d984",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.042.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Ethereum and IPFS readings, 29 November 2026",
+        "observed_at": "2026-11-29T14:12:57.396Z",
+        "sha256": "sha256:ad979eed40c580c08c38a24766d0ade636609f462e4f31e00725ed617b4e8570",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00.000Z",
+    "payload_sha256": "sha256:bcd0a9cf63fcc2f4cbd391ef4afd189525f7a19bc5ddb3bb5e30382c4b3ed541",
+    "qualifier": {
+      "role": "creator"
+    },
+    "record_id": "6529NM-REL-1778",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0122",
+      "6529NM-W-0141",
+      "6529NM.2026.007.042",
+      "6529NM.2026.007.GAA-01"
+    ],
+    "relation_id": "6529NM-REL-1778",
+    "relation_type": "ARTIST_CREATES_WORK",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-ART-0122",
+    "source_record_ids": [
+      "6529NM.2026.007.042",
+      "6529NM.2026.007.GAA-01"
+    ],
+    "subject_id": "6529NM-REL-1778",
+    "target_entity_id": "6529NM-W-0141",
+    "visibility": "public"
+  }
+}

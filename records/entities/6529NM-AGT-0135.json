@@ -1,0 +1,181 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x3c033eb09db87956a81b9d6aaf9631cbdf2815467887b726f0390a1cc47ee521"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x1645ca6b1421e1a6297e79419b6ca8d535f6896015a8cd07ba2d2534e989e3d3",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0135.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b04-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-AGT-0135",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Simon Roberts, Polyarnye Nochi plate list",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.simoncroberts.com/wp-content/uploads/2018/03/Polyarnye-Nochi-Plates-1.pdf"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Simon Roberts, biography and curriculum vitae",
+        "observed_at": "2026-11-29T13:55:00Z",
+        "uri": "https://www.simoncroberts.com/information/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Text issued with Polyarnye Nochi #4",
+        "observed_at": "2026-11-29T13:18:01Z",
+        "uri": "ipfs://QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata, Q7519664",
+        "observed_at": "2026-11-29T13:45:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q7519664"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:2459d839a51ce158bbc27684ed9cc1509168193fe2a9f3521feaa17544359dab",
+    "preferred_label": "Simon Roberts",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Simon Roberts, Polyarnye Nochi plate list",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.simoncroberts.com/wp-content/uploads/2018/03/Polyarnye-Nochi-Plates-1.pdf"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Simon Roberts, biography and curriculum vitae",
+            "observed_at": "2026-11-29T13:55:00Z",
+            "uri": "https://www.simoncroberts.com/information/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Text issued with Polyarnye Nochi #4",
+            "observed_at": "2026-11-29T13:18:01Z",
+            "uri": "ipfs://QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata, Q7519664",
+            "observed_at": "2026-11-29T13:45:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q7519664"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Simon Roberts, biography and curriculum vitae",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://www.simoncroberts.com/information/"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Simon Roberts, Polyarnye Nochi plate list",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://www.simoncroberts.com/wp-content/uploads/2018/03/Polyarnye-Nochi-Plates-1.pdf"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Simon Roberts",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Victoria and Albert Museum, Brighton West Pier, 2011",
+              "observed_at": "2026-11-29T13:55:00Z",
+              "uri": "https://collections.vam.ac.uk/item/O1418641/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Roberts, Simon",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0135",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Simon Roberts, Polyarnye Nochi plate list",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://www.simoncroberts.com/wp-content/uploads/2018/03/Polyarnye-Nochi-Plates-1.pdf"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Simon Roberts, biography and curriculum vitae",
+          "observed_at": "2026-11-29T13:55:00Z",
+          "uri": "https://www.simoncroberts.com/information/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Text issued with Polyarnye Nochi #4",
+          "observed_at": "2026-11-29T13:18:01Z",
+          "uri": "ipfs://QmXtmAPxgc5H1AHbB9cLMWadF3Mv89qDyexgfBkbUnGM66/metadata.json"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata, Q7519664",
+          "observed_at": "2026-11-29T13:45:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q7519664"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0135",
+    "visibility": "public"
+  }
+}

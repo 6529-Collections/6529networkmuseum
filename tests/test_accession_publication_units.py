@@ -58,7 +58,7 @@ SALGADO_DIRECT_RECORD_PATHS = (
 
 class AccessionPublicationUnitTests(unittest.TestCase):
     def test_units_reproduce_the_published_accession_sets(self) -> None:
-        self.assertEqual(("6529NM.2026.002", "6529NM.2026.003", "6529NM.2026.004", "6529NM.2026.005", "6529NM.2026.006"), units.ACCESSION_MEDIA_LOT_IDS)
+        self.assertEqual(("6529NM.2026.002", "6529NM.2026.003", "6529NM.2026.004", "6529NM.2026.005", "6529NM.2026.006", "6529NM.2026.007"), units.ACCESSION_MEDIA_LOT_IDS)
         self.assertEqual(
             (
                 "records/accessions/6529NM.2026.002/public/presentation-manifest.json",
@@ -66,6 +66,7 @@ class AccessionPublicationUnitTests(unittest.TestCase):
                 "records/accessions/6529NM.2026.004/public/presentation-manifest.json",
                 "records/accessions/6529NM.2026.005/public/presentation-manifest.json",
                 "records/accessions/6529NM.2026.006/public/presentation-manifest.json",
+                "records/accessions/6529NM.2026.007/public/presentation-manifest.json",
             ),
             units.ACCESSION_PRESENTATION_MANIFEST_PATHS,
         )

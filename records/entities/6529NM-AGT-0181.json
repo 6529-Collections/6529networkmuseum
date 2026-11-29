@@ -1,0 +1,183 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0d6d54bf781d295bce22e00b840a47ba61c737f1829652f7dc651642723229d2"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x3f82612d59e516233a93242f88a1fc323ae35393793a110f64448000f9fb30c0",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0181.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b09-2026-11-29",
+      "observed_at": "2026-11-29T17:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00Z",
+    "effective_at": "2026-11-29T17:00:00Z",
+    "entity_id": "6529NM-AGT-0181",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      },
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Claudia Pawlak: The Authority of the Image”",
+        "observed_at": "2026-11-29T17:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/claudia-pawlak-artist-practice.md"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:90beb6dc69646c8881209f2c2518e9f5901b4652d54e86bd8c7541b509924f4b",
+    "preferred_label": "Claudia Pawlak",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Artist credit in the token text of In Translation #2",
+            "observed_at": "2026-11-29T13:17:41Z",
+            "uri": "https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/1/2"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Claudia Pawlak, biography and CV",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.claudiapawlak.com/bio"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation profile @claudia, Claudia Pawlak, address 0x71b49fe06436d997b14228c96ac9bf4439147259, archived 5 July 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20220705071014/https://foundation.app/@claudia"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Ephimera profile claudslr, Claudia Pawlak, archived 19 May 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20220519143846/https://ephimera.com/claudslr"
+          },
+          {
+            "evidence_class": "A",
+            "label": "ENS reverse record claudiapawlak.eth for 0x71b49fe06436d997b14228c96ac9bf4439147259",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://eth.blockscout.com/address/0x71B49fE06436D997b14228C96aC9bf4439147259"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura, In Translation: an interview with Claudia Pawlak, 24 March 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://paragraph.com/@obscuradao/in-translation-an-interview-with-claudia-pawlak"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Kingston Whig-Standard, Julia McKay, 21 May 2015, archived",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20150804113340/http://www.thewhig.com/2015/05/21/award-winning-photographer-called-a-natural"
+          },
+          {
+            "evidence_class": "B",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Claudia Pawlak, biography and CV",
+              "observed_at": "2026-11-29T14:45:00Z",
+              "uri": "https://www.claudiapawlak.com/bio"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of In Translation #2",
+              "observed_at": "2026-11-29T13:17:41Z",
+              "uri": "https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/1/2"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Claudia Pawlak",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of In Translation #2",
+              "observed_at": "2026-11-29T13:17:41Z",
+              "uri": "https://arweave.net/Q_oFidtCzrjmVgFV9-yssGeSySw7hJY_XrGsu3_W0jQ/1/2"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Claudia Pawlak",
+          "variant_role": "source_label"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "Photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0181",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0181",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0181",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        },
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Claudia Pawlak: The Authority of the Image”",
+          "observed_at": "2026-11-29T17:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/claudia-pawlak-artist-practice.md"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0181",
+    "visibility": "public"
+  }
+}

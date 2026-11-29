@@ -169,7 +169,9 @@ class WP3EditorialChecks(unittest.TestCase):
         for work in join["works"]:
             self.assertNotIn(work["token_source_image_url"], bundle_markdown)
         self.assertNotIn("A young girl stands", bundle_markdown)
-        self.assertNotIn("child stands", bundle_markdown.casefold())
+        # The superseded proposal description; later visitor texts may use the
+        # words "child stands" for other works (lot 6529NM.2026.007).
+        self.assertNotIn("a child stands before damage", bundle_markdown.casefold())
 
     def test_visitor_manuscripts_link_only_inside_atomic_publication(self) -> None:
         files = sorted(path for path in REFERENCE_MODULE.ROOT.rglob("*.md"))

@@ -1,0 +1,261 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb12dd8a7f417b8f9c6189c0652c09b6d8ffe5857e1c159f0225baaadf6dcadec"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xcc2665d302359387e701914d1cfc807d24b0bec34302e7b5afbe348b7f513716",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ORG-0124.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/organizations/opensea",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "entity_id": "6529NM-ORG-0124",
+    "entity_status": "review_pending",
+    "entity_type": "ORGANIZATION",
+    "evidence_refs": [
+      {
+        "evidence_class": "D",
+        "label": "Y Combinator, OpenSea",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://www.ycombinator.com/companies/opensea"
+      },
+      {
+        "evidence_class": "B",
+        "label": "OpenSea, Creator FAQ",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://support.opensea.io/en/articles/8867028-creator-faq"
+      },
+      {
+        "evidence_class": "A",
+        "label": "OpenSea Shared Storefront, verified contract source",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://eth.blockscout.com/address/0x495f947276749Ce646f68AC8c248420045cb7b5e?tab=contract"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:1d582860b43015f02dd604db4881720c09906033790e066a2675ae0b6fb72ee4",
+    "preferred_label": "OpenSea",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "D",
+            "label": "Y Combinator, OpenSea",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://www.ycombinator.com/companies/opensea"
+          },
+          {
+            "evidence_class": "B",
+            "label": "OpenSea, Creator FAQ",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://support.opensea.io/en/articles/8867028-creator-faq"
+          },
+          {
+            "evidence_class": "A",
+            "label": "OpenSea Shared Storefront, verified contract source",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://eth.blockscout.com/address/0x495f947276749Ce646f68AC8c248420045cb7b5e?tab=contract"
+          }
+        ]
+      },
+      "history_summary": "OpenSea is a marketplace for NFTs, founded in 2017. Many artists issued works through its Shared Storefront, a single contract that holds tokens by many makers and creates each token at its first transfer. OpenSea's own servers hold the descriptions and images of those tokens.",
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Y Combinator, OpenSea",
+              "observed_at": "2026-11-29T17:00:00.000Z",
+              "uri": "https://www.ycombinator.com/companies/opensea"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "OpenSea",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Y Combinator, OpenSea",
+              "observed_at": "2026-11-29T17:00:00.000Z",
+              "uri": "https://www.ycombinator.com/companies/opensea"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "OpenSea Shared Storefront",
+          "variant_role": "alternate"
+        }
+      ],
+      "organization_kind": "platform",
+      "profile_type": "ORGANIZATION",
+      "roles": [
+        "NFT marketplace",
+        "operator of the OpenSea Shared Storefront"
+      ]
+    },
+    "public_slug": "opensea",
+    "record_id": "6529NM-ORG-0124",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007.108",
+      "6529NM.2026.007.109",
+      "6529NM.2026.007.110",
+      "6529NM.2026.007.111",
+      "6529NM.2026.007.112",
+      "6529NM.2026.007.113",
+      "6529NM.2026.007.114",
+      "6529NM.2026.007.115",
+      "6529NM.2026.007.116",
+      "6529NM.2026.007.117",
+      "6529NM.2026.007.118",
+      "6529NM.2026.007.119",
+      "6529NM.2026.007.120",
+      "6529NM.2026.007.121",
+      "6529NM.2026.007.122",
+      "6529NM.2026.007.123",
+      "6529NM.2026.007.124",
+      "6529NM.2026.007.125",
+      "6529NM.2026.007.126",
+      "6529NM.2026.007.127",
+      "6529NM.2026.007.128",
+      "6529NM.2026.007.129",
+      "6529NM.2026.007.130",
+      "6529NM.2026.007.131",
+      "6529NM.2026.007.132",
+      "6529NM.2026.007.133",
+      "6529NM.2026.007.134",
+      "6529NM.2026.007.135",
+      "6529NM.2026.007.136",
+      "6529NM.2026.007.137",
+      "6529NM.2026.007.138",
+      "6529NM.2026.007.139",
+      "6529NM.2026.007.140",
+      "6529NM.2026.007.141",
+      "6529NM.2026.007.142",
+      "6529NM.2026.007.143",
+      "6529NM.2026.007.144",
+      "6529NM.2026.007.145",
+      "6529NM.2026.007.146",
+      "6529NM.2026.007.147",
+      "6529NM.2026.007.148",
+      "6529NM.2026.007.149",
+      "6529NM.2026.007.150",
+      "6529NM.2026.007.151",
+      "6529NM.2026.007.152",
+      "6529NM.2026.007.153",
+      "6529NM.2026.007.154",
+      "6529NM.2026.007.155",
+      "6529NM.2026.007.156",
+      "6529NM.2026.007.157",
+      "6529NM.2026.007.158",
+      "6529NM.2026.007.159"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007.108",
+      "6529NM.2026.007.109",
+      "6529NM.2026.007.110",
+      "6529NM.2026.007.111",
+      "6529NM.2026.007.112",
+      "6529NM.2026.007.113",
+      "6529NM.2026.007.114",
+      "6529NM.2026.007.115",
+      "6529NM.2026.007.116",
+      "6529NM.2026.007.117",
+      "6529NM.2026.007.118",
+      "6529NM.2026.007.119",
+      "6529NM.2026.007.120",
+      "6529NM.2026.007.121",
+      "6529NM.2026.007.122",
+      "6529NM.2026.007.123",
+      "6529NM.2026.007.124",
+      "6529NM.2026.007.125",
+      "6529NM.2026.007.126",
+      "6529NM.2026.007.127",
+      "6529NM.2026.007.128",
+      "6529NM.2026.007.129",
+      "6529NM.2026.007.130",
+      "6529NM.2026.007.131",
+      "6529NM.2026.007.132",
+      "6529NM.2026.007.133",
+      "6529NM.2026.007.134",
+      "6529NM.2026.007.135",
+      "6529NM.2026.007.136",
+      "6529NM.2026.007.137",
+      "6529NM.2026.007.138",
+      "6529NM.2026.007.139",
+      "6529NM.2026.007.140",
+      "6529NM.2026.007.141",
+      "6529NM.2026.007.142",
+      "6529NM.2026.007.143",
+      "6529NM.2026.007.144",
+      "6529NM.2026.007.145",
+      "6529NM.2026.007.146",
+      "6529NM.2026.007.147",
+      "6529NM.2026.007.148",
+      "6529NM.2026.007.149",
+      "6529NM.2026.007.150",
+      "6529NM.2026.007.151",
+      "6529NM.2026.007.152",
+      "6529NM.2026.007.153",
+      "6529NM.2026.007.154",
+      "6529NM.2026.007.155",
+      "6529NM.2026.007.156",
+      "6529NM.2026.007.157",
+      "6529NM.2026.007.158",
+      "6529NM.2026.007.159"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "D",
+          "label": "Y Combinator, OpenSea",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://www.ycombinator.com/companies/opensea"
+        },
+        {
+          "evidence_class": "B",
+          "label": "OpenSea, Creator FAQ",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://support.opensea.io/en/articles/8867028-creator-faq"
+        },
+        {
+          "evidence_class": "A",
+          "label": "OpenSea Shared Storefront, verified contract source",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://eth.blockscout.com/address/0x495f947276749Ce646f68AC8c248420045cb7b5e?tab=contract"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ORG-0124",
+    "visibility": "public"
+  }
+}

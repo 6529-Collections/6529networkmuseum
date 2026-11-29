@@ -1,0 +1,128 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xbdeb7f976fe73d9bc3ab17bd04fe857aeda1cc2a52901bcc72d0c91e9ab67b50"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x118f6b551c057789317a127227b05eb7520a8abaee44e19e61304584de0d52a1",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ORG-0125.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/organizations/nifty-gateway",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "entity_id": "6529NM-ORG-0125",
+    "entity_status": "review_pending",
+    "entity_type": "ORGANIZATION",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Nifty Gateway home page, read 29 November 2026",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://niftygateway.com/"
+      },
+      {
+        "evidence_class": "D",
+        "label": "CoinDesk, Nifty Gateway NFT marketplace guide",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://www.coindesk.com/learn/nifty-gateway-nft-marketplace-a-beginners-guide"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:f0b6ee3205cc6056be9c512f6d9d4de2c6ed416e36a01782c7065487d21a479e",
+    "preferred_label": "Nifty Gateway",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Nifty Gateway home page, read 29 November 2026",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://niftygateway.com/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "CoinDesk, Nifty Gateway NFT marketplace guide",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://www.coindesk.com/learn/nifty-gateway-nft-marketplace-a-beginners-guide"
+          }
+        ]
+      },
+      "history_summary": "Nifty Gateway was an NFT marketplace founded in 2018 by Duncan and Griffin Cock Foster and bought by the exchange Gemini in November 2019. It sold NFTs in releases called drops. It closed on 23 April 2026.",
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Nifty Gateway home page, read 29 November 2026",
+              "observed_at": "2026-11-29T17:00:00.000Z",
+              "uri": "https://niftygateway.com/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Nifty Gateway",
+          "variant_role": "preferred"
+        }
+      ],
+      "organization_kind": "platform",
+      "profile_type": "ORGANIZATION",
+      "roles": [
+        "NFT marketplace",
+        "issuing platform"
+      ]
+    },
+    "public_slug": "nifty-gateway",
+    "record_id": "6529NM-ORG-0125",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007.080"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007.080"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Nifty Gateway home page, read 29 November 2026",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://niftygateway.com/"
+        },
+        {
+          "evidence_class": "D",
+          "label": "CoinDesk, Nifty Gateway NFT marketplace guide",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://www.coindesk.com/learn/nifty-gateway-nft-marketplace-a-beginners-guide"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ORG-0125",
+    "visibility": "public"
+  }
+}

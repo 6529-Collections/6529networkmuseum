@@ -1,0 +1,134 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xbfd756d9f33d4d69ebc426ab6e6d0624f8948a2f9c6114c0a5e7cf13cfcf02c9"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x447f56ca64aad45f829ee24220a7ed6a1609bd11dbe1b976b945e7ccfd7b6a7b",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ORG-0122.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/organizations/carousel-curated",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "entity_id": "6529NM-ORG-0122",
+    "entity_status": "review_pending",
+    "entity_type": "ORGANIZATION",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Obscura, Community Projects",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://obscura.io/community-projects"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Carousel Curated contract, token instances and transfers",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://eth.blockscout.com/token/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:30a831840177ea1e0701f27fb0a2891eccff362f7399a3c54cfec6cbca3630ad",
+    "preferred_label": "Carousel Curated",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Obscura, Community Projects",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://obscura.io/community-projects"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Carousel Curated contract, token instances and transfers",
+            "observed_at": "2026-11-29T17:00:00.000Z",
+            "uri": "https://eth.blockscout.com/token/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7"
+          }
+        ]
+      },
+      "history_summary": "Carousel Curated is an archive of found colour slides issued as NFTs under Obscura, which describes it as an ongoing catalogue that aims to become the world's largest archive of found slide film. Each token reproduces one recovered slide and names the person who submitted it. Its first season, Carousel Drop #1, was issued from March 2022.",
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Obscura, Community Projects",
+              "observed_at": "2026-11-29T17:00:00.000Z",
+              "uri": "https://obscura.io/community-projects"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Carousel Curated",
+          "variant_role": "preferred"
+        }
+      ],
+      "organization_kind": "archive",
+      "profile_type": "ORGANIZATION",
+      "roles": [
+        "archive of found slide film",
+        "Obscura community project"
+      ]
+    },
+    "public_slug": "carousel-curated",
+    "record_id": "6529NM-ORG-0122",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007.083",
+      "6529NM.2026.007.084",
+      "6529NM.2026.007.085",
+      "6529NM.2026.007.086"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007.083",
+      "6529NM.2026.007.084",
+      "6529NM.2026.007.085",
+      "6529NM.2026.007.086"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Obscura, Community Projects",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://obscura.io/community-projects"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Carousel Curated contract, token instances and transfers",
+          "observed_at": "2026-11-29T17:00:00.000Z",
+          "uri": "https://eth.blockscout.com/token/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ORG-0122",
+    "visibility": "public"
+  }
+}

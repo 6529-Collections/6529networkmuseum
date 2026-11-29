@@ -1,0 +1,182 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xd4ac2ee36cef48522bee8100ba7d242336c92079c6a0c7742c743a50f7e4e2b1"
+    },
+    "effectiveAt": 1795966200,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x7598672cf19ac61f552fafa1dc6c2d6866570c18ade841c9bd5157a4f4cbefdb",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0116.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b02-2026-11-29",
+      "observed_at": "2026-11-29T15:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:30:00Z",
+    "effective_at": "2026-11-29T15:30:00Z",
+    "entity_id": "6529NM-AGT-0116",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Artist CV",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://pellecass.com/cv"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Frog Pond, Summer",
+        "observed_at": "2026-11-29T13:17:48Z",
+        "uri": "https://ipfs.io/ipfs/Qmcv7yTDRayVt8mL6bhmtA5AzRFqaYpemSsLWKHCF7k9ui/metadata.json"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Getty ULAN 500081266",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500081266"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q133628903",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q133628903"
+      }
+    ],
+    "observed_at": "2026-11-29T15:30:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:3424e6ad279c6d53f771f30f201902f72ea77e22ccb1b19255e6a9919bb273e3",
+    "preferred_label": "Pelle Cass",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Artist CV",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://pellecass.com/cv"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Frog Pond, Summer",
+            "observed_at": "2026-11-29T13:17:48Z",
+            "uri": "https://ipfs.io/ipfs/Qmcv7yTDRayVt8mL6bhmtA5AzRFqaYpemSsLWKHCF7k9ui/metadata.json"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500081266",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500081266"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q133628903",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q133628903"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Frog Pond, Summer",
+              "observed_at": "2026-11-29T13:17:48Z",
+              "uri": "https://ipfs.io/ipfs/Qmcv7yTDRayVt8mL6bhmtA5AzRFqaYpemSsLWKHCF7k9ui/metadata.json"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist CV",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://pellecass.com/cv"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Pelle Cass",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500081266",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500081266"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Cass, Pelle",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer",
+        "artist in the Assembly Collection"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0116",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Artist CV",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://pellecass.com/cv"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Frog Pond, Summer",
+          "observed_at": "2026-11-29T13:17:48Z",
+          "uri": "https://ipfs.io/ipfs/Qmcv7yTDRayVt8mL6bhmtA5AzRFqaYpemSsLWKHCF7k9ui/metadata.json"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Getty ULAN 500081266",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500081266"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q133628903",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q133628903"
+        }
+      ],
+      "observed_at": "2026-11-29T15:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0116",
+    "visibility": "public"
+  }
+}

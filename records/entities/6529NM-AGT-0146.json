@@ -1,0 +1,164 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xba6c1101bec31c7e40d42a9c913ab6f2bc5f21949e802f78386d4942ff9c8522"
+    },
+    "effectiveAt": 1795962000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x978c2c292845bd4a4e21d90997bd96af1d473c199abc5292fe6902de6bccb1a8",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0146.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b05-2026-11-29",
+      "observed_at": "2026-11-29T14:20:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:20:00Z",
+    "effective_at": "2026-11-29T14:20:00Z",
+    "entity_id": "6529NM-AGT-0146",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "TerraProject, About",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.terraproject.net/about/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "TerraProject, Bolivianas, with a link to the Foundation collection",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.terraproject.net/works/bolivianas/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token text of Buscando a Bolívar – Bolivia#03, with Paolini’s account of the journey",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:20:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:6ebdeb7de51651c1cc644164af7e82aa8f49ace8e2a81f7804d6e30b782bfd9d",
+    "preferred_label": "Pietro Paolini",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "TerraProject, About",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.terraproject.net/about/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "TerraProject, Bolivianas, with a link to the Foundation collection",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.terraproject.net/works/bolivianas/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token text of Buscando a Bolívar – Bolivia#03, with Paolini’s account of the journey",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q133622471",
+            "notes": "Matched by birth year 1981, occupation photographer and work location Florence. Getty ULAN 500005439 and Wikidata Q774078 describe the painter Pietro Paolini (1603-1681), a different person. No Getty ULAN record found for the photographer.",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q133622471"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "TerraProject, About",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.terraproject.net/about/"
+            },
+            {
+              "evidence_class": "D",
+              "label": "World Press Photo, 2012 Photo Contest",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.worldpressphoto.org/collection/photo-contest/2012/pietro-paolini/1"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Editorial RM, Buscando a Bolívar",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.editorialrm.com/en/catalog/buscando-a-bolivar"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Pietro Paolini",
+          "variant_role": "preferred"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "artist",
+        "photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0146",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0146"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0146"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "TerraProject, About",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.terraproject.net/about/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "TerraProject, Bolivianas, with a link to the Foundation collection",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.terraproject.net/works/bolivianas/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token text of Buscando a Bolívar – Bolivia#03, with Paolini’s account of the journey",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:20:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0146",
+    "visibility": "public"
+  }
+}

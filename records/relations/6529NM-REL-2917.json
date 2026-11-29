@@ -1,0 +1,65 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xd98df17e2893ad5e96245d3a143a68605b78da81c8f43a23366e887bc27104a4"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xfe5c6314703ad2f88ebdee1a5f05bf1e5dcf8b063164647bae368ca8b36324c5",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-2917.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-task:assembly-curatorial-007",
+      "observed_at": "2026-11-29T17:00:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00.000Z",
+    "effective_at": "2026-11-29T17:00:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Serce Matki, series essay",
+        "observed_at": "2026-11-29T17:00:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/serce-matki.md"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00.000Z",
+    "payload_sha256": "sha256:49b1a192230d9cc28917c727abceb4c874c63ca407288cb05258e0e7ee6b389c",
+    "qualifier": {
+      "role": "publisher"
+    },
+    "record_id": "6529NM-REL-2917",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ORG-0124",
+      "6529NM-PRJ-0212",
+      "6529NM.2026.007.140"
+    ],
+    "relation_id": "6529NM-REL-2917",
+    "relation_type": "ORGANIZATION_PUBLISHES_PROJECT",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-ORG-0124",
+    "source_record_ids": [
+      "6529NM.2026.007.140"
+    ],
+    "subject_id": "6529NM-REL-2917",
+    "target_entity_id": "6529NM-PRJ-0212",
+    "visibility": "public"
+  }
+}

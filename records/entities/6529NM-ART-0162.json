@@ -1,0 +1,174 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x6202aaf9340c7ae4fb8bd31a52e560b9623e04571f8ddb83cbd89cb71fa6ecfa"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xdf077fe8f8c867380349da02d2e0450fb856575170240c57edd07c5d40296ce8",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0162.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/misha-de-ridder",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b07-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
+    "entity_id": "6529NM-ART-0162",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Misha de Ridder artist-practice study",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/misha-de-ridder-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:15:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:0f472a8136dad7c0dec0e3f110b9b77cbafd9d9bb50ce6f9089131d2d045df31",
+    "preferred_label": "Misha de Ridder",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0162"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Misha de Ridder artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/misha-de-ridder-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Misha de Ridder, CV, born 1971 in Alkmaar; keyword feral mimesis",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.mishaderidder.com/cv.html"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q1815698, born 1971 in Alkmaar, photographer",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q1815698"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Nieuwe Instituut, Imagine The Earth Is Your Lover, participant list",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://nieuweinstituut.nl/en/events/imagine-earth-your-lover"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Foundation token eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877, minted by feralmimesis.eth",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Misha de Ridder, CV",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.mishaderidder.com/cv.html"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Misha de Ridder",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Museum Wave decision 1623969",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+            }
+          ],
+          "source_kind": "wave",
+          "value": "Misha de Ridder",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "landscape photography",
+          "moving image",
+          "photobooks",
+          "protocol art"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Misha de Ridder artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/misha-de-ridder-artist-practice.md"
+          }
+        ],
+        "summary": "Misha de Ridder, born in Alkmaar in 1971, photographs dunes, chalk cliffs and open country on film with a large-format field camera, waiting until the light makes a place look unreal. His film water makes us wet, in the Museum, holds for one minute on sunlight in shallow running water."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "misha-de-ridder",
+    "record_id": "6529NM-ART-0162",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0162",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0162",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Misha de Ridder artist-practice study",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/misha-de-ridder-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0162",
+    "visibility": "public"
+  }
+}

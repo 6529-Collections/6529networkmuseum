@@ -1,0 +1,160 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb0465ccd35f1f148dc7fcb39be3360268a8e41f7ca14d46b4b6dd4330b4cf570"
+    },
+    "effectiveAt": 1795963200,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x60a01dc9ae61129da4673e211f1a771efad6d6fbe6fee8d7c764469c89f40dde",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0192.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/chadwick-tyler",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b10-2026-11-29",
+      "observed_at": "2026-11-29T14:40:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:40:00Z",
+    "effective_at": "2026-11-29T14:40:00Z",
+    "entity_id": "6529NM-ART-0192",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Chadwick Tyler: God's People",
+        "observed_at": "2026-11-29T14:40:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/chadwick-tyler-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Chadwick Tyler, About",
+        "observed_at": "2024-09-20T07:15:27Z",
+        "uri": "https://web.archive.org/web/20240920071527/https://www.chadwicktyler.com/about"
+      }
+    ],
+    "observed_at": "2026-11-29T14:40:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:e7c285f1c5ea372005c2f0544c0442997eebef8ba14ca658a930de2b3bc67207",
+    "preferred_label": "Chadwick Tyler",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0192"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Chadwick Tyler: God's People",
+            "observed_at": "2026-11-29T14:40:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/chadwick-tyler-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Chadwick Tyler, About",
+            "observed_at": "2024-09-20T07:15:27Z",
+            "uri": "https://web.archive.org/web/20240920071527/https://www.chadwicktyler.com/about"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Ethereum record: chadwicktyler.eth issued the four God's People works",
+            "notes": "Read at finalized block 26521443: tokenCreator(71439), (72018), (77388) and (78183) on the Foundation contract return 0x3d66c6ba3ce3fdc988654d72ed83a478851fde49 (chadwicktyler.eth).",
+            "observed_at": "2026-11-29T14:29:12Z",
+            "uri": "https://etherscan.io/address/0x3d66c6ba3ce3fdc988654d72ed83a478851fde49"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation, God's People 0067 (2015)",
+            "notes": "Creator chadwicktyler; mint transaction 0xb3214b552263ebfe49c91e5e1a0407586d301172f00cca2fa3f88fc9aa3c6094.",
+            "observed_at": "2021-09-15T01:43:11Z",
+            "uri": "https://web.archive.org/web/20210915014311/https://foundation.app/@chadwicktyler/god-s-people-0067-2015-72018"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Chadwick Tyler, About",
+              "observed_at": "2024-09-20T07:15:27Z",
+              "uri": "https://web.archive.org/web/20240920071527/https://www.chadwicktyler.com/about"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Chadwick Tyler",
+          "variant_role": "preferred"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "portrait photography",
+          "documentary photography",
+          "fashion photography"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Chadwick Tyler: God's People",
+            "observed_at": "2026-11-29T14:40:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/chadwick-tyler-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Chadwick Tyler, About",
+            "observed_at": "2024-09-20T07:15:27Z",
+            "uri": "https://web.archive.org/web/20240920071527/https://www.chadwicktyler.com/about"
+          }
+        ],
+        "summary": "Chadwick Tyler, a fashion and editorial photographer based between Brooklyn and Tampa, has made God's People, an open series of portraits, landscapes and still lifes from the American South, since 2013. The Museum holds four photographs from it, made between 2015 and 2021, among them a majorette on a parade route and three children climbing in the mud."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "chadwick-tyler",
+    "record_id": "6529NM-ART-0192",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0192"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0192"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Chadwick Tyler: God's People",
+          "observed_at": "2026-11-29T14:40:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/chadwick-tyler-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Chadwick Tyler, About",
+          "observed_at": "2024-09-20T07:15:27Z",
+          "uri": "https://web.archive.org/web/20240920071527/https://www.chadwicktyler.com/about"
+        }
+      ],
+      "observed_at": "2026-11-29T14:40:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0192",
+    "visibility": "public"
+  }
+}
