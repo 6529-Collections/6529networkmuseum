@@ -550,6 +550,21 @@ policy text. The decision record `6529NM-GOV-1282091` carries the same review
 binding. Merge, frontend binding, and deployment remain open. The other
 follow-ups listed in the previous entry are unchanged.
 
+## 2026-11-29 — Museum Wave decisions after the 1 August register
+
+A public drops-API readback at `2026-11-29T12:52:58.143Z` reported Museum Wave
+proposal serials `1282949`, `1310268`, and `1069256` as `WINNER`. The
+governance register records proposals present at its 1 August snapshot only.
+This change adds the exact policy text of serial `1282949` as
+`policies/temporary-exclusion-of-6529-origin-collections.md` (`6529NM-POL-005`),
+the review-pending decision records `6529NM-GOV-1282949` and
+`6529NM-GOV-1310268`, and the public-safe evidence package
+`evidence/waves/museum-wave-governance-2026-11-29/`. Serial `1069256` remains
+recorded in the register as `PARTICIPATORY` at snapshot, and Grifters by XCOPY
+and the original Lost Robbies are not entered in the approved collections
+register; `notes/wip/2026-11-29-museum-governance-decisions.md` records why.
+Independent review and the register revision remain open.
+
 ## 2026-11-29 — Acquisition and program decisions, accession numbers, and identifier blocks
 
 Public drops-API readbacks on 29 November reported seven acquisition and
@@ -638,3 +653,19 @@ media references from the lot's presentation manifest with the standard
 affordances, and add zoom and full-screen viewing to the Vera Molnár still.
 These change reviewed entity records and go through the publication review
 flow.
+
+## 2026-11-29 — Donor Deed of Gift for the earlier gifts
+
+On 29 November 2026 punk6529 signed a Deed of Gift for himself and as
+authorized signatory of 6529 Holdings LLC and its subsidiaries, covering lots
+`6529NM.2026.001`, `.002`, `.003`, `.005` and `.007`. The signed bytes and the
+signature are kept once, as `6529NM-DEED-2026-11-29-01`, in
+[`evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/`](../evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/manifest.json).
+
+Lots `.001`, `.002` and `.003` were accessioned earlier on an institutional
+title basis. Each now has a `TITLE_BINDING_AMENDMENT` that supersedes its
+certificate's title-basis wording and adds the deed to every executed binding.
+The certificates and object records are unchanged. The rule is in the
+[accession standard](accession-standard.md#title-instruments-signed-after-accession).
+The three amendments await independent review. The records for lots `.005`
+and `.007` are to cite the same package rather than keep a second copy.
