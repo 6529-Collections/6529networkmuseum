@@ -8332,8 +8332,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/guy-bourdin-artist-practice.md",
-      "sha256": "sha256:1e3c582ebcdd89007fdba9a3d9bb84a1eeb78ca6997b4cede44d0fa81e1c93dd",
-      "size": 11568
+      "sha256": "sha256:f6b23a596c971c5bb21dd2d55e9f8178c61031dfbab8195ae9a56bfe4ae18565",
+      "size": 11574
     },
     {
       "byte_mode": "lf-normalized",
@@ -8506,7 +8506,7 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/robin-friend-artist-practice.md",
-      "sha256": "sha256:54648407c8d0a282cebab1eb9f1bfcabc229fe84416be01007cba75a56c62071",
+      "sha256": "sha256:bd0718938d0d0b2befa30082f6e5193aeb294136954b4594a5c6cca62823b696",
       "size": 7834
     },
     {
@@ -8799,8 +8799,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/series/guy-bourdin-portfolio-1-2022.md",
-      "sha256": "sha256:7a0a44931d1e1b566518cabc0b717dc8b8ab8a121f009fc7fe63ecd06d6d1d33",
-      "size": 5487
+      "sha256": "sha256:8cdf9cc8ec09dde7fba156ebb6cadb3a89d87c819732f9ec0654c13e42a69a13",
+      "size": 5485
     },
     {
       "byte_mode": "lf-normalized",
@@ -21950,11 +21950,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x41307a841c5647ebc5141c7cf238033d086b7a2ea8eacf2c5f69416e5b2c2f67"
+        "digest": "0x337bc15e4c34662ca1b0119688295877fdd84ee2b14df68b0254aa7c2f35973a"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:4cbec6bfd492f879208789e2e56be4201da5af7f22dfe5c395bc57716d55bb27",
-      "size": 17887479
+      "sha256": "sha256:9a7ca9910f42a5ec4552111b1d219b4bc0b997e47dd9684c746a78b54f4c799f",
+      "size": 17887483
     },
     {
       "byte_mode": "lf-normalized",
@@ -39261,9 +39261,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x37a76099c6928e60ea891e09eaae7306138daa75756f2cf2cac3e8a6a945ce22"
+    "digest": "0x5f85dee8aa626fc17cfa3e0e07d359dd813c9b8ab786614f12d50eca520195e8"
   },
-  "manifest_sha256": "sha256:0689c10959656112a28872671e9c7b2d1b629b95bc9623b50a42fd2eb711ff1a",
+  "manifest_sha256": "sha256:78148179bf1547123d5b7862f4c4cc55f52ef70ec69e0b97a4f736e07bb33955",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

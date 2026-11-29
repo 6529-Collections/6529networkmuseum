@@ -30,9 +30,9 @@ Fellowship, a photography platform founded by the photographers Alejandro Cartag
 
 *Ad Campaign, 1975* is the Jourdan photograph of spring 1975.[^22] It is lit by flash. The flash catches the chrome of the car and flattens the pavement, as in a police photograph, and the chalk figure lies parallel to the car. The pink shoes are the only bright colour in the frame. Both shoes are whole, and nothing else in the frame tells what happened.
 
-*Guy Bourdin Archives* moves the scene into daylight. A woman in a purple dress lies on her back in long grass, holding a red shoe to her chest, with blue shoes on her feet. Behind her a white goal frame stands in an empty field, and a clump of trees on the horizon sits inside it. The sky fills more than half the picture. The list published with the release gives it as a Charles Jourdan photograph of spring and summer 1974.[^22] The Getty holds a print of the same photograph, catalogued as a Charles Jourdan advertisement of 1978 and given by the estate in 2011.[^24]
+*Guy Bourdin Archives* moves the scene into daylight. A woman in a purple dress lies on her back in long grass, holding a red shoe above her chest, with blue shoes on her feet. Behind her a white goal frame stands in an empty field, and a clump of trees on the horizon sits inside it. The sky fills more than half the picture. The list published with the release gives it as a Charles Jourdan photograph of spring and summer 1974.[^22] The Getty holds a print of the same photograph, catalogued as a Charles Jourdan advertisement of 1978 and given by the estate in 2011.[^24]
 
-In the night picture the woman is gone; in the field she lies still in the grass with a shoe held to her chest. Neither picture shows what happened to her, and both show the shoes whole.
+In the night picture the woman is gone; in the field she lies still in the grass with a shoe held above her chest. Neither picture shows what happened to her, and both show the shoes whole.
 
 ## Notes
 

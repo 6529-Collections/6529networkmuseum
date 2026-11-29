@@ -52,7 +52,7 @@ The four *Apiary* works, #1, #12, #24 and #41, are square black-and-white photog
 
 ### Libraries
 
-- [Victoria and Albert Museum, National Art Library, *Bastard countryside* (Loose Joints, 2018)](https://collections.vam.ac.uk/item/O1611591/)
+- [Victoria and Albert Museum, National Art Library, *Bastard Countryside* (Loose Joints, 2018)](https://collections.vam.ac.uk/item/O1611591/)
 
 ### Reference
 
