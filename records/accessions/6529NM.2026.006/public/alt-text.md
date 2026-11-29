@@ -8,7 +8,7 @@
 
 ## Long description
 
-A white field, wider than it is tall, three to two. Across its middle runs one thick grey line with rounded ends, drawn as a curve through a series of points. From a low start at the left it makes two small humps, drops into the deepest trough in the image left of centre, climbs through two narrow loops of middle height, rises into two tall loops right of centre, falls once more, and makes a last long climb to a solid violet dot at the upper right, where the line ends. The loops press against each other, and where the line crosses itself the grey of one pass covers the other. Inside the grey, fine curved arcs of colour follow the line like ribs: bright green in the trough and the loops left of centre, cyan and then blue in the tall loops at the right. In some passages the arcs are faint and the line reads as plain grey.
+A white field, wider than it is tall, three to two. Across its middle runs one thick grey line with rounded ends, drawn as a curve through a series of points. From its start at the left it rises in two short humps, drops into the deepest trough in the image left of centre, climbs through two narrow loops of middle height, rises into two tall loops right of centre, falls once more, and makes a last long climb to a solid violet dot at the upper right, where the line ends. The loops press against each other, and where the line crosses itself the grey of one pass covers the other. Inside the grey, fine curved arcs of colour follow the line like ribs: bright green in the trough and the loops left of centre, cyan and then blue in the tall loops at the right. In some passages the arcs are faint and the line reads as plain grey.
 
 ## Motion note
 
