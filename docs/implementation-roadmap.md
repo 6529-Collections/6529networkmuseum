@@ -516,6 +516,55 @@ gates, and merge. A direct reviewed child B and immutable catalog activation C
 must follow before frontend PR #3695 is rebound. No catalog activation is
 inferred here.
 
+## 2026-10-18 — Museum gifts, acquisition programs, and funding assets policy
+
+A public drops-API readback at `2026-10-18T08:28:48.748Z` reported Museum Wave
+proposal serial `1282091` as `WINNER`, with decision time
+`2026-08-10T09:55:07.644Z`. The repository had recorded it only as a
+`PARTICIPATORY` proposal from 8 August. This change adds the exact policy text
+as `policies/museum-gifts-acquisition-programs-and-funding-assets.md`
+(`6529NM-POL-004`), the review-pending decision record
+`records/governance/6529NM-GOV-1282091.json`, and the public-safe evidence
+package `evidence/waves/museum-wave-governance-2026-10-18/`. The part-content
+SHA-256 matches the publication receipt. Withdrawn proposals `1281404` and
+`1282040` returned HTTP 404.
+
+The policy now governs gifts of art, acquisition programs, funding gifts,
+non-approved assets, and unsolicited transfers. It amends the Donation
+Acceptance Policy only where necessary, applies prospectively, and does not
+reopen the Casey Reas accession. Open follow-ups: an append-only amendment to
+the approved-collections register, an update to the proposed-gift Wave
+standard, the decision record's independent review, and visitor publication
+through reviewed B and catalog C.
+The ledger is `notes/wip/2026-10-18-museum-gifts-funding-policy-adoption.md`.
+
+## 2026-10-18 — Funding assets policy release checkpoint
+
+An independent reviewer approved candidate A
+`9dd1c3e9ae7c0d8c77071b0b109a2cdc9bb7095f` at `2026-10-18T09:39:49Z`.
+Reviewed B `17bb167cc948666e527feb2ffb7287de980cbb42` and catalog C
+`7f3a0af033b9fa1f82800e44cf809c6999422523` follow it on branch
+`museum-funding-assets-policy`. C activates catalog
+`6529NM-PUBCAT-17bb167cc948666e527feb2ffb7287de980cbb42`, which includes the
+policy text. The decision record `6529NM-GOV-1282091` carries the same review
+binding. Merge, frontend binding, and deployment remain open. The other
+follow-ups listed in the previous entry are unchanged.
+
+## 2026-11-29 — Museum Wave decisions after the 1 August register
+
+A public drops-API readback at `2026-11-29T12:52:58.143Z` reported Museum Wave
+proposal serials `1282949`, `1310268`, and `1069256` as `WINNER`. The
+governance register records proposals present at its 1 August snapshot only.
+This change adds the exact policy text of serial `1282949` as
+`policies/temporary-exclusion-of-6529-origin-collections.md` (`6529NM-POL-005`),
+the review-pending decision records `6529NM-GOV-1282949` and
+`6529NM-GOV-1310268`, and the public-safe evidence package
+`evidence/waves/museum-wave-governance-2026-11-29/`. Serial `1069256` remains
+recorded in the register as `PARTICIPATORY` at snapshot, and Grifters by XCOPY
+and the original Lost Robbies are not entered in the approved collections
+register; `notes/wip/2026-11-29-museum-governance-decisions.md` records why.
+Independent review and the register revision remain open.
+
 ## 2026-11-29 — Acquisition and program decisions, accession numbers, and identifier blocks
 
 Public drops-API readbacks on 29 November reported seven acquisition and
