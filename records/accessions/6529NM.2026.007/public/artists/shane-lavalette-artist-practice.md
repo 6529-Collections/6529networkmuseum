@@ -1,20 +1,20 @@
 # Shane Lavalette: One Sun, One Shadow
 
-*American, born Burlington, Vermont, 1987. One work in the Collection.*
+*American, born Burlington, Vermont, 1987. 1 work in the Collection.*
 
 Shane Lavalette photographs places he comes to from outside, on commissions that last years and end as books. *One Sun, One Shadow*, made for the High Museum of Art in Atlanta, came to the American South through its old-time, blues and gospel music. The Fotostiftung Schweiz commissioned the same kind of work in 2017, sending him to the Swiss towns Theo Frey had photographed in 1939. The photograph in the Collection, a girl hanging upside down from a rope swing, comes from the first commission.
 
-Lavalette, an American photographer, was born in Burlington, Vermont, in 1987 and holds a BFA from Tufts University in partnership with the School of the Museum of Fine Arts, Boston. He calls himself an artist "working in photography and books", and the books carry his projects: four monographs with four publishers between 2016 and 2019, the first under his own imprint, Lavalette. Robert Morat Galerie in Berlin represents him.
+Lavalette holds a BFA from Tufts University in partnership with the School of the Museum of Fine Arts, Boston. He calls himself an artist "working in photography and books", and the books carry his projects: four monographs with four publishers between 2016 and 2019, the first under his own imprint, Lavalette. Robert Morat Galerie in Berlin represents him.
 
 ## Career
 
-The High Museum of Art in Atlanta commissioned Lavalette to make new photographs for its 2012 exhibition *Picturing the South*. A native of the Northeast, he came to the South through its music, old-time, blues and gospel, and he used that history as his way into the region. The High Museum holds the prints, under titles such as *Will with Banjo*, *Devil's Crossroads*, *River Baptism* and *Bill on His Porch*; Paul Hagedorn and the museum's Friends of Photography paid for the commission.
+The High Museum of Art in Atlanta commissioned Lavalette to make new photographs for its 2012 exhibition *Picturing the South*. A native of the Northeast, he used the region's music as his way into it. The High Museum holds the prints, under titles such as *Will with Banjo*, *Devil's Crossroads*, *River Baptism* and *Bill on His Porch*; Paul Hagedorn and the museum's Friends of Photography paid for the commission.
 
 *One Sun, One Shadow* (Lavalette, 2016) extends that commission into a 124-page clothbound book with a text by the artist and poet Tim Davis, who calls the photographs "quiet pictures that build to a boisterous whole". Photo-eye named it one of the year's best books, and it was shortlisted for the Kassel Photobook Award and the Author Book Award at the Rencontres d'Arles.
 
 The next commission came from Switzerland. In May 2017 the Fotostiftung Schweiz asked Lavalette to photograph the twelve Swiss towns, from Carona to Zuoz, that Theo Frey had photographed for the Swiss National Exhibition of 1939. Edition Patrick Frey published the result as *Still (Noon)* in 2018, setting Frey's views of village life beside Lavalette's. A year earlier his Swiss pictures had formed one of the five artist volumes of *Unfamiliar Familiarities* (Lars Müller Publishers, 2017), made with the Fotostiftung Schweiz and the Musée de l'Elysée, which showed the project in Lausanne as *Étrangement familier* from October 2017 to January 2018.
 
-## Series and books
+## Series
 
 *One Sun, One Shadow* is the founding body of work. Its subject is the relation between a landscape and the music that came out of it, and the book is sequenced so that single, quiet images of people and places build into one account of a region.
 

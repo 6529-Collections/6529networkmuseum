@@ -23,6 +23,8 @@ RECORD_VERSION = '1.0.0'
 # read at finalized block 26,521,443.
 CHAIN_AT = '2026-11-29T14:29:12Z'
 ENS_AT = '2026-11-29T14:29:17Z'
+# Mint receipts and the Lost Diaries supply, re-read for the release dates and count.
+RECEIPTS_AT = '2026-11-29T15:56:55Z'
 DECISION_AT = '2026-11-04T22:01:14.933Z'
 DECISION_URL = 'https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac'
 FOUNDATION_CONTRACT = '0x3b3ee1931dc30c1957379fac9aba94d1c48a5405'
@@ -59,6 +61,7 @@ ARTISTS = [
         ],
         'identity': [
             ('Ethereum record: robinfriend.eth issued Bastard Countryside #13 Skull and owns the APIARY contract', etherscan('0x66a31e7e5753331472af2a62383ac8508a47dfc1'), CHAIN_AT, 'A', 'Read at finalized block 26521443: Foundation contract tokenCreator(65252) and APIARY 0x96a851a8318ec8183067953f68eaeabff7b4ec38 owner() both return 0x66a31e7e5753331472af2a62383ac8508a47dfc1 (robinfriend.eth).'),
+            ('Ethereum record: the four Apiary works were minted on 25 November 2021', 'https://etherscan.io/tx/0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2', RECEIPTS_AT, 'A', 'APIARY tokens 3, 20, 32 and 43 were minted to robinfriend.eth in transactions 0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2 (block 13683480), 0xd48c874b40e315f9b9af68a0e5be000cb95e5fb8106905f1f26f99d62cb81a56 (13684275), 0x580311cf495ed967d708543394104207a3789b59774a68f20ef95d05b2a5baef (13684868) and 0x1bdf239a649510d97b795d40c44433a7abc6101ff50e0e1980a456c6ae17011e (13685102), between 12:32 and 18:37 UTC on 25 November 2021.'),
             ('Foundation, Bastard Countryside #13 Skull',) + wayback('20210811111645', 'https://foundation.app/@robinfriend/bastard-countryside-13-skull-65252') + ('B', 'Creator robinfriend; mint transaction 0x9cd101ec480d444313505a91226ed09ca773c7d94bdd6d2e7fcdc61e80aaa31e.'),
             ('Wikidata, Robin Friend (Q109442608)', 'https://www.wikidata.org/wiki/Q109442608', '2026-11-29T14:28:08Z', 'D', 'British-Australian photographer, born 1983 in London; matches the artist\'s own description as a British Australian photographer.'),
         ],
@@ -124,9 +127,10 @@ ARTISTS = [
         ],
         'identity': [
             ('Ethereum record: the address that owns the Lost Diaries contract', etherscan('0x2aad4a68336b4200483354ea91602cb9c14d9b98'), CHAIN_AT, 'A', 'Read at finalized block 26521443: owner() returns 0xfef9a7f3f72ecb79bebed4d017ce4287f5d9e02a. The contract and token metadata carry no artist name.'),
+            ('Ethereum record: Lost Diaries holds four works', etherscan('0x2aad4a68336b4200483354ea91602cb9c14d9b98'), RECEIPTS_AT, 'A', 'totalSupply() returns 4; tokenURI(4) reverts with "CollectionContract: URI query for nonexistent token"; tokens 1, 2, 3 and 5 hold Operating room, Air attack in the Caucasus, Widows and Children of the poisoned pond.'),
             ('Foundation, Children of the poisoned pond',) + wayback('20220907211623', 'https://foundation.app/@AhmetSel/diaries-d8a8/5') + ('B', 'Attribution fact 1: Foundation names the creator AhmetSel, publicKey 0xFef9a7F3f72eCb79bEBeD4d017Ce4287F5D9e02a, the Lost Diaries owner; the profile links to www.ahmetsel.com. Mint transaction 0x06d92929fb2c121db2ddb2d022106290a7e3e03fbefed61a33ff037b0a6d27f5.'),
             ('Ahmet Sel, About', 'https://ahmetsel.com/about/', '2026-11-29T14:28:15Z', 'B', 'Attribution fact 2: the linked website is Ahmet Sel\'s and records his years in Moscow as Sipa Press correspondent and bureau chief, 1990 to 2000, the decade the Lost Diaries captions describe.'),
-            ('Wikidata, Ahmet Sel (Q94371644)', 'https://www.wikidata.org/wiki/Q94371644', '2026-11-29T14:28:18Z', 'D', 'Born 1956, citizen of Turkey; both facts match the artist\'s website.'),
+            ('Wikidata, Ahmet Sel (Q94371644)', 'https://www.wikidata.org/wiki/Q94371644', '2026-11-29T14:28:18Z', 'D', 'Born 1956, citizen of Turkey; the artist\'s website (https://ahmetsel.com/about/) gives "born in Turkey in 1956", the birth the study states.'),
         ],
     },
     {
@@ -144,6 +148,7 @@ ARTISTS = [
         ],
         'identity': [
             ('Ethereum record: the address that owns the A Portrait Study of Hair contract', etherscan('0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd'), CHAIN_AT, 'A', 'Read at finalized block 26521443: owner() returns 0x3ae33a926a69aeb1ca977cec976b9e53fa84fc25. The contract and token metadata carry no artist name.'),
+            ("Ethereum record: the first work of A Portrait Study of Hair was minted on 18 February 2022", 'https://etherscan.io/tx/0x87abd6c552d2788841637ee51eaeeaa96253566678525a2fe7782dc91b61ab56', RECEIPTS_AT, 'A', "Token 1, Anna's curls, minted in transaction 0x87abd6c552d2788841637ee51eaeeaa96253566678525a2fe7782dc91b61ab56, block 14230138, 12:37:32 UTC on 18 February 2022."),
             ('Foundation collection A Portrait Study of Hair',) + wayback('20220923164306', 'https://foundation.app/collection/hairportraits?sortOrder=DEFAULT') + ('B', 'Attribution fact 1: Foundation lists the HAIR collection, contract 0x55FD148b0B0df020b5cc49d00BC9B1464aFd85dD, under Eman Ali (EmanAli); the token page of Anna\'s curls, archived 18 February 2022, names the creator CryptoSultana, the same account.'),
             ('Foundation profile CryptoSultana (Eman Ali)',) + wayback('20211020075716', 'https://foundation.app/0x3aE33A926a69aeb1Ca977CEC976b9e53FA84fc25') + ('B', 'Attribution fact 2: the profile of the owning wallet carries the name Eman Ali, describes an Omani visual artist and links to www.emanali.com, which is Eman Ali\'s own website.'),
         ],

@@ -1,10 +1,10 @@
 # Eman Ali: A Portrait Study of Hair
 
-*Omani-Bahraini, based in Oman and Bahrain. One work in the Collection.*
+*Omani-Bahraini, based in Oman and Bahrain. 1 work in the Collection.*
 
 Eman Ali's portraits of women keep one or two features and let the rest fall into shadow. In *A Portrait Study of Hair*, the small series from which the Collection's *Luna* comes, the feature is the hair: the face is turned away and dark, and the hair carries the picture. Her photobook *Succession* treats an official record of Oman the same way, reworking its images until the gaps in the story show.
 
-Ali, an Omani-Bahraini artist, is based between Oman and Bahrain. She trained in graphic design and photography and now also makes sculpture, installations and images generated with AI. She names her subject as what is seen, remembered and "ultimately forgotten", and her projects bear it out: a newsletter her father kept, a Swahili poem, a woman's hair.
+Ali trained in graphic design and photography and now also makes sculpture, installations and images generated with AI. She names her subject as what is seen, remembered and "ultimately forgotten", and her projects bear it out: a newsletter her father kept, a Swahili poem, a woman's hair.
 
 ## Career
 
@@ -14,13 +14,13 @@ Her exhibitions have gone where her subjects took her. *Utendi*, made on the Ken
 
 She was shortlisted for the Taylor Wessing Photographic Portrait Prize in 2018 and won the British Journal of Photography's Female in Focus award for a single image in 2020. Hunna Art represents her.
 
-## Series and books
+## Series
 
 *Succession* (2019) is a photobook built from an archive. Its source is *Oman*, a quarterly newsletter that the Sultanate's embassy in the United Kingdom published from 1973 into the 1980s to present the country to the West, a run her father kept. Ali made a sequence of iPhone images from it and altered them into something she describes as closer to a dream than a record, so that the book dwells on the gaps in the official story of the early reign of Sultan Qaboos. Ffotogallery commissioned it for *The Place I Call Home*, a British Council exhibition that toured the United Kingdom and the Gulf in 2019 and 2020.
 
-*Utendi* begins from *Utendi wa Mwana Manga*, a poem that carries the spirit of the Swahili hero Fumo Liyongo, and from Lamu, the island on Kenya's northern coast that Ali first visited in 2018. Its photographs, made among the town's preserved buildings, show the women of Lamu in the spaces they inhabit; the project's subject is the place of women in Swahili culture and the history Oman shares with East Africa.
+*Utendi* begins from *Utendi wa Mwana Manga*, a poem that carries the spirit of the Swahili hero Fumo Liyongo, and from Lamu, the island on Kenya's northern coast that Ali first visited in 2018. Its photographs show women of Lamu among the town's preserved buildings; the project's subject is the place of women in Swahili culture and the history Oman shares with East Africa.
 
-Portraiture runs through all of this. Ali makes portraits in sessions and on commission, and her later projects keep women as their subject: *Banat Al Fi'9a (The Silver Girls)*, made with AI, and *Women Who Dance with the Sea*, on women surfers in Bali. *The Silver Girls*, made with early AI tools in 2022 and 2023, follows two young women through the Oman of the 1960s, when the rule of Sultan Said bin Taimur banned radios, bicycles and sunglasses, and coats their days in the silver of Omani jewellery. Ali keeps the tools' visible flaws as a mark of when the images were made.
+Portraiture runs through all of this. Ali makes portraits in sessions and on commission, and her later projects keep women as their subject: *Banat Al Fi'9a (The Silver Girls)* and *Women Who Dance with the Sea*, on women surfers in Bali. *The Silver Girls*, made with early AI tools in 2022 and 2023, follows two young women through the Oman of the 1960s, when the rule of Sultan Said bin Taimur banned radios, bicycles and sunglasses, and coats their days in the silver of Omani jewellery. Ali keeps the tools' visible flaws as a mark of when the images were made.
 
 ## In the Collection
 

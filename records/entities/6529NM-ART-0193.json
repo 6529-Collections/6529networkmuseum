@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x4ee777da8c93daa37019f67bf423e3b78b183e458de08e17c455e8abb2ca5389"
+      "digest": "0x4a41ed16b7f83898ee9168ff957dd7c814f984a7289667c6273ad50596a02559"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:05a9280fbbc6ee4bf64ba11553d54ab74575d5f3ea09e6474056bccfe064a851",
+    "payload_sha256": "sha256:fd050a3ca17cd4140236fe83f8725f355570d1f6790957b45f2f95b31721e95c",
     "preferred_label": "Ahmet Sel",
     "profile": {
       "authority": {
@@ -75,6 +75,13 @@
             "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"
           },
           {
+            "evidence_class": "A",
+            "label": "Ethereum record: Lost Diaries holds four works",
+            "notes": "totalSupply() returns 4; tokenURI(4) reverts with \"CollectionContract: URI query for nonexistent token\"; tokens 1, 2, 3 and 5 hold Operating room, Air attack in the Caucasus, Widows and Children of the poisoned pond.",
+            "observed_at": "2026-11-29T15:56:55Z",
+            "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"
+          },
+          {
             "evidence_class": "B",
             "label": "Foundation, Children of the poisoned pond",
             "notes": "Attribution fact 1: Foundation names the creator AhmetSel, publicKey 0xFef9a7F3f72eCb79bEBeD4d017Ce4287F5D9e02a, the Lost Diaries owner; the profile links to www.ahmetsel.com. Mint transaction 0x06d92929fb2c121db2ddb2d022106290a7e3e03fbefed61a33ff037b0a6d27f5.",
@@ -91,7 +98,7 @@
           {
             "evidence_class": "D",
             "label": "Wikidata, Ahmet Sel (Q94371644)",
-            "notes": "Born 1956, citizen of Turkey; both facts match the artist's website.",
+            "notes": "Born 1956, citizen of Turkey; the artist's website (https://ahmetsel.com/about/) gives \"born in Turkey in 1956\", the birth the study states.",
             "observed_at": "2026-11-29T14:28:18Z",
             "uri": "https://www.wikidata.org/wiki/Q94371644"
           }

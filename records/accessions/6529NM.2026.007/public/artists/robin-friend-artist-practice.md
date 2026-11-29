@@ -1,10 +1,10 @@
 # Robin Friend: Bastard Countryside and Apiary
 
-*British-Australian, born London 1983. Five works in the Collection.*
+*British-Australian, born London 1983. 5 works in the Collection.*
 
 Robin Friend photographs the marks people leave on British ground, and then the people themselves. *Bastard Countryside*, made on large-format film over fifteen years, records what was left: a tyre against a birch, slag and military debris settling into fields and quarries. In *Apiary* he turned to the people of one town, Lewes, on Bonfire Night, and came close enough for a face to fill the frame. Friend calls the second series the sequel to the first, and the five photographs in the Collection, one from *Bastard Countryside* and four from *Apiary*, hold both ends of that move.
 
-Friend, a British-Australian artist, was born in London in 1983 and grew up between Australia and the south coast of England. He says he makes photographs "in the margins", where nature meets industry, ritual and ruin. He works from a studio at the Needlemakers in Lewes, East Sussex, where he prints and frames his own editions.
+Friend grew up between Australia and the south coast of England. He says he makes photographs "in the margins", where nature meets industry, ritual and ruin. He works from a studio at the Needlemakers in Lewes, East Sussex, where he prints and frames his own editions.
 
 ## Career
 
@@ -16,7 +16,7 @@ Loose Joints published *Bastard Countryside* in London in 2018, with an essay by
 
 The work underground led Friend to Manod, the slate quarry in Snowdonia where the National Gallery hid its collection during the Second World War. With the choreographer Wayne McGregor he co-directed *Winged Bull in the Elephant Case* for BBC Performance Live, a dance film shot in a Snowdonia mine and in the National Gallery that follows a lost painting, in human form, on its way back to Trafalgar Square. It premiered on BBC Two on 17 March 2018 and was screened in the National Gallery's exhibition *Manod: The Nation's Treasure Caves*. The photographs of *No Painting Shall Leave* return to the flooded passages and collapsing brick chambers of the mine and set them beside pictures made inside the National Gallery during the pandemic, when its rooms stood empty.
 
-## Series and books
+## Series
 
 *Bastard Countryside* remains the foundation of the practice. Friend describes it as "the struggle between humanity and nature, two contrasting forces fighting for control", and the photographs record that struggle as residue: tyres, plastic, slag and military debris settling into fields, woods and quarries.
 

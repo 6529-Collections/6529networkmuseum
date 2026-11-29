@@ -1,10 +1,10 @@
 # Chadwick Tyler: God's People
 
-*Based in Brooklyn and Tampa. Four works in the Collection.*
+*Based in Brooklyn and Tampa. 4 works in the Collection.*
 
 Chadwick Tyler brings a fashion photographer's command of light and pose to people who are not posing for a campaign. *God's People*, the open series of portraits, landscapes and still lifes from the American South that he began in 2013, turns that skill on what the series text calls his "cultural, political and personal roots". The four photographs in the Collection come from it.
 
-Tyler is based between Brooklyn, New York, and Tampa, Florida. For more than fifteen years he has worked as a commercial and editorial photographer and creative director, for clients such as Nike, Supreme and Marc Jacobs and for magazines such as *Vogue* and *Dazed*. *God's People* is his own project, made alongside that work.
+For more than fifteen years Tyler has worked as a commercial and editorial photographer and creative director, for clients such as Nike, Supreme and Marc Jacobs and for magazines such as *Vogue* and *Dazed*. *God's People* is his own project, made alongside that work.
 
 ## Career
 
@@ -14,11 +14,9 @@ Mark Reddy, in the text that accompanies the series, finds the pictures "devoid 
 
 Tyler began releasing *God's People* on Foundation in 2021. He later released a second collection there, *Ali Michael by Chadwick Tyler*.
 
-## Series and books
+## Series
 
 *God's People* is numbered like an archive. Each title gives a four-digit number and the year of the photograph, from *God's People 0000 (2013)* onward, and the two run independently: in the Collection, *0034* is dated 2018 and *0067* 2015. The series works in colour and in black and white.
-
-The commercial and editorial work forms the second body. *Tabernacle*, *Gaga* and *Palm River* are projects tied to particular places, in New Jersey, Los Angeles and Florida.
 
 ## In the Collection
 

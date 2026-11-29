@@ -1,10 +1,10 @@
 # Yener Torun: Color Block Party
 
-*Turkish, born Turhal 1982; lives in Istanbul. One work in the Collection.*
+*Turkish, born Turhal 1982; lives in Istanbul. 1 work in the Collection.*
 
 Yener Torun photographs buildings as an architect draws an elevation: cut away from the street and the ground, and flattened into line and colour. He trained as an architect, and his photographs of overlooked façades have the regularity of a drawing and the colour of a poster. In *COMMUNICATION BREAKDOWN*, from his series *Color Block Party*, the cut is almost complete: only a utility pole and its wires stand between the façade and the sky.
 
-Torun was born in Turhal, Turkey, in 1982, studied architecture at Istanbul Technical University and lives in Istanbul. In 2014 he began a photography project on his Instagram account, @cimkedi, devoted to the lesser-known buildings and side streets of the city he had adopted as home. Newspapers from *The Guardian* to *El País Semanal* wrote about the pictures.
+Torun studied architecture at Istanbul Technical University. In 2014 he began a photography project on his Instagram account, @cimkedi, devoted to the lesser-known buildings and side streets of the city he had adopted as home. Newspapers from *The Guardian* to *El País Semanal* wrote about the pictures.
 
 ## Career
 
@@ -12,7 +12,7 @@ Torun describes the method in an architect's terms. He takes a building's parts 
 
 Within two years the photographs had left Instagram for galleries in São Paulo, Manchester, Paris and Ankara, and in 2018 and 2019 they went to art fairs from Mexico City to Miami and New York. The Museum of Colors in Seoul showed his work in three exhibitions between 2019 and 2024.
 
-## Series and books
+## Series
 
 Torun groups his photographs in series. Most titles name a building type or a formal idea: *Blocks*, *Containerland*, *Façades*. Each series makes the same cut, from the street to the façade, on a different kind of building.
 

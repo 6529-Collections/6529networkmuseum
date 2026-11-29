@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x19808198fd6de68e16df51d1cede88cba04e044455097040bf5941682da2cb32"
+      "digest": "0x453f097942628c3bff16895e289f73340eb82b49968184a5e0423c6831da87a4"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -45,6 +45,13 @@
         "uri": "https://etherscan.io/address/0x66a31e7e5753331472af2a62383ac8508a47dfc1"
       },
       {
+        "evidence_class": "A",
+        "label": "Ethereum record: the four Apiary works were minted on 25 November 2021",
+        "notes": "APIARY tokens 3, 20, 32 and 43 were minted to robinfriend.eth in transactions 0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2 (block 13683480), 0xd48c874b40e315f9b9af68a0e5be000cb95e5fb8106905f1f26f99d62cb81a56 (13684275), 0x580311cf495ed967d708543394104207a3789b59774a68f20ef95d05b2a5baef (13684868) and 0x1bdf239a649510d97b795d40c44433a7abc6101ff50e0e1980a456c6ae17011e (13685102), between 12:32 and 18:37 UTC on 25 November 2021.",
+        "observed_at": "2026-11-29T15:56:55Z",
+        "uri": "https://etherscan.io/tx/0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2"
+      },
+      {
         "evidence_class": "B",
         "label": "Foundation, Bastard Countryside #13 Skull",
         "notes": "Creator robinfriend; mint transaction 0x9cd101ec480d444313505a91226ed09ca773c7d94bdd6d2e7fcdc61e80aaa31e.",
@@ -61,7 +68,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:d6d649be0fdd0db53be60ec7712f466f7bd706812f613fbeeb531ff22be8b724",
+    "payload_sha256": "sha256:186ce9b3f47a092413f9b66ba5918e7520a6f1d9d54ac5b0a386de473242b7fa",
     "preferred_label": "Robin Friend",
     "profile": {
       "agent_kind": "PERSON",
@@ -81,6 +88,13 @@
             "notes": "Read at finalized block 26521443: Foundation contract tokenCreator(65252) and APIARY 0x96a851a8318ec8183067953f68eaeabff7b4ec38 owner() both return 0x66a31e7e5753331472af2a62383ac8508a47dfc1 (robinfriend.eth).",
             "observed_at": "2026-11-29T14:29:12Z",
             "uri": "https://etherscan.io/address/0x66a31e7e5753331472af2a62383ac8508a47dfc1"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Ethereum record: the four Apiary works were minted on 25 November 2021",
+            "notes": "APIARY tokens 3, 20, 32 and 43 were minted to robinfriend.eth in transactions 0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2 (block 13683480), 0xd48c874b40e315f9b9af68a0e5be000cb95e5fb8106905f1f26f99d62cb81a56 (13684275), 0x580311cf495ed967d708543394104207a3789b59774a68f20ef95d05b2a5baef (13684868) and 0x1bdf239a649510d97b795d40c44433a7abc6101ff50e0e1980a456c6ae17011e (13685102), between 12:32 and 18:37 UTC on 25 November 2021.",
+            "observed_at": "2026-11-29T15:56:55Z",
+            "uri": "https://etherscan.io/tx/0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2"
           },
           {
             "evidence_class": "B",
@@ -188,6 +202,13 @@
           "notes": "Read at finalized block 26521443: Foundation contract tokenCreator(65252) and APIARY 0x96a851a8318ec8183067953f68eaeabff7b4ec38 owner() both return 0x66a31e7e5753331472af2a62383ac8508a47dfc1 (robinfriend.eth).",
           "observed_at": "2026-11-29T14:29:12Z",
           "uri": "https://etherscan.io/address/0x66a31e7e5753331472af2a62383ac8508a47dfc1"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Ethereum record: the four Apiary works were minted on 25 November 2021",
+          "notes": "APIARY tokens 3, 20, 32 and 43 were minted to robinfriend.eth in transactions 0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2 (block 13683480), 0xd48c874b40e315f9b9af68a0e5be000cb95e5fb8106905f1f26f99d62cb81a56 (13684275), 0x580311cf495ed967d708543394104207a3789b59774a68f20ef95d05b2a5baef (13684868) and 0x1bdf239a649510d97b795d40c44433a7abc6101ff50e0e1980a456c6ae17011e (13685102), between 12:32 and 18:37 UTC on 25 November 2021.",
+          "observed_at": "2026-11-29T15:56:55Z",
+          "uri": "https://etherscan.io/tx/0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2"
         },
         {
           "evidence_class": "B",

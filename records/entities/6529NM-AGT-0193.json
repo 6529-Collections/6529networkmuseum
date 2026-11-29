@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1412993fe31f08f0987567d5fa5d9b388327ecde9ee9ceab62665771f48ba41f"
+      "digest": "0x76753bff7a9fd01cb27f4b56c18f9963b7c740c03a00dbfdddf69687c07d6d79"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -45,6 +45,13 @@
         "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"
       },
       {
+        "evidence_class": "A",
+        "label": "Ethereum record: Lost Diaries holds four works",
+        "notes": "totalSupply() returns 4; tokenURI(4) reverts with \"CollectionContract: URI query for nonexistent token\"; tokens 1, 2, 3 and 5 hold Operating room, Air attack in the Caucasus, Widows and Children of the poisoned pond.",
+        "observed_at": "2026-11-29T15:56:55Z",
+        "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"
+      },
+      {
         "evidence_class": "B",
         "label": "Foundation, Children of the poisoned pond",
         "notes": "Attribution fact 1: Foundation names the creator AhmetSel, publicKey 0xFef9a7F3f72eCb79bEBeD4d017Ce4287F5D9e02a, the Lost Diaries owner; the profile links to www.ahmetsel.com. Mint transaction 0x06d92929fb2c121db2ddb2d022106290a7e3e03fbefed61a33ff037b0a6d27f5.",
@@ -61,14 +68,14 @@
       {
         "evidence_class": "D",
         "label": "Wikidata, Ahmet Sel (Q94371644)",
-        "notes": "Born 1956, citizen of Turkey; both facts match the artist's website.",
+        "notes": "Born 1956, citizen of Turkey; the artist's website (https://ahmetsel.com/about/) gives \"born in Turkey in 1956\", the birth the study states.",
         "observed_at": "2026-11-29T14:28:18Z",
         "uri": "https://www.wikidata.org/wiki/Q94371644"
       }
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:8919c19eab22154a90b582460d5e4dffbebba45cf2c6df0a4ac6208853de6341",
+    "payload_sha256": "sha256:0920dba9cf0c280b11e8f4f08177193efa9c3da163d72c296df48155adc5ff12",
     "preferred_label": "Ahmet Sel",
     "profile": {
       "agent_kind": "PERSON",
@@ -90,6 +97,13 @@
             "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"
           },
           {
+            "evidence_class": "A",
+            "label": "Ethereum record: Lost Diaries holds four works",
+            "notes": "totalSupply() returns 4; tokenURI(4) reverts with \"CollectionContract: URI query for nonexistent token\"; tokens 1, 2, 3 and 5 hold Operating room, Air attack in the Caucasus, Widows and Children of the poisoned pond.",
+            "observed_at": "2026-11-29T15:56:55Z",
+            "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"
+          },
+          {
             "evidence_class": "B",
             "label": "Foundation, Children of the poisoned pond",
             "notes": "Attribution fact 1: Foundation names the creator AhmetSel, publicKey 0xFef9a7F3f72eCb79bEBeD4d017Ce4287F5D9e02a, the Lost Diaries owner; the profile links to www.ahmetsel.com. Mint transaction 0x06d92929fb2c121db2ddb2d022106290a7e3e03fbefed61a33ff037b0a6d27f5.",
@@ -106,7 +120,7 @@
           {
             "evidence_class": "D",
             "label": "Wikidata, Ahmet Sel (Q94371644)",
-            "notes": "Born 1956, citizen of Turkey; both facts match the artist's website.",
+            "notes": "Born 1956, citizen of Turkey; the artist's website (https://ahmetsel.com/about/) gives \"born in Turkey in 1956\", the birth the study states.",
             "observed_at": "2026-11-29T14:28:18Z",
             "uri": "https://www.wikidata.org/wiki/Q94371644"
           }
@@ -176,6 +190,13 @@
           "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"
         },
         {
+          "evidence_class": "A",
+          "label": "Ethereum record: Lost Diaries holds four works",
+          "notes": "totalSupply() returns 4; tokenURI(4) reverts with \"CollectionContract: URI query for nonexistent token\"; tokens 1, 2, 3 and 5 hold Operating room, Air attack in the Caucasus, Widows and Children of the poisoned pond.",
+          "observed_at": "2026-11-29T15:56:55Z",
+          "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"
+        },
+        {
           "evidence_class": "B",
           "label": "Foundation, Children of the poisoned pond",
           "notes": "Attribution fact 1: Foundation names the creator AhmetSel, publicKey 0xFef9a7F3f72eCb79bEBeD4d017Ce4287F5D9e02a, the Lost Diaries owner; the profile links to www.ahmetsel.com. Mint transaction 0x06d92929fb2c121db2ddb2d022106290a7e3e03fbefed61a33ff037b0a6d27f5.",
@@ -192,7 +213,7 @@
         {
           "evidence_class": "D",
           "label": "Wikidata, Ahmet Sel (Q94371644)",
-          "notes": "Born 1956, citizen of Turkey; both facts match the artist's website.",
+          "notes": "Born 1956, citizen of Turkey; the artist's website (https://ahmetsel.com/about/) gives \"born in Turkey in 1956\", the birth the study states.",
           "observed_at": "2026-11-29T14:28:18Z",
           "uri": "https://www.wikidata.org/wiki/Q94371644"
         }

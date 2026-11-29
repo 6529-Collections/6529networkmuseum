@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9954dd611877ad1b8d2c3990bdc3cc51e34248a07515ce181e30e30bafcf903d"
+      "digest": "0x006878ab86f7d671bdc95f743be7d6942e7942540273beff7053b80a37248d32"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:743399a7fe782326adda18e9212f0fb8ec4df8c471d32b66ad88ec5ead1ecada",
+    "payload_sha256": "sha256:791fd071b4c776c559f67c276d65c06bc4d5c89626799df4b9c752043c4d2d36",
     "preferred_label": "Eman Ali",
     "profile": {
       "authority": {
@@ -73,6 +73,13 @@
             "notes": "Read at finalized block 26521443: owner() returns 0x3ae33a926a69aeb1ca977cec976b9e53fa84fc25. The contract and token metadata carry no artist name.",
             "observed_at": "2026-11-29T14:29:12Z",
             "uri": "https://etherscan.io/address/0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Ethereum record: the first work of A Portrait Study of Hair was minted on 18 February 2022",
+            "notes": "Token 1, Anna's curls, minted in transaction 0x87abd6c552d2788841637ee51eaeeaa96253566678525a2fe7782dc91b61ab56, block 14230138, 12:37:32 UTC on 18 February 2022.",
+            "observed_at": "2026-11-29T15:56:55Z",
+            "uri": "https://etherscan.io/tx/0x87abd6c552d2788841637ee51eaeeaa96253566678525a2fe7782dc91b61ab56"
           },
           {
             "evidence_class": "B",

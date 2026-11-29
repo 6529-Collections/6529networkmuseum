@@ -1,10 +1,10 @@
 # Ahmet Sel: A Correspondent's Diaries
 
-*Turkish, born 1956. One work in the Collection.*
+*Turkish, born 1956. 1 work in the Collection.*
 
 Ahmet Sel spent the 1990s photographing Russia for Sipa Press, and his own work turns that reportage toward the people it met. His farewell portraits of Muscovites, made as he left the city in 2000, and the first-person captions of *Lost Diaries*, which return to Karabash, St Petersburg, Dagestan and Chechnya, both treat the photograph as a meeting remembered. The photograph in the Collection, children at a poisoned pond in the Urals, comes from *Lost Diaries*.
 
-Sel, a Turkish documentary and portrait photographer, was born in Turkey in 1956. He lived in Paris from 1981 to 1990 and worked there for the French television channel La Cinq, then spent 1990 to 2000 in Moscow as correspondent and bureau chief for Sipa Press. That decade spans the end of the Soviet Union and the first years of the Russian Federation.
+Sel, a documentary and portrait photographer born in Turkey, lived in Paris from 1981 to 1990 and worked there for the French television channel La Cinq, then spent 1990 to 2000 in Moscow as correspondent and bureau chief for Sipa Press. That decade spans the end of the Soviet Union and the first years of the Russian Federation.
 
 ## Career
 
@@ -14,7 +14,7 @@ His books turn reportage toward portraiture. For *Gens de Moscou* (Catleya Editi
 
 *Kaboul, portraits posés* and *Galop* followed from Éditions Horizon Illimité in 2003, and *Davutpaşa Orta 3* (Aras Yayıncılık, Istanbul) and *KOÇ* (Democratic Books, Paris) in 2012. The first of them names the method of *Gens de Moscou*: posed portraits, this time in Kabul. His portraits won the Fujifilm Press Photo Award France in 2003 and first prize at the Sarajevo Photography Festival in 2022.
 
-## Series and books
+## Series
 
 The Moscow years produced the largest body of work: news assignments in Russia and the Caucasus for Sipa Press, and the farewell portraits that became *Gens de Moscou*. One of its sitters is a veteran of Chechnya, a war Sel also photographed.
 
