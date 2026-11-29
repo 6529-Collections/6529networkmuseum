@@ -669,6 +669,14 @@ The certificates and object records are unchanged. The rule is in the
 [accession standard](accession-standard.md#title-instruments-signed-after-accession).
 The three amendments await independent review. The records for lots `.005`
 and `.007` are to cite the same package rather than keep a second copy.
+## 2026-11-29 — Catalogue model
+
+[`docs/catalogue-model.md`](catalogue-model.md) sets the ten kinds of public thing (Decision, Policy,
+Collection, Acquisition, Series, Exhibition, Work, Artist, Essay, Tool), one home for each text, the decision,
+acquisition and work state tracks with their evidence, the mapping to 6529 Provenance families for release 3,
+and the website's navigation, page addresses, structured data and language gate. Order: bring the record
+current, publish release 3 from the mapping, rebuild the site on the ten kinds within the 6529.io release
+windows, then enforce the state model in the validator.
 
 ## 2026-11-29 - The Assembly Collection accession
 
