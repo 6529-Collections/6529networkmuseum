@@ -198,7 +198,14 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-002", "entity_id": "6529NM-AGT-0019"},
       {"source_key": "6529NM-PG-2026-001.OBJ-003", "entity_id": "6529NM-AGT-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-AGT-0021"},
-      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"}
+      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"},
+      {"source_key": "6529NM.2026.007:artist:yatreda", "entity_id": "6529NM-AGT-0160"},
+      {"source_key": "6529NM.2026.007:artist:diana-sinclair", "entity_id": "6529NM-AGT-0161"},
+      {"source_key": "6529NM.2026.007:artist:misha-de-ridder", "entity_id": "6529NM-AGT-0162"},
+      {"source_key": "6529NM.2026.007:artist:devendra-banhart", "entity_id": "6529NM-AGT-0163"},
+      {"source_key": "6529NM.2026.007:artist:reuben-wu", "entity_id": "6529NM-AGT-0164"},
+      {"source_key": "6529NM.2026.007:artist:akosua-viktoria-adu-sanyah", "entity_id": "6529NM-AGT-0165"},
+      {"source_key": "6529NM.2026.007:artist:ella-barnes", "entity_id": "6529NM-AGT-0166"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -223,7 +230,14 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-ART-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-ART-0021"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001.Vera-Molnár", "entity_id": "6529NM-ART-0022"},
-      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"}
+      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"},
+      {"source_key": "6529NM.2026.007:artist:yatreda", "entity_id": "6529NM-ART-0160"},
+      {"source_key": "6529NM.2026.007:artist:diana-sinclair", "entity_id": "6529NM-ART-0161"},
+      {"source_key": "6529NM.2026.007:artist:misha-de-ridder", "entity_id": "6529NM-ART-0162"},
+      {"source_key": "6529NM.2026.007:artist:devendra-banhart", "entity_id": "6529NM-ART-0163"},
+      {"source_key": "6529NM.2026.007:artist:reuben-wu", "entity_id": "6529NM-ART-0164"},
+      {"source_key": "6529NM.2026.007:artist:akosua-viktoria-adu-sanyah", "entity_id": "6529NM-ART-0165"},
+      {"source_key": "6529NM.2026.007:artist:ella-barnes", "entity_id": "6529NM-ART-0166"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -449,6 +463,13 @@
     {"entity_id": "6529NM-RP-0003", "entity_type": "RESEARCH_PUBLICATION", "preferred_label": "Conflict at Its Edges", "public_slug": "conflict-at-its-edges", "canonical_route": "/museum/network/research/conflict-at-its-edges"},
     {"entity_id": "6529NM-ART-0022", "entity_type": "ARTIST", "preferred_label": "Vera Molnár", "public_slug": "vera-molnar", "canonical_route": "/museum/network/artists/vera-molnar"},
     {"entity_id": "6529NM-ART-0023", "entity_type": "ARTIST", "preferred_label": "Martin Grasser", "public_slug": "martin-grasser", "canonical_route": "/museum/network/artists/martin-grasser"},
-    {"entity_id": "6529NM-PRJ-0007", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Themes and Variations", "public_slug": "themes-and-variations", "canonical_route": "/museum/network/projects/themes-and-variations"}
+    {"entity_id": "6529NM-PRJ-0007", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Themes and Variations", "public_slug": "themes-and-variations", "canonical_route": "/museum/network/projects/themes-and-variations"},
+    {"entity_id": "6529NM-ART-0160", "entity_type": "ARTIST", "preferred_label": "Yatreda", "public_slug": "yatreda", "canonical_route": "/museum/network/artists/yatreda"},
+    {"entity_id": "6529NM-ART-0161", "entity_type": "ARTIST", "preferred_label": "Diana Sinclair", "public_slug": "diana-sinclair", "canonical_route": "/museum/network/artists/diana-sinclair"},
+    {"entity_id": "6529NM-ART-0162", "entity_type": "ARTIST", "preferred_label": "Misha de Ridder", "public_slug": "misha-de-ridder", "canonical_route": "/museum/network/artists/misha-de-ridder"},
+    {"entity_id": "6529NM-ART-0163", "entity_type": "ARTIST", "preferred_label": "Devendra Banhart", "public_slug": "devendra-banhart", "canonical_route": "/museum/network/artists/devendra-banhart"},
+    {"entity_id": "6529NM-ART-0164", "entity_type": "ARTIST", "preferred_label": "Reuben Wu", "public_slug": "reuben-wu", "canonical_route": "/museum/network/artists/reuben-wu"},
+    {"entity_id": "6529NM-ART-0165", "entity_type": "ARTIST", "preferred_label": "Akosua Viktoria Adu-Sanyah", "public_slug": "akosua-viktoria-adu-sanyah", "canonical_route": "/museum/network/artists/akosua-viktoria-adu-sanyah"},
+    {"entity_id": "6529NM-ART-0166", "entity_type": "ARTIST", "preferred_label": "Ella Barnes", "public_slug": "ella-barnes", "canonical_route": "/museum/network/artists/ella-barnes"}
   ]
 }

@@ -1,0 +1,174 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x726184b95d17a1adfc38519017e0dffd172934273c614ad73b3b3f1880b1ed8a"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xcbcc9f498569dc9f498598232a6c893c128e3db8e22e3ae951be086b91975aee",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0164.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/reuben-wu",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b07-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
+    "entity_id": "6529NM-ART-0164",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Reuben Wu artist-practice study",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/reuben-wu-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:15:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:6da999a7c6ae6f901aec28571af463469f995d8f8a2c6551bacc035b530be83f",
+    "preferred_label": "Reuben Wu",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0164"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Reuben Wu artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/reuben-wu-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Reuben Wu, About",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.reubenwu.com/about"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura, Aeroglyph Variations",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://obscura.io/curated/reuben-wu"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q11301458, photographer, member of Ladytron",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q11301458"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Reuben Wu, About",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.reubenwu.com/about"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Aeroglyph Variations #49 metadata, Artist attribute",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200049"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Reuben Wu",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Museum Wave decision 1623969",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+            }
+          ],
+          "source_kind": "wave",
+          "value": "Reuben Wu",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "landscape photography",
+          "drone-carried light",
+          "long exposure",
+          "serial photography"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Reuben Wu artist-practice study",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/reuben-wu-artist-practice.md"
+          }
+        ],
+        "summary": "Reuben Wu lights remote landscapes with lamps carried by drones and records the lit land and the light's path in long exposures. His Aeroglyph Variations repeat one composition across the hours of a day and the glyphs drawn above it."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "reuben-wu",
+    "record_id": "6529NM-ART-0164",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0164",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0164",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Reuben Wu artist-practice study",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/reuben-wu-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0164",
+    "visibility": "public"
+  }
+}
