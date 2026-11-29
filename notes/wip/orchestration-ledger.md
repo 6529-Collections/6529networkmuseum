@@ -4130,6 +4130,49 @@ entity replay (370 records), publication inventory and bundle checks, Vera
 media validation, release-manifest validation, and the complete Museum/Casey
 validator all pass on the correction branch.
 
+### 2026-10-18 - Museum gifts, acquisition programs, and funding assets policy adopted
+
+A keyless public drops-API readback at `2026-10-18T08:28:48.748Z` reported
+proposal serial `1282091`, drop `6387c484-c602-4a2f-8d8b-456395cf077f`, as
+`WINNER` with `winning_context.decision_time` `2026-08-10T09:55:07.644Z`,
+`rating` `109,017,036`, and 21 raters. SHA-256 over the UTF-8 bytes of the API
+part content is
+`ce4962072ddd0cbfacb7a071be51ae779c4cae40410851e6386e49ca405becb2`, the digest
+in the 8 August publication receipt. Withdrawn serials `1281404` and `1282040`
+returned HTTP 404.
+
+Branch `museum-funding-assets-policy` records the policy as `6529NM-POL-004`,
+the review-pending decision `6529NM-GOV-1282091`, the evidence package, and
+the acquisition script `scripts/acquire_wave_governance_evidence.py`. The owner
+asked for this record to land as its own pull request before the MAX PAIN
+accession. Status, checks, and release state are in
+`notes/wip/2026-10-18-museum-gifts-funding-policy-adoption.md`.
+
+### 2026-10-18 - Funding assets policy A/B/C release on branch
+
+Independent review approved candidate A
+`9dd1c3e9ae7c0d8c77071b0b109a2cdc9bb7095f` (manifest SHA-256
+`sha256:74eea95ef31da7f314f1d1d9935b2e4d0775010dde8ceab0205c27918dcdd866`,
+Keccak `0x64a95512f8901579e36a6d443e534e6335dcf04cb75c2916115a003c7b30cc02`)
+at `2026-10-18T09:39:49Z`. Reviewed B is
+`17bb167cc948666e527feb2ffb7287de980cbb42`. Catalog C
+`7f3a0af033b9fa1f82800e44cf809c6999422523` activates
+`6529NM-PUBCAT-17bb167cc948666e527feb2ffb7287de980cbb42` after
+`6529NM-PUBCAT-92966f2836ebf2af06edfe0fe2cff25041307c92`. Catalog check,
+transition check from `3926d78f`, and the full validation set pass. A later
+commit applies the review binding to `6529NM-GOV-1282091`. Nothing has been
+pushed or deployed.
+
+### 2026-11-29 - Museum Wave decisions after the 1 August register
+
+A keyless public drops-API readback completed at `2026-11-29T12:52:58.143Z`
+reported serials `1282949` (decision time `2026-08-11T09:03:09.156Z`),
+`1310268` (`2026-08-21T21:42:09.935Z`), and `1069256`
+(`2026-08-10T03:30:07.380Z`) as `WINNER`. Records `6529NM-POL-005`,
+`6529NM-GOV-1282949`, and `6529NM-GOV-1310268` are constructed and await
+independent review. The register revision for serial `1069256` and the two
+collection preapprovals is unresolved. Nothing has been deployed.
+
 ### 2026-11-29 - Acquisition and program decisions, lot numbers, identifier blocks
 
 Keyless public drops-API readbacks completed at `2026-11-29T13:21:05.807Z`
@@ -4189,3 +4232,65 @@ Open: the public entity layer still presents the five Magnum works through
 their historical Wave images, and the Vera Molnár still lacks zoom and
 full-screen. Both need regenerated entity records through the reviewed
 publication flow (candidate, independent review, catalog activation).
+
+### 2026-11-29 - donor Deed of Gift recorded for lots .001-.003
+
+punk6529 signed a Deed of Gift on 29 November 2026 from
+`0x6daa633c23615a29471deafae351727867e7dad1`, the address that sent every work
+in lots `.001`, `.002`, `.003`, `.005` and `.007`. The deed is
+`6529NM-DEED-2026-11-29-01` in
+`evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/`: the 1,266 signed
+bytes (SHA-256 `0f65a591…c435038`) and the EIP-191 signature. The files are
+byte-identical to the copy on PR #71, which chose the folder. Three checks made
+that day matched: Foundry `cast wallet verify`, recovery with
+`scripts/eip191.py`, and the Etherscan page `verifySig/343925`.
+
+`records/accessions/6529NM.2026.00{1,2,3}/title-binding-amendment-2026-11-29.json`
+add the deed to the executed title bindings. Each supersedes its certificate's
+title-basis wording and keeps the certificate, the object records, the binding
+times and the transfers as they were. `scripts/validate.py` recovers the signer from the retained bytes and
+fails if a quoted historical statement changes. The amendments are
+`review_pending`.
+
+Open: independent review of the three amendments. PR #71 (`.005`) cites this
+folder. PR #84 (`.007`) keeps a second copy in `evidence/deed-of-gift-2026-11-29/`
+under `6529NM.2026.007.TITLE-01`; it should cite this folder instead.
+
+### 2026-11-29 - Visitor text for the 1282949 and 1310268 decisions
+
+The language review of #77 graded its visitor-facing text 3 of 10. The
+follow-up rewrites the `6529NM-POL-005` header as a standfirst and a Record
+section, gives `6529NM-GOV-1282949` and `6529NM-GOV-1310268` titles, and
+rewrites their authority effects and evidence labels. The governance decision
+schema gains an optional `title`. The adopted policy text and both proposal
+texts are unchanged. Detail is in
+`notes/wip/2026-11-29-museum-governance-decisions.md`.
+## 2026-11-29 — Catalogue model standard
+
+Added `docs/catalogue-model.md` on punk6529's direction. It replaces the primary navigation and route table
+of `docs/public-information-architecture.md` when the site adopts it, and maps the ontology's source entity
+types onto ten public kinds. No record, route or frontend changed. Open: the Getty AAT terms that classify
+acquisition and series sets in release 3; merging the separate ART and AGT records for one person.
+
+
+### 2026-11-29 - public collections holding the Museum's artists
+
+The ARTIST records for Casey Reas, Vera Molnár, David Seymour (Chim), Larry
+Towell and Micha Bar-Am now list the museums and public collections that hold
+their work: 47 holdings, each a class-D practice evidence reference to the
+institution's own collection page or acquisition announcement
+(`scripts/artist_public_collections.py`). Their practice summaries are
+rewritten from the artist studies and the cited pages after the PR #85 language
+review. The five amended records carry their
+own constructor and are review-pending; every other record keeps its
+existing review binding, and `--check-existing-review-state` replays the two
+scopes separately.
+
+No sourced holding was found for Martin Grasser, Moisés Saman, Lorenzo Meloni
+or the fifteen Keys and Gates artists, and their records are unchanged.
+Sebastião Salgado (29 holdings) and Snowfro (3) have no ARTIST record on main
+yet; their holdings belong in those records when the Salgado and Chromie
+Squiggle accessions land. XCOPY has none.
+
+Open: the five records need independent review and a catalog activation before
+the site shows the holdings.

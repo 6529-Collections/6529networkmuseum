@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x654d7c2253372e2cbded96fc03ca535217c911ec0b9e54488e332bdd11f50d40"
+      "digest": "0x07d7826318f40096031621be39d4e377104dd6f925bda9ec11d30f73ff61b9a1"
     },
-    "effectiveAt": 1785652200,
+    "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,14 +21,14 @@
   "payload": {
     "canonical_route": "/museum/network/artists/casey-reas",
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-task:artist-public-collections-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-02T06:30:00Z",
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
     "entity_id": "6529NM-ART-0001",
-    "entity_status": "published",
+    "entity_status": "review_pending",
     "entity_type": "ARTIST",
     "evidence_refs": [
       {
@@ -38,9 +38,9 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.001/public/casey-reas-artist-practice.md"
       }
     ],
-    "observed_at": "2026-08-02T06:30:00Z",
+    "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:431533704a208398af730270c7d121474acf3327e6c3323aec2ac56106696093",
+    "payload_sha256": "sha256:24c7bcf5f012b835cccd7ec99b06ae22ca57b4f5c75c7ca24c67b248e1571d75",
     "preferred_label": "Casey Reas",
     "profile": {
       "authority": {
@@ -84,35 +84,73 @@
             "label": "Casey artist practice record",
             "observed_at": "2026-08-02T06:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.001/public/casey-reas-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Buffalo AKG Art Museum: METASOTO",
+            "notes": "Public collection holding; 2022:92",
+            "observed_at": "2026-11-29T13:54:53Z",
+            "uri": "https://buffaloakg.org/artworks/202292-metasoto"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Centre Pompidou, Musée national d'art moderne, Paris: Process 8",
+            "notes": "Public collection holding; AM 2013-1-23",
+            "observed_at": "2026-11-29T13:54:53Z",
+            "uri": "https://www.centrepompidou.fr/en/ressources/oeuvre/cgbq9d"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Landmarks, The University of Texas at Austin: A Mathematical Theory of Communication",
+            "notes": "Public collection holding; Landmarks commission, 2014",
+            "observed_at": "2026-11-29T14:03:08Z",
+            "uri": "https://landmarks.utexas.edu/artist/casey-reas"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Los Angeles County Museum of Art: The John Ferraro Building, Los Angeles Department of Water and Power",
+            "notes": "Public collection holding; M.2014.39.1",
+            "observed_at": "2026-11-29T13:54:53Z",
+            "uri": "https://collections.lacma.org/object/189846"
+          },
+          {
+            "evidence_class": "D",
+            "label": "San Francisco Museum of Modern Art: RGB-052-010-120-557-610 and RGB-156-010-120-432-577",
+            "notes": "Public collection holding; collection artist page; 2017.328, 2017.329",
+            "observed_at": "2026-11-29T13:54:53Z",
+            "uri": "https://www.sfmoma.org/artist/Casey_Reas/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Victoria and Albert Museum, London: Process 18 (Software 3)",
+            "notes": "Public collection holding; E.297:1-2011",
+            "observed_at": "2026-11-29T14:03:08Z",
+            "uri": "https://collections.vam.ac.uk/item/O1225404/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Whitney Museum of American Art, New York: UltraConcentrated",
+            "notes": "Public collection holding; 2017.239",
+            "observed_at": "2026-11-29T13:54:53Z",
+            "uri": "https://whitney.org/collection/works/58054"
           }
         ],
-        "summary": "A practice spanning software, generative systems, image, publication, and the cultural conditions of computation."
+        "summary": "Casey Reas writes software that generates images. With Ben Fry he began Processing, a programming environment for the visual arts, in 2001. In his Process series, developed from 2004, a short English text describes forms and their behaviors and software draws the result, as in Process 8 of 2005 and Process 18 (Software 3) of 2010."
       },
       "profile_type": "ARTIST"
     },
     "public_slug": "casey-reas",
     "record_id": "6529NM-ART-0001",
-    "record_status": "reviewed",
+    "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-AGT-0001",
       "6529NM.2026.001.01",
       "6529NM.2026.001.07"
     ],
-    "review_status": "reviewed",
-    "reviewer": {
-      "id": "codex-reviewer:museum-publication-2026-08-23-independent",
-      "outcome": "approved",
-      "reviewed_at": "2026-08-23T15:10:17.867Z",
-      "reviewed_commit": "3eab50914a90c079fe0383624e760fc0a954e709",
-      "reviewed_manifest_keccak": "0xd3b728ca1bdbbf99602d626df93b6903bbacf624f2ef71e064412654e71cf313",
-      "reviewed_manifest_sha256": "sha256:f672c3503baa823cf4af5eac3bf0513b6b25de6e2674902273cb778f4e771080",
-      "reviewer_ids": [
-        "codex-reviewer:museum-publication-2026-08-23-independent"
-      ],
-      "role": "reviewer"
-    },
+    "review_status": "pending_independent_review",
+    "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AGT-0001",
@@ -128,8 +166,8 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.001/public/casey-reas-artist-practice.md"
         }
       ],
-      "observed_at": "2026-08-02T06:30:00Z",
-      "status_label": "published"
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0001",
     "visibility": "public"

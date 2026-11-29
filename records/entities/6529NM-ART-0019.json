@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9984b1d9c580f430cd9eb63c28f64537e121c7e469b75e66311fdebeaff35ad4"
+      "digest": "0xdd41a81e04857bcbf911e0169a309b863302c7164130ecc5a7785324aba0c21f"
     },
-    "effectiveAt": 1786233600,
+    "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,14 +21,14 @@
   "payload": {
     "canonical_route": "/museum/network/artists/micha-bar-am",
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-task:artist-public-collections-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-09T00:00:00Z",
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
     "entity_id": "6529NM-ART-0019",
-    "entity_status": "published",
+    "entity_status": "review_pending",
     "entity_type": "ARTIST",
     "evidence_refs": [
       {
@@ -44,9 +44,9 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/micha-bar-am.md"
       }
     ],
-    "observed_at": "2026-08-09T00:00:00Z",
+    "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7d85868aab969e670a93daf488696c538895a843d94bca02e9e120bbec5b1096",
+    "payload_sha256": "sha256:6edddef361e6905998e42ca81dd94f3566e43287ec1f881cae1e4741ccc18b3e",
     "preferred_label": "Micha Bar-Am",
     "profile": {
       "authority": {
@@ -109,35 +109,51 @@
             "label": "Museum artist research profile",
             "observed_at": "2026-08-09T00:00:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/micha-bar-am.md"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Micha Bar-Am work entry",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/works/03-micha-bar-am-97.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Cleveland Museum of Art: The Western Wall–Fisheye View, Jerusalem",
+            "notes": "Public collection holding; 2025.362",
+            "observed_at": "2026-11-29T14:03:00Z",
+            "uri": "https://www.clevelandart.org/art/2025.362"
+          },
+          {
+            "evidence_class": "D",
+            "label": "International Center of Photography, New York",
+            "notes": "Public collection holding; collection constituent page, 132 items on 29 November 2026",
+            "observed_at": "2026-11-29T14:03:00Z",
+            "uri": "https://www.icp.org/browse/archive/constituents/micha-bar-am"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Minneapolis Institute of Art: First Soldier at the Wall, Six Day War",
+            "notes": "Public collection holding; 98.265.6.1",
+            "observed_at": "2026-11-29T14:03:00Z",
+            "uri": "https://search.artsmia.org/id/11157"
           }
         ],
-        "summary": "Micha Bar-Am's photography is rooted in the contested civic and military history of Israel, combining close access with a wary attention to ambiguity. The selected 1989 Jerusalem photograph records motion, smoke, ritual space, and public confrontation without resolving them into a single account."
+        "summary": "Micha Bar-Am photographed Israel's wars and civic life at close range. His photograph First Soldier at the Wall was made in the Six Day War in 1967. The Museum's photograph, Demonstration, Western Wall, Jerusalem, made in 1989, shows a figure moving through smoke as a canister hangs in the air."
       },
       "profile_type": "ARTIST"
     },
     "public_slug": "micha-bar-am",
     "record_id": "6529NM-ART-0019",
-    "record_status": "reviewed",
+    "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-AGT-0020",
       "6529NM-PG-2026-001",
       "6529NM-PG-2026-001.OBJ-003"
     ],
-    "review_status": "reviewed",
-    "reviewer": {
-      "id": "codex-reviewer:museum-publication-2026-08-23-independent",
-      "outcome": "approved",
-      "reviewed_at": "2026-08-23T15:10:17.867Z",
-      "reviewed_commit": "3eab50914a90c079fe0383624e760fc0a954e709",
-      "reviewed_manifest_keccak": "0xd3b728ca1bdbbf99602d626df93b6903bbacf624f2ef71e064412654e71cf313",
-      "reviewed_manifest_sha256": "sha256:f672c3503baa823cf4af5eac3bf0513b6b25de6e2674902273cb778f4e771080",
-      "reviewer_ids": [
-        "codex-reviewer:museum-publication-2026-08-23-independent"
-      ],
-      "role": "reviewer"
-    },
+    "review_status": "pending_independent_review",
+    "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AGT-0020",
@@ -159,8 +175,8 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/micha-bar-am.md"
         }
       ],
-      "observed_at": "2026-08-09T00:00:00Z",
-      "status_label": "published"
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0019",
     "visibility": "public"

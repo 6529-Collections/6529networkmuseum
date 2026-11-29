@@ -16,6 +16,7 @@ from typing import Any
 
 from Crypto.Hash import keccak
 
+import artist_public_collections
 from canonical import canonicalize
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -823,6 +824,7 @@ def build_records(
     reviewed_commit: str | None = None,
     reviewed_manifest_sha256: str | None = None,
     reviewed_manifest_keccak: str | None = None,
+    public_collections_review_arguments: dict[str, Any] | None = None,
 ) -> dict[str, dict[str, Any]]:
     vocab = load_json(VOCAB_PATH)
     identity_inventory = load_json(IDENTITY_INVENTORY_PATH)
@@ -2011,6 +2013,9 @@ def build_records(
         ]
     )
     records[ca3_relative] = finish(ca3_record["payload"], ca3_relative)
+    # Sourced public-collection holdings amend existing ARTIST records in their
+    # own review scope, leaving every earlier review binding unchanged.
+    artist_public_collections.add_records(sys.modules[__name__], records, public_collections_review_arguments)
 
     if used_relation_keys != set(relation_indexes):
         raise ValueError(f"relation identity inventory mismatch: missing={sorted(set(relation_indexes) - used_relation_keys)}, unused={sorted(used_relation_keys - set(relation_indexes))}")
@@ -2198,7 +2203,14 @@ def main(argv: list[str] | None = None) -> int:
     if args.check_existing_review_state:
         pending_records = build_records(False, None)
         try:
-            generation_arguments = infer_existing_review_arguments(pending_records)
+            amended_scope = {
+                relative: record
+                for relative, record in pending_records.items()
+                if record["payload"]["constructor"]["id"] == artist_public_collections.ACTOR
+            }
+            earlier_scope = {relative: record for relative, record in pending_records.items() if relative not in amended_scope}
+            generation_arguments = infer_existing_review_arguments(earlier_scope)
+            generation_arguments["public_collections_review_arguments"] = infer_existing_review_arguments(amended_scope)
         except ValueError as exc:
             print(f"Public entity migration review-state replay refused: {exc}")
             return 1
