@@ -1,0 +1,75 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x635016684c41d47eb62c3e99ea318358296aa676484d930fdcea609c22b4f2f3"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_RELATION",
+    "schemaId": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x4976d2f72d62c90987ba88006b77853ac52d910ffbb81e26ca8a09268af3dc94",
+    "uri": "https://6529networkmuseum.org/records/relations/6529NM-REL-2059.json"
+  },
+  "payload": {
+    "assertion_status": "asserted",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o3-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "effective_at": "2026-11-29T14:15:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Accession certificate 6529NM-ACC-2026-007",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Object record",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.068.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00.000Z",
+    "payload_sha256": "sha256:5c77b4a025c73de2ca80f9e7bd77749b40ee1a9bf1a3dbb1df3b4a6474173b54",
+    "qualifier": {
+      "collection_membership_status": "permanent_collection"
+    },
+    "record_id": "6529NM-REL-2059",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_RELATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-007",
+      "6529NM-C-0001",
+      "6529NM-W-0167",
+      "6529NM.2026.007",
+      "6529NM.2026.007.068"
+    ],
+    "relation_id": "6529NM-REL-2059",
+    "relation_type": "COLLECTION_CONTAINS_WORK",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xaa76f1b93e01ae7a1cff2717b0c814df772fd26d3997a47847a1887cba6756de",
+    "source_entity_id": "6529NM-C-0001",
+    "source_record_ids": [
+      "6529NM-ACC-2026-007",
+      "6529NM.2026.007",
+      "6529NM.2026.007.068"
+    ],
+    "subject_id": "6529NM-REL-2059",
+    "target_entity_id": "6529NM-W-0167",
+    "visibility": "public"
+  }
+}

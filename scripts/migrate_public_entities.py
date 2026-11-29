@@ -17,6 +17,7 @@ from typing import Any
 from Crypto.Hash import keccak
 
 from canonical import canonicalize
+import assembly_objects_o3_public_entities
 
 ROOT = Path(__file__).resolve().parent.parent
 ENTITIES_DIR = ROOT / "records" / "entities"
@@ -1911,6 +1912,17 @@ def build_records(
         rights_id = casey_media_corrections[object_id]["rights_record_id"]
         add_relation(f"6529NM-REL-{relation_number:04d}", "ENTITY_HAS_MEDIA", work_id, casey_still_media_ids_by_object[object_id], {"media_context": "primary", "display_order": 1}, CASEY_MEDIA_AT, [object_id, rights_id, "6529NM.2026.001.VO-01", CASEY_MEDIA_AMENDMENT_ID], [source_evidence("Append-only Casey primary still relation", CASEY_MEDIA_AMENDMENT_ID, CASEY_MEDIA_AT)])
         relation_number += 1
+    assembly_objects_o3_public_entities.add_records(
+        sys.modules[__name__], records, relation_indexes, used_relation_keys, identity_inventory,
+        review_arguments={
+            "reviewed": reviewed,
+            "reviewer_id": reviewer_id,
+            "reviewed_at": reviewed_at,
+            "reviewed_commit": reviewed_commit,
+            "reviewed_manifest_sha256": reviewed_manifest_sha256,
+            "reviewed_manifest_keccak": reviewed_manifest_keccak,
+        },
+    )
     generated_entities = [record["payload"] for relative, record in records.items() if relative.startswith("records/entities/")]
     actual_entity_types = {payload["entity_type"] for payload in generated_entities}
     if actual_entity_types != set(IDENTITY_BINDING_ENTITY_TYPES):
