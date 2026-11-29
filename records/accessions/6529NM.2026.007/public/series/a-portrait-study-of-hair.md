@@ -24,11 +24,11 @@ Against the lit ground the figure reads as a silhouette, and the outline of the 
 
 ### Token records
 
-Token metadata, Luna, `eip155:1/erc721:0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd/4`.
-Token metadata, Anna's curls, Golden and Braid, `eip155:1/erc721:0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd/1`, `/2` and `/3`.
+- Token metadata, *Luna*: [Etherscan](https://etherscan.io/nft/0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd/4).
+- Token metadata, *Anna's curls, Golden and Braid*: [Etherscan](https://etherscan.io/nft/0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd/1), `/2` and `/3`.
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “A Portrait Study of Hair,” version 1, 29 November 2026.

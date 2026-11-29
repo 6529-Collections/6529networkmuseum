@@ -1,6 +1,6 @@
 # *Anxious Pleasures*
 
-Amy Elkins made *Anxious Pleasures* by photographing herself every day for the first year of the pandemic and printing each picture as a cyanotype, and the two works in the Museum come from the last winter of that year, when the self-portraits had moved from fear toward fatigue. Elkins, an artist based in California, made the first portrait on 30 March 2020 and the last on 10 April 2021, the day of her second vaccination: 377 days in all. *Anxious Pleasures* was the first collection Quantum Art released, on 2 November 2021, with all 377 portraits. The Museum holds *Anxious Pleasures - 2021_0113* (6529NM.2026.007.043) and *Anxious Pleasures - 2021_0221* (6529NM.2026.007.044), part of the Assembly Collection given by punk6529.
+Amy Elkins made *Anxious Pleasures* by photographing herself every day for the first year of the pandemic and printing each picture as a cyanotype, and the two works in the Museum come from the last winter of that year, when the self-portraits had moved from fear toward fatigue. Elkins, an artist based in California, made the first portrait on 30 March 2020 and the last on 10 April 2021, the day of her second vaccination: 377 days in all. *Anxious Pleasures* was the first series Quantum Art released, on 2 November 2021, with all 377 portraits. The Museum holds *Anxious Pleasures - 2021_0113* (6529NM.2026.007.043) and *Anxious Pleasures - 2021_0221* (6529NM.2026.007.044), part of the Assembly Collection given by punk6529.
 
 ## A portrait a day, printed by the sun
 
@@ -40,12 +40,12 @@ In both pictures she keeps part of her face from the camera she is operating her
 
 ### Token records
 
-Token metadata, Anxious Pleasures - 2021_0113, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/322`.
+- Token metadata, *Anxious Pleasures - 2021_0113*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/322).
 
-Token metadata, Anxious Pleasures - 2021_0221, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/115`.
+- Token metadata, *Anxious Pleasures - 2021_0221*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/115).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Anxious Pleasures,” version 1, 29 November 2026.

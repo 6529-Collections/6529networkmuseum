@@ -1,6 +1,6 @@
 # *Rizzo Collection*
 
-The *Rizzo Collection* lays out Alberto Rizzo's career as one numbered sequence, and *Rizzo Collection #5* (6529NM.2026.007.042) stands near its start, among fashion pictures he turned partly into drawings. Rizzo (1931–2004), an Italian photographer, came to New York in 1965 to work in fashion and later turned to personal series of street shadows and cut paper. His family and BeetsDAO selected one hundred of his works, and Quantum Art released them on 3 November 2021, as one of its first three collections. The Museum holds *Rizzo Collection #5*, a beauty picture for *Harper's Bazaar* that its caption calls *Eye Shadow*, part of the Assembly Collection given by punk6529.
+The *Rizzo Collection* lays out Alberto Rizzo's career as one numbered sequence, and *Rizzo Collection #5* (6529NM.2026.007.042) stands near its start, among fashion pictures he turned partly into drawings. Rizzo (1931–2004), an Italian photographer, came to New York in 1965 to work in fashion and later turned to personal series of street shadows and cut paper. His family and BeetsDAO selected one hundred of his works, and Quantum Art released them on 3 November 2021, as one of its first three releases. The Museum holds *Rizzo Collection #5*, a beauty picture for *Harper's Bazaar* that its caption calls *Eye Shadow*, part of the Assembly Collection given by punk6529.
 
 ## A career in one hundred pictures
 
@@ -30,12 +30,12 @@ The only photographed passage is the subject of the page, the eye shadow. A mott
 
 ### Token records
 
-Token metadata, Rizzo Collection #5, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/10072`.
+- Token metadata, *Rizzo Collection #5*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/10072).
 
-Token metadata, Rizzo Collection #7, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/10021`.
+- Token metadata, *Rizzo Collection #7*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/10021).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Rizzo Collection,” version 1, 29 November 2026.

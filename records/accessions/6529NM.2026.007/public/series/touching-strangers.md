@@ -30,10 +30,10 @@ All four look into the lens, and none of them smiles. The light is flat and grey
 
 ### Token records
 
-Token metadata, Touching Strangers - Jane, Teressa, Robert, and Thomas, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/70032`.
+- Token metadata, *Touching Strangers - Jane, Teressa, Robert, and Thomas*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/70032).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Touching Strangers,” version 1, 29 November 2026.

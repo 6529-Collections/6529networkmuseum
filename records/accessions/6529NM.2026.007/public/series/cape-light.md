@@ -34,12 +34,12 @@ Fellowship opened *Cape Light* as an online solo exhibition on 2 May 2022. Each 
 
 ### Token records
 
-Token metadata, Truro, Massachusetts, 1976, `eip155:1/erc721:0x4635b5a4da92a75a2b456f41ce67ec7b984b88ce/25`.
+- Token metadata, *Truro, Massachusetts, 1976*: [Etherscan](https://etherscan.io/nft/0x4635b5a4da92a75a2b456f41ce67ec7b984b88ce/25).
 
-Token metadata, Vivian, Provincetown, Massachusetts, 1976, `eip155:1/erc721:0x4635b5a4da92a75a2b456f41ce67ec7b984b88ce/26`.
+- Token metadata, *Vivian, Provincetown, Massachusetts, 1976*: [Etherscan](https://etherscan.io/nft/0x4635b5a4da92a75a2b456f41ce67ec7b984b88ce/26).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Cape Light,” version 1, 29 November 2026.

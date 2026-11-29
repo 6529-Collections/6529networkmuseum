@@ -34,14 +34,14 @@ The caption names him. Ahemed, like his father before him, worked as a navigator
 
 ### Token records
 
-Token metadata, Ethiopia - Ahemed at Dallol, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/40022`.
+- Token metadata, *Ethiopia - Ahemed at Dallol*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/40022).
 
-Token metadata, Ethiopia - Dallol Sulphur Springs, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/40032`.
+- Token metadata, *Ethiopia - Dallol Sulphur Springs*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/40032).
 
-Token metadata, Ethiopia - Ancient Floor of the Red Sea, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/40070`.
+- Token metadata, *Ethiopia - Ancient Floor of the Red Sea*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/40070).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Ethiopia,” version 1, 29 November 2026.

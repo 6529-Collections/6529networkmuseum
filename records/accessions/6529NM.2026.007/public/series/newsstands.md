@@ -30,10 +30,10 @@ The vendor is the still centre of the picture, and the goods around her fill eve
 
 ### Token records
 
-Token metadata, Newsstand 068, `eip155:1/erc721:0xb40d894215584dbf1577207762ef161e12db630d/67`.
+- Token metadata, *Newsstand 068*: [Etherscan](https://etherscan.io/nft/0xb40d894215584dbf1577207762ef161e12db630d/67).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “NEWSSTANDS,” version 1, 29 November 2026.

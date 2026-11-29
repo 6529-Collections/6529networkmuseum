@@ -8,9 +8,9 @@ In *#19* a bunch of black grapes lies on a folded newspaper on a red stool. The 
 
 Soth tells the series' origin in a short text that Magnum Photos publishes with the pictures. His daughter's birth mother gave the child a book of letters, pictures and poems, and in it she wrote: "I hope that the hardness of the world will not hurt your sensitivity." Soth took her words as a mission statement and began a book of his own about the city where his daughter was born.
 
-That aim sets the terms of the pictures. Soth photographed rooms, ruins, objects and people across the city, and the hardness the birth mother named enters the work directly. In *#19* the newspaper's account of a bombing lies under the fruit. Magnum dates the photographs to 2003. Steidl published the book in Göttingen in 2007, and Soth finished it on press that September.
+Soth photographed rooms, ruins, objects and people across the city, and he let the hardness the birth mother named into the frame: a demolished building, a policeman in uniform, the report of a bombing under a bunch of grapes. Magnum dates the photographs to 2003. Steidl published the book in Göttingen in 2007; Soth finished it on press that September.
 
-## Presented by Assembly
+## Assembly's release
 
 Assembly was a gallery and agency for photography and lens-based art, founded by Ashlyn Davis Burns and Shane Lavalette. It launched online in March 2021 and opened a gallery in Houston in May 2022. Its text for the series calls the project "one of his most personal to date" and describes it as "minted here as his genesis NFT collection." Each token carries one photograph, square and 2,000 pixels on a side, under its number in the series.
 
@@ -38,16 +38,16 @@ Assembly was a gallery and agency for photography and lens-based art, founded by
 
 [Etherscan, contract “Dog Days, Bogota by Alec Soth” (SOTH)](https://etherscan.io/address/0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c); [Etherscan, contract creation transaction, 9 February 2022](https://etherscan.io/tx/0xec043911c9b9e2f9974ea54b8a302ad7d4fbf459ba9f1f4df981e1f0da60f356).
 
-Token metadata, Dog Days, Bogotá #6, `eip155:1/erc721:0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/6`.
+- Token metadata, *Dog Days, Bogotá #6*: [Etherscan](https://etherscan.io/nft/0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/6).
 
-Token metadata, Dog Days, Bogotá #12, `eip155:1/erc721:0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/12`.
+- Token metadata, *Dog Days, Bogotá #12*: [Etherscan](https://etherscan.io/nft/0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/12).
 
-Token metadata, Dog Days, Bogotá #19, `eip155:1/erc721:0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/19`.
+- Token metadata, *Dog Days, Bogotá #19*: [Etherscan](https://etherscan.io/nft/0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/19).
 
-Token metadata, Dog Days, Bogotá #37, `eip155:1/erc721:0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/37`.
+- Token metadata, *Dog Days, Bogotá #37*: [Etherscan](https://etherscan.io/nft/0x9d49f1301d49fd9b8cf3432578f245c5fcf9c57c/37).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Dog Days, Bogotá,” version 1, 29 November 2026.

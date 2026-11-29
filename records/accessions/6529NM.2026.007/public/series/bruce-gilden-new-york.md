@@ -8,7 +8,7 @@ Gilden bought a camera in 1967 and taught himself, apart from some evening class
 
 ## Fifty pictures, numbered and dated
 
-Gilden's text for the release begins "I am from New York" and continues: "To me, the city breathes energy, stress and speed, and this is what my photographs express." He writes that the collection was shot over several decades and has appeared in many books and exhibitions around the world. The pictures are numbered from 1 to 50. The years run from 1978 to 2001: thirty-two date from the 1980s and sixteen from the 1990s.
+Gilden's text for the release begins "I am from New York" and continues: "To me, the city breathes energy, stress and speed, and this is what my photographs express." He writes that the series was shot over several decades and has appeared in many books and exhibitions around the world. The pictures are numbered from 1 to 50. The years run from 1978 to 2001: thirty-two date from the 1980s and sixteen from the 1990s.
 
 ## The photograph in the Museum
 
@@ -30,12 +30,12 @@ Flash and a slow shutter share the frame. The flash holds the man's face and shi
 
 ### Token records
 
-Token metadata, 27, 1986, `eip155:1/erc721:0xc5524c0f0c6670824db1221b4229d4317c28697f/24`; release transaction [0xa04e6ac8…](https://etherscan.io/tx/0xa04e6ac81e0f109b62d429a407c8199c3423d715075defec2977c0159b36473c), 6 January 2022.
+- Token metadata, *27, 1986*: [Etherscan](https://etherscan.io/nft/0xc5524c0f0c6670824db1221b4229d4317c28697f/24); [release transaction, 6 January 2022](https://etherscan.io/tx/0xa04e6ac81e0f109b62d429a407c8199c3423d715075defec2977c0159b36473c).
 
-Token metadata, *Bruce Gilden New York*, tokens 1–50 (*50, 1989* to *1, 1986*), `eip155:1/erc721:0xc5524c0f0c6670824db1221b4229d4317c28697f`.
+- Token metadata, **Bruce Gilden New York*, tokens 1–50 (*50, 1989* to *1, 1986*)*: [Etherscan](https://etherscan.io/token/0xc5524c0f0c6670824db1221b4229d4317c28697f).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Bruce Gilden New York,” version 1, 29 November 2026.

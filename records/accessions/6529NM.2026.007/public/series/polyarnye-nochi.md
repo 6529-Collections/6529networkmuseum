@@ -26,10 +26,10 @@ Sky, fog and snow share one blue-grey tone, and the horizon is gone. The truck a
 
 ### Token records
 
-Token metadata, Polyarnye Nochi #4, `eip155:1/erc721:0xfb4f066701aa2cfa2bbad5ba94d88278070e3e21/9`.
+- Token metadata, *Polyarnye Nochi #4*: [Etherscan](https://etherscan.io/nft/0xfb4f066701aa2cfa2bbad5ba94d88278070e3e21/9).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Polyarnye Nochi,” version 1, 29 November 2026.

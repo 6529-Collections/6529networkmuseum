@@ -12,7 +12,7 @@ The trouble in her pictures is small and exact. In the conversation with Reese W
 
 ## One title, sixty-one pictures
 
-The book *Homegrown*, published by Radius Books in 2014 with a foreword by the poet Billy Collins, gathers forty works made from 2009 to 2014. The collection on Quantum Art keeps the title and widens the span. It reaches back to 2008 for *The Power of Now* and *Night Windows*, and forward through *Weeds* (2017) to pictures of 2021, among them *Masks* and *Night Swim*. Both works in the Museum fall outside the years of the book.
+The book *Homegrown*, published by Radius Books in 2014 with a foreword by the poet Billy Collins, gathers forty works made from 2009 to 2014. The release on Quantum Art keeps the title and widens the span. It reaches back to 2008 for *The Power of Now* and *Night Windows*, and forward through *Weeds* (2017) to pictures of 2021, among them *Masks* and *Night Swim*. Both works in the Museum fall outside the years of the book.
 
 ## The works in the Museum
 
@@ -38,14 +38,14 @@ Side by side, the two pictures turn the household inside out. In *Night Windows*
 
 ### Token records
 
-Token metadata, Homegrown - Night Windows, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/60059`.
+- Token metadata, *Homegrown - Night Windows*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/60059).
 
-Token metadata, Homegrown - Weeds, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/60006`.
+- Token metadata, *Homegrown - Weeds*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/60006).
 
-Token metadata, Homegrown - The Power of Now, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/60002`.
+- Token metadata, *Homegrown - The Power of Now*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/60002).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Homegrown,” version 1, 29 November 2026.

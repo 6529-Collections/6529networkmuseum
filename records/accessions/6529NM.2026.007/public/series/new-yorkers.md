@@ -30,12 +30,12 @@ The wide view takes in the room to its corners. The map, the lamp and the white 
 
 ### Token records
 
-Token metadata, New Yorkers - Charlie Romanofski, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/30058`.
+- Token metadata, *New Yorkers - Charlie Romanofski*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/30058).
 
-Token metadata, New Yorkers - Laurie Anderson, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/30024`.
+- Token metadata, *New Yorkers - Laurie Anderson*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/30024).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “New Yorkers,” version 1, 29 November 2026.

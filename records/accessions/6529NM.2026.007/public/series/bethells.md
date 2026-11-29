@@ -28,10 +28,10 @@ The red hair is the strongest colour in a grey picture. Zank keeps the face in v
 
 ### Token records
 
-Token metadata, Bethells #56/101, `eip155:1/erc721:0xd7a0921faa9222af1ced7a567c4381a4df8abf9c/56`.
+- Token metadata, *Bethells #56/101*: [Etherscan](https://etherscan.io/nft/0xd7a0921faa9222af1ced7a567c4381a4df8abf9c/56).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Bethells,” version 1, 29 November 2026.

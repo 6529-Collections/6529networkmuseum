@@ -36,12 +36,12 @@ Davis Burns and Lavalette launched Assembly in March 2021 as a gallery, agency a
 
 ### Token records
 
-Token metadata, Portrait Studio #1, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521`.
+- Token metadata, *Portrait Studio #1*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521).
 
-Token metadata, Portrait Studio #28, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858889467274985473`.
+- Token metadata, *Portrait Studio #28*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858889467274985473).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Portrait Studio,” version 1, 29 November 2026.

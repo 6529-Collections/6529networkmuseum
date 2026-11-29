@@ -24,10 +24,10 @@ Zank's caption gives the title and year, *Growth Plan*, 2021, and one line: "I h
 
 ### Token records
 
-Token metadata, Urban Anomalies #68, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/90759427057310509927547570395708714779512351118091613108582219572742820200449`.
+- Token metadata, *Urban Anomalies #68*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/90759427057310509927547570395708714779512351118091613108582219572742820200449).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Urban Anomalies,” version 1, 29 November 2026.

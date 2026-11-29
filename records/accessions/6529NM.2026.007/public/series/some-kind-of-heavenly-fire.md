@@ -30,10 +30,10 @@ The focus is soft, and the condensation on the window blurs the face. The frame 
 
 ### Token records
 
-Token metadata, Heavenly Fire #11, `eip155:1/erc721:0xe99be7734fea33738a13347bb1448bf32569b45b/26`.
+- Token metadata, *Heavenly Fire #11*: [Etherscan](https://etherscan.io/nft/0xe99be7734fea33738a13347bb1448bf32569b45b/26).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Some Kind of Heavenly Fire,” version 1, 29 November 2026.

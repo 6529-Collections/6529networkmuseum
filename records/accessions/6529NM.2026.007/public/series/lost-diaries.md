@@ -26,12 +26,12 @@ Sel's caption names the place: Karabash, near the industrial centre of Chelyabin
 
 ### Token records
 
-Token metadata, Children of the poisoned pond, `eip155:1/erc721:0x2aad4a68336b4200483354ea91602cb9c14d9b98/5`; release transaction [0x06d92929…](https://etherscan.io/tx/0x06d92929fb2c121db2ddb2d022106290a7e3e03fbefed61a33ff037b0a6d27f5), 22 July 2022.
+- Token metadata, *Children of the poisoned pond*: [Etherscan](https://etherscan.io/nft/0x2aad4a68336b4200483354ea91602cb9c14d9b98/5); [release transaction, 22 July 2022](https://etherscan.io/tx/0x06d92929fb2c121db2ddb2d022106290a7e3e03fbefed61a33ff037b0a6d27f5).
 
-Token metadata, Operating room, `eip155:1/erc721:0x2aad4a68336b4200483354ea91602cb9c14d9b98/1`; Air attack in the Caucasus, `eip155:1/erc721:0x2aad4a68336b4200483354ea91602cb9c14d9b98/2`; Widows, `eip155:1/erc721:0x2aad4a68336b4200483354ea91602cb9c14d9b98/3`.
+- Token metadata, *Operating room*: [Etherscan](https://etherscan.io/nft/0x2aad4a68336b4200483354ea91602cb9c14d9b98/1); Air attack in the Caucasus, [Etherscan](https://etherscan.io/nft/0x2aad4a68336b4200483354ea91602cb9c14d9b98/2); Widows, [Etherscan](https://etherscan.io/nft/0x2aad4a68336b4200483354ea91602cb9c14d9b98/3).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Lost Diaries,” version 1, 29 November 2026.

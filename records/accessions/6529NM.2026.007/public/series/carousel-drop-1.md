@@ -30,14 +30,14 @@ Twenty-six people sent in the eighty slides of the first drop, and Oliver Dahl s
 
 ### Token records
 
-Token metadata, Carousel Curated #1, `eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/1`.
-Token metadata, Carousel Curated #16, `eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16`.
-Token metadata, Carousel Curated #23, `eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/23`.
-Token metadata, Carousel Curated #60, `eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/60`.
-Token metadata, Carousel Curated #2–#80, Carousel Curated Easter Egg #1 and the slides of the second season, `eip155:1/erc721:0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7`, tokens 2–138.
+- Token metadata, *Carousel Curated #1*: [Etherscan](https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/1).
+- Token metadata, *Carousel Curated #16*: [Etherscan](https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16).
+- Token metadata, *Carousel Curated #23*: [Etherscan](https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/23).
+- Token metadata, *Carousel Curated #60*: [Etherscan](https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/60).
+- Token metadata, *Carousel Curated #2–#80, Carousel Curated Easter Egg #1 and the slides of the second season*: [Etherscan](https://etherscan.io/token/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7), tokens 2–138.
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Carousel Drop #1,” version 1, 29 November 2026.

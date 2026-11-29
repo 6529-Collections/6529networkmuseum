@@ -30,10 +30,10 @@ An upright picture holds soft pink blossom and pale blue sky, blurred and mottle
 
 ### Token records
 
-Token metadata, Hanami Blocks #14 by Gregory Eddi Jones, `eip155:1/erc721:0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100039`.
+- Token metadata, *Hanami Blocks #14 by Gregory Eddi Jones*: [Etherscan](https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100039).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Hanami Blocks,” version 1, 29 November 2026.

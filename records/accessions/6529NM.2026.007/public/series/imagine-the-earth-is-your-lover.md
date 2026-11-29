@@ -26,10 +26,10 @@ De Ridder released the video as a single NFT on Foundation in May 2021 and pledg
 
 ### Token records
 
-Token metadata, water makes us wet, `eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877`.
+- Token metadata, *water makes us wet*: [Etherscan](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Imagine The Earth Is Your Lover,” version 1, 29 November 2026.

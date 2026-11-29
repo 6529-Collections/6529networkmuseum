@@ -30,10 +30,10 @@ Struck's caption is one sentence: "Driving through Pennsylvania, a tiny TV scree
 
 ### Token records
 
-Token metadata, Small Set, `eip155:1/erc721:0xa0adfbe931b3afedf92bb0e1a9de4e36a3947344/7`.
+- Token metadata, *Small Set*: [Etherscan](https://etherscan.io/nft/0xa0adfbe931b3afedf92bb0e1a9de4e36a3947344/7).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “TV Series,” version 1, 29 November 2026.

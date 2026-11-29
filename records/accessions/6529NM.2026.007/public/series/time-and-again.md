@@ -28,10 +28,10 @@ A stack of manila folders lies on its side on a grey table, so close to the lens
 
 ### Token records
 
-Token metadata, TIME & AGAIN #24 by Mickey Smith, `eip155:1/erc721:0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074`.
+- Token metadata, *TIME & AGAIN #24 by Mickey Smith*: [Etherscan](https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100074).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “TIME & AGAIN,” version 1, 29 November 2026.

@@ -8,7 +8,7 @@ An eighty-eight-year-old woman in a red wool coat stands on a wet farm track in 
 
 Obscura was founded in October 2021 by Alejandro Cartagena, Cooper Ray, Tony Herrera and Wim Van Cappellen. *WHO WE ARE* was its first grant, paid through PaisanoDAO. The sittings ran from London to Nairobi, Bangkok and Lagos, and a few were held over Zoom or FaceTime.
 
-Obscura called the first chapter, *WHO WE ARE 200*, "the first chapter, capped at 200 photos." The Museum holds four of its portraits: *WHO WE ARE #29* (6529NM.2026.007.067), *#95* (6529NM.2026.007.068), *#108* (6529NM.2026.007.069) and *#179* (6529NM.2026.007.070). The second chapter, *WHO WE ARE*, followed in late January 2022 as "a continuation of the WHO WE ARE 200" and a "perpetual collection" meant to follow the life of the web3 world, with 41 artists. Its numbering starts again at #1, so two works in the Museum share a title: *WHO WE ARE #29* is Till Janz by Josip Artuković in the first chapter and Myllena Dalla by Livia Elektra in the second. The Museum holds six from the second chapter: *#49*, *#41*, *#34*, *#29*, *#10* and *#7* (6529NM.2026.007.087–.092). With Setanta Books, Obscura has published the 200 portraits of the first chapter as an 800-page book with 200 different covers.
+Obscura capped the first chapter, *WHO WE ARE 200*, at 200 photographs. The Museum holds four of its portraits: *WHO WE ARE #29* (6529NM.2026.007.067), *#95* (6529NM.2026.007.068), *#108* (6529NM.2026.007.069) and *#179* (6529NM.2026.007.070). The second chapter, *WHO WE ARE*, followed in late January 2022 with forty-one artists. Obscura called it "a continuation of the WHO WE ARE 200" and a "perpetual collection" that would go on following the people of the NFT world. Its numbering starts again at #1, so two works in the Museum share a title: *WHO WE ARE #29* is Till Janz by Josip Artuković in the first chapter and Myllena Dalla by Livia Elektra in the second. The Museum holds six from the second chapter: *#49*, *#41*, *#34*, *#29*, *#10* and *#7* (6529NM.2026.007.087–.092). With Setanta Books, Obscura has published the 200 portraits of the first chapter as an 800-page book with 200 different covers.
 
 ## Sitters and captions
 
@@ -32,7 +32,7 @@ Livia Elektra’s *WHO WE ARE #29* (6529NM.2026.007.090) shows Myllena Dalla in 
 
 ### Publisher sources
 
-[Obscura, About](https://obscura.io/about); [Obscura, Community Projects](https://obscura.io/community-projects); [Obscura, *Who We Are* book](https://obscura.io/who-we-are-book); [Foundation, *WHO WE ARE 200* collection page](https://foundation.app/collection/who) (copy retrieved 29 November 2026); [OpenSea, *WHO WE ARE (WWA)* collection page](https://opensea.io/collection/whoweare) (copy retrieved 29 November 2026).
+[Obscura, About](https://obscura.io/about); [Obscura, Community Projects](https://obscura.io/community-projects); [Obscura, *Who We Are* book](https://obscura.io/who-we-are-book); [Foundation, *WHO WE ARE 200* page](https://foundation.app/collection/who) (copy retrieved 29 November 2026); [OpenSea, *WHO WE ARE (WWA)* page](https://opensea.io/collection/whoweare) (copy retrieved 29 November 2026).
 
 ### Chain records
 
@@ -40,21 +40,21 @@ Livia Elektra’s *WHO WE ARE #29* (6529NM.2026.007.090) shows Myllena Dalla in 
 
 ### Token records
 
-Token metadata, WHO WE ARE #29, `eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839/190`.
-Token metadata, WHO WE ARE #95, `eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839/121`.
-Token metadata, WHO WE ARE #108, `eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839/108`.
-Token metadata, WHO WE ARE #179, `eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839/22`.
-Token metadata, WHO WE ARE #49, `eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/49`.
-Token metadata, WHO WE ARE #41, `eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/41`.
-Token metadata, WHO WE ARE #34, `eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/34`.
-Token metadata, WHO WE ARE #29, `eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/29`.
-Token metadata, WHO WE ARE #10, `eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/10`.
-Token metadata, WHO WE ARE #7, `eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/7`.
-Token metadata, WHO WE ARE #200 and the other portraits of the first chapter, `eip155:1/erc721:0x8f793086437a5aa2204ea18c9afeb9d7023ad839`.
-Token metadata, WHO WE ARE #50, `eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/50`.
+- Token metadata, *WHO WE ARE #29*: [Etherscan](https://etherscan.io/nft/0x8f793086437a5aa2204ea18c9afeb9d7023ad839/190).
+- Token metadata, *WHO WE ARE #95*: [Etherscan](https://etherscan.io/nft/0x8f793086437a5aa2204ea18c9afeb9d7023ad839/121).
+- Token metadata, *WHO WE ARE #108*: [Etherscan](https://etherscan.io/nft/0x8f793086437a5aa2204ea18c9afeb9d7023ad839/108).
+- Token metadata, *WHO WE ARE #179*: [Etherscan](https://etherscan.io/nft/0x8f793086437a5aa2204ea18c9afeb9d7023ad839/22).
+- Token metadata, *WHO WE ARE #49*: [Etherscan](https://etherscan.io/nft/0xc293085ef1a17440eea6fc8053a50134233c9118/49).
+- Token metadata, *WHO WE ARE #41*: [Etherscan](https://etherscan.io/nft/0xc293085ef1a17440eea6fc8053a50134233c9118/41).
+- Token metadata, *WHO WE ARE #34*: [Etherscan](https://etherscan.io/nft/0xc293085ef1a17440eea6fc8053a50134233c9118/34).
+- Token metadata, *WHO WE ARE #29*: [Etherscan](https://etherscan.io/nft/0xc293085ef1a17440eea6fc8053a50134233c9118/29).
+- Token metadata, *WHO WE ARE #10*: [Etherscan](https://etherscan.io/nft/0xc293085ef1a17440eea6fc8053a50134233c9118/10).
+- Token metadata, *WHO WE ARE #7*: [Etherscan](https://etherscan.io/nft/0xc293085ef1a17440eea6fc8053a50134233c9118/7).
+- Token metadata, *WHO WE ARE #200 and the other portraits of the first chapter*: [Etherscan](https://etherscan.io/token/0x8f793086437a5aa2204ea18c9afeb9d7023ad839).
+- Token metadata, *WHO WE ARE #50*: [Etherscan](https://etherscan.io/nft/0xc293085ef1a17440eea6fc8053a50134233c9118/50).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “WHO WE ARE,” version 1, 29 November 2026.

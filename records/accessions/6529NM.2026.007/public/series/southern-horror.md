@@ -6,17 +6,17 @@ Kris Graves's *Southern Horror* surveys the memorials of the American South in t
 
 Graves writes in his text for the series that he and his friend Marshall Scheuttle drove about 4,000 miles across eight southern states "making photographs of every site we could find." His account ends on the state of those sites: "Some have been removed, most remain in place."
 
-Graves, born in New York in 1982, works as an artist and as a publisher. He describes his subject as the subtleties of societal power and its effect on the built environment. Monuments recur across that work. His project *Privileged Mediocrity* includes pictures of the Lee Monument and the J.E.B. Stuart monuments in Richmond, of protests at Lee Circle, and of the Stone Mountain and Tuskegee Confederate monuments. His site lists *American Monuments* (2021) among his printed projects, and in 2022, the year of his residency at the Aurora Photo Center in Indianapolis, the centre showed his solo exhibition *A Southern Horror* with Tube Factory.
+Graves, born in New York in 1982, is a photographer and a publisher, and monuments run through his work. His series [*Privileged Mediocrity*](privileged-mediocrity.md) photographs Confederate monuments in Richmond, at Stone Mountain and at Tuskegee. His site lists *American Monuments* (2021) among his printed projects, and in 2022, the year of his residency at the Aurora Photo Center in Indianapolis, the centre showed his solo exhibition *A Southern Horror* with Tube Factory.
 
 ## Numbered state by state
 
-Graves numbered the pictures within state groups. *#139* is "Alabama, 1 of 35." *#94* and *#78* are the 27th and 11th of 28 pictures from Tennessee, Kentucky and West Virginia. Each caption names the site.
+Graves numbered the pictures within state groups. *#139* is "Alabama, 1 of 35." *#94* and *#78* are the twenty-seventh and eleventh of twenty-eight pictures from Tennessee, Kentucky and West Virginia. Each caption names the site.
 
 ## The works in the Museum
 
 *Southern Horror #139* (6529NM.2026.007.155) carries the caption "Retirement Systems of Alabama, Dexter Avenue, Montgomery, Alabama." Five figures stand on a paved plaza wrapped in grey sheeting, taped at the seams, while a worker in a hard hat and reflective vest stands between them with his back to the camera. The wrapped forms are human height, and a pair of dark shoes shows beneath one hem. Granite lecterns in the foreground are covered and taped as well. On the wall behind, a carved inscription runs the length of the plaza, cut into fragments by the shrouded figures; traffic cones stand at the right. The figures are hidden, and the picture records the work going on around them.
 
-*Southern Horror #94* (6529NM.2026.007.156) shows a small white obelisk, numbered 13 and carved with a saltire, set against two rounded shrubs on a mown lawn in Summit Point, West Virginia. Graves's caption identifies it as one of 25 concrete markers that the Jefferson County Camp of the United Confederate Veterans put up in 1910 to mark the site of a Civil War skirmish or battle. The shrubs dwarf it, and Graves places it at the centre of the frame.
+*Southern Horror #94* (6529NM.2026.007.156) shows a small white obelisk, numbered 13 and carved with a saltire, set against two rounded shrubs on a mown lawn in Summit Point, West Virginia. Graves's caption identifies it as one of twenty-five concrete markers that the Jefferson County Camp of the United Confederate Veterans put up in 1910 to mark the site of a Civil War skirmish or battle. The shrubs dwarf it, and Graves places it at the centre of the frame.
 
 *Southern Horror #78* (6529NM.2026.007.157) moves in close on bronze women in long skirts and brimmed hats, marching with banners that read "Votes for Women" and "Nashville Equal Suffrage League." This is the Tennessee Woman Suffrage Monument in Centennial Park, Nashville, which the caption records as dedicated in August 2020 by the Tennessee Woman Suffrage Monument Board. Graves frames the figures against out-of-focus trees, so that one marcher's hand on another's shoulder sits at the centre of the picture.
 
@@ -34,12 +34,12 @@ The three hold public sculpture at three moments: figures under wraps, a Confede
 
 ### Token records
 
-Token metadata, Southern Horror #139, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/10691109686083431502166818963425883962656955232587770388242978806451524337665`.
-Token metadata, Southern Horror #94, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/10691109686083431502166818963425883962656955232587770388242978756973501087745`.
-Token metadata, Southern Horror #78, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/10691109686083431502166818963425883962656955232587770388242978739381315043329`.
+- Token metadata, *Southern Horror #139*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/10691109686083431502166818963425883962656955232587770388242978806451524337665).
+- Token metadata, *Southern Horror #94*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/10691109686083431502166818963425883962656955232587770388242978756973501087745).
+- Token metadata, *Southern Horror #78*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/10691109686083431502166818963425883962656955232587770388242978739381315043329).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Southern Horror,” version 1, 29 November 2026.

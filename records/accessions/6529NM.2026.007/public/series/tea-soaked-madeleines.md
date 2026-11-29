@@ -28,10 +28,10 @@ Artuković made #6 in Slavonia, in eastern Croatia. Two hands rise from the bott
 
 ### Token records
 
-Token metadata, Tea Soaked Madeleines #6 by Josip Artuković, `eip155:1/erc721:0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100106`.
+- Token metadata, *Tea Soaked Madeleines #6 by Josip Artuković*: [Etherscan](https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100106).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Tea Soaked Madeleines,” version 1, 29 November 2026.

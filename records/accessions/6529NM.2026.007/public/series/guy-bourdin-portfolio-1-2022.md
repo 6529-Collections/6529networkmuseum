@@ -32,12 +32,12 @@ The two photographs share one arrangement. A woman has been removed or laid down
 
 ### Token records
 
-Token metadata, Ad Campaign, 1975, `eip155:1/erc721:0xd0b67acc0e5918192b158c1647dad5782e6f4fb5/47`.
+- Token metadata, *Ad Campaign, 1975*: [Etherscan](https://etherscan.io/nft/0xd0b67acc0e5918192b158c1647dad5782e6f4fb5/47).
 
-Token metadata, Guy Bourdin Archives, `eip155:1/erc721:0xd0b67acc0e5918192b158c1647dad5782e6f4fb5/46`.
+- Token metadata, *Guy Bourdin Archives*: [Etherscan](https://etherscan.io/nft/0xd0b67acc0e5918192b158c1647dad5782e6f4fb5/46).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Portfolio #1, 2022,” version 1, 29 November 2026.

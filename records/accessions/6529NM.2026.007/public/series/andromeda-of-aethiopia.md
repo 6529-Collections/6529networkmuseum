@@ -10,7 +10,7 @@ Volume II divides the cast into ranks, and the ranks set the size of each editio
 
 ## The work in the Museum
 
-*Sadéos #36/75* (6529NM.2026.007.080) is the thirty-sixth of the 75 editions of Sadéos, one of the four warriors. The portrait is upright and black and white, and it lasts about thirty-seven seconds. A young man sits on a bench on the deck of a wooden boat, his feet bare on the planks. Mangroves and open water lie behind him under a heavy, clouded sky. He wears a white cloth wrapped over one shoulder and around his waist, white trousers bound at the shin with cord, a broad collar of cowrie shells and a band of shells on his upper arm. A round shield studded with metal rests against his knee, and he holds a tall spear upright, its long blade rising past his head. He looks straight at the camera.
+*Sadéos #36/75* (6529NM.2026.007.080) is the thirty-sixth of the seventy-five editions of Sadéos, one of the four warriors. The portrait is upright and black and white, and it lasts about thirty-seven seconds. A young man sits on a bench on the deck of a wooden boat, his feet bare on the planks. Mangroves and open water lie behind him under a heavy, clouded sky. He wears a white cloth wrapped over one shoulder and around his waist, white trousers bound at the shin with cord, a broad collar of cowrie shells and a band of shells on his upper arm. A round shield studded with metal rests against his knee, and he holds a tall spear upright, its long blade rising past his head. He looks straight at the camera.
 
 A dark carved frame encloses the scene, with his name in Greek letters, Σαδαῖος, at its foot. Over the whole length of the film he barely moves. The water behind him shifts, the light changes a little, and the warrior holds his pose like a figure on a frieze.
 
@@ -30,10 +30,10 @@ A dark carved frame encloses the scene, with his name in Greek letters, Σαδα
 
 ### Token records
 
-Token metadata, Sadéos #36/75, `eip155:1/erc721:0xa2830b0519ab246a52a85ba09cf0f11f36b105db/461`.
+- Token metadata, *Sadéos #36/75*: [Etherscan](https://etherscan.io/nft/0xa2830b0519ab246a52a85ba09cf0f11f36b105db/461).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Andromeda of Aethiopia,” version 1, 29 November 2026.

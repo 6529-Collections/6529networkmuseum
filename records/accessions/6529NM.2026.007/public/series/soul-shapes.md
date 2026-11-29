@@ -32,12 +32,12 @@ The apex and the upper edges are crisp. Lower down the edges blur, where light w
 
 ### Token records
 
-Token metadata, Opening, `eip155:1/erc721:0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b/6`; release transaction [0xacfd4f3e…](https://etherscan.io/tx/0xacfd4f3e1b7cb4bb15ab71e524e2556304846e755f4863c6e1907acd776d4c3e), 23 January 2022.
+- Token metadata, *Opening*: [Etherscan](https://etherscan.io/nft/0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b/6); [release transaction, 23 January 2022](https://etherscan.io/tx/0xacfd4f3e1b7cb4bb15ab71e524e2556304846e755f4863c6e1907acd776d4c3e).
 
-Token metadata, *Soul Shapes*, tokens 1–14 (*Sky Well* to *Wake*), `eip155:1/erc721:0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b`.
+- Token metadata, **Soul Shapes*, tokens 1–14 (*Sky Well* to *Wake*)*: [Etherscan](https://etherscan.io/token/0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Soul Shapes,” version 1, 29 November 2026.

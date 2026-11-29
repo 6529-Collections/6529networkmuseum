@@ -36,12 +36,12 @@ In both pictures Braga keeps the camera square to the house, so that the paint, 
 
 ### Token records
 
-Token metadata, Amazon Facades #31, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/15826926224869239857655383558262259138198887829202176581703316097017644580865`.
+- Token metadata, *Amazon Facades #31*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/15826926224869239857655383558262259138198887829202176581703316097017644580865).
 
-Token metadata, Amazon Facades #23, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/15826926224869239857655383558262259138198887829202176581703316088221551558657`.
+- Token metadata, *Amazon Facades #23*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/15826926224869239857655383558262259138198887829202176581703316088221551558657).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Amazon Facades,” version 1, 29 November 2026.

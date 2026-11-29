@@ -8,11 +8,11 @@ The photographs come from *Volume*, the project Smith began in 2004 and describe
 
 Both places run through Smith's work before 2008. She showed *Forever Govern Ignorance* at Carleton's Gould Library in 2007, the year before she photographed *EBONY* there, and in 2007 she was artist-in-residence with the Society for Contemporary Photography in Kansas City.
 
-## Triptychs on the blockchain
+## Three panels to a title
 
-Smith writes in the text that accompanies the NFTs that libraries around the world are deaccessioning these volumes, and that her genesis collection gathers 20th-century titles, each in "a triptych of the same title." The three panels, she writes, "will be brought together and disbursed along the blockchain, referencing their movement in the physical world." The descriptions date the magazines: *LOOK*, published from 1937 to 1971; *EBONY*, from 1945 to the present. The description of her 2023 talk at CLAMP in New York notes that most of the periodicals she photographed have since been deaccessioned, leaving her pictures as their only record.
+Smith writes in the text that accompanies the NFTs that libraries around the world are deaccessioning these volumes, and that her first NFT release gathers twentieth-century titles, each in "a triptych of the same title." The three panels, she writes, "will be brought together and disbursed along the blockchain, referencing their movement in the physical world." The descriptions date the magazines: *LOOK*, published from 1937 to 1971; *EBONY*, from 1945 to the present. The description of her 2023 talk at CLAMP in New York notes that most of the periodicals she photographed have since been deaccessioned, leaving her pictures as their only record.
 
-Smith issued the *LOOK* panels in December 2021 and the *EBONY* panels in January 2022. In February 2022 PhotoVerso reported that RAW DAO had acquired two triptychs from the series.
+The *LOOK* panels were first transferred in December 2021 and the *EBONY* panels in January 2022. In February 2022 PhotoVerso reported that RAW DAO had acquired two triptychs from the series. HugoFaz, who took part in curating the Assembly Collection, wrote that RAW DAO acquired most of its works.
 
 ## The works in the Museum
 
@@ -34,15 +34,15 @@ Across the six panels the variations belong to the binders and the shelves: the 
 
 ### Token records
 
-Token metadata, EBONY #1, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271721013483667457`.
-Token metadata, EBONY #2, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271719913972039681`.
-Token metadata, EBONY #3, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271718814460411905`.
-Token metadata, LOOK #1, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271710018367389697`.
-Token metadata, LOOK #2, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271708918855761921`.
-Token metadata, LOOK #3, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271707819344134145`.
+- Token metadata, *EBONY #1*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271721013483667457).
+- Token metadata, *EBONY #2*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271719913972039681).
+- Token metadata, *EBONY #3*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271718814460411905).
+- Token metadata, *LOOK #1*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271710018367389697).
+- Token metadata, *LOOK #2*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271708918855761921).
+- Token metadata, *LOOK #3*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/36197147622123511760594798167177565161250978647955794052619271707819344134145).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Library of Obsolescence,” version 1, 29 November 2026.

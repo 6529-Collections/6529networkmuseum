@@ -28,10 +28,10 @@ A square black-and-white frame holds a single concrete post with a four-sided py
 
 ### Token records
 
-Token metadata, POINT OF ENTRY #13 by Fernando Gallegos, `eip155:1/erc721:0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100088`.
+- Token metadata, *POINT OF ENTRY #13 by Fernando Gallegos*: [Etherscan](https://etherscan.io/nft/0x4f47eb80e0c6b47766fae58be5fbeafe9505e134/100088).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “POINT OF ENTRY,” version 1, 29 November 2026.

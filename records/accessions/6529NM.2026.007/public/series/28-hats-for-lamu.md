@@ -34,12 +34,12 @@ Each of the three stands on the island's own ground, on rock, shore or dune, und
 
 ### Token records
 
-Token metadata, Abubakar Ali, Lamu, 2020, `eip155:1/erc721:0x63a4dcba940201a0a6f83f72c262b13df227341d/28`.
-Token metadata, Hassan Mohammed, Lamu, 2020, `eip155:1/erc721:0x63a4dcba940201a0a6f83f72c262b13df227341d/23`.
-Token metadata, Maxwell Kiptoon, Lamu, 2020, `eip155:1/erc721:0x63a4dcba940201a0a6f83f72c262b13df227341d/1`.
+- Token metadata, *Abubakar Ali, Lamu, 2020*: [Etherscan](https://etherscan.io/nft/0x63a4dcba940201a0a6f83f72c262b13df227341d/28).
+- Token metadata, *Hassan Mohammed, Lamu, 2020*: [Etherscan](https://etherscan.io/nft/0x63a4dcba940201a0a6f83f72c262b13df227341d/23).
+- Token metadata, *Maxwell Kiptoon, Lamu, 2020*: [Etherscan](https://etherscan.io/nft/0x63a4dcba940201a0a6f83f72c262b13df227341d/1).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “28 Hats for Lamu,” version 1, 29 November 2026.

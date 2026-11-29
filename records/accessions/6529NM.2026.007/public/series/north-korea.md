@@ -1,6 +1,6 @@
 # *North Korea*
 
-Stephan Gladieu's *North Korea* poses North Koreans frontally in the places where they study and work, so that each portrait shows a person as one part of a group; the picture in the Museum stands six schoolchildren around a model fighter jet. Gladieu, a photographer born in 1969 who lives and works in Paris, made the series on five trips over three years; his captions date the pictures from June 2017 to June 2018 and place them in Pyongyang, Sariwon and Wonsan. Rhapsody Curated released 73 of the photographs as single-edition NFTs on 28 September 2022. The Museum holds *Pyongyang Sci-Tech Complex I* (6529NM.2026.007.160), part of the Assembly Collection given by punk6529.
+Stephan Gladieu's *North Korea* poses North Koreans frontally in the places where they study and work, so that each portrait shows a person as one part of a group; the picture in the Museum stands six schoolchildren around a model fighter jet. Gladieu, a photographer born in 1969 who lives and works in Paris, made the series on five trips over three years; his captions date the pictures from June 2017 to June 2018 and place them in Pyongyang, Sariwon and Wonsan. Rhapsody Curated released seventy-three of the photographs as single-edition NFTs on 28 September 2022. The Museum holds *Pyongyang Sci-Tech Complex I* (6529NM.2026.007.160), part of the Assembly Collection given by punk6529.
 
 ## The repetition of one
 
@@ -30,10 +30,10 @@ The light is even across the whole room, and every figure is equally sharp. Most
 
 ### Token records
 
-Token metadata, Pyongyang Sci-Tech Complex I, `eip155:1/erc1155:0x65946acd2c19e9d392e53144a9ab9cf68efcc86c/26`.
+- Token metadata, *Pyongyang Sci-Tech Complex I*: [Etherscan](https://etherscan.io/nft/0x65946acd2c19e9d392e53144a9ab9cf68efcc86c/26).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “North Korea,” version 1, 29 November 2026.

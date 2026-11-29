@@ -32,10 +32,10 @@ The text for the release calls each picture a freeze-frame, "a hypothetical film
 
 ### Token records
 
-Token metadata, The Heights #21, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/109783743562104113267455418004326105291658827415131225335944952236337835016193`.
+- Token metadata, *The Heights #21*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/109783743562104113267455418004326105291658827415131225335944952236337835016193).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “The Heights,” version 1, 29 November 2026.

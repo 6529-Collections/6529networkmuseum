@@ -1,6 +1,6 @@
 # *Bikes of Burden*
 
-Hans Kemp's *Bikes of Burden* photographs the motorbikes that carry Vietnam's goods through its cities from another motorbike riding alongside, and the picture in the Museum, the cover of his book, holds a rider, a machine and a load of live poultry sharp against a blurred street. Kemp began the series in 2000, and the book *Bikes of Burden* came out in 2003. In 2021 he issued 130 of its photographs as single-edition NFTs on OpenSea, his first NFT collection. The Museum holds *Bikes of Burden #1. Chicken and Ducks.* (6529NM.2026.007.152), part of the Assembly Collection given by punk6529.
+Hans Kemp's *Bikes of Burden* photographs the motorbikes that carry Vietnam's goods through its cities from another motorbike riding alongside, and the picture in the Museum, the cover of his book, holds a rider, a machine and a load of live poultry sharp against a blurred street. Kemp began the series in 2000, and the book *Bikes of Burden* came out in 2003. In 2021 he issued 130 of its photographs as single-edition NFTs on OpenSea, his first NFT release. The Museum holds *Bikes of Burden #1. Chicken and Ducks.* (6529NM.2026.007.152), part of the Assembly Collection given by punk6529.
 
 ## From the pillion seat
 
@@ -32,10 +32,10 @@ Kemp's text for the release describes 130 images taken in Vietnam in 2003 and in
 
 ### Token records
 
-Token metadata, Bikes of Burden #1. Chicken and Ducks., `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/24110165408155573398908987562152031273205884089304227586706331057776777756673`.
+- Token metadata, *Bikes of Burden #1. Chicken and Ducks.*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/24110165408155573398908987562152031273205884089304227586706331057776777756673).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Bikes of Burden,” version 1, 29 November 2026.

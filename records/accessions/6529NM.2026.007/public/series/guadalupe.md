@@ -12,7 +12,7 @@ The captions NPR published with the series run from Mexico City in 2006 to Denve
 
 In 2021 the National Museum of American History added fifteen photographs from *Guadalupe* to its Photographic History Collection. Lopez has printed the series as a zine, first in an edition of 200 copies and then in a second edition with four new images, and the Timeless Thrills Art Gallery in Sacramento showed it until 4 January 2025.
 
-Quantum Art, a curated platform for photography, had opened two months before it released *Guadalupe*. Lopez issued *Pasado, Presente, Futuro* in January 2023 as an edition of 60. She writes that 45 went as gifts to collectors of the Quantum Art release, five to collectors of her first collection, *HU$$LE*, and ten to the public. The self-portrait went first to the people who already held the series.
+Quantum Art, a curated platform for photography, had opened two months before it released *Guadalupe*. Lopez issued *Pasado, Presente, Futuro* in January 2023 as an edition of sixty. She writes that forty-five went as gifts to collectors of the Quantum Art release, five to collectors of her first NFT release, *HU$$LE*, and ten to the public. The self-portrait went first to the people who already held the series.
 
 ## The works in the Museum
 
@@ -36,12 +36,12 @@ Quantum Art, a curated platform for photography, had opened two months before it
 
 ### Token records
 
-Token metadata, Guadalupe - Sacred Crown, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/150024`.
+- Token metadata, *Guadalupe - Sacred Crown*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/150024).
 
-Token metadata, Pasado, Presente, Futuro, `eip155:1/erc1155:0x159af9a06273e6fc8f9d16e45bc2ddb4980ca709/1`.
+- Token metadata, *Pasado, Presente, Futuro*: [Etherscan](https://etherscan.io/nft/0x159af9a06273e6fc8f9d16e45bc2ddb4980ca709/1).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Guadalupe,” version 1, 29 November 2026.

@@ -30,10 +30,10 @@ As the camera moves, the room turns behind him: a pale wall, a barred window, pl
 
 ### Token records
 
-Token metadata, STRONG HAIR : 089 : ፹፱, `eip155:1/erc721:0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18/89`.
+- Token metadata, *STRONG HAIR : 089 : ፹፱*: [Etherscan](https://etherscan.io/nft/0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18/89).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Strong Hair ጠንካራ ፀጉር,” version 1, 29 November 2026.

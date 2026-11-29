@@ -36,12 +36,12 @@ Each work in the chapter carries a short text. With *History* and *oceanographic
 
 ### Token records
 
-Token metadata, mixotroph, `eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/4`.
-Token metadata, History, `eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/18`.
-Token metadata, oceanographic sensors, `eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/21`.
+- Token metadata, *mixotroph*: [Etherscan](https://etherscan.io/nft/0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/4).
+- Token metadata, *History*: [Etherscan](https://etherscan.io/nft/0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/18).
+- Token metadata, *oceanographic sensors*: [Etherscan](https://etherscan.io/nft/0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/21).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Behold The Ocean,” version 1, 29 November 2026.

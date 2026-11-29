@@ -26,10 +26,10 @@ The colour is soft and slightly faded, and the light is even across the whole vi
 
 ### Token records
 
-Token metadata, Buscando a Bolívar - Bolivia#03, `eip155:1/erc721:0x16cf0e4e8d9cad11d7544a33e6467fe6eab988f3/7`.
+- Token metadata, *Buscando a Bolívar - Bolivia#03*: [Etherscan](https://etherscan.io/nft/0x16cf0e4e8d9cad11d7544a33e6467fe6eab988f3/7).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Buscando a Bolívar,” version 1, 29 November 2026.

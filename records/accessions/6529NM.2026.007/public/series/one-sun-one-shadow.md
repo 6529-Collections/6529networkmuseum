@@ -32,12 +32,12 @@ A loose length of the same yellow rope lies in loops across the lawn in the fore
 
 ### Token records
 
-Token metadata, One Sun, One Shadow #28, `eip155:1/erc721:0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8/34`; release transaction [0xb4ce30d3…](https://etherscan.io/tx/0xb4ce30d3cfdd2d8c5a8999bb3af61a9911cf9ba81313fdb850949f6fee93bd0a), 2 December 2021.
+- Token metadata, *One Sun, One Shadow #28*: [Etherscan](https://etherscan.io/nft/0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8/34); [release transaction, 2 December 2021](https://etherscan.io/tx/0xb4ce30d3cfdd2d8c5a8999bb3af61a9911cf9ba81313fdb850949f6fee93bd0a).
 
-Token metadata, *One Sun, One Shadow*, tokens 1–61 (#1 to #60), `eip155:1/erc721:0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8`.
+- Token metadata, **One Sun, One Shadow*, tokens 1–61 (#1 to #60)*: [Etherscan](https://etherscan.io/token/0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “One Sun, One Shadow,” version 1, 29 November 2026.

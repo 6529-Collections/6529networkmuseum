@@ -32,10 +32,10 @@ Assembly, a gallery and agency for photography that Shane Lavalette co-founded a
 
 ### Token records
 
-Token metadata, Centralia #7, `eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/80141737210111839928667523403933295145384279437019335330195524798370386280449`.
+- Token metadata, *Centralia #7*: [Etherscan](https://etherscan.io/nft/0x495f947276749ce646f68ac8c248420045cb7b5e/80141737210111839928667523403933295145384279437019335330195524798370386280449).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Centralia,” version 1, 29 November 2026.

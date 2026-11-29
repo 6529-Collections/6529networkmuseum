@@ -4,7 +4,7 @@ Robin Friend's *Bastard Countryside* photographs the British ground where countr
 
 ## At the edges of the land
 
-Friend writes that when he began the series in 2003 he was “just beginning to hone my skills as a picture maker”. By 2021 he had a young family. His project page places the work on the margins of the British landscape, where town and country, nature and industry run into each other, and where the land carries infrastructure, dereliction and the leftovers of human use. The title comes from Victor Hugo. Loose Joints quotes Hugo's description of such ground: “somewhat ugly but bizarre, made up of two different natures”.
+Friend writes that when he began the series in 2003 he was “just beginning to hone my skills as a picture maker”. His project page places the work on the margins of the British landscape, where town runs into country and industry into nature, on land that people have built on, abandoned and littered. The title comes from Victor Hugo. Loose Joints quotes Hugo's description of such ground: “somewhat ugly but bizarre, made up of two different natures”.
 
 The book has 104 pages and fifty-one colour plates, with an essay by Robert Macfarlane, who calls the work “a vision par excellence of our synthetic 'modern nature'”. It was launched at Donlon Books on 6 December 2018 and is now sold out.
 
@@ -28,10 +28,10 @@ The whole frame is in focus, from the bark at the top to the twigs at the bottom
 
 ### Token records
 
-Token metadata, Bastard Countryside #13 Skull, `eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/65252`; mint transaction [0x9cd101ec…](https://etherscan.io/tx/0x9cd101ec480d444313505a91226ed09ca773c7d94bdd6d2e7fcdc61e80aaa31e), 28 July 2021.
+- Token metadata, *Bastard Countryside #13 Skull*: [Etherscan](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/65252); [mint transaction, 28 July 2021](https://etherscan.io/tx/0x9cd101ec480d444313505a91226ed09ca773c7d94bdd6d2e7fcdc61e80aaa31e).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Bastard Countryside,” version 1, 29 November 2026.

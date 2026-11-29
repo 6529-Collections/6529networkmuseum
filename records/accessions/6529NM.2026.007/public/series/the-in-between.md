@@ -36,16 +36,16 @@ The two pictures take the shared caption in turn. In *#1* the hands press into s
 
 ### Token records
 
-Token metadata, Druid's Prayer #1, `eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/96688`; release transaction [0x84b41b48…](https://etherscan.io/tx/0x84b41b4898d584b7c2b3e4a817be0c17a83e07ffffd0c598a61d7c0a7d7f8487), 11 October 2021.
+- Token metadata, *Druid's Prayer #1*: [Etherscan](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/96688); [release transaction, 11 October 2021](https://etherscan.io/tx/0x84b41b4898d584b7c2b3e4a817be0c17a83e07ffffd0c598a61d7c0a7d7f8487).
 
-Token metadata, Druid's Prayer #2, `eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/96686`; release transaction [0x26d1ca36…](https://etherscan.io/tx/0x26d1ca36df354fb226a25a0ad123afd385a93afb5d24c8430aeaca3d5889aa6a), 11 October 2021.
+- Token metadata, *Druid's Prayer #2*: [Etherscan](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/96686); [release transaction, 11 October 2021](https://etherscan.io/tx/0x26d1ca36df354fb226a25a0ad123afd385a93afb5d24c8430aeaca3d5889aa6a).
 
-Token metadata, Druid's Prayer #3, `eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/96685`.
+- Token metadata, *Druid's Prayer #3*: [Etherscan](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/96685).
 
-Token metadata, Creature of the Earth and Sky, `eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/96715`, and the other twenty works of *The In-Between* on the same contract.
+- Token metadata, *Creature of the Earth and Sky*: [Etherscan](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/96715), and the other twenty works of *The In-Between* on the same contract.
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “The In-Between,” version 1, 29 November 2026.

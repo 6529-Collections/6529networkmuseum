@@ -34,12 +34,12 @@ The light is bright and even across the whole picture, and the people on the gro
 
 ### Token records
 
-Token metadata, Frog Pond, Summer, `eip155:1/erc721:0xb2f4146e76649ec8f4119117c39b1029e000e4cb/19`, with Cass's statement and the note on the Fellowship Trust; release transaction [0xfc80e785…](https://etherscan.io/tx/0xfc80e785218a8d4c22536e85553df67fc2742e660a48e96c894487c927831e41), 15 December 2021.
+- Token metadata, *Frog Pond, Summer*: [Etherscan](https://etherscan.io/nft/0xb2f4146e76649ec8f4119117c39b1029e000e4cb/19), with Cass's statement and the note on the Fellowship Trust; [release transaction, 15 December 2021](https://etherscan.io/tx/0xfc80e785218a8d4c22536e85553df67fc2742e660a48e96c894487c927831e41).
 
-Token metadata, *Selected People*, tokens 1–40, `eip155:1/erc721:0xb2f4146e76649ec8f4119117c39b1029e000e4cb`.
+- Token metadata, **Selected People*, tokens 1–40*: [Etherscan](https://etherscan.io/token/0xb2f4146e76649ec8f4119117c39b1029e000e4cb).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Selected People,” version 1, 29 November 2026.

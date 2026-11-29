@@ -36,14 +36,14 @@ Collage runs through the work from early on. A 2015 profile on africanah.org rep
 
 ### Token records
 
-Token metadata, Divine - Samsara, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/110044`.
+- Token metadata, *Divine - Samsara*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/110044).
 
-Token metadata, Divine - Live and Love No. 2, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/110028`.
+- Token metadata, *Divine - Live and Love No. 2*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/110028).
 
-Token metadata, Divine - Malick Sidibe's Camera, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/110016`.
+- Token metadata, *Divine - Malick Sidibe's Camera*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/110016).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Divine,” version 1, 29 November 2026.

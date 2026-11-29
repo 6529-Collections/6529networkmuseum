@@ -1,6 +1,6 @@
 # *City*
 
-Omar Z. Robles's *City* gathers twenty-five street photographs made between 2012 and 2021, and *Baller*, one of the latest, finds a performer's timing in a stranger crossing the street. Robles, who trained as a mime in Paris and has long photographed dancers in city streets, released *City* on Foundation between 30 November and 10 December 2021 as the first collection of his City Project. *Baller*, dated 16 October 2021, was the first of the twenty-five to appear. The Museum holds *Baller* (6529NM.2026.007.025), part of the Assembly Collection given by punk6529.
+Omar Z. Robles's *City* gathers twenty-five street photographs made between 2012 and 2021, and *Baller*, one of the latest, finds a performer's timing in a stranger crossing the street. Robles, who trained as a mime in Paris and has long photographed dancers in city streets, released *City* on Foundation between 30 November and 10 December 2021 as the first release of his City Project. *Baller*, dated 16 October 2021, was the first of the twenty-five to appear. The Museum holds *Baller* (6529NM.2026.007.025), part of the Assembly Collection given by punk6529.
 
 ## Questions for the street
 
@@ -30,12 +30,12 @@ In his dance photographs Robles sets a trained gesture against the city. Here th
 
 ### Token records
 
-Token metadata, Baller, `eip155:1/erc721:0x44d32c95704216a23f3716bd98b70c248af27dfa/4`; release transaction [0x3133a7ab…](https://etherscan.io/tx/0x3133a7abaeac9bfc3712bf698d108edfd67e2ad57e1aa0031985fa0e989eb13f), 30 November 2021.
+- Token metadata, *Baller*: [Etherscan](https://etherscan.io/nft/0x44d32c95704216a23f3716bd98b70c248af27dfa/4); [release transaction, 30 November 2021](https://etherscan.io/tx/0x3133a7abaeac9bfc3712bf698d108edfd67e2ad57e1aa0031985fa0e989eb13f).
 
-Token metadata, *City*, tokens 4–28 (*Baller* to *Hero*), with the title, date and statement of each photograph, `eip155:1/erc721:0x44d32c95704216a23f3716bd98b70c248af27dfa`.
+- Token metadata, **City*, tokens 4–28 (*Baller* to *Hero*), with the title, date and statement of each photograph*: [Etherscan](https://etherscan.io/token/0x44d32c95704216a23f3716bd98b70c248af27dfa).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “City,” version 1, 29 November 2026.

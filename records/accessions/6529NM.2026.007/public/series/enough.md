@@ -6,7 +6,7 @@ Laurent Chevalier's *Enough* follows Black life in New York on 35mm black-and-wh
 
 Chevalier's statement for the series places it in the line of Roy DeCarava, Garry Winogrand and Robert Frank, and calls it "a story of New York City, but it is specifically a story of Blackness." The pictures are candid and were made over five years. In a 2020 interview with Photographic Center Northwest he said that he usually shoots in black and white, and that this is part of what draws him to DeCarava's work.
 
-The series has a second voice. Poems by Jamila Lysicott, a poet from Brooklyn, run through the sequence. In 2020 Kris Graves Projects published *Enough* as a cloth-bound book of 128 pages and 66 plates, with an essay by Cyrus Aaron and Lysicott's poems, in a first edition of 300 copies. Chevalier has said that DeCarava's book with Langston Hughes inspired a photobook of his own.
+The series has a second voice. Poems by Jamila Lysicott, a poet from Brooklyn, run through the sequence. In 2020 Kris Graves Projects published *Enough* as a cloth-bound book of 128 pages and sixty-six plates, with an essay by Cyrus Aaron and Lysicott's poems, in a first edition of 300 copies. Chevalier has said that DeCarava's book with Langston Hughes inspired a photobook of his own.
 
 ## The photograph in the Museum
 
@@ -30,10 +30,10 @@ The street closes in behind them: a door numbered 45 behind an ornamental grille
 
 ### Token records
 
-Token metadata, Enough - #71, `eip155:1/erc721:0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/120042`.
+- Token metadata, *Enough - #71*: [Etherscan](https://etherscan.io/nft/0x46ac8540d698167fcbb9e846511beb8cf8af9bd8/120042).
 
 ### Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
 
 Suggested citation: 6529 Network Museum, “Enough,” version 1, 29 November 2026.
