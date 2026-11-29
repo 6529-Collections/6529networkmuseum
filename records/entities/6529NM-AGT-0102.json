@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x63f1d4f423629be6529c4883f6caded335ed9ebf67eb622307fcf848ef036171"
+      "digest": "0xf27ca665ad5c273cc6960326065c333af0a9e50786a78170a0b383085521e13d"
     },
     "effectiveAt": 1795968000,
     "recordType": "PUBLIC_ENTITY",
@@ -33,44 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Token metadata, Portrait Studio #1 (OpenSea metadata service)",
-        "observed_at": "2026-11-29T13:18:03Z",
-        "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521"
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
       {
-        "evidence_class": "B",
-        "label": "Kasmin Gallery, Daniel Gordon",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.kasmingallery.com/artists/12/works/"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Aperture, Daniel Gordon: Houseplants",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://store.aperture.org/products/daniel-gordon-houseplants"
-      },
-      {
-        "evidence_class": "D",
-        "label": "New York Public Library, Photographers' Identities Catalog 281235",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://pic.nypl.org/constituents/281235.json"
-      },
-      {
-        "evidence_class": "D",
-        "label": "Getty ULAN 500293806",
-        "observed_at": "2026-11-29T14:15:00Z",
-        "uri": "https://vocab.getty.edu/page/ulan/500293806"
-      },
-      {
-        "evidence_class": "D",
-        "label": "Wikidata Q5217313",
-        "observed_at": "2026-11-29T14:15:00Z",
-        "uri": "https://www.wikidata.org/wiki/Q5217313"
+        "evidence_class": "E",
+        "label": "Daniel Gordon artist-practice study",
+        "observed_at": "2026-11-29T16:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
       }
     ],
     "observed_at": "2026-11-29T16:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:1926665cef251ea5a8dc3bf3974a11fd23d3e76e50223408e482b921578bfb52",
+    "payload_sha256": "sha256:35b18a969ba350ce7190ce763195572838be0a1cf90c5326282fb58a38aa1b1c",
     "preferred_label": "Daniel Gordon",
     "profile": {
       "agent_kind": "PERSON",
@@ -98,21 +74,27 @@
           },
           {
             "evidence_class": "D",
-            "label": "New York Public Library, Photographers' Identities Catalog 281235",
+            "label": "New York Public Library, Photographers' Identities Catalog 281235, American, born 1980",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://pic.nypl.org/constituents/281235.json"
           },
           {
             "evidence_class": "D",
-            "label": "Getty ULAN 500293806",
+            "label": "Getty ULAN 500293806, American photographer and collagist, born 1980 in Boston",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500293806"
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q5217313",
+            "label": "Wikidata Q5217313, born 1980, Bard College and Yale School of Art, ULAN 500293806",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://www.wikidata.org/wiki/Q5217313"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
         ]
       },
@@ -153,7 +135,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Getty ULAN 500293806",
+              "label": "Getty ULAN 500293806, American photographer and collagist, born 1980 in Boston",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500293806"
             }
@@ -165,8 +147,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator of a work in lot 6529NM.2026.007"
+        "creator of works in The Assembly Collection, lot 6529NM.2026.007"
       ]
     },
     "public_slug": null,
@@ -175,51 +156,29 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.0.0",
     "references": [
-      "6529NM.2026.007"
+      "6529NM-ART-0102",
+      "6529NM-GOV-1623969"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM.2026.007"
+      "6529NM-ART-0102",
+      "6529NM-GOV-1623969"
     ],
     "status_observation": {
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Token metadata, Portrait Studio #1 (OpenSea metadata service)",
-          "observed_at": "2026-11-29T13:18:03Z",
-          "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/6484179830931259573376771265931460699144932255994859023856858859780461035521"
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },
         {
-          "evidence_class": "B",
-          "label": "Kasmin Gallery, Daniel Gordon",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.kasmingallery.com/artists/12/works/"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Aperture, Daniel Gordon: Houseplants",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://store.aperture.org/products/daniel-gordon-houseplants"
-        },
-        {
-          "evidence_class": "D",
-          "label": "New York Public Library, Photographers' Identities Catalog 281235",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://pic.nypl.org/constituents/281235.json"
-        },
-        {
-          "evidence_class": "D",
-          "label": "Getty ULAN 500293806",
-          "observed_at": "2026-11-29T14:15:00Z",
-          "uri": "https://vocab.getty.edu/page/ulan/500293806"
-        },
-        {
-          "evidence_class": "D",
-          "label": "Wikidata Q5217313",
-          "observed_at": "2026-11-29T14:15:00Z",
-          "uri": "https://www.wikidata.org/wiki/Q5217313"
+          "evidence_class": "E",
+          "label": "Daniel Gordon artist-practice study",
+          "observed_at": "2026-11-29T16:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/daniel-gordon-artist-practice.md"
         }
       ],
       "observed_at": "2026-11-29T16:00:00Z",

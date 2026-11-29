@@ -17,7 +17,8 @@ from typing import Any
 from Crypto.Hash import keccak
 
 from canonical import canonicalize
-from assembly_artists import load_batches as load_assembly_artist_batches
+
+import assembly_artists_b01
 
 ROOT = Path(__file__).resolve().parent.parent
 ENTITIES_DIR = ROOT / "records" / "entities"
@@ -180,16 +181,6 @@ IDENTITY_BINDING_ENTITY_TYPES = (
 )
 IDENTITY_BINDING_AUXILIARY_TYPES = ("WORK_LIFECYCLE_OBSERVATION",)
 IDENTITY_BINDING_TYPES = (*IDENTITY_BINDING_ENTITY_TYPES, *IDENTITY_BINDING_AUXILIARY_TYPES)
-ASSEMBLY_ARTIST_BATCHES = load_assembly_artist_batches()
-# Records constructed by an Assembly artist batch carry that batch's
-# constructor and construction time; amended records take them on when the
-# amendment is applied.
-ASSEMBLY_CONSTRUCTION = {
-    record_id: (batch["constructor_id"], batch["constructed_at"])
-    for batch in ASSEMBLY_ARTIST_BATCHES
-    for artist in batch["artists"]
-    for record_id in (artist["agent_id"], artist["artist_id"])
-}
 
 
 class DuplicateJsonKeyError(ValueError):
@@ -611,8 +602,6 @@ def common(record_type: str, record_id: str, effective_at: str, refs: list[str],
     is_vera_record = record_id in VERA_CONSTRUCTED_RECORD_IDS
     constructor_id = VERA_CONSTRUCTOR_ID if is_vera_record else CONSTRUCTOR_ID
     constructed_at = VERA_AT if is_vera_record else GENERATED_AT
-    if record_id in ASSEMBLY_CONSTRUCTION:
-        constructor_id, constructed_at = ASSEMBLY_CONSTRUCTION[record_id]
     profile = {
         "record_id": record_id,
         "record_type": record_type,
@@ -806,6 +795,17 @@ def media_profile(role: str, locator_uri: str | None, repository_path: str | Non
     return profile
 
 
+# Separately reviewed projection scopes, applied in this order. Each module
+# appends its own records through ``add_records`` and names its constructor in
+# ``ACTOR``. Its review state is replayed separately, so an added scope never
+# changes an earlier review binding. A new scope adds one import and one entry.
+SCOPED_EXTENSIONS = (assembly_artists_b01,)
+
+
+def scoped_extension_modules() -> list[Any]:
+    return list(SCOPED_EXTENSIONS)
+
+
 def verify_evidence_paths(records: dict[str, dict[str, Any]]) -> None:
     missing: set[str] = set()
 
@@ -828,34 +828,6 @@ def verify_evidence_paths(records: dict[str, dict[str, Any]]) -> None:
         raise ValueError("public migration contains nonexistent evidence paths: " + ", ".join(sorted(missing)))
 
 
-def assembly_evidence(spec: dict[str, str]) -> dict[str, Any]:
-    return evidence(spec["label"], spec["uri"], spec["observed_at"], spec["class"])
-
-
-def unique_evidence(*groups: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    seen: set[str] = set()
-    result: list[dict[str, Any]] = []
-    for group in groups:
-        for item in group:
-            key = json.dumps(item, sort_keys=True, ensure_ascii=False)
-            if key not in seen:
-                seen.add(key)
-                result.append(item)
-    return result
-
-
-def assembly_name_variants(variants: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    return [
-        {
-            "value": variant["value"],
-            "variant_role": variant["variant_role"],
-            "source_kind": variant["source_kind"],
-            "evidence_refs": unique_evidence([assembly_evidence(item) for item in variant["sources"]]),
-        }
-        for variant in variants
-    ]
-
-
 def build_records(
     reviewed: bool = False,
     reviewer_id: str | None = None,
@@ -864,6 +836,7 @@ def build_records(
     reviewed_commit: str | None = None,
     reviewed_manifest_sha256: str | None = None,
     reviewed_manifest_keccak: str | None = None,
+    scoped_review_arguments: dict[str, dict[str, Any]] | None = None,
 ) -> dict[str, dict[str, Any]]:
     vocab = load_json(VOCAB_PATH)
     identity_inventory = load_json(IDENTITY_INVENTORY_PATH)
@@ -1952,65 +1925,11 @@ def build_records(
         rights_id = casey_media_corrections[object_id]["rights_record_id"]
         add_relation(f"6529NM-REL-{relation_number:04d}", "ENTITY_HAS_MEDIA", work_id, casey_still_media_ids_by_object[object_id], {"media_context": "primary", "display_order": 1}, CASEY_MEDIA_AT, [object_id, rights_id, "6529NM.2026.001.VO-01", CASEY_MEDIA_AMENDMENT_ID], [source_evidence("Append-only Casey primary still relation", CASEY_MEDIA_AMENDMENT_ID, CASEY_MEDIA_AT)])
         relation_number += 1
-    for assembly_batch in ASSEMBLY_ARTIST_BATCHES:
-        lot = assembly_batch["lot"]
-        constructor_id = assembly_batch["constructor_id"]
-        constructed_at = assembly_batch["constructed_at"]
-        for spec in assembly_batch["artists"]:
-            source_key = f"{lot}:artist:{spec['key']}"
-            agent_id = fixed_id("AGENT", source_key)
-            artist_id = fixed_id("ARTIST", source_key)
-            if (agent_id, artist_id) != (spec["agent_id"], spec["artist_id"]):
-                raise ValueError(f"assembly artist {spec['key']!r} IDs disagree with the identity inventory")
-            study_evidence = evidence(f"{spec['name']} artist-practice study", spec["study"], constructed_at, "E")
-            authority_refs = unique_evidence([assembly_evidence(item) for item in spec["authority_sources"]])
-            practice_refs = unique_evidence([study_evidence], [assembly_evidence(item) for item in spec["practice_sources"]])
-            add_entity(agent_id, "AGENT", spec["name"], None, None, constructed_at, {
-                "profile_type": "AGENT",
-                "agent_kind": spec["agent_kind"],
-                "authority": {"authority_status": spec["authority_status"], "authority_record_ids": [], "evidence_refs": authority_refs},
-                "name_variants": assembly_name_variants(spec["name_variants"]),
-                "role_contexts": spec["role_contexts"],
-            }, [lot], authority_refs)
-            artist_refs = unique_evidence([study_evidence], authority_refs)
-            add_entity(artist_id, "ARTIST", spec["name"], slug_inventory[artist_id]["public_slug"], slug_inventory[artist_id]["canonical_route"], constructed_at, {
-                "profile_type": "ARTIST",
-                "authority": {"authority_status": spec["authority_status"], "authority_record_ids": [agent_id], "evidence_refs": artist_refs},
-                "practice": {"summary": spec["summary"], "areas": spec["areas"], "evidence_refs": practice_refs},
-                "name_variants": assembly_name_variants(spec["name_variants"]),
-            }, [agent_id, lot], artist_refs)
-        for entity_id, amendment in sorted(assembly_batch.get("amendments", {}).items()):
-            relative = f"records/entities/{entity_id}.json"
-            if relative not in records:
-                raise ValueError(f"assembly amendment target {entity_id} is not generated")
-            payload = json.loads(json.dumps(records[relative]["payload"]))
-            payload["record_version"] = amendment["record_version"]
-            payload["constructor"] = {"id": constructor_id, "role": "constructor", "observed_at": constructed_at}
-            for field in ("created_at", "observed_at", "effective_at"):
-                payload[field] = constructed_at
-            payload["status_observation"]["observed_at"] = constructed_at
-            profile = payload["profile"]
-            added_refs = [assembly_evidence(item) for item in amendment["authority_sources"]]
-            if "study" in amendment:
-                added_refs.insert(0, evidence(f"{payload['preferred_label']} artist-practice study", amendment["study"], constructed_at, "E"))
-            if "authority_status" in amendment:
-                profile["authority"]["authority_status"] = amendment["authority_status"]
-            profile["authority"]["evidence_refs"] = unique_evidence(profile["authority"]["evidence_refs"], added_refs)
-            if "summary" in amendment:
-                practice_refs = [added_refs[0], *(assembly_evidence(item) for item in amendment["practice_sources"])]
-                profile["practice"] = {
-                    "summary": amendment["summary"],
-                    "areas": amendment["areas"],
-                    "evidence_refs": unique_evidence(profile["practice"]["evidence_refs"], practice_refs),
-                }
-            if "add_role_contexts" in amendment:
-                profile["role_contexts"] = list(dict.fromkeys([*profile["role_contexts"], *amendment["add_role_contexts"]]))
-            profile["name_variants"] = [*profile["name_variants"], *assembly_name_variants(amendment.get("add_name_variants", []))]
-            payload["references"] = sorted({*payload["references"], *amendment["add_source_record_ids"]})
-            payload["source_record_ids"] = sorted({*payload["source_record_ids"], *amendment["add_source_record_ids"]})
-            payload["evidence_refs"] = unique_evidence(payload["evidence_refs"], added_refs)
-            records[relative] = finish(payload, relative)
-
+    for extension in scoped_extension_modules():
+        extension.add_records(
+            sys.modules[__name__], records, relation_indexes, used_relation_keys,
+            identity_inventory, (scoped_review_arguments or {}).get(extension.ACTOR),
+        )
     generated_entities = [record["payload"] for relative, record in records.items() if relative.startswith("records/entities/")]
     actual_entity_types = {payload["entity_type"] for payload in generated_entities}
     if actual_entity_types != set(IDENTITY_BINDING_ENTITY_TYPES):
@@ -2260,6 +2179,25 @@ def infer_existing_review_arguments(
     }
 
 
+def infer_scoped_review_arguments(records: dict[str, dict[str, Any]]) -> dict[str, Any]:
+    """Replay the committed review state of the base graph and of each scope."""
+
+    remaining = dict(records)
+    scoped: dict[str, dict[str, Any]] = {}
+    for extension in scoped_extension_modules():
+        scope = {
+            relative: record
+            for relative, record in remaining.items()
+            if record["payload"]["constructor"]["id"] == extension.ACTOR
+        }
+        for relative in scope:
+            remaining.pop(relative)
+        scoped[extension.ACTOR] = infer_existing_review_arguments(scope)
+    arguments = infer_existing_review_arguments(remaining)
+    arguments["scoped_review_arguments"] = scoped
+    return arguments
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="verify generated bytes without writing")
@@ -2273,6 +2211,11 @@ def main(argv: list[str] | None = None) -> int:
         "--check-existing-review-state",
         action="store_true",
         help="with --check, replay the one consistent pending or reviewed state already committed",
+    )
+    parser.add_argument(
+        "--preserve-existing-review-state",
+        action="store_true",
+        help="write mode: replay each committed review scope and refuse to change a reviewed record",
     )
     args = parser.parse_args(argv)
     explicit_review_arguments = any(
@@ -2295,14 +2238,29 @@ def main(argv: list[str] | None = None) -> int:
         "reviewed_manifest_sha256": args.reviewed_manifest_sha256,
         "reviewed_manifest_keccak": args.reviewed_manifest_keccak,
     }
-    if args.check_existing_review_state:
+    if args.preserve_existing_review_state and (args.check or args.reviewed or explicit_review_arguments):
+        parser.error("--preserve-existing-review-state is a write mode and cannot be combined with --check or explicit review arguments")
+    if args.check_existing_review_state or args.preserve_existing_review_state:
         pending_records = build_records(False, None)
         try:
-            generation_arguments = infer_existing_review_arguments(pending_records)
+            generation_arguments = infer_scoped_review_arguments(pending_records)
         except ValueError as exc:
             print(f"Public entity migration review-state replay refused: {exc}")
             return 1
     records = build_records(**generation_arguments)
+    if args.preserve_existing_review_state:
+        changed_reviewed = []
+        for relative, record in sorted(records.items()):
+            destination = ROOT / relative
+            if not destination.is_file() or record["payload"].get("record_status") != "reviewed":
+                continue
+            encoded = json.dumps(record, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+            if destination.read_text(encoding="utf-8") != encoded:
+                changed_reviewed.append(relative)
+        if changed_reviewed:
+            print("Public entity migration refused: a reviewed record would change under its existing review binding:")
+            print("\n".join(f"- {path}" for path in changed_reviewed))
+            return 1
     unexpected_inventory, missing_inventory = generated_directory_issues(records)
     inventory_issues = [*unexpected_inventory, *missing_inventory]
     # Missing expected outputs are repairable in write mode; stale unexpected

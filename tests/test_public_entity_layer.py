@@ -38,7 +38,20 @@ from migrate_public_entities import (  # noqa: E402
     verify_evidence_paths,
 )
 
-TEST_REVIEWED_AT = "2026-11-30T00:00:00Z"
+# Entities appended by separately reviewed scopes (scripts/assembly_artists_b*.py).
+# The base reviewed graph keeps its exact counts; each scope adds its own records.
+SCOPED_ENTITY_IDS = frozenset(
+    entity_id
+    for extension in migration.scoped_extension_modules()
+    for entity_id in extension.record_ids()
+)
+
+
+def scoped_count(prefix: str | None = None) -> int:
+    return sum(1 for entity_id in SCOPED_ENTITY_IDS if prefix is None or entity_id.startswith(prefix))
+
+
+TEST_REVIEWED_AT = "2026-08-24T00:00:00Z"
 TEST_REVIEWED_COMMIT = "a" * 40
 TEST_REVIEWED_MANIFEST_SHA256 = "sha256:" + "b" * 64
 TEST_REVIEWED_MANIFEST_KECCAK = "0x" + "c" * 64
@@ -256,13 +269,13 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_exact_projection_counts_and_profile_counts(self) -> None:
         counts = Counter(payload["record_type"] for payload in self.payloads())
-        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 150, "PUBLIC_RELATION": 233, "WAVE_STATUS_OBSERVATION": 1}))
+        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 136 + scoped_count(), "PUBLIC_RELATION": 233, "WAVE_STATUS_OBSERVATION": 1}))
         entities = self.entities()
-        self.assertEqual(sum(payload["entity_type"] == "ARTIST" for payload in entities.values()), 30)
+        self.assertEqual(sum(payload["entity_type"] == "ARTIST" for payload in entities.values()), 23 + scoped_count("6529NM-ART-"))
         self.assertEqual(sum(payload["entity_type"] == "ORGANIZATION" for payload in entities.values()), 2)
         self.assertEqual(sum(payload["entity_type"] == "PROJECT_OR_SERIES" for payload in entities.values()), 7)
         self.assertEqual(sum(payload["entity_type"] == "WORK" for payload in entities.values()), 29)
-        self.assertEqual(sum(payload["entity_type"] == "AGENT" for payload in entities.values()), 28)
+        self.assertEqual(sum(payload["entity_type"] == "AGENT" for payload in entities.values()), 21 + scoped_count("6529NM-AGT-"))
         self.assertEqual(sum(payload["entity_type"] == "MEDIA_REFERENCE" for payload in entities.values()), 40)
         self.assertEqual(sum(payload["entity_type"] == "ACQUISITION_PROGRAM" for payload in entities.values()), 2)
         self.assertEqual(sum(payload["entity_type"] == "RESEARCH_PUBLICATION" for payload in entities.values()), 3)
@@ -505,7 +518,7 @@ class PublicEntityLayerTests(unittest.TestCase):
             self.assertEqual(work["public_slug"], expected_slug)
             self.assertEqual(work["canonical_route"], f"/museum/network/works/{expected_slug}")
         artists = {payload["entity_id"]: payload for payload in entities.values() if payload["entity_type"] == "ARTIST"}
-        self.assertEqual(len(artists), 30)
+        self.assertEqual(len(artists), 23 + scoped_count("6529NM-ART-"))
         self.assertNotIn("artist-", " ".join(payload["public_slug"] for payload in artists.values()))
         expected_artist_slugs = {row["entity_id"]: row["public_slug"] for row in self.inventory["public_slug_inventory"] if row["entity_type"] == "ARTIST"}
         self.assertEqual({key: value["public_slug"] for key, value in artists.items()}, expected_artist_slugs)
@@ -746,7 +759,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         )["payload"]
         corrections = amendment["presentation_corrections"]
 
-        self.assertEqual(len(entities), 150)
+        self.assertEqual(len(entities), 136 + scoped_count())
         self.assertEqual(len(relations), 233)
         self.assertEqual(
             len([entity for entity in entities.values() if entity["entity_type"] == "MEDIA_REFERENCE"]),
@@ -1125,7 +1138,7 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_review_pending_candidate_state_is_not_archived_and_cannot_be_final(self) -> None:
         candidate = build_records()
         candidate_entities = [record["payload"] for record in candidate.values() if record["payload"].get("record_type") == "PUBLIC_ENTITY"]
-        self.assertEqual(len(candidate_entities), 150)
+        self.assertEqual(len(candidate_entities), 136 + scoped_count())
         self.assertTrue(all(payload["entity_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["record_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["reviewer"] is None for payload in candidate_entities))
@@ -1139,8 +1152,8 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_control_plane_projection_totals_and_presentation_states_are_current(self) -> None:
         control_plane = (ROOT / "docs/control-plane.md").read_text(encoding="utf-8")
-        self.assertIn("150 `PUBLIC_ENTITY` records, 233 closed", control_plane)
-        self.assertIn("(384 generated records in total)", control_plane)
+        self.assertIn("136 `PUBLIC_ENTITY` records, 233 closed", control_plane)
+        self.assertIn("(370 generated records in total)", control_plane)
         self.assertIn("all 7 Casey Works have an official visual still", control_plane)
         self.assertIn("13 permanent Collection memberships", control_plane)
         self.assertIn("five accessioned Magnum", control_plane)

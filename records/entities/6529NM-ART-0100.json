@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9feca76712183a3ea0c59d15dae463ab2adf0a1be2b26ddbf2f902e0b6a0cbb6"
+      "digest": "0xa367f785fc470341e8ab7d5d2bf19a3b3250904b740b3e46d44bad57e75ef6c8"
     },
     "effectiveAt": 1795968000,
     "recordType": "PUBLIC_ENTITY",
@@ -39,38 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
-        "observed_at": "2026-11-29T13:17:39Z",
-        "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Templon, Gregory Crewdson artist page and CV",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.templon.com/artists/gregory-crewdson/"
-      },
-      {
-        "evidence_class": "B",
-        "label": "SUNY Purchase, Gregory Crewdson alumni profile",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.purchase.edu/live/profiles/3359-gregory-crewdson-85"
-      },
-      {
-        "evidence_class": "D",
-        "label": "Getty ULAN 500128025",
-        "observed_at": "2026-11-29T14:15:00Z",
-        "uri": "https://vocab.getty.edu/page/ulan/500128025"
-      },
-      {
-        "evidence_class": "D",
-        "label": "Wikidata Q1347062",
-        "observed_at": "2026-11-29T14:15:00Z",
-        "uri": "https://www.wikidata.org/wiki/Q1347062"
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T16:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7d1c15b46272c567b593440754db7250f042b3a5b2a7a6318e4a999340ed6640",
+    "payload_sha256": "sha256:c35d88aa1d9b02bcb4d449d7ac30bd26d0338b4bc3af1448ad0a95722af0feb5",
     "preferred_label": "Gregory Crewdson",
     "profile": {
       "authority": {
@@ -105,13 +81,13 @@
           },
           {
             "evidence_class": "D",
-            "label": "Getty ULAN 500128025",
+            "label": "Getty ULAN 500128025, American photographer, born 1962 in Brooklyn",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500128025"
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q1347062",
+            "label": "Wikidata Q1347062, born 26 September 1962, photographer, ULAN 500128025",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://www.wikidata.org/wiki/Q1347062"
           }
@@ -154,7 +130,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Getty ULAN 500128025",
+              "label": "Getty ULAN 500128025, American photographer, born 1962 in Brooklyn",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500128025"
             }
@@ -197,12 +173,54 @@
           },
           {
             "evidence_class": "D",
-            "label": "Whitney Museum of American Art, Gregory Crewdson",
+            "label": "Public collection: Whitney Museum of American Art, New York; 19 works, 1993 to 2021-22",
             "observed_at": "2026-11-29T15:40:00Z",
             "uri": "https://whitney.org/artists/4138"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: The Metropolitan Museum of Art, New York; Untitled, 1988, 1991.1173",
+            "observed_at": "2026-11-29T15:40:00Z",
+            "uri": "https://www.metmuseum.org/art/collection/search/266458"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Nelson-Atkins Museum of Art, Kansas City; Untitled (Twilight), 2001, 2022.36",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://art.nelson-atkins.org/objects/73902/untitled"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Saint Louis Art Museum, St. Louis; Untitled (Natural Wonder), 1993, 31:1994",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.slam.org/collection/objects/55269/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Princeton University Art Museum, Princeton; Untitled (Natural Wonder), 1994, 1995-122",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://artmuseum.princeton.edu/art/collections/objects/5886"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Yale University Art Gallery, New Haven; Hover, 2008.105.3",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://artgallery.yale.edu/collections/objects/126784"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Montreal Museum of Fine Arts, Montreal; Untitled (Birds around Home), 1997, 2001.3",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://mbam.qc.ca/en/works/35174"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: TBA21 Thyssen-Bornemisza Art Contemporary, Vienna; Dream House, 2002, twelve digital C-prints",
+            "observed_at": "2026-11-29T15:40:00Z",
+            "uri": "https://tba21.org/dream-house-2002"
           }
         ],
-        "summary": "Gregory Crewdson stages photographs of American towns and houses at dusk with the crews, lighting and sets of film production, joining many exposures into one picture. Dream House (2002), his only editorial commission, was made on location in a closed family house in Rutland, Vermont."
+        "summary": "Gregory Crewdson stages photographs of American towns and houses at dusk with the crews, lighting and sets of film production, joining many exposures into one picture. Dream House (2002), his only editorial commission, was made on location at a closed family house in Rutland, Vermont."
       },
       "profile_type": "ARTIST"
     },
@@ -213,14 +231,14 @@
     "record_version": "1.0.0",
     "references": [
       "6529NM-AGT-0100",
-      "6529NM.2026.007"
+      "6529NM-GOV-1623969"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AGT-0100",
-      "6529NM.2026.007"
+      "6529NM-GOV-1623969"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -232,33 +250,9 @@
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
-          "observed_at": "2026-11-29T13:17:39Z",
-          "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Templon, Gregory Crewdson artist page and CV",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.templon.com/artists/gregory-crewdson/"
-        },
-        {
-          "evidence_class": "B",
-          "label": "SUNY Purchase, Gregory Crewdson alumni profile",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.purchase.edu/live/profiles/3359-gregory-crewdson-85"
-        },
-        {
-          "evidence_class": "D",
-          "label": "Getty ULAN 500128025",
-          "observed_at": "2026-11-29T14:15:00Z",
-          "uri": "https://vocab.getty.edu/page/ulan/500128025"
-        },
-        {
-          "evidence_class": "D",
-          "label": "Wikidata Q1347062",
-          "observed_at": "2026-11-29T14:15:00Z",
-          "uri": "https://www.wikidata.org/wiki/Q1347062"
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
       ],
       "observed_at": "2026-11-29T16:00:00Z",

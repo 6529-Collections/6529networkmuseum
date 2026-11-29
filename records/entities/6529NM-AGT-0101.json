@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa8149119e01f3ea98fd86a17c2fe69df6f6cb88e4735cb92e7333624794a742c"
+      "digest": "0xfddfbaaa9c661e9010585d2907af2672f31791e95b1dbd9daabcdfcf81a60835"
     },
     "effectiveAt": 1795968000,
     "recordType": "PUBLIC_ENTITY",
@@ -33,38 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
-        "observed_at": "2026-11-29T13:17:32Z",
-        "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
       {
-        "evidence_class": "B",
-        "label": "Julie Blackmon, biography",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.julieblackmon.com/bio"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Robert Mann Gallery, Julie Blackmon biography",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.robertmann.com/bio-blackmon"
-      },
-      {
-        "evidence_class": "D",
-        "label": "Getty ULAN 500372987",
-        "observed_at": "2026-11-29T14:15:00Z",
-        "uri": "https://vocab.getty.edu/page/ulan/500372987"
-      },
-      {
-        "evidence_class": "D",
-        "label": "Wikidata Q4764098",
-        "observed_at": "2026-11-29T14:15:00Z",
-        "uri": "https://www.wikidata.org/wiki/Q4764098"
+        "evidence_class": "E",
+        "label": "Julie Blackmon artist-practice study",
+        "observed_at": "2026-11-29T16:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/julie-blackmon-artist-practice.md"
       }
     ],
     "observed_at": "2026-11-29T16:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:cedf103eece730c7ab598cd37704d9f0f34f9dfdb40edf26908450725a278c8c",
+    "payload_sha256": "sha256:c1d9c28a8e7b188c174ac012c75611f9250392c4564077351a836a7945b203cd",
     "preferred_label": "Julie Blackmon",
     "profile": {
       "agent_kind": "PERSON",
@@ -92,15 +74,21 @@
           },
           {
             "evidence_class": "D",
-            "label": "Getty ULAN 500372987",
+            "label": "Getty ULAN 500372987, American photographer, born 1966",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500372987"
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q4764098",
+            "label": "Wikidata Q4764098, born 1966 in Springfield, photographer, ULAN 500372987",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://www.wikidata.org/wiki/Q4764098"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
         ]
       },
@@ -141,7 +129,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Getty ULAN 500372987",
+              "label": "Getty ULAN 500372987, American photographer, born 1966",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500372987"
             }
@@ -153,8 +141,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator of a work in lot 6529NM.2026.007"
+        "creator of works in The Assembly Collection, lot 6529NM.2026.007"
       ]
     },
     "public_slug": null,
@@ -163,45 +150,29 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.0.0",
     "references": [
-      "6529NM.2026.007"
+      "6529NM-ART-0101",
+      "6529NM-GOV-1623969"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM.2026.007"
+      "6529NM-ART-0101",
+      "6529NM-GOV-1623969"
     ],
     "status_observation": {
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
-          "observed_at": "2026-11-29T13:17:32Z",
-          "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },
         {
-          "evidence_class": "B",
-          "label": "Julie Blackmon, biography",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.julieblackmon.com/bio"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Robert Mann Gallery, Julie Blackmon biography",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.robertmann.com/bio-blackmon"
-        },
-        {
-          "evidence_class": "D",
-          "label": "Getty ULAN 500372987",
-          "observed_at": "2026-11-29T14:15:00Z",
-          "uri": "https://vocab.getty.edu/page/ulan/500372987"
-        },
-        {
-          "evidence_class": "D",
-          "label": "Wikidata Q4764098",
-          "observed_at": "2026-11-29T14:15:00Z",
-          "uri": "https://www.wikidata.org/wiki/Q4764098"
+          "evidence_class": "E",
+          "label": "Julie Blackmon artist-practice study",
+          "observed_at": "2026-11-29T16:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/julie-blackmon-artist-practice.md"
         }
       ],
       "observed_at": "2026-11-29T16:00:00Z",

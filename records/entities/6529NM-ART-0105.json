@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb56294f7400c72733712747227d8686060642f08bfcd5c2e2cebe01cbd9e7109"
+      "digest": "0x8d20b4edcba817246453a2223321fc3ae43efda5c4c94e28970d620fab2571f9"
     },
     "effectiveAt": 1795968000,
     "recordType": "PUBLIC_ENTITY",
@@ -39,38 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave proposal 1623969, text naming the artist",
-        "observed_at": "2026-11-29T13:21:05.128Z",
-        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-      },
-      {
-        "evidence_class": "B",
         "label": "Museum Wave decision 1623969, The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Token metadata, Foundation, Druid's Prayer #1",
-        "observed_at": "2026-11-29T13:17:05Z",
-        "uri": "ipfs://QmPP9WBSZQAmbt5YDEog4vJUfGox6Abiqofow4JxHDZpf1/metadata.json"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Summer Wagner, about",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.summergwagner.com/aboutsummerwagner"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Summer Wagner, collections",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.summergwagner.com/summerwagnercollections"
       }
     ],
     "observed_at": "2026-11-29T16:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:841ee09d541ea2217cf7156d47862a853446507c24e5996f262906b94a2cc10e",
+    "payload_sha256": "sha256:df4f86c024e8616d4e7b9626ba541c5bd5a30acd87925680d09b80ab5b3383cc",
     "preferred_label": "Summer Wagner",
     "profile": {
       "authority": {
@@ -93,18 +69,6 @@
           },
           {
             "evidence_class": "B",
-            "label": "Museum Wave decision 1623969, The Assembly Collection",
-            "observed_at": "2026-11-29T13:21:05.128Z",
-            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
-          },
-          {
-            "evidence_class": "B",
-            "label": "Token metadata, Foundation, Druid's Prayer #1",
-            "observed_at": "2026-11-29T13:17:05Z",
-            "uri": "ipfs://QmPP9WBSZQAmbt5YDEog4vJUfGox6Abiqofow4JxHDZpf1/metadata.json"
-          },
-          {
-            "evidence_class": "B",
             "label": "Summer Wagner, about",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://www.summergwagner.com/aboutsummerwagner"
@@ -114,6 +78,12 @@
             "label": "Summer Wagner, collections",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://www.summergwagner.com/summerwagnercollections"
+          },
+          {
+            "evidence_class": "D",
+            "label": "It's Nice That, Summer Wagner, 4 December 2024",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.itsnicethat.com/articles/summer-wagner-photography-discover-041224"
           }
         ]
       },
@@ -128,14 +98,27 @@
             },
             {
               "evidence_class": "B",
-              "label": "Museum Wave proposal 1623969, text naming the artist",
-              "observed_at": "2026-11-29T13:21:05.128Z",
-              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+              "label": "Summer Wagner, collections",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.summergwagner.com/summerwagnercollections"
             }
           ],
           "source_kind": "artist_statement",
           "value": "Summer Wagner",
           "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Museum Wave proposal 1623969, text naming the artist",
+              "observed_at": "2026-11-29T13:21:05.128Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "wave",
+          "value": "Summer Wagner",
+          "variant_role": "source_label"
         }
       ],
       "practice": {
@@ -181,14 +164,14 @@
     "record_version": "1.0.0",
     "references": [
       "6529NM-AGT-0105",
-      "6529NM.2026.007"
+      "6529NM-GOV-1623969"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AGT-0105",
-      "6529NM.2026.007"
+      "6529NM-GOV-1623969"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -200,33 +183,9 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave proposal 1623969, text naming the artist",
-          "observed_at": "2026-11-29T13:21:05.128Z",
-          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
-        },
-        {
-          "evidence_class": "B",
           "label": "Museum Wave decision 1623969, The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Token metadata, Foundation, Druid's Prayer #1",
-          "observed_at": "2026-11-29T13:17:05Z",
-          "uri": "ipfs://QmPP9WBSZQAmbt5YDEog4vJUfGox6Abiqofow4JxHDZpf1/metadata.json"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Summer Wagner, about",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.summergwagner.com/aboutsummerwagner"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Summer Wagner, collections",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.summergwagner.com/summerwagnercollections"
         }
       ],
       "observed_at": "2026-11-29T16:00:00Z",

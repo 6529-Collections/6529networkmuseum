@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xda8592bad0640e31ef6fa5bcb5cc82b5366f6ce57dc342338a023c720ba9f579"
+      "digest": "0x4d2956795a7ff851660803c23f8d782fa767ab8bd8fc3d9ad83a5791028b85bb"
     },
     "effectiveAt": 1795968000,
     "recordType": "PUBLIC_ENTITY",
@@ -39,38 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
-        "observed_at": "2026-11-29T13:17:32Z",
-        "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Julie Blackmon, biography",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.julieblackmon.com/bio"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Robert Mann Gallery, Julie Blackmon biography",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.robertmann.com/bio-blackmon"
-      },
-      {
-        "evidence_class": "D",
-        "label": "Getty ULAN 500372987",
-        "observed_at": "2026-11-29T14:15:00Z",
-        "uri": "https://vocab.getty.edu/page/ulan/500372987"
-      },
-      {
-        "evidence_class": "D",
-        "label": "Wikidata Q4764098",
-        "observed_at": "2026-11-29T14:15:00Z",
-        "uri": "https://www.wikidata.org/wiki/Q4764098"
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T16:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:6a6b1a97045613350e0b3de6c0432cb757d66ddc3ef260c9105eb6195b3c12fb",
+    "payload_sha256": "sha256:0c00ea70c8f80cb7a7ca48635b6c0e2a071d5f7eeb1cf56269e59429d60c0fcc",
     "preferred_label": "Julie Blackmon",
     "profile": {
       "authority": {
@@ -105,13 +81,13 @@
           },
           {
             "evidence_class": "D",
-            "label": "Getty ULAN 500372987",
+            "label": "Getty ULAN 500372987, American photographer, born 1966",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500372987"
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q4764098",
+            "label": "Wikidata Q4764098, born 1966 in Springfield, photographer, ULAN 500372987",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://www.wikidata.org/wiki/Q4764098"
           }
@@ -154,7 +130,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Getty ULAN 500372987",
+              "label": "Getty ULAN 500372987, American photographer, born 1966",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500372987"
             }
@@ -191,9 +167,21 @@
           },
           {
             "evidence_class": "D",
-            "label": "Cleveland Museum of Art, 2008.46",
+            "label": "Public collection: Cleveland Museum of Art, Cleveland; Before the Storm, 2007, 2008.46",
             "observed_at": "2026-11-29T15:40:00Z",
             "uri": "https://www.clevelandart.org/art/2008.46"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Nelson-Atkins Museum of Art, Kansas City; Birds at Home, 2007, 2008.13.2",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://art.nelson-atkins.org/objects/54432/birds-at-home"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Nelson-Atkins Museum of Art, Kansas City; Cherry, 2006, 2018.69.4",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://art.nelson-atkins.org/objects/71354/cherry"
           }
         ],
         "summary": "Julie Blackmon stages and digitally builds scenes of family life in her hometown of Springfield, Missouri, with her relatives and neighbours as cast. Her pictures take their model from seventeenth-century Dutch genre painting and show children at play with the adults almost absent."
@@ -207,14 +195,14 @@
     "record_version": "1.0.0",
     "references": [
       "6529NM-AGT-0101",
-      "6529NM.2026.007"
+      "6529NM-GOV-1623969"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AGT-0101",
-      "6529NM.2026.007"
+      "6529NM-GOV-1623969"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -226,33 +214,9 @@
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
-          "observed_at": "2026-11-29T13:17:32Z",
-          "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Julie Blackmon, biography",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.julieblackmon.com/bio"
-        },
-        {
-          "evidence_class": "B",
-          "label": "Robert Mann Gallery, Julie Blackmon biography",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.robertmann.com/bio-blackmon"
-        },
-        {
-          "evidence_class": "D",
-          "label": "Getty ULAN 500372987",
-          "observed_at": "2026-11-29T14:15:00Z",
-          "uri": "https://vocab.getty.edu/page/ulan/500372987"
-        },
-        {
-          "evidence_class": "D",
-          "label": "Wikidata Q4764098",
-          "observed_at": "2026-11-29T14:15:00Z",
-          "uri": "https://www.wikidata.org/wiki/Q4764098"
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
       ],
       "observed_at": "2026-11-29T16:00:00Z",

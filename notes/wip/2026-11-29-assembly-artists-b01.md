@@ -3,8 +3,10 @@
 - **Date:** 29 November 2026
 - **Lot:** `6529NM.2026.007`, The Assembly Collection
 - **Batch:** B01, constructed and staged photography
-- **Records:** AGENT and ARTIST `0100` to `0106`, constructed review-pending
-- **Data module:** `scripts/assembly_artists/b01.py`
+- **Records:** AGENT and ARTIST `0100` to `0106`, constructed review-pending in their own review scope
+- **Data module:** `scripts/assembly_artists_b01.py`, registered in `SCOPED_EXTENSIONS` of
+  `scripts/migrate_public_entities.py`; regenerated with `--preserve-existing-review-state`, so no earlier
+  reviewed record changes
 
 ## Artists and records
 
@@ -48,8 +50,9 @@ published artist statement for *Some Kind of Heavenly Fire*. No wallet is tied t
 
 ## Public collections
 
-The ARTIST profile has no holdings field. Each holding below was read on the institution's own collection
-page on 29 November 2026; the studies name them in their sources.
+Each holding below is one class-D practice evidence reference in the ARTIST record, labelled
+`Public collection: <institution>, <city>; <object or page>`, the rule #85 sets for ARTIST records. Each was read
+on the institution's own collection page on 29 November 2026; the studies name them in their sources.
 
 | Artist | Institution | Record |
 |---|---|---|

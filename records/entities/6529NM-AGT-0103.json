@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x96c171f10f9d82eecc945709811cba9c886afb07207c213f128e41aacc977197"
+      "digest": "0x790ef7489515beb368b072df64657344abbef5a01a265e572196af27ea1c0fda"
     },
     "effectiveAt": 1795968000,
     "recordType": "PUBLIC_ENTITY",
@@ -33,38 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Token metadata, BEN ZANK, Bethells #56/101",
-        "observed_at": "2026-11-29T13:17:55Z",
-        "uri": "https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56"
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
       {
-        "evidence_class": "B",
-        "label": "Ben Zank, book and biography",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.benzank.com/book"
-      },
-      {
-        "evidence_class": "D",
-        "label": "The Harvard Crimson, Portrait of an Artist: Benjamin R. Zank",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.thecrimson.com/article/2020/12/8/portrait-of-an-artist-zank/"
-      },
-      {
-        "evidence_class": "D",
-        "label": "Colossal, Ben Zank, 20 March 2026",
-        "observed_at": "2026-11-29T14:30:00Z",
-        "uri": "https://www.thisiscolossal.com/2026/03/ben-zank-surreal-portraits/"
-      },
-      {
-        "evidence_class": "D",
-        "label": "Wikidata Q108764522",
-        "observed_at": "2026-11-29T14:15:00Z",
-        "uri": "https://www.wikidata.org/wiki/Q108764522"
+        "evidence_class": "E",
+        "label": "Ben Zank artist-practice study",
+        "observed_at": "2026-11-29T16:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md"
       }
     ],
     "observed_at": "2026-11-29T16:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:153c8d516cd8e42a97fab0488bfd0b96b19e4e437fd47e5222eca521f8c9c3fd",
+    "payload_sha256": "sha256:8a82ea9b071ec2786990c5df46d8fffaf2df12ca8a3970fe9dc32c480b7a8de1",
     "preferred_label": "Ben Zank",
     "profile": {
       "agent_kind": "PERSON",
@@ -92,15 +74,21 @@
           },
           {
             "evidence_class": "D",
-            "label": "Colossal, Ben Zank, 20 March 2026",
+            "label": "Colossal, Ben Zank, 20 March 2026, Instagram benzank",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://www.thisiscolossal.com/2026/03/ben-zank-surreal-portraits/"
           },
           {
             "evidence_class": "D",
-            "label": "Wikidata Q108764522",
+            "label": "Wikidata Q108764522, photographer, Instagram benzank",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://www.wikidata.org/wiki/Q108764522"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
         ]
       },
@@ -153,8 +141,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator of a work in lot 6529NM.2026.007"
+        "creator of works in The Assembly Collection, lot 6529NM.2026.007"
       ]
     },
     "public_slug": null,
@@ -163,45 +150,29 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.0.0",
     "references": [
-      "6529NM.2026.007"
+      "6529NM-ART-0103",
+      "6529NM-GOV-1623969"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM.2026.007"
+      "6529NM-ART-0103",
+      "6529NM-GOV-1623969"
     ],
     "status_observation": {
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Token metadata, BEN ZANK, Bethells #56/101",
-          "observed_at": "2026-11-29T13:17:55Z",
-          "uri": "https://arweave.net/ktzvDiMNbghWPE5wbva7H0B6IXHrUBbpIvTXiCyXwM8/56"
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },
         {
-          "evidence_class": "B",
-          "label": "Ben Zank, book and biography",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.benzank.com/book"
-        },
-        {
-          "evidence_class": "D",
-          "label": "The Harvard Crimson, Portrait of an Artist: Benjamin R. Zank",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.thecrimson.com/article/2020/12/8/portrait-of-an-artist-zank/"
-        },
-        {
-          "evidence_class": "D",
-          "label": "Colossal, Ben Zank, 20 March 2026",
-          "observed_at": "2026-11-29T14:30:00Z",
-          "uri": "https://www.thisiscolossal.com/2026/03/ben-zank-surreal-portraits/"
-        },
-        {
-          "evidence_class": "D",
-          "label": "Wikidata Q108764522",
-          "observed_at": "2026-11-29T14:15:00Z",
-          "uri": "https://www.wikidata.org/wiki/Q108764522"
+          "evidence_class": "E",
+          "label": "Ben Zank artist-practice study",
+          "observed_at": "2026-11-29T16:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ben-zank-artist-practice.md"
         }
       ],
       "observed_at": "2026-11-29T16:00:00Z",
