@@ -4202,6 +4202,35 @@ request #72 (`777ac81c` before the rebase and
 `ea1e4b77f107131b3dfe91b6bded1d60e81c798b` on branch
 `max-pain-4188-accession`). That commit is not altered.
 
+### 2026-11-29 - Acquisition and program decisions, lot numbers, identifier blocks
+
+Keyless public drops-API readbacks completed at `2026-11-29T13:21:05.807Z`
+(Museum Wave) and `2026-11-29T13:21:11.884Z` (The Memes Main Stage) reported
+seven decisions as `WINNER`:
+
+| Serial | Drop | Rating | Raters |
+|---|---|---|---|
+| `1336667` MAX PAIN by XCOPY | `87e1fc3a-deef-4d1d-bf36-b2a44507f17b` | 97,358,417 | 25 |
+| `1344468` Salgado, *Amazônia* (six parts) | `4eeb759a-74e8-43b6-a155-f9b015f003df` | 73,600,740 | 15 |
+| `1623969` The Assembly Collection (five parts) | `0092c0c3-8e89-467d-b890-5995423b5aac` | 160,881,473 | 45 |
+| `1661405` Terraforms acquisition | `9228008e-dee5-4f81-89bd-72016166c6ff` | 72,534,451 | 17 |
+| `943899` Keys and Gates (Main Stage) | `50a07ae1-6b8c-4e4a-b835-5489428a1595` | 132,542,952 | 132 |
+| `1400081` Chromie Squiggle Museum Acquisition (Main Stage) | `21864547-9df2-46f0-9ef9-c6bf13814b5c` | 60,979,208 | 81 |
+| `1430698` Permanent Pepe (Main Stage) | `a5835e6d-ddfa-454b-9ec9-470ec2a91eac` | 81,478,471 | 105 |
+
+Records `6529NM-GOV-<serial>` for all seven are constructed and await
+independent review. The Memes contract's `uri(id)` for cards 493, 550, and 551
+returned the Arweave metadata cited in the three Main Stage records. The two
+multipart proposals carry one evidence reference per part and no
+`proposal_text_sha256`, since no single part holds the whole proposal.
+
+Lot numbers follow arrival in custody: `.004` MAX PAIN, `.005` Salgado, `.006`
+Chromie Squiggle #6529, `.007` The Assembly Collection. The identifier blocks
+for the parallel lot and program workstreams are in the roadmap entry of the
+same date. Pull request #73 adds `scripts/acquire_wave_governance_evidence.py`; this
+change adds the same file with `--wave-id` and `--multipart`, so #73 takes the
+version on `main` when it merges `main` in. Nothing has been deployed.
+
 ### 2026-11-29 - MAX PAIN renumbered to lot 6529NM.2026.004
 
 The owner numbered the 2026 lots by arrival in Museum custody: MAX PAIN
@@ -4223,5 +4252,9 @@ X post of 7 September 2026 was re-read through X's embed service: it calls the
 token "the first XCOPY piece donated to the museum", and its 23 tagged handles
 and one untagged name match the credits. The record attributes that claim to the organizer and adds
 only what the register shows: no earlier lot includes a work by XCOPY.
+
+Merging `main` brought in the register's `6529NM-GOV-1336667`, from the
+2026-11-29 readback, in place of this branch's record of the same decision. The
+2026-10-18 readback package stays as evidence that the accession records cite.
 
 The second-person review of the lot stays open.

@@ -15,7 +15,8 @@ concurrency:
 jobs:
   focused-stream-catalog:
     name: focused-stream-catalog
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04, where setup-python has no 3.12.10.
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - name: Check out reviewed revision
@@ -26,10 +27,25 @@ jobs:
 
       - name: Fetch exact Stream v2 source object
         shell: pwsh
+        env:
+          STREAM_SOURCE_TOKEN: ${{ secrets.STREAM_SOURCE_TOKEN }}
         run: |
           $streamSourceRoot = Join-Path $env:RUNNER_TEMP "6529Stream"
+          # 6529Stream is private. Without a read credential the run cannot see the
+          # pinned source, so only the test that reads it is skipped, with a warning.
+          if (-not $env:STREAM_SOURCE_TOKEN) {
+            Write-Output "::warning title=Pinned Stream source not checked::6529Stream is private and this run has no STREAM_SOURCE_TOKEN secret, so test_exact_pinned_stream_v2_source_and_authorization_caveat is skipped. Every other check runs."
+            "STREAM_SOURCE_UNAVAILABLE=1" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+            exit 0
+          }
           git init --bare $streamSourceRoot
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $basic = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("x-access-token:$env:STREAM_SOURCE_TOKEN"))
+          Write-Output "::add-mask::$basic"
+          # Pass the credential through git's environment config, not the command line.
+          $env:GIT_CONFIG_COUNT = "1"
+          $env:GIT_CONFIG_KEY_0 = "http.https://github.com/.extraheader"
+          $env:GIT_CONFIG_VALUE_0 = "AUTHORIZATION: basic $basic"
           git -C $streamSourceRoot fetch --no-tags --depth=1 https://github.com/6529-Collections/6529Stream.git f610e04979bf9a8f4f48b31131e7e0e8f78bac43
           exit $LASTEXITCODE
 
@@ -59,7 +75,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        # Pinned: a moving -latest image changed the Python toolchain under the suite.
+        os: [ubuntu-24.04, windows-2025]
     steps:
       - name: Check out reviewed revision
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
@@ -88,7 +105,8 @@ jobs:
 
   validate:
     name: Museum validation
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04, where setup-python has no 3.12.10.
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - name: Check out reviewed revision
@@ -99,10 +117,25 @@ jobs:
 
       - name: Fetch exact Stream v2 source object
         shell: pwsh
+        env:
+          STREAM_SOURCE_TOKEN: ${{ secrets.STREAM_SOURCE_TOKEN }}
         run: |
           $streamSourceRoot = Join-Path $env:RUNNER_TEMP "6529Stream"
+          # 6529Stream is private. Without a read credential the run cannot see the
+          # pinned source, so only the test that reads it is skipped, with a warning.
+          if (-not $env:STREAM_SOURCE_TOKEN) {
+            Write-Output "::warning title=Pinned Stream source not checked::6529Stream is private and this run has no STREAM_SOURCE_TOKEN secret, so test_exact_pinned_stream_v2_source_and_authorization_caveat is skipped. Every other check runs."
+            "STREAM_SOURCE_UNAVAILABLE=1" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+            exit 0
+          }
           git init --bare $streamSourceRoot
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $basic = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("x-access-token:$env:STREAM_SOURCE_TOKEN"))
+          Write-Output "::add-mask::$basic"
+          # Pass the credential through git's environment config, not the command line.
+          $env:GIT_CONFIG_COUNT = "1"
+          $env:GIT_CONFIG_KEY_0 = "http.https://github.com/.extraheader"
+          $env:GIT_CONFIG_VALUE_0 = "AUTHORIZATION: basic $basic"
           git -C $streamSourceRoot fetch --no-tags --depth=1 https://github.com/6529-Collections/6529Stream.git f610e04979bf9a8f4f48b31131e7e0e8f78bac43
           exit $LASTEXITCODE
 
@@ -186,7 +219,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        # Pinned: a moving -latest image changed the Python toolchain under the suite.
+        os: [ubuntu-24.04, windows-2025]
     steps:
       - name: Check out reviewed revision
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
@@ -196,10 +230,25 @@ jobs:
 
       - name: Fetch exact Stream v2 source object
         shell: pwsh
+        env:
+          STREAM_SOURCE_TOKEN: ${{ secrets.STREAM_SOURCE_TOKEN }}
         run: |
           $streamSourceRoot = Join-Path $env:RUNNER_TEMP "6529Stream"
+          # 6529Stream is private. Without a read credential the run cannot see the
+          # pinned source, so only the test that reads it is skipped, with a warning.
+          if (-not $env:STREAM_SOURCE_TOKEN) {
+            Write-Output "::warning title=Pinned Stream source not checked::6529Stream is private and this run has no STREAM_SOURCE_TOKEN secret, so test_exact_pinned_stream_v2_source_and_authorization_caveat is skipped. Every other check runs."
+            "STREAM_SOURCE_UNAVAILABLE=1" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+            exit 0
+          }
           git init --bare $streamSourceRoot
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $basic = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("x-access-token:$env:STREAM_SOURCE_TOKEN"))
+          Write-Output "::add-mask::$basic"
+          # Pass the credential through git's environment config, not the command line.
+          $env:GIT_CONFIG_COUNT = "1"
+          $env:GIT_CONFIG_KEY_0 = "http.https://github.com/.extraheader"
+          $env:GIT_CONFIG_VALUE_0 = "AUTHORIZATION: basic $basic"
           git -C $streamSourceRoot fetch --no-tags --depth=1 https://github.com/6529-Collections/6529Stream.git f610e04979bf9a8f4f48b31131e7e0e8f78bac43
           exit $LASTEXITCODE
 

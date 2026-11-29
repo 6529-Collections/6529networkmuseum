@@ -122,6 +122,10 @@ class StreamAdapterTests(unittest.TestCase):
         return temporary, root, commit
 
     def test_exact_pinned_stream_v2_source_and_authorization_caveat(self) -> None:
+        # Set only by the CI workflow when it has no read credential for the private
+        # 6529Stream repository; the workflow reports the skip as a warning.
+        if os.environ.get("STREAM_SOURCE_UNAVAILABLE") == "1":
+            self.skipTest(f"pinned 6529Stream source {STREAM_SOURCE_COMMIT} is not readable in this run")
         stream_source_root = Path(os.environ.get("STREAM_SOURCE_ROOT", r"D:\repos\6529Stream"))
         resolved_source_commit = subprocess.check_output(
             ["git", "-C", str(stream_source_root), "rev-parse", f"{STREAM_SOURCE_COMMIT}^{{commit}}"], text=True

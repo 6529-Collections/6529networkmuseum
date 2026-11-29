@@ -32,8 +32,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": ".github/workflows/museum-validation.yml",
-      "sha256": "sha256:bbd0883c7720b87363de3a10c4d22b97c59ec999e5746eacfdd768275885b3bf",
-      "size": 9076
+      "sha256": "sha256:9d2aa2ddbbc8204ffa7a462e9a6da7ebeff96f2a4707f510f2b150166d8ec33b",
+      "size": 12715
     },
     {
       "byte_mode": "lf-normalized",
@@ -56,8 +56,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:68a135e092d90ecf485bc4294f5e76645e9e36116101a06feeb52533b38fecae",
-      "size": 67458
+      "sha256": "sha256:9d98cc993be4fab3494c603ed5e53f962242fa1def23d2913cc5e1f1a3e01d83",
+      "size": 71348
     },
     {
       "byte_mode": "lf-normalized",
@@ -222,8 +222,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/implementation-roadmap.md",
-      "sha256": "sha256:cfa914793be4752893042670972560bb1199ae51681264acb9f911709346f49c",
-      "size": 37225
+      "sha256": "sha256:484d5b1d7df72134f6b636fb80a1819fe6e126a36364d71359934f74ef3bd630",
+      "size": 42511
     },
     {
       "byte_mode": "lf-normalized",
@@ -3476,11 +3476,77 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x54093162f2b81c2bce46fdbba4b153ec142541e4eda3a285be9de9391fdba18b"
+        "digest": "0xa6dbf432c50fb88f294d1a3906c2de1f5ecded99d67866fa49b4b354b38a7429"
       },
       "path": "records/governance/6529NM-GOV-1336667.json",
-      "sha256": "sha256:8ba151393463fa77d85ffc397244e44978f2f23f45c6b3edaac6f6bfc92feb44",
-      "size": 5550
+      "sha256": "sha256:c60c1dea556e312cb38d63795218cc2f84a76c4e95790c9dc2c991f98332e6ff",
+      "size": 4605
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0x845c44b796f434fa33a67be62619a67409537a5bf51825b6a3a6044e6f8b06ca"
+      },
+      "path": "records/governance/6529NM-GOV-1344468.json",
+      "sha256": "sha256:6ade18a5f886ec0d69705b157c0e95d8d3cd994203eed99721efa3287899ce45",
+      "size": 7403
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0x88d1335d0d7c2798ddc22da32273235d7837b14f70883d6ab830c3e00e518c30"
+      },
+      "path": "records/governance/6529NM-GOV-1400081.json",
+      "sha256": "sha256:9108967b108335499229ad8f0ec1af292d2d0a739cfe496b683ecf23e96dc459",
+      "size": 5208
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0x9be8e78a3471e23a49f75533787e22cfe2eeb08b393451a92ea2574a571ebb7c"
+      },
+      "path": "records/governance/6529NM-GOV-1430698.json",
+      "sha256": "sha256:0533f5ff5e1575943094eb75e4f234170f3af5fbba5aeeff2adf7c3f8394c728",
+      "size": 5275
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0x9892310194b8d192a15a1b8b7d169b177b11eae354b32eeea0845205e8963fe0"
+      },
+      "path": "records/governance/6529NM-GOV-1623969.json",
+      "sha256": "sha256:e8ad083251b4fe24dc39be91e9430d2dfaab18930b22c1d6d895c0f6e51c81af",
+      "size": 6823
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0xed29bb6703cc7b009a3e47c510b5665f99432d1270b417cf4533868c58448f04"
+      },
+      "path": "records/governance/6529NM-GOV-1661405.json",
+      "sha256": "sha256:67a207a7b26abdac8e3e0141d2f92ca962dd3d5324cbb47fb2e80b63d358fa33",
+      "size": 4991
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0x82cd5f7175698fe588fe13f41e349e9642736047ed4abfbe8a7c2e548860efbe"
+      },
+      "path": "records/governance/6529NM-GOV-943899.json",
+      "sha256": "sha256:2f220403b5f5a5f5e3c6b526ed767a6869b59bf585f5c24b54d378d6145c9bf5",
+      "size": 5110
     },
     {
       "byte_mode": "lf-normalized",
@@ -8240,8 +8306,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/acquire_wave_governance_evidence.py",
-      "sha256": "sha256:a26e90baa2fb89eada48681839a745ea333c8ce5a9a2dcb392976316ffbaf25e",
-      "size": 23081
+      "sha256": "sha256:6e4fcc95ca7616fb121c09c9ca48449c914f2f07a197cb995236a09ed6d7157a",
+      "size": 25409
     },
     {
       "byte_mode": "lf-normalized",
@@ -9061,6 +9127,12 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": "tests/test_acquisition_decision_records.py",
+      "sha256": "sha256:506b43f144b66a6195cbd7bc0d0e6ca7e79eb6ebd75b88e65325bf717550bfa6",
+      "size": 5723
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": "tests/test_casey_dossier_controls.py",
       "sha256": "sha256:53b6b8a2aee148a0e9b29ee87e0efbbce415350494e70cf34062c6e602436ee6",
       "size": 41426
@@ -9188,8 +9260,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "tests/test_stream_adapter_and_publication_catalog.py",
-      "sha256": "sha256:76f1fa2f7b4f5a889a3eae571c1e4af587cf7d115089bc8438f182b631295b88",
-      "size": 62920
+      "sha256": "sha256:2bfddc1a993c319d5df59a2dfe5951be159dfac44e465b352dc884fe1b0a96b7",
+      "size": 63251
     },
     {
       "byte_mode": "lf-normalized",
@@ -9241,9 +9313,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xe466f55cc3bc9e75a3178f38ef994afc78d8f410ceb9e228f34e89792ebe2c53"
+    "digest": "0x8fb893cc3182212ea2e3a8098b192e3850e00c73604835d7b8f4697cf24fac13"
   },
-  "manifest_sha256": "sha256:1f4ab6652ec9e8c2807a9939b0351cbf29a08010f2261975df6e15e25348af8f",
+  "manifest_sha256": "sha256:186cf0d1c7cb942fe6d95e34711db7f545ce8a5c7a195319c43a5e8c2bf3aab3",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

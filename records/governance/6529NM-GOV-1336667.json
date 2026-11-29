@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1494d75567ff2731cf551ada21851adc9c481b7ad40bee947f07ce9a85c90e3a"
+      "digest": "0xc267fdbe37db2d1ae2b62584b851a839cf0a168b1671295e540b714efe155035"
     },
     "effectiveAt": 1787855418,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,13 +19,13 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1336667.json"
   },
   "payload": {
-    "authority_effect": "Authorizes the 6529 Network Museum to acquire one original MAX PAIN by XCOPY for its permanent Collection through a collectively funded purchase, effective at the Wave decision time. Each affirmative voter commits an equal share of the final acquisition cost, to be sent to a designated acquisition wallet, and contributors receive no individual or fractional ownership interest in the acquired NFT. The acquisition remains subject to the Museum's ordinary procedures for provenance, title, authenticity, legal compliance, custody, technical receivability, and accession. The proposal names no exact token, price cap, budget, wallet, or treatment of excess contributions. This decision does not itself select a token, establish payment, title, custody, or rights, or accept, acquire, or accession any work or asset.",
+    "authority_effect": "Adopts the purchase of one original MAX PAIN by XCOPY for the permanent Collection, effective at the Wave decision time. The voters who supported the proposal fund the purchase in equal shares, sent to a designated acquisition wallet; contributors receive no individual or fractional ownership interest. The work enters the permanent Collection only after the Museum's ordinary procedures for provenance, title, authenticity, legal compliance, custody, technical receivability, and accession. The proposal names no token. The work bought under it is lot 6529NM.2026.004. This decision does not itself acquire, accept, or accession any work or asset.",
     "constructor": {
-      "id": "claude-code-task:max-pain-4188-accession-2026-10-18",
-      "observed_at": "2026-10-18T12:15:00Z",
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T13:33:17Z",
       "role": "constructor"
     },
-    "created_at": "2026-10-18T12:15:00Z",
+    "created_at": "2026-11-29T13:33:17Z",
     "decision_id": "6529NM-GOV-1336667",
     "decision_status": "adopted",
     "effective_at": "2026-08-27T18:30:18.491Z",
@@ -33,38 +33,29 @@
       {
         "evidence_class": "B",
         "label": "Public-safe projection of the Wave API readback: WINNER",
-        "notes": "drop_type WINNER; winning_context.place 1; is_signed true as reported by the API (signature not verified); rating and realtime_rating 97358417; raters_count 25; winning_context.decision_time 2026-08-27T18:30:18.491Z. The raw response (13949 bytes, sha256:9d590d02667b02ba47f3eb59d4518519e34a2add378c8b6466525a36a1356de7) contains profile objects and is not retained.",
-        "observed_at": "2026-10-18T09:06:14.742Z",
-        "sha256": "sha256:a292840b154a4d4d9f1584d8a4c96191fcf7a3c9f7a2853ec5fa2702221bad20",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-10-18-max-pain-4188/projections/drop-87e1fc3a-deef-4d1d-bf36-b2a44507f17b.json"
+        "notes": "drop_type WINNER; is_signed true as reported by the API (signature not verified); rating 97358417 and realtime_rating 97358417; raters_count 25; winning_context.decision_time 2026-08-27T18:30:18.491Z. The raw response (13977 bytes, sha256:d1184c5eeeb3fe4f06ea38c94f14353765cd11a722b510b19d16b6c15ff0d582) contains profile objects and is not retained.",
+        "observed_at": "2026-11-29T13:21:03.728Z",
+        "sha256": "sha256:c5ef7467c4eddc5b04e95a0b46311b728b4ba49fda664b57b0a739ae51d65572",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-acquisitions/projections/drop-87e1fc3a-deef-4d1d-bf36-b2a44507f17b.json"
       },
       {
         "evidence_class": "B",
         "label": "Exact proposal text: parts[0].content as returned by the API",
         "notes": "UTF-8 bytes of parts[0].content, 3032 bytes; the file digest is the proposal-content digest.",
-        "observed_at": "2026-10-18T09:06:14.742Z",
+        "observed_at": "2026-11-29T13:21:03.728Z",
         "sha256": "sha256:04b55a28c990f66a14d469fad9a01dcba9bcf1dc8f85c462bc09f1443844e170",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-10-18-max-pain-4188/parts/drop-87e1fc3a-deef-4d1d-bf36-b2a44507f17b-part-1.txt"
-      },
-      {
-        "evidence_class": "B",
-        "label": "Public-safe projection of the Wave vote log and decision configuration",
-        "notes": "Wave decision configuration: APPROVE, winning_threshold 69000000 TDH, 24-hour minimum duration. Vote log: 25 distinct voters, all in favor; the running total first crossed the threshold at 2026-08-26T08:11:13Z; votes cast by the decision time total 101689216 TDH. Projections omit voter identities.",
-        "observed_at": "2026-10-18T08:15:44.903Z",
-        "sha256": "sha256:e2c9ebd33955af26f934759b5cd62d0ee39afb57a12e35c4ea9bbd526225818d",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-sources/manifest.json"
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-acquisitions/parts/drop-87e1fc3a-deef-4d1d-bf36-b2a44507f17b-part-1.txt"
       }
     ],
-    "observed_at": "2026-10-18T09:06:14.742Z",
-    "payload_sha256": "sha256:8f03a3453c0b3c9bf039761edc1f0b5d261278d4e91e89ed45af09bc99e55ee1",
+    "observed_at": "2026-11-29T13:21:03.728Z",
+    "payload_sha256": "sha256:6571f47ac233d6559e0ded62c1f17e534e95426675fc9599673e5a6fc5476a75",
     "proposal_text_sha256": "sha256:04b55a28c990f66a14d469fad9a01dcba9bcf1dc8f85c462bc09f1443844e170",
     "record_id": "6529NM-GOV-1336667",
     "record_status": "review_pending",
     "record_type": "GOVERNANCE_DECISION",
     "record_version": "1.0.0",
     "references": [
-      "6529NM-GOV-1282091",
-      "6529NM-PA-2026-001"
+      "6529NM-GOV-1052604"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
@@ -73,7 +64,7 @@
       "drop_id": "87e1fc3a-deef-4d1d-bf36-b2a44507f17b",
       "status": "WINNER",
       "status_evidence_uri": "https://api.6529.io/api/drops/87e1fc3a-deef-4d1d-bf36-b2a44507f17b",
-      "status_observed_at": "2026-10-18T09:06:14.742Z",
+      "status_observed_at": "2026-11-29T13:21:03.728Z",
       "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=87e1fc3a-deef-4d1d-bf36-b2a44507f17b",
       "wave_serial": "1336667"
     },
