@@ -4475,3 +4475,29 @@ Christopher Brown, Kiliii Yuyan, Joey L and Pietro Paolini. The records are a
 review-pending addition built by `scripts/assembly_artists_b05.py`; the earlier
 graph keeps its 2026-08-23 review binding. Notes:
 `notes/wip/2026-11-29-assembly-artists-b05.md`.
+
+### 2026-11-29 14:30 UTC - Assembly artist authority, batch B06
+
+Batch B06 of The Assembly Collection (lot 6529NM.2026.007, Museum Wave decision
+1623969) adds AGENT and ARTIST records and an artist-practice study for seven
+artists: Alejandro Cartagena (`6529NM-AGT-0150` / `6529NM-ART-0150`), Mickey
+Smith (`0151`), Silomar Godinho (`0152`, the named original photographer of
+Carousel Curated #16), Hans Kemp (`0153`), Luiz Braga (`0154`), Trevor Traynor (`0155`) and
+Caitlin Cronenberg (`0156`), and one shared unidentified photographer (`0157`)
+for *Carousel Curated* #60, #23 and #1, authority status `unavailable`. Studies are under
+`records/accessions/6529NM.2026.007/public/artists/`. The batch also amends
+HugoFaz (`6529NM-AGT-0003`) with the role of Carousel Curated slide submitter
+and the name form "Hugo Faz", record version 1.1.0, with the prior projection
+pinned at commit `3926d78`.
+
+The batch data lives in `scripts/assembly_artists/b06.py`, read by the shared
+Assembly artist generator in `build_records` (the `assembly_artists` package
+that batches B01 and B04 also use). AGENT and ARTIST records cite lot
+`6529NM.2026.007` as their source record, so they resolve once the lot shell is
+on `main`. Work records and `ARTIST_CREATES_WORK` relations belong to the
+object records for the lot; the batch adds no relations. The Assembly artist
+records, and the HugoFaz amendment, form their own review scope, as the
+public-collection amendments of #85 do: they are review-pending until
+independently reviewed, and every earlier record keeps its review binding
+(386 generated records). Public-collection holdings for Cartagena and Braga
+are class-D practice evidence in the #85 form. 

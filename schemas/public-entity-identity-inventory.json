@@ -254,7 +254,15 @@
       {"source_key": "6529NM.2026.007:artist:michael-christopher-brown", "entity_id": "6529NM-AGT-0143"},
       {"source_key": "6529NM.2026.007:artist:kiliii-yuyan", "entity_id": "6529NM-AGT-0144"},
       {"source_key": "6529NM.2026.007:artist:joey-l", "entity_id": "6529NM-AGT-0145"},
-      {"source_key": "6529NM.2026.007:artist:pietro-paolini", "entity_id": "6529NM-AGT-0146"}
+      {"source_key": "6529NM.2026.007:artist:pietro-paolini", "entity_id": "6529NM-AGT-0146"},
+      {"source_key": "6529NM.2026.007:artist:alejandro-cartagena", "entity_id": "6529NM-AGT-0150"},
+      {"source_key": "6529NM.2026.007:artist:mickey-smith", "entity_id": "6529NM-AGT-0151"},
+      {"source_key": "6529NM.2026.007:artist:silomar-godinho", "entity_id": "6529NM-AGT-0152"},
+      {"source_key": "6529NM.2026.007:artist:hans-kemp", "entity_id": "6529NM-AGT-0153"},
+      {"source_key": "6529NM.2026.007:artist:luiz-braga", "entity_id": "6529NM-AGT-0154"},
+      {"source_key": "6529NM.2026.007:artist:trevor-traynor", "entity_id": "6529NM-AGT-0155"},
+      {"source_key": "6529NM.2026.007:artist:caitlin-cronenberg", "entity_id": "6529NM-AGT-0156"},
+      {"source_key": "6529NM.2026.007:artist:unidentified-photographer", "entity_id": "6529NM-AGT-0157"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -314,7 +322,15 @@
       {"source_key": "6529NM.2026.007:artist:michael-christopher-brown", "entity_id": "6529NM-ART-0143"},
       {"source_key": "6529NM.2026.007:artist:kiliii-yuyan", "entity_id": "6529NM-ART-0144"},
       {"source_key": "6529NM.2026.007:artist:joey-l", "entity_id": "6529NM-ART-0145"},
-      {"source_key": "6529NM.2026.007:artist:pietro-paolini", "entity_id": "6529NM-ART-0146"}
+      {"source_key": "6529NM.2026.007:artist:pietro-paolini", "entity_id": "6529NM-ART-0146"},
+      {"source_key": "6529NM.2026.007:artist:alejandro-cartagena", "entity_id": "6529NM-ART-0150"},
+      {"source_key": "6529NM.2026.007:artist:mickey-smith", "entity_id": "6529NM-ART-0151"},
+      {"source_key": "6529NM.2026.007:artist:silomar-godinho", "entity_id": "6529NM-ART-0152"},
+      {"source_key": "6529NM.2026.007:artist:hans-kemp", "entity_id": "6529NM-ART-0153"},
+      {"source_key": "6529NM.2026.007:artist:luiz-braga", "entity_id": "6529NM-ART-0154"},
+      {"source_key": "6529NM.2026.007:artist:trevor-traynor", "entity_id": "6529NM-ART-0155"},
+      {"source_key": "6529NM.2026.007:artist:caitlin-cronenberg", "entity_id": "6529NM-ART-0156"},
+      {"source_key": "6529NM.2026.007:artist:unidentified-photographer", "entity_id": "6529NM-ART-0157"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -584,6 +600,14 @@
     {"entity_id": "6529NM-ART-0143", "entity_type": "ARTIST", "preferred_label": "Michael Christopher Brown", "public_slug": "michael-christopher-brown", "canonical_route": "/museum/network/artists/michael-christopher-brown"},
     {"entity_id": "6529NM-ART-0144", "entity_type": "ARTIST", "preferred_label": "Kiliii Yuyan", "public_slug": "kiliii-yuyan", "canonical_route": "/museum/network/artists/kiliii-yuyan"},
     {"entity_id": "6529NM-ART-0145", "entity_type": "ARTIST", "preferred_label": "Joey L", "public_slug": "joey-l", "canonical_route": "/museum/network/artists/joey-l"},
-    {"entity_id": "6529NM-ART-0146", "entity_type": "ARTIST", "preferred_label": "Pietro Paolini", "public_slug": "pietro-paolini", "canonical_route": "/museum/network/artists/pietro-paolini"}
+    {"entity_id": "6529NM-ART-0146", "entity_type": "ARTIST", "preferred_label": "Pietro Paolini", "public_slug": "pietro-paolini", "canonical_route": "/museum/network/artists/pietro-paolini"},
+    {"entity_id": "6529NM-ART-0150", "entity_type": "ARTIST", "preferred_label": "Alejandro Cartagena", "public_slug": "alejandro-cartagena", "canonical_route": "/museum/network/artists/alejandro-cartagena"},
+    {"entity_id": "6529NM-ART-0151", "entity_type": "ARTIST", "preferred_label": "Mickey Smith", "public_slug": "mickey-smith", "canonical_route": "/museum/network/artists/mickey-smith"},
+    {"entity_id": "6529NM-ART-0152", "entity_type": "ARTIST", "preferred_label": "Silomar Godinho", "public_slug": "silomar-godinho", "canonical_route": "/museum/network/artists/silomar-godinho"},
+    {"entity_id": "6529NM-ART-0153", "entity_type": "ARTIST", "preferred_label": "Hans Kemp", "public_slug": "hans-kemp", "canonical_route": "/museum/network/artists/hans-kemp"},
+    {"entity_id": "6529NM-ART-0154", "entity_type": "ARTIST", "preferred_label": "Luiz Braga", "public_slug": "luiz-braga", "canonical_route": "/museum/network/artists/luiz-braga"},
+    {"entity_id": "6529NM-ART-0155", "entity_type": "ARTIST", "preferred_label": "Trevor Traynor", "public_slug": "trevor-traynor", "canonical_route": "/museum/network/artists/trevor-traynor"},
+    {"entity_id": "6529NM-ART-0156", "entity_type": "ARTIST", "preferred_label": "Caitlin Cronenberg", "public_slug": "caitlin-cronenberg", "canonical_route": "/museum/network/artists/caitlin-cronenberg"},
+    {"entity_id": "6529NM-ART-0157", "entity_type": "ARTIST", "preferred_label": "Unidentified photographer", "public_slug": "unidentified-photographer", "canonical_route": "/museum/network/artists/unidentified-photographer"}
   ]
 }

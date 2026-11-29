@@ -1,0 +1,185 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x4a4c4abbca6259f7b69f47bbb4d6557ebda38125e3dbe3ab72fde59583d3ad39"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x982bc1eea5ac24014642833b93baf5e017eed758895320d6f2e811a82246fe24",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0152.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/silomar-godinho",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b06-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0152",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Silomar Godinho: A Slide from Natal, 1975,” 2026",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/silomar-godinho-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Carousel Curated #16 (Original Artist, Submitter, slide notes)",
+        "observed_at": "2026-11-29T13:20:00Z",
+        "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:f4c1486d8d5e23f2fb1dc2d5fa241f8adc63c7b8b5a1f841c5350da126e7b309",
+    "preferred_label": "Silomar Godinho",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0152"
+        ],
+        "authority_status": "source_label_only",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Silomar Godinho: A Slide from Natal, 1975,” 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/silomar-godinho-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Carousel Curated #16 (Original Artist, Submitter, slide notes)",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
+          },
+          {
+            "evidence_class": "B",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Carousel Curated #16 (Original Artist, Submitter, slide notes)",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Silomar Godinho",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Carousel Curated #16 (Original Artist, Submitter, slide notes)",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Silomar Godinho",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "amateur photography",
+          "colour slide film",
+          "family photography"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Silomar Godinho: A Slide from Natal, 1975,” 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/silomar-godinho-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Carousel Curated #16 (Original Artist, Submitter, slide notes)",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura wiki, Carousel Curated",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://broken-fisher-2f4.notion.site/Carousel-Curated-4d8fa5c7c1b041f8a5a67972e24c0e80"
+          }
+        ],
+        "summary": "Silomar Godinho made colour slides as an amateur photographer in Brazil in the 1970s. Carousel Curated #16, his portrait of his future wife on the coast at Natal, processed in December 1975, was submitted to the Carousel Curated slide archive by his son, Hugo Faz."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "silomar-godinho",
+    "record_id": "6529NM-ART-0152",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0152",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0152",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Silomar Godinho: A Slide from Natal, 1975,” 2026",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/silomar-godinho-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Carousel Curated #16 (Original Artist, Submitter, slide notes)",
+          "observed_at": "2026-11-29T13:20:00Z",
+          "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/16"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0152",
+    "visibility": "public"
+  }
+}

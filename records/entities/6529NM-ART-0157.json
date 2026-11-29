@@ -1,0 +1,274 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xa3dd4ca9ce7d41a3d966fb3c75ba98ea287f493fb903c48278d992e020ce9350"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xb55b0014f0c88af2f8d2a1521a32a8f74e11c8d5fce29e9c8b833a491cfdf50b",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0157.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/unidentified-photographer",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b06-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0157",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Unidentified photographer: Three Found Slides,” 2026",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/unidentified-photographer-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Carousel Curated #60 (Original Artist: Unknown)",
+        "observed_at": "2026-11-29T13:20:00Z",
+        "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/60"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Carousel Curated #23 (Original Artist: Unknown)",
+        "observed_at": "2026-11-29T13:20:00Z",
+        "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/23"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Carousel Curated #1 (Original Artist: Unknown)",
+        "observed_at": "2026-11-29T13:20:00Z",
+        "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/1"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Obscura wiki, Carousel Curated",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://broken-fisher-2f4.notion.site/Carousel-Curated-4d8fa5c7c1b041f8a5a67972e24c0e80"
+      },
+      {
+        "evidence_class": "B",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:b1751e8394090af8aa087358eab4dc1191103c23a6ddf76e8e1b55b075f88914",
+    "preferred_label": "Unidentified photographer",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0157"
+        ],
+        "authority_status": "unavailable",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Unidentified photographer: Three Found Slides,” 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/unidentified-photographer-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Carousel Curated #60 (Original Artist: Unknown)",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/60"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Carousel Curated #23 (Original Artist: Unknown)",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/23"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Carousel Curated #1 (Original Artist: Unknown)",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/1"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura wiki, Carousel Curated",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://broken-fisher-2f4.notion.site/Carousel-Curated-4d8fa5c7c1b041f8a5a67972e24c0e80"
+          },
+          {
+            "evidence_class": "B",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Carousel Curated #60 (Original Artist: Unknown)",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/60"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Carousel Curated #23 (Original Artist: Unknown)",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/23"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Carousel Curated #1 (Original Artist: Unknown)",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/1"
+            }
+          ],
+          "source_kind": "museum_record",
+          "value": "Unidentified photographer",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Carousel Curated #60 (Original Artist: Unknown)",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/60"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Carousel Curated #23 (Original Artist: Unknown)",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/23"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Carousel Curated #1 (Original Artist: Unknown)",
+              "observed_at": "2026-11-29T13:20:00Z",
+              "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/1"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Unknown",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "colour slide film",
+          "found photographs"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Unidentified photographer: Three Found Slides,” 2026",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/unidentified-photographer-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Carousel Curated #60 (Original Artist: Unknown)",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/60"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Carousel Curated #23 (Original Artist: Unknown)",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/23"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Carousel Curated #1 (Original Artist: Unknown)",
+            "observed_at": "2026-11-29T13:20:00Z",
+            "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/1"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura wiki, Carousel Curated",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://broken-fisher-2f4.notion.site/Carousel-Curated-4d8fa5c7c1b041f8a5a67972e24c0e80"
+          }
+        ],
+        "summary": "Three colour slides from the first Carousel Curated drop, released in March 2022, reached the archive without their photographers' names: Carousel Curated #60, a volleyball game at Krimml, Austria, processed in January 1989; #23, a couple embracing beside a fire engine, on red-bordered Kodachrome; and #1, a young woman in a convertible. Each may be by a different photographer."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "unidentified-photographer",
+    "record_id": "6529NM-ART-0157",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0157",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0157",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Unidentified photographer: Three Found Slides,” 2026",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/unidentified-photographer-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Carousel Curated #60 (Original Artist: Unknown)",
+          "observed_at": "2026-11-29T13:20:00Z",
+          "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/60"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Carousel Curated #23 (Original Artist: Unknown)",
+          "observed_at": "2026-11-29T13:20:00Z",
+          "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/23"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Carousel Curated #1 (Original Artist: Unknown)",
+          "observed_at": "2026-11-29T13:20:00Z",
+          "uri": "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/1"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Obscura wiki, Carousel Curated",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://broken-fisher-2f4.notion.site/Carousel-Curated-4d8fa5c7c1b041f8a5a67972e24c0e80"
+        },
+        {
+          "evidence_class": "B",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0157",
+    "visibility": "public"
+  }
+}
