@@ -90,6 +90,10 @@ TRAYNOR_NEWSSTANDS = source("Trevor Traynor, NEWSSTANDS", "https://www.trevortra
 TRAYNOR_MYL = source("Trevor Traynor, Made You Look", "https://www.trevortraynor.com/madeyoulookphotos", WEB_AT, "B")
 
 CRONENBERG_TOKEN = source("Token metadata, The Endings 431", "https://etherscan.io/nft/0xea232fa18ec871df1caa0a7068d7b5127942f86e/431", TOKEN_AT, "B")
+UNKNOWN_60 = source("Token metadata, Carousel Curated #60 (Original Artist: Unknown)", "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/60", TOKEN_AT, "B")
+UNKNOWN_23 = source("Token metadata, Carousel Curated #23 (Original Artist: Unknown)", "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/23", TOKEN_AT, "B")
+UNKNOWN_1 = source("Token metadata, Carousel Curated #1 (Original Artist: Unknown)", "https://etherscan.io/nft/0xbce5cefbe4bb8b7fe1a42a0694f498bdfe68aaa7/1", TOKEN_AT, "B")
+
 CRONENBERG_LOC_BOOK = source("Library of Congress catalogue record, The Endings (2018)", "https://www.loc.gov/item/2017055969/", WEB_AT, "B")
 
 HUGOFAZ_STATEMENT = source("HugoFaz, Keys and Gates submission statement naming Hugo Faz", "records/programs/6529NM-AP-01/outcomes/OUT-002.json", CONSTRUCTED_AT, "B")
@@ -111,7 +115,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("alejandro-cartagena"),
-            "summary": "Alejandro Cartagena, born in Santo Domingo in 1977 and based in Monterrey since 1990, photographs the housing estates and highways of the city's expansion, and collects, republishes and cuts apart found Mexican studio and family photographs. The Museum holds twenty-five scans of found prints from his archive, released from August 2021.",
+            "summary": "Alejandro Cartagena, a Mexican photographer born in Santo Domingo in 1977 and based in Monterrey since 1990, photographs the housing estates and highways of the city's expansion, and collects, republishes and cuts apart found Mexican studio and family photographs. The Museum holds twenty-five scans of found prints from his archive, released from August 2021.",
             "areas": ["documentary photography", "found and vernacular photographs", "photobooks and publishing", "archive practice"],
             "role_contexts": ["photographer", "collector and publisher of found photographs", "photobook publisher"],
             "authority_sources": [wikidata("Q107193024"), CARTAGENA_ABOUT, CARTAGENA_SFMOMA, CARTAGENA_TOKEN, WAVE_DECISION],
@@ -129,7 +133,7 @@ BATCH = {
             "agent_kind": "PERSON",
             "authority_status": "established",
             "study": study("mickey-smith"),
-            "summary": "Mickey Smith, born in Duluth, Minnesota, in 1972 and living in New Zealand since 2012, photographs bound periodicals and books on library shelves as the last reader left them, without touching or relighting them. The Museum holds two complete triptychs from The Library of Obsolescence, EBONY and LOOK, and TIME & AGAIN #24 from her 2022 Obscura Foundry commission.",
+            "summary": "Mickey Smith, an American artist born in Duluth, Minnesota, in 1972 and living in New Zealand since 2012, photographs bound periodicals and books on library shelves as the last reader left them, without touching or relighting them. The Museum holds two complete triptychs from The Library of Obsolescence, EBONY and LOOK, and TIME & AGAIN #24 from her 2022 Obscura Foundry commission.",
             "areas": ["photography", "conceptual art", "libraries and archives", "installation"],
             "role_contexts": ["artist", "photographer"],
             "authority_sources": [wikidata("Q6838790"), SMITH_BIO, SMITH_TOKEN, WAVE_DECISION],
@@ -230,6 +234,27 @@ BATCH = {
                 preferred("Caitlin Cronenberg", "published_source", CRONENBERG_LOC_BOOK, wikidata("Q56855485")),
                 label("Caitlin Cronenberg", CRONENBERG_TOKEN),
                 alternate("Cronenberg, Caitlin, 1984-", "authority_record", loc_name("n2017069866")),
+            ],
+        },
+        {
+            # One shared creator for the three Carousel Curated slides whose
+            # records give "Original Artist: Unknown". It stands for an unknown
+            # maker on each slide; the slides may have three photographers.
+            "key": "unidentified-photographer",
+            "name": "Unidentified photographer",
+            "agent_id": "6529NM-AGT-0157",
+            "artist_id": "6529NM-ART-0157",
+            "agent_kind": "PERSON",
+            "authority_status": "unavailable",
+            "study": study("unidentified-photographer"),
+            "summary": "The Museum uses this record for the unknown photographers of three colour slides from the first Carousel Curated drop: Carousel Curated #60, a volleyball game at Krimml, Austria, processed in January 1989; #23, a couple embracing beside a fire engine on red-bordered Kodachrome; and #1, a young woman in a convertible. Their records give no maker, and each slide may be by a different photographer.",
+            "areas": ["colour slide film", "found photographs"],
+            "role_contexts": ["unidentified photographer of found colour slides"],
+            "authority_sources": [UNKNOWN_60, UNKNOWN_23, UNKNOWN_1, CAROUSEL_WIKI, WAVE_DECISION],
+            "practice_sources": [UNKNOWN_60, UNKNOWN_23, UNKNOWN_1, CAROUSEL_WIKI],
+            "name_variants": [
+                {"value": "Unidentified photographer", "variant_role": "preferred", "source_kind": "museum_record", "sources": [UNKNOWN_60, UNKNOWN_23, UNKNOWN_1]},
+                label("Unknown", UNKNOWN_60, UNKNOWN_23, UNKNOWN_1),
             ],
         },
     ],

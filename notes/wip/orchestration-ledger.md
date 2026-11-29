@@ -4238,9 +4238,9 @@ Batch B06 of The Assembly Collection (lot 6529NM.2026.007, Museum Wave decision
 1623969) adds AGENT and ARTIST records and an artist-practice study for seven
 artists: Alejandro Cartagena (`6529NM-AGT-0150` / `6529NM-ART-0150`), Mickey
 Smith (`0151`), Silomar Godinho (`0152`, the named original photographer of
-Carousel Curated #16; the gift's three other Carousel slides have unknown
-makers), Hans Kemp (`0153`), Luiz Braga (`0154`), Trevor Traynor (`0155`) and
-Caitlin Cronenberg (`0156`). Studies are under
+Carousel Curated #16), Hans Kemp (`0153`), Luiz Braga (`0154`), Trevor Traynor (`0155`) and
+Caitlin Cronenberg (`0156`), and one shared unidentified photographer (`0157`)
+for *Carousel Curated* #60, #23 and #1, authority status `unavailable`. Studies are under
 `records/accessions/6529NM.2026.007/public/artists/`. The batch also amends
 HugoFaz (`6529NM-AGT-0003`) with the role of Carousel Curated slide submitter
 and the name form "Hugo Faz", record version 1.1.0, with the prior projection

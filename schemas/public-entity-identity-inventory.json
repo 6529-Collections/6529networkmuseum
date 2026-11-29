@@ -205,7 +205,8 @@
       {"source_key": "6529NM.2026.007:artist:hans-kemp", "entity_id": "6529NM-AGT-0153"},
       {"source_key": "6529NM.2026.007:artist:luiz-braga", "entity_id": "6529NM-AGT-0154"},
       {"source_key": "6529NM.2026.007:artist:trevor-traynor", "entity_id": "6529NM-AGT-0155"},
-      {"source_key": "6529NM.2026.007:artist:caitlin-cronenberg", "entity_id": "6529NM-AGT-0156"}
+      {"source_key": "6529NM.2026.007:artist:caitlin-cronenberg", "entity_id": "6529NM-AGT-0156"},
+      {"source_key": "6529NM.2026.007:artist:unidentified-photographer", "entity_id": "6529NM-AGT-0157"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -237,7 +238,8 @@
       {"source_key": "6529NM.2026.007:artist:hans-kemp", "entity_id": "6529NM-ART-0153"},
       {"source_key": "6529NM.2026.007:artist:luiz-braga", "entity_id": "6529NM-ART-0154"},
       {"source_key": "6529NM.2026.007:artist:trevor-traynor", "entity_id": "6529NM-ART-0155"},
-      {"source_key": "6529NM.2026.007:artist:caitlin-cronenberg", "entity_id": "6529NM-ART-0156"}
+      {"source_key": "6529NM.2026.007:artist:caitlin-cronenberg", "entity_id": "6529NM-ART-0156"},
+      {"source_key": "6529NM.2026.007:artist:unidentified-photographer", "entity_id": "6529NM-ART-0157"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -470,6 +472,7 @@
     {"entity_id": "6529NM-ART-0153", "entity_type": "ARTIST", "preferred_label": "Hans Kemp", "public_slug": "hans-kemp", "canonical_route": "/museum/network/artists/hans-kemp"},
     {"entity_id": "6529NM-ART-0154", "entity_type": "ARTIST", "preferred_label": "Luiz Braga", "public_slug": "luiz-braga", "canonical_route": "/museum/network/artists/luiz-braga"},
     {"entity_id": "6529NM-ART-0155", "entity_type": "ARTIST", "preferred_label": "Trevor Traynor", "public_slug": "trevor-traynor", "canonical_route": "/museum/network/artists/trevor-traynor"},
-    {"entity_id": "6529NM-ART-0156", "entity_type": "ARTIST", "preferred_label": "Caitlin Cronenberg", "public_slug": "caitlin-cronenberg", "canonical_route": "/museum/network/artists/caitlin-cronenberg"}
+    {"entity_id": "6529NM-ART-0156", "entity_type": "ARTIST", "preferred_label": "Caitlin Cronenberg", "public_slug": "caitlin-cronenberg", "canonical_route": "/museum/network/artists/caitlin-cronenberg"},
+    {"entity_id": "6529NM-ART-0157", "entity_type": "ARTIST", "preferred_label": "Unidentified photographer", "public_slug": "unidentified-photographer", "canonical_route": "/museum/network/artists/unidentified-photographer"}
   ]
 }

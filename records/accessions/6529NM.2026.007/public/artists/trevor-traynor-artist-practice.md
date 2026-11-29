@@ -1,6 +1,6 @@
 # Trevor Traynor: The Newsstand as Portrait
 
-*American photographer, director and producer*
+*American*
 
 Trevor Traynor photographs every news kiosk in *NEWSSTANDS* from the same frontal position, with its operator at the centre and the stall's dense wall of magazines, papers and headlines around them. The fixed view turns a street trade into a portrait sitting, and the covers behind the sitter date each picture to a single day. He has worked this way since 2012 in more than twenty cities, as he worked for years at a time on hip-hop artists, lowrider clubs, subway escalators and city landmarks.
 

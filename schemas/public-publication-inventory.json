@@ -133,6 +133,7 @@
       "records/accessions/6529NM.2026.007/public/artists/mickey-smith-artist-practice.md",
       "records/accessions/6529NM.2026.007/public/artists/silomar-godinho-artist-practice.md",
       "records/accessions/6529NM.2026.007/public/artists/trevor-traynor-artist-practice.md",
+      "records/accessions/6529NM.2026.007/public/artists/unidentified-photographer-artist-practice.md",
       "records/entities/6529NM-ACC-ENT-0001.json",
       "records/entities/6529NM-ACC-ENT-0002.json",
       "records/entities/6529NM-ACC-ENT-0003.json",
@@ -164,6 +165,7 @@
       "records/entities/6529NM-AGT-0154.json",
       "records/entities/6529NM-AGT-0155.json",
       "records/entities/6529NM-AGT-0156.json",
+      "records/entities/6529NM-AGT-0157.json",
       "records/entities/6529NM-AP-ENT-0001.json",
       "records/entities/6529NM-AP-ENT-0002.json",
       "records/entities/6529NM-ART-0001.json",
@@ -196,6 +198,7 @@
       "records/entities/6529NM-ART-0154.json",
       "records/entities/6529NM-ART-0155.json",
       "records/entities/6529NM-ART-0156.json",
+      "records/entities/6529NM-ART-0157.json",
       "records/entities/6529NM-C-0001.json",
       "records/entities/6529NM-CA-2026-001.json",
       "records/entities/6529NM-CA-2026-002.json",
@@ -678,8 +681,8 @@
   "counts": {
     "approved_public_media": 63,
     "public_assembly_control_document": 133,
-    "public_curatorial_manuscript": 141,
-    "public_entity_record": 150,
+    "public_curatorial_manuscript": 142,
+    "public_entity_record": 152,
     "public_media_source_manifest": 4,
     "public_relation_record": 233,
     "wave_observation": 1
@@ -2025,6 +2028,13 @@
     {
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/artists/unidentified-photographer-artist-practice.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-ACC-ENT-0001.json",
       "required_in_catalog": true
@@ -2237,6 +2247,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-AGT-0156.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-AGT-0157.json",
       "required_in_catalog": true
     },
     {
@@ -2461,6 +2478,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-ART-0156.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-ART-0157.json",
       "required_in_catalog": true
     },
     {
@@ -5762,8 +5786,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0xf56c059f77562da3563ce1af13ae6da0c904540dff096ccc38b55b8eb26e49f0",
-    "body_sha256": "sha256:1e2ea00be06b5e645bb1305e3ec5a5fabaf6a4b5454393cecc1149be8450663d",
+    "body_keccak256": "0x284ed42d8e61f539221a445b37255b59bf5924cf1fccc13a56070509526cd5ce",
+    "body_sha256": "sha256:082314291a28f43e4208511489be2a6eb7efe3f2a9b77758ffffd82b8b229a62",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",

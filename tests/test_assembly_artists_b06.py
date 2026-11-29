@@ -27,8 +27,8 @@ def payload(entity_id: str) -> dict:
 class AssemblyArtistsB06Tests(unittest.TestCase):
     def test_batch_uses_its_reserved_identifiers(self) -> None:
         artists = BATCH["artists"]
-        self.assertEqual([row["artist_id"] for row in artists], [f"6529NM-ART-{n:04d}" for n in range(150, 157)])
-        self.assertEqual([row["agent_id"] for row in artists], [f"6529NM-AGT-{n:04d}" for n in range(150, 157)])
+        self.assertEqual([row["artist_id"] for row in artists], [f"6529NM-ART-{n:04d}" for n in range(150, 158)])
+        self.assertEqual([row["agent_id"] for row in artists], [f"6529NM-AGT-{n:04d}" for n in range(150, 158)])
         self.assertEqual(set(BATCH["amendments"]), {HUGOFAZ})
 
     def test_each_artist_has_agent_artist_and_study(self) -> None:

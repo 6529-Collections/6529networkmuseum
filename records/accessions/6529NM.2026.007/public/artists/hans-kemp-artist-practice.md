@@ -4,7 +4,7 @@
 
 Hans Kemp's best-known photographs show motorbikes in Vietnam loaded far beyond their frames with hoses, fuel or live poultry and ridden steadily through city traffic. He took them riding pillion alongside his subjects, level with them, so that the rider appears in profile, the load fills the frame and a market delivery reads as a feat of balance. The pictures belong to a wider record of the streets, temples and festivals of Southeast Asia, which Kemp publishes himself as books.
 
-Kemp is Dutch, born in the Netherlands in 1962. He first came to Asia in 1986 on a one-way ticket to Kuala Lumpur, travelled for eighteen months and returned to Europe on the Trans-Siberian railway. He later led groups along the Silk Road and the Karakoram Highway. In the early 1990s he settled on Lantau Island in Hong Kong and built his photographic practice there. He first visited Vietnam in 1991 as a freelance photographer based in Hong Kong and lived in the country from 1995 to 2008. He is now based in Bangkok.
+He first came to Asia in 1986 on a one-way ticket to Kuala Lumpur, travelled for eighteen months and returned to Europe on the Trans-Siberian railway. He later led groups along the Silk Road and the Karakoram Highway. In the early 1990s he settled on Lantau Island in Hong Kong and built his photographic practice there. He first visited Vietnam in 1991 as a freelance photographer based in Hong Kong and lived in the country from 1995 to 2008. He is now based in Bangkok.
 
 ## Vietnam and *Bikes of Burden*
 
