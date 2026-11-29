@@ -1,0 +1,177 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xd3113b118d18460bc1e49b61ea568fe85b7776e40209a1f1198f46d79f50d817"
+    },
+    "effectiveAt": 1795962000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x4fb7e5ecbfe0fe595d60dc1bcbd93f8ecf108308c0f9270822026af88f8afc3d",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0141.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b05-2026-11-29",
+      "observed_at": "2026-11-29T14:20:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:20:00Z",
+    "effective_at": "2026-11-29T14:20:00Z",
+    "entity_id": "6529NM-AGT-0141",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Artist website",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.poulomibasu.com/about"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Victoria and Albert Museum collection record",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://collections.vam.ac.uk/item/O1712507/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969 names the artist",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      }
+    ],
+    "observed_at": "2026-11-29T14:20:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:474ca95e651b66c16fea601d20270700f36c17e47f11461bb63c7c8b2e8e307d",
+    "preferred_label": "Poulomi Basu",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Artist website",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.poulomibasu.com/about"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Victoria and Albert Museum collection record",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://collections.vam.ac.uk/item/O1712507/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision 1623969 names the artist",
+            "observed_at": "2026-11-29T13:24:43.051Z",
+            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q107526649",
+            "notes": "Matched by birth year 1983, Indian citizenship, occupation photographer and official website poulomibasu.com. No Getty ULAN record found.",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q107526649"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Rencontres d'Arles artist page",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.rencontres-arles.com/en/poulomi-basu"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Dewi Lewis Publishing, Centralia",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.dewilewis.com/products/centralia"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Museum Wave decision 1623969 names the artist",
+              "observed_at": "2026-11-29T13:24:43.051Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Poulomi Basu",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata description, Centralia #7",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/80141737210111839928667523403933295145384279437019335330195524798370386280449"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Poulomi Basu",
+          "variant_role": "source_label"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "artist",
+        "photographer"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0141",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0141"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0141"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Artist website",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.poulomibasu.com/about"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Victoria and Albert Museum collection record",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://collections.vam.ac.uk/item/O1712507/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969 names the artist",
+          "observed_at": "2026-11-29T13:24:43.051Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        }
+      ],
+      "observed_at": "2026-11-29T14:20:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0141",
+    "visibility": "public"
+  }
+}

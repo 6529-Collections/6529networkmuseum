@@ -1,0 +1,181 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x544178fda7077f09e7de93e8042019d2d9e25795e0d9cae8d097ff764a0311e6"
+    },
+    "effectiveAt": 1795962000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xb5c60a81beb36c2fee521de279daaeb8a227d79996c4bc9c4b84a5e2fceb8fde",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0146.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/pietro-paolini",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b05-2026-11-29",
+      "observed_at": "2026-11-29T14:20:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:20:00Z",
+    "effective_at": "2026-11-29T14:20:00Z",
+    "entity_id": "6529NM-ART-0146",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Pietro Paolini artist-practice study",
+        "observed_at": "2026-11-29T14:20:00Z",
+        "sha256": "sha256:2e9dff8d12eaaff9225884a47ae7db2bee707316e7f1eb6140113564303630ca",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pietro-paolini-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "TerraProject, About",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.terraproject.net/about/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "TerraProject, Bolivianas, linking the token collection",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.terraproject.net/works/bolivianas/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata description, Buscando a Bolivar - Bolivia#03",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:20:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:f81d4878f68074c2aa2335de186f348a7fe4e1f540bbb9181dc2fa4037805cda",
+    "preferred_label": "Pietro Paolini",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0146"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Pietro Paolini artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:2e9dff8d12eaaff9225884a47ae7db2bee707316e7f1eb6140113564303630ca",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pietro-paolini-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q133622471",
+            "notes": "Matched by birth year 1981, occupation photographer and work location Florence. Getty ULAN 500005439 and Wikidata Q774078 describe the painter Pietro Paolini (1603-1681), a different person. No Getty ULAN record found for the photographer.",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q133622471"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "TerraProject, About",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.terraproject.net/about/"
+            },
+            {
+              "evidence_class": "D",
+              "label": "World Press Photo, 2012 Photo Contest",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.worldpressphoto.org/collection/photo-contest/2012/pietro-paolini/1"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Editorial RM, Buscando a Bolivar",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.editorialrm.com/en/catalog/buscando-a-bolivar"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Pietro Paolini",
+          "variant_role": "preferred"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "documentary photography",
+          "collective practice",
+          "photobooks"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Pietro Paolini artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:2e9dff8d12eaaff9225884a47ae7db2bee707316e7f1eb6140113564303630ca",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pietro-paolini-artist-practice.md"
+          }
+        ],
+        "summary": "Pietro Paolini is an Italian documentary photographer and a founding member of the collective TerraProject whose long projects describe political and social change through place and daily life. The Collection holds a La Paz photograph from Buscando a Bolívar, his work on Bolivia, Ecuador and Venezuela."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "pietro-paolini",
+    "record_id": "6529NM-ART-0146",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0146"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0146"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Pietro Paolini artist-practice study",
+          "observed_at": "2026-11-29T14:20:00Z",
+          "sha256": "sha256:2e9dff8d12eaaff9225884a47ae7db2bee707316e7f1eb6140113564303630ca",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pietro-paolini-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "TerraProject, About",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.terraproject.net/about/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "TerraProject, Bolivianas, linking the token collection",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.terraproject.net/works/bolivianas/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata description, Buscando a Bolivar - Bolivia#03",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "ipfs://QmaitPvmpLQ6KKz6o8NaEwbKV2fA9PraUwEna2nStD7tu7/metadata.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:20:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0146",
+    "visibility": "public"
+  }
+}

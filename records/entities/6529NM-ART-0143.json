@@ -1,0 +1,188 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xc31c9eb30904e065d41207fa4fa63e9af0b8d42539807e21c7bd44fd277e6004"
+    },
+    "effectiveAt": 1795962000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x2fd26bd9a174dc6e80f248c9e604e009ada2c2f08b5770fa853cf30aaf0d9636",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0143.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/michael-christopher-brown",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b05-2026-11-29",
+      "observed_at": "2026-11-29T14:20:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:20:00Z",
+    "effective_at": "2026-11-29T14:20:00Z",
+    "entity_id": "6529NM-ART-0143",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Michael Christopher Brown artist-practice study",
+        "observed_at": "2026-11-29T14:20:00Z",
+        "sha256": "sha256:1aa7a27bf256bb3d09ad9f48e81fe68fb47037743a019f19903a48cf5c8b0b48",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michael-christopher-brown-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist website",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://michaelchristopherbrown.com/info"
+      },
+      {
+        "evidence_class": "A",
+        "label": "ENS name of the creator address of the three works",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://etherscan.io/name-lookup-search?id=michaelchristopherbrown.eth"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969 names the artist",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      }
+    ],
+    "observed_at": "2026-11-29T14:20:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:3af508ea992c8b9f31921eb38db22435c030875f473b1474bf1b9e1b91aae0ba",
+    "preferred_label": "Michael Christopher Brown",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0143"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Michael Christopher Brown artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:1aa7a27bf256bb3d09ad9f48e81fe68fb47037743a019f19903a48cf5c8b0b48",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michael-christopher-brown-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q28828792",
+            "notes": "Matched by occupation photographer, education at Ohio University and official website michaelchristopherbrown.com. No Getty ULAN record found.",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q28828792"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist website",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://michaelchristopherbrown.com/info"
+            },
+            {
+              "evidence_class": "D",
+              "label": "International Center of Photography, Infinity Awards 2017",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.icp.org/infinity-awards/michael-christopher-brown"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Michael Christopher Brown",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Museum Wave decision 1623969 names the artist",
+              "observed_at": "2026-11-29T13:24:43.051Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "wave",
+          "value": "Michael Christopher Brown",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "documentary photography",
+          "photojournalism",
+          "artist books"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Michael Christopher Brown artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:1aa7a27bf256bb3d09ad9f48e81fe68fb47037743a019f19903a48cf5c8b0b48",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michael-christopher-brown-artist-practice.md"
+          }
+        ],
+        "summary": "Michael Christopher Brown is a documentary photographer whose work, from the phone photographs of Libyan Sugar to his long engagement with Cuba, turns on what a photographer can reach and at what cost. The Collection holds three photographs from a numbered Cuba series of 2021 that the Museum reads as part of Ondas."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "michael-christopher-brown",
+    "record_id": "6529NM-ART-0143",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0143"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0143"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Michael Christopher Brown artist-practice study",
+          "observed_at": "2026-11-29T14:20:00Z",
+          "sha256": "sha256:1aa7a27bf256bb3d09ad9f48e81fe68fb47037743a019f19903a48cf5c8b0b48",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michael-christopher-brown-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Artist website",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://michaelchristopherbrown.com/info"
+        },
+        {
+          "evidence_class": "A",
+          "label": "ENS name of the creator address of the three works",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://etherscan.io/name-lookup-search?id=michaelchristopherbrown.eth"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969 names the artist",
+          "observed_at": "2026-11-29T13:24:43.051Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        }
+      ],
+      "observed_at": "2026-11-29T14:20:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0143",
+    "visibility": "public"
+  }
+}

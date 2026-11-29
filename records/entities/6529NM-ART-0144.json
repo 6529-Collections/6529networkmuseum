@@ -1,0 +1,207 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x8af050aa63e2aeadd766b46f9f7fcd603c2dae4f201ea0c5f3ec19d1e1f5c3ec"
+    },
+    "effectiveAt": 1795962000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xc3543a14cde2458299f51650abfea6ea26539bc9b990e32d21989d22634d1e08",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0144.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/kiliii-yuyan",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b05-2026-11-29",
+      "observed_at": "2026-11-29T14:20:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:20:00Z",
+    "effective_at": "2026-11-29T14:20:00Z",
+    "entity_id": "6529NM-ART-0144",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Kiliii Yuyan artist-practice study",
+        "observed_at": "2026-11-29T14:20:00Z",
+        "sha256": "sha256:a1d7d474836566a2399cf0113242278cef90126a622025e478cbf0130b25a6ed",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kiliii-yuyan-artist-practice.md"
+      },
+      {
+        "evidence_class": "D",
+        "label": "National Geographic Society, explorer profile",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.nationalgeographic.com/impact/article/kiliii-yuyan-explorer-story"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Amon Carter Museum of American Art, artist page",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.cartermuseum.org/artists/kiliii-yuyan"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969 names the artist",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      }
+    ],
+    "observed_at": "2026-11-29T14:20:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:28c5153edbd00241ab5502e1dfa6bed1bbacffd5f21960a5d3e2b12201bdc20b",
+    "preferred_label": "Kiliii Yuyan",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0144"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Kiliii Yuyan artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:a1d7d474836566a2399cf0113242278cef90126a622025e478cbf0130b25a6ed",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kiliii-yuyan-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Amon Carter Museum of American Art, artist page",
+            "notes": "Birth year 1979 and heritage as published by the museum. No Wikidata item or Getty ULAN record found.",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.cartermuseum.org/artists/kiliii-yuyan"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist website",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.kiliii.com/sitemap.xml"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Museum Wave decision 1623969 names the artist",
+              "observed_at": "2026-11-29T13:24:43.051Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Kiliii Yuyan",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata Artist attribute, Rumors of Arctic Belonging - Captive Gyrfalcon, Nome, Alaska",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "ipfs://QmVZicoUGtAv47hcYD7hyWGRLBUeumb17okcqBPGNvRPeq/13"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Kiliii Yuyan",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "National Geographic Society, explorer profile",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.nationalgeographic.com/impact/article/kiliii-yuyan-explorer-story"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Amon Carter Museum of American Art, artist page",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.cartermuseum.org/artists/kiliii-yuyan"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Kiliii Yüyan",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "documentary photography",
+          "Indigenous communities and conservation",
+          "the Arctic"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Kiliii Yuyan artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:a1d7d474836566a2399cf0113242278cef90126a622025e478cbf0130b25a6ed",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kiliii-yuyan-artist-practice.md"
+          }
+        ],
+        "summary": "Kiliii Yuyan photographs Indigenous communities and Arctic lands through long immersion, drawing on his Hèzhé (Nanai) and Chinese heritage and his work as a traditional kayak builder. The Collection holds a photograph from Rumors of Arctic Belonging, his series on memory and belonging in the North."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "kiliii-yuyan",
+    "record_id": "6529NM-ART-0144",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0144"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0144"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Kiliii Yuyan artist-practice study",
+          "observed_at": "2026-11-29T14:20:00Z",
+          "sha256": "sha256:a1d7d474836566a2399cf0113242278cef90126a622025e478cbf0130b25a6ed",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kiliii-yuyan-artist-practice.md"
+        },
+        {
+          "evidence_class": "D",
+          "label": "National Geographic Society, explorer profile",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.nationalgeographic.com/impact/article/kiliii-yuyan-explorer-story"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Amon Carter Museum of American Art, artist page",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.cartermuseum.org/artists/kiliii-yuyan"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969 names the artist",
+          "observed_at": "2026-11-29T13:24:43.051Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        }
+      ],
+      "observed_at": "2026-11-29T14:20:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0144",
+    "visibility": "public"
+  }
+}

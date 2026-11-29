@@ -1,0 +1,200 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x76895d87c9096c361155815e2820681372137290a7fc18ed86ec0146df8016ef"
+    },
+    "effectiveAt": 1795962000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x1c6f5cbc7e4a44faf8a36d585284d2303fc29cc69c8636c4b8b7d12b584a584c",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0142.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/kris-graves",
+    "constructor": {
+      "id": "claude-code-task:assembly-artists-b05-2026-11-29",
+      "observed_at": "2026-11-29T14:20:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:20:00Z",
+    "effective_at": "2026-11-29T14:20:00Z",
+    "entity_id": "6529NM-ART-0142",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Kris Graves artist-practice study",
+        "observed_at": "2026-11-29T14:20:00Z",
+        "sha256": "sha256:00edcafeab6e12ee79c0f69147fb3decf8297fee87b22a4d61086e20e8094ddd",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kris-graves-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist website",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.krisgraves.com/info"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Kris Graves Projects",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.krisgravesprojects.com/info"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969 names the artist",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      }
+    ],
+    "observed_at": "2026-11-29T14:20:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:b0f0fc3fc54419ff48afe26b737d943ed3b1cb2568416ce03733c93e9b8c8424",
+    "preferred_label": "Kris Graves",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0142"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Kris Graves artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:00edcafeab6e12ee79c0f69147fb3decf8297fee87b22a4d61086e20e8094ddd",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kris-graves-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q85104376",
+            "notes": "Matched by birth year 1982, birthplace New York City and occupation photographer. No Getty ULAN record found.",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q85104376"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist website",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.krisgraves.com/info"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Cleveland Museum of Art collection record",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.clevelandart.org/art/2021.106"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Museum Wave decision 1623969 names the artist",
+              "observed_at": "2026-11-29T13:24:43.051Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Kris Graves",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata Artist attribute, Privileged Mediocrity - The Arm of Stonewall Jackson",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "ipfs://QmSwz9nSccSzoekF6AZFEMeB4hi8dDS2zigKXA8mXETiFg/11"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Kris Graves",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "documentary photography",
+          "landscape and the built environment",
+          "publishing"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Kris Graves artist-practice study",
+            "observed_at": "2026-11-29T14:20:00Z",
+            "sha256": "sha256:00edcafeab6e12ee79c0f69147fb3decf8297fee87b22a4d61086e20e8094ddd",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kris-graves-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: The Cleveland Museum of Art, Cleveland; American Monuments, 2021.106",
+            "observed_at": "2026-11-29T14:05:00Z",
+            "uri": "https://www.clevelandart.org/art/2021.106"
+          }
+        ],
+        "summary": "Kris Graves photographs the built environment of the United States as a record of power, from Confederate monuments to the places where Black men were killed by police, and publishes his own and other artists’ work through Kris Graves Projects. The Collection holds four of his monument photographs from 2020."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "kris-graves",
+    "record_id": "6529NM-ART-0142",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0142"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0142"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Kris Graves artist-practice study",
+          "observed_at": "2026-11-29T14:20:00Z",
+          "sha256": "sha256:00edcafeab6e12ee79c0f69147fb3decf8297fee87b22a4d61086e20e8094ddd",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kris-graves-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Artist website",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.krisgraves.com/info"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Kris Graves Projects",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.krisgravesprojects.com/info"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969 names the artist",
+          "observed_at": "2026-11-29T13:24:43.051Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        }
+      ],
+      "observed_at": "2026-11-29T14:20:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0142",
+    "visibility": "public"
+  }
+}
