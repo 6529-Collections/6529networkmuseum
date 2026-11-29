@@ -231,7 +231,7 @@ def date_label(n: int) -> str:
 
 def credit_line(n: int, lot: Lot) -> str:
     title = title_of(n, lot)
-    return f"{creator_name(n)}, {title}, {date_label(n)}. The Assembly Collection, gift of punk6529, 2026."
+    return f"{creator_name(n)}, {title}, {date_label(n)}".rstrip(".") + ". The Assembly Collection, gift of punk6529, 2026."
 
 
 def title_of(n: int, lot: Lot) -> str:
@@ -497,10 +497,7 @@ def rights_grants(n: int, source: dict[str, Any], observed_at: str, rights_id: s
     def grant(status: str, basis: str) -> dict[str, Any]:
         return {"grant_status": status, "basis": basis, "observed_at": observed_at, "evidence_ref": rights_id}
 
-    display = (
-        f"The Museum displays every work it holds ({DISPLAY_RULE}). Holding the token carries its display, as on the "
-        "platforms where the work is shown."
-    )
+    display = f"The Museum displays every work it holds (RIGHTS.md, Display of the collection, {DISPLAY_RULE})."
     return {
         "exhibition": grant("granted", display),
         "publication": grant("granted", display + " The work's page and catalogue entry carry the credit line."),
@@ -735,6 +732,15 @@ def study_link(n: int) -> str | None:
     return None
 
 
+def media_link_label(row: dict[str, Any]) -> str:
+    kind = row["content_type"].split(";")[0]
+    if kind.startswith("video/"):
+        return "token video"
+    if kind == "text/html":
+        return "token book page"
+    return "token image"
+
+
 def entry_markdown(n: int, lot: Lot) -> str:
     entry = WORKS[n]
     oid = object_id(n)
@@ -752,12 +758,31 @@ def entry_markdown(n: int, lot: Lot) -> str:
     if entry.get("edition"):
         tombstone.append(f"Edition: {entry['edition']}")
     tombstone.append(f"{token_line(source)} `{source['caip19']}`")
-    tombstone.append("The Assembly Collection. Gift of punk6529, 2026")
-    tombstone.append(f"Object `{oid}`, Work `{work_id(n)}`")
+    tombstone.append("The Assembly Collection, gift of punk6529, 2026")
+    tombstone.append(oid)
     lines.append("  \n".join(tombstone))
     lines += ["", entry["label"], "", f"**Alt text:** {entry['alt']}", ""]
-    rights = rights_statement_text(source)
-    rights_line = ("; ".join(rights) + " (token metadata)") if rights else "The token metadata carries no copyright or licence statement"
+    notices = []
+    for row in source["metadata"]["rights_statements"]:
+        value = row["value"].strip().rstrip(".")
+        if row["field"] == "attributes.Copyright":
+            notices.append(value if value.startswith("©") else f"© {value}")
+        elif row["field"] == "description" and value.startswith("Copyright:"):
+            notices.append(value.removeprefix("Copyright:").strip())
+    credit = f"{creator_name(n)}, *{title}*, {date_label(n)}".rstrip(".") + "."
+    if notices:
+        credit += " " + ". ".join(notices) + "."
+    credit += " The Assembly Collection, gift of punk6529, 2026."
+    lines.append(f"**Credit:** {credit}")
+    lines.append("")
+    metadata_uri = source["metadata"]["fetched_from"] if source["metadata"]["secondary_source"] else source["metadata"]["token_uri"]
+    media_uri = media["source_uri"]
+    media_url = gateway(media_uri) if media_uri.startswith(("ipfs://", "https://")) else gateway("ipfs://" + media_uri)
+    links = [f"[token metadata]({gateway(metadata_uri)})", f"[{media_link_label(media)}]({media_url})"]
+    licence = [row["value"] for row in source["metadata"]["rights_statements"] if row["field"] == "properties.licence"]
+    if licence:
+        links.append(f"[licence]({gateway(licence[0])})")
+    lines.append("**Token:** " + ", ".join(links) + "  ")
     record_links = (
         f"[object record](../objects/{oid}.json), [technical and condition record](../technical/{oid}.json), "
         f"[rights record](../rights/{LOT_ID}.RIGHTS.{n:03d}.json)"
@@ -765,17 +790,9 @@ def entry_markdown(n: int, lot: Lot) -> str:
     study = study_link(n)
     if study:
         record_links += f", [artist study]({study})"
-    lines.append(f"**Records:** {record_links}  ")
-    lines.append(f"**Rights:** {rights_line}. The gift does not transfer copyright.  ")
-    metadata_uri = source["metadata"]["token_uri"]
-    lines.append(f"**Token metadata:** [{metadata_uri}]({gateway(metadata_uri)})" + (" (unavailable; OpenSea's cache was read)" if source["metadata"]["secondary_source"] else "") + "  ")
-    media_uri = media["source_uri"]
-    lines.append(f"**Media:** [{media['content_type'].split(';')[0]}]({gateway(media_uri) if media_uri.startswith(('ipfs://', 'https://')) else gateway('ipfs://' + media_uri)}), SHA-256 `{media['sha256'].split(':')[1]}`")
+    lines.append(f"**Records:** {record_links}")
     outside = [f"[{label}]({url})" for label, url, _cls in entry["sources"]]
-    if outside:
-        lines += ["", "Sources: token metadata; " + "; ".join(outside) + "."]
-    else:
-        lines += ["", "Source: token metadata."]
+    lines += ["", "Sources: token metadata" + ("; " + "; ".join(outside) if outside else "") + "."]
     return "\n".join(lines) + "\n"
 
 

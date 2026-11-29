@@ -136,8 +136,8 @@ WORKS: dict[int, dict] = {
             "Behind her lies a heap of brush and charred debris, and beyond it a wall of trees; a yellow rope trails across "
             "the lawn to the lower edge of the frame. Shane Lavalette made the photograph for *One Sun, One Shadow*, a "
             "series commissioned by the High Museum of Art in Atlanta for its exhibition *Picturing the South* and later "
-            "published as a monograph. Lavalette came to the American South through its traditional music, and he looks "
-            "for that music in ordinary places. Here a backyard holds a moment of suspended play."
+            "published as a monograph. Lavalette came to the American South through its traditional music, and the series "
+            "looks for that music in the landscape. Here a backyard holds a moment of suspended play."
         ),
         "alt": (
             "A girl with long brown hair hangs upside down from a rope swing with a wooden plank seat in a grassy yard; a "
@@ -218,14 +218,14 @@ WORKS: dict[int, dict] = {
         "label": (
             "Four cottages stand on sandy ground under a sky gone almost black before a storm. Sunlight still falls on the "
             "clapboard, on a line of washing strung between two houses and on a silver car parked beside a red cottage. "
-            "A small child stands at the door of the nearest house. Joel Meyerowitz made the photograph in Truro, on Cape "
+            "A small child waits in the doorway of the nearest house. Joel Meyerowitz made the photograph in Truro, on Cape "
             "Cod, on 12 July 1976, with an 8 × 10 view camera. It is plate 6 of *Cape Light* and appears in *Taking My "
             "Time* (Phaidon, 2012). The picture sets the colour of an ordinary summer day against the weather about to "
             "break over it."
         ),
         "alt": (
             "Four small clapboard cottages, three grey-green and one red, on sandy ground under a dark storm sky; laundry "
-            "hangs between two cottages, a child stands at a door, and a silver 1970s car is parked at right in front of "
+            "hangs between two cottages, a small child is in a doorway, and a silver 1970s car is parked at right in front of "
             "dune grass."
         ),
         "observed": "Four cottages on sand under a blue-black storm sky, laundry on a line, a child at a door, a silver car at right, dune grass in front.",
@@ -799,8 +799,8 @@ WORKS: dict[int, dict] = {
             "An abandoned truck stands axle-deep in snow, its grille, headlamps and windscreen furred with frost. Behind "
             "it a boxy steel body rises into the fog, and further back the dark hull of a ship fades into the same blue "
             "air. Simon Roberts made the photograph at Kola Bay, in Russia's far north-west, in January 2005, during the "
-            "polar night, when the sun stays below the horizon. *Polyarnye Nochi*, polar nights, records people and "
-            "machines in that twilight. The truck has become part of the winter that holds it."
+            "polar night, when the sun stays below the horizon. *Polyarnye Nochi*, polar nights, follows the uneasy "
+            "coexistence of people and nature in that twilight. The truck has become part of the winter that holds it."
         ),
         "alt": (
             "A frost-covered truck sunk in snow in blue twilight, with a box body behind its cab; in the fog behind it a "
@@ -870,7 +870,7 @@ WORKS: dict[int, dict] = {
             "fighter jet in a circular hall. Three stand to the left of its red nose cone, two sit on the steps at right, "
             "and a sixth child waves from the open cockpit. Stephan Gladieu made the photograph in Pyongyang in 2017 at the "
             "Sci-Tech Complex, for his series of North Koreans posed in the places where they study and work. The metadata "
-            "calls the hall a playground, and the children stand to attention as for a class photograph."
+            "calls the hall a playground, and the children pose as for a class photograph."
         ),
         "alt": (
             "Five North Korean schoolchildren in white shirts, dark skirts or trousers and red neckerchiefs pose beside a "

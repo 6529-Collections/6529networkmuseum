@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x25677d80724c78006993a5188f06c153d94657c886ab7be801356bc41b63053a"
+      "digest": "0x88d3004ed08e6a205284233c5a936b3befe028d4646236f491ea7df7b3c22ced"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 4,000 × 2,672 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.095",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:12c2fa638415fcb58cc3328bba89902027b40d5a0cf77835a87eb20660bc3104",
+    "payload_sha256": "sha256:9a03611dbdf68e22d498d0af901cb3cfadd04f44d17105471cd23e9930dc0fb5",
     "preservation": {
       "fixity_sha256": "sha256:1afd5b0dd19e558d24b1cab7b6ba38bec6f53a81569414d9f419a599fb90b0e0",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -152,7 +152,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "exhibition": {
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). Holding the token carries its display, as on the platforms where the work is shown.",
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01).",
         "evidence_ref": "6529NM.2026.007.RIGHTS.095",
         "grant_status": "granted",
         "observed_at": "2026-11-29T14:26:00Z"
@@ -176,7 +176,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "publication": {
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). Holding the token carries its display, as on the platforms where the work is shown. The work's page and catalogue entry carry the credit line.",
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01). The work's page and catalogue entry carry the credit line.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.095",
         "grant_status": "granted",
         "observed_at": "2026-11-29T14:26:00Z"
