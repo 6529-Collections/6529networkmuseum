@@ -1,0 +1,20 @@
+{
+  "hash_algorithm": "sha256",
+  "byte_mode": "raw",
+  "entries": [
+    {
+      "path": "signed-message.txt",
+      "sha256": "0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "size": 1266,
+      "media_type": "text/plain; charset=utf-8",
+      "byte_mode": "raw"
+    },
+    {
+      "path": "signature.json",
+      "sha256": "b7c4046433f0b07db0d886481d8fa53eb7f887fbed7bab7e3f4b555d58f34338",
+      "size": 1567,
+      "media_type": "application/json",
+      "byte_mode": "raw"
+    }
+  ]
+}

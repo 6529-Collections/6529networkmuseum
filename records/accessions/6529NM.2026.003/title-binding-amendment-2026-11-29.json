@@ -1,0 +1,166 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xf2ecbc3d618c4f83c8fc31a31ac0ec58efcfabfcc19b29511f646a6de2a84eda"
+    },
+    "effectiveAt": 1795961897,
+    "recordType": "TITLE_BINDING_AMENDMENT",
+    "schemaId": "0x0b26d494054c2bc7a20bc263d02e1739d31155057ebeac45a1ee7ce0bd9e83df",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x535c591f063207caa24754f3d7c6048aed291e1c977ed623710acfe3614357f7",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.003/title-binding-amendment-2026-11-29.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.003",
+    "constructor": {
+      "id": "claude-task:title-deed-earlier-gifts-2026-11-29",
+      "observed_at": "2026-11-29T14:18:17Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:18:17Z",
+    "effective_at": "2026-11-29T14:18:17Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Deed of Gift, signed message bytes",
+        "notes": "Repository path evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signed-message.txt. Signer recovered from these bytes on 2026-11-29 with Foundry cast 1.7.1 (14:12:29Z) and scripts/eip191.py (14:12:46Z).",
+        "observed_at": "2026-11-29T14:12:46Z",
+        "sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/23f65d3840fe33dfea0f8a6eed2fb9fb4bf94494"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Deed of Gift signature, signer and cast verification",
+        "notes": "Repository path evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signature.json.",
+        "observed_at": "2026-11-29T14:12:46Z",
+        "sha256": "sha256:b7c4046433f0b07db0d886481d8fa53eb7f887fbed7bab7e3f4b555d58f34338",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/afb9aeca6e0f5168b0056ca50dfcf5bcf96b3ce7"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Deed of Gift evidence manifest",
+        "notes": "Repository path evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/manifest.json.",
+        "observed_at": "2026-11-29T14:12:46Z",
+        "sha256": "sha256:109f5827c8a3273077aa97464aa9a4eade2790039f610fd450c8de652e34ab16",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/ac50f1e5e660cf490b1528400f7dec44675047fc"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Etherscan verified signature page",
+        "notes": "Third-party publication by the signer. The page showed the same address, message and signature; its HTML was not retained.",
+        "observed_at": "2026-11-29T14:09:05Z",
+        "sha256": "not_available_local",
+        "uri": "https://etherscan.io/verifySig/343925"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Finalized custody summary",
+        "observed_at": "2026-08-23T09:46:57.326Z",
+        "sha256": "sha256:a4f3b10199b566c619c164e352be85072bb71197e2328834ab2d6f2efdd5987b",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/vera-molnar-210-custody/summary.json"
+      }
+    ],
+    "non_claims": [
+      "The deed does not redate the title passage, which stays recorded at 2026-08-23T09:46:57.326Z.",
+      "The deed covers interests held by punk6529, 6529 Holdings LLC and its subsidiaries. It does not address interests that anyone else may claim.",
+      "The authority to sign for 6529 Holdings LLC and its subsidiaries is the signatory's statement in the deed. The Museum has not examined company records.",
+      "Token title and copyright are separate. The deed changes no rights record."
+    ],
+    "observed_at": "2026-11-29T14:12:46Z",
+    "payload_sha256": "sha256:bec09577714b1b9b1690a6aa09c286bf71a68b2eb253ff61272f9971c57f8d3f",
+    "preserved_statements": [],
+    "prior_payload_sha256": "sha256:eeee482da08c755696fce84e7c0dbc1be1c178b3696a93990e288f852f08568f",
+    "record_effect": [
+      "The title binding of the one work stays executed. Its transfer, bound_at time and original instrument hash are unchanged.",
+      "The binding is now also supported by the Deed of Gift, SHA-256 0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038.",
+      "6529NM-ACC-2026-003 and the object record are not changed. Their earlier title-basis statements stay as written; the current wording is given in this amendment.",
+      "Accession date, custody, rights, condition and display records are unchanged.",
+      "This amendment awaits independent review."
+    ],
+    "record_id": "6529NM.2026.003.TITLE-AMD-01",
+    "record_status": "review_pending",
+    "record_type": "TITLE_BINDING_AMENDMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.003",
+      "6529NM-ACC-2026-003",
+      "6529NM.2026.003.GAA-01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x0b26d494054c2bc7a20bc263d02e1739d31155057ebeac45a1ee7ce0bd9e83df",
+    "subject_id": "6529NM.2026.003",
+    "superseded_statements": [
+      {
+        "current_statement": "Gift Acceptance Authorization 6529NM.2026.003.GAA-01 and accession certificate 6529NM-ACC-2026-003 bind the donor's transferable token interest to the exact object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "path": "records/accessions/6529NM.2026.003/accession-certificate.json",
+        "pointer": "/title_bindings/0/basis",
+        "record_id": "6529NM-ACC-2026-003",
+        "statement": "Gift Acceptance Authorization 6529NM.2026.003.GAA-01 and this accession certificate bind the donor's transferable token interest to the exact object."
+      },
+      {
+        "current_statement": "Named Museum gift acceptance and accession certificate, and the donor's Deed of Gift signed on 29 November 2026 (6529NM-DEED-2026-11-29-01).",
+        "path": "records/accessions/6529NM.2026.003/accession-certificate.json",
+        "pointer": "/source/title_basis",
+        "record_id": "6529NM-ACC-2026-003",
+        "statement": "Named Museum gift acceptance and accession certificate."
+      },
+      {
+        "current_statement": "pass by named institutional title declaration and donor Deed of Gift",
+        "path": "records/accessions/6529NM.2026.003/accession-certificate.json",
+        "pointer": "/review_outcomes/title",
+        "record_id": "6529NM-ACC-2026-003",
+        "statement": "pass by named institutional title declaration"
+      },
+      {
+        "current_statement": "Gift Acceptance Authorization 6529NM.2026.003.GAA-01 and Accession Certificate 6529NM-ACC-2026-003 bind the donor's transferable token interest to this exact object. The donor's Deed of Gift of 29 November 2026 (6529NM-DEED-2026-11-29-01), signed from the transferring address, also supports this binding.",
+        "path": "records/accessions/6529NM.2026.003/objects/6529NM.2026.003.01.json",
+        "pointer": "/title_binding/basis",
+        "record_id": "6529NM.2026.003.01",
+        "statement": "Gift Acceptance Authorization 6529NM.2026.003.GAA-01 and Accession Certificate 6529NM-ACC-2026-003 bind the donor's transferable token interest to this exact object."
+      }
+    ],
+    "supersedes": "6529NM-ACC-2026-003",
+    "supersession_reason": "On 29 November 2026 the donor signed a Deed of Gift from the address that transferred this work. The title binding stays executed as recorded; its stated basis now also includes the deed.",
+    "title_bindings": [
+      {
+        "added_instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+        "block_number": 25816958,
+        "bound_at": "2026-08-23T09:46:57.326Z",
+        "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+        "instrument_sha256": "sha256:d7c59d50fd60ff570712a4a93f57b9294a94e8ab0011b5ca1ebe6c7eed88d37f",
+        "object_id": "6529NM.2026.003.01",
+        "status": "executed",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transfer_transaction": "0x618603d9f21dc09a4a7b2d6b6b242cc337127e8052116d0ee28c6c25f012a5cd"
+      }
+    ],
+    "title_instrument": {
+      "custodian_reference": "networkmuseum.6529.eth",
+      "evidence_manifest_path": "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/manifest.json",
+      "evidence_manifest_sha256": "sha256:109f5827c8a3273077aa97464aa9a4eade2790039f610fd450c8de652e34ab16",
+      "kind": "donor_signed_deed_of_gift",
+      "lot_statement": "6529NM.2026.003 - Vera Molnar and Martin Grasser, Themes and Variations #210, transaction 0x618603d9f21dc09a4a7b2d6b6b242cc337127e8052116d0ee28c6c25f012a5cd, block 25816958.",
+      "message_path": "evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/signed-message.txt",
+      "message_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "message_size": 1266,
+      "name": "Deed of Gift",
+      "publication_uri": "https://etherscan.io/verifySig/343925",
+      "reference": "6529NM-DEED-2026-11-29-01",
+      "signatory": "punk6529, for himself and as authorized signatory of 6529 Holdings LLC and its subsidiaries",
+      "signature": "0x3fea64391edf248167dfcef070ba9cec302b096b5954e678d1db2371013f919e5a760d540de1153a937b7be50f1c4f151d12a4c781e65a7ff09e64de8802695a1c",
+      "signature_scheme": "eip191_personal_sign",
+      "signed_on": "2026-11-29",
+      "signer_address": "0x6daa633c23615a29471deafae351727867e7dad1"
+    },
+    "visibility": "public"
+  }
+}
