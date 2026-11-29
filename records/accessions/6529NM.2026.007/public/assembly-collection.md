@@ -20,7 +20,7 @@ Five photographs from *Magnum Photos 75* travel further: Ara Güler's dervishes 
 
 ## Archives
 
-Alejandro Cartagena's twenty-five works from *20th Century Photographs* are found snapshots with scalloped edges and the marks of handling: two girls in white veils, friends in costume under a colonnade, a woman's studio portrait, a laughing baby, a mountain valley. Their sitters and makers are unknown. Four *Carousel Curated* works are colour slides by anonymous photographers, among them children playing football below mountains and power lines, and a woman in a yellow blouse in the seat of a convertible. The snapshots and slides were made long before they were issued as NFTs. Mickey Smith photographs the bound spines of *LOOK* and *EBONY*, the magazines through which photographs once reached their readers; the pictures inside stay closed.
+Alejandro Cartagena's twenty-five works from *20th Century Photographs* are found snapshots with scalloped edges and the marks of handling: two girls in white veils, friends in costume under a colonnade, a woman's studio portrait, a laughing baby, a mountain valley. Their sitters and makers are unknown. Four *Carousel Curated* works are colour slides, three by unidentified photographers and one by Silomar Godinho, among them young people playing volleyball below mountains and power lines, and a woman in yellow in the seat of a convertible. The snapshots and slides were made long before they were issued as NFTs. Mickey Smith photographs the bound spines of *LOOK* and *EBONY*, the magazines through which photographs once reached their readers; the pictures inside stay closed.
 
 ## Time and procedure
 

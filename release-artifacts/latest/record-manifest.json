@@ -1803,8 +1803,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/assembly-collection.md",
-      "sha256": "sha256:df073110f4596afbb93d5e8e140f739c5e6b2201fa8df27e9d3c62f53a72749f",
-      "size": 8911
+      "sha256": "sha256:2004f3707f3c7bafcae20aba50a7ba171a7b274c6c6650fae91a6786772d22b5",
+      "size": 8945
     },
     {
       "byte_mode": "lf-normalized",
@@ -1821,8 +1821,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/gift-schedule.md",
-      "sha256": "sha256:0c4a6041ce03baef31bb2b7ff943d2e1f0e0a5aa50dec17c476aebb8b9416f43",
-      "size": 60543
+      "sha256": "sha256:e41383b57d5caabc2bdd71ce0138dacae00cdb0b189ef507b9aabd44cae89605",
+      "size": 60536
     },
     {
       "byte_mode": "lf-normalized",
@@ -4782,11 +4782,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x3bbac59a315279b1a20b183cd4c98759a5586de598232bf666864f479524b0d2"
+        "digest": "0xcdfbaba9d49772a8cb39c9940f0a0cd3ac125800c3164fba7a4f4312d0e4cdd5"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:81039c2e9ffc28f021d9e4d6e787a11cc1c0a4575198e943afc22986d6f2cff4",
-      "size": 5150325
+      "sha256": "sha256:5dae33d73682232acd55776176b36a2b6fd511a038ebe081668f2ff703dbdf62",
+      "size": 5150352
     },
     {
       "byte_mode": "lf-normalized",
@@ -9011,9 +9011,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x6a97ca5f4f612d7dda72db1de0f8aa1aca63157b3b874ec5a4ad65a5e275396d"
+    "digest": "0x788a34d1381bd9665ac2c9e1df5e2d3344b27cf364d3545e0d57fc2e1c2088a5"
   },
-  "manifest_sha256": "sha256:384b273033cc8462416917f3a3148f98fac49a7fe32921dc1214b7c04717342c",
+  "manifest_sha256": "sha256:a667bb896fd1dd7299f18e8a25c89790dd6be3d977acffd17325ce0308fbb4f6",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

@@ -90,7 +90,7 @@ All works: Gift of punk6529, 2026.
 | 6529NM.2026.007.082 | Trevor Traynor | *Newsstand 068* | — | Digital image (JPEG), 1,800 × 1,800 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.083 | Anonymous photographer | *Carousel Curated #60* | 1989 | Colour slide; digital image (JPEG), 1,600 × 1,132 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.084 | Anonymous photographer | *Carousel Curated #23* | — | Colour slide; digital image (JPEG), 7,320 × 4,799 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.085 | Anonymous photographer | *Carousel Curated #16* | 1975 | Colour slide; digital image (JPEG), 1,600 × 1,067 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.085 | Silomar Godinho | *Carousel Curated #16* | 1975 | Colour slide; digital image (JPEG), 1,600 × 1,067 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.086 | Anonymous photographer | *Carousel Curated #1* | — | Colour slide; digital image (JPEG), 1,600 × 1,268 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.087 | Wim Van Cappellen | *WHO WE ARE #49* | 2022 | Digital image (JPEG), 1,920 × 2,880 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.088 | Mia Forrest | *WHO WE ARE #41* | 2022 | Digital image (JPEG), 6,311 × 9,466 px; ERC-721 token on Ethereum |
