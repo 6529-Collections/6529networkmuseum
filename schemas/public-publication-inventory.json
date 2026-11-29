@@ -341,6 +341,7 @@
       "records/programs/6529NM-AP-01/public/contexts/index.md",
       "records/programs/6529NM-AP-01/public/curated-acquisition.md",
       "records/programs/6529NM-AP-01/public/curatorial-essay.md",
+      "records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md",
       "records/programs/6529NM-AP-01/public/institutional-record.md",
       "records/programs/6529NM-AP-01/public/media-delivery-withdrawal-amendment-2026-08-09.md",
       "records/programs/6529NM-AP-01/public/media-display-authorization-amendment-2026-08-11.md",
@@ -693,7 +694,7 @@
   "counts": {
     "approved_public_media": 66,
     "public_assembly_control_document": 144,
-    "public_curatorial_manuscript": 143,
+    "public_curatorial_manuscript": 144,
     "public_entity_record": 143,
     "public_media_source_manifest": 5,
     "public_relation_record": 241,
@@ -3518,6 +3519,13 @@
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
       "kind": "public_curatorial_manuscript",
+      "path": "records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
       "path": "records/programs/6529NM-AP-01/public/institutional-record.md",
       "required_in_catalog": true
     },
@@ -5903,8 +5911,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0x8d8c43667e931e5b2ae5d751a54228cd63d73fc6c1ebfd38da56a12fe4103dec",
-    "body_sha256": "sha256:150ba073c9e40afe8c053d0a98dcec775216dba771bb4405284b430b615910d3",
+    "body_keccak256": "0x6001cd36b9f56c9021a72d7e12430710b382d5938cbd66495c974c6ebf8f4504",
+    "body_sha256": "sha256:9e6035f9d2710f9d3b1dab5721515cac693e5d20a6ecef8830c1f7fdb4cf21bb",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",
