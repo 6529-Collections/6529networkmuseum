@@ -1,0 +1,262 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x15acb75da5dad97c13efdd0d69e9ad52a2e49ae4eff16a0b19306a37fea4f523"
+    },
+    "effectiveAt": 1795966200,
+    "recordType": "WORK_DESCRIPTION",
+    "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x9c3e36644b660b2cb210b00d56c1583bbdcb1d8531eaef6e669f7cc53a504f55",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.155.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.007",
+    "artist": {
+      "claim_type": "source_credit",
+      "evidence_class": "B",
+      "preferred_name": "Kris Graves",
+      "source_refs": [
+        "6529NM.2026.007.GAA-01",
+        "evidence/assembly-collection-opensea-storefront/raw/metadata-contract-uri/sha256-ccb1edc456e93c7fdf70c9b1c294f91ec5fc5fb441f556ca63f90b38547de39e.json"
+      ]
+    },
+    "chain_identity": {
+      "acquisition_transaction": "0xa2bee70f59c03680263857d0d8de0daa422d9d3652b79441fa05e656be428d85",
+      "caip19": "eip155:1/erc1155:0x495f947276749ce646f68ac8c248420045cb7b5e/10691109686083431502166818963425883962656955232587770388242978806451524337665",
+      "chain_id": 1,
+      "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+      "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "custody_block": 26521091,
+      "custody_receipt_block": 26520387,
+      "custody_receipt_log": 54,
+      "custody_receipt_transaction": "0xa2bee70f59c03680263857d0d8de0daa422d9d3652b79441fa05e656be428d85",
+      "custody_status": "verified",
+      "custody_verified_at": "2026-11-29T13:23:44.467Z",
+      "metadata_sha256": "sha256:ccb1edc456e93c7fdf70c9b1c294f91ec5fc5fb441f556ca63f90b38547de39e",
+      "metadata_uri": "https://api.opensea.io/api/v1/metadata/0x495f947276749Ce646f68AC8c248420045cb7b5e/0x17a2f4220d8dd2e5e943243889dd8458cb5e04b1000000000000dc0000000001",
+      "token_id": "10691109686083431502166818963425883962656955232587770388242978806451524337665",
+      "token_standard": "ERC-1155"
+    },
+    "condition": {
+      "behavior": "not_applicable",
+      "dependencies": "amber",
+      "documentation": "green",
+      "metadata": "amber",
+      "method": "Read uri(id), totalSupply(id), the contract's runtime code and its EIP-1967 implementation slot at finalized block 26,521,091. Fetched the metadata at the contract's URI and compared it byte for byte with the harvest capture. Decoded the Museum's copy of the original image in full, compared its SHA-256 and size with the harvest record, and looked at the whole image.",
+      "narrative": "Token held by the Museum, total supply 1, maximum supply 1 in the token ID. The metadata served at 14:15 UTC matched the 13:18 UTC capture byte for byte (SHA-256 ccb1edc4…e39e); the Museum keeps both captures. Original file: JPEG, 2700 × 2160 pixels, RGB with an sRGB IEC61966-2.1 profile, 3,125,972 bytes, SHA-256 c06b3d6d…f2e7. It decodes completely and matches the harvest record. Looked at as a whole and in detail: no visible file damage, banding or compression artefacts.",
+      "observed_at": "2026-11-29T14:15:02Z",
+      "protocol_state": "Static image. ERC-1155 token on the OpenSea Shared Storefront, a contract with its own code and no proxy. uri(id) returns OpenSea's metadata template; no token-specific URI is set, so OpenSea's API serves the metadata and can change it. The image is on OpenSea's image CDN; the metadata names no content-addressed copy.",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o1-2026-11-29",
+      "observed_at": "2026-11-29T15:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:30:00Z",
+    "creator": "Kris Graves",
+    "credit_line": "Gift of punk6529",
+    "current_state": "received_onchain",
+    "display": {
+      "credit_line": "Kris Graves, Southern Horror #139. Gift of punk6529.",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
+      "observed_at": "2026-11-29T14:15:02Z",
+      "status": "ready"
+    },
+    "effective_at": "2026-11-29T15:30:00Z",
+    "evidence_grade": "A/B/C",
+    "evidence_refs": [
+      {
+        "evidence_class": "A",
+        "label": "OpenSea Shared Storefront contract, token URI, metadata and media check",
+        "observed_at": "2026-11-29T14:15:07.030Z",
+        "sha256": "sha256:6f5354c6dfd6693938ad2f66a5e3e128463faf55c55ce41c418e877f5e02e23d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Delivery receipts and custody at one finalized block",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata served at the contract's URI",
+        "observed_at": "2026-11-29T14:15:02.690Z",
+        "sha256": "sha256:ccb1edc456e93c7fdf70c9b1c294f91ec5fc5fb441f556ca63f90b38547de39e",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/raw/metadata-contract-uri/sha256-ccb1edc456e93c7fdf70c9b1c294f91ec5fc5fb441f556ca63f90b38547de39e.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Gift acceptance authorization",
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "sha256": "sha256:0c3341c239689627464eac82156d2eebd263858af427307188ba227a9142f7a5",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
+      }
+    ],
+    "medium": "Black-and-white photograph; JPEG file associated with an ERC-1155 token",
+    "metadata_snapshot": {
+      "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
+      "keccak256": "0x1502005577bee7024d455b0ded8da87056d06ecbccf256a749d907dd97d6950f",
+      "metadata_token_name": "Southern Horror #139",
+      "observed_at": "2026-11-29T14:15:02.690Z",
+      "raw_capture_path": "evidence/assembly-collection-opensea-storefront/raw/metadata-contract-uri/sha256-ccb1edc456e93c7fdf70c9b1c294f91ec5fc5fb441f556ca63f90b38547de39e.json",
+      "raw_capture_sha256": "sha256:ccb1edc456e93c7fdf70c9b1c294f91ec5fc5fb441f556ca63f90b38547de39e",
+      "sha256": "sha256:ccb1edc456e93c7fdf70c9b1c294f91ec5fc5fb441f556ca63f90b38547de39e"
+    },
+    "object_id": "6529NM.2026.007.155",
+    "observed_at": "2026-11-29T14:15:07.030Z",
+    "payload_sha256": "sha256:f3b441110ed7e68af6ee6e6550cc09acf792694a37cc2ab61adf73160f394de0",
+    "preservation": {
+      "fixity_sha256": "sha256:c06b3d6d3f8f9737e28b32d184ecd55ccd481a6537c2364734eb84fe52c3f2e7",
+      "observed_at": "2026-11-29T14:15:02Z",
+      "package_uri": "https://github.com/6529-Collections/6529networkmuseum/tree/main/evidence/assembly-collection-opensea-storefront",
+      "render_environment": "Static image; any current browser or image viewer displays it.",
+      "status": "in_progress"
+    },
+    "record_id": "6529NM.2026.007.155",
+    "record_status": "review_pending",
+    "record_type": "WORK_DESCRIPTION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-WAVE-OBS-2026-11-29-004",
+      "6529NM.2026.007",
+      "6529NM.2026.007.COND.155",
+      "6529NM.2026.007.GAA-01",
+      "6529NM.2026.007.RIGHTS.155"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible derivatives belong to the Museum's display of the work.",
+        "evidence_ref": "6529NM-COLLECTION-DISPLAY-01",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "ai_training": {
+        "basis": "The token metadata and platform terms state no licence for AI training.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.155",
+        "grant_status": "unspecified",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "derivative_use": {
+        "basis": "The token metadata and platform terms state no licence for derivative works.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.155",
+        "grant_status": "unspecified",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds.",
+        "evidence_ref": "6529NM-COLLECTION-DISPLAY-01",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "migration_emulation": {
+        "basis": "A static image needs no emulation.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.155",
+        "grant_status": "not_applicable",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "preservation": {
+        "basis": "The Museum keeps the original file and makes preservation copies of the works it holds.",
+        "evidence_ref": "6529NM-COLLECTION-DISPLAY-01",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "print": {
+        "basis": "The token metadata and platform terms state no print licence.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.155",
+        "grant_status": "unspecified",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "publication": {
+        "basis": "The Museum publishes the works it holds in its catalogue and on its site, with credit.",
+        "evidence_ref": "6529NM-COLLECTION-DISPLAY-01",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      },
+      "reproduction": {
+        "basis": "The Museum reproduces the works it holds for display, documentation and its own publications, with credit.",
+        "evidence_ref": "6529NM-COLLECTION-DISPLAY-01",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:15:07.030Z"
+      }
+    },
+    "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.007.GAA-01",
+        "6529NM-WAVE-OBS-2026-11-29-004",
+        "6529NM-PG-2026-004"
+      ]
+    },
+    "source_refs": [
+      "evidence/assembly-collection-custody/summary.json",
+      "evidence/assembly-collection-opensea-storefront/raw/metadata-contract-uri/sha256-ccb1edc456e93c7fdf70c9b1c294f91ec5fc5fb441f556ca63f90b38547de39e.json",
+      "evidence/assembly-collection-opensea-storefront/summary.json"
+    ],
+    "state_history": [
+      {
+        "evidence_refs": [
+          "6529NM-PG-2026-004"
+        ],
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "state": "offered"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-WAVE-OBS-2026-11-29-004"
+        ],
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "state": "authorized"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "acquired"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "received_onchain"
+      }
+    ],
+    "state_history_semantics": "Lifecycle observed_at values record when the Museum verified and entered each state. The token reached the Museum earlier, at 2026-11-29T10:43:11Z in transaction 0xa2bee70f59c03680263857d0d8de0daa422d9d3652b79441fa05e656be428d85, recorded in chain_identity and the custody evidence.",
+    "subject_id": "6529NM.2026.007.155",
+    "title": "Southern Horror #139",
+    "title_binding": {
+      "basis": "Title instrument 6529NM.2026.007.TITLE-01 is awaiting the donor's execution; it will bind the donor's interest in this token to the delivery transaction recorded here.",
+      "block_number": 26520387,
+      "bound_at": null,
+      "custodian_reference": "networkmuseum.6529.eth",
+      "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+      "instrument_sha256": null,
+      "object_id": "6529NM.2026.007.155",
+      "status": "pending",
+      "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "transfer_transaction": "0xa2bee70f59c03680263857d0d8de0daa422d9d3652b79441fa05e656be428d85"
+    },
+    "uncertainties": [
+      "OpenSea's API serves the metadata and can change it; the Museum keeps the captures of 29 November 2026.",
+      "The image file is served from OpenSea's CDN; the Museum keeps a copy identified by its SHA-256."
+    ],
+    "visibility": "public"
+  }
+}
