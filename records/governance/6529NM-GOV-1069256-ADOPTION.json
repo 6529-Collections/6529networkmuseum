@@ -1,0 +1,76 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x059d16d77cf4cdbcfc8bf5e5d1bedbe6eb0200a9b213e11cbe022f2796df11af"
+    },
+    "effectiveAt": 1786332607,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x05f7a78f98176240251e53608bcb15aafbe53df6881daf103c317fa774b0cd02",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1069256-ADOPTION.json"
+  },
+  "payload": {
+    "authority_effect": "Adopts the original Lost Robbies as within the Museum's collecting scope, effective at the Wave decision time. The original Lost Robbies are the Robbie Barrat AI-generated Nude Portrait #7 frames associated with the 2018 Christie's Art+Tech Summit and minted on SuperRare. Donations of them may be accepted without further collection-specific review, subject to the Museum's ordinary procedures for provenance, title, authenticity, donor authority, legal compliance, rights, technical receivability, donor acceptance, and artwork-specific suitability. The decision does not extend to later derivative projects, tributes, wrappers, or works merely inspired by them, nor to AI art, SuperRare works, or Robbie Barrat's work generally. Each proposed gift remains subject to the Museum Gifts, Acquisition Programs, and Funding Assets Policy (6529NM-POL-004, decision 6529NM-GOV-1282091). The governance register's 1 August snapshot records this proposal as PARTICIPATORY with no adopted effect, as it stood then; this record carries the later WINNER status and leaves the snapshot unchanged. This decision does not itself accept, acquire, or accession any work.",
+    "constructor": {
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T15:18:36Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:18:36Z",
+    "decision_id": "6529NM-GOV-1069256",
+    "decision_status": "adopted",
+    "effective_at": "2026-08-10T03:30:07.380Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Public-safe projection of the Wave API readback: WINNER",
+        "notes": "drop_type WINNER; is_signed true as reported by the API (signature not verified); rating 93673163 and realtime_rating 93673163; raters_count 27; winning_context.decision_time 2026-08-10T03:30:07.380Z. The raw response (12550 bytes, sha256:d10567ca5cf349042e0d35d7e511fe9f3388740a0ef189e7b6d168aede2cfc80) contains profile objects and is not retained.",
+        "observed_at": "2026-11-29T15:17:05.119Z",
+        "sha256": "sha256:b449a136a900df507ec0a77245a280d1a8703839b38339488f765fd2a68ace9e",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/projections/drop-21b4ba5d-1015-4853-89a0-71eaf780199e.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Exact proposal text: parts[0].content as returned by the API",
+        "notes": "UTF-8 bytes of parts[0].content, 2905 bytes; the file digest is the proposal-content digest.",
+        "observed_at": "2026-11-29T15:17:05.119Z",
+        "sha256": "sha256:681c5b65ebc313105c9c7f22b7d0240aef5086ba33b3d25fd397f5e26ea70914",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/parts/drop-21b4ba5d-1015-4853-89a0-71eaf780199e-part-1.txt"
+      }
+    ],
+    "observed_at": "2026-11-29T15:17:05.119Z",
+    "payload_sha256": "sha256:a36456efc496d3c842d9032caa1ac7fdfd2c376d8ea98a96636f175398f63a70",
+    "proposal_text_sha256": "sha256:681c5b65ebc313105c9c7f22b7d0240aef5086ba33b3d25fd397f5e26ea70914",
+    "record_id": "6529NM-GOV-1069256-ADOPTION",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1052604",
+      "6529NM-GOV-1052812",
+      "6529NM-GOV-1282091"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "21b4ba5d-1015-4853-89a0-71eaf780199e",
+      "status": "WINNER",
+      "status_evidence_uri": "https://api.6529.io/api/drops/21b4ba5d-1015-4853-89a0-71eaf780199e",
+      "status_observed_at": "2026-11-29T15:17:05.119Z",
+      "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=21b4ba5d-1015-4853-89a0-71eaf780199e",
+      "wave_serial": "1069256"
+    },
+    "subject_id": "6529NM-GOV-1069256-ADOPTION",
+    "visibility": "public"
+  }
+}

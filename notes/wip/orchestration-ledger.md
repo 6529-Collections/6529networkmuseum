@@ -4255,3 +4255,21 @@ fails if a quoted historical statement changes. The amendments are
 Open: independent review of the three amendments. PR #71 (`.005`) cites this
 folder. PR #84 (`.007`) keeps a second copy in `evidence/deed-of-gift-2026-11-29/`
 under `6529NM.2026.007.TITLE-01`; it should cite this folder instead.
+
+### 2026-11-29 - Lost Robbies adoption; selection decisions for lots .002 and .003
+
+A keyless public drops-API readback completed at `2026-11-29T15:17:06.523Z`
+reported serials `1069256` (drop `21b4ba5d-1015-4853-89a0-71eaf780199e`,
+decision time `2026-08-10T03:30:07.380Z`), `1276093` (drop
+`002bfa4f-8416-48bf-b35e-38f354e9a9f0`, `2026-08-08T09:51:10.179Z`), and
+`1296797` (drop `d09d3c3b-d354-4e39-9e1f-1e676e3cb62e`,
+`2026-08-15T09:40:04.359Z`) as `WINNER`. Serial `1069256` now has 27 raters and
+a rating of 93,673,163; the register snapshot recorded 18 raters and
+44,711,261 while the proposal was open. Its part digest is
+`sha256:681c5b65ebc313105c9c7f22b7d0240aef5086ba33b3d25fd397f5e26ea70914`, the
+register's `proposal_content_hash`.
+
+Records `6529NM-GOV-1069256-ADOPTION`, `6529NM-GOV-1276093`, and
+`6529NM-GOV-1296797` are constructed and await independent review. The
+approved collections register amendment for the original Lost Robbies is open.
+Nothing has been deployed.

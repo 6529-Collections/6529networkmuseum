@@ -80,3 +80,12 @@ admits adopted decision records outside the register.
 Each `WINNER` response carries profile objects. The package retains a
 public-safe projection, the exact part text, and the raw response's SHA-256 and
 size, under a raw-byte manifest. No response body is retained byte-for-byte.
+
+## Addendum, 2026-11-29: serial 1069256 recorded
+
+The adoption of serial `1069256` is recorded as
+`records/governance/6529NM-GOV-1069256-ADOPTION.json`. The record ID differs
+from the register's embedded `6529NM-GOV-1069256`, which its `decision_id`
+names, so the register snapshot stays unchanged. The readback is in
+`evidence/waves/museum-wave-governance-2026-11-29-august-decisions/`. The
+approved collections register amendment remains open.

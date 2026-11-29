@@ -669,3 +669,31 @@ The certificates and object records are unchanged. The rule is in the
 [accession standard](accession-standard.md#title-instruments-signed-after-accession).
 The three amendments await independent review. The records for lots `.005`
 and `.007` are to cite the same package rather than keep a second copy.
+
+## 2026-11-29 — Lost Robbies adoption and the selection decisions for lots .002 and .003
+
+A keyless public drops-API readback completed at `2026-11-29T15:17:06.523Z`
+reported three more Museum Wave proposals as `WINNER`. Each now has a
+review-pending `GOVERNANCE_DECISION` record in the form of the 29 November
+acquisition decisions.
+
+| Record | Proposal | Decision time (UTC) |
+|---|---|---|
+| `6529NM-GOV-1069256-ADOPTION` | Original Lost Robbies, collection preapproval | 2026-08-10 03:30:07 |
+| `6529NM-GOV-1276093` | *Conflict at Its Edges*, five Magnum Photos 75 photographs (candidate `6529NM-PG-2026-001`, lot `6529NM.2026.002`) | 2026-08-08 09:51:10 |
+| `6529NM-GOV-1296797` | Vera Molnár and Martin Grasser, *Themes and Variations* #210 (candidate `6529NM-PG-2026-002`, lot `6529NM.2026.003`) | 2026-08-15 09:40:04 |
+
+The governance register embeds `6529NM-GOV-1069256` as `PARTICIPATORY`, its
+status at the 1 August snapshot, and a second record under that ID fails
+validation as a duplicate. The adoption therefore has its own record ID. Its
+`decision_id` is the register row, its `source.status` is the live `WINNER`
+with the observation time, and the snapshot stays as it was observed. The
+proposal-content digest equals the one the register holds. The approved
+collections register still lists the original Lost Robbies under
+`not_approved_at_snapshot`; amending it remains open.
+
+Lots `.002` and `.003` held the Wave selection only as `WAVE_STATUS_OBSERVATION`
+records from 8 and 23 August, with no decision time. The new records give each
+selection its decision time and an authority effect. The live ratings and rater
+counts equal those observations. The lot records are unchanged. The evidence
+package is `evidence/waves/museum-wave-governance-2026-11-29-august-decisions/`.

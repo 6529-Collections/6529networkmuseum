@@ -1,0 +1,129 @@
+# Object, chain, rights, and preservation record
+
+## Exact object
+
+**Artist:** Vera Molnár, in collaboration with Martin Grasser  
+**Title:** *Themes and Variations* #210  
+**Date:** 2023  
+**Project:** *Themes and Variations*, fixed edition of 500 unique outputs  
+**Platform:** Sotheby's Gen Art, powered through Art Blocks infrastructure  
+**Token:** ERC-721 on Ethereum, contract
+[`0xe034…aa5d`](https://etherscan.io/address/0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d),
+token `210`  
+**Canonical citation:**
+`eip155:1/erc721:0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d/210`  
+**Token hash:**
+`0xd0a3be9aa1a3e101a12ec038ceb71a18846dbc62eac3e91fb425232e7820a318`
+
+Official links: [live generator](https://generator.artblocks.io/1/0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d/210);
+[token metadata](https://token.artblocks.io/0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d/210);
+[Art Blocks project](https://www.artblocks.io/collection/themes-and-variations-by-vera-molnar-in-collaboration-with-martin-grasser);
+[OpenSea object](https://opensea.io/item/ethereum/0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d/210).
+
+## On-chain provenance
+
+The public transfer history is short and continuous:
+
+| Event | Block and UTC time | Transfer | Transaction |
+| --- | --- | --- | --- |
+| Mint | `17,778,260`; 26 July 2023, 15:50:59 | zero address → `0x0616…EE4` | [`0x6838…aaa8`](https://etherscan.io/tx/0x6838200beb692a066e6a9cc0fd83e06ef58aecb716ce75423c4331270ffaaaa8) |
+| Secondary transfer | `17,784,550`; 27 July 2023, 12:58:47 | `0x0616…EE4` → `0xAc6f…c8aa` | [`0x137d…fa5e`](https://etherscan.io/tx/0x137dfa137b08d7354107ecd13eab8d27da81a461925f7253e42be3af1e62fa5e) |
+| Secondary transfer | `17,784,944`; 27 July 2023, 14:17:35 | `0xAc6f…c8aa` → `0xe564…4024` | [`0xf4bc…bf2b`](https://etherscan.io/tx/0xf4bc7b31ea60c8aea19084d40e0715fd96030c77cf170f75784ee17b598dbf2b) |
+| Donor acquisition | `25,747,940`; 13 August 2026, 18:37:11 | `0xe564…4024` → `social.6529.eth` (`0x6DAA…AD1`) | [`0x214a…f50d`](https://etherscan.io/tx/0x214abec0fbe817a27dffe0900ccb3dff2c47d75cc34dc61dac4b27e8b9b8f50d) |
+
+The donor-acquisition transaction succeeded and carried `2.98999 ETH` in
+transaction value. That amount is recorded as marketplace provenance only. It
+is not a Museum valuation, appraisal, tax statement, or proposed
+consideration.
+
+At Ethereum finalized block `25,748,036`—hash
+`0x5a5e6d3d142869add2bcace2cbd1acd8f55ec5cd21015a1d673dabd6ddbcab7e`,
+timestamp 13 August 2026, 18:56:23 UTC—`ownerOf(210)` returned
+`social.6529.eth` (`0x6DAA633C23615a29471dEaFae351727867E7dAD1`) and
+`getApproved(210)` returned the zero address. This finalized observation was
+completed at 19:11:36 UTC on 13 August 2026.
+
+On-chain control alone does not establish donor identity, donor authority, or
+legal title. Those require a signed gift instrument and title binding to the
+later Museum custody transfer.
+
+## Rights
+
+The current Art Blocks metadata reports `CC BY-NC 4.0`. That is meaningful
+public rights evidence, but it does not merge token ownership with copyright.
+Before acceptance, the Museum should record:
+
+- the exact licensor, licensed material, licence version, attribution, and
+  notice requirements;
+- whether the Museum's intended website, exhibition, education, catalogue,
+  publicity, research, and preservation uses are within the licence;
+- what rights remain with Molnár's estate, Grasser, Sotheby's, Art Blocks, or
+  other parties;
+- any ARS/ADAGP notice or administration relevant to the work; and
+- any use that remains unspecified or requires separate permission.
+
+Rights uncertainty may be recorded under the adopted Donation Acceptance
+Policy, but it cannot be silently converted into an unrestricted display or
+preservation grant.
+
+## Technical constitution and preservation
+
+The work is a non-static, token-hash-driven generative output. The current
+public record supplies a live generator, a 2,400 × 2,400 PNG preview, token
+metadata, traits, token hash, and an authenticity signature. The API also
+labels the project engine `flex`. The Museum should therefore avoid equating
+the PNG preview with the whole work or treating an accessible URL as a
+preservation package.
+
+Before accession, the technical record should:
+
+1. recover and hash the exact project script and all dependencies;
+2. document the relationship among contract state, token hash, Art Blocks
+   metadata, generator, authenticity signature, and Sotheby's release system;
+3. inspect contract/project administrative controls and pointer mutability;
+4. test deterministic rendering across a defined browser, viewport, GPU, font,
+   and network environment;
+5. retain raw metadata, reference stills, technical observations, and a
+   lawful preservation package with fixity;
+6. distinguish the live work, an authorized display manifestation, a
+   documentation still, and any Museum-generated fallback; and
+7. establish a service-exit plan that does not depend solely on the continued
+   operation of current Art Blocks or Sotheby's endpoints.
+
+Until those tasks are complete, technical condition, preservation completion,
+and display readiness remain separate and pending.
+
+## Sources
+
+Project and artist context: [Art Blocks project page](https://www.artblocks.io/collection/themes-and-variations-by-vera-molnar-in-collaboration-with-martin-grasser);
+[Sotheby's project essay](https://www.sothebys.com/en/articles/vera-molnar-the-grande-dame-of-generative-art);
+[Glitch Marfa project study](https://www.glitchmarfa.com/e30dgallery/themes-and-variations/);
+[Toledo Museum of Art, *Infinite Images*](https://infiniteimages.toledomuseum.org/collection/themes-variations);
+[MoMA artist record](https://www.moma.org/artists/37083-vera-molnar);
+[Centre Pompidou artist record](https://www.centrepompidou.fr/en/ressources/personne/cTg7xM);
+[Venice Biennale artist record](https://www.labiennale.org/en/art/2022/milk-dreams/vera-moln%C3%A1r).
+
+Object and chain evidence: [official token metadata](https://token.artblocks.io/0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d/210);
+[contract](https://etherscan.io/address/0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d);
+[purchase transaction](https://etherscan.io/tx/0x214abec0fbe817a27dffe0900ccb3dff2c47d75cc34dc61dac4b27e8b9b8f50d).
+All web and chain observations in this draft were made on 13 August 2026 UTC.
+
+## Resolution
+
+**Should the 6529 Network Museum select exactly *Themes and Variations* #210,
+token `210` in Ethereum contract
+`0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d`, as a proposed gift for the
+permanent Collection?**
+
+If the Wave drop carrying this candidate clears the applicable TDH threshold,
+the exact work is selected and the Museum may proceed under its adopted Art
+Blocks and Donation Acceptance policies. Donor authority, legal title, gift
+terms, rights, technical review, transfer, custody receipt, condition,
+preservation, formal acceptance, and accession must still be completed and
+recorded separately. If any required gate fails, the work will not be
+accessioned.
+
+If the proposal does not clear the threshold, it closes without selection and
+has no Collection-status effect. That result would apply only to this exact
+proposal; it would not exclude other works by Molnár, Grasser, or from *Themes
+and Variations* from future consideration.
