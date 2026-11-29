@@ -178,7 +178,7 @@ WORKS: dict[int, dict[str, object]] = {
         "label": (
             "Three children, streaked and caked with mud, clamber over a large black rubber tube. One hugs it with "
             "both arms and looks down, a second climbs higher, and a third has turned away from the camera. The "
-            "black-and-white print makes the mud on skin, hair and rubber one grey texture, close and physical. Tyler "
+            "black-and-white print turns mud on skin and on rubber into one grey texture. Tyler "
             "made the photograph in 2015 for *God's People*, the series he began in 2013. The series text describes "
             "it as Tyler's record of his own roots in the South; here those roots include children at play in the "
             "mud."
@@ -334,7 +334,7 @@ WORKS: dict[int, dict[str, object]] = {
         "medium": "Photograph from 35 mm black-and-white negative; JPEG",
         "label": (
             "On a New York sidewalk, a girl with a paper bag on her hip reaches into the front pocket of a tall man in "
-            "a Calvin Klein T-shirt. The frame cuts off his face, so the exchange plays out between her hand, his hand "
+            "a Calvin Klein T-shirt. The frame cuts off his face, so the exchange plays out between her reaching hand "
             "and the shadow of his arm across his jeans. Her own T-shirt carries a slogan about a prince and Daddy. A "
             "boy waits in a doorway behind them. Chevalier's *Enough* follows Black life in New York across five "
             "years on 35 mm black-and-white film, with poems by Jamila Lysicott; its text names Roy DeCarava among "
@@ -594,7 +594,7 @@ WORKS: dict[int, dict[str, object]] = {
         "medium": "Photograph and drawing combined in the darkroom; JPEG",
         "label": (
             "A woman's face is drawn in flat tan with a few black outlines for the brow, the nose, the jaw and a red "
-            "mouth. Into this drawing Rizzo set one photographed eye, blue, lashed and shadowed with pale green, so "
+            "mouth. Into this drawing Rizzo set one photographed blue eye, shadowed with pale green, so "
             "the face looks back with a single living eye. The token's text names the work *Eye Shadow* and explains "
             "it: after shooting a model for a Harper's Bazaar beauty editorial, Rizzo drew her face and dropped her "
             "eye into it in the darkroom. The Rizzo Collection on Quantum Art spans nearly forty years of his work."
