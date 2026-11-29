@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdcabe1a45986361f002dc13f03cf8933173c0a489795baa9c077b76b04c6cfa3"
+      "digest": "0xe284aa31ade94b20f0042a8cbbe24c9ee4e027695b86ba52631152bf0d7f9f1d"
     },
     "effectiveAt": 1795960800,
     "recordType": "ACQUISITION_AUTHORIZATION",
@@ -73,7 +73,7 @@
         "block_number": 26227049,
         "block_time": "2026-10-19T13:54:11Z",
         "custody_ens": "networkmuseum.6529.eth",
-        "from_party": "seller",
+        "from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
         "logs": [
           {
             "log_index": 394,
@@ -181,11 +181,11 @@
       "Token ownership does not transfer copyright; the artist holds the intellectual property and the Museum holds the owner's licence.",
       "The API reports the Main Stage drop as signed; the Museum did not verify the signature.",
       "The count of 77 paid editions is stated by the organizer and the owner; the Museum verified that the payout equals half the mint price of 77 editions, not the edition count itself.",
-      "The 3,665,000,000,000,000 wei of card proceeds left in the purchase wallet after the payment and gas are not part of this acquisition, and this record does not accept, restrict, or designate them."
+      "The card proceeds and the contribution exceeded the price by 0.003665 ETH; after gas, 0.003656069901053 ETH remained in the purchase wallet on 19 October 2026. That balance is not part of this acquisition, and this record does not accept, restrict, or designate it."
     ],
     "observed_at": "2026-11-29T14:00:00Z",
     "outcome": "formally_accepted_purchase_and_accession_authorization",
-    "payload_sha256": "sha256:d59242a49cbd958b05e6e5588f86d982cf1df4625dbf8577dfa140995b2c39c2",
+    "payload_sha256": "sha256:43c26861f71cc6d4a35113ab6bbe2a5a00c92c37cf38b307eedbc0ca39b73224",
     "permanent_collection_intent": "The Museum accepts this exact token for the permanent Collection under ordinary collection stewardship responsibilities.",
     "program_authorization_limitations": [
       "The card's terms authorize the purchase of a Chromie Squiggle without naming a token; they let the network vote on the choice and let the coordinator choose if consensus could not be reached.",
