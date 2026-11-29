@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc638c9de62f3265c95702c011c9d6c20eb440ed9cc84f4d4bd9d35982eef2bef"
+      "digest": "0x3da6acc7af3da9938e3bcee25d851a9903048f3dfb00217b8f6c03aa80944467"
     },
-    "effectiveAt": 1786233600,
+    "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,14 +21,14 @@
   "payload": {
     "canonical_route": "/museum/network/artists/larry-towell",
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-task:artist-public-collections-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-09T00:00:00Z",
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
     "entity_id": "6529NM-ART-0018",
-    "entity_status": "published",
+    "entity_status": "review_pending",
     "entity_type": "ARTIST",
     "evidence_refs": [
       {
@@ -44,9 +44,9 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/larry-towell.md"
       }
     ],
-    "observed_at": "2026-08-09T00:00:00Z",
+    "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:43efd372f2c7e9bdf0b46241dc5d230c8c83dacd1897f4272fe0ec4d22a6ed8b",
+    "payload_sha256": "sha256:f603e3d2cdbd850a9e873e06e92789d07f6e968a950a943c85d89583322a4ff6",
     "preferred_label": "Larry Towell",
     "profile": {
       "authority": {
@@ -109,35 +109,65 @@
             "label": "Museum artist research profile",
             "observed_at": "2026-08-09T00:00:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/larry-towell.md"
+          },
+          {
+            "evidence_class": "E",
+            "label": "Larry Towell work entry",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/works/02-larry-towell-145.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Amgueddfa Cymru – Museum Wales, Cardiff: Ann Towell lies in the grass to rest on a spring day in front of an abandoned pioneer house and barn in rural Ontario",
+            "notes": "Public collection holding; NMW A 55646",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://museum.wales/collections/online/object/f3a5366e-38bb-375a-9fe7-f2173cf50499"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The J. Paul Getty Museum, Los Angeles: La Batea Colony, Zacatecas, Mexico",
+            "notes": "Public collection holding; 2010.4.3",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://www.getty.edu/art/collection/object/109E64"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Montreal Museum of Fine Arts: Rafah Refugee Camp, Gaza",
+            "notes": "Public collection holding; 2011.297",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://www.mbam.qc.ca/en/works/59068/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Museum London, London, Ontario: Jenin Refugee Camp, West Bank, May 2002",
+            "notes": "Public collection holding; 019.A.078",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://collection.museumlondon.ca/objects/58482/jenin-refugee-camp-west-bank-may-2002"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Museum of Fine Arts, Houston: Untitled, from here is new york",
+            "notes": "Public collection holding; 2005.551",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://emuseum.mfah.org/objects/77539/untitled"
           }
         ],
-        "summary": "Larry Towell's long-form black-and-white practice is grounded in land, family, conflict, and the pressures political systems exert on private life. The selected 1986 El Salvador photograph places armed presence beside domestic and religious space."
+        "summary": "Larry Towell photographs in black and white and returns to the same places over many years. In the 1980s he photographed the civil war in El Salvador; later subjects include the refugee camps at Jenin and Rafah in 2002 and 2003. The Museum's photograph, made in Suchitoto in 1986, shows two government soldiers with rifles inside a church, beneath a large crucifix."
       },
       "profile_type": "ARTIST"
     },
     "public_slug": "larry-towell",
     "record_id": "6529NM-ART-0018",
-    "record_status": "reviewed",
+    "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-AGT-0019",
       "6529NM-PG-2026-001",
       "6529NM-PG-2026-001.OBJ-002"
     ],
-    "review_status": "reviewed",
-    "reviewer": {
-      "id": "claude-reviewer:museum-governance-2026-10-18-independent",
-      "outcome": "approved",
-      "reviewed_at": "2026-10-18T09:39:49Z",
-      "reviewed_commit": "9dd1c3e9ae7c0d8c77071b0b109a2cdc9bb7095f",
-      "reviewed_manifest_keccak": "0x64a95512f8901579e36a6d443e534e6335dcf04cb75c2916115a003c7b30cc02",
-      "reviewed_manifest_sha256": "sha256:74eea95ef31da7f314f1d1d9935b2e4d0775010dde8ceab0205c27918dcdd866",
-      "reviewer_ids": [
-        "claude-reviewer:museum-governance-2026-10-18-independent"
-      ],
-      "role": "reviewer"
-    },
+    "review_status": "pending_independent_review",
+    "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AGT-0019",
@@ -159,8 +189,8 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/larry-towell.md"
         }
       ],
-      "observed_at": "2026-08-09T00:00:00Z",
-      "status_label": "published"
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0018",
     "visibility": "public"

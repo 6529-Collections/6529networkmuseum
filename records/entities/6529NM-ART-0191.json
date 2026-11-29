@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x65e44853fbbe865027a55949605beff3d41ade0ed63b5be9db1b296cc0bbd4b2"
+      "digest": "0xe32a07ba8e073aa71da8283c845451415520d3b8b7e9a6c62bcced2943c71518"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d167961f98d28cd0e172590030b397f2a4a4aa1a68cf9d9969c4a1919bbe94c2",
+    "payload_sha256": "sha256:b9b0bbddf6c3dc0ffbc52206e42ad39a9caae270f18f5f418c0f5f4336a0c20f",
     "preferred_label": "Shane Lavalette",
     "profile": {
       "authority": {
@@ -155,15 +155,15 @@
           },
           {
             "evidence_class": "D",
-            "label": "High Museum of Art, Kaylen Swinging, 2012.27.18",
-            "notes": "Public collection holding: pigmented inkjet print, 2010, the photograph of One Sun, One Shadow #28. Observed in a browser.",
+            "label": "High Museum of Art, Atlanta: Kaylen Swinging",
+            "notes": "Public collection holding; 2012.27.18; object page, observed in a browser; pigmented inkjet print, 2010, the photograph of One Sun, One Shadow #28",
             "observed_at": "2026-11-29T14:16:48Z",
             "uri": "https://high.org/collection/kaylen-swinging/"
           },
           {
             "evidence_class": "D",
-            "label": "High Museum of Art, One Sun, One Shadow, 2021.105.1",
-            "notes": "Public collection holding: offset printed book in wood slipcase, 2016, gift of the artist. Observed in a browser.",
+            "label": "High Museum of Art, Atlanta: One Sun, One Shadow",
+            "notes": "Public collection holding; 2021.105.1; object page, observed in a browser; offset printed book in wood slipcase, 2016, gift of the artist",
             "observed_at": "2026-11-29T14:16:48Z",
             "uri": "https://high.org/collection/one-sun-one-shadow/"
           }

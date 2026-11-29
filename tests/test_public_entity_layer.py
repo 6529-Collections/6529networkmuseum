@@ -15,6 +15,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import artist_public_collections  # noqa: E402
 import migrate_public_entities as migration  # noqa: E402
 from migrate_public_entities import (  # noqa: E402
     GENERATED_AT,
@@ -546,8 +547,14 @@ class PublicEntityLayerTests(unittest.TestCase):
         ]
         proposal_uri = migration.WINNER_SOURCE_URL
         for profile in magnum_profiles:
-            self.assertEqual(profile["observed_at"], migration.MAGNUM_PUBLICATION_AT)
-            self.assertEqual(profile["effective_at"], migration.MAGNUM_PUBLICATION_AT)
+            # Records amended with public-collection holdings take the amendment time.
+            expected_at = (
+                artist_public_collections.CONSTRUCTED_AT
+                if profile["entity_id"] in artist_public_collections.HOLDINGS
+                else migration.MAGNUM_PUBLICATION_AT
+            )
+            self.assertEqual(profile["observed_at"], expected_at)
+            self.assertEqual(profile["effective_at"], expected_at)
             labels = {item["label"] for item in profile["evidence_refs"]}
             self.assertTrue(
                 any(

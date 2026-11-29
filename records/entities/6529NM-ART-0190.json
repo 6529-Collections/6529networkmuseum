@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd0340df3ebd73d5168c9d79394ed6807ad82e636e09f4fcb333aec7b539fc61b"
+      "digest": "0x533d485a5ae1ab843104759dbe01d267b9d09b4a939462d7ed0e6bb778561974"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:889a65b81c46cf85e4c83506c48176c7f057488f80cfdf15510482716b9ec19e",
+    "payload_sha256": "sha256:8ee70380698d5dc0c55b2caccee222a5c2cf4d451e0f811e0b0e9f303a4fba08",
     "preferred_label": "Robin Friend",
     "profile": {
       "authority": {
@@ -148,8 +148,8 @@
           },
           {
             "evidence_class": "D",
-            "label": "Victoria and Albert Museum, National Art Library, Bastard countryside (Loose Joints, 2018)",
-            "notes": "Public collection holding: book, accession 38041019007707.",
+            "label": "Victoria and Albert Museum, London: Bastard countryside",
+            "notes": "Public collection holding; National Art Library 38041019007707; object page; book, Loose Joints, London, 2018",
             "observed_at": "2026-11-29T14:28:08Z",
             "uri": "https://collections.vam.ac.uk/item/O1611591/"
           }
