@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc2ec114f5d4321925bf21d5393f8758fb3d6c4f377e763bd5e928a420445ae3f"
+      "digest": "0x0aa80da79593a269ec64862dedff39b37ec455685f77d3d612b638e7a4306353"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:8913f041f7ebe0eea382efb129b04cd9e16c569ed8ecaf8e0ea8903d55cfb7a2",
+    "payload_sha256": "sha256:8810959bdb3d9cc02992cf1c5c2aea8e9a26c89b9af6e928a1a74ca8220eb45c",
     "preferred_label": "Devendra Banhart",
     "profile": {
       "authority": {
@@ -128,6 +128,12 @@
             "label": "Devendra Banhart artist-practice study",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/devendra-banhart-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: San Francisco Museum of Modern Art, San Francisco; Banded King Snake and Thunder Maiden, 2007, 2007.181",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.sfmoma.org/artwork/2007.181/"
           }
         ],
         "summary": "Devendra Banhart draws, paints and writes poetry alongside his music, drawing on devotional painting traditions and on humour. His works on Foundation set a painting or a photograph in motion to a score."

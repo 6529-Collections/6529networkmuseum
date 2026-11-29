@@ -19,9 +19,12 @@ STUDY_ROOT = f"records/accessions/{LOT}/public/artists"
 ROLE_CONTEXT = "creator of works in The Assembly Collection, lot 6529NM.2026.007"
 
 # Each artist: reserved IDs, kind, labels, authority, name variants, practice,
-# and the outside sources behind them. Evidence classes follow the record
-# model: B for the artist's or issuer's own statement, D for third-party
-# sources and authority files, E for the Museum's study, A for chain records.
+# public-collection holdings and the outside sources behind them. A holding is
+# practice evidence (class D) sourced to the institution's own collection page,
+# labelled "Public collection: <institution>, <city>; <object>". Evidence
+# classes follow the record model: B for the artist's or issuer's own
+# statement, D for third-party sources, authority files and collection pages,
+# E for the Museum's study, A for chain records.
 ARTISTS: list[dict[str, Any]] = [
     {
         "key": "yatreda",
@@ -102,6 +105,9 @@ ARTISTS: list[dict[str, Any]] = [
             ("Wikidata Q223443, born 1981 in Houston, draftsperson", "https://www.wikidata.org/wiki/Q223443", "D"),
             ("Serralves, born 1981 in Houston", "https://serralves.pt/en/ciclo-serralves/2011-devendra-banhart-offering-cloud-of-scattered-genitalia", "D"),
             ("Foundation token 24006 and the minting wallet's Foundation transfers", "https://eth.blockscout.com/api/v2/addresses/0x27af2b4c00b8db10a0a7025dedbd31d2b83eb813/token-transfers?type=ERC-721&token=0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405", "A"),
+        ],
+        "holdings": [
+            ("Public collection: San Francisco Museum of Modern Art, San Francisco; Banded King Snake and Thunder Maiden, 2007, 2007.181", "https://www.sfmoma.org/artwork/2007.181/", "D"),
         ],
         "summary": "Devendra Banhart draws, paints and writes poetry alongside his music, drawing on devotional painting traditions and on humour. His works on Foundation set a painting or a photograph in motion to a score.",
         "areas": ["drawing and painting", "poetry", "music", "animated image with sound"],
@@ -236,7 +242,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
             {
                 "profile_type": "ARTIST",
                 "authority": {"authority_status": artist["authority_status"], "authority_record_ids": [artist["agt"]], "evidence_refs": [study, *authority_evidence]},
-                "practice": {"summary": artist["summary"], "areas": artist["areas"], "evidence_refs": [study]},
+                "practice": {"summary": artist["summary"], "areas": artist["areas"], "evidence_refs": [study, *(ev(label, uri, cls) for label, uri, cls in artist.get("holdings", []))]},
                 "name_variants": variants,
             },
             [*references, artist["agt"]], [study, decision],

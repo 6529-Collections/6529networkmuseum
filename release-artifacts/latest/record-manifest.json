@@ -1707,44 +1707,44 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/akosua-viktoria-adu-sanyah-artist-practice.md",
-      "sha256": "sha256:cb92de34ed895c29dafd2830a9d1e5128803946e1022af0d49f1139937870cf3",
-      "size": 10160
+      "sha256": "sha256:b5e44768a3de4e6a6e81a51179950cf64d38aaca838ccdc9e932deaf2b93e237",
+      "size": 10034
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/devendra-banhart-artist-practice.md",
-      "sha256": "sha256:606f4f4c11d2ae2f3ed6680c0cf9bf969771fa9ba9871438740557a9d49fd268",
-      "size": 10761
+      "sha256": "sha256:231ac099ed2b29ab1178302e6c16aaf7e067dfe1ce74609a6618cffbd42b3b2e",
+      "size": 10732
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/diana-sinclair-artist-practice.md",
-      "sha256": "sha256:6f7931b54c3f87ae3c5c338428546fa0a540c4b7a39665b87d6a1cecdc1cc4ef",
-      "size": 10084
+      "sha256": "sha256:0b03195bf69c70fb488f4e1e90bff02330776509fd6ebbca8e338b6fbe21fcd9",
+      "size": 9818
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/ella-barnes-artist-practice.md",
-      "sha256": "sha256:9edb7a51626834f74e6aeabaa6c301f66731a9273778349d4fed8bb9067d4eb2",
-      "size": 9502
+      "sha256": "sha256:5bea9e31c5dcab1b658697008e67408528c4fd7b3271d2da25c8c6841844447a",
+      "size": 9376
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/misha-de-ridder-artist-practice.md",
-      "sha256": "sha256:95561257a8702ab3715ebef22f7a0553be7c8195cf0d095d3a3324bbf46709ef",
-      "size": 9932
+      "sha256": "sha256:01b26fb680788737305faef08cbfb52821c3ddef81d2aab6b6d47f31a3766163",
+      "size": 9771
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/reuben-wu-artist-practice.md",
-      "sha256": "sha256:b730ebc7c451cffc84f2b977e49cc8fd00d1fac90b71b10864e18f59ae71c3e4",
-      "size": 10722
+      "sha256": "sha256:9784d0b31a1e9e957179dcfd0cd46341550f0cbdbd37baa8ccf4efb60ae08d16",
+      "size": 10099
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/yatreda-artist-practice.md",
-      "sha256": "sha256:df07c88332bf4142f7a8ccb1061b2075d20f95e28e02f2c61dc62412221320d1",
-      "size": 12524
+      "sha256": "sha256:89817f4314bfc3f3be09e91210e649b08dbcfdbbb3494232b84f7beb1c4d4438",
+      "size": 12118
     },
     {
       "byte_mode": "lf-normalized",
@@ -2422,11 +2422,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xa30d21d3d5a891dea5097fcd882dd9f2ad1b4b8c8cb01f4f40c7a75dd536e442"
+        "digest": "0x6055f94da2e05545b4326ac1667e0da5831857b996afab6dcf5dbdf847a1e8d7"
       },
       "path": "records/entities/6529NM-ART-0163.json",
-      "sha256": "sha256:905387cf56280c878e7f5fd4a48c0295b966bbd039f815e10d68f1b4dae300a2",
-      "size": 7156
+      "sha256": "sha256:7eeed95f6d4dde9da59c0717432e54c6acdeefb3684bca367f3ae0159fad09a9",
+      "size": 7476
     },
     {
       "byte_mode": "lf-normalized",
@@ -4766,11 +4766,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x229e55767c4ec990a47999e0047c73bfb0ac224e77b7b6e782f7d996bffd8a6d"
+        "digest": "0xe1928171582be9b552f49b29b8452ba30d45956ac59b1be8e00548d59957abf4"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:4bede8cb140d95008cdcfcbdd90230b81ccd8357b6b7537674781dc650f3048c",
-      "size": 5204176
+      "sha256": "sha256:8766ce2a097d62e4d45f9720e28db164ddac74aea030fa889a2503d675decdf2",
+      "size": 5202778
     },
     {
       "byte_mode": "lf-normalized",
@@ -8079,8 +8079,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/assembly_artists_b07.py",
-      "sha256": "sha256:a8d2e764bbdbcee8b5141bb63b0282be1a117b0296072e344be589e4ff619b67",
-      "size": 15705
+      "sha256": "sha256:2dba787d65be122b434d637e9c5f356dd132aec2d9f82af73e33773826775a8e",
+      "size": 16206
     },
     {
       "byte_mode": "lf-normalized",
@@ -8960,9 +8960,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xf336ffe34f7fc810bca145b48eb301cee901a6f0ad7e7acfa7a71e3d72f2ef6c"
+    "digest": "0xd9031b25ae310fc4cb9e80680173a1a4bc3f388efc7a2b6c8a89eabecf4bff91"
   },
-  "manifest_sha256": "sha256:e1650c9b6ac8b1d9683f3d72763f898c8b39ac50c450adac66cd703df4f744fd",
+  "manifest_sha256": "sha256:dd78b10da44d12a064acf5d3e6aa6756dc6947451ec2d14bb37797fb6c4a5ac6",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
