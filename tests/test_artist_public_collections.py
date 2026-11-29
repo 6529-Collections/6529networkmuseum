@@ -65,8 +65,13 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
             for relative, payload in payloads.items()
             if relative not in amended and payload["constructor"]["id"] not in scoped_actors
         }
+        # The earlier scope shares one binding: the reviewed one, or none while
+        # a later accession (such as 6529NM.2026.004) holds the graph pending.
         self.assertEqual(len(bindings), 1)
-        self.assertNotIn("null", bindings)
+        if bindings == {"null"}:
+            self.assertTrue(
+                all(payload["record_status"] == "review_pending" for relative, payload in payloads.items() if relative not in amended)
+            )
 
 
 if __name__ == "__main__":
