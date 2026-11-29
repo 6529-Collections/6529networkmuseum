@@ -1,0 +1,256 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb6453e3e1c0e8d19601f8ef3bc6ad51056f0396fc037e1749b3e812c06b3525e"
+    },
+    "effectiveAt": 1795968000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xb39fb80988f39943dedefc35d3598806400d5cdfe4f63ce2eaeaf383baf1ff71",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0106.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/maria-lax",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b01-2026-11-29",
+      "observed_at": "2026-11-29T16:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T16:00:00Z",
+    "effective_at": "2026-11-29T16:00:00Z",
+    "entity_id": "6529NM-ART-0106",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Maria Lax artist-practice study",
+        "observed_at": "2026-11-29T16:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave proposal 1623969, text naming the artist",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Some Kind of Heavenly Fire, Heavenly Fire #11",
+        "observed_at": "2026-11-29T13:17:59Z",
+        "uri": "ipfs://QmVS4RKHHfPJGSJKvSYU8Wk4cR4N7Rg7S2FrbgUvA4wbz8/metadata.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Open Doors Gallery, Maria Lax",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://opendoors.gallery/artists/maria-lax"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Setanta Books, Maria Lax",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.setantabooks.com/en-us/collections/maria-lax"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Fujifilm, GFX Challenge Grant 2021, Maria Lax",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.fujifilm-x.com/en-ca/gfx-challenge-grant-program/year-2021/regional-grant-award/maria-lax/"
+      }
+    ],
+    "observed_at": "2026-11-29T16:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:8db7e41a51660a39fbd39bda56a9664691d58d429b8a090632574cdb34560359",
+    "preferred_label": "Maria Lax",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0106"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Maria Lax artist-practice study",
+            "observed_at": "2026-11-29T16:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave proposal 1623969, text naming the artist",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Some Kind of Heavenly Fire, Heavenly Fire #11",
+            "observed_at": "2026-11-29T13:17:59Z",
+            "uri": "ipfs://QmVS4RKHHfPJGSJKvSYU8Wk4cR4N7Rg7S2FrbgUvA4wbz8/metadata.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Open Doors Gallery, Maria Lax",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://opendoors.gallery/artists/maria-lax"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Setanta Books, Maria Lax",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.setantabooks.com/en-us/collections/maria-lax"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Fujifilm, GFX Challenge Grant 2021, Maria Lax",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.fujifilm-x.com/en-ca/gfx-challenge-grant-program/year-2021/regional-grant-award/maria-lax/"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Open Doors Gallery, Maria Lax",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://opendoors.gallery/artists/maria-lax"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Setanta Books, Maria Lax",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.setantabooks.com/en-us/collections/maria-lax"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Maria Lax",
+          "variant_role": "preferred"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "staged photography",
+          "night photography",
+          "folklore and archive"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Maria Lax artist-practice study",
+            "observed_at": "2026-11-29T16:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Open Doors Gallery, Maria Lax",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://opendoors.gallery/artists/maria-lax"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Setanta Books, Maria Lax",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.setantabooks.com/en-us/collections/maria-lax"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Fujifilm, GFX Challenge Grant 2021, Maria Lax",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.fujifilm-x.com/en-ca/gfx-challenge-grant-program/year-2021/regional-grant-award/maria-lax/"
+          }
+        ],
+        "summary": "Maria Lax photographs at night with coloured light and long exposures, joining her pictures to archives and folklore. Some Kind of Heavenly Fire returns to the UFO sightings reported around her hometown in northern Finland, recorded in a book by her grandfather."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "maria-lax",
+    "record_id": "6529NM-ART-0106",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0106",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0106",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Maria Lax artist-practice study",
+          "observed_at": "2026-11-29T16:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/maria-lax-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave proposal 1623969, text naming the artist",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Some Kind of Heavenly Fire, Heavenly Fire #11",
+          "observed_at": "2026-11-29T13:17:59Z",
+          "uri": "ipfs://QmVS4RKHHfPJGSJKvSYU8Wk4cR4N7Rg7S2FrbgUvA4wbz8/metadata.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Open Doors Gallery, Maria Lax",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://opendoors.gallery/artists/maria-lax"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Setanta Books, Maria Lax",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.setantabooks.com/en-us/collections/maria-lax"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Fujifilm, GFX Challenge Grant 2021, Maria Lax",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.fujifilm-x.com/en-ca/gfx-challenge-grant-program/year-2021/regional-grant-award/maria-lax/"
+        }
+      ],
+      "observed_at": "2026-11-29T16:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0106",
+    "visibility": "public"
+  }
+}

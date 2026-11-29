@@ -1,0 +1,305 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x2165bff34564c5a9efc67d1342981311c39f3460978494b8cc6628abb6175f99"
+    },
+    "effectiveAt": 1795968000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x1642a0b6b0769d9f52471a6cbbf8bac93b8f049cecd521f47f3954893bd9522c",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0104.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/matthew-porter",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b01-2026-11-29",
+      "observed_at": "2026-11-29T16:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T16:00:00Z",
+    "effective_at": "2026-11-29T16:00:00Z",
+    "entity_id": "6529NM-ART-0104",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Matthew Porter artist-practice study",
+        "observed_at": "2026-11-29T16:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Verse, The Heights by Matthew Porter",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://verse.works/series/the-heights-by-matthew-porter"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Aperture, Matthew Porter: The Heights",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://store.aperture.org/products/matthew-porter-the-heights"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Xippas, Matthew Porter",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.xippas.com/artists/matthew-porter/"
+      },
+      {
+        "evidence_class": "D",
+        "label": "The Metropolitan Museum of Art, 2012.274",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.metmuseum.org/art/collection/search/302427"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave proposal 1623969, text naming the artist",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Getty ULAN 500524788",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500524788"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q133617292",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q133617292"
+      }
+    ],
+    "observed_at": "2026-11-29T16:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:04ede39c91caab81d4e030d86682e1b772f69295fead60cf81db64782d656cfb",
+    "preferred_label": "Matthew Porter",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0104"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Matthew Porter artist-practice study",
+            "observed_at": "2026-11-29T16:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Verse, The Heights by Matthew Porter",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://verse.works/series/the-heights-by-matthew-porter"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Aperture, Matthew Porter: The Heights",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://store.aperture.org/products/matthew-porter-the-heights"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Xippas, Matthew Porter",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.xippas.com/artists/matthew-porter/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Metropolitan Museum of Art, 2012.274",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.metmuseum.org/art/collection/search/302427"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave proposal 1623969, text naming the artist",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500524788",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500524788"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q133617292",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q133617292"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Aperture, Matthew Porter: The Heights",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://store.aperture.org/products/matthew-porter-the-heights"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Verse, The Heights by Matthew Porter",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://verse.works/series/the-heights-by-matthew-porter"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Matthew Porter",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500524788",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500524788"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Porter, Matthew",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "constructed photography",
+          "montage",
+          "the American West"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Matthew Porter artist-practice study",
+            "observed_at": "2026-11-29T16:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Aperture, Matthew Porter: The Heights",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://store.aperture.org/products/matthew-porter-the-heights"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Xippas, Matthew Porter",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.xippas.com/artists/matthew-porter/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Metropolitan Museum of Art, 2012.274",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.metmuseum.org/art/collection/search/302427"
+          }
+        ],
+        "summary": "Matthew Porter builds photographs by montage, studio models and digital work. His long series of airborne muscle cars, published as The Heights, sets scale models in mid-air over streets in San Francisco and Los Angeles, each picture a freeze-frame from an imagined 1970s car chase."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "matthew-porter",
+    "record_id": "6529NM-ART-0104",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0104",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0104",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Matthew Porter artist-practice study",
+          "observed_at": "2026-11-29T16:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/matthew-porter-artist-practice.md"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Verse, The Heights by Matthew Porter",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://verse.works/series/the-heights-by-matthew-porter"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Aperture, Matthew Porter: The Heights",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://store.aperture.org/products/matthew-porter-the-heights"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Xippas, Matthew Porter",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.xippas.com/artists/matthew-porter/"
+        },
+        {
+          "evidence_class": "D",
+          "label": "The Metropolitan Museum of Art, 2012.274",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.metmuseum.org/art/collection/search/302427"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave proposal 1623969, text naming the artist",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Getty ULAN 500524788",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500524788"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q133617292",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q133617292"
+        }
+      ],
+      "observed_at": "2026-11-29T16:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0104",
+    "visibility": "public"
+  }
+}

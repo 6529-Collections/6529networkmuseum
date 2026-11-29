@@ -1,0 +1,76 @@
+# Julie Blackmon: The Household as Stage
+
+Three lit windows open into one house at dusk. In the left window a curtain blows out through the open sash. In the centre a man in a flat cap leans over a console table beside a red-shaded lamp, his hand on a green bottle, while a woman's bare legs stretch across a cushion on the floor below him, the rest of her cut off by the window frame. In the right window a Siamese cat sleeps on a blue armchair under a portrait of a woman. Julie Blackmon's *Night Windows* (2008) gives the viewer three rooms and no single story, and the walls between the windows keep each scene apart.[^1]
+
+Blackmon was born in 1966 in Springfield, Missouri, where she still lives and works. She is the oldest of nine children and the mother of three, and her family, her sisters' families and her neighbours are the cast of her pictures.[^2] She studied art education and photography at Southwest Missouri State University, where a teacher showed her the work of Sally Mann, Helen Levitt and Diane Arbus, the photographers she still names as her influences. Her first camera, a Canon AE-1, came at nineteen. She returned to photography in earnest in her thirties, after her sisters urged her to set up the darkroom in her basement.[^3]
+
+## Practice and development
+
+Blackmon's first body of work, *Mind Games*, shown in Springfield in 2003, photographed children at play. It won first place at PhotoSpiva in 2005 and recognition from the Santa Fe Center for Photography and the Society for Contemporary Photography.[^4] The work that followed found its model in seventeenth-century Dutch painting. Her statement for *Domestic Vacations* starts from the Dutch proverb “a Jan Steen household,” a byword for domestic chaos, and names Steen and the Dutch and Flemish genre painters as the inspiration for the series.[^5]
+
+Her method joins staging and digital construction. She sets a scene as a director would and then lets the children play inside it, waiting for the unscripted moment. The Cleveland Museum of Art describes *Before the Storm* (2007) as a composition she built digitally from several layers, joining staged fiction to the daily life of her own family.[^6] She has said that her nieces and nephews are most of the children in the pictures, and that the work would be hard to make with actors.[^7] Large productions came later: for *Night Swim* she lit a pool with a seven-foot umbrella light, and for *River* she photographed from a bucket lift about fifty feet in the air.[^8]
+
+Critics have noted what her pictures leave out. Adults are nearly absent, and almost every sign of contemporary technology is edited away, so that children appear alone in yards, garages and streets.[^9] In 2017 her work turned to politics for the first time: *Trapped* shows a discarded Clinton–Kaine lawn sign.[^10] Blackmon has described her task as charting “the fever dreams of American life.”[^11]
+
+## Bodies of work
+
+*Domestic Vacations*, the series of the mid-2000s, brought the Steen household into a Missouri home. Radius Books published it with an essay by Regina Hackett and an interview by Alison Nordström; it won the Critical Mass Book Award in 2006, and *American Photo* named Blackmon one of its emerging photographers of 2008.[^12] *Homegrown* (2009–14) followed. Radius published it in 2014 with Robert Mann Gallery, with a foreword by the poet Billy Collins and an interview with Reese Witherspoon, and described its subject as the tension between the harmony and disarray of domestic life.[^13]
+
+*Midwest Materials*, her third monograph, published by Radius in 2022 with a text by Leah Ollman, gathers the work of the following years.[^14] Fotografiska New York showed her work as *Fever Dreams* in 2020.[^15] From 2020 her river pictures, made on the Finley River, restaged George Caleb Bingham's paintings of Missouri river life: *Paddleboard* (2022) replaces the fur trader of Bingham's *Fur Traders Descending the Missouri* with a pregnant woman.[^16] Jackson Fine Art reported that the National Gallery of Art acquired *Flatboat* and *Paddleboard*.[^17]
+
+The Hood Museum of Art at Dartmouth gave her the solo exhibition *Julie Blackmon: The Everyday Fantastic* in 2017, after solo shows at the Everson Museum of Art and the Houston Center for Photography in 2012.[^18] Her recent exhibitions include *Now & Then* at Haw Contemporary in Kansas City (2024–25), which joined early black-and-white photographs to new large-scale works, and *Moonball* at Jackson Fine Art in Atlanta (2025). New pictures dated 2025 and 2026, among them *Moonball*, *Cybertruck* and *The Landing*, continue the work.[^19]
+
+The Cleveland Museum of Art holds *Before the Storm* (2007), and the Nelson-Atkins Museum of Art in Kansas City holds eighteen of her photographs, among them *Cherry* (2006) and *Birds at Home* (2007).[^20]
+
+## The works in this gift
+
+*Night Windows* belongs to the years of *Domestic Vacations*, the series with which photo-eye Gallery lists it.[^21] The viewpoint is the street's, outside the house, and its subject is what a house shows of itself at night. The bay window divides the façade into three panels, and each panel holds a different register of domestic life: weather in the left, adult intimacy in the centre, rest in the right. The scenes do not meet. The man at the table does not look at the woman on the floor, and the woman is visible only from the knees down. The red lamp, the green bottle and the blue chair set three saturated colours against the grey clapboard. The token text names Edward Hopper among the painters her pictures recall, and the view from the street into lit, separate rooms belongs to that tradition.[^22]
+
+*Weeds* (2017) belongs to the series that followed, the year her work turned to politics.[^23] Four children spread over a blanket in a vacant lot overgrown with tall grass and blue wildflowers. A shirtless boy in a cap sits on a stool and looks up at rings of smoke drifting into the dark trees behind him. Two children lie back on cushions; a girl on the right looks up at him. Around them lie a paper bag, a slice of watermelon, drinks, a red cup and the wheel of a bicycle, and a red pennant flies from a thin pole at the upper left. The picture gathers her recurring subjects into one frame: children left to themselves on an idle summer afternoon, with a hint of danger the scene does not resolve.
+
+Both photographs were issued as NFTs by Quantum Art, the photography platform founded in 2021 by Justin Aversano with Kris Graves, Alexx Shadow and Jonas Lamis. Its drop *Homegrown*, released on 26 November 2021 under the title of her 2014 book, issued sixty-one tokens, each with a different image drawn from across her work. *Night Windows* is number 15 of the drop and *Weeds* number 38; both tokens were minted on 26 November 2021.[^24] Copyright in the photographs remains with the artist.
+
+## Sources
+
+### Artist and gallery sources
+
+[Julie Blackmon, biography](https://www.julieblackmon.com/bio); [Julie Blackmon, artist statement (archived 2019)](https://web.archive.org/web/20191024194715/http://www.julieblackmon.com/Text_page.cfm?pID=181); [Julie Blackmon, press](https://www.julieblackmon.com/press); [Robert Mann Gallery, biography](https://www.robertmann.com/bio-blackmon); [Haw Contemporary](https://hawcontemporary.com/artist/julie-blackmon/information); [Jackson Fine Art](https://www.jacksonfineart.com/artists/julie-blackmon/); [Radius Books, *Domestic Vacations*](https://www.radiusbooks.org/all-books/p/julie-blackmon-domestic-vacations); [Radius Books, *Homegrown*](https://www.radiusbooks.org/all-books/p/julie-blackmon-homegrown); [Radius Books, *Midwest Materials*](https://www.radiusbooks.org/all-books/p/julie-blackmon-midwest-materials); [KCUR, 5 October 2022](https://www.kcur.org/podcast/up-to-date/2022-10-05/julie-blackmons-missouri-photos-show-the-art-thats-right-in-front-of-us); [417 Magazine, June 2024](https://www.417mag.com/things-to-do/julie-blackmon-river-series/).
+
+### Holdings and authority sources
+
+[Getty ULAN 500372987](https://vocab.getty.edu/page/ulan/500372987); [Wikidata Q4764098](https://www.wikidata.org/wiki/Q4764098); [Cleveland Museum of Art, 2008.46](https://www.clevelandart.org/art/2008.46); [Nelson-Atkins Museum of Art, 2018.69.4](https://art.nelson-atkins.org/objects/71354/cherry); [Nelson-Atkins Museum of Art, 2008.13.2](https://art.nelson-atkins.org/objects/54432/birds-at-home).
+
+### Work sources
+
+[Quantum Art, *Homegrown* (archived 28 November 2021)](https://web.archive.org/web/20211128004220/https://www.quantum.art/collection/homegrown); [mint of *Weeds*, token 60006](https://etherscan.io/tx/0xd8e2e25af3b7c486514e910a4d3cb196015d049b9ef526963713f0854497b3d9); [mint of *Night Windows*, token 60059](https://etherscan.io/tx/0xa332b225f591d9164137899d41931a09fcac3999a2c89604aa368ef31df689ef); [photo-eye, new work, October 2017](https://blog.photoeye.com/2017/10/julie-blackmon-new-work.html).
+
+### Publication details
+
+Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
+
+Suggested citation: 6529 Network Museum, “Julie Blackmon: The Household as Stage,” version 1, 29 November 2026.
+
+[^1]: Museum observation of token 60059, 29 November 2026. Date: [Julie Blackmon, 2000–2011](https://www.julieblackmon.com/2000-2011); [Robert Mann Gallery](https://www.robertmann.com/artists-blackmon).
+[^2]: [Julie Blackmon, biography](https://www.julieblackmon.com/bio); [Robert Klein Gallery, biography](https://robertkleingallery.com/artists/39-julie-blackmon/biography); [artist statement (archived)](https://web.archive.org/web/20191024194715/http://www.julieblackmon.com/Text_page.cfm?pID=181); [Haw Contemporary](https://hawcontemporary.com/artist/julie-blackmon/information).
+[^3]: Studies: [Museum of Contemporary Photography, Midwest Photographers Project](https://collections.mocp.org/mpp/past/blackmon_julie.php). Teacher and influences: [KCUR, 2022](https://www.kcur.org/podcast/up-to-date/2022-10-05/julie-blackmons-missouri-photos-show-the-art-thats-right-in-front-of-us); [Julie Blackmon, biography](https://www.julieblackmon.com/bio). Camera: [417 Magazine, 2024](https://www.417mag.com/things-to-do/julie-blackmon-river-series/). Darkroom: [Hyperallergic, 15 October 2014](https://hyperallergic.com/a-tale-of-motherhood-in-julie-blackmons-playful-photographs/); [KCUR, 2022](https://www.kcur.org/podcast/up-to-date/2022-10-05/julie-blackmons-missouri-photos-show-the-art-thats-right-in-front-of-us).
+[^4]: [Robert Mann Gallery, biography](https://www.robertmann.com/bio-blackmon); [Museum of Contemporary Photography](https://collections.mocp.org/mpp/past/blackmon_julie.php).
+[^5]: [Artist statement (archived)](https://web.archive.org/web/20191024194715/http://www.julieblackmon.com/Text_page.cfm?pID=181); [Radius Books, *Domestic Vacations*](https://www.radiusbooks.org/all-books/p/julie-blackmon-domestic-vacations).
+[^6]: [Blind Magazine, 28 March 2020](https://www.blind-magazine.com/en/news/906/Julie-Blackmons-Surreal-Photographs-Of-Contemporary-American-Life); [Cleveland Museum of Art, 2008.46](https://www.clevelandart.org/art/2008.46).
+[^7]: *The Guardian*, 2014, as quoted on [Julie Blackmon, press](https://www.julieblackmon.com/press).
+[^8]: [417 Magazine, 2024](https://www.417mag.com/things-to-do/julie-blackmon-river-series/).
+[^9]: *Los Angeles Times*, 2016, as quoted on [Julie Blackmon, press](https://www.julieblackmon.com/press).
+[^10]: [photo-eye, October 2017](https://blog.photoeye.com/2017/10/julie-blackmon-new-work.html); [Blind Magazine, 2020](https://www.blind-magazine.com/en/news/906/Julie-Blackmons-Surreal-Photographs-Of-Contemporary-American-Life).
+[^11]: [Radius Books, *Midwest Materials*](https://www.radiusbooks.org/all-books/p/julie-blackmon-midwest-materials).
+[^12]: [Radius Books, *Domestic Vacations*](https://www.radiusbooks.org/all-books/p/julie-blackmon-domestic-vacations); [Robert Mann Gallery, biography](https://www.robertmann.com/bio-blackmon). Radius gives the book's year as 2008 on one page and 2009 on another.
+[^13]: [Radius Books, *Homegrown*](https://www.radiusbooks.org/all-books/p/julie-blackmon-homegrown).
+[^14]: [Radius Books, *Midwest Materials*](https://www.radiusbooks.org/all-books/p/julie-blackmon-midwest-materials); [Julie Blackmon, books](https://www.julieblackmon.com/books).
+[^15]: [Fotografiska New York, *Fever Dreams*](https://newyork.fotografiska.com/exhibitions/fever-dreams).
+[^16]: [417 Magazine, 2024](https://www.417mag.com/things-to-do/julie-blackmon-river-series/); [Julie Blackmon, biography](https://www.julieblackmon.com/bio).
+[^17]: [Jackson Fine Art, acquisition news](https://jacksonfineart.com/news/2288-acquisition-julie-blackmon/).
+[^18]: [Robert Mann Gallery, biography](https://www.robertmann.com/bio-blackmon).
+[^19]: [Haw Contemporary](https://hawcontemporary.com/artist/julie-blackmon/information); [Jackson Fine Art, *Moonball*](https://www.jacksonfineart.com/exhibitions/julie-blackmon-moonball/); [Julie Blackmon, 2020–present](https://www.julieblackmon.com/2020-present).
+[^20]: [Cleveland Museum of Art, 2008.46](https://www.clevelandart.org/art/2008.46); [Nelson-Atkins collection search](https://art.nelson-atkins.org/search/Blackmon).
+[^21]: The 1stDibs listing of photo-eye Gallery places *Night Windows* in *Domestic Vacations*: [1stDibs](https://www.1stdibs.com/art/photography/color-photography/julie-blackmon-night-windows/id-a_10366882).
+[^22]: Museum observation of token 60059. The token text names Hopper and Balthus: token metadata, Quantum Art token 60059.
+[^23]: Date: [Julie Blackmon, 2012–2019](https://www.julieblackmon.com/2012-2019); release with *South & Pershing Street* and *Sidewalk*: [photo-eye, October 2017](https://blog.photoeye.com/2017/10/julie-blackmon-new-work.html). Museum observation of token 60006, 29 November 2026.
+[^24]: Quantum Art founders: [Crypto Briefing, 21 November 2021](https://cryptobriefing.com/nft-project-spotlight-quantum-the-nft-photography-launchpad/). Drop data and image list: [Quantum Art, *Homegrown* (archived)](https://web.archive.org/web/20211128004220/https://www.quantum.art/collection/homegrown); [archived 14 May 2022](https://web.archive.org/web/20220514043541/https://quantum.art/collection/homegrown). Mints: [token 60006](https://etherscan.io/tx/0xd8e2e25af3b7c486514e910a4d3cb196015d049b9ef526963713f0854497b3d9); [token 60059](https://etherscan.io/tx/0xa332b225f591d9164137899d41931a09fcac3999a2c89604aa368ef31df689ef).

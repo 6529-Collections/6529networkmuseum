@@ -4189,3 +4189,14 @@ Open: the public entity layer still presents the five Magnum works through
 their historical Wave images, and the Vera Molnár still lacks zoom and
 full-screen. Both need regenerated entity records through the reviewed
 publication flow (candidate, independent review, catalog activation).
+
+### 2026-11-29 - Assembly artist batch B01
+
+Batch B01 of lot `6529NM.2026.007` adds AGENT and ARTIST records `0100` to
+`0106` (Gregory Crewdson, Julie Blackmon, Daniel Gordon, Ben Zank, Matthew
+Porter, Summer Wagner, Maria Lax). Seven artist-practice studies share one
+structure under `records/accessions/6529NM.2026.007/public/artists/`. The
+records come from `scripts/assembly_artists/b01.py` through the public entity
+generator, which reads one data module per artist batch. The public graph is
+regenerated review-pending (150 entities, 233 relations). Details, verified
+public collections and open items: `notes/wip/2026-11-29-assembly-artists-b01.md`.

@@ -1,0 +1,213 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xa8149119e01f3ea98fd86a17c2fe69df6f6cb88e4735cb92e7333624794a742c"
+    },
+    "effectiveAt": 1795968000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x43e4f08dabfee40c2b0a53ebe7e2996f7d1a6812580acea578922975b45cd036",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0101.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b01-2026-11-29",
+      "observed_at": "2026-11-29T16:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T16:00:00Z",
+    "effective_at": "2026-11-29T16:00:00Z",
+    "entity_id": "6529NM-AGT-0101",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
+        "observed_at": "2026-11-29T13:17:32Z",
+        "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Julie Blackmon, biography",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.julieblackmon.com/bio"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Robert Mann Gallery, Julie Blackmon biography",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.robertmann.com/bio-blackmon"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Getty ULAN 500372987",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500372987"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q4764098",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q4764098"
+      }
+    ],
+    "observed_at": "2026-11-29T16:00:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:cedf103eece730c7ab598cd37704d9f0f34f9dfdb40edf26908450725a278c8c",
+    "preferred_label": "Julie Blackmon",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
+            "observed_at": "2026-11-29T13:17:32Z",
+            "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Julie Blackmon, biography",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.julieblackmon.com/bio"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Robert Mann Gallery, Julie Blackmon biography",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.robertmann.com/bio-blackmon"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500372987",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500372987"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q4764098",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q4764098"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Julie Blackmon, biography",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.julieblackmon.com/bio"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
+              "observed_at": "2026-11-29T13:17:32Z",
+              "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Julie Blackmon",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
+              "observed_at": "2026-11-29T13:17:32Z",
+              "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Julie Blackmon",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500372987",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500372987"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Blackmon, Julie",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer",
+        "creator of a work in lot 6529NM.2026.007"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0101",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Quantum Art, Homegrown - Night Windows",
+          "observed_at": "2026-11-29T13:17:32Z",
+          "uri": "ipfs://QmbyJA7oEp4pSoZnPaaVRXAhXYh6ZNuYTwXKgVQ6cwYXAa/59"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Julie Blackmon, biography",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.julieblackmon.com/bio"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Robert Mann Gallery, Julie Blackmon biography",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.robertmann.com/bio-blackmon"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Getty ULAN 500372987",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500372987"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q4764098",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q4764098"
+        }
+      ],
+      "observed_at": "2026-11-29T16:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0101",
+    "visibility": "public"
+  }
+}

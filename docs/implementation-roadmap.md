@@ -604,3 +604,11 @@ media references from the lot's presentation manifest with the standard
 affordances, and add zoom and full-screen viewing to the Vera Molnár still.
 These change reviewed entity records and go through the publication review
 flow.
+
+## 2026-11-29 — Assembly artist batch B01
+
+The artist records for the B01 batch of lot `6529NM.2026.007` are constructed
+review-pending: seven new AGENT and ARTIST pairs (`0100` to `0106`) and seven
+artist-practice studies. Work records and `ARTIST_CREATES_WORK` relations come
+with the object batches. The construction note is
+`notes/wip/2026-11-29-assembly-artists-b01.md`.

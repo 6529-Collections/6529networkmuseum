@@ -1,0 +1,270 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x9feca76712183a3ea0c59d15dae463ab2adf0a1be2b26ddbf2f902e0b6a0cbb6"
+    },
+    "effectiveAt": 1795968000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x21f245449c84a2eaddb44fd45766bbcca0e11ce35be438fb181c29da425df939",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0100.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/gregory-crewdson",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b01-2026-11-29",
+      "observed_at": "2026-11-29T16:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T16:00:00Z",
+    "effective_at": "2026-11-29T16:00:00Z",
+    "entity_id": "6529NM-ART-0100",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Gregory Crewdson artist-practice study",
+        "observed_at": "2026-11-29T16:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
+        "observed_at": "2026-11-29T13:17:39Z",
+        "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Templon, Gregory Crewdson artist page and CV",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.templon.com/artists/gregory-crewdson/"
+      },
+      {
+        "evidence_class": "B",
+        "label": "SUNY Purchase, Gregory Crewdson alumni profile",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.purchase.edu/live/profiles/3359-gregory-crewdson-85"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Getty ULAN 500128025",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500128025"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q1347062",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q1347062"
+      }
+    ],
+    "observed_at": "2026-11-29T16:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:7d1c15b46272c567b593440754db7250f042b3a5b2a7a6318e4a999340ed6640",
+    "preferred_label": "Gregory Crewdson",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0100"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Gregory Crewdson artist-practice study",
+            "observed_at": "2026-11-29T16:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
+            "observed_at": "2026-11-29T13:17:39Z",
+            "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Templon, Gregory Crewdson artist page and CV",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.templon.com/artists/gregory-crewdson/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "SUNY Purchase, Gregory Crewdson alumni profile",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.purchase.edu/live/profiles/3359-gregory-crewdson-85"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500128025",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500128025"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q1347062",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q1347062"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
+              "observed_at": "2026-11-29T13:17:39Z",
+              "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Templon, Gregory Crewdson artist page and CV",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.templon.com/artists/gregory-crewdson/"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Gregory Crewdson",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
+              "observed_at": "2026-11-29T13:17:39Z",
+              "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Gregory Crewdson",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500128025",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500128025"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Crewdson, Gregory",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "staged photography",
+          "cinematic lighting",
+          "American small towns"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Gregory Crewdson artist-practice study",
+            "observed_at": "2026-11-29T16:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Gregory Crewdson, Dream House 20th Anniversary #1",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://gregorycrewdson.substack.com/p/dream-house-20th-anniversary-1"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Avant Arte, Gregory Crewdson: 25 years of Twilight",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://avantarte.com/insights/articles/gregory-crewdson-25-years-of-twilight"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Templon, Gregory Crewdson artist page and CV",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.templon.com/artists/gregory-crewdson/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Whitney Museum of American Art, Gregory Crewdson",
+            "observed_at": "2026-11-29T15:40:00Z",
+            "uri": "https://whitney.org/artists/4138"
+          }
+        ],
+        "summary": "Gregory Crewdson stages photographs of American towns and houses at dusk with the crews, lighting and sets of film production, joining many exposures into one picture. Dream House (2002), his only editorial commission, was made on location in a closed family house in Rutland, Vermont."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "gregory-crewdson",
+    "record_id": "6529NM-ART-0100",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0100",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0100",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Gregory Crewdson artist-practice study",
+          "observed_at": "2026-11-29T16:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/gregory-crewdson-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Gregory Crewdson: Dream House, token 52",
+          "observed_at": "2026-11-29T13:17:39Z",
+          "uri": "https://arweave.net/8H0oMa6I3cCs87Qcbdo-sPCagqd0FZWgo8LlL2VNdnA"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Templon, Gregory Crewdson artist page and CV",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.templon.com/artists/gregory-crewdson/"
+        },
+        {
+          "evidence_class": "B",
+          "label": "SUNY Purchase, Gregory Crewdson alumni profile",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.purchase.edu/live/profiles/3359-gregory-crewdson-85"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Getty ULAN 500128025",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500128025"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q1347062",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q1347062"
+        }
+      ],
+      "observed_at": "2026-11-29T16:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0100",
+    "visibility": "public"
+  }
+}

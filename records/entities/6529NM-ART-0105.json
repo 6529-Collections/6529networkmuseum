@@ -1,0 +1,238 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb56294f7400c72733712747227d8686060642f08bfcd5c2e2cebe01cbd9e7109"
+    },
+    "effectiveAt": 1795968000,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xe619348c225455271def490c77cb2b673c6b4929f99a895a3ebace211150d1dd",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0105.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/summer-wagner",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b01-2026-11-29",
+      "observed_at": "2026-11-29T16:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T16:00:00Z",
+    "effective_at": "2026-11-29T16:00:00Z",
+    "entity_id": "6529NM-ART-0105",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Summer Wagner artist-practice study",
+        "observed_at": "2026-11-29T16:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave proposal 1623969, text naming the artist",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata, Foundation, Druid's Prayer #1",
+        "observed_at": "2026-11-29T13:17:05Z",
+        "uri": "ipfs://QmPP9WBSZQAmbt5YDEog4vJUfGox6Abiqofow4JxHDZpf1/metadata.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Summer Wagner, about",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.summergwagner.com/aboutsummerwagner"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Summer Wagner, collections",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://www.summergwagner.com/summerwagnercollections"
+      }
+    ],
+    "observed_at": "2026-11-29T16:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:841ee09d541ea2217cf7156d47862a853446507c24e5996f262906b94a2cc10e",
+    "preferred_label": "Summer Wagner",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0105"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Summer Wagner artist-practice study",
+            "observed_at": "2026-11-29T16:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave proposal 1623969, text naming the artist",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata, Foundation, Druid's Prayer #1",
+            "observed_at": "2026-11-29T13:17:05Z",
+            "uri": "ipfs://QmPP9WBSZQAmbt5YDEog4vJUfGox6Abiqofow4JxHDZpf1/metadata.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Summer Wagner, about",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.summergwagner.com/aboutsummerwagner"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Summer Wagner, collections",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.summergwagner.com/summerwagnercollections"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Summer Wagner, about",
+              "observed_at": "2026-11-29T14:30:00Z",
+              "uri": "https://www.summergwagner.com/aboutsummerwagner"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Museum Wave proposal 1623969, text naming the artist",
+              "observed_at": "2026-11-29T13:21:05.128Z",
+              "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Summer Wagner",
+          "variant_role": "preferred"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "staged photography",
+          "the figure in landscape",
+          "the American Midwest"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Summer Wagner artist-practice study",
+            "observed_at": "2026-11-29T16:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Summer Wagner, about",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.summergwagner.com/aboutsummerwagner"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Summer Wagner, collections",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.summergwagner.com/summerwagnercollections"
+          },
+          {
+            "evidence_class": "D",
+            "label": "It's Nice That, Summer Wagner, 4 December 2024",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://www.itsnicethat.com/articles/summer-wagner-photography-discover-041224"
+          }
+        ],
+        "summary": "Summer Wagner stages photographs on location, often with the nude figure in the landscapes of the post-industrial Midwest, using long exposures, practical effects and colour grading. She began photographing in 2020 and first released her work as NFTs on Foundation in October 2021."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "summer-wagner",
+    "record_id": "6529NM-ART-0105",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0105",
+      "6529NM.2026.007"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0105",
+      "6529NM.2026.007"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Summer Wagner artist-practice study",
+          "observed_at": "2026-11-29T16:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/summer-wagner-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave proposal 1623969, text naming the artist",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata, Foundation, Druid's Prayer #1",
+          "observed_at": "2026-11-29T13:17:05Z",
+          "uri": "ipfs://QmPP9WBSZQAmbt5YDEog4vJUfGox6Abiqofow4JxHDZpf1/metadata.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Summer Wagner, about",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.summergwagner.com/aboutsummerwagner"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Summer Wagner, collections",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://www.summergwagner.com/summerwagnercollections"
+        }
+      ],
+      "observed_at": "2026-11-29T16:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0105",
+    "visibility": "public"
+  }
+}
