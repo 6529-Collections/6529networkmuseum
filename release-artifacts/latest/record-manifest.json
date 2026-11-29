@@ -1731,14 +1731,14 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/joel-meyerowitz-artist-practice.md",
-      "sha256": "sha256:5d7b8b050ad6969cfa097673cd033c2d1bc1042a93f43689aa72762a568ce2c3",
-      "size": 12411
+      "sha256": "sha256:0bab609536ef4c19beb0fb70039b7c2554c6261f6c32aae2681f7df386af604c",
+      "size": 12410
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/laurent-chevalier-artist-practice.md",
-      "sha256": "sha256:f370f8a4ebea92123c0613c655b13b4d639941ff658e4b4f616758775e97178a",
-      "size": 6009
+      "sha256": "sha256:d738b86df9a74d15765f4bdbec86d093090b9399d15c6152cd271ee60d73a21d",
+      "size": 6016
     },
     {
       "byte_mode": "lf-normalized",
@@ -4811,11 +4811,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x7b4b0f556378275fb1ac0f434d4bc2d678d63df9760989456ade175346d0495c"
+        "digest": "0xb0a4cebc81bdf9c0bc1860e8df5ce360062eaca986353f5752ba8f83833ce747"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:41fa4bc20dbdda1e3b844add250e7b72e8aca632aa988b6e33530e8bd182064d",
-      "size": 5204092
+      "sha256": "sha256:a028c51af0f1745f94261f7e1b466350704cafa266c77c5dbe0b433169f98753",
+      "size": 5204098
     },
     {
       "byte_mode": "lf-normalized",
@@ -9005,9 +9005,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x4ba066cca2d4b617ff0ccfe18454db02b4d75ddca7acb2bc2120d3f742c11e8f"
+    "digest": "0x64ad1dd494bb8d3e8daed31465e12e7c88983373dd82d5283945b64196d1b075"
   },
-  "manifest_sha256": "sha256:075dc5875822785466c51ec783dd3c011ca7e1df179dda8133ec454fa9e817a5",
+  "manifest_sha256": "sha256:1546b3321383631f51f179c7e591411dc083430920018328aba82a0c1b4ccc4e",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

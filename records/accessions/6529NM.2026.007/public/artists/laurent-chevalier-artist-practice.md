@@ -12,7 +12,7 @@ His exhibitions began in New York. The Wild Project gave him solo shows in 2016 
 
 ## Bodies of work
 
-*Enough* was made between 2014 and 2019. Chevalier describes it as a story of New York and, in his words, “specifically a story of Blackness,” told through candid observation.[^1][^2] Kris Graves Projects published the book in 2020: 128 pages and 66 plates, with an essay by Cyrus Aaron and poems by Jamila Lysicott, in a first edition of 300 copies.[^1] The poems punctuate the sequence, and the photographs are read with a second voice beside them, as DeCarava’s were with Hughes’s.
+*Enough* was made between 2014 and 2019. Chevalier describes it as a story of New York and, in his words, “specifically a story of Blackness,” told through candid observation.[^1][^2] Kris Graves Projects published the book in 2020: 128 pages and sixty-six plates, with an essay by Cyrus Aaron and poems by Jamila Lysicott, in a first edition of 300 copies.[^1] The poems punctuate the sequence, and the photographs are read with a second voice beside them, as DeCarava’s were with Hughes’s.
 
 Chevalier has continued in several directions. *Between Two Shores* sets photographs made in Senegal beside photographs made on Martha’s Vineyard and treats identity as a spectrum.[^3] His other series include *“I Too”*, *Righteous Indignation*, and *The New Yorkers*, and his films include *I Am Not Ok* and *I, Too*.[^1]
 
