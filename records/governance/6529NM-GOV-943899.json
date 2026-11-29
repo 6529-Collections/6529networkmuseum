@@ -1,0 +1,79 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xee13cd869c8ccdf2d931d1558f93fdf9ea49d69f4da6115b78b7ebb51a912228"
+    },
+    "effectiveAt": 1778083200,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xa5173bef9784ce42e8eec45481cc564818d8582320d71c41fff0f5379dd4276e",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-943899.json"
+  },
+  "payload": {
+    "authority_effect": "The Memes Main Stage selected the card Keys and Gates, by 6529er and 6529, for minting, effective at the Main Stage decision time. It was minted as The Memes card #493. The card establishes Keys and Gates as the 6529 Network Museum Benefit Work Edition and Accession Program #1: a 60-day open call for CC0 1/1 photographs of access, control, and exit, with a budget based on mints, custody at networkmuseum.6529.eth, and consent required where people are depicted. The program is 6529NM-AP-01. This decision does not itself select, acquire, or accession any program work.",
+    "constructor": {
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T13:33:17Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T13:33:17Z",
+    "decision_id": "6529NM-GOV-943899",
+    "decision_status": "adopted",
+    "effective_at": "2026-05-06T16:00:00.000Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Public-safe projection of the Main Stage API readback: WINNER",
+        "notes": "drop_type WINNER; is_signed true as reported by the API (signature not verified); rating 132542952 and realtime_rating 132542952; raters_count 132; winning_context.decision_time 2026-05-06T16:00:00.000Z. The raw response (17081 bytes, sha256:340b1cb737a0403e082ed3dd0dae1c60b843cd3527239599bad2b6177289ae7d) contains profile objects and is not retained.",
+        "observed_at": "2026-11-29T13:21:10.460Z",
+        "sha256": "sha256:f883a883c652b49d08c654823568e560570db0bde6c96636efc536fa35554180",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/main-stage-governance-2026-11-29/projections/drop-50a07ae1-6b8c-4e4a-b835-5489428a1595.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Exact card text: parts[0].content as returned by the API",
+        "notes": "UTF-8 bytes of parts[0].content, 500 bytes; the file digest is the card-text digest.",
+        "observed_at": "2026-11-29T13:21:10.460Z",
+        "sha256": "sha256:c8a890199571f8f6c05f28f3cd0cea285a8dd9f6aa455632fb88c966681a1d84",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/main-stage-governance-2026-11-29/parts/drop-50a07ae1-6b8c-4e4a-b835-5489428a1595-part-1.txt"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata of The Memes card #493, eip155:1/erc1155:0x33fd426905f149f8376e227d0c9d3340aad17af1/493",
+        "notes": "The Memes contract's uri(493) returned https://arweave.net/DoMf7BCaikcJsFgSM-yb7hWiNyuBtyBxjLmDFgiji5I in an eth_call on 2026-11-29. The 3062-byte JSON served there lists name Keys and Gates; Artist 6529er and 6529; Type - Card 493. The bytes are not retained.",
+        "observed_at": "2026-11-29T13:22:06Z",
+        "sha256": "sha256:ad5077d3e95f8d188adc70540ed35eddf283c4ddfb735d5246a9b7523d642c75",
+        "uri": "https://arweave.net/DoMf7BCaikcJsFgSM-yb7hWiNyuBtyBxjLmDFgiji5I"
+      }
+    ],
+    "observed_at": "2026-11-29T13:21:10.460Z",
+    "payload_sha256": "sha256:9f5b600d32aba2997ef3e3a4ccc00e3f9906e9362f0e361e265d3e7b5c973814",
+    "proposal_text_sha256": "sha256:c8a890199571f8f6c05f28f3cd0cea285a8dd9f6aa455632fb88c966681a1d84",
+    "record_id": "6529NM-GOV-943899",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "50a07ae1-6b8c-4e4a-b835-5489428a1595",
+      "status": "WINNER",
+      "status_evidence_uri": "https://api.6529.io/api/drops/50a07ae1-6b8c-4e4a-b835-5489428a1595",
+      "status_observed_at": "2026-11-29T13:21:10.460Z",
+      "uri": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=50a07ae1-6b8c-4e4a-b835-5489428a1595",
+      "wave_serial": "943899"
+    },
+    "subject_id": "6529NM-GOV-943899",
+    "visibility": "public"
+  }
+}

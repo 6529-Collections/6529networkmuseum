@@ -1,0 +1,55 @@
+{
+  "canonicalization": "Hash the payload object only as UTF-8 JSON with recursively lexicographically sorted object keys, source-order arrays, compact separators, preserved Unicode, and no trailing newline.",
+  "evidence_type": "WAVE_DROP_PUBLIC_SAFE_PROJECTION",
+  "exclusion_note": "Public-safe projection of a live drops-API read. The retained payload keeps only the allowlisted drop identity, Wave, status, rating, decision-time, and per-part digest and media fields. It excludes the author and rater profiles, mentioned users, reactions, boosts, viewer context, wallet addresses, and all other fields. The exact part text is retained separately under parts/. The raw response bytes are not retained; raw_response records their SHA-256 and size.",
+  "observed_at": "2026-11-29T13:21:05.805Z",
+  "package_id": "museum-wave-governance-2026-11-29-acquisitions",
+  "payload": {
+    "created_at": "2026-11-12T11:21:49.636Z",
+    "created_at_api_value": 1794482509636,
+    "drop_id": "9228008e-dee5-4f81-89bd-72016166c6ff",
+    "drop_type": "WINNER",
+    "is_signed": false,
+    "parts": [
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-9228008e-dee5-4f81-89bd-72016166c6ff-part-1.txt",
+        "content_sha256": "sha256:6577c854895f11fabae971d100bf956dc36865f6e9964a6f12bd9fd03e313d04",
+        "content_utf16_code_units": 3034,
+        "content_utf8_bytes": 3047,
+        "has_quoted_drop": false,
+        "media": [
+          {
+            "media_status": "ready",
+            "mime_type": "video/mp4",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/8201cffa-1e46-477b-9ddf-2c467ab76291/SampleArtwork6529.mp4"
+          }
+        ],
+        "part_id": 1
+      }
+    ],
+    "parts_count": 1,
+    "raters_count": 17,
+    "rating": 72534451,
+    "realtime_rating": 72534451,
+    "serial_no": 1661405,
+    "title": "Terraforms Acquisition for the 6529 Network Museum",
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+    "wave_name": "6529 Network Museum",
+    "winning_context": {
+      "decision_time": "2026-11-16T17:44:57.534Z",
+      "decision_time_api_value": 1794851097534,
+      "place": 1
+    }
+  },
+  "payload_sha256": "sha256:c35297cff93c9b8fcd9452a72bb540abac8e773c0f9eef5999554e6cd45e097c",
+  "raw_response": {
+    "http_status": 200,
+    "media_type": "application/json",
+    "reason": "The response contains profile objects with wallet addresses.",
+    "retention": "not_retained",
+    "sha256": "sha256:6adddfe2bae6044b06ceaf36be296d3f51d420c23f6f985b460c2841f12dfef8",
+    "size": 10779
+  },
+  "source_url": "https://api.6529.io/api/drops/9228008e-dee5-4f81-89bd-72016166c6ff"
+}
