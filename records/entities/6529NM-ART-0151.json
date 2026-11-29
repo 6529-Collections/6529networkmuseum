@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb22a59909fe27982f1e19f6e1d818f0b07bd881c9bf53d9dc3ef25e380b6f0b0"
+      "digest": "0x40149a6c0a91859a0f8f35f3430263d5694e2587c6ad151dc169b9b028eb8772"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -66,11 +66,17 @@
         "label": "Assembly gift schedule, Museum Wave decision 1623969",
         "observed_at": "2026-11-06T11:21:57.560Z",
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision record 6529NM-GOV-1623969",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:51fefe0cc62f01bb30b6d1ddce2ba37bd8db56b2ec293ee192461c58101ae4d9",
+    "payload_sha256": "sha256:00fd38872a5e7f17ebcbaf449199031cc8b18d2be4ea6f5518fec88174802e7e",
     "preferred_label": "Mickey Smith",
     "profile": {
       "authority": {
@@ -108,6 +114,12 @@
             "label": "Assembly gift schedule, Museum Wave decision 1623969",
             "observed_at": "2026-11-06T11:21:57.560Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision record 6529NM-GOV-1623969",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
         ]
       },
@@ -194,13 +206,15 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.0.0",
     "references": [
-      "6529NM-AGT-0151"
+      "6529NM-AGT-0151",
+      "6529NM-GOV-1623969"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-AGT-0151"
+      "6529NM-AGT-0151",
+      "6529NM-GOV-1623969"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -239,6 +253,12 @@
           "label": "Assembly gift schedule, Museum Wave decision 1623969",
           "observed_at": "2026-11-06T11:21:57.560Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision record 6529NM-GOV-1623969",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
       ],
       "observed_at": "2026-11-29T14:30:00Z",

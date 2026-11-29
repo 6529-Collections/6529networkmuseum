@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe6e1494cdf33338e61506678e2463bf425499b3b89ac54e5765624e9b14f8985"
+      "digest": "0x4b35d11660a37e9b33830a65df774cb799ea95b63d46fb0a62a048019d0e8619"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -56,6 +56,12 @@
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       },
       {
+        "evidence_class": "B",
+        "label": "Museum Wave decision record 6529NM-GOV-1623969",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      },
+      {
         "evidence_class": "E",
         "label": "Trevor Traynor artist-practice study",
         "observed_at": "2026-11-29T14:30:00Z",
@@ -64,7 +70,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:0bc9428fea8330a24d42a7fe7217f7e5b531e1d9967a17b21776cb1b8c77b354",
+    "payload_sha256": "sha256:c0cc88f6cba442b5f2bdc369f9d6d4a56a12058071526cf648822d75b2bbb735",
     "preferred_label": "Trevor Traynor",
     "profile": {
       "agent_kind": "PERSON",
@@ -95,6 +101,12 @@
             "label": "Assembly gift schedule, Museum Wave decision 1623969",
             "observed_at": "2026-11-06T11:21:57.560Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision record 6529NM-GOV-1623969",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
         ]
       },
@@ -150,13 +162,15 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.0.0",
     "references": [
-      "6529NM-ART-0155"
+      "6529NM-ART-0155",
+      "6529NM-GOV-1623969"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-ART-0155"
+      "6529NM-ART-0155",
+      "6529NM-GOV-1623969"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -183,6 +197,12 @@
           "label": "Assembly gift schedule, Museum Wave decision 1623969",
           "observed_at": "2026-11-06T11:21:57.560Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision record 6529NM-GOV-1623969",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },
         {
           "evidence_class": "E",

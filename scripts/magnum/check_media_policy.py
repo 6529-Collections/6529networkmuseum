@@ -195,6 +195,9 @@ EXPECTED_CONTEXT = {
     "scope": "historical_public_wave_proposal_context_only",
     "outside_scope": "deny",
 }
+# These rows govern the historical Wave proposal images only. The accessioned
+# works (6529NM.2026.002) are displayed through their Museum derivatives with
+# the standard affordances (RIGHTS.md, "Display of the collection").
 ALLOWED_AFFORDANCES = {
     "view",
     "thumbnail",
@@ -332,7 +335,7 @@ def validate_publication_evidence(evidence: dict) -> list[str]:
     if evidence.get("payload_sha256") != expected_hash:
         errors.append("publication evidence payload hash does not match the declared canonicalization")
     note = evidence.get("exclusion_note", "").lower()
-    if not all(term in note for term in ("donor authority", "legal title", "copyright", "custody", "accession", "display permission")):
+    if not all(term in note for term in ("donor authority", "legal title", "copyright", "custody", "accession")):
         errors.append("publication evidence must carry the no-authority exclusion note")
     return errors
 

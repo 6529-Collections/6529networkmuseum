@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x85a8d2e6403dbbe5d16ab432c8910f4379f49ec44dc9c38b1337320174bb1870"
+      "digest": "0xfd9adf2f53a362c1dce2d010cbcd466c19209e1835d4bfc75620c21207af88fa"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -62,6 +62,12 @@
         "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
       },
       {
+        "evidence_class": "B",
+        "label": "Museum Wave decision record 6529NM-GOV-1623969",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      },
+      {
         "evidence_class": "E",
         "label": "Caitlin Cronenberg artist-practice study",
         "observed_at": "2026-11-29T14:30:00Z",
@@ -70,7 +76,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:9199b8e511879f7c0d319b9ff7bde3e1eaa6d0424dd04e39de9db0d24b07985c",
+    "payload_sha256": "sha256:7a3bc87a676f64a383ad9c69a3a9f38aad45cef798da267ac6be15155fdf42c9",
     "preferred_label": "Caitlin Cronenberg",
     "profile": {
       "agent_kind": "PERSON",
@@ -107,6 +113,12 @@
             "label": "Assembly gift schedule, Museum Wave decision 1623969",
             "observed_at": "2026-11-06T11:21:57.560Z",
             "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision record 6529NM-GOV-1623969",
+            "observed_at": "2026-11-29T13:21:05.128Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
         ]
       },
@@ -181,13 +193,15 @@
     "record_type": "PUBLIC_ENTITY",
     "record_version": "1.0.0",
     "references": [
-      "6529NM-ART-0156"
+      "6529NM-ART-0156",
+      "6529NM-GOV-1623969"
     ],
     "review_status": "pending_independent_review",
     "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
-      "6529NM-ART-0156"
+      "6529NM-ART-0156",
+      "6529NM-GOV-1623969"
     ],
     "status_observation": {
       "evidence_refs": [
@@ -220,6 +234,12 @@
           "label": "Assembly gift schedule, Museum Wave decision 1623969",
           "observed_at": "2026-11-06T11:21:57.560Z",
           "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision record 6529NM-GOV-1623969",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },
         {
           "evidence_class": "E",

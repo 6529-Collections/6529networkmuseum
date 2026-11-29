@@ -19,6 +19,9 @@ ACTOR = "claude-code-task:assembly-artists-b06-2026-11-29"
 AT = "2026-11-29T14:30:00Z"
 DECISION_AT = "2026-11-06T11:21:57.560Z"
 DECISION_URL = "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac"
+DECISION_RECORD = "6529NM-GOV-1623969"
+DECISION_RECORD_PATH = "records/governance/6529NM-GOV-1623969.json"
+DECISION_OBSERVED_AT = "2026-11-29T13:21:05.128Z"
 STUDY_ROOT = "records/accessions/6529NM.2026.007/public/artists"
 HUGOFAZ_AGENT = "6529NM-AGT-0003"
 HUGOFAZ_SUPERSEDED_COMMIT = "3926d78faacf67a62b8d9b48e15d26c43b52eae9"
@@ -208,6 +211,7 @@ def add_records(
         records[relative] = finish(payload, relative)
 
     decision = ("Assembly gift schedule, Museum Wave decision 1623969", DECISION_URL, "B")
+    decision_record = m.evidence("Museum Wave decision record 6529NM-GOV-1623969", DECISION_RECORD_PATH, DECISION_OBSERVED_AT, "B")
     for row in ARTISTS:
         study = m.evidence(f"{row['label']} artist-practice study", study_path(row["key"]), AT, "E")
         primary = [ev(item) for item in row["primary"]]
@@ -219,7 +223,7 @@ def add_records(
         ]
         for value, role, source_kind, sources in row["extra_names"]:
             name_variants.append({"value": value, "variant_role": role, "source_kind": source_kind, "evidence_refs": [ev(item) for item in sources]})
-        authority_refs = [*authority, *primary, token, ev(decision, DECISION_AT)]
+        authority_refs = [*authority, *primary, token, ev(decision, DECISION_AT), decision_record]
 
         agent_relative, agent_payload = m.entity(
             row["agent_id"], "AGENT", row["label"], None, None, AT,
@@ -230,7 +234,7 @@ def add_records(
                 "name_variants": name_variants,
                 "role_contexts": row["role_contexts"],
             },
-            [row["artist_id"]],
+            [row["artist_id"], DECISION_RECORD],
             [*authority_refs, study],
             reviewed=reviewed,
         )
@@ -244,7 +248,7 @@ def add_records(
                 "practice": {"summary": row["summary"], "areas": row["areas"], "evidence_refs": [study, *primary]},
                 "name_variants": name_variants,
             },
-            [row["agent_id"]],
+            [row["agent_id"], DECISION_RECORD],
             [study, *authority_refs],
             reviewed=reviewed,
         )
