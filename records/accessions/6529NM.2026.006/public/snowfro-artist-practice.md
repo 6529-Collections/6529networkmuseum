@@ -1,6 +1,6 @@
 # Snowfro (Erick Calderon)
 
-Born in Mexico City
+Born in Mexico City, 1981; works in Houston, Texas[^4]
 
 Erick Calderon, who works as Snowfro, wrote *Chromie Squiggle* to show how much variation one algorithm could draw, and built Art Blocks to release his own work. The platform opened in November 2020 with the Squiggle as project 0. Its procedure, in which a buyer's transaction supplies the hash from which a short program draws a work, is the one the Squiggle first demonstrated, and Art Blocks is that procedure opened to other artists.
 
@@ -16,6 +16,12 @@ Calderon has said that Art Blocks was first meant to help him make his own work,
 
 Calderon favours showing a Squiggle live, so that visitors can find the click that sets it moving, and values that a token stays viewable through its generator link wherever it is held. He calls the click an Easter egg that people discover on their own.[^1]
 
+## Public collections
+
+- Los Angeles County Museum of Art: [*Chromie Squiggle 9,999*](https://collections.lacma.org/object/278760), gift of Erick Calderon, 2024
+- The Museum of Modern Art, New York: [collection page](https://www.moma.org/collection/works/505095)
+- Toledo Museum of Art: [*Chromie Squiggle #1458*](https://infiniteimages.toledomuseum.org/?p=297), purchased with funds from the Libbey Endowment, 2025
+
 ## Works in the Collection
 
 - [*Chromie Squiggle #6529*](6529NM.2026.006.01.md), 2021
@@ -25,6 +31,7 @@ Calderon favours showing a Squiggle live, so that visitors can find the click th
 [^1]: Erick Calderon, interviewed by Dhyandra Lawson, ["Erick Calderon's Chromie Squiggle 9,999"](https://unframed.lacma.org/2024/08/21/erick-calderon%E2%80%99s-chromie-squiggle-9999), LACMA *Unframed*, 21 August 2024.
 [^2]: Snowfro, interviewed by Malte Rauch, ["100 Untitled Spaces by Snowfro"](https://www.brightmoments.io/quarterly/snowfro), *Bright Moments Quarterly*, November 2022.
 [^3]: SquiggleDAO, message in the purchase discussion on 6529.io, 21 October 2026.
+[^4]: Los Angeles County Museum of Art, [collection record for *Chromie Squiggle 9,999*](https://collections.lacma.org/object/278760), read 29 November 2026.
 
 ## Publication details
 
