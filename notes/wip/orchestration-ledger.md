@@ -4285,3 +4285,10 @@ and object entries, built by `scripts/build_assembly_objects_o1.py`; storefront 
 metadata at the contract's URI byte-identical to the harvest for all 52, decode check of each original). The Works join
 the permanent Collection through `6529NM-ACC-ENT-0006`. Series and the Curated Acquisition follow in the curatorial
 change; independent review is open. Notes: `notes/wip/2026-11-29-assembly-objects-o1.md`.
+
+## 2026-11-29 — Catalogue model standard
+
+Added `docs/catalogue-model.md` on punk6529's direction. It replaces the primary navigation and route table
+of `docs/public-information-architecture.md` when the site adopts it, and maps the ontology's source entity
+types onto ten public kinds. No record, route or frontend changed. Open: the Getty AAT terms that classify
+acquisition and series sets in release 3; merging the separate ART and AGT records for one person.
