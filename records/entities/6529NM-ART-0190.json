@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x533d485a5ae1ab843104759dbe01d267b9d09b4a939462d7ed0e6bb778561974"
+      "digest": "0x1e45e025a67e1460849f595659c63199b539fb1ac028f1dac134873a18e9b9c3"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:8ee70380698d5dc0c55b2caccee222a5c2cf4d451e0f811e0b0e9f303a4fba08",
+    "payload_sha256": "sha256:e5268f99807cda16f0eb87c5faf002cd56844d5deea59469d6b538f22fe4a989",
     "preferred_label": "Robin Friend",
     "profile": {
       "authority": {
@@ -76,7 +76,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "Ethereum record: the four Apiary works were minted on 25 November 2021",
+            "label": "Ethereum record: the Museum's four Apiary works were minted on 25 November 2021",
             "notes": "APIARY tokens 3, 20, 32 and 43 were minted to robinfriend.eth in transactions 0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2 (block 13683480), 0xd48c874b40e315f9b9af68a0e5be000cb95e5fb8106905f1f26f99d62cb81a56 (13684275), 0x580311cf495ed967d708543394104207a3789b59774a68f20ef95d05b2a5baef (13684868) and 0x1bdf239a649510d97b795d40c44433a7abc6101ff50e0e1980a456c6ae17011e (13685102), between 12:32 and 18:37 UTC on 25 November 2021.",
             "observed_at": "2026-11-29T15:56:55Z",
             "uri": "https://etherscan.io/tx/0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2"
@@ -148,7 +148,7 @@
           },
           {
             "evidence_class": "D",
-            "label": "Victoria and Albert Museum, London: Bastard countryside",
+            "label": "Victoria and Albert Museum, London: Bastard Countryside (book, Loose Joints, 2018), National Art Library",
             "notes": "Public collection holding; National Art Library 38041019007707; object page; book, Loose Joints, London, 2018",
             "observed_at": "2026-11-29T14:28:08Z",
             "uri": "https://collections.vam.ac.uk/item/O1611591/"

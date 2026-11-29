@@ -61,12 +61,12 @@ ARTISTS = [
         ],
         'identity': [
             ('Ethereum record: robinfriend.eth issued Bastard Countryside #13 Skull and owns the APIARY contract', etherscan('0x66a31e7e5753331472af2a62383ac8508a47dfc1'), CHAIN_AT, 'A', 'Read at finalized block 26521443: Foundation contract tokenCreator(65252) and APIARY 0x96a851a8318ec8183067953f68eaeabff7b4ec38 owner() both return 0x66a31e7e5753331472af2a62383ac8508a47dfc1 (robinfriend.eth).'),
-            ('Ethereum record: the four Apiary works were minted on 25 November 2021', 'https://etherscan.io/tx/0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2', RECEIPTS_AT, 'A', 'APIARY tokens 3, 20, 32 and 43 were minted to robinfriend.eth in transactions 0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2 (block 13683480), 0xd48c874b40e315f9b9af68a0e5be000cb95e5fb8106905f1f26f99d62cb81a56 (13684275), 0x580311cf495ed967d708543394104207a3789b59774a68f20ef95d05b2a5baef (13684868) and 0x1bdf239a649510d97b795d40c44433a7abc6101ff50e0e1980a456c6ae17011e (13685102), between 12:32 and 18:37 UTC on 25 November 2021.'),
+            ("Ethereum record: the Museum's four Apiary works were minted on 25 November 2021", 'https://etherscan.io/tx/0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2', RECEIPTS_AT, 'A', 'APIARY tokens 3, 20, 32 and 43 were minted to robinfriend.eth in transactions 0xde805b93833df85b0fce22efd27a20bd09cbb6f57a49697b2cedfb4b24c686e2 (block 13683480), 0xd48c874b40e315f9b9af68a0e5be000cb95e5fb8106905f1f26f99d62cb81a56 (13684275), 0x580311cf495ed967d708543394104207a3789b59774a68f20ef95d05b2a5baef (13684868) and 0x1bdf239a649510d97b795d40c44433a7abc6101ff50e0e1980a456c6ae17011e (13685102), between 12:32 and 18:37 UTC on 25 November 2021.'),
             ('Foundation, Bastard Countryside #13 Skull',) + wayback('20210811111645', 'https://foundation.app/@robinfriend/bastard-countryside-13-skull-65252') + ('B', 'Creator robinfriend; mint transaction 0x9cd101ec480d444313505a91226ed09ca773c7d94bdd6d2e7fcdc61e80aaa31e.'),
             ('Wikidata, Robin Friend (Q109442608)', 'https://www.wikidata.org/wiki/Q109442608', '2026-11-29T14:28:08Z', 'D', 'British-Australian photographer, born 1983 in London; matches the artist\'s own description as a British Australian photographer.'),
         ],
         'holdings': [
-            ('Victoria and Albert Museum, London: Bastard countryside', 'https://collections.vam.ac.uk/item/O1611591/', '2026-11-29T14:28:08Z', 'D', 'Public collection holding; National Art Library 38041019007707; object page; book, Loose Joints, London, 2018'),
+            ('Victoria and Albert Museum, London: Bastard Countryside (book, Loose Joints, 2018), National Art Library', 'https://collections.vam.ac.uk/item/O1611591/', '2026-11-29T14:28:08Z', 'D', 'Public collection holding; National Art Library 38041019007707; object page; book, Loose Joints, London, 2018'),
         ],
     },
     {
@@ -92,7 +92,7 @@ ARTISTS = [
         ],
         'holdings': [
             ('High Museum of Art, Atlanta: Kaylen Swinging', 'https://high.org/collection/kaylen-swinging/', '2026-11-29T14:16:48Z', 'D', 'Public collection holding; 2012.27.18; object page, observed in a browser; pigmented inkjet print, 2010, the photograph of One Sun, One Shadow #28'),
-            ('High Museum of Art, Atlanta: One Sun, One Shadow', 'https://high.org/collection/one-sun-one-shadow/', '2026-11-29T14:16:48Z', 'D', 'Public collection holding; 2021.105.1; object page, observed in a browser; offset printed book in wood slipcase, 2016, gift of the artist'),
+            ('High Museum of Art, Atlanta: One Sun, One Shadow (book, 2016)', 'https://high.org/collection/one-sun-one-shadow/', '2026-11-29T14:16:48Z', 'D', 'Public collection holding; 2021.105.1; object page, observed in a browser; offset printed book in wood slipcase, 2016, gift of the artist'),
         ],
     },
     {

@@ -4,7 +4,7 @@
 
 Yener Torun photographs buildings as an architect draws an elevation: cut away from the street and the ground, and flattened into line and colour. He trained as an architect, and his photographs of overlooked façades have the regularity of a drawing and the colour of a poster. In *COMMUNICATION BREAKDOWN*, from his series *Color Block Party*, the cut is almost complete: only a utility pole and its wires stand between the façade and the sky.
 
-Torun studied architecture at Istanbul Technical University. In 2014 he began a photography project on his Instagram account, @cimkedi, devoted to the lesser-known buildings and side streets of the city he had adopted as home. Newspapers from *The Guardian* to *El País Semanal* wrote about the pictures.
+Torun studied architecture at Istanbul Technical University. In 2014 he began a photography project on his Instagram account, @cimkedi, devoted to the lesser-known buildings and side streets of Istanbul, the city he had adopted as home. Newspapers from *The Guardian* to *El País Semanal* wrote about the pictures.
 
 ## Career
 

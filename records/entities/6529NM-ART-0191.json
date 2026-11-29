@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe32a07ba8e073aa71da8283c845451415520d3b8b7e9a6c62bcced2943c71518"
+      "digest": "0xedbdba128dcd2ace2a16766966432c430e388786dbb05dacdd50d296d1e29b5f"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b9b0bbddf6c3dc0ffbc52206e42ad39a9caae270f18f5f418c0f5f4336a0c20f",
+    "payload_sha256": "sha256:eaf1ca65c47b2181840c786cee8b282766ace0b7ae1f5b4a6c1779e56c50b8be",
     "preferred_label": "Shane Lavalette",
     "profile": {
       "authority": {
@@ -162,7 +162,7 @@
           },
           {
             "evidence_class": "D",
-            "label": "High Museum of Art, Atlanta: One Sun, One Shadow",
+            "label": "High Museum of Art, Atlanta: One Sun, One Shadow (book, 2016)",
             "notes": "Public collection holding; 2021.105.1; object page, observed in a browser; offset printed book in wood slipcase, 2016, gift of the artist",
             "observed_at": "2026-11-29T14:16:48Z",
             "uri": "https://high.org/collection/one-sun-one-shadow/"

@@ -1788,8 +1788,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/yener-torun-artist-practice.md",
-      "sha256": "sha256:a135c0d5f86c530a8b1c315aa31f8ad9a49c20395112087c9b8b318e67dc718c",
-      "size": 4069
+      "sha256": "sha256:2f0041f55b5fd760058bb58738a1145f4a74ba2733fc02ea770dc721719d3d62",
+      "size": 4079
     },
     {
       "byte_mode": "lf-normalized",
@@ -2082,11 +2082,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x621cf1b91606b6fbf3d8c0993c4e73c30727dc7c2681e4e73493fd17d57d35d6"
+        "digest": "0xa89faae2daf3dab1792e40d2b137c03b5c009cf3b7cf22a8a8631ea7781d4021"
       },
       "path": "records/entities/6529NM-AGT-0190.json",
-      "sha256": "sha256:f304bdd7c5390916ad3898d70d919f50ef9285671d90866acbfd8882f040f411",
-      "size": 11740
+      "sha256": "sha256:a8f0f1febb2c11919a8305d6474aead9f96803be254857c6b52d250e8fe1b2ee",
+      "size": 11767
     },
     {
       "byte_mode": "lf-normalized",
@@ -2423,22 +2423,22 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x94d53a072f4312867b1ee9c59ebcd93484fa7874b455b264a891a4443a30d44c"
+        "digest": "0x13a29afc6762ae7906ca9c6dfa36b60651b5599b2cd36dc8e6df1e9fea3d42f7"
       },
       "path": "records/entities/6529NM-ART-0190.json",
-      "sha256": "sha256:cdc4eb64151c00144f62d52ca919cb7e8d6b02aba44980780ddb9923c618997b",
-      "size": 8876
+      "sha256": "sha256:ba7cbbe9e19a901783466aefe4546b60259de8d4bf13b4c3795b6fa39c9ac17e",
+      "size": 8934
     },
     {
       "byte_mode": "lf-normalized",
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xe4526489bfa2c83d0c5cad1c7a07e7b47295b3f9dd6f78ce7666963863b9129a"
+        "digest": "0xb7c32ab6412302aa720326bd55d1d3ccf6418dcd043fdd01c51b11c0b13a60d2"
       },
       "path": "records/entities/6529NM-ART-0191.json",
-      "sha256": "sha256:02cc5147e3af468db0def412683f3016cc0a66611fa821dc84e2d8a82284d884",
-      "size": 9055
+      "sha256": "sha256:eca1b78bd872f2dd097b953d6ecb3a1c1cfee6491415d25d9b997882e9c80529",
+      "size": 9068
     },
     {
       "byte_mode": "lf-normalized",
@@ -4822,11 +4822,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x0e0c3442bde326b47483799d7e7a9915438e1626dbb47dec0f50efff656f55c0"
+        "digest": "0xe4ffc4d0dbce71317a21cdf1e4a18cfb03cf74dc736a57b4eb0d2d64554d9463"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:2c4848699a5ed2d6d7b68680291844caf9a505f90932a12ff294994839ac5a3e",
-      "size": 5250105
+      "sha256": "sha256:2c130086d5db6c05e38bc54c368709898365f1456296a3791d3c03cf4eadaf3a",
+      "size": 5250213
     },
     {
       "byte_mode": "lf-normalized",
@@ -8152,8 +8152,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/assembly_artists_b10.py",
-      "sha256": "sha256:36cf8ec87c656b2784e60e9c71319e10d05beed337a1261f782313d53132398b",
-      "size": 22882
+      "sha256": "sha256:3ef7b58b51ea5ec11ac8f65460e2fce397ee4672f80c34785f7afaa0fca41659",
+      "size": 22953
     },
     {
       "byte_mode": "lf-normalized",
@@ -9057,9 +9057,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x3cb8983af54d30232ef8e46c42277d6d679f6beb5aab27b29fa4748fdaca233b"
+    "digest": "0x08a4e3a44863a1c68c3995cf0874c30a4bb7ff74e7c2560587ebb0e6e7ff25b9"
   },
-  "manifest_sha256": "sha256:c7b6c6b0fd2796775febdc2ce8fa6c31ea1d0efa5115ed0e0af63626ab810817",
+  "manifest_sha256": "sha256:777228812b568a0a0dc95c215a5bba28a1db61360724e61638b59640c997829c",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
