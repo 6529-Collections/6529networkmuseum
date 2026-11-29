@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc9cd2694a1035eccc047d216010b2087ae68dd6240f18af58b021363c5143798"
+      "digest": "0x0aee5349d78228d4b87add9db28819116cc8fa165d0ab48c0e36438354a271bf"
     },
     "effectiveAt": 1785652200,
     "recordType": "PUBLIC_ENTITY",
@@ -50,7 +50,7 @@
     ],
     "observed_at": "2026-08-02T06:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:e23880e37fa22407f3edc532db586858fe5fb753874295b37f84154d1ff1c4e9",
+    "payload_sha256": "sha256:54ca6e51c3a79b83db4b52c1c91482b37432d107d1a17b8283e060d64c9a1bee",
     "preferred_label": "CENTURY #724",
     "profile": {
       "accession_entity_ids": [
@@ -198,7 +198,7 @@
           "target_type": "VISUAL_OBSERVATION"
         }
       ],
-      "medium": "On-chain generative software associated with an ERC-721 token on Ethereum; Art Blocks records a token hash. Determinism of live behavior has not yet been independently verified.",
+      "medium": "Generative program (p5.js), stored on Ethereum and drawn live in a browser; ERC-721 token",
       "mint_fact": {
         "as_of": "2026-08-02T06:30:00Z",
         "evidence_refs": [

@@ -8,14 +8,13 @@
 - **Research cutoff:** 2026-08-04
 - **Research apparatus:** [primary-source register](../source-register.md)
 
-Walker Art Center's interdisciplinary collecting practice treats a live work as
-a chain of commission, presentation, documentation, acquisition, training, and
-future presentation. The [Interdisciplinary Initiative](https://www.walkerart.org/interdisciplinary-initiative/)
-describes this chain through named projects. Maria Hassabi's *STAGING: solo*
-was acquired in collaboration with the artist with a training plan, while the
-page distinguishes archival and sculptural iterations from the live work. Jason
-Moran's multipart project links commission, exhibition, catalogue, concerts,
-digital publication, acquisition, and future stage guidelines.
+The Walker Art Center acquired Maria Hassabi's *STAGING: solo* together with
+a training plan, in collaboration with the artist. The
+[Interdisciplinary Initiative](https://www.walkerart.org/interdisciplinary-initiative/)
+page distinguishes the live work from its archival and sculptural iterations.
+On the same page, Jason Moran's multipart project links commission,
+exhibition, catalogue, concerts, digital publication, acquisition and
+guidelines for future staging.
 
 ## Collecting performance without collapsing ownership and documentation
 

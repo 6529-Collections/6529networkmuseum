@@ -2,13 +2,13 @@
 
 ## The Casey Reas Accession
 
-On 1 August 2026, punk6529 gave the 6529 Network Museum seven works by Casey Reas spanning five projects and a quarter-century of artistic inquiry. The gift entered the permanent collection the following day as `6529NM.2026.001`. Seven software artworks thereby became a public study group: to be preserved as executable works, examined together, and documented through an accession record. This narrative follows a private holding into public stewardship.
+On 1 August 2026, punk6529 gave the 6529 Network Museum seven works by Casey Reas spanning five projects and a quarter-century of artistic inquiry. The gift entered the permanent collection the following day as `6529NM.2026.001`. Seven software artworks thereby became a public study group: to be preserved as executable works, examined together, and documented through an accession record.
 
 ## I. The gift
 
-At 13:25:47 UTC on 1 August 2026, seven already-minted Art Blocks works by Casey Reas arrived at `networkmuseum.6529.eth`, the custody address of the 6529 Network Museum. The Ethereum transaction—`0xbdde33b32d4b70335b10cbd37c0b00a027844f14c900d82aa4f75b7a7b390498`, included in block `25660311`—delivered three works from *CENTURY* and one work each from *Pre-Process*, *Phototaxis*, *923 EMPTY ROOMS*, and *Ex Nihilo (Cosmos)*.[^1]
+On 1 August 2026, at 13:25 UTC, seven Art Blocks works by Casey Reas arrived in a single transaction at networkmuseum.6529.eth, the Museum's address. Three came from *CENTURY* and one each from *Pre-Process*, *Phototaxis*, *923 EMPTY ROOMS*, and *Ex Nihilo (Cosmos)*.[^1]
 
-The transfer established delivery, not accession. Wallet custody can result from a gift, loan, mistaken transfer, airdrop, or operational movement. The Museum separately documented donor authority, title, rights, provenance, technical condition, and the basis for acceptance. It formally accepted punk6529's full gift effective at 22:55 UTC on 1 August and accessioned the seven works into the permanent collection on 2 August 2026.[^2]
+The transfer established delivery. Wallet custody can result from a gift, loan, mistaken transfer, airdrop, or operational movement. The Museum separately documented donor authority, title, rights, provenance, technical condition, and the basis for acceptance. It formally accepted punk6529's full gift effective at 22:55 UTC on 1 August and accessioned the seven works into the permanent collection on 2 August 2026.[^2]
 
 The public credit is “Gift of punk6529.” The donor transferred the seven tokens and the donor's full transferable interest in them without consideration and retained no ownership interest. The gift did not transfer Casey Reas's copyright. Token title and intellectual-property rights remain separate facts.[^3]
 
@@ -16,17 +16,15 @@ Digital art makes the separation especially visible. A token can carry unique ch
 
 The accession consists of:
 
-| Museum object | Work | Native chain identity |
-|---|---|---|
-| `6529NM.2026.001.01` | *CENTURY #31* | `eip155:1/erc721:0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270/100000031` |
-| `6529NM.2026.001.02` | *CENTURY #724* | `eip155:1/erc721:0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270/100000724` |
-| `6529NM.2026.001.03` | *CENTURY #401* | `eip155:1/erc721:0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270/100000401` |
-| `6529NM.2026.001.04` | *Pre-Process #63* | `eip155:1/erc721:0x99a9b7c1116f9ceeb1652de04d5969cce509b069/383000063` |
-| `6529NM.2026.001.05` | *Phototaxis #308* | `eip155:1/erc721:0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270/164000308` |
-| `6529NM.2026.001.06` | *923 EMPTY ROOMS #713* | `eip155:1/erc721:0x145789247973c5d612bf121e9e4eef84b63eb707/1000713` |
-| `6529NM.2026.001.07` | *Ex Nihilo (Cosmos) #248* | `eip155:1/erc721:0x0000000c687daed0fba60d1dba4e5f6149e8b894/248` |
-
-These identifiers establish exact objects. Titles, artistic histories, and images remain separate records. The Museum records each layer because an artwork can be misidentified even when an image looks right, and poorly interpreted even when its token number is correct.
+| Museum object | Work |
+|---|---|
+| `6529NM.2026.001.01` | *CENTURY #31* |
+| `6529NM.2026.001.02` | *CENTURY #724* |
+| `6529NM.2026.001.03` | *CENTURY #401* |
+| `6529NM.2026.001.04` | *Pre-Process #63* |
+| `6529NM.2026.001.05` | *Phototaxis #308* |
+| `6529NM.2026.001.06` | *923 EMPTY ROOMS #713* |
+| `6529NM.2026.001.07` | *Ex Nihilo (Cosmos) #248* |
 
 ## II. Why these works belong together
 
@@ -52,7 +50,7 @@ Those absences matter because Reas's practice extends far beyond on-chain genera
 
 The gift forms a focused study group of seven on-chain works. Its limits identify future research and collecting priorities.
 
-Feature scarcity is not an importance criterion. OpenSea and marketplace rarity metrics are inadmissible. Project features may be studied only through the Museum's published NextGen-compatible methodology, with a cited source snapshot and configuration and a deterministic result set. Such analysis describes an edition's distribution; it cannot replace close looking or establish an object's quality. The three *CENTURY* works matter together because of what their differences reveal, not because one is statistically rarer.
+Rarity played no part in the Museum's reading of the three *CENTURY* works; they matter together for what their differences show.
 
 Chain evidence establishes the accession transfer; it does not answer every historical question. The project and artist sources disagree on the date attached to *Phototaxis*: Art Blocks and Reas's contemporary technical note support a 2021 release, while the artist's current NFT register lists 2022. The Museum preserves the discrepancy. For *923 EMPTY ROOMS*, the artistic title and documented sequence refer to 923 rooms, while the retained release population contains 924 invocations numbered 0 through 923; invocation 0 has the separate code `999999`. The record states both facts and invents no theory to reconcile them.[^7]
 
@@ -62,7 +60,7 @@ Preserving these distinctions gives interpretation a firmer ground.
 
 The transfer changed the works' institutional life. Once privately held, they became part of a permanent collection maintained for public benefit. Accession created a continuing obligation to document, preserve, interpret, and exhibit them.
 
-The Museum must maintain exact identity, title history, custody evidence, rights information, and technical records. It must preserve the difference among token, code, live generator, official static output, and Museum-created documentation. It must exhibit the works at a scale and duration adequate to their behavior. It must disclose when a fallback image or video is a surrogate rather than the complete live work. It must revise errors through visible amendments rather than quietly rewriting the past.
+The Museum must maintain exact identity, title history, custody evidence, rights information, and technical records. It must preserve the difference among token, code, live generator, official static output, and Museum-created documentation. It must exhibit the works at a scale and duration adequate to their behavior. It must say when a fallback image or video stands in for the live work. It must correct errors through visible amendments.
 
 This responsibility is particularly demanding because the works are executable. A durable token does not make a browser runtime durable. Source code may depend on libraries, network routes, fonts, color behavior, or hardware assumptions. A generator can remain reachable while its output changes. A still can survive while the capacity for movement and interaction disappears.
 
@@ -72,17 +70,9 @@ Conservation can deepen interpretation. *Phototaxis* has lived through C++, Proc
 
 Software left dormant can fail silently. Regular, documented execution provides monitoring evidence and helps the Museum evaluate which properties matter; it does not replace preservation work.
 
-## V. A founding accession
+## V. The first accession
 
-`6529NM.2026.001` is the first completed accession package of the 6529 Network Museum. “First” records sequence alone. The package sets a standard for chain-native accession: exact object identity, verifiable delivery, independent acceptance, title and rights review, provenance, technical condition, preservation obligations, curatorial interpretation, and public disclosure of unresolved facts.
-
-Each control answers a known risk. Identity control keeps the token attached to the correct work. Rights analysis preserves the distinction between ownership and copyright. Technical review prevents live software from being catalogued as a static asset. Close looking keeps metadata subordinate to judgment. Historical research places blockchain within an artistic practice that preceded it by decades.
-
-The accession also establishes a model for works minted elsewhere. The Museum entered an existing history and assumed responsibility for documenting its continuity, preserving the works, and opening a public chapter.
-
-This package pairs chain-native evidence with reproducible provenance, versioned publication, inspectable technical dependencies, and public corrections. These methods earn their place by supporting sustained encounters with art.
-
-The Casey Reas gift offers that encounter. The public presentation should let visitors compare the group as art. They can move among three states of *CENTURY*, follow behavior becoming line, enter an optical room, and watch geometry struggle into existence. They can inspect evidence without having the artwork buried beneath it. They can understand both why the seven belong together and why they do not complete the story.
+The Casey Reas gift was the Museum's first accession, numbered 6529NM.2026.001.
 
 ## VI. Public trust as a continuing act
 
@@ -94,7 +84,7 @@ The second task is to build scholarship around the group while preserving uncert
 
 The third task is to keep the gift open to disagreement. Museum publication should not certify every work as equally successful or treat technological novelty as quality. Reas's systems can produce visual exhaustion as well as intensity; transparency of rule can coexist with opacity of experience; multimedia integration can fail. Public trust requires criticism as well as care.
 
-Punk6529's gift created the conditions for this work to begin. The Museum can accurately say what was transferred and when. It cannot invent a donor motive, artist endorsement, or final verdict. Its strongest claim is also its most demanding: seven privately held works have entered a collection that intends to keep them identifiable, executable, debatable, and available for sustained public study.
+What the seven show now depends on how they are run and shown: #31 large enough for its seams to register, the open field of #724 kept at scale, *Phototaxis #308* given time.
 
 ## Notes
 
@@ -132,4 +122,4 @@ Punk6529's gift created the conditions for this work to begin. The Museum can ac
 
 ---
 
-*Research cutoff: 2 August 2026. This narrative interprets the gift and accession but does not replace or amend the canonical records. No donor-selection thesis or artist endorsement is asserted.*
+Published 2 August 2026. Research to 2 August 2026.

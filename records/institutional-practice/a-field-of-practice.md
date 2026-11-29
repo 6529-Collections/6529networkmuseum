@@ -1,30 +1,15 @@
 # A field of practice
 
-- **Subtitle:** Collecting, presenting, and caring for digital art
-- **Series:** A field of practice
-- **Status:** public scholarship
-- **Institutional author:** 6529 Network Museum
-- **Version:** 1.1.4
-- **Publication date:** 2026-08-04
-- **Research cutoff:** 2026-08-04
-- **Research apparatus:** [primary-source register](source-register.md)
-- **Related study:** [Adjacent chain-native practice](adjacent-chain-native-practice.md)
-
-## Contents
-
-[Overview](#overview) · [Selection method](#selection-method) · [Thematic pathways](#thematic-pathways) · [Working lessons](#working-lessons) · [Profiles by question](#profiles-by-question) · [Related research](#related-research) · [Revision history](#revision-history)
-
-## Overview
+## Collecting, presenting and caring for digital art
 
 An encounter with [Douglas Davis's *The World's First Collaborative Sentence*](profiles/whitney.md)
 can involve a live contribution surface, a restored historical state, broken
 links, and malformed Korean characters. Rhizome's record of [*My Boyfriend Came
 Back From the War*](profiles/rhizome-new-museum.md) asks a related question at
 the level of the browser: nested frames divide the screen, clicking changes the
-composition, and variant history records the access environment. These cases
-establish the study's starting point: a digital artwork
-requires a record of what it does, where it runs, which state a reader
-encounters, and what changed during care.
+composition, and variant history records the access environment. A digital
+artwork needs a record of what it does, where it runs, which state a reader
+meets and what changed in its care.
 
 The study follows four connected questions:
 
@@ -36,38 +21,12 @@ The study follows four connected questions:
 4. Which parts of a method depend on specific labor, rights, budgets, or
    technical infrastructure?
 
-Profiles are grouped by the museum problem they illuminate and arranged as a
-reading sequence.
-
 ## Selection method
 
-The study comprises twenty-seven case files. Selection is case-based. A profile enters
-when public primary institutional material documents a work, project, record,
-archive, conservation action, technical tool, commission, or research
-publication that bears directly on digital art or on a transferable museum
-record problem.
-
-Each case must provide:
-
-- a named anchor work, project, record, or institutional artifact;
-- a concrete action or record structure that a reader can inspect;
-- a documented limit, dependency, omission, unresolved state, or change
-  history;
-- exact source titles, dates, access information, and claim-level links; and
-- a reason the evidence matters to the Museum's collection, publication,
-  preservation, rights, or public-access work.
-
-Mission statements establish stated purpose. Collection records, work pages,
-archives, conservation studies, datasets, technical documentation, research
-publications, and program records establish demonstrated practice. A profile
-may therefore describe an ongoing or partial method without presenting it as a
-completed institutional capability.
-
-The study excludes prestige, collection size, visitor numbers, awards,
-marketplace metrics, generic technology claims, and institutional promotion as
-selection grounds. Broad institutional history appears only when it explains a
-specific record, work, decision, or dependency. Each profile is limited to the
-documented practice and sources named on its page.
+The twenty-seven cases were chosen because each institution has published
+primary material on a named work, project or record that bears on digital art
+or on a record problem the Museum shares. Each case shows a limit or a change.
+Collection size, prestige, visitor numbers and awards played no part.
 
 ## Thematic pathways
 
@@ -175,10 +134,6 @@ adaptation would require and the dependency that limits the comparison.
 
 ## Profiles by question
 
-The twenty-seven profiles are grouped above for a first reading and remain
-individually addressable below. The grouped paths keep the publication useful
-as a comparative study without turning it into a directory.
-
 - **Encounter and access:** [Whitney](profiles/whitney.md),
   [Rhizome and the New Museum](profiles/rhizome-new-museum.md),
   [Serpentine Arts Technologies](profiles/serpentine-arts-technologies.md),
@@ -208,14 +163,15 @@ as a comparative study without turning it into a directory.
 - [Curatorial publication standard](../../docs/curatorial-publication-standard.md)
 - [Digital art stewardship standard](../../docs/digital-art-stewardship-standard.md)
 
-The source register lists the sources used for each profile, together with
-access dates, gaps, and unresolved questions. The adjacent
-chain-native-practice study applies the same evidence discipline to technical,
-institutional, and collection records that sit beside this comparative
-publication.
+The source register gives each profile's sources, with access dates and open
+questions.
 
 ## Revision history
 
+- `1.1.5` — 2026-11-29: moved the edition fields to the foot, removed the
+  contents line and the sentences that described the study itself, and
+  rewrote the selection method; the study's institutions, sources, and
+  conclusions are unchanged.
 - `1.1.4` — 2026-08-15: copy-edited the public Research edition for direct
   museum language; the study's institutions, sources, and conclusions are
   unchanged.
@@ -234,3 +190,5 @@ publication.
   subscription closure from its planned June platform replacement and current
   service notice.
 - `1.0.0` — 2026-08-04: initial comparative study.
+
+Published 4 August 2026; revised 15 August and 29 November 2026. Research to 4 August 2026.

@@ -1,42 +1,20 @@
 # *Now Is Our Time*
 
+Eric Pan (pandelic)  
+*Now Is Our Time*, 2011  
+Black-and-white digital photograph, 3008 × 2000 px
 
-## Object data
-
-**Artist:** [Eric Pan (pandelic)](../artists/pandelic.md)  
-**Title:** *Now Is Our Time*  
-**Selection:** place 9 · serial `1029013` · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=a9e1af00-7ac7-4b7d-a39e-31c7a662ee28)  
-**Source alias:** OUT-009
-**Submitted location/date:** Berlin, Germany · 1 July 2011  
-**Medium:** black-and-white digital photograph  
-**Submitted dimensions:** 3008 × 2000 pixels · Nikon D70, 35 mm  
-**Media:** [Media and source record](../media-joins.md#out-009)
-
-## Caption
-
-Industrial ruins, barred openings, lamps, and layered graffiti frame the declaration “NOW IS OUR TIME.”
-
-## Close looking
-
-Hard contrasts organize the frame: black windows, pale walls, a lamp’s small flare, and graffiti gathered across the surface like a second architecture. The slogan sits within a place of repair, closure, and re-use. Its capital letters fill the wall while the building’s decay keeps time around them. The camera holds the site at a deliberate distance, presenting a public view shaped by history. Barred openings and uncertain routes make the declaration legible as an invitation-shaped mark in a site whose access has changed over time.
-
-## Artist’s account
-
-Pan’s submission places the scene at Berlin’s RAW-Gelände in Friedrichshain and connects its railway-repair history, post-reunification abandonment, squatting, cultural use, and later redevelopment. The artist identifies the photograph as made during the site’s autonomous-cultural period.
-
-## Curatorial interpretation
-
-The photograph separates access to a site from authority over its signs. Painted words make a place legible through use and inscription, while ownership and redevelopment reorganize the same ground. The slogan survives as an image; its survival leaves authorship and permission open.
-
-## Context
-
-RAW-Gelände’s public history supports the broad sequence from railway repair works to temporary cultural use and redevelopment. The exact building and graffiti authorship remain open in the public record.
-
-## Status and source note
-
-> **Status:** **Selected; not yet minted or accessioned; not in the permanent Collection.**
-> **Rights/source note:** The artist’s CC0 declaration is present; visible-mark authorship, site permission, exact building, original file, and publication scope remain to be confirmed. See the [rights and source record](../rights-and-consent.md#work-by-work-matrix) and [institutional record](../institutional-record.md).
+Across an empty yard, in black and white, a long wall with barred, arched windows carries the words “NOW IS OUR TIME.” in capitals on a pale panel. Tall lamp posts stand in the yard, murals and graffiti cover the building to the left, and heavy cloud fills the upper half of the frame. Eric Pan photographed the wall on 1 July 2011 at the RAW-Gelände in Berlin’s Friedrichshain, a former railway repair works later given over to cultural use. The artist places the photograph in the site’s squat years, four years before a new owner bought most of it in 2015. The slogan was painted for a present that has since passed, and the photograph keeps it. In July 2026 the 6529 Network placed it ninth of the sixteen photographs chosen in the Keys and Gates open call.
 
 ## Browse
 
-[Curated Acquisition](../curated-acquisition.md) · [Research Publication](../curatorial-essay.md) · [Artist profile](../artists/pandelic.md) · [Previous: *Residual Barrier*](residual-barrier.md) · [Next: *Morning Glory*](morning-glory.md)
+[Keys and Gates](../curated-acquisition.md) · [Access, Control, and Exit](../curatorial-essay.md) · [pandelic](../artists/pandelic.md) · [Previous: *Residual Barrier*](residual-barrier.md) · [Next: *Morning Glory*](morning-glory.md)
+
+## Record
+
+- **Rights:** The artist declared the photograph CC0, with conditions. The authorship of the graffiti, permission for the site, the exact building and the final rights are not yet confirmed.
+- **As submitted:** RAW-Gelände, Berlin, 1 July 2011; Nikon D70 at 35 mm.
+- **Selection:** place 9 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=a9e1af00-7ac7-4b7d-a39e-31c7a662ee28), serial 1029013
+- **Source alias:** OUT-009
+- **Media:** [Media and source record](../media-joins.md#out-009)
+- **Registers:** [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)

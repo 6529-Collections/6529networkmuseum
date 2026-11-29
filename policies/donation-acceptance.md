@@ -1,13 +1,10 @@
 # 6529 Network Museum Donation Acceptance Policy
 
-Record ID: `6529NM-POL-003`
-Governance decision: `6529NM-GOV-1052812`
-Wave serial: `1052812`
-Drop: `86e43beb-b55d-42f0-9eea-a3c115b08abc`
-Status observed 2026-08-01T15:01:05Z: `WINNER`
-Proposal-content SHA-256: `sha256:50861873d524c35d3cf782904805f5fa742233367dc5ce2cd02d1f3a4f18165f`
+A work joins the 6529 Network Museum's Collection only when the Museum accepts it under this policy or another Museum governance process; offering a work, or sending it to a Museum wallet, does not make it part of the Collection. Donations from collections the Museum has preapproved may be accepted without further authorization, and every other donation needs authorization first. Since 10 August 2026 the [Museum Gifts, Acquisition Programs, and Funding Assets Policy](museum-gifts-acquisition-programs-and-funding-assets.md) has also required a vote on each gift of art, preapproved collections included.
 
-The following is the adopted proposal text. Headings have been rendered as Markdown; the words and numbered requirements are unchanged.
+Adopted on 5 June 2026 by vote in the Museum's Wave, on a proposal by punk6529, with 21 voters.
+
+## Adopted text
 
 ## 1. Purpose
 
@@ -185,3 +182,12 @@ This policy establishes a focused donation framework for the 6529 Network Museum
 5. every accepted donation remains subject to appropriate checks for authenticity, provenance, rights, legality, donor authority, and mission fit.
 
 The result is a donation policy that is open enough for a decentralized network museum, but disciplined enough for a serious cultural institution.
+
+## Record
+
+- Policy 6529NM-POL-003; decision 6529NM-GOV-1052812
+- Museum Wave proposal 1052812, drop 86e43beb-b55d-42f0-9eea-a3c115b08abc
+- Decided 5 June 2026, 03:56 UTC. On 1 August 2026 the 6529 API returned the proposal's status as `WINNER`; the Museum records it as adopted.
+- Votes in the Museum's Wave are weighted by TDH, the 6529 Network's governance measure, derived from holdings of 6529 NFTs.
+- SHA-256 of the adopted text: 50861873d524c35d3cf782904805f5fa742233367dc5ce2cd02d1f3a4f18165f
+- Headings set in Markdown; the words and numbered requirements are as adopted.

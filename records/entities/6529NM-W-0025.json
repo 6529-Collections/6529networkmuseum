@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe5814621c5cb1272fafa543c7edb8de51fbc71b42c3531b10714f9bab084d366"
+      "digest": "0x0bdca049391248a3963d46bda5269bc3323f993bbf0dc18e472f6edc65a3ea2c"
     },
     "effectiveAt": 1786573476,
     "recordType": "PUBLIC_ENTITY",
@@ -61,7 +61,7 @@
     ],
     "observed_at": "2026-08-12T22:24:36.387Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:20402d775a43d1b7fe6784a9cd7866c98de37f493f5cbaabeca234fc1712ae81",
+    "payload_sha256": "sha256:368e812ced80133c6d49b27b4c32f80ddba04e7ebfcffbb527015b93ee29daf2",
     "preferred_label": "Government soldiers in a church, Suchitoto, El Salvador",
     "profile": {
       "accession_entity_ids": [
@@ -293,7 +293,7 @@
           "target_type": "ERC721_TOKEN_MANIFESTATION"
         }
       ],
-      "medium": "photograph",
+      "medium": "Photograph; digital image (JPEG), 5,369 × 3,601 px; ERC-721 token on Ethereum",
       "mint_fact": {
         "as_of": "2026-08-12T22:24:36.387Z",
         "evidence_refs": [

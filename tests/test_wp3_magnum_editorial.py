@@ -74,6 +74,27 @@ class WP3EditorialChecks(unittest.TestCase):
     def test_public_copy_and_citations(self) -> None:
         self.assertEqual(MODULE.check_copy_citations(), [])
 
+    def test_publication_dates_may_sit_at_the_foot(self) -> None:
+        # Language review of 29 November 2026: dates may move under the text,
+        # but both dates and the publication-record link stay required.
+        path = MODULE.ROOT / "entities" / "probe.md"
+        foot = (
+            "Published 9 August 2026. Research to 9 August 2026. "
+            "[Publication record and suggested citation](../publication-record.md)"
+        )
+        cases = {
+            f"# Probe\n\n## Section\n\nBody.\n\n{foot}\n": 0,
+            "# Probe\n\n## Section\n\nBody.\n\nPublished 9 August 2026. Research to 9 August 2026.\n": 1,
+            "# Probe\n\n## Section\n\nBody.\n\nPublished 9 August 2026. "
+            "[Publication record](../publication-record.md)\n": 1,
+            f"# Probe\n\n{foot}\n\n## Section\n\nBody.\n": 1,
+        }
+        for text, expected in cases.items():
+            with self.subTest(text=text):
+                errors: list[str] = []
+                MODULE.check_publication_metadata(path, text, errors)
+                self.assertEqual(bool(errors), bool(expected))
+
     def test_research_cutoff_covers_source_observations(self) -> None:
         publication_text = MODULE.PUBLICATION_RECORD.read_text(encoding="utf-8")
         source_text = MODULE.SOURCE_REGISTER.read_text(encoding="utf-8")

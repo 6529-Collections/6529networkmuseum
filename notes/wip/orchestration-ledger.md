@@ -4435,3 +4435,28 @@ Evidence: custody (mint, receipt, 7,432-window Transfer census), funding (card p
 balance arithmetic, payment), technical (project 0 script and token hash), licence transcript, and Wave
 projections. Records are built by `scripts/build_chromie_squiggle_6529_accession.py`; the AQA uses the new
 `seller_direct_delivery` path. Independent review is pending.
+### 2026-11-29 - Record texts shown on the rebuilt 6529.io Museum
+
+Applied section B of the language review of the Museum rebuild to the record
+texts release 2 shows. Corrected three untrue statements: the Keys and Gates
+acquisition text now states the 16 September 2026 payments from the
+payment amendment; the Magnum Photos study says the Museum shows the five
+photographs, under the rights map's display rule; the Casey Reas artist study
+names REAS Studio, Los Angeles, as publisher of *Process Compendium 2004-2010*
+(the book's colophon). The Keys and Gates work pages, program text and essay,
+the .002 and .003 object pages, the Casey Reas drafts, the institutional
+practice essays and the three adopted policy pages follow the review; adopted
+policy texts are unchanged and the funding policy test still checks its text
+byte for byte. Work medium strings in the public entities now name the
+material first.
+
+Open: the Themes and Variations #210 vote shows as 23 August on release 2
+because the only record of that vote there is the Wave observation of
+23 August; `6529NM-GOV-1296797` (#101) now carries the decision time
+(15 August 2026, 09:40:04 UTC) for the next release. Release 2 publishes twelve documents as policies,
+of which the Network adopted two; the other two adopted policies are missing
+from it. The document kind is set by the release builder. The Keys and Gates descriptions of OUT-013 (now
+"NO / WHERE / TO", as amendment 003 records) and OUT-014 (the view looks down
+into the spillway funnel) are corrected in `accessibility.json` and in revision
+5 of the program media manifest; the two corrections await independent
+review.

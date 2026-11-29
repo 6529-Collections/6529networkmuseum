@@ -91,11 +91,16 @@ def scan_public(root: Path = PUBLIC_ROOT) -> list[str]:
             errors.append(f"{path.relative_to(ROOT)} does not contain the exact UTF-8 title")
 
     if acquisition in decoded:
+        # The page states the Collection boundary in prose; internal status
+        # values stay off it (language review of 29 November 2026).
         text = decoded[acquisition]
-        if "Selected through an acquisition program; acquisition pending" not in text:
-            errors.append("acquisition page is missing the approved visitor state")
-        if "Not in the permanent Collection; no accession recorded." not in text:
-            errors.append("acquisition page is missing the approved Collection relationship")
+        if "None of the photographs is minted yet." not in text:
+            errors.append("acquisition page is missing the mint state")
+        if "Each joins the Collection when it is minted and accessioned." not in text:
+            errors.append("acquisition page is missing the Collection boundary")
+        for internal in ("selected_unminted", "Visitor state:", "OUT-0"):
+            if internal in text:
+                errors.append(f"acquisition page prints an internal value: {internal}")
 
     hugo = root / "artists" / "hugofaz.md"
     if hugo in decoded and "São Paulo" not in decoded[hugo]:

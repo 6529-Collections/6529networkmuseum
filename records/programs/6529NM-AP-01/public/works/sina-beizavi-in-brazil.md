@@ -1,51 +1,26 @@
 # *Sina Beizavi in Brazil*
 
-> **Content note:** Full-frontal nudity and a pictured travel document. In the historical 640px presentation review, the document appeared at a distance and personal identifiers were not readable; none are transcribed here.
+> **Content note:** Full-frontal nudity.
 
-> **Image presentation:** A 640-pixel contextual presentation copy is authorized under the [current display authority](../media-display-authorization-amendment-2026-08-11.md). The pictured document is not legible; reuse is not granted.
+Hugo Faz (HugoFaz)  
+*Sina Beizavi in Brazil*, 2026  
+Digital photograph, 6000 × 4000 px
 
-> **Visual description:** A nude figure reclines on an ornate gold chair, wearing bright sandals, with one hand lowering a small dark booklet or document toward the floor; no text is readable on it.
-
-**Public-size note:** The active media record admits only the 640-pixel presentation derivative. Source originals and high-resolution preservation masters are not public.
-
-## Object data
-
-**Artist:** [Hugo Faz (HugoFaz)](../artists/hugofaz.md)  
-**Title:** *Sina Beizavi in Brazil*  
-**Selection:** place 11 · serial `1167034` · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=52b6f536-3ebc-4bf5-b7da-2ed775df7ad3)  
-**Source alias:** OUT-011
-**Submitted location/date:** Casa NUA, São Paulo, Brazil · 5 July 2026  
-**Medium:** directed digital photograph, colour graded by the artist  
-**Submitted dimensions:** 6000 × 4000 pixels  
-**Media:** [Media and source record](../media-joins.md#out-011)
-
-## Caption
-
-A nude figure reclines on an ornate gold chair, wearing bright sandals and holding a dark booklet or document toward the camera.
-
-## Close looking
-
-Gold ornament, bare skin, and the dark rectangle of the document make a compact arrangement of welcome and scrutiny. The sitter’s relaxed posture gives the chair a theatrical ease, while the object in the sitter’s hand introduces an administrative question into the room. The sandals, described in the submission as a welcome gift, add colour while keeping the document’s weight present.
-
-## Artist’s account
-
-Faz’s submission names the sitter and describes the pictured object as a small booklet or document. This catalogue uses “the sitter”; personal biography, document identifiers, and nationality claims stay outside the treatment. The artist represents that written consent documentation is available on request; no consent instrument is retained in the Museum record.
-
-The title supplies the submitted public name “Sina Beizavi”; this interpretation uses “the sitter” and publishes no additional identity or biographical inference. Consent is recorded separately in the rights record.
-
-## Curatorial interpretation
-
-The dark booklet or document changes the portrait’s terms. It introduces an administrative object of passage while keeping its identifiers beyond the public image. In a room of hospitality, the photograph asks how welcome relates to the systems that require a person to prove the right to cross.
-
-## Context
-
-The submission places the photograph at Casa NUA in São Paulo; that statement is retained as source context. Venue endorsement, sitter identity, and document identifiers stay outside this public record. Venue permission and direct consent scope remain separate questions.
-
-## Status and source note
-
-> **Status:** **Selected; not yet minted or accessioned; not in the permanent Collection.**
-> **Rights/source note:** OUT-011 is authorized for 640-pixel contextual Museum display. The artist represents written consent documentation is available on request, but no consent instrument is retained in the Museum record; the public evidence does not independently establish direct subject approval, venue permission, or the scope of publication consent. The Museum publishes no document transcription or sensitive biography, makes no additional identity claim, and grants no reuse right. See the [rights and source record](../rights-and-consent.md#work-by-work-matrix) and [institutional record](../institutional-record.md).
+The sitter lies back across an ornate gold chair in a dark room, nude except for glasses and bright sandals, one arm hanging toward the floor with a small dark booklet in the hand. Gilded carving and bare skin catch the light. Hugo Faz directed and shot the photograph at Casa NUA in São Paulo on 5 July 2026; the submission describes the sandals as a welcome gift from the artist. The chair and the sandals stage a welcome, and the booklet brings into the room the kind of paper a person shows to cross a border, held loosely, almost let go. In July 2026 the 6529 Network placed it eleventh of the sixteen photographs chosen in the Keys and Gates open call.
 
 ## Browse
 
-[Curated Acquisition](../curated-acquisition.md) · [Research Publication](../curatorial-essay.md) · [Artist profile](../artists/hugofaz.md) · [Previous: *Checkpoint*](checkpoint.md) · [Next: *Nowhere To Esc.*](nowhere-to-esc.md)
+[Keys and Gates](../curated-acquisition.md) · [Access, Control, and Exit](../curatorial-essay.md) · [HugoFaz](../artists/hugofaz.md) · [Previous: *Checkpoint*](checkpoint.md) · [Next: *Nowhere To Esc.*](nowhere-to-esc.md)
+
+## Record
+
+- **Sitter:** The title gives the sitter’s name. The Museum publishes nothing further about the sitter’s identity or life. The artist states that the sitter gave written consent and that the documentation can be supplied on request; the Museum holds no copy. Permission from the venue is not yet confirmed.
+- **Document:** The booklet is not legible at the 640-pixel size shown, and nothing on it is transcribed.
+- **Image presentation:** Shown at 640 pixels wide only, on the Museum’s Keys and Gates pages, under the [display authorization of 11 August 2026](../media-display-authorization-amendment-2026-08-11.md). No reuse is granted.
+- **Visual description:** A nude figure reclines on an ornate gold chair, wearing bright sandals, with one hand lowering a small dark booklet or document toward the floor; no text is readable on it.
+- **Rights:** The artist declared the photograph CC0, with conditions. The final rights are not yet confirmed.
+- **As submitted:** Casa NUA, São Paulo, Brazil, 5 July 2026; directed, shot and colour graded by the artist.
+- **Selection:** place 11 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=52b6f536-3ebc-4bf5-b7da-2ed775df7ad3), serial 1167034
+- **Source alias:** OUT-011
+- **Media:** [Media and source record](../media-joins.md#out-011)
+- **Registers:** [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)

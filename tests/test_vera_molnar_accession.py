@@ -30,10 +30,14 @@ class VeraMolnarAccessionTest(unittest.TestCase):
 
     def test_editorial_boundaries(self):
         text = (ROOT / "records/accessions/6529NM.2026.003/public/6529NM.2026.003.01.md").read_text(encoding="utf-8")
-        self.assertIn("one unique output in a fixed edition of 500", text)
-        self.assertIn("500 unique outputs; token 210", text)
-        self.assertIn("6529NM.2026.003.GAA-01", text)
-        self.assertIn("6529NM-ACC-2026-003", text)
+        # Wording follows the language review of 29 November 2026: the label
+        # names one numbered output of the edition; IDs sit in the Record section.
+        label, record = text.split("\n## Record\n", 1)
+        self.assertIn("number 210 in an edition of 500", label)
+        self.assertIn("500 outputs; this work is number 210", record)
+        self.assertNotIn("eip155:", label)
+        self.assertIn("6529NM.2026.003.GAA-01", record)
+        self.assertIn("6529NM-ACC-2026-003", record)
         self.assertNotIn("1/1 of 500", text)
 
     def test_wave_api_status_does_not_claim_signature_verification(self):

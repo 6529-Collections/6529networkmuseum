@@ -1,14 +1,10 @@
-# Casey Reas: the first implementation audit
-
-Status: public implementation crosswalk; reviewed against canonical records
+# The Casey Reas gift in the Museum's records
 
 ## What can the Museum already say, and what must it build next?
 
-The seven works in the Casey Reas gift are the Museum's first full test of this
-architecture. Each work is at once an artwork, a token on the Ethereum
-blockchain, a running software system, a displayable image, a collection object,
-and a subject of research. The records must connect those aspects without
-treating one as a substitute for another.
+Each of the seven works in the Casey Reas gift is an artwork, a token on
+Ethereum, a running program, an image and a collection object. The Museum's
+records connect all five.
 
 The Museum has accepted and accessioned the gift. It retained the Art Blocks
 metadata responses, verified the seven token identities and shared custody
