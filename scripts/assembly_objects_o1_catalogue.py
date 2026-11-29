@@ -711,7 +711,7 @@ FROM_LINES = {
 PROCESS = {
     **{n: "Colour photograph" for n in (108, 109, 110, 136, 138, 139, 140, 141, 142, 149, 150, 151)},
     **{n: "Gelatin silver print, found and digitized" for n in range(111, 136)},
-    137: "Black-and-white film photograph, scanned with the film's black edge",
+    137: "Black-and-white film photograph, digitized with the film's black edge",
     **{n: "Colour photograph, made without added light" for n in range(143, 149)},
     152: "Colour positive film, scanned",
     153: "Colour photograph, digital capture",
