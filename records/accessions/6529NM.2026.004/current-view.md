@@ -9,6 +9,7 @@ XCOPY's *MAX PAIN* #4188/7394 is accessioned as `6529NM.2026.004.01` within acce
 - Curated Acquisition: `6529NM-CA-2026-006`; accession entity: `6529NM-ACC-ENT-0005`
 - Wave decision: `6529NM-GOV-1336667`; proposal record: `6529NM-PA-2026-001`
 - Acquisition authorization: `6529NM.2026.004.AQA-01`
+- Purchasing agent's statement: Shelby signed on 29 November 2026, from the acquisition wallet; signed statement amendment `6529NM.2026.004.STMT-AMD-01`
 - Accession certificate: `6529NM-ACC-2026-004`
 - Rights: `6529NM.2026.004.RIGHTS.01`; condition: `6529NM.2026.004.COND.01`; display authority: `6529NM.2026.004.DISPLAY-01`
 - Custody: finalized block `26,218,064`, hash `0xfaa4f2991b8c1ff2aee75bf889a15b72913e6ee98e967b5c762ed4bb4d8051c7`

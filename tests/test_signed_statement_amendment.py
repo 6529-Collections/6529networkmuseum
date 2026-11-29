@@ -26,13 +26,17 @@ def load_payload(root: Path) -> dict:
     return json.loads((root / AMENDMENT).read_text(encoding="utf-8"))["payload"]
 
 
-def copy_lot(test: unittest.TestCase) -> Path:
+def copy_tree(test: unittest.TestCase, relatives: tuple[str, ...]) -> Path:
     temporary = tempfile.TemporaryDirectory(prefix="museum-signed-statement-")
     test.addCleanup(temporary.cleanup)
     root = Path(temporary.name)
-    for relative in (f"records/accessions/{LOT}", EVIDENCE):
+    for relative in relatives:
         shutil.copytree(ROOT / relative, root / relative)
     return root
+
+
+def copy_lot(test: unittest.TestCase) -> Path:
+    return copy_tree(test, (f"records/accessions/{LOT}", EVIDENCE))
 
 
 class MadaCollectsStatementTest(unittest.TestCase):
@@ -118,6 +122,88 @@ class MadaCollectsStatementTest(unittest.TestCase):
         issues = validate_signed_statement_amendment(load_payload(root), root)
         self.assertTrue(any("must list the transaction response" in issue for issue in issues), issues)
         self.assertTrue(any("payment.value_wei does not match" in issue for issue in issues), issues)
+
+
+SHELBY_LOT = "6529NM.2026.004"
+SHELBY_EVIDENCE = "evidence/signed-statements/shelby-purchasing-agent-statement-2026-11-29"
+SHELBY_AMENDMENT = f"records/accessions/{SHELBY_LOT}/signed-statement-amendment-2026-11-29.json"
+SHELBY_SIGNATURE = "0x443270c1a156b217ee9e2b0b6a0c45e7be4a29f66e09ba2aa60dd27cb81439647ce9ebfe4ef4ef5266d3759f4211fda88b2fc198091b18e8178904dedc2769841b"
+SHELBY_SIGNER = "0xe84576bd68882e037d8e4df484ad9a15e2b855bc"
+
+
+def load_shelby(root: Path) -> dict:
+    return json.loads((root / SHELBY_AMENDMENT).read_text(encoding="utf-8"))["payload"]
+
+
+class ShelbyStatementTest(unittest.TestCase):
+    def test_statement_signature_recovers_the_acquisition_wallet(self) -> None:
+        message = (ROOT / SHELBY_EVIDENCE / "signed-message.txt").read_bytes()
+        self.assertEqual(842, len(message))
+        self.assertEqual(SHELBY_SIGNER, recover_address(message, SHELBY_SIGNATURE))
+        self.assertNotEqual(SHELBY_SIGNER, recover_address(message.replace(b"0.0685", b"0.0690"), SHELBY_SIGNATURE))
+
+    def test_repository_amendment_is_valid(self) -> None:
+        self.assertEqual([], validate_signed_statement_amendment(load_shelby(ROOT), ROOT))
+
+    def test_events_are_the_events_already_recorded(self) -> None:
+        payload = load_shelby(ROOT)
+        authorization = json.loads((ROOT / f"records/accessions/{SHELBY_LOT}/acquisition-authorization.json").read_text(encoding="utf-8"))["payload"]
+        self.assertEqual(authorization["executing_agent"]["address"], payload["signed_statement"]["signer_address"])
+        events = {event["role"]: event for event in payload["agent_events"]}
+        self.assertEqual(authorization["consideration"]["payment_transaction"]["transaction_hash"], events["purchase"]["transaction_hash"])
+        self.assertEqual(authorization["custody_receipts"][0]["transaction_hash"], events["museum_receipt"]["transaction_hash"])
+        self.assertEqual(("0.0685 ETH", "68496911687069084"), (events["remainder"]["stated_amount"], events["remainder"]["value_wei"]))
+        for event in payload["agent_events"]:
+            self.assertTrue(event["transaction_response_path"].startswith("evidence/xcopy-max-pain-4188-funding/"))
+
+    def assert_rejected(self, mutate, expected: str) -> None:
+        payload = copy.deepcopy(load_shelby(ROOT))
+        mutate(payload)
+        issues = validate_signed_statement_amendment(payload, ROOT)
+        self.assertTrue(any(expected in issue for issue in issues), issues)
+
+    def test_signer_must_be_the_executing_agent(self) -> None:
+        def mutate(payload: dict) -> None:
+            payload["signed_statement"]["signer_address"] = SIGNER
+
+        self.assert_rejected(mutate, "must be the executing agent")
+
+    def test_recorded_purchase_must_be_bound(self) -> None:
+        def mutate(payload: dict) -> None:
+            payload["agent_events"] = [event for event in payload["agent_events"] if event["role"] != "purchase"]
+
+        self.assert_rejected(mutate, "must include the purchase recorded")
+
+    def test_event_must_match_the_recorded_event(self) -> None:
+        def mutate(payload: dict) -> None:
+            payload["agent_events"][2]["recorded_in"]["pointer"] = "/agent_purchase"
+
+        self.assert_rejected(mutate, "differs from the event recorded")
+
+    def test_stated_amount_must_round_from_the_exact_value(self) -> None:
+        def mutate(payload: dict) -> None:
+            payload["agent_events"][2]["value_wei"] = "68600000000000000"
+
+        self.assert_rejected(mutate, "does not round from value_wei")
+
+    def test_receipt_must_move_the_token_to_the_museum(self) -> None:
+        root = copy_tree(self, (f"records/accessions/{SHELBY_LOT}", SHELBY_EVIDENCE, "evidence/xcopy-max-pain-4188-funding", "evidence/xcopy-max-pain-4188-custody", "evidence/signed-statements/madacollects-statement-of-gift-2026-11-29"))
+        self.assertEqual([], validate_signed_statement_amendment(load_shelby(root), root))
+        path = root / "evidence/xcopy-max-pain-4188-funding/raw/rpc/0006-museum_receipt_transfer-receipt-response.json"
+        museum = "becfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+        path.write_bytes(path.read_bytes().replace(museum.encode(), b"1" * 40))
+        issues = validate_signed_statement_amendment(load_shelby(root), root)
+        self.assertTrue(any("does not move the recorded token" in issue for issue in issues), issues)
+        self.assertTrue(any("must list the agent_events[1] receipt response" in issue for issue in issues), issues)
+
+    def test_visitor_pages_must_read_true_today(self) -> None:
+        root = copy_tree(self, (f"records/accessions/{SHELBY_LOT}", SHELBY_EVIDENCE, "evidence/xcopy-max-pain-4188-funding", "evidence/xcopy-max-pain-4188-custody", "evidence/signed-statements/madacollects-statement-of-gift-2026-11-29"))
+        payload = load_shelby(root)
+        added = next(entry for entry in payload["revised_public_statements"] if entry["path"].endswith("community-funded-acquisition.md") and entry["statement"] is None)
+        page = root / added["path"]
+        page.write_text(page.read_text(encoding="utf-8").replace(added["current_statement"], ""), encoding="utf-8")
+        issues = validate_signed_statement_amendment(payload, root)
+        self.assertTrue(any("must carry the current statement" in issue for issue in issues), issues)
 
 
 if __name__ == "__main__":

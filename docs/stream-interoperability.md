@@ -310,9 +310,11 @@ the amendment stays a separate Museum record.
 `0x99e319c6214849ac8fef0c0496f0200f8b86f60a169ff357dabc8a90a96c6c77`. It
 records a statement signed after accession by a person who sent funds for a
 purchase, binds it to the payment's transaction, and supersedes funding
-statements of the `ACQUISITION_AUTHORIZATION`. Stream's acquisition profile
-has no field for a funder's signed statement, so the amendment stays a
-separate Museum record.
+statements of the `ACQUISITION_AUTHORIZATION`. A purchasing agent's statement
+is bound instead to the purchase and custody events the Museum already records
+and supersedes the authorization's statement about the executing agent.
+Stream's acquisition profile has no field for a funder's or an agent's signed
+statement, so the amendment stays a separate Museum record.
 
 ## Shared provenance-entry format
 
