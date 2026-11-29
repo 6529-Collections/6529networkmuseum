@@ -40,6 +40,8 @@ Every `PUBLIC_ENTITY` has one `entity_type` and one closed `profile`. The requir
 
 `AGENT` is not an untyped catch-all. It is allowed only with a closed subtype such as `PERSON`, `COLLECTIVE`, or `PUBLISHER`; `ARTIST` and `ORGANIZATION` remain explicit profiles when those roles are asserted. A name variant is an object with value, role, source kind, and evidence references, never an unqualified string list.
 
+An `ARTIST` record's practice evidence names the museums and public collections that hold the artist's work. Each holding is one class-D evidence reference labelled `Public collection: <institution>, <city>; <object or page>`, and its source is the institution's own collection page for the artist or object, or the institution's published acquisition announcement. Exhibitions, loans, sales and press do not establish a holding. `scripts/artist_public_collections.py` holds these references for artists whose records were published before 29 November 2026.
+
 ## Curated Acquisition lifecycle
 
 The public lifecycle is intentionally independent from transaction and stewardship facts:

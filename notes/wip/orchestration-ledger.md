@@ -4189,3 +4189,23 @@ Open: the public entity layer still presents the five Magnum works through
 their historical Wave images, and the Vera Molnár still lacks zoom and
 full-screen. Both need regenerated entity records through the reviewed
 publication flow (candidate, independent review, catalog activation).
+
+### 2026-11-29 - public collections holding the Museum's artists
+
+The ARTIST records for Casey Reas, Vera Molnár, David Seymour (Chim), Larry
+Towell and Micha Bar-Am now list the museums and public collections that hold
+their work: 49 holdings, each a class-D practice evidence reference to the
+institution's own collection page or acquisition announcement
+(`scripts/artist_public_collections.py`). The five amended records carry their
+own constructor and are review-pending; every other record keeps the
+2026-08-23 review binding, and `--check-existing-review-state` replays the two
+scopes separately.
+
+No sourced holding was found for Martin Grasser, Moisés Saman, Lorenzo Meloni
+or the fifteen Keys and Gates artists, and their records are unchanged.
+Sebastião Salgado (29 holdings) and Snowfro (3) have no ARTIST record on main
+yet; their holdings belong in those records when the Salgado and Chromie
+Squiggle accessions land. XCOPY has none.
+
+Open: the five records need independent review and a catalog activation before
+the site shows the holdings.

@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5b3fbf9debf9e01ce0fd8fdd0fbbbf4eaebf28a173ee253d4ba63ce85564e4da"
+      "digest": "0x50f239155939729972936641a771c6dce22c3841e0000f99cda1b2fb3a4b472e"
     },
-    "effectiveAt": 1786233600,
+    "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,14 +21,14 @@
   "payload": {
     "canonical_route": "/museum/network/artists/david-seymour",
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-task:artist-public-collections-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-09T00:00:00Z",
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
     "entity_id": "6529NM-ART-0017",
-    "entity_status": "published",
+    "entity_status": "review_pending",
     "entity_type": "ARTIST",
     "evidence_refs": [
       {
@@ -44,9 +44,9 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/david-seymour.md"
       }
     ],
-    "observed_at": "2026-08-09T00:00:00Z",
+    "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:1f2aa93e763635f0400323778dcdb0634f6e029a6cfc22abcf2201be20350b47",
+    "payload_sha256": "sha256:6fdd4a58d2669f494d17ea1e24d60ffa541d6fe350f5f78e12b081dea4cef060",
     "preferred_label": "David Seymour",
     "profile": {
       "authority": {
@@ -109,6 +109,72 @@
             "label": "Museum artist research profile",
             "observed_at": "2026-08-09T00:00:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/david-seymour.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: International Center of Photography, New York; collection constituent page, 2,301 items",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://www.icp.org/browse/archive/constituents/chim-david-seymour"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: George Eastman Museum, Rochester; collection person page, 166 works",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://collections.eastman.org/people/54616/chim-david-seymour"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: National Gallery of Art, Washington, DC; collection artist page, portfolio 2008.122.38.1-12",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://www.nga.gov/artists/31211-david-seymour"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Library of Congress, Washington, DC; acquisition announcement, David \"Chim\" Seymour photograph collection",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://blogs.loc.gov/picturethis/2023/06/vatican-city-israel-and-other-new-additions-to-the-david-chim-seymour-photograph-collection/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Amgueddfa Cymru, Museum Wales, Cardiff; First child (Miriam Trito) born in the settlement of Alma, Israel, NMW A 55589",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://museum.wales/collections/online/object/f906b3a6-354e-3f0b-a48c-ef178588cfd9"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: The Metropolitan Museum of Art, New York; The Blackboard, Poland, 59.559.70",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://www.metmuseum.org/art/collection/search/270155"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Harvard Art Museums, Cambridge, MA; Untitled (Greek orphans sleeping amidst bedding and hanging laundry), P2004.27",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://www.harvardartmuseums.org/collections/object/55144"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: The Cleveland Museum of Art, Cleveland; Paul Vaillant-Couturier at the tribute to Romain Rolland, 2018.529",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://www.clevelandart.org/art/2018.529"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Los Angeles County Museum of Art, Los Angeles; Spanish Civil War, Barcelona, M.91.359.6",
+            "observed_at": "2026-11-29T13:54:59Z",
+            "uri": "https://collections.lacma.org/object/96807"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Minneapolis Institute of Art, Minneapolis; The first male child born in the Italian immigrant settlement, Alma, Israel, 93.75.1.8",
+            "observed_at": "2026-11-29T14:03:00Z",
+            "uri": "https://search.artsmia.org/id/4642"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Public collection: Victoria and Albert Museum, London; Eliezer Tritto and his daughter Myriam, Alma, Israel, E.3788-2007",
+            "observed_at": "2026-11-29T14:03:00Z",
+            "uri": "https://collections.vam.ac.uk/item/O86054/"
           }
         ],
         "summary": "David Seymour's photographs often turn from the spectacle of war to its human aftermath, particularly children, displacement, and reconstruction. The selected 1952 Negev photograph belongs to this sustained attention to lives organized by borders and political upheaval."
@@ -117,27 +183,16 @@
     },
     "public_slug": "david-seymour",
     "record_id": "6529NM-ART-0017",
-    "record_status": "reviewed",
+    "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-AGT-0018",
       "6529NM-PG-2026-001",
       "6529NM-PG-2026-001.OBJ-001"
     ],
-    "review_status": "reviewed",
-    "reviewer": {
-      "id": "codex-reviewer:museum-publication-2026-08-23-independent",
-      "outcome": "approved",
-      "reviewed_at": "2026-08-23T15:10:17.867Z",
-      "reviewed_commit": "3eab50914a90c079fe0383624e760fc0a954e709",
-      "reviewed_manifest_keccak": "0xd3b728ca1bdbbf99602d626df93b6903bbacf624f2ef71e064412654e71cf313",
-      "reviewed_manifest_sha256": "sha256:f672c3503baa823cf4af5eac3bf0513b6b25de6e2674902273cb778f4e771080",
-      "reviewer_ids": [
-        "codex-reviewer:museum-publication-2026-08-23-independent"
-      ],
-      "role": "reviewer"
-    },
+    "review_status": "pending_independent_review",
+    "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-AGT-0018",
@@ -159,8 +214,8 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/artists/david-seymour.md"
         }
       ],
-      "observed_at": "2026-08-09T00:00:00Z",
-      "status_label": "published"
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
     },
     "subject_id": "6529NM-ART-0017",
     "visibility": "public"
