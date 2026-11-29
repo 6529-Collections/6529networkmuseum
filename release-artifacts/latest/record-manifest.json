@@ -11371,8 +11371,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/assembly_objects_o4.py",
-      "sha256": "sha256:2bea951c21b1edc4333696c5026ab2d7fecc6ee3f8faf520449ba64120cd6949",
-      "size": 54385
+      "sha256": "sha256:f0d252996660015a8463f00a55dbc2887543f672de6f4a6ef825c38737ff28da",
+      "size": 54607
     },
     {
       "byte_mode": "lf-normalized",
@@ -12282,9 +12282,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x1c4d8eb789a5ecd03d7920a4d64e5f2506bd647a64c9e3bae63fc54fae565136"
+    "digest": "0x2ce21378200a493377cc88a66553b0c79ff8e67a42779d0d32eb0e9dd87b59da"
   },
-  "manifest_sha256": "sha256:c91eafa0b2179ad63acb115007a445b0df504856ae006dd412e559d2f9e1ba35",
+  "manifest_sha256": "sha256:b33a9b9366935c96d984211b9d0265a463202b4dace2ea099cfe01bee62d28d6",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

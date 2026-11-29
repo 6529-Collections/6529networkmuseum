@@ -47,6 +47,8 @@ LOT_ID = "6529NM.2026.007"
 LOT_DIR = ROOT / "records" / "accessions" / LOT_ID
 BATCH_TOKENS = tuple(sorted(WORKS))
 CONSTRUCTOR_ID = "claude-task:assembly-objects-o4-2026-11-29"
+# Scope name for a migration that replays each Assembly batch's review state separately.
+ACTOR = CONSTRUCTOR_ID
 # Construction of this batch's records began after the condition check.
 CONSTRUCTED_AT = "2026-11-29T14:40:00.000Z"
 GAA_ID = f"{LOT_ID}.GAA-01"
@@ -979,7 +981,7 @@ def update_inventories() -> None:
     print("Assembly O4 inventory rows present")
 
 
-def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str], used_relation_keys: set[str], identity_inventory: dict[str, Any]) -> None:
+def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str], used_relation_keys: set[str], identity_inventory: dict[str, Any], review_arguments: dict[str, Any] | None = None) -> None:
     """Add the forty O4 Works and their relations, and amend the shared accession and Collection.
 
     ``6529NM-ACC-ENT-0006`` is shared by the four Assembly object batches: the
@@ -991,6 +993,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
     lot = Lot()
     if not lot.accessioned:
         raise ValueError("Assembly O4 Works need accession certificate 6529NM-ACC-2026-007")
+    args = review_arguments or {"reviewed": False, "reviewer_id": None}
     accessioned_at = lot.accessioned_at
     observed = lot.sources["observed_at"]
     certificate_ref = evidence("Accession certificate", PATHS["certificate"], accessioned_at, "B")
@@ -1008,7 +1011,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
         )
         if isinstance(payload.get("status_observation"), dict):
             payload["status_observation"]["observed_at"] = CONSTRUCTED_AT
-        records[relative] = m.finalize(payload, relative, False, None)
+        records[relative] = m.finalize(payload, relative, **args)
 
     def relation(relation_type: str, source: str, target: str, qualifier: dict[str, Any], refs: list[str], evidence_refs: list[dict[str, Any]]) -> None:
         key = m.semantic_relation_key(relation_type, source, target, qualifier)
@@ -1086,7 +1089,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
         profile["admitted_work_entity_ids"] = sorted(set(profile["admitted_work_entity_ids"]) | set(works))
         payload["references"] = sorted(set(payload["references"]) | set(works))
         payload["source_record_ids"] = sorted(set(payload["source_record_ids"]) | set(works))
-        records[accession_path] = m.finalize(payload, accession_path, False, None)
+        records[accession_path] = m.finalize(payload, accession_path, **args)
     else:
         if m.resolve_identity_ids(identity_inventory, "ACCESSION", [LOT_ID]) != [ACCESSION_ENTITY]:
             raise ValueError(f"identity inventory does not bind {LOT_ID} to {ACCESSION_ENTITY}")
