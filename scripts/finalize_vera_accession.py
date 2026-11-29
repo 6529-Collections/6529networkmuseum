@@ -372,6 +372,8 @@ def main() -> int:
         path
         for path in ACCESSION.rglob("*.json")
         if path.name != "presentation-manifest.json"
+        # Later amendments are sealed by their own construction and review.
+        and not path.name.startswith("title-binding-amendment-")
     )
     paths.append(WAVE_STATUS)
     stale: list[str] = []
