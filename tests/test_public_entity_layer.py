@@ -505,7 +505,7 @@ class PublicEntityLayerTests(unittest.TestCase):
             self.assertEqual(work["public_slug"], expected_slug)
             self.assertEqual(work["canonical_route"], f"/museum/network/works/{expected_slug}")
         artists = {payload["entity_id"]: payload for payload in entities.values() if payload["entity_type"] == "ARTIST"}
-        self.assertEqual(len(artists), 23)
+        self.assertEqual(len(artists), 30)
         self.assertNotIn("artist-", " ".join(payload["public_slug"] for payload in artists.values()))
         expected_artist_slugs = {row["entity_id"]: row["public_slug"] for row in self.inventory["public_slug_inventory"] if row["entity_type"] == "ARTIST"}
         self.assertEqual({key: value["public_slug"] for key, value in artists.items()}, expected_artist_slugs)

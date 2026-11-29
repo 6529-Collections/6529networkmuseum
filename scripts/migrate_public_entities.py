@@ -1916,7 +1916,7 @@ def build_records(
     # Assembly artist batch B05 is an independently constructed addition. It
     # stays review-pending unless its own exact-candidate review is supplied.
     assembly_artists_b05.add_records(
-        sys.modules[__name__], records, identity_inventory,
+        sys.modules[__name__], records, relation_indexes, used_relation_keys, identity_inventory,
         review_arguments={
             "reviewed": reviewed,
             "reviewer_id": reviewer_id,

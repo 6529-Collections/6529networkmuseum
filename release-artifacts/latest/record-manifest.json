@@ -1743,8 +1743,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/poulomi-basu-artist-practice.md",
-      "sha256": "sha256:8cba84aa026b6426560021f4d9c462b15903b474a7bc54b030fe04fd277c00a4",
-      "size": 14900
+      "sha256": "sha256:b99cd7dba6ef94c167b8ae85742dd4449cbb3383da846c9877f8af1fb5874497",
+      "size": 14843
     },
     {
       "byte_mode": "lf-normalized",
@@ -2400,10 +2400,10 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x354174b0cd7f64aeb96d96b030f90cfce6ddcf91d93c0ae0453fa12da5d6eabd"
+        "digest": "0x86f03b500a3c95233855a71f9d7e319d02b2a62864beed23b516b7fe09f7bc20"
       },
       "path": "records/entities/6529NM-ART-0141.json",
-      "sha256": "sha256:3a9afd6a8128bbc0cd8e8270c6264d14c616b2211c92f87f78aeff7ebbb8151f",
+      "sha256": "sha256:44fbd04017f5dc6a6f310c16e8f60f8f8f98fecea015d46e3ae17d7dc64bd499",
       "size": 8765
     },
     {
@@ -4766,11 +4766,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xd5cb57e5233c52a55b8f7e83a96ab522abfb3b30c7158a6a20614a063fd2a3e5"
+        "digest": "0xc07f93168418c319a9697352da3fbc4c5ca4aa697d038f705b4219e71f426332"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:dbca43580beb88b557d196583fd0f883723354648e9b18ea0c28febab0f15471",
-      "size": 5231651
+      "sha256": "sha256:f86e115298f42a01c107c598b152506ec35b2d99092d9172057914bc96f02051",
+      "size": 5231790
     },
     {
       "byte_mode": "lf-normalized",
@@ -7753,11 +7753,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xe9e1fbbf85443fcef69de15e16555d3f19394555b305ded2d6420cfe5514ed5c"
+        "digest": "0xa81448919369c96463f6a881ed404710f4c3eb677d1446925335282f5c272399"
       },
       "path": "schemas/public-entity-identity-inventory.json",
-      "sha256": "sha256:8a15c0ecafa2137ab9dadb930b8095d0d32b11b58de2fbed138d87130e4ef6ed",
-      "size": 43027
+      "sha256": "sha256:1d45a3725ca9df4fbccd411e48cefa4f70aa005c707cfff80c66c9f02acf5d14",
+      "size": 43223
     },
     {
       "byte_mode": "lf-normalized",
@@ -8079,8 +8079,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/assembly_artists_b05.py",
-      "sha256": "sha256:407ddda7fc85bf85298b8d9ce3ebcf958b5420aa76330c4805073dc6d92c9202",
-      "size": 20555
+      "sha256": "sha256:7870b6708fbc9e961ed6d5f0aaf04580ba3082a43dfcbc97fbd65f1d1acdceb3",
+      "size": 20808
     },
     {
       "byte_mode": "lf-normalized",
@@ -8235,8 +8235,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/migrate_public_entities.py",
-      "sha256": "sha256:876fe3bf785196d327ceebab66fe952d10a92e316ebf406020ba8f3b938e7790",
-      "size": 186700
+      "sha256": "sha256:f1453d8be0843e6c4a2618ab46117b50efab0713b5c69d8373e20a53f0e003ec",
+      "size": 186738
     },
     {
       "byte_mode": "lf-normalized",
@@ -8804,6 +8804,12 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": "tests/test_assembly_artists_b05.py",
+      "sha256": "sha256:e06160b922dab5a7c21e6cb2d4289dd1a8d86dad87cb2d226bf396a1d425c9fa",
+      "size": 5644
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": "tests/test_casey_dossier_controls.py",
       "sha256": "sha256:53b6b8a2aee148a0e9b29ee87e0efbbce415350494e70cf34062c6e602436ee6",
       "size": 41426
@@ -8865,7 +8871,7 @@
     {
       "byte_mode": "lf-normalized",
       "path": "tests/test_public_entity_layer.py",
-      "sha256": "sha256:a2504c504d9b053c6aa780f6c946c44a7c304760f12d0ab592dba152de2619a4",
+      "sha256": "sha256:f328398e4dc081c420a895d0a85f0c13455f8c85aee3522b9def0f48e1f61f19",
       "size": 100697
     },
     {
@@ -8954,9 +8960,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xc9001afd726510d467d919b13c04679c784e1624760f62836d861a9748b631ba"
+    "digest": "0xe4e58baeb98e8a576563fbad76c1aab0d71c17dab1a780c1a5311392ed8ba95c"
   },
-  "manifest_sha256": "sha256:792fa2d29b1626a769a355d22e357cbdebc2a7874d4beef6be3a651ffb1be595",
+  "manifest_sha256": "sha256:3d4748f271af7785aaf7ebd858ed7341528d8916eea7825c8d8d359d4bfe89a2",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

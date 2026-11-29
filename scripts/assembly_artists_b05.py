@@ -267,8 +267,19 @@ def study_path(item: dict[str, Any]) -> str:
     return f"{STUDY_ROOT}/{item['key']}-artist-practice.md"
 
 
-def add_records(m: Any, records: dict[str, dict[str, Any]], identity_inventory: dict[str, Any], review_arguments: dict[str, Any] | None = None) -> None:
-    """Append the batch's AGENT and ARTIST records to the projection."""
+def add_records(
+    m: Any,
+    records: dict[str, dict[str, Any]],
+    relation_indexes: dict[str, str],
+    used_relation_keys: set[str],
+    identity_inventory: dict[str, Any],
+    review_arguments: dict[str, Any] | None = None,
+) -> None:
+    """Append the batch's AGENT and ARTIST records to the projection.
+
+    The batch adds no relations; ``relation_indexes`` and ``used_relation_keys``
+    keep the signature shared by the other separately reviewed scopes.
+    """
 
     args = review_arguments or {"reviewed": False, "reviewer_id": None}
     indexes = m.identity_binding_indexes(identity_inventory)
@@ -286,7 +297,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], identity_inventory: 
         records[relative] = m.finalize(payload, relative, **args)
 
     def bound(entity_type: str, item: dict[str, Any], expected: str) -> str:
-        entity_id = indexes.get(entity_type, {}).get(f"assembly:{item['key']}")
+        entity_id = indexes.get(entity_type, {}).get(f"{LOT}:artist:{item['key']}")
         if entity_id != expected:
             raise ValueError(f"Assembly B05 identity binding mismatch for {entity_type} {item['key']}: {entity_id!r}")
         return entity_id

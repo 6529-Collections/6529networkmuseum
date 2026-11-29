@@ -32,7 +32,7 @@ Getty ULAN 500005439 and Wikidata Q774078 are the seventeenth-century painter Pi
   calls it at the end of `build_records`. The records stay review-pending until a review of this exact addition
   (`--reviewed --review-assembly-b05`); the replay (`--check --check-existing-review-state`) skips them while they are
   pending, so the earlier graph keeps its 2026-08-23 review binding. This follows the Salgado branch (#71) pattern.
-- Identity bindings use source keys `assembly:<slug>`; the seven ARTIST slugs are in `public_slug_inventory`.
+- Identity bindings use source keys `6529NM.2026.007:artist:<slug>`, as the other Assembly batches do; the seven ARTIST slugs are in `public_slug_inventory`.
 - Regenerated: entity graph (384 records), publication inventory, visitor bundle, release manifest. Test counts and
   `docs/control-plane.md` totals moved from 136/370 to 150/384 entities/records.
 

@@ -199,13 +199,13 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-003", "entity_id": "6529NM-AGT-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-AGT-0021"},
       {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"},
-      {"source_key": "assembly:cristina-de-middel", "entity_id": "6529NM-AGT-0140"},
-      {"source_key": "assembly:poulomi-basu", "entity_id": "6529NM-AGT-0141"},
-      {"source_key": "assembly:kris-graves", "entity_id": "6529NM-AGT-0142"},
-      {"source_key": "assembly:michael-christopher-brown", "entity_id": "6529NM-AGT-0143"},
-      {"source_key": "assembly:kiliii-yuyan", "entity_id": "6529NM-AGT-0144"},
-      {"source_key": "assembly:joey-l", "entity_id": "6529NM-AGT-0145"},
-      {"source_key": "assembly:pietro-paolini", "entity_id": "6529NM-AGT-0146"}
+      {"source_key": "6529NM.2026.007:artist:cristina-de-middel", "entity_id": "6529NM-AGT-0140"},
+      {"source_key": "6529NM.2026.007:artist:poulomi-basu", "entity_id": "6529NM-AGT-0141"},
+      {"source_key": "6529NM.2026.007:artist:kris-graves", "entity_id": "6529NM-AGT-0142"},
+      {"source_key": "6529NM.2026.007:artist:michael-christopher-brown", "entity_id": "6529NM-AGT-0143"},
+      {"source_key": "6529NM.2026.007:artist:kiliii-yuyan", "entity_id": "6529NM-AGT-0144"},
+      {"source_key": "6529NM.2026.007:artist:joey-l", "entity_id": "6529NM-AGT-0145"},
+      {"source_key": "6529NM.2026.007:artist:pietro-paolini", "entity_id": "6529NM-AGT-0146"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -231,13 +231,13 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-ART-0021"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001.Vera-Molnár", "entity_id": "6529NM-ART-0022"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"},
-      {"source_key": "assembly:cristina-de-middel", "entity_id": "6529NM-ART-0140"},
-      {"source_key": "assembly:poulomi-basu", "entity_id": "6529NM-ART-0141"},
-      {"source_key": "assembly:kris-graves", "entity_id": "6529NM-ART-0142"},
-      {"source_key": "assembly:michael-christopher-brown", "entity_id": "6529NM-ART-0143"},
-      {"source_key": "assembly:kiliii-yuyan", "entity_id": "6529NM-ART-0144"},
-      {"source_key": "assembly:joey-l", "entity_id": "6529NM-ART-0145"},
-      {"source_key": "assembly:pietro-paolini", "entity_id": "6529NM-ART-0146"}
+      {"source_key": "6529NM.2026.007:artist:cristina-de-middel", "entity_id": "6529NM-ART-0140"},
+      {"source_key": "6529NM.2026.007:artist:poulomi-basu", "entity_id": "6529NM-ART-0141"},
+      {"source_key": "6529NM.2026.007:artist:kris-graves", "entity_id": "6529NM-ART-0142"},
+      {"source_key": "6529NM.2026.007:artist:michael-christopher-brown", "entity_id": "6529NM-ART-0143"},
+      {"source_key": "6529NM.2026.007:artist:kiliii-yuyan", "entity_id": "6529NM-ART-0144"},
+      {"source_key": "6529NM.2026.007:artist:joey-l", "entity_id": "6529NM-ART-0145"},
+      {"source_key": "6529NM.2026.007:artist:pietro-paolini", "entity_id": "6529NM-ART-0146"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
