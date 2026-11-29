@@ -1913,8 +1913,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/grayson-lauffenburger-artist-practice.md",
-      "sha256": "sha256:fde4e1101783dbdd3db471352a5b07719c48c5c3152998a1ac76bf852b650fbd",
-      "size": 8773
+      "sha256": "sha256:fe811b96dcff6921ebc0156a25b0d9323c223b5ec3e7f0aecd555ef2fc9f0eed",
+      "size": 8839
     },
     {
       "byte_mode": "lf-normalized",
@@ -1937,8 +1937,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/mia-forrest-artist-practice.md",
-      "sha256": "sha256:4a2bad58641b580a870ee25d4e6280885a6693ba5c8589422d02cb1b3f047627",
-      "size": 8526
+      "sha256": "sha256:fb5eb2127458923a651a49a9422536fd3c366da77a253a7d5cb89f0e918a7277",
+      "size": 8570
     },
     {
       "byte_mode": "lf-normalized",
@@ -1949,8 +1949,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/wim-van-cappellen-artist-practice.md",
-      "sha256": "sha256:938f0a854a547c5b3d066e0702191832d90161d6587d52816ae57ff496dbf251",
-      "size": 8771
+      "sha256": "sha256:f03200affc9f69efd452789b930221facfc9732b27235dad92460b63b62fa4be",
+      "size": 8794
     },
     {
       "byte_mode": "lf-normalized",
@@ -5105,11 +5105,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x69c87d57ec6c3a1c6caf1ca6a753eb05a236ed9f41c4b07175a1b9d75a98c47a"
+        "digest": "0xb879c623ac10f82be8f9743bcb70d59ce71c06db70da80c2b66e393542bf7540"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:2aec53fe78a20f7cf5d0b5e2e51b1cf21e798ba92bd57b09d485a340c1ca417c",
-      "size": 5354242
+      "sha256": "sha256:efa219baef54f928565eb7075c288f2766c5eaf5c473d69286e368f55c4435ca",
+      "size": 5354375
     },
     {
       "byte_mode": "lf-normalized",
@@ -9629,9 +9629,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x150b6db91e67496225f0729c29da8fcb953f98e2c52f7885c3746d4cbbe97160"
+    "digest": "0x1f16e13bd5368c800ab13794d464930abaa784cc6e32e6ce84f3b407c0bfe645"
   },
-  "manifest_sha256": "sha256:789070844252fe473f5d15e84319a31b7ff97659d8f82e50f47c97de28872cbb",
+  "manifest_sha256": "sha256:ffaacdfdd1475621e4d1bd1c6f38e93b2406f234352b08a765382438144accf2",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
