@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9846d012ed0970d987303425a65c4186f0a87cb89973e73ed7850f3d9c3da51c"
+      "digest": "0x2a5b92a777e8c486b8eae78da2d240d811a659115a128d92e315f850ef7cad11"
     },
     "effectiveAt": 1786573476,
     "recordType": "PUBLIC_ENTITY",
@@ -61,7 +61,7 @@
     ],
     "observed_at": "2026-08-12T22:24:36.387Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:27283dfbad1552e980d0b66b325ca5614bc20bdb8b19344572e2c798b932d1c5",
+    "payload_sha256": "sha256:21f4a6a73edfb2bfc31d6a0ae5249677d2a255c74cca88b2163da2551d42aab0",
     "preferred_label": "Tripoli, Libya",
     "profile": {
       "accession_entity_ids": [
@@ -293,7 +293,7 @@
           "target_type": "ERC721_TOKEN_MANIFESTATION"
         }
       ],
-      "medium": "photograph",
+      "medium": "Photograph; digital image (JPEG), 5,616 × 3,744 px; ERC-721 token on Ethereum",
       "mint_fact": {
         "as_of": "2026-08-12T22:24:36.387Z",
         "evidence_refs": [

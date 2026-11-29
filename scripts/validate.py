@@ -586,7 +586,13 @@ def validate_state_machine(payload: dict[str, Any], vocabularies: dict[str, Any]
             issues.append("completion gate: accessioned requires an executed TITLE_BINDING")
         if chain.get("custody_status") != "verified":
             issues.append("completion gate: accessioned requires verified custody")
-        if any(grant.get("grant_status") in {None, "unspecified"} for grant in rights.values()):
+        # An accession does not require a creative-derivative or AI-training
+        # licence. Retain those explicit unspecified uses when no grant exists.
+        if any(
+            grant.get("grant_status") is None
+            or (grant.get("grant_status") == "unspecified" and use not in {"derivative_use", "ai_training"})
+            for use, grant in rights.items()
+        ):
             issues.append("completion gate: accessioned requires an explicit status for every rights use class")
         if any(value == "not_assessed" for value in condition.values() if isinstance(value, str)):
             issues.append("completion gate: accessioned requires condition assessment")
@@ -1015,9 +1021,16 @@ def validate_acquisition_authorization(payload: dict[str, Any]) -> list[str]:
         issues.append(f"{label}.consideration.payment_transaction.value_wei must equal consideration.amount_wei for a native ETH payment")
     if consideration.get("payer_role") == "executing_agent" and _lower_address(payment.get("from")) != agent_address:
         issues.append(f"{label}.consideration.payment_transaction.from must equal executing_agent.address")
+    # seller_direct_delivery: the seller sends the token straight to Museum
+    # custody and the agent pays in a transaction that moves no token, so the
+    # receipt comes from the seller and may precede the payment.
+    direct_delivery = payload.get("delivery_path") == "seller_direct_delivery"
     transfer_logs = payment.get("transfer_logs") if isinstance(payment.get("transfer_logs"), list) else []
     transfer_logs = [log for log in transfer_logs if isinstance(log, dict)]
-    if sorted(frozen_projection(log.get("object_id")) for log in transfer_logs) != object_ids:
+    if direct_delivery:
+        if transfer_logs:
+            issues.append(f"{label}.consideration.payment_transaction.transfer_logs must be absent for seller_direct_delivery")
+    elif sorted(frozen_projection(log.get("object_id")) for log in transfer_logs) != object_ids:
         issues.append(f"{label}.consideration.payment_transaction.transfer_logs must cover every asset exactly once")
     for index, log in enumerate(transfer_logs):
         if log.get("from_party") != "seller":
@@ -1037,13 +1050,23 @@ def validate_acquisition_authorization(payload: dict[str, Any]) -> list[str]:
     payment_hash = _lower_address(payment.get("transaction_hash"))
     payment_block = payment.get("block_number")
     for index, receipt in enumerate(receipts):
-        if _lower_address(receipt.get("from")) != agent_address:
+        if direct_delivery:
+            if _lower_address(receipt.get("from")) in {agent_address, None}:
+                issues.append(f"{label}.custody_receipts[{index}].from must be the seller, not the executing agent, for seller_direct_delivery")
+        elif _lower_address(receipt.get("from")) != agent_address:
             issues.append(f"{label}.custody_receipts[{index}].from must equal executing_agent.address")
         if _lower_address(receipt.get("to")) == agent_address:
             issues.append(f"{label}.custody_receipts[{index}].to must be the Museum custody address, not the agent")
+        if direct_delivery and _lower_address(payment.get("to")) == _lower_address(receipt.get("to")):
+            issues.append(f"{label}.consideration.payment_transaction.to must be the seller's payee, not Museum custody")
         if payment_hash is not None and _lower_address(receipt.get("transaction_hash")) == payment_hash:
             issues.append(f"{label}: payment and Museum receipt must be separate transactions")
-        if isinstance(payment_block, int) and isinstance(receipt.get("block_number"), int) and receipt["block_number"] < payment_block:
+        if (
+            not direct_delivery
+            and isinstance(payment_block, int)
+            and isinstance(receipt.get("block_number"), int)
+            and receipt["block_number"] < payment_block
+        ):
             issues.append(f"{label}.custody_receipts[{index}]: custody receipt must not precede the payment")
 
     governing = payload.get("governing_basis")
@@ -1162,6 +1185,18 @@ def validate_purchase_provenance_joins(payloads: Iterable[tuple[str, dict[str, A
                     issues.append(f"{relative}: the provenance schedule must record the Museum receipt of {object_id} exactly once")
                     continue
                 position, event = matches[0]
+                if payload.get("delivery_path") == "seller_direct_delivery":
+                    sender = _lower_address(event.get("from"))
+                    if (
+                        sender is None
+                        or sender in {agent_address, zero_address, custody_address}
+                        or sender != _lower_address(receipt.get("from"))
+                        or _lower_address(event.get("to")) != _lower_address(receipt.get("to"))
+                    ):
+                        issues.append(f"{relative}: the provenance schedule's Museum receipt of {object_id} must run from the seller to Museum custody")
+                    if any(agent_address in {_lower_address(item.get("from")), _lower_address(item.get("to"))} for item in events_by_object.get(object_id, [])):
+                        issues.append(f"{relative}: under seller_direct_delivery the token of {object_id} must never pass through the executing agent")
+                    continue
                 if _lower_address(event.get("from")) != agent_address or _lower_address(event.get("to")) != _lower_address(receipt.get("to")):
                     issues.append(f"{relative}: the provenance schedule's Museum receipt of {object_id} must run from the executing agent to Museum custody")
                 if object_id in purchase_positions and position <= purchase_positions[object_id]:
@@ -2228,6 +2263,19 @@ def validate_semantics(record: dict[str, Any], vocabularies: dict[str, Any], ide
             issues.append("governance evidence: PARTICIPATORY cannot be recorded as adopted")
     if record_type == "WAVE_STATUS_OBSERVATION":
         expected_observations = {
+            "6529NM-WAVE-OBS-2026-09-13-003": {
+                "proposal_id": "6529NM-PG-2026-003",
+                "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+                "drop_id": "4eeb759a-74e8-43b6-a155-f9b015f003df",
+                "serial_no": 1344468,
+                "api_reported_is_signed": True,
+                "drop_type": "WINNER",
+                "source_status": "WINNER",
+                "rating": 73600740,
+                "realtime_rating": 73600740,
+                "rater_count": 15,
+                "selection_effect": "selected_by_museum_wave_acquisition_review_in_progress",
+            },
             "6529NM-WAVE-OBS-2026-11-29-004": {
                 "proposal_id": "6529NM-PG-2026-004",
                 "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
@@ -2281,7 +2329,7 @@ def validate_semantics(record: dict[str, Any], vocabularies: dict[str, Any], ide
             issues.append("WAVE_STATUS_OBSERVATION must retain the earlier PARTICIPATORY proposal observation")
         expected_method = (
             "wave_api_status_readback"
-            if observation_id in {"6529NM-WAVE-OBS-2026-08-23-002", "6529NM-WAVE-OBS-2026-11-29-004"}
+            if observation_id in {"6529NM-WAVE-OBS-2026-08-23-002", "6529NM-WAVE-OBS-2026-09-13-003", "6529NM-WAVE-OBS-2026-11-29-004"}
             else "signed_drop_api_readback"
         )
         if payload.get("observation_method") != expected_method:

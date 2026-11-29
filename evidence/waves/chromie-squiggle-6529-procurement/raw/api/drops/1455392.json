@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:46:57.136Z",
+  "projection": {
+    "author_handle": "kkostya",
+    "created_at": 1790001515281,
+    "created_at_iso": "2026-09-21T14:38:35.281Z",
+    "drop_type": "PARTICIPATORY",
+    "id": "5e9b2933-743e-4ecb-bb2b-40f29628cd23",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "This Slinky looks like a great buy.\n\nhttps://opensea.io/item/ethereum/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/841",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 1,
+    "rating": 6529,
+    "reply_to_drop_id": null,
+    "serial_no": 1455392,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 5269,
+  "response_sha256": "sha256:7283eeeb7bffbdecd85ad8bcd2695926f7d2d6cbb885bccb58c5a8bd3ddc1891",
+  "source_url": "https://api.6529.io/api/drops/5e9b2933-743e-4ecb-bb2b-40f29628cd23"
+}

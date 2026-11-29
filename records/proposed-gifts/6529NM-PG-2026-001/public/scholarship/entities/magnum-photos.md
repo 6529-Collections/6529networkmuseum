@@ -1,7 +1,5 @@
 # Magnum Photos
 
-*6529 Network Museum, Curatorial Research · Edition 1.0.0 · Published 9 August 2026 · Research through 9 August 2026 · [Publication record and suggested citation](../publication-record.md)*
-
 ## A cooperative of photographic authorship
 
 Magnum is an institution built around a question of authorship: who shapes a photograph after exposure, and through which forms of circulation does it acquire a public life? Its answer has joined individual photographic practice to a collective system of editing, representation, publication, exhibition, print sales, and archiving.
@@ -14,29 +12,26 @@ The archive is therefore larger than a store of famous images. The International
 
 Those relations also carry the conditions of making. Photojournalism can depend on military escorts, state permission, fixers, restricted movement, unequal access to vulnerable people, and editorial decisions that compress lived experience into a caption. The photograph’s authority grows through those circumstances and remains answerable to them. Captioning, consent, subject protection, and the separation of observation from interpretation belong to the history of the image.[^4]
 
-The five photographers in the selected proposal make different histories of Magnum visible. David Seymour represents a founding generation whose postwar work connected political events to displacement, children, and reconstruction. Larry Towell developed long-form projects in Central America through books, exhibitions, and repeated attention to landlessness and disappearance. Micha Bar-Am moved between military experience, newspaper work, Magnum correspondence, and the formation of photographic institutions. Moisés Saman’s Libya work shows the pressure of controlled access and qualified captions. Lorenzo Meloni follows conflict through ruins, territorial change, and historical aftermath.[^5]
+The five photographers in the gift make different histories of Magnum visible. David Seymour represents a founding generation whose postwar work connected political events to displacement, children, and reconstruction. Larry Towell developed long-form projects in Central America through books, exhibitions, and repeated attention to landlessness and disappearance. Micha Bar-Am moved between military experience, newspaper work, Magnum correspondence, and the formation of photographic institutions. Moisés Saman’s Libya work shows the pressure of controlled access and qualified captions. Lorenzo Meloni follows conflict through ruins, territorial change, and historical aftermath.[^5]
 
-Magnum Photos 75 carried this archive into a networked edition. Historical
-photographs acquired collection numbers, curation fields, token identities,
-metadata objects, image pointers, and transaction histories. The new records
-sit beside older archive, caption, print, book, and copyright histories. A
-token can identify an edition at an observed point in time; the contract's
-administrative controls mean its metadata and image pointers must be
-rechecked. Neither token nor pointer settles questions about the negative,
-first publication, rights, or later use.
+Magnum Photos 75 issued historical photographs as tokens on Ethereum, each with a collection number and a curation. The project’s contract lets its administrators point any token at new metadata, and with it a new image.[^contract] The tokens do not record where the photographs were first published or tie them to their negatives.
 
-The five-Work relation on this page has a distinct author. Punk6529 formed the group for the Museum proposal by bringing together four tokens marked `2/3` and Moisés Saman’s token marked `1/3` in the Magnum 75 metadata. The reviewed public records contain no statement or evidence that Magnum Photos, Alejandro Cartagena, Azu Nwagbogu, or any of the five artists endorsed the resulting group. The relation belongs to the donor’s proposition and to the Museum’s interpretation of the exact objects.[^6]
+Punk6529 chose the five for the gift: four tokens from the Magnum Photos 75 curation marked 2/3 and Moisés Saman’s from the curation marked 1/3.[^6]
 
-The token records carry photographer/Magnum `All Rights Reserved` notices. The
-proposal records token transfer without a copyright or reproduction grant, and
-Magnum’s historical terms distinguish an NFT purchase from copyright in the
-associated photographic file. The Museum cites the historical Wave and token
-sources without serving the five photographic files.[^7]
+The token records carry All Rights Reserved notices for the photographers and Magnum. The gift transferred the tokens without a copyright or reproduction grant, and Magnum’s terms for its NFTs separate owning a token from owning copyright in the photograph.[^7] The Museum shows the five photographs in full, as it displays every work in its collection; the notices govern reuse and credit.[^8]
 
-[^1]: Magnum Photos institutional history and Seymour profile, [S01](../sources/source-register.md) and [S17](../sources/source-register.md).
-[^2]: Magnum Photos membership description, [S02](../sources/source-register.md).
-[^3]: International Center of Photography, *Magnum Manifesto* and photobook records, [S39](../sources/source-register.md).
-[^4]: World Press Photo caption and ethics guidance, [S35](../sources/source-register.md).
-[^5]: Magnum and institutional artist records, [S17](../sources/source-register.md), [S20](../sources/source-register.md), [S22](../sources/source-register.md), [S26–S27](../sources/source-register.md), and [S30](../sources/source-register.md).
-[^6]: Magnum Photos 75 metadata and local proposal record, [S04–S05](../sources/source-register.md), [S10–S14](../sources/source-register.md), and [S37](../sources/source-register.md).
-[^7]: Historical Magnum terms, token metadata, proposal evidence, and Wave media record, [S09](../sources/source-register.md), [S10–S16](../sources/source-register.md), [S37](../sources/source-register.md), and [S38](../sources/source-register.md).
+## Record note
+
+The public records reviewed to 9 August 2026 contain no statement that Magnum Photos, the curators Alejandro Cartagena and Azu Nwagbogu, or any of the five photographers endorsed the group.
+
+Published 9 August 2026; revised 29 November 2026. Research to 9 August 2026. [Publication record and suggested citation](../publication-record.md)
+
+[^1]: Magnum Photos, [“Magnum Photos”](https://store.magnumphotos.com/pages/magnum-photos), Magnum Photos Store; Magnum Photos Store, [David Seymour collection profile](https://store.magnumphotos.com/collections/david-seymour).
+[^2]: Magnum Photos, [“Submissions — Join the Cooperative”](https://www.magnumphotos.com/about-magnum/submissions).
+[^3]: International Center of Photography, [*Magnum Manifesto*](https://www.icp.org/exhibitions/magnum-manifesto) and [related photobook symposium record](https://www.icp.org/browse/archive/media/magnum-photos-now-the-magnum-founders-first-books).
+[^4]: World Press Photo, [“What is required in captions?”](https://www.worldpressphoto.org/contest/what-is-required-in-captions) and [“Code of ethics”](https://www.worldpressphoto.org/contest/code-of-ethics).
+[^5]: Magnum Photos Store, collection profiles for [David Seymour](https://store.magnumphotos.com/collections/david-seymour), [Larry Towell](https://store.magnumphotos.com/collections/larry-towell), and [Micha Bar-Am](https://store.magnumphotos.com/collections/micha-bar-am); World Press Photo, [“Moises Saman”](https://www.worldpressphoto.org/moises-saman); Magnum Photos Store, [“Fine Print: Tripoli, Libya, 2011”](https://store.magnumphotos.com/products/fine-print-tripoli-libya-2011); TIME, [“Theatre of War: Inside Gaddafi’s Libya”](https://time.com/3778127/theatre-of-war-inside-gaddafis-libya/); Magnum Photos, [Lorenzo Meloni photographer profile](https://www.magnumphotos.com/photographer/lorenzo-meloni/).
+[^contract]: Blockscout, verified [contract and proxy source](https://eth.blockscout.com/api/v2/smart-contracts/0xe628b59D34F42B16C53F4d697f1FfD4d8d987b91) and [implementation source](https://eth.blockscout.com/api/v2/smart-contracts/0xe4E4003afE3765Aca8149a82fc064C0b125B9e5a) for the Magnum Photos 75 contract.
+[^6]: Magnum Photos, archived [“Magnum 75 NFT Gallery”](https://web.archive.org/web/20220813041356/https://www.magnumphotos.com/shop/magnum-75-nft-gallery-page-280622/) launch page, captured 13 August 2022; *The Guardian*, [“The power of simplicity: Magnum’s latest NFT collection in pictures”](https://www.theguardian.com/artanddesign/gallery/2022/nov/30/the-power-of-simplicity-magnums-latest-nft-collection-in-pictures), 30 November 2022; Magnum Photos 75 token metadata for #127, #145, #97, #44, and #104, read 8 August 2026; 6529 Network Museum, proposal record 6529NM-PG-2026-001.
+[^7]: Magnum Photos, archived [Terms and Conditions](https://web.archive.org/web/20221129181808/https://www.magnumphotos.com/terms-conditions/); Magnum Photos 75 token metadata for #127, #145, #97, #44, and #104, read 8 August 2026; Blockscout, [verified contract source](https://eth.blockscout.com/api/v2/smart-contracts/0xe628b59D34F42B16C53F4d697f1FfD4d8d987b91), [token instances](https://eth.blockscout.com/api/v2/tokens/0xe628b59D34F42B16C53F4d697f1FfD4d8d987b91/instances), and [address transaction history](https://eth.blockscout.com/api/v2/addresses/0xe628b59D34F42B16C53F4d697f1FfD4d8d987b91/transactions) for the Magnum Photos 75 contract; 6529 Network Museum, proposal record 6529NM-PG-2026-001; 6529 Network Museum Wave, [seven-part Wave publication](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0), 6 August 2026.
+[^8]: 6529 Network Museum, rights map, [“Display of the collection”](https://github.com/6529-Collections/6529networkmuseum/blob/main/RIGHTS.md#display-of-the-collection).

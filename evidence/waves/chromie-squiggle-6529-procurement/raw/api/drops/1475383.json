@@ -1,0 +1,34 @@
+{
+  "observed_at": "2026-11-29T14:46:58.092Z",
+  "projection": {
+    "author_handle": "RegularDad",
+    "created_at": 1790696180737,
+    "created_at_iso": "2026-09-29T15:36:20.737Z",
+    "drop_type": "CHAT",
+    "id": "ded7abad-4ec0-4b83-a75e-6c71d5bb37ca",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "I know people are stressing about this, but I expected something like this to happen. That’s why I included that I could pick it if needed. ",
+        "media": [
+          {
+            "mime_type": "image/jpeg",
+            "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_0f8321c5-87b4-11ee-9d82-029a0e4b6159/e0e0f413-a7ce-4315-b342-c97500971546/IMG-9255.jpeg"
+          }
+        ],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1475383,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 3286,
+  "response_sha256": "sha256:b1b7dfb5c5138b2c4041983d66e408a3edab756b155a90fdacfcd61ca53702e3",
+  "source_url": "https://api.6529.io/api/drops/ded7abad-4ec0-4b83-a75e-6c71d5bb37ca"
+}

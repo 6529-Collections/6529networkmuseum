@@ -1,0 +1,88 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xa200652a9ccd38aef900c05a7abac9179cfe4062017ac9de3d767312427617b9"
+    },
+    "effectiveAt": 1795964400,
+    "recordType": "CONDITION_REPORT",
+    "schemaId": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x78f1a59bb56b9738f057181a67825aa4e090002b496e3584a4d25fd5d0f15f3a",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/technical/6529NM.2026.006.01.json"
+  },
+  "payload": {
+    "assessments": {
+      "behavior": "amber",
+      "dependencies": "amber",
+      "documentation": "amber",
+      "metadata": "amber",
+      "rendering": "amber",
+      "script": "green",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
+      "observed_at": "2026-11-29T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
+    "events": [
+      {
+        "authority_reference": "6529NM-ACC-2026-006",
+        "event_id": "6529NM.2026.006.COND.01.EVENT.condition_assessment.26521123",
+        "event_type": "condition_assessment",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Finalized custody and Transfer census summary",
+            "observed_at": "2026-11-29T13:27:39.859Z",
+            "sha256": "sha256:badf827878765063a43d7d79bf23cad7bf8cb39035da988df4595e0e3c9fdf74",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-custody/summary.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "On-chain project, token and script manifest",
+            "observed_at": "2026-11-29T13:27:20.430Z",
+            "sha256": "sha256:7b061295306a2045d22885b0d20095d7867762d866d99e26bcd7b52719138113",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/manifest.json"
+          }
+        ],
+        "occurred_at": "2026-11-29T15:00:00Z"
+      }
+    ],
+    "method": "Read the token's owner, hash and project on the original Art Blocks contract at a finalized block; decoded the locked project script and its script settings; compared the Art Blocks metadata hash with the on-chain hash; viewed the official still; reviewed the Transfer census from mint to the Museum.",
+    "object_id": "6529NM.2026.006.01",
+    "observed_at": "2026-11-29T15:00:00Z",
+    "outcome": "Pass with conditions: token identity, hash, finalized custody and the locked on-chain script match. The script requires p5.js 1.0.0, and the Art Blocks metadata, still and generator are service dependencies until the Museum records a rendering from on-chain sources in a second environment.",
+    "payload_sha256": "sha256:ddc78051bee7e9e5ad5d6c206d97c6fe190e904df8d2b30d5328718c333025e1",
+    "protocol_state": "ERC-721 non-static generative software on the original Art Blocks contract; p5.js 1.0.0; interactive browser renderer",
+    "record_id": "6529NM.2026.006.COND.01",
+    "record_status": "review_pending",
+    "record_type": "CONDITION_REPORT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.006",
+      "6529NM.2026.006.01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "source": {
+      "source_record_ids": [
+        "6529NM-GOV-1400081",
+        "6529NM.2026.006.01"
+      ]
+    },
+    "subject_id": "6529NM.2026.006.COND.01",
+    "visibility": "public"
+  }
+}

@@ -516,6 +516,30 @@ gates, and merge. A direct reviewed child B and immutable catalog activation C
 must follow before frontend PR #3695 is rebound. No catalog activation is
 inferred here.
 
+## 2026-11-05 — Salgado normal accession pages
+
+The narrow local integration follows the Magnum acquisition/work pattern and reuses the completed six-work accession. See [implementation and review record](../notes/wip/2026-11-05-salgado-normal-pages.md) for exact bases, historical source lineage, scope and pending checks. No new research or archive project is included.
+
+### Salgado local review completion — 5 November 2026
+
+The ordinary acquisition and six work pages are implemented and captured at three widths, with concise labels and the normal collection/artist/project links. Source, focused frontend and deterministic checks pass; the broader unrelated mutation suite remains incomplete. Specific CDN upload approval and ordinary publication integration remain outstanding. See the [dated review record](../notes/wip/2026-11-05-salgado-normal-pages.md#local-review-completed--5-november-2026).
+
+### Salgado display delivery — 5 November 2026
+
+Explicit approval for the eighteen approved display WebPs is recorded. All eighteen files are uploaded and verified through the existing Museum CDN. See the [activation amendment](../notes/wip/2026-11-05-salgado-normal-pages.md#display-delivery-activated--5-november-2026). Source/publication integration and website release remain pending.
+
+5 November 2026: Salgado visitor-copy cleanup approved and staging/production requested. No deployment yet; the existing catalogue protocol requires additional metadata renewal, which automatic approval review rejected pending explicit approval. Current status: notes/wip/2026-11-05-salgado-normal-pages.md.
+
+### Salgado lot number and open items — 29 November 2026
+
+The lot is 6529NM.2026.005, in order of custody receipt; MAX PAIN #4188/7394 is
+6529NM.2026.004. Custody was re-observed at finalized block 26521123 and the
+Wave decision time (30 August 2026) read back. Title rests on the 13 September
+determination and now also on the donor's deed of gift of 29 November 2026.
+Open: second-person review. The eighteen display files need copying to
+the `6529NM.2026.005` CDN keys before the website reads this edition. See the
+[renumbering record](../notes/wip/2026-11-29-salgado-lot-renumbering.md).
+
 ## 2026-10-18 — Museum gifts, acquisition programs, and funding assets policy
 
 A public drops-API readback at `2026-10-18T08:28:48.748Z` reported Museum Wave
@@ -808,3 +832,79 @@ Caitlin Cronenberg's *The Endings 431*. Their Works are accessioned into the Col
 `6529NM-ACC-ENT-0006`. The condition check found the harvested copy of .096 incomplete (the source is intact), the
 gateway named by every URL of .104 disabled, and the Arweave data of .107 lost. Details and open items:
 `notes/wip/2026-11-29-assembly-objects-o4.md`.
+
+## 2026-11-29 — Lost Robbies adoption and the selection decisions for lots .002 and .003
+
+A keyless public drops-API readback completed at `2026-11-29T15:17:06.523Z`
+reported three more Museum Wave proposals as `WINNER`. Each now has a
+review-pending `GOVERNANCE_DECISION` record in the form of the 29 November
+acquisition decisions.
+
+| Record | Proposal | Decision time (UTC) |
+|---|---|---|
+| `6529NM-GOV-1069256-ADOPTION` | Original Lost Robbies, collection preapproval | 2026-08-10 03:30:07 |
+| `6529NM-GOV-1276093` | *Conflict at Its Edges*, five Magnum Photos 75 photographs (candidate `6529NM-PG-2026-001`, lot `6529NM.2026.002`) | 2026-08-08 09:51:10 |
+| `6529NM-GOV-1296797` | Vera Molnár and Martin Grasser, *Themes and Variations* #210 (candidate `6529NM-PG-2026-002`, lot `6529NM.2026.003`) | 2026-08-15 09:40:04 |
+
+The governance register embeds `6529NM-GOV-1069256` as `PARTICIPATORY`, its
+status at the 1 August snapshot, and a second record under that ID fails
+validation as a duplicate. The adoption therefore has its own record ID. Its
+`decision_id` is the register row, its `source.status` is the live `WINNER`
+with the observation time, and the snapshot stays as it was observed. The
+proposal-content digest equals the one the register holds. The approved
+collections register still lists the original Lost Robbies under
+`not_approved_at_snapshot`; amending it remains open.
+
+Lots `.002` and `.003` held the Wave selection only as `WAVE_STATUS_OBSERVATION`
+records from 8 and 23 August, with no decision time. The new records give each
+selection its decision time and an authority effect. The live ratings and rater
+counts equal those observations. The lot records are unchanged. The evidence
+package is `evidence/waves/museum-wave-governance-2026-11-29-august-decisions/`.
+
+Like `6529NM-GOV-1282949` and `6529NM-GOV-1310268`, the three records carry a
+`title`, so a Decisions page is headed by the decision's subject. Their
+`authority_effect` opens on the date and the vote, as the page text. The
+6529.io frontend still reads decisions from `decisions.json` only, so it shows
+the Lost Robbies row as it stood at the 1 August snapshot until that register
+and the approved collections entry are amended or the site reads these records.
+
+## 2026-11-29 — Chromie Squiggle #6529 accession (6529NM.2026.006)
+
+Snowfro, *Chromie Squiggle #6529*, is accessioned as `6529NM.2026.006.01`, a purchase under The Memes Main
+Stage decision `6529NM-GOV-1400081`. The artist proceeds of Meme Card #550 (2.513665 ETH) reached the Museum
+Safe on 21 September 2026 and were sent to the coordinator's purchase wallet on 14 October; a further 0.5 ETH
+reached that wallet on 16 October. The holder since the 2021 mint sent the token directly to the Museum on
+19 October 2026 and was paid 3.01 ETH 70 minutes later. A Transfer census finds no other movement of the token.
+
+`ACQUISITION_AUTHORIZATION` gains `delivery_path: seller_direct_delivery` for this case: the custody receipt
+comes from the seller, the payment moves no token and may follow the receipt, and the token never passes
+through the executing agent. Entities use the 29 November blocks (W/ART/PRJ-0060, MED-0070/0071,
+ACC-ENT-0007, CA-2026-008, REL-0400–0407). Independent review and a rendering from on-chain sources in a second
+environment remain open. The ledger is `notes/wip/2026-11-29-chromie-squiggle-6529-accession.md`.
+
+## 2026-11-29 — Live decision times for the June decisions
+
+The governance register records the seven June proposals as they stood at its
+1 August snapshot, with their creation times on 2 June and no decision time.
+A keyless public drops-API readback completed at `2026-11-29T17:57:51.849Z`
+gives each one its live status. Six are `WINNER`, decided on 4 and 5 June, and
+each now has a review-pending `6529NM-GOV-<serial>-ADOPTION` record effective at
+its decision time. The Complaint Cards (not) by 6529 (`1052714`) is still
+`PARTICIPATORY`; `6529NM-GOV-1052714-STATUS` records it as not adopted at the
+observation time. Each record's `decision_id` is the register row, so the
+snapshot stays unchanged, and each proposal-text digest equals the register's
+`proposal_content_hash`.
+
+| Record | Decision time (UTC) |
+|---|---|
+| `6529NM-GOV-1052437-ADOPTION`, original CryptoPunks | 2026-06-04 11:50:19 |
+| `6529NM-GOV-1052401-ADOPTION`, original Rare Pepes | 2026-06-04 15:44:15 |
+| `6529NM-GOV-1052148-ADOPTION`, Autoglyphs | 2026-06-05 02:10:15 |
+| `6529NM-GOV-1052604-ADOPTION`, General NFT Collecting Scope | 2026-06-05 02:46:14 |
+| `6529NM-GOV-1052812-ADOPTION`, Donation Acceptance Policy | 2026-06-05 03:56:15 |
+| `6529NM-GOV-1052156-ADOPTION`, Art Blocks | 2026-06-05 05:25:15 |
+| `6529NM-GOV-1052714-STATUS`, The Complaint Cards (not) by 6529 | not adopted; observed 2026-11-29 17:57 |
+
+The evidence package is
+`evidence/waves/museum-wave-governance-2026-11-29-june-decisions/`. Release 3
+can date the six adoptions from these records instead of the creation times.

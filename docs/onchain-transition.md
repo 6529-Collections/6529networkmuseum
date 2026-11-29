@@ -1,7 +1,7 @@
-# From public repository to on-chain Museum record
+# Moving the record on chain
 
-This document sets out the proposed migration of the Museum's public record
-from GitHub to a custom on-chain registry.
+In August 2026 the Museum proposed moving its public record from GitHub to a
+registry contract of its own on Ethereum.
 
 ## Purpose
 

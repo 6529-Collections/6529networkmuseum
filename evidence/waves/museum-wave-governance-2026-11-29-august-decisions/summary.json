@@ -1,0 +1,405 @@
+{
+  "completed_at": "2026-11-29T15:17:06.523Z",
+  "decisions": [
+    {
+      "additional_part_contents": [],
+      "created_at": "2026-06-08T17:23:19.256Z",
+      "decision_time": "2026-08-10T03:30:07.380Z",
+      "drop_id": "21b4ba5d-1015-4853-89a0-71eaf780199e",
+      "drop_type": "WINNER",
+      "evidence_path": "projections/drop-21b4ba5d-1015-4853-89a0-71eaf780199e.json",
+      "is_signed": true,
+      "observed_at": "2026-11-29T15:17:05.119Z",
+      "part_content": {
+        "digest_input": "UTF-8 bytes of parts[0].content exactly as returned by the API; retained at path",
+        "expected_sha256": null,
+        "part_id": 1,
+        "path": "parts/drop-21b4ba5d-1015-4853-89a0-71eaf780199e-part-1.txt",
+        "sha256": "sha256:681c5b65ebc313105c9c7f22b7d0240aef5086ba33b3d25fd397f5e26ea70914",
+        "utf16_code_units": 2887,
+        "utf8_bytes": 2905
+      },
+      "parts_count": 1,
+      "raters_count": 27,
+      "rating": 93673163,
+      "raw_response": {
+        "retained": false,
+        "sha256": "sha256:d10567ca5cf349042e0d35d7e511fe9f3388740a0ef189e7b6d168aede2cfc80",
+        "size": 12550
+      },
+      "realtime_rating": 93673163,
+      "serial_no": 1069256,
+      "title": null,
+      "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+    },
+    {
+      "additional_part_contents": [
+        {
+          "digest_input": "UTF-8 bytes of parts[1].content exactly as returned by the API; retained at path",
+          "part_id": 2,
+          "path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-2.txt",
+          "sha256": "sha256:c57190e0f57313153bd2f2817370e3ff259e12ca37b3a10b1e4bc7eca1b0513c",
+          "utf16_code_units": 2909,
+          "utf8_bytes": 2921
+        },
+        {
+          "digest_input": "UTF-8 bytes of parts[2].content exactly as returned by the API; retained at path",
+          "part_id": 3,
+          "path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-3.txt",
+          "sha256": "sha256:e6440e460470e7a47bd9e2a184398bf0b95ab36db130b3cfc84716ed6aa66f31",
+          "utf16_code_units": 3210,
+          "utf8_bytes": 3222
+        },
+        {
+          "digest_input": "UTF-8 bytes of parts[3].content exactly as returned by the API; retained at path",
+          "part_id": 4,
+          "path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-4.txt",
+          "sha256": "sha256:edb682412450b6fb22e1ac72853c2930944d3dcfa0fb22fc78ed4026cb8dc094",
+          "utf16_code_units": 3377,
+          "utf8_bytes": 3389
+        },
+        {
+          "digest_input": "UTF-8 bytes of parts[4].content exactly as returned by the API; retained at path",
+          "part_id": 5,
+          "path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-5.txt",
+          "sha256": "sha256:0d47741f7399e86ff1abf184b6000c978b0b90051abc962863b3f572f4eef886",
+          "utf16_code_units": 3100,
+          "utf8_bytes": 3115
+        },
+        {
+          "digest_input": "UTF-8 bytes of parts[5].content exactly as returned by the API; retained at path",
+          "part_id": 6,
+          "path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-6.txt",
+          "sha256": "sha256:1a069afa6164389e8482e2d72bd7a49f30d0df355e1a6f5f2c07983705bfa22f",
+          "utf16_code_units": 3091,
+          "utf8_bytes": 3097
+        },
+        {
+          "digest_input": "UTF-8 bytes of parts[6].content exactly as returned by the API; retained at path",
+          "part_id": 7,
+          "path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-7.txt",
+          "sha256": "sha256:97672880e617004bd7094495b0bf759f5d16bb71f0316c5696c5e9d96e3b38d7",
+          "utf16_code_units": 13377,
+          "utf8_bytes": 13407
+        }
+      ],
+      "created_at": "2026-08-06T13:19:28.882Z",
+      "decision_time": "2026-08-08T09:51:10.179Z",
+      "drop_id": "002bfa4f-8416-48bf-b35e-38f354e9a9f0",
+      "drop_type": "WINNER",
+      "evidence_path": "projections/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0.json",
+      "is_signed": true,
+      "observed_at": "2026-11-29T15:17:05.831Z",
+      "part_content": {
+        "digest_input": "UTF-8 bytes of parts[0].content exactly as returned by the API; retained at path",
+        "expected_sha256": null,
+        "part_id": 1,
+        "path": "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-1.txt",
+        "sha256": "sha256:e735f85395398e97077dad532d14b69fef650f60b05dddd931bd26dfab490a3e",
+        "utf16_code_units": 6513,
+        "utf8_bytes": 6563
+      },
+      "parts_count": 7,
+      "raters_count": 29,
+      "rating": 121603214,
+      "raw_response": {
+        "retained": false,
+        "sha256": "sha256:146833cd1d1e18a256f64099e2cda7593e8488643794c97f30b5eb96952f252b",
+        "size": 47806
+      },
+      "realtime_rating": 121603214,
+      "serial_no": 1276093,
+      "title": "Conflict at Its Edges",
+      "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+    },
+    {
+      "additional_part_contents": [
+        {
+          "digest_input": "UTF-8 bytes of parts[1].content exactly as returned by the API; retained at path",
+          "part_id": 2,
+          "path": "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-2.txt",
+          "sha256": "sha256:50a8dad7a5c4967694b3e2d6e3912dbb6edbcf24ab9a57ca4bdb52f4f2c763dd",
+          "utf16_code_units": 4293,
+          "utf8_bytes": 4304
+        },
+        {
+          "digest_input": "UTF-8 bytes of parts[2].content exactly as returned by the API; retained at path",
+          "part_id": 3,
+          "path": "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-3.txt",
+          "sha256": "sha256:15c8ea7c58a8994b7ad42cde8c703bae52eca34e38c1ae10186d67a0b695f1e4",
+          "utf16_code_units": 5626,
+          "utf8_bytes": 5642
+        },
+        {
+          "digest_input": "UTF-8 bytes of parts[3].content exactly as returned by the API; retained at path",
+          "part_id": 4,
+          "path": "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-4.txt",
+          "sha256": "sha256:c26cabaa20706307ea7d2a6176c45ef4dc4ef39884915421e2a146266a8eb8ff",
+          "utf16_code_units": 7266,
+          "utf8_bytes": 7306
+        }
+      ],
+      "created_at": "2026-08-13T19:19:40.216Z",
+      "decision_time": "2026-08-15T09:40:04.359Z",
+      "drop_id": "d09d3c3b-d354-4e39-9e1f-1e676e3cb62e",
+      "drop_type": "WINNER",
+      "evidence_path": "projections/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e.json",
+      "is_signed": true,
+      "observed_at": "2026-11-29T15:17:06.522Z",
+      "part_content": {
+        "digest_input": "UTF-8 bytes of parts[0].content exactly as returned by the API; retained at path",
+        "expected_sha256": null,
+        "part_id": 1,
+        "path": "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-1.txt",
+        "sha256": "sha256:250564222e933601d90b642a8baedabf5f6fe4a9fce206a66aecbc703de2de34",
+        "utf16_code_units": 4415,
+        "utf8_bytes": 4430
+      },
+      "parts_count": 4,
+      "raters_count": 23,
+      "rating": 140257872,
+      "raw_response": {
+        "retained": false,
+        "sha256": "sha256:2e558f5709ed4f97aabc1a9afaf79dde6c125fbaacfa243cb5751785531a5226",
+        "size": 36403
+      },
+      "realtime_rating": 140257872,
+      "serial_no": 1296797,
+      "title": "Proposed gift: Vera Molnár, Themes and Variations #210",
+      "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+    }
+  ],
+  "entries": [
+    {
+      "http_status": 200,
+      "raw_sha256": "d10567ca5cf349042e0d35d7e511fe9f3388740a0ef189e7b6d168aede2cfc80",
+      "raw_size": 12550,
+      "retained_paths": [
+        "projections/drop-21b4ba5d-1015-4853-89a0-71eaf780199e.json",
+        "parts/drop-21b4ba5d-1015-4853-89a0-71eaf780199e-part-1.txt"
+      ],
+      "retention": "public_safe_projection",
+      "source_id": "drop-21b4ba5d-1015-4853-89a0-71eaf780199e",
+      "transport": {
+        "address_set": [
+          "32.201.99.214",
+          "54.144.204.206",
+          "54.158.204.213"
+        ],
+        "address_set_sha256": "f7129d3d90ca763e3b6c1e3d32569e83545b32a33e5576bceb5a6cb70732888c",
+        "byte_length": 12550,
+        "byte_sha256": "d10567ca5cf349042e0d35d7e511fe9f3388740a0ef189e7b6d168aede2cfc80",
+        "canonical_url": "https://api.6529.io/api/drops/21b4ba5d-1015-4853-89a0-71eaf780199e",
+        "hops": [
+          {
+            "address_set": [
+              "32.201.99.214",
+              "54.144.204.206",
+              "54.158.204.213"
+            ],
+            "address_set_sha256": "f7129d3d90ca763e3b6c1e3d32569e83545b32a33e5576bceb5a6cb70732888c",
+            "byte_length": 12550,
+            "canonical_url": "https://api.6529.io/api/drops/21b4ba5d-1015-4853-89a0-71eaf780199e",
+            "media_type": "application/json",
+            "observed_at": "2026-11-29T15:17:05.119Z",
+            "peer_ip": "32.201.99.214",
+            "response_headers": [
+              [
+                "content-type",
+                "application/json; charset=utf-8"
+              ],
+              [
+                "content-length",
+                "12550"
+              ]
+            ],
+            "selected_ip": "32.201.99.214",
+            "status": 200
+          }
+        ],
+        "media_type": "application/json",
+        "observed_at": "2026-11-29T15:17:05.119Z",
+        "peer_ip": "32.201.99.214",
+        "redirect_chain": [
+          "https://api.6529.io/api/drops/21b4ba5d-1015-4853-89a0-71eaf780199e"
+        ],
+        "resolver_profile": "system_getaddrinfo",
+        "resolver_revision": "python-socket.getaddrinfo-v1",
+        "response_headers": [
+          [
+            "content-type",
+            "application/json; charset=utf-8"
+          ],
+          [
+            "content-length",
+            "12550"
+          ]
+        ],
+        "selected_ip": "32.201.99.214",
+        "status": 200
+      },
+      "url": "https://api.6529.io/api/drops/21b4ba5d-1015-4853-89a0-71eaf780199e"
+    },
+    {
+      "http_status": 200,
+      "raw_sha256": "146833cd1d1e18a256f64099e2cda7593e8488643794c97f30b5eb96952f252b",
+      "raw_size": 47806,
+      "retained_paths": [
+        "projections/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0.json",
+        "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-1.txt",
+        "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-2.txt",
+        "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-3.txt",
+        "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-4.txt",
+        "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-5.txt",
+        "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-6.txt",
+        "parts/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0-part-7.txt"
+      ],
+      "retention": "public_safe_projection",
+      "source_id": "drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0",
+      "transport": {
+        "address_set": [
+          "32.201.99.214",
+          "54.144.204.206",
+          "54.158.204.213"
+        ],
+        "address_set_sha256": "f7129d3d90ca763e3b6c1e3d32569e83545b32a33e5576bceb5a6cb70732888c",
+        "byte_length": 47806,
+        "byte_sha256": "146833cd1d1e18a256f64099e2cda7593e8488643794c97f30b5eb96952f252b",
+        "canonical_url": "https://api.6529.io/api/drops/002bfa4f-8416-48bf-b35e-38f354e9a9f0",
+        "hops": [
+          {
+            "address_set": [
+              "32.201.99.214",
+              "54.144.204.206",
+              "54.158.204.213"
+            ],
+            "address_set_sha256": "f7129d3d90ca763e3b6c1e3d32569e83545b32a33e5576bceb5a6cb70732888c",
+            "byte_length": 47806,
+            "canonical_url": "https://api.6529.io/api/drops/002bfa4f-8416-48bf-b35e-38f354e9a9f0",
+            "media_type": "application/json",
+            "observed_at": "2026-11-29T15:17:05.831Z",
+            "peer_ip": "32.201.99.214",
+            "response_headers": [
+              [
+                "content-type",
+                "application/json; charset=utf-8"
+              ],
+              [
+                "content-length",
+                "47806"
+              ]
+            ],
+            "selected_ip": "32.201.99.214",
+            "status": 200
+          }
+        ],
+        "media_type": "application/json",
+        "observed_at": "2026-11-29T15:17:05.831Z",
+        "peer_ip": "32.201.99.214",
+        "redirect_chain": [
+          "https://api.6529.io/api/drops/002bfa4f-8416-48bf-b35e-38f354e9a9f0"
+        ],
+        "resolver_profile": "system_getaddrinfo",
+        "resolver_revision": "python-socket.getaddrinfo-v1",
+        "response_headers": [
+          [
+            "content-type",
+            "application/json; charset=utf-8"
+          ],
+          [
+            "content-length",
+            "47806"
+          ]
+        ],
+        "selected_ip": "32.201.99.214",
+        "status": 200
+      },
+      "url": "https://api.6529.io/api/drops/002bfa4f-8416-48bf-b35e-38f354e9a9f0"
+    },
+    {
+      "http_status": 200,
+      "raw_sha256": "2e558f5709ed4f97aabc1a9afaf79dde6c125fbaacfa243cb5751785531a5226",
+      "raw_size": 36403,
+      "retained_paths": [
+        "projections/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e.json",
+        "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-1.txt",
+        "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-2.txt",
+        "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-3.txt",
+        "parts/drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e-part-4.txt"
+      ],
+      "retention": "public_safe_projection",
+      "source_id": "drop-d09d3c3b-d354-4e39-9e1f-1e676e3cb62e",
+      "transport": {
+        "address_set": [
+          "32.201.99.214",
+          "54.144.204.206",
+          "54.158.204.213"
+        ],
+        "address_set_sha256": "f7129d3d90ca763e3b6c1e3d32569e83545b32a33e5576bceb5a6cb70732888c",
+        "byte_length": 36403,
+        "byte_sha256": "2e558f5709ed4f97aabc1a9afaf79dde6c125fbaacfa243cb5751785531a5226",
+        "canonical_url": "https://api.6529.io/api/drops/d09d3c3b-d354-4e39-9e1f-1e676e3cb62e",
+        "hops": [
+          {
+            "address_set": [
+              "32.201.99.214",
+              "54.144.204.206",
+              "54.158.204.213"
+            ],
+            "address_set_sha256": "f7129d3d90ca763e3b6c1e3d32569e83545b32a33e5576bceb5a6cb70732888c",
+            "byte_length": 36403,
+            "canonical_url": "https://api.6529.io/api/drops/d09d3c3b-d354-4e39-9e1f-1e676e3cb62e",
+            "media_type": "application/json",
+            "observed_at": "2026-11-29T15:17:06.522Z",
+            "peer_ip": "32.201.99.214",
+            "response_headers": [
+              [
+                "content-type",
+                "application/json; charset=utf-8"
+              ],
+              [
+                "content-length",
+                "36403"
+              ]
+            ],
+            "selected_ip": "32.201.99.214",
+            "status": 200
+          }
+        ],
+        "media_type": "application/json",
+        "observed_at": "2026-11-29T15:17:06.522Z",
+        "peer_ip": "32.201.99.214",
+        "redirect_chain": [
+          "https://api.6529.io/api/drops/d09d3c3b-d354-4e39-9e1f-1e676e3cb62e"
+        ],
+        "resolver_profile": "system_getaddrinfo",
+        "resolver_revision": "python-socket.getaddrinfo-v1",
+        "response_headers": [
+          [
+            "content-type",
+            "application/json; charset=utf-8"
+          ],
+          [
+            "content-length",
+            "36403"
+          ]
+        ],
+        "selected_ip": "32.201.99.214",
+        "status": 200
+      },
+      "url": "https://api.6529.io/api/drops/d09d3c3b-d354-4e39-9e1f-1e676e3cb62e"
+    }
+  ],
+  "limitations": [
+    "These are point-in-time API readbacks. drop_type, rating, realtime_rating, and raters_count can change after observation.",
+    "The API reports is_signed; this package does not verify the signature.",
+    "A WINNER drop_type records the Wave's selection. It does not by itself accept, acquire, transfer, or accession any work or asset.",
+    "Raw responses that contain profile objects are not retained. Their SHA-256 and length are recorded but cannot be recomputed from the repository; the projection and exact part text can."
+  ],
+  "method": "Unauthenticated HTTPS GET of the public 6529 drops API through scripts/safe_fetch.py with an HTTP/1.0 connection. Responses with profile objects are kept as public-safe projections plus exact part text and the raw response digest; other responses are kept byte-for-byte.",
+  "record_id": "museum-wave-governance-2026-11-29-august-decisions",
+  "record_type": "WAVE_GOVERNANCE_API_OBSERVATION",
+  "started_at": "2026-11-29T15:17:04.418Z",
+  "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+  "withdrawn_proposals": []
+}

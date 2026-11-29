@@ -1,46 +1,23 @@
 # *The Hostile Gate*
 
-> **Content note:** Shirtless self-portrait and body-image themes.
+> **Content note:** Shirtless self-portrait; body image and calorie restriction.
 
+Artem Humilevskiy (GIANT)  
+*The Hostile Gate*, 2020  
+Digital photograph, 3804 × 2536 px
 
-## Object data
-
-**Artist:** [Artem Humilevskiy (GIANT)](../artists/giant.md)<br>
-**Title:** *The Hostile Gate*  
-**Selection:** place 6 · serial `1157117` · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=73ecf8fc-9bde-492d-a624-39d0dd547587)  
-**Source alias:** OUT-006
-**Submitted location/date:** Mykolaiv, Ukraine · 16 April 2020  
-**Medium:** digital self-portrait photograph, processed in Adobe Photoshop  
-**Submitted dimensions:** 3804 × 2536 pixels · Sony ILCE-6000, 16 mm  
-**Media:** [Media and source record](../media-joins.md#out-006)
-
-## Caption
-
-A shirtless figure opens a magnet-covered refrigerator; the domestic door becomes a threshold between appetite and restraint.
-
-## Close looking
-
-The refrigerator’s open door throws a pale vertical light into the room. Magnets interrupt its surface with small signs and colours, while the figure’s body gives the appliance the scale of a wall being handled. The image’s tension sits in the pause between opening and taking.
-
-The sparse interior is almost swallowed by shadow. The appliance promises provision, yet reveals a narrow, controlled space. The hand at the door and the body beside it place an everyday gesture in negotiation with hunger, self-surveillance, and the need to enter.
-
-## Artist’s account
-
-The submission places the image within GIANT’s ongoing self-portrait project and describes the refrigerator door as a hostile gate between caloric discipline and primal hunger. The artist identifies the depicted person as himself and states that written consent documentation exists. The public page follows that artist-provided account; separate model-release questions remain outside this self-portrait interpretation.
-
-## Curatorial interpretation
-
-The refrigerator measures appetite and self-surveillance. Its light, magnets, and open door keep the metaphor close to the domestic scene: a body already subject to judgement operates the threshold, and comfort arrives with its own terms.
-
-## Context
-
-The [source register](../sources-and-bibliography.md) links artist, gallery, award, and institutional sources for the broader *Giant* self-portrait project and its themes of body image, vulnerability, self-acceptance, and resilience. Claims about career scale or collection counts require independent verification and remain outside this public treatment.
-
-## Status and source note
-
-> **Status:** **Selected; not yet minted or accessioned; not in the permanent Collection.**
-> **Rights/source note:** The artist’s CC0 declaration and self-consent statement are present in the submission; the required license wording, supporting documentation, and publication scope remain unverified. See the [rights and source record](../rights-and-consent.md#work-by-work-matrix) and [institutional record](../institutional-record.md).
+Shirtless, the artist leans against an open refrigerator, head resting on its edge and one hand holding the door, and looks straight at the camera. Colourful magnets cover the door, and the lit shelves inside hold a few jars and bottles. Artem Humilevskiy made the photograph in Mykolaiv, Ukraine, on 16 April 2020, for GIANT, an ongoing self-portrait project. For someone fighting a constant calorie deficit, the artist writes, the refrigerator door is “the most hostile gate.” Opening it means giving up control; keeping it shut means staying in a daily battle with hunger. The photograph holds the pause between the two, the door open and nothing yet taken. In July 2026 the 6529 Network placed it sixth of the sixteen photographs chosen in the Keys and Gates open call.
 
 ## Browse
 
-[Curated Acquisition](../curated-acquisition.md) · [Research Publication](../curatorial-essay.md) · [Artist profile](../artists/giant.md) · [Previous: *Fight for Freedom*](fight-for-freedom.md) · [Next: *Checkpoint*](checkpoint.md)
+[Keys and Gates](../curated-acquisition.md) · [Access, Control, and Exit](../curatorial-essay.md) · [GIANT](../artists/giant.md) · [Previous: *মুক্তিযুদ্ধ - Fight for Freedom*](fight-for-freedom.md) · [Next: *Checkpoint*](checkpoint.md)
+
+## Record
+
+- **Person shown:** The artist, who states that written consent documentation exists and can be supplied on request.
+- **Rights:** The artist declared the photograph CC0, with conditions. The licence wording, the consent documentation and the final rights are not yet confirmed.
+- **As submitted:** Mykolaiv, Ukraine, 16 April 2020; Sony ILCE-6000 at 16 mm; processed in Adobe Photoshop; the artist states that nothing was composited or generated.
+- **Selection:** place 6 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=73ecf8fc-9bde-492d-a624-39d0dd547587), serial 1157117
+- **Source alias:** OUT-006
+- **Media:** [Media and source record](../media-joins.md#out-006)
+- **Registers:** [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)

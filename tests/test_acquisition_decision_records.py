@@ -28,7 +28,28 @@ PACKAGES = {
         MAIN_STAGE_WAVE_ID,
         {"943899": 1, "1400081": 1, "1430698": 1},
     ),
+    "evidence/waves/museum-wave-governance-2026-11-29-august-decisions": (
+        MUSEUM_WAVE_ID,
+        {"1069256": 1, "1276093": 7, "1296797": 4},
+    ),
+    "evidence/waves/museum-wave-governance-2026-11-29-june-decisions": (
+        MUSEUM_WAVE_ID,
+        {"1052148": 1, "1052156": 1, "1052401": 1, "1052437": 1, "1052604": 1, "1052714": 1, "1052812": 1},
+    ),
 }
+# The governance register embeds these decision IDs at its 1 August snapshot, so
+# each live readback is recorded under its own record ID.
+RECORD_IDS = {
+    "1069256": "6529NM-GOV-1069256-ADOPTION",
+    "1052148": "6529NM-GOV-1052148-ADOPTION",
+    "1052156": "6529NM-GOV-1052156-ADOPTION",
+    "1052401": "6529NM-GOV-1052401-ADOPTION",
+    "1052437": "6529NM-GOV-1052437-ADOPTION",
+    "1052604": "6529NM-GOV-1052604-ADOPTION",
+    "1052714": "6529NM-GOV-1052714-STATUS",
+    "1052812": "6529NM-GOV-1052812-ADOPTION",
+}
+REGISTER = ROOT / "records/governance/decisions.json"
 DROP_ID = "00000000-0000-4000-8000-000000000001"
 
 
@@ -37,6 +58,11 @@ def sha256_file(path: Path) -> str:
 
 
 class AcquisitionDecisionRecordTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        register = json.loads(REGISTER.read_text(encoding="utf-8"))
+        cls.register = {row["decision_id"]: row for row in register["records"]}
+
     def test_each_record_matches_its_readback(self) -> None:
         for package, (wave_id, expected_parts) in PACKAGES.items():
             summary = json.loads((ROOT / package / "summary.json").read_text(encoding="utf-8"))
@@ -46,13 +72,19 @@ class AcquisitionDecisionRecordTests(unittest.TestCase):
             for serial, part_count in expected_parts.items():
                 with self.subTest(serial=serial):
                     row = rows[serial]
-                    record = json.loads(
-                        (ROOT / f"records/governance/6529NM-GOV-{serial}.json").read_text(encoding="utf-8")
-                    )
+                    record_id = RECORD_IDS.get(serial, f"6529NM-GOV-{serial}")
+                    record = json.loads((ROOT / f"records/governance/{record_id}.json").read_text(encoding="utf-8"))
                     payload = record["payload"]
-                    self.assertEqual(row["drop_type"], "WINNER")
-                    self.assertEqual(payload["decision_status"], "adopted")
-                    self.assertEqual(payload["effective_at"], row["decision_time"])
+                    self.assertEqual(payload["record_id"], record_id)
+                    self.assertEqual(payload["decision_id"], f"6529NM-GOV-{serial}")
+                    self.assertEqual(payload["source"]["status"], row["drop_type"])
+                    if row["drop_type"] == "WINNER":
+                        self.assertEqual(payload["decision_status"], "adopted")
+                        self.assertEqual(payload["effective_at"], row["decision_time"])
+                    else:
+                        self.assertEqual(row["drop_type"], "PARTICIPATORY")
+                        self.assertEqual(payload["decision_status"], "not_adopted")
+                        self.assertEqual(payload["effective_at"], row["observed_at"])
                     self.assertEqual(payload["source"]["drop_id"], row["drop_id"])
                     self.assertEqual(payload["source"]["wave_serial"], serial)
                     self.assertEqual(payload["source"]["status_observed_at"], row["observed_at"])
@@ -69,6 +101,9 @@ class AcquisitionDecisionRecordTests(unittest.TestCase):
                         part_path = ROOT / package / part["path"]
                         self.assertEqual(sha256_file(part_path), part["sha256"])
                         self.assertEqual(refs[BLOB + f"{package}/{part['path']}"], part["sha256"])
+                    register_row = self.register.get(payload["decision_id"])
+                    if register_row is not None:
+                        self.assertEqual(register_row["proposal_content_hash"], row["part_content"]["sha256"])
                     if part_count == 1:
                         self.assertEqual(payload["proposal_text_sha256"], row["part_content"]["sha256"])
                     else:

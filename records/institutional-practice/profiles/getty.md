@@ -8,11 +8,11 @@
 - **Research cutoff:** 2026-08-04
 - **Research apparatus:** [primary-source register](../source-register.md)
 
-Getty’s public documentation is useful as a model of connected collection and
-research infrastructure. The Museum Collection API describes more than
-250,000 object records, including deaccessioned objects, and exposes objects,
-people, groups, places, exhibitions, documents, images, and activities through
-Linked Art JSON-LD, IIIF, REST, ActivityStreams, and SPARQL. The same
+Getty’s Museum Collection API describes the more than 250,000 objects in the
+Getty Museum’s collection and the objects deaccessioned from it. It serves those
+objects, with people, groups, places, exhibitions, documents, images and
+activities, through Linked Art JSON-LD, IIIF, REST, ActivityStreams and
+SPARQL. The same
 documentation warns that the data can be incomplete or contain errors, is
 still being updated, and does not carry a guarantee of curatorial approval.
 [Getty Museum Collection API Documentation](https://data.getty.edu/museum/collection/docs/)

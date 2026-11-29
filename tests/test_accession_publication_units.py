@@ -35,21 +35,42 @@ MAX_PAIN_DIRECT_RECORD_PATHS = (
     "records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json",
     "records/accessions/6529NM.2026.004/technical/6529NM.2026.004.01.json",
 )
+SQUIGGLE_DIRECT_RECORD_PATHS = (
+    "records/accessions/6529NM.2026.006/accession-certificate.json",
+    "records/accessions/6529NM.2026.006/accession-statement.json",
+    "records/accessions/6529NM.2026.006/acquisition-authorization.json",
+    "records/accessions/6529NM.2026.006/objects/6529NM.2026.006.01.json",
+    "records/accessions/6529NM.2026.006/rights/6529NM.2026.006.RIGHTS.01.json",
+    "records/accessions/6529NM.2026.006/technical/6529NM.2026.006.01.json",
+)
+
+
+SALGADO_DIRECT_RECORD_PATHS = (
+    "records/accessions/6529NM.2026.005/accession-certificate.json",
+    "records/accessions/6529NM.2026.005/accession-statement.json",
+    "records/accessions/6529NM.2026.005/gift-acceptance-authorization.json",
+    "records/proposed-gifts/6529NM-PG-2026-003/wave-status-observation.json",
+    *(f"records/accessions/6529NM.2026.005/objects/6529NM.2026.005.{i:02d}.json" for i in range(1, 7)),
+    *(f"records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.{i:02d}.json" for i in range(1, 7)),
+    *(f"records/accessions/6529NM.2026.005/technical/6529NM.2026.005.{i:02d}.json" for i in range(1, 7)),
+)
 
 
 class AccessionPublicationUnitTests(unittest.TestCase):
     def test_units_reproduce_the_published_accession_sets(self) -> None:
-        self.assertEqual(("6529NM.2026.002", "6529NM.2026.003", "6529NM.2026.004"), units.ACCESSION_MEDIA_LOT_IDS)
+        self.assertEqual(("6529NM.2026.002", "6529NM.2026.003", "6529NM.2026.004", "6529NM.2026.005", "6529NM.2026.006"), units.ACCESSION_MEDIA_LOT_IDS)
         self.assertEqual(
             (
                 "records/accessions/6529NM.2026.002/public/presentation-manifest.json",
                 "records/accessions/6529NM.2026.003/public/presentation-manifest.json",
                 "records/accessions/6529NM.2026.004/public/presentation-manifest.json",
+                "records/accessions/6529NM.2026.005/public/presentation-manifest.json",
+                "records/accessions/6529NM.2026.006/public/presentation-manifest.json",
             ),
             units.ACCESSION_PRESENTATION_MANIFEST_PATHS,
         )
-        self.assertEqual((*VERA_DIRECT_RECORD_PATHS, *MAX_PAIN_DIRECT_RECORD_PATHS), units.REVIEW_BOUND_ACCESSION_RECORD_PATHS)
-        self.assertEqual(["6529NM.2026.003", "6529NM.2026.004"], [unit.accession_lot_id for unit in units.REVIEW_BOUND_PRESENTATION_UNITS])
+        self.assertEqual((*VERA_DIRECT_RECORD_PATHS, *MAX_PAIN_DIRECT_RECORD_PATHS, *SALGADO_DIRECT_RECORD_PATHS, *SQUIGGLE_DIRECT_RECORD_PATHS), units.REVIEW_BOUND_ACCESSION_RECORD_PATHS)
+        self.assertEqual(["6529NM.2026.003", "6529NM.2026.004", "6529NM.2026.005", "6529NM.2026.006"], [unit.accession_lot_id for unit in units.REVIEW_BOUND_PRESENTATION_UNITS])
         self.assertEqual(
             (
                 "scripts/finalize_vera_accession.py",
@@ -69,10 +90,21 @@ class AccessionPublicationUnitTests(unittest.TestCase):
             ),
             units.REVIEW_BOUND_PRESENTATION_UNITS[1].deterministic_generator_paths,
         )
+        self.assertEqual(
+            (
+                "scripts/accession_publication_units.py",
+                "scripts/generate_salgado_media.py",
+                "scripts/migrate_public_entities.py",
+                "scripts/publication_catalog.py",
+                "scripts/salgado_public_entities.py",
+            ),
+            units.REVIEW_BOUND_PRESENTATION_UNITS[2].deterministic_generator_paths,
+        )
 
     def test_inventory_and_catalog_consume_the_same_rows(self) -> None:
         self.assertTrue(set(VERA_DIRECT_RECORD_PATHS).issubset(inventory.ASSEMBLY_CONTROL_PATHS))
         self.assertTrue(set(MAX_PAIN_DIRECT_RECORD_PATHS).issubset(inventory.ASSEMBLY_CONTROL_PATHS))
+        self.assertTrue(set(SALGADO_DIRECT_RECORD_PATHS).issubset(inventory.ASSEMBLY_CONTROL_PATHS))
         self.assertEqual(
             (
                 "media/programs/6529NM-AP-01/accessibility.json",
@@ -81,7 +113,7 @@ class AccessionPublicationUnitTests(unittest.TestCase):
             ),
             inventory.media_source_manifest_paths(ROOT),
         )
-        for path in (*VERA_DIRECT_RECORD_PATHS, *MAX_PAIN_DIRECT_RECORD_PATHS):
+        for path in (*VERA_DIRECT_RECORD_PATHS, *MAX_PAIN_DIRECT_RECORD_PATHS, *SALGADO_DIRECT_RECORD_PATHS):
             self.assertTrue(catalog._is_public_graph_record_path(path), path)
         self.assertFalse(catalog._is_public_graph_record_path("records/governance/6529NM-GOV-1336667.json"))
         self.assertTrue(catalog._is_public_graph_record_path("records/entities/6529NM-W-0029.json"))
@@ -93,7 +125,7 @@ class AccessionPublicationUnitTests(unittest.TestCase):
         committed = json.loads((ROOT / "schemas/public-publication-inventory.json").read_text(encoding="utf-8"))
         self.assertEqual(committed, inventory.generate(ROOT))
         entries = {entry["path"]: entry for entry in committed["entries"]}
-        for path in (*VERA_DIRECT_RECORD_PATHS, *MAX_PAIN_DIRECT_RECORD_PATHS):
+        for path in (*VERA_DIRECT_RECORD_PATHS, *MAX_PAIN_DIRECT_RECORD_PATHS, *SALGADO_DIRECT_RECORD_PATHS):
             self.assertEqual("public_assembly_control_document", entries[path]["kind"])
         for path in units.ACCESSION_PRESENTATION_MANIFEST_PATHS:
             self.assertEqual("public_media_source_manifest", entries[path]["kind"])
@@ -154,7 +186,7 @@ class AccessionPublicationUnitTests(unittest.TestCase):
             units._validate_units((replace(vera, review_bound_record_paths=()),))
 
     def test_public_graph_lot_list_drives_source_resolution(self) -> None:
-        self.assertEqual(("6529NM.2026.001", "6529NM.2026.002", "6529NM.2026.003", "6529NM.2026.004"), migration.PUBLIC_GRAPH_ACCESSION_LOT_IDS)
+        self.assertEqual(("6529NM.2026.001", "6529NM.2026.002", "6529NM.2026.003", "6529NM.2026.004", "6529NM.2026.006"), migration.PUBLIC_GRAPH_ACCESSION_LOT_IDS)
         self.assertEqual("records/accessions/6529NM.2026.004/technical/6529NM.2026.004.01.json", migration.source_repository_path("6529NM.2026.004.COND.01"))
         self.assertEqual("records/accessions/6529NM.2026.003/objects/6529NM.2026.003.01.json", migration.source_repository_path("6529NM.2026.003.01"))
         self.assertEqual("records/accessions/6529NM.2026.002/rights/6529NM.2026.002.RIGHTS.05.json", migration.source_repository_path("6529NM.2026.002.RIGHTS.05"))

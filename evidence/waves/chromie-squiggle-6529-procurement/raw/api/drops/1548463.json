@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T14:47:02.507Z",
+  "projection": {
+    "author_handle": "SquiggleDAO",
+    "created_at": 1792418155881,
+    "created_at_iso": "2026-10-19T13:55:55.881Z",
+    "drop_type": "CHAT",
+    "id": "14594776-6106-432c-be5f-31ac91aa03fc",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "The owner sent the Squiggle to the 6529 museum wallet so it's official 🔥   ",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1548463,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 6140,
+  "response_sha256": "sha256:4aaa94a6f8c6a961976ed4b22c3c7594cd5202d37d3f7d8f8092bffe0daf8600",
+  "source_url": "https://api.6529.io/api/drops/14594776-6106-432c-be5f-31ac91aa03fc"
+}

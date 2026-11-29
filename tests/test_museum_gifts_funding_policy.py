@@ -36,10 +36,12 @@ WITHDRAWN = {
     "a991d0b2-4c57-4ae1-b3b1-0680a4772998": 1281404,
     "401bdae4-1da7-41d0-aeef-73b1da78b39d": 1282040,
 }
-TRANSCRIPTION_NOTE = (
-    "The following is the adopted proposal text. The heading above is its first line. "
-    "Only this metadata block has been inserted; every other line is unchanged."
-)
+# Since the language review of 29 November 2026 the page opens on a summary,
+# carries the adopted text under one inserted heading, and keeps the record
+# fields in a Record section at the foot.
+ADOPTED_HEADING = "## Adopted text"
+RECORD_HEADING = "## Record"
+TRANSCRIPTION_NOTE = 'The title and everything under "Adopted text" are the adopted text, unedited.'
 # Token contracts named by the policy's settlement-asset schedule. They are
 # policy text, not personal wallet addresses.
 POLICY_TOKEN_CONTRACTS = {
@@ -121,21 +123,23 @@ class MuseumGiftsFundingPolicyRecordTests(unittest.TestCase):
         title, separator, _remainder = self.content.partition("\n\n")
         self.assertTrue(separator)
         self.assertTrue(text.startswith(title + "\n\n"))
-        head, separator, body = text.partition(TRANSCRIPTION_NOTE + "\n\n")
-        self.assertTrue(separator, "transcription note is missing")
-        self.assertEqual(title + "\n\n" + body.rstrip("\n"), self.content)
+        _summary, separator, rest = text.partition("\n\n" + ADOPTED_HEADING + "\n\n")
+        self.assertTrue(separator, "adopted-text heading is missing")
+        body, separator, record = rest.partition("\n\n" + RECORD_HEADING + "\n\n")
+        self.assertTrue(separator, "Record section is missing")
+        self.assertNotIn(RECORD_HEADING + "\n", record)
+        self.assertEqual(title + "\n\n" + body, self.content)
         self.assertTrue(text.endswith("\n") and not text.endswith("\n\n"))
         decision = self.summary["decisions"][0]
+        self.assertEqual(decision["observed_at"], "2026-10-18T08:28:48.748Z")
         for line in (
-            "Record ID: `6529NM-POL-004`",
-            "Governance decision: `6529NM-GOV-1282091`",
-            "Wave serial: `1282091`",
-            f"Drop: `{DROP_ID}`",
-            f"Status observed {decision['observed_at']}: `WINNER`",
-            "Wave decision time: `2026-08-10T09:55:07.644Z`",
-            f"Proposal-content SHA-256: `sha256:{CONTENT_SHA256}`",
+            "- Policy 6529NM-POL-004; decision 6529NM-GOV-1282091",
+            f"- Museum Wave proposal 1282091, drop {DROP_ID}",
+            "- Decided 10 August 2026, 09:55 UTC. On 18 October 2026 the 6529 API returned the proposal's status as `WINNER`; the Museum records it as adopted.",
+            f"- SHA-256 of the adopted text: {CONTENT_SHA256}",
+            "- " + TRANSCRIPTION_NOTE,
         ):
-            self.assertIn("\n" + line + "\n", head)
+            self.assertIn("\n" + line + "\n", "\n" + record)
 
     def test_summary_restates_the_projection(self) -> None:
         decisions = self.summary["decisions"]

@@ -1,0 +1,18 @@
+{
+  "hash_algorithm": "sha256",
+  "byte_mode": "raw",
+  "entries": [
+    {
+      "path": "display-preparation.json",
+      "sha256": "fe6a8f333d999620db99b69a68b57aa0cebb2249d126a40c18ada17ad5d118d0",
+      "media_type": "application/json",
+      "size": 8177
+    },
+    {
+      "path": "restoration-summary.json",
+      "sha256": "b8db9d777f931ed9b68335c69a88f9c6900b1936a16cafd483a8e1e75472e175",
+      "media_type": "application/json",
+      "size": 12932
+    }
+  ]
+}

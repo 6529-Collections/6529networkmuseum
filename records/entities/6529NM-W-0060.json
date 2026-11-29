@@ -1,0 +1,296 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x6a6c2bb1ba74e1e41e1f04d53ef460f24005c7bdeee469a288a9fc2aa735b977"
+    },
+    "effectiveAt": 1795964400,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xf63ed9fb1c1d060c762f1e64c0f19ec457edb18146f066569577627d89eb99c7",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-W-0060.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/works/6529NM-W-0060",
+    "constructor": {
+      "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
+      "observed_at": "2026-11-29T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:00:00Z",
+    "effective_at": "2026-11-29T15:00:00Z",
+    "entity_id": "6529NM-W-0060",
+    "entity_status": "review_pending",
+    "entity_type": "WORK",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Chromie Squiggle #6529 object entry",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/6529NM.2026.006.01.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Accession object record",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/objects/6529NM.2026.006.01.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Finalized custody summary",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-custody/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "On-chain technical evidence",
+        "observed_at": "2026-11-29T15:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+      }
+    ],
+    "media_entity_ids": [
+      "6529NM-MED-0070",
+      "6529NM-MED-0071"
+    ],
+    "observed_at": "2026-11-29T15:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:8495e747ba1d1a8f8a6947702fe643eacd43fc2ae79afd88fe43bc9063728549",
+    "preferred_label": "Snowfro, Chromie Squiggle #6529",
+    "profile": {
+      "accession_entity_ids": [
+        "6529NM-ACC-ENT-0007"
+      ],
+      "acquisition_entity_ids": [
+        "6529NM-CA-2026-008"
+      ],
+      "collection_membership": {
+        "accession_entity_ids": [
+          "6529NM-ACC-ENT-0007"
+        ],
+        "collection_entity_id": "6529NM-C-0001",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Accession certificate",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/accession-certificate.json"
+          }
+        ],
+        "source_record_ids": [
+          "6529NM.2026.006",
+          "6529NM-ACC-2026-006"
+        ],
+        "status": "permanent_collection"
+      },
+      "component_references": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Accession object record",
+              "observed_at": "2026-11-29T15:00:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/objects/6529NM.2026.006.01.json"
+            }
+          ],
+          "record_id": "6529NM.2026.006.01",
+          "reference_type": "component",
+          "registry_id": null,
+          "source_record_id": "6529NM.2026.006.01",
+          "target_kind": "authoritative_record",
+          "target_type": "WORK_DESCRIPTION"
+        }
+      ],
+      "creation_date": {
+        "display": "2021",
+        "earliest": "2021-01-15",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Mint transaction",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-custody/summary.json"
+          }
+        ],
+        "latest": "2021-01-15",
+        "status": "established"
+      },
+      "creator_entity_ids": [
+        "6529NM-ART-0060"
+      ],
+      "current_museum_relation": {
+        "as_of": "2026-11-29T15:00:00Z",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Accession certificate",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/accession-certificate.json"
+          }
+        ],
+        "museum_entity_id": "6529NM-I-0001",
+        "relation_status": "permanent_collection"
+      },
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Chromie Squiggle #6529 object entry",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/6529NM.2026.006.01.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession object record",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/objects/6529NM.2026.006.01.json"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Finalized custody summary",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-custody/summary.json"
+        },
+        {
+          "evidence_class": "A",
+          "label": "On-chain technical evidence",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+        }
+      ],
+      "identity_boundary": "This Work is token 6529 of Art Blocks project 0. Its token, hash, custody, title, rights, retained still, live generator, and Museum accession are recorded as separate facts.",
+      "lifecycle_observations": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Accession certificate",
+              "observed_at": "2026-11-29T15:00:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/accession-certificate.json"
+            }
+          ],
+          "notes": "The exact token was bought with the proceeds of Meme Card #550 and a contribution, sent by its holder to the Museum, formally accepted, and accessioned into the permanent Collection.",
+          "observation_id": "6529NM-W-OBS-0060",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "source_record_ids": [
+            "6529NM-ACC-2026-006",
+            "6529NM.2026.006.01"
+          ],
+          "source_status": "accessioned",
+          "status": "accessioned_into_permanent_collection"
+        }
+      ],
+      "manifestation_references": [
+        {
+          "caip19": "eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+          "evidence_refs": [
+            {
+              "evidence_class": "A",
+              "label": "Token manifestation",
+              "observed_at": "2026-11-29T15:00:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/objects/6529NM.2026.006.01.json"
+            }
+          ],
+          "record_id": "6529NM.2026.006.01.TOKEN",
+          "reference_type": "manifestation",
+          "registry_id": "PUBLIC_TYPED_REFERENCE_REGISTRY_V1",
+          "source_record_id": "6529NM.2026.006.01",
+          "source_status": "verified",
+          "target_kind": "governed_typed_registry",
+          "target_type": "ERC721_TOKEN_MANIFESTATION"
+        }
+      ],
+      "medium": "Interactive generative script (JavaScript with p5.js 1.0.0) and token hash, stored on Ethereum and drawn live in a browser; ERC-721 token",
+      "mint_fact": {
+        "as_of": "2026-11-29T15:00:00Z",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Finalized custody summary",
+            "observed_at": "2026-11-29T15:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-custody/summary.json"
+          }
+        ],
+        "notes": "The token was minted on 15 January 2021 to the address that sent it to the Museum in 2026; mint and purchase are separate facts.",
+        "status": "verified"
+      },
+      "profile_type": "WORK",
+      "program_entity_ids": [],
+      "project_or_series_entity_ids": [
+        "6529NM-PRJ-0060"
+      ],
+      "title": "Chromie Squiggle #6529",
+      "work_lifecycle_status": "accessioned"
+    },
+    "public_slug": "6529NM-W-0060",
+    "record_id": "6529NM-W-0060",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ACC-2026-006",
+      "6529NM-ACC-ENT-0007",
+      "6529NM-CA-2026-008",
+      "6529NM-GOV-1400081",
+      "6529NM-PRJ-0060",
+      "6529NM.2026.006",
+      "6529NM.2026.006.01",
+      "6529NM.2026.006.AQA-01",
+      "6529NM.2026.006.COND.01",
+      "6529NM.2026.006.RIGHTS.01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ACC-2026-006",
+      "6529NM-ACC-ENT-0007",
+      "6529NM-CA-2026-008",
+      "6529NM-GOV-1400081",
+      "6529NM-PRJ-0060",
+      "6529NM.2026.006",
+      "6529NM.2026.006.01",
+      "6529NM.2026.006.AQA-01",
+      "6529NM.2026.006.COND.01",
+      "6529NM.2026.006.RIGHTS.01"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Chromie Squiggle #6529 object entry",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/public/6529NM.2026.006.01.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession object record",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/objects/6529NM.2026.006.01.json"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Finalized custody summary",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-custody/summary.json"
+        },
+        {
+          "evidence_class": "A",
+          "label": "On-chain technical evidence",
+          "observed_at": "2026-11-29T15:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+        }
+      ],
+      "observed_at": "2026-11-29T15:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-W-0060",
+    "visibility": "public"
+  }
+}

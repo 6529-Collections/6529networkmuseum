@@ -59,8 +59,11 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
             self.assertEqual(payloads[relative]["record_version"], collections.RECORD_VERSION)
             self.assertIsNone(payloads[relative]["reviewer"])
         # The Assembly Collection modules (migrate_public_entities.ASSEMBLY_MODULES)
-        # form review-pending scopes of their own; every earlier record keeps
+        # form review-pending scopes of their own, and the Salgado projection is a
+        # separate construction pending its own review; every earlier record keeps
         # one binding.
+        import salgado_public_entities
+
         assembly = {relative for relative, payload in payloads.items() if is_assembly_record(payload)}
         for relative in assembly:
             self.assertEqual(payloads[relative]["record_status"], "review_pending")
@@ -69,6 +72,7 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
             json.dumps(payload["reviewer"], sort_keys=True)
             for relative, payload in payloads.items()
             if relative not in amended and relative not in assembly
+            and Path(relative).stem not in salgado_public_entities.CONSTRUCTED_RECORD_IDS
         }
         # The earlier scope shares one binding: the reviewed one, or none while
         # a later accession (such as 6529NM.2026.004) holds the graph pending.

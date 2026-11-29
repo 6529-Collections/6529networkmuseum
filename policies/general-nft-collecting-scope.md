@@ -1,12 +1,10 @@
 # General NFT Collecting Scope
 
-Record ID: `6529NM-POL-002`
-Governance decision: `6529NM-GOV-1052604`
-Wave serial: `1052604`
-Drop: `d65befc2-65dc-4362-8ddd-75f867338669`
-Status observed 2026-08-01 UTC: `WINNER`
+Any NFT or blockchain-native object of historical, artistic, cultural or technical significance is within the 6529 Network Museum's collecting scope. The policy names eleven categories without limiting the scope to them, among them PFPs, generative art, NFT photography and virtual-world objects. Being in scope does not mean a work will be accepted: each work, collection and acquisition program still goes through the Museum's review. Until 31 December 2027 the [Temporary Exclusion of 6529-Origin Collections from Museum Accession](temporary-exclusion-of-6529-origin-collections.md) overrides the scope for Meme Cards, 6529 Gradients, NextGen collections, Meme Lab and ReMemes.
 
-The following is the adopted proposal text.
+Adopted on 5 June 2026 by vote in the Museum's Wave, on a proposal by punk6529, with 26 voters.
+
+## Adopted text
 
 The 6529 Network Museum considers historically, artistically, culturally, or technically significant NFTs and blockchain-native digital objects to be within scope for the Museum's collection.
 
@@ -71,3 +69,12 @@ The 6529 Network Museum should therefore define its collecting scope broadly eno
 At the same time, a broad collecting scope should not become automatic approval for every NFT project. The better structure is to distinguish between category-level eligibility and collection-level approval. Broad categories can be in scope, while specific works and collections remain subject to review unless separately approved as safe harbors.
 
 This approach gives the Museum flexibility, intellectual seriousness, and operational discipline. It allows the Museum to collect across the full history of NFT-native culture while preserving clear standards for acceptance, acquisition, and long-term stewardship.
+
+## Record
+
+- Policy 6529NM-POL-002; decision 6529NM-GOV-1052604
+- Museum Wave proposal 1052604, drop d65befc2-65dc-4362-8ddd-75f867338669
+- Decided 5 June 2026, 02:46 UTC. On 1 August 2026 the 6529 API returned the proposal's status as `WINNER`; the Museum records it as adopted.
+- Votes in the Museum's Wave are weighted by TDH, the 6529 Network's governance measure, derived from holdings of 6529 NFTs.
+- SHA-256 of the adopted text: 0af692816198468f208ef26a6407d97975ef51251317002a77ec8083ca564521
+- The proposal's first line is set as the title; the text under "Adopted text" is the adopted proposal as transcribed on 1 August 2026.

@@ -4134,6 +4134,30 @@ entity replay (370 records), publication inventory and bundle checks, Vera
 media validation, release-manifest validation, and the complete Museum/Casey
 validator all pass on the correction branch.
 
+## 2026-11-05 — Salgado scope reset implementation
+
+One ordinary acquisition and six work pages are being integrated in isolated source/frontend branches from refreshed main refs. Historical accession evidence and short labels are retained; normal artist/project/collection links are added. See [dated implementation and review record](2026-11-05-salgado-normal-pages.md). New derived projections and rendered verification remain pending at this checkpoint. Earlier archive/PR-ready/review-bot automatic approval-review denials are preserved.
+
+### Salgado local review completion — 5 November 2026
+
+Thirty actual frontend captures cover the acquisition, six works, artist, project and collection at desktop/tablet/mobile widths. All Salgado photographs load locally, with no overflow or page errors. Canonical new projections remain pending; historical reviews are preserved. Automatic approval review denied the exact eighteen-file public CDN upload; zero uploaded. No PR-ready/review-bot, archive, merge or deploy action occurred. See [completion evidence and remaining publication boundary](2026-11-05-salgado-normal-pages.md#local-review-completed--5-november-2026).
+
+### Salgado display delivery — 5 November 2026
+
+The user explicitly approved the exact eighteen approved display WebPs and existing public Museum CDN destination. All eighteen files were uploaded conditionally and verified by S3 checksum/header readback and exact CDN GET hashes. Delivery totals 9,787,776 bytes; no cache invalidation was required. Source and frontend candidates remain local, with publication integration pending. See the [delivery amendment](2026-11-05-salgado-normal-pages.md#display-delivery-activated--5-november-2026).
+
+5 November 2026: Salgado visitor-copy cleanup approved and staging/production requested. No deployment yet; the existing catalogue protocol requires additional metadata renewal, which automatic approval review rejected pending explicit approval. Current status: notes/wip/2026-11-05-salgado-normal-pages.md.
+
+### 2026-11-29 — Salgado lot renumbering
+
+The owner's 5 November pages are adopted on the accession branch and the lot is
+renumbered 6529NM.2026.005 (register revision 7). Custody and decision
+readbacks are retained as raw bytes. Title rests on the 13 September
+determination and now also on the donor's deed of gift. Completion limit: `independent_review`. The presentation manifest awaits review of
+the identifier change, and the eighteen display files need the
+`6529NM.2026.005` CDN keys. See the
+[renumbering record](2026-11-29-salgado-lot-renumbering.md).
+
 ### 2026-10-18 - Museum gifts, acquisition programs, and funding assets policy adopted
 
 A keyless public drops-API readback at `2026-10-18T08:28:48.748Z` reported
@@ -4625,3 +4649,66 @@ Fifteen series essays and a *Magnum Photos 75* addendum for lot `6529NM.2026.007
 adds eight platform and publisher organizations (`ORG-0120`–`0127`) and the Curated Acquisition
 `6529NM-CA-2026-007` once the Assembly Works are on `main`. Decisions, identifiers and open items:
 `notes/wip/2026-11-29-assembly-curatorial.md`. REL `2800–2944` is used beyond the allocated blocks. Second round (owner, 29 Nov): every release on a platform is a series, so the module now builds 64 series (`PRJ-0200`–`0263`) and ten organizations (`ORG-0120`–`0129`).
+
+### 2026-11-29 - Lost Robbies adoption; selection decisions for lots .002 and .003
+
+A keyless public drops-API readback completed at `2026-11-29T15:17:06.523Z`
+reported serials `1069256` (drop `21b4ba5d-1015-4853-89a0-71eaf780199e`,
+decision time `2026-08-10T03:30:07.380Z`), `1276093` (drop
+`002bfa4f-8416-48bf-b35e-38f354e9a9f0`, `2026-08-08T09:51:10.179Z`), and
+`1296797` (drop `d09d3c3b-d354-4e39-9e1f-1e676e3cb62e`,
+`2026-08-15T09:40:04.359Z`) as `WINNER`. Serial `1069256` now has 27 raters and
+a rating of 93,673,163; the register snapshot recorded 18 raters and
+44,711,261 while the proposal was open. Its part digest is
+`sha256:681c5b65ebc313105c9c7f22b7d0240aef5086ba33b3d25fd397f5e26ea70914`, the
+register's `proposal_content_hash`.
+
+Records `6529NM-GOV-1069256-ADOPTION`, `6529NM-GOV-1276093`, and
+`6529NM-GOV-1296797` are constructed and await independent review. The
+approved collections register amendment for the original Lost Robbies is open.
+Nothing has been deployed.
+
+### 2026-11-29 - Chromie Squiggle #6529 accession (stream C)
+
+PR #82 accessions Snowfro, *Chromie Squiggle #6529*, as lot `6529NM.2026.006` under Main Stage decision
+`6529NM-GOV-1400081`, building on RegularDad's PR #75 and SonOfLasG's PR #76, which close with a pointer to #82.
+Evidence: custody (mint, receipt, 7,432-window Transfer census), funding (card payout, Safe transfer, 0.5 ETH by
+balance arithmetic, payment), technical (project 0 script and token hash), licence transcript, and Wave
+projections. Records are built by `scripts/build_chromie_squiggle_6529_accession.py`; the AQA uses the new
+`seller_direct_delivery` path. Independent review is pending.
+### 2026-11-29 - Record texts shown on the rebuilt 6529.io Museum
+
+Applied section B of the language review of the Museum rebuild to the record
+texts release 2 shows. Corrected three untrue statements: the Keys and Gates
+acquisition text now states the 16 September 2026 payments from the
+payment amendment; the Magnum Photos study says the Museum shows the five
+photographs, under the rights map's display rule; the Casey Reas artist study
+names REAS Studio, Los Angeles, as publisher of *Process Compendium 2004-2010*
+(the book's colophon). The Keys and Gates work pages, program text and essay,
+the .002 and .003 object pages, the Casey Reas drafts, the institutional
+practice essays and the three adopted policy pages follow the review; adopted
+policy texts are unchanged and the funding policy test still checks its text
+byte for byte. Work medium strings in the public entities now name the
+material first.
+
+Open: the Themes and Variations #210 vote shows as 23 August on release 2
+because the only record of that vote there is the Wave observation of
+23 August; `6529NM-GOV-1296797` (#101) now carries the decision time
+(15 August 2026, 09:40:04 UTC) for the next release. Release 2 publishes twelve documents as policies,
+of which the Network adopted two; the other two adopted policies are missing
+from it. The document kind is set by the release builder. The Keys and Gates descriptions of OUT-013 (now
+"NO / WHERE / TO", as amendment 003 records) and OUT-014 (the view looks down
+into the spillway funnel) are corrected in `accessibility.json` and in revision
+5 of the program media manifest; the two corrections await independent
+review.
+
+### 2026-11-29 - Live readback of the June decisions
+
+A keyless public drops-API readback completed at `2026-11-29T17:57:51.849Z`
+reported serials `1052148`, `1052156`, `1052401`, `1052437`, `1052604`, and
+`1052812` as `WINNER`, decided between `2026-06-04T11:50:19.818Z` and
+`2026-06-05T05:25:15.304Z`, and serial `1052714` as `PARTICIPATORY` with 20
+raters and a rating of 2,866,125 (15 raters and 5,646,938 at the 1 August
+snapshot). All seven part digests equal the register's `proposal_content_hash`.
+Records `6529NM-GOV-<serial>-ADOPTION` (six) and `6529NM-GOV-1052714-STATUS` are
+constructed and await independent review. The register is unchanged.

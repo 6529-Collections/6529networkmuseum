@@ -8,18 +8,17 @@
 - **Research cutoff:** 2026-08-04
 - **Research apparatus:** [primary-source register](../source-register.md)
 
-LACMA’s [“Welcome to the Art + Tech
-Lab”](https://www.lacma.org/lab) states that the Lab supports experiments in
-design, creative entrepreneurship, art and industry, collaboration, and
-interdisciplinary dialogue. The page links current projects to the original
-1967–71 program catalogue and keeps a dated Lab Archive of artists and
-projects.
-
-The page’s dated record for Casey Reas’s *METAVASARELY* and *An Empty Room*,
-alongside the artist interview [“Introducing METAVASARELY and An Empty Room,
-A Two-Part Digital Work by Casey
+Casey Reas’s *METAVASARELY* simulates in software a machine that Victor
+Vasarely proposed for LACMA’s original Art & Technology Program and never
+built. LACMA introduced the work, with its companion *An Empty Room*, in
+[“Introducing METAVASARELY and An Empty Room, A Two-Part Digital Work by Casey
 Reas”](https://unframed.lacma.org/2023/02/13/introducing-metavasarely-and-empty-room-two-part-digital-work-casey-reas),
-provides a named example of this continuity.
+published on 13 February 2023.
+
+LACMA’s [“Welcome to the Art + Tech
+Lab”](https://www.lacma.org/lab) page gives the two works a dated entry. It
+links the Lab’s current projects to the catalogue of the original 1967–71
+program and keeps a dated archive of Lab artists and projects.
 
 ## *METAVASARELY* and the program archive
 

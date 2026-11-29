@@ -1,0 +1,77 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x3703cd1061eafec27193cdd9b8c785368ad1afa1d7535b45b9e3b0f77259b6da"
+    },
+    "effectiveAt": 1780573819,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x2317272a9ac65fe5233751c8dc03b6aaf723ec836bd89245d95b8f16b1eb5b78",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1052437-ADOPTION.json"
+  },
+  "payload": {
+    "authority_effect": "On 4 June 2026 the 6529 Network voted to bring the original CryptoPunks collection within the Collection's scope. The Museum may accept gifts of original CryptoPunks without a further vote on the collection; each gift still goes through the Museum's usual checks and any review of the work that Museum policy requires. Since 10 August 2026 each gift also needs its own vote under the Museum Gifts, Acquisition Programs, and Funding Assets Policy. The decision covers no other PFP collection, CryptoPunks derivative or avatar-based NFT project; those may be reviewed separately. The Museum may also pursue acquisition programs for original CryptoPunks; each must be approved, funded and carried out through the Museum's usual governance.",
+    "constructor": {
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T18:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T18:15:00Z",
+    "decision_id": "6529NM-GOV-1052437",
+    "decision_status": "adopted",
+    "effective_at": "2026-06-04T11:50:19.818Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Vote result from the Museum's Wave, read from the 6529 API on 29 November 2026; profiles and wallet addresses removed",
+        "notes": "24 voters; decided 4 June 2026 at 11:50 UTC. The Museum's register, a snapshot of 1 August 2026, records the proposal as adopted and keeps that entry as recorded.",
+        "observed_at": "2026-11-29T17:57:49.752Z",
+        "sha256": "sha256:bcea864e30b22d4323a51e971b2486ef43d64dbfb8b912afd356f784faf83d2d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-june-decisions/projections/drop-e7999acd-4e06-44fc-8f40-bd8d55dc91d1.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Proposal text, exactly as the 6529 API returned it on 29 November 2026",
+        "observed_at": "2026-11-29T17:57:49.752Z",
+        "sha256": "sha256:4735837fdba7310d18bcb46b7dedd4bbd45f51f811be5e041d1a9224fb39ca87",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-june-decisions/parts/drop-e7999acd-4e06-44fc-8f40-bd8d55dc91d1-part-1.txt",
+        "notes": "Its SHA-256 matches the one the governance register holds for this proposal."
+      }
+    ],
+    "observed_at": "2026-11-29T17:57:49.752Z",
+    "payload_sha256": "sha256:c266246eecac5b8abbfa3cba5cfd92b992e4caede07e20e13fe8bac62e37bd0f",
+    "proposal_text_sha256": "sha256:4735837fdba7310d18bcb46b7dedd4bbd45f51f811be5e041d1a9224fb39ca87",
+    "record_id": "6529NM-GOV-1052437-ADOPTION",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1052604",
+      "6529NM-GOV-1052812",
+      "6529NM-GOV-1282091"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "e7999acd-4e06-44fc-8f40-bd8d55dc91d1",
+      "status": "WINNER",
+      "status_evidence_uri": "https://api.6529.io/api/drops/e7999acd-4e06-44fc-8f40-bd8d55dc91d1",
+      "status_observed_at": "2026-11-29T17:57:49.752Z",
+      "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=e7999acd-4e06-44fc-8f40-bd8d55dc91d1",
+      "wave_serial": "1052437"
+    },
+    "subject_id": "6529NM-GOV-1052437-ADOPTION",
+    "title": "Preapproval of gifts of original CryptoPunks",
+    "visibility": "public"
+  }
+}

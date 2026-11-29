@@ -1,0 +1,58 @@
+{
+  "observed_at": "2026-11-29T14:46:55.214Z",
+  "projection": [
+    {
+      "decision_time": 1792123140000,
+      "decision_time_iso": "2026-10-16T03:59:00.000Z",
+      "winners": [
+        {
+          "drop": {
+            "author_handle": "ricardotakamura",
+            "created_at": 1791208963067,
+            "created_at_iso": "2026-10-05T14:02:43.067Z",
+            "drop_type": "WINNER",
+            "id": "ec4d22af-1732-4dc5-800e-b24dfde19cea",
+            "is_signed": true,
+            "parts": [
+              {
+                "content": "THE VAULT\n\n\nCreated inside Casa NUA in São Paulo, The Vault uses light painting to create a Squiggle within the architecture of the museum.  \n\nThe gate becomes a vault: a symbolic place where a Chromie Squiggle is kept safe, preserved as part of a collection.  \n\nThe work connects a physical space dedicated to decentralized art with the 6529 Network Museum and its mission to preserve important works from the on-chain art movement.",
+                "media": [
+                  {
+                    "mime_type": "image/jpeg",
+                    "url": "https://d3lqz0a4bldqgf.cloudfront.net/drops/author_b623c2e0-4bf2-42fa-ab16-871953fc7834/9a4e2119-4c28-4248-b5eb-08607ac613c9/Ricardo-Takamura-The-Vault.jpg"
+                  }
+                ],
+                "part_id": 1
+              }
+            ],
+            "raters_count": 24,
+            "rating": 68959056,
+            "reply_to_drop_id": null,
+            "serial_no": 1491908,
+            "title": null,
+            "updated_at": null,
+            "wave_id": "ca404bda-b278-4aa2-b84d-067b85a3ab43",
+            "winning_context": {
+              "awards": [
+                {
+                  "description": "Change the art of Meme Card #550, Receive 19 cards of Meme #550 / Change the art of Meme Card #550, Receive 19 cards of Meme #550",
+                  "type": "MANUAL"
+                }
+              ],
+              "decision_time": 1792123140000,
+              "place": 1,
+              "sale_price": null,
+              "sale_price_currency": null,
+              "sale_time": null
+            }
+          },
+          "place": 1
+        }
+      ]
+    }
+  ],
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 8255,
+  "response_sha256": "sha256:24e7bf1659de82b12ad3d0c7d6555ee81a78b50634aaa5ae12d444384d62aaf9",
+  "source_url": "https://api.6529.io/api/waves/ca404bda-b278-4aa2-b84d-067b85a3ab43/decisions"
+}

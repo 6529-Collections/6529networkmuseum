@@ -1,0 +1,694 @@
+{
+  "accession_id": "6529NM.2026.006",
+  "cited_drops": [
+    {
+      "author_handle": "punk6529",
+      "created_at_iso": "2026-06-02T19:19:30.763Z",
+      "drop_id": "68d2c118-8df0-4ded-9e09-e4db9d2051a6",
+      "reply_to_drop_id": null,
+      "serial_no": 1053383,
+      "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+    },
+    {
+      "author_handle": "punk6529",
+      "created_at_iso": "2026-06-02T19:19:42.292Z",
+      "drop_id": "cf2882c4-f5cb-4bfd-ac1d-4471eb3ad83c",
+      "reply_to_drop_id": null,
+      "serial_no": 1053385,
+      "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+    },
+    {
+      "author_handle": "lapislight",
+      "created_at_iso": "2026-09-11T23:08:20.844Z",
+      "drop_id": "6098cefb-ac44-42da-91d3-8a804ac53957",
+      "reply_to_drop_id": "21864547-9df2-46f0-9ef9-c6bf13814b5c",
+      "serial_no": 1424463,
+      "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-09-11T23:47:18.747Z",
+      "drop_id": "f06f5184-caee-4add-bd5f-d12480c4981e",
+      "reply_to_drop_id": "6098cefb-ac44-42da-91d3-8a804ac53957",
+      "serial_no": 1424560,
+      "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-09-15T15:53:39.549Z",
+      "drop_id": "d600d9aa-09fc-419b-bbcc-16774281c960",
+      "reply_to_drop_id": "21864547-9df2-46f0-9ef9-c6bf13814b5c",
+      "serial_no": 1437286,
+      "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-09-15T19:27:36.949Z",
+      "drop_id": "c974e857-7ca2-49a2-a7bb-26a8eb915ff9",
+      "reply_to_drop_id": "3f76545f-4c30-4f7b-9a63-ac4416092662",
+      "serial_no": 1438152,
+      "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-09-17T19:09:36.270Z",
+      "drop_id": "0e059a74-8e8a-46b8-9fd6-6161ee42826d",
+      "reply_to_drop_id": null,
+      "serial_no": 1444842,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-09-17T19:24:29.496Z",
+      "drop_id": "1c160d01-885e-4480-bc3d-2144ac135c15",
+      "reply_to_drop_id": null,
+      "serial_no": 1444934,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-09-20T21:41:41.766Z",
+      "drop_id": "30e325cc-456d-45c6-8661-09d3bf476f20",
+      "reply_to_drop_id": null,
+      "serial_no": 1453631,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-09-21T13:54:32.452Z",
+      "drop_id": "9c4bcbc2-598c-4e9b-a575-735fb55e366e",
+      "reply_to_drop_id": null,
+      "serial_no": 1455346,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "kkostya",
+      "created_at_iso": "2026-09-21T14:38:35.281Z",
+      "drop_id": "5e9b2933-743e-4ecb-bb2b-40f29628cd23",
+      "reply_to_drop_id": null,
+      "serial_no": 1455392,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-09-22T15:17:35.761Z",
+      "drop_id": "484c2749-4353-4a1a-92e7-f4c2a33cbf6d",
+      "reply_to_drop_id": null,
+      "serial_no": 1459160,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "reno99",
+      "created_at_iso": "2026-09-23T00:44:36.548Z",
+      "drop_id": "784255d8-b05c-44d0-a505-bb23c09e7f3d",
+      "reply_to_drop_id": null,
+      "serial_no": 1460679,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-09-24T12:11:24.957Z",
+      "drop_id": "7c41ab08-ff36-4f57-8317-094ad866800e",
+      "reply_to_drop_id": null,
+      "serial_no": 1464352,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-09-24T14:30:05.649Z",
+      "drop_id": "49093ee1-23a0-41e6-b108-d1b52db22559",
+      "reply_to_drop_id": null,
+      "serial_no": 1464688,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "gpebbles",
+      "created_at_iso": "2026-09-29T14:58:04.861Z",
+      "drop_id": "9744ecf8-382c-4b64-824e-8f1529afb1ec",
+      "reply_to_drop_id": null,
+      "serial_no": 1475227,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-09-29T15:36:20.737Z",
+      "drop_id": "ded7abad-4ec0-4b83-a75e-6c71d5bb37ca",
+      "reply_to_drop_id": null,
+      "serial_no": 1475383,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "cheesebiz",
+      "created_at_iso": "2026-09-30T03:11:13.335Z",
+      "drop_id": "2eb5b0cf-d517-422c-9613-9fc0f700efb2",
+      "reply_to_drop_id": null,
+      "serial_no": 1476684,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-10-08T16:44:21.791Z",
+      "drop_id": "0ae3f2ad-23b9-4d71-a3e6-8f359f840703",
+      "reply_to_drop_id": null,
+      "serial_no": 1501004,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "cheesebiz",
+      "created_at_iso": "2026-10-08T17:09:43.437Z",
+      "drop_id": "dfc4d586-48ae-4b5f-9427-f80b8c566a07",
+      "reply_to_drop_id": null,
+      "serial_no": 1501052,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "reno99",
+      "created_at_iso": "2026-10-14T01:07:51.473Z",
+      "drop_id": "ed4087c4-7baf-4d11-a5e5-ebb9564a525e",
+      "reply_to_drop_id": null,
+      "serial_no": 1519697,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-15T21:25:24.715Z",
+      "drop_id": "db0f9633-dda7-4955-9365-8e8f143555e4",
+      "reply_to_drop_id": null,
+      "serial_no": 1528979,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-15T21:26:19.337Z",
+      "drop_id": "477f2b52-9f25-4541-b426-0f9db1771e7c",
+      "reply_to_drop_id": null,
+      "serial_no": 1528982,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-15T21:28:34.699Z",
+      "drop_id": "06f8f0d6-2f0a-4ae8-937f-6a001c9e3fc0",
+      "reply_to_drop_id": null,
+      "serial_no": 1528989,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "MadaCollects",
+      "created_at_iso": "2026-10-15T21:29:42.580Z",
+      "drop_id": "9192bae2-01bb-42d4-af20-491440cd2ba6",
+      "reply_to_drop_id": null,
+      "serial_no": 1528994,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-15T21:30:17.558Z",
+      "drop_id": "9c7c2bfb-13aa-44e8-9d2e-25a81d32c572",
+      "reply_to_drop_id": null,
+      "serial_no": 1528997,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "MadaCollects",
+      "created_at_iso": "2026-10-15T21:30:36.288Z",
+      "drop_id": "d3c32fc8-7bd0-4fc0-bd3e-77094fe7ffc9",
+      "reply_to_drop_id": null,
+      "serial_no": 1528999,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "Shelby",
+      "created_at_iso": "2026-10-15T21:30:44.721Z",
+      "drop_id": "1b60c507-85d5-4e9d-a800-0681401c5ca2",
+      "reply_to_drop_id": null,
+      "serial_no": 1529001,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "MadaCollects",
+      "created_at_iso": "2026-10-15T21:30:54.917Z",
+      "drop_id": "8b9fc036-1543-437f-829e-1f328595f162",
+      "reply_to_drop_id": null,
+      "serial_no": 1529002,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-10-15T21:31:03.164Z",
+      "drop_id": "4cb35016-e9ff-493e-8e9b-547b6ca8df61",
+      "reply_to_drop_id": "9c7c2bfb-13aa-44e8-9d2e-25a81d32c572",
+      "serial_no": 1529003,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-16T14:00:50.002Z",
+      "drop_id": "e797b1af-504e-4aca-9fa1-80df42f81640",
+      "reply_to_drop_id": null,
+      "serial_no": 1531957,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-16T14:01:41.498Z",
+      "drop_id": "9fb788a5-7556-4df7-8df7-96364a48f800",
+      "reply_to_drop_id": null,
+      "serial_no": 1531966,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-10-16T17:35:22.328Z",
+      "drop_id": "a7e21044-9653-4cdc-be3e-841669f069bf",
+      "reply_to_drop_id": "e797b1af-504e-4aca-9fa1-80df42f81640",
+      "serial_no": 1533814,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-10-16T17:39:19.326Z",
+      "drop_id": "d36b9d87-afb9-4ac9-ba54-43f9cb428f7b",
+      "reply_to_drop_id": null,
+      "serial_no": 1533846,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-16T17:42:52.533Z",
+      "drop_id": "73f3920f-271e-4dcb-9801-a7c0b611f3c9",
+      "reply_to_drop_id": null,
+      "serial_no": 1533870,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "MadaCollects",
+      "created_at_iso": "2026-10-16T17:48:41.500Z",
+      "drop_id": "7fc472af-4cd1-4d0b-9a21-6902c802920b",
+      "reply_to_drop_id": null,
+      "serial_no": 1533907,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-17T18:44:52.105Z",
+      "drop_id": "522ef810-5a2b-4ffb-8db5-5cff107fcd09",
+      "reply_to_drop_id": null,
+      "serial_no": 1539729,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-17T18:52:01.788Z",
+      "drop_id": "42949ebd-74ca-42a2-8f2d-0bc5fad3a80b",
+      "reply_to_drop_id": null,
+      "serial_no": 1539756,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-18T14:25:59.695Z",
+      "drop_id": "ee1c49e0-9a48-477a-a353-fe97e4132de0",
+      "reply_to_drop_id": null,
+      "serial_no": 1543355,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-10-19T12:40:03.916Z",
+      "drop_id": "056565a7-b9c5-4bfe-870a-f7045e2477b6",
+      "reply_to_drop_id": null,
+      "serial_no": 1547991,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-19T13:55:55.881Z",
+      "drop_id": "14594776-6106-432c-be5f-31ac91aa03fc",
+      "reply_to_drop_id": null,
+      "serial_no": 1548463,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-19T13:56:05.364Z",
+      "drop_id": "9300e1f9-8501-49fb-8a0b-bc7421a3a3c9",
+      "reply_to_drop_id": null,
+      "serial_no": 1548464,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-19T14:18:38.578Z",
+      "drop_id": "8501b2ee-3831-426f-b457-4a8cb9ea58e0",
+      "reply_to_drop_id": null,
+      "serial_no": 1548625,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-19T14:53:14.822Z",
+      "drop_id": "1f899b7a-4452-4115-9f35-0e8565abc30b",
+      "reply_to_drop_id": null,
+      "serial_no": 1548804,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "RegularDad",
+      "created_at_iso": "2026-10-20T21:42:53.233Z",
+      "drop_id": "41d1cde7-598b-4cc5-9e5f-9a538f1c0562",
+      "reply_to_drop_id": null,
+      "serial_no": 1555905,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-21T23:36:23.456Z",
+      "drop_id": "ddb83856-cccb-4e6b-8426-54aafc8e426e",
+      "reply_to_drop_id": null,
+      "serial_no": 1561884,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "SquiggleDAO",
+      "created_at_iso": "2026-10-21T23:39:58.273Z",
+      "drop_id": "cd59eabb-272d-492a-87a3-6e9663350536",
+      "reply_to_drop_id": null,
+      "serial_no": 1561887,
+      "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "author_handle": "punk6529",
+      "created_at_iso": "2026-11-05T00:37:27.946Z",
+      "drop_id": "79700c08-42dc-4f82-ad1b-88b53e17199c",
+      "reply_to_drop_id": null,
+      "serial_no": 1624456,
+      "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+    },
+    {
+      "author_handle": "punk6529",
+      "created_at_iso": "2026-11-05T11:04:56.679Z",
+      "drop_id": "33087e92-e4b5-459f-85b6-efe50d20fa29",
+      "reply_to_drop_id": null,
+      "serial_no": 1626011,
+      "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+    }
+  ],
+  "main_stage_decision": {
+    "api_reported_is_signed": true,
+    "author_handle": "RegularDad",
+    "created_at_iso": "2026-09-06T15:29:29.709Z",
+    "decision_time_iso": "2026-09-16T16:00:00.000Z",
+    "drop_id": "21864547-9df2-46f0-9ef9-c6bf13814b5c",
+    "live_api_status": "WINNER",
+    "part_1_sha256": "sha256:0a53aaa5d63d1b69cc873d5b16a4e0c5fd124f0a8aa074385fec7e264fafde55",
+    "place": 1,
+    "raters_count": 81,
+    "rating": 60979208,
+    "serial_no": 1400081,
+    "title": "Chromie Squiggle Museum Acquisition",
+    "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077"
+  },
+  "non_claims": [
+    "The API reports the Main Stage drop as signed; the Museum did not verify the signature.",
+    "Wave messages record what participants said; they are not executed title or rights instruments."
+  ],
+  "observed_at": "2026-11-29T14:46:53.840Z",
+  "records": [
+    {
+      "observed_at": "2026-11-29T14:46:54.057Z",
+      "path": "raw/api/main-stage-drop-21864547-9df2-46f0-9ef9-c6bf13814b5c.json",
+      "source_url": "https://api.6529.io/api/drops/21864547-9df2-46f0-9ef9-c6bf13814b5c"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:54.382Z",
+      "path": "raw/api/main-stage-1400081-thread.json",
+      "source_url": "https://api.6529.io/api/waves/b6128077-ea78-4dd9-b381-52c4eadb2077/drops?drop_id=21864547-9df2-46f0-9ef9-c6bf13814b5c&limit=50"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:54.608Z",
+      "path": "raw/api/purchase-wave.json",
+      "source_url": "https://api.6529.io/api/waves/49f96d04-e6a2-49b3-9694-432d563d7b34"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:54.820Z",
+      "path": "raw/api/purchase-wave-decisions.json",
+      "source_url": "https://api.6529.io/api/waves/49f96d04-e6a2-49b3-9694-432d563d7b34/decisions"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:55.017Z",
+      "path": "raw/api/card-art-wave.json",
+      "source_url": "https://api.6529.io/api/waves/ca404bda-b278-4aa2-b84d-067b85a3ab43"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:55.214Z",
+      "path": "raw/api/card-art-wave-decisions.json",
+      "source_url": "https://api.6529.io/api/waves/ca404bda-b278-4aa2-b84d-067b85a3ab43/decisions"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:55.377Z",
+      "path": "raw/api/drops/1053383.json",
+      "source_url": "https://api.6529.io/api/drops/68d2c118-8df0-4ded-9e09-e4db9d2051a6"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:55.525Z",
+      "path": "raw/api/drops/1053385.json",
+      "source_url": "https://api.6529.io/api/drops/cf2882c4-f5cb-4bfd-ac1d-4471eb3ad83c"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:55.707Z",
+      "path": "raw/api/drops/1424463.json",
+      "source_url": "https://api.6529.io/api/drops/6098cefb-ac44-42da-91d3-8a804ac53957"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:55.890Z",
+      "path": "raw/api/drops/1424560.json",
+      "source_url": "https://api.6529.io/api/drops/f06f5184-caee-4add-bd5f-d12480c4981e"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:56.067Z",
+      "path": "raw/api/drops/1437286.json",
+      "source_url": "https://api.6529.io/api/drops/d600d9aa-09fc-419b-bbcc-16774281c960"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:56.271Z",
+      "path": "raw/api/drops/1438152.json",
+      "source_url": "https://api.6529.io/api/drops/c974e857-7ca2-49a2-a7bb-26a8eb915ff9"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:56.448Z",
+      "path": "raw/api/drops/1444842.json",
+      "source_url": "https://api.6529.io/api/drops/0e059a74-8e8a-46b8-9fd6-6161ee42826d"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:56.614Z",
+      "path": "raw/api/drops/1444934.json",
+      "source_url": "https://api.6529.io/api/drops/1c160d01-885e-4480-bc3d-2144ac135c15"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:56.796Z",
+      "path": "raw/api/drops/1453631.json",
+      "source_url": "https://api.6529.io/api/drops/30e325cc-456d-45c6-8661-09d3bf476f20"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:56.967Z",
+      "path": "raw/api/drops/1455346.json",
+      "source_url": "https://api.6529.io/api/drops/9c4bcbc2-598c-4e9b-a575-735fb55e366e"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:57.136Z",
+      "path": "raw/api/drops/1455392.json",
+      "source_url": "https://api.6529.io/api/drops/5e9b2933-743e-4ecb-bb2b-40f29628cd23"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:57.313Z",
+      "path": "raw/api/drops/1459160.json",
+      "source_url": "https://api.6529.io/api/drops/484c2749-4353-4a1a-92e7-f4c2a33cbf6d"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:57.463Z",
+      "path": "raw/api/drops/1460679.json",
+      "source_url": "https://api.6529.io/api/drops/784255d8-b05c-44d0-a505-bb23c09e7f3d"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:57.638Z",
+      "path": "raw/api/drops/1464352.json",
+      "source_url": "https://api.6529.io/api/drops/7c41ab08-ff36-4f57-8317-094ad866800e"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:57.790Z",
+      "path": "raw/api/drops/1464688.json",
+      "source_url": "https://api.6529.io/api/drops/49093ee1-23a0-41e6-b108-d1b52db22559"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:57.939Z",
+      "path": "raw/api/drops/1475227.json",
+      "source_url": "https://api.6529.io/api/drops/9744ecf8-382c-4b64-824e-8f1529afb1ec"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:58.092Z",
+      "path": "raw/api/drops/1475383.json",
+      "source_url": "https://api.6529.io/api/drops/ded7abad-4ec0-4b83-a75e-6c71d5bb37ca"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:58.241Z",
+      "path": "raw/api/drops/1476684.json",
+      "source_url": "https://api.6529.io/api/drops/2eb5b0cf-d517-422c-9613-9fc0f700efb2"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:58.422Z",
+      "path": "raw/api/drops/1501004.json",
+      "source_url": "https://api.6529.io/api/drops/0ae3f2ad-23b9-4d71-a3e6-8f359f840703"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:58.564Z",
+      "path": "raw/api/drops/1501052.json",
+      "source_url": "https://api.6529.io/api/drops/dfc4d586-48ae-4b5f-9427-f80b8c566a07"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:58.715Z",
+      "path": "raw/api/drops/1519697.json",
+      "source_url": "https://api.6529.io/api/drops/ed4087c4-7baf-4d11-a5e5-ebb9564a525e"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:58.869Z",
+      "path": "raw/api/drops/1528979.json",
+      "source_url": "https://api.6529.io/api/drops/db0f9633-dda7-4955-9365-8e8f143555e4"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:59.026Z",
+      "path": "raw/api/drops/1528982.json",
+      "source_url": "https://api.6529.io/api/drops/477f2b52-9f25-4541-b426-0f9db1771e7c"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:59.183Z",
+      "path": "raw/api/drops/1528989.json",
+      "source_url": "https://api.6529.io/api/drops/06f8f0d6-2f0a-4ae8-937f-6a001c9e3fc0"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:59.354Z",
+      "path": "raw/api/drops/1528994.json",
+      "source_url": "https://api.6529.io/api/drops/9192bae2-01bb-42d4-af20-491440cd2ba6"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:59.516Z",
+      "path": "raw/api/drops/1528997.json",
+      "source_url": "https://api.6529.io/api/drops/9c7c2bfb-13aa-44e8-9d2e-25a81d32c572"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:59.678Z",
+      "path": "raw/api/drops/1528999.json",
+      "source_url": "https://api.6529.io/api/drops/d3c32fc8-7bd0-4fc0-bd3e-77094fe7ffc9"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:59.819Z",
+      "path": "raw/api/drops/1529001.json",
+      "source_url": "https://api.6529.io/api/drops/1b60c507-85d5-4e9d-a800-0681401c5ca2"
+    },
+    {
+      "observed_at": "2026-11-29T14:46:59.968Z",
+      "path": "raw/api/drops/1529002.json",
+      "source_url": "https://api.6529.io/api/drops/8b9fc036-1543-437f-829e-1f328595f162"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:00.188Z",
+      "path": "raw/api/drops/1529003.json",
+      "source_url": "https://api.6529.io/api/drops/4cb35016-e9ff-493e-8e9b-547b6ca8df61"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:00.346Z",
+      "path": "raw/api/drops/1531957.json",
+      "source_url": "https://api.6529.io/api/drops/e797b1af-504e-4aca-9fa1-80df42f81640"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:00.504Z",
+      "path": "raw/api/drops/1531966.json",
+      "source_url": "https://api.6529.io/api/drops/9fb788a5-7556-4df7-8df7-96364a48f800"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:00.694Z",
+      "path": "raw/api/drops/1533814.json",
+      "source_url": "https://api.6529.io/api/drops/a7e21044-9653-4cdc-be3e-841669f069bf"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:00.861Z",
+      "path": "raw/api/drops/1533846.json",
+      "source_url": "https://api.6529.io/api/drops/d36b9d87-afb9-4ac9-ba54-43f9cb428f7b"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:01.001Z",
+      "path": "raw/api/drops/1533870.json",
+      "source_url": "https://api.6529.io/api/drops/73f3920f-271e-4dcb-9801-a7c0b611f3c9"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:01.214Z",
+      "path": "raw/api/drops/1533907.json",
+      "source_url": "https://api.6529.io/api/drops/7fc472af-4cd1-4d0b-9a21-6902c802920b"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:01.430Z",
+      "path": "raw/api/drops/1539729.json",
+      "source_url": "https://api.6529.io/api/drops/522ef810-5a2b-4ffb-8db5-5cff107fcd09"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:01.679Z",
+      "path": "raw/api/drops/1539756.json",
+      "source_url": "https://api.6529.io/api/drops/42949ebd-74ca-42a2-8f2d-0bc5fad3a80b"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:01.867Z",
+      "path": "raw/api/drops/1543355.json",
+      "source_url": "https://api.6529.io/api/drops/ee1c49e0-9a48-477a-a353-fe97e4132de0"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:02.225Z",
+      "path": "raw/api/drops/1547991.json",
+      "source_url": "https://api.6529.io/api/drops/056565a7-b9c5-4bfe-870a-f7045e2477b6"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:02.507Z",
+      "path": "raw/api/drops/1548463.json",
+      "source_url": "https://api.6529.io/api/drops/14594776-6106-432c-be5f-31ac91aa03fc"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:02.730Z",
+      "path": "raw/api/drops/1548464.json",
+      "source_url": "https://api.6529.io/api/drops/9300e1f9-8501-49fb-8a0b-bc7421a3a3c9"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:02.962Z",
+      "path": "raw/api/drops/1548625.json",
+      "source_url": "https://api.6529.io/api/drops/8501b2ee-3831-426f-b457-4a8cb9ea58e0"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:03.147Z",
+      "path": "raw/api/drops/1548804.json",
+      "source_url": "https://api.6529.io/api/drops/1f899b7a-4452-4115-9f35-0e8565abc30b"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:03.350Z",
+      "path": "raw/api/drops/1555905.json",
+      "source_url": "https://api.6529.io/api/drops/41d1cde7-598b-4cc5-9e5f-9a538f1c0562"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:03.494Z",
+      "path": "raw/api/drops/1561884.json",
+      "source_url": "https://api.6529.io/api/drops/ddb83856-cccb-4e6b-8426-54aafc8e426e"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:03.684Z",
+      "path": "raw/api/drops/1561887.json",
+      "source_url": "https://api.6529.io/api/drops/cd59eabb-272d-492a-87a3-6e9663350536"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:03.897Z",
+      "path": "raw/api/drops/1624456.json",
+      "source_url": "https://api.6529.io/api/drops/79700c08-42dc-4f82-ad1b-88b53e17199c"
+    },
+    {
+      "observed_at": "2026-11-29T14:47:04.108Z",
+      "path": "raw/api/drops/1626011.json",
+      "source_url": "https://api.6529.io/api/drops/33087e92-e4b5-459f-85b6-efe50d20fa29"
+    }
+  ]
+}

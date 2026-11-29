@@ -1,10 +1,7 @@
 # Rights in digital art
 
-Copyright shapes how an artwork can be shown, studied, preserved, circulated,
-and transformed. Artists, collectors, and museums hold different
-responsibilities for those uses. A public license can make the terms legible in
-advance. This handbook explains the rights language the 6529 Network Museum is
-likely to encounter and how each term bears on museum work and public reuse.
+Artists, collectors and museums hold different rights over a digital artwork,
+and a public license can set the terms in advance.
 
 ## Copyright in brief
 

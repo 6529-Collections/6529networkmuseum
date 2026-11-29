@@ -190,6 +190,12 @@ jobs:
       - name: Check MAX PAIN accession commitments
         run: python scripts/finalize_max_pain_accession.py --check
 
+      - name: Check Chromie Squiggle #6529 still derivatives
+        run: python scripts/generate_chromie_squiggle_6529_media.py --check
+
+      - name: Check Chromie Squiggle #6529 accession records
+        run: python scripts/build_chromie_squiggle_6529_accession.py --check
+
       - name: Check institutional source inventory
         run: python scripts/generate_institutional_source_inventory.py --check
 
@@ -281,6 +287,8 @@ jobs:
           python scripts/generate_max_pain_media.py --check
           python scripts/finalize_max_pain_accession.py --check
           python scripts/generate_assembly_media.py --check
+          python scripts/generate_chromie_squiggle_6529_media.py --check
+          python scripts/build_chromie_squiggle_6529_accession.py --check
           python scripts/generate_institutional_source_inventory.py --check
           python scripts/migrate_public_entities.py --check --check-existing-review-state
           python scripts/validate_full_with_casey.py
