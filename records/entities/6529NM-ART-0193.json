@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x188018946d8da8165696bf997eeb46ffe8e78aac02d9be8e89e7f3ac10cc8c69"
+      "digest": "0x4ee777da8c93daa37019f67bf423e3b78b183e458de08e17c455e8abb2ca5389"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Ahmet Sel artist-practice study",
+        "label": "Ahmet Sel: A Correspondent's Diaries",
         "observed_at": "2026-11-29T14:40:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ahmet-sel-artist-practice.md"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d32ea7bbbcfaa59b01bb5196dbf3a00509a723f2d7e94571dd95787d8b5b118b",
+    "payload_sha256": "sha256:05a9280fbbc6ee4bf64ba11553d54ab74575d5f3ea09e6474056bccfe064a851",
     "preferred_label": "Ahmet Sel",
     "profile": {
       "authority": {
@@ -57,7 +57,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Ahmet Sel artist-practice study",
+            "label": "Ahmet Sel: A Correspondent's Diaries",
             "observed_at": "2026-11-29T14:40:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ahmet-sel-artist-practice.md"
           },
@@ -69,7 +69,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "Lost Diaries owner()",
+            "label": "Ethereum record: the address that owns the Lost Diaries contract",
             "notes": "Read at finalized block 26521443: owner() returns 0xfef9a7f3f72ecb79bebed4d017ce4287f5d9e02a. The contract and token metadata carry no artist name.",
             "observed_at": "2026-11-29T14:29:12Z",
             "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"
@@ -121,7 +121,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Ahmet Sel artist-practice study",
+            "label": "Ahmet Sel: A Correspondent's Diaries",
             "observed_at": "2026-11-29T14:40:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ahmet-sel-artist-practice.md"
           },
@@ -154,7 +154,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Ahmet Sel artist-practice study",
+          "label": "Ahmet Sel: A Correspondent's Diaries",
           "observed_at": "2026-11-29T14:40:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ahmet-sel-artist-practice.md"
         },

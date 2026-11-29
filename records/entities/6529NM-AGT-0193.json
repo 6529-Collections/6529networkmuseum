@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5265661b9c161abe4ce9944e91f948f94193c024c83b39a48de5119c6610978a"
+      "digest": "0x1412993fe31f08f0987567d5fa5d9b388327ecde9ee9ceab62665771f48ba41f"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -39,7 +39,7 @@
       },
       {
         "evidence_class": "A",
-        "label": "Lost Diaries owner()",
+        "label": "Ethereum record: the address that owns the Lost Diaries contract",
         "notes": "Read at finalized block 26521443: owner() returns 0xfef9a7f3f72ecb79bebed4d017ce4287f5d9e02a. The contract and token metadata carry no artist name.",
         "observed_at": "2026-11-29T14:29:12Z",
         "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"
@@ -68,7 +68,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:c6e704c739d7089dae7008a9b6188194d865dcfc2ecb1a5be302064d125d38c5",
+    "payload_sha256": "sha256:8919c19eab22154a90b582460d5e4dffbebba45cf2c6df0a4ac6208853de6341",
     "preferred_label": "Ahmet Sel",
     "profile": {
       "agent_kind": "PERSON",
@@ -84,7 +84,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "Lost Diaries owner()",
+            "label": "Ethereum record: the address that owns the Lost Diaries contract",
             "notes": "Read at finalized block 26521443: owner() returns 0xfef9a7f3f72ecb79bebed4d017ce4287f5d9e02a. The contract and token metadata carry no artist name.",
             "observed_at": "2026-11-29T14:29:12Z",
             "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"
@@ -143,8 +143,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator and minter of works in the Assembly Collection"
+        "photographer"
       ]
     },
     "public_slug": null,
@@ -171,7 +170,7 @@
         },
         {
           "evidence_class": "A",
-          "label": "Lost Diaries owner()",
+          "label": "Ethereum record: the address that owns the Lost Diaries contract",
           "notes": "Read at finalized block 26521443: owner() returns 0xfef9a7f3f72ecb79bebed4d017ce4287f5d9e02a. The contract and token metadata carry no artist name.",
           "observed_at": "2026-11-29T14:29:12Z",
           "uri": "https://etherscan.io/address/0x2aad4a68336b4200483354ea91602cb9c14d9b98"

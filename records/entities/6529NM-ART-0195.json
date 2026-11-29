@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xec48b3f14ca6b2247ae1f0c5bf36f9d605d6d1ab1cb55b206d542662ff4c59fd"
+      "digest": "0x9954dd611877ad1b8d2c3990bdc3cc51e34248a07515ce181e30e30bafcf903d"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Eman Ali artist-practice study",
+        "label": "Eman Ali: A Portrait Study of Hair",
         "observed_at": "2026-11-29T14:40:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/eman-ali-artist-practice.md"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c532af45cc7291708e16b0039c284e313ad7b4e73f9b109f62498aedbd236201",
+    "payload_sha256": "sha256:743399a7fe782326adda18e9212f0fb8ec4df8c471d32b66ad88ec5ead1ecada",
     "preferred_label": "Eman Ali",
     "profile": {
       "authority": {
@@ -57,7 +57,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Eman Ali artist-practice study",
+            "label": "Eman Ali: A Portrait Study of Hair",
             "observed_at": "2026-11-29T14:40:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/eman-ali-artist-practice.md"
           },
@@ -69,7 +69,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "A Portrait Study of Hair owner()",
+            "label": "Ethereum record: the address that owns the A Portrait Study of Hair contract",
             "notes": "Read at finalized block 26521443: owner() returns 0x3ae33a926a69aeb1ca977cec976b9e53fa84fc25. The contract and token metadata carry no artist name.",
             "observed_at": "2026-11-29T14:29:12Z",
             "uri": "https://etherscan.io/address/0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd"
@@ -108,14 +108,14 @@
       "practice": {
         "areas": [
           "portrait photography",
-          "archival practice",
-          "installation",
-          "artificial intelligence"
+          "photobooks",
+          "sculpture and installation",
+          "AI-generated images"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Eman Ali artist-practice study",
+            "label": "Eman Ali: A Portrait Study of Hair",
             "observed_at": "2026-11-29T14:40:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/eman-ali-artist-practice.md"
           },
@@ -126,7 +126,7 @@
             "uri": "https://www.emanali.com/Info"
           }
         ],
-        "summary": "Eman Ali is an Omani-Bahraini visual artist working across photography, artificial intelligence, sculpture, text, installation and sound, with portraiture of women at the centre. Her projects move between archive and fiction, from the Omani state newsletter of Succession to the Swahili heritage of Lamu in Utendi."
+        "summary": "Eman Ali, an Omani-Bahraini artist trained in photography at the Royal College of Art, makes portraits of women and photobooks from archives, among them Succession (2019), built from an Omani embassy newsletter her father kept. The Museum holds Luna, from A Portrait Study of Hair: a seated woman, her face in shadow, whose dark hair falls past the seat."
       },
       "profile_type": "ARTIST"
     },
@@ -148,7 +148,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Eman Ali artist-practice study",
+          "label": "Eman Ali: A Portrait Study of Hair",
           "observed_at": "2026-11-29T14:40:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/eman-ali-artist-practice.md"
         },

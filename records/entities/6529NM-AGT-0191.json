@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x79fcbeb5b2f506e68eb8c89bcc743163128bbc7ce6063424e9ce3bb409c4e64a"
+      "digest": "0xd62630604b4aa83a9cbc4df31987f18433e8ce6f473adb240e24f28679746681"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -39,7 +39,7 @@
       },
       {
         "evidence_class": "A",
-        "label": "One Sun, One Shadow owner()",
+        "label": "Ethereum record: shanelavalette.eth owns the One Sun, One Shadow contract",
         "notes": "Read at finalized block 26521443: owner() returns 0x4ad06a01c14cb8cf20e49fc53c647b882c1628e9 (shanelavalette.eth).",
         "observed_at": "2026-11-29T14:29:12Z",
         "uri": "https://etherscan.io/address/0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8"
@@ -75,7 +75,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:0e800fd4562caea1f3453fe45c384a19e8979f395b4777cef2a307114ab2f816",
+    "payload_sha256": "sha256:ce60e17bce645b4eb3599f8d932a447488886d9c83f624e5139589cab6e74409",
     "preferred_label": "Shane Lavalette",
     "profile": {
       "agent_kind": "PERSON",
@@ -91,7 +91,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "One Sun, One Shadow owner()",
+            "label": "Ethereum record: shanelavalette.eth owns the One Sun, One Shadow contract",
             "notes": "Read at finalized block 26521443: owner() returns 0x4ad06a01c14cb8cf20e49fc53c647b882c1628e9 (shanelavalette.eth).",
             "observed_at": "2026-11-29T14:29:12Z",
             "uri": "https://etherscan.io/address/0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8"
@@ -172,7 +172,7 @@
           "evidence_refs": [
             {
               "evidence_class": "A",
-              "label": "ENS reverse record of the minting wallet",
+              "label": "shanelavalette.eth, the Ethereum name of the address that issued the work",
               "notes": "Reverse resolution of 0x4ad06a01c14cb8cf20e49fc53c647b882c1628e9.",
               "observed_at": "2026-11-29T14:29:17Z",
               "uri": "https://app.ens.domains/shanelavalette.eth"
@@ -185,8 +185,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator and minter of works in the Assembly Collection"
+        "photographer"
       ]
     },
     "public_slug": null,
@@ -213,7 +212,7 @@
         },
         {
           "evidence_class": "A",
-          "label": "One Sun, One Shadow owner()",
+          "label": "Ethereum record: shanelavalette.eth owns the One Sun, One Shadow contract",
           "notes": "Read at finalized block 26521443: owner() returns 0x4ad06a01c14cb8cf20e49fc53c647b882c1628e9 (shanelavalette.eth).",
           "observed_at": "2026-11-29T14:29:12Z",
           "uri": "https://etherscan.io/address/0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8"

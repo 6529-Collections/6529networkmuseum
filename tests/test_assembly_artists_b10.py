@@ -15,8 +15,8 @@ import assembly_artists_b10 as b10  # noqa: E402
 import migrate_public_entities as migration  # noqa: E402
 
 STUDY_SECTIONS = [
-    "## The practice and its development",
-    "## Bodies of work",
+    "## Career",
+    "## Series and books",
     "## In the Collection",
     "## Sources",
     "### Publication details",
@@ -59,7 +59,7 @@ class AssemblyArtistsB10Tests(unittest.TestCase):
     def test_every_study_has_the_same_sections(self) -> None:
         for path in b10.PUBLIC_DOCUMENTS:
             text = (ROOT / path).read_text(encoding="utf-8")
-            headings = [line for line in text.splitlines() if re.match(r"^#{2,3} (The practice|Bodies|In the Collection|Sources$|Publication details)", line)]
+            headings = [line for line in text.splitlines() if re.match(r"^#{2,3} (Career$|Series and books$|In the Collection$|Sources$|Publication details$)", line)]
             self.assertEqual(headings, STUDY_SECTIONS, path)
             self.assertTrue(text.startswith("# "), path)
             self.assertIn("Research cutoff: 29 November 2026.", text)

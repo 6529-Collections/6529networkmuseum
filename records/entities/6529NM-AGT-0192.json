@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x030752174e1c028b1a6144f958161c45e151f0427c183197d8efbba321bc2d7a"
+      "digest": "0xcfd4dab58b891bd322f10d9b40c5490de28197883f9b3eb1309363121d6fb6d9"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -39,7 +39,7 @@
       },
       {
         "evidence_class": "A",
-        "label": "Foundation tokenCreator of the four God's People works",
+        "label": "Ethereum record: chadwicktyler.eth issued the four God's People works",
         "notes": "Read at finalized block 26521443: tokenCreator(71439), (72018), (77388) and (78183) on the Foundation contract return 0x3d66c6ba3ce3fdc988654d72ed83a478851fde49 (chadwicktyler.eth).",
         "observed_at": "2026-11-29T14:29:12Z",
         "uri": "https://etherscan.io/address/0x3d66c6ba3ce3fdc988654d72ed83a478851fde49"
@@ -54,7 +54,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:6122f8acf7cd76e017a9dc6e4ae886bb5d6ca1f1ea5479f3838183bcade232a6",
+    "payload_sha256": "sha256:bf9909ab99ca641749bf3de4096794c0fa75dc232ded1109e7c878cf7f91fdbe",
     "preferred_label": "Chadwick Tyler",
     "profile": {
       "agent_kind": "PERSON",
@@ -70,7 +70,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "Foundation tokenCreator of the four God's People works",
+            "label": "Ethereum record: chadwicktyler.eth issued the four God's People works",
             "notes": "Read at finalized block 26521443: tokenCreator(71439), (72018), (77388) and (78183) on the Foundation contract return 0x3d66c6ba3ce3fdc988654d72ed83a478851fde49 (chadwicktyler.eth).",
             "observed_at": "2026-11-29T14:29:12Z",
             "uri": "https://etherscan.io/address/0x3d66c6ba3ce3fdc988654d72ed83a478851fde49"
@@ -116,7 +116,7 @@
           "evidence_refs": [
             {
               "evidence_class": "A",
-              "label": "ENS reverse record of the minting wallet",
+              "label": "chadwicktyler.eth, the Ethereum name of the address that issued the works",
               "notes": "Reverse resolution of 0x3d66c6ba3ce3fdc988654d72ed83a478851fde49.",
               "observed_at": "2026-11-29T14:29:17Z",
               "uri": "https://app.ens.domains/chadwicktyler.eth"
@@ -129,8 +129,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator and minter of works in the Assembly Collection"
+        "photographer"
       ]
     },
     "public_slug": null,
@@ -157,7 +156,7 @@
         },
         {
           "evidence_class": "A",
-          "label": "Foundation tokenCreator of the four God's People works",
+          "label": "Ethereum record: chadwicktyler.eth issued the four God's People works",
           "notes": "Read at finalized block 26521443: tokenCreator(71439), (72018), (77388) and (78183) on the Foundation contract return 0x3d66c6ba3ce3fdc988654d72ed83a478851fde49 (chadwicktyler.eth).",
           "observed_at": "2026-11-29T14:29:12Z",
           "uri": "https://etherscan.io/address/0x3d66c6ba3ce3fdc988654d72ed83a478851fde49"

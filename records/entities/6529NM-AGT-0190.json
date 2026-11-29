@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb6d35783489abf2d4a827bf2b34f7af321e5f79db84baf61d7118aeacf8675b7"
+      "digest": "0x19808198fd6de68e16df51d1cede88cba04e044455097040bf5941682da2cb32"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -39,7 +39,7 @@
       },
       {
         "evidence_class": "A",
-        "label": "Foundation tokenCreator(65252) and APIARY owner()",
+        "label": "Ethereum record: robinfriend.eth issued Bastard Countryside #13 Skull and owns the APIARY contract",
         "notes": "Read at finalized block 26521443: Foundation contract tokenCreator(65252) and APIARY 0x96a851a8318ec8183067953f68eaeabff7b4ec38 owner() both return 0x66a31e7e5753331472af2a62383ac8508a47dfc1 (robinfriend.eth).",
         "observed_at": "2026-11-29T14:29:12Z",
         "uri": "https://etherscan.io/address/0x66a31e7e5753331472af2a62383ac8508a47dfc1"
@@ -61,7 +61,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:05d083207a588e83cf380e645a904caa3564a7f5200236547cecefb32281aab2",
+    "payload_sha256": "sha256:d6d649be0fdd0db53be60ec7712f466f7bd706812f613fbeeb531ff22be8b724",
     "preferred_label": "Robin Friend",
     "profile": {
       "agent_kind": "PERSON",
@@ -77,7 +77,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "Foundation tokenCreator(65252) and APIARY owner()",
+            "label": "Ethereum record: robinfriend.eth issued Bastard Countryside #13 Skull and owns the APIARY contract",
             "notes": "Read at finalized block 26521443: Foundation contract tokenCreator(65252) and APIARY 0x96a851a8318ec8183067953f68eaeabff7b4ec38 owner() both return 0x66a31e7e5753331472af2a62383ac8508a47dfc1 (robinfriend.eth).",
             "observed_at": "2026-11-29T14:29:12Z",
             "uri": "https://etherscan.io/address/0x66a31e7e5753331472af2a62383ac8508a47dfc1"
@@ -144,7 +144,7 @@
           "evidence_refs": [
             {
               "evidence_class": "A",
-              "label": "ENS reverse record of the minting wallet",
+              "label": "robinfriend.eth, the Ethereum name of the address that issued the works",
               "notes": "Reverse resolution of 0x66a31e7e5753331472af2a62383ac8508a47dfc1.",
               "observed_at": "2026-11-29T14:29:17Z",
               "uri": "https://app.ens.domains/robinfriend.eth"
@@ -157,8 +157,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator and minter of works in the Assembly Collection"
+        "photographer"
       ]
     },
     "public_slug": null,
@@ -185,7 +184,7 @@
         },
         {
           "evidence_class": "A",
-          "label": "Foundation tokenCreator(65252) and APIARY owner()",
+          "label": "Ethereum record: robinfriend.eth issued Bastard Countryside #13 Skull and owns the APIARY contract",
           "notes": "Read at finalized block 26521443: Foundation contract tokenCreator(65252) and APIARY 0x96a851a8318ec8183067953f68eaeabff7b4ec38 owner() both return 0x66a31e7e5753331472af2a62383ac8508a47dfc1 (robinfriend.eth).",
           "observed_at": "2026-11-29T14:29:12Z",
           "uri": "https://etherscan.io/address/0x66a31e7e5753331472af2a62383ac8508a47dfc1"

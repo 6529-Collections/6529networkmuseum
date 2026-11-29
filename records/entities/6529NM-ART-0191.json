@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x55bb42eb76ff7ef8747cc58207f370f6f1fdc31d4288599b527d6f41a401aecb"
+      "digest": "0x65e44853fbbe865027a55949605beff3d41ade0ed63b5be9db1b296cc0bbd4b2"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Shane Lavalette artist-practice study",
+        "label": "Shane Lavalette: One Sun, One Shadow",
         "observed_at": "2026-11-29T14:40:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/shane-lavalette-artist-practice.md"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:4821c6065973d71ae985f4aabfa0a54e1f7fbfe1084d9302b941e0a701b00f91",
+    "payload_sha256": "sha256:d167961f98d28cd0e172590030b397f2a4a4aa1a68cf9d9969c4a1919bbe94c2",
     "preferred_label": "Shane Lavalette",
     "profile": {
       "authority": {
@@ -57,7 +57,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Shane Lavalette artist-practice study",
+            "label": "Shane Lavalette: One Sun, One Shadow",
             "observed_at": "2026-11-29T14:40:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/shane-lavalette-artist-practice.md"
           },
@@ -69,7 +69,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "One Sun, One Shadow owner()",
+            "label": "Ethereum record: shanelavalette.eth owns the One Sun, One Shadow contract",
             "notes": "Read at finalized block 26521443: owner() returns 0x4ad06a01c14cb8cf20e49fc53c647b882c1628e9 (shanelavalette.eth).",
             "observed_at": "2026-11-29T14:29:12Z",
             "uri": "https://etherscan.io/address/0x20da3edddcf7db344eff8d7ebbdb26ae2f6978c8"
@@ -143,7 +143,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Shane Lavalette artist-practice study",
+            "label": "Shane Lavalette: One Sun, One Shadow",
             "observed_at": "2026-11-29T14:40:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/shane-lavalette-artist-practice.md"
           },
@@ -168,7 +168,7 @@
             "uri": "https://high.org/collection/one-sun-one-shadow/"
           }
         ],
-        "summary": "Shane Lavalette is an American photographer whose long projects, several of them museum and foundation commissions, are resolved as books. One Sun, One Shadow, made for the High Museum of Art, approaches the American South through its music."
+        "summary": "Shane Lavalette, an American photographer born in 1987, makes long projects that end as books, among them commissions from the High Museum of Art in Atlanta and the Fotostiftung Schweiz. The Museum holds One Sun, One Shadow #28, a girl hanging upside down from a rope swing, which the High Museum holds as Kaylen Swinging (2010)."
       },
       "profile_type": "ARTIST"
     },
@@ -190,7 +190,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Shane Lavalette artist-practice study",
+          "label": "Shane Lavalette: One Sun, One Shadow",
           "observed_at": "2026-11-29T14:40:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/shane-lavalette-artist-practice.md"
         },

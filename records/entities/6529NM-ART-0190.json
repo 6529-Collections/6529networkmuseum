@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7399d25ad5af103efe854a6618d99488da06f5686e6e87d15cde179f693f6413"
+      "digest": "0xf4cf3127750b712dadb0c51546fbe78a6387544b0c8b72885e29c27e31a9cded"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Robin Friend artist-practice study",
+        "label": "Robin Friend: Bastard Countryside and Apiary",
         "observed_at": "2026-11-29T14:40:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/robin-friend-artist-practice.md"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:352dc2814497274c63872f5aeee064cb300491acf201d0ac6e6d1442024d3eb7",
+    "payload_sha256": "sha256:2a2ce9f4500bf99eb0ad744ecd7511ecd5caefc70618ae0368246a94cfadf8a4",
     "preferred_label": "Robin Friend",
     "profile": {
       "authority": {
@@ -57,7 +57,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Robin Friend artist-practice study",
+            "label": "Robin Friend: Bastard Countryside and Apiary",
             "observed_at": "2026-11-29T14:40:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/robin-friend-artist-practice.md"
           },
@@ -69,7 +69,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "Foundation tokenCreator(65252) and APIARY owner()",
+            "label": "Ethereum record: robinfriend.eth issued Bastard Countryside #13 Skull and owns the APIARY contract",
             "notes": "Read at finalized block 26521443: Foundation contract tokenCreator(65252) and APIARY 0x96a851a8318ec8183067953f68eaeabff7b4ec38 owner() both return 0x66a31e7e5753331472af2a62383ac8508a47dfc1 (robinfriend.eth).",
             "observed_at": "2026-11-29T14:29:12Z",
             "uri": "https://etherscan.io/address/0x66a31e7e5753331472af2a62383ac8508a47dfc1"
@@ -129,7 +129,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Robin Friend artist-practice study",
+            "label": "Robin Friend: Bastard Countryside and Apiary",
             "observed_at": "2026-11-29T14:40:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/robin-friend-artist-practice.md"
           },
@@ -147,7 +147,7 @@
             "uri": "https://collections.vam.ac.uk/item/O1611591/"
           }
         ],
-        "summary": "Robin Friend photographs English landscapes marked by industry, debris and ritual, working on large-format film over long projects that become books, exhibitions and films. Bastard Countryside surveys damaged rural ground; Apiary turns to the crowds and firelight of Bonfire Night in Lewes."
+        "summary": "Robin Friend, a British-Australian photographer born in London in 1983, spent fifteen years on Bastard Countryside, fifty large-format photographs of land marked by industry and debris, and then photographed the crowds and firelight of Bonfire Night in Lewes for Apiary. The Museum holds Bastard Countryside #13 Skull and four photographs from Apiary."
       },
       "profile_type": "ARTIST"
     },
@@ -169,7 +169,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Robin Friend artist-practice study",
+          "label": "Robin Friend: Bastard Countryside and Apiary",
           "observed_at": "2026-11-29T14:40:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/robin-friend-artist-practice.md"
         },

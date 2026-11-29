@@ -1,24 +1,26 @@
-# Eman Ali: Portraits Between Oman and Bahrain
+# Eman Ali: A Portrait Study of Hair
 
-Eman Ali works between the archive and the portrait, and between Oman, Bahrain and the wider Indian Ocean world that ties the Gulf to East Africa. Her pictures of women hold identity in a few chosen features. In *A Portrait Study of Hair*, the small series from which the Collection's *Luna* comes, the feature is the hair itself.
+*Omani-Bahraini, based in Oman and Bahrain. One work in the Collection.*
 
-Eman Ali is an Omani–Bahraini visual artist based between Oman and Bahrain. She works across photography, artificial intelligence, sculpture, text, installation and sound. In her own words the work moves between reality and fiction and examines "what is seen, remembered and ultimately forgotten", as history, gender and power shape it; intimacy and the search for connection between people, places and time run through it.
+Eman Ali's portraits of women keep one or two features and let the rest fall into shadow. In *A Portrait Study of Hair*, the small series from which the Collection's *Luna* comes, the feature is the hair: the face is turned away and dark, and the hair carries the picture. Her photobook *Succession* treats an official record of Oman the same way, reworking its images until the gaps in the story show.
 
-## The practice and its development
+Ali, an Omani-Bahraini artist, is based between Oman and Bahrain. She trained in graphic design and photography and now also makes sculpture, installations and images generated with AI. She names her subject as what is seen, remembered and "ultimately forgotten", and her projects bear it out: a newsletter her father kept, a Swahili poem, a woman's hair.
 
-Ali studied graphic design at Central Saint Martins College of Art and Design (BA, 2008) and photography at the Royal College of Art (MA, 2017). She took part in the Kingdom of Bahrain's pavilion at the 13th Venice Architecture Biennale in 2012, and in *Recreational Purpose* at the Bahrain National Museum in 2014. In 2021 she described her work as one that "interlaces gender, religious and socio-political ideologies under the umbrella of sexuality with a focus on the Arabian Peninsula".
+## Career
 
-The work has since travelled across the Gulf, East Africa and Asia, and across media. In 2019 she showed *Utendi* at 50 Golborne Gallery in London and contributed to the second Lagos Biennial. In 2024 she held a solo exhibition, *The Earth Would Die If The Sun Stopped Kissing Her*, at Reminders Photography Stronghold in Tokyo, where she was also resident at Tokyo Arts and Space, and in 2025 a solo exhibition, *Elsewhere*, at Hunna Art Gallery in Kuwait. The Kingdom of Bahrain's participation at the 19th Venice Architecture Biennale in 2025, in which she took part, won the Golden Lion for Best National Participation. Group exhibitions include the Institut du Monde Arabe in Paris (2023) and the Media Majlis Museum in Doha (2026).
+Ali studied graphic design at Central Saint Martins College of Art and Design (BA, 2008) and photography at the Royal College of Art (MA, 2017). She took part in the Kingdom of Bahrain's pavilion at the 13th Venice Architecture Biennale in 2012, and in *Recreational Purpose* at the Bahrain National Museum in 2014. In 2021 she described her subject as sexuality in the Arabian Peninsula.
 
-Ali's recognitions include the British Journal of Photography's Female in Focus award for a single image (2020), shortlisting for the Taylor Wessing Photographic Portrait Prize (2018) and a nomination for the Foam Paul Huf Award (2013). Hunna Art represents her. She is a member of Women Photograph and a co-founder of samra.
+Her exhibitions have gone where her subjects took her. *Utendi*, made on the Kenyan island of Lamu, opened at 50 Golborne Gallery in London in 2019. In 2024 she was resident at Tokyo Arts and Space and held a solo exhibition in Tokyo, and *Elsewhere* followed at Hunna Art Gallery in Kuwait in 2025. That year she was part of the Kingdom of Bahrain's participation at the 19th Venice Architecture Biennale, which won the Golden Lion for Best National Participation.
 
-## Bodies of work
+She was shortlisted for the Taylor Wessing Photographic Portrait Prize in 2018 and won the British Journal of Photography's Female in Focus award for a single image in 2020. Hunna Art represents her.
+
+## Series and books
 
 *Succession* (2019) is a photobook built from an archive. Its source is *Oman*, a quarterly newsletter that the Sultanate's embassy in the United Kingdom published from 1973 into the 1980s to present the country to the West, a run her father kept. Ali made a sequence of iPhone images from it and altered them into something she describes as closer to a dream than a record, so that the book dwells on the gaps in the official story of the early reign of Sultan Qaboos. Ffotogallery commissioned it for *The Place I Call Home*, a British Council exhibition that toured the United Kingdom and the Gulf in 2019 and 2020.
 
-*Utendi* begins from *Utendi wa Mwana Manga*, a poem that carries the spirit of the Swahili hero Fumo Liyongo, and from Lamu, the island on Kenya's northern coast that Ali first visited in 2018. Its photographs and sculptures look at the feminine presence in Swahili culture and the shared history of Oman and East Africa, with the town's preserved architecture as their setting.
+*Utendi* begins from *Utendi wa Mwana Manga*, a poem that carries the spirit of the Swahili hero Fumo Liyongo, and from Lamu, the island on Kenya's northern coast that Ali first visited in 2018. Its photographs, made among the town's preserved buildings, show the women of Lamu in the spaces they inhabit; the project's subject is the place of women in Swahili culture and the history Oman shares with East Africa.
 
-Portraiture runs through all of this. Ali makes portraits in sessions and on commission, and her later projects, among them *Banat Al Fi'9a (The Silver Girls)*, made with AI, and *Women Who Dance with the Sea*, which follows women surfers in Bali, keep women as their subject. In 2022 her work appeared at NFT LA, at Taipei Blockchain Week and in Obscura's *WHO WE ARE* billboard exhibition in Los Angeles, and she contributed to *Who We Are 200*, published by Setanta Books.
+Portraiture runs through all of this. Ali makes portraits in sessions and on commission, and her later projects keep women as their subject: *Banat Al Fi'9a (The Silver Girls)*, made with AI, and *Women Who Dance with the Sea*, on women surfers in Bali. *The Silver Girls*, made with early AI tools in 2022 and 2023, follows two young women through the Oman of the 1960s, when the rule of Sultan Said bin Taimur banned radios, bicycles and sunglasses, and coats their days in the silver of Omani jewellery. Ali keeps the tools' visible flaws as a mark of when the images were made.
 
 ## In the Collection
 
@@ -35,9 +37,10 @@ The portrait withholds the face and gives its whole attention to one feature. Th
 - [Eman Ali, Info](https://www.emanali.com/Info)
 - [Eman Ali, Succession](https://www.emanali.com/Succession)
 - [Eman Ali, Utendi](https://www.emanali.com/Utendi)
+- [Eman Ali, Banat Al Fi'9a (The Silver Girls)](https://www.emanali.com/Banat-Al-Fi-9a-The-Silver-Girls)
 - [Eman Ali, Portrait Sessions](https://www.emanali.com/Portrait-Sessions)
 
-### Platform sources
+### Foundation pages
 
 - [Foundation, Eman Ali profile, 20 October 2021 (Internet Archive)](https://web.archive.org/web/20211020075716/https://foundation.app/0x3aE33A926a69aeb1Ca977CEC976b9e53FA84fc25)
 - [Foundation, *A Portrait Study of Hair*, 23 September 2022 (Internet Archive)](https://web.archive.org/web/20220923164306/https://foundation.app/collection/hairportraits?sortOrder=DEFAULT)
@@ -47,4 +50,4 @@ The portrait withholds the face and gives its whole attention to one feature. Th
 
 Published by the 6529 Network Museum, version 1, 29 November 2026. Research cutoff: 29 November 2026.
 
-Suggested citation: 6529 Network Museum, “Eman Ali: Portraits Between Oman and Bahrain,” version 1, 29 November 2026.
+Suggested citation: 6529 Network Museum, “Eman Ali: A Portrait Study of Hair,” version 1, 29 November 2026.

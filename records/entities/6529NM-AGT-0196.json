@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x04c706fbe5bda0e42b9ab04971f109a20d81451580424a895c7a5f2fa680c4d7"
+      "digest": "0xeacca397224ac5ea97199ea93c272bc6626faaa6eaa886599515a3ec86bf7b6c"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -39,7 +39,7 @@
       },
       {
         "evidence_class": "A",
-        "label": "OpenSea shared storefront token creator",
+        "label": "Ethereum record: samedixs.eth, the address that issued COMMUNICATION BREAKDOWN",
         "notes": "The token identifier 108114342104392653736314500859474189257367411327069604905681252831391247237121 encodes creator 0xef068c931c82ee36a2a13331f204cf758ca1658e (samedixs.eth), index 36, supply 1. The wallet belongs to Samedixs, a project that minted series by several artists; the token carries no artist name.",
         "observed_at": "2026-11-29T14:29:17Z",
         "uri": "https://etherscan.io/address/0xef068c931c82ee36a2a13331f204cf758ca1658e"
@@ -68,7 +68,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:bca649b31008fed47bf10211f7940a1a67f9de12f0b5f1b727b0acafaaab9e14",
+    "payload_sha256": "sha256:dc0c25c0f1fac2b63c9502d67575bcb42c598618ad5c330fee11f8eb7324ff73",
     "preferred_label": "Yener Torun",
     "profile": {
       "agent_kind": "PERSON",
@@ -84,7 +84,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "OpenSea shared storefront token creator",
+            "label": "Ethereum record: samedixs.eth, the address that issued COMMUNICATION BREAKDOWN",
             "notes": "The token identifier 108114342104392653736314500859474189257367411327069604905681252831391247237121 encodes creator 0xef068c931c82ee36a2a13331f204cf758ca1658e (samedixs.eth), index 36, supply 1. The wallet belongs to Samedixs, a project that minted series by several artists; the token carries no artist name.",
             "observed_at": "2026-11-29T14:29:17Z",
             "uri": "https://etherscan.io/address/0xef068c931c82ee36a2a13331f204cf758ca1658e"
@@ -143,8 +143,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator of a work in the Assembly Collection"
+        "photographer"
       ]
     },
     "public_slug": null,
@@ -171,7 +170,7 @@
         },
         {
           "evidence_class": "A",
-          "label": "OpenSea shared storefront token creator",
+          "label": "Ethereum record: samedixs.eth, the address that issued COMMUNICATION BREAKDOWN",
           "notes": "The token identifier 108114342104392653736314500859474189257367411327069604905681252831391247237121 encodes creator 0xef068c931c82ee36a2a13331f204cf758ca1658e (samedixs.eth), index 36, supply 1. The wallet belongs to Samedixs, a project that minted series by several artists; the token carries no artist name.",
           "observed_at": "2026-11-29T14:29:17Z",
           "uri": "https://etherscan.io/address/0xef068c931c82ee36a2a13331f204cf758ca1658e"

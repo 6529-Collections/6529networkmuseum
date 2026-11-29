@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x273dd99b702b37c12ee61504bfa6b1c26de4dfb22168cebc95aa3b6f636704c1"
+      "digest": "0xcc66d43dc15085386900b5a8ece3dca74ed56f74bf970f0c90c79906089c4808"
     },
     "effectiveAt": 1795963200,
     "recordType": "PUBLIC_ENTITY",
@@ -39,7 +39,7 @@
       },
       {
         "evidence_class": "A",
-        "label": "A Portrait Study of Hair owner()",
+        "label": "Ethereum record: the address that owns the A Portrait Study of Hair contract",
         "notes": "Read at finalized block 26521443: owner() returns 0x3ae33a926a69aeb1ca977cec976b9e53fa84fc25. The contract and token metadata carry no artist name.",
         "observed_at": "2026-11-29T14:29:12Z",
         "uri": "https://etherscan.io/address/0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd"
@@ -61,7 +61,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:37dbf167227f63a6490b4417dfb1de4f4d566f7565b13e9d8e6e489ae650d959",
+    "payload_sha256": "sha256:770846c2ee577e7c71261a5459c63acec8d9402ca1f88b4c073691172cae244f",
     "preferred_label": "Eman Ali",
     "profile": {
       "agent_kind": "PERSON",
@@ -77,7 +77,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "A Portrait Study of Hair owner()",
+            "label": "Ethereum record: the address that owns the A Portrait Study of Hair contract",
             "notes": "Read at finalized block 26521443: owner() returns 0x3ae33a926a69aeb1ca977cec976b9e53fa84fc25. The contract and token metadata carry no artist name.",
             "observed_at": "2026-11-29T14:29:12Z",
             "uri": "https://etherscan.io/address/0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd"
@@ -144,8 +144,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "visual artist",
-        "creator and minter of works in the Assembly Collection"
+        "visual artist"
       ]
     },
     "public_slug": null,
@@ -172,7 +171,7 @@
         },
         {
           "evidence_class": "A",
-          "label": "A Portrait Study of Hair owner()",
+          "label": "Ethereum record: the address that owns the A Portrait Study of Hair contract",
           "notes": "Read at finalized block 26521443: owner() returns 0x3ae33a926a69aeb1ca977cec976b9e53fa84fc25. The contract and token metadata carry no artist name.",
           "observed_at": "2026-11-29T14:29:12Z",
           "uri": "https://etherscan.io/address/0x55fd148b0b0df020b5cc49d00bc9b1464afd85dd"
