@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x77fee0448d95583e421fdff84eb71403226991be66c16f60b9dc2789e1354215"
+      "digest": "0x90588c479d856c1ed54b7a41e60f6c4071453062c473cce462990005c6948062"
     },
     "effectiveAt": 1789339283,
     "recordType": "RIGHTS_STATEMENT",
@@ -167,7 +167,7 @@
     },
     "object_id": "6529NM.2026.004.03",
     "observed_at": "2026-09-13T22:41:23.205Z",
-    "payload_sha256": "sha256:e6921aa3a6ef2522f264c34ae31e485a0c1fe695e413634c473da149d6e65bbd",
+    "payload_sha256": "sha256:fe16031a4e2ef5ec17fb442fb3072b5e3506e0cd9e0246dacd235860a1590437",
     "record_id": "6529NM.2026.004.RIGHTS.03",
     "record_status": "reviewed",
     "record_type": "RIGHTS_STATEMENT",
@@ -181,10 +181,10 @@
     "reviewer": {
       "id": "codex-reviewer:salgado-2026-09-13-independent",
       "outcome": "approved",
-      "reviewed_at": "2026-09-13T23:12:43.441632+00:00",
-      "reviewed_commit": "c8165b5dff7e8a3a3a15601f057215c941d971fa",
-      "reviewed_manifest_keccak": "0xaec772495b5c674745c7cd5cff362593adbc346b2cdfc120d7c3654246e6aeff",
-      "reviewed_manifest_sha256": "sha256:5f4cff5fde9882f0fe230e19cbb5753fddf2c1e1634bc5b9d8039e05e7409765",
+      "reviewed_at": "2026-09-14T14:26:58.213630Z",
+      "reviewed_commit": "8ef2598b9074b47ae06b6249c2aabe1ce6ef05c7",
+      "reviewed_manifest_keccak": "0x7bb68d188447c7163c7afeaed515038a7e25d6c1d510c1d941e09c87220491e6",
+      "reviewed_manifest_sha256": "sha256:8f12abed62fb3d63b63043538cc99045e59aaa4b0f930af2710a799cdea8a958",
       "reviewer_ids": [
         "codex-reviewer:salgado-2026-09-13-independent"
       ],

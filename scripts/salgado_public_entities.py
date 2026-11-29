@@ -1,4 +1,4 @@
-"""Salgado's independently reviewed projection, separate from earlier review scopes."""
+"""Salgado's accession projection within the Museum publication corpus."""
 from pathlib import Path
 
 ACTOR = 'codex-task:01a087a1-5e64-7280-b5f8-82d0df4ec066'
@@ -14,15 +14,36 @@ GAA = LOT + '.GAA-01'
 WORKS = [f'6529NM-W-{i:04d}' for i in range(30, 36)]
 MEDIA = [f'6529NM-MED-{i:04d}' for i in range(54, 60)]
 TITLE = 'Amazônia: Forest, Water, and Community'
+# Observed UTC clock at the start of this publication candidate.
+# This dates the new documentation, not the September 13 accession events.
+PUBLICATION_AT = '2026-11-05T09:08:50Z'
+PUBLICATION_VERSION = '1.1.1'
+CONSTRUCTED_RECORD_IDS = {
+    ARTIST, PROJECT, GROUP, ACCESSION, *WORKS, *MEDIA,
+    '6529NM-C-0001', '6529NM-AP-ENT-0001',
+    *(f'6529NM-REL-{i:04d}' for i in range(240, 277)),
+    '6529NM-REL-0279',
+}
+PUBLIC_DOCUMENT_OBSERVED_AT = dict.fromkeys([
+    BASE + '/public/' + name for name in [
+        'README.md', 'accession.md', 'acquisition-narrative.md',
+        'forest-water-and-community.md', 'sebastiao-salgado.md',
+        'amazonia-project.md', 'source-and-chronology.md',
+        'display-and-preservation.md', 'technical-and-condition-review.md',
+        'web-presentation-authority.md',
+        *(LOT + f'.{i:02d}.md' for i in range(1, 7)),
+    ]
+], PUBLICATION_AT)
 
 
 def add_records(m, records, relation_indexes, used_relation_keys, identity_inventory, review_arguments=None):
-    """Append one review scope without changing any earlier review binding."""
+    """Append the Salgado records for the complete publication-candidate review."""
     args = review_arguments or {'reviewed': False, 'reviewer_id': None}
     certificate = m.load_json(m.ROOT / BASE / 'accession-certificate.json')['payload']
     at = certificate['created_at']
     sources = m.load_json(m.ROOT / 'evidence/salgado-amazonia-sources/manifest.json')
-    media = m.load_json(m.ROOT / 'evidence/salgado-amazonia-preservation/display-preparation.json')
+    media_path = BASE + '/public/presentation-manifest.json'
+    media = m.load_json(m.ROOT / media_path)
     institution = '6529NM-I-0001'
     collection = '6529NM-C-0001'
     program = '6529NM-AP-ENT-0001'
@@ -30,19 +51,31 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
 
     def ev(label, path, kind='B'):
         return {'label': label, 'uri': f'https://github.com/6529-Collections/6529networkmuseum/blob/main/{path}',
-                'sha256': m.sha256_file(m.ROOT / path), 'observed_at': at, 'evidence_class': kind}
+                'sha256': m.sha256_file(m.ROOT / path),
+                'observed_at': PUBLIC_DOCUMENT_OBSERVED_AT.get(path, at), 'evidence_class': kind}
 
-    ce = ev('Salgado accession certificate', BASE + '/accession-certificate.json')
-    ge = ev('Unrestricted gift acceptance', BASE + '/gift-acceptance-authorization.json')
+    # Review-promoted source records are bound by the exact publication catalog.
+    # Hashing their full pre-promotion bytes here would introduce a second,
+    # mutable dependency into the otherwise review-only A-to-B transition.
+    ce = m.evidence('Salgado accession certificate', BASE + '/accession-certificate.json', at, 'B')
+    ge = m.evidence('Unrestricted gift acceptance', BASE + '/gift-acceptance-authorization.json', at, 'B')
     se = ev('Source image and metadata characterization', 'evidence/salgado-amazonia-sources/manifest.json', 'C')
     pe = ev('Two regional source-package restoration tests', 'evidence/salgado-amazonia-preservation/restoration-summary.json', 'C')
     re = ev('Museum display and rights determination', BASE + '/public/title-rights-and-display.md')
+    me = m.evidence('Accession responsive presentation manifest', media_path, media['generated_at'], 'C')
+    de = ev('Accession web presentation authority', BASE + '/public/web-presentation-authority.md')
     essay = ev('Collection essay', BASE + '/public/forest-water-and-community.md', 'E')
 
     def finish(relative, payload):
         if relative in records:
             raise ValueError(f'Duplicate Salgado projection path: {relative}')
-        payload.update(created_at=at, constructor={'id': ACTOR, 'role': 'constructor', 'observed_at': at})
+        # The represented facts retain their effective/lifecycle dates. The
+        # current projection and its source observations were constructed later.
+        payload.update(created_at=PUBLICATION_AT, observed_at=PUBLICATION_AT,
+                       record_version=PUBLICATION_VERSION,
+                       constructor={'id': ACTOR, 'role': 'constructor', 'observed_at': PUBLICATION_AT})
+        if isinstance(payload.get('status_observation'), dict):
+            payload['status_observation']['observed_at'] = PUBLICATION_AT
         records[relative] = m.finalize(payload, relative, **args)
 
     def entity(eid, kind, label, slug, route, profile, refs, evidence, media_ids=None):
@@ -104,20 +137,22 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
              'manifestation_references': [m.governed_typed_reference(identity_inventory, 'manifestation', oid + '.TOKEN', oid, [se], source_status='verified')],
              'identity_boundary': 'Photographic image, token, Museum title, copyright and accession are distinct records.', 'evidence_refs': [oe, ce, se]},
              references + [oid, ARTIST, PROJECT, GROUP, ACCESSION], [oe, ce, se], [mid])
-        derivative = next(x for x in display['derivatives'] if x['width'] == 1280)
-        image_path = 'media/accessions/' + LOT + '/' + derivative['filename']
+        if display['work_entity_id'] != wid or display['media_reference_entity_id'] != mid or display['source']['sha256'] != source['image']['sha256']:
+            raise ValueError(f'Salgado presentation identity mismatch: {wid}')
+        derivative = next(x for x in display['presentation']['derivatives'] if x['width'] == 1280)
+        image_path = derivative['repository_path']
         digest = m.sha256_file(m.ROOT / image_path)
         if digest != derivative['sha256']:
             raise ValueError(f'Salgado media fixity mismatch: {image_path}')
         profile = m.media_profile('museum_generated_public_derivative', None, image_path, 'image/webp', True, derivative['width'], derivative['height'],
-            display['accessibility_text'], 'provided', wid, obj['credit_line'], 'cleared_with_conditions', 'retrieved', [oid, LOT + f'.RIGHTS.{i:02d}'], at,
+            display['presentation']['alt_text'], 'provided', wid, obj['credit_line'], 'cleared_with_conditions', 'retrieved', [oid, LOT + f'.RIGHTS.{i:02d}'], PUBLICATION_AT,
             {'status': 'verified', 'algorithm': 'sha256', 'digest': digest, 'verified_at': at, 'basis': 'Byte-identical derivative regenerated independently from each restored regional source package.'},
-            ['view', 'thumbnail', 'hero', 'alt_text', 'copy_citation'], source_byte_size=derivative['bytes'],
+            ['view', 'thumbnail', 'hero', 'alt_text', 'copy_citation'], source_byte_size=derivative['byte_size'],
             transform='Full-frame Adobe RGB to fixed sRGB; Lanczos resize; WebP quality 82, method 6; EXIF/XMP stripped.',
             token_source_locator={'uri': source['image']['uri'], 'repository_path': None},
             token_source_fixity={'status': 'verified', 'algorithm': 'sha256', 'digest': source['image']['sha256'], 'verified_at': at, 'basis': 'Retained source JPEG verified against the approved source snapshot; no assertion about future gateway responses.'},
-            rights_label='Credited Museum display', rights_evidence_refs=[re], source_observation_evidence_refs=[se, pe], accessibility_evidence_refs=[oe])
-        entity(mid, 'MEDIA_REFERENCE', title + ' — Museum display copy', None, None, profile, references + [wid, oid], [se, pe, re])
+            rights_label='Credited Museum display', rights_evidence_refs=[re, de], source_observation_evidence_refs=[se, pe, me], accessibility_evidence_refs=[oe, me])
+        entity(mid, 'MEDIA_REFERENCE', title + ' — Museum display copy', None, None, profile, references + [wid, oid], [se, pe, re, de, me])
         for predicate, source_id, target in [('ARTIST_CREATES_WORK', ARTIST, wid), ('PROJECT_CONTEXTUALIZES_WORK', PROJECT, wid), ('CURATED_ACQUISITION_BRINGS_TOGETHER_WORK', GROUP, wid), ('ACCESSION_ADMITS_WORK', ACCESSION, wid), ('COLLECTION_CONTAINS_WORK', collection, wid), ('ENTITY_HAS_MEDIA', wid, mid)]:
             qualifier = {'CURATED_ACQUISITION_BRINGS_TOGETHER_WORK': {'display_order': i},
                          'ACCESSION_ADMITS_WORK': {'accession_object_id': oid},
@@ -133,17 +168,10 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
          'lifecycle': {'status': 'accessioned_into_permanent_collection', 'as_of': at, 'evidence_refs': [ce]},
          'lifecycle_observations': [m.lifecycle_observation('6529NM-CA-OBS-0006', 'accessioned_into_permanent_collection', 'accessioned', at, [CERT, GAA], 'The independently reviewed six-work gift is admitted to the permanent Collection.', [ce])],
          'independent_acquisition_facts': facts, 'public_credit': 'Gift of punk6529', 'evidence_refs': [essay, ce, ge]}, references + WORKS + [program, ACCESSION], [essay, ce, ge])
-    components = sorted(p.relative_to(m.ROOT).as_posix() for p in (m.ROOT / BASE / 'public').glob('*.md'))
-    entity(PUBLICATION, 'RESEARCH_PUBLICATION', TITLE, 'forest-water-and-community', '/museum/network/research/forest-water-and-community',
-        {'profile_type': 'RESEARCH_PUBLICATION', 'title': TITLE, 'publication_kind': 'research_dossier', 'publication_date': at[:10], 'version': '1.0.0',
-         'publication_document_uri': essay['uri'], 'publication_component_paths': components, 'author_entity_ids': [institution],
-         'subject_entity_ids': [GROUP, ARTIST, PROJECT, *WORKS], 'evidence_refs': [essay, ce]}, references + [GROUP, ARTIST, PROJECT, *WORKS], [essay, ce])
     relation('ACQUISITION_PROGRAM_PRODUCES_ACQUISITION', program, GROUP, [ge])
-    relation('PUBLICATION_INTERPRETS_ENTITY', PUBLICATION, GROUP, [essay])
-    relation('INSTITUTION_PUBLISHES_PUBLICATION', institution, PUBLICATION, [essay])
     relation('AGENT_PLAYS_ROLE', ARTIST, PROJECT, [pre], {'role': 'creator'})
     # Membership changes are new assertions in this review scope. The original
-    # collection/program projection remains retrievable at the intake commit.
+    # collection/program projection remains retrievable at the integration base.
     for eid, field, additions in [(collection, 'admitted_work_entity_ids', WORKS),
                                   (program, 'produced_acquisition_entity_ids', [GROUP])]:
         path = f'records/entities/{eid}.json'
@@ -152,8 +180,8 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
         payload['record_version'] = '1.1.0'
         payload['observed_at'] = at
         payload['effective_at'] = at
-        payload['evidence_refs'] += [ce, {'label': 'Superseded membership projection, preserved intake commit',
-            'uri': f'https://github.com/6529-Collections/6529networkmuseum/blob/4939941ae69d5edf0eec86712186add1666ab410/{path}',
+        payload['evidence_refs'] += [ce, {'label': 'Superseded membership projection, preserved integration base',
+            'uri': f'https://github.com/6529-Collections/6529networkmuseum/blob/3926d78faacf67a62b8d9b48e15d26c43b52eae9/{path}',
             'observed_at': at, 'evidence_class': 'B'}]
         payload['references'] = sorted(set(payload['references'] + references))
         payload['source_record_ids'] = sorted(set(payload['source_record_ids'] + references))

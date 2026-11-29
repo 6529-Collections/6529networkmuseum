@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x84e599d91b55bc63bd97ffd470ead7d546893a2b308f54f87d57d306be84a5c8"
+      "digest": "0x4339b0b8b9d5f3063aacc4570cee42e2bbe971fc8e877959ae673ddd747faadb"
     },
     "effectiveAt": 1789339283,
     "recordType": "PUBLIC_ENTITY",
@@ -22,13 +22,13 @@
     "canonical_route": null,
     "constructor": {
       "id": "codex-task:01a087a1-5e64-7280-b5f8-82d0df4ec066",
-      "observed_at": "2026-09-13T22:41:23.205Z",
+      "observed_at": "2026-11-05T09:08:50Z",
       "role": "constructor"
     },
-    "created_at": "2026-09-13T22:41:23.205Z",
+    "created_at": "2026-11-05T09:08:50Z",
     "effective_at": "2026-09-13T22:41:23.205Z",
     "entity_id": "6529NM-MED-0056",
-    "entity_status": "published",
+    "entity_status": "review_pending",
     "entity_type": "MEDIA_REFERENCE",
     "evidence_refs": [
       {
@@ -49,13 +49,26 @@
         "evidence_class": "B",
         "label": "Museum display and rights determination",
         "observed_at": "2026-09-13T22:41:23.205Z",
-        "sha256": "sha256:e7673e88c887728788b4ad259d4c7c225e6b49866b1509cdab3fd335d93ce803",
+        "sha256": "sha256:983f8687e61b68fa8b7f19dd18e9384e755ac5434d159698519a434a6d7181f9",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/title-rights-and-display.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Accession web presentation authority",
+        "observed_at": "2026-11-05T09:08:50Z",
+        "sha256": "sha256:4fb16dfcf690d76118337c5b4c2a917d85a33f3ddbee79556b00b7e742198885",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/web-presentation-authority.md"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Accession responsive presentation manifest",
+        "observed_at": "2026-09-14T12:45:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/presentation-manifest.json"
       }
     ],
-    "observed_at": "2026-09-13T22:41:23.205Z",
+    "observed_at": "2026-11-05T09:08:50Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:cd456388cdbb85ec6eac0ab84489fa8b476d8d47b19d03fe03c16c604d869824",
+    "payload_sha256": "sha256:6441141b21f0c03174f4c9dc870a40269c1b33286c1467f08a063daa17b15988",
     "preferred_label": "Aerial view, Roraima: clouds and rain — Museum display copy",
     "profile": {
       "media": {
@@ -63,9 +76,15 @@
           {
             "evidence_class": "E",
             "label": "Individual object entry",
-            "observed_at": "2026-09-13T22:41:23.205Z",
-            "sha256": "sha256:e0ad684e287e7af0258823cb178ffd15b2c8309e333b28826145e18306a52125",
+            "observed_at": "2026-11-05T09:08:50Z",
+            "sha256": "sha256:dbcfa54be775ffa063f0b8e1622ec8f3a54f5508f416002b0e0b9f210a9930f5",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/6529NM.2026.004.03.md"
+          },
+          {
+            "evidence_class": "C",
+            "label": "Accession responsive presentation manifest",
+            "observed_at": "2026-09-14T12:45:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/presentation-manifest.json"
           }
         ],
         "accessibility_publication_entity_id": null,
@@ -101,18 +120,25 @@
               "evidence_class": "B",
               "label": "Museum display and rights determination",
               "observed_at": "2026-09-13T22:41:23.205Z",
-              "sha256": "sha256:e7673e88c887728788b4ad259d4c7c225e6b49866b1509cdab3fd335d93ce803",
+              "sha256": "sha256:983f8687e61b68fa8b7f19dd18e9384e755ac5434d159698519a434a6d7181f9",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/title-rights-and-display.md"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Accession web presentation authority",
+              "observed_at": "2026-11-05T09:08:50Z",
+              "sha256": "sha256:4fb16dfcf690d76118337c5b4c2a917d85a33f3ddbee79556b00b7e742198885",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/web-presentation-authority.md"
             }
           ],
           "notes": "Source rights label: Credited Museum display. Rights state is projected from the cited source and is not inferred from media availability.",
-          "observed_at": "2026-09-13T22:41:23.205Z",
+          "observed_at": "2026-11-05T09:08:50Z",
           "statement_entity_id": null,
           "status": "cleared_with_conditions"
         },
         "source_byte_size": 195770,
         "source_locator": {
-          "repository_path": "media/accessions/6529NM.2026.004/2059-1280.webp",
+          "repository_path": "media/accessions/6529NM.2026.004/6529NM-W-0032/29ecd8ee4657f93c2978be0a3e14db813d12efecf606b00c7eda15185870e2f6/webp-v2-q82-m6-fixed-icc/1280.webp",
           "uri": null
         },
         "source_observation": {
@@ -130,10 +156,16 @@
               "observed_at": "2026-09-13T22:41:23.205Z",
               "sha256": "sha256:2af890d73e3e2b4de6d5aaa5356b67dcdf6049c4a833becd3ccbe0018992df23",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-preservation/restoration-summary.json"
+            },
+            {
+              "evidence_class": "C",
+              "label": "Accession responsive presentation manifest",
+              "observed_at": "2026-09-14T12:45:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/presentation-manifest.json"
             }
           ],
           "notes": "Source observation and mutable-host boundary remain separate from preservation status.",
-          "observed_at": "2026-09-13T22:41:23.205Z",
+          "observed_at": "2026-11-05T09:08:50Z",
           "status": "retrieved"
         },
         "source_record_ids": [
@@ -161,9 +193,9 @@
     },
     "public_slug": null,
     "record_id": "6529NM-MED-0056",
-    "record_status": "reviewed",
+    "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.1",
     "references": [
       "6529NM-ACC-2026-004",
       "6529NM-W-0032",
@@ -171,19 +203,8 @@
       "6529NM.2026.004.03",
       "6529NM.2026.004.GAA-01"
     ],
-    "review_status": "reviewed",
-    "reviewer": {
-      "id": "codex-reviewer:salgado-2026-09-13-independent",
-      "outcome": "approved",
-      "reviewed_at": "2026-09-13T23:12:43.441632+00:00",
-      "reviewed_commit": "c8165b5dff7e8a3a3a15601f057215c941d971fa",
-      "reviewed_manifest_keccak": "0xaec772495b5c674745c7cd5cff362593adbc346b2cdfc120d7c3654246e6aeff",
-      "reviewed_manifest_sha256": "sha256:5f4cff5fde9882f0fe230e19cbb5753fddf2c1e1634bc5b9d8039e05e7409765",
-      "reviewer_ids": [
-        "codex-reviewer:salgado-2026-09-13-independent"
-      ],
-      "role": "reviewer"
-    },
+    "review_status": "pending_independent_review",
+    "reviewer": null,
     "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "source_record_ids": [
       "6529NM-ACC-2026-004",
@@ -212,12 +233,25 @@
           "evidence_class": "B",
           "label": "Museum display and rights determination",
           "observed_at": "2026-09-13T22:41:23.205Z",
-          "sha256": "sha256:e7673e88c887728788b4ad259d4c7c225e6b49866b1509cdab3fd335d93ce803",
+          "sha256": "sha256:983f8687e61b68fa8b7f19dd18e9384e755ac5434d159698519a434a6d7181f9",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/title-rights-and-display.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Accession web presentation authority",
+          "observed_at": "2026-11-05T09:08:50Z",
+          "sha256": "sha256:4fb16dfcf690d76118337c5b4c2a917d85a33f3ddbee79556b00b7e742198885",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/web-presentation-authority.md"
+        },
+        {
+          "evidence_class": "C",
+          "label": "Accession responsive presentation manifest",
+          "observed_at": "2026-09-14T12:45:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/public/presentation-manifest.json"
         }
       ],
-      "observed_at": "2026-09-13T22:41:23.205Z",
-      "status_label": "published"
+      "observed_at": "2026-11-05T09:08:50Z",
+      "status_label": "review_pending"
     },
     "subject_id": "6529NM-MED-0056",
     "visibility": "public"

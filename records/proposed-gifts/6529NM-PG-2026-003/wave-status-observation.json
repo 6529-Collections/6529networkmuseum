@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7b11e5c2d55ed1ebc33289ebe9ecc92423710b5064f0f9f00aeb1317ad8a1d44"
+      "digest": "0x67173ef29f784e94eedd3beb6b03759ea13c6ccbf5002f460d2d73a0d61e42cc"
     },
     "effectiveAt": 1789335137,
     "recordType": "WAVE_STATUS_OBSERVATION",
@@ -52,7 +52,7 @@
     "observation_id": "6529NM-WAVE-OBS-2026-09-13-003",
     "observation_method": "wave_api_status_readback",
     "observed_at": "2026-09-13T21:32:17.6672350Z",
-    "payload_sha256": "sha256:71e840cf1672d9d412861f0b93113ff38673a14097bea3f57d3a3ff0430f4ad4",
+    "payload_sha256": "sha256:2a5bed20e3cce94e36f13cca23d3e5a1e150f35b437a6e1c0abb5ee2f7f7fb33",
     "prior_observation": {
       "observed_at": "2026-08-25T21:56:48.461Z",
       "source_record_id": "6529NM-PG-2026-003",
@@ -76,10 +76,10 @@
     "reviewer": {
       "id": "codex-reviewer:salgado-2026-09-13-independent",
       "outcome": "approved",
-      "reviewed_at": "2026-09-13T22:38:04.809635+00:00",
-      "reviewed_commit": "4939941ae69d5edf0eec86712186add1666ab410",
-      "reviewed_manifest_keccak": "0x782a80c6d21ddcf0b543024706109e0ab3d396baf7d871d4a4ac7e268a28ae05",
-      "reviewed_manifest_sha256": "sha256:e7e2e765e3c713086f6ea8c840bdb58776fb40997f2da81df5fa09d523541cfc",
+      "reviewed_at": "2026-09-14T14:26:58.213630Z",
+      "reviewed_commit": "8ef2598b9074b47ae06b6249c2aabe1ce6ef05c7",
+      "reviewed_manifest_keccak": "0x7bb68d188447c7163c7afeaed515038a7e25d6c1d510c1d941e09c87220491e6",
+      "reviewed_manifest_sha256": "sha256:8f12abed62fb3d63b63043538cc99045e59aaa4b0f930af2710a799cdea8a958",
       "reviewer_ids": [
         "codex-reviewer:salgado-2026-09-13-independent"
       ],

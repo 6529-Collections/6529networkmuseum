@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2927acd3e78e95c6d3cbe69c8234e01949683bbfcf66f8a0389330b15c91fbb6"
+      "digest": "0x650c2843e249132a2b926dc7e32d09d364e68281e38644f7f79ea74d2b83b1ec"
     },
     "effectiveAt": 1789339283,
     "recordType": "CONDITION_REPORT",
@@ -143,7 +143,7 @@
     "object_id": "6529NM.2026.004.03",
     "observed_at": "2026-09-13T22:41:23.205Z",
     "outcome": "Readable, fixity-verified source manifestation. Both regional source archives passed restoration and all 18 display copies rebuilt identically. Binding Museum review and archival capture of the final publication edition remain pending.",
-    "payload_sha256": "sha256:d8bb1db6c6e5e51cf5d40eba24ea1eee6f422b9e11db3fbeaf316c24f156f96b",
+    "payload_sha256": "sha256:c90a19fa470368d52955e65c409ea29526bda07c5f9c5460a63abc6a532cd77a",
     "protocol_state": "Static JPEG associated with Ethereum ERC-721; mutable metadata authority and gateway retrieval dependencies recorded separately.",
     "record_id": "6529NM.2026.004.COND.03",
     "record_status": "reviewed",
@@ -158,10 +158,10 @@
     "reviewer": {
       "id": "codex-reviewer:salgado-2026-09-13-independent",
       "outcome": "approved",
-      "reviewed_at": "2026-09-13T23:12:43.441632+00:00",
-      "reviewed_commit": "c8165b5dff7e8a3a3a15601f057215c941d971fa",
-      "reviewed_manifest_keccak": "0xaec772495b5c674745c7cd5cff362593adbc346b2cdfc120d7c3654246e6aeff",
-      "reviewed_manifest_sha256": "sha256:5f4cff5fde9882f0fe230e19cbb5753fddf2c1e1634bc5b9d8039e05e7409765",
+      "reviewed_at": "2026-09-14T14:26:58.213630Z",
+      "reviewed_commit": "8ef2598b9074b47ae06b6249c2aabe1ce6ef05c7",
+      "reviewed_manifest_keccak": "0x7bb68d188447c7163c7afeaed515038a7e25d6c1d510c1d941e09c87220491e6",
+      "reviewed_manifest_sha256": "sha256:8f12abed62fb3d63b63043538cc99045e59aaa4b0f930af2710a799cdea8a958",
       "reviewer_ids": [
         "codex-reviewer:salgado-2026-09-13-independent"
       ],

@@ -256,7 +256,7 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_exact_projection_counts_and_profile_counts(self) -> None:
         counts = Counter(payload["record_type"] for payload in self.payloads())
-        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 153, "PUBLIC_RELATION": 273, "WAVE_STATUS_OBSERVATION": 1}))
+        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 152, "PUBLIC_RELATION": 271, "WAVE_STATUS_OBSERVATION": 1}))
         entities = self.entities()
         self.assertEqual(sum(payload["entity_type"] == "ARTIST" for payload in entities.values()), 24)
         self.assertEqual(sum(payload["entity_type"] == "ORGANIZATION" for payload in entities.values()), 2)
@@ -265,8 +265,8 @@ class PublicEntityLayerTests(unittest.TestCase):
         self.assertEqual(sum(payload["entity_type"] == "AGENT" for payload in entities.values()), 21)
         self.assertEqual(sum(payload["entity_type"] == "MEDIA_REFERENCE" for payload in entities.values()), 46)
         self.assertEqual(sum(payload["entity_type"] == "ACQUISITION_PROGRAM" for payload in entities.values()), 2)
-        self.assertEqual(sum(payload["entity_type"] == "RESEARCH_PUBLICATION" for payload in entities.values()), 4)
-        self.assertEqual(len(self.relations()), 273)
+        self.assertEqual(sum(payload["entity_type"] == "RESEARCH_PUBLICATION" for payload in entities.values()), 3)
+        self.assertEqual(len(self.relations()), 271)
         sample = next(iter(entities.values()))
         self.assertEqual(sample["reviewer"]["reviewed_at"], TEST_REVIEWED_AT)
         self.assertEqual(sample["reviewer"]["reviewed_commit"], TEST_REVIEWED_COMMIT)
@@ -274,6 +274,45 @@ class PublicEntityLayerTests(unittest.TestCase):
         self.assertEqual(sample["reviewer"]["reviewed_manifest_keccak"], TEST_REVIEWED_MANIFEST_KECCAK)
         self.assertEqual(sample["constructor"]["observed_at"], GENERATED_AT)
         self.assertNotEqual(sample["reviewer"]["reviewed_at"], sample["constructor"]["observed_at"])
+
+    def test_salgado_projection_does_not_inherit_earlier_publication_approval(self) -> None:
+        # Asking the generator to replay the earlier reviewed graph cannot
+        # approve a newly constructed Salgado display projection.
+        import salgado_public_entities
+
+        pending = [record["payload"] for path, record in self.records.items()
+                   if Path(path).stem in salgado_public_entities.CONSTRUCTED_RECORD_IDS]
+        self.assertEqual(len(pending), 56)
+        self.assertTrue(all(payload["record_status"] == "review_pending" for payload in pending))
+        self.assertTrue(all(payload["reviewer"] is None for payload in pending))
+        self.assertNotIn("6529NM-RP-0004", self.entities())
+        self.assertEqual(self.entities()["6529NM-CA-2026-005"]["profile"]["public_credit"], "Gift of punk6529")
+
+    def test_explicit_salgado_review_promotes_and_replays_one_binding(self) -> None:
+        records = build_records(
+            reviewed=True, review_salgado=True,
+            reviewer_id="codex-review:test-independent",
+            reviewed_at="2026-11-06T00:00:00Z",
+            reviewed_commit=TEST_REVIEWED_COMMIT,
+            reviewed_manifest_sha256=TEST_REVIEWED_MANIFEST_SHA256,
+            reviewed_manifest_keccak=TEST_REVIEWED_MANIFEST_KECCAK,
+        )
+        self.assertTrue(all(r["payload"]["record_status"] == "reviewed" for r in records.values()))
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for relative, record in records.items():
+                destination = root / relative
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                destination.write_text(json.dumps(record), encoding="utf8")
+            arguments = infer_existing_review_arguments(records, root=root)
+            self.assertTrue(arguments["review_salgado"])
+            self.assertEqual(build_records(**arguments), records)
+            changed = root / "records/entities/6529NM-W-0030.json"
+            value = json.loads(changed.read_text(encoding="utf8"))
+            value["payload"]["reviewer"]["reviewed_commit"] = "d" * 40
+            changed.write_text(json.dumps(value), encoding="utf8")
+            with self.assertRaises(ValueError):
+                infer_existing_review_arguments(records, root=root)
 
     def test_keys_and_gates_research_publication_is_governed_and_explicitly_bound(self) -> None:
         entities = self.entities()
@@ -295,7 +334,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         relation_bindings = load_json(ROOT / "schemas/public-relation-identity-inventory.json")["relation_bindings"]
         relation_ids = [row["relation_id"] for row in relation_bindings]
         self.assertEqual(relation_ids[:158], [f"6529NM-REL-{index:04d}" for index in range(1, 159)])
-        self.assertEqual(relation_ids[158:], [f"6529NM-REL-{index:04d}" for index in range(165, 280)])
+        self.assertEqual(relation_ids[158:], [*[f"6529NM-REL-{index:04d}" for index in range(165, 277)], "6529NM-REL-0279"])
         retired = load_json(ROOT / "schemas/public-relation-identity-inventory.json")["retired_relation_ids"]
         self.assertEqual([row["relation_id"] for row in retired], [f"6529NM-REL-{index:04d}" for index in range(159, 165)])
         self.assertEqual(retired[0]["superseded_by"], "6529NM-REL-0047")
@@ -746,8 +785,8 @@ class PublicEntityLayerTests(unittest.TestCase):
         )["payload"]
         corrections = amendment["presentation_corrections"]
 
-        self.assertEqual(len(entities), 153)
-        self.assertEqual(len(relations), 273)
+        self.assertEqual(len(entities), 152)
+        self.assertEqual(len(relations), 271)
         self.assertEqual(
             len([entity for entity in entities.values() if entity["entity_type"] == "MEDIA_REFERENCE"]),
             46,
@@ -851,8 +890,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         expected = {
             *{f"6529NM-W-{index:04d}" for index in range(1, 8)},
             *{f"6529NM-W-{index:04d}" for index in range(24, 29)},
-            "6529NM-W-0029",
-            *{f"6529NM-W-{index:04d}" for index in range(30, 36)},
+            *{f"6529NM-W-{index:04d}" for index in range(29, 36)},
         }
         self.assertEqual(len(collection_relations), 19)
         self.assertEqual(len(accession_relations), 19)
@@ -1023,7 +1061,7 @@ class PublicEntityLayerTests(unittest.TestCase):
                         self.assertEqual(reference["source_record_id"], target["authoritative_record_id"])
                         expected_authority_type = (
                             "WORK_DESCRIPTION"
-                            if int(work_id.rsplit("-", 1)[1]) >= 29
+                            if work_id in {f"6529NM-W-{i:04d}" for i in range(29, 36)}
                             else "PROPOSED_GIFT"
                         )
                         self.assertEqual(target["authoritative_record_type"], expected_authority_type)
@@ -1126,7 +1164,7 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_review_pending_candidate_state_is_not_archived_and_cannot_be_final(self) -> None:
         candidate = build_records()
         candidate_entities = [record["payload"] for record in candidate.values() if record["payload"].get("record_type") == "PUBLIC_ENTITY"]
-        self.assertEqual(len(candidate_entities), 153)
+        self.assertEqual(len(candidate_entities), 152)
         self.assertTrue(all(payload["entity_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["record_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["reviewer"] is None for payload in candidate_entities))
@@ -1140,8 +1178,8 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_control_plane_projection_totals_and_presentation_states_are_current(self) -> None:
         control_plane = (ROOT / "docs/control-plane.md").read_text(encoding="utf-8")
-        self.assertIn("153 `PUBLIC_ENTITY` records, 273 closed", control_plane)
-        self.assertIn("(427 generated records in total)", control_plane)
+        self.assertIn("152 `PUBLIC_ENTITY` records, 271 closed", control_plane)
+        self.assertIn("(424 generated records in total)", control_plane)
         self.assertIn("all 7 Casey Works have an official visual still", control_plane)
         self.assertIn("19 permanent Collection memberships", control_plane)
         self.assertIn("five accessioned Magnum", control_plane)
@@ -1237,7 +1275,7 @@ class PublicEntityLayerTests(unittest.TestCase):
             "INSTITUTION": {"6529NM-I-0001"},
             "COLLECTION": {"6529NM-C-0001"},
             "ACCESSION": {"6529NM-ACC-ENT-0001", "6529NM-ACC-ENT-0002", "6529NM-ACC-ENT-0003", "6529NM-ACC-ENT-0004"},
-            "RESEARCH_PUBLICATION": {"6529NM-RP-0001", "6529NM-RP-0002", "6529NM-RP-0003", "6529NM-RP-0004"},
+            "RESEARCH_PUBLICATION": {"6529NM-RP-0001", "6529NM-RP-0002", "6529NM-RP-0003"},
         }
         indexes = identity_binding_indexes(self.inventory)
         for entity_type, expected_ids in expected_static.items():

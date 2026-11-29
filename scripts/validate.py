@@ -576,8 +576,8 @@ def validate_state_machine(payload: dict[str, Any], vocabularies: dict[str, Any]
             issues.append("completion gate: accessioned requires an executed TITLE_BINDING")
         if chain.get("custody_status") != "verified":
             issues.append("completion gate: accessioned requires verified custody")
-        # Accession does not require a creative-derivative or AI-training licence.
-        # Those uses must remain explicitly unspecified when no grant exists.
+        # An accession does not require a creative-derivative or AI-training
+        # licence. Retain those explicit unspecified uses when no grant exists.
         if any(
             grant.get("grant_status") is None
             or (grant.get("grant_status") == "unspecified" and use not in {"derivative_use", "ai_training"})

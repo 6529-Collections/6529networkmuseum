@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5a6e0340ac0ba306bf909611bcd29b8d01ccf3da83239bd85a295a38ba94841b"
+      "digest": "0xf03453822c0bb62f4bdb8386ad64a8848b142505124831f533bb85b97f0e85ed"
     },
     "effectiveAt": 1789339283,
     "recordType": "WORK_DESCRIPTION",
@@ -144,7 +144,7 @@
     "medium": "Black-and-white digital photograph; JPEG associated with an ERC-721 token",
     "object_id": "6529NM.2026.004.04",
     "observed_at": "2026-09-13T22:41:23.205Z",
-    "payload_sha256": "sha256:360d5f331b82852802cdc1233127b7319458af4e0c8fb39b67e0342c733fa701",
+    "payload_sha256": "sha256:8ae6d67469e4acc9719b8e62de1a089394fec4897f4e10b36b6041d754517edc",
     "preservation": {
       "fixity_sha256": "sha256:2af890d73e3e2b4de6d5aaa5356b67dcdf6049c4a833becd3ccbe0018992df23",
       "observed_at": "2026-09-13T22:12:10.539Z",
@@ -165,10 +165,10 @@
     "reviewer": {
       "id": "codex-reviewer:salgado-2026-09-13-independent",
       "outcome": "approved",
-      "reviewed_at": "2026-09-13T23:12:43.441632+00:00",
-      "reviewed_commit": "c8165b5dff7e8a3a3a15601f057215c941d971fa",
-      "reviewed_manifest_keccak": "0xaec772495b5c674745c7cd5cff362593adbc346b2cdfc120d7c3654246e6aeff",
-      "reviewed_manifest_sha256": "sha256:5f4cff5fde9882f0fe230e19cbb5753fddf2c1e1634bc5b9d8039e05e7409765",
+      "reviewed_at": "2026-09-14T14:26:58.213630Z",
+      "reviewed_commit": "8ef2598b9074b47ae06b6249c2aabe1ce6ef05c7",
+      "reviewed_manifest_keccak": "0x7bb68d188447c7163c7afeaed515038a7e25d6c1d510c1d941e09c87220491e6",
+      "reviewed_manifest_sha256": "sha256:8f12abed62fb3d63b63043538cc99045e59aaa4b0f930af2710a799cdea8a958",
       "reviewer_ids": [
         "codex-reviewer:salgado-2026-09-13-independent"
       ],

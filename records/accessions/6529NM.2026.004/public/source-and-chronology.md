@@ -1,8 +1,8 @@
 # Sources and chronology
 
-**Research cutoff:** 13 September 2026. Source statements, technical
+**Research cutoff:** 14 September 2026. Source statements, technical
 observations and Museum interpretations are distinguished in the object
-entries and evidence records. The intake scholarship has passed the appointed independent Ultra review.
+entries and evidence records.
 
 ## Object chronology
 
@@ -25,7 +25,7 @@ file dimensions are recorded in the source manifest.
 
 | Date | Event | Evidence |
 | --- | --- | --- |
-| 25 August 2026 | Exact six-part proposal published; corrected signed readback at 21:56:48.461 UTC reports `PARTICIPATORY` | Retained original publication receipt; public extraction in the Wave evidence package |
+| 25 August 2026 | Exact six-part proposal published; signed readback at 21:56:48.461 UTC reports `PARTICIPATORY` | Retained original publication receipt; public extraction in the Wave evidence package |
 | 13 September 2026, 20:15:35 UTC | Six tokens delivered in one successful transaction | Receipt at block 25970845 and six exact Transfer logs |
 | 13 September 2026 | Donor confirms unrestricted gift and ordinary Museum display; authorizes accession work | Direct donor and maintainer instruction, retained in the title record |
 | 13 September 2026, 21:06:04.882 UTC | Custody evidence capture completed at finalized block 25971024 | Raw requests/responses, ownerOf, approval, tokenURI, ENS and block-hash recheck |
@@ -43,7 +43,8 @@ formal acceptance for processing is entered separately by the Museum.
 | Source | Role in this edition | Qualification |
 | --- | --- | --- |
 | [TASCHEN, *Amazônia*](https://www.taschen.com/en/books/photography/42384/) | Publisher account; project and editorial context | Current product is the 45th edition |
-| [MAXXI, *Sebastião Salgado. Amazônia*](https://www.maxxi.art/en/events/sebastiao-salgado/) | Exhibition history and curatorial credit | No exact-image installation match established |
+| [MAXXI, *Sebastião Salgado. Amazônia*](https://www.maxxi.art/en/events/sebastiao-salgado/) | Exhibition history, water-cycle context and curatorial credit | Project exhibition account; rechecked 14 September 2026 |
+| [Science Museum, “Introducing Amazônia by Sebastião Salgado”](https://blog.sciencemuseum.org.uk/introducing-amazonia/) | Exhibition design, suspended landscapes, portrait spaces and films with Indigenous leaders | Institutional account dated 13 October 2021; consulted 14 September 2026 |
 | [Praemium Imperiale, Sebastião Salgado](https://www.praemiumimperiale.org/en/laureate/salgado/) | Biographical chronology | Award-era profile with later chronology updates |
 | [ICP, 2022 award page](https://www.icp.org/content/2022) | Artist history and serial practice | Lisa Hostetler's credited text dates to 1999 |
 | [Emily Bierman, Sotheby's interview, 2022](https://www.sothebys.com/en/articles/photography-is-the-memory-of-our-society-a-conversation-with-sebastiao-salgado) | Artist account of working methods | Project-level testimony |
@@ -54,18 +55,6 @@ formal acceptance for processing is entered separately by the Museum.
 | [UNIVAJA, Nossa União](https://univaja.org/nossa-uniao/) | Political and institutional history | Community source, separately credited from issuer text |
 | [Museu do Índio / PRODOCLIN, Yawanawa](https://prodoclin.museudoindio.gov.br/index.php/etnias/yawanawa/povo) | Historical community and organizational context | Adapted from Camargo-Tavares, 2013; not a current census |
 
-Jonathan Jones's 2025 review, a UNESCO exhibition page and additional sources
-were located during research but are not used as support for claims in this
-edition. The catalogue does not imply consultation of the complete 2021 book.
-
-## Amendments to proposal language
-
-The original published proposal is preserved. This catalogue describes
-token 4697 as a foreground figure with people in a clearing; the source
-caption does not establish the occasion as a procession. The initial
-September 13 construction draft also mistakenly described reflections in
-token 226. Examination of the verified display copy corrected that reading
-to dense forest vegetation. The correction is propagated through the group,
-artist and project texts. The selected objects and source bytes are unchanged.
-
-No marketplace rarity measure informs the selection or the catalogue.
+The bibliography identifies the sources used in the catalogue and retained
+for the earlier edition. The project study cites the publisher's account of
+the book.

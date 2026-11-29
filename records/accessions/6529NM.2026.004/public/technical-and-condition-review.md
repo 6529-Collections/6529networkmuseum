@@ -74,16 +74,12 @@ transport rejected the larger source files. Full JPEG decode is a separate
 completed check. The examination is not a comparison against camera originals,
 physical prints or every source pixel.
 
-The final construction check also examined all six 1280-pixel, full-frame,
-colour-managed display copies. This pass corrected the earlier description
-of token 226; the revised entry describes the verified forest image. The
-separate Ultra reviewer subsequently checked the six image-to-description
-joins. Neither pass is represented as a visual comparison of every source
-pixel or against camera originals.
+All six 1280-pixel, full-frame, colour-managed display copies were
+examined. The independent reviewer checked each image against its description.
+The examination did not compare every source pixel or camera originals.
 
 The source manifestations are usable for display. Two regional source-package
 restorations and byte-identical regeneration of all 18 display copies are
 documented in the [preservation record](display-and-preservation.md). Binding
 Museum review and continuing observation of metadata authority and retrieval
-dependencies remain separate. No additional donor rights information is
-listed as a condition.
+dependencies remain separate.

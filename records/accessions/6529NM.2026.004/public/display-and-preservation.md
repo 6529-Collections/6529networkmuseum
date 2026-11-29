@@ -1,7 +1,7 @@
 # Display and preservation
 
 **Scope:** Six finished photographic JPEG manifestations and their token,
-metadata, provenance, title and catalogue documentation.  
+metadata, provenance, title and catalogue documentation.\
 **Status:** Source retention, two regional replicas and offline restoration
 verified; independent intake review is approved. Later admission/publication editions have a separate archive scope.
 
@@ -12,9 +12,8 @@ captions and date codes. The package also retains the evidence for tokenURI,
 finalized custody and transfer provenance.
 
 The Museum's display position covers ordinary credited exhibition, catalogue,
-educational presentation and faithful copies for care. Source-image retention
-does not depend on another donor rights questionnaire. The artist's copyright
-and the gift credit remain separately identified in the rights record.
+educational presentation and faithful copies for care. The artist's copyright
+and gift credit are identified in the rights record.
 
 ## Presentation instructions
 
@@ -74,3 +73,12 @@ source-preservation scope is recoverable, while later catalogue amendments,
 the binding review and the eventual publication edition require a subsequent
 package edition. The archive does not purport to contain documents written
 after its capture.
+
+## Display copies
+
+The eighteen approved display copies are now organized under the Museum's
+existing content-addressed accession-media paths. Their
+[presentation manifest](presentation-manifest.json) binds each photograph
+to its 640-, 1280- and 2400-pixel copies, source identity and
+[web presentation authority](web-presentation-authority.md).
+The image bytes are identical to the previously verified copies.

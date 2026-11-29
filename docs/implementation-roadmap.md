@@ -516,31 +516,16 @@ gates, and merge. A direct reviewed child B and immutable catalog activation C
 must follow before frontend PR #3695 is rebound. No catalog activation is
 inferred here.
 
-### 13 September 2026 — Salgado accession construction
+## 2026-11-05 — Salgado normal accession pages
 
-Branch codex/salgado-accession, current-main source
-3926d78faacf67a62b8d9b48e15d26c43b52eae9. The unrestricted six-work gift is
-accepted for accession processing; 21 typed records and the scholarly corpus
-are constructed, with independent review and formal accession admission
-pending. Exact custody and indexed provenance are verified. See
-[construction record](../notes/wip/2026-09-13-salgado-accession-construction.md)
-for the corrected token-226 reading, validation, archive approval rejection,
-artifacts and outstanding work. Public release has not occurred.
+The narrow local integration follows the Magnum acquisition/work pattern and reuses the completed six-work accession. See [implementation and review record](../notes/wip/2026-11-05-salgado-normal-pages.md) for exact bases, historical source lineage, scope and pending checks. No new research or archive project is included.
 
+### Salgado local review completion — 5 November 2026
 
+The ordinary acquisition and six work pages are implemented and captured at three widths, with concise labels and the normal collection/artist/project links. Source, focused frontend and deterministic checks pass; the broader unrelated mutation suite remains incomplete. Specific CDN upload approval and ordinary publication integration remain outstanding. See the [dated review record](../notes/wip/2026-11-05-salgado-normal-pages.md#local-review-completed--5-november-2026).
 
-### 13 September 2026 — Salgado preservation and review update
+### Salgado display delivery — 5 November 2026
 
-Explicit user approval closed the archive-upload authorization condition. Two private regional source archives passed exact-version restoration, all 341-file fixity checks and byte-identical regeneration of eighteen display copies. The separate Ultra agent review is recorded in notes/wip/2026-09-13-salgado-independent-review.md; source-class, citation and publication-apparatus findings were corrected. Scoped registration diligence is documented. Binding review, accession-certificate execution, final-edition capture and public entity integration remain pending; no human reviewer or Collection admission is fabricated. See the Salgado construction note for exact scope and evidence.
+Explicit approval for the eighteen approved display WebPs is recorded. All eighteen files are uploaded and verified through the existing Museum CDN. See the [activation amendment](../notes/wip/2026-11-05-salgado-normal-pages.md#display-delivery-activated--5-november-2026). Source/publication integration and website release remain pending.
 
-### Salgado admission — 13 September 2026
-
-Independent Ultra intake review is approved and bound to commit 4939941a.
-The six-work certificate, register amendment, scholarly catalogue and public
-entity/media projection are constructed. Final record review, publication
-edition archival capture and protected pull-request controls remain in progress.
-The two regional source copies and both restore tests are complete.
-
-- 2026-09-13 Salgado accession .004: certificate and 427-record public projection constructed; independent review corrections applied. Final receipt, review sealing, later edition archive and protected PR publication remain in progress in PR #71.
-
-- 2026-09-13T23:22:11.797Z Salgado .004 accession, scholarship, independent Ultra review and final-edition preservation complete. PR #71 carries repository integration. No production deployment or Wave announcement. Completion evidence is indexed; exact storage locations remain restricted.
+5 November 2026: Salgado visitor-copy cleanup approved and staging/production requested. No deployment yet; the existing catalogue protocol requires additional metadata renewal, which automatic approval review rejected pending explicit approval. Current status: notes/wip/2026-11-05-salgado-normal-pages.md.

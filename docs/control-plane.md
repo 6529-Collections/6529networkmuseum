@@ -79,26 +79,29 @@ that need the whole repository or need to compare values:
   declared WebP exists with the committed raw-byte hash, size, geometry, and
   sRGB profile, and that no undeclared derivative is present.
 - `scripts/migrate_public_entities.py --check --check-existing-review-state`
-  verifies the deterministic projection with an internally consistent
-  review state within each recorded review scope. This replay does not grant
+  verifies the deterministic projection using the earlier graph's consistent
+  review binding and the separate pending Salgado addition. This replay does not grant
   approval; publication activation separately verifies the exact candidate-A
   parent, reviewer binding, and review-only A-to-B delta. The command verifies
-  the Stream-shaped public projection: 153 `PUBLIC_ENTITY` records, 273 closed
+  the Stream-shaped public projection: 152 `PUBLIC_ENTITY` records, 271 closed
   `PUBLIC_RELATION` records, and one append-only `WAVE_STATUS_OBSERVATION`
-  (427 generated records in total). Six withdrawn draft relation assertions
+  (424 generated records in total). Six withdrawn draft relation assertions
   retain append-only identity tombstones and their identifiers cannot be
   reused.
   The graph gate covers 24 Artist entities, 2 Organization entities, 8
   Project/Series entities, 35 acquisition-independent Work entities, two
   Acquisition Programs, exact slug/route families, typed Artist
   creator relations, 19 permanent Collection memberships across the completed
-  Casey, Magnum, Vera Molnár and Salgado accessions, and 16 Keys and Gates selections outside the
+  Casey, Magnum, Molnár/Grasser and Salgado accessions, and 16 Keys and Gates selections outside the
   Collection.
+  The Salgado addition and the two amended membership projections comprise
+  56 pending records. The other 368 generated records retain their earlier
+  reviewed bytes. Historical reviewed Salgado accession records remain separate
+  from approval of the current public display projection.
 - `tests/test_public_entity_layer.py` verifies every Work/media join against its
   governed presentation state: all 7 Casey Works have an official visual still
   and sandboxed live generator, while the 16 Keys and Gates derivatives and
-  five accessioned Magnum photographs, Vera Molnár work and six Salgado
-  photographs retain their distinct rights, source,
+  five accessioned Magnum photographs retain their distinct rights, source,
   accessibility, fixity, and affordance controls. It fails
   closed on cross-work media reuse, rights/affordance expansion, generic image
   URLs, collection membership without accession, proposal-as-method,

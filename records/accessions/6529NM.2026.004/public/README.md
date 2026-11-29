@@ -3,15 +3,14 @@
 Six photographs by Sebastião Salgado. Gift of punk6529. Accession
 `6529NM.2026.004`, objects .01–.06.
 
-The donor has confirmed an unrestricted gift. The Museum's ordinary display,
-publication, educational use and faithful copies for care are recorded in
-the [title and display determination](title-rights-and-display.md).
-No further donor rights information is required.
+Made between 2016 and 2019, the photographs bring together forest, mountains,
+water and weather, a portrait at Maronal and a gathering at Nova Esperança.
+They come from Salgado's 2022 *Amazônia* digital edition.
 
 ## Catalogue
 
 - [Forest, Water, and Community](forest-water-and-community.md)
-- [Sebastião Salgado: distance and attention](sebastiao-salgado.md)
+- [Sebastião Salgado: a practice of sustained projects](sebastiao-salgado.md)
 - [Amazônia: photographs, books and a digital edition](amazonia-project.md)
 - [A gift of six Amazônia photographs](acquisition-narrative.md)
 
@@ -30,6 +29,9 @@ No further donor rights information is required.
 - [Technical and condition review](technical-and-condition-review.md)
 - [Display and preservation](display-and-preservation.md)
 - [Registration diligence](registration-diligence.md)
+- [Title and display determination](title-rights-and-display.md)
+- [Web presentation authority](web-presentation-authority.md)
+- [Responsive image manifest](presentation-manifest.json)
 - [Gift acceptance authorization](../gift-acceptance-authorization.json)
 - [Accession processing record](../accession-statement.json)
 
@@ -44,17 +46,3 @@ Both private regional source archives passed exact-version restoration:
 341 files verified and eighteen display images rebuilt identically from each.
 The source package and later publication editions retain distinct archive
 scopes. The [admission statement](accession.md) describes the act and continuing care.
-
-## Review and editions
-
-The Museum appointed a separate Ultra AI reviewer under the donor's explicit
-authorization. The [review receipt](../../../../notes/wip/2026-09-13-salgado-commit-review-receipt.json)
-binds approval to the exact intake commit. The AI reviewer is distinct from
-the constructor; no human or GitHub approval is implied by that appointment.
-The admission amendment and catalogue projection receive a separate final review.
-
-Version 1.0.0 supersedes the intake status. The original intake commit and the
-[detailed amendment](../../../../evidence/salgado-amazonia-admission/admission-amendment.json)
-preserve the earlier assertions. In the first construction draft, token 226
-was misread as a reflection scene; the corrected catalogue describes the
-verified forest image. That correction remains recorded in the source chronology.

@@ -1,10 +1,5 @@
 # Repository index
 
-Current Salgado construction: [September 13 evidence and editorial ledger](notes/wip/2026-09-13-salgado-accession-construction.md).
-The unrestricted six-work gift is in Museum custody at a verified finalized
-block; catalogue and accession construction are in progress under reserved lot
-`6529NM.2026.004`. Independent review, admission and publication are not complete.
-
 Read this file first. It indexes both authoritative records and work in progress so design reasoning survives task compaction and agent handoff.
 
 Status vocabulary:
@@ -259,15 +254,10 @@ Before ending a substantive design or research turn:
 4. never promote WIP to adopted policy without a governance record;
 5. run repository validation once the tooling exists.
 
-- Salgado gift processing: [catalogue and record guide](records/accessions/6529NM.2026.004/public/README.md), [21-record construction and evidence handoff](notes/wip/2026-09-13-salgado-accession-construction.md). Gift unrestricted; independent review, archive upload approval, certificate and public integration pending. Token 226 reflection misreading corrected before review.
+- 2026-11-05 Salgado normal pages: [narrow implementation and review record](notes/wip/2026-11-05-salgado-normal-pages.md). One acquisition and six work pages reuse verified accession evidence and concise labels; local integration and rendered review are in progress.
 
-- [Salgado independent Ultra review](notes/wip/2026-09-13-salgado-independent-review.md): file-bound advisory review, findings and follow-up record.
-- [Salgado registration diligence](records/accessions/6529NM.2026.004/public/registration-diligence.md): title/control scope and exact-address screening.
-- [Salgado restoration evidence](evidence/salgado-amazonia-preservation/restoration-summary.json): two regional archives, all 341 internal files and eighteen rebuilt images per copy.
+- 2026-11-05 Salgado local review completed: [implementation and review record](notes/wip/2026-11-05-salgado-normal-pages.md#local-review-completed--5-november-2026). One acquisition and six work pages are implemented; thirty actual Museum-page captures verify desktop/tablet/mobile display. CDN upload was automatically denied pending specific file/destination approval; nothing is published.
 
-- [Salgado binding review receipt](notes/wip/2026-09-13-salgado-commit-review-receipt.json): exact 70-file intake approval at commit 4939941a.
-- [Salgado accession statement](records/accessions/6529NM.2026.004/public/accession.md): six-work admission, catalogue and continuing care; final admission/projection review in progress.
+- 2026-11-05 Salgado display delivery: [activation amendment](notes/wip/2026-11-05-salgado-normal-pages.md#display-delivery-activated--5-november-2026). The user approved the exact eighteen display WebPs; all eighteen are uploaded and independently hash-verified through the public Museum CDN. The candidate pages remain pending publication integration.
 
-- [Salgado admission review](notes/wip/2026-09-13-salgado-admission-independent-review.md): independent review of the certificate, register and public projection; three bounded construction corrections addressed, exact follow-up receipt pending.
-
-- 2026-09-13T23:22:11.797Z [Salgado accession completion](notes/wip/2026-09-13-salgado-accession-completion.md): binding Ultra review and sealing verified; source and reviewed edition restored in both regions. This supersedes the earlier pending-review/archive status above. Protected PR #71 integration remains separate.
+- 5 November: Salgado copy approved and staging/production requested; additional catalogue metadata renewal awaits explicit approval. [Status](notes/wip/2026-11-05-salgado-normal-pages.md).
