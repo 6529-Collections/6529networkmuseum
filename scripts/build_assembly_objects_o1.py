@@ -439,7 +439,7 @@ def object_entry(work: dict[str, object], oid: str, check: dict[str, object], me
     block.append(work_medium(work, check))
     if number in catalogue.INSCRIPTIONS:
         block.append(catalogue.INSCRIPTIONS[number])
-    block += ["Unique", f"Accession number {oid}", CREDIT]
+    block += ["Unique", f"Object number {oid}", CREDIT]
     lines += [line + "  " for line in block[:-1]] + [block[-1]]
     lines += ["", "## Label", "", str(work["label"]), ""]
     slug = catalogue.ARTIST_SLUGS.get(str(work["artist"]), str(work["artist"]))
