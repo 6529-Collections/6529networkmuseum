@@ -1,0 +1,103 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xfe50c1b27ab0fbfeb4371425a735b4173f73ce5a36d85dfa25b5e8cc5d674ca6"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "CONDITION_REPORT",
+    "schemaId": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x89a5cedcf70225b7625b06e2c2d14efd523c0a20d92b9bcd10995f575329c4dd",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/technical/6529NM.2026.007.044.json"
+  },
+  "payload": {
+    "assessments": {
+      "contract": "amber",
+      "dependencies": "amber",
+      "documentation": "green",
+      "media": "green",
+      "metadata": "green",
+      "rendering": "green",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o2-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "effective_at": "2026-11-29T14:30:00.000Z",
+    "events": [
+      {
+        "authority_reference": "6529NM-ACC-2026-007",
+        "event_id": "6529NM.2026.007.COND.044.EVENT.condition_assessment.26521347",
+        "event_type": "condition_assessment",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Chain, metadata, mint and media readings for objects .011-.024 and .028-.044",
+            "observed_at": "2026-11-29T14:12:57.396Z",
+            "sha256": "sha256:ad979eed40c580c08c38a24766d0ade636609f462e4f31e00725ed617b4e8570",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/summary.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Evidence package manifest",
+            "observed_at": "2026-11-29T14:12:57.396Z",
+            "sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/manifest.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Delivery receipt and custody at one finalized block",
+            "observed_at": "2026-11-29T13:23:44.467Z",
+            "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Token media on IPFS",
+            "notes": "Retrieved by the harvest through https://ipfs.filebase.io/ipfs/QmfNygyZCGQEMo82tbpbihAVgzd4QQDxnpRecVFQixrCTp/61e1752fce6e109e2062b55b.jpg at 2026-11-29T13:29:18+00:00.",
+            "observed_at": "2026-11-29T14:12:57.122Z",
+            "sha256": "sha256:22cadb5e2e395b6a9dfdf1f82b833501034e95dc08344082ee587f89c0bb43a0",
+            "uri": "ipfs://QmfNygyZCGQEMo82tbpbihAVgzd4QQDxnpRecVFQixrCTp/61e1752fce6e109e2062b55b.jpg"
+          }
+        ],
+        "occurred_at": "2026-11-29T14:30:00.000Z"
+      }
+    ],
+    "method": "Read tokenURI, royaltyInfo, the contract code and its EIP-1967 slots at finalized block 26,521,347; fetched the metadata from IPFS through https://ipfs.filebase.io/ipfs/ and kept it byte for byte; found the mint by bisecting ownerOf over archive state and kept the Transfer log from the zero address; hashed and decoded the Museum's copy of the media retrieved from IPFS by the harvest of 29 November 2026; looked at the whole image on 29 November 2026.",
+    "object_id": "6529NM.2026.007.044",
+    "observed_at": "2026-11-29T14:12:57.396Z",
+    "outcome": "Good condition. Media: image/jpeg, 2,068 × 2,700 pixels, 3,242,724 bytes, RGB; embedded ICC profile; decodes completely; SHA-256 22cadb5e2e395b6a9dfdf1f82b833501034e95dc08344082ee587f89c0bb43a0. Metadata: 3,503 bytes, SHA-256 1c448b68e3d322f77e6cc6b1dd5de68f4f7c08e8d38c307aacf89e56007ae644, identical to the harvest's copy. Minted in block 13,539,186 on 2 November 2021 to 0xdba7dcbcc5b2eb79fd01f9fb7c89810bbf31ce19 (transaction 0xbec5913a9188981f3f65f6814e1534171f98b40cdf7ca2efa85472c3f6f13b78). The token metadata names the artist and the artist address 0x5ba52b9bf610d26ef429512e658ee0d5ce0f50c3; royaltyInfo pays 7.5% to the platform address 0xe0faf18f33c307ca812b80c771ad3c9e5f043fe9. Quantum Art's metadata points to https://quantum.art; the token, its metadata and its media do not depend on that site: the contract stays on Ethereum and the files stay on IPFS. Dependencies: IPFS retrieval through public gateways; the Museum keeps its own copies of the metadata and media.",
+    "payload_sha256": "sha256:63602fb945bf5d6e2c4c56dfdb4f087f36d2155e513c70da6279d3c17157bce7",
+    "protocol_state": "ERC-721 token 115 on Quantum Art's ERC-721 contract 0x46ac8540d698167fcbb9e846511beb8cf8af9bd8 (QART), with its own code (23,931 bytes; no EIP-1967 proxy) and owner 0xc40a8b5a93e7e597b1ee60ac89d1ca0841f43132. The code contains the setBaseURI(string) selector, so the owner can repoint token URIs. Token URI ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115 (IPFS). Metadata fields: artist_address, attributes, collection_name, description, external_url, image, name. Media ipfs://QmfNygyZCGQEMo82tbpbihAVgzd4QQDxnpRecVFQixrCTp/61e1752fce6e109e2062b55b.jpg (IPFS), named in the metadata field image.",
+    "record_id": "6529NM.2026.007.COND.044",
+    "record_status": "review_pending",
+    "record_type": "CONDITION_REPORT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.044"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x858704877558aaf0b797c652bf8620387145320c89bc6b31b997be9073b65e44",
+    "source": {
+      "source_record_ids": [
+        "6529NM.2026.007.044",
+        "6529NM-ACC-2026-007"
+      ]
+    },
+    "subject_id": "6529NM.2026.007.COND.044",
+    "visibility": "public"
+  }
+}

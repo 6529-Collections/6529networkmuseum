@@ -1,0 +1,238 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xa7f28005950b2885480d23c99c12274eee566b025e7b25a4a95ede450c25e42b"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "WORK_DESCRIPTION",
+    "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xfeabc483e39d410bcc462016a342c7eaabcccd8e7467eb8246cbe5ad15d76fbd",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.024.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.007",
+    "artist": {
+      "claim_type": "onchain_token_creator",
+      "evidence_class": "A",
+      "preferred_name": "Devendra Banhart",
+      "source_refs": [
+        "evidence/assembly-collection-objects-o2/summary.json",
+        "6529NM-PG-2026-004"
+      ]
+    },
+    "chain_identity": {
+      "acquisition_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba",
+      "caip19": "eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/24006",
+      "chain_id": 1,
+      "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+      "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "custody_block": 26521091,
+      "custody_receipt_block": 26520173,
+      "custody_receipt_log": 336,
+      "custody_receipt_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba",
+      "custody_status": "verified",
+      "custody_verified_at": "2026-11-29T13:23:44.467Z",
+      "metadata_sha256": "sha256:edf75f964aa802ec93cc6cee1d6f5a08cb96337b5e858a7378b20a8bcb7e15b1",
+      "mint_transaction": "0xee10edcef3fb46337dab6459b815e472978349b1d7d1a581b2ccb052782e2063",
+      "token_id": "24006",
+      "token_standard": "ERC-721"
+    },
+    "condition": {
+      "behavior": "green",
+      "dependencies": "amber",
+      "documentation": "green",
+      "metadata": "amber",
+      "method": "Condition check 6529NM.2026.007.COND.024.",
+      "narrative": "The token, its metadata and its media are intact. The media file decodes completely and matches the bytes named by the metadata. Foundation's site has shown a closure notice dated 27 April 2026 since then (status 200, title \"Foundation is offline\", read 29 November 2026). The token, its metadata and its media do not depend on the site: the contract stays on Ethereum and the files stay on IPFS.",
+      "observed_at": "2026-11-29T14:12:57.396Z",
+      "protocol_state": "ERC-721 token with IPFS metadata and IPFS media; moving image",
+      "rendering": "green",
+      "script": "not_applicable",
+      "token": "green"
+    },
+    "constructor": {
+      "id": "claude-task:assembly-objects-o2-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "creator": "Devendra Banhart",
+    "credit_line": "Devendra Banhart, Crystal Scum, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+    "current_state": "accessioned",
+    "display": {
+      "credit_line": "Devendra Banhart, Crystal Scum, n.d.. The Assembly Collection, gift of punk6529, 2026.",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
+      "observed_at": "2026-11-29T14:30:00.000Z",
+      "status": "ready"
+    },
+    "effective_at": "2026-11-29T14:30:00.000Z",
+    "evidence_grade": "A/B/C",
+    "medium": "Photograph animated with a sound score, colour, 30 seconds; MP4 (H.264), 1,920 × 1,250 pixels",
+    "metadata_snapshot": {
+      "fixity_scope": "The token's metadata document as served from IPFS, byte for byte.",
+      "keccak256": "0xa0afa8a1558148ed815150d64ce882bf1cf392c7a56226c476a963532be6f515",
+      "metadata_token_name": "Crystal Scum",
+      "observed_at": "2026-11-29T14:10:47.240Z",
+      "raw_capture_path": "evidence/assembly-collection-objects-o2/raw/metadata/sha256-edf75f964aa802ec93cc6cee1d6f5a08cb96337b5e858a7378b20a8bcb7e15b1.json",
+      "raw_capture_sha256": "sha256:edf75f964aa802ec93cc6cee1d6f5a08cb96337b5e858a7378b20a8bcb7e15b1",
+      "sha256": "sha256:edf75f964aa802ec93cc6cee1d6f5a08cb96337b5e858a7378b20a8bcb7e15b1"
+    },
+    "object_id": "6529NM.2026.007.024",
+    "observed_at": "2026-11-29T14:12:57.396Z",
+    "payload_sha256": "sha256:b873e5d57c6dac8166fd0b82dcbeb8e929a34c498bbe3224eb71b2586a57ef09",
+    "preservation": {
+      "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
+      "observed_at": "2026-11-29T14:12:57.396Z",
+      "package_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o2/manifest.json",
+      "render_environment": "A current web browser plays the MP4 or QuickTime file.",
+      "status": "in_progress"
+    },
+    "record_id": "6529NM.2026.007.024",
+    "record_status": "review_pending",
+    "record_type": "WORK_DESCRIPTION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.GAA-01",
+      "6529NM-ACC-2026-007",
+      "6529NM.2026.007.RIGHTS.024",
+      "6529NM.2026.007.COND.024"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights": {
+      "accessibility": {
+        "basis": "Alt text, descriptions and accessible presentation of the work.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.024",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "ai_training": {
+        "basis": "No licence for machine-learning training passes with the token.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.024",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "derivative_use": {
+        "basis": "No licence for derivative works passes with the token.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.024",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "exhibition": {
+        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01).",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.024",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "migration_emulation": {
+        "basis": "Format migration of the Museum's preservation copies for continued display.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.024",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "preservation": {
+        "basis": "Museum preservation copies of the token's metadata and media.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.024",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "print": {
+        "basis": "No print licence passes with the token.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.024",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "publication": {
+        "basis": "The Museum's catalogue, records and public pages for the work.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.024",
+        "grant_status": "granted",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      },
+      "reproduction": {
+        "basis": "No reproduction licence passes with the token; copyright stays with the artist. The token metadata names no licence.",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.024",
+        "grant_status": "denied",
+        "observed_at": "2026-11-29T14:30:00.000Z"
+      }
+    },
+    "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "source": {
+      "source_record_ids": [
+        "6529NM-PG-2026-004",
+        "6529NM.2026.007.GAA-01",
+        "6529NM-ACC-2026-007"
+      ]
+    },
+    "source_refs": [
+      "evidence/assembly-collection-objects-o2",
+      "evidence/assembly-collection-custody"
+    ],
+    "state_history": [
+      {
+        "evidence_refs": [
+          "6529NM-PG-2026-004"
+        ],
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "state": "offered"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-WAVE-OBS-2026-11-29-004"
+        ],
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "state": "authorized"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "acquired"
+      },
+      {
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ],
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "state": "received_onchain"
+      },
+      {
+        "evidence_refs": [
+          "6529NM-ACC-2026-007"
+        ],
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "state": "accessioned"
+      }
+    ],
+    "state_history_semantics": "Lifecycle observed_at values record when the Museum verified and entered each institutional state. The delivery transfer happened earlier, at 2026-11-29T09:59:59Z in block 26,520,173, and is kept in chain_identity and the custody evidence.",
+    "subject_id": "6529NM.2026.007.024",
+    "title": "Crystal Scum",
+    "title_binding": {
+      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum.",
+      "block_number": 26520173,
+      "bound_at": "2026-11-29T14:08:11.816Z",
+      "custodian_reference": "networkmuseum.6529.eth",
+      "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "object_id": "6529NM.2026.007.024",
+      "status": "executed",
+      "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "transfer_transaction": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba"
+    },
+    "uncertainties": [
+      "No source states when the photograph was made; the token was minted on 13 April 2021.",
+      "The proxy admin can replace the contract's code."
+    ],
+    "visibility": "public"
+  }
+}
