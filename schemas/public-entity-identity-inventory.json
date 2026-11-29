@@ -262,7 +262,14 @@
       {"source_key": "6529NM.2026.007:artist:luiz-braga", "entity_id": "6529NM-AGT-0154"},
       {"source_key": "6529NM.2026.007:artist:trevor-traynor", "entity_id": "6529NM-AGT-0155"},
       {"source_key": "6529NM.2026.007:artist:caitlin-cronenberg", "entity_id": "6529NM-AGT-0156"},
-      {"source_key": "6529NM.2026.007:artist:unidentified-photographer", "entity_id": "6529NM-AGT-0157"}
+      {"source_key": "6529NM.2026.007:artist:unidentified-photographer", "entity_id": "6529NM-AGT-0157"},
+      {"source_key": "6529NM.2026.007:artist:yatreda", "entity_id": "6529NM-AGT-0160"},
+      {"source_key": "6529NM.2026.007:artist:diana-sinclair", "entity_id": "6529NM-AGT-0161"},
+      {"source_key": "6529NM.2026.007:artist:misha-de-ridder", "entity_id": "6529NM-AGT-0162"},
+      {"source_key": "6529NM.2026.007:artist:devendra-banhart", "entity_id": "6529NM-AGT-0163"},
+      {"source_key": "6529NM.2026.007:artist:reuben-wu", "entity_id": "6529NM-AGT-0164"},
+      {"source_key": "6529NM.2026.007:artist:akosua-viktoria-adu-sanyah", "entity_id": "6529NM-AGT-0165"},
+      {"source_key": "6529NM.2026.007:artist:ella-barnes", "entity_id": "6529NM-AGT-0166"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -330,7 +337,14 @@
       {"source_key": "6529NM.2026.007:artist:luiz-braga", "entity_id": "6529NM-ART-0154"},
       {"source_key": "6529NM.2026.007:artist:trevor-traynor", "entity_id": "6529NM-ART-0155"},
       {"source_key": "6529NM.2026.007:artist:caitlin-cronenberg", "entity_id": "6529NM-ART-0156"},
-      {"source_key": "6529NM.2026.007:artist:unidentified-photographer", "entity_id": "6529NM-ART-0157"}
+      {"source_key": "6529NM.2026.007:artist:unidentified-photographer", "entity_id": "6529NM-ART-0157"},
+      {"source_key": "6529NM.2026.007:artist:yatreda", "entity_id": "6529NM-ART-0160"},
+      {"source_key": "6529NM.2026.007:artist:diana-sinclair", "entity_id": "6529NM-ART-0161"},
+      {"source_key": "6529NM.2026.007:artist:misha-de-ridder", "entity_id": "6529NM-ART-0162"},
+      {"source_key": "6529NM.2026.007:artist:devendra-banhart", "entity_id": "6529NM-ART-0163"},
+      {"source_key": "6529NM.2026.007:artist:reuben-wu", "entity_id": "6529NM-ART-0164"},
+      {"source_key": "6529NM.2026.007:artist:akosua-viktoria-adu-sanyah", "entity_id": "6529NM-ART-0165"},
+      {"source_key": "6529NM.2026.007:artist:ella-barnes", "entity_id": "6529NM-ART-0166"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -608,6 +622,13 @@
     {"entity_id": "6529NM-ART-0154", "entity_type": "ARTIST", "preferred_label": "Luiz Braga", "public_slug": "luiz-braga", "canonical_route": "/museum/network/artists/luiz-braga"},
     {"entity_id": "6529NM-ART-0155", "entity_type": "ARTIST", "preferred_label": "Trevor Traynor", "public_slug": "trevor-traynor", "canonical_route": "/museum/network/artists/trevor-traynor"},
     {"entity_id": "6529NM-ART-0156", "entity_type": "ARTIST", "preferred_label": "Caitlin Cronenberg", "public_slug": "caitlin-cronenberg", "canonical_route": "/museum/network/artists/caitlin-cronenberg"},
-    {"entity_id": "6529NM-ART-0157", "entity_type": "ARTIST", "preferred_label": "Unidentified photographer", "public_slug": "unidentified-photographer", "canonical_route": "/museum/network/artists/unidentified-photographer"}
+    {"entity_id": "6529NM-ART-0157", "entity_type": "ARTIST", "preferred_label": "Unidentified photographer", "public_slug": "unidentified-photographer", "canonical_route": "/museum/network/artists/unidentified-photographer"},
+    {"entity_id": "6529NM-ART-0160", "entity_type": "ARTIST", "preferred_label": "Yatreda", "public_slug": "yatreda", "canonical_route": "/museum/network/artists/yatreda"},
+    {"entity_id": "6529NM-ART-0161", "entity_type": "ARTIST", "preferred_label": "Diana Sinclair", "public_slug": "diana-sinclair", "canonical_route": "/museum/network/artists/diana-sinclair"},
+    {"entity_id": "6529NM-ART-0162", "entity_type": "ARTIST", "preferred_label": "Misha de Ridder", "public_slug": "misha-de-ridder", "canonical_route": "/museum/network/artists/misha-de-ridder"},
+    {"entity_id": "6529NM-ART-0163", "entity_type": "ARTIST", "preferred_label": "Devendra Banhart", "public_slug": "devendra-banhart", "canonical_route": "/museum/network/artists/devendra-banhart"},
+    {"entity_id": "6529NM-ART-0164", "entity_type": "ARTIST", "preferred_label": "Reuben Wu", "public_slug": "reuben-wu", "canonical_route": "/museum/network/artists/reuben-wu"},
+    {"entity_id": "6529NM-ART-0165", "entity_type": "ARTIST", "preferred_label": "Akosua Viktoria Adu-Sanyah", "public_slug": "akosua-viktoria-adu-sanyah", "canonical_route": "/museum/network/artists/akosua-viktoria-adu-sanyah"},
+    {"entity_id": "6529NM-ART-0166", "entity_type": "ARTIST", "preferred_label": "Ella Barnes", "public_slug": "ella-barnes", "canonical_route": "/museum/network/artists/ella-barnes"}
   ]
 }

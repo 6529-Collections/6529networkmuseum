@@ -1,0 +1,146 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x759dc38ca591a59263ae3fd08b5d9d10bb6651ac9e5b8dad7732ce1962900f17"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xbc09a2bc8af391ffce670df1e024587c80ad79fdf9bc835e893f02a665606d89",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0166.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b07-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
+    "entity_id": "6529NM-AGT-0166",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Ella Barnes artist-practice study",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ella-barnes-artist-practice.md"
+      }
+    ],
+    "observed_at": "2026-11-29T14:15:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:3cd53ea524d580ac6d651b9eb9695f843d77f20baece4062fb68789a840d8f2d",
+    "preferred_label": "Ella Barnes",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Ella Barnes, About and CV",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.ellabarnesart.com/-cv-"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Soul Shapes contract created by ellabarnesart.eth, contract of eip155:1/erc721:0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b/6",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://etherscan.io/address/0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Desire Path #3 on Soul Shapes",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://desirepathart.substack.com/p/desire-path-3"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Ella Barnes, About",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.ellabarnesart.com/about"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Verse, Soul Shapes by Ella Barnes",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://verse.works/series/soul-shapes-by-ella-barnes"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Ella Barnes",
+          "variant_role": "preferred"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0166",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0166",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0166",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        },
+        {
+          "evidence_class": "E",
+          "label": "Ella Barnes artist-practice study",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/ella-barnes-artist-practice.md"
+        }
+      ],
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0166",
+    "visibility": "public"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xeaea29c2a270f9d0a36421028b4f2afe29582d5a31245ff3e7d85116d5e43957"
+    },
+    "effectiveAt": 1795961700,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xde05498a1e0537ef6575c40926f09a724b18e462535638e14e8f3332f500f496",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0165.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b07-2026-11-29",
+      "observed_at": "2026-11-29T14:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:15:00Z",
+    "effective_at": "2026-11-29T14:15:00Z",
+    "entity_id": "6529NM-AGT-0165",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, The Assembly Collection",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      },
+      {
+        "evidence_class": "E",
+        "label": "Akosua Viktoria Adu-Sanyah artist-practice study",
+        "observed_at": "2026-11-29T14:15:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/akosua-viktoria-adu-sanyah-artist-practice.md"
+      }
+    ],
+    "observed_at": "2026-11-29T14:15:00Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:dc6a4bed0cf092b9c7f55d9838d88f8ae0735eef5f32b3876d2cbb938446b8c7",
+    "preferred_label": "Akosua Viktoria Adu-Sanyah",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Akosua Viktoria Adu-Sanyah, About",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://akosuaviktoria.com/about"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Behold The Ocean, Chapter 1 work pages No 04, No 18 and No 21",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.beholdtheocean.com/chapter-1"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Ava Silvery contract created from avasilvery.eth",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://etherscan.io/tx/0x11342319822564bb078885f12131142858882b88859eaaa28f1e4fe181c303d7"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q132238695, born 1990, active in Switzerland",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q132238695"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Museum Wave decision 1623969, The Assembly Collection",
+            "observed_at": "2026-11-29T14:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Akosua Viktoria Adu-Sanyah, About",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://akosuaviktoria.com/about"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Behold The Ocean credits",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.beholdtheocean.com/why-and-how"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Akosua Viktoria Adu-Sanyah",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Behold The Ocean credits: Ava Silvery / Akosua Viktoria Adu-Sanyah",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://www.beholdtheocean.com/why-and-how"
+            },
+            {
+              "evidence_class": "A",
+              "label": "Contract name Ava Silvery, contract of eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/4, /18 and /21",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://etherscan.io/address/0x76501fde1ccb70b2cf4bc25209562b6e4373abb2"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Ava Silvery",
+          "variant_role": "pseudonym"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of History, eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/18",
+              "observed_at": "2026-11-29T14:15:00Z",
+              "uri": "https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Akosua Viktoria A. // Ava Silvery",
+          "variant_role": "source_label"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "Artist of works in The Assembly Collection, Gift of punk6529, 2026"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0165",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-ART-0165",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-ART-0165",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, The Assembly Collection",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        },
+        {
+          "evidence_class": "E",
+          "label": "Akosua Viktoria Adu-Sanyah artist-practice study",
+          "observed_at": "2026-11-29T14:15:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/akosua-viktoria-adu-sanyah-artist-practice.md"
+        }
+      ],
+      "observed_at": "2026-11-29T14:15:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0165",
+    "visibility": "public"
+  }
+}

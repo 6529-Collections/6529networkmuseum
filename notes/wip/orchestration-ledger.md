@@ -4501,3 +4501,12 @@ public-collection amendments of #85 do: they are review-pending until
 independently reviewed, and every earlier record keeps its review binding
 (386 generated records). Public-collection holdings for Cartagena and Braga
 are class-D practice evidence in the #85 form. 
+
+### 2026-11-29 - Assembly artist batch B07
+
+Fourteen review-pending records (`6529NM-AGT-0160`..`0166`, `6529NM-ART-0160`..`0166`) and seven
+artist-practice studies for lot `6529NM.2026.007`: Yatreda, Diana Sinclair, Misha de Ridder, Devendra Banhart,
+Reuben Wu, Akosua Viktoria Adu-Sanyah (Ava Silvery) and Ella Barnes. The generator appends them as a separate
+review scope (`SCOPED_EXTENSIONS`), and `--preserve-existing-review-state` regenerates without changing any
+reviewed record. Work relations come from the lot's object records. Details and open items:
+`notes/wip/2026-11-29-assembly-artists-b07.md`.
