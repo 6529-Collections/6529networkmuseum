@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x037bde25a912c752ace61e5a123045385412d3cf4bedb66d5081ec67e9d75dac"
+      "digest": "0x3496547f88a5cdad026d7a8b8df4c6a2e15ab835bc326371778fb155dd977ffd"
     },
     "effectiveAt": 1786786804,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,13 +19,13 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1296797.json"
   },
   "payload": {
-    "authority_effect": "On 15 August 2026 the 6529 Network voted for the gift of Themes and Variations #210, made by Vera Molnár with Martin Grasser in 2023, from punk6529 to the permanent Collection; the Museum accepted it on 23 August 2026, when the work arrived. Art Blocks works already fell within the Collection's scope. The vote added a curatorial judgment on this one output, token 210 on Ethereum.",
+    "authority_effect": "On 15 August 2026 the 6529 Network voted for the gift of Themes and Variations #210, made by Vera Molnár with Martin Grasser in 2023, from punk6529 to the permanent Collection; the Museum accepted it on 23 August 2026, when the work arrived. Gifts from Art Blocks collections were already preapproved. The vote added a curatorial judgment on this one output, token 210 on Ethereum.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
-      "observed_at": "2026-11-29T15:49:57Z",
+      "observed_at": "2026-11-29T16:55:23Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T15:49:57Z",
+    "created_at": "2026-11-29T16:55:23Z",
     "decision_id": "6529NM-GOV-1296797",
     "decision_status": "adopted",
     "effective_at": "2026-08-15T09:40:04.359Z",
@@ -68,7 +68,7 @@
       }
     ],
     "observed_at": "2026-11-29T15:17:06.522Z",
-    "payload_sha256": "sha256:4385fb4e4cc19c7e908121163a2b6b66d01cbc808bb5cb3a39ed3ac0846d0b75",
+    "payload_sha256": "sha256:d4d32408ceef5e38214c5dbba6dff29a9d6f434de5d56d2a95652c7c7e886ff9",
     "record_id": "6529NM-GOV-1296797",
     "record_status": "review_pending",
     "record_type": "GOVERNANCE_DECISION",

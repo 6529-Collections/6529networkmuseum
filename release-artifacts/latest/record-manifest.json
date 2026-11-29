@@ -3510,21 +3510,21 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xa1952697f40c639eaed9aa8d96f8230e2c7a420dd754199123e0872c340339ca"
+        "digest": "0xbc128086b225b8d36af8eb911e7631543f72c968254f8b06425c6a41bd0cf3dc"
       },
       "path": "records/governance/6529NM-GOV-1069256-ADOPTION.json",
-      "sha256": "sha256:597c2d5d02b3caf88a98b8057c9615a0dfa0f401e60b62bf908e50dc389a4a5e",
-      "size": 4724
+      "sha256": "sha256:9eb3752f8c60cd207dce5df95a1b91c44835e10f94f4e62102384ee8bf20a176",
+      "size": 4750
     },
     {
       "byte_mode": "lf-normalized",
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x6b6ff65f7570b4a8657489ad6fbb8300b5de887ace8aae07cdef1533cd58837c"
+        "digest": "0x6cbb444c50547fe9c8388cdedc0848970739a01f1c3d3e7722daeb2c61d2d2ea"
       },
       "path": "records/governance/6529NM-GOV-1276093.json",
-      "sha256": "sha256:494e2b356ee4309c68f2cd196c8f5320a5e63a8a2749b49e04512f70b2d3a841",
+      "sha256": "sha256:8f927fd1147b1e3871dd67a92584a6746e687fb92cabec56ba218f52f98a4731",
       "size": 7230
     },
     {
@@ -3554,11 +3554,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x48b89d2867329b6e72628b5a1588114410fe402ac46bba9965117e36e8be49f3"
+        "digest": "0xadf9d4108c718335d309fa598eaf613530d342f056f05ee1e484ea76cd4a40f5"
       },
       "path": "records/governance/6529NM-GOV-1296797.json",
-      "sha256": "sha256:71a68ba7ff8d38ad370697bd047c49c2b66e341f58ce97b79e173234e639440e",
-      "size": 5586
+      "sha256": "sha256:ab0dda654cfb4539869f4360cab58abd65a99588c15b0b94b32e8392202665d6",
+      "size": 5585
     },
     {
       "byte_mode": "lf-normalized",
@@ -9494,9 +9494,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x0ff465cae49e45500efd64bbd6cacfea648e43a372aaaec8485ec3acba07410a"
+    "digest": "0x3dbf48beb829e2fd1e6e90afea9a2604b4ef85cc1f6771931ea6642b314b9a91"
   },
-  "manifest_sha256": "sha256:2988956becdc5ffcd6e797250bbe7935b0a747d067f09e5563caaf64853aa127",
+  "manifest_sha256": "sha256:ea69ec08d7d21ba3187443f579fc81bd37b99d4bd53ec7ccf742142cf721ef30",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

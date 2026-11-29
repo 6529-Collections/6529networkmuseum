@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xff23eb02a0b610f7c66fd8013e9dfb06e799ff5f303865588ea0927b925c58c2"
+      "digest": "0x6942bc9eb2e86dbc272d6c591a70cddc735b660262f78de8ce762d0928cce67b"
     },
     "effectiveAt": 1786182670,
     "recordType": "GOVERNANCE_DECISION",
@@ -22,10 +22,10 @@
     "authority_effect": "On 8 August 2026 the 6529 Network voted for the gift of five photographs from Magnum Photos 75 offered by punk6529; the Museum accepted it on 12 August 2026, when the works arrived. The donor titled the group Conflict at Its Edges: Five Photographs of Evidence and Aftermath, 1952–2016. The photographers are David Seymour, Larry Towell, Micha Bar-Am, Moisés Saman and Lorenzo Meloni, and the works are tokens 127, 145, 97, 44 and 104 of the Magnum Photos 75 contract on Ethereum. The vote covered the five as one gift.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
-      "observed_at": "2026-11-29T15:49:57Z",
+      "observed_at": "2026-11-29T16:55:23Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T15:49:57Z",
+    "created_at": "2026-11-29T16:55:23Z",
     "decision_id": "6529NM-GOV-1276093",
     "decision_status": "adopted",
     "effective_at": "2026-08-08T09:51:10.179Z",
@@ -89,7 +89,7 @@
       }
     ],
     "observed_at": "2026-11-29T15:17:05.831Z",
-    "payload_sha256": "sha256:8818509386fefe1f5ba1e7d829ffecd7281082940d8a93a0d800bbb55dafd6f6",
+    "payload_sha256": "sha256:10d332f7bfe358745d531ba1b842535d3ff82434b132fe2075bdb183c138805e",
     "record_id": "6529NM-GOV-1276093",
     "record_status": "review_pending",
     "record_type": "GOVERNANCE_DECISION",
