@@ -128,10 +128,14 @@ RELATION_IDS = [row["relation_id"] for row in relation_bindings()]
 CONSTRUCTED_RECORD_IDS = {*WORK_IDS, *RELATION_IDS, UNIDENTIFIED_ARTIST, UNIDENTIFIED_AGENT}
 
 
-def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: dict[str, str], used_relation_keys: set[str], identity_inventory: dict[str, Any], review_arguments: dict[str, Any] | None = None) -> None:
-    """Append the O3 Works and their relations, and extend the shared accession and Collection."""
+def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: dict[str, str], used_relation_keys: set[str], identity_inventory: dict[str, Any]) -> None:
+    """Append the O3 Works and their relations, and extend the shared accession and Collection.
 
-    args = review_arguments or {"reviewed": False, "reviewer_id": None}
+    The O3 records are an independently constructed addition and stay review
+    pending. Records of other scopes that this extends keep their review state.
+    """
+
+    args = {"reviewed": False, "reviewer_id": None}
     bindings = m.identity_binding_indexes(identity_inventory)
     evidence_summary = m.load_json(m.ROOT / EVIDENCE)
     readings = {item["object_id"]: item for item in evidence_summary["objects"]}
@@ -241,22 +245,24 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: di
         payload["profile"]["admitted_work_entity_ids"] = sorted(set(payload["profile"]["admitted_work_entity_ids"]) | set(WORK_IDS))
         payload["references"] = sorted(set(payload["references"]) | set(WORK_IDS))
         payload["source_record_ids"] = sorted(set(payload["source_record_ids"]) | set(WORK_IDS))
-        records[accession_path] = m.finalize(payload, accession_path, **args)
+        records[accession_path] = m.finalize(payload, accession_path, False, None)
     else:
         relative, payload = m.entity(
             ACCESSION, "ACCESSION", "The Assembly Collection, Gift of punk6529, 2026", None, None, ACCESSIONED_AT,
             {"profile_type": "ACCESSION", "accession_number": LOT, "accession_status": "complete", "admitted_work_entity_ids": WORK_IDS, "source_accession_record_id": LOT, "evidence_refs": [ce]},
-            [LOT, CERT, GAA, *WORK_IDS], [ce], reviewed=args.get("reviewed", False))
+            [LOT, CERT, GAA, *WORK_IDS], [ce])
         finish(relative, payload)
 
     # The permanent Collection lists every admitted Work.
     collection_path = f"records/entities/{COLLECTION}.json"
     payload = records.pop(collection_path)["payload"]
     payload["profile"]["admitted_work_entity_ids"] = sorted(set(payload["profile"]["admitted_work_entity_ids"]) | set(WORK_IDS))
+    if payload["record_version"] == "1.0.0":
+        payload["record_version"] = "1.1.0"
     payload["references"] = sorted(set(payload["references"]) | {LOT, CERT})
     payload["source_record_ids"] = sorted(set(payload["source_record_ids"]) | {LOT, CERT})
     if ce not in payload["evidence_refs"]:
         payload["evidence_refs"].append(ce)
     if ce not in payload["profile"]["evidence_refs"]:
         payload["profile"]["evidence_refs"].append(ce)
-    records[collection_path] = m.finalize(payload, collection_path, **args)
+    records[collection_path] = m.finalize(payload, collection_path, False, None)
