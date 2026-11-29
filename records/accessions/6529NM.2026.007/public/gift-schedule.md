@@ -38,15 +38,15 @@ All works: Gift of punk6529, 2026.
 | 6529NM.2026.007.030 | Delphine Diallo | *Divine - Samsara* | — | Digital image (JPEG), 3,029 × 4,500 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.031 | Delphine Diallo | *Divine - Live and Love No. 2* | — | Digital image (JPEG), 3,000 × 4,500 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.032 | Delphine Diallo | *Divine - Malick Sidibe's Camera* | — | Digital image (JPEG), 4,500 × 3,247 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.033 | Kiliii Yuyan | *Rumors of Arctic Belonging - Captive Gyrfalcon, Nome, Alaska* | — | Digital image (JPEG), 2,667 × 4,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.033 | Kiliii Yuyan | *Captive Gyrfalcon, Nome, Alaska*, from *Rumors of Arctic Belonging* | — | Digital image (JPEG), 2,667 × 4,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.034 | Mona Kuhn | *Bushes and Succulents - Succulents #32* | — | Digital image (JPEG), 3,375 × 4,500 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.035 | Mona Kuhn | *Bushes and Succulents - Bushes #32* | — | Digital image (JPEG), 3,375 × 4,500 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.036 | Richard Renaldi | *Jane, Teressa, Robert, and Thomas*, from *Touching Strangers* | — | Digital image (JPEG), 3,456 × 4,320 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.037 | Julie Blackmon | *Night Windows*, from *Homegrown* | — | Digital image (JPEG), 4,800 × 3,621 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.038 | Julie Blackmon | *Weeds*, from *Homegrown* | — | Digital image (JPEG), 3,000 × 2,316 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.039 | Joey L | *Ethiopia - Ahemed at Dallol* | — | Digital image (JPEG), 3,600 × 2,700 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.040 | Sally Davies | *New Yorkers - Charlie Romanofski* | — | Digital image (JPEG), 5,500 × 3,643 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.041 | Kris Graves | *Privileged Mediocrity - The Arm of Stonewall Jackson* | — | Digital image (JPEG), 3,915 × 3,132 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.039 | Joey L | *Ahemed at Dallol*, from *Ethiopia* | — | Digital image (JPEG), 3,600 × 2,700 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.040 | Sally Davies | *Charlie Romanofski*, from *New Yorkers* | — | Digital image (JPEG), 5,500 × 3,643 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.041 | Kris Graves | *The Arm of Stonewall Jackson*, from *Privileged Mediocrity* | — | Digital image (JPEG), 3,915 × 3,132 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.042 | Alberto Rizzo | *Rizzo Collection #5* | — | Digital image (JPEG), 3,972 × 5,329 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.043 | Amy Elkins | *2021_0113*, from *Anxious Pleasures* | — | Digital image (JPEG), 2,073 × 2,700 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.044 | Amy Elkins | *2021_0221*, from *Anxious Pleasures* | — | Digital image (JPEG), 2,068 × 2,700 px; ERC-721 token on Ethereum |
@@ -98,10 +98,10 @@ All works: Gift of punk6529, 2026.
 | 6529NM.2026.007.090 | Livia Elektra | *WHO WE ARE #29* | 2022 | Digital image (JPEG), 1,920 × 2,880 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.091 | Josip Artuković | *WHO WE ARE #10* | 2022 | Digital image (JPEG), 1,775 × 2,223 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.092 | Amy Woodward | *WHO WE ARE #7* | 2022 | Digital image (JPEG), 1,224 × 1,500 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.093 | Bruce Gilden | *27, 1986* | — | Digital image (JPEG), 1,979 × 3,000 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.093 | Bruce Gilden | *27* | 1986 | Digital image (JPEG), 1,979 × 3,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.094 | Caitlin Cronenberg | *Slow Burn* | — | Digital image (JPEG), 4,256 × 2,832 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.095 | Guy Bourdin | *Ad Campaign* | 1975 | Digital image (JPEG), 4,000 × 2,672 px; ERC-721 token on Ethereum |
-| 6529NM.2026.007.096 | Guy Bourdin | *Guy Bourdin Archives* | — | Digital image (JPEG), 4,000 × 2,962 px; ERC-721 token on Ethereum |
+| 6529NM.2026.007.096 | Guy Bourdin | Title not recorded | — | Digital image (JPEG), 4,000 × 2,962 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.097 | Ben Zank | *Bethells* | 2015 | Digital image (JPEG), 3,806 × 2,855 px; ERC-721 token on Ethereum; number 56 in an edition of 101 |
 | 6529NM.2026.007.098 | Lorenzo Meloni | *Paris, France* | 2016 | Digital image (JPEG), 4,000 × 5,000 px; ERC-721 token on Ethereum |
 | 6529NM.2026.007.099 | Sabiha Çimen | *Istanbul, Turkey* | 2018 | Digital image (JPEG), 6,847 × 6,923 px; ERC-721 token on Ethereum |
@@ -171,7 +171,7 @@ All works: Gift of punk6529, 2026.
 
 Every token came from the donor's address `0x6DAA633C23615a29471dEaFae351727867E7dAD1` to the Museum's address, networkmuseum.6529.eth (`0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c`), on 29 November 2026, in forty-eight transactions in Ethereum blocks 26,519,876 to 26,520,524. At block 26,521,091 the Museum owned each of the 106 ERC-721 tokens and held one unit of each of the fifty-four ERC-1155 tokens. [Receipts, logs and ownership reads](../../../../evidence/assembly-collection-custody/summary.json), each with its SHA-256.
 
-An artist is named where a token field or the contract names the artist, or where two independent facts agree; otherwise the list reads Unidentified. Titles and dates follow the token metadata, and a dash means no date is recorded. [The list's sources](../../../../evidence/assembly-collection-catalogue/list-of-works.json), with the metadata and media checksums for each work.
+An artist is named where a token field or the contract names the artist, or where two independent facts agree; otherwise the list reads Unidentified. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it. A year at the end of a title is the date; a dash means no date is recorded. [The list's sources](../../../../evidence/assembly-collection-catalogue/list-of-works.json), with the metadata and media checksums for each work.
 
 | Object number | Token | Delivery transaction | Block | Log |
 |---|---|---|---|---|

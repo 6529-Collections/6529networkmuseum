@@ -1,7 +1,7 @@
 {
   "accession_id": "6529NM.2026.007",
   "built_at": "2026-11-29T15:30:00Z",
-  "method": "Artist names are given only where the attribution is certain (a token field or the contract names the artist) or high (two independent facts agree); other works read Unidentified, and the Carousel Curated slides read Anonymous photographer. Titles follow the token metadata, with series written as 'title, from series' where the token or the proposal names the series. Dates come from the metadata's year attribute or a year in the title; a dash means no date is recorded. Medium gives the source object where the token describes one, the file's format and pixel size as harvested, and the token standard.",
+  "method": "Artist names are given only where the attribution is certain (a token field or the contract names the artist) or high (two independent facts agree); other works read Unidentified, and the Carousel Curated slides read Anonymous photographer. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it. A year at the end of a title is the date, as is the metadata's year attribute; a dash means no date is recorded. Medium gives the source object where the token describes one, the file's format and pixel size as harvested, and the token standard.",
   "record_type": "ASSEMBLY_COLLECTION_LIST_OF_WORKS",
   "sources": "Token metadata and media harvested on 29 November 2026 from each token's metadata URI; each row keeps the metadata URI and the SHA-256 of the metadata and of the first media file.",
   "works": [
@@ -431,7 +431,7 @@
       "metadata_uri": "ipfs://QmVZicoUGtAv47hcYD7hyWGRLBUeumb17okcqBPGNvRPeq/13",
       "object_id": "6529NM.2026.007.033",
       "schedule_number": 33,
-      "title": "*Rumors of Arctic Belonging - Captive Gyrfalcon, Nome, Alaska*",
+      "title": "*Captive Gyrfalcon, Nome, Alaska*, from *Rumors of Arctic Belonging*",
       "token_name": "Rumors of Arctic Belonging - Captive Gyrfalcon, Nome, Alaska"
     },
     {
@@ -509,7 +509,7 @@
       "metadata_uri": "ipfs://QmTdbTBmM6LwugV57uzoVdv5DzdxuqSuUQrLXYCUEpQoJv/22",
       "object_id": "6529NM.2026.007.039",
       "schedule_number": 39,
-      "title": "*Ethiopia - Ahemed at Dallol*",
+      "title": "*Ahemed at Dallol*, from *Ethiopia*",
       "token_name": "Ethiopia - Ahemed at Dallol"
     },
     {
@@ -522,7 +522,7 @@
       "metadata_uri": "ipfs://QmYPYrcYTqdaodeUBUYnGHfpVXzZYfA79LUfu4HhPy78G3/58",
       "object_id": "6529NM.2026.007.040",
       "schedule_number": 40,
-      "title": "*New Yorkers - Charlie Romanofski*",
+      "title": "*Charlie Romanofski*, from *New Yorkers*",
       "token_name": "New Yorkers - Charlie Romanofski"
     },
     {
@@ -535,7 +535,7 @@
       "metadata_uri": "ipfs://QmSwz9nSccSzoekF6AZFEMeB4hi8dDS2zigKXA8mXETiFg/11",
       "object_id": "6529NM.2026.007.041",
       "schedule_number": 41,
-      "title": "*Privileged Mediocrity - The Arm of Stonewall Jackson*",
+      "title": "*The Arm of Stonewall Jackson*, from *Privileged Mediocrity*",
       "token_name": "Privileged Mediocrity - The Arm of Stonewall Jackson"
     },
     {
@@ -1204,14 +1204,14 @@
     {
       "artist": "Bruce Gilden",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "1986",
       "media_sha256": "sha256:c14a66ba144d8410ae93c41fec2174970c70bbe264dd3b7b60399b66fad6c199",
       "medium": "Digital image (JPEG), 1,979 × 3,000 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:c6c8aab551a0ca0217882aad5d33b5a4ef04e0a728ba41d045a3e5eeb386b3c3",
       "metadata_uri": "ipfs://Qmf4DtFvanfe5ntg31yXiB7qb63r5E8pDA4YyQKs6e883C/metadata.json",
       "object_id": "6529NM.2026.007.093",
       "schedule_number": 93,
-      "title": "*27, 1986*",
+      "title": "*27*",
       "token_name": "27, 1986"
     },
     {
@@ -1250,7 +1250,7 @@
       "metadata_uri": "https://arweave.net/vZ1HdPn078-3gvNXElg3_ij4BNP-CN9D5v-X4euDitI",
       "object_id": "6529NM.2026.007.096",
       "schedule_number": 96,
-      "title": "*Guy Bourdin Archives*",
+      "title": "Title not recorded",
       "token_name": "Guy Bourdin Archives"
     },
     {
