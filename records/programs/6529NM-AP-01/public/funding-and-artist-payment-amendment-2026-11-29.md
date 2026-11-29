@@ -16,7 +16,7 @@ The sixteen photographs were chosen in a vote weighted by TDH on the [Keys and G
 
 ## Payments to the artists
 
-The program terms set the price at 0.5 ETH for each work. On 16 September 2026, between 23:54 and 23:59 UTC, the Museum Safe sent 8 ETH in three transactions and fifteen transfers, 0.5 ETH for each of the sixteen places. HugoFaz received one transfer of 1 ETH for places 2 and 11. Fourteen transfers reached a wallet listed on the artist's 6529 profile. The fifteenth, 0.5 ETH, went to an address listed on no selected artist's profile, and no transfer matches place 10, Minalisa's *Checkpoint*. punk6529 states that all sixteen artists were paid; the Museum has not confirmed that this transfer paid for *Checkpoint*.
+The program terms set the price at 0.5 ETH for each work. On 16 September 2026, between 23:54 and 23:59 UTC, the Museum Safe sent 8 ETH in three transactions and fifteen transfers, 0.5 ETH for each of the sixteen places. HugoFaz received one transfer of 1 ETH for places 2 and 11. Fourteen transfers reached a wallet listed on the artist's 6529 profile. The fifteenth, 0.5 ETH, went to an address listed on no selected artist's profile, and no transfer matches place 10, Minalisa's *Checkpoint*. punk6529, who founded the Museum, told the Museum on 29 November 2026 that all sixteen artists were paid; the Museum has not confirmed that this transfer paid for *Checkpoint*.
 
 One owner of the Museum Safe submitted all three transactions, each a batch of transfers through the Safe's MultiSendCallOnly contract. The Museum checked each payee against the wallets listed on the artist's 6529 profile.
 

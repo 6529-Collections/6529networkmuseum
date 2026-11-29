@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3a7e2161c2fb8ab7aed48a960b42a2b7fe7f3ca3968fba9069c5137232783fd9"
+      "digest": "0xdcf6cf40ac5d93478f029f4228378722a00db6b922b1f0341a49051e73deca69"
     },
     "effectiveAt": 1795959126,
     "recordType": "ACCESSION_PROGRAM",
@@ -188,12 +188,19 @@
         "sha256": "sha256:6577c854895f11fabae971d100bf956dc36865f6e9964a6f12bd9fd03e313d04",
         "observed_at": "2026-11-29T13:32:06Z",
         "evidence_class": "B"
+      },
+      {
+        "label": "The Hypercastle on 6529 Wave, where SonOfLasG organized the acquisition: drops 1624913, 1653803, 1659705, 1669559, 1679675 and 1680083, read on 29 November 2026",
+        "uri": "https://6529.io/waves/a9787a1e-306a-4dc7-bc30-1ce35f857e86",
+        "sha256": "not_available_local",
+        "observed_at": "2026-11-29T13:32:06Z",
+        "evidence_class": "B"
       }
     ],
     "record_links": {
       "program_text": "records/programs/6529NM-AP-03/README.md",
       "evidence_package": "evidence/terraforms-acquisition-authorization/summary.json"
     },
-    "payload_sha256": "sha256:8dc0cc95f9314bf7bcde9cc05576be063c74a31edcb94e7399a0c4b5934dc0d9"
+    "payload_sha256": "sha256:fe03253fee505c0625dec667f39e40487803097f8aff25a22382a306e791dcf7"
   }
 }

@@ -4,9 +4,13 @@ This directory is the initial public-facing scholarship layer for the Keys and G
 
 ## Publication status
 
-Keys and Gates is a public photographic acquisition page linked to Curated Acquisition `6529NM-CA-2026-002` and Acquisition Program `6529NM-AP-01`. It presents sixteen photographs selected in 2026. Visitor state: **Selected through the Keys and Gates acquisition program; acquisition pending. Not yet minted; minting route under consideration.** The supporting institutional record retains the formal lifecycle evidence and registrar boundary.
+Status: **Coming**
 
-The public catalogue is linked to Acquisition Program `6529NM-AP-01` and its program Wave. It does not replace or amend the canonical program and outcome records. The sixteen photographs are [paid for](funding-and-artist-payment-amendment-2026-11-29.md) and not yet minted. On 16 September 2026 the Museum Safe paid 0.5 ETH for each; fifteen payments are matched to the artist's own wallet.
+Sixteen photographs selected in 2026 for the [Keys and Gates acquisition](curated-acquisition.md). The [institutional record](institutional-record.md) keeps the evidence for each step toward accession.
+
+The photographs are [paid for](funding-and-artist-payment-amendment-2026-11-29.md) and not yet minted. On 16 September 2026 the Museum Safe paid 0.5 ETH for each; fifteen payments are matched to the artist's own wallet.
+
+Record: Curated Acquisition `6529NM-CA-2026-002`; Acquisition Program `6529NM-AP-01`, with its [program record](../program.json), [outcome records](../outcomes/) and [Wave](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427).
 
 ## Corpus map
 
