@@ -4200,3 +4200,16 @@ donor address and verified at 14:08:11 UTC, and accession certificate `6529NM-AC
 binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
 records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
 independent review is open.
+
+### 2026-11-29 - Assembly Collection display media
+
+Every one of the 160 works in lot `6529NM.2026.007` has display images: 478 WebP files under
+`media/accessions/6529NM.2026.007/`, made with the transform of lots .002 and .003 (640, 1280 and 2400 px wide; a source
+narrower than 2400 px also gets one image at its own width). The presentation manifest
+`records/accessions/6529NM.2026.007/public/presentation-manifest.json` (schema V3) gives each work's source, alt text
+from its object entry and images, and cites the collection display rule. `evidence/assembly-collection-media/` records
+the token media of every work and the 635 files The Endings 431 loads; the originals stay in the Museum's media store.
+#19, #23, #24 and #106 are shown by their first frame; #80 and #104 by their own still; the five videos and The
+Endings' HTML book are second media references. The harvest copy of #96 was cut off and was read again in full from
+Arweave. In the entity graph each work has a `museum_generated_public_derivative` media reference with view, zoom and
+full screen; these records follow the rest of the Assembly graph through the reviewed publication flow.
