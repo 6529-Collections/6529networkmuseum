@@ -4484,3 +4484,14 @@ from it. The document kind is set by the release builder. The Keys and Gates des
 into the spillway funnel) are corrected in `accessibility.json` and in revision
 5 of the program media manifest; the two corrections await independent
 review.
+
+### 2026-11-29 - Live readback of the June decisions
+
+A keyless public drops-API readback completed at `2026-11-29T17:57:51.849Z`
+reported serials `1052148`, `1052156`, `1052401`, `1052437`, `1052604`, and
+`1052812` as `WINNER`, decided between `2026-06-04T11:50:19.818Z` and
+`2026-06-05T05:25:15.304Z`, and serial `1052714` as `PARTICIPATORY` with 20
+raters and a rating of 2,866,125 (15 raters and 5,646,938 at the 1 August
+snapshot). All seven part digests equal the register's `proposal_content_hash`.
+Records `6529NM-GOV-<serial>-ADOPTION` (six) and `6529NM-GOV-1052714-STATUS` are
+constructed and await independent review. The register is unchanged.

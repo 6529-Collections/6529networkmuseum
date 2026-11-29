@@ -1,0 +1,76 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x9a677b0cd753c7517b166833786fc274bf3aa7d76582d13f07ba524a859bf50f"
+    },
+    "effectiveAt": 1795975071,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xd6ddc1c7932ae1da64626f9f5e2d3a7f75e7125ae1c147e4b2d7675b1871cd1d",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1052714-STATUS.json"
+  },
+  "payload": {
+    "authority_effect": "On 2 June 2026 a proposal in the Museum's Wave asked the 6529 Network to bring The Complaint Cards (not) by 6529 within the Collection's scope and to accept gifts of them, from 6529complaints.eth or others, without a further vote on the collection. The Network has not adopted it. When the 6529 API was read on 29 November 2026, the proposal had no decision; 20 people had voted on it.",
+    "constructor": {
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T18:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T18:15:00Z",
+    "decision_id": "6529NM-GOV-1052714",
+    "decision_status": "not_adopted",
+    "effective_at": "2026-11-29T17:57:51.156Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Vote result from the Museum's Wave, read from the 6529 API on 29 November 2026; profiles and wallet addresses removed",
+        "notes": "20 voters; no decision. At the reading, 17:57 UTC, the API gave the proposal's status as participatory. The Museum's register, a snapshot of 1 August 2026, records the proposal as participatory, with no adopted effect at the snapshot, and keeps that entry as recorded.",
+        "observed_at": "2026-11-29T17:57:51.156Z",
+        "sha256": "sha256:34c9920ca527f3bf35d5f517685cae9799c404b1396870a7bbabf2443902688c",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-june-decisions/projections/drop-d91dc46f-68f3-4879-bb78-bf369ae52046.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Proposal text, exactly as the 6529 API returned it on 29 November 2026",
+        "observed_at": "2026-11-29T17:57:51.156Z",
+        "sha256": "sha256:32f702895b306f063186b117197d6e633438f3b6561a89865ffbfb889580bacb",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-june-decisions/parts/drop-d91dc46f-68f3-4879-bb78-bf369ae52046-part-1.txt",
+        "notes": "Its SHA-256 matches the one the governance register holds for this proposal."
+      }
+    ],
+    "observed_at": "2026-11-29T17:57:51.156Z",
+    "payload_sha256": "sha256:8374a935dfaf2abe06c216e15fa2f1e7a7e69c6bfa0ed400b099b1af74ff9f77",
+    "proposal_text_sha256": "sha256:32f702895b306f063186b117197d6e633438f3b6561a89865ffbfb889580bacb",
+    "record_id": "6529NM-GOV-1052714-STATUS",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1052604",
+      "6529NM-GOV-1052812"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "d91dc46f-68f3-4879-bb78-bf369ae52046",
+      "status": "PARTICIPATORY",
+      "status_evidence_uri": "https://api.6529.io/api/drops/d91dc46f-68f3-4879-bb78-bf369ae52046",
+      "status_observed_at": "2026-11-29T17:57:51.156Z",
+      "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=d91dc46f-68f3-4879-bb78-bf369ae52046",
+      "wave_serial": "1052714"
+    },
+    "subject_id": "6529NM-GOV-1052714-STATUS",
+    "title": "Proposed preapproval of The Complaint Cards (not) by 6529",
+    "visibility": "public"
+  }
+}

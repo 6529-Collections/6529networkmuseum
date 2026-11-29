@@ -1,0 +1,77 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xc3b9f46fd72a5aabd2118da24f1a47f8483a897dd60e193ba7f2956296f5ffe1"
+    },
+    "effectiveAt": 1780625415,
+    "recordType": "GOVERNANCE_DECISION",
+    "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xc88095332a1e0f8346154741132c351d9618037530adaa5be65d64780b820a82",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1052148-ADOPTION.json"
+  },
+  "payload": {
+    "authority_effect": "On 5 June 2026 the 6529 Network voted to bring Autoglyphs within the Collection's scope. The Museum may accept gifts of Autoglyphs without a further vote on the collection; each gift still goes through the Museum's usual checks. Since 10 August 2026 each gift also needs its own vote under the Museum Gifts, Acquisition Programs, and Funding Assets Policy. The Museum may also pursue acquisition programs for Autoglyphs; each must be approved, funded and carried out through the Museum's usual governance. The decision excludes no other collection.",
+    "constructor": {
+      "id": "claude-code-task:museum-register-catch-up-2026-11-29",
+      "observed_at": "2026-11-29T18:15:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T18:15:00Z",
+    "decision_id": "6529NM-GOV-1052148",
+    "decision_status": "adopted",
+    "effective_at": "2026-06-05T02:10:15.875Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Vote result from the Museum's Wave, read from the 6529 API on 29 November 2026; profiles and wallet addresses removed",
+        "notes": "25 voters; decided 5 June 2026 at 02:10 UTC. The Museum's register, a snapshot of 1 August 2026, records the proposal as adopted and keeps that entry as recorded.",
+        "observed_at": "2026-11-29T17:57:47.718Z",
+        "sha256": "sha256:c6480c789da53acc58ecd644840ed6be4980a8f092720b0e92008258afa9274e",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-june-decisions/projections/drop-d2613993-2714-4618-b2db-8175f395cea6.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Proposal text, exactly as the 6529 API returned it on 29 November 2026",
+        "observed_at": "2026-11-29T17:57:47.718Z",
+        "sha256": "sha256:a6f0d26db616f96304c23af13e4f685572ebe1228e05ae885814130637165383",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-june-decisions/parts/drop-d2613993-2714-4618-b2db-8175f395cea6-part-1.txt",
+        "notes": "Its SHA-256 matches the one the governance register holds for this proposal."
+      }
+    ],
+    "observed_at": "2026-11-29T17:57:47.718Z",
+    "payload_sha256": "sha256:e062e2ecc7b791797ab3afdb04afca0c7d6352ea9f8a905bf8b78f2e7d22368d",
+    "proposal_text_sha256": "sha256:a6f0d26db616f96304c23af13e4f685572ebe1228e05ae885814130637165383",
+    "record_id": "6529NM-GOV-1052148-ADOPTION",
+    "record_status": "review_pending",
+    "record_type": "GOVERNANCE_DECISION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1052604",
+      "6529NM-GOV-1052812",
+      "6529NM-GOV-1282091"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
+    "source": {
+      "drop_id": "d2613993-2714-4618-b2db-8175f395cea6",
+      "status": "WINNER",
+      "status_evidence_uri": "https://api.6529.io/api/drops/d2613993-2714-4618-b2db-8175f395cea6",
+      "status_observed_at": "2026-11-29T17:57:47.718Z",
+      "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=d2613993-2714-4618-b2db-8175f395cea6",
+      "wave_serial": "1052148"
+    },
+    "subject_id": "6529NM-GOV-1052148-ADOPTION",
+    "title": "Preapproval of gifts of Autoglyphs",
+    "visibility": "public"
+  }
+}
