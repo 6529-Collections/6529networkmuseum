@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd680935b4a9531e7a5fd25f610b440a3450f8ee52e0069bb106cbec2a8a50fc0"
+      "digest": "0xb419824943f32d23d5199e47239da2d2dfd28cd3876daceb248c963cb8fd6533"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -64,7 +64,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:4c8588ce2388b53127ede311bd32e38a91a233963f1771d3542d755e80cc674c",
+    "payload_sha256": "sha256:4bac028a2157495ff78c4c5da1d4bf75dfbde0f1df41f07435eb443794de8a43",
     "preferred_label": "Alessandra Sanguinetti",
     "profile": {
       "authority": {
@@ -173,15 +173,15 @@
           },
           {
             "evidence_class": "D",
-            "label": "The Museum of Modern Art, New York",
-            "notes": "Public collection holding; collection artist page; constituent 8244 in the Museum of Modern Art's published collection data",
-            "observed_at": "2026-11-29T13:45:00Z",
-            "uri": "https://www.moma.org/artists/8244"
+            "label": "The Museum of Modern Art, New York: Untitled, from the series On the Sixth Day",
+            "notes": "Public collection holding; 46.2003; object record in the Museum of Modern Art's published collection data, one of ten works from On the Sixth Day",
+            "observed_at": "2026-11-29T16:24:00Z",
+            "uri": "https://www.moma.org/collection/works/88078"
           },
           {
             "evidence_class": "D",
-            "label": "San Francisco Museum of Modern Art",
-            "notes": "Public collection holding; collection artist page, 17 works on 29 November 2026, among them 2005.124 and 2008.153-154",
+            "label": "San Francisco Museum of Modern Art: Ophelias",
+            "notes": "Public collection holding; 2005.124; collection artist page, 17 works on 29 November 2026",
             "observed_at": "2026-11-29T13:55:00Z",
             "uri": "https://www.sfmoma.org/artist/Alessandra_Sanguinetti/"
           }

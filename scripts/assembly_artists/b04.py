@@ -174,8 +174,8 @@ BATCH = {
             "authority_sources": [SANGUINETTI_TOKEN, SANGUINETTI_MAGNUM, ulan("500373005"), wikidata("Q17184148")],
             "practice_sources": [SANGUINETTI_MAGNUM],
             "holdings": [
-                holding("The Museum of Modern Art, New York", None, "collection artist page; constituent 8244 in the Museum of Modern Art's published collection data", "https://www.moma.org/artists/8244", "2026-11-29T13:45:00Z"),
-                holding("San Francisco Museum of Modern Art", None, "collection artist page, 17 works on 29 November 2026, among them 2005.124 and 2008.153-154", "https://www.sfmoma.org/artist/Alessandra_Sanguinetti/", WEB_AT),
+                holding("The Museum of Modern Art, New York", "Untitled, from the series On the Sixth Day", "46.2003; object record in the Museum of Modern Art's published collection data, one of ten works from On the Sixth Day", "https://www.moma.org/collection/works/88078", "2026-11-29T16:24:00Z"),
+                holding("San Francisco Museum of Modern Art", "Ophelias", "2005.124; collection artist page, 17 works on 29 November 2026", "https://www.sfmoma.org/artist/Alessandra_Sanguinetti/", WEB_AT),
             ],
             "name_variants": [
                 preferred("Alessandra Sanguinetti", "published_source", SANGUINETTI_TOKEN, SANGUINETTI_MAGNUM),
