@@ -515,3 +515,18 @@ qualification. It must now receive exact-head independent review, hosted PR
 gates, and merge. A direct reviewed child B and immutable catalog activation C
 must follow before frontend PR #3695 is rebound. No catalog activation is
 inferred here.
+
+## 2026-11-29 — Every held work is displayed
+
+The Museum displays every work in its collection: public display derivatives,
+a public page, zoom, full-screen viewing and the token's own media. The rule is
+in [`RIGHTS.md`](../RIGHTS.md#display-of-the-collection) and `AGENTS.md`; the
+standards, templates, rights registry readings, validators and media
+generators follow it. New accession lots cite `6529NM-COLLECTION-DISPLAY-01`
+in their presentation manifests and need no lot display record.
+
+Next: give the five Magnum Works (`6529NM.2026.002`) `museum_generated_public_derivative`
+media references from the lot's presentation manifest with the standard
+affordances, and add zoom and full-screen viewing to the Vera Molnár still.
+These change reviewed entity records and go through the publication review
+flow.
