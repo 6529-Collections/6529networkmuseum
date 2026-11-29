@@ -60,7 +60,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A Mercury Cougar hangs in the evening sky above a Los Angeles street, level with the streetlights and the wires strung from a wooden pole. Low sun warms the houses and palms at left, and beside the pole a yellow sign warns of a stop ahead. Matthew Porter makes the pictures in The Heights by suspending model cars on strings in the studio and photographing hilly streets at sunset as backdrops. The car takes the same warm light as the houses below it, and the model settles into the street. Aperture published The Heights as a book in 2019."
+            "A Mercury Cougar hangs in the evening sky above a Los Angeles street, level with the streetlights and the wires strung from a wooden pole. Low sun warms the houses and palms at left, and beside the pole a yellow sign warns of a stop ahead. Matthew Porter makes the pictures in The Heights by suspending model cars on strings in the studio and photographing hilly streets at sunset as backdrops. The car takes the same warm light as the houses below it. Aperture published The Heights as a book in 2019."
         ),
         "alt": (
             "Colour photograph of a dark red Mercury Cougar floating in a pale evening sky above a sloping residential street. A wooden utility pole with two streetlights and many wires stands at centre right, with a yellow stop-ahead sign below it. Palm trees and houses lit orange by the low sun line the street."
@@ -80,7 +80,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "The top of a brick building fills the lower half of a square frame against a flat blue sky. Its upper storey is clad in diagonal stripes of orange, blue, red, yellow, white and navy, and the six square windows below are framed in white, red, blue and orange. A white utility pole rises through the middle of the facade, and its wires cut away toward the top edge. Wires run from the pole's crossarm up and out of the frame, thin dark lines against the painted stripes. The artist works under the name samedixs.eth."
+            "The top of a brick building fills the lower half of a square frame against a flat blue sky. Its upper storey is clad in diagonal stripes of orange, blue, red, yellow, white and navy, and the six square windows below are framed in white, red, blue and orange. A white utility pole rises through the middle of the facade. Wires run from the pole's crossarm up and out of the frame, thin dark lines against the painted stripes. The artist, samedixs.eth, titled it COMMUNICATION BREAKDOWN."
         ),
         "alt": (
             "Square colour photograph of the top of a red brick building against a bright blue sky. The upper storey is painted with bold diagonal stripes in orange, blue, red, yellow, white and navy. Six square windows below have coloured frames. A white utility pole stands in front of the building, its wires running up out of the frame."
@@ -115,12 +115,12 @@ WORKS = [
     ),
     cartagena(
         112, "Group of friends #79", "found portraits of groups of friends in Mexico",
-        "Four young women sit together in the shade of a stone arcade, with flowers massed beside them. One wears a beaded cap and an embroidered blouse, another a pale shawl, a third a flat cap and a heavy knitted jacket; the fourth, in a ribbon headband, turns away. Their clothes mix costume with everyday dress. Cartagena collects photographs like this one at flea markets and street markets in Mexico City. Groups of friends are one of the archive's recurring subjects.",
+        "Four young women sit together in the shade of a stone arcade, with flowers massed beside them. One wears a beaded cap and an embroidered blouse, another a pale shawl, a third a flat cap and a heavy knitted jacket; the fourth, in a ribbon headband, turns away. A hand at the right edge holds the neck of a stringed instrument. Cartagena collects photographs like this one at flea markets and street markets in Mexico City. Groups of friends are one of the archive's recurring subjects.",
         "Faded black-and-white photograph of four young women seated close together under a stone arcade, one in a beaded cap, one in a white shawl, one in a flat cap and sweater, and one in a ribbon headband. Flowers stand at the left.",
     ),
     cartagena(
         113, "Group of friends #61", "found portraits of groups of friends in Mexico",
-        "A man in a fedora and a double-breasted suit stands between two women in long dark coats with fur collars and cuffs. They pose on a wide paved square crossed by tram rails; behind them rise lamp standards and the columned front of a neoclassical building. All three face the camera squarely, dressed for an outing in the city. Cartagena's practice in photography began in an archive, and he treats found prints like this one as links between present-day Mexico and its past.",
+        "A man in a fedora and a double-breasted suit stands between two women in long dark coats with fur collars and cuffs. They pose on a wide paved square crossed by tram rails; behind them rise lamp standards and the columned front of a neoclassical building. All three face the camera squarely. Cartagena's practice in photography began in an archive, and he treats found prints like this one as links between present-day Mexico and its past.",
         "Sepia photograph of a man in a hat and suit standing between two women in long dark coats with fur collars on a paved city square. A neoclassical building with columns and ornate street lamps is behind them.",
     ),
     cartagena(
@@ -135,17 +135,17 @@ WORKS = [
     ),
     cartagena(
         116, "Group of friends #52", "found portraits of groups of friends in Mexico",
-        "A young man and two women lean on a parapet high above a town, its flat roofs and low hills spread out behind them. The wind lifts a scarf from the shoulders of the woman in the middle; the woman at right wears a dress printed with large pale leaves. All three smile into strong sun. The print has a deckled edge. Cartagena describes his archive as a way of tying the social and political realities of present-day Mexico to their historical origins.",
+        "A young man and two women lean on a parapet high above a town, its flat roofs and low hills spread out behind them. The wind lifts a scarf from the shoulders of the woman in the middle; the woman at right wears a dress printed with large pale leaves. The young man and the woman at right smile into strong sun. The print has a deckled edge. Cartagena describes his archive as a way of tying the social and political realities of present-day Mexico to their historical origins.",
         "Black-and-white photograph with a deckled edge of a smiling young man and two women leaning on a rooftop railing, with low buildings and hills behind them. The middle woman's scarf blows in the wind.",
     ),
     cartagena(
         117, "Portraits of Women #81", "found portraits of 20th century women in Mexico",
-        "A middle-aged woman with dark, waved hair looks out from a soft, mottled studio background. The focus holds on her face and falls away at the shoulders of her dark dress, where a brooch catches the light. The print is cracked at the corners and trimmed unevenly along the top. Cartagena describes the series as found portraits of twentieth-century women in Mexico. The cracked corners and the uneven top edge stay in the picture.",
+        "A middle-aged woman with dark, waved hair looks out from a soft, mottled studio background. The focus holds on her face and falls away at the shoulders of her dark dress, where a brooch catches the light. The print is cracked at the corners and trimmed unevenly along the top. Cartagena describes the series as found portraits of twentieth-century women in Mexico. Cartagena finds such prints at flea markets and street markets in Mexico City.",
         "Sepia studio portrait of a middle-aged woman with dark wavy hair and a dark dress with a brooch, against a blurred mottled background. The print is creased at the corners and cut unevenly at the top.",
     ),
     cartagena(
         118, "Portraits of Women #75", "found portraits of 20th century women in Mexico",
-        "A woman with bobbed dark hair and small drop earrings faces the camera squarely. Her dark blouse carries a bold pattern of pale chevrons that fan out from the neckline. The lighting is even and frontal, close to that of an identity photograph, and her expression gives little away. Cartagena searches open-air markets in Mexico City for discarded photographs like this one. In his archive it joins the portraits of women.",
+        "A woman with bobbed dark hair and small drop earrings faces the camera squarely. Her dark blouse carries a bold pattern of pale chevrons that fan out from the neckline. The lighting is even and frontal, close to that of an identity photograph, and her mouth is set straight. Cartagena searches open-air markets in Mexico City for discarded photographs like this one. In his archive it joins the portraits of women.",
         "Black-and-white head-and-shoulders portrait of a woman with short dark hair and earrings, facing the camera, wearing a dark blouse with a large pale zigzag pattern around the neckline.",
     ),
     cartagena(
@@ -175,12 +175,12 @@ WORKS = [
     ),
     cartagena(
         124, "Group of friends #39", "found portraits of groups of friends in Mexico",
-        "Young men in uniforms and paper caps stand behind four young women seated at a table covered with a cloth. One man raises a cigarette to his mouth; another grins. Calendars for the insurer Protección Mutua hang on the wall, one showing a woman on a swing. The room is plain and the flash is strong. Cartagena collects photographs like this one at street markets in Mexico City.",
-        "Black-and-white photograph of five young men in uniforms and caps standing behind four young women seated at a table with a white cloth. Calendars advertising Protección Mutua hang on the wall behind them.",
+        "Five young men in uniform, three of them in caps, stand behind four young women seated at a table covered with a cloth. One man raises a cigarette to his mouth; another grins. Calendars for the insurer Protección Mutua hang on the wall, one showing a woman on a swing. The room is plain and the flash is strong. Cartagena collects photographs like this one at street markets in Mexico City.",
+        "Black-and-white photograph of five young men in uniform standing behind four young women seated at a table with a white cloth. Calendars advertising Protección Mutua hang on the wall behind them.",
     ),
     cartagena(
         125, "Group of friends #30", "found portraits of groups of friends in Mexico",
-        "Five people rest on a steep ridge high above ranges of mountains that fade into haze. A man stands at left above a crouching companion; three more sit against a dark outcrop at right, one in a pale headscarf. Pale patches streak the slope, and the farthest peaks almost dissolve into the sky. The photograph records an outing among friends and holds its own as a landscape. Cartagena gave it a place among his groups of friends.",
+        "Five people rest on a steep ridge high above ranges of mountains that fade into haze. A man stands at left above a crouching companion; three more sit against a dark outcrop at right, one in a pale headscarf. Pale patches streak the slope, and the farthest peaks almost dissolve into the sky. The people keep to the lower half of the frame, and the ranges and sky fill the upper half. Cartagena gave it a place among his groups of friends.",
         "Black-and-white photograph of five people on a steep rocky mountain ridge, one man standing, one crouching and three seated against a rock, with hazy ranges of mountains stretching into the distance.",
     ),
     cartagena(
@@ -195,9 +195,9 @@ WORKS = [
     ),
     cartagena(
         128, "Group of friends #22", "found portraits of groups of friends in Mexico",
-        "A small group of friends has climbed onto a boulder above a waterfall, the water blurred white as it pours past the rock. The figures sit and stand among trees near the top of the frame, tiny against the stone. The print has a cool blue-green tone, and the date 1-14-37 is written in ink along its upper margin. The inscription is the only date the photograph carries.",
+        "A small group of friends has climbed onto a boulder above a waterfall, the water blurred white as it pours past the rock. The figures sit and stand among trees near the top of the frame, tiny against the stone. The print has a cool blue-green tone, and the date 1-14-37 is written in ink along its upper margin. The figures are too small for their faces to read.",
         "Blue-toned photograph of a small group of people sitting and standing on top of a large rock beside a waterfall, surrounded by trees. A handwritten date, 1-14-37, is inked on the top margin.",
-        date={"display": "1937 (inscribed 1-14-37)", "status": "approximate", "earliest": "1937-01-01", "latest": "1937-12-31", "basis": "The print is inscribed 1-14-37 in ink on its upper margin; the inscription is read from the retained original."},
+        date={"display": "Inscribed 1-14-37", "status": "approximate", "earliest": "1937-01-01", "latest": "1937-12-31", "basis": "The print is inscribed 1-14-37 in ink on its upper margin; the inscription is read from the retained original."},
     ),
     cartagena(
         129, "Portraits of Men #34", "found portraits of men in Mexico",
@@ -206,12 +206,12 @@ WORKS = [
     ),
     cartagena(
         130, "Babies #9", "found photos of babies in Mexico",
-        "A baby with dark curls laughs, mouth open, eyes turned to something at the left of the camera. The studio has vignetted the image so that the head and shoulders float on cream paper. The face sits in the upper half of a broad, plain sheet. Fine scratches cross the print. Babies is one of the categories in Cartagena's archive, which he describes as found photographs of babies in Mexico.",
+        "A baby with dark curls laughs, mouth open, eyes turned to something at the left of the camera. The studio has vignetted the image so that the head and shoulders float on cream paper. The face sits in the upper half of a broad, plain sheet. Fine scratches cross the print. Cartagena gathers such pictures in his archive as found photographs of babies in Mexico.",
         "Sepia vignetted studio portrait of a laughing baby with dark curly hair, looking to the left, fading into a large area of cream paper.",
     ),
     cartagena(
         131, "Landscapes #5", "found photos of landscapes in Mexico",
-        "Steep cliffs close a mountain valley under a clouded sky, the slopes below dark with scrub. Cloud fills the upper third of the frame. The foreground is out of focus, and the print's edges are torn away at the corners. Cartagena files it among his found photographs of landscapes in Mexico. Of the twenty-five Cartagena photographs in the Collection, it is the only one without people.",
+        "Steep cliffs close a mountain valley under a clouded sky, the slopes below dark with scrub. The cliffs rise in layered bands of pale rock. Cloud fills the upper third of the frame. The foreground is out of focus, and the print's edges are torn away at the corners. Cartagena files it among his found photographs of landscapes in Mexico. The valley is empty of people and buildings.",
         "Black-and-white photograph of a mountain valley with steep rocky cliffs under a cloudy sky, on paper with torn, ragged corners.",
     ),
     cartagena(
@@ -299,10 +299,10 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "An older man in a plaid shirt sits with his back to the street, reading papers at a café window. The glass carries reflections of parked cars and part of the shop's lettering, and a takeaway cup stands on the ledge outside. The photographer stands on the street side, and the window stays between viewer and sitter. Michelle Viljoen released From The Other Side as thirty photographs drawn from five years of work in Cape Town, New York City, London and Japan."
+            "An older man in a plaid shirt sits with his back to the street, reading papers at a shop window. The glass carries reflections of parked cars and part of the shop's lettering, and a takeaway cup stands on the ledge outside. The photographer stands on the street side, and the window stays between viewer and sitter. Michelle Viljoen released From The Other Side as thirty photographs drawn from five years of work in Cape Town, New York City, London and Japan."
         ),
         "alt": (
-            "Dark colour photograph taken through a café window of a grey-haired man in a plaid shirt seen from behind, reading papers at a counter. Reflections of cars and window lettering cross the glass, and a paper coffee cup sits on the ledge outside."
+            "Dark colour photograph taken through a shop window of a grey-haired man in a plaid shirt seen from behind, reading papers at a counter. Reflections of cars and window lettering cross the glass, and a paper coffee cup sits on the ledge outside."
         ),
         "sources": [],
         "documentation": "amber",
@@ -353,7 +353,7 @@ WORKS = [
         "date": {"display": "2019", "status": "established", "earliest": "2019-01-01", "latest": "2019-12-31", "basis": "The token metadata dates the Serce Matki body of work to 2019."},
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A woman sits against a stone wall in low sun, eyes closed, in a metallic rose-gold jacket and a flowered scarf. The shadow of a hand falls across her forehead and eyes. Dry grass fills the slope behind her. Serce Matki includes portraits of Claudia Pawlak, her mother and her sister, made in 2019, and follows a mother and a daughter as they move from dependence to separate lives. The shadow's fingers lie across her brow and closed eyes."
+            "A woman sits against a stone wall in low sun, eyes closed, in a metallic rose-gold jacket and a flowered scarf. The shadow of a hand falls across her forehead and eyes. Dry grass fills the slope behind her. Serce Matki includes portraits of Claudia Pawlak, her mother and her sister, made in 2019, and follows a mother and a daughter as they move from dependence to separate lives. The sun makes the rose-gold jacket shine like foil."
         ),
         "alt": (
             "Square colour photograph of a woman with shoulder-length brown hair sitting against a stone wall in sunlight, eyes closed, wearing a shiny rose-gold jacket and a floral scarf. The shadow of a hand falls across her eyes. Dry grass is behind her."
@@ -509,7 +509,7 @@ WORKS = [
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; JPEG file associated with an ERC-1155 token",
         "label": (
-            "At dusk, rough stone walls rise on both sides of a sandy ditch. A nude woman with red hair stands on the rocks at the foot of the right-hand wall, her face turned to the stone; far off, another figure crosses the sand. The walls take up most of the frame and the woman is small against them. Michael Christopher Brown titled the photograph 19 and captioned it El Morro. The rock face, blue in the last of the daylight, fills more of the picture than the sky."
+            "At dusk, rough stone walls rise on both sides of a sandy ditch. A nude woman with red hair stands on the rocks at the foot of the right-hand wall, her face turned to the stone; far off, another figure crosses the sand. The walls take up most of the frame and the woman is small against them. Michael Christopher Brown titled the photograph 19 and captioned it El Morro. Above the far wall the sky still holds a band of pale orange."
         ),
         "alt": (
             "Colour photograph at dusk of tall, rough stone fortress walls on either side of a sandy ditch. A small nude woman with red hair stands on the rocks at the base of the right-hand wall, and a distant figure walks on the sand."
@@ -526,7 +526,7 @@ WORKS = [
         "date": {"display": "2003 or 2010–2011", "status": "approximate", "earliest": "2003-01-01", "latest": "2011-12-31", "basis": "The token metadata states that the Bikes of Burden photographs were taken in Vietnam in 2003 and in 2010–2011."},
         "medium": "Scanned positive film; JPEG file associated with an ERC-1155 token",
         "label": (
-            "A woman in a conical hat and a red face scarf rides a motorbike through Ho Chi Minh City, the bike hung on both sides with live chickens and white ducks. The camera pans with her, so the street of shop signs behind her blurs while she stays sharp. Hans Kemp made the Bikes of Burden photographs of loads carried by motorbike in Vietnam in 2003 and in 2010 and 2011, and published them in a book of the same name. He chose this picture for its cover."
+            "A woman in a conical hat and a red face scarf rides a motorbike through Ho Chi Minh City, the bike hung on both sides with live chickens and white ducks. The camera pans with her, so the grass verge behind her streaks while she stays sharp. Hans Kemp made the Bikes of Burden photographs of loads carried by motorbike in Vietnam in 2003 and in 2010 and 2011, and published them in a book of the same name. He chose this picture for its cover."
         ),
         "alt": (
             "Colour photograph of a woman in a conical hat and red scarf riding a motorbike loaded on both sides with dozens of live brown chickens and white ducks, panned so the shopfronts behind are blurred."

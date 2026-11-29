@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x49ed2752104043a7bf3eaaf3c9df2259d1300b20ef855d2ee3ea100313011ba8"
+      "digest": "0x4c1d3d4c97f882da45adca02a15909a34d238e89cfa9884714bc4b2d14c1f869"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.128",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:24725f348db37d27939ca7be86ca6ffc2dedccdebb3a453ebbe7b69c104ca7db",
+    "payload_sha256": "sha256:a1f6ee8eb15e662d4ba1d818d08136dce6cc0d2a953369493c4b11de95125aed",
     "preservation": {
       "fixity_sha256": "sha256:6b45a652694bd51706d2f4f55b435f7c1db929c3d46a0253d0e5da13c5b5e44e",
       "observed_at": "2026-11-29T14:14:09Z",
@@ -265,7 +265,7 @@
     "uncertainties": [
       "OpenSea's API serves the metadata and can change it; the Museum keeps the captures of 29 November 2026.",
       "The image file is served from OpenSea's CDN; the Museum keeps a copy identified by its SHA-256.",
-      "Date (1937 (inscribed 1-14-37)): The print is inscribed 1-14-37 in ink on its upper margin; the inscription is read from the retained original."
+      "Date (Inscribed 1-14-37): The print is inscribed 1-14-37 in ink on its upper margin; the inscription is read from the retained original."
     ],
     "visibility": "public"
   }

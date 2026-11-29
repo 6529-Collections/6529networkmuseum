@@ -430,7 +430,7 @@ def object_entry(work: dict[str, object], oid: str, check: dict[str, object], me
     lines += ["", "## Label", "", f"{work['label']}[^1]", "", "## Alt text", "", str(work["alt"]), ""]
     slug = str(work["artist"])
     lines += [f"**Related:** [{work['creator']}](/museum/network/artists/{slug})", ""]
-    sources = [("Token metadata, captured 29 November 2026", GITHUB + metadata_capture)]
+    sources = [("Token metadata, captured 29 November 2026", GITHUB + metadata_capture), ("Chain readings of the token, 29 November 2026", GITHUB + STOREFRONT_PATH)]
     if work["artist"] == "alejandro-cartagena":
         sources.append(("Museum Wave proposal 1623969, part 3", GITHUB + PROPOSAL_PART_ARTISTS))
     sources += [tuple(item) for item in work.get("sources", [])]
