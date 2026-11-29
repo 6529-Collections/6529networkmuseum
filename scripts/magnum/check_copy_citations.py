@@ -89,6 +89,21 @@ def check_current_language(path: Path, text: str, errors: list[str]) -> None:
         errors.append(f"{path.relative_to(ROOT)}: duplicated article: the the")
 
 
+PUBLICATION_FOOT = re.compile(
+    r"^Published 9 August 2026(?:; revised \d{1,2} [A-Z][a-z]+ \d{4})?\. Research to 9 August 2026\."
+    r".*\]\((?:\.\./)*publication-record\.md\)",
+    re.MULTILINE,
+)
+
+
+def has_publication_foot(text: str) -> bool:
+    """Return whether the dates and publication-record link sit under the text."""
+
+    match = PUBLICATION_FOOT.search(text)
+    first_section = text.find("\n## ")
+    return match is not None and first_section != -1 and match.start() > first_section
+
+
 def check_publication_metadata(path: Path, text: str, errors: list[str]) -> None:
     if path == PUBLICATION_RECORD:
         required = (
@@ -101,6 +116,11 @@ def check_publication_metadata(path: Path, text: str, errors: list[str]) -> None
             "**Exact source**",
         )
     else:
+        # Follows the language review of 29 November 2026: a page may move its
+        # dates from the header block to a foot line under the text. Either form
+        # must still give both dates and link to the publication record.
+        if has_publication_foot(text):
+            return
         required = (
             "6529 Network Museum, Curatorial Research",
             "Edition 1.0.0",

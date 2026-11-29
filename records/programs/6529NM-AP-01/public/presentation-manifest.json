@@ -4,16 +4,16 @@
     "revision": 1,
     "record_status": "constructed",
     "constructor": {
-      "actor_id": "codex-task:network-museum-exhibition-media-2026-08-11",
+      "actor_id": "claude-code-task:existing-record-language-2026-11-29",
       "role": "constructor",
-      "constructed_at": "2026-08-11T22:44:52.647Z"
+      "constructed_at": "2026-11-29T17:30:00Z"
     },
     "review": null
   },
   "record_type": "PROGRAM_MEDIA_PRESENTATION",
   "schema_profile": "6529NM_PROGRAM_MEDIA_PRESENTATION_V1",
   "program_id": "6529NM-AP-01",
-  "source_manifest_revision": 4,
+  "source_manifest_revision": 5,
   "generated_at": "2026-08-11T22:44:52.647Z",
   "transform_profile": "6529NM_WEB_PRESENTATION_WEBP_V2_Q82_M6_FIXED_ICC",
   "delivery": {
@@ -522,7 +522,7 @@
       "record_id": "6529NM-AP-01-OUT-013",
       "presentation": {
         "role": "web_presentation_surrogate",
-        "alt_text": "Black keyboard keys spell NO / WHERE / TU on a white surface, while the Esc key sits apart below beside a small ant.",
+        "alt_text": "Black keyboard keys spell NO / WHERE / TO on a white surface, while the Esc key sits apart below beside a small ant.",
         "alt_text_status": "constructed_visual_description_reviewed",
         "public_widths": [
           640,
@@ -567,7 +567,7 @@
       "record_id": "6529NM-AP-01-OUT-014",
       "presentation": {
         "role": "web_presentation_surrogate",
-        "alt_text": "The camera looks upward through a dark, fluted circular structure toward a small opening of sky.",
+        "alt_text": "A dark funnel fills the frame; fine white lines of water pour across its curved wall toward a black opening, and a slab of pale concrete cuts in at the lower right.",
         "alt_text_status": "constructed_visual_description_reviewed",
         "public_widths": [
           640,

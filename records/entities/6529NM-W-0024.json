@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x365fdf97fa5609ae98da9f756b89114fd7b1845e70dcd12fb074974cc2ad8253"
+      "digest": "0x97bb6a588e3892b6555f96dbe04b3f6198c9247f2c93195686b8dc08b1d37ea8"
     },
     "effectiveAt": 1786573476,
     "recordType": "PUBLIC_ENTITY",
@@ -61,7 +61,7 @@
     ],
     "observed_at": "2026-08-12T22:24:36.387Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:2b49344cfd6eb4b532fada8dfe921fb7593300c16a7913a4ab994486ceeb1a3e",
+    "payload_sha256": "sha256:ca8a7f20cde973836fd1dba4d70f102cfca9499b3ef8270a917c009d6cc0a9ab",
     "preferred_label": "Patrolling the border between the Negev Desert and Jordan",
     "profile": {
       "accession_entity_ids": [
@@ -293,7 +293,7 @@
           "target_type": "ERC721_TOKEN_MANIFESTATION"
         }
       ],
-      "medium": "photograph",
+      "medium": "Photograph; digital image (JPEG), 3,056 × 4,600 px; ERC-721 token on Ethereum",
       "mint_fact": {
         "as_of": "2026-08-12T22:24:36.387Z",
         "evidence_refs": [

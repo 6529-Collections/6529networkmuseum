@@ -1,9 +1,8 @@
 # Rights for collectors
 
-Collecting a digital artwork brings together ownership, access, evidence, and
-care. The token may be easy to see on a blockchain. The rights needed to show,
-publish, preserve, lend, or donate the associated work often live in metadata,
-platform terms, a public license, or a separate agreement.
+A digital artwork's token is visible on a blockchain. The rights to show,
+publish, preserve, lend or donate the work often sit elsewhere: in metadata,
+platform terms, a public license or a separate agreement.
 
 A collector protects the work by keeping those layers together.
 

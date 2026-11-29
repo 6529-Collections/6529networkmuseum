@@ -14,9 +14,7 @@ supersession_scope: "visitor-facing interpretation of the seven-work group only;
 
 # The System in Seven States
 
-## Casey Reas in the 6529 Network Museum
-
-Three fractured modernist fields, a panoramic record of collision, a pale circulation of artificial lives, an optical room, and geometry emerging from black form the Museum's seven-work study of Casey Reas. Together, the seven works let the Museum compare how Reas turns rules, duration, and changing image states into composition. The tokens are recent; their lineages reach from code begun in 2003 to a project released in 2026.
+Seven works by Casey Reas, made between 2021 and 2026 from systems he began as early as 2001, came to the Museum as a gift from punk6529 in August 2026. The three *CENTURY* works slice and recombine modernist fields in three different ways; the other four build images from colliding elements, simulated machines, an optical room, and broken white lines on black.
 
 ## I. A collection begins with difference
 
@@ -26,11 +24,9 @@ The project grammar gives no reason to treat one picture as primary and the othe
 
 That proposition extends across the accession. *Pre-Process #63* replaces slicing with a population of Elements whose actions build a panoramic field. *Phototaxis #308* converts the movement of simulated machines into pale trajectories. *923 EMPTY ROOMS #713* constructs an apparent interior through broken colorforms and optical contradiction. *Ex Nihilo (Cosmos) #248* lets segmented white lines gather into unstable solids against black.
 
-Each work offers a different answer to a common question: how does an authored rule become an image the author has not individually placed? Casey Reas does not answer by retreating from composition. He changes its scale. He chooses the entities, actions, limits, probabilities, source material, interfaces, and presentation through which a work can occur. The local event may surprise him; the world in which it happens is constructed.
+Each work offers a different answer to a common question: how does an authored rule become an image the author has not individually placed? Casey Reas answers by changing the scale of composition. He chooses the entities, actions, limits, probabilities, source material, interfaces, and presentation through which a work can occur. The local event may surprise him; the world in which it happens is constructed.
 
-Donation and accession formed this Museum group. The record contains no artist selection or endorsement, artist-designated triptych, or donor selection thesis. The comparison advanced here is curatorial and does not attribute the Museum's interpretation to Reas or punk6529.[^1]
-
-Museums form relations among objects that were not conceived as ensembles. Those relations stand or fall through evidence and looking. Here the comparison has force because Reas's practice moves among systems, implementations, manifestations, and returns. The collection presents seven states through which those systems become available for study.
+The seven came together through punk6529's gift, and the comparison is the Museum's.[^1] It has force because Reas's practice moves among systems, implementations, manifestations, and returns. The collection presents seven states through which those systems become available for study.
 
 ## II. Three ways to cut a century
 
@@ -40,29 +36,29 @@ Slicing turns a complete picture into a contest between two possible wholes. One
 
 In *CENTURY #31*, sixteen slices and seventeen lines intensify that contest. The circular boundary gives the composition a tondo-like integrity, but the interior is repeatedly spliced. Large cream curves are visible enough to imply an underlying structure and buried enough to prevent its recovery. Blue areas shift between ground and object. Pale diagonals seem to cross the system faster than the vertical cuts, only to be displaced at their seams.
 
-The picture rewards slow attention to small discontinuities. A line that appears forceful at normal size reveals itself as a sequence of near-alignments. Cream fragments gather around the center without becoming a single body. The circle contains this traffic and makes it feel centrifugal: every interruption presses against an edge it cannot cross.
+The picture rewards slow attention to small discontinuities. A line that appears forceful at normal size reveals itself as a sequence of near-alignments. Cream fragments gather around the center and stay separate. The circle contains this traffic and makes it feel centrifugal: every interruption presses against an edge it cannot cross.
 
-The recorded feature labels—Palette A, line count 17, slice count 16, Oculi true—describe conditions of generation. They are evidence, not interpretation. “Oculi” cannot answer how the circular forms behave, and a larger slice count does not make #31 more complex or more valuable. Complexity is an experienced relation among density, interval, color, and interruption, not a trait total.
+The recorded feature labels—Palette A, line count 17, slice count 16, Oculi true—describe conditions of generation. How the circular forms behave shows only in the image. Complexity lies in how density, interval, color, and interruption work together.
 
-*CENTURY #724* makes the point visible. It has eleven lines and seven slices; its relative sparseness is not a reduced version of #31. A broad cream field permits rust-red arcs and charcoal diagonals to act across longer intervals. An upper band carries weight without closing the composition; a dark crescent at lower right anchors an area otherwise exposed to drift. Several short vertical elements near the bottom seem detached from a larger structure.
+*CENTURY #724* makes the point visible. It has eleven lines and seven slices. A broad cream field permits rust-red arcs and charcoal diagonals to act across longer intervals. An upper band carries weight and leaves the composition open; a dark crescent at lower right anchors an area otherwise exposed to drift. Several short vertical elements near the bottom seem detached from a larger structure.
 
-The token's “Janky” label records a project feature; the output's instability has to be located in the image. It lies in the unequal balance between a heavily marked upper region and the open lower field, in diagonals that traverse space without locking it, and in forms that look cut loose rather than carefully centered. The work hangs between arrangement and dispersal. Its openness is active.
+The token's “Janky” label records a project feature; the output's instability has to be located in the image. It lies in the unequal balance between a heavily marked upper region and the open lower field, in diagonals that cross the space and fix nothing in place, and in forms that look cut loose. The work hangs between arrangement and dispersal. Its openness is active.
 
-*CENTURY #401* makes opacity the central event. A gray field contains black vertical columns, white diagonals, and translucent arcs. Ten slices interrupt the composition, while the recorded Alpha feature allows layers to pass through one another. Without strong hue differences, value and overlap carry the image.
+*CENTURY #401* makes opacity the central event. A gray field contains black vertical columns, white diagonals, and translucent arcs. Ten slices interrupt the composition, while the recorded Alpha feature allows layers to pass through one another. In grayscale, value and overlap carry the image.
 
-The result is spatial but not perspectivally coherent. A black upright can read as a column, a strip placed over the surface, or a cut into it. A white diagonal seems to pass in front before an overlap pushes it behind. Translucent circles resemble diagrams of volumes, but their edges never secure an architectural object. The work proposes shallow depth and withdraws it.
+The result is spatial, and its perspective never settles. A black upright can read as a column, a strip placed over the surface, or a cut into it. A white diagonal seems to pass in front before an overlap pushes it behind. Translucent circles resemble diagrams of volumes, but their edges never secure an architectural object. The work proposes shallow depth and withdraws it.
 
-Together, the three pictures reject the average output as a sufficient account of generative art. #31, #724, and #401 disclose a range through contrast. Density becomes legible beside openness; color beside grayscale; numerous slices beside fewer. None stands for the population, but each makes the population more thinkable.
+Together, the three pictures reject the average output as a sufficient account of generative art. #31, #724, and #401 disclose a range through contrast. Density becomes legible beside openness; color beside grayscale; numerous slices beside fewer. Each makes the whole population easier to think about.
 
-A frequency table can show how often a palette or feature occurs. It cannot determine whether the lower-right crescent in #724 holds its field, whether #31's seams create tension, or whether #401's translucency sustains unstable depth. Those judgments require close looking.
+Whether the lower-right crescent in #724 holds its field, whether #31's seams create tension, and whether #401's translucency sustains unstable depth are judgments for close looking.
 
-The live generators add duration to this comparison. The official static outputs permit exact scrutiny of one state. Execution allows the slices to move and the composition to renegotiate itself. Stillness makes relation inspectable; movement makes contingency visible. The works inhabit both modes.
+The live generators add duration to this comparison. The official static outputs permit exact scrutiny of one state. Execution allows the slices to move and the composition to renegotiate itself. Stillness makes relation inspectable; movement makes contingency visible.
 
 ## III. Behavior becomes drawing
 
 If *CENTURY* begins with a composition and cuts it apart, *Pre-Process* begins with entities and lets their behavior produce the composition. The system originated in 2003, appeared in unresolved form in the 2005 exhibition *Process/Drawing*, and was completed as a 120-work Art Blocks project in 2022. Reas has described it as a “Rosetta Stone” for the mature *Process* works because its simple grammar makes their later logic easier to recognize.[^3]
 
-The 120 works realize every significant permutation of eight surfaces, three origins, and five growth configurations: `8 × 3 × 5 = 120`. Every work contains one hundred Elements. These conditions structure the field without predetermining a single visible arrangement. Elements move, collide, avoid, and accumulate; the image records the resulting history.
+The 120 works realize every significant permutation of eight surfaces, three origins, and five growth configurations: `8 × 3 × 5 = 120`. Every work contains one hundred Elements. These conditions structure the field. Elements move, collide, avoid, and accumulate; the image records the resulting history.
 
 *Pre-Process #63* is wide, with a recorded aspect ratio of 1.78. Its three horizontal registers evoke a score, a filmstrip, or a scientific instrument. Dark circular masses attach to strong axes while translucent arcs sweep around them. Some forms have the blunt certainty of mechanical components; others appear as afterimages left by repeated passage.
 
@@ -74,37 +70,37 @@ The return to early code is part of the work. In 2022, Reas revisited an unresol
 
 *Phototaxis #308* reaches back even further in conceptual lineage. Reas's early *Path*, *Tissue*, and *MicroImage* works drew on Valentino Braitenberg's *Vehicles: Experiments in Synthetic Psychology*. Braitenberg imagined simple machines whose sensor-motor connections produce behavior that human observers interpret as attraction, fear, aggression, or curiosity. Reas used related artificial agents as drawing machines: movement through a field became line.[^4]
 
-The *Phototaxis* system migrated from C++ through Processing/Java to p5.js and was released for Art Blocks in 2021, although the artist's current NFT register lists 2022. The discrepancy is preserved in the Museum's research rather than smoothed away. Four machine types respond to token-specific arrangements of lights. The software halts after one thousand initial iterations to produce the official thumbnail state; viewers can allow the system to continue, pause, restart, magnify, and reveal the lights.[^5]
+The *Phototaxis* system migrated from C++ through Processing/Java to p5.js and was released for Art Blocks in 2021, although the artist's current NFT register lists 2022. The Museum records both dates. Four machine types respond to token-specific arrangements of lights. The software halts after one thousand initial iterations to produce the official thumbnail state; viewers can allow the system to continue, pause, restart, magnify, and reveal the lights.[^5]
 
 In #308, pale cyan and gray trajectories circulate around a dense knot below center. A second convergence gathers above, and several long paths escape into the surrounding field. The composition is airy from a distance, but its central zone is tightly worked. Curves overlap until individual routes become difficult to follow.
 
-The official 1,000-iteration thumbnail state turns time into three formal quantities: density, curvature, and reach. A dense knot indicates sustained activity in a limited area. Tight curves imply repeated turning. Long lines register departure. The image is evidence of behavior without a diagram of cause. Its three light positions organize movement without remaining visible in that platform thumbnail.
+The official 1,000-iteration thumbnail state turns time into three formal quantities: density, curvature, and reach. A dense knot indicates sustained activity in a limited area. Tight curves imply repeated turning. Long lines register departure. The image records behavior and leaves its causes unseen. Its three light positions organize the movement and stay hidden in that thumbnail.
 
-Human perception supplies psychology. A path appears hesitant, urgent, trapped, or exploratory because we read intention into movement. Reas's system makes that projection available without confirming it. The machines are simple; the field is affectively charged. Complexity lies partly in the observer.
+Human perception supplies psychology. A path appears hesitant, urgent, trapped, or exploratory because we read intention into movement. Reas's system leaves that projection open. The machines are simple; the field is affectively charged. Complexity lies partly in the observer.
 
 Placed beside *Pre-Process #63*, #308 clarifies two uses of trace. In *Pre-Process*, a black-and-white population produces collision, accumulation, and layered obstruction across a controlled panoramic apparatus. In *Phototaxis*, colored paths open into circulation and flight. Both images are histories, but they remember different worlds.
 
 ## IV. The room and the cosmos
 
-The collection's two latest works move from field to space. They do not render coherent architecture. They create the conditions under which an interior or solid can be inferred and lost.
+The collection's two latest works move from field to space. They create the conditions under which an interior or solid can be inferred and lost.
 
-*923 EMPTY ROOMS* developed in 2023 in relation to Reas's *An Empty Room*, which followed his engagement with an unrealized Victor Vasarely commission at LACMA. The project joined Art Blocks and Bright Moments in a six-city release. Its 923-room combinatorial sequence occupies invocations 1 through 923; the retained population also includes invocation 0 with the separate code `999999`, for 924 release entries in total. The distinction is factual. The Museum does not assign invocation 0 a speculative meaning.[^6]
+*923 EMPTY ROOMS* developed in 2023 in relation to Reas's *An Empty Room*, which followed his engagement with an unrealized Victor Vasarely commission at LACMA. The project joined Art Blocks and Bright Moments in a six-city release. Its 923-room combinatorial sequence occupies invocations 1 through 923; the retained population also includes invocation 0 with the separate code `999999`, for 924 release entries in total.[^6]
 
-Each room uses a six-part code to organize named colorforms. *923 EMPTY ROOMS #713*, associated with Mexico City in the retained project data, carries code `555536`: four Pyramids, one Cargo, and one Moon, against gray. These nouns organize the project but do not describe recognizable objects placed in a room.
+Each room uses a six-part code to organize named colorforms. *923 EMPTY ROOMS #713*, associated with Mexico City in the retained project data, carries code `555536`: four Pyramids, one Cargo, and one Moon, against gray. On screen, the named forms stay abstract.
 
 The static image is dominated by an acid-green diagonal raster across charcoal. The raster breaks around dark voids, brightens along a lower ledge, and meets a luminous seam at right. From these interruptions, the eye constructs a corner. Yet no outline guarantees a box. The green may be wall, light, plane, or barrier; the dark may be recess or unmarked surface.
 
-The strongest effect comes from simultaneous recession and vibration. Parallel diagonals imply a surface turning through space, while their high contrast keeps them optically active on the screen. The room appears to deepen and flatten at once. Vasarely's legacy is present not as borrowed motif but as a problem of perception: how can a flat arrangement make spatial certainty unstable?
+The strongest effect comes from simultaneous recession and vibration. Parallel diagonals imply a surface turning through space, while their high contrast keeps them optically active on the screen. The room appears to deepen and flatten at once. Vasarely's legacy is present as a problem of perception: how can a flat arrangement make spatial certainty unstable?
 
 Code and diagram explain how the state was generated. The work engineers an interval in which the viewer constructs a room from partial visual evidence.
 
-*Ex Nihilo (Cosmos)* extends the *Still Life* and *Atomism* lineages in 2026. Art Blocks and Reas describe its 256 works as continuous, non-repeating displays made through code, line, channel, and changing geometry. The Museum reads the title—“from nothing”—as a tension within a computational work: every state depends on code, libraries, token hash, runtime, hardware, and display. This is a curatorial interpretation, not an assertion of the artist's stated intention. Blackness appears empty because its conditions recede from view.[^7]
+*Ex Nihilo (Cosmos)* extends the *Still Life* and *Atomism* lineages in 2026. Art Blocks and Reas describe its 256 works as continuous, non-repeating displays made through code, line, channel, and changing geometry. The Museum reads the title—“from nothing”—as a tension within a computational work: every state depends on code, libraries, token hash, runtime, hardware, and display. Blackness appears empty because its conditions recede from view.[^7]
 
 In #248, segmented white traces cross black. Several alignments suggest polygonal faces and dodecahedral structures, but line breaks prevent a single solid from closing. One scale seems nested inside another; a diagonal can belong to multiple possible planes. The eye completes edges that the image withholds.
 
 The recorded features—RGB false, CHUNK 3, COSMOS 3, and white active—locate #248 within its edition. The decisive visual fact is more austere: interruption has become the means of construction. Where #713 creates a room by breaking a colored raster, #248 creates geometry by separating white segments with black intervals.
 
-The work runs continuously. Pausing produces a state for scrutiny; changing speed alters the pace at which structures can be recognized; channel and regeneration controls change the encounter. The official still is indispensable as documentation and insufficient as a substitute. It converts becoming into one exact arrangement.
+The work runs continuously. Pausing produces a state for scrutiny; changing speed alters the pace at which structures can be recognized; channel and regeneration controls change the encounter. The official still fixes one exact arrangement of the running work.
 
 Together, #713 and #248 show Reas using absence at two scales. One solicits an interior large enough to enter; the other solicits a geometric body small or cosmic enough to evade measure. The room and cosmos use the same device at different scales: each suggests an ordered space through gaps, interruptions, and incomplete forms.
 
@@ -128,11 +124,11 @@ Reas's own history offers a model of responsible change, with each migration doc
 
 The collection's limits are part of its argument. It contains no early *Path*, *Tissue*, or *MicroImage* print or software installation. It contains no realization of *{Software} Structures* and no principal *Process* text, print, or installation. It lacks the broadcast and source-image works of *Signal to Noise* and *ULTRACONCENTRATED*, the public scale of *A Mathematical Theory of Communication*, the film and machine-learning work of *Compressed Cinema* and *In Silico*, and every physical drawing, woodblock, book, sculpture, and mural.
 
-These absences prevent the Museum from presenting the group as a retrospective or complete survey. They also protect Reas from being flattened into an on-chain artist whose earlier career merely anticipated tokens. Processing, teaching, publishing, physical translation, source imagery, cinema, and institution-building are not side notes to the seven works. They are major parts of the practice.
+These absences mark the group as a partial view. Processing, teaching, publishing, physical translation, source imagery, cinema, and institution-building are major parts of the practice.
 
-The accession offers a precise collecting proposition: recent on-chain works can carry long artistic lineages without replacing the earlier manifestations through which those lineages developed. The seven provide an entry point while leaving most of the practice outside the group.
+The accession offers a precise collecting proposition: recent on-chain works can carry long artistic lineages. The seven provide an entry point; most of the practice lies outside the group.
 
-Future collecting should follow the omissions that matter most intellectually, not pursue a checklist. An early behavior-based print or software work would clarify how image and execution diverged before current screens. A *Process* work would make instruction central rather than retrospective. A source-image or *Compressed Cinema* work would interrupt the misleading path from pure abstraction to long-form generation. A material translation would demonstrate that software, paper, wood, wall, and machine trace are not interchangeable outputs.
+Future collecting should follow the omissions that matter most. An early behavior-based print or software work would clarify how image and execution diverged before current screens. A *Process* work would make instruction central. A source-image or *Compressed Cinema* work would interrupt the misleading path from pure abstraction to long-form generation. A material translation would show how software, paper, wood, wall, and machine trace each change the work.
 
 Future acquisitions from generative editions should begin with a curatorial question. Open, reproducible distribution analysis can support that inquiry; visual and historical judgment determines which relations matter.
 
@@ -140,29 +136,23 @@ Future acquisitions from generative editions should begin with a curatorial ques
 
 Punk6529 delivered the seven works to `networkmuseum.6529.eth` in one transaction on 1 August 2026. The Museum formally accepted the full gift later that day and accessioned the group as `6529NM.2026.001` on 2 August. The public credit is “Gift of punk6529.” The transfer conveyed the tokens and the donor's full transferable interest; it did not transfer copyright.[^9]
 
-Those records establish exact identity, transfer, custody, title, rights, and accession. The group's cultural significance will develop through exhibition, scholarship, preservation, and public encounter.
+The Museum may show, publish, document, preserve, and migrate the seven works for noncommercial purposes under the CC BY-NC 4.0 license their metadata states; commercial use is outside the license.[^10]
 
-The accession turns private possession into a durable study group. Viewers should be able to compare the three *CENTURY* works at meaningful scale, execute live states when technically and legally possible, inspect the difference between still and behavior, read the project's histories, and see what evidence supports each claim. The works should not appear as seven cards whose main content is token number and owner.
+The seven-work group supports argument at several scales. Within *CENTURY*, three states reveal how difference makes a system visible. Across *Pre-Process* and *Phototaxis*, behavior becomes trace. Across *923* and *Ex Nihilo*, absence becomes space.
 
-Public trust also imposes an obligation to preserve uncertainty honestly. The retained metadata states CC BY-NC 4.0; the Museum can undertake noncommercial exhibition, publication, documentation, adaptation, preservation, migration or emulation, accessibility work, and internal noncommercial computational research subject to the license conditions. Commercial use is not approved. Technical condition passed with conditions, not with a declaration of permanent autonomy. Official generators were tested, but self-contained dependency capture and broader rendering tests remain active work.[^10]
-
-The art deserves full presentation: live software with duration, scale, and controls; stills with close looking and accurate surrogate labels. Chain history and conservation detail deepen the encounter when each appears in proportion.
-
-The seven-work group supports argument at several scales. Within *CENTURY*, three states reveal how difference makes a system visible. Across *Pre-Process* and *Phototaxis*, behavior becomes trace. Across *923* and *Ex Nihilo*, absence becomes space. Across all seven, a recent token can contain an older artistic history without becoming identical to it.
-
-Systems become visible in the images’ seams, paths, voids, and interruptions. Code structures colour and movement; identifiers bind works to their histories; duration reveals behaviour unavailable in a still. The accession keeps these forms of evidence together and open to public interpretation.
+In all seven, a recent token carries an earlier system: the seams of *CENTURY*, the paths of *Phototaxis #308*, the voids of #713, and the broken lines of #248 each show a rule becoming an image.
 
 ## Works in the group
 
-| Museum object | Work | Project date | Chain identity |
-|---|---|---:|---|
-| `6529NM.2026.001.01` | *CENTURY #31* | 2021 | `eip155:1/erc721:0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270/100000031` |
-| `6529NM.2026.001.02` | *CENTURY #724* | 2021 | `eip155:1/erc721:0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270/100000724` |
-| `6529NM.2026.001.03` | *CENTURY #401* | 2021 | `eip155:1/erc721:0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270/100000401` |
-| `6529NM.2026.001.04` | *Pre-Process #63* | 2022; system begun 2003 | `eip155:1/erc721:0x99a9b7c1116f9ceeb1652de04d5969cce509b069/383000063` |
-| `6529NM.2026.001.05` | *Phototaxis #308* | 2021 release; artist register currently lists 2022 | `eip155:1/erc721:0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270/164000308` |
-| `6529NM.2026.001.06` | *923 EMPTY ROOMS #713* | 2023 | `eip155:1/erc721:0x145789247973c5d612bf121e9e4eef84b63eb707/1000713` |
-| `6529NM.2026.001.07` | *Ex Nihilo (Cosmos) #248* | 2026 | `eip155:1/erc721:0x0000000c687daed0fba60d1dba4e5f6149e8b894/248` |
+| Museum object | Work | Project date |
+|---|---|---:|
+| `6529NM.2026.001.01` | *CENTURY #31* | 2021 |
+| `6529NM.2026.001.02` | *CENTURY #724* | 2021 |
+| `6529NM.2026.001.03` | *CENTURY #401* | 2021 |
+| `6529NM.2026.001.04` | *Pre-Process #63* | 2022; system begun 2003 |
+| `6529NM.2026.001.05` | *Phototaxis #308* | 2021 release; artist register currently lists 2022 |
+| `6529NM.2026.001.06` | *923 EMPTY ROOMS #713* | 2023 |
+| `6529NM.2026.001.07` | *Ex Nihilo (Cosmos) #248* | 2026 |
 
 ## Notes
 
@@ -204,4 +194,4 @@ Systems become visible in the images’ seams, paths, voids, and interruptions. 
 
 ---
 
-*Research cutoff: 2 August 2026. This essay interprets the seven-work accession but does not amend the canonical accession records.*
+Published 2 August 2026. Research to 2 August 2026.

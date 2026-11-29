@@ -1,11 +1,7 @@
-# The record outlives the interface
+# The Museum's public record
 
-Status: working public operating statement; not an adopted governance policy
-
-## A public collection and its record
-
-The 6529 Network Museum is a public collection and a shared body of knowledge.
-Its records are open to study, correction, and extension.
+The Museum's records are public: anyone can read them in the Museum's GitHub
+repository and propose a correction.
 
 The Museum's public-safe collection records, accession documents, research,
 policies, and curatorial texts are maintained in the public
@@ -20,9 +16,6 @@ custody-security, and personal information remains outside the repository,
 public content-addressed storage, and public contract state. The
 [contribution guide](../CONTRIBUTING.md) and [rights map](../RIGHTS.md) set out
 what may be submitted and reused.
-
-Public access lets the network inspect, cite, correct, and extend the Museum's
-work.
 
 ## Revision as a public act
 

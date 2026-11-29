@@ -8,13 +8,15 @@
 - **Research cutoff:** 2026-08-04
 - **Research apparatus:** [primary-source register](../source-register.md)
 
-The V&A’s public conservation writing documents a digital-care program being
-built through casework, equipment, workflows, and collaboration. Anna
-Mladentseva’s [“What does conserving the digital look
+Ernest Edmonds’s *Shaping Form 14/5/2007* is a MacMini connected to a
+liquid-crystal display, with a USB camera set into the monitor frame. Its
+software answers movement with vertical bands of varying thickness and colour.
+Anna Mladentseva’s [“What does conserving the digital look
 like?”](https://www.vam.ac.uk/blog/projects/what-does-conserving-the-digital-look-like)
-describes the museum’s first dedicated digital conservation studio and the
-work required to establish disk imaging, write-blocking, and related
-procedures.
+reports how a conservator took the MacMini apart, changed its internal battery
+and made a bit-for-bit image of its hard drive. The article also describes the
+V&A’s first dedicated digital conservation studio and the work required to
+set up disk imaging and write-blocking.
 
 ## *Shaping Form 14/5/2007*: a documented intervention
 

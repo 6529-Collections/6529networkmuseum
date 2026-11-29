@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x50b1d04ab805b2f4a2e15ab9f3c3d26e742a75aa47ec4836cea29e16161ae372"
+      "digest": "0xdd8323ce65bcbfa566ca91bc4e8ce56bb0d83e7775a7ca8036a3d0c914854273"
     },
     "effectiveAt": 1787478417,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-08-23T09:46:57.326Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:2d1294bf9e772e54ab331631fd797331ce6e693a3da508719426757f97b24b5f",
+    "payload_sha256": "sha256:893e4a4c857c303eac76cd48c5581bc14cc0b8621470564937d5cf023aa235e6",
     "preferred_label": "Vera Molnár and Martin Grasser, Themes and Variations #210",
     "profile": {
       "accession_entity_ids": [
@@ -207,7 +207,7 @@
           "target_type": "ERC721_TOKEN_MANIFESTATION"
         }
       ],
-      "medium": "On-chain generative software; Ethereum ERC-721 token; live browser generator",
+      "medium": "Generative program (JavaScript), stored on Ethereum and drawn live in a browser; ERC-721 token",
       "mint_fact": {
         "as_of": "2026-08-23T09:46:57.326Z",
         "evidence_refs": [
