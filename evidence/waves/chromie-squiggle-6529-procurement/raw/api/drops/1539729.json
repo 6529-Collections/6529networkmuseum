@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T13:27:35.407Z",
+  "projection": {
+    "author_handle": "SquiggleDAO",
+    "created_at": 1792262692105,
+    "created_at_iso": "2026-10-17T18:44:52.105Z",
+    "drop_type": "CHAT",
+    "id": "522ef810-5a2b-4ffb-8db5-5cff107fcd09",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "Once he receives the ETH he will send Squiggle #6529 directly to this wallet \n\nhttps://opensea.io/0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1539729,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2866,
+  "response_sha256": "sha256:0f626e60a91196c29e80babbb3042fa922bd76de3af970e13a96e62622a1bf13",
+  "source_url": "https://api.6529.io/api/drops/522ef810-5a2b-4ffb-8db5-5cff107fcd09"
+}

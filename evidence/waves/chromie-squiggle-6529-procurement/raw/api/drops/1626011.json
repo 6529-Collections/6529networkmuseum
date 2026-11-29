@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T13:27:37.301Z",
+  "projection": {
+    "author_handle": "punk6529",
+    "created_at": 1793876696679,
+    "created_at_iso": "2026-11-05T11:04:56.679Z",
+    "drop_type": "CHAT",
+    "id": "33087e92-e4b5-459f-85b6-efe50d20fa29",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "i am not going to be able to get to squiggles until the weekend probably",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1626011,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2872,
+  "response_sha256": "sha256:6da28555ab095a21d5998980106a7c6a8118a2c1cbb8250e220609faf72f11ab",
+  "source_url": "https://api.6529.io/api/drops/33087e92-e4b5-459f-85b6-efe50d20fa29"
+}

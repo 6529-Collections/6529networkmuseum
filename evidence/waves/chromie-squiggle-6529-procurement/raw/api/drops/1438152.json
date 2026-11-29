@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T13:27:31.174Z",
+  "projection": {
+    "author_handle": "RegularDad",
+    "created_at": 1789500456949,
+    "created_at_iso": "2026-09-15T19:27:36.949Z",
+    "drop_type": "CHAT",
+    "id": "c974e857-7ca2-49a2-a7bb-26a8eb915ff9",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "glad you like it. it would be a one time thing to change the art",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": "3f76545f-4c30-4f7b-9a63-ac4416092662",
+    "serial_no": 1438152,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 9662,
+  "response_sha256": "sha256:0f10f44db8483b2aa163008166c7e18d1ba350c34687bb83e4e646c0bfc989c5",
+  "source_url": "https://api.6529.io/api/drops/c974e857-7ca2-49a2-a7bb-26a8eb915ff9"
+}

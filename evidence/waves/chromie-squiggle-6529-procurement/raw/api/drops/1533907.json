@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T13:27:35.198Z",
+  "projection": {
+    "author_handle": "MadaCollects",
+    "created_at": 1792172921500,
+    "created_at_iso": "2026-10-16T17:48:41.500Z",
+    "drop_type": "CHAT",
+    "id": "7fc472af-4cd1-4d0b-9a21-6902c802920b",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "@[RegularDad] I know you are traveling so just let me know where to send eth to make it as efficient as possible. ",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1533907,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 3726,
+  "response_sha256": "sha256:f6164df400fa35b5abb2732dd24890ab3dc225b1741edb78c14f13448732254f",
+  "source_url": "https://api.6529.io/api/drops/7fc472af-4cd1-4d0b-9a21-6902c802920b"
+}

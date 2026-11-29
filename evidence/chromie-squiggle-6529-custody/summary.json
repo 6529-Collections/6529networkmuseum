@@ -1,0 +1,159 @@
+{
+  "accession_id": "6529NM.2026.006",
+  "caip19": "eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+  "calls": [
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "chain-id",
+      "method": "eth_chainId",
+      "observed_at": "2026-11-29T13:27:39.908Z",
+      "request_path": "raw/rpc/0001-chain-id-request.json",
+      "response_path": "raw/rpc/0001-chain-id-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "finalized-block",
+      "method": "eth_getBlockByNumber",
+      "observed_at": "2026-11-29T13:27:39.951Z",
+      "request_path": "raw/rpc/0002-finalized-block-request.json",
+      "response_path": "raw/rpc/0002-finalized-block-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "owner-at-finalized",
+      "method": "eth_call",
+      "observed_at": "2026-11-29T13:27:39.997Z",
+      "request_path": "raw/rpc/0003-owner-at-finalized-request.json",
+      "response_path": "raw/rpc/0003-owner-at-finalized-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transaction",
+      "method": "eth_getTransactionByHash",
+      "observed_at": "2026-11-29T13:27:40.043Z",
+      "request_path": "raw/rpc/0004-mint-transaction-request.json",
+      "response_path": "raw/rpc/0004-mint-transaction-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-receipt",
+      "method": "eth_getTransactionReceipt",
+      "observed_at": "2026-11-29T13:27:40.081Z",
+      "request_path": "raw/rpc/0005-mint-receipt-request.json",
+      "response_path": "raw/rpc/0005-mint-receipt-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-block",
+      "method": "eth_getBlockByNumber",
+      "observed_at": "2026-11-29T13:27:40.123Z",
+      "request_path": "raw/rpc/0006-mint-block-request.json",
+      "response_path": "raw/rpc/0006-mint-block-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "museum-receipt-transaction",
+      "method": "eth_getTransactionByHash",
+      "observed_at": "2026-11-29T13:27:40.166Z",
+      "request_path": "raw/rpc/0007-museum-receipt-transaction-request.json",
+      "response_path": "raw/rpc/0007-museum-receipt-transaction-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "museum-receipt-receipt",
+      "method": "eth_getTransactionReceipt",
+      "observed_at": "2026-11-29T13:27:40.215Z",
+      "request_path": "raw/rpc/0008-museum-receipt-receipt-request.json",
+      "response_path": "raw/rpc/0008-museum-receipt-receipt-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "museum-receipt-block",
+      "method": "eth_getBlockByNumber",
+      "observed_at": "2026-11-29T13:27:40.254Z",
+      "request_path": "raw/rpc/0009-museum-receipt-block-request.json",
+      "response_path": "raw/rpc/0009-museum-receipt-block-response.json"
+    }
+  ],
+  "finalized_block": {
+    "block_hash": "0x5ede042b87c443bf1b22d7df378603193d3557752b88b8a4c0cd993a3c22e933",
+    "block_number": 26521123,
+    "block_time": "2026-11-29T13:10:47Z",
+    "owner_of": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+  },
+  "mint": {
+    "block_hash": "0xbd484a27a86f462f3ea7d7b7bb7e9c71b313b6892c167ba74870e51ebd807120",
+    "block_number": 11658972,
+    "block_time": "2021-01-15T09:50:07Z",
+    "from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+    "input_selector": "0xefef39a1",
+    "receipt_status": "0x1",
+    "to": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+    "transaction_hash": "0x321dd57f1ac6f1ba32c997fe153bbc05523cc41b6f019f41fefe7ef33c850853",
+    "transfer_logs": [
+      {
+        "from": "0x0000000000000000000000000000000000000000",
+        "log_index": 178,
+        "to": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6"
+      }
+    ],
+    "value_wei": "35000000000000000"
+  },
+  "museum_custody_address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+  "museum_custody_ens": "networkmuseum.6529.eth",
+  "museum_receipt": {
+    "block_hash": "0x8fb50bb5a1cdb3cd732aab9ae82ec9e53e9ca71a97a80903d41bf202b12f5028",
+    "block_number": 26227049,
+    "block_time": "2026-10-19T13:54:11Z",
+    "from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+    "input_selector": "0x42842e0e",
+    "receipt_status": "0x1",
+    "to": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+    "transaction_hash": "0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6",
+    "transfer_logs": [
+      {
+        "from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+        "log_index": 394,
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+      }
+    ],
+    "value_wei": "0"
+  },
+  "non_claims": [
+    "Event lineage and custody are not a legal title chain.",
+    "No person or organization is inferred from the holding address."
+  ],
+  "object_id": "6529NM.2026.006.01",
+  "observed_at": "2026-11-29T13:27:39.859Z",
+  "transfer_census": {
+    "contract": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+    "endpoint": "https://rpc1.6529.io",
+    "finding": "Two Transfer events exist for the token: its mint to the holding address and that address's transfer to the Museum Safe. The token had one holder from mint to the Museum.",
+    "from_block": 11658000,
+    "responses_digest": "sha256:55e4ceb59fa7ce22ad477b473e9fd934af72f93fd7ff15a8487ae1327b68562e",
+    "responses_digest_method": "sha256 over, for each window in block order, the ASCII text '<from>-<to>:' followed by the 32-byte sha256 of the window's exact response bytes",
+    "to_block": 26521123,
+    "token_id": 6529,
+    "transfer_count": 2,
+    "transfers": [
+      {
+        "block_number": 11658972,
+        "from": "0x0000000000000000000000000000000000000000",
+        "log_index": 178,
+        "response_path": "raw/rpc/0010-census-11658000-response.json",
+        "to": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+        "transaction_hash": "0x321dd57f1ac6f1ba32c997fe153bbc05523cc41b6f019f41fefe7ef33c850853"
+      },
+      {
+        "block_number": 26227049,
+        "from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+        "log_index": 394,
+        "response_path": "raw/rpc/0011-census-26226000-response.json",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6"
+      }
+    ],
+    "window_blocks": 2000,
+    "window_count": 7432
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T13:27:36.642Z",
+  "projection": {
+    "author_handle": "RegularDad",
+    "created_at": 1792532573233,
+    "created_at_iso": "2026-10-20T21:42:53.233Z",
+    "drop_type": "CHAT",
+    "id": "41d1cde7-598b-4cc5-9e5f-9a538f1c0562",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "Here is my attempt at the documentation for review. @[SquiggleDAO] https://github.com/6529-Collections/6529networkmuseum/pull/75",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1555905,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 4774,
+  "response_sha256": "sha256:aeaf9490f9efb57aa5c7f3243cdce418f7e45f5be2e13c80b38132e3e5d8bfac",
+  "source_url": "https://api.6529.io/api/drops/41d1cde7-598b-4cc5-9e5f-9a538f1c0562"
+}

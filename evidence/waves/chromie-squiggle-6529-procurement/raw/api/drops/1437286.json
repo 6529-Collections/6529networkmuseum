@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T13:27:30.972Z",
+  "projection": {
+    "author_handle": "SquiggleDAO",
+    "created_at": 1789487619549,
+    "created_at_iso": "2026-09-15T15:53:39.549Z",
+    "drop_type": "CHAT",
+    "id": "d600d9aa-09fc-419b-bbcc-16774281c960",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "gm, we appreciate our DAO member cheezebiz for pointing this out! We'd love to support this and help choose the best Squiggles that will add the most value!",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": "21864547-9df2-46f0-9ef9-c6bf13814b5c",
+    "serial_no": 1437286,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "b6128077-ea78-4dd9-b381-52c4eadb2077"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 20715,
+  "response_sha256": "sha256:7055b7f7ea1bcd1e5ca20e796c994ae7e34684feeb61381b255805a9bfedee54",
+  "source_url": "https://api.6529.io/api/drops/d600d9aa-09fc-419b-bbcc-16774281c960"
+}

@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T13:27:30.401Z",
+  "projection": {
+    "author_handle": "punk6529",
+    "created_at": 1780427982292,
+    "created_at_iso": "2026-06-02T19:19:42.292Z",
+    "drop_type": "CHAT",
+    "id": "cf2882c4-f5cb-4bfd-ac1d-4471eb3ad83c",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "they know that we are happy to have a squiggle",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1053385,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2847,
+  "response_sha256": "sha256:e782d06786b564346dd9cce79f6b4c999fe34aca29c61dbc14f43244020996c9",
+  "source_url": "https://api.6529.io/api/drops/cf2882c4-f5cb-4bfd-ac1d-4471eb3ad83c"
+}

@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T13:27:33.191Z",
+  "projection": {
+    "author_handle": "SquiggleDAO",
+    "created_at": 1792099714699,
+    "created_at_iso": "2026-10-15T21:28:34.699Z",
+    "drop_type": "CHAT",
+    "id": "06f8f0d6-2f0a-4ae8-937f-6a001c9e3fc0",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "@[RegularDad] whats the budget so we can ask?",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": null,
+    "serial_no": 1528989,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 2895,
+  "response_sha256": "sha256:ebb24c33983d7cac15149166bd22fdd2495769953f2474f12c5f4c9d735650bc",
+  "source_url": "https://api.6529.io/api/drops/06f8f0d6-2f0a-4ae8-937f-6a001c9e3fc0"
+}

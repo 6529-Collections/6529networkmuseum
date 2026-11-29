@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-11-29T13:27:34.171Z",
+  "projection": {
+    "author_handle": "RegularDad",
+    "created_at": 1792099863164,
+    "created_at_iso": "2026-10-15T21:31:03.164Z",
+    "drop_type": "CHAT",
+    "id": "4cb35016-e9ff-493e-8e9b-547b6ca8df61",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "the network museum is never selling",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "raters_count": 0,
+    "rating": 0,
+    "reply_to_drop_id": "9c7c2bfb-13aa-44e8-9d2e-25a81d32c572",
+    "serial_no": 1529003,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "49f96d04-e6a2-49b3-9694-432d563d7b34"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 5725,
+  "response_sha256": "sha256:4cb026f6401ce65629753c639d8351ed6e7633b06b61a85f7e1a6da937c40ef0",
+  "source_url": "https://api.6529.io/api/drops/4cb35016-e9ff-493e-8e9b-547b6ca8df61"
+}

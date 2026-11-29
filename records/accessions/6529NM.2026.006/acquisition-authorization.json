@@ -1,0 +1,225 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xdcabe1a45986361f002dc13f03cf8933173c0a489795baa9c077b76b04c6cfa3"
+    },
+    "effectiveAt": 1795960800,
+    "recordType": "ACQUISITION_AUTHORIZATION",
+    "schemaId": "0x00686e3e460412351a57431a74bd46252c84df12db5df0715748d46b7404e5a1",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x8f4697ca5d0959d5a6059caf5fe909af8a651f98b5f20f3e435296e5ee5e077e",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/acquisition-authorization.json"
+  },
+  "payload": {
+    "acquisition_method": "purchase",
+    "assets": [
+      {
+        "caip19": "eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+        "contract": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+        "custody_receipt_log": 394,
+        "object_id": "6529NM.2026.006.01",
+        "title": "Chromie Squiggle #6529",
+        "token_id": "6529"
+      }
+    ],
+    "authorization_id": "6529NM.2026.006.AQA-01",
+    "authorization_kind": "wave_authorized_purchase_acquisition",
+    "authorization_status": "formally_accepted",
+    "completion_blockers": [
+      "independent_review"
+    ],
+    "completion_boundary": {
+      "accession_status": "complete",
+      "condition": "reviewed_pass_with_conditions",
+      "current_state": "accessioned",
+      "external_work_accession_certificate": "executed",
+      "independent_review": "pending",
+      "preservation": "in_progress",
+      "rights": "reviewed_with_conditions",
+      "title_binding": "executed"
+    },
+    "consideration": {
+      "amount_wei": "3010000000000000000",
+      "asset": "eip155:1/slip44:60",
+      "payer_role": "executing_agent",
+      "payment_transaction": {
+        "block_number": 26227396,
+        "block_time": "2026-10-19T15:03:59Z",
+        "from": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+        "receipt_status": "0x1",
+        "to": "0xb37b10229f92741aa21e122fdb0c33d2a46b9247",
+        "transaction_hash": "0x8895c9e85bd2e38f1527d95ddd384a5734ac925631a0a66750909c0159ebb59e",
+        "value_wei": "3010000000000000000"
+      },
+      "statement": "The coordinator's purchase wallet paid the agreed price of 3.01 ETH to the address the seller named, in one transfer, 1 hour 9 minutes 48 seconds after the seller delivered the token to the Museum. This record makes no valuation, tax, or accounting claim.",
+      "status": "paid"
+    },
+    "constructor": {
+      "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
+      "observed_at": "2026-11-29T14:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:00:00Z",
+    "custody_receipts": [
+      {
+        "block_number": 26227049,
+        "block_time": "2026-10-19T13:54:11Z",
+        "custody_ens": "networkmuseum.6529.eth",
+        "from_party": "seller",
+        "logs": [
+          {
+            "log_index": 394,
+            "object_id": "6529NM.2026.006.01"
+          }
+        ],
+        "receipt_status": "0x1",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6",
+        "transfer_count": 1
+      }
+    ],
+    "delivery_path": "seller_direct_delivery",
+    "effective_at": "2026-11-29T14:00:00Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Public-safe projection of the Main Stage drop readback: WINNER",
+        "notes": "drop_type WINNER; winning_context.place 1; decision time 2026-09-16T16:00:00.000Z; rating 60979208; raters_count 81; is_signed true as reported by the API (signature not verified). Profile objects and payment addresses are not retained.",
+        "observed_at": "2026-11-29T13:27:28.658Z",
+        "sha256": "sha256:981f5a74eaac2d95dc9757012180afb29a20731862e06dd1ee8780c7f3186d2d",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/chromie-squiggle-6529-procurement/raw/api/main-stage-drop-21864547-9df2-46f0-9ef9-c6bf13814b5c.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Finalized custody and Transfer census summary",
+        "observed_at": "2026-11-29T13:27:39.859Z",
+        "sha256": "sha256:badf827878765063a43d7d79bf23cad7bf8cb39035da988df4595e0e3c9fdf74",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-custody/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Funding evidence summary: card payout, Safe transfer, payment and balance checkpoints",
+        "observed_at": "2026-11-29T13:27:25.242Z",
+        "sha256": "sha256:e7ad15ebcc688dcca64e59f058ceae941ff37039c68fc4b815ff6d2d08d68568",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-funding/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "On-chain project, token and script manifest",
+        "observed_at": "2026-11-29T13:27:20.430Z",
+        "sha256": "sha256:7b061295306a2045d22885b0d20095d7867762d866d99e26bcd7b52719138113",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/manifest.json"
+      }
+    ],
+    "executing_agent": {
+      "address": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+      "authority_source": "6529NM-GOV-1400081",
+      "retained_interest": "none_asserted",
+      "role": "authorized_purchasing_agent",
+      "statement": "RegularDad, who proposed the card and coordinated the purchase, received the card proceeds from the Museum Safe and the supplementary contribution in a purchase wallet used for nothing else, and paid the seller from it. The token never passed through that wallet; the coordinator asserts no interest in it."
+    },
+    "formal_acceptance_date": "2026-11-29T14:00:00Z",
+    "funding_basis": {
+      "contributor_ownership_interest": "none",
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Exact Main Stage submission text: parts[0].content as returned by the API",
+          "observed_at": "2026-11-29T13:27:28.658Z",
+          "sha256": "sha256:0a53aaa5d63d1b69cc873d5b16a4e0c5fd124f0a8aa074385fec7e264fafde55",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/chromie-squiggle-6529-procurement/raw/api/main-stage-1400081-part-1.txt"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Funding evidence summary: card payout, Safe transfer, payment and balance checkpoints",
+          "observed_at": "2026-11-29T13:27:25.242Z",
+          "sha256": "sha256:e7ad15ebcc688dcca64e59f058ceae941ff37039c68fc4b815ff6d2d08d68568",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-funding/summary.json"
+        }
+      ],
+      "kind": "governance_authorized_restricted_fund",
+      "statement": "The Main Stage submission that became Meme Card #550 states \"All ETH for 6529 Museum acquisition\", and its card image directs all ETH to the Museum to purchase a Chromie Squiggle, with any remainder kept for future Museum purposes. The card's artist proceeds, 2.513665 ETH, reached the Museum Safe on 21 September 2026; the Safe sent the same amount to the coordinator's purchase wallet on 14 October 2026. A further 0.5 ETH reached that wallet on 16 October 2026; MadaCollects had offered 0.5 ETH and the Wave record acknowledges the contribution, and the Museum records no paying address. Contributors hold no interest in the object."
+    },
+    "governing_basis": [
+      {
+        "basis_type": "wave_governance_decision",
+        "decision_id": "6529NM-GOV-1400081",
+        "drop_id": "21864547-9df2-46f0-9ef9-c6bf13814b5c",
+        "effect_basis": "direct_wave_observation",
+        "governance_effect": "adopted",
+        "governance_effect_basis": "The Wave API records the Main Stage submission as WINNER, place 1, with decision time 2026-09-16T16:00:00.000Z; the card was minted as Meme Card #550.",
+        "governance_record_ref": "6529NM-GOV-1400081",
+        "live_api_field": "drop_type",
+        "live_api_observed_at": "2026-11-29T13:27:28.658Z",
+        "live_api_status": "WINNER",
+        "observed_at": "2026-11-29T13:27:28.658Z",
+        "observed_wave_status": "WINNER",
+        "source_uri": "https://6529.io/waves/b6128077-ea78-4dd9-b381-52c4eadb2077?drop=21864547-9df2-46f0-9ef9-c6bf13814b5c",
+        "title": "Chromie Squiggle Museum Acquisition",
+        "wave_serial": 1400081
+      }
+    ],
+    "institutional_decision_authority": {
+      "authority_basis": "user_authorized_institutional_decision",
+      "decision_status": "formally_accepted",
+      "documentation_qa_status": "pending_independent_review",
+      "effective_at": "2026-11-29T14:00:00Z",
+      "publication_semantics": "On 2026-11-29 the owner directed that the Squiggle be accessioned as lot 6529NM.2026.006. The Museum records that direction as its institutional decision to accept the purchased token and accession it, effective at the registrar's construction time. Merging the pull request that carries this record is the owner's confirmation of the decision."
+    },
+    "non_claims": [
+      "The card's minters, the coordinator, and the contributor hold no individual or fractional ownership interest in the object.",
+      "No valuation, tax, or price-as-value characterization is made.",
+      "The Main Stage vote did not select the exact token; #6529 was selected in execution, as the card's terms allowed.",
+      "Token ownership does not transfer copyright; the artist holds the intellectual property and the Museum holds the owner's licence.",
+      "The API reports the Main Stage drop as signed; the Museum did not verify the signature.",
+      "The count of 77 paid editions is stated by the organizer and the owner; the Museum verified that the payout equals half the mint price of 77 editions, not the edition count itself.",
+      "The 3,665,000,000,000,000 wei of card proceeds left in the purchase wallet after the payment and gas are not part of this acquisition, and this record does not accept, restrict, or designate them."
+    ],
+    "observed_at": "2026-11-29T14:00:00Z",
+    "outcome": "formally_accepted_purchase_and_accession_authorization",
+    "payload_sha256": "sha256:d59242a49cbd958b05e6e5588f86d982cf1df4625dbf8577dfa140995b2c39c2",
+    "permanent_collection_intent": "The Museum accepts this exact token for the permanent Collection under ordinary collection stewardship responsibilities.",
+    "program_authorization_limitations": [
+      "The card's terms authorize the purchase of a Chromie Squiggle without naming a token; they let the network vote on the choice and let the coordinator choose if consensus could not be reached.",
+      "The card's terms set the budget as the card's ETH and do not provide for a price above it; the 0.5 ETH contribution covered the difference.",
+      "The card's terms do not name the purchase wallet or describe how the seller would be paid.",
+      "The card's terms state no rights or display requirements."
+    ],
+    "public_credit": "Purchased with the proceeds of Meme Card #550, organized by RegularDad, and a contribution from MadaCollects; sale arranged by SquiggleDAO, 2026",
+    "record_id": "6529NM.2026.006.AQA-01",
+    "record_status": "review_pending",
+    "record_type": "ACQUISITION_AUTHORIZATION",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1400081",
+      "6529NM-ACC-2026-006"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0x00686e3e460412351a57431a74bd46252c84df12db5df0715748d46b7404e5a1",
+    "seller": {
+      "address_disclosure": "accession_lot_provenance_schedule",
+      "provenance_record_id": "6529NM.2026.006",
+      "role": "earlier_private_holder"
+    },
+    "source": {
+      "source_record_ids": [
+        "6529NM-GOV-1400081"
+      ]
+    },
+    "subject_id": "6529NM.2026.006",
+    "token_selection": {
+      "selection_basis": "executing_agent_within_authorization",
+      "statement": "The purchase Wave decided on 27 September 2026 that RegularDad and SquiggleDAO would find the best option and price. On 15 October 2026 SquiggleDAO proposed #6529, whose holder the DAO knew; the holder accepted 3.01 ETH on 16 October."
+    },
+    "visibility": "public"
+  }
+}
