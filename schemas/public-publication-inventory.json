@@ -46,6 +46,8 @@
       "policies/donation-acceptance.md",
       "policies/founding-and-operating-principles.md",
       "policies/general-nft-collecting-scope.md",
+      "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
+      "policies/temporary-exclusion-of-6529-origin-collections.md",
       "records/accessions/6529NM.2026.001/accession-certificate.json",
       "records/accessions/6529NM.2026.001/accession-statement.json",
       "records/accessions/6529NM.2026.001/gift-acceptance-authorization.json",
@@ -675,7 +677,7 @@
   },
   "counts": {
     "approved_public_media": 63,
-    "public_assembly_control_document": 131,
+    "public_assembly_control_document": 133,
     "public_curatorial_manuscript": 141,
     "public_entity_record": 150,
     "public_media_source_manifest": 4,
@@ -1409,6 +1411,20 @@
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
       "path": "policies/general-nft-collecting-scope.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
+      "path": "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
+      "path": "policies/temporary-exclusion-of-6529-origin-collections.md",
       "required_in_catalog": true
     },
     {
@@ -5746,8 +5762,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0x93c67177132f39a7059d6a735f950478491ff222c6337d3776d07f7e5e6b0873",
-    "body_sha256": "sha256:9eafb43f68565f3c0b29e6f274cfbc8f8d6c6cd0ed40f8eb385512c50a5d1209",
+    "body_keccak256": "0xd400d18edffddee8a4c9388215ca0ac7be08992948d2ce635fb498660258fe8f",
+    "body_sha256": "sha256:9e317f65c7154dfd0ef34f11bd810c8a05bf1971c609ffc7371e27db2f223fb7",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",
@@ -5851,7 +5867,9 @@
       "policies/README.md",
       "policies/donation-acceptance.md",
       "policies/founding-and-operating-principles.md",
-      "policies/general-nft-collecting-scope.md"
+      "policies/general-nft-collecting-scope.md",
+      "policies/museum-gifts-acquisition-programs-and-funding-assets.md",
+      "policies/temporary-exclusion-of-6529-origin-collections.md"
     ]
   },
   "scope": "visitor_publication_corpus"

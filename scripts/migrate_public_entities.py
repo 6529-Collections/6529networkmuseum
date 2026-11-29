@@ -823,6 +823,7 @@ def build_records(
     reviewed_commit: str | None = None,
     reviewed_manifest_sha256: str | None = None,
     reviewed_manifest_keccak: str | None = None,
+    assembly_b02_review_arguments: dict[str, Any] | None = None,
 ) -> dict[str, dict[str, Any]]:
     vocab = load_json(VOCAB_PATH)
     identity_inventory = load_json(IDENTITY_INVENTORY_PATH)
@@ -1913,8 +1914,23 @@ def build_records(
         relation_number += 1
     # Assembly Collection (6529NM.2026.007) artist batch B02: AGENT and ARTIST
     # authorities for seven photographers, bound through the identity inventory.
+    # They form their own review scope, so earlier review bindings stay intact.
     import assembly_artists_b02
-    assembly_artists_b02.add_records(sys.modules[__name__], records, identity_indexes, finish, reviewed)
+    b02_review = assembly_b02_review_arguments or {"reviewed": False, "reviewer_id": None}
+
+    def finish_b02(payload: dict[str, Any], relative: str) -> dict[str, Any]:
+        return finalize(
+            payload,
+            relative,
+            b02_review.get("reviewed", False),
+            b02_review.get("reviewer_id"),
+            reviewed_at=b02_review.get("reviewed_at"),
+            reviewed_commit=b02_review.get("reviewed_commit"),
+            reviewed_manifest_sha256=b02_review.get("reviewed_manifest_sha256"),
+            reviewed_manifest_keccak=b02_review.get("reviewed_manifest_keccak"),
+        )
+
+    assembly_artists_b02.add_records(sys.modules[__name__], records, identity_indexes, finish_b02, b02_review.get("reviewed", False))
     generated_entities = [record["payload"] for relative, record in records.items() if relative.startswith("records/entities/")]
     actual_entity_types = {payload["entity_type"] for payload in generated_entities}
     if actual_entity_types != set(IDENTITY_BINDING_ENTITY_TYPES):
@@ -2202,7 +2218,12 @@ def main(argv: list[str] | None = None) -> int:
     if args.check_existing_review_state:
         pending_records = build_records(False, None)
         try:
-            generation_arguments = infer_existing_review_arguments(pending_records)
+            import assembly_artists_b02
+            b02_scope = {path: record for path, record in pending_records.items()
+                         if record["payload"]["constructor"]["id"] == assembly_artists_b02.ACTOR}
+            earlier_scope = {path: record for path, record in pending_records.items() if path not in b02_scope}
+            generation_arguments = infer_existing_review_arguments(earlier_scope)
+            generation_arguments["assembly_b02_review_arguments"] = infer_existing_review_arguments(b02_scope)
         except ValueError as exc:
             print(f"Public entity migration review-state replay refused: {exc}")
             return 1

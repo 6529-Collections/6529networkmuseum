@@ -20,7 +20,11 @@ Formation, Bodies of work, Reception and collections, Works in the Collection, S
 and numbered notes.
 
 The records are built by `scripts/assembly_artists_b02.py`, called from `build_records` in
-`scripts/migrate_public_entities.py`. Identity comes from the governed inventory: source keys
+`scripts/migrate_public_entities.py`. They form their own review scope, as the Salgado records do in #71: the
+`--check-existing-review-state` replay infers the B02 scope (constructor `claude-task:assembly-artists-b02-2026-11-29`)
+separately from the earlier records, so the B02 records are review-pending while every earlier record keeps its
+review binding. Regenerate with the earlier scope's binding (`--reviewed` and the reviewer fields of any earlier
+record on `main`) so that only the B02 files change. Identity comes from the governed inventory: source keys
 `6529NM.2026.007:artist:<slug>` for both AGENT and ARTIST. Every ARTIST names its AGENT as its authority record and
 its study as practice evidence. No relations are emitted: Work records and `ARTIST_CREATES_WORK` come from the
 object streams, and the validator does not require a Work relation on an ARTIST. The records cite the decision
