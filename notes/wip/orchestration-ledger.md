@@ -4338,6 +4338,26 @@ schema gains an optional `title`. The adopted policy text and both proposal
 texts are unchanged. Detail is in
 `notes/wip/2026-11-29-museum-governance-decisions.md`.
 
+### 2026-11-29 14:15 UTC - Assembly Collection accession
+
+Lot `6529NM.2026.007`, The Assembly Collection, Gift of punk6529: 160 tokens selected by Wave proposal 1623969
+(decided 6 November 2026, record `6529NM-GOV-1623969`) and received in 48 transactions on 29 November 2026. The change
+records the Wave readback (`6529NM-WAVE-OBS-2026-11-29-004`, proposal `6529NM-PG-2026-004`), formal acceptance
+(`6529NM.2026.007.GAA-01`), custody for all 160 tokens at finalized block 26,521,091, the Deed of Gift signed by the
+donor address (`6529NM-DEED-2026-11-29-01`, verified at 14:01:59 UTC), and accession certificate `6529NM-ACC-2026-007` with one executed title
+binding per object. Register revision 6 lists the lot as accessioned. Object, technical, rights, artist and media
+records follow in their own changes, on the layout in `notes/wip/2026-11-29-assembly-collection-lot-shell.md`;
+independent review is open.
+
+### 2026-11-29 15:30 UTC - Assembly objects O1 (OpenSea Shared Storefront)
+
+Objects `6529NM.2026.007.108` to `.159`, Works `6529NM-W-0207` to `6529NM-W-0258`: object, technical and rights records
+and object entries, built by `scripts/build_assembly_objects_o1.py`; storefront evidence in
+`evidence/assembly-collection-opensea-storefront` (contract code, `uri(id)` and `totalSupply(id)` at block 26,521,091,
+metadata at the contract's URI byte-identical to the harvest for all 52, decode check of each original). The Works join
+the permanent Collection through `6529NM-ACC-ENT-0006`. Series and the Curated Acquisition follow in the curatorial
+change; independent review is open. Notes: `notes/wip/2026-11-29-assembly-objects-o1.md`.
+
 ## 2026-11-29 — Catalogue model standard
 
 Added `docs/catalogue-model.md` on punk6529's direction. It replaces the primary navigation and route table
