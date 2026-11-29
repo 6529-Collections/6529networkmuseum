@@ -28,7 +28,7 @@ The proposal states why these works:
 | Meadow | a biome 60 parcel | to be sourced | being sourced |
 | optional | an Antenna-on parcel | none chosen | if funds permit |
 
-The five named parcels are on the Terraforms contract `0x4e1f41613c9084fdb9e34e11fae9412427480e56`. The proposal says that @TerraformsOTC has agreed in writing to the pricing approach for the three Binary parcels and his two Meadow parcels. At the observation block none of the five is held by the Museum Safe, and the Safe holds no Terraforms token.
+The five named parcels are on the Terraforms contract `0x4e1f41613c9084fdb9e34e11fae9412427480e56`. The proposal says that the seller, TerraformsOTC, has agreed in writing to the pricing approach for the three Binary parcels and the seller's two Meadow parcels. At the observation block none of the five is held by the Museum Safe, and the Safe holds no Terraforms token.
 
 ## Funding and terms
 

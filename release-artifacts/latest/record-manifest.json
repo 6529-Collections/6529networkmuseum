@@ -4066,8 +4066,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-03/README.md",
-      "sha256": "sha256:7a29356ad94540ad9f11adb1ccc10cd3534c79fae51b5972c567abc2282dfccc",
-      "size": 3987
+      "sha256": "sha256:7a65689f135fbca5555854efe3faf242170ffaa5eebd11dfb3d6478496bff686",
+      "size": 4008
     },
     {
       "byte_mode": "lf-normalized",
@@ -8792,9 +8792,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x2073c3fcdae75ad973e842b2d0ccd17809c8b0be433a2c57c35fb194aab94ceb"
+    "digest": "0x27263a43d0e5a409d1e8d62bcefec8b456ea8d7244859aa84bc4cdc56311d5d8"
   },
-  "manifest_sha256": "sha256:68c2fd125b54a6d27b5750a6aa4e1e3e38bab9b0e5bcae31a033db5ae6ca3ab4",
+  "manifest_sha256": "sha256:3b04a982aa8813bc0223a3f4ceae11a745b4474983c9389a09f1e9a35db6017b",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
