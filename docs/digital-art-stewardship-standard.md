@@ -45,11 +45,11 @@ The following are separate facts and require separate evidence:
 | Chain identity | Contract, token, network, token ID, and CAIP-19-shaped reference | Legal title, artistic identity, generation state, or preservation completeness |
 | Generation state | Seed, generation hash, parameters, prompt, model state, or other inputs that determine an output | Chain identity, legal title, or a permanent claim when mutable inputs change |
 | Custody | Receipt or control of an asset at an observed chain state or approved physical/digital location | Accession or title |
-| Legal title | Title instrument and its binding to the relevant transfer or receipt | Copyright, display rights, or preservation rights |
-| Rights | Explicit grant or restriction for reproduction, publication, exhibition, print, derivative use, preservation, migration, or AI training | Title or custody |
+| Legal title | Title instrument and its binding to the relevant transfer or receipt | Copyright or preservation rights |
+| Rights | Copyright holder and the grant or restriction for reproduction, print, derivative use, preservation, migration, or AI training | Title, custody, or a condition on the Museum's display of a work it holds |
 | Accession | Reviewed institutional act accepting a specific object through a valid pathway | Transfer, donation offer, gift authorization, or technical verification |
 | Preservation | Retained, identifiable, fixity-checked, recoverable evidence and documented preservation activity | Accession, title, custody, or display readiness |
-| Display readiness | A documented work-specific manifestation can be presented under stated conditions | Preservation completeness or future availability |
+| Display readiness | The work's display derivatives, public page, and documented manifestation are in place and render | A permission, preservation completeness, or future availability |
 
 No status in this standard may be used to infer another fact. In particular:
 
@@ -61,6 +61,8 @@ No status in this standard may be used to infer another fact. In particular:
   that manifestation;
 - a successful webpage load is not preservation completion;
 - an artist statement is not a technical test;
+- a rights record is not a condition on display: the Museum displays every work
+  it holds ([rights map](../RIGHTS.md#display-of-the-collection));
 - a hash proves the bytes that were hashed, not the recovery of bytes that were
   never retained.
 
@@ -274,7 +276,7 @@ An applicable package must identify:
 - fixity manifests, hash algorithms, canonicalization, and byte mode;
 - transfer, storage, replica, recovery, and supersession events;
 - responsible agents, access tiers, and restrictions;
-- public derivative and accessibility material where rights permit;
+- public display derivatives and accessibility material;
 - risk assessment, unresolved conditions, and next review date.
 
 BagIt may package transfer and ingest. OCFL may provide versioned object
@@ -349,7 +351,7 @@ operate, and which conditions remain external.
 
 ### 3.1 Public view
 
-The public record should expose, where rights permit:
+The public record should expose:
 
 - work identity and chain reference;
 - technical constitution in understandable language;
@@ -358,7 +360,7 @@ The public record should expose, where rights permit:
 - intervention and technical-provenance summaries;
 - fixity reference, package version, observation date, and limitations;
 - artist documentation summary and authority attribution;
-- rights summary, credit, approved imagery, and access conditions;
+- rights summary, credit, display imagery, and access conditions;
 - source links, bibliography, correction history, and unresolved questions.
 
 The public record must state when a component is not retained, a capture is
@@ -505,10 +507,11 @@ must not advance to that state. If a requirement for `preservation_complete`
 is unmet, the preservation package must remain `complete_with_conditions` or
 `blocked`, and the lifecycle must not advance to `preservation_complete`.
 
-Before `display_ready`, its reviewed record set must contain a documented
-manifestation, display environment, rights basis, condition outcome,
-restart/fallback plan, credit, and approved public encounter. Display readiness
-remains separate from preservation completeness.
+Before `display_ready`, its record set must contain display derivatives, a
+public page, a documented manifestation, display environment, condition
+outcome, restart/fallback plan, and credit. Display readiness records that the
+presentation works. It is not a permission, and it remains separate from
+preservation completeness.
 
 ## 7. Corrections and supersession
 
