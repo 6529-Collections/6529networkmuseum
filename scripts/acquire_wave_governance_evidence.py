@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Retain public-safe Museum Wave API readbacks for governance decision records.
+"""Retain public-safe Wave API readbacks for governance decision records.
 
 The script reads exact drops from the public, unauthenticated 6529 API through
 ``safe_fetch`` and writes an evidence package with a raw-byte manifest.
@@ -24,10 +24,19 @@ byte-for-byte as ``raw/drop-<drop-id>.json``.
 transport observation for every request, including the raw response digest
 and length.
 
-A ``--decision`` drop must return HTTP 200 from the Museum Wave with exactly one
-text part. Its content digest is SHA-256 over the UTF-8 bytes of that part's
-``content`` string as returned by the API. An optional ``:<sha256>`` suffix
-makes the run fail unless the live content has that digest.
+A ``--decision`` drop must return HTTP 200 from the Wave named by ``--wave-id``
+with exactly one text part. Its content digest is SHA-256 over the UTF-8 bytes
+of that part's ``content`` string as returned by the API. An optional
+``:<sha256>`` suffix makes the run fail unless the live content has that digest.
+
+The Museum Wave is the default ``--wave-id``. The Memes Main Stage is the other
+admitted Wave: some of its winning cards fund Museum programs and acquisitions.
+One run reads one Wave, so each package names a single ``wave_id``.
+
+With ``--multipart``, a decision drop may instead carry its proposal across
+several parts, each with text content. ``parts[0]`` keeps the role it has in
+the governance register's proposal-content digest, and every further part's
+digest is listed beside it.
 
 A ``--withdrawn`` drop is a proposal that repository records describe as
 deleted. Its readback is kept whatever the status, so a reviewer can see
@@ -57,6 +66,11 @@ from safe_fetch import FetchPolicyError, SafeHTTPSFetcher, _PinnedHTTPSConnectio
 ROOT = Path(__file__).resolve().parents[1]
 API_BASE = "https://api.6529.io/api/drops/"
 MUSEUM_WAVE_ID = "5f207393-5418-4a75-8738-e40edb44a94d"
+MAIN_STAGE_WAVE_ID = "b6128077-ea78-4dd9-b381-52c4eadb2077"
+ADMITTED_WAVES = {
+    MUSEUM_WAVE_ID: "6529 Network Museum",
+    MAIN_STAGE_WAVE_ID: "The Memes - Main Stage",
+}
 USER_AGENT = "6529-Network-Museum/wave-governance-evidence-v1"
 MANIFEST_TYPE = "6529NM_WAVE_GOVERNANCE_EVIDENCE"
 SUMMARY_RECORD_TYPE = "WAVE_GOVERNANCE_API_OBSERVATION"
@@ -279,24 +293,31 @@ def decision_summary(
     expected_sha256: str | None,
     drop: dict[str, Any],
     payload: dict[str, Any] | None = None,
+    wave_id: str = MUSEUM_WAVE_ID,
+    allow_multipart: bool = False,
 ) -> dict[str, Any]:
+    if wave_id not in ADMITTED_WAVES:
+        raise GovernanceEvidenceError(f"{wave_id}: not an admitted governance Wave")
     if payload is None:
         payload, _ = public_safe_projection(drop_id, drop)
-    if payload.get("wave_id") != MUSEUM_WAVE_ID:
-        raise GovernanceEvidenceError(f"{drop_id}: drop is not in the Museum Wave")
+    if payload.get("wave_id") != wave_id:
+        raise GovernanceEvidenceError(f"{drop_id}: drop is not in the {ADMITTED_WAVES[wave_id]} Wave")
     parts = payload["parts"]
-    if len(parts) != 1 or not parts[0].get("content_sha256"):
+    if allow_multipart:
+        if not parts or not all(item.get("content_sha256") for item in parts):
+            raise GovernanceEvidenceError(f"{drop_id}: every part of a multipart decision drop must carry text")
+    elif len(parts) != 1 or not parts[0].get("content_sha256"):
         raise GovernanceEvidenceError(f"{drop_id}: decision drop must have exactly one text part")
-    part = parts[0]
-    if not part["content_utf8_bytes"]:
+    if any(not item["content_utf8_bytes"] for item in parts):
         raise GovernanceEvidenceError(f"{drop_id}: decision part has no text content")
+    part = parts[0]
     content_sha256 = part["content_sha256"].removeprefix("sha256:")
     if expected_sha256 is not None and content_sha256 != expected_sha256:
         raise GovernanceEvidenceError(
             f"{drop_id}: part content SHA-256 {content_sha256} differs from expected {expected_sha256}"
         )
     winning_context = payload.get("winning_context") or {}
-    return {
+    row = {
         "drop_id": drop_id,
         "wave_id": payload["wave_id"],
         "serial_no": payload["serial_no"],
@@ -319,9 +340,31 @@ def decision_summary(
             "utf16_code_units": part["content_utf16_code_units"],
         },
     }
+    if allow_multipart:
+        row["additional_part_contents"] = [
+            {
+                "part_id": item["part_id"],
+                "path": item["content_path"],
+                "digest_input": f"UTF-8 bytes of parts[{index}].content exactly as returned by the API; retained at path",
+                "sha256": item["content_sha256"],
+                "utf8_bytes": item["content_utf8_bytes"],
+                "utf16_code_units": item["content_utf16_code_units"],
+            }
+            for index, item in enumerate(parts[1:], start=1)
+        ]
+    return row
 
 
-def run(output: Path, package_id: str, decisions: list[tuple[str, str | None]], withdrawn: list[str]) -> dict[str, Any]:
+def run(
+    output: Path,
+    package_id: str,
+    decisions: list[tuple[str, str | None]],
+    withdrawn: list[str],
+    wave_id: str = MUSEUM_WAVE_ID,
+    allow_multipart: bool = False,
+) -> dict[str, Any]:
+    if wave_id not in ADMITTED_WAVES:
+        raise GovernanceEvidenceError(f"{wave_id}: not an admitted governance Wave")
     requested = [drop_id for drop_id, _ in decisions] + withdrawn
     if len(requested) != len(set(requested)):
         raise GovernanceEvidenceError("each drop may be requested only once")
@@ -397,7 +440,7 @@ def run(output: Path, package_id: str, decisions: list[tuple[str, str | None]], 
             entry.update({"retention": "raw_response", "retained_paths": [raw_path]})
         entries.append(entry)
         if is_decision:
-            row = decision_summary(drop_id, expected_by_id[drop_id], body, payload)
+            row = decision_summary(drop_id, expected_by_id[drop_id], body, payload, wave_id, allow_multipart)
             row["evidence_path"] = entry["retained_paths"][0]
             row["observed_at"] = result.observation.observed_at
             row["raw_response"] = {"retained": False, "sha256": f"sha256:{raw_digest}", "size": len(result.body)}
@@ -418,7 +461,7 @@ def run(output: Path, package_id: str, decisions: list[tuple[str, str | None]], 
     summary = {
         "record_id": package_id,
         "record_type": SUMMARY_RECORD_TYPE,
-        "wave_id": MUSEUM_WAVE_ID,
+        "wave_id": wave_id,
         "started_at": started_at,
         "completed_at": completed_at,
         "method": (
@@ -488,7 +531,18 @@ def main(argv: list[str] | None = None) -> int:
         type=parse_decision,
         default=[],
         metavar="DROP_ID[:SHA256]",
-        help="Museum Wave decision drop; optional expected part-content SHA-256",
+        help="decision drop in the --wave-id Wave; optional expected part-content SHA-256",
+    )
+    parser.add_argument(
+        "--wave-id",
+        choices=sorted(ADMITTED_WAVES),
+        default=MUSEUM_WAVE_ID,
+        help="Wave every --decision drop must belong to (default: the Museum Wave)",
+    )
+    parser.add_argument(
+        "--multipart",
+        action="store_true",
+        help="admit decision drops whose proposal spans several text parts",
     )
     parser.add_argument(
         "--withdrawn",
@@ -503,7 +557,7 @@ def main(argv: list[str] | None = None) -> int:
         parser.error("--package-id is not a valid Museum identifier")
     output = args.output_dir if args.output_dir.is_absolute() else Path.cwd() / args.output_dir
     try:
-        result = run(output, args.package_id, args.decision, args.withdrawn)
+        result = run(output, args.package_id, args.decision, args.withdrawn, args.wave_id, args.multipart)
     except (FetchPolicyError, GovernanceEvidenceError, OSError, ValueError) as exc:
         print(f"Wave governance evidence acquisition refused: {exc}")
         return 1

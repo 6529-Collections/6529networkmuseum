@@ -1,0 +1,89 @@
+{
+  "canonicalization": "Hash the payload object only as UTF-8 JSON with recursively lexicographically sorted object keys, source-order arrays, compact separators, preserved Unicode, and no trailing newline.",
+  "evidence_type": "WAVE_DROP_PUBLIC_SAFE_PROJECTION",
+  "exclusion_note": "Public-safe projection of a live drops-API read. The retained payload keeps only the allowlisted drop identity, Wave, status, rating, decision-time, and per-part digest and media fields. It excludes the author and rater profiles, mentioned users, reactions, boosts, viewer context, wallet addresses, and all other fields. The exact part text is retained separately under parts/. The raw response bytes are not retained; raw_response records their SHA-256 and size.",
+  "observed_at": "2026-11-29T13:21:05.128Z",
+  "package_id": "museum-wave-governance-2026-11-29-acquisitions",
+  "payload": {
+    "created_at": "2026-11-04T22:01:14.933Z",
+    "created_at_api_value": 1793829674933,
+    "drop_id": "0092c0c3-8e89-467d-b890-5995423b5aac",
+    "drop_type": "WINNER",
+    "is_signed": true,
+    "parts": [
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-0092c0c3-8e89-467d-b890-5995423b5aac-part-1.txt",
+        "content_sha256": "sha256:07b950c30f21d5b874e599bc9e808cf159c595d3a992c8f5649155baa0ed205d",
+        "content_utf16_code_units": 1765,
+        "content_utf8_bytes": 1767,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 1
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-0092c0c3-8e89-467d-b890-5995423b5aac-part-2.txt",
+        "content_sha256": "sha256:a75211f17f5712dc35722ae5e37cfc10b6fea7f88bc59b97284db3d55d796aa3",
+        "content_utf16_code_units": 3878,
+        "content_utf8_bytes": 3879,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 2
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-0092c0c3-8e89-467d-b890-5995423b5aac-part-3.txt",
+        "content_sha256": "sha256:dc76950bb04fb7a0fbed815c0e60ac8eeb8db75b61347be660a8f90c80a851de",
+        "content_utf16_code_units": 3386,
+        "content_utf8_bytes": 3389,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 3
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-0092c0c3-8e89-467d-b890-5995423b5aac-part-4.txt",
+        "content_sha256": "sha256:fd50330737c2ed2bd6effe77dd4ab6f9fe06029dce0ea72c197509d8857a9813",
+        "content_utf16_code_units": 4595,
+        "content_utf8_bytes": 4595,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 4
+      },
+      {
+        "attachments_count": 0,
+        "content_path": "parts/drop-0092c0c3-8e89-467d-b890-5995423b5aac-part-5.txt",
+        "content_sha256": "sha256:518c0370363bae92959adac1b2c2d7b38704e85b55cffaf2042c3b08ca94961f",
+        "content_utf16_code_units": 20040,
+        "content_utf8_bytes": 20095,
+        "has_quoted_drop": false,
+        "media": [],
+        "part_id": 5
+      }
+    ],
+    "parts_count": 5,
+    "raters_count": 45,
+    "rating": 160881473,
+    "realtime_rating": 160881473,
+    "serial_no": 1623969,
+    "title": "Proposed gift: The Assembly Collection",
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+    "wave_name": "6529 Network Museum",
+    "winning_context": {
+      "decision_time": "2026-11-06T11:21:57.560Z",
+      "decision_time_api_value": 1793964117560,
+      "place": 1
+    }
+  },
+  "payload_sha256": "sha256:cc2c70f640c7d68e97d03b90cd8f581d8c879e165dc70b3821832cea7b224177",
+  "raw_response": {
+    "http_status": 200,
+    "media_type": "application/json",
+    "reason": "The response contains profile objects with wallet addresses.",
+    "retention": "not_retained",
+    "sha256": "sha256:8d4b56f73d2e263afa31bb39a254a537a0ad59004de1ec8f80ff64ca8b2dd4e2",
+    "size": 58961
+  },
+  "source_url": "https://api.6529.io/api/drops/0092c0c3-8e89-467d-b890-5995423b5aac"
+}
