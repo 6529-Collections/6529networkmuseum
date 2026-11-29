@@ -40,7 +40,7 @@ Yatreda, [biography](https://yatreda.com/bio), [*Strong Hair*](https://yatreda.c
 
 ### Ethereum records
 
-Token metadata for [*STRONG HAIR : 089*](https://ipfs.io/ipfs/QmXEGWEuG6apNnst5WC8UKq3Qg1V7aKNeDDozDEtJdxr8a/metadata.json) and [*Sadéos #36/75*](https://ipfs.io/ipfs/Qmcfd6UHV6VBJxo4FqgathBe8UkraKmwA7dvh43p3DaoMQ/461); Ethereum records for the [*Strong Hair* contract](https://etherscan.io/address/0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18) and the [*Andromeda of Aethiopia* Vol II contract](https://etherscan.io/address/0xa2830b0519ab246a52a85ba09cf0f11f36b105db); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to accept The Assembly Collection, and its [record](../../../../governance/6529NM-GOV-1623969.json).
+Token metadata for [*STRONG HAIR : 089*](https://ipfs.io/ipfs/QmXEGWEuG6apNnst5WC8UKq3Qg1V7aKNeDDozDEtJdxr8a/metadata.json) and [*Sadéos #36/75*](https://ipfs.io/ipfs/Qmcfd6UHV6VBJxo4FqgathBe8UkraKmwA7dvh43p3DaoMQ/461); Ethereum records for the [*Strong Hair* contract](https://etherscan.io/address/0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18) and the [*Andromeda of Aethiopia* Vol II contract](https://etherscan.io/address/0xa2830b0519ab246a52a85ba09cf0f11f36b105db); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to select The Assembly Collection as a gift, and its [record](../../../../governance/6529NM-GOV-1623969.json).
 
 ### Publication details
 

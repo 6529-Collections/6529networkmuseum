@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcef1d681f3e6e56ed7a5c6b0df4803b9a5b57ba872fc2116545668b759a63b51"
+      "digest": "0xcf69b8abe5f909fb5b4f332186e2eba1cf0277b08fcaf8bd2c51b7a3d4b6ec92"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7ede6372c9e9f7f8e1c99e0ac3f61b985fffd4e081f72c61f4997025e037c44a",
+    "payload_sha256": "sha256:da75a9a89501bb0a83cd8aa1c99211d7614105845cb44bbbc48cec42978d6401",
     "preferred_label": "Devendra Banhart",
     "profile": {
       "authority": {
@@ -75,7 +75,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "Foundation token 24006 and the minting wallet's Foundation transfers",
+            "label": "Foundation token eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/24006 and the minting wallet's Foundation transfers",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://eth.blockscout.com/api/v2/addresses/0x27af2b4c00b8db10a0a7025dedbd31d2b83eb813/token-transfers?type=ERC-721&token=0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405"
           }

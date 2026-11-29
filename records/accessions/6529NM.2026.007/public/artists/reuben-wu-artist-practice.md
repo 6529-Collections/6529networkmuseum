@@ -40,7 +40,7 @@ Reuben Wu, [About](https://www.reubenwu.com/about), [Monographs](https://reubenw
 
 ### Ethereum records
 
-Token metadata for *Aeroglyph Variations* [#28](https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200028), [#32](https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200032) and [#49](https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200049); Ethereum transfer records for the three tokens on the [Obscura Curated contract](https://etherscan.io/token/0x13871d86f4b1641caee7540439de13c5725e6d31); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to accept The Assembly Collection, and its [record](../../../../governance/6529NM-GOV-1623969.json).
+Token metadata for *Aeroglyph Variations* [#28](https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200028), [#32](https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200032) and [#49](https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200049); Ethereum transfer records for the three tokens on the [Obscura Curated contract](https://etherscan.io/token/0x13871d86f4b1641caee7540439de13c5725e6d31); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to select The Assembly Collection as a gift, and its [record](../../../../governance/6529NM-GOV-1623969.json).
 
 ### Publication details
 
@@ -64,4 +64,4 @@ Suggested citation: 6529 Network Museum, “Reuben Wu: Light Carried into the La
 [^14]: Reuben Wu, [home page](https://reubenwu.com/), accessed 29 November 2026.
 [^15]: Token metadata for [#28](https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200028), [#32](https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200032) and [#49](https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200049), retrieved 29 November 2026.
 [^16]: Obscura, [Curated Commission](https://obscura.io/commissions/curated), accessed 29 November 2026.
-[^17]: The 6529 Network’s decision of 6 November 2026 to accept [The Assembly Collection](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac); [decision record](../../../../governance/6529NM-GOV-1623969.json).
+[^17]: The 6529 Network’s decision of 6 November 2026 to select [The Assembly Collection](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac); [decision record](../../../../governance/6529NM-GOV-1623969.json).

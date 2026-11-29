@@ -24,7 +24,7 @@ De Ridder groups his blockchain releases under the heading protocol art: *genera
 
 The film opens on a wooded rock slope crossed by a slanting shaft of sunlight, then holds close on clear, shallow water running over a stony bed. The ripples cast a moving net of light on the stones beneath, and sun glints multiply across the surface until the frame is spangled with points of light. The film ends in black. Nothing happens in it beyond the play of light in moving water, held for the full minute at the pace of de Ridder’s slow cinematics.
 
-De Ridder released the film on Foundation in May 2021, pledging in its text half of the proceeds of its sale to Sprinkle and Stephens for their nonprofit E.A.R.T.H. Lab.[^11][^14] A year before *generative by nature* opened the blockchain releases on his CV, the film answered the series’ call to treat the Earth as a lover with one minute of sunlight on water running over stones.[^7]
+The film was released on Foundation in May 2021, with a pledge in its text of half the proceeds of its sale to Sprinkle and Stephens for their nonprofit E.A.R.T.H. Lab.[^11][^14] Its text does not name the artist; the gift names de Ridder.[^15] A year before *generative by nature* opened the blockchain releases on his CV, the film answered the series’ call to treat the Earth as a lover with one minute of sunlight on water running over stones.[^7]
 
 ## Sources
 
@@ -38,7 +38,7 @@ Misha de Ridder, [CV](https://www.mishaderidder.com/cv.html), [books](https://ww
 
 ### Ethereum records
 
-Token metadata for [*water makes us wet*](https://ipfs.io/ipfs/QmdA2oT48x97LupbPAC82T1wqzKSuwdva5BZeDNdnPL4H3/metadata.json); Ethereum records for the [token](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877) and the [minting wallet’s Foundation transfers](https://eth.blockscout.com/api/v2/addresses/0x229ed2b7e22522e65c26af8960f57302f825867a/token-transfers?type=ERC-721&token=0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to accept The Assembly Collection, and its [record](../../../../governance/6529NM-GOV-1623969.json).
+Token metadata for [*water makes us wet*](https://ipfs.io/ipfs/QmdA2oT48x97LupbPAC82T1wqzKSuwdva5BZeDNdnPL4H3/metadata.json); Ethereum records for the [token](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877) and the [minting wallet’s Foundation transfers](https://eth.blockscout.com/api/v2/addresses/0x229ed2b7e22522e65c26af8960f57302f825867a/token-transfers?type=ERC-721&token=0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to select The Assembly Collection as a gift, and its [record](../../../../governance/6529NM-GOV-1623969.json).
 
 ### Publication details
 
@@ -60,3 +60,4 @@ Suggested citation: 6529 Network Museum, “Misha de Ridder: Slow Light,” vers
 [^12]: Nieuwe Instituut, [*Imagine The Earth Is Your Lover*](https://nieuweinstituut.nl/en/events/imagine-earth-your-lover), 30 October 2020.
 [^13]: The Horse Hospital, [*Water Makes Us Wet: An Ecosexual Adventure* with *The One Minutes Series: Imagine the Earth is Your Lover*](https://www.thehorsehospital.com/events/museumofsexobjects-water-makes-us-wet), 26 September 2022.
 [^14]: Ethereum records for *water makes us wet*: [token history](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877) and [the minting wallet’s Foundation transfers](https://eth.blockscout.com/api/v2/addresses/0x229ed2b7e22522e65c26af8960f57302f825867a/token-transfers?type=ERC-721&token=0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405). The minting wallet’s ENS name, feralmimesis.eth, repeats one of the four terms at the head of his CV.
+[^15]: The 6529 Network’s decision of 6 November 2026 to select [The Assembly Collection](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac), which names *water makes us wet* among Misha de Ridder’s works; [decision record](../../../../governance/6529NM-GOV-1623969.json).

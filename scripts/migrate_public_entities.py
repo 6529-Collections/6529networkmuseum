@@ -2217,6 +2217,11 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="write mode: replay each committed review scope and refuse to change a reviewed record",
     )
+    parser.add_argument(
+        "--review-scope",
+        help="with --reviewed and the review arguments: the ACTOR of one scoped extension to record as reviewed; "
+        "every other scope and the base graph replay their committed review state unchanged",
+    )
     args = parser.parse_args(argv)
     explicit_review_arguments = any(
         value is not None
@@ -2240,19 +2245,30 @@ def main(argv: list[str] | None = None) -> int:
     }
     if args.preserve_existing_review_state and (args.check or args.reviewed or explicit_review_arguments):
         parser.error("--preserve-existing-review-state is a write mode and cannot be combined with --check or explicit review arguments")
-    if args.check_existing_review_state or args.preserve_existing_review_state:
+    scope_actors = {extension.ACTOR for extension in scoped_extension_modules()}
+    if args.review_scope is not None:
+        if args.review_scope not in scope_actors:
+            parser.error(f"--review-scope must name a scoped extension ACTOR: {sorted(scope_actors)}")
+        if not args.reviewed or args.check_existing_review_state or args.preserve_existing_review_state:
+            parser.error("--review-scope requires --reviewed and cannot be combined with the replay modes")
+    if args.check_existing_review_state or args.preserve_existing_review_state or args.review_scope is not None:
         pending_records = build_records(False, None)
         try:
-            generation_arguments = infer_scoped_review_arguments(pending_records)
+            replayed = infer_scoped_review_arguments(pending_records)
         except ValueError as exc:
             print(f"Public entity migration review-state replay refused: {exc}")
             return 1
+        if args.review_scope is not None:
+            replayed["scoped_review_arguments"][args.review_scope] = generation_arguments
+        generation_arguments = replayed
     records = build_records(**generation_arguments)
-    if args.preserve_existing_review_state:
+    if args.preserve_existing_review_state or args.review_scope is not None:
         changed_reviewed = []
         for relative, record in sorted(records.items()):
             destination = ROOT / relative
             if not destination.is_file() or record["payload"].get("record_status") != "reviewed":
+                continue
+            if record["payload"]["constructor"]["id"] == args.review_scope:
                 continue
             encoded = json.dumps(record, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
             if destination.read_text(encoding="utf-8") != encoded:

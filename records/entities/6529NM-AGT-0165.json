@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x05ab68a48198854a8d992cc9238261b5f3805954e3ac20fc0f60d8c3ba487e5b"
+      "digest": "0xeaea29c2a270f9d0a36421028b4f2afe29582d5a31245ff3e7d85116d5e43957"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:d7ae56e0fd61c8c8033a32ecfe8742dd2506364e6e2023d1dba6f2da42d53c53",
+    "payload_sha256": "sha256:dc6a4bed0cf092b9c7f55d9838d88f8ae0735eef5f32b3876d2cbb938446b8c7",
     "preferred_label": "Akosua Viktoria Adu-Sanyah",
     "profile": {
       "agent_kind": "PERSON",
@@ -116,7 +116,7 @@
             },
             {
               "evidence_class": "A",
-              "label": "Contract name Ava Silvery",
+              "label": "Contract name Ava Silvery, contract of eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/4, /18 and /21",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://etherscan.io/address/0x76501fde1ccb70b2cf4bc25209562b6e4373abb2"
             }
@@ -129,7 +129,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Artist credit in the token text of History",
+              "label": "Artist credit in the token text of History, eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/18",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs"
             }

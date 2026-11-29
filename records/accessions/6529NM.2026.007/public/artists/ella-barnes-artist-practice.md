@@ -40,7 +40,7 @@ marine eyes, [*cloud collecting* #24](https://cloudcollecting.substack.com/p/clo
 
 ### Ethereum records
 
-Token metadata for [*Opening*](https://ipfs.io/ipfs/QmVZymSqhcnptCtkT9kU1beXyve94wFZQwxNZBhgRLSH8x/metadata.json); Ethereum records for the [*Soul Shapes* contract](https://etherscan.io/address/0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to accept The Assembly Collection, and its [record](../../../../governance/6529NM-GOV-1623969.json).
+Token metadata for [*Opening*](https://ipfs.io/ipfs/QmVZymSqhcnptCtkT9kU1beXyve94wFZQwxNZBhgRLSH8x/metadata.json); Ethereum records for the [*Soul Shapes* contract](https://etherscan.io/address/0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to select The Assembly Collection as a gift, and its [record](../../../../governance/6529NM-GOV-1623969.json).
 
 ### Publication details
 

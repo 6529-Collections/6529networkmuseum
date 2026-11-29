@@ -40,7 +40,7 @@ Akosua Viktoria Adu-Sanyah, [About](https://akosuaviktoria.com/about), [Books](h
 
 ### Ethereum records
 
-Token metadata for [*mixotroph*](https://arweave.net/mgjb2keGbQgS1ntfPsC0ZzeI4kswPXxHtuMIxkfvLVY), [*History*](https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs) and [*oceanographic sensors*](https://arweave.net/WLsXFWpTSmOdi2lYq4-LzvbWCXCcsCvDTwrreMiKaF8); Ethereum records for the [Ava Silvery contract](https://etherscan.io/address/0x76501fde1ccb70b2cf4bc25209562b6e4373abb2); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to accept The Assembly Collection, and its [record](../../../../governance/6529NM-GOV-1623969.json).
+Token metadata for [*mixotroph*](https://arweave.net/mgjb2keGbQgS1ntfPsC0ZzeI4kswPXxHtuMIxkfvLVY), [*History*](https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs) and [*oceanographic sensors*](https://arweave.net/WLsXFWpTSmOdi2lYq4-LzvbWCXCcsCvDTwrreMiKaF8); Ethereum records for the [Ava Silvery contract](https://etherscan.io/address/0x76501fde1ccb70b2cf4bc25209562b6e4373abb2); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to select The Assembly Collection as a gift, and its [record](../../../../governance/6529NM-GOV-1623969.json).
 
 ### Publication details
 

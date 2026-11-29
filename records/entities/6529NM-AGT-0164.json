@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa5a83f2bd3a60a290a14e2d64eca0490de4f6f5c84c2fa2106d63ce6b02e7c83"
+      "digest": "0x0bdda350e5abb9c3b85238f10251e5534262a642cfc6e6efdb7a71b1623f20eb"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:482482f13072b592a780e5348ce700920fe2b2ffb18bfe296ded234cc6b881d7",
+    "payload_sha256": "sha256:4cf35bd66f94cacef9d9fd12136fb9a3f56c4b3c0514192d0b25e5c9f6e3b1fd",
     "preferred_label": "Reuben Wu",
     "profile": {
       "agent_kind": "PERSON",
@@ -91,7 +91,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Aeroglyph Variations #49 metadata, Artist attribute",
+              "label": "Aeroglyph Variations #49 metadata, Artist attribute, eip155:1/erc721:0x13871d86f4b1641caee7540439de13c5725e6d31/200049",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200049"
             }

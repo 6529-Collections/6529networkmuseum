@@ -38,7 +38,7 @@ Jessica Klein, [CoinDesk](https://ca.finance.yahoo.com/news/diana-sinclair-peopl
 
 ### Ethereum records
 
-Token records on Foundation’s shared contract for [*I Am the Black Gold of the Sun*](https://eth.blockscout.com/api/v2/tokens/0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405/instances/13840), [*Touch the Sun*](https://eth.blockscout.com/api/v2/tokens/0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405/instances/17390) and [*Reimagining Black Gold*](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to accept The Assembly Collection, and its [record](../../../../governance/6529NM-GOV-1623969.json).
+Token records on Foundation’s shared contract for [*I Am the Black Gold of the Sun*](https://eth.blockscout.com/api/v2/tokens/0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405/instances/13840), [*Touch the Sun*](https://eth.blockscout.com/api/v2/tokens/0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405/instances/17390) and [*Reimagining Black Gold*](https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666); the 6529 Network’s [decision of 6 November 2026](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=0092c0c3-8e89-467d-b890-5995423b5aac) to select The Assembly Collection as a gift, and its [record](../../../../governance/6529NM-GOV-1623969.json).
 
 ### Publication details
 

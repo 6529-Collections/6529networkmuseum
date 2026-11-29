@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x702a00bdbaac7b552518b1f7df7156be1cf431ff72c071fa5a8499da96229b84"
+      "digest": "0x46b6c84871abea31516c83de5af5d0805c5dccdc8b7151e4ec32bf5b379be4fd"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b5e8eaf8fe846a26656a6b7ebd4c55152b2ac0391db440898a243e41eaeac74a",
+    "payload_sha256": "sha256:13e97c43de8eaa94c84386493f8e23193a33e9b7dd97bbc504e7cccae73c8332",
     "preferred_label": "Ella Barnes",
     "profile": {
       "authority": {
@@ -69,7 +69,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "Soul Shapes contract created by ellabarnesart.eth",
+            "label": "Soul Shapes contract created by ellabarnesart.eth, contract of eip155:1/erc721:0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b/6",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://etherscan.io/address/0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b"
           },

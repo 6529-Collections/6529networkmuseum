@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7baa373c04e70f24443979beef088e8cedf9db3f9bab59c2e2adaff7e6359c42"
+      "digest": "0xbec10fda7cd899182b7ce03bc935cf510587663d2484b1d15ecb7b0d919f02f4"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:6e19299e8efba0ecac167124a6581a5d79f61ae41bb174c53ed2a60c7cff7d72",
+    "payload_sha256": "sha256:047619b4cb1a70c79529ba407b4a10091ae3ec886a496d6509072ff6723d8ffb",
     "preferred_label": "Misha de Ridder",
     "profile": {
       "agent_kind": "PERSON",
@@ -74,7 +74,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "Foundation token 33877 minted by feralmimesis.eth",
+            "label": "Foundation token eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877, minted by feralmimesis.eth",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877"
           },

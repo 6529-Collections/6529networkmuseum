@@ -37,12 +37,12 @@ ARTISTS: list[dict[str, Any]] = [
         "names": [
             ("Yatreda", "preferred", "artist_statement", [("Yatreda biography", "https://yatreda.com/bio", "B")]),
             ("ያጥሬዳ", "alternate", "artist_statement", [("Yatreda biography", "https://yatreda.com/bio", "B")]),
-            ("Yatreda", "source_label", "wave", [("Museum Wave decision 1623969", DECISION_PATH, "B"), ("Contract name ANDROMEDA OF AETHIOPIA VOL II by Yatreda", "https://etherscan.io/address/0xa2830b0519ab246a52a85ba09cf0f11f36b105db", "A")]),
+            ("Yatreda", "source_label", "wave", [("Museum Wave decision 1623969", DECISION_PATH, "B"), ("Contract name ANDROMEDA OF AETHIOPIA VOL II by Yatreda, contract of eip155:1/erc721:0xa2830b0519ab246a52a85ba09cf0f11f36b105db/461", "https://etherscan.io/address/0xa2830b0519ab246a52a85ba09cf0f11f36b105db", "A")]),
         ],
         "authority_sources": [
             ("Yatreda biography: family-based collective led by its founder Kiya Tadele", "https://yatreda.com/bio", "B"),
             ("Strong Hair series page", "https://yatreda.com/strong-hair", "B"),
-            ("Strong Hair collection contract", "https://etherscan.io/address/0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18", "A"),
+            ("Strong Hair collection contract, contract of eip155:1/erc721:0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18/89", "https://etherscan.io/address/0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18", "A"),
         ],
         "summary": "Yatreda, a family collective of Ethiopian artists led by its founder, Kiya Tadele, films costumed sitters in slow black-and-white portraits drawn from Ethiopian history and legend. The camera turns around each sitter or holds still for half a minute or more.",
         "areas": ["motion portraiture", "film and digital art", "Ethiopian history and legend", "sculpture"],
@@ -62,7 +62,7 @@ ARTISTS: list[dict[str, Any]] = [
         "authority_sources": [
             ("Diana Sinclair, Info", "https://dianasinclair.com/info/", "B"),
             ("Fortune NFTy 50 entry giving her wallet as dianaesinclair.eth", "https://fortune.com/nfty-50/2021/diana-sinclair/", "D"),
-            ("Foundation token 71666 minted to dianaesinclair.eth", "https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666", "A"),
+            ("Foundation token eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666, minted to dianaesinclair.eth", "https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666", "A"),
         ],
         "summary": "Diana Sinclair, born in 2004, has made water her subject since 2020, from her first photographs of a young man standing thigh-deep in it to cyanotypes and a pool-tile sculpture about segregated swimming pools. Reimagining Black Gold (2021), in the Museum, returns to that first series as a short video loop.",
         "areas": ["photography", "video and generative image", "cyanotype and installation", "Black diaspora histories"],
@@ -83,7 +83,7 @@ ARTISTS: list[dict[str, Any]] = [
             ("Misha de Ridder, CV, born 1971 in Alkmaar; keyword feral mimesis", "https://www.mishaderidder.com/cv.html", "B"),
             ("Wikidata Q1815698, born 1971 in Alkmaar, photographer", "https://www.wikidata.org/wiki/Q1815698", "D"),
             ("Nieuwe Instituut, Imagine The Earth Is Your Lover, participant list", "https://nieuweinstituut.nl/en/events/imagine-earth-your-lover", "D"),
-            ("Foundation token 33877 minted by feralmimesis.eth", "https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877", "A"),
+            ("Foundation token eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877, minted by feralmimesis.eth", "https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/33877", "A"),
         ],
         "summary": "Misha de Ridder, born in Alkmaar in 1971, photographs dunes, chalk cliffs and open country on film with a large-format field camera, waiting until the light makes a place look unreal. His film water makes us wet, in the Museum, holds for one minute on sunlight in shallow running water.",
         "areas": ["landscape photography", "moving image", "photobooks", "protocol art"],
@@ -103,7 +103,7 @@ ARTISTS: list[dict[str, Any]] = [
         "authority_sources": [
             ("Wikidata Q223443, born 1981 in Houston, draftsperson", "https://www.wikidata.org/wiki/Q223443", "D"),
             ("Serralves, born 1981 in Houston", "https://serralves.pt/en/ciclo-serralves/2011-devendra-banhart-offering-cloud-of-scattered-genitalia", "D"),
-            ("Foundation token 24006 and the minting wallet's Foundation transfers", "https://eth.blockscout.com/api/v2/addresses/0x27af2b4c00b8db10a0a7025dedbd31d2b83eb813/token-transfers?type=ERC-721&token=0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405", "A"),
+            ("Foundation token eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/24006 and the minting wallet's Foundation transfers", "https://eth.blockscout.com/api/v2/addresses/0x27af2b4c00b8db10a0a7025dedbd31d2b83eb813/token-transfers?type=ERC-721&token=0x3B3ee1931Dc30C1957379FAc9aba94D1C48a5405", "A"),
         ],
         "holdings": [
             ("Public collection: San Francisco Museum of Modern Art, San Francisco; Banded King Snake and Thunder Maiden, 2007, 2007.181", "https://www.sfmoma.org/artwork/2007.181/", "D"),
@@ -120,7 +120,7 @@ ARTISTS: list[dict[str, Any]] = [
         "slug": "reuben-wu",
         "authority_status": "established",
         "names": [
-            ("Reuben Wu", "preferred", "artist_statement", [("Reuben Wu, About", "https://www.reubenwu.com/about", "B"), ("Aeroglyph Variations #49 metadata, Artist attribute", "https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200049", "B")]),
+            ("Reuben Wu", "preferred", "artist_statement", [("Reuben Wu, About", "https://www.reubenwu.com/about", "B"), ("Aeroglyph Variations #49 metadata, Artist attribute, eip155:1/erc721:0x13871d86f4b1641caee7540439de13c5725e6d31/200049", "https://arweave.net/XY3I4odr_J46UrHmKlSqv6HTNuM-XuszsGIGwhYmK1Y/200049", "B")]),
             ("Reuben Wu", "source_label", "wave", [("Museum Wave decision 1623969", DECISION_PATH, "B")]),
         ],
         "authority_sources": [
@@ -141,8 +141,8 @@ ARTISTS: list[dict[str, Any]] = [
         "authority_status": "established",
         "names": [
             ("Akosua Viktoria Adu-Sanyah", "preferred", "artist_statement", [("Akosua Viktoria Adu-Sanyah, About", "https://akosuaviktoria.com/about", "B"), ("Behold The Ocean credits", "https://www.beholdtheocean.com/why-and-how", "B")]),
-            ("Ava Silvery", "pseudonym", "artist_statement", [("Behold The Ocean credits: Ava Silvery / Akosua Viktoria Adu-Sanyah", "https://www.beholdtheocean.com/why-and-how", "B"), ("Contract name Ava Silvery", "https://etherscan.io/address/0x76501fde1ccb70b2cf4bc25209562b6e4373abb2", "A")]),
-            ("Akosua Viktoria A. // Ava Silvery", "source_label", "artist_statement", [("Artist credit in the token text of History", "https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs", "B")]),
+            ("Ava Silvery", "pseudonym", "artist_statement", [("Behold The Ocean credits: Ava Silvery / Akosua Viktoria Adu-Sanyah", "https://www.beholdtheocean.com/why-and-how", "B"), ("Contract name Ava Silvery, contract of eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/4, /18 and /21", "https://etherscan.io/address/0x76501fde1ccb70b2cf4bc25209562b6e4373abb2", "A")]),
+            ("Akosua Viktoria A. // Ava Silvery", "source_label", "artist_statement", [("Artist credit in the token text of History, eip155:1/erc721:0x76501fde1ccb70b2cf4bc25209562b6e4373abb2/18", "https://arweave.net/MQxuzxPgPamLT0BSIuHNyHuODpD2O-Lys8YpxswQTIs", "B")]),
         ],
         "authority_sources": [
             ("Akosua Viktoria Adu-Sanyah, About", "https://akosuaviktoria.com/about", "B"),
@@ -166,7 +166,7 @@ ARTISTS: list[dict[str, Any]] = [
         ],
         "authority_sources": [
             ("Ella Barnes, About and CV", "https://www.ellabarnesart.com/-cv-", "B"),
-            ("Soul Shapes contract created by ellabarnesart.eth", "https://etherscan.io/address/0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b", "A"),
+            ("Soul Shapes contract created by ellabarnesart.eth, contract of eip155:1/erc721:0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b/6", "https://etherscan.io/address/0x1ab337d3051e4c2cbb67a98cc477baa0f6c0728b", "A"),
             ("Desire Path #3 on Soul Shapes", "https://desirepathart.substack.com/p/desire-path-3", "D"),
         ],
         "summary": "Ella Barnes makes cyanotypes without a camera, shaping light with shadows cast by sculpted paper, wire and fabric. She teaches the process and has released her work on the blockchain as scans of physical originals.",

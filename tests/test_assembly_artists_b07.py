@@ -65,6 +65,29 @@ class AssemblyArtistsB07Tests(unittest.TestCase):
         self.assertTrue(arguments["reviewed"])
         self.assertEqual(arguments["scoped_review_arguments"][batch.ACTOR], {"reviewed": False, "reviewer_id": None})
 
+    def test_scope_can_be_promoted_to_reviewed_alone(self) -> None:
+        review = {
+            "reviewed": True,
+            "reviewer_id": "test-reviewer:b07-independent",
+            "reviewed_at": "2026-12-01T00:00:00Z",
+            "reviewed_commit": "a" * 40,
+            "reviewed_manifest_sha256": "sha256:" + "b" * 64,
+            "reviewed_manifest_keccak": "0x" + "c" * 64,
+        }
+        records = migration.build_records(False, None, scoped_review_arguments={batch.ACTOR: review})
+        promoted = [r["payload"] for r in records.values() if r["payload"]["constructor"]["id"] == batch.ACTOR]
+        self.assertEqual(len(promoted), 14)
+        for item in promoted:
+            self.assertEqual(item["record_status"], "reviewed")
+            self.assertEqual(item["entity_status"], "published")
+            self.assertEqual(item["reviewer"]["id"], review["reviewer_id"])
+        others = [r["payload"] for r in records.values() if r["payload"]["constructor"]["id"] != batch.ACTOR]
+        self.assertTrue(all(item["record_status"] == "review_pending" for item in others))
+        with self.assertRaises(SystemExit):
+            migration.main(["--check", "--review-scope", batch.ACTOR])
+        with self.assertRaises(SystemExit):
+            migration.main(["--reviewed", "--review-scope", "not-a-scope"])
+
     def test_every_study_has_the_same_structure_and_closed_notes(self) -> None:
         for artist in batch.ARTISTS:
             path = ROOT / batch.study_path(artist)

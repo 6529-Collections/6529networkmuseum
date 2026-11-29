@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x96aa2c998ee9d63e80b2f890b09c949ec117c0b039969cd58814490592a89534"
+      "digest": "0x466e8ff1cae54e3e33a2621f270887a12aa34f02004f90d860a12c0a7146fc4d"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:74c3a2ac5e00beb2e27bacbda7f7d3efd45ec8e3becf3b726d3863e3f3649d9d",
+    "payload_sha256": "sha256:520c2e8af940abc00fcb6494863b26dca35477be15f3f955e5a82cf22938aae5",
     "preferred_label": "Diana Sinclair",
     "profile": {
       "authority": {
@@ -75,7 +75,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "Foundation token 71666 minted to dianaesinclair.eth",
+            "label": "Foundation token eip155:1/erc721:0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666, minted to dianaesinclair.eth",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://etherscan.io/nft/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405/71666"
           }

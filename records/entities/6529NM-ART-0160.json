@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xebd55b57ed4e6b0c7313c5bfe0a7f5fd6e4d9e998db59b7eff7b0e04a55d40fa"
+      "digest": "0x0b21ec7ac5d268277117e848c52c7d401a37382bb14005d698b7349cd1d80938"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b284757253ff8055688f3a2efd92e35ea46d8d053820d149e956b442f2a36864",
+    "payload_sha256": "sha256:733e496672af8bef6759b8082c0668f61d24d00fc219acaa1fde9748274da14c",
     "preferred_label": "Yatreda",
     "profile": {
       "authority": {
@@ -75,7 +75,7 @@
           },
           {
             "evidence_class": "A",
-            "label": "Strong Hair collection contract",
+            "label": "Strong Hair collection contract, contract of eip155:1/erc721:0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18/89",
             "observed_at": "2026-11-29T14:15:00Z",
             "uri": "https://etherscan.io/address/0xfe30433e45f10cb9210dc5f3f12f7ba15a65fd18"
           }
@@ -118,7 +118,7 @@
             },
             {
               "evidence_class": "A",
-              "label": "Contract name ANDROMEDA OF AETHIOPIA VOL II by Yatreda",
+              "label": "Contract name ANDROMEDA OF AETHIOPIA VOL II by Yatreda, contract of eip155:1/erc721:0xa2830b0519ab246a52a85ba09cf0f11f36b105db/461",
               "observed_at": "2026-11-29T14:15:00Z",
               "uri": "https://etherscan.io/address/0xa2830b0519ab246a52a85ba09cf0f11f36b105db"
             }
