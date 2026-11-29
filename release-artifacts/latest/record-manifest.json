@@ -1731,8 +1731,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/hans-kemp-artist-practice.md",
-      "sha256": "sha256:33d65672e79279b990759fbe9ab32740a306cf09205d84eab5162d668f4a5acc",
-      "size": 6653
+      "sha256": "sha256:84c70ab05ee4b46db9ef35a21f4679d322217400003bf80e85a2facd6a6d9b28",
+      "size": 6521
     },
     {
       "byte_mode": "lf-normalized",
@@ -4811,11 +4811,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x9b56dcececc9eb7367cd10ff5e01bcb885b6b165bc140105045088cf19c0e7c9"
+        "digest": "0x1b59c63009aff53b439403747e15cc6dbc6a9d67a689e4efbf6e55e7734d6d84"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:85b027f8425557e89d20bee14873f5520440dd5e7891c456f125dc2305c9cbd8",
-      "size": 5022766
+      "sha256": "sha256:934ad629f9335c4304f89ec7e73e8f719022ccb426ee829a1aabfc1a39203538",
+      "size": 5022634
     },
     {
       "byte_mode": "lf-normalized",
@@ -9017,9 +9017,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xc5edaf4a0476719484e8267b59a86e4d68662a4b6d97bd97b2842481cd0e5147"
+    "digest": "0x52d6f9cd96997ce860a1e057621e118f3bd36fd1d5bb77e4d0c59e65972cd379"
   },
-  "manifest_sha256": "sha256:d48205c5e89547ef8c16b69b0c8b57a5f17b8a5eea6c0e08438a711c93a88c0c",
+  "manifest_sha256": "sha256:b53094d506b9b5302f9ef809f733cb9c73787ba432ff5babf3e320d5086acaa6",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

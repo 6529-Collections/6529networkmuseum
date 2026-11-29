@@ -10,7 +10,7 @@ Kemp is Dutch, born in the Netherlands in 1962. He first came to Asia in 1986 on
 
 By his account, Kemp made the first quality postcards of Vietnam, and his first book collected his first hundred of them. In 1998 the Ho Chi Minh City Publishing House issued his *Vietnam*. He founded Visionary World, a Hong Kong publisher of illustrated books, which publishes his own titles. His commercial clients in Vietnam included Caltex, Nestlé, Leo Burnett and Victoria Hotels.
 
-*Bikes of Burden* began in 2000 with a client's request to photograph motorbikes carrying heavy loads. Kemp continued on his own. He rode pillion, mostly behind a motorbike-taxi driver he names as Mr. Minh, and photographed the loaded bikes alongside him in traffic on colour slide film. He has explained the subject through Vietnamese food culture. Fresh produce is wanted at every meal, so it must reach market fast, and a motorbike is the best way to move it. Riding level with his subjects gives the pictures their steady side view, with the rider in profile and the load filling the frame.
+*Bikes of Burden* began in 2000 with a client's request to photograph motorbikes carrying heavy loads. Kemp continued on his own. He rode pillion, mostly behind a motorbike-taxi driver he names as Mr. Minh, and photographed the loaded bikes alongside him in traffic on colour slide film. He has explained the subject through Vietnamese food culture. Fresh produce is wanted at every meal, so it must reach market fast, and a motorbike is the best way to move it.
 
 ## Books
 
