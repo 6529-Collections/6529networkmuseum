@@ -1,0 +1,313 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "recordType": "WORK_DESCRIPTION",
+    "subjectId": "0x50519e2b9491095d58871d446658e69e37a0e33e75b864f404272f1d195330d4",
+    "contentHash": {
+      "algorithm": 1,
+      "digest": "0x6a7c5a72e5225ff11b23827f0138a85d9e5a07541ea5ed953cd055620ef7a5d7",
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
+    },
+    "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.087.json",
+    "schemaId": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "signatureHash": {
+      "algorithm": 2,
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
+    },
+    "effectiveAt": 1795962600
+  },
+  "payload": {
+    "record_id": "6529NM.2026.007.087",
+    "record_type": "WORK_DESCRIPTION",
+    "schema_id": "0x5bb3543c4c007f4396474b74ec81dd8bca13028b6d945020e4b48ff236b26a3c",
+    "subject_id": "6529NM.2026.007.087",
+    "visibility": "public",
+    "record_version": "1.0.0",
+    "created_at": "2026-11-29T14:30:00.000Z",
+    "observed_at": "2026-11-29T14:30:00.000Z",
+    "effective_at": "2026-11-29T14:30:00.000Z",
+    "constructor": {
+      "id": "claude-task:assembly-objects-o3-2026-11-29",
+      "role": "constructor",
+      "observed_at": "2026-11-29T14:30:00.000Z"
+    },
+    "reviewer": null,
+    "record_status": "review_pending",
+    "review_status": "pending_independent_review",
+    "payload_sha256": "sha256:38b04a6214d3a243eea7aed32374e23f813a7d3c2a31806921173817322b30e8",
+    "source": {
+      "source_record_ids": [
+        "6529NM-PG-2026-004",
+        "6529NM-WAVE-OBS-2026-11-29-004",
+        "6529NM.2026.007.GAA-01",
+        "6529NM-ACC-2026-007"
+      ]
+    },
+    "references": [
+      "6529NM.2026.007",
+      "6529NM.2026.007.GAA-01",
+      "6529NM-ACC-2026-007",
+      "6529NM.2026.007.RIGHTS.087",
+      "6529NM.2026.007.COND.087",
+      "6529NM-WAVE-OBS-2026-11-29-004"
+    ],
+    "evidence_refs": [
+      {
+        "label": "Delivery receipts and custody of the 160 tokens at finalized block 26,521,091",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "evidence_class": "A",
+        "sha256": "sha256:2a62666a8e329a761cfa60f61f433d84f119a40f1c49588193098cb2ae298ab8"
+      },
+      {
+        "label": "Delivery transaction receipt",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/raw/receipts/sha256-ef96ccd2dc9579133e9891b5e3075014a6250b656a81d2724d870a22d3f04943.json",
+        "observed_at": "2026-11-29T13:23:44.467Z",
+        "evidence_class": "A",
+        "sha256": "sha256:ef96ccd2dc9579133e9891b5e3075014a6250b656a81d2724d870a22d3f04943"
+      },
+      {
+        "label": "Accession certificate 6529NM-ACC-2026-007",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/accession-certificate.json",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "evidence_class": "B",
+        "sha256": "sha256:debed26ad9c07d61a6c6fe67f2006e5bb5535c4de666bc88b872d8e4b34a2d12"
+      },
+      {
+        "label": "Gift acceptance authorization 6529NM.2026.007.GAA-01",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json",
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "evidence_class": "B",
+        "sha256": "sha256:6530d4d4015fb11e2a63ba10327a5e745ea95f3afbca3daec3c933d3b7d00560"
+      },
+      {
+        "label": "Museum Wave WINNER readback for proposal 1623969",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-004/wave-status-observation.json",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "evidence_class": "B",
+        "sha256": "sha256:cdbab498def0510d88a5297d8deee4d58e9fb1ec160d00fbee51b1b557758d63"
+      },
+      {
+        "label": "Deed of Gift with its signature verification",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/deed-of-gift-2026-11-29/summary.json",
+        "observed_at": "2026-11-29T14:08:11.816Z",
+        "evidence_class": "B",
+        "sha256": "sha256:f128e555b19412ad8a9c9490f166aad654cc90209c5021b15946c8a97948343a"
+      },
+      {
+        "label": "Gift schedule, proposal part 5",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-004/public/wave-storm/05-gift-schedule.md",
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "evidence_class": "B",
+        "sha256": "sha256:518c0370363bae92959adac1b2c2d7b38704e85b55cffaf2042c3b08ca94961f"
+      },
+      {
+        "label": "Technical and provenance evidence for batch O3 at finalized block 26,521,411",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/summary.json",
+        "observed_at": "2026-11-29T14:23:32.751Z",
+        "evidence_class": "C",
+        "sha256": "sha256:c682e98431b2107fb0e3c78efb761275be32016d074ca9b05308675d9bba6491"
+      },
+      {
+        "label": "Token metadata, retained bytes",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-objects-o3/raw/metadata/sha256-0f904596155a07c4ed1dc41d33f15cfd9041a4d628b0fa9ca63787068e964f54.json",
+        "observed_at": "2026-11-29T14:22:59.812Z",
+        "evidence_class": "B",
+        "sha256": "sha256:0f904596155a07c4ed1dc41d33f15cfd9041a4d628b0fa9ca63787068e964f54"
+      },
+      {
+        "label": "Object entry",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.087.md",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_class": "E"
+      }
+    ],
+    "accession_lot_id": "6529NM.2026.007",
+    "object_id": "6529NM.2026.007.087",
+    "title": "WHO WE ARE #49",
+    "creator": "Wim Van Cappellen",
+    "medium": "Photograph; digital file, JPEG, 1,920 × 2,880 px; Ethereum ERC-721 token",
+    "credit_line": "Gift of punk6529. Wim Van Cappellen, WHO WE ARE #49, 2022.",
+    "artist": {
+      "claim_type": "source_credit",
+      "evidence_class": "B",
+      "preferred_name": "Wim Van Cappellen",
+      "source_refs": [
+        "6529NM-PG-2026-004",
+        "https://arweave.net/W-Vhz3qw9Vym_qJOr8i_bQTHd_ONBlvjrSLS6bYSSZs"
+      ]
+    },
+    "chain_identity": {
+      "caip19": "eip155:1/erc721:0xc293085ef1a17440eea6fc8053a50134233c9118/49",
+      "chain_id": 1,
+      "contract": "0xc293085ef1a17440eea6fc8053a50134233c9118",
+      "token_id": "49",
+      "token_standard": "ERC-721",
+      "mint_transaction": "0xfe313a117f76d5876cbff056ee911afe89b840f8be4a5e006277a49696e0f7cc",
+      "acquisition_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4",
+      "custody_receipt_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4",
+      "custody_receipt_block": 26520232,
+      "custody_receipt_log": 255,
+      "metadata_uri": "https://arweave.net/W-Vhz3qw9Vym_qJOr8i_bQTHd_ONBlvjrSLS6bYSSZs",
+      "metadata_sha256": "sha256:0f904596155a07c4ed1dc41d33f15cfd9041a4d628b0fa9ca63787068e964f54",
+      "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "custody_status": "verified",
+      "custody_verified_at": "2026-11-29T13:23:44.467Z",
+      "custody_block": 26521091
+    },
+    "title_binding": {
+      "object_id": "6529NM.2026.007.087",
+      "status": "executed",
+      "instrument_sha256": "sha256:0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038",
+      "custodian_reference": "networkmuseum.6529.eth",
+      "transfer_transaction": "0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4",
+      "block_number": 26520232,
+      "from": "0x6daa633c23615a29471deafae351727867e7dad1",
+      "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "bound_at": "2026-11-29T14:08:11.816Z",
+      "basis": "Deed of Gift 6529NM.2026.007.TITLE-01 gives the donor's right, title and interest in the work; this transfer delivered it to the Museum."
+    },
+    "rights": {
+      "exhibition": {
+        "grant_status": "granted",
+        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.087"
+      },
+      "publication": {
+        "grant_status": "granted",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.087"
+      },
+      "reproduction": {
+        "grant_status": "granted",
+        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Wim Van Cappellen.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.087"
+      },
+      "accessibility": {
+        "grant_status": "granted",
+        "basis": "The Museum publishes alt text and a description with the work.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.087"
+      },
+      "print": {
+        "grant_status": "denied",
+        "basis": "Copyright rests with Wim Van Cappellen. The Museum does not make, sell or license prints.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.087"
+      },
+      "derivative_use": {
+        "grant_status": "denied",
+        "basis": "Copyright rests with Wim Van Cappellen. The Museum makes no adaptations of the work.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.087"
+      },
+      "ai_training": {
+        "grant_status": "denied",
+        "basis": "Copyright rests with Wim Van Cappellen. The Museum does not license the work for model training.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.087"
+      },
+      "preservation": {
+        "grant_status": "granted",
+        "basis": "The Museum keeps the token's metadata and media files with their SHA-256 hashes.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.087"
+      },
+      "migration_emulation": {
+        "grant_status": "not_applicable",
+        "basis": "A static JPEG needs no migration or emulation to display.",
+        "observed_at": "2026-11-29T14:30:00.000Z",
+        "evidence_ref": "6529NM.2026.007.RIGHTS.087"
+      }
+    },
+    "condition": {
+      "token": "green",
+      "metadata": "amber",
+      "script": "not_applicable",
+      "dependencies": "not_applicable",
+      "rendering": "green",
+      "behavior": "not_applicable",
+      "documentation": "green",
+      "protocol_state": "ERC-721 token 49 on WHO WE ARE (WHO WE ARE, WWA), EIP-1967 proxy, 798 bytes of runtime code. Metadata: https://arweave.net/W-Vhz3qw9Vym_qJOr8i_bQTHd_ONBlvjrSLS6bYSSZs (Arweave), 1400 bytes, sha256:0f904596155a07c4ed1dc41d33f15cfd9041a4d628b0fa9ca63787068e964f54. Manifold creator contract: an EIP-1967 proxy fixed to ERC721CreatorImplementation 0xe4e4…9e5a. The proxy has no upgrade function and its EIP-1967 admin slot is empty; the owner 0x175e…4307 and any admins can reset token URIs (setTokenURI, setBaseTokenURI, setTokenURIPrefix). The Arweave documents themselves cannot change. Static JPEG media; no script and no runtime dependency.",
+      "method": "Read the contract code, EIP-1967 slots, owner and tokenURI at finalized block 26,521,411; fetched the metadata from its URI and matched it byte for byte to the harvest of 29 November 2026; hashed and fully decoded every media file the metadata names and compared any digest the metadata declares; re-read the mint receipt; looked at the image at full size.",
+      "narrative": "Pass. The token is owned by the Museum at block 26,521,411; the metadata and the media file match their recorded hashes and decode in full. Looked at: An elderly woman in a red coat with a walking stick and a laptop under her arm stands on a wet path beside a ditch in a foggy field.",
+      "observed_at": "2026-11-29T14:30:00.000Z"
+    },
+    "claims": {
+      "artist_statement": "Van Cappellen's text in the token metadata introduces his mother, Mia Van Rooy, aged 88.",
+      "documented_fact": "The token metadata names the work \"WHO WE ARE #49\". Minted on 27 January 2022 to 0x175e8a81363d2e362a37adaa3bdcabf1e3c54307 in transaction 0xfe313a117f76d5876cbff056ee911afe89b840f8be4a5e006277a49696e0f7cc (block 14,085,005, log 87); 5 indexed transfers between mint and the donor's delivery to the Museum on 29 November 2026. Date basis: Token metadata: Year 2022; the token was minted on 27 January 2022.",
+      "evidence_class": "B",
+      "museum_interpretation": "Mia Van Rooy, 88, stands on a wet path beside a ditch in a foggy field, a walking stick in her right hand and a laptop under her left arm. Her red coat is the strongest colour in the picture; a pale sun hangs behind bare trees. Wim Van Cappellen photographed his mother in Kieldrecht, Belgium, for WHO WE ARE, the portrait series issued by Obscura DAO. The token text says she had been a teacher, a journalist and the owner of a record shop and a gallery, and came to NFTs through her grandson.",
+      "technical_observation": "1 media file named by the metadata, retrieved from Arweave on 29 November 2026 and decoded in full: 1,920 × 2,880 px JPEG (RGB, 1,744,253 bytes, sha256:2af763ca4836f60568432971662625a60a68564b4f6f439d624e59bae03c9700). The metadata declares the image's SHA-256 (image_details.sha256), and the retained file matches it."
+    },
+    "current_state": "accessioned",
+    "state_history": [
+      {
+        "state": "offered",
+        "observed_at": "2026-11-04T22:01:14.933Z",
+        "evidence_refs": [
+          "6529NM-PG-2026-004"
+        ]
+      },
+      {
+        "state": "authorized",
+        "observed_at": "2026-11-29T13:24:43.051Z",
+        "evidence_refs": [
+          "6529NM-WAVE-OBS-2026-11-29-004",
+          "6529NM-GOV-1623969"
+        ]
+      },
+      {
+        "state": "acquired",
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ]
+      },
+      {
+        "state": "received_onchain",
+        "observed_at": "2026-11-29T13:30:00.000Z",
+        "evidence_refs": [
+          "6529NM.2026.007.GAA-01"
+        ]
+      },
+      {
+        "state": "accessioned",
+        "observed_at": "2026-11-29T14:15:00.000Z",
+        "evidence_refs": [
+          "6529NM-ACC-2026-007",
+          "6529NM.2026.007.RIGHTS.087",
+          "6529NM.2026.007.COND.087"
+        ]
+      }
+    ],
+    "state_history_semantics": "Each state is dated when the Museum entered it. The token reached the Museum earlier, at 2026-11-29T10:12:11Z in transaction 0x0ec719f6a589b02591a163351ad0deada2d87898943e2a209d55c8a2efe4c0c4 (block 26,520,232, log 255); chain_identity keeps that receipt.",
+    "preservation": {
+      "status": "in_progress",
+      "package_uri": "https://arweave.net/VoWo-nTyovECHF8kY5WQPbHtZBOF9IDHiMSqhH7v3l8",
+      "fixity_sha256": "sha256:2af763ca4836f60568432971662625a60a68564b4f6f439d624e59bae03c9700",
+      "render_environment": "Static JPEG; any current browser displays it. The Museum keeps the metadata bytes in its evidence package and the media files with their SHA-256 hashes.",
+      "observed_at": "2026-11-29T14:30:00.000Z"
+    },
+    "display": {
+      "status": "ready",
+      "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
+      "credit_line": "Wim Van Cappellen, WHO WE ARE #49, 2022.",
+      "observed_at": "2026-11-29T14:30:00.000Z"
+    },
+    "evidence_grade": "A/B/C",
+    "uncertainties": [
+      "The contract lets its owner or registry change the token URI; the retained metadata bytes and their hash record the document at accession."
+    ],
+    "source_refs": [
+      "6529NM-PG-2026-004",
+      "evidence/assembly-collection-objects-o3",
+      "evidence/assembly-collection-custody"
+    ]
+  }
+}
