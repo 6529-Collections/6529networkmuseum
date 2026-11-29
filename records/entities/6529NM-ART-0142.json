@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x717cb2ad184a86bca2c795ba903eecddc39f114468ba1c951c65178e596f0082"
+      "digest": "0xd5c95eddb663b26df939f249b6860eafa84933b92bc250f1e356cae604428b75"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -59,7 +59,7 @@
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:ebe5f4bcac33c8787b1d76071f60f5f968429d6abde6fe762f179eeb56ac55dd",
+    "payload_sha256": "sha256:6a7d1960228179d24ac23f52fd31d8d3f87af83f58d530d1a5c295936b5eca62",
     "preferred_label": "Kris Graves",
     "profile": {
       "authority": {
@@ -141,7 +141,7 @@
           {
             "evidence_class": "D",
             "label": "The Cleveland Museum of Art: American Monuments",
-            "notes": "collection record 2021.106",
+            "notes": "Public collection holding; 2021.106",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://www.clevelandart.org/art/2021.106"
           }

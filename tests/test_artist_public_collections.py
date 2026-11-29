@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import artist_public_collections as collections  # noqa: E402
+import assembly_artists_b05  # noqa: E402
 from migrate_public_entities import build_records  # noqa: E402
 
 
@@ -57,10 +58,11 @@ class ArtistPublicCollectionsTests(unittest.TestCase):
             self.assertEqual(payloads[relative]["record_status"], "review_pending")
             self.assertEqual(payloads[relative]["record_version"], collections.RECORD_VERSION)
             self.assertIsNone(payloads[relative]["reviewer"])
+        # Assembly B05 is a separately reviewed addition with its own scope.
         bindings = {
             json.dumps(payload["reviewer"], sort_keys=True)
             for relative, payload in payloads.items()
-            if relative not in amended
+            if relative not in amended and Path(relative).stem not in assembly_artists_b05.CONSTRUCTED_RECORD_IDS
         }
         self.assertEqual(len(bindings), 1)
         self.assertNotIn("null", bindings)

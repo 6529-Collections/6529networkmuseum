@@ -40,10 +40,11 @@ def _holding(label: str, record_note: str, uri: str, observed_at: str) -> dict[s
     """A public collection holding: class D, sourced to the institution's own page.
 
     The label is the line a visitor reads, "Institution, City: Title", with the
-    city only where the name does not give it. The holder's object number and
-    the kind of page stay in the note, for the Record layer.
+    city only where the name does not give it. The note opens with "Public
+    collection holding" and carries the holder's object number, the kind of
+    page and any count, for the Record layer (docs/public-entity-ontology.md).
     """
-    return _source(label, uri, "D", record_note, observed_at=observed_at)
+    return _source(label, uri, "D", f"Public collection holding; {record_note}", observed_at=observed_at)
 
 
 AGENT_ONLY = {"agent_only": True}
@@ -82,8 +83,8 @@ ARTISTS: list[dict[str, Any]] = [
             WAVE,
         ],
         "holdings": [
-            _holding('Deutsche Börse Photography Foundation, Frankfurt am Main: HAMBA, JAMBO and YINQABA', 'collection artist page, c-prints from The Afronauts dated 2012', 'https://www.deutscheboersephotographyfoundation.org/en/collect/artists/cristina-de-middel.php', '2026-11-29T14:05:00Z'),
-            _holding('Tate, London: 46 works', 'Cristina de Middel artist page', 'https://www.tate.org.uk/art/artists/cristina-de-middel-20458', '2026-11-29T14:05:00Z'),
+            _holding('Deutsche Börse Photography Foundation, Frankfurt am Main: HAMBA, JAMBO and YINQABA', 'collection artist page, c-prints dated 2012', 'https://www.deutscheboersephotographyfoundation.org/en/collect/artists/cristina-de-middel.php', '2026-11-29T14:05:00Z'),
+            _holding('Tate, London: 46 works', 'collection artist page, 46 works', 'https://www.tate.org.uk/art/artists/cristina-de-middel-20458', '2026-11-29T14:05:00Z'),
         ],
         "authority_links": [
             _source("Wikidata Q16215220", "https://www.wikidata.org/wiki/Q16215220", "D",
@@ -113,8 +114,8 @@ ARTISTS: list[dict[str, Any]] = [
             WAVE,
         ],
         "holdings": [
-            _holding('Autograph, London: Fireflies', 'published accession of 22 works from the series, June 2021', 'https://autograph.org.uk/exhibitions/poulomi-basu-fireflies', '2026-11-29T14:10:00Z'),
-            _holding('Victoria and Albert Museum, London: #2, from the series ‘Centralia’', 'collection record PH.2012-2022', 'https://collections.vam.ac.uk/item/O1712507/', '2026-11-29T14:05:00Z'),
+            _holding('Autograph, London: Fireflies', 'published accession of 22 works, June 2021', 'https://autograph.org.uk/exhibitions/poulomi-basu-fireflies', '2026-11-29T14:10:00Z'),
+            _holding('Victoria and Albert Museum, London: #2, from the series ‘Centralia’', 'PH.2012-2022', 'https://collections.vam.ac.uk/item/O1712507/', '2026-11-29T14:05:00Z'),
         ],
         "authority_links": [
             _source("Wikidata Q107526649", "https://www.wikidata.org/wiki/Q107526649", "D",
@@ -144,7 +145,7 @@ ARTISTS: list[dict[str, Any]] = [
             WAVE,
         ],
         "holdings": [
-            _holding('The Cleveland Museum of Art: American Monuments', 'collection record 2021.106', 'https://www.clevelandart.org/art/2021.106', '2026-11-29T14:05:00Z'),
+            _holding('The Cleveland Museum of Art: American Monuments', '2021.106', 'https://www.clevelandart.org/art/2021.106', '2026-11-29T14:05:00Z'),
         ],
         "authority_links": [
             _source("Wikidata Q85104376", "https://www.wikidata.org/wiki/Q85104376", "D",

@@ -95,7 +95,7 @@ class AssemblyArtistsB05Tests(unittest.TestCase):
                 self.assertRegex(ref["label"], HOLDING_LABEL)
                 self.assertNotIn("Public collection", ref["label"])
                 self.assertNotIn("page", ref["label"])
-                self.assertTrue(ref["notes"])
+                self.assertTrue(ref["notes"].startswith("Public collection holding; "))
                 self.assertTrue(ref["uri"].startswith("https://"))
 
     def test_wikidata_links_state_the_confirming_fact(self) -> None:

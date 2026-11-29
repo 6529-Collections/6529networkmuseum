@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xc91f729301e7a0735b2bcb025cc079457449de9e918d715b8feb6bb525ed02fd"
+      "digest": "0x427888642fa24812440b94d573cb841139bb7a41a884885bfd1e928773b67603"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -59,7 +59,7 @@
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c3b8d139c60758e5b7e24d23c80a366ee748157146c914d67dc75e9dfdcf73ae",
+    "payload_sha256": "sha256:c83117cdc2746036f135a93b3ac8f3bbc6fae164df0379e3ede048599af3cc08",
     "preferred_label": "Cristina de Middel",
     "profile": {
       "authority": {
@@ -141,14 +141,14 @@
           {
             "evidence_class": "D",
             "label": "Deutsche Börse Photography Foundation, Frankfurt am Main: HAMBA, JAMBO and YINQABA",
-            "notes": "collection artist page, c-prints from The Afronauts dated 2012",
+            "notes": "Public collection holding; collection artist page, c-prints dated 2012",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://www.deutscheboersephotographyfoundation.org/en/collect/artists/cristina-de-middel.php"
           },
           {
             "evidence_class": "D",
             "label": "Tate, London: 46 works",
-            "notes": "Cristina de Middel artist page",
+            "notes": "Public collection holding; collection artist page, 46 works",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://www.tate.org.uk/art/artists/cristina-de-middel-20458"
           }

@@ -53,7 +53,7 @@ Getty ULAN 500005439 and Wikidata Q774078 are the seventeenth-century painter Pi
 - Joey L: joeyl.com (expired certificate) and quantum.art (connection refused) could not be read; the study rests on
   his agency, CreativeLive, TIME (2010), Rudaw (2015), Wikidata and the token.
 
-## Public collections (shared notes `assembly/collections-B05.json`)
+## Public collections (class-D practice evidence on the ARTIST records, notes "Public collection holding")
 
 Tate and the Deutsche Börse Photography Foundation (de Middel); Victoria and Albert Museum and Autograph (Basu); Cleveland
 Museum of Art (Graves). None found on an institution's own page for Brown, Yuyan, Joey L or Paolini.

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5f32e9e64729208e8fb74d46ffa3abdaf01f033ad2bcd537bd4242b8009b7b91"
+      "digest": "0xb4cb6dc19aedc43887b52f56791eb8562246920904f0c6a2b6a45fb239e229e3"
     },
     "effectiveAt": 1795962000,
     "recordType": "PUBLIC_ENTITY",
@@ -59,7 +59,7 @@
     ],
     "observed_at": "2026-11-29T14:20:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:3af1b78ef5f5b0f6c99adeb77265308831836b66336ee45587507354f72e2721",
+    "payload_sha256": "sha256:d7d02e3f6cb15b611cc4673eea5e37405b69fa4e1ad4a2eb2950c0cf8533f47e",
     "preferred_label": "Poulomi Basu",
     "profile": {
       "authority": {
@@ -141,14 +141,14 @@
           {
             "evidence_class": "D",
             "label": "Autograph, London: Fireflies",
-            "notes": "published accession of 22 works from the series, June 2021",
+            "notes": "Public collection holding; published accession of 22 works, June 2021",
             "observed_at": "2026-11-29T14:10:00Z",
             "uri": "https://autograph.org.uk/exhibitions/poulomi-basu-fireflies"
           },
           {
             "evidence_class": "D",
             "label": "Victoria and Albert Museum, London: #2, from the series ‘Centralia’",
-            "notes": "collection record PH.2012-2022",
+            "notes": "Public collection holding; PH.2012-2022",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://collections.vam.ac.uk/item/O1712507/"
           }
