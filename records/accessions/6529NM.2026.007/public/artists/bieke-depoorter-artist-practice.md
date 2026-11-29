@@ -1,6 +1,6 @@
 # Bieke Depoorter: The Encounter and Its Terms
 
-A young woman rises out of a Paris metro station on an escalator, holding a pale fur coat open across her shoulders. Her hair is slicked back, and a cross and a line of Latin script are tattooed on her chest. Commuters crowd the steps around her; she looks past the camera with a steady, unsmiling face. The caption names her as Agata Kay. Bieke Depoorter met her in Paris in 2017, and the two went on to work together for three years.
+Bieke Depoorter’s photographs begin with chance meetings and turn into questions about who controls the picture. Her portrait of Agata, made in Paris in 2017, the year they met, belongs to the first stage of a three-year collaboration in which that question became the subject. A young woman rises out of a metro station on an escalator, holding a pale fur coat open across her shoulders. Her hair is slicked back, and a cross and a line of Latin script are tattooed on her chest. Commuters crowd the steps around her; she looks past the camera with a steady, unsmiling face.
 
 Depoorter was born in Belgium in 1986 and lives in Ghent. She took a master’s degree in photography at the Royal Academy of Fine Arts in Ghent in 2009. Magnum Photos made her a nominee in 2012 and a full member in 2016. She has received the Magnum Expression Award, the Larry Sultan Photography Award, and the Prix Levallois.
 
@@ -20,11 +20,11 @@ Depoorter’s books record the development of a method. Magnum lists six: *Ou Me
 
 ## The work in this gift
 
-The Museum holds *Magnum 75 #53 by Bieke Depoorter. Paris, France. 2017*, captioned “Portrait of Agata Kay.” The photograph is horizontal and dense with incidental detail. Blue tiles and a strip light run down the left side; the steel underside of the station ceiling closes the top of the frame; below and behind, commuters cross the concourse. Agata occupies the centre. Her hands grip the collar of the coat at shoulder height, opening it like a cape over a grey top. The gesture is a performance in a public place, and the woman at the left edge of the frame turns her head toward it.
+*Magnum 75 #53* is captioned “Portrait of Agata Kay.” The horizontal frame is dense with incidental detail. Blue tiles and a strip light run down the left side, and the steel underside of the station ceiling closes the top of the frame. Below and behind her, commuters cross the concourse. Agata occupies the centre. Her hands grip the collar of the coat at shoulder height, opening it like a cape over a grey top. The gesture is a performance in a public place, and the woman at the left edge of the frame turns her head toward it.
 
 The picture belongs to the first year of the collaboration, while the roles of photographer and subject were still clear. The book that followed records how a professional project became a friendship and how the lines between the two blurred. The photograph holds the starting terms of an exchange that the later work would question, and it gives the Museum a portrait from the project in which the photographer’s authority becomes the subject of the work.
 
-The token belongs to Magnum Photos 75, the agency’s 2022 release of photographs from its archive, and to the first of its three curations, selected by Alejandro Cartagena. Its metadata gives the Magnum archive number DEB2017013G1102/0597R and an edition of one, and states copyright as © Bieke Depoorter/Magnum Photos 2022, all rights reserved.
+Magnum Photos issued the photograph as a single token in 2022 in Magnum Photos 75, the agency’s first release of its photographs as tokens, in the selection made by Alejandro Cartagena, co-founder of Obscura.
 
 ## Sources
 
@@ -32,7 +32,7 @@ The token belongs to Magnum Photos 75, the agency’s 2022 release of photograph
 
 [Magnum Photos, Bieke Depoorter profile](https://www.magnumphotos.com/photographer/bieke-depoorter/); [C/O Berlin, *Bieke Depoorter: A Chance Encounter*](https://co-berlin.org/en/program/exhibitions/bieke-depoorter); [The Photographers’ Gallery, Deutsche Börse Photography Foundation Prize 2023](https://thephotographersgallery.org.uk/whats-on/deutsche-borse-photography-foundation-prize-2023); [Aperture, “A Look Inside the Shortlisted Titles for the 2021 PhotoBook Awards”](https://aperture.org/?p=203327).
 
-### Holdings and authority sources
+### Museums and reference sources
 
 [Getty Union List of Artist Names, 500698725](https://vocab.getty.edu/page/ulan/500698725); [Wikidata, Q26772601](https://www.wikidata.org/wiki/Q26772601).
 

@@ -1707,44 +1707,44 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/alessandra-sanguinetti-artist-practice.md",
-      "sha256": "sha256:287887350b156166456a1c9bd41eaf1b040e5cf82246d45e0d500e4d3ea2228b",
-      "size": 5468
+      "sha256": "sha256:9c717e59a99f25958fe122ea54edf0845e5a42248d68c65d430c1e1a249c26db",
+      "size": 5377
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/ara-guler-artist-practice.md",
-      "sha256": "sha256:dc868ebe40566e31d303af1db834046c06dd8c4293ef9fef67ea5a572ab6ba97",
-      "size": 7650
+      "sha256": "sha256:7154e547f67fff70c3d68ae34a3df2639e0ddff1d97e78f942c2570c243101ac",
+      "size": 7430
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/bieke-depoorter-artist-practice.md",
-      "sha256": "sha256:a8585b7f2d79cbe0f1844fa43fe6f4f47a9f13f4af39e44ef3f0b2a92895f7b1",
-      "size": 5921
+      "sha256": "sha256:af2a177d76a9c5e22073a569bef3ed1540f21ed8c2dec098ce6887a2b234a2b5",
+      "size": 5869
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/lorenzo-meloni-artist-practice.md",
-      "sha256": "sha256:73e7ad39be75121ad54c5437de5912ab2fe9ffb2e906d058ad2ede20c38c548d",
-      "size": 5842
+      "sha256": "sha256:50ad826ff71dba07c4ca5f7121f64c187b61d7007e1dfd84d6623a5d93b10a3f",
+      "size": 5776
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/sabiha-cimen-artist-practice.md",
-      "sha256": "sha256:f611c70eb779b3fb15766871b783fb829b32b8bec20d95326dc0d982ef64ab74",
-      "size": 6033
+      "sha256": "sha256:da3ce875a7f14bc75e1bf82b727bec04c22ae13fb5eeb602815a4d87f3e263a0",
+      "size": 5906
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/simon-roberts-artist-practice.md",
-      "sha256": "sha256:852dbcd0bc0fc66779a3b267db9390be8f0c36920194f2285a44777cef9410ed",
-      "size": 5880
+      "sha256": "sha256:46b6dc8a82d63e79983633aed1ee2ecd9798927a1bce9573a67fd53e1278560e",
+      "size": 5665
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.007/public/artists/stephan-gladieu-artist-practice.md",
-      "sha256": "sha256:af13913797c368656095e7b700bfa63c0cd2534cddc96cb65a9c99eb95c030ee",
-      "size": 5704
+      "sha256": "sha256:7c7d5caf5aebe25751cb4b0bcd432ef82b23b4ba9fd8fe03b6cbdde3ec7ca9a0",
+      "size": 5500
     },
     {
       "byte_mode": "lf-normalized",
@@ -4744,11 +4744,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x4aece7d2983fdb4e4bec9d4302a8086ea0e69ab3120805dac4725ba90ada47d6"
+        "digest": "0xee36dde482e6e5961ae37443a0bd2a101c38806f99701150258ae60fde46e7ac"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:20b516597a490790b4fe9c4b590dde727f34e3d04a419b13cfd4f800f67fc2d9",
-      "size": 4964297
+      "sha256": "sha256:36674b44499f2bcd920fa0f11381fca4a7e608088ab628e48d3ad990bcd39687",
+      "size": 4963322
     },
     {
       "byte_mode": "lf-normalized",
@@ -8938,9 +8938,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x111980a128e76844de98aaeb9a91024d45d8f89226e416e9b372b3c83de63534"
+    "digest": "0x4a102d0326c255d4b656fd9a4ff94640c8fd1bcaf0be3cbd5889887878360971"
   },
-  "manifest_sha256": "sha256:d26ed89291af0dd4f0570b86cff2abf93e2f9e049aa59ad77a3d6f4f4f564368",
+  "manifest_sha256": "sha256:7bb060f7fdce415cf689a1467727d5b894fb6c1b8b5f3235bb952fe33f9af1ea",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

@@ -1,6 +1,6 @@
 # Sabiha Çimen: Girlhood in the Qur’an School
 
-Two young women embrace on a dirt road at the edge of a grove. Both wear long black garments and headscarves. One stands with her back to the camera; the other rests her chin on her friend’s shoulder, holds her with both hands, and looks straight into the lens. Sabiha Çimen made the photograph at a picnic in Istanbul in July 2018, during the years she spent among the students of Turkey’s Qur’an schools for girls.
+Sabiha Çimen photographs Turkey’s Qur’an schools for girls from the inside. She studied in one as a girl, returned to them with a camera, and gives the students’ friendships and play the same weight as their study. Her photograph of two friends at a school picnic in Istanbul in July 2018 holds that balance in one frame. Both wear long black garments and headscarves. One stands with her back to the camera; the other rests her chin on her friend’s shoulder, holds her with both hands, and looks straight into the lens.
 
 Çimen was born in Istanbul in 1986 and is self-taught. She studied international trade and finance at Istanbul Bilgi University and later took a master’s degree in cultural studies. At twelve, in 1998, she entered a Qur’an school with her twin sister, as her older sisters had before her. She graduated in 2001. When she returned to these schools as a photographer in 2017, she returned to the world of her own girlhood.
 
@@ -22,13 +22,13 @@ Red Hook Editions published the book as *Hafiz* in 2021, in an edition of 2,000 
 
 ## The work in this gift
 
-The Museum holds *Magnum 75 #55 by Sabiha Çimen. Istanbul, Turkey. 2018*, captioned “Nehir (18) embraces her soulmate at a picnic.” The World Press Photo selection from *Hafız* dates the photograph to 15 July 2018 and gives the same caption.
+*Magnum 75 #55* carries the caption “Nehir (18) embraces her soulmate at a picnic.” The photograph belongs to *Hafız*, and the series’ World Press Photo selection dates it to 15 July 2018.
 
-The square frame divides into two zones. On the left, thin trunks and summer leaves fill the background in soft focus; on the right, a pale road runs back toward an open sky. The two black figures form a single dark mass between them, interrupted only by Nehir’s face, the pale hands on black cloth, and the friend’s fingers pressed into Nehir’s back. The embrace turns away from the viewer while Nehir’s look returns to it. Her expression is composed and level. The picture states a friendship in the language of the formal portrait.
+The square frame divides into two zones. On the left, thin trunks and summer leaves fill the background in soft focus; on the right, a pale road runs back toward an open sky. The two black figures form a single dark mass between them, broken by Nehir’s face and by the pale hands pressed into black cloth. The embrace turns away from the viewer while Nehir’s look returns to it. Her expression is composed and level. The picture states a friendship in the language of the formal portrait.
 
 The photograph sits at the heart of the *Hafız* project, where the school’s friendships matter as much as its lessons. It gives the Museum a photograph from the project at the centre of Çimen’s work.
 
-The token belongs to Magnum Photos 75, the agency’s 2022 release of photographs from its archive, and to the first of its three curations, selected by Alejandro Cartagena. Its metadata gives the Magnum archive number CIS2018002G00003 and an edition of one, and states copyright as © Sabiha Çimen/Magnum Photos 2022, all rights reserved.
+Magnum Photos issued the photograph as a single token in 2022 in Magnum Photos 75, the agency’s first release of its photographs as tokens, in the selection made by Alejandro Cartagena, co-founder of Obscura.
 
 ## Sources
 
@@ -36,7 +36,7 @@ The token belongs to Magnum Photos 75, the agency’s 2022 release of photograph
 
 [Magnum Photos, Sabiha Çimen profile](https://www.magnumphotos.com/photographer/sabiha-cimen/); [Magnum Photos, “Sabiha Çimen wins the Paris Photo–Aperture First PhotoBook Award,” 11 November 2022](https://www.magnumphotos.com/newsroom/sabiha-cimen-wins-the-paris-photo-aperture-first-photobook-award/); [Kaya Genç, “A Photographer Envisions the Lives and Dreams of Turkish Girls,” *Aperture*, 29 April 2022](https://aperture.org/editorial/a-photographer-envisions-the-lives-and-dreams-of-turkish-girls/); [World Press Photo, 2020 Photo Contest, Long-Term Projects, second prize](https://www.worldpressphoto.org/collection/photo-contest/2020/sabiha-cimen/5).
 
-### Holdings and authority sources
+### Museums and reference sources
 
 [Wikidata, Q98214261](https://www.wikidata.org/wiki/Q98214261).
 

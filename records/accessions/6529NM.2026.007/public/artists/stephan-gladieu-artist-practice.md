@@ -1,6 +1,6 @@
 # Stephan Gladieu: The Posed Portrait as Document
 
-Five schoolchildren in white shirts and red neckerchiefs face the camera beside a white model fighter jet in a circular hall in Pyongyang. Three stand to the left of the aircraft’s red nose cone; two sit on the steps to the right; a sixth child waves from the open cockpit. The ceiling rings in teal and cream overhead, and the jet carries a red star on its air intake. Stephan Gladieu made the photograph in 2017 at the Pyongyang Sci-Tech Complex, as part of a series of portraits of North Koreans posed in the places where they study, work, and gather.
+Stephan Gladieu poses people as members of a group and makes the staging part of the document. In a photograph made at the Pyongyang Sci-Tech Complex in 2017, five schoolchildren in white shirts and red neckerchiefs face the camera beside a white model fighter jet in a circular hall. Three stand to the left of the aircraft’s red nose cone and two sit on the steps to the right, while a sixth child waves from the open cockpit. The ceiling rings in teal and cream overhead, and the jet carries a red star on its air intake. The picture belongs to his series of portraits of North Koreans posed in the places where they study and work.
 
 Gladieu was born in 1969 and lives and works in Paris. He is self-taught. He began his career as a photographer in 1989, covering conflicts and social questions, and he developed a style centred on the portrait, in which formal research and documentary rigour meet. His biography describes images that blur the boundary between fiction and reality.
 
@@ -20,13 +20,13 @@ The North Korean portraits have been widely exhibited. His captions date them to
 
 ## The work in this gift
 
-The Museum holds *Pyongyang Sci-Tech Complex I*. The token metadata describes the scene as students posing next to a fake fighter jet in the playground of the Pyongyang Sci-Tech Complex in 2017. Gladieu’s own captions describe the complex as a science and technology centre housed in a large atom-shaped building, and date a photograph of students in its playground to June 2017.
+The caption of *Pyongyang Sci-Tech Complex I* describes students posing next to a fake fighter jet in the playground of the complex. Gladieu’s captions for the series describe the complex as a science and technology centre housed in a large atom-shaped building, and date a photograph of students in its playground to June 2017.
 
 The picture is a group portrait held in strict balance. The aircraft divides the frame on a diagonal, from the nose cone at the left to the tail fins at the right, and the children are placed on either side of it at the same distance from the camera. Their uniforms repeat the white of the aircraft and the red of its nose. Each child looks into the lens, and only the boy in the cockpit moves, his hand raised in a wave. The even light of the hall gives every figure the same clarity. A model warplane in a science centre’s playground becomes the stage for a portrait of schoolchildren, and the staging is part of what the photograph records.
 
 The work gives the Museum a photograph from Gladieu’s North Korean series. It sits beside the documentary portraits elsewhere in the gift as an instance of the posed photograph used as evidence.
 
-The token is an ERC-1155 token on the contract *North Korea by Stephan Gladieu*. The gift schedule lists it as *North Korea by Stephan Gladieu – Reveal Token*. Its metadata names the author as Stephan Gladieu, the series as North Korea, the year as 2017, and the edition as one of one, and links a licence document by IPFS address.
+As a token, the photograph is a single edition in a release titled *North Korea by Stephan Gladieu*.
 
 ## Sources
 
@@ -34,7 +34,7 @@ The token is an ERC-1155 token on the contract *North Korea by Stephan Gladieu*.
 
 [Stephan Gladieu, biography](https://www.stephangladieu.fr/bio/); [Stephan Gladieu, North Koreans portraits](https://www.stephangladieu.fr/article-08-fr/); [Stephan Gladieu, projects](https://www.stephangladieu.fr/).
 
-### Holdings and authority sources
+### Museums and reference sources
 
 [Wikidata, Q109467063](https://www.wikidata.org/wiki/Q109467063).
 

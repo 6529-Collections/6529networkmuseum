@@ -1,6 +1,6 @@
 # Alessandra Sanguinetti: The Long Look
 
-A concrete wall of tall grey slabs bends across the upper half of Alessandra Sanguinetti’s photograph from Abu Dis, cutting off a hillside of pale stone houses, water tanks, and cypress trees. Below it lies a wide expanse of bare, scraped earth and broken rock. Near the centre, small against the ground, two girls in pink walk side by side. Sanguinetti made the picture in the West Bank in 2004, the year the International Court of Justice gave its advisory opinion on the wall.
+Alessandra Sanguinetti photographs over long spans of time and measures large forces against the scale of ordinary lives. In her photograph from Abu Dis, a concrete wall of tall grey slabs bends across the upper half of the frame, cutting off a hillside of pale stone houses, water tanks, and cypress trees. Below it lies a wide expanse of bare, scraped earth and broken rock. Near the centre, small against the ground, two girls in pink walk side by side. Sanguinetti made the picture in the West Bank in 2004, the year the International Court of Justice gave its advisory opinion on the wall.
 
 Sanguinetti was born in New York in 1968 and grew up in Argentina, where she lived from 1970 until 2003. She studied anthropology at the University of Buenos Aires and enrolled in the general studies programme at the International Center of Photography in New York in 1993. She joined Magnum Photos in 2007 and became a full member in 2010. She lives in San Francisco.
 
@@ -20,13 +20,13 @@ Other books open further fields. *Sorry, Welcome* (2013) is a meditation on fami
 
 ## The work in this gift
 
-The Museum holds *Magnum 75 #27 by Alessandra Sanguinetti. Abu Dis, West Bank. 2004*, captioned “The separation wall.” The square frame is built in horizontal bands. A strip of hazy sky runs across the top. Houses, water tanks, satellite dishes, and dark cypresses crowd the hillside behind the wall. The wall itself, joined slab to slab and pierced by a row of holes near the top, takes the middle of the picture, and the cleared ground fills the lower half. Writing scratched into the concrete, in Arabic and in English, runs along the base of the wall beside a small peace sign.
+*Magnum 75 #27* carries the caption “The separation wall.” The square frame is built in horizontal bands. A strip of hazy sky runs across the top. Houses, water tanks, satellite dishes, and dark cypresses crowd the hillside behind the wall. The wall itself, joined slab to slab and pierced by a row of holes near the top, takes the middle of the picture, and the cleared ground fills the lower half. Writing scratched into the concrete, in Arabic and in English, runs along the base of the wall beside a small peace sign.
 
 The two girls are the only figures, and the scale of everything else is measured against them. Their pink clothes are the single warm colour in a field of grey and bone. The camera stands above the cleared ground, so that the wall rises across the full width of the view and the girls cross the open space beneath it.
 
 The International Court of Justice gave its advisory opinion on the *Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory* on 9 July 2004. Sanguinetti’s photograph comes from the same year and predates her joining Magnum by three years. It connects her early documentary work with the study of daily life in Palestinian society that occupies her now.
 
-The token belongs to Magnum Photos 75, the agency’s 2022 release of photographs from its archive, and to the first of its three curations, selected by Alejandro Cartagena. Its metadata gives the Magnum archive number SAA2004002Z0000X/06C and an edition of one, and states copyright as © Alessandra Sanguinetti/Magnum Photos 2022, all rights reserved.
+Magnum Photos issued the photograph as a single token in 2022 in Magnum Photos 75, the agency’s first release of its photographs as tokens, in the selection made by Alejandro Cartagena, co-founder of Obscura.
 
 ## Sources
 
@@ -34,7 +34,7 @@ The token belongs to Magnum Photos 75, the agency’s 2022 release of photograph
 
 [Magnum Photos, Alessandra Sanguinetti profile](https://www.magnumphotos.com/photographer/alessandra-sanguinetti/).
 
-### Holdings and authority sources
+### Museums and reference sources
 
 [Museum of Modern Art, Alessandra Sanguinetti](https://www.moma.org/artists/8244); [San Francisco Museum of Modern Art, Alessandra Sanguinetti](https://www.sfmoma.org/artist/Alessandra_Sanguinetti/); [Getty Union List of Artist Names, 500373005](https://vocab.getty.edu/page/ulan/500373005); [Wikidata, Q17184148](https://www.wikidata.org/wiki/Q17184148); [International Court of Justice, *Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory*](https://www.icj-cij.org/case/131).
 
