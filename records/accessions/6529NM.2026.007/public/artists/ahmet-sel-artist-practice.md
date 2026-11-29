@@ -1,6 +1,6 @@
 # Ahmet Sel: A Correspondent's Diaries
 
-Ahmet Sel spent the 1990s photographing Russia for a news agency, and his own work turns that reportage toward the people it met. His farewell portraits of Muscovites, made as he left the city in 2000, and the first-person captions of *Lost Diaries*, which return to Karabash, St Petersburg, Dagestan and Chechnya, both treat the news photograph as a meeting remembered. The photograph in the Collection, children at a poisoned pond in the Urals, comes from *Lost Diaries*.
+Ahmet Sel spent the 1990s photographing Russia for Sipa Press, and his own work turns that reportage toward the people it met. His farewell portraits of Muscovites, made as he left the city in 2000, and the first-person captions of *Lost Diaries*, which return to Karabash, St Petersburg, Dagestan and Chechnya, both treat the photograph as a meeting remembered. The photograph in the Collection, children at a poisoned pond in the Urals, comes from *Lost Diaries*.
 
 Sel is a Turkish documentary and portrait photographer, born in Turkey in 1956. He lived in Paris from 1981 to 1990, working for the French television channel La Cinq, and from 1990 to 2000 in Moscow as correspondent and bureau chief for Sipa Press. That decade spans the end of the Soviet Union and the first years of the Russian Federation.
 
