@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "vocabulary_version": "1.1.0",
+  "vocabulary_version": "1.2.0",
   "subject_domain_prefix": "6529networkmuseum.subject",
   "hash_algorithms": {
     "HASH_KECCAK256": 1,
@@ -49,7 +49,8 @@
     "WAVE_STATUS_OBSERVATION",
     "WAVE_PUBLICATION_OBSERVATION",
     "MEDIA_DESCRIPTION_AMENDMENT",
-    "MEDIA_PRESENTATION_AMENDMENT"
+    "MEDIA_PRESENTATION_AMENDMENT",
+    "TITLE_BINDING_AMENDMENT"
   ],
   "schema_ids": {
     "MUSEUM_POLICY": "0x4f742df0f409d9b218f47244d66fcbffd1406a707cbb7c5794043eaacf1d9503",
@@ -70,7 +71,8 @@
     "WAVE_STATUS_OBSERVATION": "0xfe0b5244859ffb994766ff3aeace88f12961e07bb97941c647044327737c9be1",
     "WAVE_PUBLICATION_OBSERVATION": "0xd33c7c3f4e09f408a7a1a18e6e6a2f3d923e3578c3eadab1604b03f80e8a74fc",
     "MEDIA_DESCRIPTION_AMENDMENT": "0xffb82108cd96e9389b64508bb6f716401d67cd98d37d0c21ec61b17fb04bf290",
-    "MEDIA_PRESENTATION_AMENDMENT": "0xf73b3115605e448cec9d5599dbc5e32dab4f3c91ab119bca2bac4aadc1f6ec9b"
+    "MEDIA_PRESENTATION_AMENDMENT": "0xf73b3115605e448cec9d5599dbc5e32dab4f3c91ab119bca2bac4aadc1f6ec9b",
+    "TITLE_BINDING_AMENDMENT": "0x0b26d494054c2bc7a20bc263d02e1739d31155057ebeac45a1ee7ce0bd9e83df"
   },
   "schema_paths": {
     "MUSEUM_POLICY": "museum-policy.schema.json",
@@ -91,7 +93,8 @@
     "WAVE_STATUS_OBSERVATION": "wave-status-observation.schema.json",
     "WAVE_PUBLICATION_OBSERVATION": "wave-publication-observation.schema.json",
     "MEDIA_DESCRIPTION_AMENDMENT": "media-description-amendment.schema.json",
-    "MEDIA_PRESENTATION_AMENDMENT": "media-presentation-amendment.schema.json"
+    "MEDIA_PRESENTATION_AMENDMENT": "media-presentation-amendment.schema.json",
+    "TITLE_BINDING_AMENDMENT": "title-binding-amendment.schema.json"
   },
   "evidence_classes": ["A", "B", "C", "D", "E"],
   "visibility": ["public", "restricted"],

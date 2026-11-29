@@ -4305,3 +4305,35 @@ finds every lot with a presentation manifest, so the lot table's media list
 no longer feeds it.
 
 The second-person review of the lot stays open.
+### 2026-11-29 - donor Deed of Gift recorded for lots .001-.003
+
+punk6529 signed a Deed of Gift on 29 November 2026 from
+`0x6daa633c23615a29471deafae351727867e7dad1`, the address that sent every work
+in lots `.001`, `.002`, `.003`, `.005` and `.007`. The deed is
+`6529NM-DEED-2026-11-29-01` in
+`evidence/title-instruments/punk6529-deed-of-gift-2026-11-29/`: the 1,266 signed
+bytes (SHA-256 `0f65a591…c435038`) and the EIP-191 signature. The files are
+byte-identical to the copy on PR #71, which chose the folder. Three checks made
+that day matched: Foundry `cast wallet verify`, recovery with
+`scripts/eip191.py`, and the Etherscan page `verifySig/343925`.
+
+`records/accessions/6529NM.2026.00{1,2,3}/title-binding-amendment-2026-11-29.json`
+add the deed to the executed title bindings. Each supersedes its certificate's
+title-basis wording and keeps the certificate, the object records, the binding
+times and the transfers as they were. `scripts/validate.py` recovers the signer from the retained bytes and
+fails if a quoted historical statement changes. The amendments are
+`review_pending`.
+
+Open: independent review of the three amendments. PR #71 (`.005`) cites this
+folder. PR #84 (`.007`) keeps a second copy in `evidence/deed-of-gift-2026-11-29/`
+under `6529NM.2026.007.TITLE-01`; it should cite this folder instead.
+
+### 2026-11-29 - Visitor text for the 1282949 and 1310268 decisions
+
+The language review of #77 graded its visitor-facing text 3 of 10. The
+follow-up rewrites the `6529NM-POL-005` header as a standfirst and a Record
+section, gives `6529NM-GOV-1282949` and `6529NM-GOV-1310268` titles, and
+rewrites their authority effects and evidence labels. The governance decision
+schema gains an optional `title`. The adopted policy text and both proposal
+texts are unchanged. Detail is in
+`notes/wip/2026-11-29-museum-governance-decisions.md`.
