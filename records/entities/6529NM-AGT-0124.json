@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb0cb7281f1e97dd413ea36c741957864065596a00f60174aae3cb7add0934c2d"
+      "digest": "0xb8d8ecb2e55b4974d30e8ec4aa1f16d275198277d51712f9f5cc958bea517d42"
     },
     "effectiveAt": 1795958242,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Token metadata Artist attribute, Divine - Samsara",
+        "label": "Artist credit in the published text of Divine - Samsara",
         "observed_at": "2026-11-29T13:17:22Z",
         "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T13:17:22Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:97f39f72e27e7bb1531fd561786a270c6ef9612af53d8cf971f0e4ab10ef80ef",
+    "payload_sha256": "sha256:25ae0db2e1990d4b4bc013cf30c9d2178aa08d507dcc813997f06c0a5af7dd3a",
     "preferred_label": "Delphine Diallo",
     "profile": {
       "agent_kind": "PERSON",
@@ -68,7 +68,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata Artist attribute, Divine - Samsara",
+            "label": "Artist credit in the published text of Divine - Samsara",
             "observed_at": "2026-11-29T13:17:22Z",
             "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
           }
@@ -91,7 +91,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Divine - Samsara",
+              "label": "Artist credit in the published text of Divine - Samsara",
               "observed_at": "2026-11-29T13:17:22Z",
               "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
             }
@@ -104,7 +104,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Divine - Samsara",
+              "label": "Artist credit in the published text of Divine - Samsara",
               "observed_at": "2026-11-29T13:17:22Z",
               "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
             }
@@ -130,8 +130,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "visual artist",
-        "creator of works in The Assembly Collection"
+        "visual artist"
       ]
     },
     "public_slug": null,
@@ -152,13 +151,13 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Token metadata Artist attribute, Divine - Samsara",
+          "label": "Artist credit in the published text of Divine - Samsara",
           "observed_at": "2026-11-29T13:17:22Z",
           "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

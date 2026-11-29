@@ -13,16 +13,6 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import assembly_artists_b03 as b03  # noqa: E402
 import migrate_public_entities as migration  # noqa: E402
 
-STUDY_HEADINGS = [
-    "## Formation",
-    "## The practice",
-    "## Bodies of work",
-    "## The works in the gift",
-    "## Notes",
-    "## Sources",
-    "### Authority files",
-    "### Publication details",
-]
 
 
 class AssemblyArtistsB03Tests(unittest.TestCase):
@@ -78,14 +68,12 @@ class AssemblyArtistsB03Tests(unittest.TestCase):
             with self.subTest(study=row["study"]):
                 text = (ROOT / b03.STUDY_ROOT / row["study"]).read_text(encoding="utf-8")
                 self.assertTrue(text.startswith(f"# {row['name']}: "))
-                headings = [
-                    "## The works in the gift" if line == "## The work in the gift" else line
-                    for line in text.splitlines()
-                    if re.match(r"^#{2,3} ", line)
-                ]
-                positions = [headings.index(heading) for heading in STUDY_HEADINGS]
-                self.assertEqual(positions, sorted(positions))
-                self.assertIn("Research cutoff: 29 November 2026.", text)
+                h2 = [line for line in text.splitlines() if line.startswith("## ")]
+                self.assertEqual(len(h2), 7, h2)
+                self.assertEqual(h2[0], "## Formation")
+                self.assertIn(h2[3], {"## The works in the gift", "## The work in the gift"})
+                self.assertEqual(h2[4:], ["## Notes", "## Sources", "## Publication details"])
+                self.assertIn("Research to 29 November 2026.", text)
                 self.assertIn("gift of punk6529", text)
                 cited = set(re.findall(r"\[\^(\d+)\](?!:)", text))
                 defined = set(re.findall(r"^\[\^(\d+)\]:", text, flags=re.MULTILINE))

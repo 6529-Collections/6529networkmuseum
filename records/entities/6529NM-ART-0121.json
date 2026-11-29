@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xee8c86b3956db19cf7aeb13314e565aec1be31724db58a1d27fcd5351e91e127"
+      "digest": "0x2c59e21dda6a0210bc1b09f9efe764eac298acf3bae7efbd7e4c41edf4ebe69f"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,26 +33,26 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Mona Kuhn artist-practice study",
+        "label": "Mona Kuhn: The Nude Among Friends",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mona-kuhn-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata Artist attribute, Bushes and Succulents - Bushes #32",
+        "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
         "observed_at": "2026-11-29T13:17:32Z",
         "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:c29748309dbb232d978e4ca06abb13e0267c9af7e3e4eb9a1aee0078034a5984",
+    "payload_sha256": "sha256:d73b459b972f9bbb21d40ffdff9a49f69b64dc588e561c549ac346bbd57e02a7",
     "preferred_label": "Mona Kuhn",
     "profile": {
       "authority": {
@@ -63,7 +63,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Mona Kuhn artist-practice study",
+            "label": "Mona Kuhn: The Nude Among Friends",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mona-kuhn-artist-practice.md"
           },
@@ -98,7 +98,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Bushes and Succulents - Bushes #32",
+              "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
               "observed_at": "2026-11-29T13:17:32Z",
               "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
             }
@@ -111,7 +111,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Bushes and Succulents - Bushes #32",
+              "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
               "observed_at": "2026-11-29T13:17:32Z",
               "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
             }
@@ -124,18 +124,17 @@
       "practice": {
         "areas": [
           "the nude",
-          "portraiture",
           "darkroom solarization"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Mona Kuhn artist-practice study",
+            "label": "Mona Kuhn: The Nude Among Friends",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mona-kuhn-artist-practice.md"
           }
         ],
-        "summary": "Mona Kuhn photographs the nude among friends and collaborators, in natural light and in long projects published as books. Bushes & Succulents (2017-18) pairs solarized figures with colour photographs of succulents, and the gift holds one photograph of each."
+        "summary": "Mona Kuhn photographs the nude in natural light, with friends she has known for years, and publishes her series as books. In Bushes & Succulents (2017–18) she set solarized photographs of women beside colour photographs of succulents; the gift holds one of each."
       },
       "profile_type": "ARTIST"
     },
@@ -159,19 +158,19 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Mona Kuhn artist-practice study",
+          "label": "Mona Kuhn: The Nude Among Friends",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/mona-kuhn-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata Artist attribute, Bushes and Succulents - Bushes #32",
+          "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
           "observed_at": "2026-11-29T13:17:32Z",
           "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

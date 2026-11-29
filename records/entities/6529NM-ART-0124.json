@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x65ae57f8ba0be5b76df75fd53324abc7328b580f9e1bd701a8d0015271c117df"
+      "digest": "0xef6123278763d747d44384a5e285e0ad14a393ee8cb3af23c4d1bfd69c7908f3"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,26 +33,26 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Delphine Diallo artist-practice study",
+        "label": "Delphine Diallo: The Portrait as a Gift",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/delphine-diallo-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata Artist attribute, Divine - Samsara",
+        "label": "Artist credit in the published text of Divine - Samsara",
         "observed_at": "2026-11-29T13:17:22Z",
         "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:62b9a37fb70ba828051c0297091e62a318d875bf45a3e5652308d74289eec4ea",
+    "payload_sha256": "sha256:b1c99ed36be106bd0ca7fb6190374aa680b2d18b5229dba05ec84ffeb563af4a",
     "preferred_label": "Delphine Diallo",
     "profile": {
       "authority": {
@@ -63,7 +63,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Delphine Diallo artist-practice study",
+            "label": "Delphine Diallo: The Portrait as a Gift",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/delphine-diallo-artist-practice.md"
           },
@@ -98,7 +98,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Divine - Samsara",
+              "label": "Artist credit in the published text of Divine - Samsara",
               "observed_at": "2026-11-29T13:17:22Z",
               "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
             }
@@ -111,7 +111,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Divine - Samsara",
+              "label": "Artist credit in the published text of Divine - Samsara",
               "observed_at": "2026-11-29T13:17:22Z",
               "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
             }
@@ -137,18 +137,17 @@
       "practice": {
         "areas": [
           "portraiture",
-          "collage",
-          "mythology and the female body"
+          "collage"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Delphine Diallo artist-practice study",
+            "label": "Delphine Diallo: The Portrait as a Gift",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/delphine-diallo-artist-practice.md"
           }
         ],
-        "summary": "Delphine Diallo makes portraits of women through long conversation and collaboration, with body painting, masks and sculpted hair drawn from myth and spiritual symbols, and she sets them in collage. The three Divine works in the gift, dated 2015 to 2021, are a portrait from Highness, a body-painted profile and a collage around three twin-lens cameras."
+        "summary": "Delphine Diallo makes portraits of women as an exchange, a long conversation followed by a picture she gives back to the sitter, often set in collage among images of myth and history. The gift holds three works from Divine, made between 2015 and 2021."
       },
       "profile_type": "ARTIST"
     },
@@ -172,19 +171,19 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Delphine Diallo artist-practice study",
+          "label": "Delphine Diallo: The Portrait as a Gift",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/delphine-diallo-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata Artist attribute, Divine - Samsara",
+          "label": "Artist credit in the published text of Divine - Samsara",
           "observed_at": "2026-11-29T13:17:22Z",
           "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

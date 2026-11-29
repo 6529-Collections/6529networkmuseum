@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x80c1d4b192e813be90c63316e017f6d622e4b91c6c28a4466a1ca1709bb7c73f"
+      "digest": "0xa294366d2f9d71076ef6789b7073168fdb6a4879c64f612d66f157c82ee9be72"
     },
     "effectiveAt": 1795958252,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Token metadata Artist attribute, Bushes and Succulents - Bushes #32",
+        "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
         "observed_at": "2026-11-29T13:17:32Z",
         "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T13:17:32Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:08a961b25355ae0e65cb60baa1021cbcea65ea48fcefcec2883f3ae967819e8a",
+    "payload_sha256": "sha256:76a5f33434bb1bbbd45d35e1e52b11add46bf18e4efc6fb8dc7204392ee19c99",
     "preferred_label": "Mona Kuhn",
     "profile": {
       "agent_kind": "PERSON",
@@ -68,7 +68,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata Artist attribute, Bushes and Succulents - Bushes #32",
+            "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
             "observed_at": "2026-11-29T13:17:32Z",
             "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
           }
@@ -91,7 +91,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Bushes and Succulents - Bushes #32",
+              "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
               "observed_at": "2026-11-29T13:17:32Z",
               "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
             }
@@ -104,7 +104,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Bushes and Succulents - Bushes #32",
+              "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
               "observed_at": "2026-11-29T13:17:32Z",
               "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
             }
@@ -116,8 +116,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator of works in The Assembly Collection"
+        "photographer"
       ]
     },
     "public_slug": null,
@@ -138,13 +137,13 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Token metadata Artist attribute, Bushes and Succulents - Bushes #32",
+          "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
           "observed_at": "2026-11-29T13:17:32Z",
           "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

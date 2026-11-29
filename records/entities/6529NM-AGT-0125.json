@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7ba9adf323c45b661553f1df512542547f85a8eec6fce612b5ae4d224efdd54b"
+      "digest": "0x0aab9b28fc6ddbb5ed63b74376c17a8fe9ae60c2822ec10403e59974cc4c002a"
     },
     "effectiveAt": 1795958243,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Token metadata Artist attribute, Guadalupe - Sacred Crown",
+        "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
         "observed_at": "2026-11-29T13:17:23Z",
         "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T13:17:23Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:6374553f05a3f4cd6a20f9b53d7883e63b302857b51ee6d8e4996df141a75bff",
+    "payload_sha256": "sha256:2604884cef0d9e57c44f3bd77de4e0d3e01d95834014b43aa6746f214b4a5567",
     "preferred_label": "Amanda Lopez",
     "profile": {
       "agent_kind": "PERSON",
@@ -62,13 +62,13 @@
           },
           {
             "evidence_class": "D",
-            "label": "National Museum of American History, Lowrider Mama, 2022.0040.19, maker Lopez, Amanda",
+            "label": "National Museum of American History, Lowrider Mama, 2022.0040.19, credited to Amanda Lopez",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://n2t.net/ark:/65665/ng4300b8804-dc71-45e3-9a62-c9b0c17ff4db"
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata Artist attribute, Guadalupe - Sacred Crown",
+            "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
             "observed_at": "2026-11-29T13:17:23Z",
             "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
           }
@@ -85,13 +85,13 @@
             },
             {
               "evidence_class": "D",
-              "label": "National Museum of American History, Lowrider Mama, 2022.0040.19, maker Lopez, Amanda",
+              "label": "National Museum of American History, Lowrider Mama, 2022.0040.19, credited to Amanda Lopez",
               "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://n2t.net/ark:/65665/ng4300b8804-dc71-45e3-9a62-c9b0c17ff4db"
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Guadalupe - Sacred Crown",
+              "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
               "observed_at": "2026-11-29T13:17:23Z",
               "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
             }
@@ -104,7 +104,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Guadalupe - Sacred Crown",
+              "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
               "observed_at": "2026-11-29T13:17:23Z",
               "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
             }
@@ -129,8 +129,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator of works in The Assembly Collection"
+        "photographer"
       ]
     },
     "public_slug": null,
@@ -151,13 +150,13 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Token metadata Artist attribute, Guadalupe - Sacred Crown",
+          "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
           "observed_at": "2026-11-29T13:17:23Z",
           "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

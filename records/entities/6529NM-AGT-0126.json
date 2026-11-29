@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x43da547b737a5172388d383a8d149fb388ab1612b87687e7136e78dd1871b153"
+      "digest": "0xeca2b30118bf96d3b91910ddc8b66897d441b644029d33d4e44ea5eed2669d82"
     },
     "effectiveAt": 1795960800,
     "recordType": "PUBLIC_ENTITY",
@@ -45,14 +45,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:e8f2fd5294d30a6586ecfcf3fd90c419b974d9df71ba8fb765d240f7905f161c",
+    "payload_sha256": "sha256:3c9bf30cec2bc679f3153957fe7637c8e1a280ea23b707e1a917e56295ece54e",
     "preferred_label": "Kristin-Lee Moolman",
     "profile": {
       "agent_kind": "PERSON",
@@ -110,8 +110,7 @@
       "profile_type": "AGENT",
       "role_contexts": [
         "photographer",
-        "filmmaker",
-        "creator of works in The Assembly Collection"
+        "filmmaker"
       ]
     },
     "public_slug": null,
@@ -144,7 +143,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

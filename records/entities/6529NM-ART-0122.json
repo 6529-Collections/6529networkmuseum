@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa12f533da3b329d38d4f46b681311e34e6d511e81f212526286313db53986e81"
+      "digest": "0x1edadf812658318c36c8cd7cae3aa352466ccb4b604346140728dbccc80d3058"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,26 +33,26 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Alberto Rizzo artist-practice study",
+        "label": "Alberto Rizzo: Photograph and Line",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alberto-rizzo-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata Artist attribute, Rizzo Collection #5",
+        "label": "Artist credit in the published text of Rizzo Collection #5",
         "observed_at": "2026-11-29T13:17:34Z",
         "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7047641bcf4a78022b17c79766797dd329966c788e00d21a4052413853314160",
+    "payload_sha256": "sha256:dd94db785007e5f79930a5d74fb72e911abe63e811956a9283eb58fe68e4a00c",
     "preferred_label": "Alberto Rizzo",
     "profile": {
       "authority": {
@@ -63,13 +63,13 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Alberto Rizzo artist-practice study",
+            "label": "Alberto Rizzo: Photograph and Line",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alberto-rizzo-artist-practice.md"
           },
           {
             "evidence_class": "D",
-            "label": "J. Paul Getty Museum constituent record, Alberto Rizzo, Italian, 1931 - 2004",
+            "label": "J. Paul Getty Museum, Alberto Rizzo, Italian, 1931–2004",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.getty.edu/art/collection/person/105QKX"
           },
@@ -86,7 +86,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "J. Paul Getty Museum constituent record, Alberto Rizzo, Italian, 1931 - 2004",
+              "label": "J. Paul Getty Museum, Alberto Rizzo, Italian, 1931–2004",
               "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.getty.edu/art/collection/person/105QKX"
             },
@@ -98,7 +98,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Rizzo Collection #5",
+              "label": "Artist credit in the published text of Rizzo Collection #5",
               "observed_at": "2026-11-29T13:17:34Z",
               "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
             }
@@ -111,7 +111,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Rizzo Collection #5",
+              "label": "Artist credit in the published text of Rizzo Collection #5",
               "observed_at": "2026-11-29T13:17:34Z",
               "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
             }
@@ -124,18 +124,17 @@
       "practice": {
         "areas": [
           "fashion and beauty photography",
-          "darkroom manipulation",
-          "cut paper and shadow"
+          "darkroom composites"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Alberto Rizzo artist-practice study",
+            "label": "Alberto Rizzo: Photograph and Line",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alberto-rizzo-artist-practice.md"
           }
         ],
-        "summary": "Alberto Rizzo joined fashion photography to dance, drawing and darkroom work, first in New York magazines from 1965 and then in personal series of street shadows and cut paper. Eye Shadow, from a Harper's Bazaar beauty editorial, sets a photographed eye inside a drawn face."
+        "summary": "Alberto Rizzo photographed fashion for New York magazines from 1965 and drew on and cut up his pictures in the darkroom; from the 1980s he made series of street shadows and cut paper. Eye Shadow, a beauty page for Harper's Bazaar, sets a photographed eye inside a drawn face."
       },
       "profile_type": "ARTIST"
     },
@@ -159,19 +158,19 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Alberto Rizzo artist-practice study",
+          "label": "Alberto Rizzo: Photograph and Line",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alberto-rizzo-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata Artist attribute, Rizzo Collection #5",
+          "label": "Artist credit in the published text of Rizzo Collection #5",
           "observed_at": "2026-11-29T13:17:34Z",
           "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

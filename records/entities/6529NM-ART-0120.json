@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5f6e77c95730c0dc44f7c7a9ebbda1849db9662b8c148217931c5472ba11469d"
+      "digest": "0x724c2e823ea36970fd017e7ad985ba2d5adff31fca883ed20e6b85790a07aafc"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,26 +33,26 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Guy Bourdin artist-practice study",
+        "label": "Guy Bourdin: Fashion as Fiction",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/guy-bourdin-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata creator field, Ad Campaign, 1975",
+        "label": "Artist credit in the published text of Ad Campaign, 1975",
         "observed_at": "2026-11-29T13:17:55Z",
         "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:beddeeac6990ebc87613442874a0c6268c9002321a1f90d2fbc5077f20b1c78d",
+    "payload_sha256": "sha256:a0cc6c59130ebb5bf9c9adb986d2a80fa0098b6121f114681a136f749ef1edaa",
     "preferred_label": "Guy Bourdin",
     "profile": {
       "authority": {
@@ -63,13 +63,13 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Guy Bourdin artist-practice study",
+            "label": "Guy Bourdin: Fashion as Fiction",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/guy-bourdin-artist-practice.md"
           },
           {
             "evidence_class": "D",
-            "label": "Getty ULAN 500096087, French photographer, 1928-1991",
+            "label": "Getty ULAN 500096087, French photographer, 1928–1991",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://vocab.getty.edu/page/ulan/500096087"
           },
@@ -86,7 +86,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "Getty ULAN 500096087, French photographer, 1928-1991",
+              "label": "Getty ULAN 500096087, French photographer, 1928–1991",
               "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://vocab.getty.edu/page/ulan/500096087"
             },
@@ -98,7 +98,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata creator field, Ad Campaign, 1975",
+              "label": "Artist credit in the published text of Ad Campaign, 1975",
               "observed_at": "2026-11-29T13:17:55Z",
               "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
             }
@@ -111,7 +111,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata creator field, Ad Campaign, 1975",
+              "label": "Artist credit in the published text of Ad Campaign, 1975",
               "observed_at": "2026-11-29T13:17:55Z",
               "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
             }
@@ -162,18 +162,17 @@
       "practice": {
         "areas": [
           "fashion photography",
-          "advertising photography",
-          "staged colour photography"
+          "advertising photography"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Guy Bourdin artist-practice study",
+            "label": "Guy Bourdin: Fashion as Fiction",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/guy-bourdin-artist-practice.md"
           }
         ],
-        "summary": "Guy Bourdin made fashion photographs as staged fictions in saturated colour, chiefly for French Vogue and the shoe company Charles Jourdan from the 1950s to the 1980s. The two Charles Jourdan photographs in the gift, from 1975 and 1978, set the shoe at the centre of a scene whose wearer has vanished or lies still."
+        "summary": "Guy Bourdin made fashion photographs as scenes from stories he left unfinished, for French Vogue from 1955 to 1987 and for the shoe company Charles Jourdan from 1965. In the two Charles Jourdan photographs in the gift, of 1975 and 1978, the woman is gone or lies still in the grass, and neither picture shows what happened to her."
       },
       "profile_type": "ARTIST"
     },
@@ -197,19 +196,19 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Guy Bourdin artist-practice study",
+          "label": "Guy Bourdin: Fashion as Fiction",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/guy-bourdin-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata creator field, Ad Campaign, 1975",
+          "label": "Artist credit in the published text of Ad Campaign, 1975",
           "observed_at": "2026-11-29T13:17:55Z",
           "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

@@ -44,23 +44,24 @@ ARTISTS: list[dict[str, Any]] = [
         "artist": "6529NM-ART-0120",
         "agent_kind": "PERSON",
         "authority_status": "established",
-        "role_contexts": ["photographer", "creator of works in The Assembly Collection"],
+        "role_contexts": ["photographer"],
         "token_label": {
-            "label": "Token metadata creator field, Ad Campaign, 1975",
+            "label": "Artist credit in the published text of Ad Campaign, 1975",
             "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY",
             "observed_at": "2026-11-29T13:17:55Z",
         },
         "authority_refs": [
-            _web("Getty ULAN 500096087, French photographer, 1928-1991", "https://vocab.getty.edu/page/ulan/500096087", "D"),
+            _web("Getty ULAN 500096087, French photographer, 1928–1991", "https://vocab.getty.edu/page/ulan/500096087", "D"),
             _web("Wikidata Q1029005, born 2 December 1928, died 29 March 1991", "https://www.wikidata.org/wiki/Q1029005", "D"),
         ],
         "variants": [
             ("Guy Louis Banarès", "legal", [_web("The Guy Bourdin Estate, chronology, 1928", "https://www.guybourdin.org/guy-bourdin"), _web("Getty ULAN 500096087", "https://vocab.getty.edu/page/ulan/500096087", "D")]),
             ("Edwin Hallan", "pseudonym", [_web("The Guy Bourdin Estate, chronology, 1953", "https://www.guybourdin.org/guy-bourdin"), _web("Getty ULAN 500096087", "https://vocab.getty.edu/page/ulan/500096087", "D")]),
         ],
-        "summary": "Guy Bourdin made fashion photographs as staged fictions in saturated colour, chiefly for French Vogue and the shoe company Charles Jourdan from the 1950s to the 1980s. The two Charles Jourdan photographs in the gift, from 1975 and 1978, set the shoe at the centre of a scene whose wearer has vanished or lies still.",
-        "areas": ["fashion photography", "advertising photography", "staged colour photography"],
+        "summary": "Guy Bourdin made fashion photographs as scenes from stories he left unfinished, for French Vogue from 1955 to 1987 and for the shoe company Charles Jourdan from 1965. In the two Charles Jourdan photographs in the gift, of 1975 and 1978, the woman is gone or lies still in the grass, and neither picture shows what happened to her.",
+        "areas": ["fashion photography", "advertising photography"],
         "study": "guy-bourdin-artist-practice.md",
+        "study_title": "Guy Bourdin: Fashion as Fiction",
     },
     {
         "key": "mona-kuhn",
@@ -69,9 +70,9 @@ ARTISTS: list[dict[str, Any]] = [
         "artist": "6529NM-ART-0121",
         "agent_kind": "PERSON",
         "authority_status": "established",
-        "role_contexts": ["photographer", "creator of works in The Assembly Collection"],
+        "role_contexts": ["photographer"],
         "token_label": {
-            "label": "Token metadata Artist attribute, Bushes and Succulents - Bushes #32",
+            "label": "Artist credit in the published text of Bushes and Succulents - Bushes #32",
             "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41",
             "observed_at": "2026-11-29T13:17:32Z",
         },
@@ -80,9 +81,10 @@ ARTISTS: list[dict[str, Any]] = [
             _web("Wikidata Q16205823, born 1969 in São Paulo", "https://www.wikidata.org/wiki/Q16205823", "D"),
         ],
         "variants": [],
-        "summary": "Mona Kuhn photographs the nude among friends and collaborators, in natural light and in long projects published as books. Bushes & Succulents (2017-18) pairs solarized figures with colour photographs of succulents, and the gift holds one photograph of each.",
-        "areas": ["the nude", "portraiture", "darkroom solarization"],
+        "summary": "Mona Kuhn photographs the nude in natural light, with friends she has known for years, and publishes her series as books. In Bushes & Succulents (2017–18) she set solarized photographs of women beside colour photographs of succulents; the gift holds one of each.",
+        "areas": ["the nude", "darkroom solarization"],
         "study": "mona-kuhn-artist-practice.md",
+        "study_title": "Mona Kuhn: The Nude Among Friends",
     },
     {
         "key": "alberto-rizzo",
@@ -91,20 +93,21 @@ ARTISTS: list[dict[str, Any]] = [
         "artist": "6529NM-ART-0122",
         "agent_kind": "PERSON",
         "authority_status": "established",
-        "role_contexts": ["photographer", "creator of works in The Assembly Collection"],
+        "role_contexts": ["photographer"],
         "token_label": {
-            "label": "Token metadata Artist attribute, Rizzo Collection #5",
+            "label": "Artist credit in the published text of Rizzo Collection #5",
             "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72",
             "observed_at": "2026-11-29T13:17:34Z",
         },
         "authority_refs": [
-            _web("J. Paul Getty Museum constituent record, Alberto Rizzo, Italian, 1931 - 2004", "https://www.getty.edu/art/collection/person/105QKX", "D"),
+            _web("J. Paul Getty Museum, Alberto Rizzo, Italian, 1931–2004", "https://www.getty.edu/art/collection/person/105QKX", "D"),
             _web("Wikidata Q2831825, fashion photographer, died 9 October 2004 (gives 1932 as birth year)", "https://www.wikidata.org/wiki/Q2831825", "D"),
         ],
         "variants": [],
-        "summary": "Alberto Rizzo joined fashion photography to dance, drawing and darkroom work, first in New York magazines from 1965 and then in personal series of street shadows and cut paper. Eye Shadow, from a Harper's Bazaar beauty editorial, sets a photographed eye inside a drawn face.",
-        "areas": ["fashion and beauty photography", "darkroom manipulation", "cut paper and shadow"],
+        "summary": "Alberto Rizzo photographed fashion for New York magazines from 1965 and drew on and cut up his pictures in the darkroom; from the 1980s he made series of street shadows and cut paper. Eye Shadow, a beauty page for Harper's Bazaar, sets a photographed eye inside a drawn face.",
+        "areas": ["fashion and beauty photography", "darkroom composites"],
         "study": "alberto-rizzo-artist-practice.md",
+        "study_title": "Alberto Rizzo: Photograph and Line",
     },
     {
         "key": "amy-elkins",
@@ -113,9 +116,9 @@ ARTISTS: list[dict[str, Any]] = [
         "artist": "6529NM-ART-0123",
         "agent_kind": "PERSON",
         "authority_status": "established",
-        "role_contexts": ["photographer", "creator of works in The Assembly Collection"],
+        "role_contexts": ["photographer"],
         "token_label": {
-            "label": "Token metadata Artist attribute, Anxious Pleasures - 2021_0221",
+            "label": "Artist credit in the published text of Anxious Pleasures - 2021_0221",
             "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115",
             "observed_at": "2026-11-29T13:17:35Z",
         },
@@ -123,9 +126,10 @@ ARTISTS: list[dict[str, Any]] = [
             _web("Wikidata Q28856401, American photographer, official website amyelkins.com", "https://www.wikidata.org/wiki/Q28856401", "D"),
         ],
         "variants": [],
-        "summary": "Amy Elkins makes portraits under conditions of distance, from men on death row she knew through letters to a year of daily self-portraits in isolation. Anxious Pleasures (2020-21) is a sequence of 377 cyanotype self-portraits made during the COVID-19 pandemic.",
-        "areas": ["portraiture", "incarceration and absence", "cyanotype"],
+        "summary": "Amy Elkins has twice made portraits under conditions that prevented contact: of men serving life and death sentences, whom she knew only by letter, and of herself, every day for a year in lockdown. Anxious Pleasures (2020–21) is a sequence of 377 self-portraits printed as cyanotypes, by sunlight on cotton.",
+        "areas": ["portraiture", "cyanotype"],
         "study": "amy-elkins-artist-practice.md",
+        "study_title": "Amy Elkins: The Daily Self-Portrait",
     },
     {
         "key": "delphine-diallo",
@@ -134,9 +138,9 @@ ARTISTS: list[dict[str, Any]] = [
         "artist": "6529NM-ART-0124",
         "agent_kind": "PERSON",
         "authority_status": "established",
-        "role_contexts": ["photographer", "visual artist", "creator of works in The Assembly Collection"],
+        "role_contexts": ["photographer", "visual artist"],
         "token_label": {
-            "label": "Token metadata Artist attribute, Divine - Samsara",
+            "label": "Artist credit in the published text of Divine - Samsara",
             "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44",
             "observed_at": "2026-11-29T13:17:22Z",
         },
@@ -147,9 +151,10 @@ ARTISTS: list[dict[str, Any]] = [
         "variants": [
             ("Delphine Diaw Diallo", "alternate", [_web("africanah.org, Delphine Diaw Diallo, Highness Project, 19 August 2015", "https://africanah.org/?p=11396", "D")]),
         ],
-        "summary": "Delphine Diallo makes portraits of women through long conversation and collaboration, with body painting, masks and sculpted hair drawn from myth and spiritual symbols, and she sets them in collage. The three Divine works in the gift, dated 2015 to 2021, are a portrait from Highness, a body-painted profile and a collage around three twin-lens cameras.",
-        "areas": ["portraiture", "collage", "mythology and the female body"],
+        "summary": "Delphine Diallo makes portraits of women as an exchange, a long conversation followed by a picture she gives back to the sitter, often set in collage among images of myth and history. The gift holds three works from Divine, made between 2015 and 2021.",
+        "areas": ["portraiture", "collage"],
         "study": "delphine-diallo-artist-practice.md",
+        "study_title": "Delphine Diallo: The Portrait as a Gift",
     },
     {
         "key": "amanda-lopez",
@@ -159,22 +164,23 @@ ARTISTS: list[dict[str, Any]] = [
         "agent_kind": "PERSON",
         "authority_status": "established",
         "preferred_source_kind": "artist_statement",
-        "role_contexts": ["photographer", "creator of works in The Assembly Collection"],
+        "role_contexts": ["photographer"],
         "token_label": {
-            "label": "Token metadata Artist attribute, Guadalupe - Sacred Crown",
+            "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
             "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24",
             "observed_at": "2026-11-29T13:17:23Z",
         },
         "authority_refs": [
             _web("Amanda Lopez, artist website, biography", "https://www.amandalopezphoto.com/contact"),
-            _web("National Museum of American History, Lowrider Mama, 2022.0040.19, maker Lopez, Amanda", "https://n2t.net/ark:/65665/ng4300b8804-dc71-45e3-9a62-c9b0c17ff4db", "D"),
+            _web("National Museum of American History, Lowrider Mama, 2022.0040.19, credited to Amanda Lopez", "https://n2t.net/ark:/65665/ng4300b8804-dc71-45e3-9a62-c9b0c17ff4db", "D"),
         ],
         "variants": [
             ("Amanda López", "alternate", [_web("GEMA Spotlight, 2 April 2025", "https://gema.org/news/photographer-amanda-lopez-uses-her-lens-to-portray-stories-less-told", "D")]),
         ],
-        "summary": "Amanda Lopez photographs her family, religious iconography and Chicano culture in long personal projects beside her editorial and commercial work. Guadalupe honours Our Lady of Guadalupe through portraits, found apparitions and new images, and the gift holds a portrait from the series and a self-portrait edition.",
-        "areas": ["portraiture", "Chicano and Mexican American culture", "religious iconography"],
+        "summary": "Amanda Lopez photographs her family, her friends and Chicano culture, from lowriders to the image of Our Lady of Guadalupe on medals, altars and clothing. The gift holds two photographs from her series Guadalupe: Sacred Crown (2019) and the self-portrait Pasado, Presente, Futuro.",
+        "areas": ["portraiture", "Chicano and Mexican American culture"],
         "study": "amanda-lopez-artist-practice.md",
+        "study_title": "Amanda Lopez: Guadalupe and the Family Portrait",
     },
     {
         "key": "kristin-lee-moolman",
@@ -186,7 +192,7 @@ ARTISTS: list[dict[str, Any]] = [
         # published project credits and the first-person token descriptions.
         "authority_status": "provisional",
         "preferred_source_kind": "published_source",
-        "role_contexts": ["photographer", "filmmaker", "creator of works in The Assembly Collection"],
+        "role_contexts": ["photographer", "filmmaker"],
         "token_label": None,
         "authority_refs": [
             _web("1 Granary, 28 Hats for Lamu, photography credit, 10 December 2020", "https://1granary.com/fashion-image/28-hats-for-lamu-a-virtual-exhibition-about-environmental-empathy/", "D"),
@@ -194,9 +200,10 @@ ARTISTS: list[dict[str, Any]] = [
             _web("Wikidata Q131441126, South African photographer and filmmaker", "https://www.wikidata.org/wiki/Q131441126", "D"),
         ],
         "variants": [],
-        "summary": "Kristin-Lee Moolman is a Johannesburg photographer and filmmaker whose collaborative fashion portraits centre friends, makers and performers and question fixed ideas of gender. 28 Hats for Lamu (2020), made with the stylist Louise Ford, portrays entrants in the Shela Hat Contest wearing hats made from beach waste.",
-        "areas": ["fashion photography", "portraiture", "collaborative image-making"],
+        "summary": "Kristin-Lee Moolman, a photographer and filmmaker in Johannesburg, makes fashion portraits with stylists and gives the full-length pose of the fashion photograph to friends and to sitters from outside fashion. 28 Hats for Lamu (2020), made with the stylist Louise Ford, photographs islanders on Lamu, off the coast of Kenya, wearing hats made for a local contest from waste and found materials.",
+        "areas": ["fashion photography", "portraiture"],
         "study": "kristin-lee-moolman-artist-practice.md",
+        "study_title": "Kristin-Lee Moolman: Portraits in Costume",
     },
 ]
 
@@ -222,7 +229,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], identity_inventory: 
         payload["constructor"] = {"id": CONSTRUCTOR_ID, "role": "constructor", "observed_at": CONSTRUCTED_AT}
         records[relative] = m.finalize(payload, relative, **args)
 
-    governance = m.evidence("Museum Wave decision 1623969, gift schedule of The Assembly Collection", GOVERNANCE_PATH, WEB_OBSERVED_AT, "B")
+    governance = m.evidence("Decision of 6 November 2026 accepting The Assembly Collection", GOVERNANCE_PATH, WEB_OBSERVED_AT, "B")
     for row in ARTISTS:
         source_key = SOURCE_KEY_PREFIX + row["key"]
         for entity_type, field in (("AGENT", "agent"), ("ARTIST", "artist")):
@@ -234,7 +241,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], identity_inventory: 
             raise ValueError(f"missing or mismatched public slug row for {row['artist']}")
 
         study_path = f"{STUDY_ROOT}/{row['study']}"
-        study = m.evidence(f"{row['name']} artist-practice study", study_path, CONSTRUCTED_AT, "E")
+        study = m.evidence(row["study_title"], study_path, CONSTRUCTED_AT, "E")
         authority_refs = [observed(ref) for ref in row["authority_refs"]]
         token = row["token_label"]
         token_ref = (

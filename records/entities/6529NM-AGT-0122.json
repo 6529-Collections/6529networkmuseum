@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x753231d05b171ecdf884eca34bb7b13225056d00f2fd9ce82b5335e166736533"
+      "digest": "0x145e851c4a09e55e75a335bb22017685fa7d1e09c86b59d07ff5f957eee75569"
     },
     "effectiveAt": 1795958254,
     "recordType": "PUBLIC_ENTITY",
@@ -33,20 +33,20 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Token metadata Artist attribute, Rizzo Collection #5",
+        "label": "Artist credit in the published text of Rizzo Collection #5",
         "observed_at": "2026-11-29T13:17:34Z",
         "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T13:17:34Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:eb37ddc5ddf24e8ab7e359efdedb520dc069f085b0ac367044076d179f77c674",
+    "payload_sha256": "sha256:273433f26ac4e488dd7c8513c674a7d8a46836eacd628364485451f532140564",
     "preferred_label": "Alberto Rizzo",
     "profile": {
       "agent_kind": "PERSON",
@@ -56,7 +56,7 @@
         "evidence_refs": [
           {
             "evidence_class": "D",
-            "label": "J. Paul Getty Museum constituent record, Alberto Rizzo, Italian, 1931 - 2004",
+            "label": "J. Paul Getty Museum, Alberto Rizzo, Italian, 1931–2004",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.getty.edu/art/collection/person/105QKX"
           },
@@ -68,7 +68,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Token metadata Artist attribute, Rizzo Collection #5",
+            "label": "Artist credit in the published text of Rizzo Collection #5",
             "observed_at": "2026-11-29T13:17:34Z",
             "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
           }
@@ -79,7 +79,7 @@
           "evidence_refs": [
             {
               "evidence_class": "D",
-              "label": "J. Paul Getty Museum constituent record, Alberto Rizzo, Italian, 1931 - 2004",
+              "label": "J. Paul Getty Museum, Alberto Rizzo, Italian, 1931–2004",
               "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://www.getty.edu/art/collection/person/105QKX"
             },
@@ -91,7 +91,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Rizzo Collection #5",
+              "label": "Artist credit in the published text of Rizzo Collection #5",
               "observed_at": "2026-11-29T13:17:34Z",
               "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
             }
@@ -104,7 +104,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Rizzo Collection #5",
+              "label": "Artist credit in the published text of Rizzo Collection #5",
               "observed_at": "2026-11-29T13:17:34Z",
               "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
             }
@@ -116,8 +116,7 @@
       ],
       "profile_type": "AGENT",
       "role_contexts": [
-        "photographer",
-        "creator of works in The Assembly Collection"
+        "photographer"
       ]
     },
     "public_slug": null,
@@ -138,13 +137,13 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Token metadata Artist attribute, Rizzo Collection #5",
+          "label": "Artist credit in the published text of Rizzo Collection #5",
           "observed_at": "2026-11-29T13:17:34Z",
           "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

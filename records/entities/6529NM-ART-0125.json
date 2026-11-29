@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb069eeffde80177b8eebf971e3584d18757bd6b7f74127051ed1a1bb232a000a"
+      "digest": "0x2245a6a630f054758dcc4867419a1c15f365e9bc15e9dfeedc629a99b660fce3"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,26 +33,26 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Amanda Lopez artist-practice study",
+        "label": "Amanda Lopez: Guadalupe and the Family Portrait",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amanda-lopez-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata Artist attribute, Guadalupe - Sacred Crown",
+        "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
         "observed_at": "2026-11-29T13:17:23Z",
         "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:84870629a7ad0801e5527698bdbaa006c2a08cfd60c78a019f260daf8170e07a",
+    "payload_sha256": "sha256:6527b347e7c540594a844a19145aae599258dd08fa1723ee58d9af755a780caa",
     "preferred_label": "Amanda Lopez",
     "profile": {
       "authority": {
@@ -63,7 +63,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Amanda Lopez artist-practice study",
+            "label": "Amanda Lopez: Guadalupe and the Family Portrait",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amanda-lopez-artist-practice.md"
           },
@@ -75,7 +75,7 @@
           },
           {
             "evidence_class": "D",
-            "label": "National Museum of American History, Lowrider Mama, 2022.0040.19, maker Lopez, Amanda",
+            "label": "National Museum of American History, Lowrider Mama, 2022.0040.19, credited to Amanda Lopez",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://n2t.net/ark:/65665/ng4300b8804-dc71-45e3-9a62-c9b0c17ff4db"
           }
@@ -92,13 +92,13 @@
             },
             {
               "evidence_class": "D",
-              "label": "National Museum of American History, Lowrider Mama, 2022.0040.19, maker Lopez, Amanda",
+              "label": "National Museum of American History, Lowrider Mama, 2022.0040.19, credited to Amanda Lopez",
               "observed_at": "2026-11-29T14:00:00Z",
               "uri": "https://n2t.net/ark:/65665/ng4300b8804-dc71-45e3-9a62-c9b0c17ff4db"
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Guadalupe - Sacred Crown",
+              "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
               "observed_at": "2026-11-29T13:17:23Z",
               "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
             }
@@ -111,7 +111,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Guadalupe - Sacred Crown",
+              "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
               "observed_at": "2026-11-29T13:17:23Z",
               "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
             }
@@ -137,18 +137,17 @@
       "practice": {
         "areas": [
           "portraiture",
-          "Chicano and Mexican American culture",
-          "religious iconography"
+          "Chicano and Mexican American culture"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Amanda Lopez artist-practice study",
+            "label": "Amanda Lopez: Guadalupe and the Family Portrait",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amanda-lopez-artist-practice.md"
           }
         ],
-        "summary": "Amanda Lopez photographs her family, religious iconography and Chicano culture in long personal projects beside her editorial and commercial work. Guadalupe honours Our Lady of Guadalupe through portraits, found apparitions and new images, and the gift holds a portrait from the series and a self-portrait edition."
+        "summary": "Amanda Lopez photographs her family, her friends and Chicano culture, from lowriders to the image of Our Lady of Guadalupe on medals, altars and clothing. The gift holds two photographs from her series Guadalupe: Sacred Crown (2019) and the self-portrait Pasado, Presente, Futuro."
       },
       "profile_type": "ARTIST"
     },
@@ -172,19 +171,19 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Amanda Lopez artist-practice study",
+          "label": "Amanda Lopez: Guadalupe and the Family Portrait",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amanda-lopez-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata Artist attribute, Guadalupe - Sacred Crown",
+          "label": "Artist credit in the published text of Guadalupe - Sacred Crown",
           "observed_at": "2026-11-29T13:17:23Z",
           "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

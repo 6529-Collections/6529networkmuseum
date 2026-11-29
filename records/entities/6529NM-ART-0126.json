@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdc1204e9d098053feae80b4f17748ba8f04e0c760578cb7d6d6b8cf68014de5d"
+      "digest": "0x35258de64715213c3b79a99856a283530aacc85e829901f454b2f5af4beafd84"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Kristin-Lee Moolman artist-practice study",
+        "label": "Kristin-Lee Moolman: Portraits in Costume",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kristin-lee-moolman-artist-practice.md"
       },
@@ -51,14 +51,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:a9343afdcfa99ad0b5416fcbc3e13ce8813eb336c3e84a39dffbc3240bd92674",
+    "payload_sha256": "sha256:683f575307c8ab84ce0a00fe18d3a7442297a77df2460160c9da6d93492c7fbc",
     "preferred_label": "Kristin-Lee Moolman",
     "profile": {
       "authority": {
@@ -69,7 +69,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Kristin-Lee Moolman artist-practice study",
+            "label": "Kristin-Lee Moolman: Portraits in Costume",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kristin-lee-moolman-artist-practice.md"
           },
@@ -123,18 +123,17 @@
       "practice": {
         "areas": [
           "fashion photography",
-          "portraiture",
-          "collaborative image-making"
+          "portraiture"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Kristin-Lee Moolman artist-practice study",
+            "label": "Kristin-Lee Moolman: Portraits in Costume",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kristin-lee-moolman-artist-practice.md"
           }
         ],
-        "summary": "Kristin-Lee Moolman is a Johannesburg photographer and filmmaker whose collaborative fashion portraits centre friends, makers and performers and question fixed ideas of gender. 28 Hats for Lamu (2020), made with the stylist Louise Ford, portrays entrants in the Shela Hat Contest wearing hats made from beach waste."
+        "summary": "Kristin-Lee Moolman, a photographer and filmmaker in Johannesburg, makes fashion portraits with stylists and gives the full-length pose of the fashion photograph to friends and to sitters from outside fashion. 28 Hats for Lamu (2020), made with the stylist Louise Ford, photographs islanders on Lamu, off the coast of Kenya, wearing hats made for a local contest from waste and found materials."
       },
       "profile_type": "ARTIST"
     },
@@ -158,7 +157,7 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Kristin-Lee Moolman artist-practice study",
+          "label": "Kristin-Lee Moolman: Portraits in Costume",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/kristin-lee-moolman-artist-practice.md"
         },
@@ -176,7 +175,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

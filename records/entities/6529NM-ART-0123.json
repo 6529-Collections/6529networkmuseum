@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbf735db0e98c031adcd8aaf04e7216725d0cd3bb9955746c0855c17530f1b491"
+      "digest": "0xb7889c1939922ad4a7ea07c0788aa7b5668622069d659561d74c751b973ba132"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,26 +33,26 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Amy Elkins artist-practice study",
+        "label": "Amy Elkins: The Daily Self-Portrait",
         "observed_at": "2026-11-29T14:30:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amy-elkins-artist-practice.md"
       },
       {
         "evidence_class": "B",
-        "label": "Token metadata Artist attribute, Anxious Pleasures - 2021_0221",
+        "label": "Artist credit in the published text of Anxious Pleasures - 2021_0221",
         "observed_at": "2026-11-29T13:17:35Z",
         "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115"
       },
       {
         "evidence_class": "B",
-        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "label": "Decision of 6 November 2026 accepting The Assembly Collection",
         "observed_at": "2026-11-29T14:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:dd4431cd35d63f858fefabc99360e02f9849eb6d7ce807349262b2b4988fdb8c",
+    "payload_sha256": "sha256:008c38b0935274db795b524a8cf20b9a5242e909a0cf2c61f7752947f6202efd",
     "preferred_label": "Amy Elkins",
     "profile": {
       "authority": {
@@ -63,7 +63,7 @@
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Amy Elkins artist-practice study",
+            "label": "Amy Elkins: The Daily Self-Portrait",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amy-elkins-artist-practice.md"
           },
@@ -86,7 +86,7 @@
             },
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Anxious Pleasures - 2021_0221",
+              "label": "Artist credit in the published text of Anxious Pleasures - 2021_0221",
               "observed_at": "2026-11-29T13:17:35Z",
               "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115"
             }
@@ -99,7 +99,7 @@
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Token metadata Artist attribute, Anxious Pleasures - 2021_0221",
+              "label": "Artist credit in the published text of Anxious Pleasures - 2021_0221",
               "observed_at": "2026-11-29T13:17:35Z",
               "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115"
             }
@@ -112,18 +112,17 @@
       "practice": {
         "areas": [
           "portraiture",
-          "incarceration and absence",
           "cyanotype"
         ],
         "evidence_refs": [
           {
             "evidence_class": "E",
-            "label": "Amy Elkins artist-practice study",
+            "label": "Amy Elkins: The Daily Self-Portrait",
             "observed_at": "2026-11-29T14:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amy-elkins-artist-practice.md"
           }
         ],
-        "summary": "Amy Elkins makes portraits under conditions of distance, from men on death row she knew through letters to a year of daily self-portraits in isolation. Anxious Pleasures (2020-21) is a sequence of 377 cyanotype self-portraits made during the COVID-19 pandemic."
+        "summary": "Amy Elkins has twice made portraits under conditions that prevented contact: of men serving life and death sentences, whom she knew only by letter, and of herself, every day for a year in lockdown. Anxious Pleasures (2020–21) is a sequence of 377 self-portraits printed as cyanotypes, by sunlight on cotton."
       },
       "profile_type": "ARTIST"
     },
@@ -147,19 +146,19 @@
       "evidence_refs": [
         {
           "evidence_class": "E",
-          "label": "Amy Elkins artist-practice study",
+          "label": "Amy Elkins: The Daily Self-Portrait",
           "observed_at": "2026-11-29T14:30:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amy-elkins-artist-practice.md"
         },
         {
           "evidence_class": "B",
-          "label": "Token metadata Artist attribute, Anxious Pleasures - 2021_0221",
+          "label": "Artist credit in the published text of Anxious Pleasures - 2021_0221",
           "observed_at": "2026-11-29T13:17:35Z",
           "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115"
         },
         {
           "evidence_class": "B",
-          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "label": "Decision of 6 November 2026 accepting The Assembly Collection",
           "observed_at": "2026-11-29T14:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }
