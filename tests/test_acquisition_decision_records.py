@@ -28,7 +28,14 @@ PACKAGES = {
         MAIN_STAGE_WAVE_ID,
         {"943899": 1, "1400081": 1, "1430698": 1},
     ),
+    "evidence/waves/museum-wave-governance-2026-11-29-august-decisions": (
+        MUSEUM_WAVE_ID,
+        {"1069256": 1, "1276093": 7, "1296797": 4},
+    ),
 }
+# The governance register embeds 6529NM-GOV-1069256 at its 1 August snapshot, so
+# the later adoption is recorded under its own record ID.
+RECORD_IDS = {"1069256": "6529NM-GOV-1069256-ADOPTION"}
 DROP_ID = "00000000-0000-4000-8000-000000000001"
 
 
@@ -46,10 +53,11 @@ class AcquisitionDecisionRecordTests(unittest.TestCase):
             for serial, part_count in expected_parts.items():
                 with self.subTest(serial=serial):
                     row = rows[serial]
-                    record = json.loads(
-                        (ROOT / f"records/governance/6529NM-GOV-{serial}.json").read_text(encoding="utf-8")
-                    )
+                    record_id = RECORD_IDS.get(serial, f"6529NM-GOV-{serial}")
+                    record = json.loads((ROOT / f"records/governance/{record_id}.json").read_text(encoding="utf-8"))
                     payload = record["payload"]
+                    self.assertEqual(payload["record_id"], record_id)
+                    self.assertEqual(payload["decision_id"], f"6529NM-GOV-{serial}")
                     self.assertEqual(row["drop_type"], "WINNER")
                     self.assertEqual(payload["decision_status"], "adopted")
                     self.assertEqual(payload["effective_at"], row["decision_time"])
