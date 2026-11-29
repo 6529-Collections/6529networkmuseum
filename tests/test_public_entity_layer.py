@@ -257,7 +257,7 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_exact_projection_counts_and_profile_counts(self) -> None:
         counts = Counter(payload["record_type"] for payload in self.payloads())
-        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 171, "PUBLIC_RELATION": 336, "WAVE_STATUS_OBSERVATION": 1}))
+        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 171, "PUBLIC_RELATION": 335, "WAVE_STATUS_OBSERVATION": 1}))
         entities = self.entities()
         self.assertEqual(sum(payload["entity_type"] == "ARTIST" for payload in entities.values()), 23)
         self.assertEqual(sum(payload["entity_type"] == "ORGANIZATION" for payload in entities.values()), 2)
@@ -267,7 +267,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         self.assertEqual(sum(payload["entity_type"] == "MEDIA_REFERENCE" for payload in entities.values()), 40)
         self.assertEqual(sum(payload["entity_type"] == "ACQUISITION_PROGRAM" for payload in entities.values()), 2)
         self.assertEqual(sum(payload["entity_type"] == "RESEARCH_PUBLICATION" for payload in entities.values()), 3)
-        self.assertEqual(len(self.relations()), 336)
+        self.assertEqual(len(self.relations()), 335)
         sample = next(iter(entities.values()))
         self.assertEqual(sample["reviewer"]["reviewed_at"], TEST_REVIEWED_AT)
         self.assertEqual(sample["reviewer"]["reviewed_commit"], TEST_REVIEWED_COMMIT)
@@ -748,7 +748,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         corrections = amendment["presentation_corrections"]
 
         self.assertEqual(len(entities), 171)
-        self.assertEqual(len(relations), 336)
+        self.assertEqual(len(relations), 335)
         self.assertEqual(
             len([entity for entity in entities.values() if entity["entity_type"] == "MEDIA_REFERENCE"]),
             40,
@@ -966,9 +966,7 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_project_agents_have_source_backed_bidirectional_role_relations(self) -> None:
         entities = self.entities()
         relations = [relation for relation in self.relations() if relation["relation_type"] in {"AGENT_PLAYS_ROLE", "ORGANIZATION_ORIGINATES_PROJECT"}]
-        # One Assembly role relation targets a Work: HugoFaz submitted Carousel Curated #16.
-        self.assertEqual([relation["target_entity_id"] for relation in relations if entities[relation["target_entity_id"]]["entity_type"] == "WORK"], ["6529NM-W-0184"])
-        self.assertEqual(len(relations), 9)
+        self.assertEqual(len(relations), 8)
         for project_id, project in entities.items():
             if project["entity_type"] != "PROJECT_OR_SERIES":
                 continue
@@ -1143,8 +1141,8 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_control_plane_projection_totals_and_presentation_states_are_current(self) -> None:
         control_plane = (ROOT / "docs/control-plane.md").read_text(encoding="utf-8")
-        self.assertIn("171 `PUBLIC_ENTITY` records, 336 closed", control_plane)
-        self.assertIn("(508 generated records in total)", control_plane)
+        self.assertIn("171 `PUBLIC_ENTITY` records, 335 closed", control_plane)
+        self.assertIn("(507 generated records in total)", control_plane)
         self.assertIn("all 7 Casey Works have an official visual still", control_plane)
         self.assertIn("47 permanent Collection memberships", control_plane)
         self.assertIn("five accessioned Magnum", control_plane)

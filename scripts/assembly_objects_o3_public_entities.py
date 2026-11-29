@@ -76,8 +76,6 @@ WORKS = {
 }
 SCHEDULE = sorted(WORKS)
 BUILT = [number for number in SCHEDULE if WORKS[number][0] is not None]
-# HugoFaz (AGT-0003) submitted Carousel Curated #16 (.085), his father's slide.
-SUBMITTERS = {85: ("6529NM-AGT-0003", "slide submitter")}
 
 
 def object_id(number: int) -> str:
@@ -96,8 +94,8 @@ def relation_bindings() -> list[dict[str, str]]:
     """The governed relation identities of this batch.
 
     REL 2000-2110 hold three relations per schedule position, so a Work added
-    later keeps the IDs of its position; REL 2111 is the submitter relation.
-    The media stream uses REL 2190-2226 for ENTITY_HAS_MEDIA.
+    later keeps the IDs of its position.  The media stream uses REL 2190-2226
+    for ENTITY_HAS_MEDIA.
     """
 
     rows = []
@@ -112,8 +110,6 @@ def relation_bindings() -> list[dict[str, str]]:
                 "relation_id": f"6529NM-REL-{2000 + index * len(RELATION_TYPES) + offset:04d}",
                 "source_key": f"{kind}|{sources[kind]}|{work}",
             })
-    for offset, (number, (agent, _role)) in enumerate(sorted(SUBMITTERS.items())):
-        rows.append({"relation_id": f"6529NM-REL-{2000 + len(SCHEDULE) * len(RELATION_TYPES) + offset:04d}", "source_key": f"AGENT_PLAYS_ROLE|{agent}|{work_id(number)}"})
     return rows
 
 
@@ -194,9 +190,6 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: di
         relation("ARTIST_CREATES_WORK", artist, wid, {}, [LOT, CERT, oid], [oev, oe])
         relation("ACCESSION_ADMITS_WORK", ACCESSION, wid, {"accession_object_id": oid}, [LOT, CERT, oid], [ce, oev])
         relation("COLLECTION_CONTAINS_WORK", COLLECTION, wid, {"collection_membership_status": "permanent_collection"}, [LOT, CERT, oid], [ce, oev])
-        if number in SUBMITTERS:
-            agent, role = SUBMITTERS[number]
-            relation("AGENT_PLAYS_ROLE", agent, wid, {"role": role}, [LOT, CERT, oid], [oev, oe])
 
     # The shared accession entity: extend it when another Assembly batch built it, create it otherwise.
     accession_id = bindings["ACCESSION"].get(LOT)

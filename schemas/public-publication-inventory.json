@@ -791,7 +791,6 @@
       "records/relations/6529NM-REL-2108.json",
       "records/relations/6529NM-REL-2109.json",
       "records/relations/6529NM-REL-2110.json",
-      "records/relations/6529NM-REL-2111.json",
       "schemas/accession-lot.schema.json",
       "schemas/accession-program.schema.json",
       "schemas/accession.schema.json",
@@ -841,7 +840,7 @@
     "public_curatorial_manuscript": 177,
     "public_entity_record": 171,
     "public_media_source_manifest": 4,
-    "public_relation_record": 336,
+    "public_relation_record": 335,
     "wave_observation": 1
   },
   "entries": [
@@ -6798,13 +6797,6 @@
     {
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-2111.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
       "path": "schemas/accession-lot.schema.json",
       "required_in_catalog": true
@@ -7042,8 +7034,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0x8a985ec44a9648bf50ea07a1fde24a3c6a2928cb98f39064fe4e16f5359d873d",
-    "body_sha256": "sha256:289a810e3579da641982beedb09677a82e852ebeeb3950c2287c08e63f4a281b",
+    "body_keccak256": "0xc7ad49f2994ba78ba9e8e00087d22a8e455a7f6efb0bf53d88812489ab72e11a",
+    "body_sha256": "sha256:d6b6d70a97759855051e2a80d9d87406a5061b6e53c79758e425f288282f5a55",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",
