@@ -20,7 +20,7 @@ Pawlak has worked to widen the field around her. She founded FRAME11, a gallery 
 
 The film photographs Pawlak released on Ephimera between January and June 2021 extend the same family and landscape subjects; one of them was shown as a print in *RE:MEMBER* at the Modern Fuel Artist-Run Centre in Kingston in 2019.[^6] *Impulse - Self Portrait* (2021) is a performance for the camera.
 
-*In Translation* (2021–22), her first commission, joined machine learning to the cyanotype in twenty-five prints.[^5] Most of the series that followed kept the generated plant and changed the medium. *The Keepsake* (2022) animates a model trained on more than five hundred specimens from the Biodiversity Heritage Library.[^11] For Galaxy Digital she made *Pursuit of Permanence* (2022), anthotypes of generated specimens printed through transparencies, and *Imprints of Existence* (2023), five pale pink botanicals on human impact on the planet.[^7] *Specimen Studies*, begun in 2022, keeps to the cyanotype.[^12]
+*In Translation* (2021–22), her first commission, joined machine learning to the cyanotype in twenty-five prints.[^5] Machine-made plants recur in the series that followed. *The Keepsake* (2022) is an animated work made with a model trained on more than five hundred specimens from the Biodiversity Heritage Library.[^11] For Galaxy Digital she made *Pursuit of Permanence* (2022), anthotypes of machine-made plant specimens printed through transparencies, and *Imprints of Existence* (2023), five pale pink botanicals about human impact on the planet.[^7] *Specimen Studies*, begun in 2022, continues the cyanotype prints of generated plants.[^12]
 
 ## In the Assembly Collection
 

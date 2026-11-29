@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2f2c997ded1a5d9fbc53e2c71f821ede758cfc29c8519a6f6f292297cfda2a0e"
+      "digest": "0x3dadd241815981e0dfab511aec823b0e341e7e269e4792b98d176d5fc16e7ca4"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:71a5bca67a55f9ac50fa67c346ea38fbed5486e64a4709aef88f8f1cbae92981",
+    "payload_sha256": "sha256:3504021dc299c2eef59f58cd7572fb094298757e968a975cad5f49ba1c81bbdf",
     "preferred_label": "Omar Z. Robles",
     "profile": {
       "authority": {
@@ -213,7 +213,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

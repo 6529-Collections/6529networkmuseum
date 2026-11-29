@@ -65,7 +65,7 @@ def holding(institution: str, city: str | None, title: str | None, record: str |
     return public_collections.holding(institution, city, title, record, uri, observed_at)
 
 
-DECISION: Source = ("Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift", DECISION_PATH, DECISION_AT, "B")
+DECISION: Source = ("The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection", DECISION_PATH, DECISION_AT, "B")
 FOUNDATION_CONTRACT = "https://etherscan.io/address/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405"
 OBSCURA_FOUNDRY = web("Obscura, Introducing the Obscura Foundry Commission, 18 March 2022", "https://paragraph.com/@obscuradao/introducing-the-obscura-foundry-commission")
 
@@ -166,7 +166,7 @@ ARTISTS: list[dict[str, Any]] = [
             ("Amy Woodward", "source_label", "published_source", [AW_WWA7]),
         ],
         "authority_sources": [AW_WWA7, AW_SITE, AW_DAZED, AW_FOUNDATION, AW_TWEET, AW_CREATOR, AW_TANI, AW_VISURA, AW_BJP],
-        "summary": "Amy Woodward, an Australian photographer born in country Victoria in 1989, photographs pregnancy, birth and the first years of a family from inside that life, in natural light and at close range. The Museum holds three of her photographs of 2021, Tani and her daughters, J in the shower #2 and Nymphaeaceae #1, and WHO WE ARE #7 (2022), her portrait of the beekeeper Nathan Laird.",
+        "summary": "Amy Woodward, an Australian photographer born in country Victoria in 1989, photographs pregnancy, birth and the first years of a family from inside that life, in natural light and at close range. The Museum holds three photographs she released on Foundation in 2021, Tani and her daughters, J in the shower #2 and Nymphaeaceae #1, and WHO WE ARE #7 (2022), her portrait of the beekeeper Nathan Laird.",
         "areas": ["family photography", "motherhood and domestic life", "portraiture"],
         "practice_sources": [AW_VISURA, AW_BJP, AW_DAZED, AW_OBSCURA, AW_MGA],
         "holdings": [],
@@ -276,7 +276,7 @@ ARTISTS: list[dict[str, Any]] = [
             ("Ryan Struck", "source_label", "published_source", [RS_TOKEN]),
         ],
         "authority_sources": [RS_TOKEN, RS_SITE, RS_ENS, RS_FOUNDATION, RS_MAEKAN],
-        "summary": "Ryan Struck, a self-taught photographer and director based in New York, has photographed television sets left on curbs and roadsides since 2013, most of them in the northeastern United States. The Museum holds Small Set, released in 2022, a small television on the gravel in front of a house in Pennsylvania.",
+        "summary": "Ryan Struck, a self-taught photographer and director based in New York, has photographed television sets left on curbs and roadsides in New Jersey, New York, Pennsylvania, Massachusetts and Iceland since 2013. The Museum holds Small Set, released in 2022, a small television on the gravel in front of a house in Pennsylvania.",
         "areas": ["documentary photography", "consumer waste and the roadside", "infrared photography"],
         "practice_sources": [RS_TV, RS_MAEKAN, RS_BOOOOOOOM_2018, RS_BOOOOOOOM_2022],
         "holdings": [],

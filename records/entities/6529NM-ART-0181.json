@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x60de8132e9cb81e56d5b876ae2e1ae1fca519866449390a1c2c9062c277875fd"
+      "digest": "0x700038add9639e588a55450899eab333d9bb5ee0b7f78ed5dc720f061cf4abf3"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:faf43bd9232c731fa812c04a23ae3c8fab6fdf70f4f6e601ebc97d00ae092d88",
+    "payload_sha256": "sha256:b89396b4678f348d372e221bdf7878d38b33b7da8595b075b47cc3d463384885",
     "preferred_label": "Claudia Pawlak",
     "profile": {
       "authority": {
@@ -213,7 +213,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

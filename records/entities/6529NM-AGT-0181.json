@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8930fb4ab9ba4d51b0d3eebb6f107a84ccb4ae9e2bf065c514f9486b5ae902a7"
+      "digest": "0x0d6d54bf781d295bce22e00b840a47ba61c737f1829652f7dc651642723229d2"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:f6118498a77ba991ffc22ef936cfdfba2b9a1398455daeb54e9ba7a0eb0e7e55",
+    "payload_sha256": "sha256:90beb6dc69646c8881209f2c2518e9f5901b4652d54e86bd8c7541b509924f4b",
     "preferred_label": "Claudia Pawlak",
     "profile": {
       "agent_kind": "PERSON",
@@ -98,7 +98,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -163,7 +163,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x5d73212a17613e65308e367f0ba15d4c8ce39fb9f12647720f6bac4e1a717689"
+      "digest": "0xed193a8df57f6ffa65edf6a193cec24499312e1e1e43867b05eb50b3c49295d0"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:5cd3ff9b5a50ed9e795f4522e50ed912f1752a9042bfc6269b75ec66e2b903c2",
+    "payload_sha256": "sha256:79f30aad3d9d8c37730033e31f3baf5a9da331c58f64515d77d66834b9067645",
     "preferred_label": "Fernando Gallegos",
     "profile": {
       "agent_kind": "PERSON",
@@ -92,7 +92,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -170,7 +170,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },

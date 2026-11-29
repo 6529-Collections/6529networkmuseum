@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8a86e97823d4b06dae21555937934b171e25a802dad2013c3c3a51f3320cc2a6"
+      "digest": "0x4931340ea7f450699eb445baba86e8ca58c8c6a21ad75bbc54fe866539a59304"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -33,7 +33,7 @@
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       },
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:52fc0b0a5eb094ab07a4916e585bc242eb26dcddb9d36ed69f93d9f436ce26f6",
+    "payload_sha256": "sha256:cc94454e88908d3647a6bb9fdf0ac464bc9da46c14a1b96f5643cad701d1809c",
     "preferred_label": "Michelle Viljoen",
     "profile": {
       "agent_kind": "PERSON",
@@ -104,7 +104,7 @@
           },
           {
             "evidence_class": "B",
-            "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+            "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
             "observed_at": "2026-11-29T13:21:05.128Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
           }
@@ -156,7 +156,7 @@
       "evidence_refs": [
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         },

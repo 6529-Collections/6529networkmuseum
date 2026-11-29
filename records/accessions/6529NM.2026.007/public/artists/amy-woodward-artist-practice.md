@@ -1,6 +1,6 @@
 # Amy Woodward: The Hum of Domesticity
 
-Australian, born in country Victoria, 1989; lives on Queensland's Sunshine Coast[^1][^2][^3]
+Australian, born in country Victoria, 1989; lives on Kabi Kabi and Gubbi Gubbi Country, on Queensland's Sunshine Coast[^1][^2][^3]
 
 Amy Woodward gives early motherhood the full seriousness of portraiture. She photographs pregnancy, birth, feeding and the first years of a family from inside that life, exhaustion included, in natural light and at close range. In *Tani and her daughters* a woman in a loose white shirt sits in a garden with her daughters held close; the nearest, with long curly hair, sits on her lap with her back to the camera. Orange cosmos rise in the foreground, low sun lays the shadows of leaves across the figures, and the garden behind them falls into darkness.[^4]
 
@@ -50,7 +50,7 @@ Published by the 6529 Network Museum, version 1, 29 November 2026. Research cuto
 
 Suggested citation: 6529 Network Museum, “Amy Woodward: The Hum of Domesticity,” version 1, 29 November 2026.
 
-[^1]: [Amy Woodward, Info and CV](https://www.amywoodward.com.au/info). The exhibitions and awards in this study are listed there by the artist. Among the awards listed there by the artist: finalist places in the portrait category of the Australian Photography Awards, 2020–22; runner-up in the Australian portrait category of Head On, 2022; and best portrait at the CCP Salon, 2022.
+[^1]: [Amy Woodward, Info and CV](https://www.amywoodward.com.au/info). The exhibitions and awards in this study are listed there by the artist, among them finalist places in the portrait category of the Australian Photography Awards, 2020–22; runner-up in the Australian portrait category of Head On, 2022; and best portrait at the CCP Salon, 2022.
 [^2]: Obscura, *WHO WE ARE 200* token metadata for Lily Hatten's portraits of Woodward, for example [#173](https://ipfs.io/ipfs/QmbrsGnZnW2zkrJfjDs5GbU5p68tDjcejYA6o95n7Rkbug/metadata.json); [*WHO WE ARE 200* on Foundation, archived](https://web.archive.org/web/20221205071254/https://foundation.app/collection/who). The *British Journal of Photography* gives her age as 27 at the birth of her first child, a year after her 2016 graduation, which agrees.
 [^3]: [*Dazed*, 27 September 2022](https://www.dazeddigital.com/art-photography/article/57057/1/amy-woodward-s-portraits-capture-the-intimate-realities-of-early-motherhood); [Visura](https://visura.co/awoodward). *Dazed* calls her an Australian photographer.
 [^4]: Museum observation of the four works, 29 November 2026. Token metadata: [*WHO WE ARE #7*](https://arweave.net/KeXUqVZMwcba_sBHO45boo78C-Pu-tOGtT-guXW7WWw), [*Tani and her daughters*](https://ipfs.io/ipfs/QmXXLqHxZf7Xv8CaZdTXr6BMFQnSPo3GTD7YvE8NHTjNbC/metadata.json), [*J in the shower #2*](https://ipfs.io/ipfs/Qmevffi2fvixdYgQtNRLmNerSze4wEvdW91o9ANcvuUYVp/metadata.json), [*Nymphaeaceae #1*](https://ipfs.io/ipfs/QmV5pukEFsbN1etLozYX2WcTyyhpHgqUBG8YiWJvnBsaEF/metadata.json). Copyright in the photographs remains with the artist; the terms of *WHO WE ARE #7* name Obscura DAO as licensor.

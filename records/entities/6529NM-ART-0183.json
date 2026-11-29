@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2599057ef16d64bf68f65f80fa625571e17b4f695121f2c093bd3d224d0b379c"
+      "digest": "0xa41d37283a24f15d5f354cc206354fb7d9ae02be3464e20b2b6aacd3a077ea71"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:346d25c4c9ddc872c444a9daec5300a3c8dfc8ca4cd4f1e2a15d843a60c96b63",
+    "payload_sha256": "sha256:452c97010f5f1215e2b8b8ee5fc45a7b95b7608eef773d45a1bca905950c9eed",
     "preferred_label": "Fernando Gallegos",
     "profile": {
       "authority": {
@@ -220,7 +220,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

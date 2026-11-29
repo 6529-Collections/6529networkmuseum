@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x34c24b8103512c72930cc59e654f109023f864802c821d52d1cac50ac95f173c"
+      "digest": "0xb9567d1e3b39e4952cac4255fd3c92a0b1c512b154df565a10d16ab888be1334"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b4d9a3e81fb09a10992bb167a0568ca85a341a5c3bbe0650f4cb449e0a05ac32",
+    "payload_sha256": "sha256:d7660fec2f963aa27522f0a865a3a084be35bce5b4778246e7e001ab55e852c9",
     "preferred_label": "Ryan Struck",
     "profile": {
       "authority": {
@@ -165,7 +165,7 @@
             "uri": "https://www.booooooom.com/2022/05/06/photographer-spotlight-ryan-struck-2/"
           }
         ],
-        "summary": "Ryan Struck, a self-taught photographer and director based in New York, has photographed television sets left on curbs and roadsides since 2013, most of them in the northeastern United States. The Museum holds Small Set, released in 2022, a small television on the gravel in front of a house in Pennsylvania."
+        "summary": "Ryan Struck, a self-taught photographer and director based in New York, has photographed television sets left on curbs and roadsides in New Jersey, New York, Pennsylvania, Massachusetts and Iceland since 2013. The Museum holds Small Set, released in 2022, a small television on the gravel in front of a house in Pennsylvania."
       },
       "profile_type": "ARTIST"
     },
@@ -195,7 +195,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

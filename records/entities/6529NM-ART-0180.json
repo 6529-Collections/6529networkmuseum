@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcd0cc0fcee25057b47328ec6b15f7e9135a54285d7687d354276411e66394945"
+      "digest": "0x59bda965afce10d4ceb122133fe3f6404bb32380566e37e4d933efc37a563a97"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_ENTITY",
@@ -39,14 +39,14 @@
       },
       {
         "evidence_class": "B",
-        "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+        "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
         "observed_at": "2026-11-29T13:21:05.128Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
       }
     ],
     "observed_at": "2026-11-29T17:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:ff053abca7ef739b90b285536dcbf5bf7e2938e86f3ffe84917b19c8e9f139a6",
+    "payload_sha256": "sha256:c74bce18f46afd9359d9fc50dc0f45ab037ab6327ac9a0e6fdf3fd122d730448",
     "preferred_label": "Amy Woodward",
     "profile": {
       "authority": {
@@ -195,7 +195,7 @@
             "uri": "https://web.archive.org/web/20220223172832/https://www.mga.org.au/exhibition/view/exhibition/271"
           }
         ],
-        "summary": "Amy Woodward, an Australian photographer born in country Victoria in 1989, photographs pregnancy, birth and the first years of a family from inside that life, in natural light and at close range. The Museum holds three of her photographs of 2021, Tani and her daughters, J in the shower #2 and Nymphaeaceae #1, and WHO WE ARE #7 (2022), her portrait of the beekeeper Nathan Laird."
+        "summary": "Amy Woodward, an Australian photographer born in country Victoria in 1989, photographs pregnancy, birth and the first years of a family from inside that life, in natural light and at close range. The Museum holds three photographs she released on Foundation in 2021, Tani and her daughters, J in the shower #2 and Nymphaeaceae #1, and WHO WE ARE #7 (2022), her portrait of the beekeeper Nathan Laird."
       },
       "profile_type": "ARTIST"
     },
@@ -225,7 +225,7 @@
         },
         {
           "evidence_class": "B",
-          "label": "Decision of 6 November 2026 selecting The Assembly Collection as a proposed gift",
+          "label": "The 6529 Network's vote of 6 November 2026 for the gift of The Assembly Collection",
           "observed_at": "2026-11-29T13:21:05.128Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
         }

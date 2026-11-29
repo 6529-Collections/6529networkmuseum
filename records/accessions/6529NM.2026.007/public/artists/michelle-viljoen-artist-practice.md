@@ -1,6 +1,6 @@
 # Michelle Viljoen: A State of Otherness
 
-South African, born Cape Town, 1989; based in Cape Town[^1]
+Born Cape Town, 1989; based in Cape Town[^1]
 
 Michelle Viljoen photographs people at the moment they stop performing for the street. Working through windows and doorways in Cape Town, New York, London and Japan, she finds strangers alone with a thought in a public place, a condition she calls a state of otherness, and since 2021 she has carried that subject from photography into digital painting and oil. In *From The Other Side #12* an older man in a plaid shirt sits at a table behind a café window, bent over a sheaf of papers. The glass lays reflections of parked cars and gilt lettering over him, warm lamps glow in the room beyond, and on the dark ledge outside stands a paper coffee cup.[^2]
 
@@ -53,7 +53,7 @@ Suggested citation: 6529 Network Museum, “Michelle Viljoen: A State of Otherne
 [^5]: [Michelle Viljoen, About, archived 19 September 2021](https://web.archive.org/web/20210919012116/https://michelle-viljoen.com/about/); [Studio Collective, About](https://www.studioco.agency/about); [Latitudes, Michelle Viljoen](https://latitudes.online/artists/michelle_viljoen).
 [^6]: Series pages on the artist's site, archived 2021–22: [*New York on Film*](https://web.archive.org/web/20210725005415/https://michelle-viljoen.com/portfolio/new-york-on-film/), [*Lost in Japan*](https://web.archive.org/web/20210919013305/https://michelle-viljoen.com/portfolio/lost-in-japan/), [*Where To From Here*](https://web.archive.org/web/20210725002207/https://michelle-viljoen.com/portfolio/where-to-from-here/), [*Holding onto Yesterday*](https://web.archive.org/web/20210725004045/https://michelle-viljoen.com/portfolio/holding-onto-yesterday/), [*Medium Format Moments*](https://web.archive.org/web/20221128181344/https://michelle-viljoen.com/portfolio/medium-format-moments/).
 [^7]: [Michelle Viljoen, About](https://michelle-viljoen.com/pages/about); [*Metamorphosis*, archived 4 September 2025](https://web.archive.org/web/20250904163749/https://www.michelle-viljoen.com/metamorphosis).
-[^8]: [Michelle Viljoen, Info, archived 28 November 2022](https://web.archive.org/web/20221128173131/https://michelle-viljoen.com/info/), and the CV on her current site, [About](https://michelle-viljoen.com/pages/about). The exhibitions and the RAWDAO membership are listed there by the artist.
+[^8]: [Michelle Viljoen, Info, archived 28 November 2022](https://web.archive.org/web/20221128173131/https://michelle-viljoen.com/info/), and the CV on her current site, [About](https://michelle-viljoen.com/pages/about). The exhibitions and the RAW DAO membership are listed there by the artist.
 [^9]: [Paper City Life, archived 27 December 2017](https://web.archive.org/web/20171227135231/http://www.papercitylife.com/).
 [^10]: [*Between Places Pt 1*, token metadata](https://ipfs.foundation.app/ipfs/QmTEagdR5a77PMvGGZ5gkPg22Jn2p1tvR1XWpyZ1ECj18g/metadata.json); [*Between Places*, print edition](https://web.archive.org/web/20260419224838/https://michelle-viljoen.com/products/between-places).
 [^11]: [*Memories From The Other Side #1*, token metadata](https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/55440886487937580274167437341387519678257013986126543852077000342629060182017).
