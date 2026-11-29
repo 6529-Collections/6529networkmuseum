@@ -1,0 +1,223 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x5f6e77c95730c0dc44f7c7a9ebbda1849db9662b8c148217931c5472ba11469d"
+    },
+    "effectiveAt": 1795962600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xa3f062f24a8a638e1d49bb9d4296cb153e143aabb5c0ae0012ec44941ee1a83e",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0120.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/guy-bourdin",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b03-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T14:30:00Z",
+    "entity_id": "6529NM-ART-0120",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Guy Bourdin artist-practice study",
+        "observed_at": "2026-11-29T14:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/guy-bourdin-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Token metadata creator field, Ad Campaign, 1975",
+        "observed_at": "2026-11-29T13:17:55Z",
+        "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T14:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:beddeeac6990ebc87613442874a0c6268c9002321a1f90d2fbc5077f20b1c78d",
+    "preferred_label": "Guy Bourdin",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0120"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Guy Bourdin artist-practice study",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/guy-bourdin-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500096087, French photographer, 1928-1991",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500096087"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q1029005, born 2 December 1928, died 29 March 1991",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q1029005"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500096087, French photographer, 1928-1991",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500096087"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q1029005, born 2 December 1928, died 29 March 1991",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q1029005"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata creator field, Ad Campaign, 1975",
+              "observed_at": "2026-11-29T13:17:55Z",
+              "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Guy Bourdin",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata creator field, Ad Campaign, 1975",
+              "observed_at": "2026-11-29T13:17:55Z",
+              "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Guy Bourdin",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "The Guy Bourdin Estate, chronology, 1928",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.guybourdin.org/guy-bourdin"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500096087",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500096087"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Guy Louis Banarès",
+          "variant_role": "legal"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "The Guy Bourdin Estate, chronology, 1953",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.guybourdin.org/guy-bourdin"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500096087",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500096087"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Edwin Hallan",
+          "variant_role": "pseudonym"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "fashion photography",
+          "advertising photography",
+          "staged colour photography"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Guy Bourdin artist-practice study",
+            "observed_at": "2026-11-29T14:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/guy-bourdin-artist-practice.md"
+          }
+        ],
+        "summary": "Guy Bourdin made fashion photographs as staged fictions in saturated colour, chiefly for French Vogue and the shoe company Charles Jourdan from the 1950s to the 1980s. The two Charles Jourdan photographs in the gift, from 1975 and 1978, set the shoe at the centre of a scene whose wearer has vanished or lies still."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "guy-bourdin",
+    "record_id": "6529NM-ART-0120",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0120",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0120",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Guy Bourdin artist-practice study",
+          "observed_at": "2026-11-29T14:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/guy-bourdin-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Token metadata creator field, Ad Campaign, 1975",
+          "observed_at": "2026-11-29T13:17:55Z",
+          "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T14:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0120",
+    "visibility": "public"
+  }
+}

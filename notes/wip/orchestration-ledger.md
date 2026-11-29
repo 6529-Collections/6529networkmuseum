@@ -4189,3 +4189,20 @@ Open: the public entity layer still presents the five Magnum works through
 their historical Wave images, and the Vera Molnár still lacks zoom and
 full-screen. Both need regenerated entity records through the reviewed
 publication flow (candidate, independent review, catalog activation).
+
+### 2026-11-29 - Assembly artists, batch B03
+
+Seven AGENT and seven ARTIST records (`6529NM-AGT-0120`..`0126`,
+`6529NM-ART-0120`..`0126`) and seven artist-practice studies under
+`records/accessions/6529NM.2026.007/public/artists/` for Guy Bourdin, Mona
+Kuhn, Alberto Rizzo, Amy Elkins, Delphine Diallo, Amanda Lopez and
+Kristin-Lee Moolman. The records come from `scripts/assembly_artists_b03.py`,
+the first module in the generator's `INDEPENDENT_ADDITIONS`: they stay
+`review_pending` while the reviewed graph keeps its 23 August binding, and the
+replay never promotes them. `--review-addition assembly_artists_b03` with
+`--reviewed` seals them after an independent review. No Work relations are
+written; `ARTIST_CREATES_WORK` belongs to the lot's object records.
+
+Open: independent review of the fourteen records and seven studies; the
+estate and the publisher of the Guy Bourdin release (Fellowship) have no
+agent records yet.

@@ -1,0 +1,196 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x767cecec5e9b8237f2d0926671ec415ba1c0653eacb6f99e528295cc4484dd3c"
+    },
+    "effectiveAt": 1795958275,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x20dec6014031d3dc400bd006e79cc2baaa65cb8134c21f28e25bf79012a98909",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0120.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b03-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T13:17:55Z",
+    "entity_id": "6529NM-AGT-0120",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Token metadata creator field, Ad Campaign, 1975",
+        "observed_at": "2026-11-29T13:17:55Z",
+        "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T13:17:55Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:a1275e35659c7751ae3dcc9ea5b21d4e1c71378eca20176a36ddf6cb48dc682e",
+    "preferred_label": "Guy Bourdin",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500096087, French photographer, 1928-1991",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500096087"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q1029005, born 2 December 1928, died 29 March 1991",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q1029005"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata creator field, Ad Campaign, 1975",
+            "observed_at": "2026-11-29T13:17:55Z",
+            "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500096087, French photographer, 1928-1991",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500096087"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q1029005, born 2 December 1928, died 29 March 1991",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q1029005"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata creator field, Ad Campaign, 1975",
+              "observed_at": "2026-11-29T13:17:55Z",
+              "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Guy Bourdin",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata creator field, Ad Campaign, 1975",
+              "observed_at": "2026-11-29T13:17:55Z",
+              "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Guy Bourdin",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "The Guy Bourdin Estate, chronology, 1928",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.guybourdin.org/guy-bourdin"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500096087",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500096087"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Guy Louis Banarès",
+          "variant_role": "legal"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "The Guy Bourdin Estate, chronology, 1953",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.guybourdin.org/guy-bourdin"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500096087",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500096087"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Edwin Hallan",
+          "variant_role": "pseudonym"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer",
+        "creator of works in The Assembly Collection"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0120",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Token metadata creator field, Ad Campaign, 1975",
+          "observed_at": "2026-11-29T13:17:55Z",
+          "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T13:17:55Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0120",
+    "visibility": "public"
+  }
+}

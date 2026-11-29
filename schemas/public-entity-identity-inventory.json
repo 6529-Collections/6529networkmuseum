@@ -198,7 +198,14 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-002", "entity_id": "6529NM-AGT-0019"},
       {"source_key": "6529NM-PG-2026-001.OBJ-003", "entity_id": "6529NM-AGT-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-AGT-0021"},
-      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"}
+      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"},
+      {"source_key": "assembly-collection:artist:guy-bourdin", "entity_id": "6529NM-AGT-0120"},
+      {"source_key": "assembly-collection:artist:mona-kuhn", "entity_id": "6529NM-AGT-0121"},
+      {"source_key": "assembly-collection:artist:alberto-rizzo", "entity_id": "6529NM-AGT-0122"},
+      {"source_key": "assembly-collection:artist:amy-elkins", "entity_id": "6529NM-AGT-0123"},
+      {"source_key": "assembly-collection:artist:delphine-diallo", "entity_id": "6529NM-AGT-0124"},
+      {"source_key": "assembly-collection:artist:amanda-lopez", "entity_id": "6529NM-AGT-0125"},
+      {"source_key": "assembly-collection:artist:kristin-lee-moolman", "entity_id": "6529NM-AGT-0126"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -223,7 +230,14 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-ART-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-ART-0021"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001.Vera-Molnár", "entity_id": "6529NM-ART-0022"},
-      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"}
+      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"},
+      {"source_key": "assembly-collection:artist:guy-bourdin", "entity_id": "6529NM-ART-0120"},
+      {"source_key": "assembly-collection:artist:mona-kuhn", "entity_id": "6529NM-ART-0121"},
+      {"source_key": "assembly-collection:artist:alberto-rizzo", "entity_id": "6529NM-ART-0122"},
+      {"source_key": "assembly-collection:artist:amy-elkins", "entity_id": "6529NM-ART-0123"},
+      {"source_key": "assembly-collection:artist:delphine-diallo", "entity_id": "6529NM-ART-0124"},
+      {"source_key": "assembly-collection:artist:amanda-lopez", "entity_id": "6529NM-ART-0125"},
+      {"source_key": "assembly-collection:artist:kristin-lee-moolman", "entity_id": "6529NM-ART-0126"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -449,6 +463,13 @@
     {"entity_id": "6529NM-RP-0003", "entity_type": "RESEARCH_PUBLICATION", "preferred_label": "Conflict at Its Edges", "public_slug": "conflict-at-its-edges", "canonical_route": "/museum/network/research/conflict-at-its-edges"},
     {"entity_id": "6529NM-ART-0022", "entity_type": "ARTIST", "preferred_label": "Vera Molnár", "public_slug": "vera-molnar", "canonical_route": "/museum/network/artists/vera-molnar"},
     {"entity_id": "6529NM-ART-0023", "entity_type": "ARTIST", "preferred_label": "Martin Grasser", "public_slug": "martin-grasser", "canonical_route": "/museum/network/artists/martin-grasser"},
-    {"entity_id": "6529NM-PRJ-0007", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Themes and Variations", "public_slug": "themes-and-variations", "canonical_route": "/museum/network/projects/themes-and-variations"}
+    {"entity_id": "6529NM-PRJ-0007", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Themes and Variations", "public_slug": "themes-and-variations", "canonical_route": "/museum/network/projects/themes-and-variations"},
+    {"entity_id": "6529NM-ART-0120", "entity_type": "ARTIST", "preferred_label": "Guy Bourdin", "public_slug": "guy-bourdin", "canonical_route": "/museum/network/artists/guy-bourdin"},
+    {"entity_id": "6529NM-ART-0121", "entity_type": "ARTIST", "preferred_label": "Mona Kuhn", "public_slug": "mona-kuhn", "canonical_route": "/museum/network/artists/mona-kuhn"},
+    {"entity_id": "6529NM-ART-0122", "entity_type": "ARTIST", "preferred_label": "Alberto Rizzo", "public_slug": "alberto-rizzo", "canonical_route": "/museum/network/artists/alberto-rizzo"},
+    {"entity_id": "6529NM-ART-0123", "entity_type": "ARTIST", "preferred_label": "Amy Elkins", "public_slug": "amy-elkins", "canonical_route": "/museum/network/artists/amy-elkins"},
+    {"entity_id": "6529NM-ART-0124", "entity_type": "ARTIST", "preferred_label": "Delphine Diallo", "public_slug": "delphine-diallo", "canonical_route": "/museum/network/artists/delphine-diallo"},
+    {"entity_id": "6529NM-ART-0125", "entity_type": "ARTIST", "preferred_label": "Amanda Lopez", "public_slug": "amanda-lopez", "canonical_route": "/museum/network/artists/amanda-lopez"},
+    {"entity_id": "6529NM-ART-0126", "entity_type": "ARTIST", "preferred_label": "Kristin-Lee Moolman", "public_slug": "kristin-lee-moolman", "canonical_route": "/museum/network/artists/kristin-lee-moolman"}
   ]
 }

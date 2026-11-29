@@ -1,0 +1,172 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xb0cb7281f1e97dd413ea36c741957864065596a00f60174aae3cb7add0934c2d"
+    },
+    "effectiveAt": 1795958242,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x3f9fc14820accccdada2859387c37f406c2c283be2dcdb5a4a618aaccb2eccd4",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0124.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b03-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T13:17:22Z",
+    "entity_id": "6529NM-AGT-0124",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Token metadata Artist attribute, Divine - Samsara",
+        "observed_at": "2026-11-29T13:17:22Z",
+        "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T13:17:22Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:97f39f72e27e7bb1531fd561786a270c6ef9612af53d8cf971f0e4ab10ef80ef",
+    "preferred_label": "Delphine Diallo",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500780877, French and Senegalese artist, photographer",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500780877"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q30228170, born 1977 in Paris, educated at the Académie Charpentier",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q30228170"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata Artist attribute, Divine - Samsara",
+            "observed_at": "2026-11-29T13:17:22Z",
+            "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500780877, French and Senegalese artist, photographer",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500780877"
+            },
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q30228170, born 1977 in Paris, educated at the Académie Charpentier",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q30228170"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata Artist attribute, Divine - Samsara",
+              "observed_at": "2026-11-29T13:17:22Z",
+              "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Delphine Diallo",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata Artist attribute, Divine - Samsara",
+              "observed_at": "2026-11-29T13:17:22Z",
+              "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Delphine Diallo",
+          "variant_role": "source_label"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "africanah.org, Delphine Diaw Diallo, Highness Project, 19 August 2015",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://africanah.org/?p=11396"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Delphine Diaw Diallo",
+          "variant_role": "alternate"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer",
+        "visual artist",
+        "creator of works in The Assembly Collection"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0124",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Token metadata Artist attribute, Divine - Samsara",
+          "observed_at": "2026-11-29T13:17:22Z",
+          "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T13:17:22Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0124",
+    "visibility": "public"
+  }
+}

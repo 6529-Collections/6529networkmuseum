@@ -1,0 +1,283 @@
+"""AGENT and ARTIST records for batch B03 of The Assembly Collection (lot 6529NM.2026.007).
+
+Seven photographers: Guy Bourdin, Mona Kuhn, Alberto Rizzo, Amy Elkins, Delphine
+Diallo, Amanda Lopez and Kristin-Lee Moolman. Each has one AGENT record (the
+person behind the name) and one ARTIST record (the public artist page), and each
+ARTIST record cites the artist-practice study under
+``records/accessions/6529NM.2026.007/public/artists/``.
+
+The records are an independent addition to the reviewed public graph. They stay
+``review_pending`` until an independent reviewer approves them, and the replay
+in ``migrate_public_entities.infer_existing_review_arguments`` never promotes
+them on its own. Work relations (``ARTIST_CREATES_WORK``) belong to the object
+records of the lot and are not written here.
+"""
+
+from __future__ import annotations
+
+from typing import Any
+
+CONSTRUCTOR_ID = "claude-task:assembly-artists-b03-2026-11-29"
+# Construction time of this projection. Research observations of the public
+# web sources below were made earlier the same day.
+CONSTRUCTED_AT = "2026-11-29T14:30:00Z"
+WEB_OBSERVED_AT = "2026-11-29T14:00:00Z"
+STUDY_ROOT = "records/accessions/6529NM.2026.007/public/artists"
+GOVERNANCE_PATH = "records/governance/6529NM-GOV-1623969.json"
+GOVERNANCE_ID = "6529NM-GOV-1623969"
+SOURCE_KEY_PREFIX = "assembly-collection:artist:"
+
+
+def _web(label: str, uri: str, evidence_class: str = "B") -> dict[str, Any]:
+    return {"label": label, "uri": uri, "evidence_class": evidence_class}
+
+
+# One row per artist. ``token_label`` is the issuer's own metadata naming the
+# artist, observed at the harvest time; ``variants`` lists the further name
+# forms with the sources that carry them; ``authority_refs`` are external
+# authority files matched by a second fact (see the study's "Authority files").
+ARTISTS: list[dict[str, Any]] = [
+    {
+        "key": "guy-bourdin",
+        "name": "Guy Bourdin",
+        "agent": "6529NM-AGT-0120",
+        "artist": "6529NM-ART-0120",
+        "agent_kind": "PERSON",
+        "authority_status": "established",
+        "role_contexts": ["photographer", "creator of works in The Assembly Collection"],
+        "token_label": {
+            "label": "Token metadata creator field, Ad Campaign, 1975",
+            "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY",
+            "observed_at": "2026-11-29T13:17:55Z",
+        },
+        "authority_refs": [
+            _web("Getty ULAN 500096087, French photographer, 1928-1991", "https://vocab.getty.edu/page/ulan/500096087", "D"),
+            _web("Wikidata Q1029005, born 2 December 1928, died 29 March 1991", "https://www.wikidata.org/wiki/Q1029005", "D"),
+        ],
+        "variants": [
+            ("Guy Louis Banarès", "legal", [_web("The Guy Bourdin Estate, chronology, 1928", "https://www.guybourdin.org/guy-bourdin"), _web("Getty ULAN 500096087", "https://vocab.getty.edu/page/ulan/500096087", "D")]),
+            ("Edwin Hallan", "pseudonym", [_web("The Guy Bourdin Estate, chronology, 1953", "https://www.guybourdin.org/guy-bourdin"), _web("Getty ULAN 500096087", "https://vocab.getty.edu/page/ulan/500096087", "D")]),
+        ],
+        "summary": "Guy Bourdin made fashion photographs as staged fictions in saturated colour, chiefly for French Vogue and the shoe company Charles Jourdan from the 1950s to the 1980s. The two Charles Jourdan photographs in the gift, from 1975 and 1978, set the shoe at the centre of a scene whose wearer has vanished or lies still.",
+        "areas": ["fashion photography", "advertising photography", "staged colour photography"],
+        "study": "guy-bourdin-artist-practice.md",
+    },
+    {
+        "key": "mona-kuhn",
+        "name": "Mona Kuhn",
+        "agent": "6529NM-AGT-0121",
+        "artist": "6529NM-ART-0121",
+        "agent_kind": "PERSON",
+        "authority_status": "established",
+        "role_contexts": ["photographer", "creator of works in The Assembly Collection"],
+        "token_label": {
+            "label": "Token metadata Artist attribute, Bushes and Succulents - Bushes #32",
+            "uri": "ipfs://QmQZmKV27YUJTRAvcB2UYiidGQfr6qx4yWTNE8m2o1fAQw/41",
+            "observed_at": "2026-11-29T13:17:32Z",
+        },
+        "authority_refs": [
+            _web("Getty ULAN 500344462, Brazilian photographer, born 1969, active in the United States", "https://vocab.getty.edu/page/ulan/500344462", "D"),
+            _web("Wikidata Q16205823, born 1969 in São Paulo", "https://www.wikidata.org/wiki/Q16205823", "D"),
+        ],
+        "variants": [],
+        "summary": "Mona Kuhn photographs the nude among friends and collaborators, in natural light and in long projects published as books. Bushes & Succulents (2017-18) pairs solarized figures with colour photographs of succulents, and the gift holds one photograph of each.",
+        "areas": ["the nude", "portraiture", "darkroom solarization"],
+        "study": "mona-kuhn-artist-practice.md",
+    },
+    {
+        "key": "alberto-rizzo",
+        "name": "Alberto Rizzo",
+        "agent": "6529NM-AGT-0122",
+        "artist": "6529NM-ART-0122",
+        "agent_kind": "PERSON",
+        "authority_status": "established",
+        "role_contexts": ["photographer", "creator of works in The Assembly Collection"],
+        "token_label": {
+            "label": "Token metadata Artist attribute, Rizzo Collection #5",
+            "uri": "ipfs://QmXb6QfxJ5faLUgfMUeatNWs7hLCoPfzK5ci8udmffBFT4/72",
+            "observed_at": "2026-11-29T13:17:34Z",
+        },
+        "authority_refs": [
+            _web("J. Paul Getty Museum constituent record, Alberto Rizzo, Italian, 1931 - 2004", "https://www.getty.edu/art/collection/person/105QKX", "D"),
+            _web("Wikidata Q2831825, fashion photographer, died 9 October 2004 (gives 1932 as birth year)", "https://www.wikidata.org/wiki/Q2831825", "D"),
+        ],
+        "variants": [],
+        "summary": "Alberto Rizzo joined fashion photography to dance, drawing and darkroom work, first in New York magazines from 1965 and then in personal series of street shadows and cut paper. Eye Shadow, from a Harper's Bazaar beauty editorial, sets a photographed eye inside a drawn face.",
+        "areas": ["fashion and beauty photography", "darkroom manipulation", "cut paper and shadow"],
+        "study": "alberto-rizzo-artist-practice.md",
+    },
+    {
+        "key": "amy-elkins",
+        "name": "Amy Elkins",
+        "agent": "6529NM-AGT-0123",
+        "artist": "6529NM-ART-0123",
+        "agent_kind": "PERSON",
+        "authority_status": "established",
+        "role_contexts": ["photographer", "creator of works in The Assembly Collection"],
+        "token_label": {
+            "label": "Token metadata Artist attribute, Anxious Pleasures - 2021_0221",
+            "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115",
+            "observed_at": "2026-11-29T13:17:35Z",
+        },
+        "authority_refs": [
+            _web("Wikidata Q28856401, American photographer, official website amyelkins.com", "https://www.wikidata.org/wiki/Q28856401", "D"),
+        ],
+        "variants": [],
+        "summary": "Amy Elkins makes portraits under conditions of distance, from men on death row she knew through letters to a year of daily self-portraits in isolation. Anxious Pleasures (2020-21) is a sequence of 377 cyanotype self-portraits made during the COVID-19 pandemic.",
+        "areas": ["portraiture", "incarceration and absence", "cyanotype"],
+        "study": "amy-elkins-artist-practice.md",
+    },
+    {
+        "key": "delphine-diallo",
+        "name": "Delphine Diallo",
+        "agent": "6529NM-AGT-0124",
+        "artist": "6529NM-ART-0124",
+        "agent_kind": "PERSON",
+        "authority_status": "established",
+        "role_contexts": ["photographer", "visual artist", "creator of works in The Assembly Collection"],
+        "token_label": {
+            "label": "Token metadata Artist attribute, Divine - Samsara",
+            "uri": "ipfs://QmYYjsBhq6XmhP6K28HXahFcxiA8X5RbRYg5gf4Z6WuGE1/44",
+            "observed_at": "2026-11-29T13:17:22Z",
+        },
+        "authority_refs": [
+            _web("Getty ULAN 500780877, French and Senegalese artist, photographer", "https://vocab.getty.edu/page/ulan/500780877", "D"),
+            _web("Wikidata Q30228170, born 1977 in Paris, educated at the Académie Charpentier", "https://www.wikidata.org/wiki/Q30228170", "D"),
+        ],
+        "variants": [
+            ("Delphine Diaw Diallo", "alternate", [_web("africanah.org, Delphine Diaw Diallo, Highness Project, 19 August 2015", "https://africanah.org/?p=11396", "D")]),
+        ],
+        "summary": "Delphine Diallo makes portraits of women through long conversation and collaboration, with body painting, masks and sculpted hair drawn from myth and spiritual symbols, and she sets them in collage. The three Divine works in the gift, dated 2015 to 2021, are a portrait from Highness, a body-painted profile and a collage around three twin-lens cameras.",
+        "areas": ["portraiture", "collage", "mythology and the female body"],
+        "study": "delphine-diallo-artist-practice.md",
+    },
+    {
+        "key": "amanda-lopez",
+        "name": "Amanda Lopez",
+        "agent": "6529NM-AGT-0125",
+        "artist": "6529NM-ART-0125",
+        "agent_kind": "PERSON",
+        "authority_status": "established",
+        "preferred_source_kind": "artist_statement",
+        "role_contexts": ["photographer", "creator of works in The Assembly Collection"],
+        "token_label": {
+            "label": "Token metadata Artist attribute, Guadalupe - Sacred Crown",
+            "uri": "ipfs://QmQDTVm4YfPTEmd93zGwPc5wsuJLv4Ra4qTEnzApXaKcu5/24",
+            "observed_at": "2026-11-29T13:17:23Z",
+        },
+        "authority_refs": [
+            _web("Amanda Lopez, artist website, biography", "https://www.amandalopezphoto.com/contact"),
+            _web("National Museum of American History, Lowrider Mama, 2022.0040.19, maker Lopez, Amanda", "https://n2t.net/ark:/65665/ng4300b8804-dc71-45e3-9a62-c9b0c17ff4db", "D"),
+        ],
+        "variants": [
+            ("Amanda López", "alternate", [_web("GEMA Spotlight, 2 April 2025", "https://gema.org/news/photographer-amanda-lopez-uses-her-lens-to-portray-stories-less-told", "D")]),
+        ],
+        "summary": "Amanda Lopez photographs her family, religious iconography and Chicano culture in long personal projects beside her editorial and commercial work. Guadalupe honours Our Lady of Guadalupe through portraits, found apparitions and new images, and the gift holds a portrait from the series and a self-portrait edition.",
+        "areas": ["portraiture", "Chicano and Mexican American culture", "religious iconography"],
+        "study": "amanda-lopez-artist-practice.md",
+    },
+    {
+        "key": "kristin-lee-moolman",
+        "name": "Kristin-Lee Moolman",
+        "agent": "6529NM-AGT-0126",
+        "artist": "6529NM-ART-0126",
+        "agent_kind": "PERSON",
+        # No token field names the photographer. The attribution rests on the
+        # published project credits and the first-person token descriptions.
+        "authority_status": "provisional",
+        "preferred_source_kind": "published_source",
+        "role_contexts": ["photographer", "filmmaker", "creator of works in The Assembly Collection"],
+        "token_label": None,
+        "authority_refs": [
+            _web("1 Granary, 28 Hats for Lamu, photography credit, 10 December 2020", "https://1granary.com/fashion-image/28-hats-for-lamu-a-virtual-exhibition-about-environmental-empathy/", "D"),
+            _web("Dazed, 14 June 2022, credits 28 Hats for Lamu to Moolman and Louise Ford", "https://www.dazeddigital.com/art-photography/article/56311/1/kristin-lee-moolman-interview-photos-kenya-creative-community", "D"),
+            _web("Wikidata Q131441126, South African photographer and filmmaker", "https://www.wikidata.org/wiki/Q131441126", "D"),
+        ],
+        "variants": [],
+        "summary": "Kristin-Lee Moolman is a Johannesburg photographer and filmmaker whose collaborative fashion portraits centre friends, makers and performers and question fixed ideas of gender. 28 Hats for Lamu (2020), made with the stylist Louise Ford, portrays entrants in the Shela Hat Contest wearing hats made from beach waste.",
+        "areas": ["fashion photography", "portraiture", "collaborative image-making"],
+        "study": "kristin-lee-moolman-artist-practice.md",
+    },
+]
+
+CONSTRUCTED_RECORD_IDS = frozenset(
+    record_id for row in ARTISTS for record_id in (row["agent"], row["artist"])
+)
+
+
+def add_records(m: Any, records: dict[str, dict[str, Any]], identity_inventory: dict[str, Any], review_arguments: dict[str, Any] | None = None) -> None:
+    """Append the fourteen B03 AGENT and ARTIST records to ``records``."""
+
+    args = review_arguments or {"reviewed": False, "reviewer_id": None}
+    indexes = m.identity_binding_indexes(identity_inventory)
+    slugs = {row["entity_id"]: row for row in identity_inventory.get("public_slug_inventory", [])}
+
+    def observed(ref: dict[str, Any], observed_at: str = WEB_OBSERVED_AT) -> dict[str, Any]:
+        return {"label": ref["label"], "uri": ref["uri"], "observed_at": observed_at, "evidence_class": ref["evidence_class"]}
+
+    def finish(relative: str, payload: dict[str, Any]) -> None:
+        if relative in records:
+            raise ValueError(f"duplicate Assembly B03 projection path: {relative}")
+        payload["created_at"] = CONSTRUCTED_AT
+        payload["constructor"] = {"id": CONSTRUCTOR_ID, "role": "constructor", "observed_at": CONSTRUCTED_AT}
+        records[relative] = m.finalize(payload, relative, **args)
+
+    governance = m.evidence("Museum Wave decision 1623969, gift schedule of The Assembly Collection", GOVERNANCE_PATH, WEB_OBSERVED_AT, "B")
+    for row in ARTISTS:
+        source_key = SOURCE_KEY_PREFIX + row["key"]
+        for entity_type, field in (("AGENT", "agent"), ("ARTIST", "artist")):
+            bound = indexes[entity_type].get(source_key)
+            if bound != row[field]:
+                raise ValueError(f"{entity_type} identity binding for {source_key!r} is {bound!r}, expected {row[field]!r}")
+        slug_row = slugs.get(row["artist"])
+        if slug_row is None or slug_row.get("preferred_label") != row["name"]:
+            raise ValueError(f"missing or mismatched public slug row for {row['artist']}")
+
+        study_path = f"{STUDY_ROOT}/{row['study']}"
+        study = m.evidence(f"{row['name']} artist-practice study", study_path, CONSTRUCTED_AT, "E")
+        authority_refs = [observed(ref) for ref in row["authority_refs"]]
+        token = row["token_label"]
+        token_ref = (
+            {"label": token["label"], "uri": token["uri"], "observed_at": token["observed_at"], "evidence_class": "B"}
+            if token
+            else None
+        )
+        label_refs = [token_ref] if token_ref else authority_refs[:2]
+        effective_at = token["observed_at"] if token else WEB_OBSERVED_AT
+
+        name_variants = [
+            {"value": row["name"], "variant_role": "preferred", "source_kind": row.get("preferred_source_kind", "authority_record"), "evidence_refs": [*authority_refs, *([token_ref] if token_ref else [])]},
+        ]
+        if token_ref:
+            name_variants.append({"value": row["name"], "variant_role": "source_label", "source_kind": "published_source", "evidence_refs": [token_ref]})
+        for value, role, refs in row["variants"]:
+            name_variants.append({"value": value, "variant_role": role, "source_kind": "published_source", "evidence_refs": [observed(ref) for ref in refs]})
+
+        agent_evidence = [*label_refs, governance]
+        relative, payload = m.entity(
+            row["agent"], "AGENT", row["name"], None, None, effective_at,
+            {
+                "profile_type": "AGENT",
+                "agent_kind": row["agent_kind"],
+                "authority": {"authority_status": row["authority_status"], "authority_record_ids": [], "evidence_refs": [*authority_refs, *([token_ref] if token_ref else [])]},
+                "name_variants": name_variants,
+                "role_contexts": row["role_contexts"],
+            },
+            [GOVERNANCE_ID],
+            agent_evidence,
+        )
+        finish(relative, payload)
+
+        artist_evidence = [study, *label_refs, governance]
+        relative, payload = m.entity(
+            row["artist"], "ARTIST", row["name"], slug_row["public_slug"], slug_row["canonical_route"], CONSTRUCTED_AT,
+            {
+                "profile_type": "ARTIST",
+                "authority": {"authority_status": row["authority_status"], "authority_record_ids": [row["agent"]], "evidence_refs": [study, *authority_refs]},
+                "practice": {"summary": row["summary"], "areas": row["areas"], "evidence_refs": [study]},
+                "name_variants": name_variants,
+            },
+            [row["agent"], GOVERNANCE_ID],
+            artist_evidence,
+        )
+        finish(relative, payload)

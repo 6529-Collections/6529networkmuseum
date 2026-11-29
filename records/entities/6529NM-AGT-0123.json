@@ -1,0 +1,146 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x5b0a3912719fdcd2c5371f35bd8eb7f9248327891dab0fa0b0d9973721453775"
+    },
+    "effectiveAt": 1795958255,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xa7af5fb3545593e7d355f1b9e7e0cf196cd9f268a7398eb86b803a6e947fd26e",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-AGT-0123.json"
+  },
+  "payload": {
+    "canonical_route": null,
+    "constructor": {
+      "id": "claude-task:assembly-artists-b03-2026-11-29",
+      "observed_at": "2026-11-29T14:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T14:30:00Z",
+    "effective_at": "2026-11-29T13:17:35Z",
+    "entity_id": "6529NM-AGT-0123",
+    "entity_status": "review_pending",
+    "entity_type": "AGENT",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Token metadata Artist attribute, Anxious Pleasures - 2021_0221",
+        "observed_at": "2026-11-29T13:17:35Z",
+        "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T13:17:35Z",
+    "page_exposure": "relational_only",
+    "payload_sha256": "sha256:0bb53e21a388f63bae9cb109abd206e518f7ed56c4a070e29da0336c12da9fa6",
+    "preferred_label": "Amy Elkins",
+    "profile": {
+      "agent_kind": "PERSON",
+      "authority": {
+        "authority_record_ids": [],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q28856401, American photographer, official website amyelkins.com",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q28856401"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Token metadata Artist attribute, Anxious Pleasures - 2021_0221",
+            "observed_at": "2026-11-29T13:17:35Z",
+            "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Wikidata Q28856401, American photographer, official website amyelkins.com",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.wikidata.org/wiki/Q28856401"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Token metadata Artist attribute, Anxious Pleasures - 2021_0221",
+              "observed_at": "2026-11-29T13:17:35Z",
+              "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Amy Elkins",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata Artist attribute, Anxious Pleasures - 2021_0221",
+              "observed_at": "2026-11-29T13:17:35Z",
+              "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Amy Elkins",
+          "variant_role": "source_label"
+        }
+      ],
+      "profile_type": "AGENT",
+      "role_contexts": [
+        "photographer",
+        "creator of works in The Assembly Collection"
+      ]
+    },
+    "public_slug": null,
+    "record_id": "6529NM-AGT-0123",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "B",
+          "label": "Token metadata Artist attribute, Anxious Pleasures - 2021_0221",
+          "observed_at": "2026-11-29T13:17:35Z",
+          "uri": "ipfs://QmQXwTakTM2BGPiCe1fpvxTx4LUJQiyiUSBtnWCktaXS5F/115"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Museum Wave decision 1623969, gift schedule of The Assembly Collection",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T13:17:35Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-AGT-0123",
+    "visibility": "public"
+  }
+}
