@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xbc81bbfc683e8a0af3b91e2b817002b0bbe4a3a9294abafb77312fa1ac835ca9"
+      "digest": "0x8317257ebf8d6d4dd40c207b23800fc6d1325deda26181bd365d561c2042a3ce"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -23,7 +23,7 @@
     "artist": {
       "claim_type": "source_credit",
       "evidence_class": "B",
-      "preferred_name": "Unidentified (samedixs.eth)",
+      "preferred_name": "Yener Torun",
       "source_refs": [
         "6529NM.2026.007.GAA-01",
         "evidence/assembly-collection-opensea-storefront/raw/metadata-contract-uri/sha256-9889aac7cedc05bf827b23cd6112bfa68c740404bb60dd238b7c4b41e075326e.json"
@@ -65,11 +65,11 @@
       "role": "constructor"
     },
     "created_at": "2026-11-29T15:30:00Z",
-    "creator": "Unidentified (samedixs.eth)",
+    "creator": "Yener Torun",
     "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Unidentified (samedixs.eth), COMMUNICATION BREAKDOWN. Gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:13:44Z",
       "status": "ready"
@@ -106,7 +106,7 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
+    "medium": "Colour photograph; digital image (JPEG), 4,000 × 4,162 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
     "metadata_snapshot": {
       "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
       "keccak256": "0xf15f8bfbd9bf88cd53633f8e420162669507a355720efc02328df52b1ab395da",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.109",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:c8f37e1ee8499b9d41003dedb9246a11504a0526b62ac71721f5eb70130df71f",
+    "payload_sha256": "sha256:47bd5982a77fe40853a20d4b06eb471f10bfad57abc85b0fb197c79ee1ef80c7",
     "preservation": {
       "fixity_sha256": "sha256:5f2220691f90dbe3d9174b0fee013dd7eaeeda186d1ece0bbb516be3efd87a89",
       "observed_at": "2026-11-29T14:13:44Z",

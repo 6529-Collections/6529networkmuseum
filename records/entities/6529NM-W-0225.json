@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdb37ef93d3456d981b8f16ccb24fe01018dc75340fbf46f2e80b9beecf57e9da"
+      "digest": "0x05bc1125a1b406e362ecfe20ea2636201452bbe88c5f4c1388369e1eeb52676f"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -35,14 +35,14 @@
         "evidence_class": "E",
         "label": "Object entry",
         "observed_at": "2026-11-29T15:30:00Z",
-        "sha256": "sha256:b0f5899184f29564b65bf68468d8f5cdb57414e0c3d85b1668653b8d8401e7c2",
+        "sha256": "sha256:075099c11797b2ef116a07c9216d372585abd2b6eda7aedb2ae061d80563a370",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.126.md"
       },
       {
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T15:30:00Z",
-        "sha256": "sha256:08eeeab0fccdaff3cce8646f6398785956cbcb7a7f60c1c62a5e28021499014f",
+        "sha256": "sha256:775316f546cd9618fec991f2fc3621d99eaaf4822ef37b3b529d1d35bf7bd8ff",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.126.json"
       },
       {
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:2e5d1ab333be02db11e9fb4adfbbe186480fc109b31f4056639158d0560b4498",
+    "payload_sha256": "sha256:d7caec88954c205d9b241a88e771189ce672ecd05a34b82e9c676e1e342d9a6f",
     "preferred_label": "Alejandro Cartagena, Group of friends #26",
     "profile": {
       "accession_entity_ids": [
@@ -96,7 +96,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T15:30:00Z",
-              "sha256": "sha256:08eeeab0fccdaff3cce8646f6398785956cbcb7a7f60c1c62a5e28021499014f",
+              "sha256": "sha256:775316f546cd9618fec991f2fc3621d99eaaf4822ef37b3b529d1d35bf7bd8ff",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.126.json"
             }
           ],
@@ -116,7 +116,7 @@
             "evidence_class": "E",
             "label": "Object entry",
             "observed_at": "2026-11-29T15:30:00Z",
-            "sha256": "sha256:b0f5899184f29564b65bf68468d8f5cdb57414e0c3d85b1668653b8d8401e7c2",
+            "sha256": "sha256:075099c11797b2ef116a07c9216d372585abd2b6eda7aedb2ae061d80563a370",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.126.md"
           },
           {
@@ -152,14 +152,14 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:b0f5899184f29564b65bf68468d8f5cdb57414e0c3d85b1668653b8d8401e7c2",
+          "sha256": "sha256:075099c11797b2ef116a07c9216d372585abd2b6eda7aedb2ae061d80563a370",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.126.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:08eeeab0fccdaff3cce8646f6398785956cbcb7a7f60c1c62a5e28021499014f",
+          "sha256": "sha256:775316f546cd9618fec991f2fc3621d99eaaf4822ef37b3b529d1d35bf7bd8ff",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.126.json"
         },
         {
@@ -170,7 +170,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
         }
       ],
-      "identity_boundary": "The photograph, its ERC-1155 token, the token's OpenSea metadata, its copyright and the accession are separate records.",
+      "identity_boundary": "The Museum owns the token; the gift does not transfer copyright.",
       "lifecycle_observations": [
         {
           "evidence_refs": [
@@ -194,7 +194,7 @@
         }
       ],
       "manifestation_references": [],
-      "medium": "Found gelatin silver print, digitized; digital image (PNG); ERC-1155 token on OpenSea's shared contract, Ethereum",
+      "medium": "Gelatin silver print, found and digitized; digital image (PNG) cut out along the print's edge, 5,653 × 4,085 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
       "mint_fact": {
         "as_of": "2026-11-29T14:15:07.030Z",
         "evidence_refs": [
@@ -206,7 +206,7 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-opensea-storefront/summary.json"
           }
         ],
-        "notes": "The token existed before the gift: total supply 1 at the lot's finalized custody block. Minting and the gift are separate facts.",
+        "notes": "Minted on OpenSea's shared contract before the gift; one token exists.",
         "status": "verified"
       },
       "profile_type": "WORK",
@@ -255,14 +255,14 @@
           "evidence_class": "E",
           "label": "Object entry",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:b0f5899184f29564b65bf68468d8f5cdb57414e0c3d85b1668653b8d8401e7c2",
+          "sha256": "sha256:075099c11797b2ef116a07c9216d372585abd2b6eda7aedb2ae061d80563a370",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/6529NM.2026.007.126.md"
         },
         {
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T15:30:00Z",
-          "sha256": "sha256:08eeeab0fccdaff3cce8646f6398785956cbcb7a7f60c1c62a5e28021499014f",
+          "sha256": "sha256:775316f546cd9618fec991f2fc3621d99eaaf4822ef37b3b529d1d35bf7bd8ff",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.126.json"
         },
         {

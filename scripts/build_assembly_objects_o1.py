@@ -77,7 +77,7 @@ ARTISTS = {
 }
 RIGHTS_HOLDERS = {
     "alejandro-cartagena": "Alejandro Cartagena, for the archive, its digitization and the token; the photographer of the original print is not identified. The gift does not transfer copyright.",
-    "samedixs": "samedixs.eth, the account that minted the token; the artist behind the name is not identified. The gift does not transfer copyright.",
+    "samedixs": "Yener Torun. The account samedixs.eth issued the token. The gift does not transfer copyright.",
 }
 
 
@@ -316,7 +316,7 @@ def build() -> dict[str, bytes]:
 
         # Object record.
         date = work["date"]
-        display_credit = f"{work['creator']}, {work['title']}. {CREDIT}."
+        display_credit = CREDIT
         delivery_time = chain["block_time"]
         record = common("WORK_DESCRIPTION", oid, storefront_observed, sorted({LOT, GAA_ID, CERTIFICATE_ID, wave["observation_id"], rights_id, condition_id}), [GAA_ID, CERTIFICATE_ID, wave["observation_id"], "6529NM-PG-2026-004"])
         record.update({
@@ -325,7 +325,7 @@ def build() -> dict[str, bytes]:
             "title": work["title"],
             "creator": work["creator"],
             "artist": {"claim_type": "source_credit", "evidence_class": "B", "preferred_name": work["creator"], "source_refs": [GAA_ID, metadata_capture]},
-            "medium": work["medium"],
+            "medium": work_medium(work, check),
             "credit_line": CREDIT,
             "chain_identity": {
                 "caip19": asset["caip19"],
@@ -409,30 +409,58 @@ def build() -> dict[str, bytes]:
     return {path: (json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8") if not isinstance(value, bytes) else value for path, value in outputs.items()}
 
 
+def work_medium(work: dict[str, object], check: dict[str, object]) -> str:
+    """The medium line: the photograph as made, the digital file and the token."""
+
+    number = int(work["n"])
+    size = f"{int(check['width']):,} × {int(check['height']):,} px"
+    if str(check["format"]) == "PNG" and check.get("alpha_fully_transparent_fraction"):
+        file_text = f"digital image (PNG) cut out along the print's edge, {size}"
+    else:
+        file_text = f"digital image ({check['format']}), {size}"
+    return f"{catalogue.PROCESS[number]}; {file_text}; ERC-1155 token on OpenSea's shared contract, Ethereum"
+
+
+def artist_study(work: dict[str, object]) -> str:
+    slug = catalogue.ARTIST_SLUGS.get(str(work["artist"]), str(work["artist"]))
+    return GITHUB + f"{LOT_DIR}/public/artists/{slug}-artist-practice.md"
+
+
 def object_entry(work: dict[str, object], oid: str, check: dict[str, object], metadata_capture: str) -> bytes:
+    number = int(work["n"])
     lines = [f"# {work['title']}", ""]
-    # The catalogue model's tombstone: artist, title (the heading), date, medium, object number, credit line.
-    artist = str(work["creator"])
+    note = catalogue.ARTIST_NOTES.get(str(work["artist"]))
+    block = [f"**{work['creator']}**" + (f" ({note})" if note else "")]
     if work.get("photographer"):
-        artist += f"; photographer {str(work['photographer']).lower()}"
-    kind = "(PNG)" if "(PNG)" in str(work["medium"]) else "(JPEG)"
-    medium = str(work["medium"]).replace(kind, f"{kind}, {int(check['width']):,} × {int(check['height']):,} px", 1)
-    tombstone = [
-        ("Artist", artist),
-        ("Date", str(work["date"]["display"])),
-        ("Medium", medium),
-        ("Object number", oid),
-        ("Credit", CREDIT),
-    ]
-    lines += [f"**{name}:** {value}\\" for name, value in tombstone]
-    lines += ["", "## Label", "", f"{work['label']}[^1]", "", "## Alt text", "", str(work["alt"]), ""]
-    slug = str(work["artist"])
-    lines += [f"**Related:** [{work['creator']}](/museum/network/artists/{slug})", ""]
-    sources = [("Token metadata, captured 29 November 2026", GITHUB + metadata_capture), ("Chain readings of the token, 29 November 2026", GITHUB + STOREFRONT_PATH)]
+        block.append(f"Photographer {str(work['photographer']).lower()}")
+    block.append(catalogue.TITLE_LINES.get(number, f"*{work['title']}*, {work['date']['display']}"))
+    if number in catalogue.FROM_LINES:
+        block.append(catalogue.FROM_LINES[number])
+    block.append(work_medium(work, check))
+    if number in catalogue.INSCRIPTIONS:
+        block.append(catalogue.INSCRIPTIONS[number])
+    block += ["Unique", f"Accession number {oid}", CREDIT]
+    lines += [line + "  " for line in block[:-1]] + [block[-1]]
+    lines += ["", "## Label", "", str(work["label"]), ""]
+    slug = catalogue.ARTIST_SLUGS.get(str(work["artist"]), str(work["artist"]))
+    sources = [("Token metadata, captured 29 November 2026", GITHUB + metadata_capture), ("Chain readings of the token, 29 November 2026", GITHUB + STOREFRONT_PATH), (f"{work['creator']}, artist study", artist_study(work))]
     if work["artist"] == "alejandro-cartagena":
         sources.append(("Museum Wave proposal 1623969, part 3", GITHUB + PROPOSAL_PART_ARTISTS))
+    sources += [tuple(item) for item in catalogue.STUDY_SOURCES.get(str(work["artist"]), [])]
     sources += [tuple(item) for item in work.get("sources", [])]
-    lines.append("[^1]: " + "; ".join(f"[{label}]({url})" for label, url in sources) + ".")
+    token = (
+        "ERC-1155 token on OpenSea's shared contract (the OpenSea Shared Storefront), Ethereum; one token exists, and the "
+        "Museum holds it. OpenSea's servers supply the token's metadata and image, and OpenSea can change them; the Museum "
+        "keeps the metadata as served on 29 November 2026 and a copy of the image file."
+    )
+    lines += [
+        "## Record",
+        "",
+        f"**Image description:** {work['alt']}  ",
+        f"**Token:** {token}  ",
+        f"**Artist:** [{work['creator']}](/museum/network/artists/{slug})  ",
+        "**Sources:** " + "; ".join(f"[{label}]({url})" for label, url in sources) + ".",
+    ]
     return ("\n".join(lines) + "\n").encode("utf-8")
 
 

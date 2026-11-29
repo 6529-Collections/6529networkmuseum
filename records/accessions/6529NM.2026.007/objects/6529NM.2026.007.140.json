@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd90fab13e1b97e9d81f9171c4cf99b340c29dbc2d9279924e6964b4929c542f7"
+      "digest": "0x92ffe080fa09d35654de7be53c4c1e5dd81775068bc21e46e6e0db68f89e4548"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -69,7 +69,7 @@
     "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Claudia Pawlak, Serce Matki #8. Gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:14:23Z",
       "status": "ready"
@@ -106,7 +106,7 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
+    "medium": "Colour photograph; digital image (JPEG), 6,000 × 6,000 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
     "metadata_snapshot": {
       "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
       "keccak256": "0xf31e4340461eb8b7db20a6d47aaf66077f0c9b92625d6dffc68a6b55c32488bb",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.140",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:8df32d98edd01f6dcb61a45f8d7fd3e46f59591e377f44398fadc35ae5345cc9",
+    "payload_sha256": "sha256:ddfa27e9f9198039470e81dfc2bc6f0e736da56678a93f9efa8df860eac0e61b",
     "preservation": {
       "fixity_sha256": "sha256:ea1d42e2875ec347c0103b9f5af481fa40167bc7bf59281e2331ed5b3fd079a2",
       "observed_at": "2026-11-29T14:14:23Z",

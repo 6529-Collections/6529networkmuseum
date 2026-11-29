@@ -182,7 +182,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
                 "status": "verified",
                 "as_of": storefront["observed_at"],
                 "evidence_refs": [storefront_ref],
-                "notes": "The token existed before the gift: total supply 1 at the lot's finalized custody block. Minting and the gift are separate facts.",
+                "notes": "Minted on OpenSea's shared contract before the gift; one token exists.",
             },
             "collection_membership": {"status": "permanent_collection", "collection_entity_id": COLLECTION, "accession_entity_ids": [ACCESSION_ENTITY], "source_record_ids": [LOT_ID, CERTIFICATE_ID], "evidence_refs": [certificate_ref]},
             "project_or_series_entity_ids": [],
@@ -197,7 +197,8 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
             ],
             "component_references": [m.authoritative_typed_reference("component", oid, "WORK_DESCRIPTION", [object_ref])],
             "manifestation_references": [],
-            "identity_boundary": "The photograph, its ERC-1155 token, the token's OpenSea metadata, its copyright and the accession are separate records.",
+            # Cartagena did not take these photographs, so no copyright is ascribed to him here.
+            "identity_boundary": "The Museum owns the token; the gift does not transfer copyright." if entry["artist"] == "alejandro-cartagena" else "The Museum owns the token; the artist keeps the copyright.",
             "evidence_refs": [entry_ref, object_ref, storefront_ref],
         }
         references = [LOT_ID, oid, GAA_ID, CERTIFICATE_ID, aid, ACCESSION_ENTITY, COLLECTION, GIFT_PROGRAM, f"{LOT_ID}.RIGHTS.{n:03d}", f"{LOT_ID}.COND.{n:03d}"]
@@ -228,7 +229,7 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
             "source_accession_record_id": LOT_ID,
             "evidence_refs": [statement_ref, certificate_ref, custody_ref],
         }
-        relative, payload = m.entity(ACCESSION_ENTITY, "ACCESSION", f"The Assembly Collection accession {LOT_ID}", None, None, ACCESSIONED_AT, profile, [CERTIFICATE_ID, LOT_ID, GAA_ID, *works], [statement_ref, certificate_ref, custody_ref], reviewed=bool(args.get("reviewed")))
+        relative, payload = m.entity(ACCESSION_ENTITY, "ACCESSION", "The Assembly Collection, accessioned 29 November 2026", None, None, ACCESSIONED_AT, profile, [CERTIFICATE_ID, LOT_ID, GAA_ID, *works], [statement_ref, certificate_ref, custody_ref], reviewed=bool(args.get("reviewed")))
         finish(relative, payload)
 
     # The Collection lists every Work it contains.

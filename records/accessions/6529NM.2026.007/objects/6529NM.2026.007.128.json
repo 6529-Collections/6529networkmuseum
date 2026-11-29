@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xba6628b3d4001d1bd58abd017d1243a7c7ece738364015c6abe1a76f62aaa287"
+      "digest": "0x87e63e3b8a19b77a672a2caee7f77472ba3c6447a39f1a375a36705c775234cc"
     },
     "effectiveAt": 1795966200,
     "recordType": "WORK_DESCRIPTION",
@@ -69,7 +69,7 @@
     "credit_line": "Gift of punk6529, 2026",
     "current_state": "accessioned",
     "display": {
-      "credit_line": "Alejandro Cartagena, Group of friends #22. Gift of punk6529, 2026.",
+      "credit_line": "Gift of punk6529, 2026",
       "manifest_uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/presentation-manifest.json",
       "observed_at": "2026-11-29T14:14:09Z",
       "status": "ready"
@@ -106,7 +106,7 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "medium": "Found gelatin silver print, digitized; digital image (PNG); ERC-1155 token on OpenSea's shared contract, Ethereum",
+    "medium": "Gelatin silver print, found and digitized; digital image (PNG) cut out along the print's edge, 3,990 × 5,436 px; ERC-1155 token on OpenSea's shared contract, Ethereum",
     "metadata_snapshot": {
       "fixity_scope": "Exact bytes served at the contract's metadata URI; identical to the harvest capture made earlier the same day.",
       "keccak256": "0x5baddfc3c486ccb8f106ba946d4e9b066c9b5fd4b7d74a933771454f740961f4",
@@ -118,7 +118,7 @@
     },
     "object_id": "6529NM.2026.007.128",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:b964d3d3c1eaa4335c56493acaaa32ba1a024719c8a4ada1acb8c2035af0d67b",
+    "payload_sha256": "sha256:3eae5471a3b6bd2d88217e552d16923ba93dd1d59b89532025f54433b55c9adb",
     "preservation": {
       "fixity_sha256": "sha256:6b45a652694bd51706d2f4f55b435f7c1db929c3d46a0253d0e5da13c5b5e44e",
       "observed_at": "2026-11-29T14:14:09Z",
@@ -265,7 +265,7 @@
     "uncertainties": [
       "OpenSea's API serves the metadata and can change it; the Museum keeps the captures of 29 November 2026.",
       "The image file is served from OpenSea's CDN; the Museum keeps a copy identified by its SHA-256.",
-      "Date (Inscribed 1-14-37): The print is inscribed 1-14-37 in ink on its upper margin; the inscription is read from the retained original."
+      "Date (1937): The print is inscribed 1-14-37 in ink on its upper margin; the inscription is read from the retained original."
     ],
     "visibility": "public"
   }
