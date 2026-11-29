@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3ceb7939a6cb6eae4d8231012ce11059254269b6689d937d3ef55d03b02e32a8"
+      "digest": "0x32407c7a512fc4a97e495a2286b281b73bb140e01befc2503c9abf9d40ea3adb"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -50,7 +50,7 @@
       "artist_statement": "Attribution to Ben Zank: The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
       "documented_fact": "Date: 21 November 2015. The token description reads Elena, New Zealand, 2015, and its Date attribute gives 21 November 2015.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "A woman's head rises from a plain of dark grey sand, eyes closed, red hair spread around her face; the rest of her body is buried. The sand fills the frame to the top edge, with no horizon and no sky. Ben Zank made the photograph in New Zealand on 21 November 2015, and its caption names the sitter Elena. The staging is simple, sand and a single figure, and the image turns isolation into a physical fact.",
+      "museum_interpretation": "A woman's head rises from a plain of dark grey sand, eyes closed, red hair spread around her face; the rest of her body is buried. The sand fills the frame to the top edge, with no horizon and no sky. Ben Zank made the photograph in New Zealand on 21 November 2015; the sitter is Elena. The staging is simple, sand and a single figure, and the image turns isolation into a physical fact.",
       "technical_observation": "A woman's head emerging from dark sand, eyes closed, red hair spread; no horizon. The JPEG file decodes in full at 3,806 × 2,855 pixels. The image digest equals the one the token metadata declares."
     },
     "condition": {
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; JPEG, 3,806 × 2,855 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.097",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:903395790b00ce6063a4160e3d65349b8ec743507dfc7512089fe6d40910a315",
+    "payload_sha256": "sha256:d737a0305a8bb192bf29b72992295adb35d635cbf7cf888ff83b01b81ec4acfa",
     "preservation": {
       "fixity_sha256": "sha256:48075fbda0ebbba577d9cc2eadd1dcc6e0fb6583f60f86640785d7d173457e1f",
       "observed_at": "2026-11-29T14:26:00Z",

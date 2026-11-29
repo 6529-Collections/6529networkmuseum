@@ -74,7 +74,7 @@ WORKS: dict[int, dict] = {
             "Behind it runs page 5 of a 1949 photography magazine: instructions for washing prints and the start of a "
             "chapter on trouble-shooting, with small example pictures captioned by cause and cure. Gregory Eddi Jones "
             "generated the hand with AI software and set it over the page for *49/23*, his 2023 series of collages on "
-            "vintage photography magazines; the token names its subject Hand of God. The page teaches an amateur to find "
+            "vintage photography magazines, and calls the figure the Hand of God. The page teaches an amateur to find "
             "the faults in a print. The hand above it was made without any of the steps the page describes."
         ),
         "alt": (
@@ -94,7 +94,7 @@ WORKS: dict[int, dict] = {
             "A woman in a pale green dress walks along a shore toward the viewer, a stick in her right hand and a crown of "
             "yellow and silver on her head. Gregory Eddi Jones generated the figure with AI software and laid it over the "
             "contents page of a 1949 issue of *Popular Photography*, whose masthead and list of articles remain legible "
-            "behind her. The token's traits call her The Fisher Queen and number the page 1, the first in *49/23*. Her "
+            "behind her. Jones calls her the Fisher Queen, and the page is the first in *49/23*. Her "
             "face carries the small distortions of a generated image, set against a magazine that taught its readers how "
             "to make a correct photograph."
         ),
@@ -289,8 +289,8 @@ WORKS: dict[int, dict] = {
         "label": (
             "Hassan Mohammed stands barefoot on a beach of sand and dark rock, in a T-shirt and a wrapped cloth with a red "
             "border. Where his head should be, a cardboard aeroplane points nose-down, its red wings spread wide and its "
-            "two propellers set against the grey sky. The caption says the hat is modelled on a commercial plane that "
-            "flies locally. Kristin-Lee Moolman made the portrait on Lamu in 2020 for *28 Hats for Lamu*, styled by Louise "
+            "two propellers set against the grey sky. The hat is modelled on a commercial aeroplane that flies "
+            "locally. Kristin-Lee Moolman made the portrait on Lamu in 2020 for *28 Hats for Lamu*, styled by Louise "
             "Ford. The headpiece turns a familiar sight from the island's sky into something worn."
         ),
         "alt": (
@@ -311,8 +311,8 @@ WORKS: dict[int, dict] = {
         "label": (
             "Maxwell Kiptoon stands bare-chested on white sand, grey trousers belted at the waist. His wig rises in loops "
             "above his head and falls in long cords to the ground, where he gathers the ends in both hands. Each cord is a "
-            "chain of plastic bottle tops in blue, green and orange; the caption counts thousands of them, collected on "
-            "the beach over five months. Kristin-Lee Moolman photographed him on Lamu in 2020 for *28 Hats for Lamu*. "
+            "chain of plastic bottle tops in blue, green and orange, thousands of them, collected on the beach over five "
+            "months. Kristin-Lee Moolman photographed him on Lamu in 2020 for *28 Hats for Lamu*. "
             "Against the pale dunes the strands look like beadwork, and each bead is a cap from the shore."
         ),
         "alt": (
@@ -358,8 +358,7 @@ WORKS: dict[int, dict] = {
             "stone. The rock's surface runs in long, smooth curves broken by cracks. Akosua Viktoria Adu-Sanyah titled the "
             "photograph *History* and gave it the words of the scientist Maximiliano Javier Vergara Jara, recorded in the "
             "Strait of Magellan, Chile, in December 2020: gaps in environmental monitoring around the world will weaken "
-            "future climate models. The token's one trait reads GLACIER: Fractionalized. Against so much rock, the "
-            "fragment of ice looks like the last of something larger."
+            "future climate models. Against so much rock, the fragment of ice looks like the last of something larger."
         ),
         "alt": (
             "Dark, nearly black rock with smooth, curving folds and cracks fills the frame; a small piece of white ice sits "
@@ -379,9 +378,9 @@ WORKS: dict[int, dict] = {
         "label": (
             "A circle of grey light holds a single cell drawn out into a long, thin horn, with smaller oval organisms in "
             "loose chains around it. Akosua Viktoria Adu-Sanyah photographed the sample through a microscope during the "
-            "climate research she followed in southern Chile. The caption gives coordinates in those waters, 53° south, "
-            "and names the subject a dinoflagellate, one of the plankton that ocean acidification favours; some of these "
-            "organisms release neurotoxins in harmful algal blooms. At this scale the organism behind a toxic bloom is a "
+            "climate research she followed in southern Chile, in waters at 53° south. The cell is a dinoflagellate, one "
+            "of the plankton that ocean acidification favours; some of these organisms release neurotoxins in harmful "
+            "algal blooms. At this scale the organism behind a toxic bloom is a "
             "delicate drawing in grey."
         ),
         "alt": (
@@ -719,8 +718,8 @@ WORKS: dict[int, dict] = {
             "A woman lies on her back in long grass, dressed in mauve, a dark cloche hat on her head and blue heels on her "
             "feet; a single red shoe rests on her chest. Behind her a white football goal stands alone in an open field, "
             "framing a clump of trees on the horizon. Guy Bourdin built his pictures around improbable arrangements, and "
-            "here the goalposts become a frame within the frame. According to the token's metadata, the image is in the "
-            "collection of the Getty in Los Angeles."
+            "here the goalposts become a frame within the frame. The red shoe and the blue heels are the strongest "
+            "colours against the grass and the pale sky."
         ),
         "alt": (
             "A woman in a mauve dress, dark cloche hat and blue high heels lies on her back in tall grass holding a red "
@@ -740,7 +739,7 @@ WORKS: dict[int, dict] = {
         "label": (
             "A woman's head rises from a plain of dark grey sand, eyes closed, red hair spread around her face; the rest of "
             "her body is buried. The sand fills the frame to the top edge, with no horizon and no sky. Ben Zank made the "
-            "photograph in New Zealand on 21 November 2015, and its caption names the sitter Elena. The staging is "
+            "photograph in New Zealand on 21 November 2015; the sitter is Elena. The staging is "
             "simple, sand and a single figure, and the image turns isolation into a physical fact."
         ),
         "alt": (
@@ -826,7 +825,7 @@ WORKS: dict[int, dict] = {
         "edition": "1 of 1",
         "label": (
             "A seated man rests his chin on his hand while the camera circles him. His hair is braided in tight rows that "
-            "run back from the forehead and end in small twists at the nape, the Banna style named in the work's text. "
+            "run back from the forehead and end in small twists at the nape, in the Banna style. "
             "Over thirty-two seconds the view turns from his profile to the back of his head and round again. Yatreda made "
             "the portrait for *Strong Hair*, one hundred looping portraits of hairstyles from across Ethiopia, filmed from "
             "a camera arm that turns through 360 degrees. The number 089 appears in the title twice, in Arabic and in "
@@ -875,8 +874,8 @@ WORKS: dict[int, dict] = {
             "Five schoolchildren in white shirts and red neckerchiefs face the camera beside a full-size white model of a "
             "fighter jet in a circular hall. Three stand to the left of its red nose cone, two sit on the steps at right, "
             "and a sixth child waves from the open cockpit. Stephan Gladieu made the photograph in Pyongyang in 2017 at the "
-            "Sci-Tech Complex, for his series of North Koreans posed in the places where they study and work. The metadata "
-            "calls the hall a playground, and the children pose as for a class photograph."
+            "Sci-Tech Complex, for his series of North Koreans posed in the places where they study and work. Gladieu's "
+            "caption calls the hall a playground, and the children pose as for a class photograph."
         ),
         "alt": (
             "Five North Korean schoolchildren in white shirts, dark skirts or trousers and red neckerchiefs pose beside a "

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3eedd98133e6b34a15f3fd05eaff15a8a7d65915d28ec3cbb69697d042f3cc32"
+      "digest": "0xea02a24a99f6a43f5dbf653d8a209b2824b2a196427e7b2236f4c63b856f1a30"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -50,7 +50,7 @@
       "artist_statement": "Attribution to Gregory Eddi Jones: The contract's name names the artist; the token metadata names the artist.",
       "documented_fact": "Date: 2023. The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "A woman in a pale green dress walks along a shore toward the viewer, a stick in her right hand and a crown of yellow and silver on her head. Gregory Eddi Jones generated the figure with AI software and laid it over the contents page of a 1949 issue of Popular Photography, whose masthead and list of articles remain legible behind her. The token's traits call her The Fisher Queen and number the page 1, the first in 49/23. Her face carries the small distortions of a generated image, set against a magazine that taught its readers how to make a correct photograph.",
+      "museum_interpretation": "A woman in a pale green dress walks along a shore toward the viewer, a stick in her right hand and a crown of yellow and silver on her head. Gregory Eddi Jones generated the figure with AI software and laid it over the contents page of a 1949 issue of Popular Photography, whose masthead and list of articles remain legible behind her. Jones calls her the Fisher Queen, and the page is the first in 49/23. Her face carries the small distortions of a generated image, set against a magazine that taught its readers how to make a correct photograph.",
       "technical_observation": "A generated woman in a green dress and yellow crown on a shore, over the contents page of a 1949 issue of Popular Photography (page 1). The JPEG file decodes in full at 2,857 × 4,000 pixels."
     },
     "condition": {
@@ -109,7 +109,7 @@
     "medium": "Digital collage: an AI-generated image laid over a 1949 magazine page; JPEG, 2,857 × 4,000 pixels; Ethereum ERC-721 token",
     "object_id": "6529NM.2026.007.007",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:b794c61d947f2b683fa38ca3037bbe001a27dc174c635ff663b233dd4fbbe57b",
+    "payload_sha256": "sha256:4be70a4561bba0fbecb3d99d1130d8ebfc48141d1ea48dfcbac8073289deef45",
     "preservation": {
       "fixity_sha256": "sha256:7acd28f413fe93da994a659e74571e25a76c6acf312fe921cf7c4028261a2598",
       "observed_at": "2026-11-29T14:26:00Z",
