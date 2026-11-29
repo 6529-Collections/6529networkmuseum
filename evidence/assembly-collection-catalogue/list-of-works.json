@@ -1,7 +1,7 @@
 {
   "accession_id": "6529NM.2026.007",
   "built_at": "2026-11-29T19:10:00Z",
-  "method": "Artist names are given where the attribution is certain (a token field or the contract names the artist) or high (two independent facts agree); for nine works the name follows the lot's artist and object records, which each row cites under attribution_evidence. Three Carousel Curated slides whose photographers are not known read Unidentified photographer. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it; a title in square brackets is the Museum's description of a work whose own title is not recorded. A year at the end of a title is the date, as is the metadata's year attribute; a dash means no date is recorded. Medium gives the source object where the token describes one, the file's format and pixel size as harvested, and the token standard.",
+  "method": "Artist names are given where the attribution is certain (a token field or the contract names the artist) or high (two independent facts agree); for nine works the name follows the lot's artist and object records, which each row cites under attribution_evidence. Three Carousel Curated slides whose photographers are not known read Unidentified photographer. Titles follow the token metadata, with the series written after the title where the token, the proposal or the collection statement names it. A year at the end of a title is the date, as is the metadata's year attribute; a dash means no date is recorded. Medium gives the source object where the token describes one, the file's format and pixel size as harvested, and the token standard.",
   "record_type": "ASSEMBLY_COLLECTION_LIST_OF_WORKS",
   "sources": "Token metadata and media harvested on 29 November 2026 from each token's metadata URI; each row keeps the metadata URI and the SHA-256 of the metadata and of the first media file.",
   "works": [
@@ -136,7 +136,8 @@
       "token_name": "Children of the poisoned pond",
       "attribution_evidence": [
         "records/entities/6529NM-ART-0193.json",
-        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.010.json"
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.010.json",
+        "evidence/assembly-collection-catalogue/donor-catalogue.json"
       ]
     },
     {
@@ -153,7 +154,8 @@
       "token_name": "Nymphaeaceae #1",
       "attribution_evidence": [
         "records/entities/6529NM-ART-0180.json",
-        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.011.json"
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.011.json",
+        "evidence/assembly-collection-catalogue/donor-catalogue.json"
       ]
     },
     {
@@ -170,7 +172,8 @@
       "token_name": "J in the shower #2",
       "attribution_evidence": [
         "records/entities/6529NM-ART-0180.json",
-        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.012.json"
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.012.json",
+        "evidence/assembly-collection-catalogue/donor-catalogue.json"
       ]
     },
     {
@@ -239,7 +242,8 @@
       "token_name": "Tani and her daughters",
       "attribution_evidence": [
         "records/entities/6529NM-ART-0180.json",
-        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.017.json"
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.017.json",
+        "evidence/assembly-collection-catalogue/donor-catalogue.json"
       ]
     },
     {
@@ -802,7 +806,8 @@
       "token_name": "Luna",
       "attribution_evidence": [
         "records/entities/6529NM-ART-0195.json",
-        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.060.json"
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.060.json",
+        "evidence/assembly-collection-catalogue/donor-catalogue.json"
       ]
     },
     {
@@ -1127,7 +1132,7 @@
     },
     {
       "artist": "Silomar Godinho",
-      "attribution_confidence": "anonymous",
+      "attribution_confidence": "certain",
       "date": "1975",
       "media_sha256": "sha256:a0cb4f7886222a917c1b674a9e55d29c2766ba41c3f7b7d0ace61709f5fcb844",
       "medium": "Colour slide; digital image (JPEG), 1,600 × 1,067 px; ERC-721 token on Ethereum",
@@ -1275,14 +1280,14 @@
     {
       "artist": "Guy Bourdin",
       "attribution_confidence": "certain",
-      "date": "—",
+      "date": "1974",
       "media_sha256": "sha256:0e04398a0d1a278beddbf56187da17c226fbe80a757844209b7be77548371be1",
       "medium": "Digital image (JPEG), 4,000 × 2,962 px; ERC-721 token on Ethereum",
       "metadata_sha256": "sha256:4d5a8335a56d168b1f91f6db7c5e7b8c3143643ca1fd029efbfbded28ba1f266",
       "metadata_uri": "https://arweave.net/vZ1HdPn078-3gvNXElg3_ij4BNP-CN9D5v-X4euDitI",
       "object_id": "6529NM.2026.007.096",
       "schedule_number": 96,
-      "title": "[Woman in a field before an empty goal]",
+      "title": "*Guy Bourdin Archives*",
       "token_name": "Guy Bourdin Archives"
     },
     {
@@ -1455,7 +1460,8 @@
       "token_name": "COMMUNICATION BREAKDOWN",
       "attribution_evidence": [
         "records/entities/6529NM-ART-0196.json",
-        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.109.json"
+        "records/accessions/6529NM.2026.007/objects/6529NM.2026.007.109.json",
+        "evidence/assembly-collection-catalogue/donor-catalogue.json"
       ]
     },
     {

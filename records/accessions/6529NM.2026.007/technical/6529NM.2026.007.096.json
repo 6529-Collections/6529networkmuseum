@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x64ac2e13a0a4c69260def1d08225efe6aaf953035fea1740f83a200319404937"
+      "digest": "0x5ec3423c6f517b272a07a235ab7f270644cfd3c8af6aede7f1ee04428c8b8bee"
     },
     "effectiveAt": 1795962360,
     "recordType": "CONDITION_REPORT",
@@ -23,7 +23,7 @@
       "behavior": "not_applicable",
       "contract": "amber",
       "dependencies": "not_applicable",
-      "documentation": "amber",
+      "documentation": "green",
       "media_fixity": "amber",
       "metadata": "green",
       "rendering": "green",
@@ -95,7 +95,7 @@
     "object_id": "6529NM.2026.007.096",
     "observed_at": "2026-11-29T14:26:00Z",
     "outcome": "Token, metadata and media verified at their source. Display derivatives must be made from the complete copy.",
-    "payload_sha256": "sha256:8d74e992a403e1ac23a72f43bce4c88a168e8714e8e7388a0044a8f88a79919e",
+    "payload_sha256": "sha256:9740814320e1ff09746bb4f30ed326b5774698fc9c1bf582b87b1dd24309cc12",
     "protocol_state": "ERC-721 token 46 on contract 0xd0b67acc0e5918192b158c1647dad5782e6f4fb5 (Guy Bourdin), an EIP-1967 proxy (implementation 0xe4e4003afe3765aca8149a82fc064c0b125b9e5a). Token URI https://arweave.net/vZ1HdPn078-3gvNXElg3_ij4BNP-CN9D5v-X4euDitI; metadata on Arweave, content-addressed. Media: JPEG, 4,000 × 2,962 pixels.",
     "record_id": "6529NM.2026.007.COND.096",
     "record_status": "review_pending",

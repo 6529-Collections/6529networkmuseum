@@ -205,9 +205,9 @@ ARTISTS: list[dict[str, Any]] = [
         "summary": "Gregory Eddi Jones, born in Syracuse, New York, in 1986, makes photographs without a camera, reworking pictures already in circulation by hand and by software. The Museum holds four of his works: three from 49/23 (2023), images made with an AI model laid over pages of Popular Photography from 1949, and Hanami Blocks #14 (2022), cherry blossom seen through receding white frames.",
         "areas": ["appropriated photography", "collage and print process", "AI and the photographic image"],
         "practice_sources": [GEJ_SITE, GEJ_BJP, GEJ_YIELD, GEJ_C4, GEJ_OBSCURA, OBSCURA_FOUNDRY],
-        "holdings": [
-            holding("Victoria and Albert Museum", "London", "Flowers for Donald and Countries glorious", "38041019000496", "https://collections.vam.ac.uk/item/O1786572/"),
-        ],
+        # The V&A's copy of Flowers for Donald and Countries glorious is a
+        # National Art Library book, a library holding, not a holding of his work.
+        "holdings": [],
     },
     {
         "key": "fernando-gallegos",

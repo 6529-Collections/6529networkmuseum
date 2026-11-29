@@ -198,6 +198,8 @@ BATCH = {
             "authority_sources": [ROBERTS_PLATES, ROBERTS_SITE, ROBERTS_TOKEN, wikidata("Q7519664")],
             "practice_sources": [ROBERTS_SITE, ROBERTS_PLATES],
             "holdings": [
+                # Named in the biography in Assembly's catalogue; the foundation's collection page, fetched at 20:31 UTC.
+                holding("Deutsche Börse Photography Foundation, Frankfurt am Main", "Deflated Crocodile, Yekaterinburg, Urals, Russia, 2005", "collection artist page, 12 c-prints made in Russia in 2004 and 2005", "https://www.deutscheboersephotographyfoundation.org/en/collect/artists/simon-roberts.php", "2026-11-29T20:31:00Z"),
                 holding("Victoria and Albert Museum, London", "Brighton West Pier", "E.10-2019", "https://collections.vam.ac.uk/item/O1418641/", "2026-11-29T13:50:00Z"),
             ],
             "name_variants": [

@@ -46,6 +46,8 @@ WAVE_SUMMARY = ROOT / "evidence" / "assembly-collection-wave" / "summary.json"
 DEED_SUMMARY = ROOT / "evidence" / "title-instruments" / "punk6529-deed-of-gift-2026-11-29" / "signature.json"
 DEED_ID = "6529NM-DEED-2026-11-29-01"
 LIST_OF_WORKS = ROOT / "evidence" / "assembly-collection-catalogue" / "list-of-works.json"
+# Assembly's catalogue supplied with the gift: described, not reproduced (third-party text).
+DONOR_CATALOGUE = ROOT / "evidence" / "assembly-collection-catalogue" / "donor-catalogue.json"
 DEED_PUBLICATION = "https://etherscan.io/verifySig/343925"
 CUSTODY_SUMMARY = ROOT / "evidence" / "assembly-collection-custody" / "summary.json"
 REGISTER = ROOT / "records" / "accessions" / "register.json"
@@ -251,6 +253,17 @@ def evidence_refs(wave: dict[str, Any], custody: dict[str, Any], *, deed: bool =
     return refs
 
 
+def donor_catalogue_ref() -> dict[str, Any]:
+    catalogue = load(DONOR_CATALOGUE)
+    return {
+        "evidence_class": "D",
+        "label": "Assembly, The Assembly Collection: the catalogue Assembly supplied with the gift, described and compared with the records",
+        "observed_at": str(catalogue["observed_at"]),
+        "sha256": file_sha256(DONOR_CATALOGUE),
+        "uri": blob(DONOR_CATALOGUE),
+    }
+
+
 def governing_basis(wave: dict[str, Any]) -> list[dict[str, Any]]:
     drop = wave["drop"]
     return [
@@ -377,7 +390,7 @@ def lot_statement(wave: dict[str, Any], custody: dict[str, Any]) -> dict[str, An
             "created_at": CONSTRUCTED_AT,
             "effective_at": CONSTRUCTED_AT,
             "evidence_grade": "A/B",
-            "evidence_refs": evidence_refs(wave, custody, deed=True),
+            "evidence_refs": [*evidence_refs(wave, custody, deed=True), donor_catalogue_ref()],
             "formal_acceptance_date": CONSTRUCTED_AT,
             "formal_acceptance_status": "formally_accepted",
             "gift_acceptance_authorization_record": GAA_ID,
@@ -677,7 +690,7 @@ def gift_schedule(custody: dict[str, Any]) -> bytes:
         "",
         f"Every token came from the donor's address `{DONOR_ADDRESS_CHECKSUM}` to the Museum's address, networkmuseum.6529.eth (`{MUSEUM_ADDRESS_CHECKSUM}`), on 29 November 2026, in forty-eight transactions in Ethereum blocks {custody['delivery_window']['first_block']:,} to {custody['delivery_window']['last_block']:,}. At block {custody['finalized_block']['number']:,} the Museum owned each of the {custody['counts']['erc721_tokens']} ERC-721 tokens and held one unit of each of the fifty-four ERC-1155 tokens. [Receipts, logs and ownership reads](../../../../evidence/assembly-collection-custody/summary.json), each with its SHA-256.",
         "",
-        "An artist is named where a token field or the contract names the artist, or where two independent sources agree; otherwise the list reads Unidentified photographer. Titles and dates are those of the object entries, with the series written after the title where the token, the proposal or the collection statement names it; a title in square brackets is the Museum's description of a work whose own title is not recorded. A dash means no date is recorded. [The list's sources](../../../../evidence/assembly-collection-catalogue/list-of-works.json), with the metadata and media checksums for each work.",
+        "An artist is named where a token field or the contract names the artist, or where two independent sources agree; otherwise the list reads Unidentified photographer. Titles and dates are those of the object entries, with the series written after the title where the token, the proposal or the collection statement names it. A dash means no date is recorded. [The list's sources](../../../../evidence/assembly-collection-catalogue/list-of-works.json), with the metadata and media checksums for each work.",
         "",
         "| Object number | Token | Delivery transaction | Block | Log |",
         "|---|---|---|---|---|",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x71d5ff464d0d88c4bfc3ec90dad4d182245514dd30f87daf7337c2f0d5e1c13d"
+      "digest": "0xfb3693e3c3b351bc1c27b3f73b064106b377fed550c81c4a8acc6358a59316d8"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:1dc771a73bbf291644292a2f19d322a4a11c26f1fd37549683ee0ad4f2c3e155",
+    "payload_sha256": "sha256:e2369c7a091181210c8395fb038cec2f1933584e3c94e3a0cbcdf34671dde87a",
     "preferred_label": "Daniel Gordon",
     "profile": {
       "authority": {
@@ -177,6 +177,13 @@
             "notes": "Public collection holding; 2018.37.128",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://hoodmuseum.dartmouth.edu/objects/2018.37.128"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Solomon R. Guggenheim Museum, New York: Still Life with Fish and Forsythia",
+            "notes": "Public collection holding; 2015.63",
+            "observed_at": "2026-11-29T20:35:00Z",
+            "uri": "https://www.guggenheim.org/artwork/34672"
           }
         ],
         "summary": "Daniel Gordon, born in Boston in 1980, prints images found online, cuts and assembles them into paper heads, figures and still lifes, and photographs what he has built with every seam in view. Portrait Studio, begun about 2008, applied the method to the portrait; by 2013 still life had joined the portrait and has since become his principal subject."

@@ -72,7 +72,7 @@ class AssemblyArtistsB06Tests(unittest.TestCase):
             )
 
     def test_public_collection_holdings_follow_the_shared_form(self) -> None:
-        expected = {"6529NM-ART-0150": 4, "6529NM-ART-0154": 1}
+        expected = {"6529NM-ART-0150": 4, "6529NM-ART-0154": 2}
         for row in BATCH["artists"]:
             refs = payload(row["artist_id"])["profile"]["practice"]["evidence_refs"]
             holdings = [ref for ref in refs if str(ref.get("notes", "")).startswith("Public collection holding")]

@@ -840,20 +840,23 @@ WORKS: dict[int, dict] = {
         'sources': [],
     },
     96: {
-        'title': '[Woman in a field before an empty goal]',
+        # The token's name, which the issuing gallery's artwork page also gives.
         'creator': 'Guy Bourdin',
         'artist_line': 'Guy Bourdin (French, 1928–1991)',
         'artist_id': '6529NM-ART-0120',
-        'date': UNDATED,
+        'date': ('1974', '1974-01-01', '1974-12-31', 'established',
+                 "Louise Alexander Gallery's list of Portfolio #1, 2022 titles token 46 \"Charles Jourdan, Spring "
+                 "Summer 1974\". The J. Paul Getty Museum dates its print of the same photograph (2011.67.1) 1978."),
         'series': None,
         'medium': 'Colour photograph',
         'edition': 'Edition of 1',
         'label': (
             'A woman lies on her back in long grass, dressed in mauve, a dark cloche hat on her head and blue heels'
-            ' on her feet; a single red shoe rests on her chest. Behind her a white football goal stands alone in '
-            'an open field, framing a clump of trees on the horizon. Guy Bourdin built his pictures around '
-            'improbable arrangements, and here the goalposts become a frame within the frame. The red shoe and the '
-            'blue heels are the strongest colours against the grass and the pale sky.'
+            ' on her feet; she holds a single red shoe above her chest. Behind her a white football goal stands '
+            'alone in an open field, framing a clump of trees on the horizon. Guy Bourdin built his pictures around '
+            'improbable arrangements, and here the goalposts become a frame within the frame. He made the '
+            'photograph for the shoe company Charles Jourdan. The list published with the release dates it to the '
+            'spring and summer of 1974; the J. Paul Getty Museum, which holds a print, dates it 1978.'
         ),
         'alt': (
             'Colour photograph: a woman in a mauve dress, dark cloche hat and blue high heels lies on her back in '
@@ -864,7 +867,10 @@ WORKS: dict[int, dict] = {
             'A woman lying in long grass holding a red shoe, a white football goal behind her in an open field '
             'under blue sky.'
         ),
-        'sources': [],
+        'sources': [
+            ('Louise Alexander Gallery, Guy Bourdin (Estate), *Portfolio #1, 2022*', 'https://louise-alexander.com/exhibition/guy-bourdin-portfolio-1-2022', 'B'),
+            ('J. Paul Getty Museum, Guy Bourdin, *Charles Jourdan advertisement*, 1978, 2011.67.1', 'https://www.getty.edu/art/collection/object/109HRW', 'D'),
+        ],
     },
     97: {
         'creator': 'Ben Zank',

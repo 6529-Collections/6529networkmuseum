@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x47c43546d42806edb9b112b3fd7f26fb91c2b1deed2f2d2c09a1ae3b6d2eca67"
+      "digest": "0x4b7ae2b4ca401a2a34849db40b5425179c314d4a0b82d169938b25837fa27893"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:a4eef97d2d4d99694bb3aca5293724abd42077c2ef66c497afb8529f86b376fb",
+    "payload_sha256": "sha256:ecd40a9d80cee51038a69babdab4d53c62c18413fe6c5c2b03e5da2e161e64b9",
     "preferred_label": "Alec Soth",
     "profile": {
       "authority": {
@@ -160,6 +160,13 @@
             "notes": "Public collection holding; collection person page; 2010.42, 2015.96",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.getty.edu/art/collection/person/105F24"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Los Angeles County Museum of Art: Charles, Vasa, MN",
+            "notes": "Public collection holding; M.2003.131.7",
+            "observed_at": "2026-11-29T20:30:00Z",
+            "uri": "https://collections.lacma.org/object/125039"
           },
           {
             "evidence_class": "D",

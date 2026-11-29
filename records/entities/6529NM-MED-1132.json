@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb56e8c43c3520c16fbcd63b02d074468cd98006c0c7c336f137021e8ecd331bb"
+      "digest": "0x7b54eb82f7dddb428888ccab03b968a43c8fc76602e967e332dd3ce206a0c3ca"
     },
     "effectiveAt": 1795970400,
     "recordType": "PUBLIC_ENTITY",
@@ -46,8 +46,8 @@
     ],
     "observed_at": "2026-11-29T16:40:00Z",
     "page_exposure": "relational_only",
-    "payload_sha256": "sha256:a4aa85de956c4a6f945e997a2de5b8a5e4b840741d57cb10546c42dcc9f9154c",
-    "preferred_label": "[Woman in a field before an empty goal]: display image",
+    "payload_sha256": "sha256:c5bc4cd87ba671905b4b05fa1874220303c95f8106bcd888089969f5a813dca9",
+    "preferred_label": "Guy Bourdin Archives: display image",
     "profile": {
       "media": {
         "accessibility_evidence_refs": [
@@ -72,7 +72,7 @@
           "open_token_source",
           "copy_citation"
         ],
-        "credit": "Guy Bourdin, [Woman in a field before an empty goal]. Gift of punk6529, 2026.",
+        "credit": "Guy Bourdin, Guy Bourdin Archives. Gift of punk6529, 2026.",
         "derived_from_media_entity_id": null,
         "fixity": {
           "algorithm": "sha256",

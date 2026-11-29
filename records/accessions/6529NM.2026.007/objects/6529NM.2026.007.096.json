@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xf628fe6069e0d05d3770393ff19f07e416d9b31b857aa2a485f5553ef78970c5"
+      "digest": "0x325e1ce220257d9fe8d3b31b9b642138c78543a34c51e59275dfc0b3f731e824"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -48,15 +48,15 @@
     },
     "claims": {
       "artist_statement": "Attribution to Guy Bourdin: The token metadata names the artist; the contract's name names the artist; Wave proposal 1623969 names the artist for this work.",
-      "documented_fact": "No date in the token metadata or the cited sources.",
+      "documented_fact": "Date: 1974. Louise Alexander Gallery's list of Portfolio #1, 2022 titles token 46 \"Charles Jourdan, Spring Summer 1974\". The J. Paul Getty Museum dates its print of the same photograph (2011.67.1) 1978.",
       "evidence_class": "A/B/C/E",
-      "museum_interpretation": "A woman lies on her back in long grass, dressed in mauve, a dark cloche hat on her head and blue heels on her feet; a single red shoe rests on her chest. Behind her a white football goal stands alone in an open field, framing a clump of trees on the horizon. Guy Bourdin built his pictures around improbable arrangements, and here the goalposts become a frame within the frame. The red shoe and the blue heels are the strongest colours against the grass and the pale sky.",
+      "museum_interpretation": "A woman lies on her back in long grass, dressed in mauve, a dark cloche hat on her head and blue heels on her feet; she holds a single red shoe above her chest. Behind her a white football goal stands alone in an open field, framing a clump of trees on the horizon. Guy Bourdin built his pictures around improbable arrangements, and here the goalposts become a frame within the frame. He made the photograph for the shoe company Charles Jourdan. The list published with the release dates it to the spring and summer of 1974; the J. Paul Getty Museum, which holds a print, dates it 1978.",
       "technical_observation": "A woman lying in long grass holding a red shoe, a white football goal behind her in an open field under blue sky. The harvested copy of the image is incomplete (15,253,504 of 18,120,825 bytes); a second copy from the same Arweave transaction is complete and matches the digest the metadata declares."
     },
     "condition": {
       "behavior": "not_applicable",
       "dependencies": "not_applicable",
-      "documentation": "amber",
+      "documentation": "green",
       "metadata": "green",
       "method": "Read the Assembly harvest of 29 November 2026 (token URIs, metadata and media fetched once through IPFS, Arweave and HTTP gateways), re-hashed every retained file, decoded each image in full with Pillow, read MP4 duration and frame size from the container, and played both videos in a browser media element.",
       "narrative": "A woman lying in long grass holding a red shoe, a white football goal behind her in an open field under blue sky. The harvested copy of the image is incomplete (15,253,504 of 18,120,825 bytes); a second copy from the same Arweave transaction is complete and matches the digest the metadata declares.",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; digital image (JPEG), 4,000 × 2,962 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.096",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:a832b7bad5f5652707be327842d197c0ff55b55c5e6ab6d5084a5a246c599c7c",
+    "payload_sha256": "sha256:03b82ea69afc23412a853f9342c78d67638d0b87bcf7c36f54e4e6c92215a6ee",
     "preservation": {
       "fixity_sha256": "sha256:9eb08cd8cd039cca1169edb274c72824f2588563353d837818a5cecbcdbf3e98",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -243,7 +243,7 @@
     ],
     "state_history_semantics": "Lifecycle times record when the Museum entered each state. The delivery transaction and its block, and the custody read at finalized block 26521091, are kept in chain_identity and the custody evidence.",
     "subject_id": "6529NM.2026.007.096",
-    "title": "[Woman in a field before an empty goal]",
+    "title": "Guy Bourdin Archives",
     "title_binding": {
       "basis": "Deed of Gift 6529NM-DEED-2026-11-29-01, recorded for this lot as 6529NM.2026.007.TITLE-01, gives the right, title and interest that punk6529, 6529 Holdings LLC and its subsidiaries held in the work; this transfer delivered it to the Museum.",
       "block_number": 26520058,
@@ -257,7 +257,6 @@
       "transfer_transaction": "0xb10d4a3ae3259ede8af947dd0a1eafe91d0c64f37f6d9156fd13180c8772ea73"
     },
     "uncertainties": [
-      "The token metadata and the cited sources give no date for the photograph.",
       "The contract is an EIP-1967 proxy; whether its implementation can be replaced, and who can reset token URIs, was not tested."
     ],
     "visibility": "public"

@@ -4,11 +4,18 @@
     {
       "byte_mode": "raw",
       "media_type": "application/json",
+      "path": "donor-catalogue.json",
+      "sha256": "3ff11a0a0eeec95b1924b58249204a605fea655eab032cdea013b3b379d887db",
+      "size": 2377
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
       "path": "list-of-works.json",
-      "sha256": "64dbe3835383b61e5b42a97d2651ffd21e7a4f74630a8ec49b378eabcff980b2",
-      "size": 110451
+      "sha256": "10cb6079ec931a9190ad39a32cf6b4a2382842b0056bd43d422ab6f8e6c54465",
+      "size": 110761
     }
   ],
-  "generated_at": "2026-11-29T19:10:00Z",
+  "generated_at": "2026-11-29T21:00:00Z",
   "hash_algorithm": "sha256"
 }

@@ -103,7 +103,7 @@ SERIES: list[tuple[str, str, str, list[str], list[int], str, str]] = [
      "Robin Friend's night photographs of Lewes around Guy Fawkes Night, published by Loose Joints in 2021 and issued as forty-three NFTs on Foundation. The Museum holds four."),
     ("6529NM-PRJ-0210", "gods-people", "God's People", ["6529NM-ART-0192"], [15, 16, 18, 20], "artist_defined",
      "Chadwick Tyler's ongoing series of portraits, landscapes and still lifes of the American South, begun in 2013 and issued as numbered single editions on Foundation. The Museum holds four, made between 2015 and 2021."),
-    ("6529NM-PRJ-0211", "southern-horror", "Southern Horror", ["6529NM-ART-0142"], [155, 156, 157], "artist_defined",
+    ("6529NM-PRJ-0211", "southern-horror", "A Southern Horror", ["6529NM-ART-0142"], [155, 156, 157], "artist_defined",
      "Kris Graves's photographs of memorials and monuments in the American South, made on a National Geographic commission and issued as numbered NFTs in 2021. The Museum holds three."),
     ("6529NM-PRJ-0212", "serce-matki", "Serce Matki", ["6529NM-ART-0181"], [140, 141, 142], "artist_defined",
      "Claudia Pawlak's 2019 photographs of her mother, made from the papers her mother kept and from portraits, issued as eleven NFTs. The Museum holds three."),

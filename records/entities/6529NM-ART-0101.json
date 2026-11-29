@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1ae8754e77a279159d45606c7d0d3826a6f27e11d5f78ff99852ee4027419cf5"
+      "digest": "0x9db6956e3bf9b979444f5cf16fa6a8879f629ac8ca80c1a5c536e77ed0e9765f"
     },
     "effectiveAt": 1795964100,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-11-29T14:55:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:5c82cae770400bcdb3aef5d4ee02fe0e849daf2de13c409b48f21beeddce3b5d",
+    "payload_sha256": "sha256:f1bfe63a126af787120dd6822cd74fc40e539a8aac029933669919cad707da30",
     "preferred_label": "Julie Blackmon",
     "profile": {
       "authority": {
@@ -171,6 +171,20 @@
             "notes": "Public collection holding; 2008.46",
             "observed_at": "2026-11-29T14:05:00Z",
             "uri": "https://www.clevelandart.org/art/2008.46"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Henry Art Gallery, Seattle: Powerade, from the series Domestic Vacations",
+            "notes": "Public collection holding; 2020.256",
+            "observed_at": "2026-11-29T20:35:00Z",
+            "uri": "https://collections.henryart.org/en/collection/item/31538/"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Kemper Museum of Contemporary Art, Kansas City: PC",
+            "notes": "Public collection holding; 2008.12.01",
+            "observed_at": "2026-11-29T20:35:00Z",
+            "uri": "https://www.kemperart.org/collection/pc"
           },
           {
             "evidence_class": "D",

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe57880690457b405977b408b48136e7ba664b0564e0740bfea9776c415d11a74"
+      "digest": "0xa86aa5ab89ff5a279da93d838f904b1fc9b5b477de2aba232b1db591578ae7c2"
     },
     "effectiveAt": 1795962600,
     "recordType": "PUBLIC_ENTITY",
@@ -70,7 +70,7 @@
     ],
     "observed_at": "2026-11-29T14:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b356a5cb6ed053d1e8652724fb6cc11df2551ef92470fa17333a6d61c2c7da10",
+    "payload_sha256": "sha256:f814a60e5e52c308cdd58fe1a3a6a826b2421df4c76d09b184b1a2473e9ef035",
     "preferred_label": "Luiz Braga",
     "profile": {
       "authority": {
@@ -189,6 +189,13 @@
             "label": "Instituto Tomie Ohtake, Luiz Braga: Máscara, espelho e escudo",
             "observed_at": "2026-11-29T14:00:00Z",
             "uri": "https://www.institutotomieohtake.org.br/exposicoes/interna/luiz-braga-mascara-espelho-e-escudo"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Museu de Arte de São Paulo Assis Chateaubriand: A preferida",
+            "notes": "Public collection holding; MASP.01768; analogue photograph, 1987, gift of Pirelli, 1992",
+            "observed_at": "2026-11-29T20:31:00Z",
+            "uri": "https://masp.org.br/acervo/obra/a-preferida"
           },
           {
             "evidence_class": "D",

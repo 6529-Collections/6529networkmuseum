@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xd6181f7484f0a3da13aadad419b88bfcf63cea053a077f856b9769679b1bc457"
+      "digest": "0x5c3ebfff7d7cc4d1b4acf4e6f88af6f618e6f0bcf7ef305fff68f64ed1414e36"
     },
     "effectiveAt": 1795966200,
     "recordType": "PUBLIC_ENTITY",
@@ -58,7 +58,7 @@
     ],
     "observed_at": "2026-11-29T15:30:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d0ffd706763b75eb0beefd547e10ae16ce83e003dc977c57b2c6a8ad5ab49f8f",
+    "payload_sha256": "sha256:386731c579e951935e2867210be3a50effa7ba13663ab865b430fb4f1d3a9be4",
     "preferred_label": "Pelle Cass",
     "profile": {
       "authority": {
@@ -138,6 +138,13 @@
             "label": "Pelle Cass: A Place Gathered over Time",
             "observed_at": "2026-11-29T15:30:00Z",
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/pelle-cass-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Addison Gallery of American Art, Andover, Massachusetts: Red House",
+            "notes": "Public collection holding; 1983.8",
+            "observed_at": "2026-11-29T20:30:00Z",
+            "uri": "https://addison.andover.edu/search-the-collection/?embark_query=/objects-1/info/7565?records=60&sort=0&objectName=Red%20House"
           },
           {
             "evidence_class": "D",

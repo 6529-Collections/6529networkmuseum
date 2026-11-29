@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x40532d98f29884adf5df988416f51a0dcc2296aa0765b590923edce5a396c90c"
+      "digest": "0xea626458537c4e924835b434197ebc257a8a9eb39b1f14a7c2707b965f34218f"
     },
     "effectiveAt": 1795971600,
     "recordType": "PUBLIC_RELATION",
@@ -30,13 +30,13 @@
     "evidence_refs": [
       {
         "evidence_class": "E",
-        "label": "Southern Horror, series essay",
+        "label": "A Southern Horror, series essay",
         "observed_at": "2026-11-29T17:00:00.000Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/series/southern-horror.md"
       }
     ],
     "observed_at": "2026-11-29T17:00:00.000Z",
-    "payload_sha256": "sha256:9fd6f5d5087903a157aea34c68937cb72521b8827183ed19aa73533750a2caa7",
+    "payload_sha256": "sha256:b43a351c61fe8c6fd47fd9ed75f441649b146cc7f6291d2f0a8583842695e66a",
     "qualifier": {
       "role": "publisher"
     },

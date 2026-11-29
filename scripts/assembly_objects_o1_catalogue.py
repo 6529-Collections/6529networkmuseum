@@ -14,6 +14,8 @@ ASSEMBLY_VERSE = ("Assembly Curated on Verse", "https://verse.works/assembly-cur
 CARTAGENA_EASTMAN = ("George Eastman Museum, Alejandro Cartagena: Photo Structure", "https://www.eastman.org/alejandro-cartagena-photo-structure-foto-estructura")
 MICKEY_SMITH_EVENTS = ("Mickey Smith, Library of Obsolescence NFT collection", "https://www.mickeysmith.com/events/6lpog8noiombscdpqmdx1vsqitilsv")
 GRAVES_FSTOP = ("F-Stop Magazine, review of Privileged Mediocrity (2024)", "https://fstopmagazine.com/blog/2024/book-review-privileged-mediocrity-by-kris-graves")
+MCB_ONDAS = ("Michael Christopher Brown, Ondas (Waves)", "https://www.michaelchristopherbrown.com/cuba/ondas")
+OPENSEA_LASONDAS = ("OpenSea, LAS ONDAS, collection page with 35, 12 and 19, archived 20 March 2023", "https://web.archive.org/web/20230320012010/https://opensea.io/collection/lasondas")
 GRAVES_NATGEO = ("National Geographic, Toppling statues is a first step toward ending Confederate myths, 2 July 2020", "https://www.nationalgeographic.com/history/article/toppling-statues-is-first-step-toward-ending-confederate-myths")
 BRAGA_LEME = ("Galeria Leme, Luiz Braga", "https://galerialeme.com/en/artist/luiz-braga/")
 GORDON_VERSE = ("Portrait Studio by Daniel Gordon on Verse", "https://verse.works/series/portrait-studio-by-daniel-gordon")
@@ -474,6 +476,8 @@ WORKS = [
         "title": "35",
         "artist": "michael-christopher-brown",
         "creator": "Michael Christopher Brown",
+        "series": "PRJ-0259",
+        "series_name": "Ondas",
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
@@ -482,7 +486,7 @@ WORKS = [
         "alt": (
             "Colour photograph of a shirtless young man with his hair in a bun kissing a woman in a small kitchen with a louvred window, a bright blue wall and a counter full of bottles. Another person's shoulder and red hair are at the right edge."
         ),
-        "sources": [],
+        "sources": [MCB_ONDAS, OPENSEA_LASONDAS],
         "documentation": "amber",
     },
     {
@@ -490,6 +494,8 @@ WORKS = [
         "title": "12",
         "artist": "michael-christopher-brown",
         "creator": "Michael Christopher Brown",
+        "series": "PRJ-0259",
+        "series_name": "Ondas",
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
@@ -498,7 +504,7 @@ WORKS = [
         "alt": (
             "Colour photograph of a dark blue night sea and sky with a small brightly lit sailing ship with several masts on the horizon, its lights reflected faintly in the water."
         ),
-        "sources": [],
+        "sources": [MCB_ONDAS, OPENSEA_LASONDAS],
         "documentation": "amber",
     },
     {
@@ -506,6 +512,8 @@ WORKS = [
         "title": "19",
         "artist": "michael-christopher-brown",
         "creator": "Michael Christopher Brown",
+        "series": "PRJ-0259",
+        "series_name": "Ondas",
         "date": NOT_ESTABLISHED,
         "medium": "Photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
@@ -514,7 +522,7 @@ WORKS = [
         "alt": (
             "Colour photograph at dusk of tall, rough stone fortress walls on either side of a sandy ditch. A small nude woman with red hair stands on the rocks at the base of the right-hand wall, and a distant figure walks on the sand."
         ),
-        "sources": [],
+        "sources": [MCB_ONDAS, OPENSEA_LASONDAS],
         "documentation": "amber",
     },
     {
@@ -574,7 +582,7 @@ WORKS = [
         "artist": "kris-graves",
         "creator": "Kris Graves",
         "series": "PRJ-0211",
-        "series_name": "Southern Horror",
+        "series_name": "A Southern Horror",
         "date": {"display": "2020", "status": "established", "earliest": "2020-01-01", "latest": "2020-12-31", "basis": "F-Stop Magazine dates A Southern Horror, part of Privileged Mediocrity, to 2020."},
         "medium": "Black-and-white photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
@@ -592,11 +600,11 @@ WORKS = [
         "artist": "kris-graves",
         "creator": "Kris Graves",
         "series": "PRJ-0211",
-        "series_name": "Southern Horror",
+        "series_name": "A Southern Horror",
         "date": {"display": "2020", "status": "established", "earliest": "2020-01-01", "latest": "2020-12-31", "basis": "F-Stop Magazine dates A Southern Horror, part of Privileged Mediocrity, to 2020."},
         "medium": "Black-and-white photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
-            "A small white obelisk numbered 13 stands on a mown lawn in front of a rounded shrub, a saltire emblem carved below the number. It is one of twenty-five concrete markers that the Jefferson County Camp of the United Confederate Veterans placed in 1910 at the sites of Civil War skirmishes and battles; this one stands in Summit Point, West Virginia. Graves photographs it head on, in black and white, small at the centre of a quiet frame. In *Southern Horror* he records Confederate memorials across the South, most of them still in place."
+            "A small white obelisk numbered 13 stands on a mown lawn in front of a rounded shrub, a saltire emblem carved below the number. It is one of twenty-five concrete markers that the Jefferson County Camp of the United Confederate Veterans placed in 1910 at the sites of Civil War skirmishes and battles; this one stands in Summit Point, West Virginia. Graves photographs it head on, in black and white, small at the centre of a quiet frame. In *A Southern Horror* he records Confederate memorials across the South, most of them still in place."
         ),
         "alt": (
             "Black-and-white photograph of a small white concrete obelisk marked 13 with a carved X-shaped emblem, standing on a lawn in front of a large rounded bush with trees behind."
@@ -610,11 +618,11 @@ WORKS = [
         "artist": "kris-graves",
         "creator": "Kris Graves",
         "series": "PRJ-0211",
-        "series_name": "Southern Horror",
+        "series_name": "A Southern Horror",
         "date": {"display": "2020", "status": "established", "earliest": "2020-01-01", "latest": "2020-12-31", "basis": "F-Stop Magazine dates A Southern Horror, part of Privileged Mediocrity, to 2020; the monument was dedicated in August 2020."},
         "medium": "Black-and-white photograph; digital image (JPEG); ERC-1155 token on OpenSea's shared contract, Ethereum",
         "label": (
-            "Five bronze women in long skirts and brimmed hats walk together carrying banners, the trees of a park behind them. The figures form the Tennessee Woman Suffrage Monument in Centennial Park, dedicated in August 2020. Kris Graves photographed it that year, on the drive through eight southern states that produced *Southern Horror*. Among the Confederate markers and statues of the series, this new monument honours the campaign for women's right to vote."
+            "Five bronze women in long skirts and brimmed hats walk together carrying banners, the trees of a park behind them. The figures form the Tennessee Woman Suffrage Monument in Centennial Park, dedicated in August 2020. Kris Graves photographed it that year, on the drive through eight southern states that produced *A Southern Horror*. Among the Confederate markers and statues of the series, this new monument honours the campaign for women's right to vote."
         ),
         "alt": (
             "Black-and-white photograph of a bronze sculpture of five women in early twentieth-century dress and hats walking together and carrying banners, with trees behind."
@@ -700,10 +708,11 @@ FROM_LINES = {
     **{n: "From *Serce Matki* (*Mother's Heart*)" for n in (140, 141, 142)},
     **{n: "From the *EBONY* triptych, *Library of Obsolescence*" for n in (143, 144, 145)},
     **{n: "From the *LOOK* triptych, *Library of Obsolescence*" for n in (146, 147, 148)},
+    **{n: "From *Ondas*" for n in (149, 150, 151)},
     152: "From *Bikes of Burden*",
     153: "From *Amazon Facades*",
     154: "From *Amazon Facades*",
-    **{n: "From *Southern Horror*" for n in (155, 156, 157)},
+    **{n: "From *A Southern Horror*" for n in (155, 156, 157)},
     158: "From *Portrait Studio*",
     159: "From *Portrait Studio*",
 }

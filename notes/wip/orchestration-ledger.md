@@ -4761,3 +4761,14 @@ matched the retained responses: purchase 458,999,999,900,000,000 wei with log
 wei to the Safe; all status 1. Recorded as `6529NM.2026.004.STMT-AMD-01`
 (review pending), bound to the recorded events; no second copy of the chain
 responses.
+
+### 2026-11-29 - Assembly catalogue reconciliation
+
+Lot .007 compared with the catalogue Assembly supplied with the gift
+([note](2026-11-29-assembly-catalogue-reconciliation.md)). Corrected: .096 title and
+date, the A Southern Horror and Ondas series, the .037 and .096 labels, the .087
+date note, the Reuben Wu summary, the list of works; thirteen public-collection
+holdings added and three library-book entries removed. The catalogue is described in
+evidence/assembly-collection-catalogue/donor-catalogue.json and cited on the lot
+statement. Open: http-only Portland Art Museum holdings, institutions behind bot
+checks, the B02/B05/B10 authority literals.
