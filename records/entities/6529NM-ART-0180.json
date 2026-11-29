@@ -1,0 +1,233 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x129334476ef270aa8e59fdd085cd8119a4a7c889af594255b4dc840dc7c4e04d"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x5c6131dfa45a7aee11fcb70155f1512a089c5b4cd1db4ee05cdf0d9fb7581989",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0180.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/amy-woodward",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b09-2026-11-29",
+      "observed_at": "2026-11-29T17:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00Z",
+    "effective_at": "2026-11-29T17:00:00Z",
+    "entity_id": "6529NM-ART-0180",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Amy Woodward: The Hum of Domesticity”",
+        "observed_at": "2026-11-29T17:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amy-woodward-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:08570fac3abfc77893076e9565ecf25f201f7a13c783811f295972981ff1c503",
+    "preferred_label": "Amy Woodward",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0180"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Amy Woodward: The Hum of Domesticity”",
+            "observed_at": "2026-11-29T17:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amy-woodward-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist credit in the token text of WHO WE ARE #7",
+            "observed_at": "2026-11-29T13:17:53Z",
+            "uri": "https://arweave.net/KeXUqVZMwcba_sBHO45boo78C-Pu-tOGtT-guXW7WWw"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Amy Woodward, Info and CV",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.amywoodward.com.au/info"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation profile @AmyWoodward, address 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7, archived 4 July 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20220704124038/https://foundation.app/@AmyWoodward?tab=created"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Amy Woodward on X (@amy___woodward), 15 October 2021, publishing her Foundation address, archived",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20211015024112/https://twitter.com/amy___woodward/status/1448841338565238786"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Creator address 0x269d94e3eae94b5845971d1e2699e8e7b7bd55a7 recorded by Foundation for Tani and her daughters, J in the shower #2 and Nymphaeaceae #1",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://etherscan.io/address/0x3b3ee1931dc30c1957379fac9aba94d1c48a5405"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist statement in the token text of Tani and her daughters",
+            "observed_at": "2026-11-29T13:17:10Z",
+            "uri": "ipfs://QmXXLqHxZf7Xv8CaZdTXr6BMFQnSPo3GTD7YvE8NHTjNbC/metadata.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Visura, Amy Woodward, artist statement",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://visura.co/awoodward"
+          },
+          {
+            "evidence_class": "D",
+            "label": "British Journal of Photography, Diane Smyth, 21 July 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.1854.photography/?p=64736"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Amy Woodward, Info and CV",
+              "observed_at": "2026-11-29T14:45:00Z",
+              "uri": "https://www.amywoodward.com.au/info"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of WHO WE ARE #7",
+              "observed_at": "2026-11-29T13:17:53Z",
+              "uri": "https://arweave.net/KeXUqVZMwcba_sBHO45boo78C-Pu-tOGtT-guXW7WWw"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Amy Woodward",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist credit in the token text of WHO WE ARE #7",
+              "observed_at": "2026-11-29T13:17:53Z",
+              "uri": "https://arweave.net/KeXUqVZMwcba_sBHO45boo78C-Pu-tOGtT-guXW7WWw"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Amy Woodward",
+          "variant_role": "source_label"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "family photography",
+          "motherhood and domestic life",
+          "portraiture"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Amy Woodward: The Hum of Domesticity”",
+            "observed_at": "2026-11-29T17:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amy-woodward-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Visura, Amy Woodward, artist statement",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://visura.co/awoodward"
+          },
+          {
+            "evidence_class": "D",
+            "label": "British Journal of Photography, Diane Smyth, 21 July 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.1854.photography/?p=64736"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Dazed, Sophie Axon, 27 September 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.dazeddigital.com/art-photography/article/57057/1/amy-woodward-s-portraits-capture-the-intimate-realities-of-early-motherhood"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Obscura, The Motherhood Gaze, 16 February 2022",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://paragraph.com/@obscuradao/the-motherhood-gaze-the-cost-of-censoring-motherhood-3"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Monash Gallery of Art, 2021 Bowness Photography Prize finalists, archived",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20220223172832/https://www.mga.org.au/exhibition/view/exhibition/271"
+          }
+        ],
+        "summary": "Amy Woodward, an Australian photographer born in country Victoria in 1989, photographs pregnancy, birth and the first years of a family from inside that life, in natural light and at close range. The Museum holds three of her Foundation works of 2021 and her portrait of the beekeeper Nathan Laird for Obscura's WHO WE ARE (2022)."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "amy-woodward",
+    "record_id": "6529NM-ART-0180",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0180",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0180",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Amy Woodward: The Hum of Domesticity”",
+          "observed_at": "2026-11-29T17:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/amy-woodward-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0180",
+    "visibility": "public"
+  }
+}

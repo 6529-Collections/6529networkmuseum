@@ -1,0 +1,227 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xdb65977b5494349bddf14e08e40b48d377b5cce30c863d938af7e0609bf657d0"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x4e86881608e84fc06a3bffbd09161f36366ba41da9b7ae3a3860f0104b41e19c",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0185.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/omar-z-robles",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b09-2026-11-29",
+      "observed_at": "2026-11-29T17:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00Z",
+    "effective_at": "2026-11-29T17:00:00Z",
+    "entity_id": "6529NM-ART-0185",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Omar Z. Robles: Gesture in the Street”",
+        "observed_at": "2026-11-29T17:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/omar-z-robles-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:e3520c8bb2a7c3699cac0d01790f528589745a41018f9f05148cac5098c0be99",
+    "preferred_label": "Omar Z. Robles",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0185"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Omar Z. Robles: Gesture in the Street”",
+            "observed_at": "2026-11-29T17:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/omar-z-robles-artist-practice.md"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Contract City (OZRCITY), created through Foundation's collection factory by omarzrobles.eth, 30 November 2021",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://eth.blockscout.com/tx/0xda3f535a7aa6bcd043bed0c0873ad13db3fc40398c663f329fa2c88d54bebb79"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Omar Z. Robles, City",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.omarzrobles.xyz/city-collections/city"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Omar Z. Robles, The Author",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.omarzrobles.xyz/the-author"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Foundation profile @omarzrobles, Omar Z. Robles, archived 8 June 2021",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20210608102407/https://foundation.app/@omarzrobles"
+          },
+          {
+            "evidence_class": "B",
+            "label": "City statement in the token text of Baller",
+            "observed_at": "2026-11-29T13:17:23Z",
+            "uri": "ipfs://QmXgPf8AAS4WNuox8jXxJhDx7RiCyaf7gF1L1WJvSirnm4/metadata.json"
+          },
+          {
+            "evidence_class": "D",
+            "label": "HuffPost, Brad Hobbs, On the streets with Omar Z. Robles, 18 August 2015",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.huffpost.com/entry/on-the-streets-with-omar-_b_7975424"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Photoville, Omar Z. Robles",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://photoville.nyc/people/omar-z-robles/"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Omar Z. Robles, The Author",
+              "observed_at": "2026-11-29T14:45:00Z",
+              "uri": "https://www.omarzrobles.xyz/the-author"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Foundation profile @omarzrobles, Omar Z. Robles, archived 8 June 2021",
+              "observed_at": "2026-11-29T14:45:00Z",
+              "uri": "https://web.archive.org/web/20210608102407/https://foundation.app/@omarzrobles"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Omar Z. Robles",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "HuffPost, Mallika Rao, Omar Robles ballet photos, 28 April 2015",
+              "observed_at": "2026-11-29T14:45:00Z",
+              "uri": "https://www.huffpost.com/entry/omar-robles-ballet-photos_n_7155290"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Omar Robles",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "street photography",
+          "dance photography",
+          "photojournalism"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Omar Z. Robles: Gesture in the Street”",
+            "observed_at": "2026-11-29T17:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/omar-z-robles-artist-practice.md"
+          },
+          {
+            "evidence_class": "D",
+            "label": "HuffPost, Brad Hobbs, On the streets with Omar Z. Robles, 18 August 2015",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.huffpost.com/entry/on-the-streets-with-omar-_b_7975424"
+          },
+          {
+            "evidence_class": "D",
+            "label": "HuffPost, Omar Z. Robles photographs of ballerinas in the streets, 8 August 2016",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.huffpost.com/entry/omar-z-robles-photos-of-ballerinas-in-streets_us_57a8a91ee4b03ba68013115f"
+          },
+          {
+            "evidence_class": "D",
+            "label": "HuffPost, Mallika Rao, Omar Robles ballet photos, 28 April 2015",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.huffpost.com/entry/omar-robles-ballet-photos_n_7155290"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Omar Z. Robles, About the City",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.omarzrobles.xyz/about-the-city"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Photoville, Omar Z. Robles",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://photoville.nyc/people/omar-z-robles/"
+          }
+        ],
+        "summary": "Omar Z. Robles, born and raised in Caguas, Puerto Rico, trained as a mime in Paris and photographs dancers in the streets of New York and other cities. Baller (2021), in the Museum, finds the same balance in a cyclist crossing the street with a basketball on his head."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "omar-z-robles",
+    "record_id": "6529NM-ART-0185",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0185",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0185",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Omar Z. Robles: Gesture in the Street”",
+          "observed_at": "2026-11-29T17:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/omar-z-robles-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0185",
+    "visibility": "public"
+  }
+}

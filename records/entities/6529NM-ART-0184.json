@@ -1,0 +1,220 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x962eefaa8b4198230e224d2a5895076a683cdd6d3a1a3ac4bd47618611e9d021"
+    },
+    "effectiveAt": 1795971600,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x86503ecb8179cc05653bfa73daa540984b13fca024f01a99ef708d2ffc8df236",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0184.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/michelle-viljoen",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b09-2026-11-29",
+      "observed_at": "2026-11-29T17:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T17:00:00Z",
+    "effective_at": "2026-11-29T17:00:00Z",
+    "entity_id": "6529NM-ART-0184",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "6529 Network Museum, “Michelle Viljoen: A State of Otherness”",
+        "observed_at": "2026-11-29T17:00:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michelle-viljoen-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+        "observed_at": "2026-11-29T13:21:05.128Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+      }
+    ],
+    "observed_at": "2026-11-29T17:00:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:80a649d63045c19ed5b70789a73e7c7888a4c985b93f2421bf9e552e71f764f8",
+    "preferred_label": "Michelle Viljoen",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0184"
+        ],
+        "authority_status": "provisional",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Michelle Viljoen: A State of Otherness”",
+            "observed_at": "2026-11-29T17:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michelle-viljoen-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Michelle Viljoen on X (@mich_viljoen), 23 March 2021, publishing her address 0x7a926e039b30b9ca5a0499e6a8b1f7fe2c30aef8, archived",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20210323141447/https://twitter.com/mich_viljoen/status/1374363638421716993"
+          },
+          {
+            "evidence_class": "A",
+            "label": "ENS name michelleviljoen.eth for 0x7a926e039b30b9ca5a0499e6a8b1f7fe2c30aef8",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://eth.blockscout.com/address/0x7a926e039b30b9ca5a0499e6a8b1f7fe2c30aef8"
+          },
+          {
+            "evidence_class": "B",
+            "label": "OpenSea, From The Other Side, owner mich_viljoen, archived 5 February 2023",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20230205085933/https://opensea.io/collection/from-the-other-side"
+          },
+          {
+            "evidence_class": "B",
+            "label": "SuperRare, Michelle Viljoen (mich_viljoen)",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://superrare.com/mich_viljoen"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Michelle Viljoen, About",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://michelle-viljoen.com/pages/about"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Michelle Viljoen, From the Other Side, archived 19 September 2021",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20210919021323/https://michelle-viljoen.com/portfolio/from-the-other-side/"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Series statement in the token text of From The Other Side #12",
+            "observed_at": "2026-11-29T13:18:02Z",
+            "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/55440886487937580274167437341387519678257013986126543852077000321738339254273"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Orms, Maker Series interview with Michelle Viljoen, 21 September 2016",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.ormsdirect.co.za/blogs/digital-photography/ormsmakerseries-interview-with-designer-and-photographer-michelle-viljoen"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Michelle Viljoen, About",
+              "observed_at": "2026-11-29T14:45:00Z",
+              "uri": "https://michelle-viljoen.com/pages/about"
+            },
+            {
+              "evidence_class": "B",
+              "label": "SuperRare, Michelle Viljoen (mich_viljoen)",
+              "observed_at": "2026-11-29T14:45:00Z",
+              "uri": "https://superrare.com/mich_viljoen"
+            }
+          ],
+          "source_kind": "artist_statement",
+          "value": "Michelle Viljoen",
+          "variant_role": "preferred"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "street photography",
+          "window and reflection",
+          "painting from photographs"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "6529 Network Museum, “Michelle Viljoen: A State of Otherness”",
+            "observed_at": "2026-11-29T17:00:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michelle-viljoen-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Series statement in the token text of From The Other Side #12",
+            "observed_at": "2026-11-29T13:18:02Z",
+            "uri": "https://api.opensea.io/api/v2/metadata/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/55440886487937580274167437341387519678257013986126543852077000321738339254273"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Orms, Maker Series interview with Michelle Viljoen, 21 September 2016",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://www.ormsdirect.co.za/blogs/digital-photography/ormsmakerseries-interview-with-designer-and-photographer-michelle-viljoen"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Michelle Viljoen, About",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://michelle-viljoen.com/pages/about"
+          },
+          {
+            "evidence_class": "D",
+            "label": "LensCulture, Michelle Viljoen, archived 4 August 2021",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://web.archive.org/web/20210804064826/https://www.lensculture.com/michelle-viljoen"
+          },
+          {
+            "evidence_class": "B",
+            "label": "SuperRare, Michelle Viljoen (mich_viljoen)",
+            "observed_at": "2026-11-29T14:45:00Z",
+            "uri": "https://superrare.com/mich_viljoen"
+          }
+        ],
+        "summary": "Michelle Viljoen, born in South Africa in 1989 and based in Cape Town, photographs strangers through windows and doorways, alone with a thought in a public place. Her two works in the Museum come from From The Other Side (2021): a man reading behind a café window, and two hands behind the glass of a court door."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "michelle-viljoen",
+    "record_id": "6529NM-ART-0184",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0184",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0184",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "6529 Network Museum, “Michelle Viljoen: A State of Otherness”",
+          "observed_at": "2026-11-29T17:00:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/michelle-viljoen-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Decision of 6 November 2026 to accept The Assembly Collection",
+          "observed_at": "2026-11-29T13:21:05.128Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
+        }
+      ],
+      "observed_at": "2026-11-29T17:00:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0184",
+    "visibility": "public"
+  }
+}

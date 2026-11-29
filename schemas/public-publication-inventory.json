@@ -125,6 +125,13 @@
       "records/accessions/6529NM.2026.003/public/web-presentation-authority.md",
       "records/accessions/6529NM.2026.003/rights/6529NM.2026.003.RIGHTS.01.json",
       "records/accessions/6529NM.2026.003/technical/6529NM.2026.003.01.json",
+      "records/accessions/6529NM.2026.007/public/artists/amy-woodward-artist-practice.md",
+      "records/accessions/6529NM.2026.007/public/artists/claudia-pawlak-artist-practice.md",
+      "records/accessions/6529NM.2026.007/public/artists/fernando-gallegos-artist-practice.md",
+      "records/accessions/6529NM.2026.007/public/artists/gregory-eddi-jones-artist-practice.md",
+      "records/accessions/6529NM.2026.007/public/artists/michelle-viljoen-artist-practice.md",
+      "records/accessions/6529NM.2026.007/public/artists/omar-z-robles-artist-practice.md",
+      "records/accessions/6529NM.2026.007/public/artists/ryan-struck-artist-practice.md",
       "records/entities/6529NM-ACC-ENT-0001.json",
       "records/entities/6529NM-ACC-ENT-0002.json",
       "records/entities/6529NM-ACC-ENT-0003.json",
@@ -149,6 +156,13 @@
       "records/entities/6529NM-AGT-0020.json",
       "records/entities/6529NM-AGT-0021.json",
       "records/entities/6529NM-AGT-0022.json",
+      "records/entities/6529NM-AGT-0180.json",
+      "records/entities/6529NM-AGT-0181.json",
+      "records/entities/6529NM-AGT-0182.json",
+      "records/entities/6529NM-AGT-0183.json",
+      "records/entities/6529NM-AGT-0184.json",
+      "records/entities/6529NM-AGT-0185.json",
+      "records/entities/6529NM-AGT-0186.json",
       "records/entities/6529NM-AP-ENT-0001.json",
       "records/entities/6529NM-AP-ENT-0002.json",
       "records/entities/6529NM-ART-0001.json",
@@ -174,6 +188,13 @@
       "records/entities/6529NM-ART-0021.json",
       "records/entities/6529NM-ART-0022.json",
       "records/entities/6529NM-ART-0023.json",
+      "records/entities/6529NM-ART-0180.json",
+      "records/entities/6529NM-ART-0181.json",
+      "records/entities/6529NM-ART-0182.json",
+      "records/entities/6529NM-ART-0183.json",
+      "records/entities/6529NM-ART-0184.json",
+      "records/entities/6529NM-ART-0185.json",
+      "records/entities/6529NM-ART-0186.json",
       "records/entities/6529NM-C-0001.json",
       "records/entities/6529NM-CA-2026-001.json",
       "records/entities/6529NM-CA-2026-002.json",
@@ -656,8 +677,8 @@
   "counts": {
     "approved_public_media": 63,
     "public_assembly_control_document": 132,
-    "public_curatorial_manuscript": 134,
-    "public_entity_record": 136,
+    "public_curatorial_manuscript": 141,
+    "public_entity_record": 150,
     "public_media_source_manifest": 4,
     "public_relation_record": 233,
     "wave_observation": 1
@@ -1947,6 +1968,55 @@
     {
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/artists/amy-woodward-artist-practice.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/artists/claudia-pawlak-artist-practice.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/artists/fernando-gallegos-artist-practice.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/artists/gregory-eddi-jones-artist-practice.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/artists/michelle-viljoen-artist-practice.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/artists/omar-z-robles-artist-practice.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/accessions/6529NM.2026.007/public/artists/ryan-struck-artist-practice.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-ACC-ENT-0001.json",
       "required_in_catalog": true
@@ -2110,6 +2180,55 @@
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-AGT-0022.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-AGT-0180.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-AGT-0181.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-AGT-0182.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-AGT-0183.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-AGT-0184.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-AGT-0185.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-AGT-0186.json",
       "required_in_catalog": true
     },
     {
@@ -2285,6 +2404,55 @@
       "delivery_role": "assembly_document",
       "kind": "public_entity_record",
       "path": "records/entities/6529NM-ART-0023.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-ART-0180.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-ART-0181.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-ART-0182.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-ART-0183.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-ART-0184.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-ART-0185.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_entity_record",
+      "path": "records/entities/6529NM-ART-0186.json",
       "required_in_catalog": true
     },
     {
@@ -5586,8 +5754,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0x1fed379d3ee78244a57f132d9fddc9f44f2e1b42198bb9f1ba1557ba3997a90d",
-    "body_sha256": "sha256:bb62a3597fdce9fbe1e6b0fbd90647cb68aa9150d3f59e05aa424060cc666106",
+    "body_keccak256": "0xd1c7a1dbfd0edaeb22ef786fadf45556409c3a31041e1d5fe5bc33d9510b6d94",
+    "body_sha256": "sha256:c2fd3d264419cb47ac965764d9e0cc80e2fa678057297539b49dd2896a0132fb",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",

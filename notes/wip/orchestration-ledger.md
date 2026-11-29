@@ -4222,3 +4222,15 @@ Open: the public entity layer still presents the five Magnum works through
 their historical Wave images, and the Vera Molnár still lacks zoom and
 full-screen. Both need regenerated entity records through the reviewed
 publication flow (candidate, independent review, catalog activation).
+
+### 2026-11-29 - Assembly artist batch B09
+
+Batch B09 of lot `6529NM.2026.007` adds AGENT and ARTIST records `0180` to
+`0186` (Amy Woodward, Claudia Pawlak, Gregory Eddi Jones, Fernando Gallegos,
+Michelle Viljoen, Omar Z. Robles, Ryan Struck). Seven artist-practice studies
+share one structure under `records/accessions/6529NM.2026.007/public/artists/`.
+The records come from `scripts/assembly_artists_b09.py`, a separately reviewed
+scope of the public entity generator: the fourteen records are review-pending
+and no earlier reviewed record changes. Amy Woodward's records cover the three
+Foundation works by creator 0x269d...55a7 (#11, #12, #17) as well as #92.
+Details and open items: `notes/wip/2026-11-29-assembly-artists-b09.md`.
