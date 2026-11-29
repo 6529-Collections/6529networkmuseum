@@ -159,12 +159,11 @@ MAX_PAIN_MEDIA_ROOT = "media/accessions/6529NM.2026.004"
 MAX_PAIN_CDN_BASE = "https://d3lqz0a4bldqgf.cloudfront.net/museum/accessions/6529NM.2026.004"
 MAX_PAIN_TRANSFORM_PATH = "webp-v2-q82-m6-fixed-icc"
 MAX_PAIN_CREDIT = (
-    "XCOPY, MAX PAIN #4188/7394, 2022. Ethereum token "
-    "eip155:1/erc721:0xd1169e5349d1cb9941f3dcba135c8a4b9eacfdde/171000104188. Acquired through a community-funded "
-    "purchase organized by Shelby and authorized by the 6529 Network Museum Wave, 2026. CC0 1.0."
+    "XCOPY, MAX PAIN #4188/7394, 2022. Purchase organized by Shelby, with funds raised from members of the "
+    "6529 Network, 2026. CC0 1.0."
 )
 MAX_PAIN_PUBLIC_CREDIT = (
-    "Acquired through a community-funded purchase organized by Shelby and authorized by the 6529 Network Museum Wave, 2026"
+    "Purchase organized by Shelby, with funds raised from members of the 6529 Network, 2026"
 )
 
 # Per-accession data used by source resolution and record construction. A new
@@ -1445,7 +1444,7 @@ def build_records(
         "profile_type": "ARTIST",
         "authority": {"authority_status": "established", "authority_record_ids": [], "evidence_refs": max_pain_artist_evidence},
         "practice": {
-            "summary": "XCOPY makes short looping animations and releases them as tokens, chiefly on Ethereum, under a pseudonym. In the releases the Museum has examined, the looping GIF remains the unit of release, while edition size, destruction, and copyright have become terms the artist works with.",
+            "summary": "XCOPY makes short looping animations and releases them as tokens, chiefly on Ethereum, under a pseudonym. In MAX PAIN (2022), EXIT STRATEGY (2022) and the ten DAMAGE CONTROL works (2023–24) the work is still released as a GIF; edition size, burning and the CC0 dedication have become terms the artist works with.",
             "areas": ["looping animation", "GIF", "glitch", "tokenized editions", "CC0"],
             "evidence_refs": max_pain_artist_evidence,
         },
@@ -1463,13 +1462,13 @@ def build_records(
         "evidence_refs": max_pain_project_evidence,
     }, [max_pain_artist, max_pain_work, MAX_PAIN_OBJECT_ID, MAX_PAIN_CONDITION_ID], max_pain_project_evidence)
     max_pain_acquisition_facts = {
-        "mint": fact("verified", MAX_PAIN_AT, [MAX_PAIN_CONDITION_ID], "Nifty Gateway minted the token on 24 March 2022, long before the Museum's purchase; mint and purchase are separate facts.", evidence_refs=[max_pain_evidence("On-chain technical evidence", MAX_PAIN_TECHNICAL_SUMMARY_PATH, "A")]),
+        "mint": fact("verified", MAX_PAIN_AT, [MAX_PAIN_CONDITION_ID], "Nifty Gateway minted the token on 24 March 2022.", evidence_refs=[max_pain_evidence("On-chain technical evidence", MAX_PAIN_TECHNICAL_SUMMARY_PATH, "A")]),
         "payment": fact("verified", MAX_PAIN_AT, [MAX_PAIN_AQA_ID], "The organizer's acquisition wallet paid 0.4589999999 ETH through Seaport 1.6 from pooled contributions; the authorization makes no valuation or tax claim.", evidence_refs=[max_pain_evidence("Acquisition authorization", MAX_PAIN_AQA_PATH, "B"), max_pain_evidence("Finalized custody summary", MAX_PAIN_CUSTODY_EVIDENCE_PATH, "A")]),
         "title": fact("verified", MAX_PAIN_AT, [MAX_PAIN_ACCESSION_CERTIFICATE_ID], "The accession certificate's purchase title declaration passes the executing agent's transferable token interest to the Museum; copyright is a separate matter.", evidence_refs=[max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B")]),
         "custody": fact("verified", MAX_PAIN_AT, [MAX_PAIN_CUSTODY_EVIDENCE_PATH], "Finalized Ethereum evidence records the token in the Museum custody address.", evidence_refs=[max_pain_evidence("Finalized custody summary", MAX_PAIN_CUSTODY_EVIDENCE_PATH, "A")]),
         "rights": fact("verified_with_conditions", MAX_PAIN_AT, [MAX_PAIN_RIGHTS_ID], "XCOPY's CC0 1.0 dedication covers the work; Museum use implies no affiliation with or endorsement by XCOPY, and the Museum asserts no copyright.", evidence_refs=[max_pain_evidence("Rights statement", MAX_PAIN_RIGHTS_PATH, "B")]),
         "technical": fact("verified_with_conditions", MAX_PAIN_AT, [MAX_PAIN_CONDITION_ID], "The token, its IPFS-bound GIF, supply, and provenance were recorded at finalized blocks; the metadata's CDN image URL is mutable and the animation flashes.", evidence_refs=[max_pain_evidence("Technical and condition record", MAX_PAIN_TECHNICAL_PATH, "B"), max_pain_evidence("On-chain technical evidence", MAX_PAIN_TECHNICAL_SUMMARY_PATH, "A")]),
-        "preservation": fact("in_progress", MAX_PAIN_AT, [MAX_PAIN_OBJECT_ID, MAX_PAIN_CONDITION_ID], "The Museum retains the GIF, metadata, and fixity; replication of the IPFS objects outside the platform CDN continues.", evidence_refs=[max_pain_evidence("Source-evidence manifest", MAX_PAIN_SOURCE_MANIFEST_PATH, "A")]),
+        "preservation": fact("in_progress", MAX_PAIN_AT, [MAX_PAIN_OBJECT_ID, MAX_PAIN_CONDITION_ID], "The Museum retains the GIF, its metadata, and their fixity.", evidence_refs=[max_pain_evidence("Source-evidence manifest", MAX_PAIN_SOURCE_MANIFEST_PATH, "A")]),
         "display": fact("verified_with_conditions", MAX_PAIN_AT, [MAX_PAIN_OBJECT_ID, MAX_PAIN_RIGHTS_ID], "The Museum shows a first-frame poster and plays the animation only on request, after a flashing warning, no larger than 512 CSS pixels and never enlarged; under reduced motion it shows only the poster.", evidence_refs=[max_pain_evidence("Web presentation authority", MAX_PAIN_PRESENTATION_AUTHORITY_PATH, "B"), max_pain_evidence("Flash-analysis evidence", MAX_PAIN_DISPLAY_EVIDENCE_PATH, "C")]),
     }
     add_entity(max_pain_work, "WORK", "XCOPY, MAX PAIN #4188/7394", "6529NM-W-0036", "/museum/network/works/6529NM-W-0036", MAX_PAIN_AT, {
@@ -1477,7 +1476,7 @@ def build_records(
         "creator_entity_ids": [max_pain_artist],
         "title": "MAX PAIN #4188/7394",
         "creation_date": {"display": "2022", "status": "established", "earliest": "2022-01-01", "latest": "2022-12-31", "evidence_refs": [max_pain_evidence("Artist work page transcript", "evidence/xcopy-max-pain-4188-sources/raw/xcopy-art/xcopy-art-works-max-pain.txt", "B")]},
-        "medium": "Animated GIF; Ethereum ERC-721 token; Nifty Gateway open edition",
+        "medium": "Animated GIF, 4,000 × 4,000 px, eight frames looping without end; ERC-721 token on Ethereum",
         "work_lifecycle_status": "accessioned",
         "current_museum_relation": {"museum_entity_id": institution, "relation_status": "permanent_collection", "as_of": MAX_PAIN_AT, "evidence_refs": [max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B")]},
         "mint_fact": max_pain_acquisition_facts["mint"],
@@ -1486,17 +1485,17 @@ def build_records(
         "acquisition_entity_ids": [max_pain_acquisition],
         "program_entity_ids": [],
         "accession_entity_ids": [max_pain_accession],
-        "lifecycle_observations": [lifecycle_observation(fixed_observation_id(max_pain_work, "accessioned"), "accessioned_into_permanent_collection", "accessioned", MAX_PAIN_AT, [MAX_PAIN_ACCESSION_CERTIFICATE_ID, MAX_PAIN_OBJECT_ID], "The exact token was bought under the Museum Wave authorization, received, formally accepted, and accessioned into the permanent Collection.", [max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B")])],
+        "lifecycle_observations": [lifecycle_observation(fixed_observation_id(max_pain_work, "accessioned"), "accessioned_into_permanent_collection", "accessioned", MAX_PAIN_AT, [MAX_PAIN_ACCESSION_CERTIFICATE_ID, MAX_PAIN_OBJECT_ID], "Bought on 2 September 2026; accessioned on 18 October 2026.", [max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B")])],
         "component_references": [authoritative_typed_reference("component", MAX_PAIN_OBJECT_ID, "WORK_DESCRIPTION", [max_pain_evidence("Accession object record", MAX_PAIN_OBJECT_PATH, "B")])],
         "manifestation_references": [governed_typed_reference(identity_inventory, "manifestation", "6529NM.2026.004.01.TOKEN", MAX_PAIN_OBJECT_ID, [max_pain_evidence("Token manifestation", MAX_PAIN_OBJECT_PATH, "A")], source_status="verified")],
-        "identity_boundary": "This Work is one token, edition 4188, of the MAX PAIN open edition. Its token, custody, title, rights, retained GIF, poster derivatives, and Museum accession are recorded as separate facts.",
+        "identity_boundary": "Edition 4188 of the MAX PAIN open edition of 7,394, issued by Nifty Gateway.",
         "evidence_refs": max_pain_work_evidence,
     }, max_pain_source_records + [max_pain_project, max_pain_acquisition, max_pain_accession], max_pain_work_evidence, media_entity_ids=[max_pain_poster_media, max_pain_animation_media])
-    add_entity(max_pain_accession, "ACCESSION", "XCOPY accession 6529NM.2026.004", None, None, MAX_PAIN_AT, {
+    add_entity(max_pain_accession, "ACCESSION", "Accession of XCOPY, MAX PAIN #4188/7394", None, None, MAX_PAIN_AT, {
         "profile_type": "ACCESSION", "accession_number": MAX_PAIN_ACCESSION_LOT, "accession_status": "complete", "admitted_work_entity_ids": [max_pain_work], "source_accession_record_id": MAX_PAIN_ACCESSION_LOT, "evidence_refs": [max_pain_evidence("Accession statement", MAX_PAIN_ACCESSION_STATEMENT_PATH, "B"), max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B"), max_pain_evidence("Finalized custody summary", MAX_PAIN_CUSTODY_EVIDENCE_PATH, "A")],
     }, [MAX_PAIN_ACCESSION_LOT, MAX_PAIN_ACCESSION_CERTIFICATE_ID, MAX_PAIN_AQA_ID, max_pain_work], [max_pain_evidence("Accession statement", MAX_PAIN_ACCESSION_STATEMENT_PATH, "B"), max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B"), max_pain_evidence("Finalized custody summary", MAX_PAIN_CUSTODY_EVIDENCE_PATH, "A")])
     add_entity(max_pain_acquisition, "CURATED_ACQUISITION", "A Community-Funded Acquisition of MAX PAIN #4188/7394", "a-community-funded-acquisition-of-max-pain-4188", "/museum/network/acquisitions/a-community-funded-acquisition-of-max-pain-4188", MAX_PAIN_AT, {
-        "profile_type": "CURATED_ACQUISITION", "title": "A Community-Funded Acquisition of MAX PAIN #4188/7394", "thesis": "Twenty-five members of the network voted to buy one edition of XCOPY's MAX PAIN for the Museum and paid for it in equal shares. The organizer bought edition 4188/7394 and transferred it to the Museum, which accessioned the token and retains the GIF its token names by IPFS hash.", "acquisition_method": "purchase", "program_or_pathway": {"kind": "museum_wave_proposal", "entity_ids": [], "source_record_ids": [MAX_PAIN_PROPOSAL_ID, MAX_PAIN_GOVERNANCE_ID]}, "work_entity_ids": [max_pain_work], "source_work_record_ids": [MAX_PAIN_OBJECT_ID], "lifecycle": {"status": "accessioned_into_permanent_collection", "as_of": MAX_PAIN_AT, "evidence_refs": [max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B"), max_pain_evidence("Acquisition authorization", MAX_PAIN_AQA_PATH, "B")]}, "lifecycle_observations": [lifecycle_observation("6529NM-CA-OBS-0007", "accessioned_into_permanent_collection", "accessioned", MAX_PAIN_AT, [MAX_PAIN_ACCESSION_CERTIFICATE_ID, MAX_PAIN_AQA_ID], "The Wave-authorized purchase was received, formally accepted, and accessioned into the permanent Collection.", [max_pain_evidence("Acquisition authorization", MAX_PAIN_AQA_PATH, "B"), max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B")])], "collection_effect": "permanent_collection", "independent_acquisition_facts": max_pain_acquisition_facts, "public_credit": MAX_PAIN_PUBLIC_CREDIT, "evidence_refs": max_pain_acquisition_evidence,
+        "profile_type": "CURATED_ACQUISITION", "title": "A Community-Funded Acquisition of MAX PAIN #4188/7394", "thesis": "Twenty-five members of the 6529 Network voted to buy one edition of XCOPY's MAX PAIN for the Museum, with money raised in twenty-five equal shares. The organizer, Shelby, bought edition 4188/7394 on 2 September 2026 and transferred it to the Museum the same day; the Museum accessioned the token on 18 October 2026 and keeps the GIF it names.", "acquisition_method": "purchase", "program_or_pathway": {"kind": "museum_wave_proposal", "entity_ids": [], "source_record_ids": [MAX_PAIN_PROPOSAL_ID, MAX_PAIN_GOVERNANCE_ID]}, "work_entity_ids": [max_pain_work], "source_work_record_ids": [MAX_PAIN_OBJECT_ID], "lifecycle": {"status": "accessioned_into_permanent_collection", "as_of": MAX_PAIN_AT, "evidence_refs": [max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B"), max_pain_evidence("Acquisition authorization", MAX_PAIN_AQA_PATH, "B")]}, "lifecycle_observations": [lifecycle_observation("6529NM-CA-OBS-0007", "accessioned_into_permanent_collection", "accessioned", MAX_PAIN_AT, [MAX_PAIN_ACCESSION_CERTIFICATE_ID, MAX_PAIN_AQA_ID], "Bought on 2 September 2026; accessioned on 18 October 2026.", [max_pain_evidence("Acquisition authorization", MAX_PAIN_AQA_PATH, "B"), max_pain_evidence("Accession certificate", MAX_PAIN_ACCESSION_CERTIFICATE_PATH, "B")])], "collection_effect": "permanent_collection", "independent_acquisition_facts": max_pain_acquisition_facts, "public_credit": MAX_PAIN_PUBLIC_CREDIT, "evidence_refs": max_pain_acquisition_evidence,
     }, [max_pain_accession, max_pain_work, MAX_PAIN_PROPOSAL_ID, MAX_PAIN_GOVERNANCE_ID, MAX_PAIN_AQA_ID, MAX_PAIN_ACCESSION_CERTIFICATE_ID], max_pain_acquisition_evidence)
     add_entity(max_pain_animation_media, "MEDIA_REFERENCE", "Token image: MAX PAIN #4188/7394 animated GIF", None, None, MAX_PAIN_AT, media_profile(
         "token_linked_source_media", f"ipfs://{MAX_PAIN_IMAGE_CID}", MAX_PAIN_SOURCE_GIF_PATH, "image/gif", True, 4000, 4000,

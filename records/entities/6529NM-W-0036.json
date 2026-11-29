@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x690b27368c447ec0bacac69a76483d74f31be4db11531677f9cf2dcc69e86c95"
+      "digest": "0xb79a6343b1ab5e349173d1f501365ea22397ace12768bde0960050f4c9fa9af2"
     },
     "effectiveAt": 1792325700,
     "recordType": "PUBLIC_ENTITY",
@@ -62,7 +62,7 @@
     ],
     "observed_at": "2026-10-18T12:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b352be1af8163310be0992a5eb90237c09e52ca3e44b69008648a225f43d155b",
+    "payload_sha256": "sha256:2fa94ade21f9074f68b729b6f9bc6f1f84a0551466b448525a0065a52d6a43f2",
     "preferred_label": "XCOPY, MAX PAIN #4188/7394",
     "profile": {
       "accession_entity_ids": [
@@ -164,7 +164,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-technical/summary.json"
         }
       ],
-      "identity_boundary": "This Work is one token, edition 4188, of the MAX PAIN open edition. Its token, custody, title, rights, retained GIF, poster derivatives, and Museum accession are recorded as separate facts.",
+      "identity_boundary": "Edition 4188 of the MAX PAIN open edition of 7,394, issued by Nifty Gateway.",
       "lifecycle_observations": [
         {
           "evidence_refs": [
@@ -175,7 +175,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
             }
           ],
-          "notes": "The exact token was bought under the Museum Wave authorization, received, formally accepted, and accessioned into the permanent Collection.",
+          "notes": "Bought on 2 September 2026; accessioned on 18 October 2026.",
           "observation_id": "6529NM-W-OBS-0046",
           "observed_at": "2026-10-18T12:15:00Z",
           "source_record_ids": [
@@ -206,7 +206,7 @@
           "target_type": "ERC721_TOKEN_MANIFESTATION"
         }
       ],
-      "medium": "Animated GIF; Ethereum ERC-721 token; Nifty Gateway open edition",
+      "medium": "Animated GIF, 4,000 × 4,000 px, eight frames looping without end; ERC-721 token on Ethereum",
       "mint_fact": {
         "as_of": "2026-10-18T12:15:00Z",
         "evidence_refs": [
@@ -217,7 +217,7 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-technical/summary.json"
           }
         ],
-        "notes": "Nifty Gateway minted the token on 24 March 2022, long before the Museum's purchase; mint and purchase are separate facts.",
+        "notes": "Nifty Gateway minted the token on 24 March 2022.",
         "status": "verified"
       },
       "profile_type": "WORK",

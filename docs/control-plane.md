@@ -101,9 +101,9 @@ that need the whole repository or need to compare values:
   The graph gate covers 24 Artist entities, 2 Organization entities, 8
   Project/Series entities, 30 acquisition-independent Work entities, two
   Acquisition Programs, exact slug/route families, typed Artist
-  creator relations, 14 permanent Collection memberships across the completed
-  Casey and Magnum accessions and the review-pending Vera Molnár and MAX PAIN
-  accessions, and 16 Keys and Gates selections outside the Collection.
+  creator relations, 14 permanent Collection memberships across the Casey,
+  Magnum, and Vera Molnár accessions and the review-pending MAX PAIN
+  accession, and 16 Keys and Gates selections outside the Collection.
 - `tests/test_public_entity_layer.py` verifies every Work/media join against its
   governed presentation state: all 7 Casey Works have an official visual still
   and sandboxed live generator, while the 16 Keys and Gates derivatives and

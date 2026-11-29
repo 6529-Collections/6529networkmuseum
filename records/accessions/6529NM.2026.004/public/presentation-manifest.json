@@ -42,7 +42,7 @@
     "overwrite_policy": "fail if an existing key does not contain the declared bytes"
   },
   "rights_boundary": {
-    "status": "The artist's site states a CC0 (Creative Commons Zero) dedication for XCOPY artworks; the token metadata carries no license field. The Museum asserts no copyright, and Museum display implies no affiliation with or endorsement by XCOPY.",
+    "status": "XCOPY has dedicated the work to the public domain under CC0 1.0 (Creative Commons Zero). The token's metadata names no license. The Museum claims no copyright, and its display implies no affiliation with or endorsement by XCOPY.",
     "source_originals": "The token's animated GIF, bound on-chain by its IPFS CID, remains the source object. The Museum retains its exact bytes as preservation evidence and does not re-encode, crop or alter it.",
     "technical_transformation": "Still posters show the first displayed frame of eight, resized proportionally, normalized to sRGB and compressed as WebP; they document an animated work and are not the work. No crop, watermark, retouching or content alteration.",
     "no_general_reuse": "No permission is asserted beyond the artist's stated CC0 dedication; any reuse must not imply affiliation with or endorsement by XCOPY or the Museum."
@@ -148,7 +148,7 @@
           "max_css_width_px": 512,
           "max_css_width_status": "provisional_pending_flash_review",
           "fullscreen_or_enlarged_animation": "not_permitted",
-          "basis": "Museum technical measurement of the composited frames (2026-10-18; evidence/xcopy-max-pain-4188-display/flash-analysis-all-steps.json): eight frames at 50 ms loop without end; two color states alternate, 20 color changes a second (10 full cycles); black-and-white checkered streaks and mint outlines on black flash up to 10 times a second over about 5.5% of the image. Over all eight loop steps, counting every pixel with a qualifying transition, the largest flashing share of a WCAG 2.3.1 ten-degree field is 15.3% at 512 px, 24.9% at 1,024 px (512 px at 200% zoom), 33.4% at 1,536 px and 44.9% at 2,048 px; red transitions cover at most 0.6% at 512 px and 1.4% at 1,024 px. The animation is limited to min(512px, 100%) and is never enlarged or shown full screen; the limit is provisional until an independent flash review confirms it."
+          "basis": "Museum technical measurement of the composited frames (2026-10-18; evidence/xcopy-max-pain-4188-display/flash-analysis-all-steps.json): eight frames at 50 ms loop without end; two color states alternate, 20 color changes a second (10 full cycles); black-and-white checkered streaks and mint outlines on black flash up to 10 times a second over about 5.5% of the image. Over all eight loop steps, counting every pixel with a qualifying transition, the largest flashing share of a WCAG 2.3.1 ten-degree field is 15.3% at 512 px, 24.9% at 1,024 px (512 px at 200% zoom), 33.4% at 1,536 px and 44.9% at 2,048 px; red transitions cover at most 0.6% at 512 px and 1.4% at 1,024 px. The animation is limited to min(512px, 100%) and is never enlarged or shown full screen."
         }
       }
     }

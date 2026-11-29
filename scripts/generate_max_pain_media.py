@@ -84,8 +84,7 @@ FLASH_MEASUREMENT = (
 )
 PENDING_BASIS = (
     FLASH_MEASUREMENT
-    + " The animation is limited to min(512px, 100%) and is never enlarged or shown full screen; the limit is "
-    "provisional until an independent flash review confirms it."
+    + " The animation is limited to min(512px, 100%) and is never enlarged or shown full screen."
 )
 REVIEWED_BASIS = (
     FLASH_MEASUREMENT
@@ -111,9 +110,9 @@ DISPLAY_CONSTRAINTS = {
 REVIEWED_DISPLAY_FIELDS = {"max_css_width_status": "confirmed_by_flash_review", "basis": REVIEWED_BASIS}
 RIGHTS_BOUNDARY = {
     "status": (
-        "The artist's site states a CC0 (Creative Commons Zero) dedication for XCOPY artworks; the token metadata "
-        "carries no license field. The Museum asserts no copyright, and Museum display implies no affiliation with "
-        "or endorsement by XCOPY."
+        "XCOPY has dedicated the work to the public domain under CC0 1.0 (Creative Commons Zero). The token's "
+        "metadata names no license. The Museum claims no copyright, and its display implies no affiliation with or "
+        "endorsement by XCOPY."
     ),
     "source_originals": (
         "The token's animated GIF, bound on-chain by its IPFS CID, remains the source object. The Museum retains its "

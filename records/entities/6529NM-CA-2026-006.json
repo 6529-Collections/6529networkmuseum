@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x2bbe090683b53c928d925d73d964897f05132060b01f79b03904bb8009b37fa5"
+      "digest": "0xb89f4069d7161c5aad8f53cdbe45951154715b53286e0450da358d001cc9344d"
     },
     "effectiveAt": 1792325700,
     "recordType": "PUBLIC_ENTITY",
@@ -52,7 +52,7 @@
     ],
     "observed_at": "2026-10-18T12:15:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:700891619e7dc41db86d7e74270ab1906ed5c18101d4c8742b0b99d46057e12b",
+    "payload_sha256": "sha256:5aaa0fe31a3cc5a9d1f910736a8c0e7712bc1e9f94ae043530e1b85fa9637a9f",
     "preferred_label": "A Community-Funded Acquisition of MAX PAIN #4188/7394",
     "profile": {
       "acquisition_method": "purchase",
@@ -120,7 +120,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-technical/summary.json"
             }
           ],
-          "notes": "Nifty Gateway minted the token on 24 March 2022, long before the Museum's purchase; mint and purchase are separate facts.",
+          "notes": "Nifty Gateway minted the token on 24 March 2022.",
           "status": "verified"
         },
         "payment": {
@@ -152,7 +152,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-sources/manifest.json"
             }
           ],
-          "notes": "The Museum retains the GIF, metadata, and fixity; replication of the IPFS objects outside the platform CDN continues.",
+          "notes": "The Museum retains the GIF, its metadata, and their fixity.",
           "status": "in_progress"
         },
         "rights": {
@@ -235,7 +235,7 @@
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
             }
           ],
-          "notes": "The Wave-authorized purchase was received, formally accepted, and accessioned into the permanent Collection.",
+          "notes": "Bought on 2 September 2026; accessioned on 18 October 2026.",
           "observation_id": "6529NM-CA-OBS-0007",
           "observed_at": "2026-10-18T12:15:00Z",
           "source_record_ids": [
@@ -255,11 +255,11 @@
           "6529NM-GOV-1336667"
         ]
       },
-      "public_credit": "Acquired through a community-funded purchase organized by Shelby and authorized by the 6529 Network Museum Wave, 2026",
+      "public_credit": "Purchase organized by Shelby, with funds raised from members of the 6529 Network, 2026",
       "source_work_record_ids": [
         "6529NM.2026.004.01"
       ],
-      "thesis": "Twenty-five members of the network voted to buy one edition of XCOPY's MAX PAIN for the Museum and paid for it in equal shares. The organizer bought edition 4188/7394 and transferred it to the Museum, which accessioned the token and retains the GIF its token names by IPFS hash.",
+      "thesis": "Twenty-five members of the 6529 Network voted to buy one edition of XCOPY's MAX PAIN for the Museum, with money raised in twenty-five equal shares. The organizer, Shelby, bought edition 4188/7394 on 2 September 2026 and transferred it to the Museum the same day; the Museum accessioned the token on 18 October 2026 and keeps the GIF it names.",
       "title": "A Community-Funded Acquisition of MAX PAIN #4188/7394",
       "work_entity_ids": [
         "6529NM-W-0036"

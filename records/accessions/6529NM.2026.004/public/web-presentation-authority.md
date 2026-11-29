@@ -7,9 +7,10 @@ object_id: 6529NM.2026.004.01
 
 # Web presentation authority: *MAX PAIN* #4188/7394
 
-The Museum displays this work as it displays every work it holds ([RIGHTS.md](../../../../RIGHTS.md#display-of-the-collection), "Display of the collection", `6529NM-COLLECTION-DISPLAY-01`): a still poster made from the first frame of the token's GIF (frame 0 in the technical record) and, at a visitor's request, the eight-frame animation. This record sets how the animation is shown, because it flashes. Display the work square and uncropped. Display credit:
+The Museum shows this work as it shows every work it holds ([Display of the collection](../../../../RIGHTS.md#display-of-the-collection)): a still poster made from the first frame of the token's GIF and, at a visitor's request, the eight-frame animation. The animation flashes, so it is shown under the rules below. Display the work square and uncropped. Display credit:
 
-> XCOPY, *MAX PAIN #4188/7394*, 2022. Ethereum token `eip155:1/erc721:0xd1169e5349d1cb9941f3dcba135c8a4b9eacfdde/171000104188`. Acquired through a community-funded purchase organized by Shelby and authorized by the 6529 Network Museum Wave, 2026. CC0 1.0.
+> XCOPY, *MAX PAIN* #4188/7394, 2022  
+> Purchase organized by Shelby, with funds raised from members of the 6529 Network, 2026. CC0 1.0.
 
 ## Display rules
 
@@ -33,7 +34,7 @@ XCOPY's Nifty Gateway creator profile, as captured in 2025, read "Warning: flash
 
 ## Flash analysis
 
-The Museum's analysis applies the WCAG 2.2 general-flash and red-flash definitions to the exactly decoded source frames at each of the eight frame steps of the loop. This is the Museum's computation under the WCAG definitions, not a certified photosensitive-epilepsy test. About 5.5 percent of the image flashes more than three times a second, so the work does not meet WCAG 2.3.2 at any size. Under WCAG 2.3.1 the deciding factor is the largest share of a 10-degree visual field that flashes at once. The table gives two readings: the pixels that change enough to flash at one step and also flash more than three times a second, and, more strictly, every pixel that changes enough to flash at that step.[^2]
+The Museum's analysis applies the WCAG 2.2 general-flash and red-flash definitions to the exactly decoded source frames at each of the eight frame steps of the loop. The figures are the Museum's own computation under the WCAG definitions; no certified photosensitive-epilepsy test has been made. About 5.5 percent of the image flashes more than three times a second, so the work does not meet WCAG 2.3.2 at any size. Under WCAG 2.3.1 the deciding factor is the largest share of a 10-degree visual field that flashes at once. The table gives two readings: the pixels that change enough to flash at one step and also flash more than three times a second, and, more strictly, every pixel that changes enough to flash at that step.[^2]
 
 | Image size on screen | Pixels flashing more than three times a second | Every pixel with a flash-sized change | Within the 25 percent limit |
 |---|---|---|---|
@@ -50,9 +51,9 @@ Each figure is the largest over the eight frame steps and over landscape and por
 
 ## Source and derivatives
 
-The source is the GIF the token names by IPFS hash `QmTcTzTPgCyvF933oeFvB4GkPgaXtF6dKuQgvg32qqLYGF`: 4,000 × 4,000 pixels, 4,541,937 bytes, SHA-256 `3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e`, eight frames of 50 milliseconds, looping without end. On 18 October 2026 the copies served by the Nifty Gateway CDN and by an IPFS gateway were byte-identical, and the identifier the Museum recomputed from those bytes matched the token's hash.[^3] The CDN address in the token metadata is a mutable location; the IPFS hash binds the file.
+The source is the GIF the token names by IPFS hash: 4,000 × 4,000 pixels, 4,541,937 bytes, eight frames of 50 milliseconds, looping without end. On 18 October 2026 the copies served by the Nifty Gateway CDN and by an IPFS gateway were byte-identical, and the identifier the Museum recomputed from those bytes matched the token's hash.[^3] The CDN address in the token metadata is a mutable location; the IPFS hash binds the file.
 
-The GIF is the reference file. Still WebP derivatives of the first frame at 640, 1,280, and 2,400 pixels are display surrogates. An animated access copy must be the source GIF or a lossless copy of its frames; any lossy or resized animated copy requires its own flash measurement before use. The fixity, dimensions, transform, source relationship, alt text, rights statement, and display constraints of every derivative and of the animation are recorded in `presentation-manifest.json`. The reviewed alt text, long description, and motion note are in [Alt text](alt-text.md).
+The GIF is the reference file. Still WebP derivatives of the first frame at 640, 1,280, and 2,400 pixels are display surrogates. An animated access copy must be the source GIF or a lossless copy of its frames; any lossy or resized animated copy requires its own flash measurement before use. The fixity, dimensions, transform, source relationship, alt text, rights statement, and display constraints of every derivative and of the animation are recorded in the accession's presentation manifest. The alt text, long description, and motion note are in [Alt text](alt-text.md).
 
 ## Rights
 
@@ -62,8 +63,8 @@ The same page states that independent projects, exhibitions, and derivative work
 
 ## Notes
 
-[^1]: XCOPY's creator profile in the Nifty Gateway drop data, [Wayback Machine snapshot of 5 September 2025](https://web.archive.org/web/20250905032040/https://www.niftygateway.com/marketplace/collection/0xd1169e5349d1cb9941f3dcba135c8a4b9eacfdde/1/) (class B). The phrase is retained with its byte offset in the same captured bytes as the source evidence's drop-page record, in `evidence/xcopy-max-pain-4188-supplement/citations/nifty-gateway-creator-profile.json`. The capture does not show who wrote the profile text or when.
-[^2]: Museum flash analysis of the source GIF at all eight frame steps, 18 October 2026, `evidence/xcopy-max-pain-4188-display/flash-analysis-all-steps.json`, with its method and summary in `evidence/xcopy-max-pain-4188-display/addendum-01-summary.json` (class C); summarized in the condition and technical record `6529NM.2026.004.COND.01`. Flash masks were resampled to each size (to a 2,000-pixel grid, with the window scaled, at full size) and searched with a one-pixel step for 341 × 256 and 256 × 341 pixel windows, the 10-degree field on a 1,024 × 768 reference screen. These figures supersede the Museum's earlier measurement of two of the eight steps, which is retained in the same folder.
-[^3]: Museum source evidence, `evidence/xcopy-max-pain-4188-sources/manifest.json`, and condition and technical record `6529NM.2026.004.COND.01`, 18 October 2026 (class C).
+[^1]: XCOPY's creator profile in the Nifty Gateway drop data, [Wayback Machine snapshot of 5 September 2025](https://web.archive.org/web/20250905032040/https://www.niftygateway.com/marketplace/collection/0xd1169e5349d1cb9941f3dcba135c8a4b9eacfdde/1/) (class B). The Museum retains the phrase with its byte offset in the captured page. The capture does not show who wrote the profile text or when.
+[^2]: Museum flash analysis of the source GIF at all eight frame steps, 18 October 2026, with its method and summary (class C); summarized in the condition and technical record 6529NM.2026.004.COND.01. Flash masks were resampled to each size (to a 2,000-pixel grid, with the window scaled, at full size) and searched with a one-pixel step for 341 × 256 and 256 × 341 pixel windows, the 10-degree field on a 1,024 × 768 reference screen. These figures supersede the Museum's earlier measurement of two of the eight steps, which the Museum also retains.
+[^3]: Museum source readings and condition and technical record 6529NM.2026.004.COND.01, 18 October 2026 (class C). Image IPFS hash `QmTcTzTPgCyvF933oeFvB4GkPgaXtF6dKuQgvg32qqLYGF`; SHA-256 `3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e`.
 [^4]: XCOPY (@XCOPYART), [post on X, 1 August 2022](https://x.com/XCOPYART/status/1554112748816109569), read through a public mirror of the post (class B).
 [^5]: XCOPY, [Legal & Privacy](https://xcopy.art/privacy), observed 18 October 2026 (class B). See also XCOPY, [Creative Commons](https://xcopy.art/creative-commons).

@@ -252,7 +252,13 @@ python scripts/generate_manifest.py
 ```
 
 The first command matters only if `scripts/bootstrap_validate.py` changed
-again; it is a no-op otherwise. Run the full validation set (bootstrap,
+again; it is a no-op otherwise.
+
+On 29 November 2026 the branch merged `main` (#73, #77 to #80) instead of
+rebasing, and skipped the two Vera steps: `main` holds Vera's reviewed records,
+which pass every check on this branch, so the merge keeps them reviewed. Run
+the Vera steps only when a reviewed B for this lot needs Vera in its
+candidate A. Run the full validation set (bootstrap,
 `validate.py`, `validate_full_with_casey.py`, replay with
 `--check-existing-review-state`, inventory, bundle, manifest, media, both
 finalizer checks, rights, Casey, corpus, link and Unicode checks, the

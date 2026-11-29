@@ -31,11 +31,8 @@ SUPPLEMENT_CONTRACTS = {
     "0x18a62e93ff3ab180e0c7abd4812595bf2be3405f",  # variant editions
     "0x33fd426905f149f8376e227d0c9d3340aad17af1",  # The Memes by 6529
 }
-CREDIT = (
-    "XCOPY, MAX PAIN #4188/7394, 2022. Ethereum token "
-    f"{CAIP19}. Acquired through a community-funded purchase organized by Shelby and authorized by the "
-    "6529 Network Museum Wave, 2026. CC0 1.0."
-)
+CREDIT = "XCOPY, MAX PAIN #4188/7394, 2022. Purchase organized by Shelby, with funds raised from members of the 6529 Network, 2026. CC0 1.0."
+PUBLIC_CREDIT = "Purchase organized by Shelby, with funds raised from members of the 6529 Network, 2026"
 DIRECT_RECORDS = (
     "accession-certificate.json",
     "accession-statement.json",
@@ -150,7 +147,8 @@ class MaxPainAccessionTest(unittest.TestCase):
         self.assertNotIn("niftygateway", json.dumps(item["animation_reference"]))
         authority = (PUBLIC_ROOT / "web-presentation-authority.md").read_text(encoding="utf-8")
         self.assertTrue(authority.startswith("---\nrecord_id: 6529NM.2026.004.DISPLAY-01\nstatus: active\n"))
-        self.assertIn("evidence/xcopy-max-pain-4188-display/", authority)
+        self.assertIn("Museum flash analysis of the source GIF at all eight frame steps", authority)
+        self.assertIn("RIGHTS.md#display-of-the-collection", authority)
         condition = payload("technical/6529NM.2026.004.01.json")
         self.assertIn(
             "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-display/manifest.json",
@@ -174,7 +172,7 @@ class MaxPainAccessionTest(unittest.TestCase):
         for record in (payload("acquisition-authorization.json"), load("records/entities/6529NM-CA-2026-006.json")["payload"]["profile"]):
             self.assertEqual(
                 record["public_credit"],
-                "Acquired through a community-funded purchase organized by Shelby and authorized by the 6529 Network Museum Wave, 2026",
+                PUBLIC_CREDIT,
             )
 
     def test_editorial_boundaries(self) -> None:
@@ -193,16 +191,18 @@ class MaxPainAccessionTest(unittest.TestCase):
         # Public notes cite only committed evidence: aggregate wallet balances
         # and the accession register, not unretained per-transfer counts or a
         # Safe-history reading.
-        self.assertIn("No earlier lot in the Museum's accession register, `6529NM.2026.001` to `6529NM.2026.003`, includes a work by XCOPY.", museum_note)
-        self.assertIn("`evidence/xcopy-max-pain-4188-funding/summary.json`", essay)
+        self.assertIn("it is the first work by XCOPY in the Collection.[^register]", museum_note)
+        self.assertIn("lots 6529NM.2026.001 to 6529NM.2026.003 include no work by XCOPY", essay)
+        # Visitor pages cite Museum records by name, never by repository path.
+        self.assertNotRegex(essay, r"`(evidence|records|scripts)/")
         for cited in (
             "evidence/xcopy-max-pain-4188-display/close-looking-census.json",
             "evidence/xcopy-max-pain-4188-supplement/derived/damage-control-redemptions.json",
             "evidence/xcopy-max-pain-4188-supplement/wave/funding_call_2026_08_28.json",
             "evidence/xcopy-max-pain-4188-supplement/wave/residual_transfer_2026_09_14.json",
             "evidence/xcopy-max-pain-4188-supplement/raw/rpc/0011-edition-3265-burn-receipt-response.json",
+            "evidence/xcopy-max-pain-4188-funding/summary.json",
         ):
-            self.assertIn(cited, essay)
             self.assertTrue((ROOT / cited).is_file(), cited)
         self.assertNotIn("<INTEGRATION", essay)
         self.assertNotIn("<BEFORE PUBLICATION", essay)
@@ -215,7 +215,8 @@ class MaxPainAccessionTest(unittest.TestCase):
         entry = (PUBLIC_ROOT / "6529NM.2026.004.01.md").read_text(encoding="utf-8")
         self.assertIn("6529NM.2026.004.AQA-01", entry)
         self.assertIn("6529NM-ACC-2026-004", entry)
-        self.assertIn(CREDIT.replace("MAX PAIN #4188/7394", "*MAX PAIN #4188/7394*").replace(CAIP19, f"`{CAIP19}`"), entry)
+        self.assertIn(f"**Credit:** {PUBLIC_CREDIT}. CC0 1.0.", entry)
+        self.assertIn(f"`{CAIP19}`", entry)
         for path in sorted(PUBLIC_ROOT.glob("*.md")):
             text = path.read_text(encoding="utf-8")
             self.assertNotIn("<publication date>", text, path.name)
@@ -238,7 +239,8 @@ class MaxPainAccessionTest(unittest.TestCase):
             text = path.read_text(encoding="utf-8")
             self.assertNotIn("signed WINNER", text, path.name)
             self.assertNotIn("signed Wave", text, path.name)
-            self.assertNotRegex(text, r"(?i)verified (the )?signature", path.name)
+            self.assertNotRegex(text, r"(?i)(?<!not )(?<!has not )verified (the )?signature", path.name)
+            self.assertNotRegex(text, r"(?i)signature (was |is )?verified", path.name)
 
     def test_direct_accession_records_share_one_pending_or_reviewed_state(self) -> None:
         paths = sorted(path for path in ACCESSION_ROOT.rglob("*.json") if path.name != "presentation-manifest.json")
