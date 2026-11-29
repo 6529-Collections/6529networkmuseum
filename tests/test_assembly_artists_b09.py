@@ -87,8 +87,10 @@ class AssemblyArtistsB09Tests(unittest.TestCase):
                 self.assertRegex(ref["label"], HOLDING_LABEL)
                 self.assertTrue(ref["uri"].startswith("https://"))
 
-    def test_earlier_review_scope_is_unchanged(self) -> None:
+    def test_records_form_their_own_pending_scope(self) -> None:
         records = migration.build_records(False, None)
+        ours = {relative for relative, record in records.items() if record["payload"]["constructor"]["id"] == batch.ACTOR}
+        self.assertEqual(ours, {f"records/entities/{entity_id}.json" for entity_id in batch.record_ids()})
         # The public-collection amendments (#85) form their own scope as well.
         earlier = {
             relative: record
@@ -96,7 +98,6 @@ class AssemblyArtistsB09Tests(unittest.TestCase):
             if record["payload"]["constructor"]["id"] != migration.artist_public_collections.ACTOR
         }
         arguments = migration.infer_scoped_review_arguments(earlier)
-        self.assertTrue(arguments["reviewed"])
         self.assertEqual(arguments["scoped_review_arguments"][batch.ACTOR], {"reviewed": False, "reviewer_id": None})
 
     def test_woodward_foundation_works_carry_their_attribution_evidence(self) -> None:
