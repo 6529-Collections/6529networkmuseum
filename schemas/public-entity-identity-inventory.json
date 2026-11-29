@@ -198,7 +198,14 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-002", "entity_id": "6529NM-AGT-0019"},
       {"source_key": "6529NM-PG-2026-001.OBJ-003", "entity_id": "6529NM-AGT-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-AGT-0021"},
-      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"}
+      {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-AGT-0022"},
+      {"source_key": "6529NM.2026.007:artist:joel-meyerowitz", "entity_id": "6529NM-AGT-0110"},
+      {"source_key": "6529NM.2026.007:artist:bruce-gilden", "entity_id": "6529NM-AGT-0111"},
+      {"source_key": "6529NM.2026.007:artist:alec-soth", "entity_id": "6529NM-AGT-0112"},
+      {"source_key": "6529NM.2026.007:artist:richard-renaldi", "entity_id": "6529NM-AGT-0113"},
+      {"source_key": "6529NM.2026.007:artist:sally-davies", "entity_id": "6529NM-AGT-0114"},
+      {"source_key": "6529NM.2026.007:artist:laurent-chevalier", "entity_id": "6529NM-AGT-0115"},
+      {"source_key": "6529NM.2026.007:artist:pelle-cass", "entity_id": "6529NM-AGT-0116"}
     ],
     "ARTIST": [
       {"source_key": "casey-reas", "entity_id": "6529NM-ART-0001"},
@@ -223,7 +230,14 @@
       {"source_key": "6529NM-PG-2026-001.OBJ-004", "entity_id": "6529NM-ART-0020"},
       {"source_key": "6529NM-PG-2026-001.OBJ-005", "entity_id": "6529NM-ART-0021"},
       {"source_key": "6529NM-PG-2026-002.OBJ-001.Vera-Molnár", "entity_id": "6529NM-ART-0022"},
-      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"}
+      {"source_key": "6529NM-PG-2026-002.OBJ-001.Martin-Grasser", "entity_id": "6529NM-ART-0023"},
+      {"source_key": "6529NM.2026.007:artist:joel-meyerowitz", "entity_id": "6529NM-ART-0110"},
+      {"source_key": "6529NM.2026.007:artist:bruce-gilden", "entity_id": "6529NM-ART-0111"},
+      {"source_key": "6529NM.2026.007:artist:alec-soth", "entity_id": "6529NM-ART-0112"},
+      {"source_key": "6529NM.2026.007:artist:richard-renaldi", "entity_id": "6529NM-ART-0113"},
+      {"source_key": "6529NM.2026.007:artist:sally-davies", "entity_id": "6529NM-ART-0114"},
+      {"source_key": "6529NM.2026.007:artist:laurent-chevalier", "entity_id": "6529NM-ART-0115"},
+      {"source_key": "6529NM.2026.007:artist:pelle-cass", "entity_id": "6529NM-ART-0116"}
     ],
     "ORGANIZATION": [
       {"source_key": "art-blocks", "entity_id": "6529NM-ORG-0001"},
@@ -449,6 +463,13 @@
     {"entity_id": "6529NM-RP-0003", "entity_type": "RESEARCH_PUBLICATION", "preferred_label": "Conflict at Its Edges", "public_slug": "conflict-at-its-edges", "canonical_route": "/museum/network/research/conflict-at-its-edges"},
     {"entity_id": "6529NM-ART-0022", "entity_type": "ARTIST", "preferred_label": "Vera Molnár", "public_slug": "vera-molnar", "canonical_route": "/museum/network/artists/vera-molnar"},
     {"entity_id": "6529NM-ART-0023", "entity_type": "ARTIST", "preferred_label": "Martin Grasser", "public_slug": "martin-grasser", "canonical_route": "/museum/network/artists/martin-grasser"},
+    {"entity_id": "6529NM-ART-0110", "entity_type": "ARTIST", "preferred_label": "Joel Meyerowitz", "public_slug": "joel-meyerowitz", "canonical_route": "/museum/network/artists/joel-meyerowitz"},
+    {"entity_id": "6529NM-ART-0111", "entity_type": "ARTIST", "preferred_label": "Bruce Gilden", "public_slug": "bruce-gilden", "canonical_route": "/museum/network/artists/bruce-gilden"},
+    {"entity_id": "6529NM-ART-0112", "entity_type": "ARTIST", "preferred_label": "Alec Soth", "public_slug": "alec-soth", "canonical_route": "/museum/network/artists/alec-soth"},
+    {"entity_id": "6529NM-ART-0113", "entity_type": "ARTIST", "preferred_label": "Richard Renaldi", "public_slug": "richard-renaldi", "canonical_route": "/museum/network/artists/richard-renaldi"},
+    {"entity_id": "6529NM-ART-0114", "entity_type": "ARTIST", "preferred_label": "Sally Davies", "public_slug": "sally-davies", "canonical_route": "/museum/network/artists/sally-davies"},
+    {"entity_id": "6529NM-ART-0115", "entity_type": "ARTIST", "preferred_label": "Laurent Chevalier", "public_slug": "laurent-chevalier", "canonical_route": "/museum/network/artists/laurent-chevalier"},
+    {"entity_id": "6529NM-ART-0116", "entity_type": "ARTIST", "preferred_label": "Pelle Cass", "public_slug": "pelle-cass", "canonical_route": "/museum/network/artists/pelle-cass"},
     {"entity_id": "6529NM-PRJ-0007", "entity_type": "PROJECT_OR_SERIES", "preferred_label": "Themes and Variations", "public_slug": "themes-and-variations", "canonical_route": "/museum/network/projects/themes-and-variations"}
   ]
 }

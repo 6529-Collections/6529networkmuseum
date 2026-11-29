@@ -1,0 +1,197 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x7e71180cceabc00b7fac95b874bf60deca0e23bb2e8ee5df6c2bdf91fe7bdb41"
+    },
+    "effectiveAt": 1795966200,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x956902642f631c983b035ef2e81279791b8abbe39f4d16fd4e71cb1817b5d93b",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0115.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/laurent-chevalier",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b02-2026-11-29",
+      "observed_at": "2026-11-29T15:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:30:00Z",
+    "effective_at": "2026-11-29T15:30:00Z",
+    "entity_id": "6529NM-ART-0115",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Laurent Chevalier artist-practice study",
+        "observed_at": "2026-11-29T15:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/laurent-chevalier-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist biography",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.laurentbchevalier.com/about"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Enough, 2014-2019",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.laurentbchevalier.com/enough"
+      },
+      {
+        "evidence_class": "D",
+        "label": "The Metropolitan Museum of Art, Watson Library, Enough by Laurent B. Chevalier",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.metmuseum.org/perspectives/library-black-history-month-2023"
+      }
+    ],
+    "observed_at": "2026-11-29T15:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:d060719cb6a113ba286be320c16598dade32d1aafa601a9609916bb97bfe8e8f",
+    "preferred_label": "Laurent Chevalier",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0115"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Laurent Chevalier artist-practice study",
+            "observed_at": "2026-11-29T15:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/laurent-chevalier-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist biography",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.laurentbchevalier.com/about"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Enough, 2014-2019",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.laurentbchevalier.com/enough"
+          },
+          {
+            "evidence_class": "D",
+            "label": "The Metropolitan Museum of Art, Watson Library, Enough by Laurent B. Chevalier",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.metmuseum.org/perspectives/library-black-history-month-2023"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Enough - #71",
+              "observed_at": "2026-11-29T13:17:24Z",
+              "uri": "https://ipfs.io/ipfs/QmaXAk7oTKeP8mTZHRrgzrAuXthy8DyKF9AfRfWB2XnMcR/42"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist biography",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.laurentbchevalier.com/about"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Laurent Chevalier",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Artist website",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://www.laurentbchevalier.com/about"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Laurent B. Chevalier",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "street photography",
+          "black-and-white film photography",
+          "film"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Laurent Chevalier artist-practice study",
+            "observed_at": "2026-11-29T15:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/laurent-chevalier-artist-practice.md"
+          }
+        ],
+        "summary": "Laurent Chevalier photographs Black life in New York on black-and-white film, in the tradition of Roy DeCarava. Enough, made between 2014 and 2019, was published as his monograph in 2020."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "laurent-chevalier",
+    "record_id": "6529NM-ART-0115",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0115",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0115",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Laurent Chevalier artist-practice study",
+          "observed_at": "2026-11-29T15:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/laurent-chevalier-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Artist biography",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.laurentbchevalier.com/about"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Enough, 2014-2019",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.laurentbchevalier.com/enough"
+        },
+        {
+          "evidence_class": "D",
+          "label": "The Metropolitan Museum of Art, Watson Library, Enough by Laurent B. Chevalier",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.metmuseum.org/perspectives/library-black-history-month-2023"
+        }
+      ],
+      "observed_at": "2026-11-29T15:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0115",
+    "visibility": "public"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xbd86f62a8b687ff1d0d1ba111330fb8e1e81084bc5a45d7caaefa30886a8ded2"
+    },
+    "effectiveAt": 1795966200,
+    "recordType": "PUBLIC_ENTITY",
+    "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x469581cfe429c7aae94c2284439475cd3a2d4a4211bc164fe2e278804f612d25",
+    "uri": "https://6529networkmuseum.org/records/entities/6529NM-ART-0112.json"
+  },
+  "payload": {
+    "canonical_route": "/museum/network/artists/alec-soth",
+    "constructor": {
+      "id": "claude-task:assembly-artists-b02-2026-11-29",
+      "observed_at": "2026-11-29T15:30:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-11-29T15:30:00Z",
+    "effective_at": "2026-11-29T15:30:00Z",
+    "entity_id": "6529NM-ART-0112",
+    "entity_status": "review_pending",
+    "entity_type": "ARTIST",
+    "evidence_refs": [
+      {
+        "evidence_class": "E",
+        "label": "Alec Soth artist-practice study",
+        "observed_at": "2026-11-29T15:30:00Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alec-soth-artist-practice.md"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist biography",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://alecsoth.com/photography/about"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Getty ULAN 500122638",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://vocab.getty.edu/page/ulan/500122638"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Wikidata Q979236",
+        "observed_at": "2026-11-29T14:00:00Z",
+        "uri": "https://www.wikidata.org/wiki/Q979236"
+      }
+    ],
+    "observed_at": "2026-11-29T15:30:00Z",
+    "page_exposure": "canonical_page",
+    "payload_sha256": "sha256:781b4530553b68580081a38ed41ccf43324e5a00d17d506f9aaecab80ff427af",
+    "preferred_label": "Alec Soth",
+    "profile": {
+      "authority": {
+        "authority_record_ids": [
+          "6529NM-AGT-0112"
+        ],
+        "authority_status": "established",
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Alec Soth artist-practice study",
+            "observed_at": "2026-11-29T15:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alec-soth-artist-practice.md"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist biography",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://alecsoth.com/photography/about"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Getty ULAN 500122638",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://vocab.getty.edu/page/ulan/500122638"
+          },
+          {
+            "evidence_class": "D",
+            "label": "Wikidata Q979236",
+            "observed_at": "2026-11-29T14:00:00Z",
+            "uri": "https://www.wikidata.org/wiki/Q979236"
+          }
+        ]
+      },
+      "name_variants": [
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "B",
+              "label": "Token metadata, Dog Days, Bogotá #37",
+              "observed_at": "2026-11-29T13:17:47Z",
+              "uri": "https://arweave.net/RgorxpaWbBKonxa5V3hC4zDrxzzvWvquhxlExHxg68g"
+            },
+            {
+              "evidence_class": "B",
+              "label": "Artist biography",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://alecsoth.com/photography/about"
+            }
+          ],
+          "source_kind": "published_source",
+          "value": "Alec Soth",
+          "variant_role": "preferred"
+        },
+        {
+          "evidence_refs": [
+            {
+              "evidence_class": "D",
+              "label": "Getty ULAN 500122638",
+              "observed_at": "2026-11-29T14:00:00Z",
+              "uri": "https://vocab.getty.edu/page/ulan/500122638"
+            }
+          ],
+          "source_kind": "authority_record",
+          "value": "Soth, Alec",
+          "variant_role": "alternate"
+        }
+      ],
+      "practice": {
+        "areas": [
+          "documentary photography",
+          "photobooks",
+          "portraiture"
+        ],
+        "evidence_refs": [
+          {
+            "evidence_class": "E",
+            "label": "Alec Soth artist-practice study",
+            "observed_at": "2026-11-29T15:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alec-soth-artist-practice.md"
+          }
+        ],
+        "summary": "Alec Soth builds photographic projects as sequences and books, from Sleeping by the Mississippi (2004) onward. The Collection holds four photographs from Dog Days, Bogotá, made in Colombia in 2003."
+      },
+      "profile_type": "ARTIST"
+    },
+    "public_slug": "alec-soth",
+    "record_id": "6529NM-ART-0112",
+    "record_status": "review_pending",
+    "record_type": "PUBLIC_ENTITY",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AGT-0112",
+      "6529NM-GOV-1623969"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
+    "source_record_ids": [
+      "6529NM-AGT-0112",
+      "6529NM-GOV-1623969"
+    ],
+    "status_observation": {
+      "evidence_refs": [
+        {
+          "evidence_class": "E",
+          "label": "Alec Soth artist-practice study",
+          "observed_at": "2026-11-29T15:30:00Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/artists/alec-soth-artist-practice.md"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Artist biography",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://alecsoth.com/photography/about"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Getty ULAN 500122638",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://vocab.getty.edu/page/ulan/500122638"
+        },
+        {
+          "evidence_class": "D",
+          "label": "Wikidata Q979236",
+          "observed_at": "2026-11-29T14:00:00Z",
+          "uri": "https://www.wikidata.org/wiki/Q979236"
+        }
+      ],
+      "observed_at": "2026-11-29T15:30:00Z",
+      "status_label": "review_pending"
+    },
+    "subject_id": "6529NM-ART-0112",
+    "visibility": "public"
+  }
+}

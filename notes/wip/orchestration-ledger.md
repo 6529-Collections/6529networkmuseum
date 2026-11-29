@@ -4189,3 +4189,15 @@ Open: the public entity layer still presents the five Magnum works through
 their historical Wave images, and the Vera Molnár still lacks zoom and
 full-screen. Both need regenerated entity records through the reviewed
 publication flow (candidate, independent review, catalog activation).
+
+### 2026-11-29 - Assembly artists, batch B02
+
+AGENT and ARTIST records `6529NM-AGT-0110`–`0116` and `6529NM-ART-0110`–`0116`
+for Joel Meyerowitz, Bruce Gilden, Alec Soth, Richard Renaldi, Sally Davies,
+Laurent Chevalier, and Pelle Cass, built by `scripts/assembly_artists_b02.py`
+and bound through the identity inventory, with one artist-practice study each
+in `records/accessions/6529NM.2026.007/public/artists/`. The generated
+projection is a review-pending candidate. The records cite decision
+`6529NM-GOV-1623969`; the lot references follow once the lot records are on
+`main`. Work records and creator relations stay with the object streams.
+Details: `notes/wip/2026-11-29-assembly-artists-b02.md`.
