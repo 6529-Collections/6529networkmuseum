@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://6529networkmuseum.org/schemas/signed-statement-amendment-v1.json",
   "title": "6529 Network Museum append-only signed statement amendment",
-  "description": "Records a statement signed after accession by a person who sent funds for an acquisition, from the address that sent them. It supersedes statements of one ACQUISITION_AUTHORIZATION for the current view and leaves that record, the title binding and the accession unchanged.",
+  "description": "Records a statement signed after accession by a person who acted in an acquisition, from the address that acted: a funder who sent funds toward it, or the purchasing agent who bought the work and sent it to the Museum. It supersedes statements of one ACQUISITION_AUTHORIZATION for the current view and leaves that record, the title binding and the accession unchanged.",
   "$defs": {
     "sha256": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
     "address": {"type": "string", "pattern": "^0x[0-9a-f]{40}$"},
@@ -14,7 +14,7 @@
       "type": "object",
       "properties": {
         "reference": {"type": "string", "pattern": "^6529NM\\.\\d{4}\\.\\d{3}\\.STMT-\\d{2}$", "description": "A lot-scoped statement ID."},
-        "kind": {"enum": ["statement_of_gift"], "description": "statement_of_gift: the sender states that funds sent toward the acquisition were a gift and that the sender kept no interest in the work."},
+        "kind": {"enum": ["statement_of_gift", "purchasing_agent_statement"], "description": "statement_of_gift: the sender states that funds sent toward the acquisition were a gift and that the sender kept no interest in the work. purchasing_agent_statement: the executing agent states how the acquisition was carried out and that no interest in the work was kept."},
         "name": {"type": "string", "minLength": 1},
         "signatory": {"type": "string", "minLength": 1},
         "signer_address": {"$ref": "#/$defs/address"},
@@ -48,6 +48,35 @@
         "block_response_path": {"$ref": "#/$defs/evidencePath"}
       },
       "required": ["transaction_hash", "block_number", "block_time", "from", "to", "value_wei", "receipt_status", "transaction_response_path", "receipt_response_path", "block_response_path"],
+      "unevaluatedProperties": false
+    },
+    "recordedEvent": {
+      "type": "object",
+      "description": "Where the Museum already records an event: a JSON record or evidence summary and an RFC 6901 pointer to the event in it (into the payload of an envelope record).",
+      "properties": {
+        "path": {"$ref": "#/$defs/repositoryPath"},
+        "pointer": {"type": "string", "pattern": "^(?:/[A-Za-z0-9_]+)+$"}
+      },
+      "required": ["path", "pointer"],
+      "unevaluatedProperties": false
+    },
+    "agentEvent": {
+      "type": "object",
+      "description": "A transaction the purchasing agent's statement names, bound to the event the Museum already records and to its retained transaction and receipt.",
+      "properties": {
+        "role": {"enum": ["purchase", "museum_receipt", "remainder"]},
+        "transaction_hash": {"$ref": "#/$defs/transaction"},
+        "block_number": {"type": "integer", "minimum": 0},
+        "from": {"$ref": "#/$defs/address"},
+        "to": {"$ref": "#/$defs/address"},
+        "value_wei": {"type": "string", "pattern": "^(?:0|[1-9][0-9]*)$"},
+        "stated_amount": {"type": "string", "pattern": "^[0-9]+[.][0-9]+ ETH$", "description": "The amount as the signed text states it, rounded; value_wei is the exact amount."},
+        "receipt_status": {"const": "0x1"},
+        "transaction_response_path": {"$ref": "#/$defs/evidencePath"},
+        "receipt_response_path": {"$ref": "#/$defs/evidencePath"},
+        "recorded_in": {"$ref": "#/$defs/recordedEvent"}
+      },
+      "required": ["role", "transaction_hash", "block_number", "from", "to", "value_wei", "receipt_status", "transaction_response_path", "receipt_response_path", "recorded_in"],
       "unevaluatedProperties": false
     },
     "supersededStatement": {
@@ -100,13 +129,22 @@
         "prior_payload_sha256": {"$ref": "#/$defs/sha256", "description": "payload_sha256 of the superseded acquisition authorization when this amendment was made."},
         "signed_statement": {"$ref": "#/$defs/signedStatement"},
         "payment": {"$ref": "#/$defs/payment"},
+        "agent_events": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/agentEvent"}},
         "superseded_statements": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/supersededStatement"}},
         "preserved_statements": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/preservedStatement"}},
         "revised_public_statements": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/revisedPublicStatement"}},
         "record_effect": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
         "non_claims": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
       },
-      "required": ["accession_lot_id", "supersedes", "supersession_reason", "prior_payload_sha256", "signed_statement", "payment", "superseded_statements", "preserved_statements", "revised_public_statements", "record_effect", "non_claims", "evidence_refs"]
+      "required": ["accession_lot_id", "supersedes", "supersession_reason", "prior_payload_sha256", "signed_statement", "superseded_statements", "preserved_statements", "revised_public_statements", "record_effect", "non_claims", "evidence_refs"]
+    },
+    {
+      "if": {"properties": {"signed_statement": {"properties": {"kind": {"const": "statement_of_gift"}}, "required": ["kind"]}}, "required": ["signed_statement"]},
+      "then": {"required": ["payment"], "not": {"required": ["agent_events"]}}
+    },
+    {
+      "if": {"properties": {"signed_statement": {"properties": {"kind": {"const": "purchasing_agent_statement"}}, "required": ["kind"]}}, "required": ["signed_statement"]},
+      "then": {"required": ["agent_events"], "not": {"required": ["payment"]}}
     }
   ],
   "unevaluatedProperties": false

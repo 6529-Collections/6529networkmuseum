@@ -95,6 +95,7 @@ ASSEMBLY_CONTROL_PATHS = (
     "records/accessions/6529NM.2026.002/title-binding-amendment-2026-11-29.json",
     "records/accessions/6529NM.2026.003/title-binding-amendment-2026-11-29.json",
     # Signed statement amendments carry their own review state in the same way.
+    "records/accessions/6529NM.2026.004/signed-statement-amendment-2026-11-29.json",
     "records/accessions/6529NM.2026.006/signed-statement-amendment-2026-11-29.json",
     "records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/machine/media-source-continuity-amendment.json",
     "schemas/common.schema.json",

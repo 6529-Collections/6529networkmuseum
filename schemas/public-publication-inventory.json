@@ -144,6 +144,7 @@
       "records/accessions/6529NM.2026.004/public/web-presentation-authority.md",
       "records/accessions/6529NM.2026.004/public/xcopy-artist-practice.md",
       "records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json",
+      "records/accessions/6529NM.2026.004/signed-statement-amendment-2026-11-29.json",
       "records/accessions/6529NM.2026.004/technical/6529NM.2026.004.01.json",
       "records/accessions/6529NM.2026.005/accession-certificate.json",
       "records/accessions/6529NM.2026.005/accession-statement.json",
@@ -827,7 +828,7 @@
   },
   "counts": {
     "approved_public_media": 87,
-    "public_assembly_control_document": 174,
+    "public_assembly_control_document": 175,
     "public_curatorial_manuscript": 177,
     "public_entity_record": 166,
     "public_media_source_manifest": 7,
@@ -2415,6 +2416,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
       "path": "records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
+      "path": "records/accessions/6529NM.2026.004/signed-statement-amendment-2026-11-29.json",
       "required_in_catalog": true
     },
     {
@@ -7130,8 +7138,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0x9800cf7e83302802693c9dc4337600796e9ba78f033af961417ac0baff2349bb",
-    "body_sha256": "sha256:afdd2ffafd442c6004f3e412b10fc0e394bff08dd272ed97fb96b29615be24b0",
+    "body_keccak256": "0xf23cb2b4e8960f344f3d9d612c4f5b20af9f8bdb32f2a5c874506df51b35657a",
+    "body_sha256": "sha256:b59919fce5c4db0105ef36d1d4b49ff6f5abd9df18102c4b1e9da390a6e1e96b",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",

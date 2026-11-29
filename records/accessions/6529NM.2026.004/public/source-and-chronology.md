@@ -39,6 +39,7 @@ All times are UTC. Evidence classes: A, read directly from the chain; B, a sourc
 | 18 October 2026 | Observation: artist site | XCOPY's work page shows 1 of 4849; the page for this token shows 1 of 7394 and the Museum's address as holder. | B | [^1] [^7] |
 | 18 October 2026, 12:15:00 | Record: acquisition authorization | The Museum authorizes the community-funded purchase of edition 4188 under the Wave decision of 27 August 2026. | B | Acquisition authorization 6529NM.2026.004.AQA-01 |
 | 18 October 2026, 12:15:00 | Record: accession | The Museum accessions edition 4188 as object 6529NM.2026.004.01. | B | Accession certificate 6529NM-ACC-2026-004 |
+| 29 November 2026, 14:31:40 | Publication: purchasing agent's statement | In the Museum Wave, Shelby links a statement signed from the acquisition wallet and published on Etherscan. Under the heading "6529 Network Museum - Statement of Purchasing Agent" it reads: "I, Shelby, acted for the 6529 Network Museum under Museum Wave decision 1336667. With funds contributed in equal shares by the voters who supported that decision, I bought MAX PAIN #4188 by XCOPY (token 171000104188) in transaction 0xdf8b07004bfed397920355ac80991a9dd592c896ca77b1fadb5655f8c85aa4d6, block 25889852. I transferred it to the Museum at 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c (networkmuseum.6529.eth) in transaction 0xe7511598bbdabd1d4ff1c5bb7e6d1f9157a413fbcf305f0392cc30c92252ea03, block 25889990, and sent the remaining 0.0685 ETH to the Museum in transaction 0x7d7b7733c696858dda93374395a978a4f7cb0cf4b631e2a81ab595f70d5debef, block 25975418. Neither I nor any contributor kept any interest in the work. All right, title and interest I held in it passed to the Museum." The 0.0685 ETH it names is the residual of 14 September, 0.068496911687069084 ETH on chain. | B | [^21] |
 
 ## Provenance of edition 4188
 
@@ -80,9 +81,10 @@ On 14 September 2026 the Museum wallet received 0.068496911687069084 ETH from th
 [^18]: Museum RPC readings at the stated blocks, retained as request and response pairs with a SHA-256 manifest: the block, the token's owner, any single-token transfer approval, the token's metadata address, its IPFS hash, and the type's finality flag; a second provider confirmed the block hash and owner. Operator approvals were not read. The Museum's Safe is `0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c`; networkmuseum.6529.eth resolves to it and is its primary name (class A). Block 26,218,064 has hash `0xfaa4f2991b8c1ff2aee75bf889a15b72913e6ee98e967b5c762ed4bb4d8051c7`.
 [^19]: Museum condition and technical record 6529NM.2026.004.COND.01, 18 October 2026 (class C).
 [^20]: Ethereum transaction `0xfd84dfc72eb17f80c15948c7fccccac53147203477021eccbfab0fd22bf76001`: a transfer of token 171000103265 (edition 3265) on the *MAX PAIN* contract from the fourth private wallet to `0xdfc3af477979912ec90b138d3e5552d5304c5663`, read by public RPC on 18 October 2026 and retained with its receipt and block (class A). The fourth private wallet is the later seller of edition 4188 (step 5 of the provenance table); the Museum's supplementary readings record the match.
+[^21]: Shelby, statement of the purchasing agent, [published on Etherscan](https://etherscan.io/verifySig/343926) and linked in the Museum Wave on 29 November 2026, 14:31:40; the signature recovers to the acquisition wallet that sent the three transactions it names (class B).
 
 ## Publication details
 
-Published by the 6529 Network Museum, version 1, 18 October 2026. Research cutoff: 18 October 2026. Note 16 checked again on 29 November 2026.
+Published by the 6529 Network Museum, version 1, 18 October 2026. Research cutoff: 18 October 2026. Note 16 checked again on 29 November 2026; the row of 29 November 2026 and note 21 added that day.
 
 Suggested citation: 6529 Network Museum, "MAX PAIN #4188/7394: Sources and Chronology," version 1, 18 October 2026.

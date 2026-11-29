@@ -243,7 +243,12 @@ class MaxPainAccessionTest(unittest.TestCase):
             self.assertNotRegex(text, r"(?i)signature (was |is )?verified", path.name)
 
     def test_direct_accession_records_share_one_pending_or_reviewed_state(self) -> None:
-        paths = sorted(path for path in ACCESSION_ROOT.rglob("*.json") if path.name != "presentation-manifest.json")
+        # Later amendments carry their own review state; they are not direct records.
+        paths = sorted(
+            path
+            for path in ACCESSION_ROOT.rglob("*.json")
+            if path.name != "presentation-manifest.json" and not path.name.startswith("signed-statement-amendment-")
+        )
         self.assertEqual(len(DIRECT_RECORDS), len(paths))
         states = set()
         reviewers = []

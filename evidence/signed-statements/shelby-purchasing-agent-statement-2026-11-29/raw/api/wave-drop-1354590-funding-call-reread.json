@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-11-29T20:05:06.065Z",
+  "projection": {
+    "author_handle": "Shelby",
+    "created_at_iso": "2026-08-28T09:01:53.392Z",
+    "id": "f8fb553e-a31d-4378-b7fe-88814d7349d3",
+    "part_1_content_sha256": "sha256:a5172d97b69b2c6c86d030728bca368eb2813ef79807c703be8ea41ad5fd61e9",
+    "part_1_content_utf8_bytes": 513,
+    "part_1_names_address": "0xe84576bd68882e037d8e4df484ad9a15e2b855bc",
+    "serial_no": 1354590,
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+  },
+  "projection_note": "Reread of the organizer's funding call kept in evidence/xcopy-max-pain-4188-supplement/wave/funding_call_2026_08_28.json. The part's digest equals the digest kept there; the address it names is given here because this record binds that address to the signer. Member mentions and profile objects are not retained.",
+  "response_byte_length": 20694,
+  "response_sha256": "sha256:6aeea7b8ea3de69b10345ca2d015d7f8ae3b26c8860b9e552f3efd6e6a8a6bb9",
+  "retained_projection": "evidence/xcopy-max-pain-4188-supplement/wave/funding_call_2026_08_28.json",
+  "source_url": "https://api.6529.io/api/drops/f8fb553e-a31d-4378-b7fe-88814d7349d3"
+}

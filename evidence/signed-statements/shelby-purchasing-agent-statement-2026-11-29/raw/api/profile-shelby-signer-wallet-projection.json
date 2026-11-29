@@ -1,0 +1,11 @@
+{
+  "observed_at": "2026-11-29T20:03:57.581Z",
+  "projection": {
+    "handle": "Shelby",
+    "signer_wallet_in_consolidation": false
+  },
+  "projection_note": "Public-safe projection: only the profile handle and whether the profile's consolidated wallets include the signing address are kept; the profile's wallets are not retained.",
+  "response_byte_length": 1279,
+  "response_sha256": "sha256:85dbf6c3fc565c0de33c133261688438068fd779e7d19d95b631627f5c464010",
+  "source_url": "https://api.6529.io/api/profiles/Shelby"
+}

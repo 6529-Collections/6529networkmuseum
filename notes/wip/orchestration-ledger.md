@@ -4515,3 +4515,20 @@ with a browser check to a plain request at 19:01 UTC, and the only Shelby post
 about it in the Museum Wave (reply serial 1719963, 14:31:40 UTC) carries the
 link without the text or the signature. Nothing is recorded for Shelby until
 the exact text and signature are available. RegularDad (.006) has not signed.
+
+### 2026-11-29 - Shelby's statement recorded on .004
+
+The owner cleared Etherscan's browser check for signature 343926 and the
+coordinator read the page's fields; the 842 bytes (LF, SHA-256
+`121dadf49e7e668be39325eabff16e50ca1f7180d48f2a3d1a63cb966ab726c6`) recover
+`0xe84576bd68882e037d8e4df484ad9a15e2b855bc` with Foundry cast 1.7.1
+(2026-11-29T20:02:53Z). That address is the AQA-01 executing agent; Shelby's
+funding call of 28 August (serial 1354590, digest unchanged on reread) names
+it; Shelby's reply serial 1719963 links the signature. The 6529 profile Shelby
+does not list it, and it has no primary ENS name. rpc1.6529.io at 20:04:58Z
+matched the retained responses: purchase 458,999,999,900,000,000 wei with log
+407 moving token 171000104188 to the wallet; transfer log 955 moving it to
+`0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c`; remainder 68,496,911,687,069,084
+wei to the Safe; all status 1. Recorded as `6529NM.2026.004.STMT-AMD-01`
+(review pending), bound to the recorded events; no second copy of the chain
+responses.
