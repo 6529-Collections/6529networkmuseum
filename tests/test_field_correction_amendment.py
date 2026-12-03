@@ -78,6 +78,19 @@ class FieldCorrectionAmendmentTest(unittest.TestCase):
         issues = validate_field_correction_amendment(payload, self.root)
         self.assertTrue(any("current values must be the corrected file's" in issue for issue in issues), issues)
 
+    def test_amendment_outside_a_verified_lot_is_rejected(self) -> None:
+        payload = copy.deepcopy(load_payload(ROOT))
+        payload["accession_lot_id"] = payload["subject_id"] = "6529NM.2026.003"
+        payload["record_id"] = "6529NM.2026.003.FIELD-AMD-01"
+        issues = validate_field_correction_amendment(payload, self.root)
+        self.assertTrue(any("has no check of the corrected file's bytes" in issue for issue in issues), issues)
+
+    def test_malformed_references_do_not_stop_validation(self) -> None:
+        payload = copy.deepcopy(load_payload(ROOT))
+        payload["references"] = [{}]
+        issues = validate_field_correction_amendment(payload, self.root)
+        self.assertTrue(any("references must name the amended record" in issue for issue in issues), issues)
+
     def test_file_facts_are_recomputed_from_the_commit(self) -> None:
         path = self.root / AMENDMENT
         record = json.loads(path.read_text(encoding="utf-8"))

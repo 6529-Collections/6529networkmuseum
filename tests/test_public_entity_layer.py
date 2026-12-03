@@ -1338,8 +1338,8 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_control_plane_projection_totals_and_presentation_states_are_current(self) -> None:
         control_plane = (ROOT / "docs/control-plane.md").read_text(encoding="utf-8")
-        self.assertIn("706 `PUBLIC_ENTITY` records, 1371 closed", control_plane)
-        self.assertIn("(2078 generated records in total)", control_plane)
+        self.assertIn("707 `PUBLIC_ENTITY` records, 1371 closed", control_plane)
+        self.assertIn("(2079 generated records in total)", control_plane)
         self.assertIn("all 7 Casey Works have an official visual still", control_plane)
         self.assertIn("181 permanent Collection memberships", control_plane)
         self.assertNotIn("166 `PUBLIC_ENTITY` records, 287 closed", control_plane)

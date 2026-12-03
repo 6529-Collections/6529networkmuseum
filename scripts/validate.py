@@ -937,6 +937,9 @@ def validate_title_binding_amendment(payload: dict[str, Any], repository_root: P
 
 
 FIELD_CORRECTION_AMENDMENT_TYPE = "FIELD_CORRECTION_AMENDMENT"
+# Lots whose corrected file the Casey dossier validator reads at its commit and
+# hashes again. An amendment in another lot needs that check first.
+FIELD_CORRECTION_VERIFIED_LOTS = frozenset({"6529NM.2026.001"})
 
 
 def objects_naming_file(document: Any, commit: str, path: str, pointer: str = "") -> Iterable[tuple[str, dict[str, Any]]]:
@@ -969,6 +972,8 @@ def validate_field_correction_amendment(payload: dict[str, Any], repository_root
         return [f"{label} accession_lot_id must identify an accession lot"]
     if payload.get("subject_id") != lot_id:
         issues.append(f"{label} subject_id must equal accession_lot_id")
+    if lot_id not in FIELD_CORRECTION_VERIFIED_LOTS:
+        issues.append(f"{label} for {lot_id} has no check of the corrected file's bytes; only {sorted(FIELD_CORRECTION_VERIFIED_LOTS)} have one")
     if not str(payload.get("record_id", "")).startswith(f"{lot_id}.FIELD-AMD-"):
         issues.append(f"{label} record_id must belong to accession lot {lot_id}")
     statement_relative = f"records/accessions/{lot_id}/accession-statement.json"
@@ -993,7 +998,8 @@ def validate_field_correction_amendment(payload: dict[str, Any], repository_root
 
     rows = payload.get("corrected_fields") if isinstance(payload.get("corrected_fields"), list) else []
     listed: set[tuple[str, str]] = set()
-    references = set(payload.get("references", [])) if isinstance(payload.get("references"), list) else set()
+    raw_references = payload.get("references") if isinstance(payload.get("references"), list) else []
+    references = {reference for reference in raw_references if isinstance(reference, str)}
     for row in rows:
         if not isinstance(row, dict):
             continue

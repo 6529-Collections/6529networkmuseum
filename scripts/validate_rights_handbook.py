@@ -28,20 +28,12 @@ EXPECTED_CC = {
     "cc-by-nc-sa-4.0",
     "cc-by-nc-nd-4.0",
 }
-EXPECTED_RIGHTS_STATEMENTS = {
-    "rightsstatements-inc",
-    "rightsstatements-inc-ow-eu",
-    "rightsstatements-inc-edu",
-    "rightsstatements-inc-nc",
-    "rightsstatements-inc-ruu",
-    "rightsstatements-noc-cr",
-    "rightsstatements-noc-nc",
-    "rightsstatements-noc-oklr",
-    "rightsstatements-noc-us",
-    "rightsstatements-cne",
-    "rightsstatements-und",
-    "rightsstatements-nkc",
+# Each RightsStatements.org term and its URI, in the http form the vocabulary defines.
+RIGHTS_STATEMENT_URIS = {
+    f"rightsstatements-{code.lower()}": f"http://rightsstatements.org/vocab/{code}/1.0/"
+    for code in ("InC", "InC-OW-EU", "InC-EDU", "InC-NC", "InC-RUU", "NoC-CR", "NoC-NC", "NoC-OKLR", "NoC-US", "CNE", "UND", "NKC")
 }
+EXPECTED_RIGHTS_STATEMENTS = set(RIGHTS_STATEMENT_URIS)
 EXPECTED_CASEY_OBJECTS = {
     f"6529NM.2026.001.{index:02d}" for index in range(1, 8)
 }
@@ -56,6 +48,9 @@ LICENSE_NAMES = {
     "cc-by-nc-sa-4.0": "CC BY-NC-SA 4.0",
     "cc-by-nc-nd-4.0": "CC BY-NC-ND 4.0",
 }
+# Expressions an object assignment may use: each has a rule below that checks it
+# against the rights record it is assigned to.
+ASSIGNABLE_EXPRESSIONS = {*LICENSE_NAMES, "rightsstatements-inc", "custom-license"}
 RIGHTS_ACTIONS = (
     "display_the_work",
     "publish_online",
@@ -261,8 +256,8 @@ def validate(root: Path = ROOT) -> list[str]:
     # vocabulary policy take that form.
     for expression_id in sorted(EXPECTED_RIGHTS_STATEMENTS & set(by_id)):
         uri = by_id[expression_id].get("canonical_uri")
-        if not isinstance(uri, str) or not uri.startswith("http://rightsstatements.org/vocab/") or not uri.endswith("/1.0/"):
-            issues.append(f"{expression_id}: canonical_uri must be the http RightsStatements.org URI, got {uri!r}")
+        if uri != RIGHTS_STATEMENT_URIS[expression_id]:
+            issues.append(f"{expression_id}: canonical_uri must be the http RightsStatements.org URI {RIGHTS_STATEMENT_URIS[expression_id]}, got {uri!r}")
 
     # Every rights record of an accessioned object has exactly one assignment, so
     # each rights statement carries the URI of its term where the term has one.
@@ -286,6 +281,8 @@ def validate(root: Path = ROOT) -> list[str]:
         rights_path_value = assignment.get("rights_record_path")
         if expression_id not in by_id:
             issues.append(f"{object_id}: unknown rights expression {expression_id!r}")
+        elif expression_id not in ASSIGNABLE_EXPRESSIONS:
+            issues.append(f"{object_id}: rights expression {expression_id!r} has no rule that checks it against a rights record")
         if object_id in EXPECTED_CASEY_OBJECTS and expression_id != "cc-by-nc-4.0":
             issues.append(f"{object_id}: Casey rights assignment must match reviewed CC BY-NC 4.0 record")
         if not isinstance(rights_path_value, str):

@@ -79,6 +79,26 @@ class RightsHandbookValidationTests(unittest.TestCase):
         self.mutate_registry(mutate)
         self.assertTrue(any("rightsstatements-inc: canonical_uri must be the http" in issue for issue in validate(self.root)))
 
+    def test_rightsstatements_uri_must_name_its_own_term(self) -> None:
+        def mutate(registry: dict) -> None:
+            for expression in registry["expressions"]:
+                if expression["id"] == "rightsstatements-inc":
+                    expression["canonical_uri"] = "http://rightsstatements.org/vocab/NoC-US/1.0/"
+
+        self.mutate_registry(mutate)
+        self.assertTrue(any("rightsstatements-inc: canonical_uri must be the http" in issue for issue in validate(self.root)))
+
+    def test_assignment_needs_an_expression_with_a_record_rule(self) -> None:
+        def mutate(registry: dict) -> None:
+            for row in registry["object_assignments"]:
+                if row["object_id"] == "6529NM.2026.007.001":
+                    row["expression_id"] = "public-domain-mark-1.0"
+
+        self.mutate_registry(mutate)
+        self.assertTrue(
+            any("6529NM.2026.007.001: rights expression 'public-domain-mark-1.0' has no rule" in issue for issue in validate(self.root))
+        )
+
     def test_every_rights_record_has_one_assignment(self) -> None:
         def mutate(registry: dict) -> None:
             registry["object_assignments"] = [
