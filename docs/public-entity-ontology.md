@@ -92,7 +92,11 @@ Stream on-chain schema. `ARTIST_CREATES_WORK` has a proposed LIDO creation-actor
 correspondence; `ORGANIZATION_PUBLISHES_PROJECT` carries Art Blocks'
 source-documented publishing/platform context, while
 `ORGANIZATION_ORIGINATES_PROJECT` is reserved for an evidenced project
-originator such as Magnum Photos. `INSTITUTION_HOLDS_COLLECTION`,
+originator such as Magnum Photos. A platform that issued a Work outside a
+series is named in the Work's mint fact, as Nifty Gateway is for *MAX PAIN*
+#4188/7394 and Foundation is for seven Assembly works. No relation names a
+platform as a role-player in a Work, because an exporter reads a role on a
+Work as a share in making it. `INSTITUTION_HOLDS_COLLECTION`,
 acquisition/accession relations, and `ENTITY_HAS_MEDIA` have proposed LIDO
 views. Media fixity, derivation, source, and preservation roles have proposed
 PREMIS Object/Event/Rights mappings. The source records remain authoritative

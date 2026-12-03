@@ -956,3 +956,27 @@ account of the purchase. The title binding stays as recorded. The rule is in
 the [accession standard](accession-standard.md#statements-signed-by-purchasing-agents-after-accession).
 The amendment awaits independent review. RegularDad has not signed the
 statement for lot `.006`.
+
+## 2026-12-03 — Record corrections for release 4
+
+Three corrections to records that release 3 published, and one item not done
+([note](../notes/wip/2026-12-03-release-4-record-corrections.md)):
+
+- The seven `AGENT_PLAYS_ROLE` relations that named Foundation as `platform`
+  on works it only issued (`6529NM-REL-2937` to `2943`) are retired with
+  tombstones that keep their payload and content hashes. Each Work names
+  Foundation in its medium and mint fact.
+- Lot `.001` gains `6529NM.2026.001.FIELD-AMD-01`, a
+  `FIELD_CORRECTION_AMENDMENT`: in ten places the `sha256` beside the
+  published release manifest gave its canonical-body hash. The current view
+  gives the file's byte hash and keeps the body hash as `manifest_sha256`. The
+  reviewed records are unchanged. The rule is in the
+  [accession standard](accession-standard.md#fields-corrected-after-accession).
+- The rights registry assigns a term to every rights record: In Copyright,
+  `http://rightsstatements.org/vocab/InC/1.0/`, for the 171 works in copyright
+  with no public licence, and CC0 1.0 for *MAX PAIN*. Its RightsStatements.org
+  URIs now use the http form.
+- The W-0179 video is not on 6529's IPFS node: the node refuses an upload of
+  99,140,018 bytes with HTTP 413. `MED-1160` still cites the Nifty Gateway URL.
+
+The amendment and the assignments await independent review.

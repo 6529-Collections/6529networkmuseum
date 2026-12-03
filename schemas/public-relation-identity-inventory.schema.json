@@ -32,7 +32,9 @@
           "source_key": {"type": "string", "pattern": "^[A-Z0-9_]+\\|[^|]+\\|[^|]+$"},
           "retired_at": {"type": "string", "format": "date-time"},
           "reason": {"type": "string", "minLength": 1},
-          "superseded_by": {"type": ["string", "null"], "pattern": "^6529NM-REL-[0-9]{4}$"}
+          "superseded_by": {"type": ["string", "null"], "pattern": "^6529NM-REL-[0-9]{4}$"},
+          "prior_payload_sha256": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+          "prior_content_keccak256": {"type": "string", "pattern": "^0x[0-9a-f]{64}$"}
         },
         "required": ["relation_id", "source_key", "retired_at", "reason", "superseded_by"],
         "unevaluatedProperties": false

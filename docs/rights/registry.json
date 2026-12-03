@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/rights-expression-registry.schema.json",
   "registry_type": "6529NM_RIGHTS_EXPRESSION_REGISTRY",
-  "registry_version": "1.1.0",
+  "registry_version": "1.2.0",
   "published_at": "2026-08-05T21:30:00Z",
   "actions": [
     "display_the_work",
@@ -613,7 +613,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/InC/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/InC/1.0/",
       "legal_code": null,
       "summary": "The institution has determined that the item is in copyright and has a basis for making it available, such as ownership, permission, or a copyright exception.",
       "museum_can": [
@@ -667,7 +667,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/InC-OW-EU/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/InC-OW-EU/1.0/",
       "legal_code": null,
       "summary": "The underlying work has been identified and registered as an orphan work under the European Union Orphan Works Directive by an eligible institution.",
       "museum_can": [
@@ -723,7 +723,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/InC-EDU/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/InC-EDU/1.0/",
       "legal_code": null,
       "summary": "The item is in copyright, and the institution is the rights holder or has authority to let third parties use it for educational purposes without asking first.",
       "museum_can": [
@@ -779,7 +779,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/InC-NC/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/InC-NC/1.0/",
       "legal_code": null,
       "summary": "The item is in copyright, and the institution is the rights holder or has authority to let third parties make noncommercial uses without asking first.",
       "museum_can": [
@@ -835,7 +835,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/InC-RUU/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/InC-RUU/1.0/",
       "legal_code": null,
       "summary": "The institution has reasonably determined that the item is in copyright but could not identify or locate the rights holder after investigation.",
       "museum_can": [
@@ -891,7 +891,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/NoC-CR/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/NoC-CR/1.0/",
       "legal_code": null,
       "summary": "The item is in the public domain, but a contract binding the institution requires restrictions on third-party use.",
       "museum_can": [
@@ -947,7 +947,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
       "legal_code": null,
       "summary": "The underlying work is in the public domain, but a public-private digitization agreement limits commercial use of the digital representation.",
       "museum_can": [
@@ -1003,7 +1003,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/NoC-OKLR/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/NoC-OKLR/1.0/",
       "legal_code": null,
       "summary": "The item is in the public domain, but a known non-copyright law restricts reuse, such as a cultural-heritage or traditional-cultural-expression protection.",
       "museum_can": [
@@ -1059,7 +1059,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/NoC-US/1.0/",
       "legal_code": null,
       "summary": "The institution has determined that the work is free of copyright under United States law; copyright may still apply elsewhere.",
       "museum_can": [
@@ -1115,7 +1115,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/CNE/1.0/",
       "legal_code": null,
       "summary": "The institution has not yet investigated the copyright status of the item.",
       "museum_can": [
@@ -1171,7 +1171,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/UND/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/UND/1.0/",
       "legal_code": null,
       "summary": "The institution investigated the item's copyright status but could not reach a reliable conclusion because essential facts are missing or unresolved.",
       "museum_can": [
@@ -1227,7 +1227,7 @@
       "instrument_kind": "descriptive_status",
       "version": "1.0",
       "spdx_id": null,
-      "canonical_uri": "https://rightsstatements.org/vocab/NKC/1.0/",
+      "canonical_uri": "http://rightsstatements.org/vocab/NKC/1.0/",
       "legal_code": null,
       "summary": "The institution has reasonable grounds to believe that copyright and related rights no longer cover the work, but cannot make a conclusive public-domain determination.",
       "museum_can": [
@@ -1376,6 +1376,1050 @@
       "expression_id": "cc-by-nc-4.0",
       "rights_record_path": "records/accessions/6529NM.2026.001/rights/6529NM.2026.001.RIGHTS.07.json",
       "evidence_basis": "Reviewed object-specific Art Blocks metadata and the accession rights determination both state CC BY-NC 4.0."
+    },
+    {
+      "object_id": "6529NM.2026.002.01",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.002/rights/6529NM.2026.002.RIGHTS.01.json",
+      "evidence_basis": "The rights record states All Rights Reserved for the photographer and Magnum Photos and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.002.02",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.002/rights/6529NM.2026.002.RIGHTS.02.json",
+      "evidence_basis": "The rights record states All Rights Reserved for the photographer and Magnum Photos and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.002.03",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.002/rights/6529NM.2026.002.RIGHTS.03.json",
+      "evidence_basis": "The rights record states All Rights Reserved for the photographer and Magnum Photos and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.002.04",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.002/rights/6529NM.2026.002.RIGHTS.04.json",
+      "evidence_basis": "The rights record states All Rights Reserved for the photographer and Magnum Photos and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.002.05",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.002/rights/6529NM.2026.002.RIGHTS.05.json",
+      "evidence_basis": "The rights record states All Rights Reserved for the photographer and Magnum Photos and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.003.01",
+      "expression_id": "cc-by-nc-4.0",
+      "rights_record_path": "records/accessions/6529NM.2026.003/rights/6529NM.2026.003.RIGHTS.01.json",
+      "evidence_basis": "Art Blocks token metadata and the reviewed rights record both state CC BY-NC 4.0."
+    },
+    {
+      "object_id": "6529NM.2026.004.01",
+      "expression_id": "cc0-1.0",
+      "rights_record_path": "records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json",
+      "evidence_basis": "The rights record states XCOPY's CC0 1.0 dedication, applied to all of the artist's existing work on 1 August 2022."
+    },
+    {
+      "object_id": "6529NM.2026.005.01",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.01.json",
+      "evidence_basis": "The rights record keeps copyright with Sebastião Salgado and the other rights holders and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.005.02",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.02.json",
+      "evidence_basis": "The rights record keeps copyright with Sebastião Salgado and the other rights holders and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.005.03",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.03.json",
+      "evidence_basis": "The rights record keeps copyright with Sebastião Salgado and the other rights holders and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.005.04",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.04.json",
+      "evidence_basis": "The rights record keeps copyright with Sebastião Salgado and the other rights holders and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.005.05",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.05.json",
+      "evidence_basis": "The rights record keeps copyright with Sebastião Salgado and the other rights holders and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.005.06",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.06.json",
+      "evidence_basis": "The rights record keeps copyright with Sebastião Salgado and the other rights holders and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.006.01",
+      "expression_id": "custom-license",
+      "rights_record_path": "records/accessions/6529NM.2026.006/rights/6529NM.2026.006.RIGHTS.01.json",
+      "evidence_basis": "The rights record states the Chromie Squiggles NFT License, under which the artist keeps all intellectual property; that licence has no Creative Commons or RightsStatements.org URI."
+    },
+    {
+      "object_id": "6529NM.2026.007.001",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.001.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.002",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.002.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.003",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.003.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.004",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.004.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.005",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.005.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.006",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.006.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.007",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.007.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.008",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.008.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.009",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.009.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.010",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.010.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.011",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.011.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.012",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.012.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.013",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.013.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.014",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.014.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.015",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.015.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.016",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.016.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.017",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.017.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.018",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.018.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.019",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.019.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.020",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.020.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.021",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.021.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.022",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.022.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.023",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.023.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.024",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.024.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.025",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.025.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.026",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.026.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.027",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.027.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.028",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.028.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.029",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.029.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.030",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.030.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.031",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.031.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.032",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.032.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.033",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.033.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.034",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.034.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.035",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.035.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.036",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.036.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.037",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.037.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.038",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.038.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.039",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.039.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.040",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.040.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.041",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.041.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.042",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.042.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.043",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.043.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.044",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.044.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.045",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.045.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.046",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.046.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.047",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.047.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.048",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.048.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.049",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.049.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.050",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.050.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.051",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.051.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.052",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.052.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.053",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.053.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.054",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.054.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.055",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.055.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.056",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.056.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.057",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.057.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.058",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.058.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.059",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.059.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.060",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.060.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.061",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.061.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.062",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.062.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.063",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.063.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.064",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.064.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.065",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.065.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.066",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.066.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.067",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.067.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.068",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.068.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.069",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.069.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.070",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.070.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.071",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.071.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.072",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.072.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.073",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.073.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.074",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.074.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.075",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.075.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.076",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.076.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.077",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.077.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.078",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.078.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.079",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.079.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.080",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.080.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.081",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.081.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.082",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.082.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.083",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.083.json",
+      "evidence_basis": "The rights record keeps copyright with the original photographer, who is not identified, and grants no public licence. The record holds no search for the rights holder, which In Copyright: Rights-holder(s) Unlocatable or Unidentifiable would need."
+    },
+    {
+      "object_id": "6529NM.2026.007.084",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.084.json",
+      "evidence_basis": "The rights record keeps copyright with the original photographer, who is not identified, and grants no public licence. The record holds no search for the rights holder, which In Copyright: Rights-holder(s) Unlocatable or Unidentifiable would need."
+    },
+    {
+      "object_id": "6529NM.2026.007.085",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.085.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.086",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.086.json",
+      "evidence_basis": "The rights record keeps copyright with the original photographer, who is not identified, and grants no public licence. The record holds no search for the rights holder, which In Copyright: Rights-holder(s) Unlocatable or Unidentifiable would need."
+    },
+    {
+      "object_id": "6529NM.2026.007.087",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.087.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.088",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.088.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.089",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.089.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.090",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.090.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.091",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.091.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.092",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.092.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.093",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.093.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.094",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.094.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.095",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.095.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.096",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.096.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.097",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.097.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.098",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.098.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.099",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.099.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.100",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.100.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.101",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.101.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.102",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.102.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.103",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.103.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.104",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.104.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.105",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.105.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.106",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.106.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.107",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.107.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.108",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.108.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.109",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.109.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.110",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.110.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.111",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.111.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.112",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.112.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.113",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.113.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.114",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.114.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.115",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.115.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.116",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.116.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.117",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.117.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.118",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.118.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.119",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.119.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.120",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.120.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.121",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.121.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.122",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.122.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.123",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.123.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.124",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.124.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.125",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.125.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.126",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.126.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.127",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.127.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.128",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.128.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.129",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.129.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.130",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.130.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.131",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.131.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.132",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.132.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.133",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.133.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.134",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.134.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.135",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.135.json",
+      "evidence_basis": "The rights record names Alejandro Cartagena as rights holder for the archive, its digitization and the token, notes that the photographer of the original print is not identified, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.136",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.136.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.137",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.137.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.138",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.138.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.139",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.139.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.140",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.140.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.141",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.141.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.142",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.142.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.143",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.143.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.144",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.144.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.145",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.145.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.146",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.146.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.147",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.147.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.148",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.148.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.149",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.149.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.150",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.150.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.151",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.151.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.152",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.152.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.153",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.153.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.154",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.154.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.155",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.155.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.156",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.156.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.157",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.157.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.158",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.158.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.159",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.159.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder, notes that the gift transfers no copyright, and grants no public licence."
+    },
+    {
+      "object_id": "6529NM.2026.007.160",
+      "expression_id": "rightsstatements-inc",
+      "rights_record_path": "records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.160.json",
+      "evidence_basis": "The rights record keeps copyright with the rights holder and grants no public licence. The token metadata links a licence document that the record does not describe."
     }
   ],
   "program_notes": [

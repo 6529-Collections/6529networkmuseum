@@ -45,6 +45,17 @@ EXPECTED_RIGHTS_STATEMENTS = {
 EXPECTED_CASEY_OBJECTS = {
     f"6529NM.2026.001.{index:02d}" for index in range(1, 8)
 }
+# The name a rights record uses for each public license or dedication the
+# registry can assign to an object.
+LICENSE_NAMES = {
+    "cc0-1.0": "CC0 1.0",
+    "cc-by-4.0": "CC BY 4.0",
+    "cc-by-sa-4.0": "CC BY-SA 4.0",
+    "cc-by-nd-4.0": "CC BY-ND 4.0",
+    "cc-by-nc-4.0": "CC BY-NC 4.0",
+    "cc-by-nc-sa-4.0": "CC BY-NC-SA 4.0",
+    "cc-by-nc-nd-4.0": "CC BY-NC-ND 4.0",
+}
 RIGHTS_ACTIONS = (
     "display_the_work",
     "publish_online",
@@ -245,10 +256,28 @@ def validate(root: Path = ROOT) -> list[str]:
             f"declared {sorted(declared_legal_paths)}, found {sorted(actual_legal_paths)}"
         )
 
+    # RightsStatements.org defines each statement's URI with the http scheme,
+    # http://rightsstatements.org/vocab/<code>/1.0/, and IIIF and the profile's
+    # vocabulary policy take that form.
+    for expression_id in sorted(EXPECTED_RIGHTS_STATEMENTS & set(by_id)):
+        uri = by_id[expression_id].get("canonical_uri")
+        if not isinstance(uri, str) or not uri.startswith("http://rightsstatements.org/vocab/") or not uri.endswith("/1.0/"):
+            issues.append(f"{expression_id}: canonical_uri must be the http RightsStatements.org URI, got {uri!r}")
+
+    # Every rights record of an accessioned object has exactly one assignment, so
+    # each rights statement carries the URI of its term where the term has one.
     assignments = registry.get("object_assignments", [])
     assignment_ids = [item.get("object_id") for item in assignments if isinstance(item, dict)]
-    if set(assignment_ids) != EXPECTED_CASEY_OBJECTS or len(assignment_ids) != len(EXPECTED_CASEY_OBJECTS):
+    if len(assignment_ids) != len(set(assignment_ids)):
+        issues.append("object assignments must name each object once")
+    if not EXPECTED_CASEY_OBJECTS <= set(assignment_ids):
         issues.append("object assignments must cover each Casey accession object exactly once")
+    rights_paths = {
+        path.relative_to(root).as_posix() for path in (root / "records" / "accessions").glob("*/rights/*.json")
+    }
+    assigned_paths = {item.get("rights_record_path") for item in assignments if isinstance(item, dict)}
+    for missing in sorted(rights_paths - assigned_paths):
+        issues.append(f"{missing}: rights record has no object assignment")
     for assignment in assignments:
         if not isinstance(assignment, dict):
             continue
@@ -257,7 +286,7 @@ def validate(root: Path = ROOT) -> list[str]:
         rights_path_value = assignment.get("rights_record_path")
         if expression_id not in by_id:
             issues.append(f"{object_id}: unknown rights expression {expression_id!r}")
-        if expression_id != "cc-by-nc-4.0":
+        if object_id in EXPECTED_CASEY_OBJECTS and expression_id != "cc-by-nc-4.0":
             issues.append(f"{object_id}: Casey rights assignment must match reviewed CC BY-NC 4.0 record")
         if not isinstance(rights_path_value, str):
             continue
@@ -277,8 +306,17 @@ def validate(root: Path = ROOT) -> list[str]:
         rights_text = " ".join(
             str(payload.get(key, "")) for key in ("basis", "rights_holder_reference")
         )
-        if "CC BY-NC 4.0" not in rights_text:
-            issues.append(f"{object_id}: rights record does not state assigned CC BY-NC 4.0 basis")
+        grants = payload.get("grants") if isinstance(payload.get("grants"), dict) else {}
+        derivative = grants.get("derivative_use") if isinstance(grants.get("derivative_use"), dict) else {}
+        named_license = LICENSE_NAMES.get(expression_id)
+        if named_license is not None and named_license not in rights_text:
+            issues.append(f"{object_id}: rights record does not state assigned {named_license} basis")
+        if expression_id == "rightsstatements-inc":
+            # In Copyright: the record names no public license and grants no derivative use.
+            if any(name in rights_text for name in LICENSE_NAMES.values()) or derivative.get("grant_status") == "granted":
+                issues.append(f"{object_id}: In Copyright assignment contradicts a public license or derivative grant in its rights record")
+        if expression_id == "custom-license" and "License" not in rights_text and "licence" not in rights_text:
+            issues.append(f"{object_id}: custom-license assignment requires its rights record to name the license")
 
     program_notes = registry.get("program_notes", [])
     if len(program_notes) != 1 or program_notes[0].get("program_id") != "6529NM-AP-01":
@@ -313,7 +351,8 @@ def main(argv: list[str] | None = None) -> int:
         print("Rights handbook validation failed:")
         print("\n".join(f"- {issue}" for issue in issues))
         return 1
-    print("Rights handbook validation passed: 22 expressions, 7 legal texts, 7 object links, and 3 public guides are consistent.")
+    links = len(load_json(args.root.resolve() / REGISTRY_PATH).get("object_assignments", []))
+    print(f"Rights handbook validation passed: 22 expressions, 7 legal texts, {links} object links, and 3 public guides are consistent.")
     return 0
 
 

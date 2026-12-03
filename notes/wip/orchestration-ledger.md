@@ -4772,3 +4772,18 @@ holdings added and three library-book entries removed. The catalogue is describe
 evidence/assembly-collection-catalogue/donor-catalogue.json and cited on the lot
 statement. Open: http-only Portland Art Museum holdings, institutions behind bot
 checks, the B02/B05/B10 authority literals.
+
+### 2026-12-03 - Release 4 record corrections
+
+Branch `claude/release4-corrections` from `main` `2e02ba92`
+([note](2026-12-03-release-4-record-corrections.md)). Retired
+`6529NM-REL-2937`–`2943` (Foundation `platform` on seven works) with hash-bearing
+tombstones. Added `6529NM.2026.001.FIELD-AMD-01`: the ten `sha256` fields beside
+`bf70ba3`'s release manifest now read `b7ec8378…` (33,119 bytes, CID
+`bafkreifx5sbx…`) in the current view, with `d05f75c6…` as `manifest_sha256`.
+Rights registry 1.2.0: 181 object assignments, 171 of them In Copyright at
+`http://rightsstatements.org/vocab/InC/1.0/`. Not done: the W-0179 video, which
+the IPFS node refused with HTTP 413 at 99,140,018 bytes; the CID the add would
+give is `bafybeic7zeckf2zl2vfmshilkmcwkxnzyqm4xdudedub5nrhzslbysd7am`. Open: review
+of the amendment and the assignments; InC-RUU for the 28 works without an
+identified photographer; the `.160` licence document.

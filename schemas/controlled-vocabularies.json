@@ -51,7 +51,8 @@
     "MEDIA_DESCRIPTION_AMENDMENT",
     "MEDIA_PRESENTATION_AMENDMENT",
     "TITLE_BINDING_AMENDMENT",
-    "SIGNED_STATEMENT_AMENDMENT"
+    "SIGNED_STATEMENT_AMENDMENT",
+    "FIELD_CORRECTION_AMENDMENT"
   ],
   "schema_ids": {
     "MUSEUM_POLICY": "0x4f742df0f409d9b218f47244d66fcbffd1406a707cbb7c5794043eaacf1d9503",
@@ -74,7 +75,8 @@
     "MEDIA_DESCRIPTION_AMENDMENT": "0xffb82108cd96e9389b64508bb6f716401d67cd98d37d0c21ec61b17fb04bf290",
     "MEDIA_PRESENTATION_AMENDMENT": "0xf73b3115605e448cec9d5599dbc5e32dab4f3c91ab119bca2bac4aadc1f6ec9b",
     "TITLE_BINDING_AMENDMENT": "0x0b26d494054c2bc7a20bc263d02e1739d31155057ebeac45a1ee7ce0bd9e83df",
-    "SIGNED_STATEMENT_AMENDMENT": "0x99e319c6214849ac8fef0c0496f0200f8b86f60a169ff357dabc8a90a96c6c77"
+    "SIGNED_STATEMENT_AMENDMENT": "0x99e319c6214849ac8fef0c0496f0200f8b86f60a169ff357dabc8a90a96c6c77",
+    "FIELD_CORRECTION_AMENDMENT": "0xc45bcf8836ab59f05045a76b36476c826bfe3167488429237bb3012f4057a9ab"
   },
   "schema_paths": {
     "MUSEUM_POLICY": "museum-policy.schema.json",
@@ -97,7 +99,8 @@
     "MEDIA_DESCRIPTION_AMENDMENT": "media-description-amendment.schema.json",
     "MEDIA_PRESENTATION_AMENDMENT": "media-presentation-amendment.schema.json",
     "TITLE_BINDING_AMENDMENT": "title-binding-amendment.schema.json",
-    "SIGNED_STATEMENT_AMENDMENT": "signed-statement-amendment.schema.json"
+    "SIGNED_STATEMENT_AMENDMENT": "signed-statement-amendment.schema.json",
+    "FIELD_CORRECTION_AMENDMENT": "field-correction-amendment.schema.json"
   },
   "evidence_classes": ["A", "B", "C", "D", "E"],
   "visibility": ["public", "restricted"],

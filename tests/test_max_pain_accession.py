@@ -168,7 +168,8 @@ class MaxPainAccessionTest(unittest.TestCase):
         self.assertEqual(obj["rights"]["ai_training"]["grant_status"], "granted")
         self.assertIn("asserts no copyright", rights["rights_holder_reference"])
         registry = load("docs/rights/registry.json")
-        self.assertNotIn("6529NM.2026.004.01", json.dumps(registry.get("object_assignments", [])))
+        assignments = [row for row in registry.get("object_assignments", []) if row["object_id"] == "6529NM.2026.004.01"]
+        self.assertEqual([row["expression_id"] for row in assignments], ["cc0-1.0"])
         for record in (payload("acquisition-authorization.json"), load("records/entities/6529NM-CA-2026-006.json")["payload"]["profile"]):
             self.assertEqual(
                 record["public_credit"],

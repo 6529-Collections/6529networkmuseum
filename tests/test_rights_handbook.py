@@ -20,7 +20,7 @@ class RightsHandbookValidationTests(unittest.TestCase):
             "records/institutional-practice/rights-and-licenses.md",
             "records/institutional-practice/rights-for-artists.md",
             "records/institutional-practice/rights-for-collectors.md",
-            "records/accessions/6529NM.2026.001/rights",
+            *(path.relative_to(ROOT).as_posix() for path in sorted(ROOT.glob("records/accessions/*/rights"))),
         ):
             source = ROOT / relative
             destination = self.root / relative
@@ -69,6 +69,39 @@ class RightsHandbookValidationTests(unittest.TestCase):
             )
         )
         self.assertTrue(any("must match reviewed CC BY-NC 4.0" in issue for issue in validate(self.root)))
+
+    def test_rightsstatements_uri_must_use_the_defined_http_form(self) -> None:
+        def mutate(registry: dict) -> None:
+            for expression in registry["expressions"]:
+                if expression["id"] == "rightsstatements-inc":
+                    expression["canonical_uri"] = "https://rightsstatements.org/vocab/InC/1.0/"
+
+        self.mutate_registry(mutate)
+        self.assertTrue(any("rightsstatements-inc: canonical_uri must be the http" in issue for issue in validate(self.root)))
+
+    def test_every_rights_record_has_one_assignment(self) -> None:
+        def mutate(registry: dict) -> None:
+            registry["object_assignments"] = [
+                row for row in registry["object_assignments"] if row["object_id"] != "6529NM.2026.007.083"
+            ]
+
+        self.mutate_registry(mutate)
+        self.assertTrue(
+            any("6529NM.2026.007.RIGHTS.083.json: rights record has no object assignment" in issue for issue in validate(self.root))
+        )
+
+    def test_in_copyright_and_license_assignments_follow_the_rights_record(self) -> None:
+        def mutate(registry: dict) -> None:
+            for row in registry["object_assignments"]:
+                if row["object_id"] == "6529NM.2026.004.01":
+                    row["expression_id"] = "rightsstatements-inc"
+                if row["object_id"] == "6529NM.2026.007.001":
+                    row["expression_id"] = "cc0-1.0"
+
+        self.mutate_registry(mutate)
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM.2026.004.01: In Copyright assignment contradicts" in issue for issue in issues), issues)
+        self.assertTrue(any("6529NM.2026.007.001: rights record does not state assigned CC0 1.0 basis" in issue for issue in issues), issues)
 
     def test_rights_record_cannot_escape_accession_tree(self) -> None:
         rogue_path = self.root / "records/institutional-practice/rogue-rights.json"

@@ -1,0 +1,117 @@
+# Release 4 record corrections (3 December 2026)
+
+Four problems found in the records that release 3 published to the Sepolia
+registry, and what this change does about each. Base: `main` at `2e02ba92`.
+
+## 1. Foundation named as a role-player in seven works it only issued
+
+`6529NM-REL-2937` to `6529NM-REL-2943` were `AGENT_PLAYS_ROLE` relations, role
+`platform`, from Foundation (`6529NM-ORG-0123`) to `W-0110`, `W-0111`, `W-0116`,
+`W-0118`, `W-0121`, `W-0122` and `W-0123`. An exporter reads a role on a Work as
+a share in making it, so LIDO and Linked Art showed Foundation as a second maker.
+
+Every other work a platform issued is modelled without such a relation: a
+platform publishes the series the work belongs to
+(`ORGANIZATION_PUBLISHES_PROJECT`, role `publisher`), and a work issued outside
+a series names its platform in its mint fact, as *MAX PAIN* #4188/7394 names
+Nifty Gateway. The seven Works already name Foundation in their medium and mint
+fact. `W-0122` belongs to *Imagine The Earth Is Your Lover*, which The One
+Minutes originated; Foundation did not publish that series.
+
+The seven relations are retired in
+[`schemas/public-relation-identity-inventory.json`](../../schemas/public-relation-identity-inventory.json)
+(version 1.7.0) with `retired_at` 2026-12-03T23:00:00Z, `superseded_by: null`,
+and two new optional tombstone fields that keep the retired record's hashes:
+`prior_payload_sha256` and `prior_content_keccak256`. Their record files are
+removed from `records/relations/`. The relation plan in
+`scripts/assembly_curatorial_007.py` keeps their places, so no later relation
+ID moves, and skips every ID the inventory retires. Foundation's entity record
+is unchanged: it still cites the seven object records.
+
+## 2. Lot .001: a body hash in a field named `sha256`
+
+Ten objects in `6529NM.2026.001` (three) and `6529NM.2026.001.01` to `.07` (one
+each) name `release-artifacts/latest/record-manifest.json` at commit
+`bf70ba3fd888d2d1b8add90fe56e913102f8aa68` and give `sha256`
+`d05f75c6…12470e`. That is the manifest's own `manifest_sha256`: the SHA-256 of
+its RFC 8785 body without `manifest_commitment` and `manifest_sha256`. The
+file's 33,119 bytes hash to `b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e`,
+which is the hash in its address
+`ipfs://bafkreifx5sbxrzwuhq4dqai2dyyjf5lglbdvbstrtejmzsfs5rylxreypy`.
+Recomputed on 3 December from `git show` and from `media.6529.io` (22:58:44Z).
+
+The records are reviewed, and the Casey validator binds their wording, so they
+are not rewritten. A new append-only record type, `FIELD_CORRECTION_AMENDMENT`
+([schema](../../schemas/field-correction-amendment.schema.json), schema ID
+`0xc45bcf88…57a9ab`), records the correction as
+`6529NM.2026.001.FIELD-AMD-01`
+([record](../../records/accessions/6529NM.2026.001/field-correction-amendment-2026-12-03.json)).
+It supersedes the accession statement and lists, for each of the ten objects,
+the recorded `sha256` and the current values `sha256` (file bytes) and
+`manifest_sha256` (body hash). `scripts/validate.py` checks the quotes and
+completeness; `scripts/validate_casey_dossier.py` recomputes the size, the two
+hashes and the CID from the file at its commit. The rule is in the
+[accession standard](../../docs/accession-standard.md#fields-corrected-after-accession).
+
+## 3. Rights URIs for the IIIF manifests
+
+The rights registry is the field the record model gives an external rights
+term: an object assignment ties a rights record to an expression whose
+`canonical_uri` is the term's URI
+([stream interoperability](../../docs/stream-interoperability.md#external-rights-vocabulary)).
+The registry assigned only the seven Casey objects. It now assigns all 181
+rights records:
+
+| Expression | URI | Records |
+| --- | --- | ---: |
+| `rightsstatements-inc` | `http://rightsstatements.org/vocab/InC/1.0/` | 171 (.002 ×5, .005 ×6, .007 ×160) |
+| `cc-by-nc-4.0` | `https://creativecommons.org/licenses/by-nc/4.0/` | 8 (.001 ×7, .003) |
+| `cc0-1.0` | `https://creativecommons.org/publicdomain/zero/1.0/` | 1 (.004, *MAX PAIN*) |
+| `custom-license` | none | 1 (.006, Chromie Squiggles NFT License) |
+
+The twelve RightsStatements.org URIs in the registry were `https://`; they now
+use `http://`, the form RightsStatements.org defines and IIIF and the profile's
+vocabulary policy take. Registry version 1.2.0. The validator requires the
+http form, one assignment per rights record, and agreement with the record: a
+Creative Commons assignment needs the license named in the record, and In
+Copyright needs a record with no public license and no derivative grant.
+
+Profile V1.2 allows `PRV_RIGHTS.body.licence` (`name`, `uri`) on any kind, and
+the Museum's vocabulary policy lists `http://rightsstatements.org/vocab/` as a
+licence prefix, so a `copyright_status` record can carry the URI there.
+
+Why *MAX PAIN*'s CC0 never reached its manifest: release 3's
+`6529NM.2026.004.RIGHTS.01` already carries the CC0 URI, but it is `about` the
+object `6529NM.2026.004.01`. The toolkit's IIIF export reads only rights whose
+`about` (role `primary`) is the manifest's own subject, and all 184 manifests
+are built for `digital_object` subjects (the media records). All 180 rights
+records are about objects, so no manifest found any. The cause is in the build
+and the export, not in this repository.
+
+## 4. W-0179 video on 6529's IPFS node
+
+Not done. The video named by `6529NM-MED-1160` was downloaded on 3 December
+(99,140,018 bytes, SHA-256 `51d5be15…bfd63`, the recorded value). The node's
+`/api/v0/add` returned HTTP 413 for it; hash-only adds of 60 MB and more also
+return 413, and the node forbids `block/put`, `dag/import` and `pin/add`. The
+CID that `add --cid-version=1 --raw-leaves --chunker=size-1048576` gives the
+file is `bafybeic7zeckf2zl2vfmshilkmcwkxnzyqm4xdudedub5nrhzslbysd7am`
+(computed locally; the same builder matched the node's CID for a 3 MiB test
+file). One 1 MiB chunk was added and pinned during the attempt. The token
+metadata's own `image_hash`, `ipfs://QmS51RB8myoXbPjUfhLyXBqmitWphs3Ne6bPfQ7kNQR2No`,
+is served by `media.6529.io` with the same 99,140,018 bytes and SHA-256
+(read 22:50:42Z). `MED-1160` and the lot presentation manifest are unchanged.
+
+## Open
+
+- W-0179: raise the node's upload limit, or decide whether to cite the token's
+  own CID.
+- 28 works in lot .007 (`.083`, `.084`, `.086` and the 25 Carousel Curated
+  slides) have no identified photographer; they are In Copyright. In Copyright:
+  Rights-holder(s) Unlocatable or Unidentifiable would need a recorded search.
+- `.160` links a licence document that its rights record does not describe; the
+  document was not readable from three gateways on 3 December.
+- The essay *The Collection in Museum Standards* says the manifests carry
+  rights statements; that holds once the build joins rights to the manifests.
+- Independent review of `6529NM.2026.001.FIELD-AMD-01` and of the registry
+  assignments.

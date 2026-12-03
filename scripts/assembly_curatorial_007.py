@@ -225,6 +225,9 @@ def series_essay(slug: str) -> str:
 
 # Platforms and publishers. Each entry: ORG, slug, label, kind, roles, history, name variants, sources,
 # series it published (PRJ), series it originated (PRJ), works outside those series it issued (n), role.
+# A platform's works outside a series stay in the organization's references. Their
+# AGENT_PLAYS_ROLE relations keep their places in the relation plan, but a relation the
+# relation identity inventory has retired is not asserted (see retired_relation_ids()).
 ORGANIZATIONS: list[dict[str, Any]] = [
     {
         "id": "6529NM-ORG-0120", "slug": "quantum-art", "label": "Quantum Art", "kind": "platform",
@@ -391,14 +394,31 @@ def present_series(identity_inventory: dict[str, Any]) -> list[tuple[str, str, s
     return [row for row in SERIES if present.intersection(row[4])]
 
 
+def retired_relation_ids() -> set[str]:
+    """Relation IDs the relation identity inventory has retired.
+
+    A retired relation keeps its place in relation_plan(), so the IDs after it do
+    not move, and is never asserted again. On 3 December 2026 the inventory retired
+    REL-2937 to REL-2943: Foundation issued those seven works and did not make
+    them. Each Work's medium and mint fact name Foundation, as the mint fact of
+    MAX PAIN #4188/7394 names Nifty Gateway.
+    """
+
+    inventory = json.loads((ROOT / "schemas" / "public-relation-identity-inventory.json").read_text(encoding="utf-8"))
+    return {row["relation_id"] for row in inventory.get("retired_relation_ids", [])}
+
+
 def active_relations(identity_inventory: dict[str, Any]) -> list[tuple[str, str, str, str, dict[str, Any], int | None]]:
     present = set(present_numbers(identity_inventory))
     projects = {row[0] for row in present_series(identity_inventory)}
     if present.intersection(MAGNUM_WORKS):
         projects.add(MAGNUM_PROJECT)
+    retired = retired_relation_ids()
     rows = []
     for row in relation_plan():
-        _relation_id, kind, source, target, _qualifier, n = row
+        relation_id, kind, source, target, _qualifier, n = row
+        if relation_id in retired:
+            continue
         if n is not None and n not in present:
             continue
         if target.startswith("6529NM-PRJ-") and target not in projects:
