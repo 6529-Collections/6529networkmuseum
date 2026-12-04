@@ -180,6 +180,21 @@ class RightsHandbookValidationTests(unittest.TestCase):
         issues = validate(self.root)
         self.assertTrue(any("6529NM.2026.007.001: rights record does not state assigned CC BY 4.0 basis" in issue for issue in issues), issues)
 
+    def test_a_licence_denied_after_its_name_is_not_a_licence(self) -> None:
+        def deny_after(payload: dict) -> None:
+            payload["basis"] += " CC BY 4.0 is not granted."
+
+        def assign(registry: dict) -> None:
+            for row in registry["object_assignments"]:
+                if row["object_id"] == "6529NM.2026.007.001":
+                    row["expression_id"] = "cc-by-4.0"
+
+        self.edit_rights_record("records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.001.json", deny_after)
+        self.assertEqual([], validate(self.root))
+        self.mutate_registry(assign)
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM.2026.007.001: rights record does not state assigned CC BY 4.0 basis" in issue for issue in issues), issues)
+
     def test_in_copyright_rejects_an_affirmed_licence(self) -> None:
         def affirm(payload: dict) -> None:
             payload["basis"] += " The work is licensed under CC BY-NC 4.0."

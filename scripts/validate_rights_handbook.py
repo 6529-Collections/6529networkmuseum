@@ -56,13 +56,14 @@ NEGATIONS = re.compile(r"\b(?:no|not|without|never|nor)\b", re.IGNORECASE)
 
 
 def affirms(text: str, name: str) -> bool:
-    """True when a sentence or clause of the text names the license with no negation before the name.
+    """True when a sentence or clause of the text names the license and has no negation.
 
-    "No CC BY 4.0 grant is documented" names a license only to deny it.
+    "No CC BY 4.0 grant is documented" and "CC BY 4.0 is not granted" name a
+    license only to deny it. The grants are checked separately; a granted use
+    alone never establishes a public license.
     """
     for clause in re.split(r"(?<=[.;])\s+", text):
-        position = clause.find(name)
-        if position != -1 and not NEGATIONS.search(clause[:position]):
+        if name in clause and not NEGATIONS.search(clause):
             return True
     return False
 
