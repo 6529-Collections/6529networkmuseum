@@ -59,7 +59,7 @@ Before an outcome can move from selection toward acquisition or accession, the p
 
 1. artist availability and final program terms;
 2. artist identity, public credit, title, and authority;
-3. effective CC0 instrument and depicted-person consent;
+3. depicted-person consent;
 4. contract, network, token, metadata, and media identity;
 5. purchase and mint transaction evidence;
 6. a title binding for the specific transfer;
@@ -83,7 +83,7 @@ The public corpus does not publish private contact information or treat a platfo
 
 The existing [`PROGRAM_MEDIA_MANIFEST`](../media-manifest.json) identifies submitted-source observations, source fixity, the deterministic transform, and the current delivery control. The source bytes were fixity-checked during derivation and are not retained in the repository. The [current display authority](media-display-authorization-amendment-2026-08-11.md) admits 44 exact presentation derivatives: three widths for fourteen Works and a 640-pixel copy for OUT-004 and OUT-011. Presentation surrogates remain distinct from source originals, preservation masters, tokenized artworks, and evidence that rights have become effective.
 
-The manifest’s `rights_effective_status` remains controlling for each outcome. Artist statements that say “CC0,” “CCO,” or that all rights are held are submission assertions until the Museum receives and reviews an effective rights instrument, authorship/title evidence, third-party-material status, and any required depicted-person consent.
+Each artist released the work under CC0 on the terms of the call, and the selection and the Museum's payments of 16 September 2026 met that condition, so CC0 1.0 dedicates each of the sixteen works to the public domain. Each work's rights record gives the artist's declaration and the payment ([CC0 amendment](cc0-effectiveness-amendment-2026-12-04.md)). Statements that all rights are held, or that people shown have consented, remain the artist's statements until the Museum reviews authorship and title evidence, third-party material and any required depicted-person consent.
 
 Creative Commons’ public guidance also separates copyright dedication from personality, privacy, publicity, and trademark rights. The [rights register](rights-and-consent.md) applies that distinction to people, minors, nudity, passports, graffiti, posters, sites, and physical miniatures.
 
@@ -119,7 +119,7 @@ The public corpus does not establish:
 - minting, deployment, token ID, contract, network, metadata, or CAIP-19 identity;
 - purchase, payment, sale completion, title passage, or acquisition completion;
 - transfer to or receipt by `networkmuseum.6529.eth`;
-- effective CC0, model release, depicted-person consent, or unrestricted reproduction rights;
+- a model release, depicted-person consent, or rights that CC0 does not cover, such as privacy and publicity rights;
 - preservation-master creation or token-level technical completion;
 - accession, accession number, Collection membership, or permanent-holding status; or
 - that all sixteen selected works will ultimately be acquired.

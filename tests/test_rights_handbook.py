@@ -20,7 +20,7 @@ class RightsHandbookValidationTests(unittest.TestCase):
             "records/institutional-practice/rights-and-licenses.md",
             "records/institutional-practice/rights-for-artists.md",
             "records/institutional-practice/rights-for-collectors.md",
-            *(path.relative_to(ROOT).as_posix() for path in sorted(ROOT.glob("records/accessions/*/rights"))),
+            *(path.relative_to(ROOT).as_posix() for path in sorted(ROOT.glob("records/*/*/rights"))),
         ):
             source = ROOT / relative
             destination = self.root / relative
@@ -146,12 +146,23 @@ class RightsHandbookValidationTests(unittest.TestCase):
             issues,
         )
 
-    def test_keys_and_gates_cannot_be_marked_effective_before_mint(self) -> None:
+    def test_keys_and_gates_cc0_stays_effective_and_assigned(self) -> None:
+        def revert_note(registry: dict) -> None:
+            registry["program_notes"][0]["effective_status"] = "conditional_not_yet_effective"
+
+        self.mutate_registry(revert_note)
+        self.assertTrue(any("Keys and Gates CC0 is effective" in issue for issue in validate(self.root)))
+
+    def test_keys_and_gates_work_must_be_assigned_cc0(self) -> None:
         def mutate(registry: dict) -> None:
-            registry["program_notes"][0]["effective_status"] = "effective"
+            for row in registry["object_assignments"]:
+                if row["object_id"] == "6529NM-W-0017":
+                    row["expression_id"] = "rightsstatements-inc"
 
         self.mutate_registry(mutate)
-        self.assertNotEqual(validate(self.root), [])
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM-W-0017: Keys and Gates works are assigned CC0 1.0" in issue for issue in issues), issues)
+        self.assertTrue(any("6529NM-W-0017: In Copyright assignment contradicts" in issue for issue in issues), issues)
 
     def test_no_public_license_cannot_become_a_display_ban(self) -> None:
         def mutate(registry: dict) -> None:

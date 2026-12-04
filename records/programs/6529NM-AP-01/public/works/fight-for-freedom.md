@@ -12,7 +12,7 @@ Two women lean from separate windows in the side of a weathered teal train cross
 
 ## Record
 
-- **Rights:** The artist declared the photograph CC0 and states that the people shown gave written consent; the Museum holds no consent document. The scope of that consent, the source of the poster and the final rights are not yet confirmed.
+- **Rights:** CC0 1.0. The artist declared the photograph CC0, and the Museum's payment of 16 September 2026 met the condition of the call. The artist states that the people shown gave written consent; the Museum holds no consent document. The scope of that consent and the source of the poster are not yet confirmed.
 - **Title:** spelled as in the artist’s submission; the [transcription and correction note](../institutional-record.md#transcription-and-correction-note) records its history.
 - **As submitted:** Dhaka, Bangladesh, 2020; Nikon D7200 with a 50 mm lens; collage made in Photoshop.
 - **Selection:** place 15 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=8ac2b1b8-64f9-48ef-b41b-04ee3a9ba3ab), serial 993675

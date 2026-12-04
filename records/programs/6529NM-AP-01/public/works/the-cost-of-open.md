@@ -12,7 +12,7 @@ Turquoise water fills the lower third of the frame, dark forest lines the shore,
 
 ## Record
 
-- **Rights:** The artist declared the photograph CC0, with conditions. Whether visitors can be identified at full size, the conditions on the day it was made and the final rights are not yet confirmed.
+- **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition. Whether visitors can be identified at full size and the conditions on the day it was made are not yet confirmed.
 - **As submitted:** Moraine Lake, Canada, 2024; Nikon D850; processed in Adobe Lightroom.
 - **Access today:** Parks Canada, [Visiting Lake Louise and Moraine Lake](https://parks.canada.ca/pn-np/ab/banff/visit/parkbus/louise), accessed 8 August 2026: Moraine Lake Road is closed to personal vehicles year-round, and the shuttle requires a reservation.
 - **Selection:** place 7 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=f24313f0-b335-4c16-9052-3a689f82f188), serial 1147422

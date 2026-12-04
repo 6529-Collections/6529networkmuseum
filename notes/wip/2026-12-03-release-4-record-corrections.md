@@ -126,6 +126,39 @@ have given `bafybeic7zeckf2zl2vfmshilkmcwkxnzyqm4xdudedub5nrhzslbysd7am`. One
 1 MiB chunk, `bafkreidhmaqtavapo35phduubfvvuwqmehffg4yf5jg2z4sryeo2egppbi`, was
 added and pinned during the attempt.
 
+## 5. Keys and Gates: CC0 in effect (decided 4 December)
+
+The program is CC0-only (`program.json` `rules.rights`), and each of the
+sixteen selected artists declared CC0 in the submission, most on condition of
+selection and purchase by the Museum. The 6529 Network selected all sixteen and
+the Museum Safe paid for all sixteen places on 16 September 2026, which met the
+condition; the place 10 payee question has no bearing on it. CC0 1.0 dedicates
+each work to the public domain.
+
+- Sixteen new `RIGHTS_STATEMENT` records,
+  `records/programs/6529NM-AP-01/rights/6529NM-AP-01.RIGHTS.001.json` to
+  `.016.json`, `object_id` the Work (`6529NM-W-0008` to `0023`), each quoting
+  the artist's declaration, all nine grants `granted`, effective at the payment
+  transaction for the place: A (`0xf56ed6ff…`, 23:54:47 UTC) for places 1–4, 11
+  and 16; B (`0x180ab94f…`, 23:57:59) for 5–9; C (`0xfee8e9c0…`, 23:59:23) for
+  10 and 12–15. Place 10 uses C, which carried the 0.5 ETH the funding record
+  could not tie to the artist's profile wallet.
+- The rights registry assigns each of them `cc0-1.0`; the program note is
+  `effective`. The registry schema and validator accept program works.
+- The program record and the sixteen outcome records are reviewed and stay as
+  written. `cc0-effectiveness-amendment-2026-12-04.md`
+  (`6529NM-AP-01-CC0-EFFECTIVE-2026-12-04-001`) supersedes their CC0 statements,
+  and those the media manifest projects from them, and quotes the earlier
+  wording of each corrected page: the sixteen work pages, the institutional
+  record, the rights and consent register, the program note and the program
+  media delivery standard. `6529NM-CA-2026-002` is regenerated.
+- The registry's CC0 URI is `https://creativecommons.org/publicdomain/zero/1.0/`,
+  the form the Museum vocabulary policy of profile V1.2 requires; the IIIF
+  export writes the `http://` form in manifests.
+- Declarations of places 2, 10 and 11 speak of the work being "permanently
+  accessioned", and place 15 of use "upon accession"; they are quoted as
+  written.
+
 ## Open
 
 - Operations: the 6529 IPFS node's upload limit (HTTP 413 at 60 MB and above)

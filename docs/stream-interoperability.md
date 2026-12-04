@@ -381,7 +381,9 @@ reviewed record to an external expression. Every rights record has exactly
 one assignment. A work in copyright with no public license is assigned
 RightsStatements.org In Copyright, `http://rightsstatements.org/vocab/InC/1.0/`,
 the http URI that RightsStatements.org defines; a licensed work is assigned
-its license. This keeps three facts distinct:
+its license. A program work that has no accession object yet, such as a Keys
+and Gates photograph, is assigned by its Work ID, and its rights record sits
+under the program. This keeps three facts distinct:
 
 - the external license or status term;
 - the Museum's evidence that the term applies to a particular object;

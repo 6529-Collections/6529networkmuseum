@@ -12,7 +12,7 @@ A lone figure stands in a stone hall before a tall screen of blue geometric latt
 
 ## Record
 
-- **Rights:** The artist declared the photograph CC0, with conditions. The venue, the consent of the person shown and the final rights are not yet confirmed.
+- **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition. The venue and the consent of the person shown are not yet confirmed.
 - **As submitted:** Cologne, Germany; no date given; Fujifilm camera, 10–24 mm lens.
 - **Selection:** place 1 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=c3283930-101e-4e3a-b921-57d81649ca81), serial 1085874
 - **Source alias:** OUT-001

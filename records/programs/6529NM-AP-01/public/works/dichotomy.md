@@ -12,7 +12,7 @@ Seen straight down from a drone, a line runs from the top of the frame to the bo
 
 ## Record
 
-- **Rights:** The artist declared the photograph CC0, with conditions. The identity of the facility, permission for the drone flight and the final rights are not yet confirmed.
+- **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition. The identity of the facility and permission for the drone flight are not yet confirmed.
 - **As submitted:** Rajahmundry, India, 2017; DJI Mavic Pro drone; processed in Photoshop.
 - **Selection:** place 8 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=aa257b16-4309-48b6-9033-1e3d7fb9016d), serial 973173
 - **Source alias:** OUT-008

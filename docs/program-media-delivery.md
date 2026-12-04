@@ -127,9 +127,10 @@ expose delivery-origin identifiers.
 
 ## Rights and record boundary
 
-The outcome record's `rights_effective_status` governs reuse. Derivation and
-delivery do not activate a conditional CC0 declaration or grant downstream
-reuse rights. The Keys and Gates works are program selections the Museum does
+Each work's rights record governs reuse: the sixteen Keys and Gates works are
+CC0 1.0 from the Museum's payments of 16 September 2026
+([CC0 amendment](../records/programs/6529NM-AP-01/public/cc0-effectiveness-amendment-2026-12-04.md)).
+Derivation and delivery change no rights. The Keys and Gates works are program selections the Museum does
 not yet hold; once received, each is displayed like every work the Museum holds
 ([rights map](../RIGHTS.md#display-of-the-collection)). The media manifest remains deliberately `constructed`; rights,
 source, acquisition, accessibility, and presentation remain distinct records.

@@ -37,6 +37,9 @@ EXPECTED_RIGHTS_STATEMENTS = set(RIGHTS_STATEMENT_URIS)
 EXPECTED_CASEY_OBJECTS = {
     f"6529NM.2026.001.{index:02d}" for index in range(1, 8)
 }
+# The Works of the sixteen Keys and Gates places, CC0 since the Museum paid for
+# them on 16 September 2026; each has its rights record under the program.
+KEYS_AND_GATES_WORKS = {f"6529NM-W-{place + 7:04d}" for place in range(1, 17)}
 # The name a rights record uses for each public license or dedication the
 # registry can assign to an object.
 LICENSE_NAMES = {
@@ -268,7 +271,9 @@ def validate(root: Path = ROOT) -> list[str]:
     if not EXPECTED_CASEY_OBJECTS <= set(assignment_ids):
         issues.append("object assignments must cover each Casey accession object exactly once")
     rights_paths = {
-        path.relative_to(root).as_posix() for path in (root / "records" / "accessions").glob("*/rights/*.json")
+        path.relative_to(root).as_posix()
+        for folder in ("accessions", "programs")
+        for path in (root / "records" / folder).glob("*/rights/*.json")
     }
     assigned_paths = {item.get("rights_record_path") for item in assignments if isinstance(item, dict)}
     for missing in sorted(rights_paths - assigned_paths):
@@ -285,11 +290,13 @@ def validate(root: Path = ROOT) -> list[str]:
             issues.append(f"{object_id}: rights expression {expression_id!r} has no rule that checks it against a rights record")
         if object_id in EXPECTED_CASEY_OBJECTS and expression_id != "cc-by-nc-4.0":
             issues.append(f"{object_id}: Casey rights assignment must match reviewed CC BY-NC 4.0 record")
+        if object_id in KEYS_AND_GATES_WORKS and expression_id != "cc0-1.0":
+            issues.append(f"{object_id}: Keys and Gates works are assigned CC0 1.0")
         if not isinstance(rights_path_value, str):
             continue
         rights_path = (root / rights_path_value).resolve()
-        accessions_root = (root / "records" / "accessions").resolve()
-        if not rights_path.is_relative_to(accessions_root) or not rights_path.is_file():
+        allowed_roots = [(root / "records" / folder).resolve() for folder in ("accessions", "programs")]
+        if not any(rights_path.is_relative_to(allowed) for allowed in allowed_roots) or not rights_path.is_file():
             issues.append(f"{object_id}: rights record is missing or escapes records/: {rights_path_value}")
             continue
         try:
@@ -318,8 +325,18 @@ def validate(root: Path = ROOT) -> list[str]:
     program_notes = registry.get("program_notes", [])
     if len(program_notes) != 1 or program_notes[0].get("program_id") != "6529NM-AP-01":
         issues.append("registry must retain one Keys and Gates program-level rights note")
-    elif program_notes[0].get("effective_status") != "conditional_not_yet_effective":
-        issues.append("Keys and Gates CC0 intention must remain conditional before mint")
+    else:
+        # Selection and the payments of 16 September 2026 met the condition of each
+        # artist's CC0 declaration; the note and the sixteen assignments must agree.
+        cc0_works = {
+            item.get("object_id")
+            for item in assignments
+            if isinstance(item, dict) and item.get("expression_id") == "cc0-1.0" and item.get("object_id") in KEYS_AND_GATES_WORKS
+        }
+        if program_notes[0].get("effective_status") != "effective" or program_notes[0].get("expression_id") != "cc0-1.0":
+            issues.append("Keys and Gates CC0 is effective for the sixteen paid places; the program note must say so")
+        if cc0_works != KEYS_AND_GATES_WORKS:
+            issues.append("each of the sixteen Keys and Gates works must be assigned CC0 1.0")
 
     expected_titles = (
         "# Rights in digital art",

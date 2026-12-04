@@ -983,3 +983,15 @@ Four corrections to records that release 3 published
   operations work.
 
 The amendment and the assignments await independent review.
+
+## 2026-12-04 — Keys and Gates CC0 in effect
+
+Each of the sixteen Keys and Gates artists declared CC0 on the terms of the
+call, and the selection and the Museum's payments of 16 September 2026 met the
+condition. Sixteen rights records, `6529NM-AP-01.RIGHTS.001` to `.016`, record
+CC0 1.0 for the Works `6529NM-W-0008` to `0023`, each effective at the payment
+transaction for its place, and the rights registry assigns each one CC0. The
+[CC0 amendment](../records/programs/6529NM-AP-01/public/cc0-effectiveness-amendment-2026-12-04.md)
+supersedes the program and outcome records' CC0 statements without changing
+them and quotes the earlier wording of each corrected page. The rights records
+await independent review.

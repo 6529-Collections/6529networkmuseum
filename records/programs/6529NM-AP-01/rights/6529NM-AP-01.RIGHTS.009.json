@@ -1,0 +1,169 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x15e249b94506ebdc0d743f847b67b7e6f3582d494f0e132b64f2a50f780a0a34"
+    },
+    "effectiveAt": 1789603079,
+    "recordType": "RIGHTS_STATEMENT",
+    "schemaId": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xdfa03a2467ced2ef9714c14e19a01255b7dbaae755c054f6e585a2d9633fbde3",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/rights/6529NM-AP-01.RIGHTS.009.json"
+  },
+  "payload": {
+    "basis": "The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Eric Pan, declare that if this image is selected and purchased by the 6529 Network Museum, the work will be released under CC0, and I have full rights to make that release.” The 6529 Network selected the photograph, place 9, in the vote that closed on 9 July 2026. The Museum Safe paid the artist 0.5 ETH for this place on 16 September 2026 in transaction B (0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181, block 25993471). Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+    "constructor": {
+      "id": "claude-task:keys-and-gates-cc0-2026-12-04",
+      "observed_at": "2026-12-04T14:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-12-04T14:00:00Z",
+    "effective_at": "2026-09-16T23:57:59Z",
+    "events": [
+      {
+        "authority_reference": "6529NM-AP-01",
+        "event_id": "6529NM-AP-01.RIGHTS.009.EVENT.rights_assertion.25993471",
+        "event_type": "rights_assertion",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Keys and Gates program terms: CC0 only",
+            "observed_at": "2026-08-01T15:48:20Z",
+            "sha256": "sha256:2bda620e19f542ae071a5483f084ed861ac91bfa88872a6c4aaba3a9807ba284",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/program.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist's CC0 declaration in the submission, 6529NM-AP-01-OUT-009",
+            "observed_at": "2026-08-01T15:03:35Z",
+            "sha256": "sha256:e4704cf91ceb6e629ba840fe7ffec6b33a9d87d7f443cbe6fbd85ebe31d3f30a",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-009.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Museum Safe payment transaction B, 16 September 2026",
+            "notes": "Block 25993471, 2026-09-16T23:57:59Z; status 0x1. Read with the other payments on 29 November 2026.",
+            "observed_at": "2026-11-29T13:34:11Z",
+            "sha256": "sha256:3f0929c03b733aff9d32eb3f615aad3c75ee6858af7a1f061f7dd47455f01442",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/keys-and-gates-artist-payments/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Keys and Gates: funding and payments to the artists",
+            "observed_at": "2026-11-29T13:17:11Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md"
+          }
+        ],
+        "occurred_at": "2026-09-16T23:57:59Z"
+      }
+    ],
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Keys and Gates program terms: CC0 only",
+        "observed_at": "2026-08-01T15:48:20Z",
+        "sha256": "sha256:2bda620e19f542ae071a5483f084ed861ac91bfa88872a6c4aaba3a9807ba284",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/program.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist's CC0 declaration in the submission, 6529NM-AP-01-OUT-009",
+        "observed_at": "2026-08-01T15:03:35Z",
+        "sha256": "sha256:e4704cf91ceb6e629ba840fe7ffec6b33a9d87d7f443cbe6fbd85ebe31d3f30a",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-009.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Museum Safe payment transaction B, 16 September 2026",
+        "notes": "Block 25993471, 2026-09-16T23:57:59Z; status 0x1. Read with the other payments on 29 November 2026.",
+        "observed_at": "2026-11-29T13:34:11Z",
+        "sha256": "sha256:3f0929c03b733aff9d32eb3f615aad3c75ee6858af7a1f061f7dd47455f01442",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/keys-and-gates-artist-payments/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Keys and Gates: funding and payments to the artists",
+        "observed_at": "2026-11-29T13:17:11Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md"
+      }
+    ],
+    "grants": {
+      "accessibility": {
+        "basis": "Accessibility derivatives granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Eric Pan, declare that if this image is selected and purchased by the 6529 Network Museum, the work will be released under CC0, and I have full rights to make that release.” The 6529 Network selected the photograph, place 9, in the vote that closed on 9 July 2026. The Museum Safe paid the artist 0.5 ETH for this place on 16 September 2026 in transaction B (0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181, block 25993471). Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "ai_training": {
+        "basis": "Use as training or analysis material granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Eric Pan, declare that if this image is selected and purchased by the 6529 Network Museum, the work will be released under CC0, and I have full rights to make that release.” The 6529 Network selected the photograph, place 9, in the vote that closed on 9 July 2026. The Museum Safe paid the artist 0.5 ETH for this place on 16 September 2026 in transaction B (0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181, block 25993471). Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "derivative_use": {
+        "basis": "Derivative use granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Eric Pan, declare that if this image is selected and purchased by the 6529 Network Museum, the work will be released under CC0, and I have full rights to make that release.” The 6529 Network selected the photograph, place 9, in the vote that closed on 9 July 2026. The Museum Safe paid the artist 0.5 ETH for this place on 16 September 2026 in transaction B (0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181, block 25993471). Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "exhibition": {
+        "basis": "Exhibition and display granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Eric Pan, declare that if this image is selected and purchased by the 6529 Network Museum, the work will be released under CC0, and I have full rights to make that release.” The 6529 Network selected the photograph, place 9, in the vote that closed on 9 July 2026. The Museum Safe paid the artist 0.5 ETH for this place on 16 September 2026 in transaction B (0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181, block 25993471). Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "migration_emulation": {
+        "basis": "Migration and emulation granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Eric Pan, declare that if this image is selected and purchased by the 6529 Network Museum, the work will be released under CC0, and I have full rights to make that release.” The 6529 Network selected the photograph, place 9, in the vote that closed on 9 July 2026. The Museum Safe paid the artist 0.5 ETH for this place on 16 September 2026 in transaction B (0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181, block 25993471). Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "preservation": {
+        "basis": "Preservation copies granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Eric Pan, declare that if this image is selected and purchased by the 6529 Network Museum, the work will be released under CC0, and I have full rights to make that release.” The 6529 Network selected the photograph, place 9, in the vote that closed on 9 July 2026. The Museum Safe paid the artist 0.5 ETH for this place on 16 September 2026 in transaction B (0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181, block 25993471). Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "print": {
+        "basis": "Print granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Eric Pan, declare that if this image is selected and purchased by the 6529 Network Museum, the work will be released under CC0, and I have full rights to make that release.” The 6529 Network selected the photograph, place 9, in the vote that closed on 9 July 2026. The Museum Safe paid the artist 0.5 ETH for this place on 16 September 2026 in transaction B (0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181, block 25993471). Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "publication": {
+        "basis": "Publication granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Eric Pan, declare that if this image is selected and purchased by the 6529 Network Museum, the work will be released under CC0, and I have full rights to make that release.” The 6529 Network selected the photograph, place 9, in the vote that closed on 9 July 2026. The Museum Safe paid the artist 0.5 ETH for this place on 16 September 2026 in transaction B (0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181, block 25993471). Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "reproduction": {
+        "basis": "Reproduction granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Eric Pan, declare that if this image is selected and purchased by the 6529 Network Museum, the work will be released under CC0, and I have full rights to make that release.” The 6529 Network selected the photograph, place 9, in the vote that closed on 9 July 2026. The Museum Safe paid the artist 0.5 ETH for this place on 16 September 2026 in transaction B (0x180ab94f5c554da9e755f4c5c5c1c8282ba684ef8b8901dfe7a6255ea7799181, block 25993471). Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      }
+    },
+    "object_id": "6529NM-W-0016",
+    "observed_at": "2026-12-04T14:00:00Z",
+    "payload_sha256": "sha256:5a2955f5f61a812935dbfe6945bb2da5a67f8a39124cfb9d0a9b154f4a8f1dc8",
+    "record_id": "6529NM-AP-01.RIGHTS.009",
+    "record_status": "review_pending",
+    "record_type": "RIGHTS_STATEMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AP-01",
+      "6529NM-AP-01-OUT-009"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights_holder_reference": "pandelic; CC0 1.0 dedication by the artist on the terms of the Keys and Gates call; the Museum asserts no copyright",
+    "schema_id": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "source": {
+      "source_record_ids": [
+        "6529NM-AP-01",
+        "6529NM-AP-01-OUT-009"
+      ]
+    },
+    "subject_id": "6529NM-AP-01.RIGHTS.009",
+    "visibility": "public"
+  }
+}

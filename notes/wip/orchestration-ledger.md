@@ -4788,3 +4788,13 @@ re-read from media.6529.io on 4 December (99,140,018 bytes, `51d5be15…`). The 
 node refused the file with HTTP 413; raising its upload limit is operations
 work. Open: review of the amendment and the assignments; InC-RUU for the 28
 works without an identified photographer; the `.160` licence document.
+
+### 2026-12-04 - Keys and Gates CC0 in effect
+
+Decision of 4 December: the sixteen Keys and Gates works are CC0 1.0 from the
+payments of 16 September 2026. Added `6529NM-AP-01.RIGHTS.001`–`.016` (about
+`6529NM-W-0008`–`0023`; effective at transaction A, B or C for the place) and
+sixteen `cc0-1.0` registry assignments; the program note is `effective`.
+`6529NM-AP-01-CC0-EFFECTIVE-2026-12-04-001` supersedes the reviewed program and
+outcome CC0 statements and records the corrected pages. Open: review of the
+rights records and the amendment.

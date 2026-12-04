@@ -1,0 +1,169 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x064b328e1de1b1e6d45ada4cf6f88ac2a59f8ad31623393bc9dd97a5fb215345"
+    },
+    "effectiveAt": 1789603163,
+    "recordType": "RIGHTS_STATEMENT",
+    "schemaId": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0x4bc8bb6a340b311d91bf8084e581d4d9b9667e5e6fcead2189732bd87b4bce84",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/rights/6529NM-AP-01.RIGHTS.010.json"
+  },
+  "payload": {
+    "basis": "The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Mina Rahmani, hereby confirm that I hold full rights over the submitted work and all persons depicted within it. I provide informed consent for this work to be released under CC0 and permanently accessioned as part of the 6529 Network Museum collection. Written consent documentation is available and can be provided upon request.” The 6529 Network selected the photograph, place 10, in the vote that closed on 9 July 2026. The Museum Safe sent 0.5 ETH for this place on 16 September 2026 in transaction C (0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b, block 25993478); the funding record of 29 November 2026 could not tie that transfer to a wallet on the artist's profile, and punk6529 stated that day that all sixteen artists were paid. Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+    "constructor": {
+      "id": "claude-task:keys-and-gates-cc0-2026-12-04",
+      "observed_at": "2026-12-04T14:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-12-04T14:00:00Z",
+    "effective_at": "2026-09-16T23:59:23Z",
+    "events": [
+      {
+        "authority_reference": "6529NM-AP-01",
+        "event_id": "6529NM-AP-01.RIGHTS.010.EVENT.rights_assertion.25993478",
+        "event_type": "rights_assertion",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Keys and Gates program terms: CC0 only",
+            "observed_at": "2026-08-01T15:48:20Z",
+            "sha256": "sha256:2bda620e19f542ae071a5483f084ed861ac91bfa88872a6c4aaba3a9807ba284",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/program.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Artist's CC0 declaration in the submission, 6529NM-AP-01-OUT-010",
+            "observed_at": "2026-08-01T15:03:35Z",
+            "sha256": "sha256:0e8b247d38ea034c0ff0d89c52bceaa22d503dc5bb9c85927f237ddf8c0549d5",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-010.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Museum Safe payment transaction C, 16 September 2026",
+            "notes": "Block 25993478, 2026-09-16T23:59:23Z; status 0x1. Read with the other payments on 29 November 2026.",
+            "observed_at": "2026-11-29T13:34:11Z",
+            "sha256": "sha256:3f0929c03b733aff9d32eb3f615aad3c75ee6858af7a1f061f7dd47455f01442",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/keys-and-gates-artist-payments/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Keys and Gates: funding and payments to the artists",
+            "observed_at": "2026-11-29T13:17:11Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md"
+          }
+        ],
+        "occurred_at": "2026-09-16T23:59:23Z"
+      }
+    ],
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Keys and Gates program terms: CC0 only",
+        "observed_at": "2026-08-01T15:48:20Z",
+        "sha256": "sha256:2bda620e19f542ae071a5483f084ed861ac91bfa88872a6c4aaba3a9807ba284",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/program.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Artist's CC0 declaration in the submission, 6529NM-AP-01-OUT-010",
+        "observed_at": "2026-08-01T15:03:35Z",
+        "sha256": "sha256:0e8b247d38ea034c0ff0d89c52bceaa22d503dc5bb9c85927f237ddf8c0549d5",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/outcomes/OUT-010.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Museum Safe payment transaction C, 16 September 2026",
+        "notes": "Block 25993478, 2026-09-16T23:59:23Z; status 0x1. Read with the other payments on 29 November 2026.",
+        "observed_at": "2026-11-29T13:34:11Z",
+        "sha256": "sha256:3f0929c03b733aff9d32eb3f615aad3c75ee6858af7a1f061f7dd47455f01442",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/keys-and-gates-artist-payments/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Keys and Gates: funding and payments to the artists",
+        "observed_at": "2026-11-29T13:17:11Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md"
+      }
+    ],
+    "grants": {
+      "accessibility": {
+        "basis": "Accessibility derivatives granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Mina Rahmani, hereby confirm that I hold full rights over the submitted work and all persons depicted within it. I provide informed consent for this work to be released under CC0 and permanently accessioned as part of the 6529 Network Museum collection. Written consent documentation is available and can be provided upon request.” The 6529 Network selected the photograph, place 10, in the vote that closed on 9 July 2026. The Museum Safe sent 0.5 ETH for this place on 16 September 2026 in transaction C (0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b, block 25993478); the funding record of 29 November 2026 could not tie that transfer to a wallet on the artist's profile, and punk6529 stated that day that all sixteen artists were paid. Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "ai_training": {
+        "basis": "Use as training or analysis material granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Mina Rahmani, hereby confirm that I hold full rights over the submitted work and all persons depicted within it. I provide informed consent for this work to be released under CC0 and permanently accessioned as part of the 6529 Network Museum collection. Written consent documentation is available and can be provided upon request.” The 6529 Network selected the photograph, place 10, in the vote that closed on 9 July 2026. The Museum Safe sent 0.5 ETH for this place on 16 September 2026 in transaction C (0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b, block 25993478); the funding record of 29 November 2026 could not tie that transfer to a wallet on the artist's profile, and punk6529 stated that day that all sixteen artists were paid. Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "derivative_use": {
+        "basis": "Derivative use granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Mina Rahmani, hereby confirm that I hold full rights over the submitted work and all persons depicted within it. I provide informed consent for this work to be released under CC0 and permanently accessioned as part of the 6529 Network Museum collection. Written consent documentation is available and can be provided upon request.” The 6529 Network selected the photograph, place 10, in the vote that closed on 9 July 2026. The Museum Safe sent 0.5 ETH for this place on 16 September 2026 in transaction C (0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b, block 25993478); the funding record of 29 November 2026 could not tie that transfer to a wallet on the artist's profile, and punk6529 stated that day that all sixteen artists were paid. Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "exhibition": {
+        "basis": "Exhibition and display granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Mina Rahmani, hereby confirm that I hold full rights over the submitted work and all persons depicted within it. I provide informed consent for this work to be released under CC0 and permanently accessioned as part of the 6529 Network Museum collection. Written consent documentation is available and can be provided upon request.” The 6529 Network selected the photograph, place 10, in the vote that closed on 9 July 2026. The Museum Safe sent 0.5 ETH for this place on 16 September 2026 in transaction C (0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b, block 25993478); the funding record of 29 November 2026 could not tie that transfer to a wallet on the artist's profile, and punk6529 stated that day that all sixteen artists were paid. Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "migration_emulation": {
+        "basis": "Migration and emulation granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Mina Rahmani, hereby confirm that I hold full rights over the submitted work and all persons depicted within it. I provide informed consent for this work to be released under CC0 and permanently accessioned as part of the 6529 Network Museum collection. Written consent documentation is available and can be provided upon request.” The 6529 Network selected the photograph, place 10, in the vote that closed on 9 July 2026. The Museum Safe sent 0.5 ETH for this place on 16 September 2026 in transaction C (0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b, block 25993478); the funding record of 29 November 2026 could not tie that transfer to a wallet on the artist's profile, and punk6529 stated that day that all sixteen artists were paid. Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "preservation": {
+        "basis": "Preservation copies granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Mina Rahmani, hereby confirm that I hold full rights over the submitted work and all persons depicted within it. I provide informed consent for this work to be released under CC0 and permanently accessioned as part of the 6529 Network Museum collection. Written consent documentation is available and can be provided upon request.” The 6529 Network selected the photograph, place 10, in the vote that closed on 9 July 2026. The Museum Safe sent 0.5 ETH for this place on 16 September 2026 in transaction C (0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b, block 25993478); the funding record of 29 November 2026 could not tie that transfer to a wallet on the artist's profile, and punk6529 stated that day that all sixteen artists were paid. Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "print": {
+        "basis": "Print granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Mina Rahmani, hereby confirm that I hold full rights over the submitted work and all persons depicted within it. I provide informed consent for this work to be released under CC0 and permanently accessioned as part of the 6529 Network Museum collection. Written consent documentation is available and can be provided upon request.” The 6529 Network selected the photograph, place 10, in the vote that closed on 9 July 2026. The Museum Safe sent 0.5 ETH for this place on 16 September 2026 in transaction C (0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b, block 25993478); the funding record of 29 November 2026 could not tie that transfer to a wallet on the artist's profile, and punk6529 stated that day that all sixteen artists were paid. Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "publication": {
+        "basis": "Publication granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Mina Rahmani, hereby confirm that I hold full rights over the submitted work and all persons depicted within it. I provide informed consent for this work to be released under CC0 and permanently accessioned as part of the 6529 Network Museum collection. Written consent documentation is available and can be provided upon request.” The 6529 Network selected the photograph, place 10, in the vote that closed on 9 July 2026. The Museum Safe sent 0.5 ETH for this place on 16 September 2026 in transaction C (0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b, block 25993478); the funding record of 29 November 2026 could not tie that transfer to a wallet on the artist's profile, and punk6529 stated that day that all sixteen artists were paid. Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      },
+      "reproduction": {
+        "basis": "Reproduction granted under CC0 1.0. The Keys and Gates call accepted only photographs that the artist could release under CC0, with a warranty of that release. The artist's declaration in the submission reads: “I, Mina Rahmani, hereby confirm that I hold full rights over the submitted work and all persons depicted within it. I provide informed consent for this work to be released under CC0 and permanently accessioned as part of the 6529 Network Museum collection. Written consent documentation is available and can be provided upon request.” The 6529 Network selected the photograph, place 10, in the vote that closed on 9 July 2026. The Museum Safe sent 0.5 ETH for this place on 16 September 2026 in transaction C (0xfee8e9c06a9751dd7ddae23fc00e1105283291ebd8f1f348684f4205f693de2b, block 25993478); the funding record of 29 November 2026 could not tie that transfer to a wallet on the artist's profile, and punk6529 stated that day that all sixteen artists were paid. Selection and payment met the condition of the call. CC0 1.0 dedicates the work to the public domain, and the Museum asserts no copyright. CC0 concerns copyright only; the consent of anyone shown and permission for the places photographed are recorded in the outcome record.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T14:00:00Z"
+      }
+    },
+    "object_id": "6529NM-W-0017",
+    "observed_at": "2026-12-04T14:00:00Z",
+    "payload_sha256": "sha256:d657b9861355b4fe17ab02fd635fa9653d0008741b97d1f05462a5610292f33b",
+    "record_id": "6529NM-AP-01.RIGHTS.010",
+    "record_status": "review_pending",
+    "record_type": "RIGHTS_STATEMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-AP-01",
+      "6529NM-AP-01-OUT-010"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights_holder_reference": "Minalisa; CC0 1.0 dedication by the artist on the terms of the Keys and Gates call; the Museum asserts no copyright",
+    "schema_id": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "source": {
+      "source_record_ids": [
+        "6529NM-AP-01",
+        "6529NM-AP-01-OUT-010"
+      ]
+    },
+    "subject_id": "6529NM-AP-01.RIGHTS.010",
+    "visibility": "public"
+  }
+}
