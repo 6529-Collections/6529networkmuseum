@@ -100,6 +100,12 @@ class FieldCorrectionAmendmentTest(unittest.TestCase):
         self.assertTrue(any("objects/field-correction-amendment-copy.json: a field correction amendment must sit at the top" in issue for issue in issues), issues)
         self.assertTrue(any("objects/field-correction-amendment-copy.json: corrected_file.byte_size must be 33119" in issue for issue in issues), issues)
 
+    def test_malformed_record_id_does_not_stop_validation(self) -> None:
+        payload = copy.deepcopy(load_payload(ROOT))
+        payload["corrected_fields"][1]["record_id"] = {"id": "6529NM.2026.001"}
+        issues = validate_field_correction_amendment(payload, self.root)
+        self.assertTrue(any("holds 6529NM.2026.001, not" in issue for issue in issues), issues)
+
     def test_file_facts_are_recomputed_from_the_commit(self) -> None:
         path = self.root / AMENDMENT
         record = json.loads(path.read_text(encoding="utf-8"))

@@ -1019,8 +1019,10 @@ def validate_field_correction_amendment(payload: dict[str, Any], repository_root
             continue
         if record.get("record_id") != row.get("record_id"):
             issues.append(f"{label} {relative} holds {record.get('record_id')}, not {row.get('record_id')}")
-        if row.get("record_id") != payload.get("supersedes") and row.get("record_id") not in references:
-            issues.append(f"{label} references must name the amended record {row.get('record_id')}")
+        row_record_id = row.get("record_id")
+        # A non-string ID is reported by the schema; only a string can be looked up.
+        if isinstance(row_record_id, str) and row_record_id != payload.get("supersedes") and row_record_id not in references:
+            issues.append(f"{label} references must name the amended record {row_record_id}")
         try:
             target = resolve_json_pointer(record, pointer)
         except KeyError:
