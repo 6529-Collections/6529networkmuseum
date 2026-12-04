@@ -999,7 +999,7 @@ await independent review.
 ## 2026-12-04 — CC0 record for the Conflict at Its Edges cover
 
 `6529NM-MED-0004`, the Museum's cover for the *Conflict at Its Edges* Wave
-proposal, gains the rights record `6529NM-PG-2026-001.RIGHTS.01`: CC0 1.0,
-effective when the drop that published the cover with the label CC0-1.0 was
-made, 6 August 2026 at 13:19:28 UTC. The rights registry assigns it CC0. The
+proposal, gains the rights record `6529NM-PG-2026-001.RIGHTS.01`: CC0 1.0. The
+Wave drop that published the cover with the label CC0-1.0 was made on
+6 August 2026 at 13:19:28 UTC, and the record takes effect then. The rights registry assigns it CC0. The
 record awaits independent review.

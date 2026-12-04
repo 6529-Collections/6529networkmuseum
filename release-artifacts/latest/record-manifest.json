@@ -74,8 +74,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/accession-standard.md",
-      "sha256": "sha256:f0027781d23524cd08751a86a47aa96b9e1c8d3bda196aef00bfa067a2d7212e",
-      "size": 20873
+      "sha256": "sha256:b71507b805faa1b29bb01118c5df3ae038ea3c098c16d5d667b9d6532f1002b2",
+      "size": 20886
     },
     {
       "byte_mode": "lf-normalized",
@@ -92,7 +92,7 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/control-plane.md",
-      "sha256": "sha256:7767149da5fc97d245dfadf79f9146bf62eb84e7518f4e4ee523780951dfa132",
+      "sha256": "sha256:87344ef5ce85b8e6d514f17281f770ddb0cd7ac9eb5e65599e6e616822d65ae5",
       "size": 18300
     },
     {
@@ -228,8 +228,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/implementation-roadmap.md",
-      "sha256": "sha256:2405ad63c35442a884a4231461eb7ef58b1f92fa280e0facb26d6f2d57436f17",
-      "size": 65264
+      "sha256": "sha256:fe1a672b13757e712b6b3de56bc1b7e4b2b8d4e7b4586fede6125e492c6d864a",
+      "size": 65290
     },
     {
       "byte_mode": "lf-normalized",
@@ -269,8 +269,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/programs/keys-and-gates.md",
-      "sha256": "sha256:400da8e8d90edf260e97cc070939c89fa8d96d1dc9d1ce7c04d68811497aaf3e",
-      "size": 10007
+      "sha256": "sha256:0e9165ed0ef94a4e427b383110b392935fbabe413212200aeb00144f480f2e7d",
+      "size": 9994
     },
     {
       "byte_mode": "lf-normalized",
@@ -21127,8 +21127,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-01/public/cc0-effectiveness-amendment-2026-12-04.md",
-      "sha256": "sha256:e72f8c7eae6906ad648b99c814505acfd8268a1f7507f85a868cb81befb4422f",
-      "size": 29902
+      "sha256": "sha256:9eec7eb531f27b869f3c60c21ac018c3c043aa621138e07dda9abd3950cd243d",
+      "size": 29863
     },
     {
       "byte_mode": "lf-normalized",
@@ -21157,8 +21157,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/programs/6529NM-AP-01/public/institutional-record.md",
-      "sha256": "sha256:d5a332483f8463dd70d7a0b0e676f3c71af8c4837fa64966ae17b20d3ab8020a",
-      "size": 11315
+      "sha256": "sha256:09d93374933348d996d33c9a99e5264601145417981df04bf1f7ac39bd71197f",
+      "size": 11311
     },
     {
       "byte_mode": "lf-normalized",
@@ -22182,11 +22182,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xf1c92652db5518d8b4f3ad11937c9000cec9b03530ed8b404ac808ac31d64d78"
+        "digest": "0x8bf90cdc74e11b7be7178174b5b36e663bcf3f1516a9aeae76b158449bea1a5d"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:d7d13b3910754437b33f88672be90769506d08cf3d41d9b668a514bf4fe81293",
-      "size": 18051110
+      "sha256": "sha256:f281a113633a164a8628560133980fd6654d7702ef6c5da818316f63efa3ccfe",
+      "size": 18051053
     },
     {
       "byte_mode": "lf-normalized",
@@ -39433,9 +39433,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x546a8ed94b3078028c600ad5387d5981fd5645beba3e6e7763b9bb72b4391f1b"
+    "digest": "0xbf05721f2981a665782ce99e897f18a95f94ea9b7bcf3380800b14f4e4470a2c"
   },
-  "manifest_sha256": "sha256:7c3eec1ed26268d5449602ed1f0bbbaa79b30e994d0ac89d30c73563b3162035",
+  "manifest_sha256": "sha256:2b1b6f05423a0b9d1b79909f1779893209c97897c681860f72c339ee5fba346b",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

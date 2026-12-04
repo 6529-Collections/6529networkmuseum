@@ -10,10 +10,10 @@ registry, and what this change does about each. Base: `main` at `2e02ba92`.
 `W-0118`, `W-0121`, `W-0122` and `W-0123`. An exporter reads a role on a Work as
 a share in making it, so LIDO and Linked Art showed Foundation as a second maker.
 
-Every other work a platform issued is modelled without such a relation: a
+Every other work a platform issued is modelled without such a relation. A
 platform publishes the series the work belongs to
-(`ORGANIZATION_PUBLISHES_PROJECT`, role `publisher`), and a work issued outside
-a series names its platform in its mint fact, as *MAX PAIN* #4188/7394 names
+(`ORGANIZATION_PUBLISHES_PROJECT`, role `publisher`). A work issued outside a
+series names its platform in its mint fact, as *MAX PAIN* #4188/7394 names
 Nifty Gateway. The seven Works already name Foundation in their medium and mint
 fact. `W-0122` belongs to *Imagine The Earth Is Your Lover*, which The One
 Minutes originated; Foundation did not publish that series.

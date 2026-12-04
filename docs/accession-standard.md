@@ -238,8 +238,8 @@ statement in `supersedes`. The amendment:
 - leaves the records it amends unchanged.
 
 Validation fails if an amended record no longer holds the value the amendment
-quotes, if a current value is not the file's, or if an object in the lot names
-the file with another `sha256` and is not listed. For lot `6529NM.2026.001`
+quotes or if a current value is not the file's. It also fails if an object in
+the lot names the file with another `sha256` and is not listed. For lot `6529NM.2026.001`
 the Casey validator also reads the file at its commit and recomputes its size,
 SHA-256, IPFS address and canonical-body hash. An amendment in another lot is
 refused until a check of that kind covers the lot.
