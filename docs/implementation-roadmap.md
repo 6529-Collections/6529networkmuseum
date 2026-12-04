@@ -959,7 +959,7 @@ statement for lot `.006`.
 
 ## 2026-12-03 — Record corrections for release 4
 
-Three corrections to records that release 3 published, and one item not done
+Four corrections to records that release 3 published
 ([note](../notes/wip/2026-12-03-release-4-record-corrections.md)):
 
 - The seven `AGENT_PLAYS_ROLE` relations that named Foundation as `platform`
@@ -976,7 +976,10 @@ Three corrections to records that release 3 published, and one item not done
   `http://rightsstatements.org/vocab/InC/1.0/`, for the 171 works in copyright
   with no public licence, and CC0 1.0 for *MAX PAIN*. Its RightsStatements.org
   URIs now use the http form.
-- The W-0179 video is not on 6529's IPFS node: the node refuses an upload of
-  99,140,018 bytes with HTTP 413. `MED-1160` still cites the Nifty Gateway URL.
+- `MED-1160`, the W-0179 video, cites the token metadata's own `image_hash`,
+  `ipfs://QmS51RB8myoXbPjUfhLyXBqmitWphs3Ne6bPfQ7kNQR2No`, instead of the
+  Nifty Gateway CDN address; size and SHA-256 are unchanged. 6529's IPFS node
+  refused the file itself with HTTP 413, and raising that limit is separate
+  operations work.
 
 The amendment and the assignments await independent review.

@@ -5419,9 +5419,9 @@
         {
           "role": "playable_video",
           "media_reference_entity_id": "6529NM-MED-1160",
-          "url": "https://media.niftygateway.com/video/upload/v1661107798/aChrisly/YATREDA/ANDROMEDA/ASSETS/OE%20PACK/WOOD%20FRAMES%201-9/PACK-Sade%CC%81os_b34n9i.mp4",
+          "url": "ipfs://QmS51RB8myoXbPjUfhLyXBqmitWphs3Ne6bPfQ7kNQR2No",
           "token_metadata_fields": [
-            "animation_url"
+            "image_hash"
           ],
           "mime_type": "video/mp4",
           "sha256": "sha256:51d5be1537339bfb4216365e2caeef373c6e78172308d503ec43490b777bfd63",
@@ -5435,7 +5435,7 @@
             "mp4a"
           ],
           "same_bytes_at": [
-            "ipfs://QmS51RB8myoXbPjUfhLyXBqmitWphs3Ne6bPfQ7kNQR2No"
+            "https://media.niftygateway.com/video/upload/v1661107798/aChrisly/YATREDA/ANDROMEDA/ASSETS/OE%20PACK/WOOD%20FRAMES%201-9/PACK-Sade%CC%81os_b34n9i.mp4"
           ]
         }
       ]

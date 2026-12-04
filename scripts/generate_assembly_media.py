@@ -733,13 +733,37 @@ def render_all(source_dir: Path, workers: int) -> dict[int, dict[str, Any]]:
 # ---------------------------------------------------------------- manifest
 
 
+def cited_token_media(row: dict[str, Any]) -> dict[str, Any]:
+    """The token media entry the manifest cites for a work's video or book.
+
+    The evidence keeps the entry the token's animation_url names. Where that
+    address is a host that can change what it serves and the token metadata also
+    names the same bytes at an IPFS address, the manifest cites the IPFS address.
+    Only W-0179 (.080) has such a pair: its image_hash, QmS51RB8…, holds the
+    bytes of its Nifty Gateway animation_url.
+    """
+
+    media = row["token_media"][row["token_media_index"]]
+    if media["uri"].startswith("ipfs://"):
+        return media
+    addressed = [
+        other
+        for other in row["token_media"]
+        if other is not media
+        and other["uri"].startswith("ipfs://")
+        and other["sha256"] == media["sha256"]
+        and other["byte_size"] == media["byte_size"]
+    ]
+    return addressed[0] if addressed else media
+
+
 def token_media_item(row: dict[str, Any], ids: dict[str, Any]) -> list[dict[str, Any]]:
     index = row.get("token_media_index")
     if ids["token_media_kind"] is None:
         if index is not None:
             raise AssemblyMediaError(f"work {row['schedule_number']} has unexpected token media")
         return []
-    media = row["token_media"][index]
+    media = cited_token_media(row)
     item: dict[str, Any] = {
         "role": ids["token_media_kind"],
         "media_reference_entity_id": ids["token_media_entity_id"],
@@ -1034,16 +1058,21 @@ def verify(*, check_alt_text: bool = True) -> tuple[int, int, int]:
             if token_media:
                 raise AssemblyMediaError(f"unexpected token media item: {object_id(number)}")
         else:
-            media = row["token_media"][row["token_media_index"]]
+            media = cited_token_media(row)
             if (
                 len(token_media) != 1
                 or token_media[0]["role"] != expected_ids["token_media_kind"]
                 or token_media[0]["media_reference_entity_id"] != expected_ids["token_media_entity_id"]
                 or token_media[0]["url"] != media["uri"]
+                or token_media[0]["token_metadata_fields"] != media["token_metadata_fields"]
                 or token_media[0]["sha256"] != media["sha256"]
                 or token_media[0]["byte_size"] != media["byte_size"]
             ):
                 raise AssemblyMediaError(f"token media binding mismatch: {object_id(number)}")
+            if expected_ids["token_media_kind"] == "playable_video" and token_media[0]["same_bytes_at"] != sorted(
+                other["uri"] for other in row["token_media"] if other is not media and other["sha256"] == media["sha256"]
+            ):
+                raise AssemblyMediaError(f"token media same_bytes_at mismatch: {object_id(number)}")
             if expected_ids["token_media_kind"] == "html_book" and (
                 token_media[0]["dependencies"]["inventory_sha256"] != dependency_inventory_sha
             ):

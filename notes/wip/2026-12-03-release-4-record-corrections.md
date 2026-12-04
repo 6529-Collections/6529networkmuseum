@@ -90,24 +90,49 @@ build wrote 180 rights payloads, every rights record except
 objects, so no manifest found any. The cause is in the build and the export,
 not in this repository.
 
-## 4. W-0179 video on 6529's IPFS node
+## 4. W-0179 video: the token's own CID
 
-Not done. The video named by `6529NM-MED-1160` was downloaded on 3 December
-(99,140,018 bytes, SHA-256 `51d5be15…bfd63`, the recorded value). The node's
-`/api/v0/add` returned HTTP 413 for it; hash-only adds of 60 MB and more also
-return 413, and the node forbids `block/put`, `dag/import` and `pin/add`. The
-CID that `add --cid-version=1 --raw-leaves --chunker=size-1048576` gives the
-file is `bafybeic7zeckf2zl2vfmshilkmcwkxnzyqm4xdudedub5nrhzslbysd7am`
-(computed locally; the same builder matched the node's CID for a 3 MiB test
-file). One 1 MiB chunk was added and pinned during the attempt. The token
-metadata's own `image_hash`, `ipfs://QmS51RB8myoXbPjUfhLyXBqmitWphs3Ne6bPfQ7kNQR2No`,
-is served by `media.6529.io` with the same 99,140,018 bytes and SHA-256
-(read 22:50:42Z). `MED-1160` and the lot presentation manifest are unchanged.
+`6529NM-MED-1160` cited the video at Nifty Gateway's CDN, the address in the
+token's `animation_url`. The token metadata's own `image_hash` names the same
+bytes on IPFS, `ipfs://QmS51RB8myoXbPjUfhLyXBqmitWphs3Ne6bPfQ7kNQR2No`, and
+`evidence/assembly-collection-media/sources.json` already records them there
+(read through Pinata on 29 November, 99,140,018 bytes, SHA-256
+`51d5be1537339bfb4216365e2caeef373c6e78172308d503ec43490b777bfd63`). On
+4 December, 13:09:51Z to 13:09:52Z, `https://media.6529.io/ipfs/QmS51RB8my…`
+returned 99,140,018 bytes with that SHA-256, and the CIDv0 recomputed from the
+bytes (256 KiB chunks, the default for `ipfs add`) is `QmS51RB8my…`.
+
+The record now cites that CID. `scripts/generate_assembly_media.py` cites, for
+a token video whose `animation_url` is on a host that can change what it
+serves, the IPFS address the token metadata names for the same bytes; only
+.080 has such a pair. In the lot presentation manifest the item's `url` is the
+CID, `token_metadata_fields` is `["image_hash"]`, and `same_bytes_at` keeps the
+CDN address. In `MED-1160`, `source_locator.uri` and `token_source_locator.uri`
+are the CID, `source_observation.status` is `retrieved`, and both fixity bases
+say that the CID is the token metadata's own `image_hash` and that the
+`animation_url` names the same bytes at the CDN. Size and SHA-256 are
+unchanged. The evidence file is unchanged. The lot's public records are
+constructed and unreviewed, so they are regenerated in place, as #111 did;
+`MED-1160`'s earlier payload was `sha256:e7a7f60a08b12eeefdc911279a44bdd2e5b3b312233180a78c0dd44d7c2eff5d`
+(content hash `0x16644130f5059f6419a26f64a1d50ff7ab779bc0f2bdf5e898a2b77177a51796`).
+No CSP change.
+
+Before this decision, the video was downloaded from the CDN on 3 December
+(same size and SHA-256) and sent to 6529's IPFS node with
+`/api/v0/add?cid-version=1&raw-leaves=true&chunker=size-1048576&pin=true`. The
+node answered HTTP 413; hash-only adds of 60 MB and more also get 413, and the
+node refuses `block/put`, `dag/import` and `pin/add` with 403. That add would
+have given `bafybeic7zeckf2zl2vfmshilkmcwkxnzyqm4xdudedub5nrhzslbysd7am`. One
+1 MiB chunk, `bafkreidhmaqtavapo35phduubfvvuwqmehffg4yf5jg2z4sryeo2egppbi`, was
+added and pinned during the attempt.
 
 ## Open
 
-- W-0179: raise the node's upload limit, or decide whether to cite the token's
-  own CID.
+- Operations: the 6529 IPFS node's upload limit (HTTP 413 at 60 MB and above)
+  keeps large media off the node; raising it is separate work. Whether the node
+  pins `QmS51RB8my…` is unknown, since `pin/ls` is refused.
+- The object entry for .080 still links the video at the CDN address the token's
+  `animation_url` names.
 - 28 works in lot .007 (`.083`, `.084`, `.086` and the 25 Carousel Curated
   slides) have no identified photographer; they are In Copyright. In Copyright:
   Rights-holder(s) Unlocatable or Unidentifiable would need a recorded search.

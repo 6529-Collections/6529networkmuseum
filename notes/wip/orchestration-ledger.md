@@ -4782,8 +4782,9 @@ tombstones. Added `6529NM.2026.001.FIELD-AMD-01`: the ten `sha256` fields beside
 `bf70ba3`'s release manifest now read `b7ec8378…` (33,119 bytes, CID
 `bafkreifx5sbx…`) in the current view, with `d05f75c6…` as `manifest_sha256`.
 Rights registry 1.2.0: 181 object assignments, 171 of them In Copyright at
-`http://rightsstatements.org/vocab/InC/1.0/`. Not done: the W-0179 video, which
-the IPFS node refused with HTTP 413 at 99,140,018 bytes; the CID the add would
-give is `bafybeic7zeckf2zl2vfmshilkmcwkxnzyqm4xdudedub5nrhzslbysd7am`. Open: review
-of the amendment and the assignments; InC-RUU for the 28 works without an
-identified photographer; the `.160` licence document.
+`http://rightsstatements.org/vocab/InC/1.0/`. `MED-1160` (W-0179 video) cites the
+token metadata's own `image_hash`, `ipfs://QmS51RB8myoXbPjUfhLyXBqmitWphs3Ne6bPfQ7kNQR2No`,
+re-read from media.6529.io on 4 December (99,140,018 bytes, `51d5be15…`). The IPFS
+node refused the file with HTTP 413; raising its upload limit is operations
+work. Open: review of the amendment and the assignments; InC-RUU for the 28
+works without an identified photographer; the `.160` licence document.

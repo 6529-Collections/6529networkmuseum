@@ -232,7 +232,7 @@ Status vocabulary:
 
 | File | Status | Contents |
 |---|---|---|
-| [`notes/wip/2026-12-03-release-4-record-corrections.md`](notes/wip/2026-12-03-release-4-record-corrections.md) | active correction note | Release 4 corrections: Foundation's seven platform relations retired, the lot `.001` field correction amendment, a rights term for every rights record and the http RightsStatements.org URIs, why no IIIF manifest carried rights, and the W-0179 video the IPFS node refused |
+| [`notes/wip/2026-12-03-release-4-record-corrections.md`](notes/wip/2026-12-03-release-4-record-corrections.md) | active correction note | Release 4 corrections: Foundation's seven platform relations retired, the lot `.001` field correction amendment, a rights term for every rights record and the http RightsStatements.org URIs, why no IIIF manifest carried rights, and the W-0179 video cited at the token metadata's own `image_hash` CID |
 | [`notes/wip/2026-11-29-museum-standards-essay.md`](notes/wip/2026-11-29-museum-standards-essay.md) | WIP note | The museum standards essay: why it is `RP-0005`, the worked examples, sources that refused automated reading, and open items |
 | [`notes/wip/2026-11-29-assembly-objects-o4.md`](notes/wip/2026-11-29-assembly-objects-o4.md) | active batch ledger | Assembly object batch O4: record layout, entity conventions shared with O1–O3, condition findings (.096 truncated harvest copy, .104 disabled gateway, .107 lost Arweave data) and open items |
 | [`notes/wip/2026-11-29-assembly-curatorial.md`](notes/wip/2026-11-29-assembly-curatorial.md) | active curatorial ledger | Assembly Collection series decisions, platform organizations, Curated Acquisition `6529NM-CA-2026-007`, relation ID allocation and open items |

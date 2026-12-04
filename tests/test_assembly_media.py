@@ -170,6 +170,29 @@ class ManifestTests(unittest.TestCase):
         for phrase in ("pending permission", "display permission", "withheld", "display authority"):
             self.assertNotIn(phrase, text)
 
+    def test_videos_are_cited_at_ipfs_addresses(self) -> None:
+        # W-0179's animation_url is on Nifty Gateway's CDN; the token metadata's own
+        # image_hash names the same bytes on IPFS, and that CID is the one cited.
+        manifest = json.loads(media.MANIFEST_PATH.read_text(encoding="utf-8"))
+        videos = [entry for item in manifest["items"] for entry in item["token_media"] if entry["role"] == "playable_video"]
+        self.assertEqual(5, len(videos))
+        for entry in videos:
+            self.assertTrue(entry["url"].startswith("ipfs://"), entry["url"])
+        sadeos = next(entry for entry in videos if entry["media_reference_entity_id"] == "6529NM-MED-1160")
+        self.assertEqual("ipfs://QmS51RB8myoXbPjUfhLyXBqmitWphs3Ne6bPfQ7kNQR2No", sadeos["url"])
+        self.assertEqual(["image_hash"], sadeos["token_metadata_fields"])
+        self.assertEqual(99140018, sadeos["byte_size"])
+        self.assertEqual("sha256:51d5be1537339bfb4216365e2caeef373c6e78172308d503ec43490b777bfd63", sadeos["sha256"])
+        self.assertEqual(1, len(sadeos["same_bytes_at"]))
+        self.assertTrue(sadeos["same_bytes_at"][0].startswith("https://media.niftygateway.com/"))
+        entity = json.loads((REPO_ROOT / "records/entities/6529NM-MED-1160.json").read_text(encoding="utf-8"))["payload"]
+        record = entity["profile"]["media"]
+        self.assertEqual(sadeos["url"], record["source_locator"]["uri"])
+        self.assertEqual("retrieved", record["source_observation"]["status"])
+        self.assertIn("This CID is the token metadata's own image_hash.", record["fixity"]["basis"])
+        self.assertEqual(sadeos["byte_size"], record["source_byte_size"])
+        self.assertEqual(sadeos["sha256"], record["fixity"]["digest"])
+
 
 if __name__ == "__main__":
     unittest.main()
