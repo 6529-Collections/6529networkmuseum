@@ -26,27 +26,6 @@ If you are unsure where a contribution belongs,
 describing what you found and the evidence available. A maintainer can help
 identify the right record.
 
-## Reporting a problem
-
-Report a wrong fact or a missing source with the Correction form, and a
-broken page or script with the Bug report form, on the
-[new issue page](https://github.com/6529-Collections/6529networkmuseum/issues/new/choose).
-
-- Search the open and closed issues first. If the problem is already
-  there, add a thumbs-up, or a comment with evidence the issue lacks.
-- Report one problem per issue.
-- Report only what you have checked yourself. A report written with an
-  AI tool is welcome when you have checked every fact and link in it.
-  Do not file unverified findings from an AI or automated review, alone
-  or in bulk.
-- Do not post keys, tokens, seed phrases, private messages or other
-  people's personal data.
-- Report restricted material published by mistake, or a security
-  problem, privately, as [SECURITY.md](SECURITY.md) describes.
-- Not on GitHub? Post in the
-  [6529 Tech Feedback wave](https://6529.io/waves/e933d8d6-0c78-4e8f-aa12-f67d8c11b4dc)
-  on 6529.io.
-
 ## Pull requests preserve attribution
 
 Anyone may fork the repository, propose a change, and participate in its visible
