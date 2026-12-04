@@ -4798,3 +4798,9 @@ sixteen `cc0-1.0` registry assignments; the program note is `effective`.
 `6529NM-AP-01-CC0-EFFECTIVE-2026-12-04-001` supersedes the reviewed program and
 outcome CC0 statements and records the corrected pages. Open: review of the
 rights records and the amendment.
+
+### 2026-12-04 - CC0 record for the Conflict at Its Edges cover
+
+Added `6529NM-PG-2026-001.RIGHTS.01` for `6529NM-MED-0004` (CC0 1.0, effective
+`2026-08-06T13:19:28.882Z`, drop `002bfa4f-8416-48bf-b35e-38f354e9a9f0`) and its
+`cc0-1.0` registry assignment; 198 assignments in all. Open: review.

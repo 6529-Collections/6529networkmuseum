@@ -153,6 +153,15 @@ class RightsHandbookValidationTests(unittest.TestCase):
         self.mutate_registry(revert_note)
         self.assertTrue(any("Keys and Gates CC0 is effective" in issue for issue in validate(self.root)))
 
+    def test_conflict_cover_is_assigned_cc0_through_its_own_record(self) -> None:
+        registry = json.loads(self.registry_path.read_text(encoding="utf-8"))
+        rows = [row for row in registry["object_assignments"] if row["object_id"] == "6529NM-MED-0004"]
+        self.assertEqual(["cc0-1.0"], [row["expression_id"] for row in rows])
+        record = json.loads((self.root / rows[0]["rights_record_path"]).read_text(encoding="utf-8"))["payload"]
+        self.assertEqual("6529NM-MED-0004", record["object_id"])
+        self.assertEqual("2026-08-06T13:19:28.882Z", record["effective_at"])
+        self.assertIn("?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0", json.dumps(record["evidence_refs"]))
+
     def test_keys_and_gates_work_must_be_assigned_cc0(self) -> None:
         def mutate(registry: dict) -> None:
             for row in registry["object_assignments"]:

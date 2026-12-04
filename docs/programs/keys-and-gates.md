@@ -38,8 +38,8 @@ quality, and suitability for permanent CC0 accession.
 
 The program is CC0-only. Written consent is required when people are depicted;
 identifiable minors are excluded, as are submissions that expose sensitive
-personal data, doxxing vectors, or vulnerable situations. Each of the
-sixteen artists released the work under CC0 on the terms of the call. The
+personal data, doxxing vectors, or vulnerable situations. The artist of
+each of the sixteen photographs released it under CC0 on the terms of the call. The
 condition, selection and purchase by the Museum, was met when the 6529 Network
 chose the photographs and the Museum Safe paid for them on 16 September 2026,
 and CC0 1.0 dedicates each work to the public domain

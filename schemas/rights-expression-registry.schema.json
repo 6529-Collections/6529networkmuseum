@@ -152,9 +152,9 @@
     "objectAssignment": {
       "type": "object",
       "properties": {
-        "object_id": {"type": "string", "pattern": "^(6529NM\\.[0-9]{4}\\.[0-9]{3}\\.[0-9]{2,3}|6529NM-W-[0-9]{4})$", "description": "An accession object, or the Work of a program outcome that has no accession object yet."},
+        "object_id": {"type": "string", "pattern": "^(6529NM\\.[0-9]{4}\\.[0-9]{3}\\.[0-9]{2,3}|6529NM-W-[0-9]{4}|6529NM-MED-[0-9]{4})$", "description": "An accession object, the Work of a program outcome that has no accession object yet, or a Museum-authored media record."},
         "expression_id": {"type": "string"},
-        "rights_record_path": {"type": "string", "pattern": "^records/(accessions|programs)/.+/rights/.+\\.json$"},
+        "rights_record_path": {"type": "string", "pattern": "^records/(accessions|programs|proposed-gifts)/.+/rights/.+\\.json$"},
         "evidence_basis": {"type": "string", "minLength": 20}
       },
       "required": ["object_id", "expression_id", "rights_record_path", "evidence_basis"],

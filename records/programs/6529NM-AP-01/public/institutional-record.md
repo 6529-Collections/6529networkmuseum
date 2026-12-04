@@ -49,7 +49,7 @@ This is the latest retained control observation in the canonical repository. It 
 
 The retained evidence supports sixteen signed `WINNER` submissions in the program Wave. The selection record explicitly says that sixteen is not a guaranteed acquisition quantity; rank-order fallback applies when a selected work is unavailable or fails program terms, and final quantity is related to Meme Card mints.
 
-The program terms record a planned price of `0.5 ETH` per acquired work and a planned custody reference of `networkmuseum.6529.eth`. Those are program terms and planning references. The evidence set contains no verified mint, deployed contract, token ID, CAIP-19 identity, purchase, payment, title passage, transfer, custody receipt, or accession for these outcomes.
+The program terms record a planned price of `0.5 ETH` per acquired work and a planned custody reference of `networkmuseum.6529.eth`. Those are program terms and planning references. The Museum Safe's payments for the sixteen places on 16 September 2026 are recorded in the [funding and payments amendment](funding-and-artist-payment-amendment-2026-11-29.md). The evidence set contains no verified mint, deployed contract, token ID, CAIP-19 identity, title passage, transfer, custody receipt, or accession for these outcomes.
 
 The future acquisition method is described in the working ontology as primary mint and purchase under program terms. Mint topology remains undecided between a dedicated 6529Stream instance and a main-Stream subcollection. No topology, contract, or transaction should be inferred from the selected state or the media derivatives.
 
@@ -117,7 +117,7 @@ The written scholarship, contextual image presentation, responsive derivative se
 The public corpus does not establish:
 
 - minting, deployment, token ID, contract, network, metadata, or CAIP-19 identity;
-- purchase, payment, sale completion, title passage, or acquisition completion;
+- title passage or acquisition completion (the payments of 16 September 2026 are recorded separately);
 - transfer to or receipt by `networkmuseum.6529.eth`;
 - a model release, depicted-person consent, or rights that CC0 does not cover, such as privacy and publicity rights;
 - preservation-master creation or token-level technical completion;

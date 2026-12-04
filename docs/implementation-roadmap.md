@@ -986,8 +986,8 @@ The amendment and the assignments await independent review.
 
 ## 2026-12-04 — Keys and Gates CC0 in effect
 
-Each of the sixteen Keys and Gates artists declared CC0 on the terms of the
-call, and the selection and the Museum's payments of 16 September 2026 met the
+The artist of each of the sixteen Keys and Gates photographs declared CC0 on
+the terms of the call, and the selection and the Museum's payments of 16 September 2026 met the
 condition. Sixteen rights records, `6529NM-AP-01.RIGHTS.001` to `.016`, record
 CC0 1.0 for the Works `6529NM-W-0008` to `0023`, each effective at the payment
 transaction for its place, and the rights registry assigns each one CC0. The
@@ -995,3 +995,11 @@ transaction for its place, and the rights registry assigns each one CC0. The
 supersedes the program and outcome records' CC0 statements without changing
 them and quotes the earlier wording of each corrected page. The rights records
 await independent review.
+
+## 2026-12-04 — CC0 record for the Conflict at Its Edges cover
+
+`6529NM-MED-0004`, the Museum's cover for the *Conflict at Its Edges* Wave
+proposal, gains the rights record `6529NM-PG-2026-001.RIGHTS.01`: CC0 1.0,
+effective when the drop that published the cover with the label CC0-1.0 was
+made, 6 August 2026 at 13:19:28 UTC. The rights registry assigns it CC0. The
+record awaits independent review.

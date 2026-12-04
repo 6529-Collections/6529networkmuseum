@@ -2479,7 +2479,7 @@
       "object_id": "6529NM-W-0017",
       "expression_id": "cc0-1.0",
       "rights_record_path": "records/programs/6529NM-AP-01/rights/6529NM-AP-01.RIGHTS.010.json",
-      "evidence_basis": "The artist of Keys and Gates place 10 declared the photograph CC0 on the terms of the call, which accepts only CC0 work; selection and the Museum's payment of 16 September 2026 met the condition, and the rights record states CC0 1.0."
+      "evidence_basis": "The artist of Keys and Gates place 10 declared the photograph CC0 on the terms of the call, which accepts only CC0 work. The funding record names the Museum Safe's 0.5 ETH of 16 September 2026 as the payment for this place but could not tie the receiving address to the artist; the Museum takes that payment as meeting the condition, and the rights record states CC0 1.0."
     },
     {
       "object_id": "6529NM-W-0018",
@@ -2516,6 +2516,12 @@
       "expression_id": "cc0-1.0",
       "rights_record_path": "records/programs/6529NM-AP-01/rights/6529NM-AP-01.RIGHTS.016.json",
       "evidence_basis": "The artist of Keys and Gates place 16 declared the photograph CC0 on the terms of the call, which accepts only CC0 work; selection and the Museum's payment of 16 September 2026 met the condition, and the rights record states CC0 1.0."
+    },
+    {
+      "object_id": "6529NM-MED-0004",
+      "expression_id": "cc0-1.0",
+      "rights_record_path": "records/proposed-gifts/6529NM-PG-2026-001/rights/6529NM-PG-2026-001.RIGHTS.01.json",
+      "evidence_basis": "The Museum published its Conflict at Its Edges proposal cover with part 1 of the Wave drop of 6 August 2026 under the rights label CC0-1.0, and the rights record states CC0 1.0."
     }
   ],
   "program_notes": [
@@ -2523,7 +2529,7 @@
       "program_id": "6529NM-AP-01",
       "expression_id": "cc0-1.0",
       "effective_status": "effective",
-      "explanation": "Keys and Gates accepts only CC0 work, and each of the sixteen selected artists declared CC0 on the terms of the call. The 6529 Network selected the photographs and the Museum Safe paid for all sixteen places on 16 September 2026, which met the condition. CC0 1.0 dedicates each work to the public domain; each work has its own rights record and assignment. The works are not yet minted or accessioned."
+      "explanation": "Keys and Gates accepts only CC0 work, and the artist of each of the sixteen selected photographs declared CC0 on the terms of the call. The 6529 Network selected the photographs and the Museum Safe paid for all sixteen places on 16 September 2026, which met the condition. CC0 1.0 dedicates each work to the public domain; each work has its own rights record and assignment. The works are not yet minted or accessioned."
     }
   ],
   "museum_practice_status_definitions": {

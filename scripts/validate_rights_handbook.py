@@ -272,7 +272,7 @@ def validate(root: Path = ROOT) -> list[str]:
         issues.append("object assignments must cover each Casey accession object exactly once")
     rights_paths = {
         path.relative_to(root).as_posix()
-        for folder in ("accessions", "programs")
+        for folder in ("accessions", "programs", "proposed-gifts")
         for path in (root / "records" / folder).glob("*/rights/*.json")
     }
     assigned_paths = {item.get("rights_record_path") for item in assignments if isinstance(item, dict)}
@@ -295,7 +295,7 @@ def validate(root: Path = ROOT) -> list[str]:
         if not isinstance(rights_path_value, str):
             continue
         rights_path = (root / rights_path_value).resolve()
-        allowed_roots = [(root / "records" / folder).resolve() for folder in ("accessions", "programs")]
+        allowed_roots = [(root / "records" / folder).resolve() for folder in ("accessions", "programs", "proposed-gifts")]
         if not any(rights_path.is_relative_to(allowed) for allowed in allowed_roots) or not rights_path.is_file():
             issues.append(f"{object_id}: rights record is missing or escapes records/: {rights_path_value}")
             continue

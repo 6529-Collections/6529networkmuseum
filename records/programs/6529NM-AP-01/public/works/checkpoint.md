@@ -15,7 +15,7 @@ A bare torso shows through an opening in black fabric. Sheer black cloth hides t
 ## Record
 
 - **Person shown:** The record does not establish who the person is, their age, or whether the photograph is a self-portrait. The artist states that written consent documentation can be supplied on request; the Museum holds no copy.
-- **Image presentation:** Shown only on the Museum’s Keys and Gates pages, under the [display authorization of 11 August 2026](../media-display-authorization-amendment-2026-08-11.md). No reuse is granted.
+- **Image presentation:** Shown only on the Museum’s Keys and Gates pages, under the [display authorization of 11 August 2026](../media-display-authorization-amendment-2026-08-11.md). That authorization gives no permission of its own; the photograph's CC0 dedication is under Rights, and the questions about the people shown stay open.
 - **Visual description:** A bare torso emerges from folds of black fabric against a nearly black background.
 - **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the payment the Museum Safe sent for this place on 16 September 2026 met the condition.
 - **As submitted:** place withheld, 2026; Fujifilm X-T4 at 16 mm; colour in Lightroom and background retouching in Photoshop; the artist states that nothing was composited or generated.

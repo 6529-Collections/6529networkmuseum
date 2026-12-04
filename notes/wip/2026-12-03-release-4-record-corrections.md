@@ -128,8 +128,9 @@ added and pinned during the attempt.
 
 ## 5. Keys and Gates: CC0 in effect (decided 4 December)
 
-The program is CC0-only (`program.json` `rules.rights`), and each of the
-sixteen selected artists declared CC0 in the submission, most on condition of
+The program is CC0-only (`program.json` `rules.rights`), and the artist of
+each of the sixteen selected photographs declared CC0 in the submission (fifteen
+artists; HugoFaz made two), most on condition of
 selection and purchase by the Museum. The 6529 Network selected all sixteen and
 the Museum Safe paid for all sixteen places on 16 September 2026, which met the
 condition; the place 10 payee question has no bearing on it. CC0 1.0 dedicates
@@ -158,6 +159,21 @@ each work to the public domain.
 - Declarations of places 2, 10 and 11 speak of the work being "permanently
   accessioned", and place 15 of use "upon accession"; they are quoted as
   written.
+
+## 6. The Conflict at Its Edges cover is CC0 (decided 4 December)
+
+`6529NM-MED-0004`, the Museum's cover for the *Conflict at Its Edges* proposal,
+had no rights record; its media record says `cleared`, "Source rights label:
+CC0-1.0". New record `6529NM-PG-2026-001.RIGHTS.01`
+(`records/proposed-gifts/6529NM-PG-2026-001/rights/`), `object_id`
+`6529NM-MED-0004`, CC0 1.0, all grants `granted`, effective
+`2026-08-06T13:19:28.882Z`, the drops API `created_at` of drop
+`002bfa4f-8416-48bf-b35e-38f354e9a9f0` (serial 1276093), which carried the
+cover in part 1. It cites the drop link, the publication package
+(`wave-storm.json`, part 1 media `rights_label: CC0-1.0`), the readback
+`6529NM-WAVE-PUB-OBS-2026-08-08-001` and the retained API projection. The
+Wave text itself has no CC0 sentence; the label travels with the published
+media in the package and the readback. The registry assigns it `cc0-1.0`.
 
 ## Open
 

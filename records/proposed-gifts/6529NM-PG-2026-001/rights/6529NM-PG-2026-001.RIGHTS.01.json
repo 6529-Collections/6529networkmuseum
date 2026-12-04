@@ -1,0 +1,167 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x53350d369d34536cff360f1464a850e56b56005e0291f03bf8dcf47b7dbb3710"
+    },
+    "effectiveAt": 1786022368,
+    "recordType": "RIGHTS_STATEMENT",
+    "schemaId": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xeccf47a340ee982a197cde4974e68e170b50f57e6fede61e6bd08502c7b91f4e",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/rights/6529NM-PG-2026-001.RIGHTS.01.json"
+  },
+  "payload": {
+    "basis": "The 6529 Network Museum made this cover for its Wave proposal Conflict at Its Edges. It published the cover with part 1 of drop 002bfa4f-8416-48bf-b35e-38f354e9a9f0, serial 1276093, in the 6529 Network Museum Wave on 6 August 2026 at 13:19:28 UTC. The publication package labels the cover CC0-1.0, and the Museum's readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001, records that label for part 1. CC0 1.0 dedicates the cover to the public domain, and the Museum asserts no copyright in it. The cover is a Museum graphic of text and a rule; it is not derived from any of the five photographs.",
+    "constructor": {
+      "id": "claude-task:conflict-cover-cc0-2026-12-04",
+      "observed_at": "2026-12-04T15:00:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-12-04T15:00:00Z",
+    "effective_at": "2026-08-06T13:19:28.882Z",
+    "events": [
+      {
+        "authority_reference": "6529NM-PG-2026-001",
+        "event_id": "6529NM-PG-2026-001.RIGHTS.01.EVENT.rights_assertion.1276093",
+        "event_type": "rights_assertion",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Wave part-1 rights declaration",
+            "observed_at": "2026-08-08T10:15:02.0167151Z",
+            "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Publication package, part 1 cover: rights label CC0-1.0",
+            "observed_at": "2026-08-08T10:15:02.0167151Z",
+            "sha256": "sha256:17e365ed66258ee3dbf7029b8f15f3c629e81331092de765f1b861537a4bf0c9",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/wave-storm.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001",
+            "observed_at": "2026-08-08T10:15:02.0167151Z",
+            "sha256": "sha256:b1f57fa0010bdaf0f9f21854f88e446e7f20b4a1921ab6fd075d4836c5920e58",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/wave-publication-observation-2026-08-08.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Drops API projection of the drop: created_at 2026-08-06T13:19:28.882Z",
+            "observed_at": "2026-11-29T15:17:05.831Z",
+            "sha256": "sha256:6d7bd11f8831119d1edaeb1b651bb6bc7aee05bec8f74b69b09aceb557f9ec23",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/projections/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0.json"
+          }
+        ],
+        "occurred_at": "2026-08-06T13:19:28.882Z"
+      }
+    ],
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Wave part-1 rights declaration",
+        "observed_at": "2026-08-08T10:15:02.0167151Z",
+        "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Publication package, part 1 cover: rights label CC0-1.0",
+        "observed_at": "2026-08-08T10:15:02.0167151Z",
+        "sha256": "sha256:17e365ed66258ee3dbf7029b8f15f3c629e81331092de765f1b861537a4bf0c9",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/wave-storm.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001",
+        "observed_at": "2026-08-08T10:15:02.0167151Z",
+        "sha256": "sha256:b1f57fa0010bdaf0f9f21854f88e446e7f20b4a1921ab6fd075d4836c5920e58",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/wave-publication-observation-2026-08-08.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Drops API projection of the drop: created_at 2026-08-06T13:19:28.882Z",
+        "observed_at": "2026-11-29T15:17:05.831Z",
+        "sha256": "sha256:6d7bd11f8831119d1edaeb1b651bb6bc7aee05bec8f74b69b09aceb557f9ec23",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-august-decisions/projections/drop-002bfa4f-8416-48bf-b35e-38f354e9a9f0.json"
+      }
+    ],
+    "grants": {
+      "accessibility": {
+        "basis": "Accessibility derivatives granted under CC0 1.0. The 6529 Network Museum made this cover for its Wave proposal Conflict at Its Edges. It published the cover with part 1 of drop 002bfa4f-8416-48bf-b35e-38f354e9a9f0, serial 1276093, in the 6529 Network Museum Wave on 6 August 2026 at 13:19:28 UTC. The publication package labels the cover CC0-1.0, and the Museum's readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001, records that label for part 1. CC0 1.0 dedicates the cover to the public domain, and the Museum asserts no copyright in it. The cover is a Museum graphic of text and a rule; it is not derived from any of the five photographs.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T15:00:00Z"
+      },
+      "ai_training": {
+        "basis": "Use as training or analysis material granted under CC0 1.0. The 6529 Network Museum made this cover for its Wave proposal Conflict at Its Edges. It published the cover with part 1 of drop 002bfa4f-8416-48bf-b35e-38f354e9a9f0, serial 1276093, in the 6529 Network Museum Wave on 6 August 2026 at 13:19:28 UTC. The publication package labels the cover CC0-1.0, and the Museum's readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001, records that label for part 1. CC0 1.0 dedicates the cover to the public domain, and the Museum asserts no copyright in it. The cover is a Museum graphic of text and a rule; it is not derived from any of the five photographs.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T15:00:00Z"
+      },
+      "derivative_use": {
+        "basis": "Derivative use granted under CC0 1.0. The 6529 Network Museum made this cover for its Wave proposal Conflict at Its Edges. It published the cover with part 1 of drop 002bfa4f-8416-48bf-b35e-38f354e9a9f0, serial 1276093, in the 6529 Network Museum Wave on 6 August 2026 at 13:19:28 UTC. The publication package labels the cover CC0-1.0, and the Museum's readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001, records that label for part 1. CC0 1.0 dedicates the cover to the public domain, and the Museum asserts no copyright in it. The cover is a Museum graphic of text and a rule; it is not derived from any of the five photographs.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T15:00:00Z"
+      },
+      "exhibition": {
+        "basis": "Exhibition and display granted under CC0 1.0. The 6529 Network Museum made this cover for its Wave proposal Conflict at Its Edges. It published the cover with part 1 of drop 002bfa4f-8416-48bf-b35e-38f354e9a9f0, serial 1276093, in the 6529 Network Museum Wave on 6 August 2026 at 13:19:28 UTC. The publication package labels the cover CC0-1.0, and the Museum's readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001, records that label for part 1. CC0 1.0 dedicates the cover to the public domain, and the Museum asserts no copyright in it. The cover is a Museum graphic of text and a rule; it is not derived from any of the five photographs.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T15:00:00Z"
+      },
+      "migration_emulation": {
+        "basis": "Migration and emulation granted under CC0 1.0. The 6529 Network Museum made this cover for its Wave proposal Conflict at Its Edges. It published the cover with part 1 of drop 002bfa4f-8416-48bf-b35e-38f354e9a9f0, serial 1276093, in the 6529 Network Museum Wave on 6 August 2026 at 13:19:28 UTC. The publication package labels the cover CC0-1.0, and the Museum's readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001, records that label for part 1. CC0 1.0 dedicates the cover to the public domain, and the Museum asserts no copyright in it. The cover is a Museum graphic of text and a rule; it is not derived from any of the five photographs.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T15:00:00Z"
+      },
+      "preservation": {
+        "basis": "Preservation copies granted under CC0 1.0. The 6529 Network Museum made this cover for its Wave proposal Conflict at Its Edges. It published the cover with part 1 of drop 002bfa4f-8416-48bf-b35e-38f354e9a9f0, serial 1276093, in the 6529 Network Museum Wave on 6 August 2026 at 13:19:28 UTC. The publication package labels the cover CC0-1.0, and the Museum's readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001, records that label for part 1. CC0 1.0 dedicates the cover to the public domain, and the Museum asserts no copyright in it. The cover is a Museum graphic of text and a rule; it is not derived from any of the five photographs.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T15:00:00Z"
+      },
+      "print": {
+        "basis": "Print granted under CC0 1.0. The 6529 Network Museum made this cover for its Wave proposal Conflict at Its Edges. It published the cover with part 1 of drop 002bfa4f-8416-48bf-b35e-38f354e9a9f0, serial 1276093, in the 6529 Network Museum Wave on 6 August 2026 at 13:19:28 UTC. The publication package labels the cover CC0-1.0, and the Museum's readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001, records that label for part 1. CC0 1.0 dedicates the cover to the public domain, and the Museum asserts no copyright in it. The cover is a Museum graphic of text and a rule; it is not derived from any of the five photographs.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T15:00:00Z"
+      },
+      "publication": {
+        "basis": "Publication granted under CC0 1.0. The 6529 Network Museum made this cover for its Wave proposal Conflict at Its Edges. It published the cover with part 1 of drop 002bfa4f-8416-48bf-b35e-38f354e9a9f0, serial 1276093, in the 6529 Network Museum Wave on 6 August 2026 at 13:19:28 UTC. The publication package labels the cover CC0-1.0, and the Museum's readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001, records that label for part 1. CC0 1.0 dedicates the cover to the public domain, and the Museum asserts no copyright in it. The cover is a Museum graphic of text and a rule; it is not derived from any of the five photographs.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T15:00:00Z"
+      },
+      "reproduction": {
+        "basis": "Reproduction granted under CC0 1.0. The 6529 Network Museum made this cover for its Wave proposal Conflict at Its Edges. It published the cover with part 1 of drop 002bfa4f-8416-48bf-b35e-38f354e9a9f0, serial 1276093, in the 6529 Network Museum Wave on 6 August 2026 at 13:19:28 UTC. The publication package labels the cover CC0-1.0, and the Museum's readback of the drop, 6529NM-WAVE-PUB-OBS-2026-08-08-001, records that label for part 1. CC0 1.0 dedicates the cover to the public domain, and the Museum asserts no copyright in it. The cover is a Museum graphic of text and a rule; it is not derived from any of the five photographs.",
+        "grant_status": "granted",
+        "observed_at": "2026-12-04T15:00:00Z"
+      }
+    },
+    "object_id": "6529NM-MED-0004",
+    "observed_at": "2026-12-04T15:00:00Z",
+    "payload_sha256": "sha256:b67875a7a6d8038aa3063ea2b02cac49aa178207d25fb6426019a9aa3ff81370",
+    "record_id": "6529NM-PG-2026-001.RIGHTS.01",
+    "record_status": "review_pending",
+    "record_type": "RIGHTS_STATEMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM-PG-2026-001",
+      "6529NM-WAVE-PUB-OBS-2026-08-08-001"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "rights_holder_reference": "6529 Network Museum, author of the cover; CC0 1.0 dedication with the Wave publication of 6 August 2026; the Museum asserts no copyright",
+    "schema_id": "0xdfdea1c86219c12e182b4023d399be35bd5602461ef1dc727784c18d7742b967",
+    "source": {
+      "source_record_ids": [
+        "6529NM-PG-2026-001",
+        "6529NM-WAVE-PUB-OBS-2026-08-08-001"
+      ]
+    },
+    "subject_id": "6529NM-PG-2026-001.RIGHTS.01",
+    "visibility": "public"
+  }
+}
