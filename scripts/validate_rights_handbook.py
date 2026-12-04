@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -51,6 +52,21 @@ LICENSE_NAMES = {
     "cc-by-nc-sa-4.0": "CC BY-NC-SA 4.0",
     "cc-by-nc-nd-4.0": "CC BY-NC-ND 4.0",
 }
+NEGATIONS = re.compile(r"\b(?:no|not|without|never|nor)\b", re.IGNORECASE)
+
+
+def affirms(text: str, name: str) -> bool:
+    """True when a sentence or clause of the text names the license with no negation before the name.
+
+    "No CC BY 4.0 grant is documented" names a license only to deny it.
+    """
+    for clause in re.split(r"(?<=[.;])\s+", text):
+        position = clause.find(name)
+        if position != -1 and not NEGATIONS.search(clause[:position]):
+            return True
+    return False
+
+
 # Expressions an object assignment may use: each has a rule below that checks it
 # against the rights record it is assigned to.
 ASSIGNABLE_EXPRESSIONS = {*LICENSE_NAMES, "rightsstatements-inc", "custom-license"}
@@ -316,7 +332,7 @@ def validate(root: Path = ROOT) -> list[str]:
             grant.get("grant_status") for grant in grants.values() if isinstance(grant, dict)
         }
         named_license = LICENSE_NAMES.get(expression_id)
-        if named_license is not None and named_license not in rights_text:
+        if named_license is not None and not affirms(rights_text, named_license):
             issues.append(f"{object_id}: rights record does not state assigned {named_license} basis")
         # A public license is affirmed by the grants, not by a name the text may only deny.
         if expression_id == "cc0-1.0" and statuses != {"granted"}:
@@ -325,7 +341,8 @@ def validate(root: Path = ROOT) -> list[str]:
             issues.append(f"{object_id}: {named_license} assignment requires a granted use in its rights record")
         if expression_id == "rightsstatements-inc":
             # In Copyright: no derivative use is granted, and not every use is granted as a public license would.
-            if derivative.get("grant_status") == "granted" or statuses == {"granted"}:
+            affirmed = [name for name in LICENSE_NAMES.values() if affirms(rights_text, name)]
+            if affirmed or derivative.get("grant_status") == "granted" or statuses == {"granted"}:
                 issues.append(f"{object_id}: In Copyright assignment contradicts a public license or derivative grant in its rights record")
         if expression_id == "custom-license" and "License" not in rights_text and "licence" not in rights_text:
             issues.append(f"{object_id}: custom-license assignment requires its rights record to name the license")

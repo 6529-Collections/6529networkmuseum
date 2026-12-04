@@ -166,6 +166,28 @@ class RightsHandbookValidationTests(unittest.TestCase):
         self.edit_rights_record("records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.001.json", deny)
         self.assertEqual([], validate(self.root))
 
+    def test_a_denied_licence_cannot_back_its_assignment(self) -> None:
+        def deny(payload: dict) -> None:
+            payload["basis"] += " No CC BY 4.0 grant is documented."
+
+        def assign(registry: dict) -> None:
+            for row in registry["object_assignments"]:
+                if row["object_id"] == "6529NM.2026.007.001":
+                    row["expression_id"] = "cc-by-4.0"
+
+        self.edit_rights_record("records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.001.json", deny)
+        self.mutate_registry(assign)
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM.2026.007.001: rights record does not state assigned CC BY 4.0 basis" in issue for issue in issues), issues)
+
+    def test_in_copyright_rejects_an_affirmed_licence(self) -> None:
+        def affirm(payload: dict) -> None:
+            payload["basis"] += " The work is licensed under CC BY-NC 4.0."
+
+        self.edit_rights_record("records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.001.json", affirm)
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM.2026.007.001: In Copyright assignment contradicts" in issue for issue in issues), issues)
+
     def test_cc0_assignment_requires_every_use_granted(self) -> None:
         def restrict(payload: dict) -> None:
             payload["grants"]["derivative_use"]["grant_status"] = "denied"
