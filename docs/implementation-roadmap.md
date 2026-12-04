@@ -957,7 +957,7 @@ the [accession standard](accession-standard.md#statements-signed-by-purchasing-a
 The amendment awaits independent review. RegularDad has not signed the
 statement for lot `.006`.
 
-## 2026-12-03 — Record corrections for release 4
+## 2026-12-03: Record corrections for release 4
 
 Four corrections to records that release 3 published
 ([note](../notes/wip/2026-12-03-release-4-record-corrections.md)):
@@ -984,7 +984,7 @@ Four corrections to records that release 3 published
 
 The amendment and the assignments await independent review.
 
-## 2026-12-04 — Keys and Gates CC0 in effect
+## 2026-12-04: Keys and Gates CC0 in effect
 
 The artist of each of the sixteen Keys and Gates photographs declared CC0 on
 the terms of the call, and the selection and the Museum's payments of 16 September 2026 met the
@@ -996,7 +996,7 @@ supersedes the program and outcome records' CC0 statements without changing
 them and quotes the earlier wording of each corrected page. The rights records
 await independent review.
 
-## 2026-12-04 — CC0 record for the Conflict at Its Edges cover
+## 2026-12-04: CC0 record for the Conflict at Its Edges cover
 
 `6529NM-MED-0004`, the Museum's cover for the *Conflict at Its Edges* Wave
 proposal, gains the rights record `6529NM-PG-2026-001.RIGHTS.01`: CC0 1.0. The
