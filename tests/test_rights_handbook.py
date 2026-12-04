@@ -267,14 +267,6 @@ class RightsHandbookValidationTests(unittest.TestCase):
             "specific rather than repeated" in issue for issue in validate(self.root)
         ))
 
-    def test_public_copy_rejects_em_dashes(self) -> None:
-        guide = self.root / "records/institutional-practice/rights-for-collectors.md"
-        guide.write_text(
-            guide.read_text(encoding="utf-8") + "\nAn em dash — here.\n",
-            encoding="utf-8",
-        )
-        self.assertTrue(any("contains an em dash" in issue for issue in validate(self.root)))
-
 
 if __name__ == "__main__":
     unittest.main()

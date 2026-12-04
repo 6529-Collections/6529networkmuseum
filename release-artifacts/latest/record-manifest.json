@@ -14,8 +14,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": ".github/6529bot.yml",
-      "sha256": "sha256:5e3c9803cf45c7303d8bce64523a0c35b390c3a3860d37835ab0eb97cf0e34e9",
-      "size": 1029
+      "sha256": "sha256:9ceabb8f2e38b2a39ebfe87352a7b153e7e6ccf4d72bb9a1b844763c8156bb69",
+      "size": 1821
     },
     {
       "byte_mode": "lf-normalized",
@@ -37,6 +37,12 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": ".github/workflows/writing.yml",
+      "sha256": "sha256:59f4fa65a6903b451d13849013d3e00816b32120aef6eb2d8503ddaa02cb59ec",
+      "size": 604
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": ".gitignore",
       "sha256": "sha256:f6b228e652a56584f0c298fb331d5569c101b5705d3b9563412aa2c390e9726e",
       "size": 41
@@ -44,8 +50,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "AGENTS.md",
-      "sha256": "sha256:97d955f9a3fc5f2330050c28d89f047f4f69ec5235dacdd3d378d6a8dd8dbade",
-      "size": 2566
+      "sha256": "sha256:99d53e1612c797ce1330d1be62ded95091c90b048ff17ee0af1e94a094b13b14",
+      "size": 3205
     },
     {
       "byte_mode": "lf-normalized",
@@ -56,8 +62,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:553cc1e250012ec9c44bf5ef802eb61d37b78b23bddac96e4ae814003f4167f4",
-      "size": 115399
+      "sha256": "sha256:c3bcbf90d91d75009ef8f52db19c821cf09cde19068c3cd71c853558ec13112b",
+      "size": 116113
     },
     {
       "byte_mode": "lf-normalized",
@@ -388,14 +394,14 @@
     {
       "byte_mode": "lf-normalized",
       "path": "governance/github-repository-governance.md",
-      "sha256": "sha256:996c17072f9a2cbee8f765dcbb2b3b2b85bc2ecbd801253c6fe406fe319e80bb",
-      "size": 4865
+      "sha256": "sha256:7ae62386e6dec6bfe1ab6dbb06c46c6d2b12fc041c6ba925e88a09dc8f0e9c04",
+      "size": 4886
     },
     {
       "byte_mode": "lf-normalized",
       "path": "governance/pull-request-review-policy.md",
-      "sha256": "sha256:d6f69774caf1189c2fcda8f84f46ae76d04aadbcbe95bd38b7851fbc32515aca",
-      "size": 5505
+      "sha256": "sha256:500e044416bdf0a4d91c1c21249c6ded555c5ced80e836b88a7b1d7bcb09d3d1",
+      "size": 5634
     },
     {
       "byte_mode": "raw",
@@ -38612,8 +38618,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/validate_rights_handbook.py",
-      "sha256": "sha256:7c3c080ef8d0f88eb2b1ca71398b3df8a986b8b3af3c8e5053123f55a9b2ce9e",
-      "size": 19916
+      "sha256": "sha256:a73ba0bfdd2ae53448d99a3a3d1cadd6d3a4f36de58470bc28a73270ea6f97b2",
+      "size": 19661
     },
     {
       "byte_mode": "lf-normalized",
@@ -38938,11 +38944,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xdeab4241e6823a72e18c821fda358bca234d7eaadbeef7e0f4cd485cd748095f"
+        "digest": "0x4778d828caf7291b070516cdf969a4ce515180a31fcd7fcb5782a9bdee39d34f"
       },
       "path": "tests/fixtures/6529bot-production-catalog.json",
-      "sha256": "sha256:f5c6fda2c2d0232debeb5e7758f76d72f58175e5f01936f42f69b1b007cfd79e",
-      "size": 466
+      "sha256": "sha256:40968c0ef20f9d074c6701573305fa84ec2a7b1b9cc647175acf6fbb4cd8eb00",
+      "size": 722
     },
     {
       "byte_mode": "lf-normalized",
@@ -39362,8 +39368,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "tests/test_rights_handbook.py",
-      "sha256": "sha256:6ee2258acd1d1f0c4fc5e141e2366937198ef7883111401206d8dbbbe7eee7d1",
-      "size": 13128
+      "sha256": "sha256:dc282991f1d9ea7d3ea0b1a4c0dda15252c9af21c18cc5b178f2cbca0f085e6e",
+      "size": 12747
     },
     {
       "byte_mode": "lf-normalized",
@@ -39433,9 +39439,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x2b2a5fef759322fdeb2f3abc80842014c7187f78da9aae96e05090531c3e66c0"
+    "digest": "0xb5f1e6d750c7be9fc1362aa74c8508d3aead2988d11a08bc4b450bf5ac528c37"
   },
-  "manifest_sha256": "sha256:740cdf80773ba471d564f4fe3d7fe9733777f1217ab5c82eb40d52b4cf3c0ae6",
+  "manifest_sha256": "sha256:275dfb07850ca14662f30b71c570f01f254f8db3078dd71162a0a24ad650bb87",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

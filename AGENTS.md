@@ -17,3 +17,11 @@ Read `INDEX.md` before starting work. Before ending any substantive research or 
 - Keys and Gates is currently selected but unminted. Do not assign a contract, token ID, custody event, or accession number until primary mint evidence exists.
 - The Casey Reas seven-work group is a completed donation requiring accession documentation; record any incomplete accession gate explicitly instead of downgrading the donation to a proposal.
 - OpenSea rarity metrics are not admissible. Generative trait analysis must use the Museum's published NextGen-compatible method, source snapshot, configuration, and deterministic result set.
+
+## Writing
+
+Before writing or editing any text, run `6529-writer guide --voice <voice>` and follow it; run `6529-writer check --diff origin/main` before you hand over.
+
+- [`.6529-writer.json`](.6529-writer.json) sets the voice of each file. Public records under `records/**/public/` and the institutional-practice publications are curatorial. `AGENTS.md`, `.github/`, `.claude/` and `tests/` are developer. Every other page is technical.
+- Install the release the repository pins: `pip install "git+https://github.com/6529-Collections/6529-writer@v0.10.0"`.
+- The `Writing` check on pull requests is advisory. It is not a required check.

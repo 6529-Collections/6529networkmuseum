@@ -4823,3 +4823,22 @@ rights records and the amendment.
 Added `6529NM-PG-2026-001.RIGHTS.01` for `6529NM-MED-0004` (CC0 1.0, effective
 `2026-08-06T13:19:28.882Z`, drop `002bfa4f-8416-48bf-b35e-38f354e9a9f0`) and its
 `cc0-1.0` registry assignment; 198 assignments in all. Open: review.
+
+### 2026-12-04 - 6529 Writer v0.10.0 adopted
+
+Second step of the writing-guidance change. `.6529-writer.json` sets the voices:
+curatorial for `records/**/public/**` and `records/institutional-practice/**`,
+with visitor string fields in `records/entities/*.json` and the public
+presentation manifests; developer for `AGENTS.md`, `.github/`, `.claude/` and
+`tests/`; technical elsewhere. It freezes `notes/wip/`, `notes/research/`,
+`evidence/`, `policies/` and the vendored skill. The advisory `Writing`
+workflow calls 6529 Writer at `cdf144d` (v0.10.0) in changed mode and is not
+required. `.github/6529bot.yml` adds the `language` kind and block, and raises
+`maxJobsPerDelivery` to 5 so the five initial jobs are queued. The test
+fixture records the deployed reviewbot image `d280fc6f`. The rights handbook's
+em-dash checks were replaced by the Writer's `emdash` rule; the other language
+checks stay because the Writer does not cover them.
+
+Open: the owner decides whether to relax `emdash` (606 of the 762 strict hits
+in a full check). The deployed reviewbot image admits `stream-contracts`, so
+the fail-safe omission can be lifted in a separate reviewed change.
