@@ -954,13 +954,22 @@ def raw_sha256_cid(data: bytes) -> str:
 
 
 def validate_field_corrections(root: Path, history_root: Path) -> list[str]:
-    """Check each field correction amendment of the lot against the file's bytes at its commit."""
+    """Check every field correction amendment under records/ against the file's bytes at its commit.
+
+    Only lot .001 may hold one (scripts/validate.py), and it must sit at the top
+    of the lot folder, so no copy elsewhere escapes this check.
+    """
     issues: list[str] = []
-    for path in sorted((root / CASEY_DIR).glob("*.json")):
-        payload = read_json(path).get("payload")
+    for path in sorted((root / "records").rglob("*.json")):
+        try:
+            payload = read_json(path).get("payload")
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError, AttributeError):
+            continue
         if not isinstance(payload, dict) or payload.get("record_type") != "FIELD_CORRECTION_AMENDMENT":
             continue
         label = path.relative_to(root).as_posix()
+        if path.parent != root / CASEY_DIR:
+            issues.append(f"{label}: a field correction amendment must sit at the top of {CASEY_DIR.as_posix()}")
         corrected = payload.get("corrected_file") if isinstance(payload.get("corrected_file"), dict) else {}
         if corrected.get("published_release_commit") != PUBLISHED_RELEASE_COMMIT or corrected.get("path") != PUBLISHED_RELEASE_PATH:
             issues.append(f"{label}: corrected_file must be the published Casey release manifest")

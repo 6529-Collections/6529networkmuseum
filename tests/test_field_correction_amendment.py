@@ -91,6 +91,15 @@ class FieldCorrectionAmendmentTest(unittest.TestCase):
         issues = validate_field_correction_amendment(payload, self.root)
         self.assertTrue(any("references must name the amended record" in issue for issue in issues), issues)
 
+    def test_nested_amendment_is_found_and_checked(self) -> None:
+        nested = self.root / f"records/accessions/{LOT}/objects/field-correction-amendment-copy.json"
+        record = json.loads((self.root / AMENDMENT).read_text(encoding="utf-8"))
+        record["payload"]["corrected_file"]["byte_size"] = 1
+        nested.write_text(json.dumps(record, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        issues = validate_field_corrections(self.root, ROOT)
+        self.assertTrue(any("objects/field-correction-amendment-copy.json: a field correction amendment must sit at the top" in issue for issue in issues), issues)
+        self.assertTrue(any("objects/field-correction-amendment-copy.json: corrected_file.byte_size must be 33119" in issue for issue in issues), issues)
+
     def test_file_facts_are_recomputed_from_the_commit(self) -> None:
         path = self.root / AMENDMENT
         record = json.loads(path.read_text(encoding="utf-8"))
