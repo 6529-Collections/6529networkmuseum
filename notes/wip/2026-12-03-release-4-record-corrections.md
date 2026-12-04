@@ -84,9 +84,11 @@ Why *MAX PAIN*'s CC0 never reached its manifest: release 3's
 `6529NM.2026.004.RIGHTS.01` already carries the CC0 URI, but it is `about` the
 object `6529NM.2026.004.01`. The toolkit's IIIF export reads only rights whose
 `about` (role `primary`) is the manifest's own subject, and all 184 manifests
-are built for `digital_object` subjects (the media records). All 180 rights
-records are about objects, so no manifest found any. The cause is in the build
-and the export, not in this repository.
+are built for `digital_object` subjects (the media records). The release 3
+build wrote 180 rights payloads, every rights record except
+`6529NM.2026.003.RIGHTS.01`, which kept its earlier version; all 180 are about
+objects, so no manifest found any. The cause is in the build and the export,
+not in this repository.
 
 ## 4. W-0179 video on 6529's IPFS node
 
