@@ -312,12 +312,20 @@ def validate(root: Path = ROOT) -> list[str]:
         )
         grants = payload.get("grants") if isinstance(payload.get("grants"), dict) else {}
         derivative = grants.get("derivative_use") if isinstance(grants.get("derivative_use"), dict) else {}
+        statuses = {
+            grant.get("grant_status") for grant in grants.values() if isinstance(grant, dict)
+        }
         named_license = LICENSE_NAMES.get(expression_id)
         if named_license is not None and named_license not in rights_text:
             issues.append(f"{object_id}: rights record does not state assigned {named_license} basis")
+        # A public license is affirmed by the grants, not by a name the text may only deny.
+        if expression_id == "cc0-1.0" and statuses != {"granted"}:
+            issues.append(f"{object_id}: CC0 1.0 assignment requires every grant in its rights record to be granted")
+        if named_license is not None and expression_id != "cc0-1.0" and not statuses & {"granted", "granted_with_conditions"}:
+            issues.append(f"{object_id}: {named_license} assignment requires a granted use in its rights record")
         if expression_id == "rightsstatements-inc":
-            # In Copyright: the record names no public license and grants no derivative use.
-            if any(name in rights_text for name in LICENSE_NAMES.values()) or derivative.get("grant_status") == "granted":
+            # In Copyright: no derivative use is granted, and not every use is granted as a public license would.
+            if derivative.get("grant_status") == "granted" or statuses == {"granted"}:
                 issues.append(f"{object_id}: In Copyright assignment contradicts a public license or derivative grant in its rights record")
         if expression_id == "custom-license" and "License" not in rights_text and "licence" not in rights_text:
             issues.append(f"{object_id}: custom-license assignment requires its rights record to name the license")

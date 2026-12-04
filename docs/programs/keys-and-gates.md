@@ -188,8 +188,7 @@ reach.
   the Meme Card that funded the program and the payments of 16 September
   2026, with the [transactions](../../evidence/keys-and-gates-artist-payments/summary.json).
 - [CC0 in effect](../../records/programs/6529NM-AP-01/public/cc0-effectiveness-amendment-2026-12-04.md):
-  the sixteen works' CC0 dedication, effective with those payments, and the
-  [rights record](../../records/programs/6529NM-AP-01/rights/6529NM-AP-01.RIGHTS.001.json)
-  of each work.
+  the sixteen works' CC0 dedication, effective with those payments, with a
+  link to the rights record of each work.
 - [Research evidence](../../notes/research/keys-and-gates-evidence.md): the
   Wave's configuration and the drops as read.

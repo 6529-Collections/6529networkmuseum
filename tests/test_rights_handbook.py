@@ -153,6 +153,27 @@ class RightsHandbookValidationTests(unittest.TestCase):
         self.mutate_registry(revert_note)
         self.assertTrue(any("Keys and Gates CC0 is effective" in issue for issue in validate(self.root)))
 
+    def edit_rights_record(self, relative: str, change) -> None:
+        path = self.root / relative
+        record = json.loads(path.read_text(encoding="utf-8"))
+        change(record["payload"])
+        path.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def test_a_licence_named_only_in_a_denial_is_not_a_licence(self) -> None:
+        def deny(payload: dict) -> None:
+            payload["basis"] += " No CC0 1.0 grant is documented."
+
+        self.edit_rights_record("records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.001.json", deny)
+        self.assertEqual([], validate(self.root))
+
+    def test_cc0_assignment_requires_every_use_granted(self) -> None:
+        def restrict(payload: dict) -> None:
+            payload["grants"]["derivative_use"]["grant_status"] = "denied"
+
+        self.edit_rights_record("records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json", restrict)
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM.2026.004.01: CC0 1.0 assignment requires every grant" in issue for issue in issues), issues)
+
     def test_conflict_cover_is_assigned_cc0_through_its_own_record(self) -> None:
         registry = json.loads(self.registry_path.read_text(encoding="utf-8"))
         rows = [row for row in registry["object_assignments"] if row["object_id"] == "6529NM-MED-0004"]
