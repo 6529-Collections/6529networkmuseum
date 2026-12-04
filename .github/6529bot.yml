@@ -13,10 +13,6 @@ reviewKinds:
 commands:
   enabled: true
 
-lanes:
-  - provider: anthropic
-    model: claude-opus-4-8
-
 limits:
   # Each of the five initial kinds makes one job (glm-swarm and language on
   # their own fixed lanes); a delivery above the cap queues no review at all.
