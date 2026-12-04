@@ -4773,6 +4773,25 @@ evidence/assembly-collection-catalogue/donor-catalogue.json and cited on the lot
 statement. Open: http-only Portland Art Museum holdings, institutions behind bot
 checks, the B02/B05/B10 authority literals.
 
+### 2026-12-04 - Writing guidance removed ahead of 6529 Writer
+
+First of two steps moving the repository to the shared 6529 Writer toolkit.
+Removed the prose-style rules: the editorial voice and style rules of
+`docs/curatorial-publication-standard.md` (former §12, 12.1–12.5, 12.8, 12.9,
+the passive-voice and first-person lines of 12.6 and the wording questions in
+§15; now version 1.2.0, §12 renumbered 12.1–12.4), the voice items of
+`docs/public-museum-experience-standard.md` §6.3, tone clauses in the
+accession, stewardship and Wave Storm standards, the object-record template
+and `CONTRIBUTING.md`, and the voice rules of the 2026-08-03 copy-edit note.
+Research, evidence, attribution, genre, uncertainty and display rules stay.
+Automated language checks stay for the replacement:
+`scripts/validate_rights_handbook.py` (no em dash), `scripts/magnum/check_copy_citations.py`
+(stale/process copy), and the phrase tests in `tests/test_institutional_practice.py`,
+`tests/test_keys_gates_public_corpus.py` and `tests/test_max_pain_accession.py`.
+
+Open: the second step adds 6529 Writer 0.9.1 in its curatorial voice. Until it
+lands, language reviews cannot cite §12 or §6.3, which no longer hold voice rules.
+
 ### 2026-12-03 - Release 4 record corrections
 
 Branch `claude/release4-corrections` from `main` `2e02ba92`

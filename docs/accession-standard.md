@@ -276,7 +276,7 @@ The medium describes the work, not merely its token. For example: “On-chain ge
 
 Separate authoritative traits, derived analytical traits, and market rarity metrics. Record source, retrieval date, method, and mutability for each. Rarity is dated third-party analysis, never intrinsic identity.
 
-Describe visual structure, palette, movement, density, space, temporal behavior, interaction, and the relationship between the live work and documentation surrogates in controlled, non-promotional language.
+Describe visual structure, palette, movement, density, space, temporal behavior, interaction, and the relationship between the live work and documentation surrogates.
 
 ### Condition and integrity
 

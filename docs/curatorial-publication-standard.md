@@ -3,9 +3,9 @@
 - **Status:** active editorial and implementation standard
 - **Institutional author:** 6529 Network Museum
 - **Subtitle:** Scholarship and editorial standard
-- **Version:** 1.1.1
+- **Version:** 1.2.0
 - **Initial publication:** 2026-08-03
-- **Publication date:** 2026-08-04
+- **Publication date:** 2026-12-04
 - **Research cutoff:** 2026-08-04
 - **Applies to:** artist profiles and monographs, project and collection essays, artwork entries, acquisition and gift narratives, exhibition texts, labels, public research features, institutional histories, conservation studies, and technical scholarship
 - **Initial reference package:** Casey Reas accession `6529NM.2026.001`
@@ -51,7 +51,7 @@ If a text could be attached unchanged to another artist by replacing names and t
 
 The Museum's records distinguish chain evidence, artist statements, platform records, Museum observations, and interpretation. Public scholarship preserves those distinctions while giving the artwork and the argument priority.
 
-The body of an essay should be fluent and direct. Notes carry most factual attribution. A caveat belongs in the body only when it changes the meaning of the work—for example, when a still image cannot represent a continuous software performance, when an unresolved date changes chronology, or when a work widely described as autonomous depends on a mutable service.
+Notes carry most factual attribution. A caveat belongs in the body only when it changes the meaning of the work—for example, when a still image cannot represent a continuous software performance, when an unresolved date changes chronology, or when a work widely described as autonomous depends on a mutable service.
 
 Attribute artist intention only when a source supports it. Place formal limits
 in the appropriate note or record rather than appending boilerplate to every
@@ -94,8 +94,8 @@ reader's understanding, and bind the full account to the relevant record.
 ### 3.3 Forms demonstrated in the comparative study
 
 The comparative study identifies publication forms that have proved useful in
-practice. They supply structure and evidence discipline. The Museum writes in
-its own voice and applies each form to the exact work and record at hand.
+practice. They supply structure and evidence discipline. The Museum applies
+each form to the exact work and record at hand.
 
 | Form | Demonstrated practice | Museum application |
 |---|---|---|
@@ -350,116 +350,20 @@ Examples:
 
 Detailed hashes, capture timestamps, viewport geometry, compliance screening, and release commitments belong in technical and registrar records unless the argument directly depends on them.
 
-## 12. Editorial voice and style
+## 12. Attribution, genre, and uncertainty
 
-The Museum's voice should be informed, exact, lucid, and willing to make judgments.
-
-Prefer:
-
-- concrete nouns and active verbs;
-- paragraphs organized around one developing claim;
-- visual specificity;
-- transitions that show conceptual movement;
-- precise qualification where evidence requires it;
-- a rhythm that allows both sustained argument and moments of looking.
-
-Avoid:
-
-- “explores the intersection of” as a substitute for an argument;
-- “challenges the boundaries of” without naming a boundary and consequence;
-- “invites the viewer” when the work does something more exact;
-- “innovative,” “groundbreaking,” “seminal,” or “important” without demonstration;
-- promotional superlatives;
-- generic claims about technology changing society;
-- paragraphs that restate titles and metadata;
-- repetitive “not X but Y” formulas;
-- process announcements about future reviewers, governance, or planned research.
-
-The prose should demonstrate sustained attention through exact description,
-specific evidence, and an argument that could not be made from metadata alone.
-
-### 12.1 Begin with the subject, not the institution
-
-Open on a work, an observed formal problem, a historical event, a material
-fact, or a question the essay will answer. Do not begin with the Museum's
-process, a statement of importance, or a summary of what the page “explores.”
-Institutional context should enter when it changes the meaning of the art or
-the public act under discussion.
-
-For an object entry, the first paragraph should let the reader encounter the
-object before it explains the database around it. For a conservation study,
-state the work and the failure, risk, or intervention. For an acquisition
-narrative, state what entered the collection and what the exact group makes
-possible.
-
-### 12.2 Build paragraphs around claims
-
-A paragraph should normally make one claim, develop it through description or
-evidence, and show why it matters. Metadata can anchor a paragraph, but should
-not become a sentence-by-sentence inventory. A quotation must be interpreted;
-a name must do analytical work; a technical fact must alter the account of the
-work.
-
-Use transitions to move the argument:
-
-- from one observed property to another;
-- from an individual state to the project's possibility space;
-- from source evidence to a measured inference;
-- from a historical operation to the difference introduced here;
-- from an accession fact to its public or preservation consequence.
-
-Do not use headings to disguise paragraphs that do not connect.
-
-### 12.3 Prefer verbs that identify action
-
-“Explores,” “engages,” “interrogates,” “reflects,” and “speaks to” are useful
-only when the sentence names how. Prefer the actual operation: cuts, samples,
-reorders, trains, repeats, withholds, compresses, redraws, migrates, delegates,
-records, projects, accumulates, or fails.
-
-When using an evaluative term, state the observable consequence or evidence
-that warrants it. If a method was technically consequential, say what it made
-possible. If a work changed a field, identify the later practice, institution,
-tool, or argument in which the change can be observed.
-
-### 12.4 Use contrast sparingly
-
-A contrast earns its place when the distinction is necessary to the argument.
-Avoid repeated contrast formulas. State the positive claim directly whenever
-it can stand on its own.
-
-The token fixes an edition and transfer history. Accession, provenance, rights,
-and preservation records place that object within the Museum's institutional
-history.
-
-### 12.5 Keep institutional language proportionate
-
-Avoid announcing that the Museum is transparent, rigorous, decentralized,
-world-class, community-led, or innovative. Show the source, method, decision,
-record, and public consequence that would justify the description. “We” is
-appropriate for an institutional commitment or a disclosed interpretation; it
-should not become a substitute for evidence.
-
-Governance vocabulary belongs where authority affects a record. Elsewhere use
-the substantive noun: donor, artist, registrar, curator, conservator,
-maintainer, contract, vote, accession, exhibition, or correction. A reader
-should understand what happened before being told how roles were organized.
-
-### 12.6 Distinguish voices
+### 12.1 Distinguish voices
 
 Artist statement, Museum interpretation, donor account, platform description,
 technical observation, and conservation decision have different authority.
 Preserve that difference through attribution and document design. Do not make
 an artist's statement carry the Museum's judgment. Do not convert platform
-promotion into artist intent. Do not hide an institutional decision in passive
-voice.
+promotion into artist intent.
 
-First person can be appropriate in a signed observation, interview, or
-practitioner case study. Institutional prose should identify its author or
-institutional authorship and retain the sources from which a later editor can
-reconstruct the claim.
+Institutional prose should identify its author or institutional authorship and
+retain the sources from which a later editor can reconstruct the claim.
 
-### 12.7 Write technical scholarship from a case
+### 12.2 Write technical scholarship from a case
 
 Public conservation writing should begin with an exact work and a
 consequential problem. It tells the reader:
@@ -476,25 +380,7 @@ Publish enough detail for another qualified person to understand the decision.
 Put commands, hashes, inventories, and complete dependency graphs in linked
 technical records when they would interrupt the argument.
 
-### 12.8 Finish without a slogan
-
-An ending should return to the work, sharpen the thesis, disclose a remaining
-problem, or establish the collection consequence. Do not end with a universal
-claim about art and technology, a promise of future innovation, or a restatement
-of the Museum's mission.
-
-### 12.9 Edit for the audible sentence
-
-Read finished prose aloud. Remove stacked abstractions, repeated sentence
-shapes, throat-clearing, symmetrical triads that add no meaning, and clauses
-that merely announce the next clause. Vary length in service of thought. A
-short sentence can fix a judgment; a longer sentence can hold a sequence or a
-qualified relation. Neither should become a mannerism.
-
-Delete adjectives, adverbs, and metaphors that do not add evidenced information
-or clarify the work.
-
-### 12.10 Match the prose to its publication genre
+### 12.3 Match the prose to its publication genre
 
 An object label identifies. An object record organizes evidence. An essay
 argues. A conservation case follows condition, evidence, decision,
@@ -508,7 +394,7 @@ treatment decision into an account of the work's entire significance. Connect
 the genres with stable links and typed relationships so each can do its own
 work.
 
-### 12.11 Give uncertainty an exact state
+### 12.4 Give uncertainty an exact state
 
 Use a controlled state when the evidence permits one: `documented`, `inferred`,
 `provisional`, `disputed`, `reconstructed`, `superseded`, `unavailable`, or
@@ -570,26 +456,27 @@ Before publication, answer yes to all of the following:
 - Are medium and manifestation distinguished correctly?
 - Does the writing include recent work and reception?
 - Are facts sourced and interpretations argued?
-- Has generic or promotional language been removed?
-- Does the opening begin with the subject rather than institutional process?
-- Does each paragraph develop a claim instead of restating metadata?
 - Are artist, donor, Museum, platform, and technical voices attributed
   correctly?
 - Are known defects, reconstructions, and consequential uncertainties visible?
 - Can a reader move from the public argument to the complete supporting
   record, bibliography, and immutable edition?
-- Has repetitive contrast syntax and institutional self-description been
-  removed?
 - Does each section use the right publication genre for its evidence?
 - Are uncertainty and every consequential date given exact roles?
 - Does the exact Museum holding matter to the text?
 - Are technical and registrar details proportionate?
-- Does the prose read as finished publication, not a plan for someone else to finish?
 
 If any answer is no, the text is not ready.
 
 ## Revision history
 
+- `1.2.0` — 2026-12-04: removed the editorial voice and prose-style rules:
+  the voice, word-choice and sentence-level guidance formerly in section 12
+  and its subsections 12.1–12.5, 12.8 and 12.9, the passive-voice and
+  first-person guidance in former 12.6, and the acceptance questions about
+  wording. Section 12 keeps attribution, technical-case, genre and
+  uncertainty requirements, renumbered 12.1–12.4. Research, evidence, source,
+  publication-form, notes and revision requirements are unchanged.
 - `1.1.1` — 2026-08-15: removed residual formulaic contrast and process
   boilerplate from the public Research edition; the editorial tests and
   evidence requirements are unchanged.
