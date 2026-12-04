@@ -53,8 +53,8 @@ statement, if any, should supersede another.
 Curatorial writing makes a specific, supportable argument about the art.
 Distinguish documented fact, artist or platform statements, technical
 observation, and Museum interpretation. Cite sources close to the claims they
-support. Exclude promotional language, market framing, unsupported importance
-claims, and marketplace rarity scores.
+support. Exclude market framing, unsupported importance claims, and
+marketplace rarity scores.
 
 ### Adding chain or technical evidence
 

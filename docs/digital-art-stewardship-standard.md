@@ -469,9 +469,8 @@ consequential preservation or display problem. It should state:
 8. how the public encounter is affected.
 
 Separate artist statement, technical observation, institutional decision,
-conservation interpretation, and curatorial interpretation. Do not use
-generic claims about “digital art,” promotional superlatives, or a still as a
-substitute for close description of behavior over time.
+conservation interpretation, and curatorial interpretation. Do not use a still
+as a substitute for close description of behavior over time.
 
 Each publication must include version, publication date, research cutoff,
 authorship, direct primary-source citations, supporting technical-record links,
