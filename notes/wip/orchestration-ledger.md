@@ -4791,3 +4791,22 @@ Automated language checks stay for the replacement:
 
 Open: the second step adds 6529 Writer 0.9.1 in its curatorial voice. Until it
 lands, language reviews cannot cite §12 or §6.3, which no longer hold voice rules.
+
+### 2026-12-04 - 6529 Writer v0.10.0 adopted
+
+Second step of the writing-guidance change. `.6529-writer.json` sets the voices:
+curatorial for `records/**/public/**` and `records/institutional-practice/**`,
+with visitor string fields in `records/entities/*.json` and the public
+presentation manifests; developer for `AGENTS.md`, `.github/`, `.claude/` and
+`tests/`; technical elsewhere. It freezes `notes/wip/`, `notes/research/`,
+`evidence/`, `policies/` and the vendored skill. The advisory `Writing`
+workflow calls 6529 Writer at `cdf144d` (v0.10.0) in changed mode and is not
+required. `.github/6529bot.yml` adds the `language` kind and block, and raises
+`maxJobsPerDelivery` to 5 so the five initial jobs are queued. The test
+fixture records the deployed reviewbot image `d280fc6f`. The rights handbook's
+em-dash checks were replaced by the Writer's `emdash` rule; the other language
+checks stay because the Writer does not cover them.
+
+Open: the owner decides whether to relax `emdash` (606 of the 762 strict hits
+in a full check). The deployed reviewbot image admits `stream-contracts`, so
+the fail-safe omission can be lifted in a separate reviewed change.

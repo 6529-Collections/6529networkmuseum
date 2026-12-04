@@ -1,0 +1,42 @@
+{
+  "writer": "0.10.0",
+  "default_voice": "technical",
+  "voices": {
+    "AGENTS.md": "developer",
+    ".github/**": "developer",
+    ".claude/**": "developer",
+    "tests/**": "developer",
+    "records/**/public/**": "curatorial",
+    "records/institutional-practice/**": "curatorial"
+  },
+  "include": ["**/*.md"],
+  "frozen": {
+    "notes/wip/": "Dated working notes and the orchestration ledger, kept as a record of past work.",
+    "notes/research/": "Dated research inputs, kept as written; later findings go in new notes.",
+    "evidence/": "Retained evidence: source indexes and transcriptions keep their recorded text.",
+    "policies/": "Exact texts of adopted Wave proposals and a source transcription; they change only through governance.",
+    ".claude/skills/6529-writer/SKILL.md": "Copied unchanged from 6529 Writer v0.10.0."
+  },
+  "json": [
+    {
+      "files": ["docs/rights/registry.json"],
+      "fields": { "note": "technical" }
+    },
+    {
+      "files": ["records/**/public/presentation-manifest.json"],
+      "fields": { "alt_text": "curatorial" }
+    },
+    {
+      "files": ["records/entities/*.json"],
+      "fields": {
+        "summary": "curatorial",
+        "thesis": "curatorial",
+        "history_summary": "curatorial",
+        "rules_summary": "curatorial",
+        "accessibility_text": "curatorial",
+        "public_credit": "curatorial",
+        "medium": "curatorial"
+      }
+    }
+  ]
+}

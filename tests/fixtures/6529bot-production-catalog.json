@@ -1,6 +1,6 @@
 {
-  "catalog_revision": "app-runner-eefe911e-202606222152",
-  "observed_at": "2026-08-01T00:00:00Z",
+  "catalog_revision": "6529reviewbot-prod:d280fc6f-202612041428",
+  "observed_at": "2026-12-04T15:16:56Z",
   "supported_repository_review_kinds": [
     "general",
     "followup",
@@ -8,8 +8,9 @@
     "deploy-actions",
     "media-external",
     "privacy-evidence",
-    "glm-swarm"
+    "glm-swarm",
+    "language"
   ],
   "temporarily_unsupported_repository_review_kinds": ["stream-contracts"],
-  "compatibility_scope": "deployed App Runner repository-config admission; not a permanent specialist catalog"
+  "compatibility_scope": "repository-config admission of the deployed 6529reviewbot image d280fc6f (6529reviewbot #436), read from REVIEW_KINDS in src/github-webhook.cjs at that commit; that image also admits stream-contracts, which this repository's config still omits until a reviewed change restores it; not a permanent specialist catalog"
 }

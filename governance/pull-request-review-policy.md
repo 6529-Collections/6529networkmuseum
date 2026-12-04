@@ -11,7 +11,8 @@ Every pull request receives these initial 6529bot review kinds from the base-bra
 - `general` for correctness, regressions, and meaningful verification;
 - `security` for trust-boundary, injection, cryptographic, and workflow risks;
 - `privacy-evidence` for public-record redaction, evidence handling, wallet and transaction facts, and accidental disclosure;
-- `glm-swarm` as a bounded advisory second perspective.
+- `glm-swarm` as a bounded advisory second perspective;
+- `language` as an advisory grade of the changed text against 6529 Writer, in the voices set in `.github/6529bot.yml`.
 
 The initial set is intentionally limited. Specialist reviewers are requested by a trusted maintainer only when the final diff falls within their domain.
 
@@ -30,7 +31,7 @@ Review kinds for WCAG, internationalization, backend APIs, databases, Safe write
 
 1. Keep the pull request in draft while construction or evidence gathering is incomplete.
 2. Stabilize the head commit and run local validation.
-3. Request the specialist kinds selected by the matrix. The four automatic baseline jobs already cover general, security, privacy/evidence, and advisory review; do not repeat them in the specialist command. Keep each trusted maintainer request within the four-job delivery cap, for example:
+3. Request the specialist kinds selected by the matrix. The five automatic baseline jobs already cover general, security, privacy/evidence, advisory, and language review; do not repeat them in the specialist command. Keep each trusted maintainer request within the five-job delivery cap, for example:
 
    ```text
    /6529bot deploy-actions
