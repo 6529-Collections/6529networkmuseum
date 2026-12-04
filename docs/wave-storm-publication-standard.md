@@ -87,7 +87,7 @@ Before sign-off, record exact counts from the publication sources:
 - media count for every part and for the Storm;
 - the ordered relation between each media file and the part that receives it.
 
-The complete Storm must stay at or below 50,000 UTF-16 units and eight media files. Each part must stay at or below both 25,000 UTF-16 units and 65,535 UTF-8 bytes. The machine package records the exact metrics, and validation recomputes them from the raw source. Any source edit therefore invalidates the package until its metrics are regenerated. Do not shorten scholarship merely to create arbitrary unused capacity. Do edit repetition, throat-clearing, process language, and duplicated navigation. The opening and closing resolution are the deliberate exception: they repeat exactly so the decision cannot drift from the beginning to the end.
+The complete Storm must stay at or below 50,000 UTF-16 units and eight media files. Each part must stay at or below both 25,000 UTF-16 units and 65,535 UTF-8 bytes. The machine package records the exact metrics, and validation recomputes them from the raw source. Any source edit therefore invalidates the package until its metrics are regenerated. Do not shorten scholarship merely to create arbitrary unused capacity. The opening and closing resolution are the deliberate exception: they repeat exactly so the decision cannot drift from the beginning to the end.
 
 For a five-work gift, six images are an effective pattern: one cover plus one uncropped image for each work. The first media file is the cover. Work images follow in the exact object order declared by the candidate record.
 

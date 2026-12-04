@@ -6,8 +6,7 @@ Status: copy edit and exact-head source validation complete; governed release pe
 
 Remove the recurring habits of synthetic institutional prose from the public
 Museum publication while preserving its factual, legal, curatorial, and
-record-control precision. The finished voice should read as museum publishing:
-specific, assured, economical, attentive to artworks, and candid about status.
+record-control precision.
 
 This review covers the working Open Museum statements, contributor material,
 website labels and framing, and the Museum-authored Casey Reas scholarship.
@@ -18,26 +17,10 @@ or status in agreement.
 
 ## Editorial standard
 
-1. **State the subject directly.** Open with the artwork, decision, record, or
-   institutional fact. Avoid throat-clearing about what the subject is not.
-2. **Use contrast sparingly.** Constructions such as “not X but Y,” “not only,”
-   “rather than,” “neither/nor,” and paired “does not” sentences are reserved
-   for distinctions that carry legal, evidentiary, or art-historical weight.
-3. **Replace process vocabulary with museum vocabulary.** Public copy names the
-   catalogue, accession, provenance, rights, conservation, source, revision,
-   and publication. Terms such as surface, control plane, boundary, adapter,
-   failure mode, and architecture belong in technical documentation.
-4. **Prefer a status to a disclaimer.** “Contract design in progress;
-   deployment pending” is clearer than a sequence of negative claims. Status
-   statements retain dates, authority, and any limits material to a reader.
-5. **Keep one qualification with the claim it governs.** Do not repeat the same
-   caveat in headings, standfirsts, body copy, captions, and footers.
-6. **Use concrete nouns and active verbs.** Avoid abstract noun chains,
-   ceremonial triplets, generic claims of significance, and sentences that
-   narrate the act of explanation.
-7. **Write from the object outward.** Curatorial prose begins with visible,
-   temporal, technical, or historical particulars and develops an argument
-   from them. It does not use metadata as a substitute for looking.
+On 2026-12-04 the voice and style rules this copy edit applied (former rules
+1–7 and 10) were removed with the repository's other writing guidance; Git
+history retains them. The two preservation rules remain.
+
 8. **Preserve distinctions that matter.** Token title, copyright, custody,
    accession, selection, rights, preservation, and display remain separate
    assertions. Necessary legal negation stays intact.
@@ -45,8 +28,6 @@ or status in agreement.
    source text, citation scope, evidence class, lifecycle state, dates,
    identities, quantities, hashes, or the documented boundary between fact,
    artist/platform statement, technical observation, and Museum interpretation.
-10. **End cleanly.** Conclusions advance the argument. They do not restate the
-    document’s structure, announce balance, or close with a generic slogan.
 
 ## Working method
 

@@ -29,7 +29,7 @@ Status: documentation-only draft template. It is not a governed record or curren
 - Platform/contract standard: `[...]`
 - Credit line: `[...]`
 - Controlled-vocabulary terms and sources: `[...]`
-- Description (controlled, non-promotional): `[...]`
+- Description: `[...]`
 - Significance and collection relationship: `[...]`
 
 Describe the artwork as more than its token. State whether the token, contract, hash/seed, community, minting structure, or network context is part of the work's meaning, and identify the evidence for that interpretation.

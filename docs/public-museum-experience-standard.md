@@ -257,18 +257,14 @@ At minimum, the design system must distinguish:
 
 Monospace is appropriate for hashes, addresses, token identifiers, and code—not for normal curatorial or institutional prose.
 
-### 6.3 Editorial voice
+### 6.3 Statuses, market data, and uncertainty
 
-The public voice should be direct, informed, and specific. Avoid:
+Public pages avoid:
 
 - unexplained internal statuses such as `selected_unminted`;
-- generalized claims of importance without evidence;
-- repeated caveats before a visitor has encountered the work;
-- process prose about who might review content later;
-- generic statements that could describe any generative-art project;
 - promotional price, floor, or rarity language.
 
-Uncertainty should be stated where it matters, in natural language, close to the affected claim.
+Uncertainty should be stated where it matters, close to the affected claim.
 
 ### 6.4 Curatorial writing is a primary Museum product
 
