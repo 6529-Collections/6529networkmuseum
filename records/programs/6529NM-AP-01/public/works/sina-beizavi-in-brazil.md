@@ -16,9 +16,9 @@ The sitter lies back across an ornate gold chair in a dark room, nude except for
 
 - **Sitter:** The title gives the sitter’s name. The Museum publishes nothing further about the sitter’s identity or life. The artist states that the sitter gave written consent and that the documentation can be supplied on request; the Museum holds no copy. Permission from the venue is not yet confirmed.
 - **Document:** The booklet is not legible at the 640-pixel size shown, and nothing on it is transcribed.
-- **Image presentation:** Shown at 640 pixels wide only, on the Museum’s Keys and Gates pages, under the [display authorization of 11 August 2026](../media-display-authorization-amendment-2026-08-11.md). No reuse is granted.
+- **Image presentation:** Shown at 640 pixels wide only, on the Museum’s Keys and Gates pages, under the [display authorization of 11 August 2026](../media-display-authorization-amendment-2026-08-11.md). The display authorization grants no reuse of its own. The photograph's CC0 dedication is given below, and the questions about the people shown stay open.
 - **Visual description:** A nude figure reclines on an ornate gold chair, wearing bright sandals, with one hand lowering a small dark booklet or document toward the floor; no text is readable on it.
-- **Rights:** The artist declared the photograph CC0, with conditions. The final rights are not yet confirmed.
+- **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition.
 - **As submitted:** Casa NUA, São Paulo, Brazil, 5 July 2026; directed, shot and colour graded by the artist.
 - **Selection:** place 11 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=52b6f536-3ebc-4bf5-b7da-2ed775df7ad3), serial 1167034
 - **Source alias:** OUT-011

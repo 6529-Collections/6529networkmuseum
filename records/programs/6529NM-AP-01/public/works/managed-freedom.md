@@ -12,7 +12,7 @@ A white horse rears up with its rider behind a herd of brown horses, horse and r
 
 ## Record
 
-- **Rights:** The artist declared the photograph CC0, with conditions. Permission from the rider and the owners of the horses, the exact site and the final rights are not yet confirmed.
+- **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition. Permission from the rider and the owners of the horses and the exact site are not yet confirmed.
 - **As submitted:** Kayseri, Turkey, 2023; Canon 5D Mark IV at 70 mm, 1/1250 second; slight rotation and colour correction; the artist states that no AI was used.
 - **Selection:** place 3 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=b47b7d58-6276-45ba-b707-ec0f623e39e2), serial 980507
 - **Source alias:** OUT-003

@@ -316,6 +316,16 @@ and supersedes the authorization's statement about the executing agent.
 Stream's acquisition profile has no field for a funder's or an agent's signed
 statement, so the amendment stays a separate Museum record.
 
+### Field corrections
+
+`FIELD_CORRECTION_AMENDMENT` is a Museum-local envelope profile, schema ID
+`keccak256("MUSEUM_FIELD_CORRECTION_AMENDMENT_V1")` =
+`0xc45bcf8836ab59f05045a76b36476c826bfe3167488429237bb3012f4057a9ab`. It
+gives, for the current view, the correct value of machine fields beside a file
+that a lot's records name, and keeps each field's recorded value in the
+amended record. It is outside `STREAM_ACCESSION_V1` and stays a separate
+Museum record.
+
 ## Shared provenance-entry format
 
 Human-facing provenance histories use the Stream manifest shape:
@@ -367,7 +377,15 @@ The registry does not change `STREAM_RIGHTS_V1`. The Stream-compatible
 `RIGHTS_STATEMENT` remains the object-specific determination: who is understood
 to hold the relevant right, the evidence for that conclusion, and the practical
 grant status for Museum uses. A separate object assignment connects that
-reviewed record to an external expression. This keeps three facts distinct:
+reviewed record to an external expression. Every rights record has exactly
+one assignment. A work in copyright with no public license is assigned
+RightsStatements.org In Copyright, `http://rightsstatements.org/vocab/InC/1.0/`,
+the http URI that RightsStatements.org defines; a licensed work is assigned
+its license. A program work that has no accession object yet, such as a Keys
+and Gates photograph, is assigned by its Work ID, and its rights record sits
+under the program. A Museum-authored graphic, such as the *Conflict at Its
+Edges* proposal cover, is assigned by its media record ID. This keeps three
+facts distinct:
 
 - the external license or status term;
 - the Museum's evidence that the term applies to a particular object;

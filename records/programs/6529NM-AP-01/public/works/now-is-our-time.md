@@ -12,7 +12,7 @@ Across an empty yard, in black and white, a long wall with barred, arched window
 
 ## Record
 
-- **Rights:** The artist declared the photograph CC0, with conditions. The authorship of the graffiti, permission for the site, the exact building and the final rights are not yet confirmed.
+- **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition. The authorship of the graffiti, permission for the site and the exact building are not yet confirmed.
 - **As submitted:** RAW-Gelände, Berlin, 1 July 2011; Nikon D70 at 35 mm.
 - **Selection:** place 9 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=a9e1af00-7ac7-4b7d-a39e-31c7a662ee28), serial 1029013
 - **Source alias:** OUT-009

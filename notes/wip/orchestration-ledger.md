@@ -4792,6 +4792,38 @@ Automated language checks stay for the replacement:
 Open: the second step adds 6529 Writer 0.9.1 in its curatorial voice. Until it
 lands, language reviews cannot cite §12 or §6.3, which no longer hold voice rules.
 
+### 2026-12-03 - Release 4 record corrections
+
+Branch `claude/release4-corrections` from `main` `2e02ba92`
+([note](2026-12-03-release-4-record-corrections.md)). Retired
+`6529NM-REL-2937`–`2943` (Foundation `platform` on seven works) with hash-bearing
+tombstones. Added `6529NM.2026.001.FIELD-AMD-01`: the ten `sha256` fields beside
+`bf70ba3`'s release manifest now read `b7ec8378…` (33,119 bytes, CID
+`bafkreifx5sbx…`) in the current view, with `d05f75c6…` as `manifest_sha256`.
+Rights registry 1.2.0: 181 object assignments, 171 of them In Copyright at
+`http://rightsstatements.org/vocab/InC/1.0/`. `MED-1160` (W-0179 video) cites the
+token metadata's own `image_hash`, `ipfs://QmS51RB8myoXbPjUfhLyXBqmitWphs3Ne6bPfQ7kNQR2No`,
+re-read from media.6529.io on 4 December (99,140,018 bytes, `51d5be15…`). The IPFS
+node refused the file with HTTP 413; raising its upload limit is operations
+work. Open: review of the amendment and the assignments; InC-RUU for the 28
+works without an identified photographer; the `.160` licence document.
+
+### 2026-12-04 - Keys and Gates CC0 in effect
+
+Decision of 4 December: the sixteen Keys and Gates works are CC0 1.0 from the
+payments of 16 September 2026. Added `6529NM-AP-01.RIGHTS.001`–`.016` (about
+`6529NM-W-0008`–`0023`; effective at transaction A, B or C for the place) and
+sixteen `cc0-1.0` registry assignments; the program note is `effective`.
+`6529NM-AP-01-CC0-EFFECTIVE-2026-12-04-001` supersedes the reviewed program and
+outcome CC0 statements and records the corrected pages. Open: review of the
+rights records and the amendment.
+
+### 2026-12-04 - CC0 record for the Conflict at Its Edges cover
+
+Added `6529NM-PG-2026-001.RIGHTS.01` for `6529NM-MED-0004` (CC0 1.0, effective
+`2026-08-06T13:19:28.882Z`, drop `002bfa4f-8416-48bf-b35e-38f354e9a9f0`) and its
+`cc0-1.0` registry assignment; 198 assignments in all. Open: review.
+
 ### 2026-12-04 - 6529 Writer v0.10.0 adopted
 
 Second step of the writing-guidance change. `.6529-writer.json` sets the voices:

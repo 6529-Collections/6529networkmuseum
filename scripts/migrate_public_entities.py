@@ -91,6 +91,8 @@ def magnum_work_medium(work_id: str) -> str:
     )
 KEYS_MEDIA_WITHDRAWAL_AT = "2026-08-09T00:32:21Z"
 KEYS_MEDIA_DISPLAY_AT = "2026-08-11T21:56:04Z"
+KEYS_CC0_AT = "2026-12-04T14:00:00Z"
+KEYS_CC0_AMENDMENT_PATH = "records/programs/6529NM-AP-01/public/cc0-effectiveness-amendment-2026-12-04.md"
 KEYS_MEDIA_DISPLAY_AUTHORITY_ID = "6529NM-AP-01-MEDIA-DISPLAY-2026-08-11-009"
 KEYS_MEDIA_DISPLAY_AUTHORITY_PATH = "records/programs/6529NM-AP-01/public/media-display-authorization-amendment-2026-08-11.md"
 KEYS_ACCESSIBILITY_REVIEW_AT = "2026-08-11T22:44:52.647Z"
@@ -1975,13 +1977,17 @@ def build_records(
 
     acquisition_facts_casey = {"mint": fact("verified", CASEY_AT, ["6529NM-ACC-2026-001"], "Existing accession records contain the token identity and receipt evidence."), "payment": fact("not_applicable", CASEY_AT, ["6529NM.2026.001"], "The completed gift is recorded as a donation."), "title": fact("verified", CASEY_AT, ["6529NM-ACC-2026-001"], "Title binding is recorded separately and is not copyright."), "custody": fact("verified", CASEY_AT, ["6529NM-ACC-2026-001"], "Custody receipt is recorded separately."), "rights": fact("verified_with_conditions", CASEY_AT, ["6529NM.2026.001.RIGHTS.01"], "Rights are recorded per object with attribution and noncommercial conditions."), "technical": fact("verified_with_conditions", CASEY_AT, ["6529NM.2026.001.COND.01"], "Technical and condition review passed with conditions."), "preservation": fact("in_progress", CASEY_AT, ["6529NM.2026.001.DILIGENCE-01"], "Autonomous generator preservation remains active stewardship."), "display": fact("verified_with_conditions", CASEY_AT, ["6529NM.2026.001.COND.01"], "Display is ready with conditions where the object record says so.")}
     acquisition_facts_keys = {key: fact(status, KEYS_AT, [keys_program_source], note) for key, status, note in [("mint", "not_established", "No primary mint evidence is recorded."), ("payment", "planned", "Program terms describe a planned purchase price only."), ("title", "not_established", "No title binding is recorded."), ("custody", "unverified", "Planned custody reference is not custody evidence."), ("rights", "unverified", "Conditional program terms are not an effective rights grant."), ("technical", "not_started", "No completed technical review is recorded."), ("preservation", "not_started", "No preservation completion is recorded."), ("display", "not_started", "No display authorization is recorded.")]}
+    # The 6529 Network's selection (vote closed 9 July 2026) and the payments of
+    # 16 September 2026 met the condition of the call (amendment 6529NM-AP-01-CC0-EFFECTIVE-2026-12-04-001).
     acquisition_facts_keys["rights"] = fact(
-        "verified_with_conditions",
-        KEYS_MEDIA_DISPLAY_AT,
-        [KEYS_MEDIA_DISPLAY_AUTHORITY_PATH],
-        "The accession review records the source rights assertions, work-specific "
-        "consent and privacy cautions, and contextual Museum display authority. "
-        "No effective CC0, title transfer, or general reuse grant is inferred.",
+        "verified",
+        KEYS_CC0_AT,
+        [KEYS_CC0_AMENDMENT_PATH],
+        "Each of the sixteen works is CC0 1.0, effective at the Museum's payment for "
+        "its place on 16 September 2026; each has its own rights record. Consent of "
+        "people shown and other rights that CC0 does not cover are recorded per work.",
+        evidence_class="B",
+        evidence_label="Keys and Gates CC0 amendment",
     )
     acquisition_facts_keys["technical"] = fact(
         "verified_with_conditions",
@@ -2003,7 +2009,7 @@ def build_records(
         "verified_with_conditions",
         KEYS_MEDIA_DISPLAY_AT,
         [KEYS_MEDIA_DISPLAY_AUTHORITY_PATH],
-        "Museum-hosted presentation derivatives are authorized for contextual public display. This authority does not establish mint, acquisition, title, custody, accession, CC0 effectiveness, download, or reuse rights.",
+        "Museum-hosted presentation derivatives are authorized for contextual public display. This authority does not establish mint, acquisition, title, custody, accession, or download; the CC0 dedication is recorded in each work's rights record.",
     )
     acquisition_facts_proposal = {key: fact(status, PROPOSAL_AT, ["6529NM-PG-2026-001"], note) for key, status, note in [("mint", "verified", "The proposal source and finalized chain observations establish the five external ERC-721 manifestations, not Museum acquisition."), ("payment", "not_established", "No Museum purchase is recorded."), ("title", "not_established", "No Museum title binding is recorded."), ("custody", "unverified", "Observed external owner is not Museum custody."), ("rights", "unknown", "The proposal records All Rights Reserved. Downstream accession review of contextual display rights follows Museum Wave selection."), ("technical", "not_started", "Downstream accession technical review follows Museum Wave selection."), ("preservation", "not_started", "The upstream files are not Museum preservation objects."), ("display", "not_started", "Downstream accession display review follows Museum Wave selection.")]}
     acquisition_facts_proposal["rights"] = fact(

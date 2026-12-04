@@ -956,3 +956,51 @@ account of the purchase. The title binding stays as recorded. The rule is in
 the [accession standard](accession-standard.md#statements-signed-by-purchasing-agents-after-accession).
 The amendment awaits independent review. RegularDad has not signed the
 statement for lot `.006`.
+
+## 2026-12-03: Record corrections for release 4
+
+Four corrections to records that release 3 published
+([note](../notes/wip/2026-12-03-release-4-record-corrections.md)):
+
+- The seven `AGENT_PLAYS_ROLE` relations that named Foundation as `platform`
+  on works it only issued (`6529NM-REL-2937` to `2943`) are retired with
+  tombstones that keep their payload and content hashes. Each Work names
+  Foundation in its medium and mint fact.
+- Lot `.001` gains `6529NM.2026.001.FIELD-AMD-01`, a
+  `FIELD_CORRECTION_AMENDMENT`: in ten places the `sha256` beside the
+  published release manifest gave its canonical-body hash. The current view
+  gives the file's byte hash and keeps the body hash as `manifest_sha256`. The
+  reviewed records are unchanged. The rule is in the
+  [accession standard](accession-standard.md#fields-corrected-after-accession).
+- The rights registry assigns a term to every rights record: In Copyright,
+  `http://rightsstatements.org/vocab/InC/1.0/`, for the 171 works in copyright
+  with no public licence, and CC0 1.0 for *MAX PAIN*. Its RightsStatements.org
+  URIs now use the http form.
+- `MED-1160`, the W-0179 video, cites the token metadata's own `image_hash`,
+  `ipfs://QmS51RB8myoXbPjUfhLyXBqmitWphs3Ne6bPfQ7kNQR2No`, instead of the
+  Nifty Gateway CDN address; size and SHA-256 are unchanged. 6529's IPFS node
+  refused the file itself with HTTP 413, and raising that limit is separate
+  operations work.
+
+The amendment and the assignments await independent review.
+
+## 2026-12-04: Keys and Gates CC0 in effect
+
+The artist of each of the sixteen Keys and Gates photographs declared CC0 on
+the terms of the call. The 6529 Network selected the photographs in the vote
+that closed on 9 July 2026, and the Museum Safe paid for them on 16 September
+2026; selection and payment met the condition of the call. Sixteen rights records, `6529NM-AP-01.RIGHTS.001` to `.016`, record
+CC0 1.0 for the Works `6529NM-W-0008` to `0023`, each effective at the payment
+transaction for its place, and the rights registry assigns each one CC0. The
+[CC0 amendment](../records/programs/6529NM-AP-01/public/cc0-effectiveness-amendment-2026-12-04.md)
+supersedes the program and outcome records' CC0 statements without changing
+them and quotes the earlier wording of each corrected page. The rights records
+await independent review.
+
+## 2026-12-04: CC0 record for the Conflict at Its Edges cover
+
+`6529NM-MED-0004`, the Museum's cover for the *Conflict at Its Edges* Wave
+proposal, gains the rights record `6529NM-PG-2026-001.RIGHTS.01`: CC0 1.0. The
+Wave drop that published the cover with the label CC0-1.0 was made on
+6 August 2026 at 13:19:28 UTC, and the record takes effect then. The rights registry assigns it CC0. The
+record awaits independent review.

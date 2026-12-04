@@ -20,7 +20,7 @@ class RightsHandbookValidationTests(unittest.TestCase):
             "records/institutional-practice/rights-and-licenses.md",
             "records/institutional-practice/rights-for-artists.md",
             "records/institutional-practice/rights-for-collectors.md",
-            "records/accessions/6529NM.2026.001/rights",
+            *(path.relative_to(ROOT).as_posix() for path in sorted(ROOT.glob("records/*/*/rights"))),
         ):
             source = ROOT / relative
             destination = self.root / relative
@@ -70,6 +70,59 @@ class RightsHandbookValidationTests(unittest.TestCase):
         )
         self.assertTrue(any("must match reviewed CC BY-NC 4.0" in issue for issue in validate(self.root)))
 
+    def test_rightsstatements_uri_must_use_the_defined_http_form(self) -> None:
+        def mutate(registry: dict) -> None:
+            for expression in registry["expressions"]:
+                if expression["id"] == "rightsstatements-inc":
+                    expression["canonical_uri"] = "https://rightsstatements.org/vocab/InC/1.0/"
+
+        self.mutate_registry(mutate)
+        self.assertTrue(any("rightsstatements-inc: canonical_uri must be the http" in issue for issue in validate(self.root)))
+
+    def test_rightsstatements_uri_must_name_its_own_term(self) -> None:
+        def mutate(registry: dict) -> None:
+            for expression in registry["expressions"]:
+                if expression["id"] == "rightsstatements-inc":
+                    expression["canonical_uri"] = "http://rightsstatements.org/vocab/NoC-US/1.0/"
+
+        self.mutate_registry(mutate)
+        self.assertTrue(any("rightsstatements-inc: canonical_uri must be the http" in issue for issue in validate(self.root)))
+
+    def test_assignment_needs_an_expression_with_a_record_rule(self) -> None:
+        def mutate(registry: dict) -> None:
+            for row in registry["object_assignments"]:
+                if row["object_id"] == "6529NM.2026.007.001":
+                    row["expression_id"] = "public-domain-mark-1.0"
+
+        self.mutate_registry(mutate)
+        self.assertTrue(
+            any("6529NM.2026.007.001: rights expression 'public-domain-mark-1.0' has no rule" in issue for issue in validate(self.root))
+        )
+
+    def test_every_rights_record_has_one_assignment(self) -> None:
+        def mutate(registry: dict) -> None:
+            registry["object_assignments"] = [
+                row for row in registry["object_assignments"] if row["object_id"] != "6529NM.2026.007.083"
+            ]
+
+        self.mutate_registry(mutate)
+        self.assertTrue(
+            any("6529NM.2026.007.RIGHTS.083.json: rights record has no object assignment" in issue for issue in validate(self.root))
+        )
+
+    def test_in_copyright_and_license_assignments_follow_the_rights_record(self) -> None:
+        def mutate(registry: dict) -> None:
+            for row in registry["object_assignments"]:
+                if row["object_id"] == "6529NM.2026.004.01":
+                    row["expression_id"] = "rightsstatements-inc"
+                if row["object_id"] == "6529NM.2026.007.001":
+                    row["expression_id"] = "cc0-1.0"
+
+        self.mutate_registry(mutate)
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM.2026.004.01: In Copyright assignment contradicts" in issue for issue in issues), issues)
+        self.assertTrue(any("6529NM.2026.007.001: rights record does not state assigned CC0 1.0 basis" in issue for issue in issues), issues)
+
     def test_rights_record_cannot_escape_accession_tree(self) -> None:
         rogue_path = self.root / "records/institutional-practice/rogue-rights.json"
         source_path = next(
@@ -93,12 +146,90 @@ class RightsHandbookValidationTests(unittest.TestCase):
             issues,
         )
 
-    def test_keys_and_gates_cannot_be_marked_effective_before_mint(self) -> None:
+    def test_keys_and_gates_cc0_stays_effective_and_assigned(self) -> None:
+        def revert_note(registry: dict) -> None:
+            registry["program_notes"][0]["effective_status"] = "conditional_not_yet_effective"
+
+        self.mutate_registry(revert_note)
+        self.assertTrue(any("Keys and Gates CC0 is effective" in issue for issue in validate(self.root)))
+
+    def edit_rights_record(self, relative: str, change) -> None:
+        path = self.root / relative
+        record = json.loads(path.read_text(encoding="utf-8"))
+        change(record["payload"])
+        path.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def test_a_licence_named_only_in_a_denial_is_not_a_licence(self) -> None:
+        def deny(payload: dict) -> None:
+            payload["basis"] += " No CC0 1.0 grant is documented."
+
+        self.edit_rights_record("records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.001.json", deny)
+        self.assertEqual([], validate(self.root))
+
+    def test_a_denied_licence_cannot_back_its_assignment(self) -> None:
+        def deny(payload: dict) -> None:
+            payload["basis"] += " No CC BY 4.0 grant is documented."
+
+        def assign(registry: dict) -> None:
+            for row in registry["object_assignments"]:
+                if row["object_id"] == "6529NM.2026.007.001":
+                    row["expression_id"] = "cc-by-4.0"
+
+        self.edit_rights_record("records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.001.json", deny)
+        self.mutate_registry(assign)
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM.2026.007.001: rights record does not state assigned CC BY 4.0 basis" in issue for issue in issues), issues)
+
+    def test_a_licence_denied_after_its_name_is_not_a_licence(self) -> None:
+        def deny_after(payload: dict) -> None:
+            payload["basis"] += " CC BY 4.0 is not granted."
+
+        def assign(registry: dict) -> None:
+            for row in registry["object_assignments"]:
+                if row["object_id"] == "6529NM.2026.007.001":
+                    row["expression_id"] = "cc-by-4.0"
+
+        self.edit_rights_record("records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.001.json", deny_after)
+        self.assertEqual([], validate(self.root))
+        self.mutate_registry(assign)
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM.2026.007.001: rights record does not state assigned CC BY 4.0 basis" in issue for issue in issues), issues)
+
+    def test_in_copyright_rejects_an_affirmed_licence(self) -> None:
+        def affirm(payload: dict) -> None:
+            payload["basis"] += " The work is licensed under CC BY-NC 4.0."
+
+        self.edit_rights_record("records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.001.json", affirm)
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM.2026.007.001: In Copyright assignment contradicts" in issue for issue in issues), issues)
+
+    def test_cc0_assignment_requires_every_use_granted(self) -> None:
+        def restrict(payload: dict) -> None:
+            payload["grants"]["derivative_use"]["grant_status"] = "denied"
+
+        self.edit_rights_record("records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json", restrict)
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM.2026.004.01: CC0 1.0 assignment requires every grant" in issue for issue in issues), issues)
+
+    def test_conflict_cover_is_assigned_cc0_through_its_own_record(self) -> None:
+        registry = json.loads(self.registry_path.read_text(encoding="utf-8"))
+        rows = [row for row in registry["object_assignments"] if row["object_id"] == "6529NM-MED-0004"]
+        self.assertEqual(["cc0-1.0"], [row["expression_id"] for row in rows])
+        record = json.loads((self.root / rows[0]["rights_record_path"]).read_text(encoding="utf-8"))["payload"]
+        self.assertEqual("6529NM-MED-0004", record["object_id"])
+        self.assertEqual("2026-08-06T13:19:28.882Z", record["effective_at"])
+        self.assertIn("?drop=002bfa4f-8416-48bf-b35e-38f354e9a9f0", json.dumps(record["evidence_refs"]))
+
+    def test_keys_and_gates_work_must_be_assigned_cc0(self) -> None:
         def mutate(registry: dict) -> None:
-            registry["program_notes"][0]["effective_status"] = "effective"
+            for row in registry["object_assignments"]:
+                if row["object_id"] == "6529NM-W-0017":
+                    row["expression_id"] = "rightsstatements-inc"
 
         self.mutate_registry(mutate)
-        self.assertNotEqual(validate(self.root), [])
+        issues = validate(self.root)
+        self.assertTrue(any("6529NM-W-0017: Keys and Gates works are assigned CC0 1.0" in issue for issue in issues), issues)
+        self.assertTrue(any("6529NM-W-0017: In Copyright assignment contradicts" in issue for issue in issues), issues)
 
     def test_no_public_license_cannot_become_a_display_ban(self) -> None:
         def mutate(registry: dict) -> None:

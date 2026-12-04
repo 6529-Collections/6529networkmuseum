@@ -85,7 +85,7 @@ ASSEMBLY_ADDED_ENTITY_TYPES = Counter(
         "WORK": 160,
     }
 )
-ASSEMBLY_ADDED_RELATION_COUNT = 1091
+ASSEMBLY_ADDED_RELATION_COUNT = 1084
 
 
 def _assembly_record_ids() -> frozenset[str]:
@@ -323,7 +323,7 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_exact_projection_counts_and_profile_counts(self) -> None:
         counts = Counter(payload["record_type"] for payload in self.payloads())
         # The earlier graph (166 entities, 287 relations), the museum standards essay, and The Assembly Collection.
-        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 707, "PUBLIC_RELATION": 1378, "WAVE_STATUS_OBSERVATION": 1}))
+        self.assertEqual(counts, Counter({"PUBLIC_ENTITY": 707, "PUBLIC_RELATION": 1371, "WAVE_STATUS_OBSERVATION": 1}))
         entities = self.entities()
         self.assertEqual(sum(payload["entity_type"] == "ARTIST" for payload in entities.values()), 95)
         self.assertEqual(sum(payload["entity_type"] == "ORGANIZATION" for payload in entities.values()), 12)
@@ -333,7 +333,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         self.assertEqual(sum(payload["entity_type"] == "MEDIA_REFERENCE" for payload in entities.values()), 216)
         self.assertEqual(sum(payload["entity_type"] == "ACQUISITION_PROGRAM" for payload in entities.values()), 2)
         self.assertEqual(sum(payload["entity_type"] == "RESEARCH_PUBLICATION" for payload in entities.values()), 4)
-        self.assertEqual(len(self.relations()), 1378)
+        self.assertEqual(len(self.relations()), 1371)
         # What the Assembly modules add, by type; they amend six earlier records.
         self.assertEqual(Counter(entities[entity_id]["entity_type"] for entity_id in ASSEMBLY_ENTITY_IDS), ASSEMBLY_ADDED_ENTITY_TYPES)
         self.assertEqual(len(ASSEMBLY_RELATION_IDS), ASSEMBLY_ADDED_RELATION_COUNT)
@@ -438,8 +438,26 @@ class PublicEntityLayerTests(unittest.TestCase):
             [*(f"6529NM-REL-{index:04d}" for index in range(165, 277)), "6529NM-REL-0279", *(f"6529NM-REL-{index:04d}" for index in range(280, 288)), *(f"6529NM-REL-{index:04d}" for index in range(400, 408))],
         )
         retired = load_json(ROOT / "schemas/public-relation-identity-inventory.json")["retired_relation_ids"]
-        self.assertEqual([row["relation_id"] for row in retired], [f"6529NM-REL-{index:04d}" for index in range(159, 165)])
+        self.assertEqual(
+            [row["relation_id"] for row in retired],
+            [*(f"6529NM-REL-{index:04d}" for index in range(159, 165)), *(f"6529NM-REL-{index:04d}" for index in range(2937, 2944))],
+        )
         self.assertEqual(retired[0]["superseded_by"], "6529NM-REL-0047")
+        # Foundation issued these seven works and did not make them: no relation
+        # names a platform as a role-player in a Work, and each tombstone keeps
+        # the hash of the payload it retired.
+        for row in retired[6:]:
+            self.assertEqual(row["source_key"].split("|")[:2], ["AGENT_PLAYS_ROLE", "6529NM-ORG-0123"])
+            self.assertIsNone(row["superseded_by"])
+            self.assertRegex(row["prior_payload_sha256"], r"^sha256:[0-9a-f]{64}$")
+            self.assertRegex(row["prior_content_keccak256"], r"^0x[0-9a-f]{64}$")
+        self.assertFalse(
+            [
+                relation
+                for relation in self.relations()
+                if relation["relation_type"] == "AGENT_PLAYS_ROLE" and relation["qualifier"].get("role") == "platform"
+            ]
+        )
 
         publication_inventory = load_json(ROOT / "schemas/public-publication-inventory.json")
         publication_entries = {
@@ -919,7 +937,7 @@ class PublicEntityLayerTests(unittest.TestCase):
         corrections = amendment["presentation_corrections"]
 
         self.assertEqual(len(entities), 707)
-        self.assertEqual(len(relations), 1378)
+        self.assertEqual(len(relations), 1371)
         self.assertEqual(
             len([entity for entity in entities.values() if entity["entity_type"] == "MEDIA_REFERENCE"]),
             216,
@@ -1144,8 +1162,8 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_project_agents_have_source_backed_bidirectional_role_relations(self) -> None:
         entities = self.entities()
         relations = [relation for relation in self.relations() if relation["relation_type"] in {"AGENT_PLAYS_ROLE", "ORGANIZATION_ORIGINATES_PROJECT"}]
-        # The earlier graph's 11, and 71 from the Assembly series and platforms.
-        self.assertEqual(len(relations), 82)
+        # The earlier graph's 11, and 64 from the Assembly series and their originators.
+        self.assertEqual(len(relations), 75)
         for project_id, project in entities.items():
             if project["entity_type"] != "PROJECT_OR_SERIES":
                 continue
@@ -1320,8 +1338,8 @@ class PublicEntityLayerTests(unittest.TestCase):
 
     def test_control_plane_projection_totals_and_presentation_states_are_current(self) -> None:
         control_plane = (ROOT / "docs/control-plane.md").read_text(encoding="utf-8")
-        self.assertIn("706 `PUBLIC_ENTITY` records, 1378 closed", control_plane)
-        self.assertIn("(2085 generated records in total)", control_plane)
+        self.assertIn("707 `PUBLIC_ENTITY` records, 1371 closed", control_plane)
+        self.assertIn("(2079 generated records in total)", control_plane)
         self.assertIn("all 7 Casey Works have an official visual still", control_plane)
         self.assertIn("181 permanent Collection memberships", control_plane)
         self.assertNotIn("166 `PUBLIC_ENTITY` records, 287 closed", control_plane)

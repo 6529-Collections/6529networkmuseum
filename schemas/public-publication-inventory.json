@@ -50,6 +50,7 @@
       "policies/temporary-exclusion-of-6529-origin-collections.md",
       "records/accessions/6529NM.2026.001/accession-certificate.json",
       "records/accessions/6529NM.2026.001/accession-statement.json",
+      "records/accessions/6529NM.2026.001/field-correction-amendment-2026-12-03.json",
       "records/accessions/6529NM.2026.001/gift-acceptance-authorization.json",
       "records/accessions/6529NM.2026.001/objects/6529NM.2026.001.01.json",
       "records/accessions/6529NM.2026.001/objects/6529NM.2026.001.02.json",
@@ -1263,6 +1264,7 @@
       "records/programs/6529NM-AP-01/public/artists/teyhu.md",
       "records/programs/6529NM-AP-01/public/artists/veerendra.md",
       "records/programs/6529NM-AP-01/public/artists/zoku.md",
+      "records/programs/6529NM-AP-01/public/cc0-effectiveness-amendment-2026-12-04.md",
       "records/programs/6529NM-AP-01/public/contexts/index.md",
       "records/programs/6529NM-AP-01/public/curated-acquisition.md",
       "records/programs/6529NM-AP-01/public/curatorial-essay.md",
@@ -2701,13 +2703,6 @@
       "records/relations/6529NM-REL-2934.json",
       "records/relations/6529NM-REL-2935.json",
       "records/relations/6529NM-REL-2936.json",
-      "records/relations/6529NM-REL-2937.json",
-      "records/relations/6529NM-REL-2938.json",
-      "records/relations/6529NM-REL-2939.json",
-      "records/relations/6529NM-REL-2940.json",
-      "records/relations/6529NM-REL-2941.json",
-      "records/relations/6529NM-REL-2942.json",
-      "records/relations/6529NM-REL-2943.json",
       "records/relations/6529NM-REL-2944.json",
       "schemas/accession-lot.schema.json",
       "schemas/accession-program.schema.json",
@@ -2718,6 +2713,7 @@
       "schemas/condition-report.schema.json",
       "schemas/controlled-vocabularies.json",
       "schemas/controlled-vocabularies.schema.json",
+      "schemas/field-correction-amendment.schema.json",
       "schemas/gift-acceptance-authorization.schema.json",
       "schemas/governance-decision.schema.json",
       "schemas/media-description-amendment.schema.json",
@@ -2757,11 +2753,11 @@
   },
   "counts": {
     "approved_public_media": 565,
-    "public_assembly_control_document": 175,
-    "public_curatorial_manuscript": 473,
+    "public_assembly_control_document": 177,
+    "public_curatorial_manuscript": 474,
     "public_entity_record": 707,
     "public_media_source_manifest": 8,
-    "public_relation_record": 1378,
+    "public_relation_record": 1371,
     "wave_observation": 1
   },
   "entries": [
@@ -7033,6 +7029,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
       "path": "records/accessions/6529NM.2026.001/accession-statement.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
+      "path": "records/accessions/6529NM.2026.001/field-correction-amendment-2026-12-03.json",
       "required_in_catalog": true
     },
     {
@@ -15524,6 +15527,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_curatorial_manuscript",
       "path": "records/programs/6529NM-AP-01/public/artists/zoku.md",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_curatorial_manuscript",
+      "path": "records/programs/6529NM-AP-01/public/cc0-effectiveness-amendment-2026-12-04.md",
       "required_in_catalog": true
     },
     {
@@ -25603,55 +25613,6 @@
       "activation_mode": "atomic",
       "delivery_role": "assembly_document",
       "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-2937.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-2938.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-2939.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-2940.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-2941.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-2942.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
-      "path": "records/relations/6529NM-REL-2943.json",
-      "required_in_catalog": true
-    },
-    {
-      "activation_mode": "atomic",
-      "delivery_role": "assembly_document",
-      "kind": "public_relation_record",
       "path": "records/relations/6529NM-REL-2944.json",
       "required_in_catalog": true
     },
@@ -25716,6 +25677,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
       "path": "schemas/controlled-vocabularies.schema.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
+      "path": "schemas/field-correction-amendment.schema.json",
       "required_in_catalog": true
     },
     {
@@ -25916,8 +25884,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0x3ed400527f4b160038c1f0a8a2864275f1c9053ef94895d8e49805cbfa1a8f5e",
-    "body_sha256": "sha256:ffbc711b4f695d411c442679488892a0738711bd9cf108036eba354228b240c9",
+    "body_keccak256": "0xa25aca73e8c1520694b9702bd60787f3429c91c4d64cd72d9d124b42a072a669",
+    "body_sha256": "sha256:120bb20ab8576789b1d0862c7379eea2c7bcdb080eab4b99753b8d98c952a4cb",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",
@@ -25978,6 +25946,7 @@
     "legacy_casey_required_paths": [
       "records/accessions/6529NM.2026.001/accession-certificate.json",
       "records/accessions/6529NM.2026.001/accession-statement.json",
+      "records/accessions/6529NM.2026.001/field-correction-amendment-2026-12-03.json",
       "records/accessions/6529NM.2026.001/gift-acceptance-authorization.json",
       "records/accessions/6529NM.2026.001/objects/6529NM.2026.001.01.json",
       "records/accessions/6529NM.2026.001/objects/6529NM.2026.001.02.json",

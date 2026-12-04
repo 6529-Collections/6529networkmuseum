@@ -1,6 +1,6 @@
 {
   "$schema": "https://6529networkmuseum.org/schemas/public-relation-identity-inventory-v1.json",
-  "inventory_version": "1.6.0",
+  "inventory_version": "1.7.0",
   "identity_policy": "Relation identity is bound to a semantic predicate and typed endpoints; source emission order and mutable assertion qualifiers never allocate a public relation ID. Withdrawn assertions retain append-only identity tombstones and their IDs are never reused.",
   "relation_key_format": "relation_type|source_entity_id|target_entity_id",
   "relation_bindings": [
@@ -2235,13 +2235,6 @@
     {"relation_id": "6529NM-REL-2934", "source_key": "ORGANIZATION_PUBLISHES_PROJECT|6529NM-ORG-0127|6529NM-PRJ-0239"},
     {"relation_id": "6529NM-REL-2935", "source_key": "ORGANIZATION_PUBLISHES_PROJECT|6529NM-ORG-0127|6529NM-PRJ-0248"},
     {"relation_id": "6529NM-REL-2936", "source_key": "ORGANIZATION_PUBLISHES_PROJECT|6529NM-ORG-0128|6529NM-PRJ-0263"},
-    {"relation_id": "6529NM-REL-2937", "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0110"},
-    {"relation_id": "6529NM-REL-2938", "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0111"},
-    {"relation_id": "6529NM-REL-2939", "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0116"},
-    {"relation_id": "6529NM-REL-2940", "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0118"},
-    {"relation_id": "6529NM-REL-2941", "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0121"},
-    {"relation_id": "6529NM-REL-2942", "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0122"},
-    {"relation_id": "6529NM-REL-2943", "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0123"},
     {"relation_id": "6529NM-REL-2944", "source_key": "ACQUISITION_PROGRAM_PRODUCES_ACQUISITION|6529NM-AP-ENT-0001|6529NM-CA-2026-007"}
   ],
   "retired_relation_ids": [
@@ -2286,6 +2279,69 @@
       "retired_at": "2026-08-09T00:00:00Z",
       "reason": "Unsupported direct project-creator assertion retired; the artist-to-Work and Project-to-Work relations preserve the evidenced structure.",
       "superseded_by": null
+    },
+    {
+      "relation_id": "6529NM-REL-2937",
+      "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0110",
+      "retired_at": "2026-12-03T23:00:00Z",
+      "reason": "Foundation issued this work as an NFT; it did not make it. The artist's ARTIST_CREATES_WORK relation names the maker, and the Work's medium and mint fact name Foundation, as the mint fact of MAX PAIN #4188/7394 names Nifty Gateway.",
+      "superseded_by": null,
+      "prior_payload_sha256": "sha256:9194b4481af291e54afbdb01073cfb43bffb985f7b83be08530c0152507a0a1c",
+      "prior_content_keccak256": "0x56b0fa64984e93dd4c5e59dc31fe49f94ded0060adb0ba9913f13e9274242c7b"
+    },
+    {
+      "relation_id": "6529NM-REL-2938",
+      "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0111",
+      "retired_at": "2026-12-03T23:00:00Z",
+      "reason": "Foundation issued this work as an NFT; it did not make it. The artist's ARTIST_CREATES_WORK relation names the maker, and the Work's medium and mint fact name Foundation, as the mint fact of MAX PAIN #4188/7394 names Nifty Gateway.",
+      "superseded_by": null,
+      "prior_payload_sha256": "sha256:869488b1f0a3e0cc7d128fcc47421d2f4cc53a883b7bad6683d958c43c003224",
+      "prior_content_keccak256": "0x6884ef17597e49e485bbdb828f20092e82a6e8c7e83a235846d4380638280822"
+    },
+    {
+      "relation_id": "6529NM-REL-2939",
+      "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0116",
+      "retired_at": "2026-12-03T23:00:00Z",
+      "reason": "Foundation issued this work as an NFT; it did not make it. The artist's ARTIST_CREATES_WORK relation names the maker, and the Work's medium and mint fact name Foundation, as the mint fact of MAX PAIN #4188/7394 names Nifty Gateway.",
+      "superseded_by": null,
+      "prior_payload_sha256": "sha256:05edd76e854bf90f445f6ae183b33195e0fe2606ded023b89ca2a6438aceb5e2",
+      "prior_content_keccak256": "0x6574054f31e60001a49bd2e8a6c34d88537c0440bdce11f550a92584c1c0ca4a"
+    },
+    {
+      "relation_id": "6529NM-REL-2940",
+      "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0118",
+      "retired_at": "2026-12-03T23:00:00Z",
+      "reason": "Foundation issued this work as an NFT; it did not make it. The artist's ARTIST_CREATES_WORK relation names the maker, and the Work's medium and mint fact name Foundation, as the mint fact of MAX PAIN #4188/7394 names Nifty Gateway.",
+      "superseded_by": null,
+      "prior_payload_sha256": "sha256:46ef61b2490c37f065082b3490b1b20e905e85575f6d7abddc91342769dada98",
+      "prior_content_keccak256": "0x83b87436e02fff327f11f77497ee74ff09684e260b8459c76cbe949224cbb447"
+    },
+    {
+      "relation_id": "6529NM-REL-2941",
+      "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0121",
+      "retired_at": "2026-12-03T23:00:00Z",
+      "reason": "Foundation issued this work as an NFT; it did not make it. The artist's ARTIST_CREATES_WORK relation names the maker, and the Work's medium and mint fact name Foundation, as the mint fact of MAX PAIN #4188/7394 names Nifty Gateway.",
+      "superseded_by": null,
+      "prior_payload_sha256": "sha256:02cfa09f5e1d86966598bd3290b202d03767213bce393a91108f43f9597fc2c9",
+      "prior_content_keccak256": "0xdee9fd95c82a630a2866f44ea3ddefd55118f2e27f45852895a760fd95072ae9"
+    },
+    {
+      "relation_id": "6529NM-REL-2942",
+      "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0122",
+      "retired_at": "2026-12-03T23:00:00Z",
+      "reason": "Foundation issued this work as an NFT; it did not make it. The artist's ARTIST_CREATES_WORK relation names the maker, and the Work's medium and mint fact name Foundation, as the mint fact of MAX PAIN #4188/7394 names Nifty Gateway.",
+      "superseded_by": null,
+      "prior_payload_sha256": "sha256:e6c2ee19e9053fdcc046d32249fcf4a6a0f9e4fcf3905c9849c2f4121ce47bd1",
+      "prior_content_keccak256": "0x001a2293f878882d33dcbcd1a73811fa28679816e6f2edc3a23a074b16e0cff9"
+    },
+    {
+      "relation_id": "6529NM-REL-2943",
+      "source_key": "AGENT_PLAYS_ROLE|6529NM-ORG-0123|6529NM-W-0123",
+      "retired_at": "2026-12-03T23:00:00Z",
+      "reason": "Foundation issued this work as an NFT; it did not make it. The artist's ARTIST_CREATES_WORK relation names the maker, and the Work's medium and mint fact name Foundation, as the mint fact of MAX PAIN #4188/7394 names Nifty Gateway.",
+      "superseded_by": null,
+      "prior_payload_sha256": "sha256:f3c71f8010af2c85ad392b8794095e04a159a13b21bbcef3976f0a447a2fa88d",
+      "prior_content_keccak256": "0x2bd492276c4a783cadec8817282d624e3b2b00969430deb5a76f26706360f0cb"
     }
   ]
 }

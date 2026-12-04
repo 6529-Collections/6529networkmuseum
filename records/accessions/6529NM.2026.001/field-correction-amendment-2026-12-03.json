@@ -1,0 +1,214 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x675da9ccac335693352ddaf1010b208dd5412182967afb0cedd272b2f53704de"
+    },
+    "effectiveAt": 1796338800,
+    "recordType": "FIELD_CORRECTION_AMENDMENT",
+    "schemaId": "0xc45bcf8836ab59f05045a76b36476c826bfe3167488429237bb3012f4057a9ab",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xe5ebe9ea5f72969b29665537b69d6f9ba82575648ee6e1f65ca670b27f2adab8",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.001/field-correction-amendment-2026-12-03.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.001",
+    "constructor": {
+      "id": "claude-task:release4-corrections-2026-12-03",
+      "observed_at": "2026-12-03T23:00:00Z",
+      "role": "constructor"
+    },
+    "corrected_fields": [
+      {
+        "current": {
+          "manifest_sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e",
+          "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e"
+        },
+        "path": "records/accessions/6529NM.2026.001/accession-statement.json",
+        "pointer": "/collection_curatorial_statement/trait_analysis/source_package/publication_release",
+        "record_id": "6529NM.2026.001",
+        "recorded": {
+          "sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e"
+        }
+      },
+      {
+        "current": {
+          "manifest_sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e",
+          "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e"
+        },
+        "path": "records/accessions/6529NM.2026.001/accession-statement.json",
+        "pointer": "/source_manifest/casey_collection_snapshot_package/publication_release",
+        "record_id": "6529NM.2026.001",
+        "recorded": {
+          "sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e"
+        }
+      },
+      {
+        "current": {
+          "manifest_sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e",
+          "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e"
+        },
+        "path": "records/accessions/6529NM.2026.001/accession-statement.json",
+        "pointer": "/trait_analysis/source_package/publication_release",
+        "record_id": "6529NM.2026.001",
+        "recorded": {
+          "sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e"
+        }
+      },
+      {
+        "current": {
+          "manifest_sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e",
+          "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e"
+        },
+        "path": "records/accessions/6529NM.2026.001/objects/6529NM.2026.001.01.json",
+        "pointer": "/trait_analysis/source_package/publication_release",
+        "record_id": "6529NM.2026.001.01",
+        "recorded": {
+          "sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e"
+        }
+      },
+      {
+        "current": {
+          "manifest_sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e",
+          "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e"
+        },
+        "path": "records/accessions/6529NM.2026.001/objects/6529NM.2026.001.02.json",
+        "pointer": "/trait_analysis/source_package/publication_release",
+        "record_id": "6529NM.2026.001.02",
+        "recorded": {
+          "sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e"
+        }
+      },
+      {
+        "current": {
+          "manifest_sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e",
+          "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e"
+        },
+        "path": "records/accessions/6529NM.2026.001/objects/6529NM.2026.001.03.json",
+        "pointer": "/trait_analysis/source_package/publication_release",
+        "record_id": "6529NM.2026.001.03",
+        "recorded": {
+          "sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e"
+        }
+      },
+      {
+        "current": {
+          "manifest_sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e",
+          "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e"
+        },
+        "path": "records/accessions/6529NM.2026.001/objects/6529NM.2026.001.04.json",
+        "pointer": "/trait_analysis/source_package/publication_release",
+        "record_id": "6529NM.2026.001.04",
+        "recorded": {
+          "sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e"
+        }
+      },
+      {
+        "current": {
+          "manifest_sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e",
+          "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e"
+        },
+        "path": "records/accessions/6529NM.2026.001/objects/6529NM.2026.001.05.json",
+        "pointer": "/trait_analysis/source_package/publication_release",
+        "record_id": "6529NM.2026.001.05",
+        "recorded": {
+          "sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e"
+        }
+      },
+      {
+        "current": {
+          "manifest_sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e",
+          "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e"
+        },
+        "path": "records/accessions/6529NM.2026.001/objects/6529NM.2026.001.06.json",
+        "pointer": "/trait_analysis/source_package/publication_release",
+        "record_id": "6529NM.2026.001.06",
+        "recorded": {
+          "sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e"
+        }
+      },
+      {
+        "current": {
+          "manifest_sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e",
+          "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e"
+        },
+        "path": "records/accessions/6529NM.2026.001/objects/6529NM.2026.001.07.json",
+        "pointer": "/trait_analysis/source_package/publication_release",
+        "record_id": "6529NM.2026.001.07",
+        "recorded": {
+          "sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e"
+        }
+      }
+    ],
+    "corrected_file": {
+      "byte_size": 33119,
+      "ipfs_uri": "ipfs://bafkreifx5sbxrzwuhq4dqai2dyyjf5lglbdvbstrtejmzsfs5rylxreypy",
+      "manifest_sha256": "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e",
+      "manifest_sha256_basis": "SHA-256 of the RFC 8785 canonical JSON of the manifest without its manifest_commitment and manifest_sha256 fields. The manifest states this value in its own manifest_sha256 field.",
+      "path": "release-artifacts/latest/record-manifest.json",
+      "published_release_commit": "bf70ba3fd888d2d1b8add90fe56e913102f8aa68",
+      "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e"
+    },
+    "created_at": "2026-12-03T23:00:00Z",
+    "effective_at": "2026-12-03T23:00:00Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "C",
+        "label": "Published release manifest at commit bf70ba3, hashed again",
+        "notes": "33,119 bytes read with git show from the repository history. The bytes hash to the value given here; the canonical body without manifest_commitment and manifest_sha256 hashes to sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e, the value of the manifest's manifest_sha256 field.",
+        "observed_at": "2026-12-03T22:58:44Z",
+        "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/bf70ba3fd888d2d1b8add90fe56e913102f8aa68/release-artifacts/latest/record-manifest.json"
+      },
+      {
+        "evidence_class": "C",
+        "label": "The same manifest read from 6529's IPFS gateway",
+        "notes": "33,119 bytes. The CID is CIDv1 with the raw codec and the SHA-256 of these bytes.",
+        "observed_at": "2026-12-03T22:58:44Z",
+        "sha256": "sha256:b7ec8378e6d43c3838011a1e3092f566584750ca719912ccc8b2ec70bbc4987e",
+        "uri": "https://media.6529.io/ipfs/bafkreifx5sbxrzwuhq4dqai2dyyjf5lglbdvbstrtejmzsfs5rylxreypy"
+      }
+    ],
+    "non_claims": [
+      "The release that the manifest records, and the Casey package it bounds, are unchanged.",
+      "The package manifest, the descriptor manifest and their hashes are unchanged.",
+      "The accession, title, custody, rights and display of the seven works are unchanged."
+    ],
+    "observed_at": "2026-12-03T22:58:44Z",
+    "payload_sha256": "sha256:5b8ea53ad5bf040332d5ba5ccff9c66d835d1ff00fcda46a54a2e1d10d8d4296",
+    "prior_payload_sha256": "sha256:502006d909177f82bb82c369a47e9b199aa32b4795d6538c8d9c2c91f5a89f89",
+    "record_effect": [
+      "In the current view each of the ten fields listed here gives the SHA-256 of the manifest file's bytes, which is also the hash in the file's IPFS address.",
+      "Each field keeps the value it held, the hash of the manifest's canonical body, under the name manifest_sha256.",
+      "The accession statement and the seven object records keep their recorded values; this record gives the current value beside each one.",
+      "The manifest file, its commit and its path are unchanged, and so is every other field of the lot's records."
+    ],
+    "record_id": "6529NM.2026.001.FIELD-AMD-01",
+    "record_status": "review_pending",
+    "record_type": "FIELD_CORRECTION_AMENDMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.001.01",
+      "6529NM.2026.001.02",
+      "6529NM.2026.001.03",
+      "6529NM.2026.001.04",
+      "6529NM.2026.001.05",
+      "6529NM.2026.001.06",
+      "6529NM.2026.001.07"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "schema_id": "0xc45bcf8836ab59f05045a76b36476c826bfe3167488429237bb3012f4057a9ab",
+    "subject_id": "6529NM.2026.001",
+    "supersedes": "6529NM.2026.001",
+    "supersession_reason": "In ten places the records of this lot name the published release manifest and give, in a field named sha256, the hash the manifest states for its own canonical body instead of the hash of the file's bytes. The field now carries the hash of the file's bytes, and the body hash is kept as manifest_sha256.",
+    "visibility": "public"
+  }
+}

@@ -13,9 +13,9 @@ Two figures, seen from behind as silhouettes, face a doorway at the end of a rou
 ## Record
 
 - **People shown:** The artist identifies the two figures as the artist’s children and states that everyone shown has consented and is covered by model releases; the Museum holds no copy. Their ages are not established. The open call excluded identifiable minors, and no identifying detail is visible at the size shown.
-- **Image presentation:** Shown at 640 pixels wide only, on the Museum’s Keys and Gates pages, under the [display authorization of 11 August 2026](../media-display-authorization-amendment-2026-08-11.md). No reuse is granted.
+- **Image presentation:** Shown at 640 pixels wide only, on the Museum’s Keys and Gates pages, under the [display authorization of 11 August 2026](../media-display-authorization-amendment-2026-08-11.md). The display authorization grants no reuse of its own. The photograph's CC0 dedication is given below, and the questions about the people shown stay open.
 - **Visual description:** Two silhouetted figures walk toward daylight at the end of a rough stone passage.
-- **Rights:** The artist declared the photograph CC0, with conditions. The final rights are not yet confirmed.
+- **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition.
 - **As submitted:** Fort Frederick, Grenada; the submission gives 2020, and the artist’s account opens in 2021; Canon 6D Mark II at 33 mm; light adjustments in Lightroom.
 - **Selection:** place 4 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=57c49f95-7854-4a2a-ba2c-d448bc7827fc), serial 1152154
 - **Source alias:** OUT-004

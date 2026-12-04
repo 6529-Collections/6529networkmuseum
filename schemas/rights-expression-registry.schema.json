@@ -5,7 +5,7 @@
   "properties": {
     "$schema": {"const": "../../schemas/rights-expression-registry.schema.json"},
     "registry_type": {"const": "6529NM_RIGHTS_EXPRESSION_REGISTRY"},
-    "registry_version": {"const": "1.1.0"},
+    "registry_version": {"const": "1.2.0"},
     "published_at": {"type": "string", "format": "date-time"},
     "actions": {
       "const": [
@@ -152,9 +152,9 @@
     "objectAssignment": {
       "type": "object",
       "properties": {
-        "object_id": {"type": "string", "pattern": "^6529NM\\.[0-9]{4}\\.[0-9]{3}\\.[0-9]{2}$"},
+        "object_id": {"type": "string", "pattern": "^(6529NM\\.[0-9]{4}\\.[0-9]{3}\\.[0-9]{2,3}|6529NM-W-[0-9]{4}|6529NM-MED-[0-9]{4})$", "description": "An accession object, the Work of a program outcome that has no accession object yet, or a Museum-authored media record."},
         "expression_id": {"type": "string"},
-        "rights_record_path": {"type": "string", "pattern": "^records/accessions/.+/rights/.+\\.json$"},
+        "rights_record_path": {"type": "string", "pattern": "^records/(accessions|programs|proposed-gifts)/.+/rights/.+\\.json$"},
         "evidence_basis": {"type": "string", "minLength": 20}
       },
       "required": ["object_id", "expression_id", "rights_record_path", "evidence_basis"],
@@ -165,7 +165,7 @@
       "properties": {
         "program_id": {"type": "string", "minLength": 1},
         "expression_id": {"type": "string"},
-        "effective_status": {"const": "conditional_not_yet_effective"},
+        "effective_status": {"enum": ["conditional_not_yet_effective", "effective"]},
         "explanation": {"type": "string", "minLength": 30}
       },
       "required": ["program_id", "expression_id", "effective_status", "explanation"],

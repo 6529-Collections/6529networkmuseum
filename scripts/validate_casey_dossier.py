@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import base64
 import hashlib
 import json
 import subprocess
@@ -22,7 +23,12 @@ VISUAL_OBSERVATION_ID = f"{CASEY_ID}.VO-01"
 PACKAGE_ROOT = Path("evidence/casey-reas-collection-snapshots")
 PUBLISHED_SOURCE_COMMIT = "9700e842d0c991280b476cc67849d966221a742a"
 PUBLISHED_RELEASE_COMMIT = "bf70ba3fd888d2d1b8add90fe56e913102f8aa68"
+# The published release manifest's own manifest_sha256: SHA-256 of its RFC 8785
+# body without manifest_commitment and manifest_sha256. The lot's records hold it
+# in a field named sha256; the field correction amendment 6529NM.2026.001.FIELD-AMD-01
+# gives the file's byte hash for that field in the current view.
 PUBLISHED_RELEASE_SHA256 = "sha256:d05f75c65c0af0172a0a2f2207693e4211d5c0f4f69fad8d4907ebd90e12470e"
+PUBLISHED_RELEASE_PATH = "release-artifacts/latest/record-manifest.json"
 PACKAGE_MANIFEST_SHA256 = "sha256:c08749355ea12c2948efdfdeb232675ab4bf693976a94c6ebb4ce24b0b5d08ab"
 DESCRIPTOR_MANIFEST_SHA256 = "sha256:216bebd2f26e64488e7553a781ac278c18f54b1156ccd2bee7f9f1ff97012d63"
 REPOSITORY = "https://github.com/6529-Collections/6529networkmuseum"
@@ -941,9 +947,58 @@ def validate_post_accession_diligence(root: Path) -> list[str]:
     return issues
 
 
+def raw_sha256_cid(data: bytes) -> str:
+    """CIDv1, raw codec, SHA-256 multihash, base32: the CID of a file stored as one raw block."""
+    cid = bytes([0x01, 0x55, 0x12, 0x20]) + hashlib.sha256(data).digest()
+    return "b" + base64.b32encode(cid).decode("ascii").lower().rstrip("=")
+
+
+def validate_field_corrections(root: Path, history_root: Path) -> list[str]:
+    """Check every field correction amendment under records/ against the file's bytes at its commit.
+
+    Only lot .001 may hold one (scripts/validate.py), and it must sit at the top
+    of the lot folder, so no copy elsewhere escapes this check.
+    """
+    issues: list[str] = []
+    for path in sorted((root / "records").rglob("*.json")):
+        try:
+            payload = read_json(path).get("payload")
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError, AttributeError):
+            continue
+        if not isinstance(payload, dict) or payload.get("record_type") != "FIELD_CORRECTION_AMENDMENT":
+            continue
+        label = path.relative_to(root).as_posix()
+        if path.parent != root / CASEY_DIR:
+            issues.append(f"{label}: a field correction amendment must sit at the top of {CASEY_DIR.as_posix()}")
+        corrected = payload.get("corrected_file") if isinstance(payload.get("corrected_file"), dict) else {}
+        if corrected.get("published_release_commit") != PUBLISHED_RELEASE_COMMIT or corrected.get("path") != PUBLISHED_RELEASE_PATH:
+            issues.append(f"{label}: corrected_file must be the published Casey release manifest")
+            continue
+        try:
+            data = historical_bytes(history_root, PUBLISHED_RELEASE_PATH)
+        except HistoricalEvidenceError as exc:
+            issues.append(f"{label}: the corrected file cannot be read from its commit: {exc}")
+            continue
+        manifest = read_json_bytes(data)
+        body = {key: value for key, value in manifest.items() if key not in {"manifest_commitment", "manifest_sha256"}}
+        expected = {
+            "byte_size": len(data),
+            "sha256": sha256_bytes(data),
+            "ipfs_uri": "ipfs://" + raw_sha256_cid(data),
+            "manifest_sha256": "sha256:" + hashlib.sha256(canonicalize(body)).hexdigest(),
+        }
+        for field, value in expected.items():
+            if corrected.get(field) != value:
+                issues.append(f"{label}: corrected_file.{field} must be {value}, recomputed from the file at its commit")
+        if expected["manifest_sha256"] != PUBLISHED_RELEASE_SHA256 or manifest.get("manifest_sha256") != PUBLISHED_RELEASE_SHA256:
+            issues.append(f"{label}: the release manifest no longer states the published manifest_sha256")
+    return issues
+
+
 def validate(root: Path = ROOT, history_root: Path | None = None) -> list[str]:
     """Validate the reviewed, accessioned Casey REAS collection package."""
     source, descriptors, issues = source_package(history_root or root)
+    issues.extend(validate_field_corrections(root, history_root or root))
     receipt_transfers, receipt_issues = validate_receipt_evidence(root)
     issues.extend(receipt_issues)
     issues.extend(validate_evidence_manifest(root))
@@ -999,7 +1054,15 @@ def validate(root: Path = ROOT, history_root: Path | None = None) -> list[str]:
             == ("review_pending", "pending_independent_review")
             and reviewer is None
         )
-        if not (is_nonfinal_public_projection_amendment or is_pending_title_binding_amendment):
+        # A field correction is its own amendment with its own review, like a
+        # later title instrument; the reviewed records it corrects stay unchanged.
+        is_pending_field_correction_amendment = (
+            payload.get("record_type") == "FIELD_CORRECTION_AMENDMENT"
+            and (payload.get("record_status"), payload.get("review_status"))
+            == ("review_pending", "pending_independent_review")
+            and reviewer is None
+        )
+        if not (is_nonfinal_public_projection_amendment or is_pending_title_binding_amendment or is_pending_field_correction_amendment):
             if payload.get("record_status") != "reviewed" or payload.get("review_status") != "reviewed" or not isinstance(reviewer, dict):
                 issues.append(f"Casey accession record must be substantively reviewed: {path.relative_to(root)}")
             elif reviewer == payload.get("constructor") or reviewer.get("id") == payload.get("constructor", {}).get("id"):

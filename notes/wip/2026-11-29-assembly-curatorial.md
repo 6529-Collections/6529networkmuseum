@@ -79,3 +79,12 @@ both empty.
   away (it faces the camera); `tokens.json` still lists n 10, 60 and 109 as unattributed (B10 names Ahmet Sel, Eman
   Ali and Yener Torun).
 - Independent review of every record.
+
+## 3 December 2026: Foundation's platform relations retired
+
+The seven `platform` relations from Foundation to Works (`2937`–`2943`) are
+retired, with tombstones in the relation identity inventory. Foundation issued
+the seven works and did not make them, and an exporter read the role as a
+second maker. Each Work names Foundation in its medium and mint fact. The plan
+keeps the seven places, so `2944` stays the program-to-acquisition relation.
+See [the release 4 corrections](2026-12-03-release-4-record-corrections.md).

@@ -209,7 +209,8 @@ def add_records(m, records, relation_indexes, used_relation_keys, review_argumen
             uri = token_item["url"]
             addressed = _content_addressed(uri)
             fetched_at = next(
-                media["fetched_at"] for media in source["token_media"] if media["sha256"] == token_item["sha256"]
+                (media["fetched_at"] for media in source["token_media"] if media["uri"] == uri),
+                next(media["fetched_at"] for media in source["token_media"] if media["sha256"] == token_item["sha256"]),
             )
             if token_item["role"] == "playable_video":
                 visual, width, height = True, token_item["pixel_width"], token_item["pixel_height"]
@@ -230,6 +231,14 @@ def add_records(m, records, relation_indexes, used_relation_keys, review_argumen
                 accessibility_evidence = alt_ev
             if not addressed:
                 basis = "The host can change what this URL serves (mutable). " + basis
+            elif "animation_url" not in token_item["token_metadata_fields"] and token_item.get("same_bytes_at"):
+                # W-0179: the manifest cites the IPFS address the token metadata names for
+                # the same bytes as its animation_url, which is on a mutable host.
+                fields = " and ".join(token_item["token_metadata_fields"])
+                basis = (
+                    f"This CID is the token metadata's own {fields}. The token's animation_url names the same bytes at "
+                    f"{', '.join(token_item['same_bytes_at'])}, a host that can change what it serves. " + basis
+                )
             profile = m.media_profile(
                 "token_linked_source_media",
                 uri,

@@ -936,6 +936,124 @@ def validate_title_binding_amendment(payload: dict[str, Any], repository_root: P
     return issues
 
 
+FIELD_CORRECTION_AMENDMENT_TYPE = "FIELD_CORRECTION_AMENDMENT"
+# Lots whose corrected file the Casey dossier validator reads at its commit and
+# hashes again. An amendment in another lot needs that check first.
+FIELD_CORRECTION_VERIFIED_LOTS = frozenset({"6529NM.2026.001"})
+
+
+def objects_naming_file(document: Any, commit: str, path: str, pointer: str = "") -> Iterable[tuple[str, dict[str, Any]]]:
+    """Yield (pointer, object) for each object that names one file by its commit and path."""
+    if isinstance(document, dict):
+        if document.get("published_release_commit") == commit and document.get("path") == path:
+            yield pointer, document
+        for key, value in document.items():
+            yield from objects_naming_file(value, commit, path, f"{pointer}/{key}")
+    elif isinstance(document, list):
+        for index, value in enumerate(document):
+            yield from objects_naming_file(value, commit, path, f"{pointer}/{index}")
+
+
+def validate_field_correction_amendment(payload: dict[str, Any], repository_root: Path = REPO_ROOT) -> list[str]:
+    """Correct machine fields beside a file without rewriting the records that hold them.
+
+    Each corrected field must still hold its recorded value in its record, each
+    current value must be the file's own value in corrected_file, and every
+    object in the lot's records that names the file with another sha256 must be
+    listed. The file's bytes are checked against its commit by the Casey
+    dossier validator, which reads the repository history.
+    """
+    if payload.get("record_type") != FIELD_CORRECTION_AMENDMENT_TYPE:
+        return []
+    label = FIELD_CORRECTION_AMENDMENT_TYPE
+    issues: list[str] = []
+    lot_id = payload.get("accession_lot_id")
+    if not isinstance(lot_id, str) or not re.fullmatch(r"6529NM\.\d{4}\.\d{3}", lot_id):
+        return [f"{label} accession_lot_id must identify an accession lot"]
+    if payload.get("subject_id") != lot_id:
+        issues.append(f"{label} subject_id must equal accession_lot_id")
+    if lot_id not in FIELD_CORRECTION_VERIFIED_LOTS:
+        issues.append(f"{label} for {lot_id} has no check of the corrected file's bytes; only {sorted(FIELD_CORRECTION_VERIFIED_LOTS)} have one")
+    if not str(payload.get("record_id", "")).startswith(f"{lot_id}.FIELD-AMD-"):
+        issues.append(f"{label} record_id must belong to accession lot {lot_id}")
+    statement_relative = f"records/accessions/{lot_id}/accession-statement.json"
+    statement_file = repository_file(repository_root, statement_relative)
+    try:
+        statement = load_json(statement_file)["payload"] if statement_file else None
+    except (OSError, ValueError, KeyError, TypeError, DuplicateJsonKeyError):
+        statement = None
+    if not isinstance(statement, dict) or statement.get("record_type") != "ACCESSION_LOT":
+        return issues + [f"{label} requires the accession statement at {statement_relative}"]
+    if payload.get("supersedes") != statement.get("record_id"):
+        issues.append(f"{label} must supersede the accession statement {statement.get('record_id')}")
+    if payload.get("prior_payload_sha256") != statement.get("payload_sha256"):
+        issues.append(f"{label} prior_payload_sha256 must equal the payload_sha256 of {statement.get('record_id')}")
+
+    corrected_file = payload.get("corrected_file") if isinstance(payload.get("corrected_file"), dict) else {}
+    commit = corrected_file.get("published_release_commit")
+    file_path = corrected_file.get("path")
+    file_values = {"sha256": corrected_file.get("sha256"), "manifest_sha256": corrected_file.get("manifest_sha256")}
+    if file_values["sha256"] == file_values["manifest_sha256"]:
+        issues.append(f"{label} corrected_file.sha256 and manifest_sha256 must be different hashes")
+
+    rows = payload.get("corrected_fields") if isinstance(payload.get("corrected_fields"), list) else []
+    listed: set[tuple[str, str]] = set()
+    raw_references = payload.get("references") if isinstance(payload.get("references"), list) else []
+    references = {reference for reference in raw_references if isinstance(reference, str)}
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        relative = row.get("path")
+        pointer = row.get("pointer")
+        listed.add((str(relative), str(pointer)))
+        if not str(relative).startswith(f"records/accessions/{lot_id}/"):
+            issues.append(f"{label} corrected field {relative} is outside accession lot {lot_id}")
+            continue
+        record_file = repository_file(repository_root, relative)
+        try:
+            record = load_json(record_file)["payload"] if record_file else None
+        except (OSError, ValueError, KeyError, TypeError, DuplicateJsonKeyError):
+            record = None
+        if not isinstance(record, dict):
+            issues.append(f"{label} corrected field names a missing record at {relative}")
+            continue
+        if record.get("record_id") != row.get("record_id"):
+            issues.append(f"{label} {relative} holds {record.get('record_id')}, not {row.get('record_id')}")
+        row_record_id = row.get("record_id")
+        # A non-string ID is reported by the schema; only a string can be looked up.
+        if isinstance(row_record_id, str) and row_record_id != payload.get("supersedes") and row_record_id not in references:
+            issues.append(f"{label} references must name the amended record {row_record_id}")
+        try:
+            target = resolve_json_pointer(record, pointer)
+        except KeyError:
+            issues.append(f"{label} pointer {pointer} does not resolve in {relative}")
+            continue
+        if not isinstance(target, dict) or target.get("published_release_commit") != commit or target.get("path") != file_path:
+            issues.append(f"{label} {relative}{pointer} does not name the corrected file")
+            continue
+        recorded = row.get("recorded") if isinstance(row.get("recorded"), dict) else {}
+        for field, value in recorded.items():
+            if target.get(field) != value:
+                issues.append(f"{label} {relative}{pointer}/{field} no longer holds its recorded value; the amended record must stay unchanged")
+        current = row.get("current") if isinstance(row.get("current"), dict) else {}
+        if current != file_values:
+            issues.append(f"{label} {relative}{pointer} current values must be the corrected file's sha256 and manifest_sha256")
+
+    lot_root = repository_root / "records" / "accessions" / lot_id
+    for record_file in sorted(lot_root.rglob("*.json")) if isinstance(commit, str) and isinstance(file_path, str) else []:
+        try:
+            record = load_json(record_file).get("payload")
+        except (OSError, ValueError, AttributeError, DuplicateJsonKeyError):
+            continue
+        if not isinstance(record, dict) or record.get("record_type") == FIELD_CORRECTION_AMENDMENT_TYPE:
+            continue
+        relative = record_file.relative_to(repository_root).as_posix()
+        for pointer, named in objects_naming_file(record, commit, file_path):
+            if "sha256" in named and named.get("sha256") != file_values["sha256"] and (relative, pointer) not in listed:
+                issues.append(f"{label} must correct the sha256 beside the file at {relative}{pointer}")
+    return issues
+
+
 SIGNED_STATEMENT_AMENDMENT_TYPE = "SIGNED_STATEMENT_AMENDMENT"
 # The acquisition authorization statement each kind of signed statement
 # replaces in the current view.
@@ -2571,6 +2689,7 @@ def validate_semantics(record: dict[str, Any], vocabularies: dict[str, Any], ide
     issues.extend(validate_gift_acceptance_authorization(payload))
     issues.extend(validate_acquisition_authorization(payload))
     issues.extend(validate_title_binding_amendment(payload, repository_root))
+    issues.extend(validate_field_correction_amendment(payload, repository_root))
     issues.extend(validate_signed_statement_amendment(payload, repository_root))
     issues.extend(validate_visual_observation(payload))
     provenance_schedule = payload.get("provenance_schedule") if record_type == "ACCESSION_LOT" else payload if record_type == "transaction_provenance_schedule" else None
@@ -3716,6 +3835,7 @@ def validate_records(root: Path) -> list[str]:
                     allowed_cross_type = supersession_pair in {
                         ("MEDIA_DESCRIPTION_AMENDMENT", "WAVE_PUBLICATION_OBSERVATION"),
                         (TITLE_BINDING_AMENDMENT_TYPE, "ACCESSION"),
+                        (FIELD_CORRECTION_AMENDMENT_TYPE, "ACCESSION_LOT"),
                         (SIGNED_STATEMENT_AMENDMENT_TYPE, "ACQUISITION_AUTHORIZATION"),
                     }
                     if superseded.get("payload", {}).get("record_type") != payload.get("record_type") and not allowed_cross_type:
