@@ -131,9 +131,9 @@ added and pinned during the attempt.
 The program is CC0-only (`program.json` `rules.rights`), and the artist of
 each of the sixteen selected photographs declared CC0 in the submission (fifteen
 artists; HugoFaz made two), most on condition of
-selection and purchase by the Museum. The 6529 Network selected all sixteen and
-the Museum Safe paid for all sixteen places on 16 September 2026, which met the
-condition; the place 10 payee question has no bearing on it. CC0 1.0 dedicates
+selection and purchase by the Museum. The 6529 Network selected all sixteen in
+the vote that closed on 9 July 2026, and the Museum Safe paid for all sixteen
+places on 16 September 2026; selection and payment met the condition of the call; the place 10 payee question has no bearing on it. CC0 1.0 dedicates
 each work to the public domain.
 
 - Sixteen new `RIGHTS_STATEMENT` records,

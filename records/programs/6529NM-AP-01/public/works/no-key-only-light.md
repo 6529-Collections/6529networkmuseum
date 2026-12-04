@@ -13,7 +13,7 @@ Two figures, seen from behind as silhouettes, face a doorway at the end of a rou
 ## Record
 
 - **People shown:** The artist identifies the two figures as the artist’s children and states that everyone shown has consented and is covered by model releases; the Museum holds no copy. Their ages are not established. The open call excluded identifiable minors, and no identifying detail is visible at the size shown.
-- **Image presentation:** Shown at 640 pixels wide only, on the Museum’s Keys and Gates pages, under the [display authorization of 11 August 2026](../media-display-authorization-amendment-2026-08-11.md). That authorization gives no permission of its own; the photograph's CC0 dedication is under Rights, and the questions about the people shown stay open.
+- **Image presentation:** Shown at 640 pixels wide only, on the Museum’s Keys and Gates pages, under the [display authorization of 11 August 2026](../media-display-authorization-amendment-2026-08-11.md). The display authorization grants no reuse of its own. The photograph's CC0 dedication is given below, and the questions about the people shown stay open.
 - **Visual description:** Two silhouetted figures walk toward daylight at the end of a rough stone passage.
 - **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition.
 - **As submitted:** Fort Frederick, Grenada; the submission gives 2020, and the artist’s account opens in 2021; Canon 6D Mark II at 33 mm; light adjustments in Lightroom.

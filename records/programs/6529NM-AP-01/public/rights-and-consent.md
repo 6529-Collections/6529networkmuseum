@@ -42,7 +42,7 @@ The written scholarship and Museum-authored catalogue text may be published in t
 
 The public corpus may say that the sixteen works were selected, that each has a source record and a deterministic presentation join, and that the artist supplied the statements and declarations recorded on each work page. It may describe visible people only as documented in the historical review observations, without adding names, ages, sensitive biography, or consent conclusions. It may link to public artist and institutional sources while grading them and preserving unresolved identity bridges.
 
-The corpus says that each work is CC0 1.0 and so in the public domain, from the Museum's payment of 16 September 2026. It uses “artist represents,” “consent status requires review,” “location withheld,” or “source-level verification pending” where those are the evidence-backed facts. It does not use “cleared,” “Museum-owned,” or “rights-free” for consent, privacy or other rights that CC0 does not cover.
+Each work is CC0 1.0, and so in the public domain, from the Museum's payment of 16 September 2026. CC0 covers copyright only. Where the consent of people shown, the permission for a site or the source of material in a photograph is not yet confirmed, the work's page says so.
 
 ## Display-specific ethical basis
 

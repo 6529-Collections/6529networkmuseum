@@ -38,11 +38,11 @@ quality, and suitability for permanent CC0 accession.
 
 The program is CC0-only. Written consent is required when people are depicted;
 identifiable minors are excluded, as are submissions that expose sensitive
-personal data, doxxing vectors, or vulnerable situations. The artist of
-each of the sixteen photographs released it under CC0 on the terms of the call. The
-condition was selection and purchase by the Museum. The 6529 Network chose the
-photographs, and the Museum Safe paid for them on 16 September 2026. CC0 1.0
-dedicates each work to the public domain
+personal data, doxxing vectors, or vulnerable situations.
+Each of the sixteen artists declared the photograph CC0 on the terms of the
+call, most on condition that the Museum select and buy it. The 6529 Network
+chose the photographs, and the Museum Safe paid for them on 16 September 2026.
+CC0 1.0 dedicates each work to the public domain
 ([CC0 amendment](../../records/programs/6529NM-AP-01/public/cc0-effectiveness-amendment-2026-12-04.md)).
 
 The benefit work is a Meme Card. On 6 May 2026 the 6529 Network voted on the

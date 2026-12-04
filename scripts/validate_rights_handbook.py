@@ -350,8 +350,8 @@ def validate(root: Path = ROOT) -> list[str]:
     if len(program_notes) != 1 or program_notes[0].get("program_id") != "6529NM-AP-01":
         issues.append("registry must retain one Keys and Gates program-level rights note")
     else:
-        # Selection and the payments of 16 September 2026 met the condition of each
-        # artist's CC0 declaration; the note and the sixteen assignments must agree.
+        # The 6529 Network's selection (vote closed 9 July 2026) and the payments of
+        # 16 September 2026 met the condition of the call; the note and the sixteen assignments must agree.
         cc0_works = {
             item.get("object_id")
             for item in assignments
