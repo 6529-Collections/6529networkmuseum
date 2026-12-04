@@ -133,8 +133,6 @@ def validate(root: Path = ROOT) -> list[str]:
                 issues.append(f"{expression_id}: invalid Museum-practice status for {action}")
             if isinstance(note, str):
                 practice_notes.append(note)
-                if "—" in note:
-                    issues.append(f"{expression_id}: Museum-practice note for {action} contains an em dash")
     if len(practice_notes) != 22 * len(RIGHTS_ACTIONS):
         issues.append("each rights expression must contain six Museum-practice readings")
     elif len(practice_notes) != len(set(practice_notes)):
@@ -299,8 +297,6 @@ def validate(root: Path = ROOT) -> list[str]:
         text = path.read_text(encoding="utf-8")
         if not text.startswith(expected_title + "\n"):
             issues.append(f"{relative.as_posix()}: expected title {expected_title!r}")
-        if "—" in text:
-            issues.append(f"{relative.as_posix()}: public guide contains an em dash")
     return issues
 
 
