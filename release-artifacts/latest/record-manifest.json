@@ -3855,8 +3855,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "policies/founding-and-operating-principles.md",
-      "sha256": "sha256:2167f3844afdfabf3afbad840c0503d532e32e3a6a83b1d8d9575340f0c4a46f",
-      "size": 8188
+      "sha256": "sha256:61293627a8dac52e63bc9138f909126ac50239ccbe0873acd7bf473d2871e617",
+      "size": 8315
     },
     {
       "byte_mode": "lf-normalized",
@@ -22194,11 +22194,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x43ff699b5b9b9b6baf548ee3d6712712e67b46fc93bfed25eee62495ba8ff2fa"
+        "digest": "0xaadfb61faa3ac35918b354cbafd45321b8c9495366e4f34fd7aeae1984353004"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:b952e311f36d407356935b31609a83f100e5a84433546a8a66c05da4c6efb1ae",
-      "size": 18057222
+      "sha256": "sha256:6a590f6cff5b95c0af71faa7864ba288794d5c2373b16a7bb32260ef3374cab1",
+      "size": 18057349
     },
     {
       "byte_mode": "lf-normalized",
@@ -39445,9 +39445,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xc2e85852d9e2582d62b68667d3c4a38663ededd904f517e1721e50570b526f56"
+    "digest": "0xcfef8de6935f36a0acb84f9d821226842eede18cfe1946e01270853e10c4138a"
   },
-  "manifest_sha256": "sha256:03ddaec2bcf50a3c0326fea856cfcec039003b511c09a11be9a557c4069fa412",
+  "manifest_sha256": "sha256:a1e24f5ff8b643c6cbb17a98efd4acb0d7a02172364e3ea774aed863aff155a5",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

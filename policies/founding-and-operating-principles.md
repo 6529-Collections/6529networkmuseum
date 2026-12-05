@@ -6,7 +6,7 @@ Source: https://6529networkmuseum_thememes.ar.io/
 Source HTML observed: 2026-08-01 UTC
 Source HTML SHA-256: `sha256:75889ed25b623fde356129e39ba5330d4c0c2b38de0f3a7d94355282ff28b8d4`
 
-This is a transcription of the founding note that accompanies the first Meme Card accession program, as read on 1 August 2026. Its facts about custody and about the program are as the note gave them.
+This is a transcription of the founding note that accompanies the first Meme Card accession program, as read on 1 August 2026. Its facts about the program are as the note gave them. The Safe's signers and quorum are as the note gave them on 1 August 2026; check them against the live Safe before any signing or support action.
 
 ## Purpose
 

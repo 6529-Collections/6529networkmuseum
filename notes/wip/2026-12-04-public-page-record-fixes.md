@@ -49,7 +49,9 @@ among them the generator that the Museum has not yet kept as a self-contained pa
 
 `policies/founding-and-operating-principles.md` transcribes the founding note, whose program table
 says "Status: Open Call". The transcription is unchanged. The Museum's preface says the note's
-facts are as the note gave them, the table's lead-in says it shows the program while the call was
+program facts are as the note gave them, and keeps a guard on custody: the Safe's signers and
+3-of-5 quorum are those of 1 August 2026 and are to be checked against the live Safe before any
+signing or support action. The table's lead-in says it shows the program while the call was
 open, and a dated note under the table gives the state on 4 December 2026 with a link to the Keys
 and Gates overview: voting closed on 9 July 2026 with sixteen photographs chosen, the Museum Safe
 sent 0.5 ETH for each on 16 September 2026, and none is minted.
