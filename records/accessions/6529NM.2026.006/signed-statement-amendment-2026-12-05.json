@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1f05d2d2bc222b0f2b021b9dde03f74392614dbc499db1b38c623adaaf2bfe61"
+      "digest": "0x108b943e9a3f1bb1674f66032e245eb79b0a873ad1f178fd0989ac6ad53d66cf"
     },
     "effectiveAt": 1796482200,
     "recordType": "SIGNED_STATEMENT_AMENDMENT",
@@ -138,7 +138,7 @@
       "No valuation, tax or accounting claim is made."
     ],
     "observed_at": "2026-12-05T14:45:48Z",
-    "payload_sha256": "sha256:16efe95946f3627105c3c340b39c6a0f856324e80b737790f02defd75a91b2b2",
+    "payload_sha256": "sha256:67d332c3435635bca862977d50397a3312e52ef817a73ca70cfd4c3bb66e6f11",
     "preserved_statements": [],
     "prior_payload_sha256": "sha256:8acd3351dcaf5cf94ee0f81942290802a70aeda1e1382d7207437e952b945a84",
     "record_effect": [
@@ -162,7 +162,7 @@
     "reviewer": null,
     "revised_public_statements": [
       {
-        "current_statement": "On 5 December 2026 RegularDad published a statement as purchasing agent, signed from regulardad.eth, a wallet his 6529 profile lists. It names the purchase wallet, which he calls a Network Museum hot wallet, the Museum Safe's transfer of the card proceeds to it, the token's transfer to the Museum and the payment, and ends: \"I kept no interest in the work.\"[^17]",
+        "current_statement": "On 5 December 2026 RegularDad published a statement as purchasing agent, signed from regulardad.eth, a wallet his 6529 profile lists. It names the purchase wallet, which he calls a Network Museum hot wallet; the Museum Safe's transfer of the card proceeds to it; the token's transfer to the Museum; and the payment. It ends: \"I kept no interest in the work.\"[^17]",
         "path": "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
         "statement": null
       },
