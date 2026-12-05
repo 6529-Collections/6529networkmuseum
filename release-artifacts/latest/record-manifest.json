@@ -39242,8 +39242,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "tests/test_casey_dossier_controls.py",
-      "sha256": "sha256:2e149f3e360a2f759ad64fae8a68c26ef4a7609bdcaa3fb8ef9fddfe2a934e23",
-      "size": 42081
+      "sha256": "sha256:c5509fc524b47bc90c8be665e2f31ac8363fae6c24eb950eb76ced6aafc87331",
+      "size": 44417
     },
     {
       "byte_mode": "lf-normalized",
@@ -39451,9 +39451,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x89e0fbf8d67e977cbd9513dacedaf1a8c987c1a5cc827d0e5c7732625ee8a744"
+    "digest": "0xded87cabeab6b3160bd7794a2798b62c85b90183cf3ee0d039a37364d3f9f94b"
   },
-  "manifest_sha256": "sha256:11dee9b76f39145e3abdee44782285e1ba6fc16b7318aea7b0aaea229bad6c6d",
+  "manifest_sha256": "sha256:57f09973f46cdb981f675e743db2c369db6e8848f04818f03c4ce0b31a88db84",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
