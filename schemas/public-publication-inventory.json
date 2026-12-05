@@ -203,6 +203,7 @@
       "records/accessions/6529NM.2026.006/public/web-presentation-authority.md",
       "records/accessions/6529NM.2026.006/rights/6529NM.2026.006.RIGHTS.01.json",
       "records/accessions/6529NM.2026.006/signed-statement-amendment-2026-11-29.json",
+      "records/accessions/6529NM.2026.006/signed-statement-amendment-2026-12-05.json",
       "records/accessions/6529NM.2026.006/technical/6529NM.2026.006.01.json",
       "records/accessions/6529NM.2026.007/public/6529NM.2026.007.001.md",
       "records/accessions/6529NM.2026.007/public/6529NM.2026.007.002.md",
@@ -2754,7 +2755,7 @@
   },
   "counts": {
     "approved_public_media": 565,
-    "public_assembly_control_document": 177,
+    "public_assembly_control_document": 178,
     "public_curatorial_manuscript": 475,
     "public_entity_record": 707,
     "public_media_source_manifest": 8,
@@ -8101,6 +8102,13 @@
       "delivery_role": "assembly_document",
       "kind": "public_assembly_control_document",
       "path": "records/accessions/6529NM.2026.006/signed-statement-amendment-2026-11-29.json",
+      "required_in_catalog": true
+    },
+    {
+      "activation_mode": "atomic",
+      "delivery_role": "assembly_document",
+      "kind": "public_assembly_control_document",
+      "path": "records/accessions/6529NM.2026.006/signed-statement-amendment-2026-12-05.json",
       "required_in_catalog": true
     },
     {
@@ -25892,8 +25900,8 @@
     }
   ],
   "integrity": {
-    "body_keccak256": "0xbc83ebd1ff9721fb57957c53ff13ead5645ccdf1c2001203eec4b6a49cb5ebad",
-    "body_sha256": "sha256:874181187e43cad16eacd067788047fc883e823f531b669b0280870a48b12b99",
+    "body_keccak256": "0x8597247672559db581dd7deaf5910f9ead2d86a21cff789975c23da0405c21ab",
+    "body_sha256": "sha256:ed971c0cd9d9a109786f7d6f185fdf9873c65c9fe0f6f55fa850f573120fec4f",
     "canonicalization_id": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
   },
   "inventory_id": "6529NM_PUBLIC_VISITOR_CORPUS",

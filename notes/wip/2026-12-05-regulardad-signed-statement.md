@@ -39,10 +39,22 @@ Two changes, both in the accession standard:
 
 - `signed_statement.signer_link` (kind `profile_wallet`) names the acting wallet and a retained
   6529 profile reading. When the signer is not the executing agent the link is required, its
-  acting address must be the agent, the signed text must name it, and the reading must list the
-  signer under the signatory's handle.
+  acting address must be the agent, the signed text must name it, the statement's own evidence
+  manifest must list the reading, and the reading must give the profile's wallets under the
+  signatory's handle with the signer among them. The projection keeps the handle and the
+  profile's three wallets with their ENS names.
 - For a seller-direct delivery the custody receipt comes from the seller, and the payment moves
-  no token. The signed text must name every transaction bound to it.
+  no token.
+- The Safe's transfer of the proceeds is bound as an `agent_funding` event: the transaction runs
+  from a Safe signer to the Safe, and `credited_wei` (2,513,665,000,000,000,000 wei) is read
+  from the Safe's inner call to the purchase wallet, which must succeed.
+- The signed text must name every bound transaction, and every transaction hash in the text
+  must be bound. `recorded_in` must reach the recorded event with every compared field.
+- The evidence fixes only a window for the signing, so the statement records `signed_between`
+  (4 December 2026, 13:20:06.513 UTC to 5 December 2026, 14:28:20.803 UTC) and `published_on`
+  (5 December 2026) in place of `signed_on`.
+- The curated summary in `signature.json` names the seller by role only; the seller's address
+  stays in the provenance schedule and the retained chain evidence.
 
 ## Pages
 

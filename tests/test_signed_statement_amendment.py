@@ -12,7 +12,7 @@ TESTS_DIR = Path(__file__).resolve().parent
 ROOT = TESTS_DIR.parent
 sys.path.append(str(ROOT / "scripts"))
 
-from eip191 import personal_sign_digest, recover_address  # noqa: E402
+from eip191 import G, N, _multiply, keccak256, personal_sign_digest, recover_address  # noqa: E402
 from validate import validate_signed_statement_amendment  # noqa: E402
 
 LOT = "6529NM.2026.006"
@@ -210,11 +210,44 @@ REGULARDAD_EVIDENCE = "evidence/signed-statements/regulardad-purchasing-agent-st
 REGULARDAD_AMENDMENT = f"records/accessions/{LOT}/signed-statement-amendment-2026-12-05.json"
 REGULARDAD_SIGNATURE = "0x7492f56f5b1f0fdefc20782c15065875eddeb6b0a57bcdf48ba40c540e42562c10b4b40bb5b64038ae6cc757dea8495b9af070875971ba2555165bf77a4167e01c"
 REGULARDAD_SIGNER = "0x7b5af6790381f932abae790e8b0d0ff50e287f8e"
+REGULARDAD_PROFILE = f"{REGULARDAD_EVIDENCE}/raw/api/profile-regulardad-signer-wallet-projection.json"
 PURCHASE_WALLET = "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2"
+SAFE_TRANSFER = "0x618d011c16eb54937dbfe568aa6185b95f904f976f0ebfd9904623e94cdfcea1"
+REGULARDAD_TREE = (
+    f"records/accessions/{LOT}",
+    REGULARDAD_EVIDENCE,
+    EVIDENCE,
+    "evidence/chromie-squiggle-6529-funding",
+    "evidence/chromie-squiggle-6529-custody",
+)
 
 
 def load_regulardad(root: Path) -> dict:
     return json.loads((root / REGULARDAD_AMENDMENT).read_text(encoding="utf-8"))["payload"]
+
+
+def event_by_role(payload: dict, role: str) -> dict:
+    return next(event for event in payload["agent_events"] if event["role"] == role)
+
+
+def sign_for_test(message: bytes, secret: int) -> tuple[str, str]:
+    """Sign message with EIP-191 personal_sign for a test key; return (signature, address).
+
+    The key is a fixed test scalar, used only to show that a wallet other
+    than the profile's cannot reuse the statement's evidence.
+    """
+    digest = int.from_bytes(personal_sign_digest(message), "big")
+    nonce = int.from_bytes(keccak256(secret.to_bytes(32, "big") + personal_sign_digest(message)), "big") % N or 1
+    point = _multiply(nonce, G)
+    r = point[0] % N
+    s = pow(nonce, -1, N) * (digest + r * secret) % N
+    recovery = point[1] & 1
+    if s > N // 2:
+        s, recovery = N - s, recovery ^ 1
+    public = _multiply(secret, G)
+    address = "0x" + keccak256(public[0].to_bytes(32, "big") + public[1].to_bytes(32, "big"))[-20:].hex()
+    signature = "0x" + r.to_bytes(32, "big").hex() + s.to_bytes(32, "big").hex() + bytes([27 + recovery]).hex()
+    return signature, address
 
 
 class RegularDadStatementTest(unittest.TestCase):
@@ -230,22 +263,43 @@ class RegularDadStatementTest(unittest.TestCase):
     def test_repository_amendment_is_valid(self) -> None:
         self.assertEqual([], validate_signed_statement_amendment(load_regulardad(ROOT), ROOT))
 
-    def test_events_are_the_payment_and_the_sellers_transfer(self) -> None:
+    def test_events_are_the_three_transactions_the_text_names(self) -> None:
         payload = load_regulardad(ROOT)
         authorization = json.loads((ROOT / f"records/accessions/{LOT}/acquisition-authorization.json").read_text(encoding="utf-8"))["payload"]
         self.assertEqual("seller_direct_delivery", authorization["delivery_path"])
         self.assertEqual(PURCHASE_WALLET, authorization["executing_agent"]["address"])
         self.assertEqual(PURCHASE_WALLET, payload["signed_statement"]["signer_link"]["acting_address"])
-        events = {event["role"]: event for event in payload["agent_events"]}
-        self.assertEqual(PURCHASE_WALLET, events["purchase"]["from"])
-        self.assertEqual(authorization["custody_receipts"][0]["from"], events["museum_receipt"]["from"])
-        self.assertEqual(("3.01 ETH", "3010000000000000000"), (events["purchase"]["stated_amount"], events["purchase"]["value_wei"]))
+        self.assertEqual(["agent_funding", "museum_receipt", "purchase"], sorted(event["role"] for event in payload["agent_events"]))
+        self.assertEqual(PURCHASE_WALLET, event_by_role(payload, "purchase")["from"])
+        self.assertEqual(authorization["custody_receipts"][0]["from"], event_by_role(payload, "museum_receipt")["from"])
+        self.assertEqual(("3.01 ETH", "3010000000000000000"), (event_by_role(payload, "purchase")["stated_amount"], event_by_role(payload, "purchase")["value_wei"]))
+        funding = event_by_role(payload, "agent_funding")
+        self.assertEqual((SAFE_TRANSFER, "2.513665 ETH", "2513665000000000000", "0"), (funding["transaction_hash"], funding["stated_amount"], funding["credited_wei"], funding["value_wei"]))
+        self.assertEqual({"path": "evidence/chromie-squiggle-6529-funding/summary.json", "pointer": "/safe_transfer"}, funding["recorded_in"])
+
+    def test_signing_is_recorded_as_a_window(self) -> None:
+        statement = load_regulardad(ROOT)["signed_statement"]
+        self.assertNotIn("signed_on", statement)
+        self.assertEqual({"earliest": "2026-12-04T13:20:06.513Z", "latest": "2026-12-05T14:28:20.803Z"}, statement["signed_between"])
+        self.assertEqual("2026-12-05", statement["published_on"])
 
     def assert_rejected(self, mutate, expected: str) -> None:
         payload = copy.deepcopy(load_regulardad(ROOT))
         mutate(payload)
         issues = validate_signed_statement_amendment(payload, ROOT)
         self.assertTrue(any(expected in issue for issue in issues), issues)
+
+    def test_signing_window_must_run_forward(self) -> None:
+        def mutate(payload: dict) -> None:
+            payload["signed_statement"]["signed_between"]["earliest"] = "2026-12-06T00:00:00Z"
+
+        self.assert_rejected(mutate, "signed_between.earliest must precede latest")
+
+    def test_published_on_is_the_day_the_window_ends(self) -> None:
+        def mutate(payload: dict) -> None:
+            payload["signed_statement"]["published_on"] = "2026-12-04"
+
+        self.assert_rejected(mutate, "published_on must be the UTC day of signed_between.latest")
 
     def test_profile_wallet_signer_needs_a_signer_link(self) -> None:
         def mutate(payload: dict) -> None:
@@ -265,14 +319,41 @@ class RegularDadStatementTest(unittest.TestCase):
 
         self.assert_rejected(mutate, "profile_handle must be the signatory")
 
+    def test_another_wallet_cannot_reuse_the_profile_reading(self) -> None:
+        message = (ROOT / REGULARDAD_EVIDENCE / "signed-message.txt").read_bytes()
+        signature, address = sign_for_test(message, int.from_bytes(keccak256(b"6529 Network Museum test signer"), "big") % N)
+        self.assertEqual(address, recover_address(message, signature))
+        profile = json.loads((ROOT / REGULARDAD_PROFILE).read_text(encoding="utf-8"))["projection"]
+        self.assertNotIn(address, {wallet["address"] for wallet in profile["consolidated_wallets"]})
+
+        def mutate(payload: dict) -> None:
+            payload["signed_statement"]["signer_address"] = address
+            payload["signed_statement"]["signature"] = signature
+
+        payload = copy.deepcopy(load_regulardad(ROOT))
+        mutate(payload)
+        issues = validate_signed_statement_amendment(payload, ROOT)
+        self.assertFalse(any("signature recovers" in issue for issue in issues), issues)
+        self.assertTrue(any("must list the signer among the wallets of RegularDad" in issue for issue in issues), issues)
+
     def test_profile_reading_must_list_the_signer(self) -> None:
-        root = copy_tree(self, (f"records/accessions/{LOT}", REGULARDAD_EVIDENCE, EVIDENCE, "evidence/chromie-squiggle-6529-funding", "evidence/chromie-squiggle-6529-custody"))
+        root = copy_tree(self, REGULARDAD_TREE)
         self.assertEqual([], validate_signed_statement_amendment(load_regulardad(root), root))
-        path = root / REGULARDAD_EVIDENCE / "raw/api/profile-regulardad-signer-wallet-projection.json"
-        path.write_text(path.read_text(encoding="utf-8").replace('"signer_wallet_in_consolidation": true', '"signer_wallet_in_consolidation": false'), encoding="utf-8", newline="\n")
+        path = root / REGULARDAD_PROFILE
+        document = json.loads(path.read_text(encoding="utf-8"))
+        document["projection"]["consolidated_wallets"] = [
+            wallet for wallet in document["projection"]["consolidated_wallets"] if wallet["address"] != REGULARDAD_SIGNER
+        ]
+        path.write_text(json.dumps(document, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
         issues = validate_signed_statement_amendment(load_regulardad(root), root)
-        self.assertTrue(any("must list the signer under RegularDad" in issue for issue in issues), issues)
-        self.assertTrue(any("must list the profile reading with its SHA-256" in issue for issue in issues), issues)
+        self.assertTrue(any("must list the signer among the wallets of RegularDad" in issue for issue in issues), issues)
+        self.assertTrue(any("evidence manifest must list the profile reading with its SHA-256" in issue for issue in issues), issues)
+
+    def test_profile_reading_must_be_in_the_statements_own_manifest(self) -> None:
+        def mutate(payload: dict) -> None:
+            payload["signed_statement"]["signer_link"]["profile_evidence_path"] = f"{SHELBY_EVIDENCE}/raw/api/profile-shelby-signer-wallet-projection.json"
+
+        self.assert_rejected(mutate, "the statement's evidence manifest must list the profile reading")
 
     def test_signer_link_is_refused_when_the_agent_signed(self) -> None:
         def mutate(payload: dict) -> None:
@@ -290,22 +371,51 @@ class RegularDadStatementTest(unittest.TestCase):
 
     def test_payment_must_come_from_the_executing_agent(self) -> None:
         def mutate(payload: dict) -> None:
-            payload["agent_events"][0]["from"] = REGULARDAD_SIGNER
+            event_by_role(payload, "purchase")["from"] = REGULARDAD_SIGNER
 
         self.assert_rejected(mutate, "from must equal the executing agent's address")
 
     def test_signed_text_must_name_each_transaction(self) -> None:
         def mutate(payload: dict) -> None:
-            payload["agent_events"][0]["transaction_hash"] = "0x" + "1" * 64
+            event_by_role(payload, "purchase")["transaction_hash"] = "0x" + "1" * 64
 
-        self.assert_rejected(mutate, "the signed text must name agent_events[0].transaction_hash")
+        self.assert_rejected(mutate, "the signed text must name agent_events[1].transaction_hash")
+
+    def test_every_transaction_the_text_names_must_be_bound(self) -> None:
+        def mutate(payload: dict) -> None:
+            payload["agent_events"] = [event for event in payload["agent_events"] if event["role"] != "agent_funding"]
+
+        self.assert_rejected(mutate, f"the signed text names transaction {SAFE_TRANSFER}, which no agent_events entry binds")
+
+    def test_funding_must_credit_the_agent(self) -> None:
+        def mutate(payload: dict) -> None:
+            event_by_role(payload, "agent_funding")["credited_wei"] = "2513665000000000001"
+
+        self.assert_rejected(mutate, "must credit credited_wei to the executing agent")
+
+    def test_funding_amount_must_round_to_the_stated_amount(self) -> None:
+        def mutate(payload: dict) -> None:
+            event_by_role(payload, "agent_funding")["stated_amount"] = "3.01 ETH"
+
+        self.assert_rejected(mutate, "stated_amount does not round from value_wei")
+
+    def test_credited_wei_belongs_to_funding_events_only(self) -> None:
+        def mutate(payload: dict) -> None:
+            event_by_role(payload, "purchase")["credited_wei"] = "3010000000000000000"
+
+        self.assert_rejected(mutate, "credited_wei is required for agent_funding and only there")
+
+    def test_recorded_in_must_reach_the_recorded_payment(self) -> None:
+        def mutate(payload: dict) -> None:
+            event_by_role(payload, "purchase")["recorded_in"]["pointer"] = "/executing_agent"
+
+        self.assert_rejected(mutate, "recorded_in must point to the recorded event, which gives transaction_hash, block_number")
 
     def test_custody_receipt_must_be_bound(self) -> None:
         def mutate(payload: dict) -> None:
             payload["agent_events"] = [event for event in payload["agent_events"] if event["role"] != "museum_receipt"]
 
         self.assert_rejected(mutate, "must include the custody receipt")
-
 
 if __name__ == "__main__":
     unittest.main()

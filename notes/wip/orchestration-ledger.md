@@ -4883,6 +4883,8 @@ Purchasing Agent for lot `.006`, signed from regulardad.eth
 recorded as `6529NM.2026.006.STMT-AMD-02` (review pending) with its evidence
 under `evidence/signed-statements/regulardad-purchasing-agent-statement-2026-12-05/`.
 The schema gains `signer_link` for an agent who signs from a profile wallet and
-names the wallet that acted; the validator accepts a seller-direct custody
-receipt. The purchase essay, the acquisition page and the chronology carry the
+names the wallet that acted, `agent_funding` events for transfers to the agent,
+and `signed_between` with `published_on` for a signing known only within a
+window; the validator accepts a seller-direct custody receipt and requires every
+transaction the text names to be bound. The purchase essay, the acquisition page and the chronology carry the
 statement.

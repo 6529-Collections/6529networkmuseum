@@ -19,7 +19,9 @@
         "signatory": {"type": "string", "minLength": 1},
         "signer_address": {"$ref": "#/$defs/address"},
         "signer_ens": {"type": "string", "pattern": "^[a-z0-9-]+(?:\\.[a-z0-9-]+)*\\.eth$"},
-        "signed_on": {"type": "string", "format": "date"},
+        "signed_on": {"type": "string", "format": "date", "description": "The day of signing, where the evidence fixes it."},
+        "signed_between": {"$ref": "#/$defs/signingWindow"},
+        "published_on": {"type": "string", "format": "date", "description": "With signed_between: the UTC day the signature was published, the window's end."},
         "signature_scheme": {"const": "eip191_personal_sign"},
         "signature": {"type": "string", "pattern": "^0x[0-9a-f]{130}$"},
         "message_path": {"$ref": "#/$defs/evidencePath"},
@@ -30,12 +32,23 @@
         "publication_uri": {"type": "string", "pattern": "^https://[^\\s]+$"},
         "signer_link": {"$ref": "#/$defs/signerLink"}
       },
-      "required": ["reference", "kind", "name", "signatory", "signer_address", "signed_on", "signature_scheme", "signature", "message_path", "message_sha256", "message_size", "evidence_manifest_path", "evidence_manifest_sha256", "publication_uri"],
+      "oneOf": [{"required": ["signed_on"], "not": {"anyOf": [{"required": ["signed_between"]}, {"required": ["published_on"]}]}}, {"required": ["signed_between", "published_on"], "not": {"required": ["signed_on"]}}],
+      "required": ["reference", "kind", "name", "signatory", "signer_address", "signature_scheme", "signature", "message_path", "message_sha256", "message_size", "evidence_manifest_path", "evidence_manifest_sha256", "publication_uri"],
+      "unevaluatedProperties": false
+    },
+    "signingWindow": {
+      "type": "object",
+      "description": "Where the evidence does not fix the day of signing: the earliest and latest moments the signature can have been made, such as the posting of the text to sign and the publication of the signature.",
+      "properties": {
+        "earliest": {"type": "string", "format": "date-time"},
+        "latest": {"type": "string", "format": "date-time"}
+      },
+      "required": ["earliest", "latest"],
       "unevaluatedProperties": false
     },
     "signerLink": {
       "type": "object",
-      "description": "For a purchasing agent's statement signed from a wallet the signatory's 6529 profile lists, not from the wallet that acted: the acting wallet the signed text names, and the retained profile reading that lists the signer under the signatory's handle.",
+      "description": "For a purchasing agent's statement signed from a wallet the signatory's 6529 profile lists, not from the wallet that acted: the acting wallet the signed text names, and the retained profile reading that gives the profile's wallets, the signer among them, under the signatory's handle.",
       "properties": {
         "kind": {"const": "profile_wallet"},
         "acting_address": {"$ref": "#/$defs/address"},
@@ -77,13 +90,14 @@
       "type": "object",
       "description": "A transaction the purchasing agent's statement names, bound to the event the Museum already records and to its retained transaction and receipt.",
       "properties": {
-        "role": {"enum": ["purchase", "museum_receipt", "remainder"]},
+        "role": {"enum": ["purchase", "museum_receipt", "remainder", "agent_funding"], "description": "agent_funding: a transfer of funds to the executing agent that the statement names, such as the Museum Safe's transfer of the proceeds."},
         "transaction_hash": {"$ref": "#/$defs/transaction"},
         "block_number": {"type": "integer", "minimum": 0},
         "from": {"$ref": "#/$defs/address"},
         "to": {"$ref": "#/$defs/address"},
         "value_wei": {"type": "string", "pattern": "^(?:0|[1-9][0-9]*)$"},
-        "stated_amount": {"type": "string", "pattern": "^[0-9]+[.][0-9]+ ETH$", "description": "The amount as the signed text states it, rounded; value_wei is the exact amount."},
+        "credited_wei": {"type": "string", "pattern": "^[1-9][0-9]*$", "description": "agent_funding only: the wei credited to the executing agent, the transaction's own value or a Safe inner call's value."},
+        "stated_amount": {"type": "string", "pattern": "^[0-9]+[.][0-9]+ ETH$", "description": "The amount as the signed text states it, rounded; value_wei, or credited_wei for agent_funding, is the exact amount."},
         "receipt_status": {"const": "0x1"},
         "transaction_response_path": {"$ref": "#/$defs/evidencePath"},
         "receipt_response_path": {"$ref": "#/$defs/evidencePath"},
