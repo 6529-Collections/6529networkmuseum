@@ -5,7 +5,7 @@
     "subjectId": "0x3e74a1be8146b1f1f410aab17f3a4c2cb98ade1fa2c6353009b5f1ee86433868",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x2aa3defa920546607de0e90b8407312f0c1d1c4321241467ba3a244e168b3e4f",
+      "digest": "0x8c2bb818505cf4ba3db93bb8d79a1a25db006f94cd1a0e6cee790e1f68897db7",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.050.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:57d0a85b16bb62c78ac5bcf19dddcb942072d9869d92a4bb54793750e84dfb4b",
+    "payload_sha256": "sha256:03b24742474021f7516796e0a032b865dd8b7bb2ef5c35d7e2e68097ba1800e8",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.050",
     "rights_holder_reference": "Josip Artuković (© Josip Artuković 2022 All Rights Reserved)",
-    "basis": "The token metadata gives the copyright line \"© Josip Artuković 2022 All Rights Reserved\"; the licence field \"Josip Artuković\". The gift transfers the token, and copyright stays with Josip Artuković. The Museum displays every work it holds, under its display policy.",
+    "basis": "The token metadata gives the copyright line \"© Josip Artuković 2022 All Rights Reserved\"; the licence field \"Josip Artuković\". The gift transfers the token, and copyright stays with Josip Artuković. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds, under its display policy.",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.050"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.050"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Josip Artuković.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Josip Artuković.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.050"
       },

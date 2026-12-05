@@ -5,7 +5,7 @@
     "subjectId": "0x0637dfb2647927640f598d85e0d89ecc17b5463b8c27e0f11d52f859841e9626",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xa8f5a269f4f481bde342f453584d5bbf459d6751ec2a1ede2d0b41e2b149d83c",
+      "digest": "0x01b6f621f002d016fec2a76eee86448a7564b23035297a7751b9e2110a088152",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.091.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:b6a291d9861fb4cf9028398d40b53c82b7499d7425e094623ec1e163477adff8",
+    "payload_sha256": "sha256:49c8325c73e61394675bd31e0c00859cf065ca08b7bd83625c06eb7c52085db4",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds, under its display policy.",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.091"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.091"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Josip Artuković.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Josip Artuković.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.091"
       },

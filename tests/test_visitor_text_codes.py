@@ -81,7 +81,7 @@ class VisitorTextCodeTests(unittest.TestCase):
         for path in records:
             payload = json.loads(path.read_text(encoding="utf-8"))["payload"]
             if "every work it holds" in payload["basis"]:
-                self.assertIn("every work it holds, with credit, under its display policy" if "reproduces" in payload["basis"] else "every work it holds, under its display policy", payload["basis"], path.name)
+                self.assertIn("every work it holds, with credit, under its display rule" if "reproduces" in payload["basis"] else "every work it holds, under its display rule", payload["basis"], path.name)
                 named += 1
         self.assertEqual(129, named)
 

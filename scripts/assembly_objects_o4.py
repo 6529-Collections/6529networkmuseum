@@ -510,7 +510,7 @@ def rights_grants(n: int, source: dict[str, Any], observed_at: str, rights_id: s
     def grant(status: str, basis: str) -> dict[str, Any]:
         return {"grant_status": status, "basis": basis, "observed_at": observed_at, "evidence_ref": rights_id}
 
-    display = "The Museum displays every work it holds, under its display policy."
+    display = "The Museum displays every work it holds, under its display rule."
     return {
         "exhibition": grant("granted", display),
         "publication": grant("granted", display + " The work's page and catalogue entry carry the credit line."),
@@ -697,7 +697,7 @@ def rights_record(n: int, lot: Lot) -> dict[str, Any]:
     statements = rights_statement_text(source)
     basis = (
         f"Copyright stays with the rights holder; the gift transfers the token and the donor's interest in it, and no "
-        "copyright. The Museum displays every work it holds, under its display policy."
+        "copyright. The Museum displays every work it holds, under its display rule."
     )
     if statements:
         basis += " The token metadata states: " + "; ".join(value.rstrip(".") for value in statements) + "."

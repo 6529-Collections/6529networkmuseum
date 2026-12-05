@@ -5,7 +5,7 @@
     "subjectId": "0x50519e2b9491095d58871d446658e69e37a0e33e75b864f404272f1d195330d4",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x9bd3e27a2cf31039b527634d41350a4a6d38ec30d980efa775c1846afd8fa207",
+      "digest": "0x23aee01126f7233db67a786f3494ca3408c6b7fddce302fe12c9c4e8bfae3fee",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.087.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:4e26c7dbe955a51b14028b4b1f618b474d7b3657d2ad3dce7d865086a183f745",
+    "payload_sha256": "sha256:db655e1dc027bd8f9adfcbb80a12e1c0bef6c749483b8485f95869d71f617df4",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds, under its display policy.",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.087"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.087"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Wim Van Cappellen.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Wim Van Cappellen.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.087"
       },

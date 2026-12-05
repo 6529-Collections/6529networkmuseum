@@ -5,7 +5,7 @@
     "subjectId": "0x8e53761568dfcdfe08268085c913628e9088524210d8e34202ea3346e8792e73",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x7f66fd43989c315ccc955c6144f1b4d3e3a8836f9502462eb8c916b3d226a113",
+      "digest": "0xf256c1c7276f1b67700968e1cc64cfb0eee240a8a4ba1babe6a746cf8da131ad",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.083.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:15702d5b66af2366b206baeabf1ccdd54bd519dc5d8ad194f721c069370df250",
+    "payload_sha256": "sha256:a625b41eb1bee3b3e65ebd153433476fb7250e6533dace0309d34d6df30e32f7",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.083",
     "rights_holder_reference": "the unknown original photographer",
-    "basis": "The token metadata names no copyright line or licence. The gift transfers the token, and copyright stays with the unknown original photographer. The Museum displays every work it holds, under its display policy.",
+    "basis": "The token metadata names no copyright line or licence. The gift transfers the token, and copyright stays with the unknown original photographer. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds, under its display policy.",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.083"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.083"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with the unknown original photographer.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with the unknown original photographer.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.083"
       },

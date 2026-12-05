@@ -5,7 +5,7 @@
     "subjectId": "0xd7d5eb1406303f6767dc7fee2650aa8a1f4a13b10f98f3669ce41ebd14763b53",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xd3d196af5a179d4384a01a30f60bd5c21b63e0980352dfaeb45648e7abb17350",
+      "digest": "0x3adbd87ccaca1748374e82f9024f0df55b02cbca049fbb5e1fe19fc95bf2721a",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.090.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:385300ace309370d2f3245000749002af0743530cea5bb2b802361646702e173",
+    "payload_sha256": "sha256:57bbd383f073fe3050bfe132dcd9ae2c26aac41e5de4aed8909a562aedac292e",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds, under its display policy.",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.090"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.090"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Livia Elektra.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Livia Elektra.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.090"
       },

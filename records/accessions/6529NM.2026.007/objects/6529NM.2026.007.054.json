@@ -5,7 +5,7 @@
     "subjectId": "0x7a892fdca3dad424106eb0ba2323410180e01c423da7b4279de71d9d439792b0",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x3be51d409519b9ded5cda4578dc2ae7b4e3f2a9d1661b86247358ec82f4ae907",
+      "digest": "0x39230321e14ded8cec42131872a53dbeb809631e8e5060bc0a2353a88a82088e",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.054.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:b1d4d961a462b5ec5497d56719c8fff82c220ef0115fb2d195da9022360c0a0f",
+    "payload_sha256": "sha256:ef1c8c31b03ca5fc8a137c50b1d65263db7c2989de463c2038d3b3bd46e861ee",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds, under its display policy.",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.054"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.054"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Claudia Pawlak.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Claudia Pawlak.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.054"
       },

@@ -5,7 +5,7 @@
     "subjectId": "0x102b80b04a6ee49724c653b4ffe542a91bbef545eb6a24722188d65fa89202bb",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x33b60410741b776f693b5b5793b5b91a8d86d36c71654443f3465c2db180c162",
+      "digest": "0x70ee8d3a311198cab2c5142b84b613f81834c96e2a67d75ca19b36da999c7fac",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.046.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:c4958ef128d800bd8033e2f90028db739cf6bd36581dff3286c5c6dc326ed010",
+    "payload_sha256": "sha256:d200241fdbfea9b35e634dfd94006b9f880bffda72f6c6e4876838728f0e2f21",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds, under its display policy.",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.046"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.046"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Gregory Crewdson.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Gregory Crewdson.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.046"
       },

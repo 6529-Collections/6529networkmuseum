@@ -28,7 +28,7 @@ that cite outcome codes, keep their identifiers.
 The rights records of lot `6529NM.2026.007` printed the display rule's identifier in their prose:
 "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01)." and four variants. Every
 prose `basis` in the 160 rights records and in the rights blocks of the 108 object records that
-printed it now names the rule in words, "under its display policy". The identifier stays in each grant's `evidence_ref`,
+printed it now names the rule in words, "under its display rule". The identifier stays in each grant's `evidence_ref`,
 in the evidence references' labels and in the lot's presentation manifest.
 
 - O1 (52 works), O2 (31) and O4 (40) are written by `scripts/build_assembly_objects_o1.py`,

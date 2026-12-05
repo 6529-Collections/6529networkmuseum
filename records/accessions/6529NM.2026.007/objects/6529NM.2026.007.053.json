@@ -5,7 +5,7 @@
     "subjectId": "0x5e4b94a103bebcaeb9130d3cf992ba40d03c3c6a22d0f8d58cc25d8f00afd84a",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x2e17979eae11435f7d8c646024445e99b4232ab35797511b48a016a395d0455d",
+      "digest": "0x01ac48341139c861fcbd9916172798a0aee1404921227e55afff4a36d3c91e9d",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.053.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:30261bdcd6beb42d28f8c7c309b855c14edace2c63155288abae86ba02dac09a",
+    "payload_sha256": "sha256:c59aa4210e2412dda02a1f033e1d47ece1879243799471866546524fea10e50b",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds, under its display policy.",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.053"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.053"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Gregory Eddi Jones.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Gregory Eddi Jones.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.053"
       },

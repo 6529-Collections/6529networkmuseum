@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe33ff6b8b2e47ab265728c7e73d42b6837605a56d3bf6d7443f7f0c456677c50"
+      "digest": "0x0d716cc5d7a9d59a203af516fa7c4a9d8a4abfc83eff3d3de58fcfa6c05cbb2b"
     },
     "effectiveAt": 1795962600,
     "recordType": "RIGHTS_STATEMENT",
@@ -74,7 +74,7 @@
         "observed_at": "2026-11-29T14:30:00.000Z"
       },
       "exhibition": {
-        "basis": "The Museum displays every work it holds, under its display policy.",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "grant_status": "granted",
         "observed_at": "2026-11-29T14:30:00.000Z"
       },
@@ -106,7 +106,7 @@
     },
     "object_id": "6529NM.2026.007.037",
     "observed_at": "2026-11-29T14:30:00.000Z",
-    "payload_sha256": "sha256:453b9f1898f915b83a9c9c11a09d378834326b2563d4b34c892ddaddb9b10c7a",
+    "payload_sha256": "sha256:810ee371f7988c0edfff6c7f93e7d6455811619324f1cdb7f1230203381a6f42",
     "record_id": "6529NM.2026.007.RIGHTS.037",
     "record_status": "review_pending",
     "record_type": "RIGHTS_STATEMENT",

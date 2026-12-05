@@ -4867,7 +4867,7 @@ read the payment amendment for the sixteenth payment event.
 Branch `claude/gate-record-fixes-2` from `main` `4c7ea4f7`
 ([note](2026-12-05-visitor-code-fixes.md)). Two Keys and Gates amendment titles drop
 their outcome codes, and two register titles drop their work-package codes. The
-Assembly rights records and object records say "under its display policy" where
+Assembly rights records and object records say "under its display rule" where
 they printed `6529NM-COLLECTION-DISPLAY-01`; the identifier stays in evidence
 fields. O1, O2 and O4 were rebuilt by their builders; the 74 O3 records were
 rewritten and resealed. Five O4 date notes drop metadata field names, and

@@ -5,7 +5,7 @@
     "subjectId": "0x62c4ce0cdfb93dcecc493b12cccc7f9fea34a6839f07dc4c7444d500883b9deb",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x6306bceda599bbaad4cc18199432d39d5cad82eaef05618f96c2e0cf827c26d9",
+      "digest": "0x28f97a74610a34d6a18a588e3fb621fdcd8e0308376fb8466d04bb65b8032e28",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.046.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:6e3b84d5f6d6ffe39a7f2d21b2ce1c149d88a2b22a2a75fb918703b1b66d65ee",
+    "payload_sha256": "sha256:cf4cedf52f29c0cf8bd58be6b60560221a4a6e9d8e50ece9e4425eb67846bd27",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.046",
     "rights_holder_reference": "Gregory Crewdson (© Gregory Crewdson 2022 All Rights Reserved)",
-    "basis": "The token metadata gives the copyright line \"© Gregory Crewdson 2022 All Rights Reserved\"; the licence field \"© Gregory Crewdson\". The gift transfers the token, and copyright stays with Gregory Crewdson. The Museum displays every work it holds, under its display policy.",
+    "basis": "The token metadata gives the copyright line \"© Gregory Crewdson 2022 All Rights Reserved\"; the licence field \"© Gregory Crewdson\". The gift transfers the token, and copyright stays with Gregory Crewdson. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds, under its display policy.",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.046"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.046"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Gregory Crewdson.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Gregory Crewdson.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.046"
       },

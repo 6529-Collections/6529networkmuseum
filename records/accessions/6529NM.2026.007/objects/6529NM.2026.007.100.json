@@ -5,7 +5,7 @@
     "subjectId": "0x6a992d0d0bfa9dddc0be46f04a56fbf771e6e857fb1ffc9f7a78173573259e66",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x2c1634f3bba0b1e89ee755b9a9e6907213cd061be1bb6e8dd08bb64936f2be42",
+      "digest": "0x41a66a4d44b15dc8f3e18ab52b28b896afe6532cbaaf85282c3fe2d94c63e18f",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.100.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:22ecfb62890b5ed283620d5d6cd1868dfdecd79c26b1cbefb453b6bd470e206e",
+    "payload_sha256": "sha256:d7c0935479a57c1d7386f61769539942898eaf3e9ecdb6fb80c87b981068e45c",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds, under its display policy.",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.100"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.100"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Bieke Depoorter.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Bieke Depoorter.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.100"
       },
