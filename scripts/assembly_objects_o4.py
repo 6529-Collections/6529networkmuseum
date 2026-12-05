@@ -510,7 +510,7 @@ def rights_grants(n: int, source: dict[str, Any], observed_at: str, rights_id: s
     def grant(status: str, basis: str) -> dict[str, Any]:
         return {"grant_status": status, "basis": basis, "observed_at": observed_at, "evidence_ref": rights_id}
 
-    display = f"The Museum displays every work it holds (RIGHTS.md, Display of the collection, {DISPLAY_RULE})."
+    display = "The Museum displays every work it holds, under its display rule."
     return {
         "exhibition": grant("granted", display),
         "publication": grant("granted", display + " The work's page and catalogue entry carry the credit line."),
@@ -697,7 +697,7 @@ def rights_record(n: int, lot: Lot) -> dict[str, Any]:
     statements = rights_statement_text(source)
     basis = (
         f"Copyright stays with the rights holder; the gift transfers the token and the donor's interest in it, and no "
-        f"copyright. The Museum displays every work it holds ({DISPLAY_RULE})."
+        "copyright. The Museum displays every work it holds, under its display rule."
     )
     if statements:
         basis += " The token metadata states: " + "; ".join(value.rstrip(".") for value in statements) + "."
@@ -1086,6 +1086,17 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
         )]
         if status != "not_established":
             date_refs += [evidence(label.replace("*", ""), url, CONSTRUCTED_AT, cls) for label, url, cls, *_note in entry["sources"]]
+        title_basis = None
+        if entry.get("title_basis"):
+            # Where the title comes from, in the shape of the date's evidence.
+            title_note, title_sources = entry["title_basis"]
+            title_basis = {"evidence_refs": [evidence(
+                "Token metadata" + (" (OpenSea's cache)" if metadata["secondary_source"] else ""),
+                gateway(metadata["fetched_from"] if metadata["secondary_source"] else metadata["token_uri"]),
+                metadata["fetched_at"].replace("+00:00", "Z"),
+                "D" if metadata["secondary_source"] else "B",
+                notes=title_note,
+            )] + [evidence(label.replace("*", ""), url, CONSTRUCTED_AT, cls) for label, url, cls in title_sources]}
         manifestations = []
         if source["token_standard"] == "ERC-721":
             manifestations.append(m.governed_typed_reference(identity_inventory, "manifestation", f"{oid}.TOKEN", oid, [custody_ref], source_status="verified"))
@@ -1117,6 +1128,8 @@ def add_records(m: Any, records: dict[str, Any], relation_indexes: dict[str, str
             "identity_boundary": f"{title_of(n, lot)}, held by the Museum as {source['token_standard']} token {source['token_id']} on Ethereum.",
             "evidence_refs": [entry_ref, object_ref, sources_ref],
         }
+        if title_basis is not None:
+            profile["title_basis"] = title_basis
         references = [LOT_ID, oid, GAA_ID, CERTIFICATE_ID, aid, ACCESSION_ENTITY, COLLECTION, GIFT_PROGRAM]
         relative, payload = m.entity(wid, "WORK", title_of(n, lot), wid, f"/museum/network/works/{wid}", accessioned_at, profile, references, [entry_ref, object_ref, certificate_ref, sources_ref])
         finish(relative, payload)

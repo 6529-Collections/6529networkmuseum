@@ -15,6 +15,5 @@ A great dark funnel fills the frame, its curved wall streaked with fine white li
 - **Rights:** CC0 1.0. The artist declared that the photograph would be released under CC0 if selected for acquisition by the Museum. The 6529 Network selected it in the vote that closed on 9 July 2026, and the Museum Safe paid for its place on 16 September 2026. Permission for the site and the technical description are not yet confirmed.
 - **As submitted:** San Roque Dam, Córdoba, Argentina, 12 May 2026; Xiaomi smartphone camera; edited from RAW in Lightroom, with light tonal changes and cropping.
 - **Selection:** place 14 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=dc75fe32-f3c2-49db-9069-d9975b5964f3), serial 991838
-- **Source alias:** OUT-014
 - **Media:** [Media and source record](../media-joins.md#out-014)
 - **Registers:** [San Roque Dam](../contexts/index.md#san-roque-dam-claim-out-014) · [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)

@@ -93,6 +93,9 @@ KEYS_MEDIA_WITHDRAWAL_AT = "2026-08-09T00:32:21Z"
 KEYS_MEDIA_DISPLAY_AT = "2026-08-11T21:56:04Z"
 KEYS_CC0_AT = "2026-12-04T14:00:00Z"
 KEYS_CC0_AMENDMENT_PATH = "records/programs/6529NM-AP-01/public/cc0-effectiveness-amendment-2026-12-04.md"
+KEYS_PLACE_10_PAYMENT_AT = "2026-12-04T23:30:00Z"
+KEYS_PLACE_10_PAYMENT_AMENDMENT_PATH = "records/programs/6529NM-AP-01/public/place-10-payment-amendment-2026-12-04.md"
+KEYS_PAYMENTS_EVIDENCE_PATH = "evidence/keys-and-gates-artist-payments/summary.json"
 KEYS_MEDIA_DISPLAY_AUTHORITY_ID = "6529NM-AP-01-MEDIA-DISPLAY-2026-08-11-009"
 KEYS_MEDIA_DISPLAY_AUTHORITY_PATH = "records/programs/6529NM-AP-01/public/media-display-authorization-amendment-2026-08-11.md"
 KEYS_ACCESSIBILITY_REVIEW_AT = "2026-08-11T22:44:52.647Z"
@@ -1988,6 +1991,21 @@ def build_records(
         "people shown and other rights that CC0 does not cover are recorded per work.",
         evidence_class="B",
         evidence_label="Keys and Gates CC0 amendment",
+    )
+    # The Museum Safe paid 0.5 ETH for each of the sixteen places on 16 September
+    # 2026; place 10's payment is the transfer in transaction C (amendment
+    # 6529NM-AP-01-PAYMENT-PLACE-10-2026-12-04-001).
+    acquisition_facts_keys["payment"] = fact(
+        "verified",
+        KEYS_PLACE_10_PAYMENT_AT,
+        [],
+        "On 16 September 2026 the Museum Safe paid 0.5 ETH for each of the sixteen "
+        "places, 8 ETH in three transactions. The payment for place 10, Checkpoint, "
+        "went to an address the Museum cannot tie to a wallet on the artist's profile.",
+        evidence_refs=[
+            evidence("Keys and Gates payment amendment for place 10", KEYS_PLACE_10_PAYMENT_AMENDMENT_PATH, KEYS_PLACE_10_PAYMENT_AT, "B"),
+            evidence("Keys and Gates payment transactions and wallet checks", KEYS_PAYMENTS_EVIDENCE_PATH, "2026-11-29T13:34:11Z", "A"),
+        ],
     )
     acquisition_facts_keys["technical"] = fact(
         "verified_with_conditions",

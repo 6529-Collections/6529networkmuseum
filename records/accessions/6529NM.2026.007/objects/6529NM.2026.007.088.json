@@ -5,7 +5,7 @@
     "subjectId": "0x9d231b4542177817c84ec54eaaa7be8c5bb4927aa1a0c5c04c7f0d082704031f",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xaff7e3a8f19b87e038ce06dc5266c712605e58c42faa560b91ac9426a4fbbb0e",
+      "digest": "0xa4204ca4f768d0a8b988f25dedcd959283911f36a3fc603d8754707348f8f962",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.088.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:654a4b5d8fdb1319f930e7c731f6b5c9de31f4eae74aded69f7591aae0dc6e8f",
+    "payload_sha256": "sha256:96711381eb04679fa9d08a321ffbdcd4f75ec0b4805bf3c1082189c2db7f56aa",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.088"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.088"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Mia Forrest.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Mia Forrest.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.088"
       },

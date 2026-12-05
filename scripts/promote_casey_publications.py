@@ -103,9 +103,9 @@ def render(publication: Publication) -> str:
         descriptor = OBJECT_DESCRIPTORS[object_id]
         record_section = f"""## Museum record and research
 
-- **Status:** `accessioned`; permanent-collection object in `6529NM.2026.001`.
-- **Interpretive boundary:** Museum interpretation [E] of one documented state. The official still documents one state of the executable software work.
-- **Rights and condition:** See the [title and rights review](title-rights-and-accession-review.md). Technical condition passes with amber preservation conditions documented in the object-specific condition record.
+- **Status:** In the Collection, accessioned with the gift *The System in Seven States* (accession lot 6529NM.2026.001). The [title and rights review](title-rights-and-accession-review.md) covers the Museum's title to the token and the copyright.
+- **Interpretation:** The label and the extended entry are the Museum's interpretation of one documented state. The official still shows one state of the running software.
+- **Condition:** At accession the [technical and condition review](technical-and-condition-review.md) passed the work with conditions. Among them, the work runs from its official generator in a browser, and the Museum has not yet kept the generator and the code it depends on as a self-contained package. The [condition record](../technical/{object_id}.json) gives each condition and its rating.
 - **Open research:** The [transparent linked descriptor](../../../../evidence/casey-reas-collection-snapshots/descriptors/{descriptor}.json) publishes the Museum's reproducible project-level feature analysis. It uses no OpenSea or marketplace rarity metric and makes no claim that feature frequency determines artistic quality.
 - **Further context:** Read the [artist and practice profile](casey-reas-artist-practice.md), [collection essay](casey-reas-collection-essay.md), and [visual-observation record](../visual-observation-record.json).
 

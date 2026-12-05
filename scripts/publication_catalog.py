@@ -20,6 +20,7 @@ from Crypto.Hash import keccak
 from jsonschema import Draft202012Validator, FormatChecker
 
 from accession_publication_units import (
+    ACCESSION_PUBLICATION_UNITS,
     REVIEW_BOUND_ACCESSION_RECORD_PATHS,
     REVIEW_BOUND_PRESENTATION_UNITS,
     AccessionPublicationUnit,
@@ -90,6 +91,23 @@ def _review_bound_presentation_units(assembly_paths: Iterable[str]) -> list[Acce
         for unit in REVIEW_BOUND_PRESENTATION_UNITS
         if unit.presentation_manifest_path in published
     ]
+
+
+def _published_presentation_generator_paths(assembly_paths: Iterable[str]) -> set[str]:
+    """Return the generator paths of every declared unit whose presentation manifest is in a corpus.
+
+    The unit contract requires these generators to be identical between
+    candidate A and reviewed B whenever the manifest is published, whether or
+    not the manifest itself carries a review promotion.
+    """
+
+    published = set(assembly_paths)
+    return {
+        path
+        for unit in ACCESSION_PUBLICATION_UNITS
+        if unit.presentation_manifest_path in published
+        for path in unit.deterministic_generator_paths
+    }
 
 
 class CatalogError(ValueError):
@@ -1188,8 +1206,7 @@ def _review_binding(
         "scripts/magnum/check_public_utf8.py",
     }
     presentation_units = _review_bound_presentation_units(assembly_paths)
-    for unit in presentation_units:
-        generator_paths.update(unit.deterministic_generator_paths)
+    generator_paths.update(_published_presentation_generator_paths(assembly_paths))
     for generator_path in generator_paths:
         if generator_path not in candidate_manifest_entries or generator_path not in reviewed_manifest_entries:
             raise CatalogError(f"deterministic generator path is not present in both candidate A and reviewed B: {generator_path}")

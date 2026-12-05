@@ -15,6 +15,5 @@ A small white house with a red roof stands on a grassy hill under a sky full of 
 - **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition. The materials of the miniature and whether the figure at the gate is a model or a person are not yet confirmed.
 - **As submitted:** place not given; Nikon D750 at 24 mm, 30-second exposure; processed in Adobe Photoshop.
 - **Selection:** place 16 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=13407a59-3b86-4a04-b68e-87e818ed3766), serial 1058703
-- **Source alias:** OUT-016
 - **Media:** [Media and source record](../media-joins.md#out-016)
 - **Registers:** [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)

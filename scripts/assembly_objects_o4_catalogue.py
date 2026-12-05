@@ -17,6 +17,9 @@ from __future__ import annotations
 
 # Date tuples: (display, earliest, latest, status, basis).  ``basis`` names the
 # source of the date and is repeated in the Work entity's evidence.
+# An optional ``title_basis`` (note, sources) says where a title that is the
+# token's own name comes from, where another source titles the work otherwise;
+# the Work entity carries it as ``profile.title_basis``.
 UNDATED = ("n.d.", None, None, "not_established", "No date in the token metadata or the cited sources.")
 
 WORKS: dict[int, dict] = {
@@ -52,7 +55,7 @@ WORKS: dict[int, dict] = {
         'creator': 'Gregory Eddi Jones',
         'artist_line': 'Gregory Eddi Jones (born 1986)',
         'artist_id': '6529NM-ART-0182',
-        'date': ('2023', '2023-01-01', '2023-12-31', 'established', "The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image."),
+        'date': ('2023', '2023-01-01', '2023-12-31', 'established', "The token's metadata gives the years 1949 and 2023: a 1949 magazine page and a 2023 image."),
         'series': '49/23',
         'medium': 'Digital collage, an AI-generated image over a page from a 1949 photography magazine',
         'label': (
@@ -77,7 +80,7 @@ WORKS: dict[int, dict] = {
         'creator': 'Gregory Eddi Jones',
         'artist_line': 'Gregory Eddi Jones (born 1986)',
         'artist_id': '6529NM-ART-0182',
-        'date': ('2023', '2023-01-01', '2023-12-31', 'established', "The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image."),
+        'date': ('2023', '2023-01-01', '2023-12-31', 'established', "The token's metadata gives the years 1949 and 2023: a 1949 magazine page and a 2023 image."),
         'series': '49/23',
         'medium': 'Digital collage, an AI-generated image over a page from a 1949 photography magazine',
         'label': (
@@ -102,7 +105,7 @@ WORKS: dict[int, dict] = {
         'creator': 'Gregory Eddi Jones',
         'artist_line': 'Gregory Eddi Jones (born 1986)',
         'artist_id': '6529NM-ART-0182',
-        'date': ('2023', '2023-01-01', '2023-12-31', 'established', "The token's Year trait reads 1949/2023: a 1949 magazine page and a 2023 image."),
+        'date': ('2023', '2023-01-01', '2023-12-31', 'established', "The token's metadata gives the years 1949 and 2023: a 1949 magazine page and a 2023 image."),
         'series': '49/23',
         'medium': 'Digital collage, an AI-generated image over a page from a 1949 photography magazine',
         'label': (
@@ -262,7 +265,7 @@ WORKS: dict[int, dict] = {
         'creator': 'Joel Meyerowitz',
         'artist_line': 'Joel Meyerowitz (American, born 1938)',
         'artist_id': '6529NM-ART-0110',
-        'date': ('12 July 1976', '1976-07-12', '1976-07-12', 'established', "The artist's note in the token description is dated 12 July; the title and Year trait give 1976."),
+        'date': ('12 July 1976', '1976-07-12', '1976-07-12', 'established', "The artist's note in the token description is dated 12 July; the title and the token's metadata give the year as 1976."),
         'series': 'Cape Light',
         'medium': 'Colour photograph from an 8 × 10 inch negative',
         'label': (
@@ -745,7 +748,7 @@ WORKS: dict[int, dict] = {
         'creator': 'Trevor Traynor',
         'artist_line': 'Trevor Traynor (American)',
         'artist_id': '6529NM-ART-0155',
-        'date': ('2012', '2012-01-01', '2012-12-31', 'established', "The token's Year attribute reads 2012."),
+        'date': ('2012', '2012-01-01', '2012-12-31', 'established', "The token's metadata gives the year as 2012."),
         'series': 'NEWSSTANDS',
         'medium': 'Colour photograph made with an iPhone 4S',
         'edition': 'Edition of 1',
@@ -821,7 +824,19 @@ WORKS: dict[int, dict] = {
         'creator': 'Guy Bourdin',
         'artist_line': 'Guy Bourdin (French, 1928–1991)',
         'artist_id': '6529NM-ART-0120',
-        'date': ('1975', '1975-01-01', '1975-12-31', 'established', "The token's Year attribute reads 1975."),
+        'date': ('1975', '1975-01-01', '1975-12-31', 'established', "The token's metadata gives the year as 1975."),
+        # Where the title comes from: the token's own name (5 December 2026).
+        'title_basis': (
+            "The title is the token's own name in its metadata, \"Ad Campaign, 1975\". Louise Alexander Gallery's "
+            "artwork page for token 47 titles it \"Ad Campaign, Charles Jourdan\", and the gallery's list of "
+            "Portfolio #1, 2022 gives \"Ad Campaign, Charles Jourdan, Spring 1975\".",
+            [
+                ('Louise Alexander Gallery, *Ad Campaign, Charles Jourdan*',
+                 'https://louise-alexander.com/artwork/0xd0b67acc0e5918192b158c1647dad5782e6f4fb5/47', 'B'),
+                ('Louise Alexander Gallery, Guy Bourdin (Estate), *Portfolio #1, 2022*',
+                 'https://louise-alexander.com/exhibition/guy-bourdin-portfolio-1-2022', 'B'),
+            ],
+        ),
         'series': None,
         'medium': 'Colour photograph',
         'edition': 'Edition of 1',
@@ -847,6 +862,18 @@ WORKS: dict[int, dict] = {
         'date': ('1974', '1974-01-01', '1974-12-31', 'established',
                  "Louise Alexander Gallery's list of Portfolio #1, 2022 titles token 46 \"Charles Jourdan, Spring "
                  "Summer 1974\". The J. Paul Getty Museum dates its print of the same photograph (2011.67.1) 1978."),
+        # Where the title comes from: the token's own name (5 December 2026).
+        'title_basis': (
+            "The title is the token's own name in its metadata, \"Guy Bourdin Archives\"; Louise Alexander "
+            "Gallery's artwork page for token 46 uses the same title. The gallery's list of Portfolio #1, 2022 "
+            "titles the token \"Charles Jourdan, Spring Summer 1974\".",
+            [
+                ('Louise Alexander Gallery, *Guy Bourdin Archives*',
+                 'https://louise-alexander.com/artwork/0xd0b67acc0e5918192b158c1647dad5782e6f4fb5/46', 'B'),
+                ('Louise Alexander Gallery, Guy Bourdin (Estate), *Portfolio #1, 2022*',
+                 'https://louise-alexander.com/exhibition/guy-bourdin-portfolio-1-2022', 'B'),
+            ],
+        ),
         'series': None,
         'medium': 'Colour photograph',
         'edition': 'Edition of 1',
@@ -876,7 +903,7 @@ WORKS: dict[int, dict] = {
         'creator': 'Ben Zank',
         'artist_line': 'Ben Zank (American, born 1991)',
         'artist_id': '6529NM-ART-0103',
-        'date': ('21 November 2015', '2015-11-21', '2015-11-21', 'established', 'The token description reads Elena, New Zealand, 2015, and its Date attribute gives 21 November 2015.'),
+        'date': ('21 November 2015', '2015-11-21', '2015-11-21', 'established', "The token description reads Elena, New Zealand, 2015, and the token's metadata gives the date as 21 November 2015."),
         'series': 'Bethells',
         'medium': 'Colour photograph',
         'edition': 'Edition of 101; this work is number 56',

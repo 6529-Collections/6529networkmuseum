@@ -5,7 +5,7 @@
     "subjectId": "0x79639a2c22b3d4a387f43becbe831c84fe1f90cf0c60218319e9cca9f4cefd70",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xe257b60862470c02ac725419db3e2bb36b68d2e2fd8a3f18fdc10bdb139814e3",
+      "digest": "0x7bc9be9f4ab38bb8b95224435fa91a72d4d12e9dab8d7f01253df4bb9eb2179d",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.002.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:5e4948a8a6f58dd6c090cf8bd9c3c592d8697c6381ae3ddb0871357ffc0316f3",
+    "payload_sha256": "sha256:07adcfa8fa6bbfa18dc15f877acd6691566bd2bfc9ca2ce3ab684663656c3898",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.002"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.002"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Reuben Wu.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Reuben Wu.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.002"
       },

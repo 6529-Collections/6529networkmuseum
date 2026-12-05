@@ -21,6 +21,5 @@ The sitter lies back across an ornate gold chair in a dark room, nude except for
 - **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition.
 - **As submitted:** Casa NUA, São Paulo, Brazil, 5 July 2026; directed, shot and colour graded by the artist.
 - **Selection:** place 11 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=52b6f536-3ebc-4bf5-b7da-2ed775df7ad3), serial 1167034
-- **Source alias:** OUT-011
 - **Media:** [Media and source record](../media-joins.md#out-011)
 - **Registers:** [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)

@@ -5,7 +5,7 @@
     "subjectId": "0xd2c442b9687a2e1063ed81847b3670d012a079a2e9e7deb001431b9166dbf4b7",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x03fbdf0e0321b1b9baa4fdc350ce5df404e96b341a5f4667d7fcaa9807b4a337",
+      "digest": "0xba591e577b4bf31ed5c6a07323149be08642bcd62a15169bf2e645bcb5d71ff4",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.052.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:d855b11c58581314ee4312686acbda9b279b41da404c51c38eb95a4ee95fbc2c",
+    "payload_sha256": "sha256:77c36198e903b45cbbb6aab4a51b25a2b73d6de8fa8d2b9832eae174ae162210",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.052",
     "rights_holder_reference": "Mickey Smith (© Mickey Smith 2022 All Rights Reserved)",
-    "basis": "The token metadata gives the copyright line \"© Mickey Smith 2022 All Rights Reserved\"; the licence field \"Mickey Smith\". The gift transfers the token, and copyright stays with Mickey Smith. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata gives the copyright line \"© Mickey Smith 2022 All Rights Reserved\"; the licence field \"Mickey Smith\". The gift transfers the token, and copyright stays with Mickey Smith. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.052"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.052"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Mickey Smith.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Mickey Smith.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.052"
       },

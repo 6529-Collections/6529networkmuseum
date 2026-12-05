@@ -5,7 +5,7 @@
     "subjectId": "0xd0e93172a7e7dc7f80e195bb6581db267c3a29fb3168bbf713c55c0b7bf208b5",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x3133546f7755bfd55ac424881a12046c490f565c3c4b748e74d2fef3ad43879c",
+      "digest": "0x5e2cc3cd945a9bc8e7f3ef6243d1baea8cd762bf9e9b948617037de41a8abd31",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.102.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:03dd63250019da73baf78266259efa183999b94d71a26533bfbd5552dcafa05e",
+    "payload_sha256": "sha256:57ac68052569152aacba669dee2c0dd72bb9cf7ca0de7f006625548f2bfedd41",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.102"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.102"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Alessandra Sanguinetti.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Alessandra Sanguinetti.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.102"
       },
