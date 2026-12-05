@@ -783,8 +783,11 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
         self.assertEqual([10], summary["outcome_places_without_profile_wallet_match"])
         self.assertEqual(1, len(unmatched))
         self.assertEqual("0.5", unmatched[0]["value_eth"])
-        for value in (unmatched[0]["tx_hash"], unmatched[0]["payee"], "6529NM-AP-01-OUT-010", "6529NM-AP-01-PAYMENT-PLACE-10-2026-12-04-001"):
+        for value in (unmatched[0]["tx_hash"], unmatched[0]["payee"], "6529NM-W-0017", "6529NM-AP-01-PAYMENT-PLACE-10-2026-12-04-001"):
             self.assertIn(value, amendment)
+        # The amendment names the evidence summary's lists in words.
+        for field in ("outcome_places_without_profile_wallet_match", "unmatched_transfers", "OUT-010"):
+            self.assertNotIn(field, amendment)
         self.assertEqual("8", summary["payment_totals"]["eth"])
         for path in (
             public_root / "README.md",

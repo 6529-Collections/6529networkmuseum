@@ -39,8 +39,11 @@ The pages said "Retained object metadata reports CC BY-NC 4.0", while the rights
 registry assigns `cc-by-nc-4.0`; the site's Record row says "Licensed under CC BY-NC 4.0". The
 Rights line now states what each rights record states: CC BY-NC 4.0, the license in the token's Art
 Blocks metadata (each retained metadata file has `license: CC BY-NC 4.0`), with copyright staying
-with Casey Reas and/or the applicable licensor. "Rights and condition" no longer heads two lines:
-condition has its own line in the Museum record section, linked to the object's condition record.
+with Casey Reas or the work's licensor (the rights record's "Casey REAS and/or the applicable
+licensor"). "Rights and condition" no longer heads two lines: condition has its own line in the
+Museum record section, linked to the object's condition record. The status line uses the status
+word "In the Collection", and the condition line says the review passed the work with conditions,
+among them the generator that the Museum has not yet kept as a self-contained package.
 
 ## 3. The founding note read as an open call
 

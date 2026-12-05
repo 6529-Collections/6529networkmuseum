@@ -39,7 +39,7 @@ Sources: the [program record](../program.json), the [records of the sixteen sele
 12. [*Rusted*](works/rusted.md)
 13. [*Nowhere To Esc.*](works/nowhere-to-esc.md)
 14. [*Morning Glory*](works/morning-glory.md)
-15. [*Fight for Freedom*](works/fight-for-freedom.md)
+15. [*মুক্তিযুদ্ধ - Fight for Freedom*](works/fight-for-freedom.md)
 16. [*No Access*](works/no-access.md)
 
 ## Artist index

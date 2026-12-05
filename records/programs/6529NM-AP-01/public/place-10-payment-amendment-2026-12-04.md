@@ -21,7 +21,7 @@ The funding record keeps its wording. In the current view the statements below r
 | Funding record | Table, place 10 | Paid to: no transfer tied to the artist. Wallet on the artist's profile: none. Transaction: none. | Paid to: `0x8a84f739366d00762d04668ae5c82d5e7dfd22a2`. Wallet on the artist's profile: none. Transaction: C. |
 | Funding record | Table, last row | Place: none. Work: none matched. Artist: not identified. Paid to: `0x8a84f739366d00762d04668ae5c82d5e7dfd22a2`. Wallet on the artist's profile: none. Transaction: C. | The row is place 10, above. |
 
-The [evidence summary](../../../../evidence/keys-and-gates-artist-payments/summary.json) keeps its wallet checks, which stay true: place 10 is listed under `outcome_places_without_profile_wallet_match`, and its transfer under `unmatched_transfers` (transaction C, 0.5 ETH, to `0x8a84f739366d00762d04668ae5c82d5e7dfd22a2`). In the current view that transfer is the payment for place 10, outcome `6529NM-AP-01-OUT-010`.
+The [evidence summary](../../../../evidence/keys-and-gates-artist-payments/summary.json) keeps its wallet checks, which stay true: it lists place 10 among the places with no payment to a wallet on the artist's profile, and transaction C's 0.5 ETH to `0x8a84f739366d00762d04668ae5c82d5e7dfd22a2` among the transfers it could not match to an artist. In the current view that transfer is the payment for place 10.
 
 The public graph's Keys and Gates acquisition, `6529NM-CA-2026-002`, is regenerated: its payment fact records the sixteen payments and cites this amendment.
 

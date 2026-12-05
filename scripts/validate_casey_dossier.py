@@ -1484,7 +1484,7 @@ def validate(root: Path = ROOT, history_root: Path | None = None) -> list[str]:
     for object_id in expected_object_ids:
         page = (root / CASEY_DIR / "public" / f"{object_id}.md").read_text(encoding="utf-8")
         for marker in (
-            "**Status:** Accessioned into the permanent Collection",
+            "**Status:** In the Collection, accessioned with the gift",
             "accession lot 6529NM.2026.001",
             "no OpenSea or marketplace rarity",
             "the Museum's interpretation of one documented state",
