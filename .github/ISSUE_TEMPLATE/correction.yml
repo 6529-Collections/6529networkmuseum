@@ -1,0 +1,47 @@
+name: Correction
+description: A fact in the Museum's record is wrong, or a source is missing or broken.
+labels: ["docs", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the [open and closed issues](https://github.com/6529-Collections/6529networkmuseum/issues?q=is%3Aissue) first. CONTRIBUTING.md explains what evidence a correction needs. You can also send the fix as a pull request.
+
+        Do not post seed phrases, private keys, private messages or other people's personal data.
+  - type: input
+    id: record
+    attributes:
+      label: Record
+      description: The file in this repository, or the page on 6529.io.
+      placeholder: records/...
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What the record says
+      description: Quote the text or the value.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links to the sources, transactions or files that show it. Say what each one shows.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I checked the evidence myself. If an AI tool helped write this report, I checked every fact and link in it.
+          required: true
+        - label: I searched the issues and found no report of this correction.
+          required: true

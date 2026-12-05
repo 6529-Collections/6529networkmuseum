@@ -25,6 +25,36 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": ".github/ISSUE_TEMPLATE/bug.yml",
+      "sha256": "sha256:580f6bbe1bf35243b599dd31e0caf171ecb448836425f49b443ced9493fa45a4",
+      "size": 3007
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "sha256": "sha256:3697f64dbfbd44812723739fb486e945beca71504deb28aa1b355e0cca3b5fd2",
+      "size": 929
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "path": ".github/ISSUE_TEMPLATE/correction.yml",
+      "sha256": "sha256:235001b829add48574080a1ab86078a7bbbb4329a126601855c34cf67532d777",
+      "size": 1588
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "path": ".github/ISSUE_TEMPLATE/docs.yml",
+      "sha256": "sha256:124ceaafd104bdaa37906081f5361a85555989e98b472087cf209a033adbda31",
+      "size": 800
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "path": ".github/ISSUE_TEMPLATE/feature.yml",
+      "sha256": "sha256:7031533dc3d02ea2a3c06c4b2f6e3e798aa747af551f5d6df5c98ac6b55e780c",
+      "size": 1324
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": ".github/PULL_REQUEST_TEMPLATE.md",
       "sha256": "sha256:752cfb855ee25f08c2f91682a2535477ebe18e3979ab00c418a663d839c9f696",
       "size": 1505
@@ -39451,9 +39481,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xded87cabeab6b3160bd7794a2798b62c85b90183cf3ee0d039a37364d3f9f94b"
+    "digest": "0x7efae9891b5e43d92ef97ce6f68bdb67f21a6d5fba65b64f931c81ffeb8e2f65"
   },
-  "manifest_sha256": "sha256:57f09973f46cdb981f675e743db2c369db6e8848f04818f03c4ce0b31a88db84",
+  "manifest_sha256": "sha256:3642e1b9315f779e145dd54f80fa2e980c70ffa765a41a2bf298122cf7cb80c7",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
