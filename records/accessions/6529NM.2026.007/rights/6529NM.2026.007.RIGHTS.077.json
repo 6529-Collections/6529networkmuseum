@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x1cae12c03d4372a8cf31c9818d98826c2755ba25d80cda18cb7a090d79b5f0d2"
+      "digest": "0x3bfd816ca17aa7a00b22676962f4347beebcf8c06c83a7ccfb231e9b9cf5a97e"
     },
     "effectiveAt": 1795962360,
     "recordType": "RIGHTS_STATEMENT",
@@ -19,7 +19,7 @@
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.077.json"
   },
   "payload": {
-    "basis": "Copyright stays with the rights holder; the gift transfers the token and the donor's interest in it, and no copyright. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01). The token metadata carries no copyright or licence statement. The contract reports an ERC-2981 royalty of 10% to 0x66e1be379c9447360f546051a294055435517624.",
+    "basis": "Copyright stays with the rights holder; the gift transfers the token and the donor's interest in it, and no copyright. The Museum displays every work it holds, under its display policy. The token metadata carries no copyright or licence statement. The contract reports an ERC-2981 royalty of 10% to 0x66e1be379c9447360f546051a294055435517624.",
     "constructor": {
       "id": "claude-task:assembly-objects-o4-2026-11-29",
       "observed_at": "2026-11-29T14:40:00.000Z",
@@ -87,7 +87,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "exhibition": {
-        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum displays every work it holds, under its display policy.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.077",
         "grant_status": "granted",
         "observed_at": "2026-11-29T14:26:00Z"
@@ -111,7 +111,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "publication": {
-        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01). The work's page and catalogue entry carry the credit line.",
+        "basis": "The Museum displays every work it holds, under its display policy. The work's page and catalogue entry carry the credit line.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.077",
         "grant_status": "granted",
         "observed_at": "2026-11-29T14:26:00Z"
@@ -125,7 +125,7 @@
     },
     "object_id": "6529NM.2026.007.077",
     "observed_at": "2026-11-29T14:26:00Z",
-    "payload_sha256": "sha256:e909128c4db2969fd082402c01858fafe029098006d3d7cc774152c056b13c13",
+    "payload_sha256": "sha256:a9db7caa73ce3b0886a70b853b60b5008a1ee858b1dfdee8258b1efb42552b45",
     "record_id": "6529NM.2026.007.RIGHTS.077",
     "record_status": "review_pending",
     "record_type": "RIGHTS_STATEMENT",

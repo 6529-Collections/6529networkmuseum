@@ -5,7 +5,7 @@
     "subjectId": "0x7b743112a3c4a7009c1fde7dd7a58766c50d65e5c196f122292d40a73518e38d",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x61148a0ca58e316b4d50291dcbab7a5081f9f7264293552334030544f4f861dd",
+      "digest": "0x774a5f5b4322dc50532dff8803e1e62cdb8ed1dffd83427289cd8631a6e8c262",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.092.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:5bab3bb5cf0ecf25958a86a3cfff7707fb2e9e3b7cd86038a45e920747ef53cb",
+    "payload_sha256": "sha256:3644484618d6344406fa61e42e5f1fe005c8d0970c27d5d3f06f185d51e9dfea",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.092"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.092"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Amy Woodward.",
+        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Amy Woodward.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.092"
       },

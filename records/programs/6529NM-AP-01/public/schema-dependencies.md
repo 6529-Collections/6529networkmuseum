@@ -1,4 +1,4 @@
-# WP-1 schema and vocabulary dependencies
+# Keys and Gates: record formats and vocabularies
 
 This WP-4 corpus is isolated content plus one narrowly scoped program-media control correction. It does not redefine WP-1 schemas, controlled vocabularies, record envelopes, or shared ontology files.
 

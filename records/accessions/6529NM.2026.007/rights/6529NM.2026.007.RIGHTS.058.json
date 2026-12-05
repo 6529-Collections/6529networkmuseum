@@ -5,7 +5,7 @@
     "subjectId": "0x7bba0039851fff8065bbda02a2cb47bae280afc3fb92a5ad6490a3c40e3392f9",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x624ed13c620b1e0f6a42c6e11efc6ebb7c22be975562079ac1838a25d036aa80",
+      "digest": "0xd14286bfd60e97e0b65a481b8a2d8db72128efa245333eb4a77be46b1205fde3",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.058.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:f95755b271b9e8c5ab28befdc908f00f5fa0aa56c98b7a8cc2ac9cdf85befd62",
+    "payload_sha256": "sha256:d82a5107b145d6e1637d4b641f0269869167bc8f827c852b911bd3671e66583b",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.058",
     "rights_holder_reference": "Cristina de Middel",
-    "basis": "The token metadata gives the Infinite Objects fields allowsPrints true, allowsUnlimited false. The gift transfers the token, and copyright stays with Cristina de Middel. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata gives the Infinite Objects fields allowsPrints true, allowsUnlimited false. The gift transfers the token, and copyright stays with Cristina de Middel. The Museum displays every work it holds, under its display policy.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.058"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.058"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Cristina de Middel.",
+        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Cristina de Middel.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.058"
       },

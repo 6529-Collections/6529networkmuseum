@@ -5,7 +5,7 @@
     "subjectId": "0x4b52bcab891131677998b573f9606e6b6867dcad0d10478e89e1e0e13cbe88e5",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x74d4c2adbe774a9e2faa0d247464bece1f8a3073580f312f1a7d0f668cf7e785",
+      "digest": "0x0d9a9ef9a8dd25525abb122656eed7d0977c52103c9f96137faa550058ebb425",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.084.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:0f0a130db62d08993ff8166225e315eded9f50e75f24ea4da914c600c835ff9e",
+    "payload_sha256": "sha256:8aef9529d231dbe2f276a7594b475e7b15f7c4c561c5daca8267cad8aa58f22f",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.084"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.084"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with the unknown original photographer.",
+        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with the unknown original photographer.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.084"
       },

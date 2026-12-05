@@ -284,7 +284,7 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
     licence = "The token metadata names no licence."
     gaa_quote = "The gift transferred the token; the gift acceptance authorization records that it does not transfer copyright."
     grants = {
-        "exhibition": ("granted", "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01)."),
+        "exhibition": ("granted", "The Museum displays every work it holds, under its display policy."),
         "publication": ("granted", "The Museum's catalogue, records and public pages for the work."),
         "accessibility": ("granted", "Alt text, descriptions and accessible presentation of the work."),
         "preservation": ("granted", "Museum preservation copies of the token's metadata and media."),

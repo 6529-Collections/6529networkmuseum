@@ -5,7 +5,7 @@
     "subjectId": "0x67164e6fb54ba7ad5015b9d232ad93f1fdc045f31b7d10bbd075357d1ee9228b",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xf4fcb87f74a54fdbe299a79c8b4cba796284b941f7a6f224d08866b436996f86",
+      "digest": "0xe0bfba76a4de146f2991951dca6240b01645b58f0b7bb19ed79d396e7959e59b",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.055.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:bd0bcce2eef1ab7b989166c07a16779366f777497e67e51ed4837e72cb41d9de",
+    "payload_sha256": "sha256:cbd8e4332b2670e62f01da23e666071587601cfe4bc6001b2988b59a938f1e0c",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.055"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.055"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Cristina de Middel.",
+        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Cristina de Middel.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.055"
       },

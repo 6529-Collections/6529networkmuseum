@@ -5,7 +5,7 @@
     "subjectId": "0xe5eabab8164f407b480fadbef0ce2619f14b2f57f5ff79ac4cbb1ee9a4409216",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xb558f7aa2bf32ad6b1fd6928819412a4bf0d8b633d0889e773b2f0993d3401c7",
+      "digest": "0x01938904c91276ac8bf12c26fba8387cf5c82e6b815eb53e6a95fadda1d0ac71",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.102.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:ff601eeb685cbab113496298001b59041befb3c6d3aba4b5eb6fa021cfca6b9f",
+    "payload_sha256": "sha256:b0dabf2ea4020411e4868f733959f53678a132d39c3c0c98009146656dc324ca",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.102",
     "rights_holder_reference": "© Alessandra Sanguinetti/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/",
-    "basis": "The token metadata gives the copyright line \"© Alessandra Sanguinetti/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/\"; the licence field \"Alessandra Sanguinetti\". The gift transfers the token, and copyright stays with Alessandra Sanguinetti. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata gives the copyright line \"© Alessandra Sanguinetti/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/\"; the licence field \"Alessandra Sanguinetti\". The gift transfers the token, and copyright stays with Alessandra Sanguinetti. The Museum displays every work it holds, under its display policy.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.102"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.102"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Alessandra Sanguinetti.",
+        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Alessandra Sanguinetti.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.102"
       },

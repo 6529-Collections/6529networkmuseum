@@ -5,7 +5,7 @@
     "subjectId": "0xa6f03674bb007a0dbddfaaf8aef10298e128b95f4ac624995f5c3e1acc25a775",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xf5e661096a3c65f32e743d9205427160ffd8e3109aece9c794b5b6d9be84e6c5",
+      "digest": "0xc368900f10590e9b90711550b3612b7c60d4cebe411377b61e6cb1b7ffa527de",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.087.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:bc70eb92475d91b63ed1763d30064e68bb36f9686fdac31d5a51b8f6b3fe6489",
+    "payload_sha256": "sha256:966b077166401b5117ecf939b6f079bb7481ab87ef2f7613792342b71d2c5462",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.087",
     "rights_holder_reference": "Wim Van Cappellen",
-    "basis": "The token metadata gives the licence field \"Obscura DAO\". The gift transfers the token, and copyright stays with Wim Van Cappellen. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata gives the licence field \"Obscura DAO\". The gift transfers the token, and copyright stays with Wim Van Cappellen. The Museum displays every work it holds, under its display policy.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.087"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display policy.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.087"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Wim Van Cappellen.",
+        "basis": "The Museum makes display copies of every work it holds, under its display policy. Copyright and any reuse by others rest with Wim Van Cappellen.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.087"
       },

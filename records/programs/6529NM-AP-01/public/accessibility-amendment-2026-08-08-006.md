@@ -1,4 +1,4 @@
-# Keys and Gates — OUT-004 media-enforcement amendment
+# Keys and Gates: *No Key, Only Light* limited to 640 pixels
 
 > **Historical technical record:** Retained for append-only lineage. It does not operate as current image-delivery authority; see the [current media-delivery withdrawal](media-delivery-withdrawal-amendment-2026-08-09.md).
 

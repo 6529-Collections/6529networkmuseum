@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9bde4e521b52e5efdc7464a4cf33a79e7dcfdd6442d4c1cd4f1956f519c332b0"
+      "digest": "0x7a389e272be04bc6179d5875fc762f23963331884085d26f008a9800dfa8f3c5"
     },
     "effectiveAt": 1795966200,
     "recordType": "RIGHTS_STATEMENT",
@@ -19,7 +19,7 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.149.json"
   },
   "payload": {
-    "basis": "The token metadata states no licence, and OpenSea's terms govern use of its platform and API. Copyright stays with the artist. The Museum displays, reproduces and publishes every work it holds, with credit, under its collection display rule (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+    "basis": "The token metadata states no licence, and OpenSea's terms govern use of its platform and API. Copyright stays with the artist. The Museum displays, reproduces and publishes every work it holds, with credit, under its display policy.",
     "constructor": {
       "id": "claude-task:assembly-objects-o1-2026-11-29",
       "observed_at": "2026-11-29T15:30:00Z",
@@ -116,7 +116,7 @@
     },
     "object_id": "6529NM.2026.007.149",
     "observed_at": "2026-11-29T14:15:07.030Z",
-    "payload_sha256": "sha256:192a01b70e59c9967d7245c24f1d9d8f7768fce967a8a7d7c4869e7e6612a091",
+    "payload_sha256": "sha256:fa74c24d8424e9073a5f3748f1c4d1ba6e78397187c81e2edfa86a18ef5f8870",
     "record_id": "6529NM.2026.007.RIGHTS.149",
     "record_status": "review_pending",
     "record_type": "RIGHTS_STATEMENT",

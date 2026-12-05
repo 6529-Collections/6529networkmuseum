@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdb9f5e8fedb5a3dd65bd12848000e364231327c2df79f473bcb8c7cc5b19e776"
+      "digest": "0x98d91020337412b88387efcc54847fa327d9046ce1075e5e49114f0ba66ddf9b"
     },
     "effectiveAt": 1795961700,
     "recordType": "WORK_DESCRIPTION",
@@ -109,7 +109,7 @@
     "medium": "Colour photograph; digital image (PNG), 5,092 × 3,823 px; ERC-721 token on Ethereum",
     "object_id": "6529NM.2026.007.065",
     "observed_at": "2026-11-29T14:40:00.000Z",
-    "payload_sha256": "sha256:77b3a0f1ab328e945bcdfbecd422a7b4b973a95bb3cd778476fb11077c448d7e",
+    "payload_sha256": "sha256:d2e27e7dc9359953c46643e72214152cd8e1903370ab3ea7d62b00ec9f99cf6b",
     "preservation": {
       "fixity_sha256": "sha256:96c9d0cfc4f8c5de0cc91b9c43a4157cd0ddd34d1c525ae2ea2404be8d86dce4",
       "observed_at": "2026-11-29T14:26:00Z",
@@ -152,7 +152,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "exhibition": {
-        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum displays every work it holds, under its display policy.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.065",
         "grant_status": "granted",
         "observed_at": "2026-11-29T14:26:00Z"
@@ -176,7 +176,7 @@
         "observed_at": "2026-11-29T14:26:00Z"
       },
       "publication": {
-        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01). The work's page and catalogue entry carry the credit line.",
+        "basis": "The Museum displays every work it holds, under its display policy. The work's page and catalogue entry carry the credit line.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.065",
         "grant_status": "granted",
         "observed_at": "2026-11-29T14:26:00Z"

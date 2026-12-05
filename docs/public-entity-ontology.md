@@ -29,7 +29,7 @@ Every `PUBLIC_ENTITY` has one `entity_type` and one closed `profile`. The requir
 | `AGENT` | closed `agent_kind`, authority status, name variants with source evidence, role contexts |
 | `ARTIST` | authority status, practice summary, name variants with source evidence |
 | `ORGANIZATION` | history, roles, authority status, name variants with source evidence |
-| `WORK` | creator entity set, title, creation date (including explicit not-established state), medium, lifecycle status, current Museum relation, collection membership, component/manifestation references |
+| `WORK` | creator entity set, title, optional title basis (`title_basis`: evidence notes on where the title comes from), creation date (including explicit not-established state), medium, lifecycle status, current Museum relation, collection membership, component/manifestation references |
 | `PROJECT_OR_SERIES` | scope, agent set, work set, ownership boundary, source records |
 | `CURATED_ACQUISITION` | thesis, method, lifecycle, program relation, work set or source work set, collection effect, independent acquisition facts |
 | `ACQUISITION_PROGRAM` | authority records, rules, program status, selected outcome records, produced acquisitions |
