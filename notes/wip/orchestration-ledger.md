@@ -4842,3 +4842,22 @@ checks stay because the Writer does not cover them.
 Open: the owner decides whether to relax `emdash` (606 of the 762 strict hits
 in a full check). The deployed reviewbot image admits `stream-contracts`, so
 the fail-safe omission can be lifted in a separate reviewed change.
+
+### 2026-12-04 - Record fixes for the beta.3 Museum pages
+
+Branch `claude/gate-record-fixes` from `main` `fd33769f`
+([note](2026-12-04-public-page-record-fixes.md)). The sixteen Keys and Gates work
+pages drop the Source alias line; the overview and corpus introduction name the
+program and works in words. The seven Casey Reas object pages (version 1.7.0)
+state the license as the rights records do and give status, interpretation and
+condition without codes. The founding note keeps its transcription and gains a
+dated status note under the program table. Lot `.005`'s presentation manifest is
+`approved_for_contextual_museum_display`, so the six Salgado photographs show on
+the site. No change: the Bourdin title and date, the decision titles and the
+photograph classification (both set by the release build), and the doubled
+caption years (set by the site). Keys and Gates place 10, *Checkpoint*, is
+recorded as paid by the transfer in transaction C
+([amendment](../../records/programs/6529NM-AP-01/public/place-10-payment-amendment-2026-12-04.md));
+all sixteen places are paid, 8 ETH. Open: *MAX PAIN*'s manifest waits on its
+flash review; lot `.006`'s stills wait on review; the release build needs to
+read the payment amendment for the sixteenth payment event.

@@ -1004,3 +1004,14 @@ proposal, gains the rights record `6529NM-PG-2026-001.RIGHTS.01`: CC0 1.0. The
 Wave drop that published the cover with the label CC0-1.0 was made on
 6 August 2026 at 13:19:28 UTC, and the record takes effect then. The rights registry assigns it CC0. The
 record awaits independent review.
+
+## 2026-12-04: Keys and Gates place 10 paid
+
+The [payment amendment](../records/programs/6529NM-AP-01/public/place-10-payment-amendment-2026-12-04.md)
+records all sixteen Keys and Gates places as paid on 16 September 2026, 8 ETH
+in all. Place 10, *Checkpoint*, was paid by the 0.5 ETH transfer in transaction
+C to an address the Museum cannot tie to a wallet on Minalisa's profile. The
+funding record of 29 November 2026 and its evidence summary keep their wording
+and wallet checks; the amendment states the current view and quotes the
+earlier wording of each corrected page. The acquisition `6529NM-CA-2026-002`
+records the payment as verified. The amendment awaits independent review.

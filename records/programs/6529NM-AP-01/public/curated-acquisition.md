@@ -8,7 +8,7 @@ The next movement is historical and infrastructural. A weathered wall carries gr
 
 Taken together, the photographs show an opening that filters and a road that is open and still rationed. A document lets a person pass while exposing them; a house is seen from the wrong side of its gate. Staged images, documentary views, collage, long exposure and focus stacking each show a different kind of access.
 
-The photographs are shown in a curatorial order. On 16 September 2026 the Museum Safe sent 0.5 ETH for each of the sixteen. For fifteen of them the payment reached a wallet listed on the artist's 6529 profile; the payment for *Checkpoint* went to an address the Museum cannot tie to Minalisa, so *Checkpoint* is not recorded as paid. None of the photographs is minted yet. Each joins the Collection when it is minted and accessioned.
+The photographs are shown in a curatorial order. On 16 September 2026 the Museum Safe paid 0.5 ETH for each of the sixteen, 8 ETH in all. For fifteen the payment went to a wallet listed on the artist's 6529 profile; the payment for *Checkpoint* went to an address the Museum cannot tie to a wallet on Minalisa's profile. None of the photographs is minted yet. Each joins the Collection when it is minted and accessioned.
 
 ## Visual sequence — curatorial order
 
@@ -32,6 +32,6 @@ HugoFaz has two photographs in the group: *the Artist in the Open Sea* and *Sina
 
 ## Record
 
-Curated Acquisition 6529NM-CA-2026-002, in Acquisition Program 6529NM-AP-01: sixteen photographs by fifteen artists, chosen by vote in the Keys and Gates Wave.
+Keys and Gates is the first of the Museum's acquisition programs funded by a Meme Card. In a vote in the Keys and Gates Wave, the 6529 Network chose sixteen photographs by fifteen artists.
 
-The payments of 16 September 2026 and the checks on each payee are in [Keys and Gates: funding and payments to the artists](funding-and-artist-payment-amendment-2026-11-29.md).
+The payments of 16 September 2026 and the checks on each payee are in [Keys and Gates: funding and payments to the artists](funding-and-artist-payment-amendment-2026-11-29.md) and [the payment for *Checkpoint*](place-10-payment-amendment-2026-12-04.md).
