@@ -1,0 +1,41 @@
+{
+  "byte_mode": "raw",
+  "entries": [
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/api/profile-regulardad-signer-wallet-projection.json",
+      "sha256": "7e5ed5c21ad602489a41cc43e797af3ac3e2b6982f536aadbe93b365e7156d95",
+      "size": 595
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/api/wave-drop-1738230-projection.json",
+      "sha256": "005558e2b847421341c4b6ae8ffd71edb8c7e8c1ce8aa160b8dd4da3be14adc1",
+      "size": 2097
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "raw/api/wave-drop-1740363-projection.json",
+      "sha256": "49ffb85afdd0e0550d0beda43b9d35362c11d66e3b0ade0b084bf32b0af22204",
+      "size": 995
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "signature.json",
+      "sha256": "96b627fce6f8c25886f9ca6ac4e4202415f637edced01a9304dc2f669059093b",
+      "size": 4970
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
+      "path": "signed-message.txt",
+      "sha256": "e42251d30c39e6dbbf322bc3268f8471c91818d4ebf44a5c4f13783752eec663",
+      "size": 899
+    }
+  ],
+  "hash_algorithm": "sha256"
+}

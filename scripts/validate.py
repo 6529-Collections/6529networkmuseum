@@ -1128,17 +1128,50 @@ def check_agent_events(
 ) -> None:
     """Bind a purchasing agent's statement to the events the Museum already records.
 
-    The signer must be the acquisition authorization's executing agent. Each
-    event must match its retained transaction and receipt, be listed in its
-    evidence manifest, be the event recorded at recorded_in, and be named in
-    the signed text with its block. The purchase and every custody receipt of
-    the authorization must be among the events, and each must move the
-    authorization's token by the log the authorization records.
+    The signer must be the acquisition authorization's executing agent, or a
+    wallet the agent's 6529 profile lists (signed_statement.signer_link): the
+    signed text then names the executing agent's address, and a retained,
+    manifest-listed profile reading lists the signer under the signatory's
+    handle. Each event must match its retained transaction and receipt, be
+    listed in its evidence manifest, be the event recorded at recorded_in, and
+    be named in the signed text by its transaction hash. The purchase and every
+    custody receipt of the authorization must be among the events, and each
+    must move the authorization's token by the log the authorization records;
+    when the seller delivered the token to the Museum directly, the payment
+    moves no token and the custody receipt runs from the seller.
     """
     executing_agent = authorization.get("executing_agent") if isinstance(authorization.get("executing_agent"), dict) else {}
-    if signer != executing_agent.get("address"):
-        issues.append(f"{label} signed_statement.signer_address must be the executing agent of {authorization.get('record_id')}")
+    agent = executing_agent.get("address")
     text = message.decode("utf-8", errors="replace") if message is not None else None
+    statement = payload.get("signed_statement") if isinstance(payload.get("signed_statement"), dict) else {}
+    link = statement.get("signer_link")
+    if signer != agent:
+        if not isinstance(link, dict):
+            issues.append(f"{label} signed_statement.signer_address must be the executing agent of {authorization.get('record_id')}, or signer_link must tie it to the agent")
+        else:
+            if link.get("acting_address") != agent:
+                issues.append(f"{label} signed_statement.signer_link.acting_address must be the executing agent of {authorization.get('record_id')}")
+            if text is not None and str(agent) not in text:
+                issues.append(f"{label} the signed text must name the executing agent's address {agent}")
+            if link.get("profile_handle") != statement.get("signatory"):
+                issues.append(f"{label} signed_statement.signer_link.profile_handle must be the signatory")
+            profile_file = repository_file(repository_root, link.get("profile_evidence_path"), frozenset({"evidence"}))
+            profile: Any = None
+            if profile_file is not None:
+                try:
+                    profile = load_json(profile_file).get("projection")
+                except (OSError, ValueError, AttributeError, DuplicateJsonKeyError):
+                    profile = None
+            if not isinstance(profile, dict) or profile_file is None:
+                issues.append(f"{label} signed_statement.signer_link.profile_evidence_path must name a retained profile reading")
+            else:
+                if manifest_digest(repository_root, profile_file) != hashlib.sha256(profile_file.read_bytes()).hexdigest():
+                    issues.append(f"{label} evidence manifest must list the profile reading with its SHA-256")
+                if profile.get("handle") != link.get("profile_handle") or profile.get("signer_wallet_in_consolidation") is not True:
+                    issues.append(f"{label} the profile reading must list the signer under {link.get('profile_handle')}")
+    elif link is not None:
+        issues.append(f"{label} signed_statement.signer_link applies only when the signer is not the executing agent")
+    direct_delivery = authorization.get("delivery_path") == "seller_direct_delivery"
     assets = {asset.get("object_id"): asset for asset in authorization.get("assets", []) if isinstance(asset, dict)}
     events = payload.get("agent_events") if isinstance(payload.get("agent_events"), list) else []
     seen: dict[str, set[str]] = {}
@@ -1149,12 +1182,13 @@ def check_agent_events(
         role = str(event.get("role"))
         transaction_hash = event.get("transaction_hash")
         seen.setdefault(role, set()).add(str(transaction_hash))
-        if event.get("from") != signer:
-            issues.append(f"{label} {where}.from must equal signed_statement.signer_address")
-        if text is not None:
-            for field in ("transaction_hash", "block_number"):
-                if str(event.get(field)) not in text:
-                    issues.append(f"{label} the signed text must name {where}.{field} {event.get(field)}")
+        # The executing agent sends every event, except the custody receipt of
+        # a token the seller delivered directly; that one is compared with the
+        # recorded receipt below.
+        if not (role == "museum_receipt" and direct_delivery) and event.get("from") != agent:
+            issues.append(f"{label} {where}.from must equal the executing agent's address")
+        if text is not None and str(transaction_hash) not in text:
+            issues.append(f"{label} the signed text must name {where}.transaction_hash {transaction_hash}")
         stated = event.get("stated_amount")
         if stated is not None:
             match = re.fullmatch(r"(\d+)\.(\d+) ETH", str(stated))
@@ -1207,15 +1241,18 @@ def check_agent_events(
             if field in recorded and str(recorded.get(field)).lower() != str(event.get(field)).lower():
                 issues.append(f"{label} {where}.{field} differs from the event recorded at {recorded_in.get('path')}{recorded_in.get('pointer')}")
         token_logs = recorded.get("logs") if role == "museum_receipt" else recorded.get("transfer_logs")
-        if role in {"purchase", "museum_receipt"} and isinstance(receipt, dict):
+        # A payment to a seller who delivered the token directly moves no token.
+        moves_token = role == "museum_receipt" or (role == "purchase" and not direct_delivery)
+        if moves_token and isinstance(receipt, dict):
             if not isinstance(token_logs, list) or not token_logs:
                 issues.append(f"{label} {where} records no token transfer log at {recorded_in.get('path')}{recorded_in.get('pointer')}")
             for log in token_logs if isinstance(token_logs, list) else []:
                 asset = assets.get(log.get("object_id")) if isinstance(log, dict) else None
                 transfer = erc721_transfer_at(receipt, log.get("log_index")) if isinstance(log, dict) else None
-                recipient = recorded.get("to") if role == "museum_receipt" else signer
+                recipient = recorded.get("to") if role == "museum_receipt" else agent
+                sender = str(recorded.get("from", "")).lower() if role == "museum_receipt" else agent
                 expected = (
-                    (str(asset.get("contract", "")).lower(), signer, str(recipient).lower(), int(str(asset.get("token_id"))))
+                    (str(asset.get("contract", "")).lower(), sender, str(recipient).lower(), int(str(asset.get("token_id"))))
                     if isinstance(asset, dict) and str(asset.get("token_id", "")).isdigit()
                     else None
                 )

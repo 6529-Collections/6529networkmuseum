@@ -1,0 +1,12 @@
+{
+  "observed_at": "2026-12-05T14:44:50Z",
+  "projection": {
+    "acting_wallet_in_consolidation": false,
+    "handle": "RegularDad",
+    "signer_wallet_in_consolidation": true
+  },
+  "projection_note": "Public-safe projection: only the profile handle and whether the profile's consolidated wallets include the signing address and the purchase wallet are kept; the profile's wallets are not retained.",
+  "response_byte_length": 1249,
+  "response_sha256": "sha256:323ffe21875d90b395cbbc48e056747d78d36c9deb8949ab61dd42fcc297610f",
+  "source_url": "https://api.6529.io/api/profiles/RegularDad"
+}

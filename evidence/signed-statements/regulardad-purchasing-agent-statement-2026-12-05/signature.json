@@ -1,0 +1,72 @@
+{
+  "eip191_message_hash": "0x8424de3141cd1b41ef166d3b699a2a8d0995da9995e4ff0136a51a845352d49c",
+  "events": {
+    "museum_receipt": {
+      "block_number": 26227049,
+      "receipt_response_path": "evidence/chromie-squiggle-6529-custody/raw/rpc/0008-museum-receipt-receipt-response.json",
+      "token_log": "log 394: token 6529 on contract 0x059edd72cd353df5106d2b9cc5ab83a52287ac3a from the seller, 0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6, to 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "transaction_hash": "0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6",
+      "transaction_response_path": "evidence/chromie-squiggle-6529-custody/raw/rpc/0007-museum-receipt-transaction-response.json",
+      "value_wei": "0"
+    },
+    "note": "The statement names three transactions. The Museum already records each one; this package keeps no second copy. The seller sent the token to the Museum directly, so the purchase wallet's payment moves no token.",
+    "proceeds_received": {
+      "fact": "The Museum Safe's transfer of the card proceeds to the purchase wallet, recorded in the funding evidence summary.",
+      "transaction_hash": "0x618d011c16eb54937dbfe568aa6185b95f904f976f0ebfd9904623e94cdfcea1",
+      "transaction_response_path": "evidence/chromie-squiggle-6529-funding/raw/rpc/0005-safe-transfer-transaction-response.json"
+    },
+    "purchase": {
+      "block_number": 26227396,
+      "receipt_response_path": "evidence/chromie-squiggle-6529-funding/raw/rpc/0010-seller-payment-receipt-response.json",
+      "stated_in_text": "3.01 ETH",
+      "transaction_hash": "0x8895c9e85bd2e38f1527d95ddd384a5734ac925631a0a66750909c0159ebb59e",
+      "transaction_response_path": "evidence/chromie-squiggle-6529-funding/raw/rpc/0009-seller-payment-transaction-response.json",
+      "value_wei": "3010000000000000000"
+    }
+  },
+  "how_read": "RegularDad posted the Etherscan link to the signature in the 6529 Network Museum Wave. The signature and the signer address are as Etherscan publishes them; the 899-byte text recovers the signer, so it is the exact signed text.",
+  "identity": {
+    "acting_wallet": {
+      "fact": "The signed text names 0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2 as the wallet used for the purchase, which the acquisition authorization names as the executing agent's purchase wallet. The 6529 profile RegularDad does not list it, and it has no primary ENS name.",
+      "pointer": "/executing_agent/address",
+      "record": "records/accessions/6529NM.2026.006/acquisition-authorization.json"
+    },
+    "ens": {
+      "fact": "The signer address's primary ENS name is regulardad.eth, and regulardad.eth resolves to it (cast lookup-address and cast resolve-name, Foundry cast 1.7.1, endpoint https://rpc1.6529.io, 2026-12-05T14:45:42Z)."
+    },
+    "profile_6529": {
+      "fact": "The 6529 profile RegularDad lists the signer address among its consolidated wallets.",
+      "path": "raw/api/profile-regulardad-signer-wallet-projection.json"
+    },
+    "signature_link": {
+      "fact": "On 5 December 2026 RegularDad posted the Etherscan link to this signature in the 6529 Network Museum Wave (serial 1740363), a reply to the post that carried the text (serial 1738230).",
+      "path": "raw/api/wave-drop-1740363-projection.json"
+    }
+  },
+  "lot": "6529NM.2026.006",
+  "message_bytes": 899,
+  "message_path": "signed-message.txt",
+  "message_sha256": "sha256:e42251d30c39e6dbbf322bc3268f8471c91818d4ebf44a5c4f13783752eec663",
+  "note": "signed-message.txt holds the exact signed bytes: UTF-8, LF line breaks, no final newline. The title line, 6529 Network Museum - Statement of Purchasing Agent, is part of the signed text. The signature was made between the two Wave posts named here, 4 December 2026, 13:20:06 UTC and 5 December 2026, 14:28:20 UTC; signed_on gives the day RegularDad posted the link.",
+  "published_verification": "https://etherscan.io/verifySig/344228",
+  "signatory": "RegularDad",
+  "signature": "0x7492f56f5b1f0fdefc20782c15065875eddeb6b0a57bcdf48ba40c540e42562c10b4b40bb5b64038ae6cc757dea8495b9af070875971ba2555165bf77a4167e01c",
+  "signature_scheme": "EIP-191 personal_sign",
+  "signed_on": "2026-12-05",
+  "signer_address": "0x7b5af6790381f932abae790e8b0d0ff50e287f8e",
+  "signer_ens": "regulardad.eth",
+  "statement_id": "6529NM.2026.006.STMT-02",
+  "statement_text_posted": {
+    "created_at_iso": "2026-12-04T13:20:06.513Z",
+    "fact": "The Museum posted the statement's exact text, for RegularDad to sign, in the 6529 Network Museum Wave.",
+    "path": "raw/api/wave-drop-1738230-projection.json",
+    "serial_no": 1738230
+  },
+  "statement_type": "Statement of Purchasing Agent",
+  "verification": {
+    "method": "cast wallet verify --address <signer_address> <message> <signature>",
+    "result": "Validation succeeded. Address 0x7b5AF6790381F932AbAe790e8b0d0ff50E287f8e signed this message.",
+    "tool": "Foundry cast 1.7.1",
+    "verified_at": "2026-12-05T14:45:48Z"
+  }
+}

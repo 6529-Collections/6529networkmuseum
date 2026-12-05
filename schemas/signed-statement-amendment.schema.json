@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://6529networkmuseum.org/schemas/signed-statement-amendment-v1.json",
   "title": "6529 Network Museum append-only signed statement amendment",
-  "description": "Records a statement signed after accession by a person who acted in an acquisition, from the address that acted: a funder who sent funds toward it, or the purchasing agent who bought the work and sent it to the Museum. It supersedes statements of one ACQUISITION_AUTHORIZATION for the current view and leaves that record, the title binding and the accession unchanged.",
+  "description": "Records a statement signed after accession by a person who acted in an acquisition, from the address that acted: a funder who sent funds toward it, or the purchasing agent who bought the work or paid for it. A purchasing agent may instead sign from a wallet the agent's 6529 profile lists, when the statement names the wallet that acted (signer_link). It supersedes statements of one ACQUISITION_AUTHORIZATION for the current view and leaves that record, the title binding and the accession unchanged.",
   "$defs": {
     "sha256": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
     "address": {"type": "string", "pattern": "^0x[0-9a-f]{40}$"},
@@ -27,9 +27,22 @@
         "message_size": {"type": "integer", "minimum": 1},
         "evidence_manifest_path": {"$ref": "#/$defs/evidencePath"},
         "evidence_manifest_sha256": {"$ref": "#/$defs/sha256"},
-        "publication_uri": {"type": "string", "pattern": "^https://[^\\s]+$"}
+        "publication_uri": {"type": "string", "pattern": "^https://[^\\s]+$"},
+        "signer_link": {"$ref": "#/$defs/signerLink"}
       },
       "required": ["reference", "kind", "name", "signatory", "signer_address", "signed_on", "signature_scheme", "signature", "message_path", "message_sha256", "message_size", "evidence_manifest_path", "evidence_manifest_sha256", "publication_uri"],
+      "unevaluatedProperties": false
+    },
+    "signerLink": {
+      "type": "object",
+      "description": "For a purchasing agent's statement signed from a wallet the signatory's 6529 profile lists, not from the wallet that acted: the acting wallet the signed text names, and the retained profile reading that lists the signer under the signatory's handle.",
+      "properties": {
+        "kind": {"const": "profile_wallet"},
+        "acting_address": {"$ref": "#/$defs/address"},
+        "profile_handle": {"type": "string", "minLength": 1},
+        "profile_evidence_path": {"$ref": "#/$defs/evidencePath"}
+      },
+      "required": ["kind", "acting_address", "profile_handle", "profile_evidence_path"],
       "unevaluatedProperties": false
     },
     "payment": {
