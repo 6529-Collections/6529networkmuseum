@@ -5,7 +5,7 @@
     "subjectId": "0xf69c2cf65f0680b23cc0c1d9be230eb73673ea339e6f32439623fc161c60bd98",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x0b027662e819f34a40c794e996dd80f43fb7e7c3feace6917f428cd4b9f69a6c",
+      "digest": "0x8d482b0bdc04165522520ed890a5c1210dc1c6a0846a4f36345ebe9e2df63538",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.101.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:620ec049b4b46d70a2ce1cd7c8253036d3fb8dfcae7a476e47550d5c510acd90",
+    "payload_sha256": "sha256:ae841536d95313249220f897d1f4b1364cbcc2401b3d49ff3141325e2d8ed976",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.101",
     "rights_holder_reference": "© Ara Güler Doğuş Sanat ve Müzecilik A.Ş/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/",
-    "basis": "The token metadata gives the copyright line \"© Ara Güler Doğuş Sanat ve Müzecilik A.Ş/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/\"; the licence field \"Ara Güler\". The gift transfers the token, and copyright stays with Ara Güler. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata gives the copyright line \"© Ara Güler Doğuş Sanat ve Müzecilik A.Ş/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/\"; the licence field \"Ara Güler\". The gift transfers the token, and copyright stays with Ara Güler. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.101"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.101"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Ara Güler.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Ara Güler.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.101"
       },

@@ -5,7 +5,7 @@
     "subjectId": "0x58e89b5df8ceb2dd05a61df5330719f7ef99cfebe8d9f9c292495aa1ed0bc7f9",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xbe90b7912c1dacf757ef0e18baf2fbed7377027ac8885fb9c8a4664f06867f11",
+      "digest": "0xf0f5ae370c43e6ec31035948b125f9e1feefd33cf86bda78297de1a21489ed4f",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.070.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:de22c9f20bfea8d66e1f46913de54404b0d9c7a965c15595b583992ace044f90",
+    "payload_sha256": "sha256:f663deb989df5a34239ad2c483ac650986c0ed53be4fb4768a4f44501c868903",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.070",
     "rights_holder_reference": "Mehdi Nazeri",
-    "basis": "The token metadata names no copyright line or licence. The gift transfers the token, and copyright stays with Mehdi Nazeri. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata names no copyright line or licence. The gift transfers the token, and copyright stays with Mehdi Nazeri. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.070"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.070"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Mehdi Nazeri.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Mehdi Nazeri.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.070"
       },

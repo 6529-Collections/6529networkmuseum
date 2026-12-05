@@ -4861,3 +4861,15 @@ recorded as paid by the transfer in transaction C
 all sixteen places are paid, 8 ETH. Open: *MAX PAIN*'s manifest waits on its
 flash review; lot `.006`'s stills wait on review; the release build needs to
 read the payment amendment for the sixteenth payment event.
+
+### 2026-12-05 - Codes left in visitor text after release 2
+
+Branch `claude/gate-record-fixes-2` from `main` `4c7ea4f7`
+([note](2026-12-05-visitor-code-fixes.md)). Two Keys and Gates amendment titles drop
+their outcome codes, and two register titles drop their work-package codes. The
+Assembly rights records and object records say "under its display rule" where
+they printed `6529NM-COLLECTION-DISPLAY-01`; the identifier stays in evidence
+fields. O1, O2 and O4 were rebuilt by their builders; the 74 O3 records were
+rewritten and resealed. Five O4 date notes drop metadata field names, and
+W-0194 and W-0195 carry `profile.title_basis` (token name against the gallery's
+titles). `tests/test_visitor_text_codes.py` guards all of it.

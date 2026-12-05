@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa43eb95b1e80086e7a721b24f2e90913779771f1c360da3c3f983fa533fe3f39"
+      "digest": "0x5ff4c60592bc1da11076b062fd2bc26027e911158e6a7f4a46ac1f52fb86e5d2"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.030",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:6f3d7c35dba51ec487801fb4e499cd5f1b9c94635a8f173e7ddb44874d55dbfc",
+    "payload_sha256": "sha256:927f3d8d300d08e54407f885b72c85974035450de30c02f1094209a1089adc86",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",
@@ -129,7 +129,7 @@
         "observed_at": "2026-11-29T14:30:00.000Z"
       },
       "exhibition": {
-        "basis": "The Museum displays every work it holds (RIGHTS.md, Display of the collection, 6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "evidence_ref": "6529NM.2026.007.RIGHTS.030",
         "grant_status": "granted",
         "observed_at": "2026-11-29T14:30:00.000Z"

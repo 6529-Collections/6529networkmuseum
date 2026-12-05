@@ -82,6 +82,12 @@
         "creator_entity_ids": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/nonEmptyEntityIds"},
         "title": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/nonEmpty"},
         "creation_date": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/creationDate"},
+        "title_basis": {
+          "type": "object",
+          "properties": {"evidence_refs": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/evidenceRefs"}},
+          "required": ["evidence_refs"],
+          "unevaluatedProperties": false
+        },
         "medium": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/nonEmpty"},
         "work_lifecycle_status": {"enum": ["proposed_in_museum_wave", "selected_by_museum_wave_acquisition_review_in_progress", "selected_through_acquisition_program", "acquisition_pending", "acquisition_complete", "accession_review_in_progress", "accessioned", "closed_without_selection", "withdrawn", "not_established"]},
         "current_museum_relation": {

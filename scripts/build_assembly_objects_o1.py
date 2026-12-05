@@ -280,8 +280,8 @@ def build() -> dict[str, bytes]:
         holder = RIGHTS_HOLDERS.get(work["artist"], f"{work['creator']}. The gift does not transfer copyright.")
         rights_basis = (
             "The token metadata states no licence, and OpenSea's terms govern use of its platform and API. Copyright stays "
-            f"with the artist. The Museum displays, reproduces and publishes every work it holds, with credit, under its "
-            f"collection display rule ({DISPLAY_RULE}, RIGHTS.md)."
+            "with the artist. The Museum displays, reproduces and publishes every work it holds, with credit, under its "
+            "display rule."
         )
         grant_basis = {
             "reproduction": ("granted", "The Museum reproduces the works it holds for display, documentation and its own publications, with credit."),

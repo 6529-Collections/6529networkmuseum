@@ -5,7 +5,7 @@
     "subjectId": "0x06f4e09cf6a83b7f453cde7bc40a09e1c323f4cd7ba999c6498e2994cb74b29f",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xd84db1795eb9f4ec5e920804fb2ef96e1278ce65de8024c4ea5090495a55e911",
+      "digest": "0x9834212292f743760104993453f749e947c6edd7c969c9f017dd762789fb1ae8",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.083.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:17560b068b5cc3edbde9266b011bb0d287cf30f4d7b3b01ecaf35d604d0efa08",
+    "payload_sha256": "sha256:6e0886b1ab3273cdfae39e0552b305ad8f4137308a496c7f398859aef39ec1bf",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.083"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.083"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with the unknown original photographer.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with the unknown original photographer.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.083"
       },

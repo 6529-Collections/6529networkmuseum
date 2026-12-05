@@ -5,7 +5,7 @@
     "subjectId": "0xf2e24a35036ad3138e6f72346304beec14b835f602c5bc5f639fff08f27fc313",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x345acbcf94ff023b9fbbc270f1a8cd2f6e9e784ebf567ffeb44e96e562033d71",
+      "digest": "0x4b66a46b37e9eede36488002fa7b38b5f41d8faa4ac40d7e7d1ad66c7da043f5",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.070.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:fc922a4716b1f3ca3578169b689f27ca02e3f9860ef783e7cac376ab3b0f780c",
+    "payload_sha256": "sha256:1c7257b26fa2bce192ca9ebec2f96b834bacabaf01bc2944d6600559f0362977",
     "source": {
       "source_record_ids": [
         "6529NM-PG-2026-004",
@@ -172,19 +172,19 @@
     "rights": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.070"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.070"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Mehdi Nazeri.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Mehdi Nazeri.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.070"
       },

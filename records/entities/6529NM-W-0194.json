@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x0d6ec8b910f08d050a33e82f543f8447b21eb5509bbe41314a71f184570a31b6"
+      "digest": "0xf4ef17c6fcc25779a36b543521e4b8572fbabb0a3e9eef73a928e0163e366b2c"
     },
     "effectiveAt": 1795961700,
     "recordType": "PUBLIC_ENTITY",
@@ -42,7 +42,7 @@
         "evidence_class": "B",
         "label": "Object record",
         "observed_at": "2026-11-29T14:40:00.000Z",
-        "sha256": "sha256:6876bfbf1f94ad22cf3e0a3b9e85f268b6ced79e2c692af356f96a4358e44d11",
+        "sha256": "sha256:ab079fc07e425ee5e624fe6bdd9ca845e4911cd20df77421a0d7ed4aec0fca8a",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.095.json"
       },
       {
@@ -65,7 +65,7 @@
     ],
     "observed_at": "2026-11-29T14:40:00.000Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d6c45c4e111a14cdb9a8fb8d304201238397542c9d04b97a61b1d55041257e06",
+    "payload_sha256": "sha256:c55974ff25dbaa1cb03ec225017b2a680c862adadb79e85e62392bf065d7dacb",
     "preferred_label": "Ad Campaign, 1975",
     "profile": {
       "accession_entity_ids": [
@@ -101,7 +101,7 @@
               "evidence_class": "B",
               "label": "Object record",
               "observed_at": "2026-11-29T14:40:00.000Z",
-              "sha256": "sha256:6876bfbf1f94ad22cf3e0a3b9e85f268b6ced79e2c692af356f96a4358e44d11",
+              "sha256": "sha256:ab079fc07e425ee5e624fe6bdd9ca845e4911cd20df77421a0d7ed4aec0fca8a",
               "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.095.json"
             }
           ],
@@ -120,7 +120,7 @@
           {
             "evidence_class": "B",
             "label": "Token metadata",
-            "notes": "The token's Year attribute reads 1975.",
+            "notes": "The token's metadata gives the year as 1975.",
             "observed_at": "2026-11-29T13:17:55Z",
             "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
           }
@@ -157,7 +157,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:6876bfbf1f94ad22cf3e0a3b9e85f268b6ced79e2c692af356f96a4358e44d11",
+          "sha256": "sha256:ab079fc07e425ee5e624fe6bdd9ca845e4911cd20df77421a0d7ed4aec0fca8a",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.095.json"
         },
         {
@@ -235,6 +235,29 @@
         "6529NM-PRJ-0248"
       ],
       "title": "Ad Campaign, 1975",
+      "title_basis": {
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Token metadata",
+            "notes": "The title is the token's own name in its metadata, \"Ad Campaign, 1975\". Louise Alexander Gallery's artwork page for token 47 titles it \"Ad Campaign, Charles Jourdan\", and the gallery's list of Portfolio #1, 2022 gives \"Ad Campaign, Charles Jourdan, Spring 1975\".",
+            "observed_at": "2026-11-29T13:17:55Z",
+            "uri": "https://arweave.net/AE9ojEH0AQeWjS5ghDYHqoI-XH8ap2XH2hu5yTYEEbY"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Louise Alexander Gallery, Ad Campaign, Charles Jourdan",
+            "observed_at": "2026-11-29T14:40:00.000Z",
+            "uri": "https://louise-alexander.com/artwork/0xd0b67acc0e5918192b158c1647dad5782e6f4fb5/47"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Louise Alexander Gallery, Guy Bourdin (Estate), Portfolio #1, 2022",
+            "observed_at": "2026-11-29T14:40:00.000Z",
+            "uri": "https://louise-alexander.com/exhibition/guy-bourdin-portfolio-1-2022"
+          }
+        ]
+      },
       "work_lifecycle_status": "accessioned"
     },
     "public_slug": "6529NM-W-0194",
@@ -282,7 +305,7 @@
           "evidence_class": "B",
           "label": "Object record",
           "observed_at": "2026-11-29T14:40:00.000Z",
-          "sha256": "sha256:6876bfbf1f94ad22cf3e0a3b9e85f268b6ced79e2c692af356f96a4358e44d11",
+          "sha256": "sha256:ab079fc07e425ee5e624fe6bdd9ca845e4911cd20df77421a0d7ed4aec0fca8a",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/objects/6529NM.2026.007.095.json"
         },
         {

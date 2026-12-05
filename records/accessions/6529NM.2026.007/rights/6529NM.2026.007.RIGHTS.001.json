@@ -5,7 +5,7 @@
     "subjectId": "0xac1819420a31ec0c5a493468a3e02658409a800f48fb93e6086c65feff1aba9d",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xdb8d4938c946d64a20d8d8e6d0baa034534c116ef89b00cffb571292da047ea5",
+      "digest": "0xae1397085df23126f6f24810b2e598732bb5e2344a27c5150a2217968e922196",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.001.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:2afcdafaee12c209329229677c51c99398b3ec98c746c812a9216b1e4c8d08cd",
+    "payload_sha256": "sha256:b2346cbb6d1a84c204b02d26a72bf8061fa600d68945668e06d58759d9f614a9",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.001",
     "rights_holder_reference": "Reuben Wu (© Reuben Wu 2022 All Rights Reserved)",
-    "basis": "The token metadata gives the copyright line \"© Reuben Wu 2022 All Rights Reserved\"; the licence field \"Obscura\". The gift transfers the token, and copyright stays with Reuben Wu. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata gives the copyright line \"© Reuben Wu 2022 All Rights Reserved\"; the licence field \"Obscura\". The gift transfers the token, and copyright stays with Reuben Wu. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.001"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.001"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Reuben Wu.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Reuben Wu.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.001"
       },

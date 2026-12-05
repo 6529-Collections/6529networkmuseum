@@ -5,7 +5,7 @@
     "subjectId": "0x824f7253b52898be65b5db9bd1fff9651fe3c9631d0a5a9de4464de63b37edb1",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x9e1ec7b3e2ab1ef040b6480cbcb7e1c7cec5dd737eb10edb034bd121e2c50889",
+      "digest": "0xb87091c9b4285db8ed0523f3b90160addd76e023e22a776586d9287f28ff11c1",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.100.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:ae19a5785ee3084ce43545f9d904113feb834f0269db339cad5adce0ab2a9f6c",
+    "payload_sha256": "sha256:fcb72246466ffa1319a32b8c88ffb1a5103d0f3c7f32bd3f48ca0a7abf4cbae4",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.100",
     "rights_holder_reference": "© Bieke Depoorter/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/",
-    "basis": "The token metadata gives the copyright line \"© Bieke Depoorter/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/\"; the licence field \"Bieke Depoorter\". The gift transfers the token, and copyright stays with Bieke Depoorter. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata gives the copyright line \"© Bieke Depoorter/Magnum Photos 2022 All Rights Reserved www.magnumphotos.com/terms-conditions/\"; the licence field \"Bieke Depoorter\". The gift transfers the token, and copyright stays with Bieke Depoorter. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.100"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.100"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Bieke Depoorter.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Bieke Depoorter.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.100"
       },

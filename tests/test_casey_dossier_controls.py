@@ -47,12 +47,34 @@ from validate_casey_dossier import (  # noqa: E402
 )
 
 
+def remove_temporary_copy(temporary: tempfile.TemporaryDirectory[str]) -> None:
+    """Delete a repository copy, read-only files included, and fail if any of it remains."""
+
+    path = Path(temporary.name)
+    temporary.cleanup()
+    if path.exists():
+
+        def make_writable(function, target, _error) -> None:
+            os.chmod(target, stat.S_IWRITE)
+            function(target)
+
+        if sys.version_info >= (3, 12):
+            shutil.rmtree(path, onexc=make_writable)
+        else:
+            shutil.rmtree(path, onerror=make_writable)
+    if path.exists():
+        raise AssertionError(f"temporary repository copy was not removed: {path}")
+
+
 class CaseyDossierControlsTests(unittest.TestCase):
     def make_copy(self) -> tuple[tempfile.TemporaryDirectory[str], Path]:
         temporary = tempfile.TemporaryDirectory(prefix="casey-dossier-")
+        # Each copy holds the whole repository. The cleanup is registered
+        # before the copy starts, so a failed copy is removed too, and it
+        # fails the test if any of the folder is left behind.
+        self.addCleanup(remove_temporary_copy, temporary)
         destination = Path(temporary.name) / "repo"
         shutil.copytree(ROOT, destination, ignore=shutil.ignore_patterns(".git", "__pycache__"))
-        self.addCleanup(temporary.cleanup)
         return temporary, destination
 
     @staticmethod
@@ -71,6 +93,37 @@ class CaseyDossierControlsTests(unittest.TestCase):
 
     def test_published_descriptor_dossier_is_valid(self) -> None:
         self.assertEqual(validate(ROOT), [])
+
+    def test_repository_copies_are_removed_after_use_and_after_a_failed_copy(self) -> None:
+        # A stand-in copy writes a small tree with a read-only file instead of
+        # the whole repository; the second call fails partway, as an
+        # interrupted copy does.
+        def small_copy(_source, destination, ignore=None) -> None:
+            target = Path(destination) / "records" / "note.txt"
+            target.parent.mkdir(parents=True)
+            target.write_text("copy\n", encoding="utf-8")
+            os.chmod(target, stat.S_IREAD)
+
+        failed: list[Path] = []
+
+        def failing_copy(source, destination, ignore=None) -> None:
+            failed.append(Path(destination).parent)
+            small_copy(source, destination, ignore)
+            raise OSError("copy interrupted")
+
+        inner = CaseyDossierControlsTests("test_published_descriptor_dossier_is_valid")
+        with mock.patch.object(shutil, "copytree", small_copy):
+            temporary, root = inner.make_copy()
+        folder = Path(temporary.name)
+        self.assertTrue((root / "records" / "note.txt").is_file())
+        with mock.patch.object(shutil, "copytree", failing_copy):
+            with self.assertRaises(OSError):
+                inner.make_copy()
+        self.assertEqual(1, len(failed))
+        self.assertTrue(failed[0].is_dir())
+        inner.doCleanups()
+        self.assertFalse(folder.exists())
+        self.assertFalse(failed[0].exists())
 
     def test_public_projection_amendment_review_state_exemption_is_closed(self) -> None:
         _, root = self.make_copy()

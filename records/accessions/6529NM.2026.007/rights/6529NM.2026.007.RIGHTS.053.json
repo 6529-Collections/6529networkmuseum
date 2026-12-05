@@ -5,7 +5,7 @@
     "subjectId": "0xf576f7dac2c08ef5e2e0ac08f894412132be0b04f150b0a9af4d2446922ce636",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x1a7ecac803b5c2d4fb82d7c804a8798c5beff52bfaeb6fecd49bf26fa6301e18",
+      "digest": "0xe001cd0c5959a154e9591b2a69ae4d8ccf1993234f71edb3f8bff18909a5fe35",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.053.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:fc7f7718d2877870b7f2451d4b342ba1e75afcafadcd92d4a21c49da90d28671",
+    "payload_sha256": "sha256:6ed00a6fbccbe7d776f0c95da7a101254a693b325739fe30a4619a4154084435",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.053",
     "rights_holder_reference": "Gregory Eddi Jones (© Gregory Eddi Jones 2022 All Rights Reserved)",
-    "basis": "The token metadata gives the copyright line \"© Gregory Eddi Jones 2022 All Rights Reserved\"; the licence field \"Gregory Eddi Jones\". The gift transfers the token, and copyright stays with Gregory Eddi Jones. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata gives the copyright line \"© Gregory Eddi Jones 2022 All Rights Reserved\"; the licence field \"Gregory Eddi Jones\". The gift transfers the token, and copyright stays with Gregory Eddi Jones. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.053"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.053"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Gregory Eddi Jones.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Gregory Eddi Jones.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.053"
       },

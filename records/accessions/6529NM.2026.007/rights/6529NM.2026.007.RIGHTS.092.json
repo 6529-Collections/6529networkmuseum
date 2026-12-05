@@ -5,7 +5,7 @@
     "subjectId": "0x5004e16a8847b53d350aedc62b9f925f1c12f1508f8474a399a9bf8995fa7229",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x14f6ebb5408e2a301c14018dd0b8f630046b6d7ee5aff96bf96da23b8c1fb156",
+      "digest": "0xe99dc7d1688b1c68cce0046d14c48ccc6525645da42efc082152910dc685e59d",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.092.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:356c90bfd1792580c1d8dcfd9633e2ceac87d89cdb3eec307fdc46f30b234a5b",
+    "payload_sha256": "sha256:4c5ddf12ceadd22fc81aebf2c2320b582fa8fe85e783ed9f5a9142b8f5848c61",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.092",
     "rights_holder_reference": "Amy Woodward",
-    "basis": "The token metadata gives the licence field \"Obscura DAO\". The gift transfers the token, and copyright stays with Amy Woodward. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata gives the licence field \"Obscura DAO\". The gift transfers the token, and copyright stays with Amy Woodward. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.092"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.092"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Amy Woodward.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Amy Woodward.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.092"
       },

@@ -5,7 +5,7 @@
     "subjectId": "0xd3d5f1c50d9e3b0e0abca626c9a28c32bda68e5277d184519813728f7774f004",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x15494ca10794f793697a2965e2fe1e734d3a14848142fae9156c35c2ae09a441",
+      "digest": "0xbd0e38f6f1323555a5e0de367a7ee674a901f7ee2565894700a437563e99738c",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.090.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:f629fea7345f39805609bdcf1effd82ff77a027c1974d65b65377866659f8561",
+    "payload_sha256": "sha256:fe23ac69bb82f1e788d26e8a783d426432a6b5ce0c2187b18a1d481ee56077db",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.090",
     "rights_holder_reference": "Livia Elektra",
-    "basis": "The token metadata gives the licence field \"Obscura DAO\". The gift transfers the token, and copyright stays with Livia Elektra. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata gives the licence field \"Obscura DAO\". The gift transfers the token, and copyright stays with Livia Elektra. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.090"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.090"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Livia Elektra.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Livia Elektra.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.090"
       },

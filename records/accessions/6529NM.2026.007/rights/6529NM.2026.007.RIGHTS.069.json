@@ -5,7 +5,7 @@
     "subjectId": "0x9672e1854db4ebca2773f6954b1eadbf0dc34ee06d9f445299f4bf17692f3558",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xc4adc35d918e94e1562c63ae7db6ff6e13b4f717ffc4d19fd6c7f24fbbc836ac",
+      "digest": "0x3feb3efdcb380af178d954141e0f25d0b6a16bfb964099f9d50e88d3b51a4075",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.069.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:7dc328b074baff2e886ccb9662b4ee6ace054001ede9b014edaa2f8e6a5e822d",
+    "payload_sha256": "sha256:fef493e69afa35e746c2a7419b8ca21eb9ca32a4e07f23a7e2fcf5ca1bb5bac0",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.069",
     "rights_holder_reference": "Mike Palmowski",
-    "basis": "The token metadata names no copyright line or licence. The gift transfers the token, and copyright stays with Mike Palmowski. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata names no copyright line or licence. The gift transfers the token, and copyright stays with Mike Palmowski. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.069"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.069"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Mike Palmowski.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Mike Palmowski.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.069"
       },

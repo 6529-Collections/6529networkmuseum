@@ -5,7 +5,7 @@
     "subjectId": "0x4974d0938a3919f16220121fe6f3e58d5de86a9d300f4fbd9aa15661f17a2de8",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0x121b527212427aca358a8169c454f8df7b4cc6df7145c8abf1e69e2182c4e0dd",
+      "digest": "0x3795fa67e609fb00931859a12a4a7d0a40cd35607e960fee448dbb7f3bba1494",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.007/rights/6529NM.2026.007.RIGHTS.089.json",
@@ -36,7 +36,7 @@
     "reviewer": null,
     "record_status": "review_pending",
     "review_status": "pending_independent_review",
-    "payload_sha256": "sha256:b188f1310c7778863179c4fed5e49ddd47bc8b5c421efa002c1af8d80b1d88b0",
+    "payload_sha256": "sha256:330dac9aad84be75cacb5835b63c468c5a14c87f1e79732a1bd6feb433bc4d74",
     "source": {
       "source_record_ids": [
         "6529NM.2026.007.GAA-01",
@@ -79,23 +79,23 @@
     ],
     "object_id": "6529NM.2026.007.089",
     "rights_holder_reference": "Grayson Lauffenburger",
-    "basis": "The token metadata gives the licence field \"Obscura DAO\". The gift transfers the token, and copyright stays with Grayson Lauffenburger. The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01).",
+    "basis": "The token metadata gives the licence field \"Obscura DAO\". The gift transfers the token, and copyright stays with Grayson Lauffenburger. The Museum displays every work it holds, under its display rule.",
     "grants": {
       "exhibition": {
         "grant_status": "granted",
-        "basis": "The Museum displays every work it holds (6529NM-COLLECTION-DISPLAY-01, RIGHTS.md).",
+        "basis": "The Museum displays every work it holds, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.089"
       },
       "publication": {
         "grant_status": "granted",
-        "basis": "The Museum publishes every work it holds on its own pages, with credit (6529NM-COLLECTION-DISPLAY-01).",
+        "basis": "The Museum publishes every work it holds on its own pages, with credit, under its display rule.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.089"
       },
       "reproduction": {
         "grant_status": "granted",
-        "basis": "The Museum makes display copies of every work it holds (6529NM-COLLECTION-DISPLAY-01). Copyright and any reuse by others rest with Grayson Lauffenburger.",
+        "basis": "The Museum makes display copies of every work it holds, under its display rule. Copyright and any reuse by others rest with Grayson Lauffenburger.",
         "observed_at": "2026-11-29T14:30:00.000Z",
         "evidence_ref": "6529NM.2026.007.RIGHTS.089"
       },
