@@ -12,5 +12,6 @@ Snowfro's *Chromie Squiggle #6529* is accessioned as `6529NM.2026.006.01` within
 - Provenance: minted 15 January 2021 to the address that sent it to the Museum on 19 October 2026; no other Transfer event
 - Consideration: 3.01 ETH, paid 19 October 2026 by the coordinator's purchase wallet after the token's receipt
 - Statement of gift: MadaCollects signed on 29 November 2026, from the address that sent the 0.5 ETH, that it was a gift toward the purchase; signed statement amendment `6529NM.2026.006.STMT-AMD-01`
+- Statement of the purchasing agent: RegularDad published it on 5 December 2026, signed from `0x7b5af6790381f932abae790e8b0d0ff50e287f8e` (regulardad.eth), a wallet his 6529 profile lists. It names the purchase wallet, the token's transfer to the Museum and the payment, and states that he kept no interest in the work; signed statement amendment `6529NM.2026.006.STMT-AMD-02`
 
 The object page shows the official still and the live generator, uncropped and unaltered, under the Chromie Squiggles NFT License; the artist holds the intellectual property. Independent review of the records is pending. The 0.003656 ETH of card proceeds left in the purchase wallet after the payment is outside this accession.

@@ -1062,6 +1062,11 @@ SIGNED_STATEMENT_REQUIRED_POINTERS = {
     "purchasing_agent_statement": ("/executing_agent/statement",),
 }
 ERC721_TRANSFER_TOPIC = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+# Safe execTransaction(address,uint256,bytes,uint8,uint256,uint256,uint256,address,address,bytes)
+SAFE_EXEC_TRANSACTION_SELECTOR = "0x6a761202"
+# keccak256("ExecutionSuccess(bytes32,uint256)"), which a Safe emits when the inner call succeeds.
+SAFE_EXECUTION_SUCCESS_TOPIC = "0x442e715f626346e8c54381002da614f62bee8d27386535b2521ec8540898556e"
+TRANSACTION_HASH_IN_TEXT = re.compile(r"(?<![0-9A-Za-z])0x[0-9a-fA-F]{64}(?![0-9A-Za-z])")
 
 
 def load_rpc_result(repository_root: Path, relative: Any) -> tuple[Path | None, Any]:
@@ -1105,6 +1110,42 @@ def observed_transaction(transaction: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def credited_transfer(transaction: dict[str, Any], receipt: Any) -> tuple[str, int] | None:
+    """Return (recipient, wei) of the ether a transaction credits to its beneficiary.
+
+    A plain transfer credits its own value to its "to". A Safe execTransaction
+    credits the inner call's value to the inner call's "to", when the inner
+    call is a plain call (operation 0) with no data and the Safe reports
+    ExecutionSuccess in the receipt. Anything else credits nothing this
+    function can read.
+    """
+    data = str(transaction.get("input", ""))
+    target = str(transaction.get("to", "")).lower()
+    try:
+        if data in ("0x", ""):
+            return target, int(str(transaction.get("value")), 16)
+        if not data.startswith(SAFE_EXEC_TRANSACTION_SELECTOR) or not isinstance(receipt, dict):
+            return None
+        words = data[10:]
+        recipient = "0x" + words[24:64].lower()
+        value = int(words[64:128], 16)
+        data_offset = int(words[128:192], 16)
+        operation = int(words[192:256], 16)
+        data_length = int(words[2 * data_offset:2 * data_offset + 64], 16)
+    except (TypeError, ValueError):
+        return None
+    succeeded = any(
+        isinstance(log, dict)
+        and str(log.get("address", "")).lower() == target
+        and isinstance(log.get("topics"), list)
+        and log["topics"][:1] == [SAFE_EXECUTION_SUCCESS_TOPIC]
+        for log in (receipt.get("logs") if isinstance(receipt.get("logs"), list) else [])
+    )
+    if operation != 0 or data_length != 0 or not succeeded:
+        return None
+    return recipient, value
+
+
 def erc721_transfer_at(receipt: dict[str, Any], log_index: Any) -> tuple[str, str, str, int] | None:
     """Return (contract, from, to, token_id) of the ERC-721 Transfer log at log_index, if any."""
     for log in receipt.get("logs", []) if isinstance(receipt.get("logs"), list) else []:
@@ -1123,22 +1164,64 @@ def check_agent_events(
     authorization: dict[str, Any],
     signer: Any,
     message: bytes | None,
+    listed: dict[Path, Any],
     repository_root: Path,
     issues: list[str],
 ) -> None:
     """Bind a purchasing agent's statement to the events the Museum already records.
 
-    The signer must be the acquisition authorization's executing agent. Each
-    event must match its retained transaction and receipt, be listed in its
-    evidence manifest, be the event recorded at recorded_in, and be named in
-    the signed text with its block. The purchase and every custody receipt of
-    the authorization must be among the events, and each must move the
-    authorization's token by the log the authorization records.
+    The signer must be the acquisition authorization's executing agent, or a
+    wallet the agent's 6529 profile lists (signed_statement.signer_link): the
+    signed text then names the executing agent's address, and a profile
+    reading that the statement's evidence manifest lists must give the signer
+    among the profile's wallets under the signatory's handle. Each event must
+    match its retained transaction and receipt, be listed in its evidence
+    manifest, be the event recorded at recorded_in with every compared field,
+    and be named in the signed text by its transaction hash; every transaction
+    hash the signed text names must be bound by an event. The purchase and
+    every custody receipt of the authorization must be among the events, and
+    each must move the authorization's token by the log the authorization
+    records; when the seller delivered the token to the Museum directly, the
+    payment moves no token and the custody receipt runs from the seller. A
+    transfer of funds to the agent (agent_funding) must credit credited_wei to
+    the agent, directly or by a Safe's inner call.
     """
     executing_agent = authorization.get("executing_agent") if isinstance(authorization.get("executing_agent"), dict) else {}
-    if signer != executing_agent.get("address"):
-        issues.append(f"{label} signed_statement.signer_address must be the executing agent of {authorization.get('record_id')}")
+    agent = executing_agent.get("address")
     text = message.decode("utf-8", errors="replace") if message is not None else None
+    statement = payload.get("signed_statement") if isinstance(payload.get("signed_statement"), dict) else {}
+    link = statement.get("signer_link")
+    if signer != agent:
+        if not isinstance(link, dict):
+            issues.append(f"{label} signed_statement.signer_address must be the executing agent of {authorization.get('record_id')}, or signer_link must tie it to the agent")
+        else:
+            if link.get("acting_address") != agent:
+                issues.append(f"{label} signed_statement.signer_link.acting_address must be the executing agent of {authorization.get('record_id')}")
+            if text is not None and str(agent) not in text:
+                issues.append(f"{label} the signed text must name the executing agent's address {agent}")
+            if link.get("profile_handle") != statement.get("signatory"):
+                issues.append(f"{label} signed_statement.signer_link.profile_handle must be the signatory")
+            profile_file = repository_file(repository_root, link.get("profile_evidence_path"), frozenset({"evidence"}))
+            profile: Any = None
+            if profile_file is not None:
+                try:
+                    profile = load_json(profile_file).get("projection")
+                except (OSError, ValueError, AttributeError, DuplicateJsonKeyError):
+                    profile = None
+            if not isinstance(profile, dict) or profile_file is None:
+                issues.append(f"{label} signed_statement.signer_link.profile_evidence_path must name a retained profile reading")
+            else:
+                # The statement's own evidence manifest must list the reading,
+                # not merely some manifest that encloses the file.
+                if str(listed.get(profile_file, "")).removeprefix("sha256:") != hashlib.sha256(profile_file.read_bytes()).hexdigest():
+                    issues.append(f"{label} the statement's evidence manifest must list the profile reading with its SHA-256")
+                wallets = profile.get("consolidated_wallets") if isinstance(profile.get("consolidated_wallets"), list) else []
+                addresses = {str(wallet.get("address", "")).lower() for wallet in wallets if isinstance(wallet, dict)}
+                if profile.get("handle") != link.get("profile_handle") or str(signer).lower() not in addresses:
+                    issues.append(f"{label} the profile reading must list the signer among the wallets of {link.get('profile_handle')}")
+    elif link is not None:
+        issues.append(f"{label} signed_statement.signer_link applies only when the signer is not the executing agent")
+    direct_delivery = authorization.get("delivery_path") == "seller_direct_delivery"
     assets = {asset.get("object_id"): asset for asset in authorization.get("assets", []) if isinstance(asset, dict)}
     events = payload.get("agent_events") if isinstance(payload.get("agent_events"), list) else []
     seen: dict[str, set[str]] = {}
@@ -1149,12 +1232,17 @@ def check_agent_events(
         role = str(event.get("role"))
         transaction_hash = event.get("transaction_hash")
         seen.setdefault(role, set()).add(str(transaction_hash))
-        if event.get("from") != signer:
-            issues.append(f"{label} {where}.from must equal signed_statement.signer_address")
-        if text is not None:
-            for field in ("transaction_hash", "block_number"):
-                if str(event.get(field)) not in text:
-                    issues.append(f"{label} the signed text must name {where}.{field} {event.get(field)}")
+        # The executing agent sends every event, except the custody receipt of
+        # a token the seller delivered directly, which is compared with the
+        # recorded receipt below, and a transfer of funds to the agent, which
+        # must credit the agent instead.
+        funding = role == "agent_funding"
+        if not funding and not (role == "museum_receipt" and direct_delivery) and event.get("from") != agent:
+            issues.append(f"{label} {where}.from must equal the executing agent's address")
+        if funding != ("credited_wei" in event):
+            issues.append(f"{label} {where}.credited_wei is required for agent_funding and only there")
+        if text is not None and str(transaction_hash) not in text:
+            issues.append(f"{label} the signed text must name {where}.transaction_hash {transaction_hash}")
         stated = event.get("stated_amount")
         if stated is not None:
             match = re.fullmatch(r"(\d+)\.(\d+) ETH", str(stated))
@@ -1162,7 +1250,8 @@ def check_agent_events(
                 issues.append(f"{label} {where}.stated_amount must be an amount the signed text states")
             else:
                 places = len(match.group(2))
-                exact = Decimal(str(event.get("value_wei", "0"))) / Decimal(10) ** 18
+                amount = event.get("credited_wei", "0") if funding else event.get("value_wei", "0")
+                exact = Decimal(str(amount)) / Decimal(10) ** 18
                 if exact.quantize(Decimal(1).scaleb(-places), rounding=ROUND_HALF_UP) != Decimal(match.group(1) + "." + match.group(2)):
                     issues.append(f"{label} {where}.stated_amount does not round from value_wei")
         transaction_file, transaction = load_rpc_result(repository_root, event.get("transaction_response_path"))
@@ -1186,6 +1275,10 @@ def check_agent_events(
                 issues.append(f"{label} {where} retained receipt is for another transaction")
             if receipt.get("status") != event.get("receipt_status") or receipt.get("status") != "0x1":
                 issues.append(f"{label} {where} retained receipt must show the transaction succeeded")
+        if funding and isinstance(transaction, dict):
+            credited = credited_transfer(transaction, receipt)
+            if credited is None or credited[0] != str(agent).lower() or str(credited[1]) != str(event.get("credited_wei")):
+                issues.append(f"{label} {where} must credit credited_wei to the executing agent, directly or by a Safe's successful inner call")
 
         recorded_in = event.get("recorded_in") if isinstance(event.get("recorded_in"), dict) else {}
         recorded_file = repository_file(repository_root, recorded_in.get("path"))
@@ -1203,19 +1296,32 @@ def check_agent_events(
         # A custody receipt records the token's recipient as "to"; the
         # transaction's own "to" is then the token contract.
         compared = ("transaction_hash", "block_number", "from") if role == "museum_receipt" else ("transaction_hash", "block_number", "from", "to", "value_wei")
+        # recorded_in must reach the recorded event itself: an object without
+        # the compared fields, such as the agent's description, binds nothing.
+        missing = [field for field in compared if field not in recorded]
+        if missing:
+            issues.append(f"{label} {where}.recorded_in must point to the recorded event, which gives {', '.join(missing)}")
         for field in compared:
             if field in recorded and str(recorded.get(field)).lower() != str(event.get(field)).lower():
                 issues.append(f"{label} {where}.{field} differs from the event recorded at {recorded_in.get('path')}{recorded_in.get('pointer')}")
+        inner_call = recorded.get("inner_call")
+        if funding and isinstance(inner_call, dict) and (
+            str(inner_call.get("to", "")).lower() != str(agent).lower() or str(inner_call.get("value_wei")) != str(event.get("credited_wei"))
+        ):
+            issues.append(f"{label} {where}.credited_wei differs from the inner call recorded at {recorded_in.get('path')}{recorded_in.get('pointer')}")
         token_logs = recorded.get("logs") if role == "museum_receipt" else recorded.get("transfer_logs")
-        if role in {"purchase", "museum_receipt"} and isinstance(receipt, dict):
+        # A payment to a seller who delivered the token directly moves no token.
+        moves_token = role == "museum_receipt" or (role == "purchase" and not direct_delivery)
+        if moves_token and isinstance(receipt, dict):
             if not isinstance(token_logs, list) or not token_logs:
                 issues.append(f"{label} {where} records no token transfer log at {recorded_in.get('path')}{recorded_in.get('pointer')}")
             for log in token_logs if isinstance(token_logs, list) else []:
                 asset = assets.get(log.get("object_id")) if isinstance(log, dict) else None
                 transfer = erc721_transfer_at(receipt, log.get("log_index")) if isinstance(log, dict) else None
-                recipient = recorded.get("to") if role == "museum_receipt" else signer
+                recipient = recorded.get("to") if role == "museum_receipt" else agent
+                sender = str(recorded.get("from", "")).lower() if role == "museum_receipt" else agent
                 expected = (
-                    (str(asset.get("contract", "")).lower(), signer, str(recipient).lower(), int(str(asset.get("token_id"))))
+                    (str(asset.get("contract", "")).lower(), sender, str(recipient).lower(), int(str(asset.get("token_id"))))
                     if isinstance(asset, dict) and str(asset.get("token_id", "")).isdigit()
                     else None
                 )
@@ -1224,6 +1330,9 @@ def check_agent_events(
                 if expected is None or transfer != expected:
                     issues.append(f"{label} {where} receipt log {log.get('log_index') if isinstance(log, dict) else None} does not move the recorded token to {recipient}")
 
+    bound = {transaction for transactions in seen.values() for transaction in transactions}
+    for named in sorted({match.lower() for match in TRANSACTION_HASH_IN_TEXT.findall(text or "")} - bound):
+        issues.append(f"{label} the signed text names transaction {named}, which no agent_events entry binds")
     payment = authorization.get("consideration", {}).get("payment_transaction") if isinstance(authorization.get("consideration"), dict) else None
     if isinstance(payment, dict) and str(payment.get("transaction_hash")) not in seen.get("purchase", set()):
         issues.append(f"{label} agent_events must include the purchase recorded in {authorization.get('record_id')}")
@@ -1329,10 +1438,25 @@ def validate_signed_statement_amendment(payload: dict[str, Any], repository_root
     signer = statement.get("signer_address")
     if not str(statement.get("reference", "")).startswith(f"{lot_id}.STMT-"):
         issues.append(f"{label} signed_statement.reference must belong to accession lot {lot_id}")
+    # Where the evidence fixes only a window for the signing, signed_between
+    # records it and published_on gives the day the signature was published,
+    # the window's end.
+    window = statement.get("signed_between")
+    if isinstance(window, dict):
+        try:
+            earliest = datetime.fromisoformat(str(window.get("earliest")).replace("Z", "+00:00"))
+            latest = datetime.fromisoformat(str(window.get("latest")).replace("Z", "+00:00"))
+        except ValueError:
+            issues.append(f"{label} signed_statement.signed_between must give two timestamps")
+        else:
+            if not earliest < latest:
+                issues.append(f"{label} signed_statement.signed_between.earliest must precede latest")
+            if statement.get("published_on") != latest.astimezone(timezone.utc).date().isoformat():
+                issues.append(f"{label} signed_statement.published_on must be the UTC day of signed_between.latest")
     message, listed = check_signed_message(label, "signed_statement", statement, repository_root, issues)
 
     if statement.get("kind") == "purchasing_agent_statement":
-        check_agent_events(label, payload, authorization, signer, message, repository_root, issues)
+        check_agent_events(label, payload, authorization, signer, message, listed, repository_root, issues)
     else:
         check_gift_payment(label, payload, authorization, signer, message, listed, repository_root, issues)
 

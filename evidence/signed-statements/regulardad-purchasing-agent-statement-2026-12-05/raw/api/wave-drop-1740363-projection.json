@@ -1,0 +1,27 @@
+{
+  "observed_at": "2026-12-05T14:44:50Z",
+  "projection": {
+    "author_handle": "RegularDad",
+    "created_at": 1796480900803,
+    "created_at_iso": "2026-12-05T14:28:20.803Z",
+    "drop_type": "CHAT",
+    "id": "2a694013-f4d4-6225-c818-6b5c1c66d9f5",
+    "is_signed": false,
+    "parts": [
+      {
+        "content": "Done (I think) https://etherscan.io/verifySig/344228",
+        "media": [],
+        "part_id": 1
+      }
+    ],
+    "reply_to_drop_id": "6bd35fd2-3cf5-4c8a-94f0-c1e1951ff577",
+    "serial_no": 1740363,
+    "title": null,
+    "updated_at": null,
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d"
+  },
+  "projection_note": "Public-safe projection: profile objects, payment and airdrop addresses are not retained.",
+  "response_byte_length": 5940,
+  "response_sha256": "sha256:3958c125ea311fb1db7b1bdf55331d56cf0e21a8a4c6c76500889b91b3643f2d",
+  "source_url": "https://api.6529.io/api/waves/5f207393-5418-4a75-8738-e40edb44a94d/drops?limit=1&serial_no_less_than=1740364"
+}

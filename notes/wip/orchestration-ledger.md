@@ -4873,3 +4873,18 @@ fields. O1, O2 and O4 were rebuilt by their builders; the 74 O3 records were
 rewritten and resealed. Five O4 date notes drop metadata field names, and
 W-0194 and W-0195 carry `profile.title_basis` (token name against the gallery's
 titles). `tests/test_visitor_text_codes.py` guards all of it.
+
+### 2026-12-05 - RegularDad's statement as purchasing agent
+
+Branch `claude/regulardad-signed-statement` from `main` `af2fc974`
+([note](2026-12-05-regulardad-signed-statement.md)). RegularDad's Statement of
+Purchasing Agent for lot `.006`, signed from regulardad.eth
+(`0x7b5af6790381f932abae790e8b0d0ff50e287f8e`), Etherscan signature 344228, is
+recorded as `6529NM.2026.006.STMT-AMD-02` (review pending) with its evidence
+under `evidence/signed-statements/regulardad-purchasing-agent-statement-2026-12-05/`.
+The schema gains `signer_link` for an agent who signs from a profile wallet and
+names the wallet that acted, `agent_funding` events for transfers to the agent,
+and `signed_between` with `published_on` for a signing known only within a
+window; the validator accepts a seller-direct custody receipt and requires every
+transaction the text names to be bound. The purchase essay, the acquisition page and the chronology carry the
+statement.
