@@ -6,7 +6,7 @@ Source: https://6529networkmuseum_thememes.ar.io/
 Source HTML observed: 2026-08-01 UTC
 Source HTML SHA-256: `sha256:75889ed25b623fde356129e39ba5330d4c0c2b38de0f3a7d94355282ff28b8d4`
 
-This is a text transcription of the permanent institutional note. Current operational facts, especially custody configuration and program status, must be reverified before action.
+This is a transcription of the founding note that accompanies the first Meme Card accession program, as read on 1 August 2026. Its facts about custody and about the program are as the note gave them.
 
 ## Purpose
 
@@ -120,7 +120,7 @@ The first Meme Card accession program is **Keys and Gates: Accession Program 01*
 
 **Keys and Gates: photographs of access, control, and exit** is an open call for CC0 1/1 photographic works about the structures that permit, exclude, surveil, and the quiet act of leaving.
 
-Program facts as published in the source note:
+Program facts as published in the source note, while the call was open:
 
 | Field | Detail |
 |---|---|
@@ -133,6 +133,8 @@ Program facts as published in the source note:
 | Custody | `networkmuseum.6529.eth` |
 | License | CC0 only |
 | People depicted | Written consent required if people are depicted |
+
+> As of 4 December 2026, the open call is closed. Voting in the Keys and Gates Wave ended on 9 July 2026, and the 6529 Network chose sixteen photographs. On 16 September 2026 the Museum Safe sent 0.5 ETH for each of them. None is minted yet. The current record is on the [Keys and Gates](../records/programs/6529NM-AP-01/public/curated-acquisition.md) page.
 
 The full program rules, eligibility requirements, consent standard, submission package, and selection process live in the Keys and Gates program document. If there is any discrepancy, the Meme Card controls the public program facts.
 

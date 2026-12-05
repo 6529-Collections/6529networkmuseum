@@ -38,6 +38,10 @@ TOKENS = (226, 1117, 2059, 2216, 2768, 4697)
 WIDTHS = (640, 1280, 2400)
 TRANSFORM = "webp-v2-q82-m6-fixed-icc"
 CDN = "https://d3lqz0a4bldqgf.cloudfront.net"
+# The Museum displays every work it holds (RIGHTS.md, "Display of the
+# collection"). The six photographs are shown under the lot's active display
+# record, as lot .002's are; display waits on no review (4 December 2026).
+DISPLAY_STATUS = "approved_for_contextual_museum_display"
 CACHE = "public, max-age=31536000, immutable"
 # Alt text revised on 29 November 2026 after the language review of PR #71. The
 # retained preparation record keeps the 13 September descriptions.
@@ -138,7 +142,7 @@ def build_manifest(generated_at: str, root: Path = ROOT) -> dict:
             "metadata": "EXIF and XMP stripped; output fixed sRGB ICC retained",
         },
         "delivery": {
-            "status": "prepared_for_contextual_museum_display_pending_review",
+            "status": DISPLAY_STATUS,
             "authority_record_id": f"{LOT}.DISPLAY-01", "authority_path": AUTHORITY_PATH,
             "cdn_base_url": CDN, "cache_control": CACHE,
             "key_profile": "museum/accessions/{accession_lot_id}/{work_entity_id}/{source_sha256}/{transform_profile}/{width}.webp",
@@ -158,7 +162,6 @@ def without_review(value: dict) -> dict:
     value = deepcopy(value)
     value["record_control"]["record_status"] = "constructed"
     value["record_control"]["review"] = None
-    value["delivery"]["status"] = "prepared_for_contextual_museum_display_pending_review"
     return value
 
 
@@ -173,10 +176,10 @@ def verify_manifest(value: dict, root: Path = ROOT, *, check_files: bool = True)
     control = value["record_control"]
     review = control["review"]
     if control["record_status"] == "constructed":
-        if review is not None or value["delivery"]["status"] != "prepared_for_contextual_museum_display_pending_review":
-            raise SalgadoMediaError("Construction and display review states disagree")
+        if review is not None:
+            raise SalgadoMediaError("A constructed presentation carries no review")
     else:
-        if not isinstance(review, dict) or review["actor_id"] == ACTOR or value["delivery"]["status"] != "approved_for_contextual_museum_display":
+        if not isinstance(review, dict) or review["actor_id"] == ACTOR:
             raise SalgadoMediaError("Reviewed presentation has no separate reviewer/display approval")
         if datetime.fromisoformat(review["reviewed_at"].replace("Z", "+00:00")) <= datetime.fromisoformat(value["generated_at"].replace("Z", "+00:00")):
             raise SalgadoMediaError("Review must follow construction")

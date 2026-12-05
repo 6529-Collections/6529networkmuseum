@@ -3,11 +3,12 @@
 Status: **Coming**
 
 The 6529 Network chose these sixteen photographs in a vote that closed on 9 July
-2026. On 16 September 2026 the Museum Safe [sent 0.5 ETH for each
-place](../../records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md).
-Fifteen payments reached the artist's own wallet; the payment for *Checkpoint*
-went to an address the Museum cannot tie to the artist. The photographs join
-the Collection when they are minted and accessioned.
+2026. On 16 September 2026 the Museum Safe [paid 0.5 ETH for each of the
+sixteen places](../../records/programs/6529NM-AP-01/public/place-10-payment-amendment-2026-12-04.md),
+8 ETH in all. The payment for *Checkpoint* went to an address the Museum cannot
+tie to a wallet on the artist's profile; the other fifteen went to wallets on
+the artists' profiles. The photographs join the Collection when they are
+minted and accessioned.
 
 The call and the vote ran in the [Keys and Gates Wave](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427) on 6529.io.
 
@@ -187,6 +188,9 @@ reach.
 - [Funding and payments](../../records/programs/6529NM-AP-01/public/funding-and-artist-payment-amendment-2026-11-29.md):
   the Meme Card that funded the program and the payments of 16 September
   2026, with the [transactions](../../evidence/keys-and-gates-artist-payments/summary.json).
+- [The payment for *Checkpoint*](../../records/programs/6529NM-AP-01/public/place-10-payment-amendment-2026-12-04.md):
+  the transfer that paid for place 10, and the funding record's statements it
+  supersedes.
 - [CC0 in effect](../../records/programs/6529NM-AP-01/public/cc0-effectiveness-amendment-2026-12-04.md):
   the sixteen works' CC0 dedication, effective with those payments, with a
   link to the rights record of each work.

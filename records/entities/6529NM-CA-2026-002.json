@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x7753ba202ecafbae3ec1f80f727ad96a933e6e4972a3c70cd9fa6f3f23c14fca"
+      "digest": "0x0710ff36364c3f08bbca2078db9ae629c8be7e42f49276fd37c34e75e8b2bc44"
     },
     "effectiveAt": 1785596615,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-08-01T15:03:35Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:75182799787664a741b46ddb77858a353fb297f6cebc3d56c44e71091ae57297",
+    "payload_sha256": "sha256:257eb53873170e70d6f56270e2ced715fd64c1baf6edb4d81b0a1d74a056e60f",
     "preferred_label": "Keys and Gates",
     "profile": {
       "acquisition_method": "purchase",
@@ -106,17 +106,23 @@
           "status": "not_established"
         },
         "payment": {
-          "as_of": "2026-08-01T15:03:35Z",
+          "as_of": "2026-12-04T23:30:00Z",
           "evidence_refs": [
             {
               "evidence_class": "B",
-              "label": "Source record",
-              "observed_at": "2026-08-01T15:03:35Z",
-              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/program.json"
+              "label": "Keys and Gates payment amendment for place 10",
+              "observed_at": "2026-12-04T23:30:00Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/public/place-10-payment-amendment-2026-12-04.md"
+            },
+            {
+              "evidence_class": "A",
+              "label": "Keys and Gates payment transactions and wallet checks",
+              "observed_at": "2026-11-29T13:34:11Z",
+              "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/keys-and-gates-artist-payments/summary.json"
             }
           ],
-          "notes": "Program terms describe a planned purchase price only.",
-          "status": "planned"
+          "notes": "On 16 September 2026 the Museum Safe paid 0.5 ETH for each of the sixteen places, 8 ETH in three transactions. The payment for place 10, Checkpoint, went to an address the Museum cannot tie to a wallet on the artist's profile.",
+          "status": "verified"
         },
         "preservation": {
           "as_of": "2026-08-11T21:56:04Z",

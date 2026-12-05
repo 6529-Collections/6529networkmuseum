@@ -15,6 +15,5 @@ Black keycaps laid out on a white surface spell the title, row by row, and the E
 - **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition. The artist states that no ants were harmed. The original file and the source of the keycaps are not yet confirmed.
 - **As submitted:** Montreal, Canada, 18 May 2026; iPhone 17 Pro Max; processed in Lightroom and Photoshop.
 - **Selection:** place 13 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=51982d19-395a-4eaa-866c-8e89aa952cbb), serial 1004919
-- **Source alias:** OUT-013
 - **Media:** [Media and source record](../media-joins.md#out-013)
 - **Registers:** [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)

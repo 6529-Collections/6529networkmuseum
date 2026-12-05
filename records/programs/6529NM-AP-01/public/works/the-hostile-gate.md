@@ -18,6 +18,5 @@ Shirtless, the artist leans against an open refrigerator, head resting on its ed
 - **Rights:** CC0 1.0. The artist released the photograph under CC0 on the terms of the call, and the Museum's payment of 16 September 2026 met the condition. The consent documentation is not yet confirmed.
 - **As submitted:** Mykolaiv, Ukraine, 16 April 2020; Sony ILCE-6000 at 16 mm; processed in Adobe Photoshop; the artist states that nothing was composited or generated.
 - **Selection:** place 6 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=73ecf8fc-9bde-492d-a624-39d0dd547587), serial 1157117
-- **Source alias:** OUT-006
 - **Media:** [Media and source record](../media-joins.md#out-006)
 - **Registers:** [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)

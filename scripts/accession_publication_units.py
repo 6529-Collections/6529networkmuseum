@@ -103,7 +103,10 @@ ACCESSION_PUBLICATION_UNITS: tuple[AccessionPublicationUnit, ...] = (
             *(f"records/accessions/6529NM.2026.005/rights/6529NM.2026.005.RIGHTS.{i:02d}.json" for i in range(1, 7)),
             *(f"records/accessions/6529NM.2026.005/technical/6529NM.2026.005.{i:02d}.json" for i in range(1, 7)),
         ),
-        review_bound_presentation=True,
+        # The six photographs are displayed under the collection display rule
+        # (RIGHTS.md), so their presentation manifest is not held for a review
+        # promotion; the records above still are.
+        review_bound_presentation=False,
         deterministic_generator_paths=(
             "scripts/accession_publication_units.py",
             "scripts/generate_salgado_media.py",

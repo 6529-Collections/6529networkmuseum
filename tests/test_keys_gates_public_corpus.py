@@ -83,6 +83,10 @@ CURATORIAL_SEQUENCE = (
     "sina-beizavi-in-brazil.md",
     "nowhere-to-esc.md",
 )
+# A work page names its selected outcome only in the anchor of its media link;
+# the visible page text carries no outcome code.
+MEDIA_ANCHOR_PATTERN = re.compile(r"\]\(\.\./media-joins\.md#out-(\d{3})\)")
+VISITOR_CODE_PATTERN = re.compile(r"OUT-\d{3}|6529NM-(?:AP|CA)-|Source alias|WP-1\b")
 RESTRICTED_WIDTH_IMAGE_ALIASES = {"OUT-004", "OUT-011"}
 ACTIVE_IMAGE_PAGE_ALIASES = RESTRICTED_WIDTH_IMAGE_ALIASES | {"OUT-010"}
 ORDINALS = (
@@ -162,7 +166,7 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
     def test_accessibility_text_projects_to_media_joins_and_work_pages(self) -> None:
         work_dir = REPO_ROOT / "records/programs/6529NM-AP-01/public/works"
         works_by_alias = {}
-        alias_pattern = re.compile(r"\*\*Source alias:\*\* (OUT-\d{3})")
+        alias_pattern = MEDIA_ANCHOR_PATTERN
         image_pattern = re.compile(r"!\[([^\]]+)\]\([^\n]+\)")
         description_pattern = re.compile(r"\*\*Visual description:\*\* ([^\r\n]+)")
         for work in work_dir.glob("*.md"):
@@ -170,7 +174,7 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
             alias_match = alias_pattern.search(text)
             image_match = image_pattern.search(text)
             self.assertIsNotNone(alias_match, work)
-            alias = alias_match.group(1)
+            alias = f"OUT-{alias_match.group(1)}"
             self.assertIsNone(image_match, work)
             description_match = description_pattern.search(text)
             if alias in ACTIVE_IMAGE_PAGE_ALIASES:
@@ -337,7 +341,6 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
             item["record_id"].split(f"{PROGRAM_ID}-", 1)[1]: item["winner_place"] for item in selected["works"]
         }
 
-        alias_pattern = re.compile(r"\*\*Source alias:\*\* (OUT-\d{3})")
         media_pattern = re.compile(r"/6529NM-AP-01-OUT-(\d{3})/")
         image_pattern = re.compile(r"!\[[^\]]*\]\([^\n]+\)")
         works = sorted((REPO_ROOT / "records/programs/6529NM-AP-01/public/works").glob("*.md"))
@@ -345,19 +348,22 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
         aliases: dict[str, Path] = {}
         for work in works:
             text = work.read_text(encoding="utf-8")
-            alias_match = alias_pattern.search(text)
+            alias_match = MEDIA_ANCHOR_PATTERN.search(text)
             media_match = media_pattern.search(text)
             self.assertIsNotNone(alias_match, work)
-            alias = alias_match.group(1)
+            alias = f"OUT-{alias_match.group(1)}"
             self.assertNotIn(alias, aliases)
             self.assertIsNone(image_pattern.search(text), work)
             self.assertIsNone(media_match, work)
             # Wording follows the language review of 29 November 2026. The
-            # alias, media link and display limits sit in the Record section
-            # at the foot of the page, not above the label.
+            # media link and display limits sit in the Record section at the
+            # foot of the page, not above the label. The outcome code appears
+            # only in the media link's anchor (review of 4 December 2026); the
+            # Selection line gives the same place in words.
             tombstone, label, record = work_page_parts(text)
-            self.assertIn(f"**Source alias:** {alias}", record, work)
-            self.assertIn("**Media:** [Media and source record]", record, work)
+            self.assertIn(f"**Media:** [Media and source record](../media-joins.md#{alias.lower()})", record, work)
+            self.assertIn(f"**Selection:** place {places[alias]} of 16;", record, work)
+            self.assertIsNone(VISITOR_CODE_PATTERN.search(text), work)
             self.assertNotIn("OUT-", label, work)
             self.assertTrue(100 <= len(label.split()) <= 200, (work, len(label.split())))
             if alias in RESTRICTED_WIDTH_IMAGE_ALIASES:
@@ -765,6 +771,66 @@ class KeysAndGatesPublicCorpusTests(unittest.TestCase):
         visitor_text = "\n".join(path.read_text(encoding="utf-8") for path in visitor_paths).lower()
         for forbidden in ("exhibition", "neither", "rather than", "schema", "manifest", "deployment"):
             self.assertNotIn(forbidden, visitor_text, forbidden)
+
+    def test_all_sixteen_places_read_as_paid(self) -> None:
+        # Decided on 4 December 2026: the Museum Safe paid for all sixteen
+        # places; place 10's payment is the transfer in transaction C, whose
+        # payee the wallet checks cannot tie to the artist's profile.
+        public_root = REPO_ROOT / "records/programs/6529NM-AP-01/public"
+        amendment = (public_root / "place-10-payment-amendment-2026-12-04.md").read_text(encoding="utf-8")
+        summary = load_json("evidence/keys-and-gates-artist-payments/summary.json")
+        unmatched = summary["unmatched_transfers"]
+        self.assertEqual([10], summary["outcome_places_without_profile_wallet_match"])
+        self.assertEqual(1, len(unmatched))
+        self.assertEqual("0.5", unmatched[0]["value_eth"])
+        for value in (unmatched[0]["tx_hash"], unmatched[0]["payee"], "6529NM-AP-01-OUT-010", "6529NM-AP-01-PAYMENT-PLACE-10-2026-12-04-001"):
+            self.assertIn(value, amendment)
+        self.assertEqual("8", summary["payment_totals"]["eth"])
+        for path in (
+            public_root / "README.md",
+            public_root / "curated-acquisition.md",
+            public_root / "works/checkpoint.md",
+            REPO_ROOT / "docs/programs/keys-and-gates.md",
+            REPO_ROOT / "records/programs/README.md",
+        ):
+            text = path.read_text(encoding="utf-8")
+            for stale in ("not recorded as paid", "Fifteen are", "Fifteen were paid", "Fifteen payments", "takes the 0.5 ETH"):
+                self.assertNotIn(stale, text, (path.name, stale))
+        for path in (public_root / "README.md", public_root / "curated-acquisition.md", REPO_ROOT / "docs/programs/keys-and-gates.md"):
+            self.assertIn("8 ETH in all", path.read_text(encoding="utf-8"), path.name)
+
+    def test_visitor_texts_name_works_and_records_in_words(self) -> None:
+        # The overview, the corpus introduction, the essay and the artist and
+        # work pages carry no outcome codes or program and acquisition IDs;
+        # the registers, the amendments and the JSON records keep them.
+        public_root = REPO_ROOT / "records/programs/6529NM-AP-01/public"
+        visitor_paths = [
+            public_root / "README.md",
+            public_root / "curated-acquisition.md",
+            public_root / "curatorial-essay.md",
+            *sorted((public_root / "artists").glob("*.md")),
+            *sorted((public_root / "works").glob("*.md")),
+        ]
+        for path in visitor_paths:
+            text = path.read_text(encoding="utf-8")
+            self.assertIsNone(VISITOR_CODE_PATTERN.search(text), path.name)
+        # The README lists the works by place in the vote, which is the
+        # number in each work page's media anchor (selected-works.json).
+        places = {
+            item["record_id"].rsplit("-", 1)[1]: item["winner_place"]
+            for item in load_json(f"records/programs/{PROGRAM_ID}/selected-works.json")["works"]
+        }
+        by_place = {}
+        for work in (public_root / "works").glob("*.md"):
+            anchor = MEDIA_ANCHOR_PATTERN.search(work.read_text(encoding="utf-8"))
+            self.assertIsNotNone(anchor, work.name)
+            by_place[places[anchor.group(1)]] = work.name
+        readme = (public_root / "README.md").read_text(encoding="utf-8")
+        listed = re.findall(r"^(\d+)\. \[[^\]]+\]\(works/([^)]+)\)$", readme, re.MULTILINE)
+        self.assertEqual(
+            [(str(place), by_place[place]) for place in range(1, 17)],
+            listed,
+        )
 
     def test_work_pages_project_only_declared_presentation_urls(self) -> None:
         public_root = REPO_ROOT / "records/programs/6529NM-AP-01/public"

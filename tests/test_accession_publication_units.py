@@ -71,7 +71,7 @@ class AccessionPublicationUnitTests(unittest.TestCase):
             units.ACCESSION_PRESENTATION_MANIFEST_PATHS,
         )
         self.assertEqual((*VERA_DIRECT_RECORD_PATHS, *MAX_PAIN_DIRECT_RECORD_PATHS, *SALGADO_DIRECT_RECORD_PATHS, *SQUIGGLE_DIRECT_RECORD_PATHS), units.REVIEW_BOUND_ACCESSION_RECORD_PATHS)
-        self.assertEqual(["6529NM.2026.003", "6529NM.2026.004", "6529NM.2026.005", "6529NM.2026.006"], [unit.accession_lot_id for unit in units.REVIEW_BOUND_PRESENTATION_UNITS])
+        self.assertEqual(["6529NM.2026.003", "6529NM.2026.004", "6529NM.2026.006"], [unit.accession_lot_id for unit in units.REVIEW_BOUND_PRESENTATION_UNITS])
         self.assertEqual(
             (
                 "scripts/finalize_vera_accession.py",
@@ -94,12 +94,27 @@ class AccessionPublicationUnitTests(unittest.TestCase):
         self.assertEqual(
             (
                 "scripts/accession_publication_units.py",
+                "scripts/build_chromie_squiggle_6529_accession.py",
+                "scripts/generate_chromie_squiggle_6529_media.py",
+                "scripts/migrate_public_entities.py",
+                "scripts/publication_catalog.py",
+            ),
+            units.REVIEW_BOUND_PRESENTATION_UNITS[2].deterministic_generator_paths,
+        )
+        # The Salgado photographs are displayed under the collection display
+        # rule; their records stay review-bound, their presentation does not.
+        salgado = next(unit for unit in units.ACCESSION_PUBLICATION_UNITS if unit.accession_lot_id == "6529NM.2026.005")
+        self.assertFalse(salgado.review_bound_presentation)
+        self.assertEqual(SALGADO_DIRECT_RECORD_PATHS, salgado.review_bound_record_paths)
+        self.assertEqual(
+            (
+                "scripts/accession_publication_units.py",
                 "scripts/generate_salgado_media.py",
                 "scripts/migrate_public_entities.py",
                 "scripts/publication_catalog.py",
                 "scripts/salgado_public_entities.py",
             ),
-            units.REVIEW_BOUND_PRESENTATION_UNITS[2].deterministic_generator_paths,
+            salgado.deterministic_generator_paths,
         )
 
     def test_inventory_and_catalog_consume_the_same_rows(self) -> None:
