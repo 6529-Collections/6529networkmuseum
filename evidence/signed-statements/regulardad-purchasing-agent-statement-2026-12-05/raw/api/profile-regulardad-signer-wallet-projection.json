@@ -1,0 +1,24 @@
+{
+  "observed_at": "2026-12-05T14:44:50Z",
+  "projection": {
+    "consolidated_wallets": [
+      {
+        "address": "0x4220132c9df1ab7bd2913f0fd03297c90e7cc6fe",
+        "ens": "memes.regulardad.eth"
+      },
+      {
+        "address": "0x7b5af6790381f932abae790e8b0d0ff50e287f8e",
+        "ens": "regulardad.eth"
+      },
+      {
+        "address": "0xd0b53c871a4c2ab5db77ad752aa950f781021982",
+        "ens": "safe.regulardad.eth"
+      }
+    ],
+    "handle": "RegularDad"
+  },
+  "projection_note": "Public-safe projection: the profile handle and the profile's consolidated wallets, each with its ENS name, in the response's order. The signing address is among them and the purchase wallet is not. The profile's other fields are not retained.",
+  "response_byte_length": 1249,
+  "response_sha256": "sha256:323ffe21875d90b395cbbc48e056747d78d36c9deb8949ab61dd42fcc297610f",
+  "source_url": "https://api.6529.io/api/profiles/RegularDad"
+}

@@ -1015,3 +1015,35 @@ funding record of 29 November 2026 and its evidence summary keep their wording
 and wallet checks; the amendment states the current view and quotes the
 earlier wording of each corrected page. The acquisition `6529NM-CA-2026-002`
 records the payment as verified. The amendment awaits independent review.
+
+## 2026-12-05: RegularDad's statement as purchasing agent (6529NM.2026.006)
+
+RegularDad signed the Statement of Purchasing Agent for Chromie Squiggle #6529
+from `0x7b5af6790381f932abae790e8b0d0ff50e287f8e` (regulardad.eth), a wallet his
+6529 profile lists, and posted the Etherscan link in the Museum Wave on
+5 December 2026. The 899 signed bytes are the text the Museum posted for him on
+4 December and recover the signer. The text names
+`0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2` as the wallet that received the
+card proceeds and paid the seller; that wallet is not on his profile. His
+signature of 29 November over the earlier text was not used: that text said
+he paid "from this address" and was signed from the profile wallet. The signed
+bytes and signature are kept in
+[`evidence/signed-statements/regulardad-purchasing-agent-statement-2026-12-05/`](../evidence/signed-statements/regulardad-purchasing-agent-statement-2026-12-05/manifest.json).
+
+Lot `.006` gains `6529NM.2026.006.STMT-AMD-02`, a `SIGNED_STATEMENT_AMENDMENT`
+of kind `purchasing_agent_statement`. It supersedes the authorization's
+statement about the executing agent and binds the three transactions the
+text names. The first is the Museum Safe's transfer of 2.513665 ETH of the
+proceeds to the purchase wallet, an `agent_funding` event read from the Safe's
+inner call. The others are the seller's transfer of the token to the Museum and
+the payment. The seller
+sent the token straight to the Museum, so that event comes from the seller and
+the payment moves no token. `signer_link` records the purchase wallet the text
+names and the profile reading, which keeps the profile's three wallets with the
+signer among them; the validator requires both when the signer is not the
+executing agent. The evidence fixes only a window for the signing, so the
+statement records `signed_between` (the Museum's post of the text to
+RegularDad's post of the link) and `published_on`, not `signed_on`. The rule is
+in the
+[accession standard](accession-standard.md#statements-signed-by-purchasing-agents-after-accession).
+The title binding stays as recorded. The amendment awaits independent review.

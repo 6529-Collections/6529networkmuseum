@@ -203,25 +203,45 @@ visitor page no longer carries its current wording.
 
 ### Statements signed by purchasing agents after accession
 
-The executing agent of an acquisition authorization, who bought the work with
-the funds raised and sent it to the Museum, may later sign a statement of how
-the purchase was carried out. It is recorded as a `SIGNED_STATEMENT_AMENDMENT`
-of kind `purchasing_agent_statement` that names the acquisition authorization
-in `supersedes` and replaces its statement about the executing agent. Each
-transaction the statement names is bound, in `agent_events`, to the event the
-Museum already records for it, in the acquisition authorization or an evidence
-summary, and to that event's retained transaction and receipt; no second copy
-is kept.
+The executing agent of an acquisition authorization bought the work with the
+funds raised, or paid a seller who sent it to the Museum. The agent may later
+sign a statement of how the purchase was carried out. It is recorded as a
+`SIGNED_STATEMENT_AMENDMENT` of kind `purchasing_agent_statement` that names
+the acquisition authorization in `supersedes` and replaces its statement about
+the executing agent. Each transaction the statement names is bound, in
+`agent_events`, to the event the Museum already records for it in the
+acquisition authorization or an evidence summary. It is also bound to that
+event's retained transaction and receipt; no second copy is kept. A transfer
+of funds to the agent that the statement names, such as the Museum Safe's
+transfer of the proceeds, is bound as an `agent_funding` event with the amount
+the agent received in `credited_wei`.
 
 Validation recovers the signer from the retained bytes and requires it to be
-the executing agent the acquisition authorization names. Each event must match
-its retained transaction and receipt and the recorded event, and the signed
-text must name its transaction and block. The purchase and every custody
-receipt of the authorization must be among the events, and each receipt must
-move the recorded token by the log the authorization records. Where the
-statement rounds an amount, `stated_amount` quotes it and must round from the
-exact `value_wei`. The certificate's title binding is unchanged: the agent's
-statement confirms that the interest the agent held passed with the transfer.
+the executing agent the acquisition authorization names, or a wallet the
+agent's 6529 profile lists. In the second case `signer_link` names the
+executing agent's address, which the signed text must also name. A retained
+reading of the profile, listed in the statement's own evidence manifest, must
+give the profile's wallets under the signatory's handle, and the signer must be
+among them. Each event must match its retained transaction and receipt and the
+recorded event, whose pointer must reach the event itself with every compared
+field. The signed text must name each event's transaction, and every
+transaction hash in the signed text must be bound by an event. The executing
+agent sends every event except two. The custody receipt of a token the seller
+sent to the Museum directly (`seller_direct_delivery`) runs from the seller. An
+`agent_funding` event must credit `credited_wei` to the agent, as a plain
+transfer or as a Safe's successful inner call with no data. The purchase and
+every custody receipt of the authorization must be among the events. Each
+custody receipt, and a purchase that delivers the token to the agent, must move
+the recorded token by the log the authorization records. Where the statement
+rounds an amount, `stated_amount` quotes it and must round from the exact
+`value_wei`, or from `credited_wei` for a funding event. The certificate's
+title binding is unchanged: the agent's statement confirms that the agent kept
+no interest in the work.
+
+Where the evidence fixes the day of signing, the statement records it in
+`signed_on`. Where it fixes only a window, `signed_between` gives the earliest
+and latest moments, such as the posting of the text to sign and the publication
+of the signature. `published_on` gives the UTC day of the latest.
 
 ### Fields corrected after accession
 

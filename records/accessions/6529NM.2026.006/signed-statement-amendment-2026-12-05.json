@@ -1,0 +1,270 @@
+{
+  "$schema": "https://6529networkmuseum.org/schemas/record-envelope-v1.json",
+  "envelope": {
+    "contentHash": {
+      "algorithm": 1,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0xbcdca7a648dea0d52f64c51abb94ae887787b858c6a9734a9dcd82aa956ef336"
+    },
+    "effectiveAt": 1796482200,
+    "recordType": "SIGNED_STATEMENT_AMENDMENT",
+    "schemaId": "0x99e319c6214849ac8fef0c0496f0200f8b86f60a169ff357dabc8a90a96c6c77",
+    "signatureHash": {
+      "algorithm": 2,
+      "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+      "digest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "signatureScheme": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "subjectId": "0xf2d0a157c8e468f3babce8609187bd53c94e349dee3f4129c494f8369bbbfb62",
+    "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.006/signed-statement-amendment-2026-12-05.json"
+  },
+  "payload": {
+    "accession_lot_id": "6529NM.2026.006",
+    "agent_events": [
+      {
+        "block_number": 26191622,
+        "credited_wei": "2513665000000000000",
+        "from": "0x840710fff13d70111323380bebfa9de5cebf95eb",
+        "receipt_response_path": "evidence/chromie-squiggle-6529-funding/raw/rpc/0006-safe-transfer-receipt-response.json",
+        "receipt_status": "0x1",
+        "recorded_in": {
+          "path": "evidence/chromie-squiggle-6529-funding/summary.json",
+          "pointer": "/safe_transfer"
+        },
+        "role": "agent_funding",
+        "stated_amount": "2.513665 ETH",
+        "to": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+        "transaction_hash": "0x618d011c16eb54937dbfe568aa6185b95f904f976f0ebfd9904623e94cdfcea1",
+        "transaction_response_path": "evidence/chromie-squiggle-6529-funding/raw/rpc/0005-safe-transfer-transaction-response.json",
+        "value_wei": "0"
+      },
+      {
+        "block_number": 26227396,
+        "from": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+        "receipt_response_path": "evidence/chromie-squiggle-6529-funding/raw/rpc/0010-seller-payment-receipt-response.json",
+        "receipt_status": "0x1",
+        "recorded_in": {
+          "path": "records/accessions/6529NM.2026.006/acquisition-authorization.json",
+          "pointer": "/consideration/payment_transaction"
+        },
+        "role": "purchase",
+        "stated_amount": "3.01 ETH",
+        "to": "0xb37b10229f92741aa21e122fdb0c33d2a46b9247",
+        "transaction_hash": "0x8895c9e85bd2e38f1527d95ddd384a5734ac925631a0a66750909c0159ebb59e",
+        "transaction_response_path": "evidence/chromie-squiggle-6529-funding/raw/rpc/0009-seller-payment-transaction-response.json",
+        "value_wei": "3010000000000000000"
+      },
+      {
+        "block_number": 26227049,
+        "from": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+        "receipt_response_path": "evidence/chromie-squiggle-6529-custody/raw/rpc/0008-museum-receipt-receipt-response.json",
+        "receipt_status": "0x1",
+        "recorded_in": {
+          "path": "records/accessions/6529NM.2026.006/acquisition-authorization.json",
+          "pointer": "/custody_receipts/0"
+        },
+        "role": "museum_receipt",
+        "to": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+        "transaction_hash": "0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6",
+        "transaction_response_path": "evidence/chromie-squiggle-6529-custody/raw/rpc/0007-museum-receipt-transaction-response.json",
+        "value_wei": "0"
+      }
+    ],
+    "constructor": {
+      "id": "claude-task:regulardad-statement-2026-12-05",
+      "observed_at": "2026-12-05T14:50:00Z",
+      "role": "constructor"
+    },
+    "created_at": "2026-12-05T14:50:00Z",
+    "effective_at": "2026-12-05T14:50:00Z",
+    "evidence_refs": [
+      {
+        "evidence_class": "B",
+        "label": "Statement of Purchasing Agent: signed text",
+        "notes": "Repository path evidence/signed-statements/regulardad-purchasing-agent-statement-2026-12-05/signed-message.txt. Signer recovered from these bytes on 2026-12-05 with Foundry cast 1.7.1 (14:45:48Z) and scripts/eip191.py.",
+        "observed_at": "2026-12-05T14:45:48Z",
+        "sha256": "sha256:e42251d30c39e6dbbf322bc3268f8471c91818d4ebf44a5c4f13783752eec663",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/2e7eab5186a0c6a4efb2298cc9bf5ab1611e717c"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Statement of Purchasing Agent: signature, signer and verification",
+        "notes": "Repository path evidence/signed-statements/regulardad-purchasing-agent-statement-2026-12-05/signature.json.",
+        "observed_at": "2026-12-05T14:45:48Z",
+        "sha256": "sha256:b0d666b8d65af3bca805e3c02b3762f5d9f815849648394a36347dfaeeec8c77",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/a1a7554b3330d0001af3f743b96b012b164256a8"
+      },
+      {
+        "evidence_class": "C",
+        "label": "Statement of Purchasing Agent: file list with checksums",
+        "notes": "Repository path evidence/signed-statements/regulardad-purchasing-agent-statement-2026-12-05/manifest.json.",
+        "observed_at": "2026-12-05T14:45:48Z",
+        "sha256": "sha256:469f43c32533d6b5f21e66e30236eb277987b9f54fd86af8ee154e3eded01fb0",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/d500305a1beaa3d78cd0b7a659cd1fdd5c90e0e3"
+      },
+      {
+        "evidence_class": "D",
+        "label": "Etherscan: verified signature",
+        "notes": "Published by the signer, who posted this link in the 6529 Network Museum Wave (serial 1740363). The signature, signer and signed text are kept in the statement's package.",
+        "observed_at": "2026-12-05T14:45:48Z",
+        "sha256": "not_available_local",
+        "uri": "https://etherscan.io/verifySig/344228"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave: RegularDad's link to the signature",
+        "notes": "Serial 1740363, 5 December 2026, 14:28:20 UTC, a reply to serial 1738230.",
+        "observed_at": "2026-12-05T14:44:50Z",
+        "sha256": "sha256:49ffb85afdd0e0550d0beda43b9d35362c11d66e3b0ade0b084bf32b0af22204",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/eaaa1ec57b4b5374374a540402dd875281f344f8"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Museum Wave: the statement's text",
+        "notes": "Serial 1738230, 4 December 2026, 13:20:06 UTC; it carries the exact signed text.",
+        "observed_at": "2026-12-05T14:44:50Z",
+        "sha256": "sha256:005558e2b847421341c4b6ae8ffd71edb8c7e8c1ce8aa160b8dd4da3be14adc1",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/c945e291fdc3f87841edfcfc641a7733e213ec86"
+      },
+      {
+        "evidence_class": "B",
+        "label": "6529 profile RegularDad: its consolidated wallets",
+        "notes": "The projection keeps the profile's handle and its three consolidated wallets. The signing address, regulardad.eth, is among them; the purchase wallet is not.",
+        "observed_at": "2026-12-05T14:44:50Z",
+        "sha256": "sha256:b27d64b9789556123226f761d67dc929bba44dfe5cb38d79b8561e2a65b0e08b",
+        "uri": "https://api.github.com/repos/6529-Collections/6529networkmuseum/git/blobs/958310a58e8c887af1b303cd595728d1a1c3818e"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Funding evidence summary: card payout, Safe transfer, payment and balance checkpoints",
+        "observed_at": "2026-11-29T13:27:25.242Z",
+        "sha256": "sha256:e7ad15ebcc688dcca64e59f058ceae941ff37039c68fc4b815ff6d2d08d68568",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-funding/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Finalized custody summary",
+        "observed_at": "2026-11-29T13:27:39.859Z",
+        "sha256": "sha256:badf827878765063a43d7d79bf23cad7bf8cb39035da988df4595e0e3c9fdf74",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-custody/summary.json"
+      }
+    ],
+    "non_claims": [
+      "Title stays as recorded in 6529NM-ACC-2026-006; the seller's transfer and the payment are unchanged.",
+      "The Museum ties the signing address to RegularDad through the statement itself, the ENS name regulardad.eth and the 6529 profile RegularDad, which lists the address. The purchase wallet is not on that profile; the statement, signed from the profile wallet, names it as the wallet RegularDad used.",
+      "The evidence does not fix the day of signing. The signature was made between the Museum's post of the text, 4 December 2026, 13:20:06 UTC, and RegularDad's post of the link, 5 December 2026, 14:28:20 UTC; the record gives that window and the day of the link.",
+      "No valuation, tax or accounting claim is made."
+    ],
+    "observed_at": "2026-12-05T14:45:48Z",
+    "payload_sha256": "sha256:2106f1af2b99d04979001584e040c145fc4c987b832530ef0617edd70c2d3913",
+    "preserved_statements": [],
+    "prior_payload_sha256": "sha256:8acd3351dcaf5cf94ee0f81942290802a70aeda1e1382d7207437e952b945a84",
+    "record_effect": [
+      "RegularDad's statement as purchasing agent (SHA-256 e42251d30c39e6dbbf322bc3268f8471c91818d4ebf44a5c4f13783752eec663) is added to the acquisition record.",
+      "The statement is bound to the three transactions it names, which the Museum already records: the Museum Safe's transfer of 2.513665 ETH of the card proceeds to the purchase wallet, the seller's transfer of the token to the Museum and the payment to the seller. It was signed from 0x7b5af6790381f932abae790e8b0d0ff50e287f8e (regulardad.eth), a wallet the 6529 profile RegularDad lists, and names the purchase wallet 0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2, which sent the payment.",
+      "The acquisition authorization 6529NM.2026.006.AQA-01 keeps its original wording; the wording that now applies is quoted beside the original in this record.",
+      "Each visitor page listed in this record now names the statement; any wording it replaced is quoted beside the new.",
+      "Title, custody, accession date, rights, condition and display records are unchanged, and the remainder in the purchase wallet stays outside the accession."
+    ],
+    "record_id": "6529NM.2026.006.STMT-AMD-02",
+    "record_status": "review_pending",
+    "record_type": "SIGNED_STATEMENT_AMENDMENT",
+    "record_version": "1.0.0",
+    "references": [
+      "6529NM.2026.006",
+      "6529NM.2026.006.AQA-01",
+      "6529NM-ACC-2026-006",
+      "6529NM.2026.006.STMT-AMD-01"
+    ],
+    "review_status": "pending_independent_review",
+    "reviewer": null,
+    "revised_public_statements": [
+      {
+        "current_statement": "On 5 December 2026 RegularDad published a statement as purchasing agent, signed from regulardad.eth, a wallet his 6529 profile lists. It names the purchase wallet, which he calls a Network Museum hot wallet; the Museum Safe's transfer of the card proceeds to it; the token's transfer to the Museum; and the payment. It ends: \"I kept no interest in the work.\"[^17]",
+        "path": "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
+        "statement": null
+      },
+      {
+        "current_statement": "- **Proposer and purchasing agent:** RegularDad (@aRegularDad), who proposed Meme Card #550, coordinated the search and paid the seller, as his signed statement records.[^17]",
+        "path": "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
+        "statement": "- **Proposer and purchasing agent:** RegularDad (@aRegularDad), who proposed Meme Card #550, coordinated the search and paid the seller."
+      },
+      {
+        "current_statement": "[^17]: RegularDad, statement of the purchasing agent, signed with regulardad.eth, a wallet his 6529 profile lists, [published on Etherscan](https://etherscan.io/verifySig/344228) and posted in the 6529 Network Museum's discussion on 6529.io, 5 December 2026. The signed text is given in [Sources and chronology](source-and-chronology.md).",
+        "path": "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
+        "statement": null
+      },
+      {
+        "current_statement": "Revised on 5 December 2026 with RegularDad's statement as purchasing agent.",
+        "path": "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
+        "statement": null
+      },
+      {
+        "current_statement": "On 5 December 2026 RegularDad published a statement as purchasing agent, signed from regulardad.eth, a wallet his 6529 profile lists: it names the purchase wallet, the transfer to the Museum and the payment, and states that he kept no interest in the work.",
+        "path": "records/accessions/6529NM.2026.006/public/acquisition-authorization.md",
+        "statement": null
+      },
+      {
+        "current_statement": "Purchasing agent's statement: signed statement amendment 6529NM.2026.006.STMT-AMD-02.",
+        "path": "records/accessions/6529NM.2026.006/public/acquisition-authorization.md",
+        "statement": null
+      },
+      {
+        "current_statement": "| 5 December 2026, 14:28:20 | RegularDad posts a link to a statement of the purchasing agent, published on Etherscan and signed from `0x7b5af6790381f932abae790e8b0d0ff50e287f8e` (regulardad.eth), a wallet his 6529 profile lists. The Museum had posted the text for him to sign on 4 December 2026. Under the heading \"6529 Network Museum - Statement of Purchasing Agent\" it reads: \"I, RegularDad, acted for the 6529 Network Museum to buy Chromie Squiggle #6529 with the artist proceeds of Meme Card #550, which the 6529 Network chose on the Main Stage (decision 1400081). For the purchase I used the wallet 0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2 as a Network Museum hot wallet. It received 2.513665 ETH of those proceeds from the Museum Safe in transaction 0x618d011c16eb54937dbfe568aa6185b95f904f976f0ebfd9904623e94cdfcea1, and 0.5 ETH from MadaCollects. The seller sent the Squiggle directly to the Museum at 0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c (networkmuseum.6529.eth) in transaction 0xcafeb32bd326e9e466e88eaafba67f20e968ffd53eb667ee957c503415d4abe6, and I paid the seller 3.01 ETH from that wallet in transaction 0x8895c9e85bd2e38f1527d95ddd384a5734ac925631a0a66750909c0159ebb59e. I kept no interest in the work.\" | statement of the purchasing agent package (B) |",
+        "path": "records/accessions/6529NM.2026.006/public/source-and-chronology.md",
+        "statement": null
+      },
+      {
+        "current_statement": "| `evidence/signed-statements/regulardad-purchasing-agent-statement-2026-12-05/` | RegularDad's statement of the purchasing agent as signed, its signature and the check of its signer; the two Museum Wave messages that carried the text and the link; the 6529 profile entry for the signing address |",
+        "path": "records/accessions/6529NM.2026.006/public/source-and-chronology.md",
+        "statement": null
+      },
+      {
+        "current_statement": "Version 3, 5 December 2026, adds RegularDad's statement of the purchasing agent.",
+        "path": "records/accessions/6529NM.2026.006/public/source-and-chronology.md",
+        "statement": null
+      }
+    ],
+    "schema_id": "0x99e319c6214849ac8fef0c0496f0200f8b86f60a169ff357dabc8a90a96c6c77",
+    "signed_statement": {
+      "evidence_manifest_path": "evidence/signed-statements/regulardad-purchasing-agent-statement-2026-12-05/manifest.json",
+      "evidence_manifest_sha256": "sha256:469f43c32533d6b5f21e66e30236eb277987b9f54fd86af8ee154e3eded01fb0",
+      "kind": "purchasing_agent_statement",
+      "message_path": "evidence/signed-statements/regulardad-purchasing-agent-statement-2026-12-05/signed-message.txt",
+      "message_sha256": "sha256:e42251d30c39e6dbbf322bc3268f8471c91818d4ebf44a5c4f13783752eec663",
+      "message_size": 899,
+      "name": "Statement of Purchasing Agent",
+      "publication_uri": "https://etherscan.io/verifySig/344228",
+      "published_on": "2026-12-05",
+      "reference": "6529NM.2026.006.STMT-02",
+      "signatory": "RegularDad",
+      "signature": "0x7492f56f5b1f0fdefc20782c15065875eddeb6b0a57bcdf48ba40c540e42562c10b4b40bb5b64038ae6cc757dea8495b9af070875971ba2555165bf77a4167e01c",
+      "signature_scheme": "eip191_personal_sign",
+      "signed_between": {
+        "earliest": "2026-12-04T13:20:06.513Z",
+        "latest": "2026-12-05T14:28:20.803Z"
+      },
+      "signer_address": "0x7b5af6790381f932abae790e8b0d0ff50e287f8e",
+      "signer_ens": "regulardad.eth",
+      "signer_link": {
+        "acting_address": "0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2",
+        "kind": "profile_wallet",
+        "profile_evidence_path": "evidence/signed-statements/regulardad-purchasing-agent-statement-2026-12-05/raw/api/profile-regulardad-signer-wallet-projection.json",
+        "profile_handle": "RegularDad"
+      }
+    },
+    "subject_id": "6529NM.2026.006",
+    "superseded_statements": [
+      {
+        "current_statement": "RegularDad, who proposed the card and coordinated the purchase, received the card proceeds from the Museum Safe and MadaCollects's 0.5 ETH in a purchase wallet used for nothing else, 0x4616575b0fb13c2ea80b24d9236b9031fd8af8c2, and paid the seller from it. The token never passed through that wallet. On 5 December 2026 RegularDad published a statement as purchasing agent, signed from 0x7b5af6790381f932abae790e8b0d0ff50e287f8e (regulardad.eth), a wallet his 6529 profile lists: it names that wallet as the one he used for the purchase, the Museum Safe's transfer of the card proceeds to it, the token's transfer to the Museum and the payment, and states that he kept no interest in the work.",
+        "path": "records/accessions/6529NM.2026.006/acquisition-authorization.json",
+        "pointer": "/executing_agent/statement",
+        "record_id": "6529NM.2026.006.AQA-01",
+        "statement": "RegularDad, who proposed the card and coordinated the purchase, received the card proceeds from the Museum Safe and the supplementary contribution in a purchase wallet used for nothing else, and paid the seller from it. The token never passed through that wallet; the coordinator asserts no interest in it."
+      }
+    ],
+    "supersedes": "6529NM.2026.006.AQA-01",
+    "supersession_reason": "RegularDad published a statement as purchasing agent on 5 December 2026, signed from a wallet his 6529 profile lists. It names the purchase wallet; the Museum Safe's transfer of the card proceeds to it; the token's transfer to the Museum; and the payment. The statement is added to the acquisition record; the purchase, its payment and the accession stay as recorded.",
+    "visibility": "public"
+  }
+}
