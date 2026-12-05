@@ -190,6 +190,32 @@ class AccessionPublicationUnitTests(unittest.TestCase):
             )
             self.assertEqual([], catalog._review_bound_presentation_units(set()))
 
+    def test_published_units_without_review_promotion_keep_generator_identity(self) -> None:
+        # A published presentation manifest binds its unit's generators between
+        # candidate A and reviewed B even when the manifest carries no review
+        # promotion (lot .005 since 4 December 2026).
+        salgado = units.presentation_manifest_path("6529NM.2026.005")
+        self.assertNotIn(salgado, [unit.presentation_manifest_path for unit in units.REVIEW_BOUND_PRESENTATION_UNITS])
+        paths = catalog._published_presentation_generator_paths({salgado})
+        self.assertIn("scripts/generate_salgado_media.py", paths)
+        self.assertIn("scripts/salgado_public_entities.py", paths)
+        self.assertEqual([], catalog._review_bound_presentation_units({salgado}))
+        self.assertEqual(set(), catalog._published_presentation_generator_paths(set()))
+
+        lot = "6529NM.2026.906"
+        unit = units.AccessionPublicationUnit(
+            accession_lot_id=lot,
+            presentation_manifest_path=units.presentation_manifest_path(lot),
+            deterministic_generator_paths=("scripts/example_unreviewed_generator.py",),
+        )
+        with patch.object(catalog, "ACCESSION_PUBLICATION_UNITS", (*units.ACCESSION_PUBLICATION_UNITS, unit)):
+            self.assertEqual(
+                {"scripts/example_unreviewed_generator.py"},
+                catalog._published_presentation_generator_paths({unit.presentation_manifest_path}),
+            )
+            self.assertEqual([], catalog._review_bound_presentation_units({unit.presentation_manifest_path}))
+            self.assertEqual(set(), catalog._published_presentation_generator_paths({salgado + ".unpublished"}))
+
     def test_unit_table_rejects_ambiguous_rows(self) -> None:
         vera = units.ACCESSION_PUBLICATION_UNITS[1]
         with self.assertRaisesRegex(ValueError, "must not repeat a lot"):

@@ -69,7 +69,10 @@ record `6529NM.2026.005.DISPLAY-01`, as lot `.002`'s manifest does, and keeps
 ([RIGHTS.md](../../RIGHTS.md#display-of-the-collection)), so display waits on no review.
 `scripts/generate_salgado_media.py` builds and checks that state, and
 `scripts/accession_publication_units.py` no longer holds the lot's presentation for a review
-promotion; its records stay review-bound.
+promotion; its records stay review-bound. `scripts/publication_catalog.py` compares the
+generators of every unit whose presentation manifest is published between candidate A and
+reviewed B, review-bound or not, so `generate_salgado_media.py` and `salgado_public_entities.py`
+stay bound.
 
 ## 5. The payment for *Checkpoint*
 
