@@ -14,8 +14,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": ".github/6529bot.yml",
-      "sha256": "sha256:9ceabb8f2e38b2a39ebfe87352a7b153e7e6ccf4d72bb9a1b844763c8156bb69",
-      "size": 1821
+      "sha256": "sha256:ba8e0f69f0fede1902f97555f5e68b8a0e3e6ce37569269e19f625b78c3b8ee6",
+      "size": 1762
     },
     {
       "byte_mode": "lf-normalized",
@@ -39439,9 +39439,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x2c44e6585a2185a5c76b158b0c837cb5921e2db88bbb2d8c03bf368207dc5cef"
+    "digest": "0x6a772cd7d211524d1573e79299266dfce11819edf323b283259807822602355b"
   },
-  "manifest_sha256": "sha256:5cb85ac709af51ae50f9f366750dcc579a8985cfa03f4e195889188c92663655",
+  "manifest_sha256": "sha256:08cce0182d71f963533a3e637f29422fd721d5ddc52bee8a34e1f2dba56f2bf2",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
