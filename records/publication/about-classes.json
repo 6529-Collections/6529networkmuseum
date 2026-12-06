@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/about-classes.schema.json",
+  "record_control": {
+    "revision": 1,
+    "record_status": "constructed",
+    "constructor": {
+      "actor_id": "claude-task:museum-release-8-2026-12-06",
+      "role": "constructor",
+      "constructed_at": "2026-12-06T17:00:00Z"
+    },
+    "review": null
+  },
+  "$comment": "The class of each text the Museum files under About. The release builder copies each into the text's document record as ext.6529networkmuseum.document_class. Classes: institutional_statement (what the Museum is and how its record works), founding_note (the founding principles), museum_standard (a standard the Museum wrote for its own work), adopted_standard (an outside standard the Museum adopts, explained in the Museum's words), report (an account of how the Museum recorded one gift).",
+  "classes": {
+    "docs/curatorial-publication-standard.md": "museum_standard",
+    "docs/data-architecture.md": "museum_standard",
+    "docs/data-architecture/bagit.md": "adopted_standard",
+    "docs/data-architecture/c2pa.md": "adopted_standard",
+    "docs/data-architecture/caip-19.md": "adopted_standard",
+    "docs/data-architecture/casey-reas-implementation.md": "report",
+    "docs/data-architecture/cidoc-crm.md": "adopted_standard",
+    "docs/data-architecture/getty-aat-ulan.md": "adopted_standard",
+    "docs/data-architecture/iiif.md": "adopted_standard",
+    "docs/data-architecture/lido.md": "adopted_standard",
+    "docs/data-architecture/ocfl.md": "adopted_standard",
+    "docs/data-architecture/premis.md": "adopted_standard",
+    "docs/data-architecture/prov-o.md": "adopted_standard",
+    "docs/data-architecture/spectrum.md": "adopted_standard",
+    "docs/generative-system-analysis.md": "museum_standard",
+    "docs/generative-trait-analysis.md": "museum_standard",
+    "docs/onchain-design.md": "museum_standard",
+    "docs/onchain-transition.md": "institutional_statement",
+    "docs/open-museum.md": "institutional_statement",
+    "docs/public-entity-publication-contract.md": "museum_standard",
+    "docs/public-information-architecture.md": "museum_standard",
+    "docs/the-museum-of-the-network.md": "institutional_statement",
+    "policies/founding-and-operating-principles.md": "founding_note"
+  }
+}

@@ -240,6 +240,7 @@ Status vocabulary:
 
 | File | Status | Contents |
 |---|---|---|
+| [`notes/wip/2026-12-06-about-classes-and-links.md`](notes/wip/2026-12-06-about-classes-and-links.md) | active publication note | Each About text's class, adopted outside standards apart from the Museum's own, and links in the Museum's statement |
 | [`notes/wip/2026-12-06-review-round6-docs.md`](notes/wip/2026-12-06-review-round6-docs.md) | active correction note | Docs fixed after the 6 December review: Python 3.12, the Stream test switch, who reviews a record and what reviewer IDs mean, record versions, the 6529 Provenance status, the manifest format, the README tables and the standards essay |
 | [`notes/wip/2026-12-05-visitor-code-fixes.md`](notes/wip/2026-12-05-visitor-code-fixes.md) | active correction note | Codes left in visitor text after release 2: four record titles in words, the Assembly rights text naming the display rule, date notes without field names, and the title basis of two Bourdin works |
 | [`notes/wip/2026-12-06-gift-vote-wording.md`](notes/wip/2026-12-06-gift-vote-wording.md) | active correction note | The Salgado and Assembly gift votes say what the vote decides; the standards essay links the Museum's site |
