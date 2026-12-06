@@ -8,7 +8,10 @@ acceptance follows the checks, but it read as if the vote decided nothing.
 
 Both now end: "The vote decides that the Museum takes this gift. Under the gift policy adopted on 10
 August 2026, the Museum formally accepts and accessions the works once they arrive and pass its title,
-rights and custody checks." Both votes came after the policy's adoption. The records were resealed
+rights and custody checks." Both votes came after the policy's adoption. The Salgado record already said
+that acceptance and accession follow the checks, so its earlier sentence now lists only the checks:
+"Donor authority, legal title, gift terms, rights, technical review, transfer, custody receipt, condition
+and preservation are checked after the vote." The records were resealed
 (`payload_sha256` and the envelope's content hash), after checking that resealing each unchanged record
 reproduced its committed bytes. No other record cites either record's digest.
 
@@ -18,5 +21,6 @@ any work or asset": adopting a policy accepts nothing. The earlier gift votes, `
 .003's says when the Museum accepted the work.
 
 The essay *The Collection in Museum Standards* linked the retired preview address
-`6529.io/museum/network-onchain`. Its `[^registry]` note now gives `6529.io/museum/network`, the
-Museum's site. The visitor corpus bundle and the release record manifest were regenerated.
+`6529.io/museum/network-onchain`. The sentence the note supports now names the Museum's site at
+6529.io, which checks every record in the browser before showing it, and the `[^registry]` note gives
+`6529.io/museum/network`. The visitor corpus bundle and the release record manifest were regenerated.
