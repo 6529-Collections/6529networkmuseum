@@ -122,8 +122,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/catalogue-model.md",
-      "sha256": "sha256:a19b5421af4c8dc441b47d320cc48c8a5373f86eb6c0a4ffc5ba8718b110c4aa",
-      "size": 18337
+      "sha256": "sha256:6cb1d83a4cf780a7fa89438f2f8165c59d008118341aee8df42d37962cf1174d",
+      "size": 18414
     },
     {
       "byte_mode": "lf-normalized",
@@ -38293,8 +38293,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/acquire_wave_vote_tallies.py",
-      "sha256": "sha256:900c40e7254dc94c3581f8d308f310dbfa792ea4cdd5495f5c3e3b44149c474c",
-      "size": 18471
+      "sha256": "sha256:9886a12c959ca3428c1334d3390d1004fb79d8bf239d88c1f9576883807b51a3",
+      "size": 18824
     },
     {
       "byte_mode": "lf-normalized",
@@ -39565,8 +39565,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "tests/test_wave_vote_tallies.py",
-      "sha256": "sha256:c78886ae6b09594d962ce090961f8008fc62ae8db370598ea1a1ef9dfb82324b",
-      "size": 4400
+      "sha256": "sha256:a748c0baf5c6a8cb86e85b0368392abe8c03ce92687ea04777e5aea84087c709",
+      "size": 4647
     },
     {
       "byte_mode": "lf-normalized",
@@ -39606,9 +39606,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x7a441246f0832476559006da7f2d7f6a1371a4d7b2ff8a2d9e682c0a5266aa4f"
+    "digest": "0x9aa5ef0eb05b79571b196a3fbd36d6f7ab613bf9223d15b8e60662f4ee673481"
   },
-  "manifest_sha256": "sha256:be06a455ef288f27b071a7bd590929d16cd1ca552786720521f13e043b4cf412",
+  "manifest_sha256": "sha256:3a5f7355332d692fd84acc8c3cb2493123e45fdfa2e00d5c4ea9f6947545025b",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

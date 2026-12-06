@@ -1317,7 +1317,7 @@
  "notes": [
   "The counted weights are the Wave's record of each voter's vote at its decision, which the API keeps unchanged for a winning drop. vote_total is the final vote the Wave stored when it decided, kept apart from the per-voter list; list_minus_vote_total gives the difference.",
   "The Wave counts each vote as its mean over the 24 hours before the decision, so a vote changed in that window counts in proportion to how long it stood. recompute gives how many counted weights the vote changes reproduce.",
-  "A voter with counted 0 voted too late in the lock window for a whole unit of weight to count; the Wave's voter_count leaves them out.",
+  "A voter with counted 0 and a vote cast set it too late in the lock window for a whole unit of weight to count; the Wave's voter_count leaves them out.",
   "Handles and primary wallets are the API's values at the read, not at the vote."
  ],
  "recorded_decision_at": "2026-07-09T12:00:00Z"

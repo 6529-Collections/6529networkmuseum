@@ -410,7 +410,7 @@
     "profile_id": "0f82f1bb-87b4-11ee-9d82-029a0e4b6159",
     "handle": "GelatoGenesis",
     "primary_wallet": "0xb986cf96d32716bd8cbb22b0063c35d2768f64d9",
-    "direction": "against",
+    "direction": "withdrawn",
     "counted": 0,
     "cast": 0,
     "last_voted_at": "2026-06-02T14:45:00.000Z",
@@ -448,7 +448,7 @@
  "notes": [
   "The counted weights are the Wave's record of each voter's vote at its decision, which the API keeps unchanged for a winning drop. vote_total is the final vote the Wave stored when it decided, kept apart from the per-voter list; list_minus_vote_total gives the difference.",
   "The Wave counts each vote as its mean over the 24 hours before the decision, so a vote changed in that window counts in proportion to how long it stood. recompute gives how many counted weights the vote changes reproduce.",
-  "A voter with counted 0 voted too late in the lock window for a whole unit of weight to count; the Wave's voter_count leaves them out.",
+  "A voter whose direction is withdrawn set their vote back to 0 before the lock window began, so it counts 0; the Wave's voter_count leaves them out.",
   "Handles and primary wallets are the API's values at the read, not at the vote."
  ]
 }

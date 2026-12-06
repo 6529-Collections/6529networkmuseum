@@ -71,6 +71,10 @@ class WaveVoteTallies(unittest.TestCase):
             self.assertEqual(r["against"], sum(v["counted"] for v in r["voters"] if v["direction"] == "against"),
                              name)
             self.assertEqual(r["voters_listed"], len(r["voters"]), name)
+            for v in r["voters"]:
+                self.assertIn(v["direction"], ("for", "against", "withdrawn"), name)
+                if v["direction"] == "withdrawn":
+                    self.assertEqual((v["counted"], v["cast"]), (0, 0), name)
             self.assertEqual(r["voter_count"], sum(1 for v in r["voters"] if v["counted"]), name)
             if "decision_time" in r:
                 self.assertEqual(r["recompute"]["matching"], r["recompute"]["checked"], name)

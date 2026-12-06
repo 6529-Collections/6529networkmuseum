@@ -162,9 +162,10 @@ built. The Museum's separate artist and agent records for one person publish as 
 
 Each decision put to a Wave vote has a tally: a `PRV_OBSERVATION` `api_status` subject named
 `<decision>.TALLY-01`, whose `about` names the decision with role `primary`. Its `body.result` lists every voter
-with the 6529 profile ID, the handle and primary wallet as the API gave them, and the direction, `for` or
-`against`. Each voter also has the weight the Wave counted at its decision (`counted`), the vote as last set before
-the decision (`cast`), and each change to the vote with its time (`changes`). While voting is open, `counted` is the
+with the 6529 profile ID, and the handle and primary wallet as the API gave them. Each voter's direction is `for`,
+`against`, or `withdrawn` for a vote set back to 0 before the time lock began. Each voter also has the weight the Wave counted
+at its decision (`counted`), the vote as last set before the decision (`cast`), and each change to the vote with its
+time (`changes`). While voting is open, `counted` is the
 vote at the read. Beside the list the result gives the Wave's rules, when the proposal was posted (`proposed_at`), when
 the Wave decided (`decision_time`), and the totals.
 The observation cites the 6529 API answers it was derived from, each by its SHA-256 digest and CID; the

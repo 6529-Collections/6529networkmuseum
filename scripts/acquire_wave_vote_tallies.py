@@ -219,7 +219,7 @@ def derive(folder: Path, item: dict[str, Any], read_times: dict[str, str]) -> di
             "counted": abs(counted),
         }
         sign = counted or (h[-1][2] if h else 0)
-        entry["direction"] = "for" if sign > 0 else "against"
+        entry["direction"] = "for" if sign > 0 else "against" if sign < 0 else "withdrawn"
         if h:
             entry["cast"] = abs(h[-1][2])
             entry["last_voted_at"] = utc_ms(h[-1][0])
@@ -292,9 +292,12 @@ def derive(folder: Path, item: dict[str, Any], read_times: dict[str, str]) -> di
         tally["notes"].append(f"The Wave counts each vote as its mean over the {lock // 3_600_000} hours before "
                               "the decision, so a vote changed in that window counts in proportion to how long "
                               "it stood. recompute gives how many counted weights the vote changes reproduce.")
-    if any(not v["counted"] for v in voters):
-        tally["notes"].append("A voter with counted 0 voted too late in the lock window for a whole unit of weight "
-                              "to count; the Wave's voter_count leaves them out.")
+    if any(v["direction"] == "withdrawn" for v in voters):
+        tally["notes"].append("A voter whose direction is withdrawn set their vote back to 0 before the lock window "
+                              "began, so it counts 0; the Wave's voter_count leaves them out.")
+    if any(not v["counted"] and v["direction"] != "withdrawn" for v in voters):
+        tally["notes"].append("A voter with counted 0 and a vote cast set it too late in the lock window for a whole "
+                              "unit of weight to count; the Wave's voter_count leaves them out.")
     tally["notes"].append("Handles and primary wallets are the API's values at the read, not at the vote.")
     return tally
 

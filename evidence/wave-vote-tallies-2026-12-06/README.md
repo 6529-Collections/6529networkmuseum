@@ -43,8 +43,9 @@ is decided, the Wave keeps each voter's counted weight, and the voters endpoint 
 35 decided votes the script recomputed every counted weight from the vote changes, the decision time and the time
 lock, in whole numbers: all 1,327 match.
 
-29 voters have a counted weight of 0: their vote stood too short a time before the decision to count a whole unit.
-The Wave's own voter count leaves them out, and in every tally the voters with a non-zero weight equal that count.
+29 voters have a counted weight of 0. 27 of them set their vote back to 0 before the 24 hours began, and their
+direction is `withdrawn`. The other 2 set a vote of 1 and 5 TDH too late for a whole unit to count. The Wave's own
+voter count leaves all 29 out, and in every tally the voters with a weight above 0 equal that count.
 
 ## The totals
 
