@@ -61,9 +61,15 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": ".github/scripts/unittest_shard.py",
+      "sha256": "sha256:c9435fc13caabdd87d0fa05e3b5a1067ecd9650a0532422a7a310f904247a5ce",
+      "size": 4479
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": ".github/workflows/museum-validation.yml",
-      "sha256": "sha256:efcffc80fd2c63ce5da28d719017c7e0c3f3153741591959dc7668d31b630678",
-      "size": 13544
+      "sha256": "sha256:9fef2f34788e9881bd93acd48fd8129c8051f6883c56645158279234a99a7dfe",
+      "size": 18336
     },
     {
       "byte_mode": "lf-normalized",
@@ -39594,9 +39600,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xb3e8d7fc839398fdfe9f1f3c30a363243e9be29651b65edb89d89dbd4cac8205"
+    "digest": "0x1476f1113963fa59ef57b3bfe55e187fad142bda1ae66e2bea3a0ec56e769843"
   },
-  "manifest_sha256": "sha256:d5301b1375ed44a7250f5ddb2ee90f6e0e0a517de5dd04d77aec9cbc56f292d2",
+  "manifest_sha256": "sha256:f05394e189056674ede9a5e073cbcf6d359519dbefef82cb6b34f827ba85ad88",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
