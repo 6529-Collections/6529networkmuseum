@@ -4994,7 +4994,7 @@ record, the object page and the alt text say 448, and the review is recorded on 
 
 ### 2026-12-06 - Wave vote tallies
 
-Branch `claude/vote-tallies` from `main` `d84a3b65`
+From `main` `d84a3b65`
 ([note](2026-12-06-wave-vote-tallies.md)). `scripts/acquire_wave_vote_tallies.py`
 read the 6529 API for the 36 decisions taken by a Wave vote and keeps its 119
 answers in `evidence/wave-vote-tallies-2026-12-06/`, with one tally per decision
