@@ -7,10 +7,10 @@ Changes for the next release on the beta.3 registry.
 An independent reviewer, not the constructor of the flash analysis, re-measured the retained GIF of *MAX PAIN*
 #4188/7394 (lot `6529NM.2026.004`) under WCAG 2.2 success criterion 2.3.1. The reviewer is an AI reviewer
 session, as the record model allows. It reran the retained method in `evidence/xcopy-max-pain-4188-display/`
-and reproduced every retained figure byte for byte. It then applied the test to the pixels a browser shows after
-shrinking the image, with four resampling filters. At 1,024 pixels, the size a 512-pixel animation reaches at 200
+and reproduced every retained figure byte for byte. It then modelled the image as a browser shrinks it, with four
+resampling filters, and applied the test to the resampled pixels. At 1,024 pixels, the size a 512-pixel animation reaches at 200
 percent browser zoom, the stricter reading covers 25.3 to 26.2 percent of a 10-degree field: over the 25 percent
-limit. At 960 pixels, the size of a 480-pixel animation at 200 percent zoom, it covers at most 24.9 percent, and
+limit. At 960 pixels, the size of a 480-pixel animation at 200 percent zoom, it covers at most 24.95 percent, and
 23.5 percent on the retained method. The reviewer set the cap at 480 CSS pixels, the largest tested width under
 the limit with every filter.
 

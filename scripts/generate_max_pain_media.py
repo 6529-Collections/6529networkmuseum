@@ -102,10 +102,10 @@ PENDING_BASIS = (
 )
 REVIEWED_BASIS = (
     FLASH_MEASUREMENT
-    + " An independent flash review reproduced these figures and measured the pixels a browser shows: at 1,024 px "
-    "(512 px at 200% zoom) the stricter reading covers 25.3% to 26.2%, over the 25% limit, and at 960 px (480 px at "
-    "200% zoom) at most 24.9%. It set the limit: the animation is shown no larger than min(480px, 100%) and is never "
-    "enlarged or shown full screen."
+    + " An independent flash review reran these measurements, which matched byte for byte, and modelled the image as "
+    "a browser resamples it: at 1,024 px (512 px at 200% zoom) the stricter reading covers 25.3% to 26.2%, over the "
+    "25% limit, and at 960 px (480 px at 200% zoom) at most 24.95%. The animation is therefore shown no larger than "
+    "min(480px, 100%) and is never enlarged or shown full screen."
 )
 DISPLAY_CONSTRAINTS = {
     "autoplay": False,

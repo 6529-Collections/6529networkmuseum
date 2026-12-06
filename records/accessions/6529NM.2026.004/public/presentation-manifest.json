@@ -14,7 +14,7 @@
       "reviewed_at": "2026-12-06T20:03:11Z",
       "reviewed_commit": "d84a3b650b7293694130ad922ba9a9b7f53bae8a",
       "outcome": "approved",
-      "payload_sha256": "sha256:ea8fef8ff2095b1908d5e49ead672d5cacedb0d7f4d0027b59cbc3a032ec99b9"
+      "payload_sha256": "sha256:487ac2df053b40337e9ffc0379f4fe892a219c299ffd24fd648bbfbeb99d2d31"
     }
   },
   "record_type": "ACCESSION_MEDIA_PRESENTATION",
@@ -155,7 +155,7 @@
           "max_css_width_px": 480,
           "max_css_width_status": "confirmed_by_flash_review",
           "fullscreen_or_enlarged_animation": "not_permitted",
-          "basis": "Museum technical measurement of the composited frames (2026-10-18; evidence/xcopy-max-pain-4188-display/flash-analysis-all-steps.json): eight frames at 50 ms loop without end; two color states alternate, 20 color changes a second (10 full cycles); black-and-white checkered streaks and mint outlines on black flash up to 10 times a second over about 5.5% of the image. Over all eight loop steps, counting every pixel with a qualifying transition, the largest flashing share of a WCAG 2.3.1 ten-degree field is 15.3% at 512 px, 24.9% at 1,024 px (512 px at 200% zoom), 33.4% at 1,536 px and 44.9% at 2,048 px; red transitions cover at most 0.6% at 512 px and 1.4% at 1,024 px. An independent flash review reproduced these figures and measured the pixels a browser shows: at 1,024 px (512 px at 200% zoom) the stricter reading covers 25.3% to 26.2%, over the 25% limit, and at 960 px (480 px at 200% zoom) at most 24.9%. It set the limit: the animation is shown no larger than min(480px, 100%) and is never enlarged or shown full screen."
+          "basis": "Museum technical measurement of the composited frames (2026-10-18; evidence/xcopy-max-pain-4188-display/flash-analysis-all-steps.json): eight frames at 50 ms loop without end; two color states alternate, 20 color changes a second (10 full cycles); black-and-white checkered streaks and mint outlines on black flash up to 10 times a second over about 5.5% of the image. Over all eight loop steps, counting every pixel with a qualifying transition, the largest flashing share of a WCAG 2.3.1 ten-degree field is 15.3% at 512 px, 24.9% at 1,024 px (512 px at 200% zoom), 33.4% at 1,536 px and 44.9% at 2,048 px; red transitions cover at most 0.6% at 512 px and 1.4% at 1,024 px. An independent flash review reran these measurements, which matched byte for byte, and modelled the image as a browser resamples it: at 1,024 px (512 px at 200% zoom) the stricter reading covers 25.3% to 26.2%, over the 25% limit, and at 960 px (480 px at 200% zoom) at most 24.95%. The animation is therefore shown no larger than min(480px, 100%) and is never enlarged or shown full screen."
         }
       }
     }

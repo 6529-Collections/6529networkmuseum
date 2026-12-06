@@ -18,7 +18,7 @@ The object page runs the live, interactive generator of *Chromie Squiggle #6529*
 - **Uncropped and unaltered.** Show the still and the live work at their 3:2 proportion, letterboxed where a frame differs. Never crop, recolour, filter or overlay the work; the Chromie Squiggles NFT License forbids modifying a Squiggle, including cropping or changing its colours.
 - **Still and live work together.** Thumbnails, collection cards and social images use the still. The object page offers the live generator in a 3:2 frame and tells the visitor how to use it: click to set the colours moving and to stop them, space bar for the background, arrow keys for speed.
 - **Live source.** The live work is the Art Blocks generator for this token, `https://generator.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529`. A rendering the Museum makes itself from the on-chain script, the token hash and p5.js 1.0.0 may replace the platform generator after a recorded comparison.
-- **Motion.** The live work moves only after a click and does not flash, so the page shows it under a reduced-motion preference too, still until the visitor clicks.
+- **Motion.** The live work moves only after a click and does not flash, so the page shows it under a reduced-motion preference too; it stays motionless until the visitor clicks.
 - **Credit.** Show the display credit with the work. The presentation implies no endorsement by the artist.
 
 ## Images and files
