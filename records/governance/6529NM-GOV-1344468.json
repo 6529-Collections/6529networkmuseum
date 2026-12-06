@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x8a7723aff17f60b9517b7d885efd35de1ddd09c5b7fd5ea57f09eb0fdd2abd4c"
+      "digest": "0xed8bbdd30890664e9aa7300e340d9c433353dd8ceacb338e7c6ec0a4d1f4b2f4"
     },
     "effectiveAt": 1788101407,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,7 +19,7 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1344468.json"
   },
   "payload": {
-    "authority_effect": "Selects tokens 226, 1117, 2059, 2216, 2768, and 4697 of the Amazônia contract 0xf1f036cebb4b64f138e4f57754edbceb64fb80fc on Ethereum as one non-severable proposed gift from punk6529 for the permanent Collection, under the Museum title Amazônia: Forest, Water, and Community, effective at the Wave decision time. The proposal describes an unrestricted gift at no cost to the Museum. Donor authority, legal title, gift terms, rights, technical review, transfer, custody receipt, condition and preservation are checked after the vote. The gift is lot 6529NM.2026.005. The vote decides that the Museum takes this gift. Under the gift policy adopted on 10 August 2026, the Museum formally accepts and accessions the works once they arrive and pass its title, rights and custody checks.",
+    "authority_effect": "Selects tokens 226, 1117, 2059, 2216, 2768, and 4697 of the Amazônia contract 0xf1f036cebb4b64f138e4f57754edbceb64fb80fc on Ethereum as one non-severable proposed gift from punk6529 for the permanent Collection, under the Museum title Amazônia: Forest, Water, and Community, effective at the Wave decision time. The proposal describes an unrestricted gift at no cost to the Museum. Donor authority, legal title, gift terms, rights, technical review, transfer, custody receipt, condition and preservation are checked after the vote. The gift is lot 6529NM.2026.005. The vote decides that the Museum takes this gift. Under the gift policy adopted on 10 August 2026, the Museum formally accepts the works after they arrive and pass these checks, and accessions them after its accession review is complete.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
       "observed_at": "2026-11-29T13:33:17Z",
@@ -88,7 +88,7 @@
       }
     ],
     "observed_at": "2026-11-29T13:21:04.414Z",
-    "payload_sha256": "sha256:4525d41d03298eed163d7fc7a6ffc46e9f24f8058662882b53f2b5a0cbdc0984",
+    "payload_sha256": "sha256:d2e41dacdb0c5ccdb9160fc7f4ec98e8b2d82a9b0753b9338c41b70a0efdeaaa",
     "record_id": "6529NM-GOV-1344468",
     "record_status": "review_pending",
     "record_type": "GOVERNANCE_DECISION",

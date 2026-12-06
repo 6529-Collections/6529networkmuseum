@@ -24,3 +24,12 @@ The essay *The Collection in Museum Standards* linked the retired preview addres
 `6529.io/museum/network-onchain`. The sentence the note supports now names the Museum's site at
 6529.io, which checks every record in the browser before showing it, and the `[^registry]` note gives
 `6529.io/museum/network`. The visitor corpus bundle and the release record manifest were regenerated.
+
+## Accession is its own step (review, 6 Dec)
+
+Review pointed out that "the Museum formally accepts and accessions the works once they arrive and pass its
+title, rights and custody checks" made those checks sufficient for accession. The accession standard does not:
+formal gift acceptance does not move an object to `accessioned`, and the Assembly lot's accession statement is
+still `not_complete` although its works arrived. Both records keep the first sentence, "The vote decides that
+the Museum takes this gift.", and now say that the Museum formally accepts the works after they arrive and pass
+the policy's checks, and accessions them after its accession review is complete.
