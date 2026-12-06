@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://6529.network/museum/schemas/essay-sections/v1",
+  "title": "Essay sections and summaries",
+  "description": "The Essays page's section and one-line summary for each essay-like public text, keyed by repository path. The release builder copies each entry into the text's document record.",
+  "type": "object",
+  "required": [
+    "$schema",
+    "record_control",
+    "essays"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "$comment": {
+      "type": "string"
+    },
+    "essays": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._/-]*\\.md$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "section",
+          "summary"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "section": {
+            "enum": [
+              "collection",
+              "guide",
+              "research"
+            ]
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 20,
+            "maxLength": 240,
+            "pattern": "^[^\\n]+$"
+          }
+        }
+      }
+    },
+    "record_control": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "record_status",
+        "constructor",
+        "review"
+      ],
+      "properties": {
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "record_status": {
+          "enum": [
+            "constructed",
+            "reviewed"
+          ]
+        },
+        "constructor": {
+          "type": "object",
+          "required": [
+            "actor_id",
+            "role",
+            "constructed_at"
+          ]
+        },
+        "review": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "actor_id",
+            "role",
+            "reviewed_at",
+            "reviewed_commit",
+            "outcome",
+            "payload_sha256"
+          ],
+          "properties": {
+            "actor_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "role": {
+              "const": "reviewer"
+            },
+            "reviewed_at": {
+              "type": "string",
+              "minLength": 20
+            },
+            "reviewed_commit": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "outcome": {
+              "const": "approved"
+            },
+            "payload_sha256": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            }
+          }
+        }
+      }
+    }
+  }
+}

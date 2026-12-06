@@ -86,6 +86,7 @@ EXPLICIT_MANUSCRIPTS = (
     "docs/public-entity-publication-contract.md",
     "docs/public-information-architecture.md",
     "docs/public-museum-experience-standard.md",
+    "docs/the-museum-of-the-network.md",
 )
 
 # These JSON controls are required by the frontend assembler.  They are

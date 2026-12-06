@@ -1,0 +1,163 @@
+{
+ "record_type": "MUSEUM_SAFE_SIGNERS_OBSERVATION",
+ "safe": {
+  "address": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+  "caip10": "eip155:1:0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+  "version": "1.4.1",
+  "creation": {
+   "transaction": "0x786dcdc63c88ce3ebd96701f24a6ed46a65e177492593ecf0b07c79dba729da2",
+   "block": 24502949,
+   "time": "2026-02-21T04:48:47Z"
+  }
+ },
+ "observed_at": "2026-12-06T11:19:35Z",
+ "observed_block": 26570813,
+ "nonce": 21,
+ "threshold": 2,
+ "owners": [
+  "0x840710fff13d70111323380bebfa9de5cebf95eb",
+  "0xf5d60f1ad8b6d0343e0fce3f4ccb0a74204a0e93",
+  "0xa0fe472a7f355ae7ac1094347ebcde8c318622c8",
+  "0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d",
+  "0xb0e72c5afa29a28246592e95ebfaf220d3a9aee8",
+  "0x623502bf6478472aa200f04edfb464a6eb7efa08",
+  "0xdc8d7ecaf56616581ec3b86a978c538e811a89fa"
+ ],
+ "last_change": {
+  "block": 25095608,
+  "time": "2026-05-14T19:56:35Z",
+  "transaction": "0xa50eeb308d396961d0da9519f179e31bc17e86b60a768fb961e9aecaaf575d6b"
+ },
+ "changes": [
+  {
+   "event": "SafeSetup",
+   "block": 24502949,
+   "time": "2026-02-21T04:48:47Z",
+   "transaction": "0x786dcdc63c88ce3ebd96701f24a6ed46a65e177492593ecf0b07c79dba729da2",
+   "log_index": 377,
+   "owners": [
+    "0xb0e72c5afa29a28246592e95ebfaf220d3a9aee8",
+    "0x623502bf6478472aa200f04edfb464a6eb7efa08",
+    "0xdc8d7ecaf56616581ec3b86a978c538e811a89fa"
+   ],
+   "threshold": 1,
+   "owners_after": [
+    "0xb0e72c5afa29a28246592e95ebfaf220d3a9aee8",
+    "0x623502bf6478472aa200f04edfb464a6eb7efa08",
+    "0xdc8d7ecaf56616581ec3b86a978c538e811a89fa"
+   ],
+   "threshold_after": 1
+  },
+  {
+   "event": "AddedOwner",
+   "block": 24551506,
+   "time": "2026-02-27T23:18:59Z",
+   "transaction": "0xb2c010ec8396f239bd3d442e00b961fb6f072a52aeb1860318ef07b16b11152d",
+   "log_index": 1375,
+   "owner": "0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d",
+   "owners_after": [
+    "0xb0e72c5afa29a28246592e95ebfaf220d3a9aee8",
+    "0x623502bf6478472aa200f04edfb464a6eb7efa08",
+    "0xdc8d7ecaf56616581ec3b86a978c538e811a89fa",
+    "0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d"
+   ],
+   "threshold_after": 1
+  },
+  {
+   "event": "AddedOwner",
+   "block": 24551660,
+   "time": "2026-02-27T23:49:47Z",
+   "transaction": "0xcf9b84f1501cbba209ee7709542672dbff86e3ba977e444d1e6bcfaa6986b236",
+   "log_index": 435,
+   "owner": "0xa0fe472a7f355ae7ac1094347ebcde8c318622c8",
+   "owners_after": [
+    "0xb0e72c5afa29a28246592e95ebfaf220d3a9aee8",
+    "0x623502bf6478472aa200f04edfb464a6eb7efa08",
+    "0xdc8d7ecaf56616581ec3b86a978c538e811a89fa",
+    "0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d",
+    "0xa0fe472a7f355ae7ac1094347ebcde8c318622c8"
+   ],
+   "threshold_after": 1
+  },
+  {
+   "event": "ChangedThreshold",
+   "block": 24551740,
+   "time": "2026-02-28T00:05:47Z",
+   "transaction": "0x4d8c3958dacb53d1ece15d00d5e161737b62eee873c0c81ce844fda5c5a9c140",
+   "log_index": 439,
+   "threshold": 2,
+   "owners_after": [
+    "0xb0e72c5afa29a28246592e95ebfaf220d3a9aee8",
+    "0x623502bf6478472aa200f04edfb464a6eb7efa08",
+    "0xdc8d7ecaf56616581ec3b86a978c538e811a89fa",
+    "0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d",
+    "0xa0fe472a7f355ae7ac1094347ebcde8c318622c8"
+   ],
+   "threshold_after": 2
+  },
+  {
+   "event": "AddedOwner",
+   "block": 25095608,
+   "time": "2026-05-14T19:56:35Z",
+   "transaction": "0xa50eeb308d396961d0da9519f179e31bc17e86b60a768fb961e9aecaaf575d6b",
+   "log_index": 420,
+   "owner": "0xf5d60f1ad8b6d0343e0fce3f4ccb0a74204a0e93",
+   "owners_after": [
+    "0xb0e72c5afa29a28246592e95ebfaf220d3a9aee8",
+    "0x623502bf6478472aa200f04edfb464a6eb7efa08",
+    "0xdc8d7ecaf56616581ec3b86a978c538e811a89fa",
+    "0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d",
+    "0xa0fe472a7f355ae7ac1094347ebcde8c318622c8",
+    "0xf5d60f1ad8b6d0343e0fce3f4ccb0a74204a0e93"
+   ],
+   "threshold_after": 2
+  },
+  {
+   "event": "AddedOwner",
+   "block": 25095608,
+   "time": "2026-05-14T19:56:35Z",
+   "transaction": "0xa50eeb308d396961d0da9519f179e31bc17e86b60a768fb961e9aecaaf575d6b",
+   "log_index": 421,
+   "owner": "0x840710fff13d70111323380bebfa9de5cebf95eb",
+   "owners_after": [
+    "0xb0e72c5afa29a28246592e95ebfaf220d3a9aee8",
+    "0x623502bf6478472aa200f04edfb464a6eb7efa08",
+    "0xdc8d7ecaf56616581ec3b86a978c538e811a89fa",
+    "0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d",
+    "0xa0fe472a7f355ae7ac1094347ebcde8c318622c8",
+    "0xf5d60f1ad8b6d0343e0fce3f4ccb0a74204a0e93",
+    "0x840710fff13d70111323380bebfa9de5cebf95eb"
+   ],
+   "threshold_after": 2
+  }
+ ],
+ "replay_matches_chain": true,
+ "identities": {
+  "0x2d52ac4c7cd1cef8b62e9d31c36b291642970c3d": null,
+  "0x623502bf6478472aa200f04edfb464a6eb7efa08": null,
+  "0x840710fff13d70111323380bebfa9de5cebf95eb": {
+   "handle": "nws_maybe",
+   "kind": "person",
+   "primary": "0x840710fff13d70111323380bebfa9de5cebf95eb",
+   "anchor": "0x840710fff13d70111323380bebfa9de5cebf95eb",
+   "founder": "0x840710fff13d70111323380bebfa9de5cebf95eb",
+   "createdHeight": 43517
+  },
+  "0xa0fe472a7f355ae7ac1094347ebcde8c318622c8": null,
+  "0xb0e72c5afa29a28246592e95ebfaf220d3a9aee8": null,
+  "0xdc8d7ecaf56616581ec3b86a978c538e811a89fa": null,
+  "0xf5d60f1ad8b6d0343e0fce3f4ccb0a74204a0e93": null
+ },
+ "identities_read_at": "2026-12-06T11:27:58Z",
+ "method": {
+  "script": "scripts/acquire_museum_safe_signers.py",
+  "events": [
+   "SafeSetup",
+   "AddedOwner",
+   "RemovedOwner",
+   "ChangedThreshold"
+  ],
+  "chain_source": "Ethereum mainnet logs of the Safe since its creation transaction, read through rpc1.6529.io",
+  "identity_source": "gateway.6529.io /v1/identities/by-wallet/<address>, read at identities_read_at; null where the 6529 chain has no identity for the address"
+ }
+}

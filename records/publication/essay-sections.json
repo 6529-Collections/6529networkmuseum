@@ -1,0 +1,184 @@
+{
+  "$schema": "../../schemas/essay-sections.schema.json",
+  "record_control": {
+    "revision": 1,
+    "record_status": "constructed",
+    "constructor": {
+      "actor_id": "claude-task:museum-release-6-2026-12-06",
+      "role": "constructor",
+      "constructed_at": "2026-12-06T11:45:00Z"
+    },
+    "review": null
+  },
+  "$comment": "The Essays page's three sections and a one-line summary of each essay-like text. The release builder copies each entry into its document record as ext.6529networkmuseum.essay_section and ext.6529networkmuseum.summary. Sections: collection (essays about the Museum's acquisitions), guide (guides to rights and to the Museum's standards), research (the A field of practice study and its institutional profiles).",
+  "essays": {
+    "records/accessions/6529NM.2026.001/public/casey-reas-collection-essay.md": {
+      "section": "collection",
+      "summary": "Seven works by Casey Reas, made between 2021 and 2026 and given by punk6529 in August 2026, and how the three CENTURY works and four other systems differ."
+    },
+    "records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/essays/acquisition-narrative.md": {
+      "section": "collection",
+      "summary": "How punk6529's offer of five Magnum Photos 75 photographs became the gift Conflict at Its Edges, accessioned as lot 6529NM.2026.002."
+    },
+    "records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/essays/conflict-at-its-edges.md": {
+      "section": "collection",
+      "summary": "Five photographs by David Seymour, Larry Towell, Micha Bar-Am, Moisés Saman and Lorenzo Meloni, made between 1952 and 2016, that show conflict at a remove from battle."
+    },
+    "records/programs/6529NM-AP-01/public/curatorial-essay.md": {
+      "section": "collection",
+      "summary": "The sixteen photographs selected for Keys and Gates in 2026, read in four groups: apertures and exits, managed movement, residual infrastructures, and bodies and interfaces."
+    },
+    "records/accessions/6529NM.2026.004/public/community-funded-acquisition.md": {
+      "section": "collection",
+      "summary": "How twenty-five members of the 6529 Network funded XCOPY's MAX PAIN #4188/7394, which Shelby bought for the Museum on 2 September 2026."
+    },
+    "records/accessions/6529NM.2026.005/public/forest-water-and-community.md": {
+      "section": "collection",
+      "summary": "Six photographs Sebastião Salgado made in the Amazon between 2016 and 2019, from palm forest and river to the communities of Maronal and Nova Esperança."
+    },
+    "records/accessions/6529NM.2026.005/public/acquisition-narrative.md": {
+      "section": "collection",
+      "summary": "How punk6529 gave six of Sebastião Salgado's Amazônia photographs, which the Museum Wave adopted on 30 August 2026 and the Museum accessioned on 13 September."
+    },
+    "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md": {
+      "section": "collection",
+      "summary": "How the Museum bought Chromie Squiggle #6529 for 3.01 ETH in October 2026 with Meme Card #550's proceeds and a collector's 0.5 ETH, and how Snowfro's Squiggles are made."
+    },
+    "records/accessions/6529NM.2026.007/public/gift-and-acquisition.md": {
+      "section": "collection",
+      "summary": "The Assembly Collection: 160 photographic works by more than seventy artists, bought together by punk6529 and given whole on 29 November 2026."
+    },
+    "records/institutional-practice/rights-for-artists.md": {
+      "section": "guide",
+      "summary": "The rights decisions an artist can make before minting or publishing a digital work, and how a clear statement can widen access or protect a boundary."
+    },
+    "records/institutional-practice/rights-for-collectors.md": {
+      "section": "guide",
+      "summary": "How a collector keeps the rights to show, publish, preserve, lend or donate a digital artwork with its token, and why ownership differs from copyright."
+    },
+    "records/institutional-practice/rights-and-licenses.md": {
+      "section": "guide",
+      "summary": "How copyright, moral rights and public licenses divide the rights that artists, collectors and museums hold over a digital artwork."
+    },
+    "records/essays/public/the-collection-in-museum-standards.md": {
+      "section": "guide",
+      "summary": "How the Museum writes its records in the standards that museums, libraries and archives share, from CIDOC CRM and Linked Art to the Getty vocabularies and IIIF."
+    },
+    "records/institutional-practice/profiles/acmi.md": {
+      "section": "research",
+      "summary": "ACMI's Microgames Commission joins the creator's rights, a playable copy with its source code, and display parameters in the record of a collected work."
+    },
+    "records/institutional-practice/profiles/ars-electronica.md": {
+      "section": "research",
+      "summary": "Ars Electronica's festival, prize, center and Futurelab, begun between 1979 and 1996, and how they and its archive present and keep media art."
+    },
+    "records/institutional-practice/profiles/centre-pompidou.md": {
+      "section": "research",
+      "summary": "The Centre Pompidou inventories, conserves and documents new media alongside modern and contemporary art, film, sound, design and architecture."
+    },
+    "records/institutional-practice/profiles/centro-multimedia.md": {
+      "section": "research",
+      "summary": "Centro Multimedia at CENART, a center for research, production and documentation whose Virtual Library makes its program history public."
+    },
+    "records/institutional-practice/profiles/dia.md": {
+      "section": "research",
+      "summary": "Dia publishes Robert Smithson's Spiral Jetty, 1970, as both a collection object and a site that changes in the Great Salt Lake."
+    },
+    "records/institutional-practice/profiles/getty.md": {
+      "section": "research",
+      "summary": "The Getty serves its collection of more than 250,000 objects through Linked Art, IIIF and SPARQL, with its own warning that the data may be incomplete."
+    },
+    "records/institutional-practice/profiles/guggenheim.md": {
+      "section": "research",
+      "summary": "The Guggenheim's Conserving Computer-Based Art initiative: hardware and software backups, disk images, source-code analysis and artist interviews for works in its collection."
+    },
+    "records/institutional-practice/profiles/hek-basel.md": {
+      "section": "research",
+      "summary": "HEK Basel keeps a 2002 Flash work by knowbotic research viewable through browser emulation, and records the limits of that access."
+    },
+    "records/institutional-practice/profiles/laboratorio-arte-alameda.md": {
+      "section": "research",
+      "summary": "Laboratorio Arte Alameda, a center for art and technology, and the work of storing and preserving its documentary archive."
+    },
+    "records/institutional-practice/profiles/lacma.md": {
+      "section": "research",
+      "summary": "LACMA introduced Casey Reas's METAVASARELY, software that simulates a machine Victor Vasarely proposed for the Art & Technology Program and never built."
+    },
+    "records/institutional-practice/profiles/li-ma.md": {
+      "section": "research",
+      "summary": "LI-MA's ArtHost research, which gives each net-art work a virtual machine of its own instead of treating its URL as the thing preserved."
+    },
+    "records/institutional-practice/profiles/m-plus.md": {
+      "section": "research",
+      "summary": "M+ collects moving image, video games, software and web-based works, keeping artwork, archive and conservation records distinct but linked."
+    },
+    "records/institutional-practice/profiles/mca-chicago.md": {
+      "section": "research",
+      "summary": "MCA Chicago pairs a concise collection label with a fuller publication that carries research and interpretation."
+    },
+    "records/institutional-practice/profiles/met.md": {
+      "section": "research",
+      "summary": "The Met connects a collection record, such as that of Dürer's Salvator Mundi, to catalogue, technical, provenance and exhibition evidence."
+    },
+    "records/institutional-practice/profiles/moma.md": {
+      "section": "research",
+      "summary": "MoMA shows the state of its collection records online, marking incomplete ones and giving readers a way to send corrections."
+    },
+    "records/institutional-practice/profiles/nam-june-paik-art-center.md": {
+      "section": "research",
+      "summary": "The Nam June Paik Art Center's research places acquisition, documentation, preservation and change around a media-installation problem."
+    },
+    "records/institutional-practice/profiles/ntt-icc.md": {
+      "section": "research",
+      "summary": "ICC's 2025 case study of restoring World, Membrane and the Dismembered Body, which links a collection work to its re-creation."
+    },
+    "records/institutional-practice/profiles/rhizome-new-museum.md": {
+      "section": "research",
+      "summary": "Rhizome, an online new-media art organization since 1996, and its ArtBase archive of more than 2,200 websites, software, games and other works."
+    },
+    "records/institutional-practice/profiles/serpentine-arts-technologies.md": {
+      "section": "research",
+      "summary": "Serpentine Arts Technologies and its Legal Lab, an online research project begun in September 2019 on how law can support collaborations in art and technology."
+    },
+    "records/institutional-practice/profiles/sfmoma.md": {
+      "section": "research",
+      "summary": "SFMOMA's Media Arts department, founded in 1987, and how its records link video, film, sound and online works to preservation research."
+    },
+    "records/institutional-practice/profiles/tate.md": {
+      "section": "research",
+      "summary": "Tate's archive records the loss of its Net Art Commissions files between 2016 and 2018, and what it recovered and reconstituted."
+    },
+    "records/institutional-practice/profiles/transmediale.md": {
+      "section": "research",
+      "summary": "transmediale's 2012 conference Unarchived, which made the festival's own archive and its digitization a subject of public programming."
+    },
+    "records/institutional-practice/profiles/v-and-a.md": {
+      "section": "research",
+      "summary": "A V&A conservator opened and serviced Ernest Edmonds's Shaping Form 14/5/2007, a Mac mini, display and camera that answer movement with colour."
+    },
+    "records/institutional-practice/profiles/v2.md": {
+      "section": "research",
+      "summary": "V2_'s archive of its own events, people and works, which takes additions and corrections through its editorial team."
+    },
+    "records/institutional-practice/profiles/walker-art-center.md": {
+      "section": "research",
+      "summary": "The Walker Art Center acquired Maria Hassabi's STAGING: solo with a training plan, keeping the live work apart from its archival forms."
+    },
+    "records/institutional-practice/profiles/whitney.md": {
+      "section": "research",
+      "summary": "The Whitney connects collection records, online commissions, conservation and artist documentation across its more than 27,000 works."
+    },
+    "records/institutional-practice/profiles/zkm.md": {
+      "section": "research",
+      "summary": "ZKM in Karlsruhe, founded in 1989, which joins a museum and media-art collection with research institutes, studios and a media theatre."
+    },
+    "records/institutional-practice/a-field-of-practice.md": {
+      "section": "research",
+      "summary": "A study of how institutions collect, present and care for digital art: what a work does, where it runs and what changed in its care."
+    },
+    "records/institutional-practice/adjacent-chain-native-practice.md": {
+      "section": "research",
+      "summary": "How platforms, marketplaces, festivals, DAOs and tokens differ from a museum in what they hold, record and preserve of digital and blockchain art."
+    }
+  }
+}
