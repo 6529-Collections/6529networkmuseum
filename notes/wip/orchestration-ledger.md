@@ -4981,3 +4981,15 @@ founding note keep their class. `docs/the-museum-of-the-network.md` links its
 actions, the Collection and the rights guides to 6529.io pages and names the
 home page's Verify button. `records/publication/record-summaries.json` gives the lot `.001` field
 correction a plain one-line summary for its registry version.
+
+### 2026-12-06 - Wave vote tallies
+
+Branch `claude/vote-tallies` from `main` `d84a3b65`
+([note](2026-12-06-wave-vote-tallies.md)). `scripts/acquire_wave_vote_tallies.py`
+read the 6529 API for the 36 decisions taken by a Wave vote and keeps its 119
+answers in `evidence/wave-vote-tallies-2026-12-06/`, with one tally per decision
+derived from them: every voter's profile ID, handle, primary wallet, direction,
+counted weight, vote as cast and vote changes. All 1,327 counted weights of the
+35 decided votes recompute from the vote changes. Release builder change 22
+publishes each tally as `<decision>.TALLY-01` and gives the decision `body.vote`.
+Open: `6529NM-GOV-1282091.API-01` on the registry gives the rating as 0.

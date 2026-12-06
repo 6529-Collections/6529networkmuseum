@@ -330,7 +330,8 @@ def write(folder: Path, items: list[dict[str, Any]], reads: dict[str, dict[str, 
     (folder / "summary.json").write_bytes(encode({"record_type": "WAVE_VOTE_TALLY_SUMMARY",
                                                   "decisions": summary}))
     entries = []
-    for p in sorted(x for x in folder.rglob("*") if x.is_file() and x.name not in ("manifest.json", "README.md")):
+    unlisted = {"manifest.json", "README.md", "review.json"}     # the manifest, its description, its review
+    for p in sorted(x for x in folder.rglob("*") if x.is_file() and x.relative_to(folder).as_posix() not in unlisted):
         rel = p.relative_to(folder).as_posix()
         data = p.read_bytes()
         e = {"byte_mode": "raw", "media_type": "application/json", "path": rel,

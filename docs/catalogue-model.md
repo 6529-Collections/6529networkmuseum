@@ -136,6 +136,7 @@ records it publishes.
 | Kind or step | Provenance family and kind |
 | --- | --- |
 | Decision | `PRV_DECISION`: `governance`, `policy_adoption`, `gift_acceptance`, `approval`, `selection`, `grant_award` or `accession`, with a `PRV_OBSERVATION` `api_status` as evidence |
+| Vote tally | `PRV_OBSERVATION` `api_status`, `<decision>.TALLY-NN`, and `body.vote` on the decision ([Vote tallies](#vote-tallies)) |
 | Policy | `PRV_DOCUMENT` `policy_text`, adopted by its `PRV_DECISION` `policy_adoption` |
 | Collection | `PRV_ENTITY` `collection` |
 | Acquisition | `PRV_ENTITY` `set`, classified as an acquisition lot |
@@ -156,6 +157,43 @@ records it publishes.
 
 The classification of each `set` uses a Getty AAT term confirmed by a second source when the release is
 built. The Museum's separate artist and agent records for one person publish as one `agent` subject.
+
+### Vote tallies
+
+Each decision put to a Wave vote has a tally: a `PRV_OBSERVATION` `api_status` subject named
+`<decision>.TALLY-01`, whose `about` names the decision with role `primary`. Its `body.result` lists every voter
+with the 6529 profile ID, the handle and primary wallet as the API gave them, and the direction, `for` or
+`against`. Each voter also has the weight the Wave counted at its decision (`counted`), the vote as last set before
+the decision (`cast`), and each change to the vote with its time (`changes`). While voting is open, `counted` is the
+vote at the read. Beside the list the result gives the Wave's rules, when the proposal was posted (`proposed_at`), when
+the Wave decided (`decision_time`), and the totals.
+The observation cites the 6529 API answers it was derived from, each by its SHA-256 digest and CID; the
+repository keeps them in `evidence/wave-vote-tallies-<date>/`.
+
+| Field of `body.result` | Meaning |
+| --- | --- |
+| `wave_serial`, `drop_id`, `drop_type`, `place` | The proposal's drop and its status when read: `WINNER`, or `ACTIVE` while voting is open |
+| `wave` | The Wave's `id`, `name`, `type`, `credit`, `time_lock_ms`, `winning_threshold` and `winning_threshold_min_duration_ms`, and whether it takes votes against |
+| `proposed_at`, `decision_time`, `voting_open` | When the drop was posted, when the Wave decided it (absent while undecided), and whether voting was open when read |
+| `for`, `against`, `voters_listed` | The sums of the list's counted weights by direction, and the number of voters listed |
+| `vote_total`, `voter_count`, `list_minus_vote_total` | The final vote the Wave stored for the drop, the number of voters with a weight above 0, and `for - against - vote_total` |
+| `recompute` | How many counted weights the vote changes reproduce under the time lock (`checked`, `matching`) |
+| `voters` | Each voter, largest counted weight first: `profile_id`, `handle`, `primary_wallet`, `direction`, `counted`, `cast`, `last_voted_at`, `changes` |
+
+The three Waves count TDH with a time lock of 24 hours. A voter's counted weight is the mean of their vote over the
+24 hours before the decision, rounded down, where a vote against is a negative number. A vote set late counts in
+part, and can count 0.
+
+The decision cites its tally with `supports: vote_tally`. Once the Wave has decided, the decision also gives
+`body.vote` with `for` and `against`, the sums of the list, so a reader can check them against the voters. The
+`wave_status` evidence stays with the decision's Wave status observation, `<decision>.API-01`. A later reading of
+the same vote is a new subject, `<decision>.TALLY-02`.
+
+The tally is a subject of its own. The list is a reading of an API at a time, which is what an observation
+records, while the decision is the Network's act. A decision's profile fields hold the totals (`body.vote`) and who
+decided (`decided_by`). Each voter's weight and vote changes would sit in `ext`, which the toolkit's exports leave
+out, while an observation's `body.result` is a profile field. And the list stays out of the decision's
+payload: the largest, 133 voters, is under 50,000 bytes.
 
 ### Record versions
 

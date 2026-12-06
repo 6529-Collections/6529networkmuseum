@@ -1,6 +1,6 @@
 # Wave vote tallies, read 6 December 2026
 
-The full tally of each of the 36 Museum decisions the 6529 Network took by a TDH-weighted Wave vote. For each
+The full tally of each of the 36 Museum decisions put to a TDH-weighted Wave vote. For each
 voter it gives the 6529 profile ID, handle and primary wallet, and whether they voted for or against. It gives the
 weight the Wave counted at its decision, the vote as they last set it before the decision, and every change to
 their vote with its time. For each vote it gives the Wave's rules, when the proposal was posted, when the Wave

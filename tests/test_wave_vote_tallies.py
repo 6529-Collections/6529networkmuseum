@@ -34,8 +34,8 @@ class WaveVoteTallies(unittest.TestCase):
 
     def test_manifest_hashes_every_file(self):
         listed = {e["path"]: e for e in self.manifest["entries"]}
-        on_disk = {p.relative_to(PACKAGE).as_posix() for p in PACKAGE.rglob("*") if p.is_file()} - {"manifest.json",
-                                                                                                    "README.md"}
+        on_disk = {p.relative_to(PACKAGE).as_posix() for p in PACKAGE.rglob("*") if p.is_file()} - {
+            "manifest.json", "README.md", "review.json"}
         self.assertEqual(set(listed), on_disk)
         for rel, e in listed.items():
             data = (PACKAGE / rel).read_bytes()
