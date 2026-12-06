@@ -92,8 +92,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:58bf384dea677267320196108a95534a01535590eaa71070eed5e3e6e36cc833",
-      "size": 119172
+      "sha256": "sha256:b91260efa07d920ad35fb0cd6d16f9a4ac6505d5c1b4e949cec5d1779d85f5d2",
+      "size": 119419
     },
     {
       "byte_mode": "lf-normalized",
@@ -414,6 +414,12 @@
       "path": "docs/stream-interoperability.md",
       "sha256": "sha256:a39c5e9ae5b61119d28e66fed056e96c39fc76ccca37c561aa7ed971c62c5586",
       "size": 24456
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "path": "docs/the-museum-of-the-network.md",
+      "sha256": "sha256:164104934b7dec38831a61dc6445238aea9471073ec900c0b5e9afdb90f7c3a8",
+      "size": 5662
     },
     {
       "byte_mode": "lf-normalized",
@@ -22235,6 +22241,17 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0xf3adc4cbd533400fdd4758c45b7a6a8edc9608e88dfa1b259a17e5428d7976f4"
+      },
+      "path": "records/publication/essay-sections.json",
+      "sha256": "sha256:bb4aa0e35da685b5bca1b73834228d82d5f6975465e116cbfd53be79af63e7e6",
+      "size": 11969
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
         "digest": "0xb5958a82dc1663113c2c242b894b6600b8f3b71b27c51677d9810926c7ada0fa"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
@@ -37553,6 +37570,17 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0x4774c5e375e28ac7e6101d5a22ddf0a7558a01f66807c1d2aa8d0c0abe03ec50"
+      },
+      "path": "schemas/essay-sections.schema.json",
+      "sha256": "sha256:5d395d515072639b9f8778be546b6272d20cff996dd2b5b18d7d5228af76bb12",
+      "size": 2884
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
         "digest": "0x7f6595cc70f601d061c628d03f35681864a1c88d0961d898d8874c9b4e89bb0c"
       },
       "path": "schemas/field-correction-amendment.schema.json",
@@ -38187,6 +38215,12 @@
       "path": "scripts/acquire_max_pain_technical_evidence.py",
       "sha256": "sha256:0c01b40b2953c9a7f4d6421566b16a4862e0a520c1f81a3b40978b6618c4362e",
       "size": 53132
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "path": "scripts/acquire_museum_safe_signers.py",
+      "sha256": "sha256:1bc21a472e34c20543e31bed929c58b01fb2fc9b6d52a61c729eee4863833430",
+      "size": 6510
     },
     {
       "byte_mode": "lf-normalized",
@@ -39306,6 +39340,12 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": "tests/test_essay_sections.py",
+      "sha256": "sha256:768a4d28cfa40fbcbd04531c2793d16db699b7df3789239ef077440ffc9082c6",
+      "size": 1410
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": "tests/test_field_correction_amendment.py",
       "sha256": "sha256:bf41420ba519fcd8d8e4170cb890622560b46f9212f5f7a98d073bef48c6c6e2",
       "size": 6558
@@ -39492,9 +39532,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x0a87c60a04ce8aac985cae3c15497718f0f36e4bda377410d644aebc0d1ba4fa"
+    "digest": "0x93ffd8eab6294174c954e8b55729a95b6f70bb8454da05c92e6f8dd322be4186"
   },
-  "manifest_sha256": "sha256:91216512c1e9b55672962ee3f769417bf3cbcc41dbb84cb68fb51cc8f7d45189",
+  "manifest_sha256": "sha256:41b515866c8becc7fd9350e445ebedd3d6e7eec1d3cca286ed5d3aecfd435034",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

@@ -4914,3 +4914,11 @@ promotion; both lots' records stay review-bound. The Art Blocks vote
 `6529NM-GOV-1052156` is unchanged: the release builder cannot name lot `.001`'s
 acquisition in its `about` from the records, and the note gives the builder
 change. Open: the flash review; the builder change and the vote's new version.
+
+### 2026-12-06 - Essay sections, the Museum's statement, the Safe's signers
+
+Branch `claude/release6-essays-about-custody` from `main` `100bed74`
+([note](2026-12-06-essays-about-safe-signers.md)). `records/publication/essay-sections.json` marks 42 essay-like
+texts with a section and a one-line summary; `docs/the-museum-of-the-network.md` publishes the About text as a
+statement; `evidence/museum-safe-signers-2026-12-06/` records the Museum Safe's 2 of 7 signers and every owner
+and threshold change since 21 February 2026.
