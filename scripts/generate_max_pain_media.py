@@ -12,7 +12,7 @@ The source is the token's animated GIF, retained as fixity evidence in
   play only on explicit request after a flashing warning, a visible
   keyboard-operable stop, only the poster (no play control) under
   ``prefers-reduced-motion``, only SHA-256-verified bytes, no larger than
-  ``min(480px, 100%)``, and never enlarged or full screen.
+  ``min(448px, 100%)``, and never enlarged or full screen.
 
 The still posters are displayed now, under the lot's active display record,
 as every held work is (RIGHTS.md, "Display of the collection"); their delivery
@@ -76,10 +76,10 @@ DISPLAY_AUTHORITY_PATH = f"records/accessions/{ACCESSION_ID}/public/web-presenta
 # lot's images are since 4 December 2026; display waits on no review
 # (6 December 2026). The flash review gates the animation alone.
 STILL_DISPLAY_STATUS = "approved_for_contextual_museum_display"
-MAX_ANIMATION_CSS_WIDTH = 480
-ANIMATION_CSS_SIZE = "min(480px, 100%)"
+MAX_ANIMATION_CSS_WIDTH = 448
+ANIMATION_CSS_SIZE = "min(448px, 100%)"
 # The display authority states the same rule in words for its readers.
-ANIMATION_CSS_SIZE_PROSE = "size the player to 480 CSS pixels or the width of its container, whichever is smaller"
+ANIMATION_CSS_SIZE_PROSE = "size the player to 448 CSS pixels or the width of its container, whichever is smaller"
 PLAY_CONTROL_NAME = "Play flashing animation"
 WARNING_TEXT = (
     "Flashing imagery. When played, this animation flickers continuously: black-and-white streaks and bright "
@@ -98,14 +98,15 @@ FLASH_MEASUREMENT = (
 )
 PENDING_BASIS = (
     FLASH_MEASUREMENT
-    + " The animation is limited to min(480px, 100%) and is never enlarged or shown full screen."
+    + " The animation is limited to min(448px, 100%) and is never enlarged or shown full screen."
 )
 REVIEWED_BASIS = (
     FLASH_MEASUREMENT
     + " An independent flash review reran these measurements, which matched byte for byte, and modelled the image as "
     "a browser resamples it: at 1,024 px (512 px at 200% zoom) the stricter reading covers 25.3% to 26.2%, over the "
-    "25% limit, and at 960 px (480 px at 200% zoom) at most 24.95%. The animation is therefore shown no larger than "
-    "min(480px, 100%) and is never enlarged or shown full screen."
+    "25% limit; at 960 px (480 px at 200% zoom) it covers at most 24.95%, and up to 27.1% when transitions that span "
+    "two frame steps are counted. At 896 px (448 px at 200% zoom) every reading stays under 25%, at most 24.9%. The "
+    "animation is therefore shown no larger than min(448px, 100%) and is never enlarged or shown full screen."
 )
 DISPLAY_CONSTRAINTS = {
     "autoplay": False,

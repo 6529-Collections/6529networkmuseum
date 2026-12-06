@@ -155,5 +155,12 @@
   "Browser zoom above 200 percent and operating-system magnification enlarge the animation further and can take the flashing share over 25 percent at this cap; the ban on enlarged and full-screen display does not cover them, and the warning text does.",
   "Under the literal peak-to-valley reading, where a transition spread over two frame steps counts at both, the 200 percent zoom width of 960 px exceeds 25 percent on displayed pixels; the review judges that reading too strict to govern, because the added steps change luminance by about 0.05, and 448 px stays within 25 percent under it.",
   "The fine balanced pattern exception was not applied, which can only overstate the flashing area."
- ]
+ ],
+ "museum_decision": {
+  "max_css_width_px": 448,
+  "css_size": "min(448px, 100%)",
+  "max_css_width_status": "confirmed_by_flash_review",
+  "decided_at": "2026-12-06T21:10:00Z",
+  "reason": "The review recommended 480 CSS pixels. Counting transitions that span two frame steps, a stricter reading of WCAG's adjacent peaks and valleys, 960 pixels (480 at 200 percent zoom) reaches 27.1 percent, while 896 pixels (448 at 200 percent zoom) stays at or below 24.9 percent on every reading and resampling filter tested. The Museum set the cap at 448, the largest tested width under the limit on every reading."
+ }
 }

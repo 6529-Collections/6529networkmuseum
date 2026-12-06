@@ -21,7 +21,7 @@ The animation flashes, so its presentation follows these rules on every Museum p
 - **Play on request, with a warning.** Show the warning text before activation, beside the play control, and not in a dialog that appears afterward. Give the play control the accessible name "Play flashing animation".
 - **Stop.** While the animation plays, a visible, keyboard-operable control stops it immediately and returns to the still.
 - **Reduced motion.** When the visitor's system requests reduced motion, show the still only, do not offer the animation, and suppress viewer transitions.
-- **Size cap.** Show the animation no larger than 480 CSS pixels on each side, and size the player to 480 CSS pixels or the width of its container, whichever is smaller. At 200 percent browser zoom a 480-pixel image is the equivalent of 960 pixels. There the largest flashing share of a 10-degree field is 23.5 percent under the stricter reading below, and at most 24.95 percent when a browser's resampling is modelled; both are within the 25 percent limit. Greater zoom or screen magnification enlarges the flashing area further, and the warning says so. A larger size requires a new flash review.
+- **Size cap.** Show the animation no larger than 448 CSS pixels on each side, and size the player to 448 CSS pixels or the width of its container, whichever is smaller. At 200 percent browser zoom a 448-pixel image is the equivalent of 896 pixels. There the largest flashing share of a 10-degree field is 21.6 percent under the stricter reading below, and at most 24.9 percent when a browser's resampling is modelled, even counting transitions that span two frame steps; all are within the 25 percent limit. Greater zoom or screen magnification enlarges the flashing area further, and the warning says so. A larger size requires a new flash review.
 - **No full screen or zoom for the animation.** Do not play the animation full screen, in a zoom viewer, or enlarged. This rule is a work-specific exception to §7.4 of the public museum experience standard, which asks for fullscreen viewing. The still may be shown at any size, including full screen and zoom.
 - **Verified bytes only.** Play only bytes whose SHA-256 matches the retained GIF: the copy addressed by the token's IPFS hash or a Museum-retained copy. Never play the mutable Nifty Gateway address in the token metadata.
 - **Uncropped.** Never crop the image to fit a card or frame; letterbox it instead.
@@ -38,11 +38,13 @@ The Museum's analysis applies the WCAG 2.2 general-flash and red-flash definitio
 
 | Image size on screen | Pixels flashing more than three times a second | Every pixel with a flash-sized change | Within the 25 percent limit |
 |---|---|---|---|
-| 480 px (the cap) | 11.8 percent | 13.7 percent | yes |
+| 448 px (the cap) | 10.9 percent | 12.4 percent | yes |
+| 480 px | 11.8 percent | 13.7 percent | yes |
 | 512 px | 13.1 percent | 15.3 percent | yes |
 | 640 px | 15.8 percent | 18.7 percent | yes |
 | 768 px | 16.5 percent | 19.6 percent | yes |
-| 960 px (480 px at 200 percent zoom) | 19.2 percent | 23.5 percent | yes |
+| 896 px (448 px at 200 percent zoom) | 17.9 percent | 21.6 percent | yes |
+| 960 px (480 px at 200 percent zoom) | 19.2 percent | 23.5 percent | no, with transitions over two frame steps counted (below) |
 | 1,024 px (512 px at 200 percent zoom) | 20.6 percent | 24.9 percent | no, with a browser's resampling modelled (below) |
 | 1,280 px | 21.9 percent | 29.3 percent | no, under the stricter reading |
 | 1,536 px | 26.5 percent | 33.4 percent | no |
@@ -51,11 +53,11 @@ The Museum's analysis applies the WCAG 2.2 general-flash and red-flash definitio
 
 Each figure is the largest over the eight frame steps and over landscape and portrait 10-degree fields. Red flashes cover at most 0.6 percent of a 10-degree field at 512 pixels and 1.4 percent at 1,024 pixels. The pink band's color change is the largest visible change, about a tenth of the image on every frame, and stays below the WCAG luminance and red-flash criteria.
 
-An independent flash review on 6 December 2026 reran the Museum's scripts, whose outputs matched the retained files byte for byte, and computed the 480 and 960 px rows above. It also modelled the image as a browser shrinks it, with four resampling filters. On the resampled image the stricter reading covers 25.3 to 26.2 percent at 1,024 pixels, over the limit, and at most 24.95 percent at 960 pixels. The cap is therefore 480 CSS pixels; these rules first set it at 512. The review's scripts and figures are kept with the lot's evidence.
+An independent flash review on 6 December 2026 reran the Museum's scripts, whose outputs matched the retained files byte for byte, and computed the 448, 480, 896 and 960 px rows above. It also modelled the image as a browser shrinks it, with four resampling filters. On the resampled image the stricter reading covers 25.3 to 26.2 percent at 1,024 pixels, over the limit, and at most 24.95 percent at 960 pixels. WCAG counts a flash between adjacent peaks and valleys, and some transitions here span two frame steps; counting those too, 960 pixels reaches 27.1 percent, while 896 pixels stays at or below 24.9 percent on every reading. The review recommended 480 CSS pixels. The Museum set the cap at 448, the largest tested width under the limit on every reading; these rules first set it at 512. The review's scripts and figures are kept with the lot's evidence.
 
 ## Revisions
 
-- 6 December 2026: after an independent flash review, the Museum lowered the size cap from 512 to 480 CSS pixels. The accession certificate and statement record the 512-pixel limit in force when the lot was accessioned.
+- 6 December 2026: after an independent flash review, the Museum lowered the size cap from 512 to 448 CSS pixels. The accession certificate and statement record the 512-pixel limit in force when the lot was accessioned.
 
 ## Source and derivatives
 

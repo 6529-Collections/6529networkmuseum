@@ -7,7 +7,7 @@ object_id: 6529NM.2026.006.01
 
 # Display of *Chromie Squiggle #6529*
 
-The object page runs the live, interactive generator of *Chromie Squiggle #6529* first, full width or full screen at the visitor's choice, with the official still below it. The display credit reads:
+The object page runs the live, interactive generator of *Chromie Squiggle #6529* first, full width or full screen at the visitor's choice, with the official still below it. Running the live work before a visitor activates it is an exception, for this work, to the public museum experience standard's rule that a live generative work shows a still first: the work moves only after a click and does not flash. The display credit reads:
 
 > Snowfro (Erick Calderon), *Chromie Squiggle #6529*, 2021
 >
