@@ -4953,6 +4953,6 @@ unchanged. `docs/catalogue-model.md` says how `record_version` relates to
 registry versions. `README.md`, `CONTRIBUTING.md` and the three pages of the
 earlier contract plan name 6529 Provenance and the Sepolia test registry; the
 plan pages keep their bodies under a dated status note. The manifest format is
-1.1.0 with `byte_mode`, the README table rows no longer count decisions and
-lots, and the standards essay drops the release 2 count and says where 6529.io
+1.1.0 with `byte_mode`, the README's decision-records and acquisitions rows no
+longer count decisions and lots, and the standards essay drops the release 2 count and says where 6529.io
 checks records.

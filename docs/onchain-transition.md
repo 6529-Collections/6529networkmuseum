@@ -113,10 +113,11 @@ links, reparse points, duplicate JSON keys, missing configured paths, and
 non-regular inventory entries. It writes POSIX-style relative paths in
 lexicographic order.
 
-Each entry contains `path`, `size`, `sha256` and `byte_mode`. A file with an
-image, PDF or font extension is hashed as its raw bytes (`byte_mode` `raw`).
-Every other file is hashed after its line endings are normalized to LF
-(`lf-normalized`). `size` counts the bytes that were hashed. JSON entries also
+Each entry contains `path`, `size`, `sha256` and `byte_mode`. A file with the
+extension `.webp`, `.png`, `.jpg`, `.jpeg`, `.gif`, `.avif`, `.pdf`, `.woff`,
+`.woff2` or `.ttf` (`BINARY_EXTENSIONS` in `scripts/generate_manifest.py`) is
+hashed as its raw bytes (`byte_mode` `raw`). Every other file, SVG included, is
+hashed after its line endings are normalized to LF (`lf-normalized`). `size` counts the bytes that were hashed. JSON entries also
 contain Keccak-256 over RFC 8785 JCS using the `museum-i-json-v1` profile and
 canonicalization ID
 `0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044`.

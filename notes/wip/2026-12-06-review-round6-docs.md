@@ -50,8 +50,10 @@ under `tests/fixtures/` marked `reviewed` use role names (`museum-reviewer`, `co
 - `docs/record-model.md`: new section *Constructor and reviewer*. A reviewed record was approved by an
   identified reviewer who is not its constructor, a person or a named AI reviewer, and `reviewer` holds
   the ID; a bot comment on a pull request is not a review. It says what the reviewer and constructor
-  prefixes name, and that `scripts/validate.py` checks only that a reviewed record names a reviewer
-  whose ID differs from the constructor's.
+  prefixes name, and what `scripts/validate.py` checks: a reviewed record names a reviewer whose ID differs
+  from the constructor's, and a review-bound record (public entity or relation, Wave status or publication
+  observation, media-description amendment) also names the reviewed commit and manifest hashes, lists the
+  reviewer among its reviewer IDs and has the outcome `approved`.
 - `governance/pull-request-review-policy.md`, step 7: the same rule.
 - `docs/accession-standard.md`, completion gate: "a second person has reviewed the record" becomes the
   same rule.

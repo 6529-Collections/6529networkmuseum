@@ -113,8 +113,9 @@ acquisition's route from source to Collection.
 | `preservation_complete` | Retained copies, fixity manifests and a recovery test |
 | `display_ready` | Display derivatives and the public page exist, and the work renders. The Museum displays every work it holds |
 
-The completion gates of the accession standard apply to each step, among them a review by an identified
-reviewer who is not the record's constructor ([record model](record-model.md#constructor-and-reviewer)).
+A step that is marked reviewed needs a review by an identified reviewer who is not the record's constructor
+([record model](record-model.md#constructor-and-reviewer)). The full completion gate of the
+[accession standard](accession-standard.md#completion-gate) applies to the `accessioned` transition.
 
 ### From steps to status words
 

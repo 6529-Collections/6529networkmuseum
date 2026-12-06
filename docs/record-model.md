@@ -49,7 +49,7 @@ Each record carries a `constructor`, for whoever wrote it, and a `reviewer`. A r
 
 Reviewer IDs that start with `codex-review:` or `codex-reviewer:` name OpenAI Codex agents, and those that start with `claude-reviewer:` name Anthropic Claude agents; the rest of each ID names the review. Constructor IDs that start with `claude-task:`, `claude-code-task:` or `codex-task:` name AI agents in the same way.
 
-`scripts/validate.py` checks that a reviewed record names a reviewer and that the reviewer's ID differs from the constructor's. It does not check whether a person or an AI agent stands behind an ID.
+`scripts/validate.py` checks that a reviewed record names a reviewer, that the reviewer's ID differs from the constructor's, and that the review is not dated before the record was created. Some record types are bound to a reviewed release: public entities and relations, Wave status and publication observations, and media-description amendments. Their review must also name the reviewed commit and the reviewed manifest's SHA-256 and Keccak-256, list the reviewer among its reviewer IDs, and have the outcome `approved`. It does not check whether a person or an AI agent stands behind an ID.
 
 ## Visual observation records
 
