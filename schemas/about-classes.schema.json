@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://6529.network/museum/schemas/about-classes/v1",
+  "title": "About text classes",
+  "description": "The class of each text the Museum files under About, keyed by repository path. The release builder copies each class into the text's document record as ext.6529networkmuseum.document_class.",
+  "type": "object",
+  "required": [
+    "$schema",
+    "record_control",
+    "classes"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "$comment": {
+      "type": "string"
+    },
+    "classes": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._/-]*\\.md$"
+      },
+      "additionalProperties": {
+        "enum": [
+          "institutional_statement",
+          "founding_note",
+          "museum_standard",
+          "adopted_standard",
+          "report"
+        ]
+      }
+    },
+    "record_control": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "record_status",
+        "constructor",
+        "review"
+      ],
+      "properties": {
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "record_status": {
+          "enum": [
+            "constructed",
+            "reviewed"
+          ]
+        },
+        "constructor": {
+          "type": "object",
+          "required": [
+            "actor_id",
+            "role",
+            "constructed_at"
+          ]
+        },
+        "review": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "actor_id",
+            "role",
+            "reviewed_at",
+            "reviewed_commit",
+            "outcome",
+            "payload_sha256"
+          ],
+          "properties": {
+            "actor_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "role": {
+              "const": "reviewer"
+            },
+            "reviewed_at": {
+              "type": "string",
+              "minLength": 20
+            },
+            "reviewed_commit": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "outcome": {
+              "const": "approved"
+            },
+            "payload_sha256": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            }
+          }
+        }
+      }
+    }
+  }
+}

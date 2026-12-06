@@ -53,19 +53,19 @@ Today the registry runs on Sepolia, Ethereum's test network, and the Museum is p
 
 ## Take part
 
-- **Vote.** Hold 6529 NFTs, and your TDH counts in the [6529 Network Museum Wave](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d) on 6529.io.
+- **Vote.** Hold 6529 NFTs, and your [TDH](https://6529.io/network/tdh) counts in the [6529 Network Museum Wave](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d) on 6529.io.
 - **Propose a Meme Card** to fund the acquisition of an existing work, or to fund an open call.
-- **Offer a work.** Propose a gift in the 6529 Network Museum Wave. The proposal states the exact works, the donor and the case for them.
-- **Answer an open call** while one is open.
-- **Write or build.** The records and the code that reads them are public. Write about the Collection, or build your own front door.
+- **Offer a work.** Propose a gift in the [6529 Network Museum Wave](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d). The proposal states the exact works, the donor and the case for them.
+- **[Answer an open call](https://6529.io/museum/network/acquisitions)** while one is open.
+- **Write or build.** The records and the code that reads them are public. Write about the [Collection](https://6529.io/museum/network/collection), or build your own front door.
 
 ## Using the images
 
-The Museum shows every work it holds. Rights decide reuse and credit: each work's page states its rights, and works under CC0 are free to use. The rights guides explain the rest.
+The Museum shows every work it holds. Rights decide reuse and credit: each work's page states its rights, and works under CC0 are free to use. The [rights guides](https://6529.io/museum/network/essays#essays-guides) explain the rest.
 
 ## Check it yourself
 
-Every record here is drawn from the registry, and the software that shows it checks each record against its hash first. The 6529 Provenance toolkit's verify-release script checks a whole release from the chain and IPFS alone.
+Every record here is drawn from the registry, and the software that shows it checks each record against its hash first. On the Museum's [home page](https://6529.io/museum/network), the Verify button re-checks every record against the chain in your browser. The 6529 Provenance toolkit's verify-release script checks a whole release from the chain and IPFS alone.
 
 ## How the Museum works
 

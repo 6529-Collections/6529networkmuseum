@@ -4969,3 +4969,15 @@ else, and fails any Python file outside it that imports from it or loads code
 from it; `tests/test_fetch_guard_exemption.py` covers both. The Casey package
 manifest re-pins the guard's new SHA-256. Open: the notes-folder list of
 unresolved source paths is not published.
+
+### 2026-12-06 - About classes and the statement's links
+
+Branch `claude/r8-about-standards` from `main` `b5f884e0`
+([note](2026-12-06-about-classes-and-links.md)). `records/publication/about-classes.json`
+gives the 23 About texts their class for the release builder: the 11 outside
+standards under `docs/data-architecture/` become `adopted_standard`, the Casey
+Reas account becomes `report`, and the Museum's own standards, statements and
+founding note keep their class. `docs/the-museum-of-the-network.md` links its
+actions, the Collection and the rights guides to 6529.io pages and names the
+home page's Verify button. `records/publication/record-summaries.json` gives the lot `.001` field
+correction a plain one-line summary for its registry version.

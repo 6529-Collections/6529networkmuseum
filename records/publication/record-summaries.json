@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/record-summaries.schema.json",
+  "record_control": {
+    "revision": 1,
+    "record_status": "constructed",
+    "constructor": {
+      "actor_id": "claude-task:museum-release-8-2026-12-06",
+      "role": "constructor",
+      "constructed_at": "2026-12-06T17:00:00Z"
+    },
+    "review": null
+  },
+  "$comment": "A plain one-line summary for a record whose own text is written for the record keeper, keyed by record_id. The release builder copies each into the record's registry version as ext.6529networkmuseum.summary, which the site shows in place of the record's text.",
+  "summaries": {
+    "6529NM.2026.001.FIELD-AMD-01": "In ten places across eight records of The System in Seven States, the hash given for the release manifest was the one it states for its own body, not the hash of the file. The correction gives the file's hash and keeps the body hash too."
+  }
+}
