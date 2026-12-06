@@ -4957,6 +4957,19 @@ plan pages keep their bodies under a dated status note. The manifest format is
 longer count decisions and lots, and the standards essay drops the release 2 count and says where 6529.io
 checks records.
 
+### 2026-12-06 - The registry release pipeline, published
+
+Branch `claude/r7-pipeline` from `main` `d54f26e3`, rebased on `b5f884e0`
+([note](2026-12-06-registry-release-pipeline.md)). `tools/registry-release/`
+holds the scripts that built, pinned, signed, sent and verified release 6 on
+the Sepolia registry, with machine-specific values turned into documented
+settings, `make_rel7.py`, and the `6529NM-DOC-nnnn` register. The fetch guard
+exempts that folder by exact path beside `scripts/safe_fetch.py` and nothing
+else, and fails any Python file outside it that imports from it or loads code
+from it; `tests/test_fetch_guard_exemption.py` covers both. The Casey package
+manifest re-pins the guard's new SHA-256. Open: the notes-folder list of
+unresolved source paths is not published.
+
 ### 2026-12-06 - About classes and the statement's links
 
 Branch `claude/r8-about-standards` from `main` `b5f884e0`

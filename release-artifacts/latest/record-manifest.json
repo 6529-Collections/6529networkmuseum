@@ -92,8 +92,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:4c5d8132cd3dc1ee9bdc3aa8d2fca46d6484298f7e190128a74bf7e8ef64113a",
-      "size": 120686
+      "sha256": "sha256:0418f64be5a363d9988029e304ceae4c7912728adfe22c318b6c956e8a5f6608",
+      "size": 121520
     },
     {
       "byte_mode": "lf-normalized",
@@ -38485,8 +38485,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/check_fetch_guard.py",
-      "sha256": "sha256:4fd4f6d5744fb2ebbd74cdb1f4dd217ac326369dff47e658c3162a3b32cfae60",
-      "size": 7245
+      "sha256": "sha256:3406b88fa6e0a7e3faf8726d05b1aeceee500fa33c8f94bba25b18bf3ae1b4d8",
+      "size": 17838
     },
     {
       "byte_mode": "lf-normalized",
@@ -39396,6 +39396,12 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": "tests/test_fetch_guard_exemption.py",
+      "sha256": "sha256:a0b0cb07fb7509a4987c24fc6138fe95765f9f2c35f3953b07dec652a3122d0d",
+      "size": 10615
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": "tests/test_field_correction_amendment.py",
       "sha256": "sha256:bf41420ba519fcd8d8e4170cb890622560b46f9212f5f7a98d073bef48c6c6e2",
       "size": 6558
@@ -39588,9 +39594,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xa1e56be6c4f7aaea7c7c30ffaca75697148101fbfe56035a0415b6682d30d839"
+    "digest": "0x3439e2f7f6aa2856e0e146ab79040e29b8a3605ee56d2c69e031dae6b19f54ce"
   },
-  "manifest_sha256": "sha256:5356ea678052115c2a3d0425118c0d57027e19acbb82ddf2771b2fae85422f18",
+  "manifest_sha256": "sha256:dbc5c6939ded42af87d8044db1616e8db1d0c09d090c8009fdad3b1cd75dc4f7",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
