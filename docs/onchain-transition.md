@@ -1,5 +1,15 @@
 # Moving the record on chain
 
+Status, 6 December 2026: the Museum publishes its record to
+[6529 Provenance](https://github.com/6529-Collections/6529-provenance), a
+`ProvenanceRegistry` contract, on a Sepolia test registry,
+`0xD21b24aE64D82685B0752db11Fe6af473999A55C`. No registry runs on Ethereum
+mainnet. The [catalogue model](catalogue-model.md#mapping-to-6529-provenance)
+maps the Museum's records to the registry's. 6529 Provenance superseded the
+August 2026 plan for a contract of the Museum's own, set out below and kept as
+written. The [release manifest](#release-and-export-invariant) section
+describes the manifest as the repository generates it today.
+
 In August 2026 the Museum proposed moving its public record from GitHub to a
 registry contract of its own on Ethereum.
 
@@ -96,16 +106,20 @@ payloads.
 
 ### Release and export invariant
 
-The repository release format is `6529NM_RECORD_MANIFEST`, version `1.0.0`.
+The repository release format is `6529NM_RECORD_MANIFEST`, version `1.1.0`.
 Its governed inventory is the exact union of `inventory_roots` and
 `inventory_files` declared in the manifest. The generator rejects symbolic
 links, reparse points, duplicate JSON keys, missing configured paths, and
 non-regular inventory entries. It writes POSIX-style relative paths in
 lexicographic order.
 
-Each entry contains `path`, LF-normalized byte `size`, and SHA-256 over those
-normalized bytes. JSON entries also contain Keccak-256 over RFC 8785 JCS using
-the `museum-i-json-v1` profile and canonicalization ID
+Each entry contains `path`, `size`, `sha256` and `byte_mode`. A file with the
+extension `.webp`, `.png`, `.jpg`, `.jpeg`, `.gif`, `.avif`, `.pdf`, `.woff`,
+`.woff2` or `.ttf` (`BINARY_EXTENSIONS` in `scripts/generate_manifest.py`) is
+hashed as its raw bytes (`byte_mode` `raw`). Every other file, SVG included, is
+hashed after its line endings are normalized to LF (`lf-normalized`). `size` counts the bytes that were hashed. JSON entries also
+contain Keccak-256 over RFC 8785 JCS using the `museum-i-json-v1` profile and
+canonicalization ID
 `0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044`.
 The manifest's SHA-256 and Keccak-256 commitments cover the same JCS-encoded
 manifest body before either commitment field is added.

@@ -53,7 +53,7 @@ Review kinds for WCAG, internationalization, backend APIs, databases, Safe write
 4. Request CodeRabbit review when the pull request is ready for external review. The repository ruleset also requests Copilot review.
 5. Address all critical and important findings or record a concrete, evidence-backed disposition in the pull request.
 6. After any review-fix commit, rerun `Museum validation` and wait for the configured automatic `followup` review against the new head. Request `/6529bot followup` manually only when the expected automatic run was skipped or unavailable.
-7. For governed records, obtain a binding review from an identified reviewer who is not the constructor. Bot comments are advisory and cannot satisfy that role.
+7. For governed records, obtain a binding review from an identified reviewer who is not the constructor: a person, or a named AI reviewer. The record carries the reviewer's ID ([record model](../docs/record-model.md#constructor-and-reviewer)). An advisory bot comment on a pull request does not count as a review.
 8. Merge only through the protected pull request path after required checks and review controls pass.
 
 ## Current pull request routing

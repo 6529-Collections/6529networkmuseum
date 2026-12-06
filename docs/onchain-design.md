@@ -1,6 +1,12 @@
 # On-chain design requirements
 
-This document defines the migration target; it is not a deployed-contract claim.
+Status, 6 December 2026: the Museum publishes its record to
+[6529 Provenance](https://github.com/6529-Collections/6529-provenance), a
+`ProvenanceRegistry` contract, on a Sepolia test registry,
+`0xD21b24aE64D82685B0752db11Fe6af473999A55C`. No registry runs on Ethereum
+mainnet. The requirements below belong to the August 2026 plan for a registry
+contract of the Museum's own, which 6529 Provenance superseded and which was
+never deployed. They are kept as written.
 
 Delivery goal: by Fall 2026, every admitted Museum record—from governance
 decisions and policies to accessions, provenance, rights, preservation events,

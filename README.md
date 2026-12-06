@@ -23,13 +23,16 @@ attributable and gives the network a direct way to improve the Museum. Start wit
 [`CONTRIBUTING.md`](CONTRIBUTING.md), or read
 [The Museum's public record](docs/open-museum.md).
 
-The stated Fall 2026 goal is to give every admitted Museum record—from governance
-decisions and policies to accessions, provenance, rights, preservation events,
-and later corrections—an on-chain commitment and append-only lineage in a
-custom contract. Larger documents and media may remain on content-addressed
-storage. The website will present the collection from that durable record.
-Contract design is in progress; deployment and activation remain pending. See
-[Moving the record on chain](docs/onchain-transition.md).
+The Museum publishes its record to
+[6529 Provenance](https://github.com/6529-Collections/6529-provenance), a
+`ProvenanceRegistry` contract. The record is on a test registry on Sepolia,
+Ethereum's public test network, at
+[`0xD21b24aE64D82685B0752db11Fe6af473999A55C`](https://eth-sepolia.blockscout.com/address/0xD21b24aE64D82685B0752db11Fe6af473999A55C).
+No registry runs on Ethereum mainnet. The registry holds each record's digest
+and IPFS address, and 6529 Provenance's
+[deployments page](https://github.com/6529-Collections/6529-provenance/blob/main/docs/deployments.md)
+lists each release. The [catalogue model](docs/catalogue-model.md#mapping-to-6529-provenance)
+maps the repository's records to the registry's.
 
 ## Canonical areas
 
@@ -37,11 +40,11 @@ Contract design is in progress; deployment and activation remain pending. See
 |---|---|---|
 | Founding and policy | [`policies/`](policies/) | Institutional note plus the adopted collecting scope, donation policy, and gifts, acquisition programs, and funding assets policy |
 | Governance decisions | [`records/governance/decisions.json`](records/governance/decisions.json) | Six adopted decisions and two participatory proposals with no adopted effect at the snapshot |
-| Later governance decisions | [`records/governance/`](records/governance/) | `6529NM-GOV-1282091`: adoption of the gifts, acquisition programs, and funding assets policy (Wave serial `1282091`, observed as `WINNER` on 2026-10-18) |
+| Decision records | [`records/governance/`](records/governance/) | One record per Wave decision, with its Wave status and the time that status was observed |
 | Preapproved donation collections | [`records/collections/approved-collections.json`](records/collections/approved-collections.json) | Autoglyphs, Art Blocks, original Rare Pepes, original CryptoPunks |
 | Accession programs and selected art | [`records/programs/`](records/programs/) | Keys and Gates selection complete; acquisition/accession verification pending |
 | Proposed gifts | [`records/proposed-gifts/`](records/proposed-gifts/) | Public Wave-native candidate packages; no collection status before later formal acceptance and accession |
-| Donations and accession work | [`records/accessions/register.json`](records/accessions/register.json) | Casey REAS seven-work gift accepted and accessioned; post-accession title, finalized-state custody, token-approval, and exact-address compliance diligence complete; autonomous software preservation remains active stewardship |
+| Acquisitions and accessions | [`records/accessions/register.json`](records/accessions/register.json) | Each accession lot with its gift or purchase, formal acceptance, accession, custody and receipt; each lot's records are in its own folder under [`records/accessions/`](records/accessions/) |
 | Public scholarship | [`records/accessions/6529NM.2026.001/public/`](records/accessions/6529NM.2026.001/public/) | Casey Reas artist monograph, seven-work collection and gift narratives, five project essays, seven object entries, and the supporting source-and-chronology matrix |
 | Institutional practice | [`records/institutional-practice/`](records/institutional-practice/) | Digital-art-weighted comparative essay, twenty-seven primary-source profiles, a classified chain-native adjacent-practice study, detailed source notes, and [deterministic citation inventory](docs/institutional-source-inventory.json) |
 | Rights education | [`records/institutional-practice/rights-and-licenses.md`](records/institutional-practice/rights-and-licenses.md) | Public copyright introduction, artist and collector guides, all six CC 4.0 licenses, CC0, the Public Domain Mark, cultural-heritage rights statements, and practical Museum use |
@@ -55,11 +58,11 @@ Contract design is in progress; deployment and activation remain pending. See
 | Program media delivery | [`docs/program-media-delivery.md`](docs/program-media-delivery.md) | Deterministic responsive derivatives, source fixity, immutable CDN keys, high-resolution access, rights boundaries, and verification |
 | Accession media delivery | [`records/accessions/6529NM.2026.002/public/presentation-manifest.json`](records/accessions/6529NM.2026.002/public/presentation-manifest.json) | Five Magnum source images and fifteen content-addressed 640/1280/2400 WebP delivery copies for credited Museum display; source originals, copyright, and no-reuse boundaries remain explicit |
 | Open Museum | [`docs/open-museum.md`](docs/open-museum.md) | Public, group-editable repository phase and durable separation between record and display |
-| On-chain transition | [`docs/onchain-transition.md`](docs/onchain-transition.md) | Visitor-facing Fall 2026 target, contract/content-addressed boundary, and explicit non-deployment status |
+| On-chain transition | [`docs/onchain-transition.md`](docs/onchain-transition.md) | The release manifest format, and the August 2026 plan for a contract of the Museum's own, which 6529 Provenance superseded |
 | Contributing | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Public contribution paths, evidence expectations, correction rules, validation, and safety boundary |
 | Rights map | [`RIGHTS.md`](RIGHTS.md) | CC0 default for Museum-authored public material and explicit limits for artworks, media, evidence, and other third-party material |
 | Stream interoperability | [`docs/stream-interoperability.md`](docs/stream-interoperability.md) | Downstream envelope and contract compatibility; field-by-field ontology convergence follows the Museum profile |
-| Future contract | [`docs/onchain-design.md`](docs/onchain-design.md) | Requirements and migration boundary, not deployed code |
+| Earlier contract design | [`docs/onchain-design.md`](docs/onchain-design.md) | Requirements of the earlier plan for a contract of the Museum's own, which 6529 Provenance superseded; never deployed |
 | Externally minted works | [`docs/external-works-registry.md`](docs/external-works-registry.md) | Token-agnostic registry design; no wrapping/reminting |
 
 ## Collection status
@@ -77,8 +80,11 @@ accession each require their own evidence.
 
 ## Integrity and validation
 
-Local control-plane runs require Python 3.11 or newer. CI is pinned to Python
-3.12.10.
+Local control-plane runs need Python 3.12 or newer. CI pins CPython 3.12.10,
+and the Casey snapshot-package verifier runs only on that version. Without
+read access to the private 6529Stream repository, set
+`STREAM_SOURCE_UNAVAILABLE=1` before the unit tests.
+[CONTRIBUTING.md](CONTRIBUTING.md#validate-locally) gives the reasons.
 
 The active required check is `Museum validation`; it runs the foundation
 bootstrap and full control-plane checks on every pull request and main push.

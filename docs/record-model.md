@@ -43,6 +43,14 @@ Every material assertion must state who made it, when it was observed, and what 
 
 Evidence classes describe epistemic status, not importance. Marketplace-derived data must never be presented as if it were chain state.
 
+## Constructor and reviewer
+
+Each record carries a `constructor`, for whoever wrote it, and a `reviewer`. A record whose `record_status` is `reviewed` was approved by an identified reviewer who is not its constructor: a person, or a named AI reviewer. Its `reviewer` holds that reviewer's ID. In a record that is `review_pending`, `reviewer` is `null`. A comment from a review bot on a pull request is advisory and does not count as a review.
+
+Reviewer IDs that start with `codex-review:` or `codex-reviewer:` name OpenAI Codex agents, and those that start with `claude-reviewer:` name Anthropic Claude agents; the rest of each ID names the review. Constructor IDs that start with `claude-task:`, `claude-code-task:` or `codex-task:` name AI agents in the same way.
+
+`scripts/validate.py` checks that a reviewed record names a reviewer, that the reviewer's ID differs from the constructor's, and that the review is not dated before the record was created. Some record types are bound to a reviewed release: public entities and relations, Wave status and publication observations, and media-description amendments. Their review must also name the reviewed commit and the reviewed manifest's SHA-256 and Keccak-256, list the reviewer among its reviewer IDs, and have the outcome `approved`. The script does not check whether a person or an AI agent stands behind an ID.
+
 ## Visual observation records
 
 `VISUAL_OBSERVATION` is a reusable, closed evidence-class-C record for static-response and live-render observations. It binds each Museum object to the retained raw-metadata source bytes, the image and generator URLs extracted from those bytes, capture fixity and byte size, viewport/canvas geometry, render-environment completeness, and explicit retention status. Cross-field validation requires source/capture URL agreement, ordered object scope, coherent screenshot-pair state, and projected object/CAIP identity uniqueness.

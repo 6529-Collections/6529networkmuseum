@@ -4936,3 +4936,23 @@ and the second does not revise the first. `requirements-dev.txt` is now a
 hash-pinned lock generated from `requirements-dev.in`, and CI installs it with
 `--require-hashes`. Open: the files the receipt names at `4939941a`; a rule for
 the subject of lot amendments.
+
+### 2026-12-06 - Docs after the 6 December review
+
+Branch `claude/r7-docs` from `main` `2cdd78ad`, rebased on `d54f26e3`
+([note](2026-12-06-review-round6-docs.md)). `README.md` and `CONTRIBUTING.md`
+say that the checks need Python 3.12 or newer and the Casey snapshot-package
+verifier exactly CPython 3.12.10, and `CONTRIBUTING.md` names the
+`STREAM_SOURCE_UNAVAILABLE=1` switch for contributors who cannot read
+6529Stream. A reviewer is an identified reviewer who is not the constructor, a
+person or a named AI reviewer: `docs/record-model.md` says so and what the
+`codex-review:`, `codex-reviewer:` and `claude-reviewer:` IDs name, and the
+review policy, the accession standard's completion gate and the catalogue
+model follow it; the 55 reviewed records (25, 22 and 8 by prefix) are
+unchanged. `docs/catalogue-model.md` says how `record_version` relates to
+registry versions. `README.md`, `CONTRIBUTING.md` and the three pages of the
+earlier contract plan name 6529 Provenance and the Sepolia test registry; the
+plan pages keep their bodies under a dated status note. The manifest format is
+1.1.0 with `byte_mode`, the README's decision-records and acquisitions rows no
+longer count decisions and lots, and the standards essay drops the release 2 count and says where 6529.io
+checks records.

@@ -125,7 +125,29 @@ The canonical repository is
 
 ## Validate locally
 
-Use Python 3.11 or newer and install the pinned development requirements:
+Use CPython 3.12.10, the version CI pins, and install the pinned development
+requirements. The checks need Python 3.12 or newer:
+`tests/rarity/test_nextgen_compat.py` expects the compensated float summation
+that `sum` uses from Python 3.12 on.
+`scripts/verify_casey_snapshot_package.py` stops unless the interpreter is
+exactly CPython 3.12.10, because the descriptor bytes and result hashes it
+recomputes were recorded under that version.
+
+One unit test,
+`test_exact_pinned_stream_v2_source_and_authorization_caveat` in
+`tests/test_stream_adapter_and_publication_catalog.py`, reads a pinned commit
+of 6529Stream, a private repository, from a clone at `STREAM_SOURCE_ROOT`
+(default `D:\repos\6529Stream`). Without that clone the test errors. If you
+cannot read 6529Stream, set `STREAM_SOURCE_UNAVAILABLE=1` before running the
+unit tests, as CI does when it has no read credential, and the test is
+skipped:
+
+```powershell
+$env:STREAM_SOURCE_UNAVAILABLE = "1"
+```
+
+In a POSIX shell, run `export STREAM_SOURCE_UNAVAILABLE=1` instead. Then run
+the checks:
 
 ```powershell
 python -m pip install -r requirements-dev.txt
@@ -175,17 +197,16 @@ preserved, mirrored to content-addressed storage, and represented by on-chain
 commitments under the terms stated in [`RIGHTS.md`](RIGHTS.md). Artworks and
 third-party source material remain subject to their own stated rights.
 
-## Where the record is going
+## Where the record is published
 
-GitHub is the Museum's intermediate public review and publication layer. The stated
-Fall 2026 goal is for every admitted Museum record—from governance decisions
-and policies to accessions, provenance, rights, preservation events, and later
-corrections—to have an on-chain commitment and append-only lineage in a custom
-contract. Larger documents and media can remain on content-addressed storage
-while their identity, hash, authority, and history are committed on-chain.
+Museum records are written and reviewed here, on GitHub. The Museum publishes
+them to [6529 Provenance](https://github.com/6529-Collections/6529-provenance),
+a `ProvenanceRegistry` contract. The record is on a test registry on Sepolia,
+`0xD21b24aE64D82685B0752db11Fe6af473999A55C`, and no registry runs on Ethereum
+mainnet. Each release names the Museum commit it was built from. The records
+are stored on IPFS, and the registry holds each record's digest and IPFS
+address. A record that changes is published as a new version of the same
+subject ([record versions](docs/catalogue-model.md#record-versions)).
 
-Contract design is in progress; deployment and activation remain pending.
-Accepted records will migrate with their cited sources, authority, and
-append-only lineage. Git commits and pull-request discussions remain part of
-the transitional public archive. Admitted Museum publications define the
-contract record; Git history retains the repository's broader activity.
+Git commits and pull-request discussions stay in this repository as the record
+of how each published record was made.

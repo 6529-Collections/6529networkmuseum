@@ -113,7 +113,9 @@ acquisition's route from source to Collection.
 | `preservation_complete` | Retained copies, fixity manifests and a recovery test |
 | `display_ready` | Display derivatives and the public page exist, and the work renders. The Museum displays every work it holds |
 
-The completion gates of the accession standard, a second person's review among them, apply to each step.
+A step that is marked reviewed needs a review by an identified reviewer who is not the record's constructor
+([record model](record-model.md#constructor-and-reviewer)). The full completion gate of the
+[accession standard](accession-standard.md#completion-gate) applies to the `accessioned` transition.
 
 ### From steps to status words
 
@@ -154,6 +156,26 @@ records it publishes.
 
 The classification of each `set` uses a Getty AAT term confirmed by a second source when the release is
 built. The Museum's separate artist and agent records for one person publish as one `agent` subject.
+
+### Record versions
+
+A record in this repository carries a `record_version`. The registry gives each version of a subject its own
+number, and the two numbers are independent.
+
+- A record that is constructed and pending review is regenerated in place when its facts or its builder
+  change. Its `record_version` changes only when the builder writes a new one, so a record can change and
+  keep 1.0.0, the version most pending records carry.
+- The registry numbers the versions of each subject from 1, in the release that publishes them. Release 1
+  of the registry at `0xD21b24aE64D82685B0752db11Fe6af473999A55C` carries every subject the catalogue then
+  held as version 1. Each later release adds the next version of each subject whose record has changed, and
+  version 1 of each new subject.
+- The versions those subjects had before release 1, and the corrections between them, stay on the earlier
+  registry `0x10e1c00d13c9281d9aed0c8581c41fea95c2bc03`, which the current registry's declaration names as
+  its predecessor.
+
+One repository record can therefore stand behind several registry versions while its `record_version` stays
+the same. Each release header names the Museum commit it was built from (`sourceCommit`), so the repository
+state behind a registry version can be read from Git.
 
 ## The website
 
