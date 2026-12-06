@@ -40,16 +40,11 @@ at block 12,282,300 (releases 1 to 5) and 12,283,045 (release 6):
 
 ## Repository records and registry versions
 
-A record in this repository carries a `record_version`; the registry numbers the versions of each subject from 1.
-The two numbers are independent ([catalogue model](../../docs/catalogue-model.md#record-versions)). A record that
-is pending review is regenerated in place, so it can change and keep `record_version` 1.0.0. The builder compares
-each subject's payload at the commit with the subject's newest version on the registry, and publishes a new
-version only when the payload differs. A change to the Museum's workflow fields alone does not count: review
-status, constructor, `record_control` and the payload's own hash (`WORKFLOW_KEYS` in
-[`build_r4.py`](museum-b3r6/build_r4.py)). One repository record can therefore stand behind several registry
-versions while its `record_version` stays the same. The registry's release 1 carried every subject as version 1;
-the versions before it stay on the predecessor registry `0x10e1c00d13c9281d9aed0c8581c41fea95c2bc03` (beta.1),
-which the registry's declaration names.
+A repository record's `record_version` and a subject's version number on the registry are independent; the
+[catalogue model](../../docs/catalogue-model.md#record-versions) says how they relate. `build_rel6.py` compares
+each subject's payload at the commit with the subject's newest version on the registry. It publishes the next
+version only when they differ, leaving out `revision` and the commit stamp the builder puts on a record it dates at
+the Museum commit. Each release header names the Museum commit it was built from, as in the table above.
 
 ## Steps
 

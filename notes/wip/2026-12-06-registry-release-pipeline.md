@@ -1,7 +1,7 @@
 # The registry release pipeline, published (6 December 2026)
 
-The changes are on branch `claude/r7-pipeline`, from `main` at `d54f26e3`. They publish the scripts that built,
-pinned, signed, sent and verified release 6 of the Museum catalog on the Sepolia registry
+The changes are on branch `claude/r7-pipeline`, from `main` at `d54f26e3`, rebased on `b5f884e0`. They publish the
+scripts that built, pinned, signed, sent and verified release 6 of the Museum catalog on the Sepolia registry
 `0xD21b24aE64D82685B0752db11Fe6af473999A55C`, sealed on 6 December 2026 from Museum commit `2cdd78ad`.
 
 ## What is in tools/registry-release/
@@ -12,7 +12,8 @@ pinned, signed, sent and verified release 6 of the Museum catalog on the Sepolia
 - `doc-ids.json`, the `6529NM-DOC-nnnn` register release 6's build wrote: 573 paths, 22 superseded IDs, 3
   withdrawn IDs.
 - `README.md`: the steps in order, each script, the folders the scripts read beside this one, the settings, the
-  signer module's interface, the sender's `ExecFile.s.sol`, the register, and a Changes list.
+  signer module's interface, the sender's `ExecFile.s.sol`, the register, and a Changes list. It links
+  the catalogue model's section on record versions for how a `record_version` relates to a registry version.
 
 Only machine-specific values changed, each into an environment variable with a documented default: three absolute
 folders and a temporary-folder default, the signer module's path, three signer names, the mainnet, Sepolia and
@@ -61,5 +62,4 @@ next to a key word.
 
 - `unresolved-source-paths.txt`, a notes-folder input release 6 read, is not published; a rerun without it can
   index fewer files.
-- The README links `docs/catalogue-model.md#record-versions`, a section PR #126 adds, and also describes it.
 - The pipeline was not re-run from the published copy: it needs the earlier releases' folders and network access.
