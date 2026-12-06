@@ -213,14 +213,15 @@ A reader can check a record without the Museum's help, by fetching it from IPFS,
 computing its fingerprint and comparing it with the one the registry holds. If a
 single character has changed, the two differ. Linked Art documents cite the
 version each statement came from, and the PREMIS record carries the digests, so
-the same check can start from either. The Museum's site at 6529.io runs it in
-the browser for every record before showing it.[^registry]
+the same check can start from either. The Museum's site at 6529.io runs it on
+its server for every record before it builds a page. In the reader's browser,
+the site checks each image against the fingerprint the release lists for it,
+and checks the records again when the reader presses Verify.[^registry]
 
 The chain fixes the Museum's statement and its date. Whether the statement is
 right rests on the evidence the record cites, such as a transaction or a deed.
-The registry's second release holds 589 records. Their files are served from
-6529's own IPFS node, and a copy kept anywhere else can be checked against the
-same fingerprints.[^deployment]
+The records' files are served from 6529's own IPFS node, and a copy kept
+anywhere else can be checked against the same fingerprints.[^deployment]
 
 ## The token of *CENTURY #31*
 

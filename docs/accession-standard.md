@@ -349,6 +349,7 @@ An accession is complete only when:
 - display derivatives, a public page, and preservation records exist;
 - rights are explicitly documented;
 - object and curatorial records are complete;
-- a second person has reviewed the record.
+- an identified reviewer who is not the constructor, a person or a named AI reviewer, has reviewed the
+  record, and the record carries the reviewer's ID ([record model](record-model.md#constructor-and-reviewer)).
 
 The register reports `acquired`, `received_onchain`, `accessioned`, `catalogued`, `technically_verified`, `preservation_complete`, and `display_ready` independently.
