@@ -61,7 +61,7 @@ Today the registry runs on Sepolia, Ethereum's test network, and the Museum is p
 
 ## Using the images
 
-The Museum shows every work it holds. Rights decide reuse and credit: each work's page states its rights, and works under CC0 are free to use. The [rights guides](https://6529.io/museum/network/essays#guides) explain the rest.
+The Museum shows every work it holds. Rights decide reuse and credit: each work's page states its rights, and works under CC0 are free to use. The [rights guides](https://6529.io/museum/network/essays#essays-guides) explain the rest.
 
 ## Check it yourself
 
