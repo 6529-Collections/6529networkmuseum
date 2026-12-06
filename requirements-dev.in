@@ -1,0 +1,6 @@
+# Top-level pins for the validation scripts and tests. requirements-dev.txt is the hash-locked
+# install set generated from this file; see its header.
+jsonschema==4.25.1
+Pillow==12.3.0
+pycryptodome==3.23.0
+rfc8785==0.1.4

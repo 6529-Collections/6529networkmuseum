@@ -4922,3 +4922,17 @@ Branch `claude/release6-essays-about-custody` from `main` `100bed74`
 texts with a section and a one-line summary; `docs/the-museum-of-the-network.md` publishes the About text as a
 statement; `evidence/museum-safe-signers-2026-12-06/` records the Museum Safe's 2 of 7 signers and every owner
 and threshold change since 21 February 2026.
+
+### 2026-12-06 - The .005 review receipt, a decimal mint price, the .006 amendments, a hashed dev lock
+
+Branch `claude/r7-records` from `main` `2cdd78ad`
+([note](2026-12-06-review-round6-records.md)). The lot `.005` review receipt that
+twenty-one records cite is restored at its path with the cited bytes (SHA-256
+`217f55b0…`, blob `5dfb18e7`); the records are unchanged. The Permanent Pepe
+program record gives the card's mint price as the string `"0.06529"` and is
+resealed in place at `1.0.0`. The two lot `.006` signed-statement amendments are
+unchanged: the schema and validator give every such amendment the lot's subject,
+and the second does not revise the first. `requirements-dev.txt` is now a
+hash-pinned lock generated from `requirements-dev.in`, and CI installs it with
+`--require-hashes`. Open: the files the receipt names at `4939941a`; a rule for
+the subject of lot amendments.
