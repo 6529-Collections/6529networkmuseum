@@ -1,0 +1,98 @@
+{
+ "byte_mode": "raw",
+ "generated_at": "2026-12-06T20:16:07Z",
+ "hash_algorithm": "sha256",
+ "entries": [
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "area-model.json",
+   "sha256": "df5db5efe523df6346b39e37f6a913f2db8b5c96bf77b308c1f82dd806556cc4",
+   "size": 64331
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain",
+   "path": "build_review.py.txt",
+   "sha256": "70262f8f32b1e2ee9be8e4b9a27493ee2116072a3e34456e5d1889dc2057d345",
+   "size": 13904
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "displayed-pixels.json",
+   "sha256": "7cc4d271aec467c088be272598ac46c59316195b9c73035095456c17dc990c5b",
+   "size": 12912
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "pv-extra.json",
+   "sha256": "21252a1c43a5afeb1654a73938b003e3b204c9a0ae38226dd25dd331e54e9d31",
+   "size": 5280
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain",
+   "path": "pv_extra.py.txt",
+   "sha256": "4732d54fa962985220543be2e9e58e0ef97d7ed8193980077a1cee6f08060be1",
+   "size": 2436
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "red-flash.json",
+   "sha256": "dd683c2df2960eb752dd80d507326156f62edd06140112f0684f45c57e2db6a3",
+   "size": 5743
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain",
+   "path": "resampled.py.txt",
+   "sha256": "62783cc5792cb35aa395ecde1910f0e6635d12e32a85bf8685d3af6e8fa55d54",
+   "size": 6736
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "review.json",
+   "sha256": "e3d0655230c828b4177693ae3167d2992eb9b16862c52014c1f43dd8acb66991",
+   "size": 17892
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain",
+   "path": "review.py.txt",
+   "sha256": "08162f5c6947f97fb49c9783e6fe17238570ff7a0e3d9681ac738309435372a4",
+   "size": 11289
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "twostep.json",
+   "sha256": "693565b877dd15f3db2a5ca880adea34e47e68b4f6f3370fa43c4b5f9f3c3fe2",
+   "size": 1376
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain",
+   "path": "twostep.py.txt",
+   "sha256": "b5afb130257cf0c476fb0362a283e43a6f2e3be8e7a4d76a7485e167161732e6",
+   "size": 1577
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "validate-pv.json",
+   "sha256": "a4bbc8736086f5c8004e99ba21e4f1faffdb3673385552a74a397e105b8dffda",
+   "size": 253
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain",
+   "path": "validate_pv.py.txt",
+   "sha256": "901ff7d57140bf009b29599785c5c9eb28b7cbe7e613285af55705d71b852ad3",
+   "size": 1402
+  }
+ ]
+}

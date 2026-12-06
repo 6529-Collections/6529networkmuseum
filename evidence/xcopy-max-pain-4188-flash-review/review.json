@@ -1,0 +1,527 @@
+{
+ "reviewed_at": "2026-12-06T20:03:11Z",
+ "source_sha256": "sha256:3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e",
+ "source_path": "evidence/xcopy-max-pain-4188-sources/raw/token-image.gif",
+ "standard": "WCAG 2.2 success criterion 2.3.1",
+ "verdict": {
+  "outcome": "revised",
+  "previous_max_css_width_px": 512,
+  "max_css_width_px": 480,
+  "css_size": "min(480px, 100%)",
+  "max_css_width_status": "confirmed_by_flash_review",
+  "reason": "At 200 percent browser zoom a 512 CSS pixel animation is drawn 1,024 pixels wide, where the stricter all-transitions reading covers 24.9 percent of a 10-degree field on the area model and 25.3 to 26.2 percent on browser-resampled display pixels, so 512 has no margin and exceeds the 25 percent limit as displayed. At 480 CSS pixels the 200 percent zoom width of 960 pixels stays under 25 percent with every resampling filter tested (at most 24.95 percent, 23.5 percent on the area model), and at 100 percent zoom both readings stay at or below 15.4 percent."
+ },
+ "figures": {
+  "unit": "largest share of a 10-degree field (341 x 256 or 256 x 341 px on a 1024 x 768 reference screen) over all eight frame steps",
+  "readings": {
+   "committed": "pixels with a qualifying luminance change at the step that also flash more than three times a second",
+   "all_transitions": "every pixel with a qualifying luminance change at the step (the stricter reading)",
+   "peak_valley_runs": "sensitivity only: steps inside a qualifying peak-to-valley transition that spans more than one step also count"
+  },
+  "models": {
+   "area_model": "flash masks at source resolution, window scaled to source pixels, one-source-pixel stride",
+   "displayed_pixels": "frames resampled to the display width (box, bilinear, Lanczos in gamma-encoded sRGB; box in linear light), flash test per display pixel, one-pixel stride"
+  },
+  "caps": [
+   {
+    "css_width_px": 448,
+    "at_100_percent_zoom": {
+     "display_px": 448,
+     "area_model": {
+      "committed": 0.109,
+      "all_transitions": 0.1238,
+      "all_transitions_peak_valley_runs": 0.1278,
+      "committed_peak_valley_runs": 0.1101
+     },
+     "displayed_pixels": {
+      "box": {
+       "committed": 0.1156,
+       "all_transitions": 0.1302,
+       "all_transitions_peak_valley_runs": 0.1377,
+       "committed_peak_valley_runs": 0.1194
+      },
+      "bilinear": {
+       "committed": 0.1137,
+       "all_transitions": 0.1286,
+       "all_transitions_peak_valley_runs": 0.1383,
+       "committed_peak_valley_runs": 0.1195
+      },
+      "lanczos": {
+       "committed": 0.1149,
+       "all_transitions": 0.1297,
+       "all_transitions_peak_valley_runs": 0.1423,
+       "committed_peak_valley_runs": 0.1224
+      },
+      "linear": {
+       "committed": 0.1255,
+       "all_transitions": 0.1411,
+       "all_transitions_peak_valley_runs": 0.1481,
+       "committed_peak_valley_runs": 0.1294
+      }
+     }
+    },
+    "at_200_percent_zoom": {
+     "display_px": 896,
+     "area_model": {
+      "committed": 0.1788,
+      "all_transitions": 0.2155,
+      "all_transitions_peak_valley_runs": 0.2253,
+      "committed_peak_valley_runs": 0.1814
+     },
+     "displayed_pixels": {
+      "box": {
+       "committed": 0.1845,
+       "all_transitions": 0.2219,
+       "all_transitions_peak_valley_runs": 0.2357,
+       "committed_peak_valley_runs": 0.1923
+      },
+      "bilinear": {
+       "committed": 0.1866,
+       "all_transitions": 0.2245,
+       "all_transitions_peak_valley_runs": 0.2432,
+       "committed_peak_valley_runs": 0.1979
+      },
+      "lanczos": {
+       "committed": 0.1856,
+       "all_transitions": 0.2228,
+       "all_transitions_peak_valley_runs": 0.2492,
+       "committed_peak_valley_runs": 0.2014
+      },
+      "linear": {
+       "committed": 0.1935,
+       "all_transitions": 0.2309,
+       "all_transitions_peak_valley_runs": 0.2442,
+       "committed_peak_valley_runs": 0.2014
+      }
+     }
+    },
+    "stricter_reading_under_25_percent_at_both_sizes_area_and_every_filter": true
+   },
+   {
+    "css_width_px": 480,
+    "at_100_percent_zoom": {
+     "display_px": 480,
+     "area_model": {
+      "committed": 0.1176,
+      "all_transitions": 0.1369,
+      "all_transitions_peak_valley_runs": 0.1421,
+      "committed_peak_valley_runs": 0.119
+     },
+     "displayed_pixels": {
+      "box": {
+       "committed": 0.1233,
+       "all_transitions": 0.1427,
+       "all_transitions_peak_valley_runs": 0.1517,
+       "committed_peak_valley_runs": 0.1281
+      },
+      "bilinear": {
+       "committed": 0.1227,
+       "all_transitions": 0.1423,
+       "all_transitions_peak_valley_runs": 0.154,
+       "committed_peak_valley_runs": 0.1297
+      },
+      "lanczos": {
+       "committed": 0.1236,
+       "all_transitions": 0.1428,
+       "all_transitions_peak_valley_runs": 0.1586,
+       "committed_peak_valley_runs": 0.1322
+      },
+      "linear": {
+       "committed": 0.1338,
+       "all_transitions": 0.1537,
+       "all_transitions_peak_valley_runs": 0.1625,
+       "committed_peak_valley_runs": 0.1385
+      }
+     }
+    },
+    "at_200_percent_zoom": {
+     "display_px": 960,
+     "area_model": {
+      "committed": 0.1918,
+      "all_transitions": 0.2354,
+      "all_transitions_peak_valley_runs": 0.2459,
+      "committed_peak_valley_runs": 0.1942
+     },
+     "displayed_pixels": {
+      "box": {
+       "committed": 0.1961,
+       "all_transitions": 0.2405,
+       "all_transitions_peak_valley_runs": 0.2551,
+       "committed_peak_valley_runs": 0.2006
+      },
+      "bilinear": {
+       "committed": 0.2002,
+       "all_transitions": 0.2453,
+       "all_transitions_peak_valley_runs": 0.2651,
+       "committed_peak_valley_runs": 0.2078
+      },
+      "lanczos": {
+       "committed": 0.1989,
+       "all_transitions": 0.2437,
+       "all_transitions_peak_valley_runs": 0.2711,
+       "committed_peak_valley_runs": 0.2101
+      },
+      "linear": {
+       "committed": 0.2056,
+       "all_transitions": 0.2495,
+       "all_transitions_peak_valley_runs": 0.2637,
+       "committed_peak_valley_runs": 0.2095
+      }
+     }
+    },
+    "stricter_reading_under_25_percent_at_both_sizes_area_and_every_filter": true
+   },
+   {
+    "css_width_px": 496,
+    "at_100_percent_zoom": {
+     "display_px": 496,
+     "area_model": {
+      "committed": 0.1244,
+      "all_transitions": 0.145,
+      "all_transitions_peak_valley_runs": 0.1505,
+      "committed_peak_valley_runs": 0.1259
+     },
+     "displayed_pixels": {
+      "box": {
+       "committed": 0.1286,
+       "all_transitions": 0.1493,
+       "all_transitions_peak_valley_runs": 0.159,
+       "committed_peak_valley_runs": 0.1335
+      },
+      "bilinear": {
+       "committed": 0.1293,
+       "all_transitions": 0.1503,
+       "all_transitions_peak_valley_runs": 0.1628,
+       "committed_peak_valley_runs": 0.1367
+      },
+      "lanczos": {
+       "committed": 0.1301,
+       "all_transitions": 0.1509,
+       "all_transitions_peak_valley_runs": 0.1675,
+       "committed_peak_valley_runs": 0.1393
+      },
+      "linear": {
+       "committed": 0.1399,
+       "all_transitions": 0.1609,
+       "all_transitions_peak_valley_runs": 0.1701,
+       "committed_peak_valley_runs": 0.1445
+      }
+     }
+    },
+    "at_200_percent_zoom": {
+     "display_px": 992,
+     "area_model": {
+      "committed": 0.198,
+      "all_transitions": 0.2434,
+      "all_transitions_peak_valley_runs": 0.2535,
+      "committed_peak_valley_runs": 0.2008
+     },
+     "displayed_pixels": {
+      "box": {
+       "committed": 0.201,
+       "all_transitions": 0.2466,
+       "all_transitions_peak_valley_runs": 0.2607,
+       "committed_peak_valley_runs": 0.2063
+      },
+      "bilinear": {
+       "committed": 0.206,
+       "all_transitions": 0.2523,
+       "all_transitions_peak_valley_runs": 0.2714,
+       "committed_peak_valley_runs": 0.2138
+      },
+      "lanczos": {
+       "committed": 0.2048,
+       "all_transitions": 0.2509,
+       "all_transitions_peak_valley_runs": 0.2783,
+       "committed_peak_valley_runs": 0.2171
+      },
+      "linear": {
+       "committed": 0.2105,
+       "all_transitions": 0.2557,
+       "all_transitions_peak_valley_runs": 0.2692,
+       "committed_peak_valley_runs": 0.2152
+      }
+     }
+    },
+    "stricter_reading_under_25_percent_at_both_sizes_area_and_every_filter": false
+   },
+   {
+    "css_width_px": 512,
+    "at_100_percent_zoom": {
+     "display_px": 512,
+     "area_model": {
+      "committed": 0.1313,
+      "all_transitions": 0.1532,
+      "all_transitions_peak_valley_runs": 0.1592,
+      "committed_peak_valley_runs": 0.1329
+     },
+     "displayed_pixels": {
+      "box": {
+       "committed": 0.135,
+       "all_transitions": 0.1574,
+       "all_transitions_peak_valley_runs": 0.1675,
+       "committed_peak_valley_runs": 0.1404
+      },
+      "bilinear": {
+       "committed": 0.1354,
+       "all_transitions": 0.1578,
+       "all_transitions_peak_valley_runs": 0.1707,
+       "committed_peak_valley_runs": 0.1432
+      },
+      "lanczos": {
+       "committed": 0.1362,
+       "all_transitions": 0.1585,
+       "all_transitions_peak_valley_runs": 0.1762,
+       "committed_peak_valley_runs": 0.1462
+      },
+      "linear": {
+       "committed": 0.1473,
+       "all_transitions": 0.1702,
+       "all_transitions_peak_valley_runs": 0.1796,
+       "committed_peak_valley_runs": 0.1523
+      }
+     }
+    },
+    "at_200_percent_zoom": {
+     "display_px": 1024,
+     "area_model": {
+      "committed": 0.2063,
+      "all_transitions": 0.2493,
+      "all_transitions_peak_valley_runs": 0.2601,
+      "committed_peak_valley_runs": 0.2093
+     },
+     "displayed_pixels": {
+      "box": {
+       "committed": 0.2095,
+       "all_transitions": 0.2526,
+       "all_transitions_peak_valley_runs": 0.2674,
+       "committed_peak_valley_runs": 0.2149
+      },
+      "bilinear": {
+       "committed": 0.2144,
+       "all_transitions": 0.2578,
+       "all_transitions_peak_valley_runs": 0.2786,
+       "committed_peak_valley_runs": 0.2227
+      },
+      "lanczos": {
+       "committed": 0.213,
+       "all_transitions": 0.2562,
+       "all_transitions_peak_valley_runs": 0.2861,
+       "committed_peak_valley_runs": 0.2257
+      },
+      "linear": {
+       "committed": 0.2186,
+       "all_transitions": 0.2617,
+       "all_transitions_peak_valley_runs": 0.2758,
+       "committed_peak_valley_runs": 0.2234
+      }
+     }
+    },
+    "stricter_reading_under_25_percent_at_both_sizes_area_and_every_filter": false
+   }
+  ],
+  "largest_tested_cap_under_25_percent_stricter_reading": 480,
+  "agreement_with_retained_all_steps_figures": {
+   "by_display_px": {
+    "512": {
+     "retained": {
+      "committed": 0.1312,
+      "all_transitions": 0.1532,
+      "red_all_transitions": 0.0064
+     },
+     "review_area_model": {
+      "committed": 0.1313,
+      "all_transitions": 0.1532,
+      "red_all_transitions": 0.0064
+     }
+    },
+    "640": {
+     "retained": {
+      "committed": 0.1583,
+      "all_transitions": 0.1865,
+      "red_all_transitions": 0.009
+     },
+     "review_area_model": {
+      "committed": 0.1582,
+      "all_transitions": 0.1865,
+      "red_all_transitions": 0.009
+     }
+    },
+    "768": {
+     "retained": {
+      "committed": 0.1645,
+      "all_transitions": 0.1962,
+      "red_all_transitions": 0.0118
+     },
+     "review_area_model": {
+      "committed": 0.1644,
+      "all_transitions": 0.1962,
+      "red_all_transitions": 0.0119
+     }
+    },
+    "1024": {
+     "retained": {
+      "committed": 0.2061,
+      "all_transitions": 0.249,
+      "red_all_transitions": 0.0137
+     },
+     "review_area_model": {
+      "committed": 0.2063,
+      "all_transitions": 0.2493,
+      "red_all_transitions": 0.0137
+     }
+    },
+    "1280": {
+     "retained": {
+      "committed": 0.2185,
+      "all_transitions": 0.2926,
+      "red_all_transitions": 0.021
+     },
+     "review_area_model": {
+      "committed": 0.2183,
+      "all_transitions": 0.2926,
+      "red_all_transitions": 0.0209
+     }
+    },
+    "1536": {
+     "retained": {
+      "committed": 0.2649,
+      "all_transitions": 0.3337,
+      "red_all_transitions": 0.029
+     },
+     "review_area_model": {
+      "committed": 0.2649,
+      "all_transitions": 0.3336,
+      "red_all_transitions": 0.0289
+     }
+    },
+    "2048": {
+     "retained": {
+      "committed": 0.3613,
+      "all_transitions": 0.4485,
+      "red_all_transitions": 0.0458
+     },
+     "review_area_model": {
+      "committed": 0.3608,
+      "all_transitions": 0.4479,
+      "red_all_transitions": 0.0457
+     }
+    },
+    "4000": {
+     "retained": {
+      "committed": 0.6679,
+      "all_transitions": 0.7751,
+      "red_all_transitions": 0.1152
+     },
+     "review_area_model": {
+      "committed": 0.6671,
+      "all_transitions": 0.775,
+      "red_all_transitions": 0.1149
+     }
+    }
+   },
+   "max_abs_difference": 0.0008
+  },
+  "agreement_with_retained_two_step_tables_max_abs_difference": 0.0012,
+  "peak_valley_cross_check_identical": true,
+  "pixel_share_with_multi_step_transitions": 0.00748,
+  "red_flash": "see red-flash.json; red transitions cover at most 1.4 percent of a 10-degree field at 1,024 px"
+ },
+ "method": {
+  "retained_scripts_rerun": [
+   {
+    "script": "evidence/xcopy-max-pain-4188-display/method/flash.py.txt",
+    "run_with": "method/gif_structure.py.txt as gif_structure.py (and method/flash.py.txt as flash.py where imported)",
+    "outputs": [
+     {
+      "evidence_file": "flash-analysis.json",
+      "sha256": "08e501309390c973a67b88426d362f951bcba14ea848a5c4f506a5c3f142e808",
+      "rerun_sha256": "08e501309390c973a67b88426d362f951bcba14ea848a5c4f506a5c3f142e808"
+     },
+     {
+      "evidence_file": "raw/flash-concurrent-0-1-1000.png",
+      "sha256": "7111cd6ed55e8b9e00da93fd6e80410eef0df7f269a843612e1aa5a4a30aad8b",
+      "rerun_sha256": "7111cd6ed55e8b9e00da93fd6e80410eef0df7f269a843612e1aa5a4a30aad8b"
+     },
+     {
+      "evidence_file": "raw/flash-concurrent-1-2-1000.png",
+      "sha256": "52d21ec29c4d54b2200cb2d5fdd960dafda0584ecf500726da908f9ac83fb1f5",
+      "rerun_sha256": "52d21ec29c4d54b2200cb2d5fdd960dafda0584ecf500726da908f9ac83fb1f5"
+     },
+     {
+      "evidence_file": "raw/flash-mask-general-1000.png",
+      "sha256": "5837b3beb8a367480e2a610ea078e274042cb268eda7c8836936e7d6198ca417",
+      "rerun_sha256": "5837b3beb8a367480e2a610ea078e274042cb268eda7c8836936e7d6198ca417"
+     }
+    ],
+    "result": "reproduced byte for byte"
+   },
+   {
+    "script": "evidence/xcopy-max-pain-4188-display/method/flash_windows.py.txt",
+    "run_with": "method/gif_structure.py.txt as gif_structure.py (and method/flash.py.txt as flash.py where imported)",
+    "outputs": [
+     {
+      "evidence_file": "flash-windows-presentation-widths.json",
+      "sha256": "9b5b9c6a9bd2d5a05b5f126be52a497f4c4364340becc798ce01652f9fde345d",
+      "rerun_sha256": "9b5b9c6a9bd2d5a05b5f126be52a497f4c4364340becc798ce01652f9fde345d"
+     }
+    ],
+    "result": "reproduced byte for byte"
+   },
+   {
+    "script": "evidence/xcopy-max-pain-4188-display/method/flash_all_steps.py.txt",
+    "run_with": "method/gif_structure.py.txt as gif_structure.py (and method/flash.py.txt as flash.py where imported)",
+    "outputs": [
+     {
+      "evidence_file": "flash-analysis-all-steps.json",
+      "sha256": "ac28b4306d188be5e965c10e3503ed283340bda4b92e271efecc0e4af357304c",
+      "rerun_sha256": "ac28b4306d188be5e965c10e3503ed283340bda4b92e271efecc0e4af357304c"
+     }
+    ],
+    "result": "reproduced byte for byte"
+   }
+  ],
+  "review_scripts": [
+   {
+    "file": "review.py.txt",
+    "command": "python -I review.py <gif> area-model.json <masks.npz>",
+    "output": "area-model.json"
+   },
+   {
+    "file": "resampled.py.txt",
+    "command": "python -I resampled.py <gif> displayed-pixels.json 448 480 496 512 768 896 960 992 1024",
+    "output": "displayed-pixels.json"
+   },
+   {
+    "file": "twostep.py.txt",
+    "command": "python -I twostep.py <masks.npz> twostep.json",
+    "output": "twostep.json"
+   },
+   {
+    "file": "validate_pv.py.txt",
+    "command": "python -I validate_pv.py <gif> validate-pv.json (resampled.py beside it)",
+    "output": "validate-pv.json"
+   },
+   {
+    "file": "pv_extra.py.txt",
+    "command": "python -I pv_extra.py <gif> pv-extra.json (resampled.py beside it)",
+    "output": "pv-extra.json"
+   },
+   {
+    "file": "build_review.py.txt",
+    "command": "python -I build_review.py <gif> <evidence dir> <rerun retained dir> <review dir> <reviewed_at>",
+    "output": "review.json, red-flash.json"
+   }
+  ],
+  "runtime": "Python 3.12.10 with Pillow 12.3.0 and numpy 2.5.5",
+  "definitions_checked": "WCAG 2.2 glossary: general flash and red flash thresholds (notes 1 to 3) and relative luminance"
+ },
+ "limitations": [
+  "This is a computational review under the WCAG definitions, not a certified photosensitive-epilepsy test.",
+  "Display size is modelled on the WCAG 1024 x 768 reference screen with one CSS pixel per reference pixel at 100 percent zoom; physical screen size, pixel density and viewing distance were not measured, and viewing closer than 22 to 26 inches or a low-density monitor makes a CSS pixel subtend more than the reference.",
+  "Browser resampling is modelled with Pillow filters; no browser rendering was captured.",
+  "Browser zoom above 200 percent and operating-system magnification enlarge the animation further and can take the flashing share over 25 percent at this cap; the ban on enlarged and full-screen display does not cover them, and the warning text does.",
+  "Under the literal peak-to-valley reading, where a transition spread over two frame steps counts at both, the 200 percent zoom width of 960 px exceeds 25 percent on displayed pixels; the review judges that reading too strict to govern, because the added steps change luminance by about 0.05, and 448 px stays within 25 percent under it.",
+  "The fine balanced pattern exception was not applied, which can only overstate the flashing area."
+ ]
+}

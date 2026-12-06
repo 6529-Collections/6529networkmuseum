@@ -1,0 +1,4453 @@
+{
+ "sha256": "3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e",
+ "frames": 8,
+ "size": [
+  4000,
+  4000
+ ],
+ "delays_ms": [
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50,
+  50
+ ],
+ "colours": 44,
+ "max_L_diff_knee_04045_vs_03928": 1.1102230246251565e-16,
+ "distinct_sequences": 9232,
+ "general_rate_hist_pixel_share": {
+  "0": 0.92248,
+  "2": 0.00035,
+  "3": 0.0221,
+  "5": 0.0108,
+  "6": 0.00384,
+  "7": 0.00041,
+  "8": 0.00319,
+  "10": 0.03684
+ },
+ "mask_agreement_21_vs_22_samples": 0,
+ "per_loop_qualifying_pv_transitions_hist": {
+  "0": 14759623,
+  "1": 59880,
+  "2": 298964,
+  "3": 287,
+  "4": 234112,
+  "5": 138,
+  "6": 57552,
+  "7": 18,
+  "8": 589426
+ },
+ "image_share": {
+  "all_transitions": [
+   0.05125,
+   0.05158,
+   0.05609,
+   0.05547,
+   0.05219,
+   0.05208,
+   0.05032,
+   0.05135
+  ],
+  "all_transitions_pv_runs": [
+   0.05332,
+   0.05199,
+   0.05807,
+   0.05748,
+   0.05514,
+   0.05393,
+   0.05131,
+   0.05441
+  ],
+  "committed": [
+   0.04581,
+   0.04541,
+   0.0476,
+   0.04878,
+   0.0482,
+   0.04693,
+   0.04613,
+   0.0464
+  ],
+  "committed_pv_runs": [
+   0.0463,
+   0.04568,
+   0.04839,
+   0.04931,
+   0.0492,
+   0.04789,
+   0.04666,
+   0.04763
+  ],
+  "red_all_transitions": [
+   0.0014,
+   0.00067,
+   0.002,
+   0.00212,
+   0.00123,
+   0.00116,
+   0.00086,
+   0.00156
+  ],
+  "union_flashing_gt3": 0.05507,
+  "red_flash_gt3": 0.00152
+ },
+ "ten_degree_share_source_resolution": {
+  "256": {
+   "all_transitions": {
+    "largest": 0.0421,
+    "worst_step": 2,
+    "by_step": [
+     0.0385,
+     0.0387,
+     0.0421,
+     0.0416,
+     0.0392,
+     0.0391,
+     0.0378,
+     0.0386
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.0436,
+    "worst_step": 2,
+    "by_step": [
+     0.04,
+     0.039,
+     0.0436,
+     0.0432,
+     0.0414,
+     0.0405,
+     0.0385,
+     0.0408
+    ]
+   },
+   "committed": {
+    "largest": 0.0366,
+    "worst_step": 3,
+    "by_step": [
+     0.0344,
+     0.0341,
+     0.0357,
+     0.0366,
+     0.0362,
+     0.0352,
+     0.0346,
+     0.0348
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.037,
+    "worst_step": 3,
+    "by_step": [
+     0.0348,
+     0.0343,
+     0.0363,
+     0.037,
+     0.0369,
+     0.036,
+     0.035,
+     0.0358
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0016,
+    "worst_step": 3,
+    "by_step": [
+     0.0011,
+     0.0005,
+     0.0015,
+     0.0016,
+     0.0009,
+     0.0009,
+     0.0006,
+     0.0012
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.0413,
+    "worst_step": 0,
+    "by_step": [
+     0.0413
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0011,
+    "worst_step": 0,
+    "by_step": [
+     0.0011
+    ]
+   }
+  },
+  "320": {
+   "all_transitions": {
+    "largest": 0.0658,
+    "worst_step": 2,
+    "by_step": [
+     0.0601,
+     0.0605,
+     0.0658,
+     0.0651,
+     0.0612,
+     0.0611,
+     0.059,
+     0.0602
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.0681,
+    "worst_step": 2,
+    "by_step": [
+     0.0625,
+     0.061,
+     0.0681,
+     0.0674,
+     0.0647,
+     0.0633,
+     0.0602,
+     0.0638
+    ]
+   },
+   "committed": {
+    "largest": 0.0572,
+    "worst_step": 3,
+    "by_step": [
+     0.0537,
+     0.0533,
+     0.0558,
+     0.0572,
+     0.0565,
+     0.0551,
+     0.0541,
+     0.0544
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.0579,
+    "worst_step": 3,
+    "by_step": [
+     0.0543,
+     0.0536,
+     0.0568,
+     0.0579,
+     0.0577,
+     0.0562,
+     0.0547,
+     0.0559
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0025,
+    "worst_step": 3,
+    "by_step": [
+     0.0016,
+     0.0008,
+     0.0023,
+     0.0025,
+     0.0014,
+     0.0014,
+     0.001,
+     0.0018
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.0646,
+    "worst_step": 0,
+    "by_step": [
+     0.0646
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0018,
+    "worst_step": 0,
+    "by_step": [
+     0.0018
+    ]
+   }
+  },
+  "341": {
+   "all_transitions": {
+    "largest": 0.0747,
+    "worst_step": 2,
+    "by_step": [
+     0.0683,
+     0.0687,
+     0.0747,
+     0.0739,
+     0.0695,
+     0.0694,
+     0.067,
+     0.0684
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.0773,
+    "worst_step": 2,
+    "by_step": [
+     0.071,
+     0.0692,
+     0.0773,
+     0.0766,
+     0.0735,
+     0.0718,
+     0.0683,
+     0.0725
+    ]
+   },
+   "committed": {
+    "largest": 0.065,
+    "worst_step": 3,
+    "by_step": [
+     0.061,
+     0.0605,
+     0.0634,
+     0.065,
+     0.0642,
+     0.0625,
+     0.0614,
+     0.0618
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.0657,
+    "worst_step": 3,
+    "by_step": [
+     0.0617,
+     0.0609,
+     0.0645,
+     0.0657,
+     0.0655,
+     0.0638,
+     0.0622,
+     0.0634
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0028,
+    "worst_step": 3,
+    "by_step": [
+     0.0019,
+     0.0009,
+     0.0027,
+     0.0028,
+     0.0016,
+     0.0015,
+     0.0011,
+     0.0021
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.0734,
+    "worst_step": 0,
+    "by_step": [
+     0.0734
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.002,
+    "worst_step": 0,
+    "by_step": [
+     0.002
+    ]
+   }
+  },
+  "384": {
+   "all_transitions": {
+    "largest": 0.0943,
+    "worst_step": 2,
+    "by_step": [
+     0.0861,
+     0.0867,
+     0.0943,
+     0.0932,
+     0.0877,
+     0.0875,
+     0.0845,
+     0.0863
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.0976,
+    "worst_step": 2,
+    "by_step": [
+     0.0896,
+     0.0874,
+     0.0976,
+     0.0966,
+     0.0927,
+     0.0906,
+     0.0862,
+     0.0914
+    ]
+   },
+   "committed": {
+    "largest": 0.0819,
+    "worst_step": 3,
+    "by_step": [
+     0.0769,
+     0.0762,
+     0.0799,
+     0.0819,
+     0.081,
+     0.0788,
+     0.0775,
+     0.0779
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.0828,
+    "worst_step": 3,
+    "by_step": [
+     0.0777,
+     0.0767,
+     0.0813,
+     0.0828,
+     0.0826,
+     0.0804,
+     0.0784,
+     0.08
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0036,
+    "worst_step": 3,
+    "by_step": [
+     0.0024,
+     0.0011,
+     0.0034,
+     0.0036,
+     0.0021,
+     0.002,
+     0.0014,
+     0.0026
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.0926,
+    "worst_step": 0,
+    "by_step": [
+     0.0926
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0026,
+    "worst_step": 0,
+    "by_step": [
+     0.0026
+    ]
+   }
+  },
+  "400": {
+   "all_transitions": {
+    "largest": 0.1023,
+    "worst_step": 2,
+    "by_step": [
+     0.0934,
+     0.0941,
+     0.1023,
+     0.1012,
+     0.0952,
+     0.095,
+     0.0917,
+     0.0936
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1059,
+    "worst_step": 2,
+    "by_step": [
+     0.0972,
+     0.0948,
+     0.1059,
+     0.1049,
+     0.1006,
+     0.0984,
+     0.0935,
+     0.0992
+    ]
+   },
+   "committed": {
+    "largest": 0.0889,
+    "worst_step": 3,
+    "by_step": [
+     0.0835,
+     0.0827,
+     0.0868,
+     0.0889,
+     0.0878,
+     0.0855,
+     0.0841,
+     0.0846
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.0899,
+    "worst_step": 3,
+    "by_step": [
+     0.0844,
+     0.0832,
+     0.0882,
+     0.0899,
+     0.0897,
+     0.0873,
+     0.085,
+     0.0868
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0039,
+    "worst_step": 3,
+    "by_step": [
+     0.0026,
+     0.0012,
+     0.0037,
+     0.0039,
+     0.0023,
+     0.0021,
+     0.0016,
+     0.0029
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1004,
+    "worst_step": 0,
+    "by_step": [
+     0.1004
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0028,
+    "worst_step": 0,
+    "by_step": [
+     0.0028
+    ]
+   }
+  },
+  "416": {
+   "all_transitions": {
+    "largest": 0.1106,
+    "worst_step": 2,
+    "by_step": [
+     0.101,
+     0.1017,
+     0.1106,
+     0.109,
+     0.1029,
+     0.1027,
+     0.0992,
+     0.1012
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1145,
+    "worst_step": 2,
+    "by_step": [
+     0.1051,
+     0.1024,
+     0.1145,
+     0.113,
+     0.1086,
+     0.1063,
+     0.1012,
+     0.1072
+    ]
+   },
+   "committed": {
+    "largest": 0.0961,
+    "worst_step": 3,
+    "by_step": [
+     0.0903,
+     0.0895,
+     0.0938,
+     0.0961,
+     0.095,
+     0.0925,
+     0.0909,
+     0.0914
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.0972,
+    "worst_step": 3,
+    "by_step": [
+     0.0912,
+     0.09,
+     0.0954,
+     0.0972,
+     0.097,
+     0.0944,
+     0.092,
+     0.0939
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0042,
+    "worst_step": 3,
+    "by_step": [
+     0.0028,
+     0.0013,
+     0.004,
+     0.0042,
+     0.0024,
+     0.0023,
+     0.0017,
+     0.0031
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1086,
+    "worst_step": 0,
+    "by_step": [
+     0.1086
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.003,
+    "worst_step": 0,
+    "by_step": [
+     0.003
+    ]
+   }
+  },
+  "432": {
+   "all_transitions": {
+    "largest": 0.1176,
+    "worst_step": 2,
+    "by_step": [
+     0.1089,
+     0.1096,
+     0.1176,
+     0.1156,
+     0.1103,
+     0.11,
+     0.1063,
+     0.1091
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1217,
+    "worst_step": 2,
+    "by_step": [
+     0.1133,
+     0.1103,
+     0.1217,
+     0.1199,
+     0.116,
+     0.1137,
+     0.1082,
+     0.1145
+    ]
+   },
+   "committed": {
+    "largest": 0.1032,
+    "worst_step": 3,
+    "by_step": [
+     0.0973,
+     0.0964,
+     0.1011,
+     0.1032,
+     0.102,
+     0.0995,
+     0.0979,
+     0.0985
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1043,
+    "worst_step": 3,
+    "by_step": [
+     0.0983,
+     0.097,
+     0.1027,
+     0.1043,
+     0.1041,
+     0.1016,
+     0.099,
+     0.101
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0045,
+    "worst_step": 3,
+    "by_step": [
+     0.003,
+     0.0014,
+     0.0043,
+     0.0045,
+     0.0026,
+     0.0025,
+     0.0018,
+     0.0033
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1166,
+    "worst_step": 0,
+    "by_step": [
+     0.1166
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0032,
+    "worst_step": 0,
+    "by_step": [
+     0.0032
+    ]
+   }
+  },
+  "448": {
+   "all_transitions": {
+    "largest": 0.1238,
+    "worst_step": 2,
+    "by_step": [
+     0.116,
+     0.1163,
+     0.1238,
+     0.1214,
+     0.1162,
+     0.1157,
+     0.1119,
+     0.1161
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1278,
+    "worst_step": 2,
+    "by_step": [
+     0.1206,
+     0.117,
+     0.1278,
+     0.1258,
+     0.1214,
+     0.1197,
+     0.1139,
+     0.1208
+    ]
+   },
+   "committed": {
+    "largest": 0.109,
+    "worst_step": 3,
+    "by_step": [
+     0.104,
+     0.1027,
+     0.107,
+     0.109,
+     0.108,
+     0.1055,
+     0.1041,
+     0.1051
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1101,
+    "worst_step": 3,
+    "by_step": [
+     0.1051,
+     0.1033,
+     0.1087,
+     0.1101,
+     0.1099,
+     0.1074,
+     0.1051,
+     0.1073
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0049,
+    "worst_step": 3,
+    "by_step": [
+     0.0032,
+     0.0015,
+     0.0046,
+     0.0049,
+     0.0028,
+     0.0027,
+     0.002,
+     0.0036
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1231,
+    "worst_step": 0,
+    "by_step": [
+     0.1231
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0035,
+    "worst_step": 0,
+    "by_step": [
+     0.0035
+    ]
+   }
+  },
+  "464": {
+   "all_transitions": {
+    "largest": 0.1295,
+    "worst_step": 2,
+    "by_step": [
+     0.122,
+     0.122,
+     0.1295,
+     0.1275,
+     0.1213,
+     0.1206,
+     0.1167,
+     0.1221
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1339,
+    "worst_step": 2,
+    "by_step": [
+     0.1266,
+     0.1227,
+     0.1339,
+     0.1325,
+     0.1267,
+     0.1243,
+     0.1186,
+     0.1265
+    ]
+   },
+   "committed": {
+    "largest": 0.114,
+    "worst_step": 3,
+    "by_step": [
+     0.1098,
+     0.1081,
+     0.1122,
+     0.114,
+     0.1126,
+     0.1107,
+     0.1091,
+     0.1107
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1149,
+    "worst_step": 3,
+    "by_step": [
+     0.1106,
+     0.1087,
+     0.1136,
+     0.1149,
+     0.1147,
+     0.1126,
+     0.1098,
+     0.1129
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0052,
+    "worst_step": 3,
+    "by_step": [
+     0.0035,
+     0.0017,
+     0.0049,
+     0.0052,
+     0.003,
+     0.0029,
+     0.0021,
+     0.0038
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1282,
+    "worst_step": 0,
+    "by_step": [
+     0.1282
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0037,
+    "worst_step": 0,
+    "by_step": [
+     0.0037
+    ]
+   }
+  },
+  "480": {
+   "all_transitions": {
+    "largest": 0.1369,
+    "worst_step": 2,
+    "by_step": [
+     0.1246,
+     0.125,
+     0.1369,
+     0.1353,
+     0.1266,
+     0.1263,
+     0.1217,
+     0.1252
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1421,
+    "worst_step": 2,
+    "by_step": [
+     0.1296,
+     0.1261,
+     0.1421,
+     0.1406,
+     0.1344,
+     0.1312,
+     0.1243,
+     0.1325
+    ]
+   },
+   "committed": {
+    "largest": 0.1176,
+    "worst_step": 3,
+    "by_step": [
+     0.1127,
+     0.1107,
+     0.1147,
+     0.1176,
+     0.1161,
+     0.1133,
+     0.1114,
+     0.1135
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.119,
+    "worst_step": 3,
+    "by_step": [
+     0.1136,
+     0.1112,
+     0.1166,
+     0.119,
+     0.1187,
+     0.1153,
+     0.1122,
+     0.1159
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0056,
+    "worst_step": 3,
+    "by_step": [
+     0.0037,
+     0.0018,
+     0.0053,
+     0.0056,
+     0.0033,
+     0.0031,
+     0.0023,
+     0.0041
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1342,
+    "worst_step": 0,
+    "by_step": [
+     0.1342
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.004,
+    "worst_step": 0,
+    "by_step": [
+     0.004
+    ]
+   }
+  },
+  "496": {
+   "all_transitions": {
+    "largest": 0.145,
+    "worst_step": 2,
+    "by_step": [
+     0.1313,
+     0.1323,
+     0.145,
+     0.1432,
+     0.134,
+     0.1337,
+     0.1287,
+     0.1316
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1505,
+    "worst_step": 2,
+    "by_step": [
+     0.1372,
+     0.1334,
+     0.1505,
+     0.1489,
+     0.1423,
+     0.1389,
+     0.1315,
+     0.1402
+    ]
+   },
+   "committed": {
+    "largest": 0.1244,
+    "worst_step": 3,
+    "by_step": [
+     0.116,
+     0.1149,
+     0.1211,
+     0.1244,
+     0.1227,
+     0.1192,
+     0.1169,
+     0.1177
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1259,
+    "worst_step": 3,
+    "by_step": [
+     0.1174,
+     0.1157,
+     0.1233,
+     0.1259,
+     0.1256,
+     0.1219,
+     0.1184,
+     0.1211
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.006,
+    "worst_step": 3,
+    "by_step": [
+     0.004,
+     0.0019,
+     0.0056,
+     0.006,
+     0.0035,
+     0.0033,
+     0.0024,
+     0.0044
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1421,
+    "worst_step": 0,
+    "by_step": [
+     0.1421
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0043,
+    "worst_step": 0,
+    "by_step": [
+     0.0043
+    ]
+   }
+  },
+  "512": {
+   "all_transitions": {
+    "largest": 0.1532,
+    "worst_step": 2,
+    "by_step": [
+     0.1387,
+     0.1397,
+     0.1532,
+     0.1514,
+     0.1415,
+     0.1412,
+     0.1359,
+     0.139
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1592,
+    "worst_step": 2,
+    "by_step": [
+     0.1449,
+     0.1409,
+     0.1592,
+     0.1574,
+     0.1504,
+     0.1467,
+     0.1389,
+     0.1482
+    ]
+   },
+   "committed": {
+    "largest": 0.1313,
+    "worst_step": 3,
+    "by_step": [
+     0.1224,
+     0.1211,
+     0.1277,
+     0.1313,
+     0.1295,
+     0.1257,
+     0.1233,
+     0.1241
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1329,
+    "worst_step": 3,
+    "by_step": [
+     0.1238,
+     0.122,
+     0.1301,
+     0.1329,
+     0.1325,
+     0.1286,
+     0.1249,
+     0.1278
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0064,
+    "worst_step": 3,
+    "by_step": [
+     0.0042,
+     0.002,
+     0.006,
+     0.0064,
+     0.0037,
+     0.0035,
+     0.0026,
+     0.0047
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1502,
+    "worst_step": 0,
+    "by_step": [
+     0.1502
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0046,
+    "worst_step": 0,
+    "by_step": [
+     0.0046
+    ]
+   }
+  },
+  "528": {
+   "all_transitions": {
+    "largest": 0.1614,
+    "worst_step": 2,
+    "by_step": [
+     0.146,
+     0.147,
+     0.1614,
+     0.1594,
+     0.149,
+     0.1486,
+     0.143,
+     0.1463
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1678,
+    "worst_step": 2,
+    "by_step": [
+     0.1526,
+     0.1483,
+     0.1678,
+     0.1659,
+     0.1584,
+     0.1545,
+     0.1462,
+     0.1561
+    ]
+   },
+   "committed": {
+    "largest": 0.1381,
+    "worst_step": 3,
+    "by_step": [
+     0.1286,
+     0.1273,
+     0.1343,
+     0.1381,
+     0.1362,
+     0.1322,
+     0.1296,
+     0.1305
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1398,
+    "worst_step": 3,
+    "by_step": [
+     0.1302,
+     0.1282,
+     0.1368,
+     0.1398,
+     0.1394,
+     0.1353,
+     0.1313,
+     0.1344
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0068,
+    "worst_step": 3,
+    "by_step": [
+     0.0045,
+     0.0022,
+     0.0064,
+     0.0068,
+     0.0039,
+     0.0037,
+     0.0027,
+     0.005
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1582,
+    "worst_step": 0,
+    "by_step": [
+     0.1582
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0048,
+    "worst_step": 0,
+    "by_step": [
+     0.0048
+    ]
+   }
+  },
+  "544": {
+   "all_transitions": {
+    "largest": 0.169,
+    "worst_step": 2,
+    "by_step": [
+     0.1526,
+     0.1537,
+     0.169,
+     0.1669,
+     0.1558,
+     0.1554,
+     0.1495,
+     0.153
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1757,
+    "worst_step": 2,
+    "by_step": [
+     0.1596,
+     0.1551,
+     0.1757,
+     0.1737,
+     0.1658,
+     0.1617,
+     0.1528,
+     0.1633
+    ]
+   },
+   "committed": {
+    "largest": 0.1442,
+    "worst_step": 3,
+    "by_step": [
+     0.1342,
+     0.1328,
+     0.1402,
+     0.1442,
+     0.1423,
+     0.138,
+     0.1352,
+     0.1362
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.146,
+    "worst_step": 3,
+    "by_step": [
+     0.1358,
+     0.1337,
+     0.1429,
+     0.146,
+     0.1457,
+     0.1412,
+     0.1371,
+     0.1403
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0072,
+    "worst_step": 3,
+    "by_step": [
+     0.0048,
+     0.0023,
+     0.0068,
+     0.0072,
+     0.0042,
+     0.0039,
+     0.0029,
+     0.0053
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1656,
+    "worst_step": 0,
+    "by_step": [
+     0.1656
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0051,
+    "worst_step": 0,
+    "by_step": [
+     0.0051
+    ]
+   }
+  },
+  "560": {
+   "all_transitions": {
+    "largest": 0.1753,
+    "worst_step": 2,
+    "by_step": [
+     0.1586,
+     0.1598,
+     0.1753,
+     0.1722,
+     0.1618,
+     0.1614,
+     0.1551,
+     0.159
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1823,
+    "worst_step": 2,
+    "by_step": [
+     0.166,
+     0.161,
+     0.1823,
+     0.1794,
+     0.1721,
+     0.168,
+     0.1587,
+     0.1696
+    ]
+   },
+   "committed": {
+    "largest": 0.1497,
+    "worst_step": 3,
+    "by_step": [
+     0.1391,
+     0.1376,
+     0.1455,
+     0.1497,
+     0.1476,
+     0.1431,
+     0.1402,
+     0.1412
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1516,
+    "worst_step": 3,
+    "by_step": [
+     0.1408,
+     0.1386,
+     0.1483,
+     0.1516,
+     0.1512,
+     0.1465,
+     0.1421,
+     0.1456
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0075,
+    "worst_step": 3,
+    "by_step": [
+     0.005,
+     0.0024,
+     0.0071,
+     0.0075,
+     0.0044,
+     0.0041,
+     0.0031,
+     0.0056
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1723,
+    "worst_step": 0,
+    "by_step": [
+     0.1723
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0054,
+    "worst_step": 0,
+    "by_step": [
+     0.0054
+    ]
+   }
+  },
+  "576": {
+   "all_transitions": {
+    "largest": 0.1798,
+    "worst_step": 2,
+    "by_step": [
+     0.1643,
+     0.1656,
+     0.1798,
+     0.1762,
+     0.1668,
+     0.1662,
+     0.1596,
+     0.1647
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.187,
+    "worst_step": 2,
+    "by_step": [
+     0.1721,
+     0.1669,
+     0.187,
+     0.1838,
+     0.1768,
+     0.1729,
+     0.1631,
+     0.1743
+    ]
+   },
+   "committed": {
+    "largest": 0.1541,
+    "worst_step": 3,
+    "by_step": [
+     0.1437,
+     0.1421,
+     0.1505,
+     0.1541,
+     0.1521,
+     0.1476,
+     0.1448,
+     0.1459
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1561,
+    "worst_step": 3,
+    "by_step": [
+     0.1456,
+     0.1432,
+     0.1534,
+     0.1561,
+     0.1558,
+     0.1513,
+     0.1468,
+     0.1503
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0075,
+    "worst_step": 3,
+    "by_step": [
+     0.0053,
+     0.0026,
+     0.0073,
+     0.0075,
+     0.0043,
+     0.0042,
+     0.0033,
+     0.0059
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.178,
+    "worst_step": 0,
+    "by_step": [
+     0.178
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0056,
+    "worst_step": 0,
+    "by_step": [
+     0.0056
+    ]
+   }
+  },
+  "600": {
+   "all_transitions": {
+    "largest": 0.1845,
+    "worst_step": 2,
+    "by_step": [
+     0.171,
+     0.1713,
+     0.1845,
+     0.1801,
+     0.1711,
+     0.17,
+     0.1634,
+     0.1709
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1916,
+    "worst_step": 2,
+    "by_step": [
+     0.1791,
+     0.1726,
+     0.1916,
+     0.188,
+     0.18,
+     0.177,
+     0.1666,
+     0.1792
+    ]
+   },
+   "committed": {
+    "largest": 0.1582,
+    "worst_step": 3,
+    "by_step": [
+     0.1495,
+     0.1471,
+     0.1548,
+     0.1582,
+     0.1563,
+     0.1521,
+     0.1495,
+     0.1514
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1601,
+    "worst_step": 3,
+    "by_step": [
+     0.1512,
+     0.1481,
+     0.1577,
+     0.1601,
+     0.1598,
+     0.1553,
+     0.1511,
+     0.1554
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0079,
+    "worst_step": 3,
+    "by_step": [
+     0.0051,
+     0.0024,
+     0.0077,
+     0.0079,
+     0.0042,
+     0.0045,
+     0.0032,
+     0.0062
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1832,
+    "worst_step": 0,
+    "by_step": [
+     0.1832
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0052,
+    "worst_step": 0,
+    "by_step": [
+     0.0052
+    ]
+   }
+  },
+  "640": {
+   "all_transitions": {
+    "largest": 0.1865,
+    "worst_step": 2,
+    "by_step": [
+     0.1727,
+     0.1716,
+     0.1865,
+     0.1826,
+     0.1705,
+     0.1714,
+     0.1643,
+     0.1733
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1931,
+    "worst_step": 2,
+    "by_step": [
+     0.1814,
+     0.173,
+     0.1931,
+     0.1906,
+     0.1799,
+     0.1784,
+     0.1679,
+     0.1815
+    ]
+   },
+   "committed": {
+    "largest": 0.1582,
+    "worst_step": 3,
+    "by_step": [
+     0.1516,
+     0.1476,
+     0.1545,
+     0.1582,
+     0.1547,
+     0.1527,
+     0.1494,
+     0.1531
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1598,
+    "worst_step": 3,
+    "by_step": [
+     0.1532,
+     0.1486,
+     0.1572,
+     0.1598,
+     0.1586,
+     0.1563,
+     0.1509,
+     0.1572
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.009,
+    "worst_step": 3,
+    "by_step": [
+     0.0058,
+     0.0027,
+     0.0088,
+     0.009,
+     0.0048,
+     0.0051,
+     0.0035,
+     0.0059
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1835,
+    "worst_step": 0,
+    "by_step": [
+     0.1835
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0058,
+    "worst_step": 0,
+    "by_step": [
+     0.0058
+    ]
+   }
+  },
+  "700": {
+   "all_transitions": {
+    "largest": 0.1879,
+    "worst_step": 2,
+    "by_step": [
+     0.1706,
+     0.1733,
+     0.1879,
+     0.1798,
+     0.1692,
+     0.1723,
+     0.1664,
+     0.1697
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.1948,
+    "worst_step": 2,
+    "by_step": [
+     0.1807,
+     0.1747,
+     0.1948,
+     0.189,
+     0.1826,
+     0.1816,
+     0.1707,
+     0.1795
+    ]
+   },
+   "committed": {
+    "largest": 0.1548,
+    "worst_step": 2,
+    "by_step": [
+     0.1503,
+     0.1475,
+     0.1548,
+     0.1547,
+     0.1517,
+     0.1495,
+     0.1485,
+     0.1494
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1569,
+    "worst_step": 2,
+    "by_step": [
+     0.1522,
+     0.1486,
+     0.1569,
+     0.1566,
+     0.1548,
+     0.154,
+     0.1495,
+     0.1541
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0103,
+    "worst_step": 3,
+    "by_step": [
+     0.0069,
+     0.0026,
+     0.0102,
+     0.0103,
+     0.0052,
+     0.0057,
+     0.0042,
+     0.007
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1802,
+    "worst_step": 0,
+    "by_step": [
+     0.1802
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0068,
+    "worst_step": 0,
+    "by_step": [
+     0.0068
+    ]
+   }
+  },
+  "768": {
+   "all_transitions": {
+    "largest": 0.1962,
+    "worst_step": 2,
+    "by_step": [
+     0.1795,
+     0.1795,
+     0.1962,
+     0.1915,
+     0.1799,
+     0.184,
+     0.1771,
+     0.1789
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2064,
+    "worst_step": 2,
+    "by_step": [
+     0.1908,
+     0.18,
+     0.2064,
+     0.2019,
+     0.1942,
+     0.1946,
+     0.1804,
+     0.1872
+    ]
+   },
+   "committed": {
+    "largest": 0.1644,
+    "worst_step": 3,
+    "by_step": [
+     0.1531,
+     0.1528,
+     0.1632,
+     0.1644,
+     0.1623,
+     0.1594,
+     0.1554,
+     0.1543
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1662,
+    "worst_step": 3,
+    "by_step": [
+     0.1555,
+     0.1532,
+     0.1657,
+     0.1662,
+     0.1636,
+     0.1647,
+     0.157,
+     0.1601
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0119,
+    "worst_step": 3,
+    "by_step": [
+     0.0075,
+     0.0027,
+     0.0114,
+     0.0119,
+     0.006,
+     0.0067,
+     0.0048,
+     0.0079
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1914,
+    "worst_step": 0,
+    "by_step": [
+     0.1914
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0074,
+    "worst_step": 0,
+    "by_step": [
+     0.0074
+    ]
+   }
+  },
+  "800": {
+   "all_transitions": {
+    "largest": 0.2014,
+    "worst_step": 2,
+    "by_step": [
+     0.1846,
+     0.1848,
+     0.2014,
+     0.1955,
+     0.184,
+     0.1862,
+     0.1818,
+     0.1834
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2108,
+    "worst_step": 2,
+    "by_step": [
+     0.1965,
+     0.1851,
+     0.2108,
+     0.2056,
+     0.1965,
+     0.1961,
+     0.1852,
+     0.1928
+    ]
+   },
+   "committed": {
+    "largest": 0.1675,
+    "worst_step": 3,
+    "by_step": [
+     0.1575,
+     0.1569,
+     0.1663,
+     0.1675,
+     0.1645,
+     0.1638,
+     0.1608,
+     0.1601
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1694,
+    "worst_step": 3,
+    "by_step": [
+     0.1599,
+     0.157,
+     0.1678,
+     0.1694,
+     0.1684,
+     0.1689,
+     0.1626,
+     0.1657
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0121,
+    "worst_step": 3,
+    "by_step": [
+     0.0079,
+     0.0029,
+     0.0118,
+     0.0121,
+     0.0065,
+     0.0072,
+     0.0052,
+     0.0082
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.1962,
+    "worst_step": 0,
+    "by_step": [
+     0.1962
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0078,
+    "worst_step": 0,
+    "by_step": [
+     0.0078
+    ]
+   }
+  },
+  "832": {
+   "all_transitions": {
+    "largest": 0.2085,
+    "worst_step": 2,
+    "by_step": [
+     0.1831,
+     0.1902,
+     0.2085,
+     0.2031,
+     0.1905,
+     0.1917,
+     0.1893,
+     0.1853
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2169,
+    "worst_step": 2,
+    "by_step": [
+     0.1948,
+     0.1908,
+     0.2169,
+     0.2089,
+     0.2016,
+     0.203,
+     0.1923,
+     0.1961
+    ]
+   },
+   "committed": {
+    "largest": 0.1739,
+    "worst_step": 3,
+    "by_step": [
+     0.1575,
+     0.159,
+     0.1713,
+     0.1739,
+     0.1707,
+     0.1659,
+     0.1641,
+     0.1606
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.176,
+    "worst_step": 3,
+    "by_step": [
+     0.1593,
+     0.1595,
+     0.1741,
+     0.176,
+     0.1721,
+     0.1711,
+     0.1654,
+     0.1665
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0125,
+    "worst_step": 2,
+    "by_step": [
+     0.0085,
+     0.0031,
+     0.0125,
+     0.0125,
+     0.007,
+     0.0077,
+     0.0054,
+     0.0089
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2012,
+    "worst_step": 0,
+    "by_step": [
+     0.2012
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0081,
+    "worst_step": 0,
+    "by_step": [
+     0.0081
+    ]
+   }
+  },
+  "864": {
+   "all_transitions": {
+    "largest": 0.212,
+    "worst_step": 2,
+    "by_step": [
+     0.19,
+     0.1943,
+     0.212,
+     0.2064,
+     0.1927,
+     0.1945,
+     0.1937,
+     0.188
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2198,
+    "worst_step": 2,
+    "by_step": [
+     0.2015,
+     0.1947,
+     0.2198,
+     0.215,
+     0.2053,
+     0.2059,
+     0.1969,
+     0.2021
+    ]
+   },
+   "committed": {
+    "largest": 0.1751,
+    "worst_step": 3,
+    "by_step": [
+     0.163,
+     0.1615,
+     0.1727,
+     0.1751,
+     0.1714,
+     0.1712,
+     0.1703,
+     0.1644
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1772,
+    "worst_step": 3,
+    "by_step": [
+     0.1646,
+     0.1617,
+     0.1744,
+     0.1772,
+     0.1748,
+     0.1763,
+     0.1717,
+     0.1714
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0135,
+    "worst_step": 2,
+    "by_step": [
+     0.0091,
+     0.0033,
+     0.0135,
+     0.0132,
+     0.0074,
+     0.008,
+     0.0055,
+     0.0096
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2036,
+    "worst_step": 0,
+    "by_step": [
+     0.2036
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0086,
+    "worst_step": 0,
+    "by_step": [
+     0.0086
+    ]
+   }
+  },
+  "880": {
+   "all_transitions": {
+    "largest": 0.2123,
+    "worst_step": 2,
+    "by_step": [
+     0.192,
+     0.1953,
+     0.2123,
+     0.2095,
+     0.1952,
+     0.1949,
+     0.1951,
+     0.1913
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2219,
+    "worst_step": 2,
+    "by_step": [
+     0.2038,
+     0.1957,
+     0.2219,
+     0.2182,
+     0.2081,
+     0.2066,
+     0.1984,
+     0.2045
+    ]
+   },
+   "committed": {
+    "largest": 0.1771,
+    "worst_step": 3,
+    "by_step": [
+     0.1648,
+     0.1629,
+     0.1733,
+     0.1771,
+     0.1732,
+     0.1723,
+     0.1721,
+     0.1673
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1794,
+    "worst_step": 3,
+    "by_step": [
+     0.1665,
+     0.1631,
+     0.1752,
+     0.1794,
+     0.1785,
+     0.178,
+     0.1736,
+     0.175
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0138,
+    "worst_step": 2,
+    "by_step": [
+     0.0093,
+     0.0035,
+     0.0138,
+     0.0135,
+     0.0076,
+     0.0082,
+     0.0055,
+     0.0099
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2064,
+    "worst_step": 0,
+    "by_step": [
+     0.2064
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0087,
+    "worst_step": 0,
+    "by_step": [
+     0.0087
+    ]
+   }
+  },
+  "896": {
+   "all_transitions": {
+    "largest": 0.2155,
+    "worst_step": 2,
+    "by_step": [
+     0.1937,
+     0.1959,
+     0.2155,
+     0.212,
+     0.1975,
+     0.1951,
+     0.1959,
+     0.1937
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2253,
+    "worst_step": 2,
+    "by_step": [
+     0.206,
+     0.1963,
+     0.2253,
+     0.2213,
+     0.2094,
+     0.2071,
+     0.1993,
+     0.2073
+    ]
+   },
+   "committed": {
+    "largest": 0.1788,
+    "worst_step": 3,
+    "by_step": [
+     0.1686,
+     0.1638,
+     0.1739,
+     0.1788,
+     0.1747,
+     0.175,
+     0.1752,
+     0.1702
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1814,
+    "worst_step": 4,
+    "by_step": [
+     0.1703,
+     0.164,
+     0.1761,
+     0.1811,
+     0.1814,
+     0.1804,
+     0.1768,
+     0.1788
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0141,
+    "worst_step": 2,
+    "by_step": [
+     0.0095,
+     0.0036,
+     0.0141,
+     0.0139,
+     0.0076,
+     0.0083,
+     0.0057,
+     0.0103
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2098,
+    "worst_step": 0,
+    "by_step": [
+     0.2098
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0088,
+    "worst_step": 0,
+    "by_step": [
+     0.0088
+    ]
+   }
+  },
+  "912": {
+   "all_transitions": {
+    "largest": 0.2186,
+    "worst_step": 2,
+    "by_step": [
+     0.1969,
+     0.1997,
+     0.2186,
+     0.2172,
+     0.2017,
+     0.1957,
+     0.1962,
+     0.1955
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2291,
+    "worst_step": 2,
+    "by_step": [
+     0.2096,
+     0.2006,
+     0.2291,
+     0.2237,
+     0.2116,
+     0.208,
+     0.1994,
+     0.2096
+    ]
+   },
+   "committed": {
+    "largest": 0.1823,
+    "worst_step": 3,
+    "by_step": [
+     0.1722,
+     0.1635,
+     0.1743,
+     0.1823,
+     0.178,
+     0.1771,
+     0.1781,
+     0.1741
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1846,
+    "worst_step": 3,
+    "by_step": [
+     0.174,
+     0.1656,
+     0.1777,
+     0.1846,
+     0.1837,
+     0.1826,
+     0.1797,
+     0.182
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0143,
+    "worst_step": 3,
+    "by_step": [
+     0.0096,
+     0.0037,
+     0.0143,
+     0.0143,
+     0.0077,
+     0.0084,
+     0.0055,
+     0.0106
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.213,
+    "worst_step": 0,
+    "by_step": [
+     0.213
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0089,
+    "worst_step": 0,
+    "by_step": [
+     0.0089
+    ]
+   }
+  },
+  "928": {
+   "all_transitions": {
+    "largest": 0.2252,
+    "worst_step": 2,
+    "by_step": [
+     0.1991,
+     0.2044,
+     0.2252,
+     0.2226,
+     0.2065,
+     0.1973,
+     0.1965,
+     0.198
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2361,
+    "worst_step": 2,
+    "by_step": [
+     0.2122,
+     0.2052,
+     0.2361,
+     0.228,
+     0.2167,
+     0.2093,
+     0.1992,
+     0.2109
+    ]
+   },
+   "committed": {
+    "largest": 0.1863,
+    "worst_step": 3,
+    "by_step": [
+     0.1752,
+     0.1661,
+     0.1789,
+     0.1863,
+     0.1819,
+     0.1791,
+     0.1798,
+     0.1774
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1888,
+    "worst_step": 3,
+    "by_step": [
+     0.177,
+     0.1682,
+     0.1829,
+     0.1888,
+     0.1859,
+     0.1847,
+     0.1815,
+     0.1853
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0146,
+    "worst_step": 3,
+    "by_step": [
+     0.0095,
+     0.0038,
+     0.0145,
+     0.0146,
+     0.0078,
+     0.0085,
+     0.0055,
+     0.011
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2174,
+    "worst_step": 0,
+    "by_step": [
+     0.2174
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0089,
+    "worst_step": 0,
+    "by_step": [
+     0.0089
+    ]
+   }
+  },
+  "944": {
+   "all_transitions": {
+    "largest": 0.2312,
+    "worst_step": 2,
+    "by_step": [
+     0.1998,
+     0.2077,
+     0.2312,
+     0.2264,
+     0.2098,
+     0.1992,
+     0.1981,
+     0.201
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.242,
+    "worst_step": 2,
+    "by_step": [
+     0.2123,
+     0.2086,
+     0.242,
+     0.232,
+     0.2204,
+     0.2093,
+     0.2009,
+     0.2115
+    ]
+   },
+   "committed": {
+    "largest": 0.189,
+    "worst_step": 3,
+    "by_step": [
+     0.1769,
+     0.1684,
+     0.1834,
+     0.189,
+     0.1845,
+     0.1807,
+     0.1814,
+     0.1804
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1916,
+    "worst_step": 3,
+    "by_step": [
+     0.1785,
+     0.1706,
+     0.187,
+     0.1916,
+     0.188,
+     0.1864,
+     0.1832,
+     0.1882
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0148,
+    "worst_step": 3,
+    "by_step": [
+     0.009,
+     0.004,
+     0.0147,
+     0.0148,
+     0.0078,
+     0.0086,
+     0.0055,
+     0.0114
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2211,
+    "worst_step": 0,
+    "by_step": [
+     0.2211
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0089,
+    "worst_step": 0,
+    "by_step": [
+     0.0089
+    ]
+   }
+  },
+  "960": {
+   "all_transitions": {
+    "largest": 0.2354,
+    "worst_step": 2,
+    "by_step": [
+     0.204,
+     0.2117,
+     0.2354,
+     0.2305,
+     0.213,
+     0.2035,
+     0.1989,
+     0.2047
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2459,
+    "worst_step": 2,
+    "by_step": [
+     0.2117,
+     0.2124,
+     0.2459,
+     0.236,
+     0.2239,
+     0.2119,
+     0.2017,
+     0.2152
+    ]
+   },
+   "committed": {
+    "largest": 0.1918,
+    "worst_step": 3,
+    "by_step": [
+     0.178,
+     0.1709,
+     0.1865,
+     0.1918,
+     0.1868,
+     0.1815,
+     0.1829,
+     0.1823
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1942,
+    "worst_step": 3,
+    "by_step": [
+     0.1794,
+     0.1719,
+     0.1896,
+     0.1942,
+     0.1889,
+     0.1874,
+     0.1847,
+     0.1903
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0149,
+    "worst_step": 3,
+    "by_step": [
+     0.0091,
+     0.0041,
+     0.0148,
+     0.0149,
+     0.0077,
+     0.0087,
+     0.0057,
+     0.0118
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2246,
+    "worst_step": 0,
+    "by_step": [
+     0.2246
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0088,
+    "worst_step": 0,
+    "by_step": [
+     0.0088
+    ]
+   }
+  },
+  "976": {
+   "all_transitions": {
+    "largest": 0.2393,
+    "worst_step": 2,
+    "by_step": [
+     0.2082,
+     0.2156,
+     0.2393,
+     0.2339,
+     0.2155,
+     0.2075,
+     0.199,
+     0.2077
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2494,
+    "worst_step": 2,
+    "by_step": [
+     0.215,
+     0.2162,
+     0.2494,
+     0.239,
+     0.2268,
+     0.2156,
+     0.2019,
+     0.2182
+    ]
+   },
+   "committed": {
+    "largest": 0.194,
+    "worst_step": 3,
+    "by_step": [
+     0.1778,
+     0.1734,
+     0.1891,
+     0.194,
+     0.1885,
+     0.1815,
+     0.1837,
+     0.1836
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.1958,
+    "worst_step": 3,
+    "by_step": [
+     0.1792,
+     0.1737,
+     0.1915,
+     0.1958,
+     0.1904,
+     0.1875,
+     0.1855,
+     0.1917
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0149,
+    "worst_step": 3,
+    "by_step": [
+     0.0092,
+     0.0043,
+     0.0146,
+     0.0149,
+     0.0076,
+     0.0088,
+     0.0057,
+     0.0122
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2272,
+    "worst_step": 0,
+    "by_step": [
+     0.2272
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0088,
+    "worst_step": 0,
+    "by_step": [
+     0.0088
+    ]
+   }
+  },
+  "992": {
+   "all_transitions": {
+    "largest": 0.2434,
+    "worst_step": 2,
+    "by_step": [
+     0.213,
+     0.2204,
+     0.2434,
+     0.2374,
+     0.2203,
+     0.2115,
+     0.2002,
+     0.212
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2535,
+    "worst_step": 2,
+    "by_step": [
+     0.22,
+     0.2209,
+     0.2535,
+     0.2426,
+     0.232,
+     0.2199,
+     0.2032,
+     0.2236
+    ]
+   },
+   "committed": {
+    "largest": 0.198,
+    "worst_step": 3,
+    "by_step": [
+     0.1772,
+     0.1771,
+     0.1919,
+     0.198,
+     0.193,
+     0.1795,
+     0.1829,
+     0.1821
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.2008,
+    "worst_step": 3,
+    "by_step": [
+     0.1796,
+     0.1773,
+     0.1942,
+     0.2008,
+     0.1949,
+     0.1851,
+     0.1848,
+     0.1904
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0146,
+    "worst_step": 3,
+    "by_step": [
+     0.0092,
+     0.0044,
+     0.0143,
+     0.0146,
+     0.0075,
+     0.0087,
+     0.0059,
+     0.0126
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2334,
+    "worst_step": 0,
+    "by_step": [
+     0.2334
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0089,
+    "worst_step": 0,
+    "by_step": [
+     0.0089
+    ]
+   }
+  },
+  "1008": {
+   "all_transitions": {
+    "largest": 0.2465,
+    "worst_step": 2,
+    "by_step": [
+     0.2177,
+     0.2242,
+     0.2465,
+     0.2412,
+     0.2251,
+     0.216,
+     0.2018,
+     0.2165
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.257,
+    "worst_step": 2,
+    "by_step": [
+     0.2248,
+     0.225,
+     0.257,
+     0.2465,
+     0.2372,
+     0.2246,
+     0.205,
+     0.2285
+    ]
+   },
+   "committed": {
+    "largest": 0.2025,
+    "worst_step": 3,
+    "by_step": [
+     0.1809,
+     0.1805,
+     0.1948,
+     0.2025,
+     0.1973,
+     0.1812,
+     0.1839,
+     0.1806
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.2054,
+    "worst_step": 3,
+    "by_step": [
+     0.1834,
+     0.1807,
+     0.1979,
+     0.2054,
+     0.1993,
+     0.1844,
+     0.1859,
+     0.1877
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.014,
+    "worst_step": 3,
+    "by_step": [
+     0.0092,
+     0.0045,
+     0.0137,
+     0.014,
+     0.0078,
+     0.009,
+     0.0061,
+     0.013
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2391,
+    "worst_step": 0,
+    "by_step": [
+     0.2391
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0092,
+    "worst_step": 0,
+    "by_step": [
+     0.0092
+    ]
+   }
+  },
+  "1024": {
+   "all_transitions": {
+    "largest": 0.2493,
+    "worst_step": 2,
+    "by_step": [
+     0.2222,
+     0.2286,
+     0.2493,
+     0.245,
+     0.2289,
+     0.2204,
+     0.2038,
+     0.2203
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2601,
+    "worst_step": 2,
+    "by_step": [
+     0.2296,
+     0.2297,
+     0.2601,
+     0.2505,
+     0.2413,
+     0.2293,
+     0.207,
+     0.2327
+    ]
+   },
+   "committed": {
+    "largest": 0.2063,
+    "worst_step": 3,
+    "by_step": [
+     0.1845,
+     0.1837,
+     0.1979,
+     0.2063,
+     0.2009,
+     0.1845,
+     0.185,
+     0.1839
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.2093,
+    "worst_step": 3,
+    "by_step": [
+     0.1871,
+     0.1839,
+     0.2025,
+     0.2093,
+     0.203,
+     0.1878,
+     0.187,
+     0.1886
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0137,
+    "worst_step": 2,
+    "by_step": [
+     0.0095,
+     0.0047,
+     0.0137,
+     0.0135,
+     0.008,
+     0.0093,
+     0.0062,
+     0.0134
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.244,
+    "worst_step": 0,
+    "by_step": [
+     0.244
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0095,
+    "worst_step": 0,
+    "by_step": [
+     0.0095
+    ]
+   }
+  },
+  "1040": {
+   "all_transitions": {
+    "largest": 0.2514,
+    "worst_step": 2,
+    "by_step": [
+     0.2255,
+     0.2323,
+     0.2514,
+     0.2483,
+     0.2317,
+     0.2241,
+     0.2055,
+     0.2232
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2626,
+    "worst_step": 2,
+    "by_step": [
+     0.2331,
+     0.2334,
+     0.2626,
+     0.254,
+     0.2445,
+     0.2332,
+     0.2089,
+     0.236
+    ]
+   },
+   "committed": {
+    "largest": 0.2091,
+    "worst_step": 3,
+    "by_step": [
+     0.1875,
+     0.1861,
+     0.2014,
+     0.2091,
+     0.2036,
+     0.1871,
+     0.1864,
+     0.1867
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.2122,
+    "worst_step": 3,
+    "by_step": [
+     0.1901,
+     0.1863,
+     0.2059,
+     0.2122,
+     0.2057,
+     0.1905,
+     0.1885,
+     0.19
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0139,
+    "worst_step": 2,
+    "by_step": [
+     0.0098,
+     0.0048,
+     0.0139,
+     0.0133,
+     0.0083,
+     0.0096,
+     0.0064,
+     0.0138
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.248,
+    "worst_step": 0,
+    "by_step": [
+     0.248
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0098,
+    "worst_step": 0,
+    "by_step": [
+     0.0098
+    ]
+   }
+  },
+  "1056": {
+   "all_transitions": {
+    "largest": 0.2537,
+    "worst_step": 2,
+    "by_step": [
+     0.2276,
+     0.2354,
+     0.2537,
+     0.2507,
+     0.2343,
+     0.2267,
+     0.2068,
+     0.2263
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2652,
+    "worst_step": 2,
+    "by_step": [
+     0.2355,
+     0.2365,
+     0.2652,
+     0.2565,
+     0.2475,
+     0.2361,
+     0.2102,
+     0.2393
+    ]
+   },
+   "committed": {
+    "largest": 0.2114,
+    "worst_step": 3,
+    "by_step": [
+     0.1898,
+     0.1875,
+     0.2044,
+     0.2114,
+     0.2057,
+     0.1886,
+     0.188,
+     0.1886
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.2146,
+    "worst_step": 3,
+    "by_step": [
+     0.1925,
+     0.1878,
+     0.2088,
+     0.2146,
+     0.2079,
+     0.1921,
+     0.1901,
+     0.1917
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0142,
+    "worst_step": 7,
+    "by_step": [
+     0.0101,
+     0.005,
+     0.0141,
+     0.0137,
+     0.0085,
+     0.0099,
+     0.0066,
+     0.0142
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2514,
+    "worst_step": 0,
+    "by_step": [
+     0.2514
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0101,
+    "worst_step": 0,
+    "by_step": [
+     0.0101
+    ]
+   }
+  },
+  "1088": {
+   "all_transitions": {
+    "largest": 0.2594,
+    "worst_step": 2,
+    "by_step": [
+     0.2317,
+     0.2418,
+     0.2594,
+     0.2537,
+     0.2379,
+     0.23,
+     0.2116,
+     0.2317
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2703,
+    "worst_step": 2,
+    "by_step": [
+     0.2402,
+     0.2425,
+     0.2703,
+     0.2599,
+     0.2519,
+     0.2401,
+     0.2154,
+     0.2451
+    ]
+   },
+   "committed": {
+    "largest": 0.2152,
+    "worst_step": 3,
+    "by_step": [
+     0.1923,
+     0.1893,
+     0.2084,
+     0.2152,
+     0.2086,
+     0.1906,
+     0.1903,
+     0.1914
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.2181,
+    "worst_step": 3,
+    "by_step": [
+     0.1952,
+     0.1897,
+     0.2122,
+     0.2181,
+     0.211,
+     0.1943,
+     0.1925,
+     0.1945
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0151,
+    "worst_step": 7,
+    "by_step": [
+     0.0107,
+     0.0053,
+     0.0144,
+     0.0145,
+     0.0091,
+     0.0105,
+     0.007,
+     0.0151
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2571,
+    "worst_step": 0,
+    "by_step": [
+     0.2571
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0107,
+    "worst_step": 0,
+    "by_step": [
+     0.0107
+    ]
+   }
+  },
+  "1120": {
+   "all_transitions": {
+    "largest": 0.2633,
+    "worst_step": 2,
+    "by_step": [
+     0.2387,
+     0.2479,
+     0.2633,
+     0.2565,
+     0.2411,
+     0.2363,
+     0.2209,
+     0.236
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2745,
+    "worst_step": 2,
+    "by_step": [
+     0.2475,
+     0.2486,
+     0.2745,
+     0.263,
+     0.2559,
+     0.246,
+     0.2249,
+     0.2495
+    ]
+   },
+   "committed": {
+    "largest": 0.2166,
+    "worst_step": 3,
+    "by_step": [
+     0.1938,
+     0.193,
+     0.211,
+     0.2166,
+     0.2093,
+     0.1936,
+     0.1906,
+     0.1932
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.219,
+    "worst_step": 3,
+    "by_step": [
+     0.1969,
+     0.1933,
+     0.214,
+     0.219,
+     0.2118,
+     0.1975,
+     0.193,
+     0.1953
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.016,
+    "worst_step": 7,
+    "by_step": [
+     0.0114,
+     0.0056,
+     0.015,
+     0.0154,
+     0.0096,
+     0.0111,
+     0.0074,
+     0.016
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2599,
+    "worst_step": 0,
+    "by_step": [
+     0.2599
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0114,
+    "worst_step": 0,
+    "by_step": [
+     0.0114
+    ]
+   }
+  },
+  "1152": {
+   "all_transitions": {
+    "largest": 0.2658,
+    "worst_step": 2,
+    "by_step": [
+     0.2449,
+     0.2528,
+     0.2658,
+     0.2607,
+     0.2451,
+     0.2425,
+     0.2297,
+     0.241
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.278,
+    "worst_step": 2,
+    "by_step": [
+     0.2542,
+     0.2535,
+     0.278,
+     0.2676,
+     0.2607,
+     0.2526,
+     0.2339,
+     0.2554
+    ]
+   },
+   "committed": {
+    "largest": 0.2186,
+    "worst_step": 3,
+    "by_step": [
+     0.1981,
+     0.1966,
+     0.2138,
+     0.2186,
+     0.2108,
+     0.1975,
+     0.1948,
+     0.1971
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.2212,
+    "worst_step": 3,
+    "by_step": [
+     0.2013,
+     0.1969,
+     0.2169,
+     0.2212,
+     0.2135,
+     0.2016,
+     0.1974,
+     0.1993
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.017,
+    "worst_step": 7,
+    "by_step": [
+     0.012,
+     0.0059,
+     0.0158,
+     0.0163,
+     0.0101,
+     0.0118,
+     0.0079,
+     0.017
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2633,
+    "worst_step": 0,
+    "by_step": [
+     0.2633
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.012,
+    "worst_step": 0,
+    "by_step": [
+     0.012
+    ]
+   }
+  },
+  "1200": {
+   "all_transitions": {
+    "largest": 0.2723,
+    "worst_step": 2,
+    "by_step": [
+     0.2512,
+     0.2576,
+     0.2723,
+     0.2699,
+     0.2486,
+     0.248,
+     0.2395,
+     0.2465
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.2905,
+    "worst_step": 2,
+    "by_step": [
+     0.2613,
+     0.2583,
+     0.2905,
+     0.279,
+     0.2655,
+     0.2583,
+     0.2441,
+     0.262
+    ]
+   },
+   "committed": {
+    "largest": 0.2214,
+    "worst_step": 3,
+    "by_step": [
+     0.2032,
+     0.2003,
+     0.2171,
+     0.2214,
+     0.2129,
+     0.201,
+     0.2051,
+     0.2016
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.2242,
+    "worst_step": 3,
+    "by_step": [
+     0.2067,
+     0.2006,
+     0.2205,
+     0.2242,
+     0.2157,
+     0.2096,
+     0.2079,
+     0.2068
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0184,
+    "worst_step": 7,
+    "by_step": [
+     0.0131,
+     0.0064,
+     0.0172,
+     0.0177,
+     0.011,
+     0.0128,
+     0.0085,
+     0.0184
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2694,
+    "worst_step": 0,
+    "by_step": [
+     0.2694
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0131,
+    "worst_step": 0,
+    "by_step": [
+     0.0131
+    ]
+   }
+  },
+  "1280": {
+   "all_transitions": {
+    "largest": 0.2926,
+    "worst_step": 2,
+    "by_step": [
+     0.2514,
+     0.261,
+     0.2926,
+     0.2852,
+     0.2548,
+     0.2515,
+     0.2621,
+     0.2442
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.311,
+    "worst_step": 2,
+    "by_step": [
+     0.2629,
+     0.2618,
+     0.311,
+     0.2949,
+     0.2736,
+     0.2697,
+     0.2673,
+     0.2679
+    ]
+   },
+   "committed": {
+    "largest": 0.2183,
+    "worst_step": 6,
+    "by_step": [
+     0.2026,
+     0.1978,
+     0.2134,
+     0.2181,
+     0.2112,
+     0.2134,
+     0.2183,
+     0.2066
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.2241,
+    "worst_step": 5,
+    "by_step": [
+     0.206,
+     0.1982,
+     0.2172,
+     0.2212,
+     0.2194,
+     0.2241,
+     0.2215,
+     0.221
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0209,
+    "worst_step": 7,
+    "by_step": [
+     0.0148,
+     0.0073,
+     0.0195,
+     0.0201,
+     0.0125,
+     0.0145,
+     0.0097,
+     0.0209
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.2748,
+    "worst_step": 0,
+    "by_step": [
+     0.2748
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0148,
+    "worst_step": 0,
+    "by_step": [
+     0.0148
+    ]
+   }
+  },
+  "1408": {
+   "all_transitions": {
+    "largest": 0.2961,
+    "worst_step": 2,
+    "by_step": [
+     0.2694,
+     0.2698,
+     0.2961,
+     0.2916,
+     0.268,
+     0.2775,
+     0.292,
+     0.2635
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.3154,
+    "worst_step": 2,
+    "by_step": [
+     0.2892,
+     0.2717,
+     0.3154,
+     0.3138,
+     0.2964,
+     0.299,
+     0.2979,
+     0.3021
+    ]
+   },
+   "committed": {
+    "largest": 0.2464,
+    "worst_step": 6,
+    "by_step": [
+     0.2228,
+     0.2067,
+     0.2261,
+     0.2321,
+     0.2298,
+     0.2403,
+     0.2464,
+     0.2276
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.2532,
+    "worst_step": 5,
+    "by_step": [
+     0.2272,
+     0.2117,
+     0.2348,
+     0.2385,
+     0.2484,
+     0.2532,
+     0.2501,
+     0.2488
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0243,
+    "worst_step": 3,
+    "by_step": [
+     0.0156,
+     0.0088,
+     0.0236,
+     0.0243,
+     0.0151,
+     0.0175,
+     0.0114,
+     0.0223
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.3024,
+    "worst_step": 0,
+    "by_step": [
+     0.3024
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0179,
+    "worst_step": 0,
+    "by_step": [
+     0.0179
+    ]
+   }
+  },
+  "1536": {
+   "all_transitions": {
+    "largest": 0.3336,
+    "worst_step": 2,
+    "by_step": [
+     0.2911,
+     0.2854,
+     0.3336,
+     0.3157,
+     0.2789,
+     0.3012,
+     0.3205,
+     0.2899
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.3565,
+    "worst_step": 2,
+    "by_step": [
+     0.3158,
+     0.2864,
+     0.3565,
+     0.3541,
+     0.3252,
+     0.3269,
+     0.3257,
+     0.3302
+    ]
+   },
+   "committed": {
+    "largest": 0.2649,
+    "worst_step": 6,
+    "by_step": [
+     0.2432,
+     0.2275,
+     0.2448,
+     0.2499,
+     0.2469,
+     0.2554,
+     0.2649,
+     0.2475
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.2706,
+    "worst_step": 5,
+    "by_step": [
+     0.2479,
+     0.2331,
+     0.2549,
+     0.2569,
+     0.2691,
+     0.2706,
+     0.2683,
+     0.2679
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0289,
+    "worst_step": 3,
+    "by_step": [
+     0.0168,
+     0.0104,
+     0.0281,
+     0.0289,
+     0.018,
+     0.0209,
+     0.011,
+     0.0217
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.3271,
+    "worst_step": 0,
+    "by_step": [
+     0.3271
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0213,
+    "worst_step": 0,
+    "by_step": [
+     0.0213
+    ]
+   }
+  },
+  "1792": {
+   "all_transitions": {
+    "largest": 0.3844,
+    "worst_step": 2,
+    "by_step": [
+     0.3534,
+     0.3222,
+     0.3844,
+     0.3794,
+     0.3295,
+     0.3532,
+     0.3719,
+     0.3502
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.4287,
+    "worst_step": 3,
+    "by_step": [
+     0.392,
+     0.3236,
+     0.4148,
+     0.4287,
+     0.3909,
+     0.3883,
+     0.3788,
+     0.3967
+    ]
+   },
+   "committed": {
+    "largest": 0.3108,
+    "worst_step": 6,
+    "by_step": [
+     0.2854,
+     0.2624,
+     0.2899,
+     0.2971,
+     0.291,
+     0.2967,
+     0.3108,
+     0.293
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.3205,
+    "worst_step": 7,
+    "by_step": [
+     0.2919,
+     0.2698,
+     0.3036,
+     0.3066,
+     0.3177,
+     0.3155,
+     0.3167,
+     0.3205
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0371,
+    "worst_step": 3,
+    "by_step": [
+     0.0222,
+     0.0129,
+     0.0357,
+     0.0371,
+     0.0233,
+     0.0267,
+     0.015,
+     0.0286
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.389,
+    "worst_step": 0,
+    "by_step": [
+     0.389
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.029,
+    "worst_step": 0,
+    "by_step": [
+     0.029
+    ]
+   }
+  },
+  "2048": {
+   "all_transitions": {
+    "largest": 0.4479,
+    "worst_step": 2,
+    "by_step": [
+     0.3936,
+     0.3495,
+     0.4479,
+     0.4463,
+     0.3947,
+     0.4196,
+     0.4222,
+     0.392
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.4944,
+    "worst_step": 3,
+    "by_step": [
+     0.4387,
+     0.3607,
+     0.4857,
+     0.4944,
+     0.4736,
+     0.4621,
+     0.4315,
+     0.4421
+    ]
+   },
+   "committed": {
+    "largest": 0.3608,
+    "worst_step": 6,
+    "by_step": [
+     0.3262,
+     0.2803,
+     0.3154,
+     0.3462,
+     0.3381,
+     0.3339,
+     0.3608,
+     0.3192
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.3735,
+    "worst_step": 4,
+    "by_step": [
+     0.334,
+     0.29,
+     0.3321,
+     0.358,
+     0.3735,
+     0.3592,
+     0.3668,
+     0.353
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0457,
+    "worst_step": 3,
+    "by_step": [
+     0.0254,
+     0.0158,
+     0.0456,
+     0.0457,
+     0.0291,
+     0.033,
+     0.0184,
+     0.0348
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.4369,
+    "worst_step": 0,
+    "by_step": [
+     0.4369
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0355,
+    "worst_step": 0,
+    "by_step": [
+     0.0355
+    ]
+   }
+  },
+  "3072": {
+   "all_transitions": {
+    "largest": 0.6486,
+    "worst_step": 3,
+    "by_step": [
+     0.5664,
+     0.4868,
+     0.6313,
+     0.6486,
+     0.5521,
+     0.5923,
+     0.5788,
+     0.566
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.6904,
+    "worst_step": 2,
+    "by_step": [
+     0.5936,
+     0.4938,
+     0.6904,
+     0.69,
+     0.6611,
+     0.6435,
+     0.5985,
+     0.6371
+    ]
+   },
+   "committed": {
+    "largest": 0.5336,
+    "worst_step": 6,
+    "by_step": [
+     0.4763,
+     0.4284,
+     0.4907,
+     0.5275,
+     0.4908,
+     0.5092,
+     0.5336,
+     0.5144
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.5493,
+    "worst_step": 7,
+    "by_step": [
+     0.4821,
+     0.4338,
+     0.5184,
+     0.5393,
+     0.5359,
+     0.5259,
+     0.5468,
+     0.5493
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.0723,
+    "worst_step": 7,
+    "by_step": [
+     0.0531,
+     0.0257,
+     0.0691,
+     0.0673,
+     0.0522,
+     0.0652,
+     0.0411,
+     0.0723
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.617,
+    "worst_step": 0,
+    "by_step": [
+     0.617
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0679,
+    "worst_step": 0,
+    "by_step": [
+     0.0679
+    ]
+   }
+  },
+  "4000": {
+   "all_transitions": {
+    "largest": 0.775,
+    "worst_step": 3,
+    "by_step": [
+     0.6686,
+     0.5403,
+     0.7171,
+     0.775,
+     0.6608,
+     0.676,
+     0.6531,
+     0.7157
+    ]
+   },
+   "all_transitions_pv_runs": {
+    "largest": 0.8042,
+    "worst_step": 3,
+    "by_step": [
+     0.6883,
+     0.5571,
+     0.7532,
+     0.8042,
+     0.757,
+     0.7449,
+     0.686,
+     0.7519
+    ]
+   },
+   "committed": {
+    "largest": 0.6671,
+    "worst_step": 7,
+    "by_step": [
+     0.5568,
+     0.5116,
+     0.6024,
+     0.665,
+     0.6031,
+     0.6073,
+     0.6283,
+     0.6671
+    ]
+   },
+   "committed_pv_runs": {
+    "largest": 0.6799,
+    "worst_step": 7,
+    "by_step": [
+     0.5625,
+     0.5131,
+     0.648,
+     0.6681,
+     0.6651,
+     0.6249,
+     0.6506,
+     0.6799
+    ]
+   },
+   "red_all_transitions": {
+    "largest": 0.1149,
+    "worst_step": 7,
+    "by_step": [
+     0.0845,
+     0.0395,
+     0.0963,
+     0.0888,
+     0.0691,
+     0.0931,
+     0.0677,
+     0.1149
+    ]
+   },
+   "union_flashing_gt3": {
+    "largest": 0.7319,
+    "worst_step": 0,
+    "by_step": [
+     0.7319
+    ]
+   },
+   "red_flash_gt3": {
+    "largest": 0.0893,
+    "worst_step": 0,
+    "by_step": [
+     0.0893
+    ]
+   }
+  }
+ },
+ "palette": [
+  {
+   "hex": "#000000",
+   "L": 0.0,
+   "rr_lin": 0.0,
+   "rr_gam": 0.0,
+   "u": null,
+   "v": null,
+   "sat_red": false
+  },
+  {
+   "hex": "#003333",
+   "L": 0.0261,
+   "rr_lin": 0.0,
+   "rr_gam": 0.0,
+   "u": 0.1383,
+   "v": 0.4555,
+   "sat_red": false
+  },
+  {
+   "hex": "#003366",
+   "L": 0.0333,
+   "rr_lin": 0.0,
+   "rr_gam": 0.0,
+   "u": 0.1548,
+   "v": 0.3235,
+   "sat_red": false
+  },
+  {
+   "hex": "#006633",
+   "L": 0.0974,
+   "rr_lin": 0.0,
+   "rr_gam": 0.0,
+   "u": 0.1291,
+   "v": 0.5292,
+   "sat_red": false
+  },
+  {
+   "hex": "#006666",
+   "L": 0.1046,
+   "rr_lin": 0.0,
+   "rr_gam": 0.0,
+   "u": 0.1383,
+   "v": 0.4555,
+   "sat_red": false
+  },
+  {
+   "hex": "#006699",
+   "L": 0.118,
+   "rr_lin": 0.0,
+   "rr_gam": 0.0,
+   "u": 0.1483,
+   "v": 0.3752,
+   "sat_red": false
+  },
+  {
+   "hex": "#009966",
+   "L": 0.2374,
+   "rr_lin": 0.0,
+   "rr_gam": 0.0,
+   "u": 0.1316,
+   "v": 0.5097,
+   "sat_red": false
+  },
+  {
+   "hex": "#009999",
+   "L": 0.2508,
+   "rr_lin": 0.0,
+   "rr_gam": 0.0,
+   "u": 0.1383,
+   "v": 0.4555,
+   "sat_red": false
+  },
+  {
+   "hex": "#330000",
+   "L": 0.007,
+   "rr_lin": 1.0,
+   "rr_gam": 1.0,
+   "u": 0.4508,
+   "v": 0.5229,
+   "sat_red": true
+  },
+  {
+   "hex": "#330033",
+   "L": 0.0094,
+   "rr_lin": 0.5,
+   "rr_gam": 0.5,
+   "u": 0.3051,
+   "v": 0.3297,
+   "sat_red": false
+  },
+  {
+   "hex": "#336633",
+   "L": 0.1045,
+   "rr_lin": 0.1663,
+   "rr_gam": 0.25,
+   "u": 0.1511,
+   "v": 0.5288,
+   "sat_red": false
+  },
+  {
+   "hex": "#336666",
+   "L": 0.1117,
+   "rr_lin": 0.1108,
+   "rr_gam": 0.2,
+   "u": 0.1556,
+   "v": 0.4592,
+   "sat_red": false
+  },
+  {
+   "hex": "#339966",
+   "L": 0.2445,
+   "rr_lin": 0.0683,
+   "rr_gam": 0.1667,
+   "u": 0.1405,
+   "v": 0.5101,
+   "sat_red": false
+  },
+  {
+   "hex": "#339999",
+   "L": 0.2579,
+   "rr_lin": 0.0494,
+   "rr_gam": 0.1429,
+   "u": 0.1458,
+   "v": 0.4571,
+   "sat_red": false
+  },
+  {
+   "hex": "#33ff66",
+   "L": 0.7318,
+   "rr_lin": 0.0284,
+   "rr_gam": 0.125,
+   "u": 0.1305,
+   "v": 0.5438,
+   "sat_red": false
+  },
+  {
+   "hex": "#33ff99",
+   "L": 0.7452,
+   "rr_lin": 0.0245,
+   "rr_gam": 0.1111,
+   "u": 0.1332,
+   "v": 0.5209,
+   "sat_red": false
+  },
+  {
+   "hex": "#660033",
+   "L": 0.0306,
+   "rr_lin": 0.8005,
+   "rr_gam": 0.6667,
+   "u": 0.3906,
+   "v": 0.443,
+   "sat_red": true
+  },
+  {
+   "hex": "#660066",
+   "L": 0.0378,
+   "rr_lin": 0.5,
+   "rr_gam": 0.5,
+   "u": 0.3051,
+   "v": 0.3297,
+   "sat_red": false
+  },
+  {
+   "hex": "#669966",
+   "L": 0.2657,
+   "rr_lin": 0.2274,
+   "rr_gam": 0.2857,
+   "u": 0.1648,
+   "v": 0.5111,
+   "sat_red": false
+  },
+  {
+   "hex": "#669999",
+   "L": 0.2791,
+   "rr_lin": 0.1726,
+   "rr_gam": 0.25,
+   "u": 0.1663,
+   "v": 0.4615,
+   "sat_red": false
+  },
+  {
+   "hex": "#66cc99",
+   "L": 0.4831,
+   "rr_lin": 0.1259,
+   "rr_gam": 0.2222,
+   "u": 0.1508,
+   "v": 0.4994,
+   "sat_red": false
+  },
+  {
+   "hex": "#66cccc",
+   "L": 0.5037,
+   "rr_lin": 0.0991,
+   "rr_gam": 0.2,
+   "u": 0.1537,
+   "v": 0.4588,
+   "sat_red": false
+  },
+  {
+   "hex": "#66ff66",
+   "L": 0.753,
+   "rr_lin": 0.105,
+   "rr_gam": 0.2222,
+   "u": 0.1399,
+   "v": 0.5432,
+   "sat_red": false
+  },
+  {
+   "hex": "#66ff99",
+   "L": 0.7664,
+   "rr_lin": 0.0915,
+   "rr_gam": 0.2,
+   "u": 0.142,
+   "v": 0.521,
+   "sat_red": false
+  },
+  {
+   "hex": "#66ffcc",
+   "L": 0.787,
+   "rr_lin": 0.0765,
+   "rr_gam": 0.1818,
+   "u": 0.1447,
+   "v": 0.4914,
+   "sat_red": false
+  },
+  {
+   "hex": "#990033",
+   "L": 0.0701,
+   "rr_lin": 0.9059,
+   "rr_gam": 0.75,
+   "u": 0.422,
+   "v": 0.4847,
+   "sat_red": true
+  },
+  {
+   "hex": "#990066",
+   "L": 0.0773,
+   "rr_lin": 0.7057,
+   "rr_gam": 0.6,
+   "u": 0.3629,
+   "v": 0.4064,
+   "sat_red": false
+  },
+  {
+   "hex": "#990099",
+   "L": 0.0907,
+   "rr_lin": 0.5,
+   "rr_gam": 0.5,
+   "u": 0.3051,
+   "v": 0.3297,
+   "sat_red": false
+  },
+  {
+   "hex": "#99ff99",
+   "L": 0.8059,
+   "rr_lin": 0.1946,
+   "rr_gam": 0.2727,
+   "u": 0.157,
+   "v": 0.5211,
+   "sat_red": false
+  },
+  {
+   "hex": "#99ffcc",
+   "L": 0.8265,
+   "rr_lin": 0.1657,
+   "rr_gam": 0.25,
+   "u": 0.1585,
+   "v": 0.4928,
+   "sat_red": false
+  },
+  {
+   "hex": "#cc0033",
+   "L": 0.1308,
+   "rr_lin": 0.948,
+   "rr_gam": 0.8,
+   "u": 0.4348,
+   "v": 0.5017,
+   "sat_red": true
+  },
+  {
+   "hex": "#cc0066",
+   "L": 0.138,
+   "rr_lin": 0.8196,
+   "rr_gam": 0.6667,
+   "u": 0.3962,
+   "v": 0.4505,
+   "sat_red": true
+  },
+  {
+   "hex": "#cc0099",
+   "L": 0.1514,
+   "rr_lin": 0.6546,
+   "rr_gam": 0.5714,
+   "u": 0.3483,
+   "v": 0.387,
+   "sat_red": false
+  },
+  {
+   "hex": "#cc00cc",
+   "L": 0.172,
+   "rr_lin": 0.5,
+   "rr_gam": 0.5,
+   "u": 0.3051,
+   "v": 0.3297,
+   "sat_red": false
+  },
+  {
+   "hex": "#cc33ff",
+   "L": 0.2243,
+   "rr_lin": 0.3689,
+   "rr_gam": 0.4,
+   "u": 0.2634,
+   "v": 0.3011,
+   "sat_red": false
+  },
+  {
+   "hex": "#ff0033",
+   "L": 0.215,
+   "rr_lin": 0.968,
+   "rr_gam": 0.8333,
+   "u": 0.441,
+   "v": 0.5098,
+   "sat_red": true
+  },
+  {
+   "hex": "#ff0066",
+   "L": 0.2222,
+   "rr_lin": 0.8827,
+   "rr_gam": 0.7143,
+   "u": 0.415,
+   "v": 0.4754,
+   "sat_red": true
+  },
+  {
+   "hex": "#ff0099",
+   "L": 0.2356,
+   "rr_lin": 0.7584,
+   "rr_gam": 0.625,
+   "u": 0.3782,
+   "v": 0.4266,
+   "sat_red": false
+  },
+  {
+   "hex": "#ff00cc",
+   "L": 0.2562,
+   "rr_lin": 0.6235,
+   "rr_gam": 0.5556,
+   "u": 0.3395,
+   "v": 0.3753,
+   "sat_red": false
+  },
+  {
+   "hex": "#ff00ff",
+   "L": 0.2848,
+   "rr_lin": 0.5,
+   "rr_gam": 0.5,
+   "u": 0.3051,
+   "v": 0.3297,
+   "sat_red": false
+  },
+  {
+   "hex": "#ff3399",
+   "L": 0.2593,
+   "rr_lin": 0.7398,
+   "rr_gam": 0.5556,
+   "u": 0.3603,
+   "v": 0.4363,
+   "sat_red": false
+  },
+  {
+   "hex": "#ff33cc",
+   "L": 0.2799,
+   "rr_lin": 0.6109,
+   "rr_gam": 0.5,
+   "u": 0.327,
+   "v": 0.3862,
+   "sat_red": false
+  },
+  {
+   "hex": "#ff33ff",
+   "L": 0.3085,
+   "rr_lin": 0.4919,
+   "rr_gam": 0.4545,
+   "u": 0.2967,
+   "v": 0.3405,
+   "sat_red": false
+  },
+  {
+   "hex": "#ffffff",
+   "L": 1.0,
+   "rr_lin": 0.3333,
+   "rr_gam": 0.3333,
+   "u": 0.1978,
+   "v": 0.4683,
+   "sat_red": false
+  }
+ ]
+}

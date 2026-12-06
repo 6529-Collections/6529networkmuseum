@@ -106,7 +106,7 @@ class MaxPainMediaFixtureTests(unittest.TestCase):
         authority.parent.mkdir(parents=True, exist_ok=True)
         authority.write_text(
             f"---\nrecord_id: {media.DISPLAY_AUTHORITY_ID}\nstatus: active\n---\n\n"
-            f'Give the play control the accessible name "{media.PLAY_CONTROL_NAME}". Show it no larger than 512 CSS pixels, and {media.ANIMATION_CSS_SIZE_PROSE}.\n\n'
+            f'Give the play control the accessible name "{media.PLAY_CONTROL_NAME}". Show it no larger than 480 CSS pixels, and {media.ANIMATION_CSS_SIZE_PROSE}.\n\n'
             f"> **{media.WARNING_TEXT.split(' ', 2)[0]} {media.WARNING_TEXT.split(' ', 2)[1]}** {media.WARNING_TEXT.split(' ', 2)[2]}\n",
             encoding="utf-8",
         )
@@ -154,8 +154,8 @@ class MaxPainMediaFixtureTests(unittest.TestCase):
         constraints = item["animation_reference"]["display_constraints"]
         self.assertFalse(constraints["autoplay"])
         self.assertEqual("poster_only_no_play_control_when_prefers_reduced_motion", constraints["reduced_motion"])
-        self.assertEqual(512, constraints["max_css_width_px"])
-        self.assertEqual("min(512px, 100%)", constraints["css_size"])
+        self.assertEqual(480, constraints["max_css_width_px"])
+        self.assertEqual("min(480px, 100%)", constraints["css_size"])
         self.assertEqual("visible_keyboard_operable_stop_returns_to_poster", constraints["stop_control"])
         self.assertEqual("sha256_verified_bytes_only", constraints["playback_source"])
         self.assertEqual("not_permitted", constraints["fullscreen_or_enlarged_animation"])
