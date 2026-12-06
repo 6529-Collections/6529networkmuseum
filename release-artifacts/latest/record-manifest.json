@@ -62,8 +62,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": ".github/workflows/museum-validation.yml",
-      "sha256": "sha256:fa63ea581f7146d25c2bc3512ddd6aa058ede827bd6da025e59f60e49fa469ea",
-      "size": 13476
+      "sha256": "sha256:efcffc80fd2c63ce5da28d719017c7e0c3f3153741591959dc7668d31b630678",
+      "size": 13544
     },
     {
       "byte_mode": "lf-normalized",
@@ -92,8 +92,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:b91260efa07d920ad35fb0cd6d16f9a4ac6505d5c1b4e949cec5d1779d85f5d2",
-      "size": 119419
+      "sha256": "sha256:2ccf129b3e958f5e0f5508a87b9d46822afc12063b542759f09306ae74730bf9",
+      "size": 120028
     },
     {
       "byte_mode": "lf-normalized",
@@ -21584,11 +21584,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x2a4c00d87fd825f89731a566f149df61fe015ffe6b4581b5c3aaa945d5ddb9b4"
+        "digest": "0x607509fd400f383be659061c4c827da6fd17f5e5af68f07b4c02af7d2d021d33"
       },
       "path": "records/programs/6529NM-AP-02/program.json",
-      "sha256": "sha256:504a20be01316fbc649194ba7b5d2cee03b6c5250d28dbfca14b8e4646da1f3b",
-      "size": 21139
+      "sha256": "sha256:66696751661e9ac7445b18de6b5a27de35d5cbedc9a6c1c593753fc4e7615abf",
+      "size": 21141
     },
     {
       "byte_mode": "lf-normalized",
@@ -37342,8 +37342,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "requirements-dev.txt",
-      "sha256": "sha256:ad54e701a11bcee1208fbdce8ddce896d90157e8e68a5bd7025c6812af0e3084",
-      "size": 70
+      "sha256": "sha256:f40a3c16dd00538cee7cab6ca74cee9dc4bf87d290c4134a65ee28ac8d1bc53d",
+      "size": 23851
     },
     {
       "byte_mode": "lf-normalized",
@@ -39532,9 +39532,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x06ccb5a12c3f06e6d5faadd3785fbe8dacfaecdff9870aeb414c1e460607e76e"
+    "digest": "0x1bb8a5f9cf6e02687f4dbdb693382168b6e896c13e11e5d75227bdb335a9390f"
   },
-  "manifest_sha256": "sha256:8bc6825a56816f9b54ebf247e5cf84d232571753cf011b722aba918707e7c2c8",
+  "manifest_sha256": "sha256:e88e1ad99927f369338e38cb724ccee27285c93f36492eed7091780d1c4ec6f2",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
