@@ -4911,11 +4911,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x898b56ff6d55707bf7a0c2cfe7afd4e9bbd0192f83bc7fcec614c22418cc2dc2"
+        "digest": "0x67d3e3c699c777964cb281742d732d9ff7bfa98147f229e50f81e3e59e2a803d"
       },
       "path": "records/accessions/6529NM.2026.004/public/presentation-manifest.json",
-      "sha256": "sha256:3e11a9eb6f5ba433c649d13120f450de1ec88b60667acaf73a4f4a36f3b8d715",
-      "size": 9003
+      "sha256": "sha256:9cc9f69edb5ea86654ced07a26200ead0c82fad492240ab9acf8b55f420a1a12",
+      "size": 9604
     },
     {
       "byte_mode": "lf-normalized",
@@ -22274,11 +22274,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xc4ca20f86e651dfe050d0f406fbb2c867f90becb1a48d3def80750f3409dc287"
+        "digest": "0x38165ef8db1cd438572b11c0d67617ec530d8d7c8ab9123c182fd961bd207421"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:bfcbff98d45277ba31a418201ebf19ac0f321f171a66d8786544be2bfb554e86",
-      "size": 18097489
+      "sha256": "sha256:df7e3b14d06750decadb84dc99dc506fc38c59979dcb4b2dc2ff8a494fda43d0",
+      "size": 18098121
     },
     {
       "byte_mode": "lf-normalized",
@@ -39594,9 +39594,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x457518c3fc499c39c4d1979f801cbf0e50fdabd6df49882e4a9f970ea3be06c3"
+    "digest": "0x0b6fc896431c7b8f3bd7a05c004d9a8bcbe2d9a99e2b88cc4536a08964364045"
   },
-  "manifest_sha256": "sha256:91b81154601865950913b90440bb480071b599f9dd09e0bd3c00e4efdf71d372",
+  "manifest_sha256": "sha256:5322b788b8ff8f921d82da62e53fffebe705bfed1beb61ce2641598ed136d2b9",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

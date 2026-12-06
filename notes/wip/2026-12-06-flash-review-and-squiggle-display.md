@@ -22,8 +22,8 @@ computational one under the WCAG definitions, not a certified photosensitive-epi
 `6529NM.2026.004.DISPLAY-01`, the object page, the alt text and the current view say so. The display record adds
 the review's figures and a dated revision. The accession certificate and statement keep the 512-pixel limit in
 force when the lot was accessioned, and the display record says so. A second commit records the review on the
-presentation manifest with `generate_max_pain_media.py --promote-reviewed`, naming the first as the reviewed
-commit, and adds `flash-review-2026-12-06.json`, the review as the release builder publishes it.
+presentation manifest with `generate_max_pain_media.py --promote-reviewed`, naming `d84a3b65`, the commit the
+reviewer read, and adds `flash-review-2026-12-06.json`, the review as the release builder publishes it.
 
 ## *Chromie Squiggle #6529*: the page runs the live work first
 

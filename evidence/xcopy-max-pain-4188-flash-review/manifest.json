@@ -1,6 +1,6 @@
 {
  "byte_mode": "raw",
- "generated_at": "2026-12-06T20:16:07Z",
+ "generated_at": "2026-12-06T20:28:45Z",
  "hash_algorithm": "sha256",
  "entries": [
   {
@@ -23,6 +23,13 @@
    "path": "displayed-pixels.json",
    "sha256": "7cc4d271aec467c088be272598ac46c59316195b9c73035095456c17dc990c5b",
    "size": 12912
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "flash-review-2026-12-06.json",
+   "sha256": "ea690fc229580d9c2751220ffa0e9255b00dbc4cacc806bb4100ac67cd58c507",
+   "size": 5855
   },
   {
    "byte_mode": "raw",
