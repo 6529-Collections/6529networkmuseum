@@ -266,7 +266,7 @@ description or a still.
 [^edtf]: Library of Congress, [Extended Date/Time Format (EDTF)](https://www.loc.gov/standards/datetime/), read 29 November 2026.
 [^caip]: Chain Agnostic Standards Alliance, [home page](https://chainagnostic.org/) and [CAIP-19: Asset Type and Asset ID Specification](https://standards.chainagnostic.org/CAIPs/caip-19), read 29 November 2026.
 [^century]: 6529 Network Museum, [catalogue entry for *CENTURY #31*](../../accessions/6529NM.2026.001/public/6529NM.2026.001.01.md), citing Casey Reas, [“CENTURY”](https://reas.com/century).
-[^registry]: 6529 Provenance, [Deployments](https://github.com/6529-Collections/6529-provenance/blob/main/docs/deployments.md); the preview is at [6529.io/museum/network-onchain](https://6529.io/museum/network-onchain).
+[^registry]: 6529 Provenance, [Deployments](https://github.com/6529-Collections/6529-provenance/blob/main/docs/deployments.md); the preview is now the Museum's site, at [6529.io/museum/network](https://6529.io/museum/network).
 [^deployment]: 6529 Provenance, [Deployments](https://github.com/6529-Collections/6529-provenance/blob/main/docs/deployments.md).
 
 ---

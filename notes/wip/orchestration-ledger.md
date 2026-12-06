@@ -4888,3 +4888,13 @@ and `signed_between` with `published_on` for a signing known only within a
 window; the validator accepts a seller-direct custody receipt and requires every
 transaction the text names to be bound. The purchase essay, the acquisition page and the chronology carry the
 statement.
+
+### 2026-12-06 - What a gift vote decides
+
+Branch `claude/gift-vote-wording-r5` from `main` `dd1bf917`
+([note](2026-12-06-gift-vote-wording.md)). The Salgado and Assembly gift votes
+(`6529NM-GOV-1344468`, `6529NM-GOV-1623969`) end by saying that the vote decides
+the Museum takes the gift and that formal acceptance and accession follow the
+checks of the policy adopted on 10 August 2026. The standards essay's registry
+note links `6529.io/museum/network`. Both records were resealed; the visitor
+bundle and the record manifest were regenerated.

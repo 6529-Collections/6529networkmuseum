@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3aae937a4f68e46b7e5bc2b8db8971d0510cf5a8ce5c59318675cc595226a1f8"
+      "digest": "0x1f66e48bed3812afd0cdbc5f447e47f6b2731d2d48b622b3ea5021657f4e94a9"
     },
     "effectiveAt": 1793964117,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,7 +19,7 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1623969.json"
   },
   "payload": {
-    "authority_effect": "Selects the entire 160-token Assembly Collection, identified in the exact gift schedule that forms part 5 of the proposal, as one proposed gift from punk6529 for the permanent Collection, effective at the Wave decision time. The proposal describes an unrestricted gift at no acquisition cost to the Museum, with the credit line Gift of punk6529, and leaves interpretation and scholarship to the Museum. The Museum proceeds with its ordinary donation and accession process. The decision concerns this exact group and creates no obligation concerning future gifts or acquisitions. The gift is lot 6529NM.2026.007. This decision does not itself accept, acquire, or accession any work.",
+    "authority_effect": "Selects the entire 160-token Assembly Collection, identified in the exact gift schedule that forms part 5 of the proposal, as one proposed gift from punk6529 for the permanent Collection, effective at the Wave decision time. The proposal describes an unrestricted gift at no acquisition cost to the Museum, with the credit line Gift of punk6529, and leaves interpretation and scholarship to the Museum. The Museum proceeds with its ordinary donation and accession process. The decision concerns this exact group and creates no obligation concerning future gifts or acquisitions. The gift is lot 6529NM.2026.007. The vote decides that the Museum takes this gift. Under the gift policy adopted on 10 August 2026, the Museum formally accepts and accessions the works once they arrive and pass its title, rights and custody checks.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
       "observed_at": "2026-11-29T13:33:17Z",
@@ -80,7 +80,7 @@
       }
     ],
     "observed_at": "2026-11-29T13:21:05.128Z",
-    "payload_sha256": "sha256:114e6a1324d089dcfda30c44bdf0bdc0bcbcb0aba57bd3dc2d062dbd6748161a",
+    "payload_sha256": "sha256:94d8d48d9ac20f3025e7649afb114d544836ab6507cb6d40f1b289420c40bde0",
     "record_id": "6529NM-GOV-1623969",
     "record_status": "review_pending",
     "record_type": "GOVERNANCE_DECISION",
