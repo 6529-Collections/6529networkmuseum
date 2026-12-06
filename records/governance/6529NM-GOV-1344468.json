@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x559e0fd9e5fe0da27ddf75488c4ae36e6fe99e475ff90c14dedf4256339a3682"
+      "digest": "0xed8bbdd30890664e9aa7300e340d9c433353dd8ceacb338e7c6ec0a4d1f4b2f4"
     },
     "effectiveAt": 1788101407,
     "recordType": "GOVERNANCE_DECISION",
@@ -19,7 +19,7 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1344468.json"
   },
   "payload": {
-    "authority_effect": "Selects tokens 226, 1117, 2059, 2216, 2768, and 4697 of the Amazônia contract 0xf1f036cebb4b64f138e4f57754edbceb64fb80fc on Ethereum as one non-severable proposed gift from punk6529 for the permanent Collection, under the Museum title Amazônia: Forest, Water, and Community, effective at the Wave decision time. The proposal describes an unrestricted gift at no cost to the Museum. Donor authority, legal title, gift terms, rights, technical review, transfer, custody receipt, condition, preservation, formal acceptance, and accession follow selection; if a required check fails, the gift is not accepted. The gift is lot 6529NM.2026.005. This decision does not itself accept, acquire, or accession any work.",
+    "authority_effect": "Selects tokens 226, 1117, 2059, 2216, 2768, and 4697 of the Amazônia contract 0xf1f036cebb4b64f138e4f57754edbceb64fb80fc on Ethereum as one non-severable proposed gift from punk6529 for the permanent Collection, under the Museum title Amazônia: Forest, Water, and Community, effective at the Wave decision time. The proposal describes an unrestricted gift at no cost to the Museum. Donor authority, legal title, gift terms, rights, technical review, transfer, custody receipt, condition and preservation are checked after the vote. The gift is lot 6529NM.2026.005. The vote decides that the Museum takes this gift. Under the gift policy adopted on 10 August 2026, the Museum formally accepts the works after they arrive and pass these checks, and accessions them after its accession review is complete.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
       "observed_at": "2026-11-29T13:33:17Z",
@@ -88,7 +88,7 @@
       }
     ],
     "observed_at": "2026-11-29T13:21:04.414Z",
-    "payload_sha256": "sha256:d60cf26968015c327df8b8385adcccea7b9131cc5d56a195d096510beb981904",
+    "payload_sha256": "sha256:d2e41dacdb0c5ccdb9160fc7f4ec98e8b2d82a9b0753b9338c41b70a0efdeaaa",
     "record_id": "6529NM-GOV-1344468",
     "record_status": "review_pending",
     "record_type": "GOVERNANCE_DECISION",

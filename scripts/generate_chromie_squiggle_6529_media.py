@@ -5,6 +5,12 @@ The source is the official Art Blocks still of Chromie Squiggle #6529, retained 
 evidence package.  The derivatives are proportion-preserving WebP surrogates of the whole image at
 640, 1,280 and 2,400 pixels wide, made with the Museum's fixed transform; nothing is cropped,
 recoloured or retouched.
+
+The derivatives are approved for display under the lot's active display record, as every held work
+is (RIGHTS.md, "Display of the collection"); they wait on no other check. This manifest lists only
+the still. The live Art Blocks generator is recorded elsewhere, unchanged: the object record's and
+the accession statement's ``generator_uri`` and the live-generator media reference
+``6529NM-MED-0071``.
 """
 
 from __future__ import annotations
@@ -43,6 +49,10 @@ GENERATED_AT = "2026-11-29T15:00:00Z"
 ACTOR_ID = "claude-code-task:chromie-squiggle-6529-accession-2026-11-29"
 DISPLAY_AUTHORITY_ID = "6529NM.2026.006.DISPLAY-01"
 DISPLAY_AUTHORITY_PATH = "records/accessions/6529NM.2026.006/public/web-presentation-authority.md"
+# The official still's derivatives are shown under the lot's active display record, as the Salgado
+# lot's images are since 4 December 2026; display waits on no review (6 December 2026).
+# The records stay review-bound in accession_publication_units.py.
+DISPLAY_STATUS = "approved_for_contextual_museum_display"
 SCHEMA = "../../../../schemas/accession-media-presentation-v2.schema.json"
 
 
@@ -160,7 +170,7 @@ def generate() -> tuple[dict[str, Any], dict[str, bytes]]:
             "metadata": "source metadata stripped; output sRGB ICC profile retained",
         },
         "delivery": {
-            "status": "prepared_for_contextual_museum_display_pending_review",
+            "status": DISPLAY_STATUS,
             "authority_record_id": DISPLAY_AUTHORITY_ID,
             "authority_path": DISPLAY_AUTHORITY_PATH,
             "cdn_base_url": CDN_BASE,

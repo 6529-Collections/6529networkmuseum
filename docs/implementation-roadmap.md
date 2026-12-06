@@ -1047,3 +1047,15 @@ RegularDad's post of the link) and `published_on`, not `signed_on`. The rule is
 in the
 [accession standard](accession-standard.md#statements-signed-by-purchasing-agents-after-accession).
 The title binding stays as recorded. The amendment awaits independent review.
+
+## 2026-12-06: *MAX PAIN* and Squiggle stills on display
+
+The *MAX PAIN* posters (lot `6529NM.2026.004`) and the official still of
+*Chromie Squiggle #6529* (lot `6529NM.2026.006`) are approved for display under
+each lot's display record, and their records stay review-bound. The independent
+flash review now gates only the *MAX PAIN* animation, whose size limit stays
+provisional until the review confirms it; the review is recorded in its own
+change, outside a reviewed B. The
+[note](../notes/wip/2026-12-06-max-pain-and-squiggle-stills.md) also gives the
+release-builder change that would name lot `.001`'s acquisition in the `about`
+of the Art Blocks vote `6529NM-GOV-1052156`.
