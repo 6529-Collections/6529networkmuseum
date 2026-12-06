@@ -418,8 +418,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/the-museum-of-the-network.md",
-      "sha256": "sha256:d3e12f76cdbece69d21a1c790977f0cf7d824eb62f529f8807dbf48de226a10b",
-      "size": 5702
+      "sha256": "sha256:db18b1836cb6bb023e2c9d2ac4dd569462349de98dc5fa9e7fd6e892d62692d1",
+      "size": 5901
     },
     {
       "byte_mode": "lf-normalized",
@@ -39532,9 +39532,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x3e325e0ba57af57718052e5582f13c4c3477e7c51b1b23d7f67232e32eecba58"
+    "digest": "0x100c8ae066de4102cb6124714ee5b20b149b49b0be0cc4657483084f78b28086"
   },
-  "manifest_sha256": "sha256:46a7b5138d34ec4c349357dcb1311cc6e8f4b878e8fc0fb257bf3662d73b55bf",
+  "manifest_sha256": "sha256:f752ae5c73a0a50ac4a86f99e066e162fbfe0050ccd9e991b81997d49adb2bb7",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

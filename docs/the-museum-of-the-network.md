@@ -53,7 +53,7 @@ Today the registry runs on Sepolia, Ethereum's test network, and the Museum is p
 
 ## Take part
 
-- **Vote.** Hold 6529 NFTs, and your TDH counts in the 6529 Network Museum Wave on 6529.io.
+- **Vote.** Hold 6529 NFTs, and your TDH counts in the [6529 Network Museum Wave](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d) on 6529.io.
 - **Propose a Meme Card** to fund the acquisition of an existing work, or to fund an open call.
 - **Offer a work.** Propose a gift in the 6529 Network Museum Wave. The proposal states the exact works, the donor and the case for them.
 - **Answer an open call** while one is open.
@@ -76,4 +76,4 @@ Every record here is drawn from the registry, and the software that shows it che
 
 ## Corrections and contact
 
-Report an error in a record or a text in the 6529 Network Museum Wave on 6529.io, or with a Correction issue in the Museum's repository on GitHub.
+Report an error in a record or a text in the [6529 Network Museum Wave](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d) on 6529.io, or with a [Correction issue](https://github.com/6529-Collections/6529networkmuseum/issues/new/choose) in the Museum's repository on GitHub.
