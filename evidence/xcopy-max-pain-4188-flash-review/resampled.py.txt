@@ -1,0 +1,170 @@
+# Displayed-pixel model: resamples every frame to each display width (box, bilinear, Lanczos in sRGB; box in
+# linear light), applies the WCAG 2.2 general-flash test per display pixel and finds the largest 10-degree share.
+"""Display-pixel flash check: resample each frame to the display size as a
+browser would, then apply the WCAG general-flash test to every display pixel.
+
+python -I resampled.py <gif> <out json> <size> [<size> ...]
+"""
+from __future__ import annotations
+
+import json
+import sys
+import time
+
+import numpy as np
+from PIL import Image
+
+Image.MAX_IMAGE_PIXELS = 100_000_000
+T0 = time.time()
+
+
+def log(*a):
+    print(f"[{time.time() - T0:7.1f}s]", *a, file=sys.stderr, flush=True)
+
+
+def to_lin(a8):
+    c = a8.astype(np.float32) / 255.0
+    return np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4).astype(np.float32)
+
+
+def lum_lin(rgb_lin):
+    return rgb_lin[..., 0] * 0.2126 + rgb_lin[..., 1] * 0.7152 + rgb_lin[..., 2] * 0.0722
+
+
+def flash_rate(Lseq):
+    """Lseq: (n, P) float. Max flashes in any 21-sample (1 s) window over all phases.
+    Hysteresis peak/valley detector; before the first transition both running
+    min and max are tracked."""
+    n, P = Lseq.shape
+    best = np.zeros(P, dtype=np.int16)
+    for p in range(n):
+        w = [Lseq[(p + j) % n] for j in range(21)]
+        x0 = w[0]
+        lo, hi = x0.copy(), x0.copy()
+        anchor = x0.copy()
+        d = np.zeros(P, dtype=np.int8)
+        cnt = np.zeros(P, dtype=np.int16)
+        for x in w[1:]:
+            # direction 0: track range
+            z = d == 0
+            lo = np.where(z, np.minimum(lo, x), lo)
+            hi = np.where(z, np.maximum(hi, x), hi)
+            up0 = z & (x - lo >= 0.1) & (lo < 0.8)
+            dn0 = z & (hi - x >= 0.1) & (x < 0.8) & ~up0
+            # established direction: extend extreme or reverse
+            ext = ((d == 1) & (x > anchor)) | ((d == -1) & (x < anchor))
+            anchor = np.where(ext, x, anchor)
+            rev_dn = (d == 1) & ~ext & (anchor - x >= 0.1) & (x < 0.8)
+            rev_up = (d == -1) & ~ext & (x - anchor >= 0.1) & (anchor < 0.8)
+            q = up0 | dn0 | rev_dn | rev_up
+            cnt += q
+            d = np.where(up0 | rev_up, 1, np.where(dn0 | rev_dn, -1, d)).astype(np.int8)
+            anchor = np.where(q, x, anchor)
+        best = np.maximum(best, cnt // 2)
+    return best
+
+
+def pv_run_masks(Lv):
+    """Per step t (t -> t+1, cyclic): True where the step changes luminance and
+    lies inside a monotone run (between adjacent peak and valley; plateaus
+    inside a run do not end it) whose total change is >= 0.1 with darker end
+    below 0.8."""
+    n = Lv.shape[0]
+    d = np.stack([Lv[(t + 1) % n] - Lv[t] for t in range(n)])
+    sgn = np.sign(d).astype(np.int8)
+    out = []
+    for t in range(n):
+        s = sgn[t]
+        total = d[t].copy()
+        start = Lv[t].copy()
+        end = Lv[(t + 1) % n].copy()
+        fwd = np.ones_like(s, dtype=bool)
+        bwd = np.ones_like(s, dtype=bool)
+        for k in range(1, n):
+            sf = sgn[(t + k) % n]
+            fwd &= (sf == 0) | (sf == s)
+            total = total + np.where(fwd, d[(t + k) % n], 0)
+            end = np.where(fwd, Lv[(t + k + 1) % n], end)
+            sb = sgn[(t - k) % n]
+            bwd &= (sb == 0) | (sb == s)
+            total = total + np.where(bwd, d[(t - k) % n], 0)
+            start = np.where(bwd, Lv[(t - k) % n], start)
+        q = (s != 0) & (np.abs(total) >= 0.1) & (np.minimum(start, end) < 0.8)
+        out.append(q)
+    return out
+
+
+def wmax(m, ww, wh):
+    H, W = m.shape
+    S = np.zeros((H + 1, W + 1), dtype=np.float64)
+    S[1:, 1:] = np.cumsum(np.cumsum(m.astype(np.float64), axis=0), axis=1)
+    cw, ch = min(ww, W), min(wh, H)
+    tot = (S[ch:H + 1, cw:W + 1] - S[0:H + 1 - ch, cw:W + 1]) - (S[ch:H + 1, 0:W + 1 - cw] - S[0:H + 1 - ch, 0:W + 1 - cw])
+    return float(tot.max()) / (ww * wh)
+
+
+def main():
+    gif, outp = sys.argv[1], sys.argv[2]
+    sizes = [int(s) for s in sys.argv[3:]]
+    im = Image.open(gif)
+    frames = []
+    for i in range(im.n_frames):
+        im.seek(i)
+        frames.append(im.convert("RGB").copy())
+    log("decoded", len(frames))
+    n = len(frames)
+    lin_frames = None
+    res = {}
+    for D in sizes:
+        res[str(D)] = {}
+        variants = {}
+        for name, flt in (("gamma_box", Image.Resampling.BOX), ("gamma_bilinear", Image.Resampling.BILINEAR),
+                          ("gamma_lanczos", Image.Resampling.LANCZOS)):
+            Ls = []
+            for f in frames:
+                a = np.asarray(f.resize((D, D), flt))
+                Ls.append(lum_lin(to_lin(a)))
+            variants[name] = np.stack(Ls)
+        if lin_frames is None:
+            lin_frames = []
+            for f in frames:
+                a = to_lin(np.asarray(f))
+                lin_frames.append([Image.fromarray(np.ascontiguousarray(a[..., c]), "F") for c in range(3)])
+        Ls = []
+        for chans in lin_frames:
+            rgbl = np.stack([np.asarray(c.resize((D, D), Image.Resampling.BOX)) for c in chans], axis=-1)
+            Ls.append(lum_lin(rgbl))
+        variants["linear_box"] = np.stack(Ls)
+        for name, Lv in variants.items():
+            P = D * D
+            Lf = Lv.reshape(n, P)
+            rate = flash_rate(Lf).reshape(D, D)
+            g = rate > 3
+            per_all, per_com, per_pv, per_pvc = [], [], [], []
+            pvm = pv_run_masks(Lv)
+            for t in range(n):
+                a, b = Lv[t], Lv[(t + 1) % n]
+                q = (np.abs(b - a) >= 0.1) & (np.minimum(a, b) < 0.8)
+                per_all.append(max(wmax(q, 341, 256), wmax(q, 256, 341)))
+                per_com.append(max(wmax(q & g, 341, 256), wmax(q & g, 256, 341)))
+                per_pv.append(max(wmax(pvm[t], 341, 256), wmax(pvm[t], 256, 341)))
+                per_pvc.append(max(wmax(pvm[t] & g, 341, 256), wmax(pvm[t] & g, 256, 341)))
+            uni = max(wmax(g, 341, 256), wmax(g, 256, 341))
+            res[str(D)][name] = {
+                "pixel_share_gt3": round(float(g.mean()), 5),
+                "all_transitions": round(max(per_all), 4), "all_worst_step": int(np.argmax(per_all)),
+                "committed": round(max(per_com), 4),
+                "all_transitions_pv_runs": round(max(per_pv), 4),
+                "committed_pv_runs": round(max(per_pvc), 4),
+                "union_flashing_gt3": round(uni, 4),
+                "all_by_step": [round(x, 4) for x in per_all],
+            }
+            log(D, name, json.dumps({k: v for k, v in res[str(D)][name].items() if k != "all_by_step"}))
+    with open(outp, "w", encoding="utf-8", newline="\n") as fh:
+        json.dump(res, fh, indent=1)
+        fh.write("\n")
+    log("done")
+
+
+if __name__ == "__main__":
+    main()

@@ -237,18 +237,22 @@ class AccessionPublicationUnitTests(unittest.TestCase):
 
     def test_displayed_presentations_are_approved_and_carry_no_review(self) -> None:
         # Lots .004 (the MAX PAIN posters), .005 and .006 (the Squiggle's still)
-        # are displayed without a review promotion. MAX PAIN's animation keeps
-        # its size limit pending the independent flash review.
+        # are approved for display. Lots .005 and .006 carry no review; lot
+        # .004 carries the independent flash review of its animation's limit.
         for lot in ("6529NM.2026.004", "6529NM.2026.005", "6529NM.2026.006"):
             with self.subTest(lot=lot):
                 value = json.loads((ROOT / units.presentation_manifest_path(lot)).read_text(encoding="utf-8"))
                 self.assertEqual("approved_for_contextual_museum_display", value["delivery"]["status"])
                 self.assertEqual(f"{lot}.DISPLAY-01", value["delivery"]["authority_record_id"])
-                self.assertEqual("constructed", value["record_control"]["record_status"])
-                self.assertIsNone(value["record_control"]["review"])
+                if lot == "6529NM.2026.004":
+                    self.assertEqual("reviewed", value["record_control"]["record_status"])
+                    self.assertEqual("approved", value["record_control"]["review"]["outcome"])
+                else:
+                    self.assertEqual("constructed", value["record_control"]["record_status"])
+                    self.assertIsNone(value["record_control"]["review"])
         max_pain = json.loads((ROOT / units.presentation_manifest_path("6529NM.2026.004")).read_text(encoding="utf-8"))
         self.assertEqual(
-            ["provisional_pending_flash_review"],
+            ["confirmed_by_flash_review"],
             [row["max_css_width_status"] for row in catalog._flash_review_constraints(max_pain)],
         )
         squiggle = json.loads((ROOT / units.presentation_manifest_path("6529NM.2026.006")).read_text(encoding="utf-8"))

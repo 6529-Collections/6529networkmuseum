@@ -1,0 +1,42 @@
+# Comparison check: from review.py's masks, the committed-reading, landscape-window shares at steps 0->1 and
+# 1->2 (the superseded flash.py/flash_windows.py tables) and the all-steps all-transitions share per width.
+"""Two-step (0->1, 1->2) committed-reading, landscape-window figures at source
+resolution, for comparison with the superseded flash.py / flash_windows.py
+tables. python -I twostep.py <masks.npz> <out json>"""
+import json
+import sys
+
+import numpy as np
+
+z = np.load(sys.argv[1])
+g = z["gmask"]
+H, W = g.shape
+
+
+def integral(m):
+    S = np.zeros((H + 1, W + 1), dtype=np.int32)
+    np.cumsum(np.cumsum(m, axis=0, dtype=np.int32), axis=1, dtype=np.int32, out=S[1:, 1:])
+    return S
+
+
+def wmax(S, ww, wh):
+    cw, ch = min(ww, W), min(wh, H)
+    tot = (S[ch:H + 1, cw:W + 1] - S[0:H + 1 - ch, cw:W + 1]) - (S[ch:H + 1, 0:W + 1 - cw] - S[0:H + 1 - ch, 0:W + 1 - cw])
+    return float(tot.max()) / (ww * wh)
+
+
+Ss = [integral(z[f"all_{t}"] & g) for t in (0, 1)]
+Sall = [integral(z[f"all_{t}"]) for t in range(8)]
+out = {}
+for disp in (256, 384, 512, 640, 768, 1024, 1280, 1536, 2048, 2400, 3072, 4000):
+    sc = W / disp
+    land = (int(round(341 * sc)), int(round(256 * sc)))
+    port = (land[1], land[0])
+    out[disp] = {
+        "two_step_committed_landscape": [round(wmax(S, *land), 4) for S in Ss],
+        "all_steps_all_transitions": round(max(max(wmax(S, *land), wmax(S, *port)) for S in Sall), 4),
+    }
+print(json.dumps(out, indent=1))
+with open(sys.argv[2], "w", encoding="utf-8", newline="\n") as fh:
+    json.dump(out, fh, indent=1)
+    fh.write("\n")

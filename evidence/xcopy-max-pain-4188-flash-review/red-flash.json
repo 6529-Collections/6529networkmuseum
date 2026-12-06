@@ -1,0 +1,226 @@
+{
+ "source_sha256": "sha256:3ba2c6c6a7b7da940b5780da8fe301e61366a0b5c738be16e537ee122630be2e",
+ "definition": "saturated red: R/(R+G+B) >= 0.8 on linear or gamma-encoded RGB; red transition: to or from saturated red with CIE 1976 u'v' difference > 0.2, black treated as having no chromaticity (any change between black and a saturated red counts)",
+ "image_share": {
+  "red_all_transitions_by_step": [
+   0.0014,
+   0.00067,
+   0.002,
+   0.00212,
+   0.00123,
+   0.00116,
+   0.00086,
+   0.00156
+  ],
+  "red_flash_more_than_three_per_second": 0.00152
+ },
+ "largest_ten_degree_field_share_by_display_px": {
+  "256": {
+   "red_all_transitions": 0.0016,
+   "red_flash_more_than_three_per_second": 0.0011
+  },
+  "320": {
+   "red_all_transitions": 0.0025,
+   "red_flash_more_than_three_per_second": 0.0018
+  },
+  "341": {
+   "red_all_transitions": 0.0028,
+   "red_flash_more_than_three_per_second": 0.002
+  },
+  "384": {
+   "red_all_transitions": 0.0036,
+   "red_flash_more_than_three_per_second": 0.0026
+  },
+  "400": {
+   "red_all_transitions": 0.0039,
+   "red_flash_more_than_three_per_second": 0.0028
+  },
+  "416": {
+   "red_all_transitions": 0.0042,
+   "red_flash_more_than_three_per_second": 0.003
+  },
+  "432": {
+   "red_all_transitions": 0.0045,
+   "red_flash_more_than_three_per_second": 0.0032
+  },
+  "448": {
+   "red_all_transitions": 0.0049,
+   "red_flash_more_than_three_per_second": 0.0035
+  },
+  "464": {
+   "red_all_transitions": 0.0052,
+   "red_flash_more_than_three_per_second": 0.0037
+  },
+  "480": {
+   "red_all_transitions": 0.0056,
+   "red_flash_more_than_three_per_second": 0.004
+  },
+  "496": {
+   "red_all_transitions": 0.006,
+   "red_flash_more_than_three_per_second": 0.0043
+  },
+  "512": {
+   "red_all_transitions": 0.0064,
+   "red_flash_more_than_three_per_second": 0.0046
+  },
+  "528": {
+   "red_all_transitions": 0.0068,
+   "red_flash_more_than_three_per_second": 0.0048
+  },
+  "544": {
+   "red_all_transitions": 0.0072,
+   "red_flash_more_than_three_per_second": 0.0051
+  },
+  "560": {
+   "red_all_transitions": 0.0075,
+   "red_flash_more_than_three_per_second": 0.0054
+  },
+  "576": {
+   "red_all_transitions": 0.0075,
+   "red_flash_more_than_three_per_second": 0.0056
+  },
+  "600": {
+   "red_all_transitions": 0.0079,
+   "red_flash_more_than_three_per_second": 0.0052
+  },
+  "640": {
+   "red_all_transitions": 0.009,
+   "red_flash_more_than_three_per_second": 0.0058
+  },
+  "700": {
+   "red_all_transitions": 0.0103,
+   "red_flash_more_than_three_per_second": 0.0068
+  },
+  "768": {
+   "red_all_transitions": 0.0119,
+   "red_flash_more_than_three_per_second": 0.0074
+  },
+  "800": {
+   "red_all_transitions": 0.0121,
+   "red_flash_more_than_three_per_second": 0.0078
+  },
+  "832": {
+   "red_all_transitions": 0.0125,
+   "red_flash_more_than_three_per_second": 0.0081
+  },
+  "864": {
+   "red_all_transitions": 0.0135,
+   "red_flash_more_than_three_per_second": 0.0086
+  },
+  "880": {
+   "red_all_transitions": 0.0138,
+   "red_flash_more_than_three_per_second": 0.0087
+  },
+  "896": {
+   "red_all_transitions": 0.0141,
+   "red_flash_more_than_three_per_second": 0.0088
+  },
+  "912": {
+   "red_all_transitions": 0.0143,
+   "red_flash_more_than_three_per_second": 0.0089
+  },
+  "928": {
+   "red_all_transitions": 0.0146,
+   "red_flash_more_than_three_per_second": 0.0089
+  },
+  "944": {
+   "red_all_transitions": 0.0148,
+   "red_flash_more_than_three_per_second": 0.0089
+  },
+  "960": {
+   "red_all_transitions": 0.0149,
+   "red_flash_more_than_three_per_second": 0.0088
+  },
+  "976": {
+   "red_all_transitions": 0.0149,
+   "red_flash_more_than_three_per_second": 0.0088
+  },
+  "992": {
+   "red_all_transitions": 0.0146,
+   "red_flash_more_than_three_per_second": 0.0089
+  },
+  "1008": {
+   "red_all_transitions": 0.014,
+   "red_flash_more_than_three_per_second": 0.0092
+  },
+  "1024": {
+   "red_all_transitions": 0.0137,
+   "red_flash_more_than_three_per_second": 0.0095
+  },
+  "1040": {
+   "red_all_transitions": 0.0139,
+   "red_flash_more_than_three_per_second": 0.0098
+  },
+  "1056": {
+   "red_all_transitions": 0.0142,
+   "red_flash_more_than_three_per_second": 0.0101
+  },
+  "1088": {
+   "red_all_transitions": 0.0151,
+   "red_flash_more_than_three_per_second": 0.0107
+  },
+  "1120": {
+   "red_all_transitions": 0.016,
+   "red_flash_more_than_three_per_second": 0.0114
+  },
+  "1152": {
+   "red_all_transitions": 0.017,
+   "red_flash_more_than_three_per_second": 0.012
+  },
+  "1200": {
+   "red_all_transitions": 0.0184,
+   "red_flash_more_than_three_per_second": 0.0131
+  },
+  "1280": {
+   "red_all_transitions": 0.0209,
+   "red_flash_more_than_three_per_second": 0.0148
+  },
+  "1408": {
+   "red_all_transitions": 0.0243,
+   "red_flash_more_than_three_per_second": 0.0179
+  },
+  "1536": {
+   "red_all_transitions": 0.0289,
+   "red_flash_more_than_three_per_second": 0.0213
+  },
+  "1792": {
+   "red_all_transitions": 0.0371,
+   "red_flash_more_than_three_per_second": 0.029
+  },
+  "2048": {
+   "red_all_transitions": 0.0457,
+   "red_flash_more_than_three_per_second": 0.0355
+  },
+  "3072": {
+   "red_all_transitions": 0.0723,
+   "red_flash_more_than_three_per_second": 0.0679
+  },
+  "4000": {
+   "red_all_transitions": 0.1149,
+   "red_flash_more_than_three_per_second": 0.0893
+  }
+ },
+ "retained_for_comparison": {
+  "red_all_transitions": {
+   "512": 0.0064,
+   "640": 0.009,
+   "768": 0.0118,
+   "1024": 0.0137,
+   "1280": 0.021,
+   "1536": 0.029,
+   "2048": 0.0458,
+   "4000": 0.1152
+  },
+  "red_flash_upper_bound": {
+   "512": 0.00318,
+   "640": 0.00392,
+   "768": 0.00502,
+   "1024": 0.00697,
+   "1280": 0.0109,
+   "1536": 0.01274,
+   "2048": 0.02059,
+   "4000": 0.04971
+  }
+ },
+ "note": "every red transition is counted, so the review's more-than-three-per-second red mask is a superset of the retained one"
+}

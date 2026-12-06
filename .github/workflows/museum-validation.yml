@@ -223,9 +223,13 @@ jobs:
   deterministic:
     name: deterministic-${{ matrix.os }}
     runs-on: ${{ matrix.os }}
-    # The complete portable suite currently takes just over 15 minutes on the
-    # hosted Windows runner. Keep the cross-platform replay fail-closed without
-    # allowing runner startup variance to cancel an otherwise healthy suite.
+    # Every check is its own step. In a run block with several commands, the
+    # Windows default shell ends the step with the exit code of the last command
+    # only, so a failing check before it would not fail the job.
+    #
+    # Ubuntu runs the whole portable suite in this job, about 11 minutes. Windows
+    # runs every check here except the unit tests, which run in
+    # deterministic-windows-unittest, so no Windows job holds the whole suite.
     timeout-minutes: 25
     strategy:
       fail-fast: false
@@ -271,29 +275,137 @@ jobs:
       - name: Install pinned validation dependencies
         run: python -m pip install --disable-pip-version-check --require-hashes --requirement requirements-dev.txt
 
-      - name: Run portable validation suite
+      - name: Run bootstrap record checks
+        run: python scripts/bootstrap_validate.py
+
+      - name: Check proposed-gift voter dossiers
+        run: python scripts/build_proposed_gift_dossiers.py --check
+
+      - name: Check network fetch guard
+        run: python scripts/check_fetch_guard.py
+
+      - name: Check Magnum public UTF-8
+        run: python scripts/magnum/check_public_utf8.py
+
+      - name: Check Magnum local references
+        run: python scripts/magnum/check_local_references.py
+
+      - name: Check Magnum copy citations
+        run: python scripts/magnum/check_copy_citations.py
+
+      - name: Check Magnum media policy
+        run: python scripts/magnum/check_media_policy.py
+
+      - name: Run control-plane tests
+        if: matrix.os == 'ubuntu-24.04'
         env:
           STREAM_SOURCE_ROOT: ${{ runner.temp }}/6529Stream
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate rights handbook
+        run: python scripts/validate_rights_handbook.py
+
+      - name: Check rights legal texts
+        run: python scripts/sync_rights_legal_texts.py
+
+      - name: Check Keys and Gates media derivatives
+        run: python scripts/generate_program_media.py --check
+
+      - name: Check accession media derivatives
+        run: python scripts/generate_accession_media.py --check
+
+      - name: Check MAX PAIN poster derivatives
+        run: python scripts/generate_max_pain_media.py --check
+
+      - name: Check MAX PAIN accession commitments
+        run: python scripts/finalize_max_pain_accession.py --check
+
+      - name: Check Assembly media derivatives
+        run: python scripts/generate_assembly_media.py --check
+
+      - name: Check Chromie Squiggle 6529 still derivatives
+        run: python scripts/generate_chromie_squiggle_6529_media.py --check
+
+      - name: Check Chromie Squiggle 6529 accession records
+        run: python scripts/build_chromie_squiggle_6529_accession.py --check
+
+      - name: Check institutional source inventory
+        run: python scripts/generate_institutional_source_inventory.py --check
+
+      - name: Check deterministic public entity migration
+        run: python scripts/migrate_public_entities.py --check --check-existing-review-state
+
+      - name: Run full schema and semantic validation
+        run: python scripts/validate_full_with_casey.py
+
+      - name: Check Casey post-accession diligence evidence manifest
+        run: python scripts/build_casey_diligence_manifest.py --check
+
+      - name: Check deterministic release manifest
+        run: python scripts/generate_manifest.py --check
+
+  deterministic-windows-unittest:
+    name: deterministic-windows-2025-unittest (${{ matrix.shard }}/4)
+    runs-on: windows-2025
+    # The unit tests alone took 16 to 19 minutes in one Windows job: several copy
+    # the whole repository, and Windows writes thousands of small files slowly.
+    # Four slices run in parallel, so one slow runner cannot cancel the replay.
+    # Together the slices hold every test that `unittest discover -s tests` finds.
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - name: Check out reviewed revision
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - name: Fetch exact Stream v2 source object
+        shell: pwsh
+        env:
+          STREAM_SOURCE_TOKEN: ${{ secrets.STREAM_SOURCE_TOKEN }}
         run: |
-          python scripts/bootstrap_validate.py
-          python scripts/build_proposed_gift_dossiers.py --check
-          python scripts/check_fetch_guard.py
-          python scripts/magnum/check_public_utf8.py
-          python scripts/magnum/check_local_references.py
-          python scripts/magnum/check_copy_citations.py
-          python scripts/magnum/check_media_policy.py
-          python -m unittest discover -s tests -v
-          python scripts/validate_rights_handbook.py
-          python scripts/sync_rights_legal_texts.py
-          python scripts/generate_program_media.py --check
-          python scripts/generate_accession_media.py --check
-          python scripts/generate_max_pain_media.py --check
-          python scripts/finalize_max_pain_accession.py --check
-          python scripts/generate_assembly_media.py --check
-          python scripts/generate_chromie_squiggle_6529_media.py --check
-          python scripts/build_chromie_squiggle_6529_accession.py --check
-          python scripts/generate_institutional_source_inventory.py --check
-          python scripts/migrate_public_entities.py --check --check-existing-review-state
-          python scripts/validate_full_with_casey.py
-          python scripts/build_casey_diligence_manifest.py --check
-          python scripts/generate_manifest.py --check
+          $streamSourceRoot = Join-Path $env:RUNNER_TEMP "6529Stream"
+          # 6529Stream is private. Without a read credential the run cannot see the
+          # pinned source, so only the test that reads it is skipped, with a warning.
+          if (-not $env:STREAM_SOURCE_TOKEN) {
+            Write-Output "::warning title=Pinned Stream source not checked::6529Stream is private and this run has no STREAM_SOURCE_TOKEN secret, so test_exact_pinned_stream_v2_source_and_authorization_caveat is skipped. Every other check runs."
+            "STREAM_SOURCE_UNAVAILABLE=1" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+            exit 0
+          }
+          git init --bare $streamSourceRoot
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $basic = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("x-access-token:$env:STREAM_SOURCE_TOKEN"))
+          Write-Output "::add-mask::$basic"
+          # Pass the credential through git's environment config, not the command line.
+          $env:GIT_CONFIG_COUNT = "1"
+          $env:GIT_CONFIG_KEY_0 = "http.https://github.com/.extraheader"
+          $env:GIT_CONFIG_VALUE_0 = "AUTHORIZATION: basic $basic"
+          git -C $streamSourceRoot fetch --no-tags --depth=1 https://github.com/6529-Collections/6529Stream.git f610e04979bf9a8f4f48b31131e7e0e8f78bac43
+          exit $LASTEXITCODE
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.2.0
+        with:
+          python-version: "3.12.10"
+
+      - name: Install pinned validation dependencies
+        run: python -m pip install --disable-pip-version-check --require-hashes --requirement requirements-dev.txt
+
+      # The longest tracked path is 192 characters. Under the default temporary
+      # folder, C:\Users\runneradmin\AppData\Local\Temp, a copy of the repository
+      # passed the 260-character limit, `git worktree add` failed, and six Casey
+      # tests failed without failing the job. Git is told to allow long paths and
+      # the tests use the short runner temporary folder on the checkout's drive.
+      - name: Allow long paths in git
+        run: git config --global core.longpaths true
+
+      - name: Run unit tests, slice ${{ matrix.shard }} of 4
+        env:
+          STREAM_SOURCE_ROOT: ${{ runner.temp }}/6529Stream
+          TEMP: ${{ runner.temp }}
+          TMP: ${{ runner.temp }}
+        run: python .github/scripts/unittest_shard.py --shard ${{ matrix.shard }} --shards 4
