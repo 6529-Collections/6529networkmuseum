@@ -177,7 +177,7 @@ repository keeps them in `evidence/wave-vote-tallies-<date>/`.
 | `wave` | The Wave's `id`, `name`, `type`, `credit`, `time_lock_ms`, `winning_threshold` and `winning_threshold_min_duration_ms`, and whether it takes votes against |
 | `proposed_at`, `decision_time`, `voting_open` | When the drop was posted, when the Wave decided it (absent while undecided), and whether voting was open when read |
 | `for`, `against`, `voters_listed` | The sums of the list's counted weights by direction, and the number of voters listed |
-| `vote_total`, `voter_count`, `list_minus_vote_total` | The final vote the Wave stored for the drop, the number of voters with a weight above 0, and `for - against - vote_total` |
+| `vote_total`, `voter_count`, `list_minus_vote_total` | The final vote the Wave stored for the drop (while voting is open, its total at the read), the number of voters with a weight above 0, and `for - against - vote_total` |
 | `recompute` | How many counted weights the vote changes reproduce under the time lock (`checked`, `matching`) |
 | `voters` | Each voter, largest counted weight first: `profile_id`, `handle`, `primary_wallet`, `direction`, `counted`, `cast`, `last_voted_at`, `changes` |
 

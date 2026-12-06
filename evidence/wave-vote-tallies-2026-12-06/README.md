@@ -1,9 +1,9 @@
 # Wave vote tallies, read 6 December 2026
 
-The full tally of each of the 36 Museum decisions put to a TDH-weighted Wave vote. For each
-voter it gives the 6529 profile ID, handle and primary wallet, and whether they voted for or against. It gives the
-weight the Wave counted at its decision, the vote as they last set it before the decision, and every change to
-their vote with its time. For each vote it gives the Wave's rules, when the proposal was posted, when the Wave
+The full tally of each of the 36 Museum decisions put to a TDH-weighted Wave vote. For each voter it gives the
+6529 profile ID, handle and primary wallet, and whether they voted for, voted against or withdrew their vote. It
+gives the weight the Wave counted at its decision, the vote as they last set it before the decision, and every
+change to their vote with its time. For each vote it gives the Wave's rules, when the proposal was posted, when the Wave
 decided, and the totals.
 
 `scripts/acquire_wave_vote_tallies.py` read the public 6529 API, without signing in, from 20:55:44 to 20:56:07 UTC.
