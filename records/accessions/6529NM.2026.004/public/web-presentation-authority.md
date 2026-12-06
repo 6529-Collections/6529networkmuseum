@@ -44,7 +44,7 @@ The Museum's analysis applies the WCAG 2.2 general-flash and red-flash definitio
 | 640 px | 15.8 percent | 18.7 percent | yes |
 | 768 px | 16.5 percent | 19.6 percent | yes |
 | 896 px (448 px at 200 percent zoom) | 17.9 percent | 21.6 percent | yes |
-| 960 px (480 px at 200 percent zoom) | 19.2 percent | 23.5 percent | no, with transitions over two frame steps counted (below) |
+| 960 px (480 px at 200 percent zoom) | 19.2 percent | 23.5 percent | no, with a browser's resampling modelled and transitions over two frame steps counted (below) |
 | 1,024 px (512 px at 200 percent zoom) | 20.6 percent | 24.9 percent | no, with a browser's resampling modelled (below) |
 | 1,280 px | 21.9 percent | 29.3 percent | no, under the stricter reading |
 | 1,536 px | 26.5 percent | 33.4 percent | no |
@@ -53,7 +53,7 @@ The Museum's analysis applies the WCAG 2.2 general-flash and red-flash definitio
 
 Each figure is the largest over the eight frame steps and over landscape and portrait 10-degree fields. Red flashes cover at most 0.6 percent of a 10-degree field at 512 pixels and 1.4 percent at 1,024 pixels. The pink band's color change is the largest visible change, about a tenth of the image on every frame, and stays below the WCAG luminance and red-flash criteria.
 
-An independent flash review on 6 December 2026 reran the Museum's scripts, whose outputs matched the retained files byte for byte, and computed the 448, 480, 896 and 960 px rows above. It also modelled the image as a browser shrinks it, with four resampling filters. On the resampled image the stricter reading covers 25.3 to 26.2 percent at 1,024 pixels, over the limit, and at most 24.95 percent at 960 pixels. WCAG counts a flash between adjacent peaks and valleys, and some transitions here span two frame steps; counting those too, 960 pixels reaches 27.1 percent, while 896 pixels stays at or below 24.9 percent on every reading. The review recommended 480 CSS pixels. The Museum set the cap at 448, the largest tested width under the limit on every reading; these rules first set it at 512. The review's scripts and figures are kept with the lot's evidence.
+An independent flash review on 6 December 2026 reran the Museum's scripts, whose outputs matched the retained files byte for byte, and computed the 448, 480, 896 and 960 px rows above. It also modelled the image as a browser shrinks it, with four resampling filters. On the resampled image the stricter reading covers 25.3 to 26.2 percent at 1,024 pixels, over the limit, and at most 24.95 percent at 960 pixels. WCAG measures each transition, a change in luminance between adjacent peaks and valleys, and some transitions here span two frame steps. Counting those too, the resampled image reaches 27.1 percent at 960 pixels, while 896 pixels stays at or below 24.9 percent on every reading. The review recommended 480 CSS pixels. The Museum set the cap at 448, the largest tested width under the limit on every reading; these rules first set it at 512. The review's scripts and figures are kept with the lot's evidence.
 
 ## Revisions
 

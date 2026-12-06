@@ -161,6 +161,6 @@
   "css_size": "min(448px, 100%)",
   "max_css_width_status": "confirmed_by_flash_review",
   "decided_at": "2026-12-06T21:10:00Z",
-  "reason": "The review recommended 480 CSS pixels. Counting transitions that span two frame steps, a stricter reading of WCAG's adjacent peaks and valleys, 960 pixels (480 at 200 percent zoom) reaches 27.1 percent, while 896 pixels (448 at 200 percent zoom) stays at or below 24.9 percent on every reading and resampling filter tested. The Museum set the cap at 448, the largest tested width under the limit on every reading."
+  "reason": "The review recommended 480 CSS pixels. Counting transitions that span two frame steps, a stricter reading of WCAG's adjacent peaks and valleys, 960 pixels (480 at 200 percent zoom) reaches 27.1 percent with a browser's resampling modelled, while 896 pixels (448 at 200 percent zoom) stays at or below 24.9 percent on every reading and resampling filter tested. The Museum set the cap at 448, the largest tested width under the limit on every reading."
  }
 }

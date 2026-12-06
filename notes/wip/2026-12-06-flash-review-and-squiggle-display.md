@@ -41,8 +41,9 @@ opposite, and now say what the page does:
 - `public/6529NM.2026.006.01.md`: the object page runs the live work first; the still sits below it.
 - `public/web-presentation-authority.md` (`6529NM.2026.006.DISPLAY-01`): the opening paragraph puts the live work
   first, and the motion rule shows the live work under a reduced-motion preference too, since it moves only on a
-  click and does not flash. The record names this as an exception, for this work, to the public museum experience
-  standard's rule that a live generative work shows a still first. A dated revision says what changed.
+  click and does not flash. The record names this as a work-specific exception to §7.4 of the public museum experience
+  standard, which asks for a still first and for the live work to load only after the visitor activates it.
+  The Museum approved the change on 6 December 2026; the lot's records are still pending independent review. A dated revision says what changed.
 
 The lot's presentation manifest gains `items[].live_view`: the generator's address, its media reference
 `6529NM-MED-0071`, and `instructions`, the text that tells a visitor how to use the live work. The schema
