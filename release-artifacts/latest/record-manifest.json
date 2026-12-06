@@ -38219,8 +38219,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/acquire_museum_safe_signers.py",
-      "sha256": "sha256:1c710e08afa66519cb202194fea3b21230bea0c074fd0286fe9aaf27c7c7fbf7",
-      "size": 10711
+      "sha256": "sha256:d04b8be85c776083af9c50909d63f217f65740e8d8bb9d156c64782da0a05dd3",
+      "size": 10949
     },
     {
       "byte_mode": "lf-normalized",
@@ -39532,9 +39532,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x422133683f9110513e2f61c658169f72e457b47874595a96cb82061625cb07c4"
+    "digest": "0x06ccb5a12c3f06e6d5faadd3785fbe8dacfaecdff9870aeb414c1e460607e76e"
   },
-  "manifest_sha256": "sha256:a0fc9899570f695705c03a76a36c43fc00cd3b89a010d6a1c29b33d07938d6ed",
+  "manifest_sha256": "sha256:8bc6825a56816f9b54ebf247e5cf84d232571753cf011b722aba918707e7c2c8",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

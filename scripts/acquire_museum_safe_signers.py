@@ -71,6 +71,8 @@ def rpc(fetcher: SafeHTTPSFetcher, method: str, params: list[Any], tries: int = 
     for attempt in range(tries):
         try:
             reply = fetch_json(fetcher, RPC, body)
+            if not isinstance(reply, dict) or ("result" not in reply and "error" not in reply):
+                raise AcquireError(f"{method}: malformed JSON-RPC reply")
             if "error" in reply:
                 raise AcquireError(f"{method}: {reply['error']}")
             return reply["result"]
@@ -208,12 +210,12 @@ def write(folder: Path, result: dict[str, Any]) -> None:
     (folder / "safe-signers.json").write_bytes(data)
     manifest = {
         "byte_mode": "raw",
-        "generated_at": result["observed_at"],
+        "generated_at": utc(int(time.time())),       # when the manifest is built; the block's time is observed_at
         "hash_algorithm": "sha256",
         "entries": [{"byte_mode": "raw", "media_type": "application/json", "path": "safe-signers.json",
                      "sha256": hashlib.sha256(data).hexdigest(), "size": len(data)}],
     }
-    (folder / "manifest.json").write_bytes((json.dumps(manifest, indent=2) + "\n").encode("utf-8"))
+    (folder / "manifest.json").write_bytes((json.dumps(manifest, indent=1) + "\n").encode("utf-8"))
 
 
 def main(argv: list[str] | None = None) -> int:

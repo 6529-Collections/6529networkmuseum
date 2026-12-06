@@ -33,6 +33,8 @@ records the Museum Safe (`0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c`, Safe 1.4.
 2 of 7 signers, and every owner and threshold change since its creation on 21 February 2026, read from the Safe's
 SafeSetup, AddedOwner, RemovedOwner and ChangedThreshold events on Ethereum mainnet. Replaying the events gives the
 owners and threshold the chain reports. One signer has a 6529-chain identity (nws_maybe); for the other six the
-gateway returns none. The release publishes it as a `chain_state` observation, one subject per snapshot, so the
-next signer change is a new snapshot beside this one. The script reads through `scripts/safe_fetch.py`, and
-`--block 26570813` reads this snapshot again: the same bytes, apart from `identities_read_at`.
+gateway returns none. The registry's release builder, which lives outside this repository, reads this folder and
+publishes it as a `chain_state` observation, `6529NM-SAFE-SIGNERS-20261206`, one subject per snapshot, so the next
+signer change is a new snapshot beside this one. The script reads through `scripts/safe_fetch.py`, and
+`--block 26570813` reads this snapshot's chain fields again. The identities are read again at that run's time,
+which `identities_read_at` records, so they can differ if a signer's 6529-chain identity has changed.
