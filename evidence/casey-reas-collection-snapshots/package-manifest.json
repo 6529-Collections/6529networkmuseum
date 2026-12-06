@@ -38,7 +38,7 @@
     "approved_fetch_module_sha256": "sha256:d5ad884e4bceafe26c85bedc3139c6dc18c92b6d7ffde1d11d30030b01193315",
     "approved_fetch_module_pr7_blob_oid": "4b42a53b0e9d7a9bd409ae4c1ccbc8bf5a9462bc",
     "fetch_guard_module": "scripts/check_fetch_guard.py",
-    "fetch_guard_module_sha256": "sha256:4fd4f6d5744fb2ebbd74cdb1f4dd217ac326369dff47e658c3162a3b32cfae60",
+    "fetch_guard_module_sha256": "sha256:3406b88fa6e0a7e3faf8726d05b1aeceee500fa33c8f94bba25b18bf3ae1b4d8",
     "fetch_guard_module_pr7_blob_oid": "72099b5b6484d1b292839562f94228567ed0a861"
   },
   "pointer_files_excluded_from_inventory": {
@@ -1060,8 +1060,8 @@
       {
         "path": "scripts/check_fetch_guard.py",
         "role": "executable-or-test-source",
-        "sha256": "sha256:4fd4f6d5744fb2ebbd74cdb1f4dd217ac326369dff47e658c3162a3b32cfae60",
-        "size": 7245
+        "sha256": "sha256:3406b88fa6e0a7e3faf8726d05b1aeceee500fa33c8f94bba25b18bf3ae1b4d8",
+        "size": 17838
       },
       {
         "path": "scripts/emit_casey_collection_descriptors.py",
