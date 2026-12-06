@@ -32,4 +32,5 @@ records the Museum Safe (`0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c`, Safe 1.4.
 SafeSetup, AddedOwner, RemovedOwner and ChangedThreshold events on Ethereum mainnet. Replaying the events gives the
 owners and threshold the chain reports. One signer has a 6529-chain identity (nws_maybe); for the other six the
 gateway returns none. The release publishes it as a `chain_state` observation, one subject per snapshot, so the
-next signer change is a new snapshot beside this one.
+next signer change is a new snapshot beside this one. The script reads through `scripts/safe_fetch.py`, and
+`--block 26570813` reads this snapshot again: the same bytes, apart from `identities_read_at`.
