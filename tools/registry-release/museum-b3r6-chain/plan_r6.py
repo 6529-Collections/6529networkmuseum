@@ -1,0 +1,109 @@
+"""Plans release 6 of the Museum catalog on the beta.3 Sepolia registry 0xD21b24aE64D82685B0752db11Fe6af473999A55C:
+the manifest and header, and one publish call per record with its expected prior version (0 for a new subject, the
+current version for a new version). Sends nothing, pins nothing, signs nothing.
+
+  python plan_r6.py --draft     the file index's CID computed locally (fileindex.mjs), for simulation only
+
+Reads museum-b3r6/build (records.json, payloads, file-index.local.json) and the schema IDs from profile.json of
+toolkit v0.5.5. Writes manifest.json and plan.json. The manifest has release 1's format and members, with each
+row's version. A manifest or file index over 1 MiB takes the CID of its UnixFS layout (CIDv1, raw leaves, 1 MiB
+chunks); plan_r6.py stops if the manifest passes 1 MiB, since the header names its raw CID. With no record to
+publish it writes an empty plan and says so."""
+import base64, hashlib, json, pathlib, sys
+HERE = pathlib.Path(__file__).resolve().parent
+S = HERE.parent
+BUILD = S / "museum-b3r6" / "build"
+sys.path.insert(0, str(S / "toolkit-0.5.5-r2" / "profile" / "tools"))  # toolkit v0.5.5 (1a74934)
+import rfc8785  # noqa: E402
+from Crypto.Hash import keccak  # noqa: E402
+sys.path.insert(0, str(S / "museum-b3r6"))
+import unixfs  # noqa: E402
+from eth_abi import encode  # noqa: E402
+
+CHAIN_ID = 11155111
+ADDRESS = "0xD21b24aE64D82685B0752db11Fe6af473999A55C"
+REGISTRY = f"eip155:{CHAIN_ID}:{ADDRESS.lower()}"
+PREDECESSOR = "eip155:11155111:0x10e1c00d13c9281d9aed0c8581c41fea95c2bc03"
+PROFILE = S / "toolkit-0.5.5-r2" / "profile"
+JCS_ID = bytes.fromhex("886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044")
+HASHREF = "(uint16,bytes32,bytes32)"
+RECORD = f"(bytes32,bytes32,bytes32,{HASHREF},uint64,bytes,bytes32,string,uint32)"
+RELEASE = 6
+FIRST_SEQUENCE = 4479     # releases 1 to 5 hold sequences 1 to 4,478
+MAX_LABEL = 256           # v1.0.0-beta.3 (PUB-4, REL-3)
+if "--draft" not in sys.argv:
+    sys.exit("a dry run: run plan_r6.py --draft (no pin step)")
+
+
+def k(b):
+    h = keccak.new(digest_bits=256); h.update(b); return h.digest()
+
+
+def raw_cid(b):
+    return "b" + base64.b32encode(b"\x01\x55\x12\x20" + hashlib.sha256(b).digest()).decode().lower().rstrip("=")
+
+
+def call(sig, types, values):
+    return "0x" + (k(sig.encode())[:4] + encode(types, values)).hex()
+
+
+src = json.loads((BUILD / "records.json").read_text(encoding="utf8"))
+assert src["registry"] == REGISTRY and src["profile"] == "PRV_PROFILE_V1.2" and src["release"] == RELEASE
+prof = json.loads((PROFILE / "profile.json").read_text(encoding="utf8"))
+ids = {x["literal"]: x["id"] for x in prof["recordTypes"] + prof["schemas"]}
+state = json.loads((HERE / "beta3-state.json").read_text(encoding="utf8"))
+assert state["overview"]["sequenceCount"] == FIRST_SEQUENCE - 1 and state["overview"]["releaseCount"] == RELEASE - 1
+commit = src["museumCommit"]
+if not src["records"]:
+    plan = {"registry": REGISTRY, "address": ADDRESS, "release": RELEASE, "draft": True, "empty": True,
+            "museumCommit": commit, "records": []}
+    (HERE / "plan.json").write_text(json.dumps(plan, indent=1))
+    (HERE / "manifest.json").unlink(missing_ok=True)
+    print(f"Museum {commit}: nothing to publish; release 6 would hold no record, so there is no release to open")
+    sys.exit(0)
+root_bytes = (BUILD / "file-index.local.json").read_bytes()   # fileindex.mjs: every CID computed locally
+root_hex = unixfs.file_node(root_bytes)[0]                       # raw CID up to 1 MiB, dag-pb root above
+root_cid = unixfs.cid_text(root_hex)
+records, rows = [], []
+for r in src["records"]:
+    b = (BUILD / r["payload"]).read_bytes()
+    assert "0x" + k(b).hex() == r["contentHash"]
+    assert r["schema"].endswith("_V1.2") and "0x" + k(r["schema"].encode()).hex() == ids[r["schema"]]
+    assert len(r["label"].encode()) <= MAX_LABEL
+    assert r["version"] == r["priorVersion"] + 1
+    cur = state["subjects"].get(r["local_id"])
+    assert (cur["version"] if cur else 0) == r["priorVersion"], r["local_id"]
+    assert 0 < r["effectiveAt"] < 1 << 40
+    records.append({"path": r["local_id"], "recordType": r["record_type"], "subjectId": r["subjectId"],
+                    "schemaId": ids[r["schema"]], "digest": r["contentHash"], "effectiveAt": r["effectiveAt"],
+                    "cid": r["rawCid"], "label": r["label"], "reason": r["reason"], "version": r["version"],
+                    "expectedVersion": r["priorVersion"]})
+    rows.append({"local_id": r["local_id"], "record_type": r["record_type"], "subject_id": r["subjectId"],
+                 "version": r["version"], "digest": r["contentHash"], "cid": raw_cid(b)})
+assert len({x["subjectId"] for x in records}) == len(records)
+manifest = {"kind": "6529-provenance release manifest v1", "registry": REGISTRY, "predecessor": PREDECESSOR,
+            "profile": "PRV_PROFILE_V1.2", "catalog": src["catalogId"], "museum_commit": commit, "root_cid": root_cid,
+            "records": rows}
+mjcs = rfc8785.dumps(manifest)
+assert len(mjcs) <= 1 << 20, f"the manifest is {len(mjcs)} bytes, over 1 MiB: its CID must come from the UnixFS layout"
+(HERE / "manifest.json").write_bytes(mjcs)
+label = f"6529 Network Museum catalog 6529NM-PUBCAT-{commit[:7]}, profile V1.2, release {RELEASE}"
+assert len(label.encode()) <= MAX_LABEL
+header = (b"\x01\x55\x12\x20" + hashlib.sha256(mjcs).digest(), (1, k(mjcs), JCS_ID), root_hex, b"\x00" * 32,
+          bytes.fromhex(commit), label)
+open_release = call(f"openRelease((bytes,{HASHREF},bytes,bytes32,bytes20,string))",
+                    [f"(bytes,{HASHREF},bytes,bytes32,bytes20,string)"], [header])
+for r in records:
+    t = (bytes.fromhex(r["subjectId"][2:]), k(r["recordType"].encode()), bytes.fromhex(r["schemaId"][2:]),
+         (1, bytes.fromhex(r["digest"][2:]), JCS_ID), r["effectiveAt"], bytes.fromhex(r["cid"][2:]), b"\x00" * 32,
+         r["label"], r["expectedVersion"])
+    r["publishOne"] = call(f"publish(uint32,{RECORD}[])", ["uint32", RECORD + "[]"], [RELEASE, [t]])
+plan = {"registry": REGISTRY, "address": ADDRESS, "release": RELEASE, "firstSequence": FIRST_SEQUENCE, "draft": True,
+        "manifestDigest": "0x" + k(mjcs).hex(), "manifestCid": raw_cid(mjcs), "manifestBytes": len(mjcs),
+        "rootCid": root_cid, "rootBytes": len(root_bytes), "museumCommit": commit, "label": label,
+        "registryAtBlock": state["block"], "openRelease": open_release, "records": records}
+(HERE / "plan.json").write_text(json.dumps(plan, indent=1))
+print(f"release {RELEASE}: {len(records)} records ({sum(r['expectedVersion'] == 0 for r in records)} new subjects, "
+      f"{sum(r['expectedVersion'] > 0 for r in records)} new versions); manifest {plan['manifestDigest']} "
+      f"{plan['manifestCid']} ({len(mjcs):,} bytes); root {root_cid} ({len(root_bytes):,} bytes, draft, not pinned); "
+      f"label \"{label}\"")
