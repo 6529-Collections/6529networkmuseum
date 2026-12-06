@@ -4981,3 +4981,13 @@ founding note keep their class. `docs/the-museum-of-the-network.md` links its
 actions, the Collection and the rights guides to 6529.io pages and names the
 home page's Verify button. `records/publication/record-summaries.json` gives the lot `.001` field
 correction a plain one-line summary for its registry version.
+
+### 2026-12-06 - The MAX PAIN flash review and the Squiggle display
+
+Branch `claude/r9-flash-squiggle` from `main` `d84a3b65`
+([note](2026-12-06-flash-review-and-squiggle-display.md)). An independent AI reviewer re-measured *MAX PAIN*'s
+retained GIF, reproduced the retained figures, and recommended a 480 CSS pixel cap from modelled browser
+resampling at 200 percent zoom; its scripts and figures are in `evidence/xcopy-max-pain-4188-flash-review/`. The
+Museum set the cap at 448, the largest tested width under 25 percent on every reading. The generator, the display
+record, the object page and the alt text say 448, and the review is recorded on the manifest. The Squiggle object page and display record say the page runs the live work first, a work-specific exception to
+§7.4 of the experience standard, and the lot's manifest gains `items[].live_view` with the how-to text.

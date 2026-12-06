@@ -214,6 +214,32 @@
             "colour_profile_status": { "type": "string", "minLength": 1 }
           }
         },
+        "live_view": {
+          "type": "object",
+          "description": "The live work the page runs, with the text that tells a visitor how to use it.",
+          "additionalProperties": false,
+          "required": [
+            "generator_uri",
+            "media_reference_entity_id",
+            "instructions"
+          ],
+          "properties": {
+            "generator_uri": {
+              "type": "string",
+              "pattern": "^https://"
+            },
+            "media_reference_entity_id": {
+              "type": "string",
+              "pattern": "^6529NM-MED-[0-9]{4}$"
+            },
+            "instructions": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 400,
+              "pattern": "^[^\\n]+$"
+            }
+          }
+        },
         "presentation": {
           "type": "object",
           "additionalProperties": false,

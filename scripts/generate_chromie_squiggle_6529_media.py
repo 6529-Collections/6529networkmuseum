@@ -8,9 +8,9 @@ recoloured or retouched.
 
 The derivatives are approved for display under the lot's active display record, as every held work
 is (RIGHTS.md, "Display of the collection"); they wait on no other check. This manifest lists only
-the still. The live Art Blocks generator is recorded elsewhere, unchanged: the object record's and
-the accession statement's ``generator_uri`` and the live-generator media reference
-``6529NM-MED-0071``.
+the still, and the live view the page runs above it: the Art Blocks generator, its media reference
+``6529NM-MED-0071``, and the text that tells a visitor how to use it (``items[].live_view``). The object
+record and the accession statement record the generator as ``generator_uri``.
 """
 
 from __future__ import annotations
@@ -54,6 +54,15 @@ DISPLAY_AUTHORITY_PATH = "records/accessions/6529NM.2026.006/public/web-presenta
 # The records stay review-bound in accession_publication_units.py.
 DISPLAY_STATUS = "approved_for_contextual_museum_display"
 SCHEMA = "../../../../schemas/accession-media-presentation-v2.schema.json"
+# The live work the object page runs, and how a visitor uses it, as the display record asks.
+LIVE_VIEW = {
+    "generator_uri": "https://generator.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+    "media_reference_entity_id": "6529NM-MED-0071",
+    "instructions": (
+        "Click the work to set its colours moving, and click again to stop them. The space bar steps the "
+        "background through greys, and the arrow keys change the speed."
+    ),
+}
 
 
 class SquiggleMediaError(ValueError):
@@ -206,6 +215,7 @@ def generate() -> tuple[dict[str, Any], dict[str, bytes]]:
                     "public_widths": list(WIDTHS),
                     "derivatives": derivatives,
                 },
+                "live_view": dict(LIVE_VIEW),
             }
         ],
     }

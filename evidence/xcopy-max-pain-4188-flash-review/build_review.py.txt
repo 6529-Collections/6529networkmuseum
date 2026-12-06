@@ -1,0 +1,197 @@
+# Review record: collates the outputs of review.py, resampled.py, twostep.py, validate_pv.py and pv_extra.py,
+# hash-checks the rerun retained method outputs against the evidence, and writes review.json and red-flash.json.
+"""python -I build_review.py <gif> <evidence dir> <rerun retained dir> <review dir> <reviewed_at>
+
+<evidence dir>        evidence/xcopy-max-pain-4188-display (read only)
+<rerun retained dir>  folder holding the rerun outputs of the retained method:
+                      base/flash-analysis.json, base/flash-windows-presentation-widths.json,
+                      base/diffs/*.png and flash-analysis-all-steps.json
+<review dir>          folder holding area-model.json, displayed-pixels.json, twostep.json,
+                      validate-pv.json and pv-extra.json; review.json and red-flash.json are written here
+"""
+import hashlib
+import json
+import platform
+import sys
+from pathlib import Path
+
+import numpy
+import PIL
+
+LIMIT = 0.25
+FILTERS = {"gamma_box": "box", "gamma_bilinear": "bilinear", "gamma_lanczos": "lanczos", "linear_box": "linear"}
+CAPS = (448, 480, 496, 512)
+
+
+def sha(p: Path) -> str:
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+def load(p: Path):
+    return json.loads(p.read_text(encoding="utf-8"))
+
+
+def pct(x: float) -> str:
+    return f"{x * 100:.1f}".rstrip("0").rstrip(".") if x * 100 % 1 else f"{x * 100:.0f}"
+
+
+def main() -> int:
+    gif, ev, rerun, rd, reviewed_at = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3]), Path(sys.argv[4]), sys.argv[5]
+    area = load(rd / "area-model.json")
+    disp = load(rd / "displayed-pixels.json")
+    two = load(rd / "twostep.json")
+    vpv = load(rd / "validate-pv.json")
+    pvx = load(rd / "pv-extra.json")
+    src = "sha256:" + sha(gif)
+    assert area["sha256"] == src.split(":", 1)[1], "area model was computed on other bytes"
+    A = area["ten_degree_share_source_resolution"]
+
+    def area_fig(w):
+        r = A[str(w)]
+        return {"committed": r["committed"]["largest"], "all_transitions": r["all_transitions"]["largest"],
+                "all_transitions_peak_valley_runs": r["all_transitions_pv_runs"]["largest"],
+                "committed_peak_valley_runs": r["committed_pv_runs"]["largest"]}
+
+    def disp_fig(w):
+        r = disp.get(str(w))
+        if r is None:
+            return None
+        return {FILTERS[k]: {"committed": v["committed"], "all_transitions": v["all_transitions"],
+                             "all_transitions_peak_valley_runs": v["all_transitions_pv_runs"],
+                             "committed_peak_valley_runs": v["committed_pv_runs"]} for k, v in r.items()}
+
+    figures = []
+    for cap in CAPS:
+        row = {"css_width_px": cap}
+        stricter_ok = True
+        for label, w in (("at_100_percent_zoom", cap), ("at_200_percent_zoom", 2 * cap)):
+            a, d = area_fig(w), disp_fig(w)
+            row[label] = {"display_px": w, "area_model": a, "displayed_pixels": d}
+            vals = [a["all_transitions"]] + ([v["all_transitions"] for v in d.values()] if d else [])
+            stricter_ok = stricter_ok and all(x < LIMIT for x in vals) and d is not None
+        row["stricter_reading_under_25_percent_at_both_sizes_area_and_every_filter"] = stricter_ok
+        figures.append(row)
+    passing = [r["css_width_px"] for r in figures if r["stricter_reading_under_25_percent_at_both_sizes_area_and_every_filter"]]
+    largest = max(passing) if passing else None
+    if largest != 480:
+        raise SystemExit(f"verdict does not hold on these outputs: largest passing cap {largest}")
+
+    d1024 = [v["all_transitions"] for v in disp_fig(1024).values()]
+    d960 = [v["all_transitions"] for v in disp_fig(960).values()]
+    a1024, a960 = area_fig(1024)["all_transitions"], area_fig(960)["all_transitions"]
+    max480 = max([area_fig(480)["all_transitions"], area_fig(480)["committed"]]
+                 + [x for v in disp_fig(480).values() for x in (v["all_transitions"], v["committed"])])
+    reason = (
+        f"At 200 percent browser zoom a 512 CSS pixel animation is drawn 1,024 pixels wide, where the stricter "
+        f"all-transitions reading covers {pct(a1024)} percent of a 10-degree field on the area model and "
+        f"{pct(min(d1024))} to {pct(max(d1024))} percent on browser-resampled display pixels, so 512 has no margin and "
+        f"exceeds the 25 percent limit as displayed. At 480 CSS pixels the 200 percent zoom width of 960 pixels stays "
+        f"under 25 percent with every resampling filter tested (at most {max(d960) * 100:.2f} percent, {pct(a960)} percent on "
+        f"the area model), and at 100 percent zoom both readings stay at or below {pct(max480)} percent."
+    )
+
+    # retained method rerun: byte-for-byte check
+    pairs = {
+        "method/flash.py.txt": [("flash-analysis.json", "base/flash-analysis.json"),
+                                ("raw/flash-concurrent-0-1-1000.png", "base/diffs/flash-concurrent-0-1-1000.png"),
+                                ("raw/flash-concurrent-1-2-1000.png", "base/diffs/flash-concurrent-1-2-1000.png"),
+                                ("raw/flash-mask-general-1000.png", "base/diffs/flash-mask-general-1000.png")],
+        "method/flash_windows.py.txt": [("flash-windows-presentation-widths.json", "base/flash-windows-presentation-widths.json")],
+        "method/flash_all_steps.py.txt": [("flash-analysis-all-steps.json", "flash-analysis-all-steps.json")],
+    }
+    retained = []
+    for script, files in pairs.items():
+        checks = [{"evidence_file": e, "sha256": sha(ev / e), "rerun_sha256": sha(rerun / r)} for e, r in files]
+        same = all(c["sha256"] == c["rerun_sha256"] for c in checks)
+        retained.append({"script": f"evidence/xcopy-max-pain-4188-display/{script}",
+                         "run_with": "method/gif_structure.py.txt as gif_structure.py (and method/flash.py.txt as flash.py where imported)",
+                         "outputs": checks, "result": "reproduced byte for byte" if same else "differs"})
+
+    # agreement with the retained figures
+    R = load(ev / "flash-analysis-all-steps.json")["largest_ten_degree_field_share_by_display_px"]
+    agree = {}
+    for w in ("512", "640", "768", "1024", "1280", "1536", "2048", "4000"):
+        agree[w] = {"retained": {"committed": R["committed"][w]["largest_share"], "all_transitions": R["all_transitions"][w]["largest_share"],
+                                 "red_all_transitions": R["red_all_transitions"][w]["largest_share"]},
+                    "review_area_model": {"committed": A[w]["committed"]["largest"], "all_transitions": A[w]["all_transitions"]["largest"],
+                                          "red_all_transitions": A[w]["red_all_transitions"]["largest"]}}
+    max_diff = max(abs(agree[w]["retained"][k] - agree[w]["review_area_model"][k]) for w in agree for k in agree[w]["retained"])
+    base = load(ev / "flash-analysis.json")["max_10deg_field_fraction_by_display_px"]
+    win = load(ev / "flash-windows-presentation-widths.json")
+    diffs = []
+    for w, v in base.items():
+        if w in two:
+            diffs += [abs(v["transition_0_1"] - two[w]["two_step_committed_landscape"][0]),
+                      abs(v["transition_1_2"] - two[w]["two_step_committed_landscape"][1])]
+    for w, v in win.items():
+        if w in two:
+            diffs += [abs(v["0-1"] - two[w]["two_step_committed_landscape"][0]), abs(v["1-2"] - two[w]["two_step_committed_landscape"][1])]
+
+    red = {
+        "source_sha256": src,
+        "definition": "saturated red: R/(R+G+B) >= 0.8 on linear or gamma-encoded RGB; red transition: to or from saturated red with CIE 1976 u'v' difference > 0.2, black treated as having no chromaticity (any change between black and a saturated red counts)",
+        "image_share": {"red_all_transitions_by_step": area["image_share"]["red_all_transitions"],
+                        "red_flash_more_than_three_per_second": area["image_share"]["red_flash_gt3"]},
+        "largest_ten_degree_field_share_by_display_px": {
+            w: {"red_all_transitions": A[w]["red_all_transitions"]["largest"], "red_flash_more_than_three_per_second": A[w]["red_flash_gt3"]["largest"]}
+            for w in A},
+        "retained_for_comparison": {
+            "red_all_transitions": {w: v["largest_share"] for w, v in R["red_all_transitions"].items()},
+            "red_flash_upper_bound": load(ev / "flash-analysis-all-steps.json")["red_flash_ten_degree_field_upper_bound_by_display_px"]},
+        "note": "every red transition is counted, so the review's more-than-three-per-second red mask is a superset of the retained one",
+    }
+    (rd / "red-flash.json").write_text(json.dumps(red, indent=1) + "\n", encoding="utf-8", newline="\n")
+
+    review = {
+        "reviewed_at": reviewed_at,
+        "source_sha256": src,
+        "source_path": "evidence/xcopy-max-pain-4188-sources/raw/token-image.gif",
+        "standard": "WCAG 2.2 success criterion 2.3.1",
+        "verdict": {"outcome": "revised", "previous_max_css_width_px": 512, "max_css_width_px": 480,
+                    "css_size": "min(480px, 100%)", "max_css_width_status": "confirmed_by_flash_review", "reason": reason},
+        "figures": {
+            "unit": "largest share of a 10-degree field (341 x 256 or 256 x 341 px on a 1024 x 768 reference screen) over all eight frame steps",
+            "readings": {"committed": "pixels with a qualifying luminance change at the step that also flash more than three times a second",
+                         "all_transitions": "every pixel with a qualifying luminance change at the step (the stricter reading)",
+                         "peak_valley_runs": "sensitivity only: steps inside a qualifying peak-to-valley transition that spans more than one step also count"},
+            "models": {"area_model": "flash masks at source resolution, window scaled to source pixels, one-source-pixel stride",
+                       "displayed_pixels": "frames resampled to the display width (box, bilinear, Lanczos in gamma-encoded sRGB; box in linear light), flash test per display pixel, one-pixel stride"},
+            "caps": figures,
+            "largest_tested_cap_under_25_percent_stricter_reading": largest,
+            "agreement_with_retained_all_steps_figures": {"by_display_px": agree, "max_abs_difference": round(max_diff, 4)},
+            "agreement_with_retained_two_step_tables_max_abs_difference": round(max(diffs), 4),
+            "peak_valley_cross_check_identical": vpv["pv_run_image_share_by_step"] == area["image_share"]["all_transitions_pv_runs"],
+            "pixel_share_with_multi_step_transitions": pvx["pixel_share_with_any_extra_pv_step"],
+            "red_flash": "see red-flash.json; red transitions cover at most "
+                         f"{pct(A['1024']['red_all_transitions']['largest'])} percent of a 10-degree field at 1,024 px",
+        },
+        "method": {
+            "retained_scripts_rerun": retained,
+            "review_scripts": [
+                {"file": "review.py.txt", "command": "python -I review.py <gif> area-model.json <masks.npz>", "output": "area-model.json"},
+                {"file": "resampled.py.txt", "command": "python -I resampled.py <gif> displayed-pixels.json 448 480 496 512 768 896 960 992 1024", "output": "displayed-pixels.json"},
+                {"file": "twostep.py.txt", "command": "python -I twostep.py <masks.npz> twostep.json", "output": "twostep.json"},
+                {"file": "validate_pv.py.txt", "command": "python -I validate_pv.py <gif> validate-pv.json (resampled.py beside it)", "output": "validate-pv.json"},
+                {"file": "pv_extra.py.txt", "command": "python -I pv_extra.py <gif> pv-extra.json (resampled.py beside it)", "output": "pv-extra.json"},
+                {"file": "build_review.py.txt", "command": "python -I build_review.py <gif> <evidence dir> <rerun retained dir> <review dir> <reviewed_at>", "output": "review.json, red-flash.json"},
+            ],
+            "runtime": f"Python {platform.python_version()} with Pillow {PIL.__version__} and numpy {numpy.__version__}",
+            "definitions_checked": "WCAG 2.2 glossary: general flash and red flash thresholds (notes 1 to 3) and relative luminance",
+        },
+        "limitations": [
+            "This is a computational review under the WCAG definitions, not a certified photosensitive-epilepsy test.",
+            "Display size is modelled on the WCAG 1024 x 768 reference screen with one CSS pixel per reference pixel at 100 percent zoom; physical screen size, pixel density and viewing distance were not measured, and viewing closer than 22 to 26 inches or a low-density monitor makes a CSS pixel subtend more than the reference.",
+            "Browser resampling is modelled with Pillow filters; no browser rendering was captured.",
+            "Browser zoom above 200 percent and operating-system magnification enlarge the animation further and can take the flashing share over 25 percent at this cap; the ban on enlarged and full-screen display does not cover them, and the warning text does.",
+            "Under the literal peak-to-valley reading, where a transition spread over two frame steps counts at both, the 200 percent zoom width of 960 px exceeds 25 percent on displayed pixels; the review judges that reading too strict to govern, because the added steps change luminance by about 0.05, and 448 px stays within 25 percent under it.",
+            "The fine balanced pattern exception was not applied, which can only overstate the flashing area.",
+        ],
+    }
+    (rd / "review.json").write_text(json.dumps(review, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    print(json.dumps({"largest": largest, "reason": reason, "retained": [r["result"] for r in retained],
+                      "max_diff": max_diff, "two_step_max_diff": max(diffs)}, indent=1))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

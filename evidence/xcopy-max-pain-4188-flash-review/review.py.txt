@@ -1,0 +1,263 @@
+# Area model: per-pixel WCAG 2.2 general- and red-flash rates of the GIF, then the largest share of a
+# 10-degree field per display width under the committed, all-transitions and peak/valley readings.
+"""Independent WCAG 2.3.1 re-measurement of the MAX PAIN #4188 GIF (numpy).
+
+python -I review.py <gif> <out json> <out masks npz>
+
+Decodes with Pillow (not the retained stdlib parser), computes WCAG 2.2
+relative luminance (0.04045 knee), classifies every pixel's looping 8-frame
+sequence by its own peak/valley transition extraction, builds per-step
+concurrent-flash masks under several readings, and measures the largest share
+of a 10-degree field at source resolution (window scaled to source pixels,
+one-source-pixel stride, i.e. near-continuous placement).
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import sys
+import time
+from pathlib import Path
+
+import numpy as np
+from PIL import Image
+
+Image.MAX_IMAGE_PIXELS = 100_000_000
+T0 = time.time()
+
+
+def log(*a):
+    print(f"[{time.time() - T0:7.1f}s]", *a, file=sys.stderr, flush=True)
+
+
+def lin(c8):
+    c = np.asarray(c8, dtype=np.float64) / 255.0
+    return np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4)
+
+
+def decode(path):
+    im = Image.open(path)
+    frames, delays = [], []
+    for i in range(im.n_frames):
+        im.seek(i)
+        fr = im.convert("RGBA")
+        a = np.asarray(fr)
+        assert a[..., 3].min() == 255, f"frame {i} has transparent pixels"
+        frames.append(a[..., :3].copy())
+        delays.append(im.info.get("duration"))
+    return np.stack(frames), delays
+
+
+def pv_transitions(seq):
+    """Transitions between adjacent peaks and valleys (no hysteresis).
+
+    Returns list of (start_index, end_index, L_start, L_end)."""
+    # collapse runs of equal values, keep index of first occurrence of each run end
+    pts = [(0, seq[0])]
+    for i in range(1, len(seq)):
+        if seq[i] != pts[-1][1]:
+            pts.append((i, seq[i]))
+    if len(pts) < 2:
+        return []
+    ext = [pts[0]]
+    for k in range(1, len(pts) - 1):
+        a, b, c = pts[k - 1][1], pts[k][1], pts[k + 1][1]
+        if (b > a and b > c) or (b < a and b < c):
+            ext.append(pts[k])
+    ext.append(pts[-1])
+    return [(ext[k][0], ext[k + 1][0], ext[k][1], ext[k + 1][1]) for k in range(len(ext) - 1)]
+
+
+def qualifies(a, b):
+    return abs(b - a) >= 0.1 and min(a, b) < 0.8
+
+
+def general_flash_count(seq):
+    """Flashes in a window: qualifying peak/valley transitions, consecutive
+    same-direction qualifying transitions merged, pairs counted."""
+    dirs = []
+    for _, _, a, b in pv_transitions(seq):
+        if qualifies(a, b):
+            d = 1 if b > a else -1
+            if not dirs or dirs[-1] != d:
+                dirs.append(d)
+    return len(dirs) // 2
+
+
+def main():
+    gif, out_json, out_npz = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
+    sha = hashlib.sha256(gif.read_bytes()).hexdigest()
+    log("sha256", sha)
+    frames, delays = decode(gif)
+    n, H, W, _ = frames.shape
+    log("decoded", frames.shape, "delays", delays)
+    packed = (frames[..., 0].astype(np.uint32) << 16) | (frames[..., 1].astype(np.uint32) << 8) | frames[..., 2]
+    colours, ids = np.unique(packed, return_inverse=True)
+    ids = ids.reshape(n, H, W).astype(np.uint8)
+    rgb = np.stack([(colours >> 16) & 255, (colours >> 8) & 255, colours & 255], axis=1)
+    R, G, B = lin(rgb[:, 0]), lin(rgb[:, 1]), lin(rgb[:, 2])
+    L = 0.2126 * R + 0.7152 * G + 0.0722 * B
+    L_old = None
+    c = rgb / 255.0
+    lin_old = np.where(c <= 0.03928, c / 12.92, ((c + 0.055) / 1.055) ** 2.4)
+    L_old = lin_old @ np.array([0.2126, 0.7152, 0.0722])
+    X = 0.4124564 * R + 0.3575761 * G + 0.1804375 * B
+    Y = L
+    Z = 0.0193339 * R + 0.1191920 * G + 0.9503041 * B
+    den = X + 15 * Y + 3 * Z
+    with np.errstate(invalid="ignore", divide="ignore"):
+        up = np.where(den > 0, 4 * X / den, np.nan)
+        vp = np.where(den > 0, 9 * Y / den, np.nan)
+        rr_lin = np.where(R + G + B > 0, R / (R + G + B), 0.0)
+        rr_gam = np.where(rgb.sum(1) > 0, rgb[:, 0] / np.maximum(rgb.sum(1), 1), 0.0)
+    sat_red = (np.maximum(rr_lin, rr_gam) >= 0.8)
+    log("colours", len(colours), "max |L(0.04045)-L(0.03928)|", float(np.abs(L - L_old).max()))
+
+    K = len(colours)
+    assert K <= 64
+    sig = np.zeros((H, W), dtype=np.int64)
+    for t in range(n):
+        sig = sig * 64 + ids[t]
+    usig, inv = np.unique(sig.ravel(), return_inverse=True)
+    inv = inv.reshape(H, W)
+    log("distinct sequences", len(usig))
+    seqs = np.zeros((len(usig), n), dtype=np.int64)
+    s = usig.copy()
+    for t in range(n - 1, -1, -1):
+        seqs[:, t] = s % 64
+        s //= 64
+
+    def red_pair(i, j):
+        if i == j:
+            return False
+        if not (sat_red[i] or sat_red[j]):
+            return False
+        if np.isnan(up[i]) or np.isnan(up[j]):  # black: no chromaticity -> count (strict)
+            return True
+        return bool(np.hypot(up[i] - up[j], vp[i] - vp[j]) > 0.2)
+
+    def red_flash_count(idx_seq):
+        # sequence of red transitions; opposing = into-red vs out-of-red alternation;
+        # red->red changes counted as transitions alternating with themselves (strict)
+        kinds = []
+        for a, b in zip(idx_seq, idx_seq[1:]):
+            if a == b or not red_pair(a, b):
+                continue
+            kinds.append((sat_red[a], sat_red[b]))
+        # strict: every red transition counts as one transition
+        return len(kinds) // 2
+
+    gen_rate = np.zeros(len(usig), dtype=np.int16)
+    gen_rate21 = np.zeros(len(usig), dtype=np.int16)
+    red_rate = np.zeros(len(usig), dtype=np.int16)
+    per_loop_q = np.zeros(len(usig), dtype=np.int16)
+    for k, sq in enumerate(seqs):
+        Ls = L[sq]
+        best = best21 = bestr = 0
+        for p in range(n):
+            w = [Ls[(p + j) % n] for j in range(21)]  # 20 intervals = 1000 ms
+            w2 = [Ls[(p + j) % n] for j in range(22)]  # 21 boundary instants inside a closed second
+            best = max(best, general_flash_count(w))
+            best21 = max(best21, general_flash_count(w2))
+            iw = [int(sq[(p + j) % n]) for j in range(21)]
+            bestr = max(bestr, red_flash_count(iw))
+        gen_rate[k], gen_rate21[k], red_rate[k] = best, best21, bestr
+        # qualifying pv transitions per loop (cyclic): use 2 loops + 1
+        ext = [Ls[j % n] for j in range(2 * n + 1)]
+        per_loop_q[k] = sum(1 for (i0, i1, a, b) in pv_transitions(ext) if qualifies(a, b) and i0 >= n // 2 and i0 < n // 2 + n)
+    log("rates computed")
+    gmask = (gen_rate > 3)[inv]
+    gmask21 = (gen_rate21 > 3)[inv]
+    rmask = (red_rate > 3)[inv]
+    total = H * W
+    hist = {int(v): round(float(np.bincount(inv.ravel(), minlength=len(usig))[gen_rate == v].sum()) / total, 5) for v in np.unique(gen_rate)}
+
+    # per-step masks
+    Lf = L[ids]  # n,H,W float64 (1 GB)
+    qual_step = []
+    red_step = []
+    redpair_tab = np.zeros((K, K), dtype=bool)
+    for i in range(K):
+        for j in range(K):
+            redpair_tab[i, j] = red_pair(i, j)
+    for t in range(n):
+        a, b = Lf[t], Lf[(t + 1) % n]
+        q = (np.abs(b - a) >= 0.1) & (np.minimum(a, b) < 0.8)
+        qual_step.append(q)
+        red_step.append(redpair_tab[ids[t], ids[(t + 1) % n]])
+    # pv-run reading: step t inside a qualifying monotone transition (cyclic)
+    pv_step_tab = np.zeros((len(usig), n), dtype=bool)
+    for k, sq in enumerate(seqs):
+        Ls = [L[sq[j % n]] for j in range(3 * n + 1)]
+        for (i0, i1, a, b) in pv_transitions(Ls):
+            if qualifies(a, b):
+                for st in range(i0, i1):
+                    # flag only steps where the luminance actually changes (plateaus are not change)
+                    if n <= st < 2 * n and Ls[st] != Ls[st + 1]:
+                        pv_step_tab[k, st - n] = True
+    pv_step = [pv_step_tab[:, t][inv] for t in range(n)]
+    del Lf
+    log("step masks built")
+
+    readings = {
+        "all_transitions": qual_step,
+        "all_transitions_pv_runs": pv_step,
+        "committed": [q & gmask for q in qual_step],
+        "committed_pv_runs": [q & gmask for q in pv_step],
+        "red_all_transitions": red_step,
+    }
+    singles = {"union_flashing_gt3": gmask, "red_flash_gt3": rmask}
+    image_share = {k: [round(float(m.mean()), 5) for m in v] for k, v in readings.items()}
+    image_share.update({k: round(float(m.mean()), 5) for k, m in singles.items()})
+    log("image shares", json.dumps(image_share))
+
+    def integral(m):
+        S = np.zeros((H + 1, W + 1), dtype=np.int32)
+        np.cumsum(np.cumsum(m, axis=0, dtype=np.int32), axis=1, dtype=np.int32, out=S[1:, 1:])
+        return S
+
+    def wmax(S, ww, wh):
+        """largest share of a ww x wh (source px) window; window may exceed image."""
+        cw, ch = min(ww, W), min(wh, H)
+        tot = (S[ch:H + 1, cw:W + 1] - S[0:H + 1 - ch, cw:W + 1]) - (S[ch:H + 1, 0:W + 1 - cw] - S[0:H + 1 - ch, 0:W + 1 - cw])
+        return float(tot.max()) / (ww * wh)
+
+    widths = sorted(set([256, 320, 341, 384, 400, 416, 432, 448, 464, 480, 496, 512, 528, 544, 560, 576, 600, 640, 700, 768,
+                         800, 832, 864, 880, 896, 912, 928, 944, 960, 976, 992, 1008, 1024, 1040, 1056, 1088, 1120, 1152,
+                         1200, 1280, 1408, 1536, 1792, 2048, 3072, 4000]))
+    ints = {k: [integral(m) for m in v] for k, v in readings.items()}
+    ints.update({k: [integral(m)] for k, m in singles.items()})
+    log("integrals built")
+    res = {}
+    for disp in widths:
+        sc = W / disp
+        land = (int(round(341 * sc)), int(round(256 * sc)))
+        port = (land[1], land[0])
+        row = {}
+        for k, Ss in ints.items():
+            per = [max(wmax(S, *land), wmax(S, *port)) for S in Ss]
+            row[k] = {"largest": round(max(per), 4), "worst_step": int(np.argmax(per)), "by_step": [round(x, 4) for x in per]}
+        res[str(disp)] = row
+        log(disp, {k: v["largest"] for k, v in row.items()})
+    result = {
+        "sha256": sha,
+        "frames": n, "size": [W, H], "delays_ms": delays, "colours": len(colours),
+        "max_L_diff_knee_04045_vs_03928": float(np.abs(L - L_old).max()),
+        "distinct_sequences": int(len(usig)),
+        "general_rate_hist_pixel_share": hist,
+        "mask_agreement_21_vs_22_samples": int((gmask != gmask21).sum()),
+        "per_loop_qualifying_pv_transitions_hist": {int(v): int(np.bincount(inv.ravel(), minlength=len(usig))[per_loop_q == v].sum()) for v in np.unique(per_loop_q)},
+        "image_share": image_share,
+        "ten_degree_share_source_resolution": res,
+        "palette": [{"hex": "#%06x" % int(colours[i]), "L": round(float(L[i]), 4), "rr_lin": round(float(rr_lin[i]), 4),
+                     "rr_gam": round(float(rr_gam[i]), 4), "u": None if np.isnan(up[i]) else round(float(up[i]), 4),
+                     "v": None if np.isnan(vp[i]) else round(float(vp[i]), 4), "sat_red": bool(sat_red[i])} for i in range(K)],
+    }
+    out_json.write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8", newline="\n")
+    np.savez_compressed(out_npz, gmask=gmask, rmask=rmask, **{f"all_{t}": qual_step[t] for t in range(n)},
+                        **{f"red_{t}": red_step[t] for t in range(n)})
+    log("done")
+
+
+if __name__ == "__main__":
+    main()

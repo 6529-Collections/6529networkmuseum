@@ -103,6 +103,11 @@
             "cache_control": "public, max-age=31536000, immutable"
           }
         ]
+      },
+      "live_view": {
+        "generator_uri": "https://generator.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+        "media_reference_entity_id": "6529NM-MED-0071",
+        "instructions": "Click the work to set its colours moving, and click again to stop them. The space bar steps the background through greys, and the arrow keys change the speed."
       }
     }
   ]

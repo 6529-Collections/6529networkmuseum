@@ -137,8 +137,8 @@ class MaxPainAccessionTest(unittest.TestCase):
         constraints = item["animation_reference"]["display_constraints"]
         self.assertFalse(constraints["autoplay"])
         self.assertEqual(constraints["initial_state"], "poster")
-        self.assertEqual(constraints["max_css_width_px"], 512)
-        self.assertEqual(constraints["css_size"], "min(512px, 100%)")
+        self.assertEqual(constraints["max_css_width_px"], 448)
+        self.assertEqual(constraints["css_size"], "min(448px, 100%)")
         self.assertEqual(constraints["reduced_motion"], "poster_only_no_play_control_when_prefers_reduced_motion")
         self.assertEqual(constraints["stop_control"], "visible_keyboard_operable_stop_returns_to_poster")
         self.assertEqual(constraints["playback_source"], "sha256_verified_bytes_only")

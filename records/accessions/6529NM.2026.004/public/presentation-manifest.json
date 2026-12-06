@@ -2,13 +2,20 @@
   "$schema": "../../../../schemas/accession-media-presentation-v3.schema.json",
   "record_control": {
     "revision": 1,
-    "record_status": "constructed",
+    "record_status": "reviewed",
     "constructor": {
       "actor_id": "claude-code-task:max-pain-4188-accession-2026-10-18",
       "role": "constructor",
       "constructed_at": "2026-10-18T12:15:00Z"
     },
-    "review": null
+    "review": {
+      "actor_id": "claude-reviewer:max-pain-flash-review-2026-12-06",
+      "role": "reviewer",
+      "reviewed_at": "2026-12-06T20:03:11Z",
+      "reviewed_commit": "d84a3b650b7293694130ad922ba9a9b7f53bae8a",
+      "outcome": "approved",
+      "payload_sha256": "sha256:e63380dc268a92c6aa3b470f3d77c2501a35b93c4a3903c429b83bc4bb700edd"
+    }
   },
   "record_type": "ACCESSION_MEDIA_PRESENTATION",
   "schema_profile": "6529NM_ACCESSION_MEDIA_PRESENTATION_V3",
@@ -144,11 +151,11 @@
           "play_control_accessible_name": "Play flashing animation",
           "stop_control": "visible_keyboard_operable_stop_returns_to_poster",
           "playback_source": "sha256_verified_bytes_only",
-          "css_size": "min(512px, 100%)",
-          "max_css_width_px": 512,
-          "max_css_width_status": "provisional_pending_flash_review",
+          "css_size": "min(448px, 100%)",
+          "max_css_width_px": 448,
+          "max_css_width_status": "confirmed_by_flash_review",
           "fullscreen_or_enlarged_animation": "not_permitted",
-          "basis": "Museum technical measurement of the composited frames (2026-10-18; evidence/xcopy-max-pain-4188-display/flash-analysis-all-steps.json): eight frames at 50 ms loop without end; two color states alternate, 20 color changes a second (10 full cycles); black-and-white checkered streaks and mint outlines on black flash up to 10 times a second over about 5.5% of the image. Over all eight loop steps, counting every pixel with a qualifying transition, the largest flashing share of a WCAG 2.3.1 ten-degree field is 15.3% at 512 px, 24.9% at 1,024 px (512 px at 200% zoom), 33.4% at 1,536 px and 44.9% at 2,048 px; red transitions cover at most 0.6% at 512 px and 1.4% at 1,024 px. The animation is limited to min(512px, 100%) and is never enlarged or shown full screen."
+          "basis": "Museum technical measurement of the composited frames (2026-10-18; evidence/xcopy-max-pain-4188-display/flash-analysis-all-steps.json): eight frames at 50 ms loop without end; two color states alternate, 20 color changes a second (10 full cycles); black-and-white checkered streaks and mint outlines on black flash up to 10 times a second over about 5.5% of the image. Over all eight loop steps, counting every pixel with a qualifying transition, the largest flashing share of a WCAG 2.3.1 ten-degree field is 15.3% at 512 px, 24.9% at 1,024 px (512 px at 200% zoom), 33.4% at 1,536 px and 44.9% at 2,048 px; red transitions cover at most 0.6% at 512 px and 1.4% at 1,024 px. An independent flash review reran these measurements, which matched byte for byte, and modelled the image as a browser resamples it: at 1,024 px (512 px at 200% zoom) the stricter reading covers 25.3% to 26.2%, over the 25% limit; at 960 px (480 px at 200% zoom) it covers at most 24.95%, and up to 27.1% when transitions that span two frame steps are counted. At 896 px (448 px at 200% zoom) every reading stays under 25%, at most 24.9%. The animation is therefore shown no larger than min(448px, 100%) and is never enlarged or shown full screen."
         }
       }
     }
