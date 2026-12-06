@@ -53,9 +53,9 @@ Today the registry runs on Sepolia, Ethereum's test network, and the Museum is p
 
 ## Take part
 
-- **Vote.** Hold 6529 NFTs, and your TDH counts in the 6529 Network Museum wave on 6529.io.
+- **Vote.** Hold 6529 NFTs, and your TDH counts in the 6529 Network Museum Wave on 6529.io.
 - **Propose a Meme Card** to fund the acquisition of an existing work, or to fund an open call.
-- **Offer a work.** Propose a gift in the 6529 Network Museum wave. The proposal states the exact works, the donor and the case for them.
+- **Offer a work.** Propose a gift in the 6529 Network Museum Wave. The proposal states the exact works, the donor and the case for them.
 - **Answer an open call** while one is open.
 - **Write or build.** The records and the code that reads them are public. Write about the Collection, or build your own front door.
 
@@ -65,7 +65,7 @@ The Museum shows every work it holds. Rights decide reuse and credit: each work'
 
 ## Check it yourself
 
-Every record here is drawn from the registry, and a reader checks each record against its hash before showing it. The verify script checks a whole release from the chain and IPFS alone.
+Every record here is drawn from the registry, and the software that shows it checks each record against its hash first. The 6529 Provenance toolkit's verify-release script checks a whole release from the chain and IPFS alone.
 
 ## How the Museum works
 
@@ -76,4 +76,4 @@ Every record here is drawn from the registry, and a reader checks each record ag
 
 ## Corrections and contact
 
-Report an error in a record or a text in the 6529 Network Museum wave on 6529.io, or with a Correction issue in the Museum's repository on GitHub.
+Report an error in a record or a text in the 6529 Network Museum Wave on 6529.io, or with a Correction issue in the Museum's repository on GitHub.
