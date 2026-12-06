@@ -12,8 +12,16 @@ The source is the token's animated GIF, retained as fixity evidence in
   play only on explicit request after a flashing warning, a visible
   keyboard-operable stop, only the poster (no play control) under
   ``prefers-reduced-motion``, only SHA-256-verified bytes, no larger than
-  ``min(512px, 100%)``, and never enlarged or full screen.  Promotion to
-  reviewed changes only the flash-review status and its basis text.
+  ``min(512px, 100%)``, and never enlarged or full screen.
+
+The still posters are displayed now, under the lot's active display record,
+as every held work is (RIGHTS.md, "Display of the collection"); their delivery
+status is approved and waits on no review.  Only the animation waits, on the
+independent flash review of its display rules, a visitor-safety check: its
+size limit stays ``provisional_pending_flash_review`` until that review
+confirms it.  ``--promote-reviewed`` records the flash review in its own
+change; it changes only the animation's flash-review status and basis text and
+records the reviewer, and it leaves the posters' delivery status as it is.
 
 The command line matches ``generate_vera_molnar_media.py``.  Generation needs
 the poster MEDIA_REFERENCE entity's reviewed ``accessibility_text`` and the
@@ -64,6 +72,10 @@ CACHE_CONTROL = "public, max-age=31536000, immutable"
 RFC3339_UTC = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z$")
 DISPLAY_AUTHORITY_ID = f"{ACCESSION_ID}.DISPLAY-01"
 DISPLAY_AUTHORITY_PATH = f"records/accessions/{ACCESSION_ID}/public/web-presentation-authority.md"
+# The posters are shown under the lot's active display record, as the Salgado
+# lot's images are since 4 December 2026; display waits on no review
+# (6 December 2026). The flash review gates the animation alone.
+STILL_DISPLAY_STATUS = "approved_for_contextual_museum_display"
 MAX_ANIMATION_CSS_WIDTH = 512
 ANIMATION_CSS_SIZE = "min(512px, 100%)"
 # The display authority states the same rule in words for its readers.
@@ -386,7 +398,7 @@ def generate(
             "metadata": "first displayed frame of the animated source only; source metadata stripped; output sRGB ICC profile retained",
         },
         "delivery": {
-            "status": "prepared_for_contextual_museum_display_pending_review",
+            "status": STILL_DISPLAY_STATUS,
             "authority_record_id": DISPLAY_AUTHORITY_ID,
             "authority_path": DISPLAY_AUTHORITY_PATH,
             "cdn_base_url": CDN_BASE,
@@ -400,7 +412,12 @@ def generate(
 
 
 def promote_reviewed(value: dict[str, Any], *, reviewer_id: str, reviewed_at: str, reviewed_commit: str) -> dict[str, Any]:
-    """Apply the sole permitted review promotion to a constructed manifest."""
+    """Record the independent flash review on a constructed manifest.
+
+    The review confirms the animation's display rules: only the animation's
+    flash-review status and basis text change, and the reviewer is recorded.
+    The posters are already approved for display and stay as they are.
+    """
 
     if not RFC3339_UTC.fullmatch(reviewed_at):
         raise MaxPainMediaError("reviewed-at must be a canonical RFC 3339 UTC timestamp")
@@ -413,14 +430,13 @@ def promote_reviewed(value: dict[str, Any], *, reviewer_id: str, reviewed_at: st
         or control.get("record_status") != "constructed"
         or control.get("review") is not None
         or not isinstance(delivery, dict)
-        or delivery.get("status") != "prepared_for_contextual_museum_display_pending_review"
+        or delivery.get("status") != STILL_DISPLAY_STATUS
     ):
-        raise MaxPainMediaError("presentation manifest is not a review-pending candidate")
+        raise MaxPainMediaError("presentation manifest is not a flash-review-pending candidate")
     constructed_at = str(control.get("constructor", {}).get("constructed_at", ""))
     if datetime.fromisoformat(reviewed_at.replace("Z", "+00:00")) <= datetime.fromisoformat(constructed_at.replace("Z", "+00:00")):
         raise MaxPainMediaError("reviewed-at must follow construction")
     promoted = json.loads(json.dumps(value))
-    promoted["delivery"]["status"] = "approved_for_contextual_museum_display"
     for item in promoted.get("items", []):
         reference = item.get("animation_reference") if isinstance(item, dict) else None
         if isinstance(reference, dict):
@@ -461,7 +477,22 @@ def verify() -> tuple[int, int]:
     for required in (WARNING_TEXT, f'"{PLAY_CONTROL_NAME}"', ANIMATION_CSS_SIZE_PROSE):
         if required not in authority_prose:
             raise MaxPainMediaError(f"display authority does not state the pinned display rule: {required[:40]}")
-    reviewed_state = value.get("record_control", {}).get("record_status") == "reviewed"
+    if value.get("delivery", {}).get("status") != STILL_DISPLAY_STATUS:
+        raise MaxPainMediaError("the still posters are not approved for display")
+    control = value.get("record_control", {})
+    reviewed_state = control.get("record_status") == "reviewed"
+    review = control.get("review")
+    if reviewed_state:
+        if (
+            not isinstance(review, dict)
+            or review.get("actor_id") == control.get("constructor", {}).get("actor_id")
+            or not RFC3339_UTC.fullmatch(str(review.get("reviewed_at", "")))
+            or datetime.fromisoformat(review["reviewed_at"].replace("Z", "+00:00"))
+            <= datetime.fromisoformat(str(value["generated_at"]).replace("Z", "+00:00"))
+        ):
+            raise MaxPainMediaError("flash review has no separate reviewer or does not follow construction")
+    elif control.get("record_status") != "constructed" or review is not None:
+        raise MaxPainMediaError("a constructed presentation carries no review")
     items = value.get("items")
     if not isinstance(items, list) or len(items) != 1 or not isinstance(items[0], dict):
         raise MaxPainMediaError("presentation manifest must contain exactly one item")
@@ -538,7 +569,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--animation-media-reference-entity-id", default=DEFAULT_ANIMATION_MEDIA_ID)
     parser.add_argument("--generated-at")
     parser.add_argument("--actor-id")
-    parser.add_argument("--promote-reviewed", action="store_true")
+    parser.add_argument(
+        "--promote-reviewed",
+        action="store_true",
+        help="record the independent flash review of the animation; the posters' display status does not change",
+    )
     parser.add_argument("--reviewer-id")
     parser.add_argument("--reviewed-at")
     parser.add_argument("--reviewed-commit")

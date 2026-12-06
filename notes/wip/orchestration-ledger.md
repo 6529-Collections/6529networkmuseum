@@ -4898,3 +4898,19 @@ the Museum takes the gift and that formal acceptance and accession follow the
 checks of the policy adopted on 10 August 2026. The standards essay's registry
 note links `6529.io/museum/network`. Both records were resealed; the visitor
 bundle and the record manifest were regenerated.
+
+### 2026-12-06 - *MAX PAIN* and Squiggle stills on display
+
+Branch `claude/gift-vote-wording-r5` at `22773dd4`
+([note](2026-12-06-max-pain-and-squiggle-stills.md)). Lot `.004`'s presentation
+manifest approves the three *MAX PAIN* posters for display under
+`6529NM.2026.004.DISPLAY-01`; the animation's size limit stays
+`provisional_pending_flash_review`, and `--promote-reviewed` now records only the
+flash review, in its own change. Lot `.006`'s manifest approves the official
+still's copies under `6529NM.2026.006.DISPLAY-01`; the live generator records are
+unchanged. Both generators build and check the new state, and
+`accession_publication_units.py` holds neither presentation for a review
+promotion; both lots' records stay review-bound. The Art Blocks vote
+`6529NM-GOV-1052156` is unchanged: the release builder cannot name lot `.001`'s
+acquisition in its `about` from the records, and the note gives the builder
+change. Open: the flash review; the builder change and the vote's new version.

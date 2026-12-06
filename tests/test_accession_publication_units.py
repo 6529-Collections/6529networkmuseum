@@ -71,7 +71,7 @@ class AccessionPublicationUnitTests(unittest.TestCase):
             units.ACCESSION_PRESENTATION_MANIFEST_PATHS,
         )
         self.assertEqual((*VERA_DIRECT_RECORD_PATHS, *MAX_PAIN_DIRECT_RECORD_PATHS, *SALGADO_DIRECT_RECORD_PATHS, *SQUIGGLE_DIRECT_RECORD_PATHS), units.REVIEW_BOUND_ACCESSION_RECORD_PATHS)
-        self.assertEqual(["6529NM.2026.003", "6529NM.2026.004", "6529NM.2026.006"], [unit.accession_lot_id for unit in units.REVIEW_BOUND_PRESENTATION_UNITS])
+        self.assertEqual(["6529NM.2026.003"], [unit.accession_lot_id for unit in units.REVIEW_BOUND_PRESENTATION_UNITS])
         self.assertEqual(
             (
                 "scripts/finalize_vera_accession.py",
@@ -81,6 +81,13 @@ class AccessionPublicationUnitTests(unittest.TestCase):
             ),
             units.REVIEW_BOUND_PRESENTATION_UNITS[0].deterministic_generator_paths,
         )
+        # MAX PAIN's still posters and the Squiggle's official still are
+        # displayed under the collection display rule (6 December 2026); their
+        # records stay review-bound, their presentations do not. The MAX PAIN
+        # animation's flash review is recorded in its own change.
+        max_pain = next(unit for unit in units.ACCESSION_PUBLICATION_UNITS if unit.accession_lot_id == "6529NM.2026.004")
+        self.assertFalse(max_pain.review_bound_presentation)
+        self.assertEqual(MAX_PAIN_DIRECT_RECORD_PATHS, max_pain.review_bound_record_paths)
         self.assertEqual(
             (
                 "scripts/accession_publication_units.py",
@@ -89,8 +96,11 @@ class AccessionPublicationUnitTests(unittest.TestCase):
                 "scripts/migrate_public_entities.py",
                 "scripts/publication_catalog.py",
             ),
-            units.REVIEW_BOUND_PRESENTATION_UNITS[1].deterministic_generator_paths,
+            max_pain.deterministic_generator_paths,
         )
+        squiggle = next(unit for unit in units.ACCESSION_PUBLICATION_UNITS if unit.accession_lot_id == "6529NM.2026.006")
+        self.assertFalse(squiggle.review_bound_presentation)
+        self.assertEqual(SQUIGGLE_DIRECT_RECORD_PATHS, squiggle.review_bound_record_paths)
         self.assertEqual(
             (
                 "scripts/accession_publication_units.py",
@@ -99,7 +109,7 @@ class AccessionPublicationUnitTests(unittest.TestCase):
                 "scripts/migrate_public_entities.py",
                 "scripts/publication_catalog.py",
             ),
-            units.REVIEW_BOUND_PRESENTATION_UNITS[2].deterministic_generator_paths,
+            squiggle.deterministic_generator_paths,
         )
         # The Salgado photographs are displayed under the collection display
         # rule; their records stay review-bound, their presentation does not.
@@ -193,7 +203,8 @@ class AccessionPublicationUnitTests(unittest.TestCase):
     def test_published_units_without_review_promotion_keep_generator_identity(self) -> None:
         # A published presentation manifest binds its unit's generators between
         # candidate A and reviewed B even when the manifest carries no review
-        # promotion (lot .005 since 4 December 2026).
+        # promotion (lot .005 since 4 December 2026, lots .004 and .006 since
+        # 6 December 2026).
         salgado = units.presentation_manifest_path("6529NM.2026.005")
         self.assertNotIn(salgado, [unit.presentation_manifest_path for unit in units.REVIEW_BOUND_PRESENTATION_UNITS])
         paths = catalog._published_presentation_generator_paths({salgado})
@@ -201,6 +212,14 @@ class AccessionPublicationUnitTests(unittest.TestCase):
         self.assertIn("scripts/salgado_public_entities.py", paths)
         self.assertEqual([], catalog._review_bound_presentation_units({salgado}))
         self.assertEqual(set(), catalog._published_presentation_generator_paths(set()))
+        for lot, generator in (
+            ("6529NM.2026.004", "scripts/generate_max_pain_media.py"),
+            ("6529NM.2026.006", "scripts/generate_chromie_squiggle_6529_media.py"),
+        ):
+            with self.subTest(lot=lot):
+                path = units.presentation_manifest_path(lot)
+                self.assertEqual([], catalog._review_bound_presentation_units({path}))
+                self.assertIn(generator, catalog._published_presentation_generator_paths({path}))
 
         lot = "6529NM.2026.906"
         unit = units.AccessionPublicationUnit(
@@ -215,6 +234,25 @@ class AccessionPublicationUnitTests(unittest.TestCase):
             )
             self.assertEqual([], catalog._review_bound_presentation_units({unit.presentation_manifest_path}))
             self.assertEqual(set(), catalog._published_presentation_generator_paths({salgado + ".unpublished"}))
+
+    def test_displayed_presentations_are_approved_and_carry_no_review(self) -> None:
+        # Lots .004 (the MAX PAIN posters), .005 and .006 (the Squiggle's still)
+        # are displayed without a review promotion. MAX PAIN's animation keeps
+        # its size limit pending the independent flash review.
+        for lot in ("6529NM.2026.004", "6529NM.2026.005", "6529NM.2026.006"):
+            with self.subTest(lot=lot):
+                value = json.loads((ROOT / units.presentation_manifest_path(lot)).read_text(encoding="utf-8"))
+                self.assertEqual("approved_for_contextual_museum_display", value["delivery"]["status"])
+                self.assertEqual(f"{lot}.DISPLAY-01", value["delivery"]["authority_record_id"])
+                self.assertEqual("constructed", value["record_control"]["record_status"])
+                self.assertIsNone(value["record_control"]["review"])
+        max_pain = json.loads((ROOT / units.presentation_manifest_path("6529NM.2026.004")).read_text(encoding="utf-8"))
+        self.assertEqual(
+            ["provisional_pending_flash_review"],
+            [row["max_css_width_status"] for row in catalog._flash_review_constraints(max_pain)],
+        )
+        squiggle = json.loads((ROOT / units.presentation_manifest_path("6529NM.2026.006")).read_text(encoding="utf-8"))
+        self.assertEqual([], catalog._flash_review_constraints(squiggle))
 
     def test_unit_table_rejects_ambiguous_rows(self) -> None:
         vera = units.ACCESSION_PUBLICATION_UNITS[1]

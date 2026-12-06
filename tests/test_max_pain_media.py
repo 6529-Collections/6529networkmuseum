@@ -143,6 +143,11 @@ class MaxPainMediaFixtureTests(unittest.TestCase):
         self.assertEqual(3, count)
         self.assertGreater(total, 0)
         self.assertEqual([640, 1280, 2400], sorted(int(path.stem) for path in paths))
+        # The still posters are approved for display; only the animation waits
+        # on the flash review.
+        self.assertEqual("approved_for_contextual_museum_display", first["delivery"]["status"])
+        self.assertEqual("constructed", first["record_control"]["record_status"])
+        self.assertIsNone(first["record_control"]["review"])
         item = first["items"][0]
         self.assertEqual("first_frame_poster", item["source"]["frame_policy"])
         self.assertEqual({"frame_count": 3, "frame_duration_ms": 50, "total_duration_ms": 150, "loop": "infinite"}, item["source"]["animation"])
@@ -255,7 +260,23 @@ class MaxPainMediaFixtureTests(unittest.TestCase):
                         authority.write_text(original, encoding="utf-8")
             media.verify()
 
-    def test_review_promotion_changes_only_review_and_delivery_state(self) -> None:
+    def test_still_posters_must_be_approved_for_display(self) -> None:
+        with self.patched():
+            value = self.generate()
+            pending = copy.deepcopy(value)
+            pending["delivery"]["status"] = "prepared_for_contextual_museum_display_pending_review"
+            media.write_json(self.manifest_path, pending)
+            with self.assertRaisesRegex(media.MaxPainMediaError, "not approved for display"):
+                media.verify()
+            unreviewed = copy.deepcopy(value)
+            unreviewed["record_control"]["review"] = {"actor_id": "x"}
+            media.write_json(self.manifest_path, unreviewed)
+            with self.assertRaisesRegex(media.MaxPainMediaError, "constructed presentation carries no review"):
+                media.verify()
+            with self.assertRaisesRegex(media.MaxPainMediaError, "flash-review-pending"):
+                media.promote_reviewed(pending, reviewer_id="x", reviewed_at="2026-10-18T13:00:00Z", reviewed_commit="b" * 40)
+
+    def test_flash_review_changes_only_the_animation_and_review_state(self) -> None:
         with self.patched():
             candidate = self.generate()
             reviewed = media.promote_reviewed(
@@ -267,6 +288,7 @@ class MaxPainMediaFixtureTests(unittest.TestCase):
         self.assertEqual("constructed", candidate["record_control"]["record_status"])
         self.assertIsNone(candidate["record_control"]["review"])
         self.assertEqual("reviewed", reviewed["record_control"]["record_status"])
+        self.assertEqual("approved_for_contextual_museum_display", candidate["delivery"]["status"])
         self.assertEqual("approved_for_contextual_museum_display", reviewed["delivery"]["status"])
         self.assertEqual([], schema_errors(reviewed))
         reviewed_constraints = reviewed["items"][0]["animation_reference"]["display_constraints"]
@@ -275,7 +297,6 @@ class MaxPainMediaFixtureTests(unittest.TestCase):
         self.assertNotIn("provisional", reviewed_constraints["basis"])
         normalized = json.loads(json.dumps(reviewed))
         normalized["record_control"] = candidate["record_control"]
-        normalized["delivery"]["status"] = candidate["delivery"]["status"]
         normalized["items"][0]["animation_reference"]["display_constraints"] = media.display_constraints()
         self.assertEqual(candidate, normalized)
         with self.patched():
@@ -286,11 +307,16 @@ class MaxPainMediaFixtureTests(unittest.TestCase):
             media.write_json(self.manifest_path, stale)
             with self.assertRaisesRegex(media.MaxPainMediaError, "display constraints mismatch"):
                 media.verify()
+            self_reviewed = copy.deepcopy(reviewed)
+            self_reviewed["record_control"]["review"]["actor_id"] = self_reviewed["record_control"]["constructor"]["actor_id"]
+            media.write_json(self.manifest_path, self_reviewed)
+            with self.assertRaisesRegex(media.MaxPainMediaError, "separate reviewer"):
+                media.verify()
         relaxed = copy.deepcopy(candidate)
         relaxed["items"][0]["animation_reference"]["display_constraints"]["max_css_width_px"] = 256
         with self.assertRaisesRegex(media.MaxPainMediaError, "pinned review-pending constraints"):
             media.promote_reviewed(relaxed, reviewer_id="x", reviewed_at="2026-10-18T13:00:00Z", reviewed_commit="b" * 40)
-        with self.assertRaisesRegex(media.MaxPainMediaError, "review-pending"):
+        with self.assertRaisesRegex(media.MaxPainMediaError, "flash-review-pending"):
             media.promote_reviewed(reviewed, reviewer_id="x", reviewed_at="2026-10-18T13:00:00Z", reviewed_commit="b" * 40)
 
 

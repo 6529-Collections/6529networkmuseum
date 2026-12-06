@@ -82,7 +82,12 @@ ACCESSION_PUBLICATION_UNITS: tuple[AccessionPublicationUnit, ...] = (
             "records/accessions/6529NM.2026.004/rights/6529NM.2026.004.RIGHTS.01.json",
             "records/accessions/6529NM.2026.004/technical/6529NM.2026.004.01.json",
         ),
-        review_bound_presentation=True,
+        # The still posters are displayed under the collection display rule
+        # (RIGHTS.md), so the presentation manifest is not held for a review
+        # promotion; the records above still are. The independent flash review
+        # of the animation is recorded in its own change by
+        # generate_max_pain_media.py --promote-reviewed.
+        review_bound_presentation=False,
         deterministic_generator_paths=(
             "scripts/accession_publication_units.py",
             "scripts/finalize_max_pain_accession.py",
@@ -126,7 +131,10 @@ ACCESSION_PUBLICATION_UNITS: tuple[AccessionPublicationUnit, ...] = (
             "records/accessions/6529NM.2026.006/rights/6529NM.2026.006.RIGHTS.01.json",
             "records/accessions/6529NM.2026.006/technical/6529NM.2026.006.01.json",
         ),
-        review_bound_presentation=True,
+        # The official still's derivatives are displayed under the collection
+        # display rule (RIGHTS.md), so the presentation manifest is not held for
+        # a review promotion; the records above still are.
+        review_bound_presentation=False,
         deterministic_generator_paths=(
             "scripts/accession_publication_units.py",
             "scripts/build_chromie_squiggle_6529_accession.py",
