@@ -22,7 +22,9 @@ The per-artist studies of lot .007 are not on the Essays page.
 Museum's other statements, so any reader of the registry can show it. The live parts of the 6529.io page, the
 Safe's signer list and the live counts, are left out. One sentence that pointed to the live list now says the
 signers can be read from Ethereum, and the "Check it yourself" section no longer names 6529.io's home page.
-punk6529's invitation stays as a quoted, attributed passage.
+punk6529's invitation stays as a quoted, attributed passage. The text is one of the explicit manuscripts in
+`scripts/generate_public_publication_inventory.py`, so the publication inventory and the visitor corpus bundle
+carry it, and the release builder publishes the texts that inventory lists.
 
 ## The Museum Safe's signers
 
