@@ -22241,11 +22241,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x20e5f3279852efaba6c2c57f104e9a99866dadc1fad56be0b407d04fd6ee69bc"
+        "digest": "0xbd92a9e8c5f45a69c0f109a8bb31be716fa1e6199f00ea02943ed5fe326aa16e"
       },
       "path": "records/publication/essay-sections.json",
-      "sha256": "sha256:db2d4bfcc138a0961eb69c7cbba28b6138ec242c2f9017ffcc4a8bcb872941be",
-      "size": 11940
+      "sha256": "sha256:0c323afc4e869847b08fdd22380bd8b8682e7283a5b1df8947dd368d2831e860",
+      "size": 11935
     },
     {
       "byte_mode": "lf-normalized",
@@ -39532,9 +39532,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xc20ccbf226e70e874a9ec9f2c9e5b09874bf837ba820c5a81b0f5f9134a1dacf"
+    "digest": "0x3e325e0ba57af57718052e5582f13c4c3477e7c51b1b23d7f67232e32eecba58"
   },
-  "manifest_sha256": "sha256:1bda86c1b65512a08c06c7fa56c62b6674511951dc21e276943dcf899575b2b5",
+  "manifest_sha256": "sha256:46a7b5138d34ec4c349357dcb1311cc6e8f4b878e8fc0fb257bf3662d73b55bf",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
