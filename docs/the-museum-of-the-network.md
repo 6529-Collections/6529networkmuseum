@@ -65,7 +65,7 @@ The Museum shows every work it holds. Rights decide reuse and credit: each work'
 
 ## Check it yourself
 
-Every record here is drawn from the registry, and the software that shows it checks each record against its hash first. On the Museum's [home page](https://6529.io/museum/network), Verify re-checks every record against the chain in your browser. The 6529 Provenance toolkit's verify-release script checks a whole release from the chain and IPFS alone.
+Every record here is drawn from the registry, and the software that shows it checks each record against its hash first. On the Museum's [home page](https://6529.io/museum/network), the Verify button re-checks every record against the chain in your browser. The 6529 Provenance toolkit's verify-release script checks a whole release from the chain and IPFS alone.
 
 ## How the Museum works
 

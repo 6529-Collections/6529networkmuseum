@@ -418,8 +418,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/the-museum-of-the-network.md",
-      "sha256": "sha256:1cacffa52315740a97f23f77bd7ec14d3d89405485b64bf121d17d96ab565eef",
-      "size": 6232
+      "sha256": "sha256:ad08dbaf79228216e07ddf581c2dc62e676e414335b9d05c297770219b703c00",
+      "size": 6243
     },
     {
       "byte_mode": "lf-normalized",
@@ -22274,11 +22274,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xc56f621c8335ac55063bfcf616d7c64d3f2ba93dcf5d75d2572a92d7999e3bd8"
+        "digest": "0x07eeb52614179c6864bee236db989989ffa86ae9b7382fe0c29a6ff26bcd43c5"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:803c42de683a8aa6612704f2f6f6a0ad3eb7f1e527226ab2ac5d3073248fefeb",
-      "size": 18095998
+      "sha256": "sha256:7c73a69e1e2596b6f85ecdf104df510d1dc8b92c6038b3233a84daa16a8d6d26",
+      "size": 18096009
     },
     {
       "byte_mode": "lf-normalized",
@@ -39588,9 +39588,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xe39427b8de07526cfa6cf0bea0519e0d30c589080bea8051c04a13ffd704667b"
+    "digest": "0x1494365709d8340d903830336773dc787ebbb619add99b2928ab84b5bf73307b"
   },
-  "manifest_sha256": "sha256:33493b55ed5d7d4037a5a4cbd4a33b67efba3531345b812fcac739661502eeb7",
+  "manifest_sha256": "sha256:2f030a1a3ceffeb601e30896227c9031228b82e36909bda580eb0fa3a7de1542",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
