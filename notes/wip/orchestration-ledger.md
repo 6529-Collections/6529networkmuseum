@@ -4966,4 +4966,5 @@ standards under `docs/data-architecture/` become `adopted_standard`, the Casey
 Reas account becomes `report`, and the Museum's own standards, statements and
 founding note keep their class. `docs/the-museum-of-the-network.md` links its
 actions, the Collection and the rights guides to 6529.io pages and names the
-home page's Verify button.
+home page's Verify button. `records/publication/record-summaries.json` gives the lot `.001` field
+correction a plain one-line summary for its registry version.

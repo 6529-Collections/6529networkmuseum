@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://6529.network/museum/schemas/record-summaries/v1",
+  "title": "Plain summaries of records",
+  "description": "A one-line plain-language summary for a record whose own text is written for the record keeper, keyed by record_id. The release builder copies each into the record's registry version as ext.6529networkmuseum.summary.",
+  "type": "object",
+  "required": [
+    "$schema",
+    "record_control",
+    "summaries"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "$comment": {
+      "type": "string"
+    },
+    "summaries": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^6529NM[A-Za-z0-9.-]+$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 20,
+        "maxLength": 240,
+        "pattern": "^[^\n]+$"
+      }
+    },
+    "record_control": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "record_status",
+        "constructor",
+        "review"
+      ],
+      "properties": {
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "record_status": {
+          "enum": [
+            "constructed",
+            "reviewed"
+          ]
+        },
+        "constructor": {
+          "type": "object",
+          "required": [
+            "actor_id",
+            "role",
+            "constructed_at"
+          ]
+        },
+        "review": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "actor_id",
+            "role",
+            "reviewed_at",
+            "reviewed_commit",
+            "outcome",
+            "payload_sha256"
+          ],
+          "properties": {
+            "actor_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "role": {
+              "const": "reviewer"
+            },
+            "reviewed_at": {
+              "type": "string",
+              "minLength": 20
+            },
+            "reviewed_commit": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "outcome": {
+              "const": "approved"
+            },
+            "payload_sha256": {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            }
+          }
+        }
+      }
+    }
+  }
+}

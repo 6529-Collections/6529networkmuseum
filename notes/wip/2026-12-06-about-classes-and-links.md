@@ -29,3 +29,12 @@ Collection. "The rights guides" link to the Essays page's guides. "Check it your
 Verify button on the Museum's home page re-checks every record against the chain in the reader's browser.
 Every link is an absolute 6529.io address, since other readers of the registry show the same record; none
 goes to GitHub. The words are unchanged.
+
+## A plain summary for a correction
+
+`records/publication/record-summaries.json` (schema `schemas/record-summaries.schema.json`) gives a one-line
+plain summary for a record whose own text is written for the record keeper, keyed by `record_id`. The release
+builder copies it into the record's registry version as `ext.6529networkmuseum.summary`. Its first entry is the
+correction `6529NM.2026.001.FIELD-AMD-01`, whose text speaks of "a field named sha256": in ten places across
+eight records of the lot, the hash given for the release manifest was the one the manifest states for its own
+body, not the hash of the file. `tests/test_record_summaries.py` checks that each key is a record in the tree.
