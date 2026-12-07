@@ -1,8 +1,10 @@
 // Builds the Chromie Squiggle token set the 6529.io exhibition reads from IPFS:
-// evidence/chromie-squiggle-token-set/derived/chromie-squiggle-tokens.json.
+// media/exhibitions/chromie-squiggle/chromie-squiggle-tokens.json (published on IPFS through the
+// release's file index; the inputs stay in evidence/chromie-squiggle-token-set/).
 //
 // Inputs, all inside the evidence package:
 //   derived/token-set.json         every token's hash and mint, from the chain reads
+//                                  (evidence_block, pause_transaction, tokens[].mint)
 //   derived/project-0-script.js.txt  the project 0 script as the contract stores it
 //   derived/day-zero.json          27 November 2020 on the contract: projects added, mints
 //
@@ -25,7 +27,7 @@ import vm from "node:vm";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const PACKAGE = path.join(ROOT, "evidence", "chromie-squiggle-token-set");
 const DERIVED = path.join(PACKAGE, "derived");
-const OUT = path.join(DERIVED, "chromie-squiggle-tokens.json");
+const OUT = path.join(ROOT, "media", "exhibitions", "chromie-squiggle", "chromie-squiggle-tokens.json");
 const CONTRACT = "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a";
 
 const read = (name) => JSON.parse(readFileSync(path.join(DERIVED, name), "utf8"));
@@ -117,7 +119,7 @@ const FEATURES = ["Type", "Height", "Segments", "Spectrum", "Start Color", "End 
 
 const rows = tokenSet.tokens;
 if (rows.length !== 10_000) throw new Error(`expected 10,000 tokens, found ${rows.length}`);
-const pause = tokenSet.pause;
+const pause = tokenSet.pause_transaction;
 const traits = [];
 for (const [index, row] of rows.entries()) {
   if (row.token_id !== index) throw new Error(`row ${index} is token ${row.token_id}`);
@@ -172,8 +174,8 @@ const output = {
   contract: CONTRACT,
   caip2: "eip155:1",
   project_id: 0,
-  evidence_block: tokenSet.evidence_block,
-  evidence_unix: tokenSet.evidence_unix,
+  evidence_block: tokenSet.evidence_block.number,
+  evidence_unix: tokenSet.evidence_block.unix,
   script: {
     sha256: sha256(scriptBytes),
     characters: script.length,
@@ -185,6 +187,7 @@ const output = {
     block: pause.block,
     transaction_index: pause.transaction_index,
     unix: pause.unix,
+    sender: pause.from,
   },
   phase_rule:
     "public: the Mint event is ordered before the pause transaction (block, then transaction index); reserved: after it",

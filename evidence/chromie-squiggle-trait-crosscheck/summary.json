@@ -1,0 +1,219 @@
+{
+  "package": "chromie-squiggle-trait-crosscheck",
+  "token_set": {
+    "path": "media/exhibitions/chromie-squiggle/chromie-squiggle-tokens.json",
+    "sha256": "b80c7b23e19a85bb279448eef15ccc2e9e1dd1a27460f67af54fe35fc598d1e6"
+  },
+  "artblocks": {
+    "tokens_compared": 10000,
+    "values_compared": 90000,
+    "hashes_compared": 10000,
+    "mismatches": 0,
+    "first_mismatches": [],
+    "table": "derived/artblocks-features.json"
+  },
+  "squiggledao": {
+    "source": "SquiggleDAO, Trait List (https://www.squiggledao.com/en/traits-list), read 6 December 2026; transcript evidence/chromie-squiggle-series-community/derived/squiggledao-trait-explorer.txt",
+    "rules": "scripts/chromie_squiggle/crosscheck_traits.mjs, function names(); DNA for Twin and Triplet is every official feature but Type",
+    "names_compared": 37,
+    "names_matching": 37,
+    "rows": [
+      {
+        "name": "Hyper Normal",
+        "published": 82,
+        "museum": 82
+      },
+      {
+        "name": "Hyper Slinky",
+        "published": 13,
+        "museum": 13
+      },
+      {
+        "name": "Hyper Fuzzy",
+        "published": 12,
+        "museum": 12
+      },
+      {
+        "name": "Hyper Ribbed",
+        "published": 10,
+        "museum": 10
+      },
+      {
+        "name": "Hyper Bold",
+        "published": 7,
+        "museum": 7
+      },
+      {
+        "name": "Hyper Pipe",
+        "published": 4,
+        "museum": 4
+      },
+      {
+        "name": "Double Spectrum",
+        "published": 17,
+        "museum": 17
+      },
+      {
+        "name": "Triple Spectrum",
+        "published": 8,
+        "museum": 8
+      },
+      {
+        "name": "Rainbow Spectrum",
+        "published": 2,
+        "museum": 2
+      },
+      {
+        "name": "Full Fuzzy",
+        "published": 5,
+        "museum": 5
+      },
+      {
+        "name": "Double Fuzzy",
+        "published": 8,
+        "museum": 8
+      },
+      {
+        "name": "Triple Fuzzy",
+        "published": 14,
+        "museum": 14
+      },
+      {
+        "name": "Rainbow Fuzzy",
+        "published": 3,
+        "museum": 3
+      },
+      {
+        "name": "Rainbow Shorty",
+        "published": 9,
+        "museum": 9
+      },
+      {
+        "name": "Monochrome",
+        "published": 4,
+        "museum": 4
+      },
+      {
+        "name": "Normal Monochrome",
+        "published": 19,
+        "museum": 19
+      },
+      {
+        "name": "Perfect Normal Monochrome",
+        "published": 1,
+        "museum": 1
+      },
+      {
+        "name": "XL",
+        "published": 33,
+        "museum": 33
+      },
+      {
+        "name": "Tall",
+        "published": 47,
+        "museum": 47
+      },
+      {
+        "name": "Two Percent",
+        "published": 35,
+        "museum": 35
+      },
+      {
+        "name": "Three Percent",
+        "published": 16,
+        "museum": 16
+      },
+      {
+        "name": "Five Percent",
+        "published": 97,
+        "museum": 97
+      },
+      {
+        "name": "Twin",
+        "published": 342,
+        "museum": 342
+      },
+      {
+        "name": "Triplet",
+        "published": 6,
+        "museum": 6
+      },
+      {
+        "name": "Single Digit",
+        "published": 10,
+        "museum": 10
+      },
+      {
+        "name": "Double Digit",
+        "published": 90,
+        "museum": 90
+      },
+      {
+        "name": "Triple Digit",
+        "published": 900,
+        "museum": 900
+      },
+      {
+        "name": "Day Zero",
+        "published": 542,
+        "museum": 542
+      },
+      {
+        "name": "Harmonic",
+        "published": 38,
+        "museum": 38
+      },
+      {
+        "name": "Ghost",
+        "published": 20,
+        "museum": 20
+      },
+      {
+        "name": "Midnight Ghost",
+        "published": 6,
+        "museum": 6
+      },
+      {
+        "name": "CS5",
+        "published": 80,
+        "museum": 80
+      },
+      {
+        "name": "CS Below 10",
+        "published": 686,
+        "museum": 686
+      },
+      {
+        "name": "Rainbow Slinky",
+        "published": 2,
+        "museum": 2
+      },
+      {
+        "name": "Rainbow Ribbed",
+        "published": 1,
+        "museum": 1
+      },
+      {
+        "name": "Rainbow Bold",
+        "published": 1,
+        "museum": 1
+      },
+      {
+        "name": "Rainbow Pipe",
+        "published": 1,
+        "museum": 1
+      }
+    ],
+    "not_computed": [
+      "Rainbows (its page repeats another trait's definition)",
+      "Worm",
+      "Loch Ness Monster",
+      "M",
+      "N",
+      "W",
+      "Aesthetic",
+      "Greyed Out",
+      "Blacked Out"
+    ]
+  }
+}

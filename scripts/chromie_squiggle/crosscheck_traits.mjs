@@ -14,7 +14,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
-const SET = path.join(ROOT, "evidence", "chromie-squiggle-token-set", "derived", "chromie-squiggle-tokens.json");
+const SET = path.join(ROOT, "media", "exhibitions", "chromie-squiggle", "chromie-squiggle-tokens.json");
 const OUT = path.join(ROOT, "evidence", "chromie-squiggle-trait-crosscheck");
 const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 
@@ -155,7 +155,7 @@ const artblocksFile = {
 writeFileSync(path.join(OUT, "derived", "artblocks-features.json"), `${JSON.stringify(artblocksFile)}\n`);
 const summary = {
   package: "chromie-squiggle-trait-crosscheck",
-  token_set: { path: "evidence/chromie-squiggle-token-set/derived/chromie-squiggle-tokens.json", sha256: sha256(setBytes) },
+  token_set: { path: "media/exhibitions/chromie-squiggle/chromie-squiggle-tokens.json", sha256: sha256(setBytes) },
   artblocks: {
     tokens_compared: artblocks.length,
     values_compared: artblocks.length * FEATURES.length,

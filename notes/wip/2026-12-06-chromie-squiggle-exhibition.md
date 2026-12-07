@@ -7,8 +7,8 @@ named here from IPFS.
 
 | File | Path | On IPFS |
 | --- | --- | --- |
-| Token set: every token's hash, mint, phase and Art Blocks' nine features, with Day 0 on the contract | `evidence/chromie-squiggle-token-set/derived/chromie-squiggle-tokens.json` | pinned on 6529 IPFS; the site takes the CID from the release's file index once a release lists it |
-| Viewer: the project 0 script's exact bytes, p5.js 1.0.0 as Art Blocks' DependencyRegistry stores it, a page that runs them for a token, and the page Art Blocks' on-chain generator returns for #6529 | built by `tools/chromie-squiggle-viewer/` | folder `bafybeiau6l6mr2hjgiqnbkglwue7esybdlu7ucnrwszkj6a23ilnxbmhui` |
+| Token set: every token's hash, mint, phase and Art Blocks' nine features, with Day 0 on the contract | `media/exhibitions/chromie-squiggle/chromie-squiggle-tokens.json` | pinned on 6529 IPFS; the site takes the CID from the release's file index once a release lists it |
+| Viewer: the project 0 script's exact bytes, p5.js 1.0.0 as Art Blocks' DependencyRegistry stores it, a page that runs them for a token, and the page Art Blocks' on-chain generator returns for #6529 | `media/exhibitions/chromie-squiggle/viewer/` | folder `bafybeiffnn46qaminwytrocqgec653jcousbnqbab6fspolm6ctqjfx57a` |
 
 ## Findings
 

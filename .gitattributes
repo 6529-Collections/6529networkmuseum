@@ -31,3 +31,6 @@ evidence/waves/museum-wave-governance-*/parts/** binary
 # fixity commitments (raw API JSON, extracted transcripts and the source GIF).
 evidence/xcopy-max-pain-4188-*/** binary
 *.gif binary
+
+# The Chromie Squiggle exhibition's files are pinned on IPFS; their CIDs cover the exact bytes.
+media/exhibitions/chromie-squiggle/** binary
