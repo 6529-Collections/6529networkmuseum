@@ -1,4 +1,4 @@
-# A Gift of *Themes and Variations* #210
+# Vera Molnár and Martin Grasser, *Themes and Variations* #210
 
 The 6529 Network Museum accessioned Vera Molnár and Martin Grasser’s *Themes and Variations* #210 on 23 August 2026 as accession `6529NM.2026.003`. The object is one unique output in a fixed edition of 500.
 
@@ -14,6 +14,6 @@ The exact token is `eip155:1/erc721:0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d/2
 
 ## Publication details
 
-Published by the 6529 Network Museum, version 1, 23 August 2026. Research cutoff: 23 August 2026.
+Published by the 6529 Network Museum, version 1, 23 August 2026. Research cutoff: 23 August 2026. The Museum retitled the text on 7 December 2026; its earlier title was “A Gift of *Themes and Variations* #210.”
 
-Suggested citation: 6529 Network Museum, “A Gift of Themes and Variations #210,” version 1, 23 August 2026.
+Suggested citation: 6529 Network Museum, “Vera Molnár and Martin Grasser, Themes and Variations #210,” version 1, 23 August 2026.

@@ -2,16 +2,16 @@
   "$schema": "../../schemas/accession-register.schema.json",
   "record_control": {
     "constructor": {
-      "actor_id": "claude-task:salgado-lot-renumbering-2026-11-29",
-      "constructed_at": "2026-11-29T17:52:57Z",
+      "actor_id": "claude-code-task:acquisition-titles-dates-2026-12-07",
+      "constructed_at": "2026-12-07T12:00:00Z",
       "role": "constructor"
     },
     "record_status": "constructed",
     "review": null,
-    "revision": 9
+    "revision": 10
   },
   "register_id": "6529NM-ACCESSION-REGISTER",
-  "snapshot_at": "2026-11-29T17:52:57Z",
+  "snapshot_at": "2026-12-07T12:00:00Z",
   "amendment_history": [
     {
       "revision": 1,
@@ -76,12 +76,20 @@
       "revision": 8,
       "superseded_at": "2026-11-29T17:52:57Z",
       "supersedes": "sha256:01d7d467f462eacb8bcec763347802a20099830c8fca129c6cfb7cb9e58a6655"
+    },
+    {
+      "prior_payload_sha256": "sha256:12b90aea9bc86f8152bc011eb77e2109f890db636607fc297db8c4511ddbefc4",
+      "prior_review_commit": "975035c4cbfed6db04efc5d517eda854df744d59",
+      "reason": "Lot 6529NM.2026.001 takes the title The System in Seven States, seven works by Casey Reas, which names the works rather than the donation.",
+      "revision": 9,
+      "superseded_at": "2026-12-07T12:00:00Z",
+      "supersedes": "sha256:12b90aea9bc86f8152bc011eb77e2109f890db636607fc297db8c4511ddbefc4"
     }
   ],
   "lots": [
     {
       "accession_lot_id": "6529NM.2026.001",
-      "preferred_title": "Casey Reas donation from punk6529",
+      "preferred_title": "The System in Seven States, seven works by Casey Reas",
       "object_count": 7,
       "donation_status": "formally_accepted",
       "accession_status": "accessioned",

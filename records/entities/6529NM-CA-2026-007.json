@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcafab928a9f008c9ff1f0d6557a5d9a4b2a16c480f33353461d73dc63035e119"
+      "digest": "0x9d6ff5d556431946ec8b501a5afafba4416567a3ef2208c01ebd7a962e2951c2"
     },
-    "effectiveAt": 1795961700,
+    "effectiveAt": 1796644800,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/acquisitions/the-assembly-collection",
     "constructor": {
-      "id": "claude-task:assembly-curatorial-007",
-      "observed_at": "2026-11-29T17:00:00.000Z",
+      "id": "claude-code-task:acquisition-titles-dates-2026-12-07",
+      "observed_at": "2026-12-07T12:00:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T17:00:00.000Z",
-    "effective_at": "2026-11-29T14:15:00.000Z",
+    "created_at": "2026-12-07T12:00:00Z",
+    "effective_at": "2026-12-07T12:00:00Z",
     "entity_id": "6529NM-CA-2026-007",
     "entity_status": "review_pending",
     "entity_type": "CURATED_ACQUISITION",
@@ -39,7 +39,7 @@
       },
       {
         "evidence_class": "E",
-        "label": "A Gift of the Assembly Collection, gift narrative",
+        "label": "The Assembly Collection: 160 photographic works, acquisition narrative",
         "observed_at": "2026-11-29T17:00:00.000Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/gift-and-acquisition.md"
       },
@@ -56,13 +56,34 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
       }
     ],
-    "observed_at": "2026-11-29T17:00:00.000Z",
+    "observed_at": "2026-12-07T12:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:651e6942f5155432153967ad5435f5d33207414a2555bd1c2ed3da78712794fd",
+    "payload_sha256": "sha256:f15486eb3860c68f3a28a66c55752becaf31e8e27151253e9081773ac976bc75",
     "preferred_label": "The Assembly Collection",
     "profile": {
       "acquisition_method": "donation",
       "collection_effect": "permanent_collection",
+      "collection_entry": {
+        "as_of": "2026-11-29T11:10:35Z",
+        "decided_on": null,
+        "entered_on": "2026-11-29",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Custody receipt in the authorization record",
+            "observed_at": "2026-11-29T14:15:00.000Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Transfers to the Museum read from Ethereum",
+            "observed_at": "2026-11-29T13:23:44.467Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/assembly-collection-custody/summary.json"
+          }
+        ],
+        "notes": "The 160 works reached the Museum's address in 48 transactions between 09:00:35 and 11:10:35 UTC. The last was transaction 0xf5e83afb960edd6ef1b312f5c0d1d7436160851e81e69aa18efd50773ed14a3e, block 26520524.",
+        "status": "entered"
+      },
       "evidence_refs": [
         {
           "evidence_class": "E",
@@ -72,7 +93,7 @@
         },
         {
           "evidence_class": "E",
-          "label": "A Gift of the Assembly Collection, gift narrative",
+          "label": "The Assembly Collection: 160 photographic works, acquisition narrative",
           "observed_at": "2026-11-29T17:00:00.000Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/gift-and-acquisition.md"
         },
@@ -631,7 +652,7 @@
     "record_id": "6529NM-CA-2026-007",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ACC-2026-007",
       "6529NM-ACC-ENT-0006",
@@ -1303,7 +1324,7 @@
         },
         {
           "evidence_class": "E",
-          "label": "A Gift of the Assembly Collection, gift narrative",
+          "label": "The Assembly Collection: 160 photographic works, acquisition narrative",
           "observed_at": "2026-11-29T17:00:00.000Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/public/gift-and-acquisition.md"
         },
@@ -1320,7 +1341,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.007/gift-acceptance-authorization.json"
         }
       ],
-      "observed_at": "2026-11-29T17:00:00.000Z",
+      "observed_at": "2026-12-07T12:00:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-CA-2026-007",

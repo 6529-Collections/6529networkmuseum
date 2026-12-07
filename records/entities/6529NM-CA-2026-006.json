@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xb9a54ae7158e5bee1d5c3f341b3b77eda078b88d765b096b17f54d2c27c6bcd7"
+      "digest": "0xeac3d778cf12fcaabc491f562cffd0693cf8c25e0476b4af0f622fbc1e858f18"
     },
-    "effectiveAt": 1792325700,
+    "effectiveAt": 1796644800,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/acquisitions/a-community-funded-acquisition-of-max-pain-4188",
     "constructor": {
-      "id": "claude-code-task:max-pain-4188-accession-2026-10-18",
-      "observed_at": "2026-10-18T12:15:00Z",
+      "id": "claude-code-task:acquisition-titles-dates-2026-12-07",
+      "observed_at": "2026-12-07T12:00:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-10-18T12:15:00Z",
-    "effective_at": "2026-10-18T12:15:00Z",
+    "created_at": "2026-12-07T12:00:00Z",
+    "effective_at": "2026-12-07T12:00:00Z",
     "entity_id": "6529NM-CA-2026-006",
     "entity_status": "review_pending",
     "entity_type": "CURATED_ACQUISITION",
@@ -50,13 +50,34 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
       }
     ],
-    "observed_at": "2026-10-18T12:15:00Z",
+    "observed_at": "2026-12-07T12:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:63a82714ad94758b86a93a5eda7fce0cae28c82380b0c9e3897391ac4e2b24ab",
-    "preferred_label": "A Community-Funded Acquisition of MAX PAIN #4188/7394",
+    "payload_sha256": "sha256:da2b201bb41f0550095d7f4717da6b9c73945f6a2675a5cbf727edf4b87d039b",
+    "preferred_label": "MAX PAIN #4188/7394",
     "profile": {
       "acquisition_method": "purchase",
       "collection_effect": "permanent_collection",
+      "collection_entry": {
+        "as_of": "2026-09-02T13:45:23Z",
+        "decided_on": null,
+        "entered_on": "2026-09-02",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Custody receipt in the authorization record",
+            "observed_at": "2026-10-18T12:15:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/acquisition-authorization.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Transfers to the Museum read from Ethereum",
+            "observed_at": "2026-10-18T08:05:44.157Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/xcopy-max-pain-4188-custody/summary.json"
+          }
+        ],
+        "notes": "The work reached the Museum's address in transaction 0xe7511598bbdabd1d4ff1c5bb7e6d1f9157a413fbcf305f0392cc30c92252ea03, block 25889990, at 13:45:23 UTC.",
+        "status": "entered"
+      },
       "evidence_refs": [
         {
           "evidence_class": "E",
@@ -260,7 +281,7 @@
         "6529NM.2026.004.01"
       ],
       "thesis": "Twenty-five members of the 6529 Network voted to buy one edition of XCOPY's MAX PAIN for the Museum, each agreeing to pay an equal share. The organizer, Shelby, bought edition 4188/7394 on 2 September 2026 and transferred it to the Museum the same day; the Museum accessioned the token on 18 October 2026 and keeps the GIF it names.",
-      "title": "A Community-Funded Acquisition of MAX PAIN #4188/7394",
+      "title": "MAX PAIN #4188/7394",
       "work_entity_ids": [
         "6529NM-W-0036"
       ]
@@ -269,7 +290,7 @@
     "record_id": "6529NM-CA-2026-006",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ACC-2026-004",
       "6529NM-ACC-ENT-0005",
@@ -310,7 +331,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.004/accession-certificate.json"
         }
       ],
-      "observed_at": "2026-10-18T12:15:00Z",
+      "observed_at": "2026-12-07T12:00:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-CA-2026-006",

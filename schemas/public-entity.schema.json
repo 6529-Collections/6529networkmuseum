@@ -177,9 +177,10 @@
         "collection_effect": {"enum": ["permanent_collection", "none", "not_established", "accession_review_in_progress"]},
         "independent_acquisition_facts": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/independentAcquisitionFacts"},
         "public_credit": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/nonEmpty"},
+        "collection_entry": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/collectionEntry"},
         "evidence_refs": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/evidenceRefs"}
       },
-      "required": ["profile_type", "title", "thesis", "acquisition_method", "program_or_pathway", "work_entity_ids", "source_work_record_ids", "lifecycle", "lifecycle_observations", "collection_effect", "independent_acquisition_facts", "public_credit", "evidence_refs"],
+      "required": ["profile_type", "title", "thesis", "acquisition_method", "program_or_pathway", "work_entity_ids", "source_work_record_ids", "lifecycle", "lifecycle_observations", "collection_effect", "independent_acquisition_facts", "public_credit", "collection_entry", "evidence_refs"],
       "unevaluatedProperties": false
     },
     "acquisitionProgramProfile": {

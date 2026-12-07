@@ -1,4 +1,4 @@
-# Acquisition narrative: *Conflict at Its Edges*
+# *Conflict at Its Edges*: five photographs from Magnum Photos 75
 
 *6529 Network Museum, Curatorial Research · Edition 1.0.0 · Published 9 August 2026 · Research through 9 August 2026 · [Publication record and suggested citation](../publication-record.md)*
 

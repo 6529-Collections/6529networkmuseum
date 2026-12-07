@@ -5003,3 +5003,13 @@ counted weight, vote as cast and vote changes. All 1,327 counted weights of the
 35 decided votes recompute from the vote changes. Release builder change 22
 publishes each tally as `<decision>.TALLY-01` and gives the decision `body.vote`.
 Open: `6529NM-GOV-1282091.API-01` on the registry gives the rating as 0.
+
+### 2026-12-07 - Acquisition titles and entry dates
+
+Branch `claude/acquisition-titles-dates` from `main` `0ab659fc`
+([note](2026-12-07-acquisition-titles-and-entry-dates.md)). Three Curated Acquisitions, the Salgado
+accession and lot `.001` in the register take titles that name what was acquired, as revised records,
+not corrections; six acquisition texts take new headings. The Essays register drops the five
+acquisition stories. Every Curated Acquisition gains `collection_entry`: the UTC date of its lot's last
+custody receipt, or, for Keys and Gates, `decided_on` 9 July 2026. Open: the frontend change that reads
+`ext.6529networkmuseum.profile.collection_entry`, and review of the new scope.

@@ -1,4 +1,4 @@
-# A gift of six *Amazônia* photographs
+# Sebastião Salgado, *Amazônia: Forest, Water, and Community*
 
 On 13 September 2026 punk6529 gave the 6529 Network Museum six photographs by [Sebastião Salgado](/museum/network/artists/sebastiao-salgado), accessioned as **6529NM.2026.005**, objects **.01–.06**, under the title *Amazônia: Forest, Water, and Community*.[^1] Four are landscapes, two of them aerial views over Roraima; two were made in the Indigenous communities of Maronal and Nova Esperança.
 

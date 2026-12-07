@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdac43146b4164ce871f069e9afe4eb7b75b19096d86669e6f46e4e68666e3690"
+      "digest": "0xb8eb10b823321c2b91eb4225049c5ef603b2b958b266bdf67c933bdbfc827444"
     },
-    "effectiveAt": 1785652200,
+    "effectiveAt": 1796644800,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/acquisitions/the-system-in-seven-states",
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-code-task:acquisition-titles-dates-2026-12-07",
+      "observed_at": "2026-12-07T12:00:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-02T06:30:00Z",
+    "created_at": "2026-12-07T12:00:00Z",
+    "effective_at": "2026-12-07T12:00:00Z",
     "entity_id": "6529NM-CA-2026-001",
     "entity_status": "review_pending",
     "entity_type": "CURATED_ACQUISITION",
@@ -44,13 +44,34 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.001/public/curatorial-accession-review.md"
       }
     ],
-    "observed_at": "2026-08-02T06:30:00Z",
+    "observed_at": "2026-12-07T12:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d2603f610afe366b540a583fe61cbea2d4a8aab154fc7d47801e3ed7f1ba506b",
+    "payload_sha256": "sha256:154fc7db2b497e179499481ce73939551c38a7b6dd235b345a416d1e06e3f920",
     "preferred_label": "The System in Seven States",
     "profile": {
       "acquisition_method": "donation",
       "collection_effect": "permanent_collection",
+      "collection_entry": {
+        "as_of": "2026-08-01T13:25:47Z",
+        "decided_on": null,
+        "entered_on": "2026-08-01",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Custody receipt in the authorization record",
+            "observed_at": "2026-08-02T06:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.001/gift-acceptance-authorization.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Receipt event in the accession certificate",
+            "observed_at": "2026-08-02T06:30:00Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.001/accession-certificate.json"
+          }
+        ],
+        "notes": "The seven works reached the Museum's address in transaction 0xbdde33b32d4b70335b10cbd37c0b00a027844f14c900d82aa4f75b7a7b390498, block 25660311, at 13:25:47 UTC.",
+        "status": "entered"
+      },
       "evidence_refs": [
         {
           "evidence_class": "B",
@@ -240,7 +261,7 @@
     "record_id": "6529NM-CA-2026-001",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ACC-2026-001",
       "6529NM-ACC-ENT-0001",
@@ -297,7 +318,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.001/public/curatorial-accession-review.md"
         }
       ],
-      "observed_at": "2026-08-02T06:30:00Z",
+      "observed_at": "2026-12-07T12:00:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-CA-2026-001",

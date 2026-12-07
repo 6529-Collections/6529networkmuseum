@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa1c81b1d066b666ea832f2d22f43a1741f7322efcaf325f3fac604c40271fdce"
+      "digest": "0x3a26435f0bc007df268f5f98d426eb78df6ce5194721ebb08c1ac242967cbf3d"
     },
-    "effectiveAt": 1786573476,
+    "effectiveAt": 1796644800,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/acquisitions/conflict-at-its-edges",
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-code-task:acquisition-titles-dates-2026-12-07",
+      "observed_at": "2026-12-07T12:00:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-12T22:24:36.387Z",
+    "created_at": "2026-12-07T12:00:00Z",
+    "effective_at": "2026-12-07T12:00:00Z",
     "entity_id": "6529NM-CA-2026-003",
     "entity_status": "review_pending",
     "entity_type": "CURATED_ACQUISITION",
@@ -89,13 +89,34 @@
     "media_entity_ids": [
       "6529NM-MED-0004"
     ],
-    "observed_at": "2026-08-12T22:24:36.387Z",
+    "observed_at": "2026-12-07T12:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:15277cb68e8f398dba77b875234df8f367985611d32e97fc3b5e0ace354de43c",
+    "payload_sha256": "sha256:6b564e5a585d25a9648938ea7217fa5006cb2dffbf20cd06da44acda400004ee",
     "preferred_label": "Conflict at Its Edges",
     "profile": {
       "acquisition_method": "donation",
       "collection_effect": "permanent_collection",
+      "collection_entry": {
+        "as_of": "2026-08-12T21:51:23Z",
+        "decided_on": null,
+        "entered_on": "2026-08-12",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Custody receipt in the authorization record",
+            "observed_at": "2026-08-12T22:24:36.387Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.002/gift-acceptance-authorization.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Transfers to the Museum read from Ethereum",
+            "observed_at": "2026-08-12T22:24:36.387Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/magnum-75-custody/summary.json"
+          }
+        ],
+        "notes": "The five works reached the Museum's address in five transactions between 21:47:35 and 21:51:23 UTC. The last was transaction 0xe4af0f51779cf14b18297aa922876029640734c102395c02f0d054c55e630b8d, block 25741724.",
+        "status": "entered"
+      },
       "evidence_refs": [
         {
           "evidence_class": "B",
@@ -397,7 +418,7 @@
     "record_id": "6529NM-CA-2026-003",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ACC-2026-002",
       "6529NM-ACC-ENT-0002",
@@ -468,7 +489,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/essays/conflict-at-its-edges.md"
         }
       ],
-      "observed_at": "2026-08-12T22:24:36.387Z",
+      "observed_at": "2026-12-07T12:00:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-CA-2026-003",

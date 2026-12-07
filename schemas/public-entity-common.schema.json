@@ -181,6 +181,24 @@
       "required": ["platform", "contract", "contract_name", "project_id", "art_blocks", "status", "as_of", "evidence_refs", "notes"],
       "unevaluatedProperties": false
     },
+    "collectionEntry": {
+      "description": "When the acquisition entered the Collection. For an acquisition the Museum holds, entered_on is the UTC date of the block of the last custody receipt recorded for its lot, the day the Museum held every work of the lot. For one whose works the Museum does not hold yet, entered_on is null and decided_on is the UTC date of the decision that selected or authorized the works. as_of is the exact time behind the date.",
+      "type": "object",
+      "properties": {
+        "status": {"enum": ["entered", "not_entered"]},
+        "entered_on": {"type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "decided_on": {"type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "as_of": {"$ref": "#/$defs/dateTime"},
+        "evidence_refs": {"$ref": "#/$defs/evidenceRefs"},
+        "notes": {"$ref": "#/$defs/nonEmpty"}
+      },
+      "required": ["status", "entered_on", "decided_on", "as_of", "evidence_refs", "notes"],
+      "allOf": [
+        {"if": {"properties": {"status": {"const": "entered"}}, "required": ["status"]}, "then": {"properties": {"entered_on": {"type": "string"}, "decided_on": {"type": "null"}}}},
+        {"if": {"properties": {"status": {"const": "not_entered"}}, "required": ["status"]}, "then": {"properties": {"entered_on": {"type": "null"}, "decided_on": {"type": "string"}}}}
+      ],
+      "unevaluatedProperties": false
+    },
     "independentAcquisitionFacts": {
       "type": "object",
       "properties": {

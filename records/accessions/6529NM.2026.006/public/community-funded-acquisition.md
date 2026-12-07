@@ -1,4 +1,4 @@
-# The purchase of Chromie Squiggle #6529
+# Snowfro, Chromie Squiggle #6529
 
 *By SonOfLasG, with research by RegularDad*
 
@@ -73,6 +73,6 @@ The Museum's Squiggle has changed hands once: it went from the wallet that minte
 
 ## Publication details
 
-By SonOfLasG, first published 6 November 2026, drawing on RegularDad's manuscript of 21 October 2026. Revised by the 6529 Network Museum on 29 November 2026, with the history of the card and the purchase discussion, the payments read from the chain, and MadaCollects's statement of gift. Revised on 5 December 2026 with RegularDad's statement as purchasing agent. Research to 29 November 2026.
+By SonOfLasG, first published 6 November 2026, drawing on RegularDad's manuscript of 21 October 2026. Revised by the 6529 Network Museum on 29 November 2026, with the history of the card and the purchase discussion, the payments read from the chain, and MadaCollects's statement of gift. Revised on 5 December 2026 with RegularDad's statement as purchasing agent. Research to 29 November 2026. The Museum retitled the text on 7 December 2026; its earlier title was "The purchase of Chromie Squiggle #6529."
 
-Suggested citation: SonOfLasG and the 6529 Network Museum, "The purchase of Chromie Squiggle #6529," accession 6529NM.2026.006, 29 November 2026.
+Suggested citation: SonOfLasG and the 6529 Network Museum, "Snowfro, Chromie Squiggle #6529," accession 6529NM.2026.006, 29 November 2026.
