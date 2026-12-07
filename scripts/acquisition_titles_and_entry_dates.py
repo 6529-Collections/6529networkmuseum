@@ -48,7 +48,7 @@ HELD: tuple[tuple[str, str, str, str | None], ...] = (
     ("6529NM-CA-2026-008", "6529NM.2026.006", "acquisition-authorization.json", "evidence/chromie-squiggle-6529-custody/summary.json"),
 )
 
-# Keys and Gates: the Wave's vote closed on 9 July 2026 and placed sixteen
+# Keys and Gates: the Wave's vote closed on 9 July 2026, with sixteen
 # photographs; none is minted, so the Museum holds none of them.
 KEYS_AND_GATES = "6529NM-CA-2026-002"
 KEYS_AND_GATES_DECIDED_AT = "2026-07-09T12:00:00Z"
@@ -131,7 +131,7 @@ def keys_and_gates_entry(m: Any) -> dict[str, Any]:
             m.evidence("Keys and Gates selected works", KEYS_AND_GATES_SELECTION, selection["as_of"], "B"),
             m.evidence("Keys and Gates payments, none minted", KEYS_AND_GATES_PAYMENTS, KEYS_AND_GATES_PAYMENTS_AT, "B"),
         ],
-        "notes": ("Voting in the Keys and Gates Wave closed on 9 July 2026 and placed sixteen photographs. "
+        "notes": ("Voting in the Keys and Gates Wave closed on 9 July 2026, with sixteen photographs selected. "
                   "None is minted yet, so the Museum holds none of them."),
     }
 

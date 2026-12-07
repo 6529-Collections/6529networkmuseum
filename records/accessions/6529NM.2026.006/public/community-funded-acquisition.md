@@ -1,4 +1,4 @@
-# Snowfro, Chromie Squiggle #6529
+# Snowfro, *Chromie Squiggle #6529*
 
 *By SonOfLasG, with research by RegularDad*
 

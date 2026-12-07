@@ -1,6 +1,6 @@
 # Certificate of accession: *MAX PAIN* #4188/7394
 
-XCOPY, *MAX PAIN* #4188/7394, 2022, entered the Collection of the 6529 Network Museum on 2 September 2026 and was accessioned on 18 October 2026 as object 6529NM.2026.004.01, a community-funded purchase.
+XCOPY, *MAX PAIN* #4188/7394, 2022, came into the custody of the 6529 Network Museum on 2 September 2026 and was accessioned on 18 October 2026 as object 6529NM.2026.004.01, a community-funded purchase.
 
 The object is ERC-721 token 171000104188 on the *MAX PAIN* contract on Ethereum. On 2 September 2026 the organizer's acquisition wallet bought it from an earlier private holder and, 28 minutes later, transferred it to the Museum's Safe, networkmuseum.6529.eth. The Museum registers that purchase as the acquisition. An institutional purchase title declaration passes the organizer's transferable interest in the token to the Museum, under acquisition authorization 6529NM.2026.004.AQA-01. On 18 October 2026 the Museum read its Safe as the token's owner at a finalized block.
 

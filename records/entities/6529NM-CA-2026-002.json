@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x969bab047ae3933db9da6e74ed4394a3157f8870844c594e5d8115e5df5f54b4"
+      "digest": "0x9c9d485b1d5f6af18923cdc6cb685acdab0b266a7fa3ec5c56a2745e2c79b048"
     },
     "effectiveAt": 1796644800,
     "recordType": "PUBLIC_ENTITY",
@@ -46,7 +46,7 @@
     ],
     "observed_at": "2026-12-07T12:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:014e5b5ff276c7480def5d817bf81a9f125d0948e95aa95d2d2aefd0ab63bfb0",
+    "payload_sha256": "sha256:2d9f1659bae3a81fa437b4f5c52b2b6fee0ee4938437e9b7d39bf755abe8ed19",
     "preferred_label": "Keys and Gates",
     "profile": {
       "acquisition_method": "purchase",
@@ -69,7 +69,7 @@
             "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/programs/6529NM-AP-01/public/place-10-payment-amendment-2026-12-04.md"
           }
         ],
-        "notes": "Voting in the Keys and Gates Wave closed on 9 July 2026 and placed sixteen photographs. None is minted yet, so the Museum holds none of them.",
+        "notes": "Voting in the Keys and Gates Wave closed on 9 July 2026, with sixteen photographs selected. None is minted yet, so the Museum holds none of them.",
         "status": "not_entered"
       },
       "evidence_refs": [
