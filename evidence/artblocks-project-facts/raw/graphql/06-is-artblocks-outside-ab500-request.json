@@ -1,0 +1,1 @@
+{"query":"{ total: projects_metadata_aggregate(where:{is_artblocks:{_eq:true}}) { aggregate { count } } untagged: projects_metadata(where:{is_artblocks:{_eq:true}, _not:{tags:{tag_name:{_eq:\"ab500\"}}}}, order_by:{id:asc}) { id name vertical_name first_token_minted_at } }"}

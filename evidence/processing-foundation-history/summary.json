@@ -1,0 +1,28 @@
+{
+  "purpose": "Source for the series essay's sentence on Processing and p5.js, the library the Chromie Squiggle script is written for.",
+  "observed_at": "2026-12-07T00:10:23Z",
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Processing Foundation",
+      "url": "https://processingfoundation.org/about/history",
+      "final_url": "https://processingfoundation.org/about/history/",
+      "status": 200,
+      "media_type": "text/html",
+      "observed_at": "2026-12-07T00:10:23Z",
+      "evidence_class": "B",
+      "response_sha256": "sha256:b605f2ffbf6eeedf3b548f362ac50722326093adf0a76e69fe0d01ce80a004d3",
+      "response_byte_length": 142182,
+      "transcript_path": "derived/processing-foundation-history-excerpts.txt",
+      "transcript_sha256": "sha256:df0cadeb4e0e52b63c492b02eedf8d5b7af109d50d92dcf8f655c864f5b936e9",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained",
+      "supports": [
+        "Processing was first released on 9 August 2001, from notes in Casey Reas's sketchbook and Ben Fry's first workshop",
+        "p5.js was developed by Lauren McCarthy in 2013, bringing Processing's philosophy to JavaScript and the browser"
+      ]
+    }
+  ],
+  "non_claims": [
+    "The excerpt is a Museum derivation of the page; the page itself is the source."
+  ]
+}

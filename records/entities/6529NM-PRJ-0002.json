@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x3363c224113b79893018fc051e2eba95b85bfb0bf9a63d793757eb9db196c8b5"
+      "digest": "0x53c534173de11ae0f3e572ae0e1cc5d5f2fa535dc2042846ee18d96145236868"
     },
-    "effectiveAt": 1785652200,
+    "effectiveAt": 1796601540,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/projects/pre-process",
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-code-task:artblocks-project-facts-2026-12-06",
+      "observed_at": "2026-12-06T23:59:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-02T06:30:00Z",
+    "created_at": "2026-12-06T23:59:00Z",
+    "effective_at": "2026-12-06T23:59:00Z",
     "entity_id": "6529NM-PRJ-0002",
     "entity_status": "review_pending",
     "entity_type": "PROJECT_OR_SERIES",
@@ -38,9 +38,9 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.001/objects/6529NM.2026.001.04.json"
       }
     ],
-    "observed_at": "2026-08-02T06:30:00Z",
+    "observed_at": "2026-12-06T23:59:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:38d97855461f3529cd46310278d00658b2e52a6214b5061c50a28adc91880d8d",
+    "payload_sha256": "sha256:66298244c2dda3be5c6bbf02d2779795c258b67abe4bb39681a0435b09d51ae4",
     "preferred_label": "Pre-Process",
     "profile": {
       "agent_entity_ids": [
@@ -55,6 +55,37 @@
         }
       ],
       "ownership_boundary": "Project context is distinct from Museum ownership; only separately accessioned Work entities enter the Collection.",
+      "platform_project": {
+        "art_blocks": {
+          "ab500": true,
+          "curation_status": "factory",
+          "heritage_curation_status": "ab500",
+          "vertical_category_name": "collections",
+          "vertical_display_name": "curated",
+          "vertical_name": "curated"
+        },
+        "as_of": "2026-12-06T23:12:23Z",
+        "contract": "eip155:1:0x99a9b7c1116f9ceeb1652de04d5969cce509b069",
+        "contract_name": "Art Blocks",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Contract name() and project ID at finalized Ethereum block 26574371",
+            "observed_at": "2026-12-06T23:12:23Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Art Blocks project fields from the Art Blocks GraphQL API",
+            "observed_at": "2026-12-06T23:50:04.434Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+          }
+        ],
+        "notes": "The contract's name() and the project ID (tokenIdToProjectId of each Work's token) were read from Ethereum at finalized block 26574371. The art_blocks values are Art Blocks' own project fields, copied as its GraphQL API returned them on 6 December 2026; ab500 is true when the project carries Art Blocks' ab500 tag.",
+        "platform": "Art Blocks",
+        "project_id": 383,
+        "status": "verified"
+      },
       "profile_type": "PROJECT_OR_SERIES",
       "project_relation_basis": "source_project_record",
       "project_type": "project",
@@ -70,7 +101,7 @@
     "record_id": "6529NM-PRJ-0002",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ART-0001",
       "6529NM-ORG-0001",
@@ -93,7 +124,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.001/objects/6529NM.2026.001.04.json"
         }
       ],
-      "observed_at": "2026-08-02T06:30:00Z",
+      "observed_at": "2026-12-06T23:59:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-PRJ-0002",

@@ -1,0 +1,1 @@
+{"query":"{ entity_tags(where:{tag_name:{_eq:\"ab500\"}}, order_by:{id:asc}) { tag_name project_id project_chain_id project { id contract_address project_id name vertical_name heritage_curation_status is_artblocks start_datetime first_token_minted_at } } }"}

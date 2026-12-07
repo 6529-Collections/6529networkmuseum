@@ -1,0 +1,423 @@
+## Normal
+key: normal
+category: Types
+order: 0
+intro:
+  Normals are the most common of the 6 Squiggle types. The current supply is 62%. Despite not being the rarest Squiggle, most agree that Normals are the most iconic.
+
+## Fuzzy
+key: fuzzy
+category: Types
+order: 2
+intro:
+  The Fuzzy is a favorite for many members of the Squiggle community. They are close in rarity to Slinky, also with 11% of the current supply, but distinctive.
+
+## Pipe
+key: pipe
+category: Types
+order: 5
+intro:
+  Pipes are the one of the rarest types of Squiggle and make up less than 2% of the current supply. They are almost as rare as Hypers.
+
+## Bold
+key: bold
+category: Types
+order: 4
+intro:
+  Bold is yet another community favorite. Making up only 4% of the current supply, colorful bolds with clean shapes are truly exceptional and difficult to find (at reasonable prices).
+
+## Ribbed
+key: ribbed
+category: Types
+order: 3
+intro:
+  These are the artist Snowfro’s favorite type of Squiggle, and probably the most nuanced. It is the only type of Squiggle that is almost blacked- or greyed-out, showing practically no colors or Squiggles, which disappear by perfectly blending with one of the preset background colors (i.e. harmonics). 8% of the current supply are ribbeds.
+
+## Slinky
+key: slinky
+category: Types
+order: 1
+intro:
+  The second most common Squiggle type is Slinky, with 11% of the current supply. One of the most notable characteristics is that both Slinkies and Pipes have 50 steps and hence tend to be more monochromatic.
+
+## Normal Spectrum
+key: normalSpectrum
+category: Spectrums
+order: 0
+visibleTraitExplorer: false
+intro:
+  Normal Spectrums are unique. To understand Normal Spectrums, you need to know the difference between Type and Spectrum. A Squiggle can be Normal Type (i.e. not a Slinky, Fuzzy, Ribbed, Bold or Pipe) and/or Normal Spectrum (i.e. not Hyper, Full, Perfect, Double, Triple or Rainbow).
+
+## Hyper Rainbow
+key: hyperSpectrum
+category: Spectrums
+order: 1
+visibleTraitExplorer: false
+intro:
+  Hypers are 10x more colorful than their Normal Spectrum equivalents. Hypers have a color spread of just 0.5, while Normals have color spread that ranges from 5 to 50. Hyper is a Squiggle with Spectrum = HyperRainbow, easily identifiable as the most colorful in the collection.
+
+## Full Spectrum
+key: fullSpectrum
+category: Spectrums
+order: 2
+description: A Full Spectrum is a Squiggle within 1% of perfect. That is, within 1% of having 256 color hues.
+intro:
+  This is VonMises’ definition of Full Spectrum: “The number of hues displayed must come within 1% of Perfect. There are only 2 combos of color spread, segments, and steps between segments that will create a Full Spectrum, making it roughly twice as common as the Perfect Spectrum but still very rare in the squiggle universe.
+
+## Perfect Spectrum
+key: perfectSpectrum
+category: Spectrums
+order: 3
+intro:
+  A Perfect Spectrum is a Squiggle with 200 steps that has each of the 256 colors displayed exactly once (i.e. 256 color hues).
+
+## Double Spectrum
+key: doubleSpectrum
+category: DAO Curated Spectrums
+order: 0
+description: A Double Spectrum is a Squiggle with 200 steps that is within 1% of having each of the 256 colors displayed exactly twice (i.e. within 1% of Double Perfect or within 1% of 512 color hues)
+intro:
+  Inspired by VonMises’ defining work on Perfect and Full Spectrums, SquiggleDAO asked the question: Does a Double Perfect exist? The answer would be a Squiggle with 512 color hues– each color possible, displayed exactly twice. But alas, that a Double Perfect is mathematically impossible to create because there is no possible combination of segments, steps and color spread that results in precisely 512 color hues.
+  Is there hope, however, for a Double Full? Voilà, they do exist! A Double Full is defined as a Squiggle within 1% of a Double Perfect. They are referred to as simply “Doubles” because Double Perfects are not possible and therefore there is no need for differentiation.
+
+## Rainbow Spectrum
+key: rainbowSpectrum
+category: DAO Curated Spectrums
+order: 2
+description: A Rainbow is a Squiggle with 200 steps that has the perfect combination to display the maximum possible number of color hues. That is: 200 steps, 20 segments and color spread 5.
+intro:
+  Defining Doubles and Triples, led SquiggleDAO to ask another question: What is the maximum number of color hues in a Squiggle? Back to the drawing board. The formula for a maximum number of color hues requires:
+  1) the highest number of segments, i.e. 20. Segments go from 12 to 20. The higher the value, the longer the Squiggle, and therefore the more color hues that will be displayed.
+  2) Steps = 200. This will include just Normals, Ribbeds and Bolds. Slinkies and Pipes have 50 and Fuzzies 1,000 steps.
+  3) The lowest possible color spread. For instance, 5. Color Spread goes from 5 to 50, with the exception of Hypers that have 0.5. Color Spread is most clearly described as the distance between colors in a Squiggle, so the lower the color spread, the more colorful the Squiggle.
+  With this combination of 20 segments, 200 steps and color spread 5, the most colorful Squiggles can exist! True grails, if you ask anyone!
+
+## Triple Spectrum
+key: tripleSpectrum
+category: DAO Curated Spectrums
+order: 1
+description: A Triple Full Spectrum is a Squiggle with 200 steps that is within 1% of having each of the 256 colors displayed exactly three times (i.e. within 1% of Triple Perfect or within 1% of 768 color hues)
+intro:
+  The potential doesn’t stop at Doubles. A Triple Perfects would be a Squiggle with exactly 768 color hues, akin to having three consecutive Perfect Spectrums within a Squiggle. Of course, as with Double Perfects, there is no combination that results in the exact 768 color hues to create a Triple Perfect. However, Triple Fulls, those within 1% of a Triple Perfect, do exist. Triple Fulls are referred to as “Triples,” because the Triple Perfect is not in existence, there is no name differentiation.
+  Not only cool because of their rarity, Triples also make up the majority of the Top10 list of most colorful Squiggles. After sorting Squiggles with 200 steps (i.e. Normals, Ribbeds and Bolds), from most to least colorful– excluding Hypers– 8 Triples and 2 Rainbows form the Top10.
+
+## Hyper Normal
+key: hyperNormal
+category: Hypers
+order: 0
+intro:
+  Hypers are 10x more colorful than their Normal Spectrum equivalents. Hypers have a color spread of just 0.5, while Normals have color spread that ranges from 5 to 50. Hyper is a Squiggle with Spectrum = HyperRainbow, easily identifiable as the most colorful in the collection.
+
+## Hyper Slinky
+key: hyperSlinky
+category: Hypers
+order: 1
+intro:
+  Hypers also have a type. The most common are -obviously- Hyper Normals, but in the rare occurrence that a Hyper and a Slinky cross, they result in truly amazing pieces that are for some the grail of the collection.
+
+## Hyper Fuzzy
+key: hyperFuzzy
+category: Hypers
+order: 2
+intro:
+  A Hyper Spectrum and a Fuzzy Type. The combination of 1,000 Steps and Color Spread 0.5 results in the most colorful Squiggles of the collection.
+
+## Hyper Ribbed
+key: hyperRibbed
+category: Hypers
+order: 3
+intro:
+  The combination of a Hyper and a Ribbed results in subtle -yet very interesting- pieces.
+
+## Hyper Bold
+key: hyperBold
+category: Hypers
+order: 4
+intro:
+  Ultra-rare. Hypers making a statement.
+
+## Hyper Pipe
+key: hyperPipe
+category: Hypers
+order: 5
+intro:
+  The rarest of the rare. The combination of a rare Spectrum with the rarest Type. Most people have not seen one even after knowing Squiggles for a while. For digital connoisseurs.
+
+## Full Fuzzy
+key: fullFuzzy
+category: Fuzzies
+order: 0
+intro:
+  Inspired by VonMises’ defining work on Perfect and Full Spectrums, SquiggleDAO decided to analyze a community favorite: Fuzzies. And we found 5 Full Spectrum Fuzzies.
+  Some people might mistake them as Perfects because they look like they also have 256 colors, but Perfects have 255.5 color hues – rounding to 256 – so they are showing 255 full colors and color number 256 just partially. Showing each of the 256 colors exactly once. No color is repeating.
+  In contrast, these fuzzies have 256.3 hues. They also round to 256, but in this case they do have one color repeating (they are showing partially the first color again). It also can be seen by checking the starting and ending color, which will be the same, making them Fulls not Perfects.
+
+## Double Fuzzy
+key: doubleFuzzy
+category: Fuzzies
+order: 1
+intro:
+  After finding the Full Fuzzies, we checked for Doubles. We found no Double Perfects (as we know, Double and Triple Perfects are mathematically impossible), but we checked for Double Full Fuzzies and we found 8. These are fuzzies that are within 1% of a Double Perfect.
+
+## Triple Fuzzy
+key: tripleFuzzy
+category: Fuzzies
+order: 2
+intro:
+  After Fulls and Double Fuzzies, we checked for Triples. No Triple Perfects, but there are 14 Triple Full Spectrum Fuzzies.
+  We are calling them Double and Triple fuzzies, but they are technically Double and Triple Full Spectrum Fuzzies, so within 1% of a Double or Triple Perfect. As Double and Triple Perfects are mathematically impossible, there is no need for that naming differentiation.
+
+## Rainbow Fuzzy
+key: rainbowFuzzy
+category: Fuzzies
+order: 3
+intro:
+  After Full, Double and Triple Fuzzies, we wanted to find a Fuzzy with the maximum number of color hues. Theoretically, it should be 1,000 Steps (that’s fixed for Fuzzies), 20 Segments (the longest possible, to fit the maximum color hues) and the Color Spread 5.
+  There are no Squiggles with those characteristics and we checked for the Fuzzy with the maximum number of color hues that exists.
+  We found 3 Fuzzies with 1,000 Steps, 19 Segments and Color Spread 5, so 3,801 color hues.
+
+## Rainbow Slinky
+key: rainbowSlinky
+category: Rainbows
+order: 0
+intro:
+  With 50 steps (fixed for slinkies), the lowest possible Color Spread (5), and 18 segments, these two Rainbow Slinkies are the most colorful slinkies.
+
+## Rainbow Ribbed
+key: rainbowRibbed
+category: Rainbows
+order: 1
+intro:
+  This is a triple within the top 10 most colorful Squiggles (excluding hypers and fuzzies). A Color Spread of 5, 200 steps, and 19 segments creates the Rainbow Ribbed.
+  This is the most colorful Ribbed in the whole collection.
+
+## Rainbow Bold
+key: rainbowBold
+category: Rainbows
+order: 2
+intro:
+  This is the most colorful bold that exists, with 200 steps, 16 segments, and a Color Spread of 5.
+
+## Rainbow Pipe
+key: rainbowPipe
+category: Rainbows
+order: 3
+intro:
+  The most colorful Pipe in existence: 50 steps, 17 segments, and a Color Spread of 5.
+
+## Rainbows
+key: rainbows
+category: Monochromes & Rainbows
+order: 0
+intro:
+  This is the most monochromatic normal with the lowest number of segments, 12 and the highest possible Color Spread of 50.
+
+## Rainbow Shorty
+key: rainbowShorty
+category: Monochromes & Rainbows
+order: 1
+intro:
+  Short Squiggles look incredibly clean. When combined with 200 steps, a Color Spread of 5, and 12 segments, you have Rainbow Shorties.
+  There are only 9 in existence and deserve to be highlighted not only as being the shortest, but also some of the most beautiful possible Squiggles.
+
+## Monochrome
+key: monochrome
+category: Monochromes & Rainbows
+order: 2
+intro:
+  Composed on only one color, these are the most monochromatic Squiggles that exist. They are Slinkies with 50 steps, a Color Spread of 49, and 12 segments.
+  Monochromes have 13.2 color hues, and so it is still possible to have an even more monochromatic Slinky or Pipe in the remaining mints. That would be a Monochrome with 12 segments and a Color Spread of 50, rather than 49.
+
+## Normal Monochrome
+key: normalMonochrome
+category: Monochromes & Rainbows
+order: 3
+intro:
+  These have 200 steps (fixed for normals), 12 segments (very short for the lowest possible color hues), and a Color Spread of 49.
+  We call them Normal Monochromes. Yet, there could still appear a more monochromatic Normal Squiggle– one with 12 segments and a Color Spread of 50 rather than 49. Between finishing this research and releasing it, one got minted, and we call it Perfect Normal Monochrome.
+
+## Perfect Normal Monochrome
+key: perfectNormalMonochrome
+category: Monochromes & Rainbows
+order: 4
+intro:
+  This is the most monochromatic normal with the lowest number of segments, 12 and the highest possible Color Spread of 50.
+
+## XL
+key: xl
+category: Other Curated
+order: 0
+intro:
+  One defining characteristic of a Squiggle is its length, ranging from 12 to 20 segments. Those with 12 segments are shorter with clean compositions. Meanwhile, those with 20 segments are longer and much more complex in design.
+  Digging deeper, you’ll find that 20 segments are rare. Every segment value has around 1,200 Squiggles, with the exception of 20 segments. For example, there are 1,214 Squiggles with 12 segments; 1,263 Squiggles with 13 segments, and so on. The exception is those with 20 segments, of which there are only 33. We call these Squiggles XLs.
+
+## Tall
+key: tall
+category: Other Curated
+order: 1
+intro:
+  Another metadata attribute of Squiggles is their height. Squiggles can have height 3 or 4. What’s interesting here is that the vast majority of Squiggles are height 3. But so far, only 44 Squiggles exist that are a height of 4. We call these Squiggles Talls.
+  Although visually there is no difference, the pure metadata rarity is more of a curiosity.
+
+## Two Percent
+key: twoPercent
+category: Other Curated
+order: 2
+intro:
+  VonMises defined Perfect and Full Spectrums: Perfect Spectrums are Squiggles with exactly 256 color hues. That is, displaying each of the 256 possible colors exactly once. Meanwhile, Full Spectrums are Squiggles within 1% of Perfect.
+  Many collectors look for Squiggles that are close to being a Full, as a way of getting a piece that is as close to Perfect as possible, without paying the huge premium.
+  However, Squiggles that are within 2% of Perfect also exist. Only 34 have been found, and we call them 2%s.
+  This includes Fuzzies. In fact, that number does not exclude any Squiggle that falls within 2% of Perfect.
+
+## Three Percent
+key: threePercent
+category: Other Curated
+order: 3
+intro:
+  There are not that many 2%s, and so all of them are already highly targeted, so much so that they already carry a premium. However, there are also Squiggles within 3% of Perfect.
+
+## Five Percent
+key: fivePercent
+category: Other Curated
+order: 4
+intro:
+  As defined by VonMises, Perfect Spectrums are Squiggles with exactly 256 color hues, that is displaying each of the 256 possible colors exactly once. And Full Spectrums are those Squiggles within 1% of Perfect.
+  5%s are Squiggles that are within 5% of Perfect.
+
+## Twin
+key: twin
+category: Other Curated
+order: 9
+intro:
+  Squiggles with the same DNA (i.e. same starting and ending color, same color spread, same number of segments, etc) and only different shape. Twins have only 1 other Squiggle that shares their attributes, creating a pair.
+
+## Triplet
+key: triplet
+category: Other Curated
+order: 10
+intro:
+  Squiggles with the same DNA (i.e. same starting and ending color, same color spread, same number of segments, etc) and only different shape. Only two sets of Triplets exist.
+
+## Single Digit
+key: singleDigit
+category: Community Traits
+order: 5
+intro:
+  Single digits are Squiggles from #0 to #9.
+  They trade at a significantly higher premium. Some sales have registered above 20 ETH, with one sale at 40 ETH (#6 that sold to Punk 6529).
+
+## Double Digit
+key: doubleDigit
+category: Community Traits
+order: 6
+intro:
+  Double digits go from #10 to #99.
+
+## Triple Digit
+key: tripleDigit
+category: Community Traits
+order: 7
+intro:
+  Triple digits go from #100 to #999.
+
+## Day Zero
+key: dayZero
+category: Community Traits
+order: 8
+intro:
+  Day zeros go from #0 to #541
+  These were the Squiggles minted before midnight UTC the day Squiggles launched on November 27th, 2020.
+  This is great trivia knowledge: While they end in #541, the total is 542, as they include #0, which is held by Snowfro.
+
+## Harmonic
+key: harmonic
+category: Community Traits
+order: 9
+intro:
+  After clicking on a Squiggle, we can change the background color by clicking the space bar. A harmonic is a ribbed where the rib color matches one of the preset background colors (those are: 0, 25, 50, 75, 100, 125, 150, 175, 200, 225, and 255). Harmonics look beautiful when the rib is merged (and dissappears) with the background.
+
+## Ghost
+key: ghost
+category: Community Traits
+order: 10
+intro:
+  Ghosts are Ribbed Squiggles with a segment color between 252 and 255, both included. They are called Ghosts because they are almost invisible. "Perfect Whites” have a segment color that completely blends into the background (i.e. 255).
+
+## Midnight Ghost
+key: midnightGhost
+category: Community Traits
+order: 11
+intro:
+  Midnight ghosts are ribbed squiggles with a segment color between 0 and 3. Like regular ghosts, they are called ghosts because they are almost invisible, blending into dark backgrounds. Midnight ghosts are even more rare than regular ghosts with only 6 in existence.
+
+## Greyed Out
+key: greyedOut
+category: Community Traits
+order: 12
+intro:
+  Greyed Outs are grey Ribbeds characterized by minimal visible color between the ribs, giving them an appearance that is almost entirely grey.
+
+## Blacked Out
+key: blackedOut
+category: Community Traits
+order: 13
+intro:
+  Blacked Outs are black Ribbeds characterized by minimal visible color between the ribs, giving them an appearance that is almost entirely black.
+
+## CS5
+key: cs5
+category: Community Traits
+order: 14
+intro:
+  CS5s are Normals and Bolds with a Color Spread of exactly 5, the lowest possible (excluding Hypers). This ultra-low Color Spread results in the most colorful pieces in the entire collection.
+  Only 80 CS5s exist.
+
+## CS Below 10
+key: csBelow10
+category: Community Traits
+order: 15
+intro:
+  CS<10 are Normals and Bolds with a Color Spread below 10. While not as rare as CS5s, these Squiggles are still exceptionally colorful.
+  This subset of the collection is widely appreciated within the community. Many collectors see CS<10s as a sweet spot in the collection: aesthetic standouts that remain relatively discoverable in the market.
+
+## Worm
+key: worm
+category: Community Traits
+order: 16
+intro:
+  Worms are Squiggles that look like worms.
+
+## Loch Ness Monster
+key: lochNessMonster
+category: Community Traits
+order: 17
+intro:
+  Loch Ness Monsters are Squiggles that resemble the silhouette of the Loch Ness Monster
+
+## M
+key: m
+category: Community Traits
+order: 18
+intro:
+  Ms are Squiggles that look like an M (or contain one)
+
+## N
+key: n
+category: Community Traits
+order: 19
+intro:
+  Ns are Squiggles that look like an N (or contain one)
+
+## W
+key: w
+category: Community Traits
+order: 20
+intro:
+  Ws are Squiggles that look like a W (or contain one)
+
+## Aesthetic
+key: aesthetic
+category: Community Traits
+order: 21
+intro:
+  Aesthetics are a selection of some of the most visually clean and aesthetically notable Squiggles.

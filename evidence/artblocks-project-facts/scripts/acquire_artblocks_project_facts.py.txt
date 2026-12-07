@@ -1,0 +1,1482 @@
+"""Acquire chain and Art Blocks platform evidence for the Museum's nine Art Blocks works.
+
+Run from the repository root with Python 3.12 and the pinned development requirements:
+
+    python -I evidence/artblocks-project-facts/scripts/acquire_artblocks_project_facts.py.txt --replace
+
+The file carries a .txt suffix because the evidence validator admits only text suffixes under
+evidence/.  It writes raw/, derived/, summary.json and manifest.json next to its own scripts/
+folder; --replace removes those four outputs first and nothing else.
+
+Reads:
+
+* Ethereum mainnet through plain JSON-RPC: current state, transactions, receipts, blocks and logs
+  from the endpoint the Museum's earlier evidence used (rpc1.6529.io), and historical state from
+  the archive endpoint those scripts used (eth.drpc.org).  Every call is a read: eth_call,
+  eth_getLogs, eth_getTransactionByHash, eth_getTransactionReceipt, eth_getBlockByNumber,
+  eth_chainId.  Some eth_call reads simulate a transaction from a stated address to show what the
+  contract would accept; nothing is signed or sent.
+* Art Blocks' token API (token.artblocks.io) and public GraphQL endpoint (data.artblocks.io).
+
+Network access goes only through scripts/safe_fetch.py.  Every endpoint is keyless.
+"""
+
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from datetime import UTC, datetime, timedelta
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import ssl
+import sys
+import time
+from typing import Any
+
+PACKAGE = Path(__file__).resolve().parents[1]
+ROOT = PACKAGE.parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from Crypto.Hash import keccak  # noqa: E402
+
+from safe_fetch import FetchPolicyError, SafeHTTPSFetcher, _PinnedHTTPSConnection  # noqa: E402
+
+
+USER_AGENT = "6529-Network-Museum/artblocks-project-facts-v1"
+PRIMARY_RPC_URL = "https://rpc1.6529.io"
+ARCHIVE_RPC_URL = "https://eth.drpc.org"
+TOKEN_API = "https://token.artblocks.io"
+GRAPHQL_URL = "https://data.artblocks.io/v1/graphql"
+SCRIPT_RELATIVE = "scripts/acquire_artblocks_project_facts.py.txt"
+
+V0 = "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a"
+V1 = "0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270"
+V3 = "0x99a9b7c1116f9ceeb1652de04d5969cce509b069"
+ABXBM = "0x145789247973c5d612bf121e9e4eef84b63eb707"
+STUDIO_92 = "0x0000000c687daed0fba60d1dba4e5f6149e8b894"
+SOTHEBYS = "0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d"
+CONTRACTS = (V0, V1, V3, ABXBM, STUDIO_92, SOTHEBYS)
+ZERO_ADDRESS = "0x" + "0" * 40
+# An address that holds no Art Blocks role, used as the caller of simulated public calls.
+NEUTRAL_CALLER = "0x000000000000000000000000000000000000dead"
+
+# Record id, object id, accession object record and CAIP-19 parts, as the Museum records give them.
+WORKS = (
+    ("6529NM-W-0060", "6529NM.2026.006.01", V0, 6529),
+    ("6529NM-W-0001", "6529NM.2026.001.01", V1, 100000031),
+    ("6529NM-W-0002", "6529NM.2026.001.02", V1, 100000724),
+    ("6529NM-W-0003", "6529NM.2026.001.03", V1, 100000401),
+    ("6529NM-W-0005", "6529NM.2026.001.05", V1, 164000308),
+    ("6529NM-W-0004", "6529NM.2026.001.04", V3, 383000063),
+    ("6529NM-W-0006", "6529NM.2026.001.06", ABXBM, 1000713),
+    ("6529NM-W-0007", "6529NM.2026.001.07", STUDIO_92, 248),
+    ("6529NM-W-0029", "6529NM.2026.003.01", SOTHEBYS, 210),
+)
+
+# Blocks and transactions found by bisection on historical state before this script was written.
+# The script does not trust them: each is checked by a read on both sides of the change.
+V0_CREATION_TX = "0xc2cb7e17e6d75d8606815f0e78048ba7b4597b22342a095b9da4a7ba526b9cd5"
+V0_CREATION_BLOCK = 11_338_811
+PROJECT_ADDS = {
+    0: (11_338_904, "0xe750f55179ac4a7093d1583709929f7f19d3640c620b263061727c56a2fad3e9"),
+    1: (11_339_069, "0x4e5677fd05fc1b45b85310c0d079607e9da2327d91a876d7026fb6530a72cf6c"),
+    2: (11_339_167, "0x7ae45045a6dfa98b826f3fcab5a2b40346598a2816510a7e85d24ae566667d2d"),
+}
+LAUNCH_WINDOWS = ((11_338_811, 11_340_810), (11_340_811, 11_342_810))
+SQUIGGLE_6529_MINT_TX = "0x321dd57f1ac6f1ba32c997fe153bbc05523cc41b6f019f41fefe7ef33c850853"
+SQUIGGLE_6529_MINT_BLOCK = 11_658_972
+PAUSE_TX = "0x5f3d2c1ac204805048f21ad621c2151ed9bbbd9c566299ae54afb678e8e5ec7d"
+PAUSE_BLOCK = 11_668_635
+PRE_PAUSE_LOOKBACK = 20
+CENSUS_WINDOW = 2_000
+# The primary endpoint accepts JSON-RPC batches with short string or integer ids and a request body
+# of about 20 kB at most.
+TX_BATCH = 50
+
+
+def keccak_hex(text: str) -> str:
+    digest = keccak.new(digest_bits=256)
+    digest.update(text.encode("ascii"))
+    return digest.hexdigest()
+
+
+def selector(signature: str) -> str:
+    return keccak_hex(signature)[:8]
+
+
+TRANSFER_TOPIC = "0x" + keccak_hex("Transfer(address,address,uint256)")
+V0_MINT_SIGNATURE = "Mint(address,uint256,uint256,uint256,uint256)"
+V0_MINT_TOPIC = "0x" + keccak_hex(V0_MINT_SIGNATURE)
+SELECTORS = {
+    "0x" + selector(signature): signature
+    for signature in (
+        "purchase(uint256)",
+        "purchaseTo(address,uint256)",
+        "addProject(uint256,bool)",
+        "toggleProjectIsPaused(uint256)",
+        "execTransaction(address,uint256,bytes,uint8,uint256,uint256,uint256,address,address,bytes)",
+        "multiSend(bytes)",
+        "safeTransferFrom(address,address,uint256)",
+        "safeTransferFrom(address,address,uint256,bytes)",
+        "transferFrom(address,address,uint256)",
+    )
+}
+
+
+class EvidenceError(RuntimeError):
+    """Raised when an exact, internally consistent package cannot be emitted."""
+
+
+def http10_connection_factory(endpoint: Any, resolved: Any, policy: Any) -> Any:
+    connection = _PinnedHTTPSConnection(
+        endpoint,
+        resolved.selected_ip,
+        float(policy["connect_timeout_seconds"]),
+        float(policy["read_timeout_seconds"]),
+        ssl.create_default_context(),
+    )
+    connection._http_vsn = 10
+    connection._http_vsn_str = "HTTP/1.0"
+    return connection
+
+
+FETCHER = SafeHTTPSFetcher(connection_factory=http10_connection_factory)
+
+
+def utc_now() -> str:
+    return datetime.now(UTC).isoformat(timespec="milliseconds").replace("+00:00", "Z")
+
+
+def iso_from_unix(seconds: int) -> str:
+    return datetime.fromtimestamp(seconds, UTC).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def canonical_json(value: Any) -> bytes:
+    return json.dumps(value, ensure_ascii=False, allow_nan=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+
+
+def pretty_json(value: Any) -> bytes:
+    return (json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
+
+
+def sha256(payload: bytes) -> str:
+    return hashlib.sha256(payload).hexdigest()
+
+
+def word(value: int) -> str:
+    return f"{value:064x}"
+
+
+def address_word(address: str) -> str:
+    return address.lower().removeprefix("0x").rjust(64, "0")
+
+
+def hex_int(value: Any, label: str) -> int:
+    if not isinstance(value, str) or not value.startswith("0x"):
+        raise EvidenceError(f"{label}: expected a hex quantity, got {value!r}")
+    return int(value, 16)
+
+
+def topic_address(topic: str) -> str:
+    return "0x" + topic[-40:].lower()
+
+
+def call_data(signature: str, *args: int | str) -> str:
+    encoded = "".join(address_word(arg) if isinstance(arg, str) else word(arg) for arg in args)
+    return "0x" + selector(signature) + encoded
+
+
+def decode(data: str, types: list[str]) -> list[Any]:
+    body = bytes.fromhex(data.removeprefix("0x"))
+    values: list[Any] = []
+    for index, kind in enumerate(types):
+        head = body[32 * index : 32 * index + 32]
+        if len(head) != 32:
+            raise EvidenceError(f"ABI data too short for {types}")
+        if kind == "string":
+            offset = int.from_bytes(head, "big")
+            length = int.from_bytes(body[offset : offset + 32], "big")
+            values.append(body[offset + 32 : offset + 32 + length].decode("utf-8"))
+        elif kind == "address":
+            values.append("0x" + head[-20:].hex())
+        elif kind == "bool":
+            values.append(bool(int.from_bytes(head, "big")))
+        else:
+            values.append(int.from_bytes(head, "big"))
+    return values
+
+
+def revert_reason(error: dict[str, Any]) -> str | None:
+    data = error.get("data")
+    if isinstance(data, dict):
+        data = data.get("data")
+    if isinstance(data, str) and data.startswith("0x08c379a0"):
+        return decode("0x" + data[10:], ["string"])[0]
+    message = str(error.get("message", ""))
+    prefix = "execution reverted: "
+    return message[len(prefix) :] if message.startswith(prefix) else None
+
+
+def fetch(url: str, *, body: bytes | None = None, accept: str = "*/*") -> Any:
+    headers = {"Accept": accept, "User-Agent": USER_AGENT}
+    if body is not None:
+        headers["Content-Type"] = "application/json"
+    last_error: Exception | None = None
+    for delay in (0.0, 2.0, 5.0, 10.0, 20.0, 40.0, 60.0, 90.0):
+        if delay:
+            time.sleep(delay)
+        try:
+            result = FETCHER.fetch(
+                url,
+                method="POST" if body is not None else "GET",
+                body=body,
+                headers=headers,
+                expires_at=datetime.now(UTC) + timedelta(seconds=90),
+            )
+        except FetchPolicyError as exc:
+            if "exceeds policy" in str(exc):
+                raise
+            if not any(term in str(exc) for term in ("resolution failed", "read failed", "timed out", "timeout")):
+                raise
+            last_error = exc
+            continue
+        except OSError as exc:
+            last_error = exc
+            continue
+        if result.observation.status in {408, 429, 500, 502, 503, 504}:
+            last_error = EvidenceError(f"HTTP {result.observation.status} from {url}")
+            continue
+        if result.observation.status != 200:
+            raise EvidenceError(f"HTTP {result.observation.status} from {url}")
+        return result
+    raise EvidenceError(f"{url}: transient failure after retries: {last_error}")
+
+
+class Package:
+    """One evidence package: raw request/response pairs plus a manifest and a summary."""
+
+    def __init__(self, output: Path) -> None:
+        self.output = output
+        self.sequence = 0
+        self.entries: list[dict[str, Any]] = []
+        self.calls: list[dict[str, Any]] = []
+        self.http: list[dict[str, Any]] = []
+        self.graphql: list[dict[str, Any]] = []
+
+    def write(self, relative: str, payload: bytes, media_type: str) -> str:
+        path = self.output / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(payload)
+        self.entries.append(
+            {"path": relative, "sha256": sha256(payload), "size": len(payload), "media_type": media_type, "byte_mode": "raw"}
+        )
+        return relative
+
+    def _record(self, label: str, method: str, endpoint: str, request_bytes: bytes, body: bytes, observed_at: str) -> str:
+        self.sequence += 1
+        prefix = f"raw/rpc/{self.sequence:04d}-{label}"
+        self.write(f"{prefix}-request.json", request_bytes, "application/json")
+        self.write(f"{prefix}-response.json", body, "application/json")
+        self.calls.append(
+            {
+                "label": label,
+                "method": method,
+                "endpoint": endpoint,
+                "request_path": f"{prefix}-request.json",
+                "response_path": f"{prefix}-response.json",
+                "observed_at": observed_at,
+            }
+        )
+        return f"{prefix}-response.json"
+
+    def rpc(self, label: str, method: str, params: list[Any], endpoint: str = PRIMARY_RPC_URL, allow_error: bool = False) -> tuple[Any, str]:
+        request_bytes = canonical_json({"jsonrpc": "2.0", "id": label, "method": method, "params": params})
+        if endpoint == ARCHIVE_RPC_URL:
+            # The keyless archive tier answers HTTP 429 to bursts; pace its calls.
+            time.sleep(2.0)
+        for attempt in range(7):
+            result = fetch(endpoint, body=request_bytes, accept="application/json")
+            response = json.loads(result.body.decode("utf-8"))
+            error = response.get("error") if isinstance(response, dict) else None
+            transient = bool(error) and any(term in str(error).lower() for term in ("rate", "limit exceeded", "too many", "timeout", "temporar", "busy"))
+            if not transient:
+                break
+            time.sleep(5 * (attempt + 1))
+        if transient:
+            raise EvidenceError(f"{label}: endpoint kept refusing: {error}")
+        if not isinstance(response, dict) or response.get("id") != label:
+            raise EvidenceError(f"{label}: malformed JSON-RPC response")
+        if "result" not in response and not allow_error:
+            raise EvidenceError(f"{label}: JSON-RPC error {response.get('error')}")
+        path = self._record(label, method, endpoint, request_bytes, result.body, result.observation.observed_at)
+        if "result" in response:
+            return response["result"], path
+        return {"error": response["error"]}, path
+
+    def rpc_batch(self, label: str, requests: list[tuple[str, str, list[Any]]], endpoint: str = PRIMARY_RPC_URL) -> tuple[dict[str, Any], str]:
+        request_bytes = canonical_json(
+            [{"jsonrpc": "2.0", "id": request_id, "method": method, "params": params} for request_id, method, params in requests]
+        )
+        result = fetch(endpoint, body=request_bytes, accept="application/json")
+        response = json.loads(result.body.decode("utf-8"))
+        if not isinstance(response, list):
+            raise EvidenceError(f"{label}: batch response is not a list")
+        by_id = {}
+        for item in response:
+            if "result" not in item or item["result"] is None:
+                raise EvidenceError(f"{label}: batch item failed: {item}")
+            by_id[item["id"]] = item["result"]
+        if set(by_id) != {request_id for request_id, _, _ in requests}:
+            raise EvidenceError(f"{label}: batch response ids differ from request ids")
+        path = self._record(label, "batch:" + ",".join(sorted({method for _, method, _ in requests})), endpoint, request_bytes, result.body, result.observation.observed_at)
+        return by_id, path
+
+    def http_get(self, relative: str, url: str) -> tuple[Any, dict[str, Any]]:
+        # The token API answers HTTP 429 to bursts; pace its calls.
+        time.sleep(3.0)
+        result = fetch(url, accept="application/json")
+        observed_type = (result.observation.media_type or "").split(";", 1)[0].strip().lower()
+        if observed_type != "application/json":
+            raise EvidenceError(f"{url}: expected application/json, received {observed_type}")
+        self.write(relative, result.body, "application/json")
+        observation = result.observation.to_dict()
+        record = {
+            "path": relative,
+            "url": url,
+            "final_url": observation["redirect_chain"][-1],
+            "redirect_chain": observation["redirect_chain"],
+            "observed_at": observation["observed_at"],
+            "status": observation["status"],
+            "byte_length": observation["byte_length"],
+            "sha256": "sha256:" + observation["byte_sha256"],
+        }
+        self.http.append(record)
+        return json.loads(result.body.decode("utf-8")), record
+
+    def graphql_query(self, label: str, query: str, variables: dict[str, Any] | None = None) -> tuple[Any, dict[str, Any]]:
+        payload: dict[str, Any] = {"query": query}
+        if variables:
+            payload["variables"] = variables
+        request_bytes = canonical_json(payload)
+        result = fetch(GRAPHQL_URL, body=request_bytes, accept="application/json")
+        response = json.loads(result.body.decode("utf-8"))
+        if "errors" in response or "data" not in response:
+            raise EvidenceError(f"{label}: GraphQL error {response.get('errors')}")
+        index = len(self.graphql) + 1
+        prefix = f"raw/graphql/{index:02d}-{label}"
+        self.write(f"{prefix}-request.json", request_bytes, "application/json")
+        self.write(f"{prefix}-response.json", result.body, "application/json")
+        record = {
+            "label": label,
+            "endpoint": GRAPHQL_URL,
+            "request_path": f"{prefix}-request.json",
+            "response_path": f"{prefix}-response.json",
+            "observed_at": result.observation.observed_at,
+            "sha256": "sha256:" + result.observation.byte_sha256,
+        }
+        self.graphql.append(record)
+        return response["data"], record
+
+    def finish(self, summary: dict[str, Any]) -> None:
+        script_bytes = (self.output / SCRIPT_RELATIVE).read_bytes()
+        self.entries.append(
+            {"path": SCRIPT_RELATIVE, "sha256": sha256(script_bytes), "size": len(script_bytes), "media_type": "text/x-python", "byte_mode": "raw"}
+        )
+        summary_bytes = pretty_json(summary)
+        (self.output / "summary.json").write_bytes(summary_bytes)
+        manifest = {
+            "byte_mode": "raw",
+            "entries": sorted(self.entries, key=lambda entry: entry["path"]),
+            "hash_algorithm": "sha256",
+            "package": "artblocks-project-facts",
+            "summary_sha256": "sha256:" + sha256(summary_bytes),
+        }
+        (self.output / "manifest.json").write_bytes(pretty_json(manifest))
+
+
+def src(path: str, **extra: Any) -> dict[str, Any]:
+    return {"response_path": path, **extra}
+
+
+# ---------------------------------------------------------------------------------------------
+# Generic chain helpers
+
+
+def block_facts(package: Package, label: str, number: int) -> dict[str, Any]:
+    block, path = package.rpc(f"{label}-block", "eth_getBlockByNumber", [hex(number), False])
+    if hex_int(block["number"], label) != number:
+        raise EvidenceError(f"{label}: block number mismatch")
+    return {
+        "block_number": number,
+        "block_hash": str(block["hash"]).lower(),
+        "block_time": iso_from_unix(hex_int(block["timestamp"], label)),
+        "block_source": path,
+    }
+
+
+def transaction_facts(package: Package, label: str, tx_hash: str) -> tuple[dict[str, Any], dict[str, Any]]:
+    tx, tx_path = package.rpc(f"{label}-transaction", "eth_getTransactionByHash", [tx_hash])
+    receipt, receipt_path = package.rpc(f"{label}-receipt", "eth_getTransactionReceipt", [tx_hash])
+    if receipt.get("status") != "0x1":
+        raise EvidenceError(f"{label}: receipt status is not success")
+    number = hex_int(receipt["blockNumber"], label)
+    input_data = str(tx["input"])
+    facts = {
+        "transaction_hash": tx_hash,
+        "from": str(tx["from"]).lower(),
+        "to": str(tx["to"]).lower() if tx.get("to") else None,
+        "value_wei": str(hex_int(tx["value"], label)),
+        "input_selector": input_data[:10],
+        "input_function": SELECTORS.get(input_data[:10]),
+        "receipt_status": receipt["status"],
+        "transaction_index": hex_int(receipt["transactionIndex"], label),
+        "transaction_source": tx_path,
+        "receipt_source": receipt_path,
+        **block_facts(package, label, number),
+    }
+    return facts, {"tx": tx, "receipt": receipt}
+
+
+def eth_call(package: Package, label: str, contract: str, signature: str, *args: int | str, block: int | str = "finalized", endpoint: str = PRIMARY_RPC_URL, caller: str | None = None, allow_error: bool = False) -> tuple[Any, str]:
+    request: dict[str, Any] = {"to": contract, "data": call_data(signature, *args)}
+    if caller:
+        request["from"] = caller
+    tag = block if isinstance(block, str) else hex(block)
+    return package.rpc(label, "eth_call", [request, tag], endpoint=endpoint, allow_error=allow_error)
+
+
+def head_count(data: str) -> int:
+    """Number of head words before the first dynamic member, for tuples whose first member is a string."""
+    return int(data[2:66], 16) // 32
+
+
+def decode_project_details(data: str) -> dict[str, Any]:
+    heads = head_count(data)
+    if heads == 6:
+        name, artist, description, website, license_name, dynamic = decode(data, ["string"] * 5 + ["bool"])
+        values = {"dynamic": dynamic}
+    elif heads == 5:
+        name, artist, description, website, license_name = decode(data, ["string"] * 5)
+        values = {}
+    else:
+        raise EvidenceError(f"projectDetails returned {heads} head words")
+    return {
+        "project_name": name,
+        "artist": artist,
+        "website": website,
+        "license": license_name,
+        "description_sha256": "sha256:" + sha256(description.encode("utf-8")),
+        "description_utf8_bytes": len(description.encode("utf-8")),
+        "_description": description,
+        **values,
+    }
+
+
+def decode_mint_log(log: dict[str, Any]) -> dict[str, Any]:
+    data = str(log["data"]).removeprefix("0x")
+    entry = {
+        "block_number": hex_int(log["blockNumber"], "mint"),
+        "log_index": hex_int(log["logIndex"], "mint"),
+        "transaction_hash": str(log["transactionHash"]).lower(),
+        "to": topic_address(log["topics"][1]),
+        "token_id": int(log["topics"][2], 16),
+        "project_id": int(log["topics"][3], 16),
+        "invocations_after_mint": int(data[0:64], 16),
+        "value_wei": str(int(data[64:128], 16)),
+    }
+    if "blockTimestamp" in log:
+        entry["block_time"] = iso_from_unix(hex_int(log["blockTimestamp"], "mint"))
+    return entry
+
+
+def decode_transfer_log(log: dict[str, Any]) -> dict[str, Any]:
+    entry = {
+        "block_number": hex_int(log["blockNumber"], "transfer"),
+        "log_index": hex_int(log["logIndex"], "transfer"),
+        "transaction_hash": str(log["transactionHash"]).lower(),
+        "from": topic_address(log["topics"][1]),
+        "to": topic_address(log["topics"][2]),
+        "token_id": int(log["topics"][3], 16),
+    }
+    if "blockTimestamp" in log:
+        entry["block_time"] = iso_from_unix(hex_int(log["blockTimestamp"], "transfer"))
+    return entry
+
+
+# ---------------------------------------------------------------------------------------------
+# Log census in windows of the primary endpoint's 2,000-block limit, split further when a response
+# would exceed safe_fetch's 1 MiB cap.
+
+
+def census(package: Package, label: str, address: str, topics: list[Any], first: int, last: int) -> dict[str, Any]:
+    windows = [(start, min(start + CENSUS_WINDOW - 1, last)) for start in range(first, last + 1, CENSUS_WINDOW)]
+
+    def query(window: tuple[int, int]) -> list[tuple[tuple[int, int], bytes, bytes]]:
+        request = canonical_json(
+            {
+                "jsonrpc": "2.0",
+                "id": f"{label}-{window[0]}",
+                "method": "eth_getLogs",
+                "params": [{"address": address, "fromBlock": hex(window[0]), "toBlock": hex(window[1]), "topics": topics}],
+            }
+        )
+        try:
+            result = fetch(PRIMARY_RPC_URL, body=request, accept="application/json")
+        except FetchPolicyError as exc:
+            if "exceeds policy" not in str(exc) or window[0] == window[1]:
+                raise
+            middle = (window[0] + window[1]) // 2
+            return query((window[0], middle)) + query((middle + 1, window[1]))
+        response = json.loads(result.body.decode("utf-8"))
+        if "result" not in response:
+            error = str(response.get("error"))
+            if any(term in error for term in ("more than", "too many", "limit")) and window[0] != window[1]:
+                middle = (window[0] + window[1]) // 2
+                return query((window[0], middle)) + query((middle + 1, window[1]))
+            raise EvidenceError(f"{label} window {window}: {error}")
+        return [(window, request, result.body)]
+
+    digest = hashlib.sha256()
+    retained: list[dict[str, Any]] = []
+    logs: list[dict[str, Any]] = []
+    final_windows = 0
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for parts in pool.map(query, windows):
+            for window, request, body in parts:
+                final_windows += 1
+                digest.update(f"{window[0]}-{window[1]}:".encode() + hashlib.sha256(body).digest())
+                window_logs = json.loads(body.decode("utf-8"))["result"]
+                if window_logs:
+                    package.sequence += 1
+                    prefix = f"raw/rpc/{package.sequence:04d}-{label}-{window[0]}"
+                    package.write(f"{prefix}-request.json", request, "application/json")
+                    package.write(f"{prefix}-response.json", body, "application/json")
+                    retained.append({"from_block": window[0], "to_block": window[1], "log_count": len(window_logs), "response_path": f"{prefix}-response.json"})
+                    for log in window_logs:
+                        logs.append({**log, "_response_path": f"{prefix}-response.json"})
+    logs.sort(key=lambda log: (hex_int(log["blockNumber"], label), hex_int(log["logIndex"], label)))
+    return {
+        "meta": {
+            "label": label,
+            "endpoint": PRIMARY_RPC_URL,
+            "method": "eth_getLogs",
+            "contract": address,
+            "topics": topics,
+            "from_block": first,
+            "to_block": last,
+            "window_blocks": CENSUS_WINDOW,
+            "planned_window_count": len(windows),
+            "queried_window_count": final_windows,
+            "responses_digest": "sha256:" + digest.hexdigest(),
+            "responses_digest_method": "sha256 over, for each queried window in block order, the ASCII text '<from>-<to>:' followed by the 32-byte sha256 of the window's exact response bytes; windows that returned logs are retained as raw request/response pairs",
+            "retained_windows": retained,
+            "log_count": len(logs),
+        },
+        "logs": logs,
+    }
+
+
+# ---------------------------------------------------------------------------------------------
+# Sections
+
+
+def read_records() -> dict[str, dict[str, Any]]:
+    records: dict[str, dict[str, Any]] = {}
+    for record_id, object_id, contract, token_id in WORKS:
+        entity_path = f"records/entities/{record_id}.json"
+        lot = ".".join(object_id.split(".")[:3])
+        object_path = f"records/accessions/{lot}/objects/{object_id}.json"
+        entity = json.loads((ROOT / entity_path).read_text(encoding="utf-8"))["payload"]
+        obj = json.loads((ROOT / object_path).read_text(encoding="utf-8"))["payload"]
+        caip19 = obj["chain_identity"]["caip19"]
+        expected = f"eip155:1/erc721:{contract}/{token_id}"
+        if caip19 != expected:
+            raise EvidenceError(f"{object_path}: CAIP-19 {caip19} differs from {expected}")
+        records[record_id] = {
+            "record_id": record_id,
+            "object_id": object_id,
+            "preferred_label": entity["preferred_label"],
+            "caip19": caip19,
+            "recorded_mint_transaction": str(obj["chain_identity"]["mint_transaction"]).lower(),
+            "contract": contract,
+            "token_id": token_id,
+            "record_sources": [entity_path, object_path],
+        }
+    return records
+
+
+def acquire_works(package: Package, finalized: int, records: dict[str, dict[str, Any]]) -> tuple[dict[str, Any], dict[str, Any]]:
+    contracts: dict[str, Any] = {}
+    for contract in CONTRACTS:
+        short = contract[2:10]
+        name, name_path = eth_call(package, f"name-{short}", contract, "name()", block=finalized)
+        symbol, symbol_path = eth_call(package, f"symbol-{short}", contract, "symbol()", block=finalized)
+        core_type, core_type_path = eth_call(package, f"core-type-{short}", contract, "coreType()", block=finalized, allow_error=True)
+        core_version, core_version_path = eth_call(package, f"core-version-{short}", contract, "coreVersion()", block=finalized, allow_error=True)
+        contracts[contract] = {
+            "name": decode(name, ["string"])[0],
+            "name_source": name_path,
+            "symbol": decode(symbol, ["string"])[0],
+            "symbol_source": symbol_path,
+            "core_type": decode(core_type, ["string"])[0] if isinstance(core_type, str) else None,
+            "core_type_source": core_type_path,
+            "core_version": decode(core_version, ["string"])[0] if isinstance(core_version, str) else None,
+            "core_version_source": core_version_path,
+            "note_when_null": "coreType() and coreVersion() reverted; the contract does not implement them",
+        }
+        if contracts[contract]["core_type"] is not None:
+            del contracts[contract]["note_when_null"]
+
+    details_cache: dict[tuple[str, int], dict[str, Any]] = {}
+    works: dict[str, Any] = {}
+    mint_receipts: dict[str, Any] = {}
+    for record_id, _, contract, token_id in WORKS:
+        project_raw, project_path = eth_call(package, f"token-project-{contract[2:10]}-{token_id}", contract, "tokenIdToProjectId(uint256)", token_id, block=finalized)
+        project_id = decode(project_raw, ["uint256"])[0]
+        if (contract, project_id) not in details_cache:
+            details_raw, details_path = eth_call(package, f"project-details-{contract[2:10]}-{project_id}", contract, "projectDetails(uint256)", project_id, block=finalized)
+            details_cache[(contract, project_id)] = {**decode_project_details(details_raw), "source": details_path}
+        details = dict(details_cache[(contract, project_id)])
+        details.pop("_description")
+        mint_facts, mint_raw = transaction_facts(package, f"mint-{contract[2:10]}-{token_id}", records[record_id]["recorded_mint_transaction"])
+        mint_transfers = [
+            {"log_index": hex_int(log["logIndex"], "mint"), "from": topic_address(log["topics"][1]), "to": topic_address(log["topics"][2])}
+            for log in mint_raw["receipt"]["logs"]
+            if str(log["address"]).lower() == contract
+            and len(log["topics"]) == 4
+            and log["topics"][0] == TRANSFER_TOPIC
+            and int(log["topics"][3], 16) == token_id
+        ]
+        if [t["from"] for t in mint_transfers] != [ZERO_ADDRESS]:
+            raise EvidenceError(f"{record_id}: recorded mint transaction does not mint token {token_id}")
+        mint_receipts[record_id] = mint_raw
+        works[record_id] = {
+            **records[record_id],
+            "chain": {
+                "contract": contract,
+                "contract_name": contracts[contract]["name"],
+                "contract_symbol": contracts[contract]["symbol"],
+                "core_type": contracts[contract]["core_type"],
+                "core_version": contracts[contract]["core_version"],
+                "token_id": token_id,
+                "project_id": project_id,
+                "project_id_source": project_path,
+                "token_id_div_1000000": token_id // 1_000_000,
+                "invocation": token_id % 1_000_000,
+                "project_rule_holds": project_id == token_id // 1_000_000,
+                "project_details": details,
+                "evidence_block": finalized,
+                "mint": {
+                    **mint_facts,
+                    "transfer_log": mint_transfers[0],
+                    "minted_through_separate_contract": mint_facts["to"] != contract,
+                },
+            },
+        }
+    squiggle_description = details_cache[(V0, 0)]["_description"]
+    return {"contracts": contracts, "works": works}, {"squiggle_description": squiggle_description, "mint_receipts": mint_receipts}
+
+
+def acquire_squiggle(package: Package, finalized: int, mint_6529: tuple[dict[str, Any], dict[str, Any]]) -> dict[str, Any]:
+    out: dict[str, Any] = {}
+
+    # Project state now.
+    token_info, token_info_path = eth_call(package, "squiggle-project-token-info", V0, "projectTokenInfo(uint256)", 0, block=finalized)
+    artist, price, invocations, max_invocations, active, payee, payee_pct = decode(
+        token_info, ["address", "uint256", "uint256", "uint256", "bool", "address", "uint256"]
+    )
+    script_info, script_info_path = eth_call(package, "squiggle-project-script-info", V0, "projectScriptInfo(uint256)", 0, block=finalized)
+    _, _script_count, _hashes, _, locked, paused = decode(script_info, ["string", "uint256", "uint256", "string", "bool", "bool"])
+    out["state_now"] = {
+        "evidence_block": finalized,
+        "artist_address": artist,
+        "price_per_token_in_wei": str(price),
+        "invocations": invocations,
+        "max_invocations": max_invocations,
+        "active": active,
+        "locked": locked,
+        "paused": paused,
+        "sources": {"projectTokenInfo(0)": token_info_path, "projectScriptInfo(0)": script_info_path},
+    }
+
+    # Simulations at the evidence block: what the contract accepts now.  No transaction is sent.
+    sims = {}
+    for label, signature, args, caller in (
+        ("sim-purchase-neutral-caller", "purchase(uint256)", (0,), NEUTRAL_CALLER),
+        ("sim-purchase-artist", "purchase(uint256)", (0,), artist),
+        ("sim-toggle-paused-artist", "toggleProjectIsPaused(uint256)", (0,), artist),
+        ("sim-toggle-paused-neutral-caller", "toggleProjectIsPaused(uint256)", (0,), NEUTRAL_CALLER),
+        ("sim-raise-max-invocations-artist", "updateProjectMaxInvocations(uint256,uint256)", (0, max_invocations + 1), artist),
+    ):
+        result, path = eth_call(package, label, V0, signature, *args, block=finalized, caller=caller, allow_error=True)
+        reverted = isinstance(result, dict)
+        sims[label] = {
+            "call": signature.split("(")[0] + "(" + ", ".join(str(arg) for arg in args) + ")",
+            "caller": caller,
+            "caller_role": "project 0 artist address" if caller == artist else "address with no Art Blocks role",
+            "block": finalized,
+            "reverted": reverted,
+            "revert_reason": revert_reason(result["error"]) if reverted else None,
+            "source": path,
+        }
+    out["simulations_at_evidence_block"] = sims
+
+    # Chromie Squiggle #6529 mint.
+    mint, mint_raw = mint_6529
+    if mint["transaction_hash"] != SQUIGGLE_6529_MINT_TX or mint["block_number"] != SQUIGGLE_6529_MINT_BLOCK:
+        raise EvidenceError("the recorded #6529 mint differs from the pinned transaction")
+    mint_logs = [
+        decode_mint_log(log)
+        for log in mint_raw["receipt"]["logs"]
+        if str(log["address"]).lower() == V0 and log["topics"][0] == V0_MINT_TOPIC
+    ]
+    token_6529 = [log for log in mint_logs if log["token_id"] == 6529]
+    if len(token_6529) != 1:
+        raise EvidenceError("mint receipt does not carry one Mint event for token 6529")
+    before = SQUIGGLE_6529_MINT_BLOCK - 1
+    pre_info, pre_info_path = eth_call(package, "squiggle-token-info-before-6529", V0, "projectTokenInfo(uint256)", 0, block=before, endpoint=ARCHIVE_RPC_URL)
+    pre_artist, pre_price, pre_invocations, pre_max, pre_active, _, _ = decode(pre_info, ["address", "uint256", "uint256", "uint256", "bool", "address", "uint256"])
+    pre_script, pre_script_path = eth_call(package, "squiggle-script-info-before-6529", V0, "projectScriptInfo(uint256)", 0, block=before, endpoint=ARCHIVE_RPC_URL)
+    pre_paused = decode(pre_script, ["string", "uint256", "uint256", "string", "bool", "bool"])[5]
+    out["token_6529_mint"] = {
+        **mint,
+        "mint_event": {**token_6529[0], "event": V0_MINT_SIGNATURE},
+        "minted_by_core_contract_function": mint["input_function"],
+        "separate_minter_contract": mint["to"] != V0,
+        "buyer_is_project_artist_address": mint["from"] == pre_artist,
+        "project_state_at_previous_block": {
+            "block": before,
+            "price_per_token_in_wei": str(pre_price),
+            "invocations": pre_invocations,
+            "max_invocations": pre_max,
+            "active": pre_active,
+            "paused": pre_paused,
+            "artist_address": pre_artist,
+            "endpoint": ARCHIVE_RPC_URL,
+            "sources": {"projectTokenInfo(0)": pre_info_path, "projectScriptInfo(0)": pre_script_path},
+        },
+    }
+
+    # The pause.
+    paused_states = {}
+    for block in (PAUSE_BLOCK - 1, PAUSE_BLOCK):
+        info, info_path = eth_call(package, f"squiggle-script-info-{block}", V0, "projectScriptInfo(uint256)", 0, block=block, endpoint=ARCHIVE_RPC_URL)
+        tinfo, tinfo_path = eth_call(package, f"squiggle-token-info-{block}", V0, "projectTokenInfo(uint256)", 0, block=block, endpoint=ARCHIVE_RPC_URL)
+        decoded = decode(tinfo, ["address", "uint256", "uint256", "uint256", "bool", "address", "uint256"])
+        paused_states[str(block)] = {
+            "paused": decode(info, ["string", "uint256", "uint256", "string", "bool", "bool"])[5],
+            "locked": decode(info, ["string", "uint256", "uint256", "string", "bool", "bool"])[4],
+            "invocations": decoded[2],
+            "price_per_token_in_wei": str(decoded[1]),
+            "artist_address": decoded[0],
+            "sources": {"projectScriptInfo(0)": info_path, "projectTokenInfo(0)": tinfo_path},
+        }
+    if paused_states[str(PAUSE_BLOCK - 1)]["paused"] or not paused_states[str(PAUSE_BLOCK)]["paused"]:
+        raise EvidenceError("pause flag does not change at the pinned block")
+    pause_tx, pause_raw = transaction_facts(package, "squiggle-pause", PAUSE_TX)
+    if pause_tx["block_number"] != PAUSE_BLOCK or pause_tx["input_function"] != "toggleProjectIsPaused(uint256)" or pause_tx["to"] != V0:
+        raise EvidenceError("pause transaction is not toggleProjectIsPaused on the core in the pinned block")
+    out["pause"] = {
+        "transaction": pause_tx,
+        "argument_project_id": decode("0x" + str(pause_raw["tx"]["input"])[10:], ["uint256"])[0],
+        "sender_is_project_artist_address": pause_tx["from"] == paused_states[str(PAUSE_BLOCK)]["artist_address"],
+        "state_before_and_after": paused_states,
+        "endpoint_for_state": ARCHIVE_RPC_URL,
+    }
+
+    # Last mints before the pause.
+    pre_logs, pre_logs_path = package.rpc(
+        "squiggle-mints-before-pause",
+        "eth_getLogs",
+        [{"address": V0, "fromBlock": hex(PAUSE_BLOCK - PRE_PAUSE_LOOKBACK), "toBlock": hex(PAUSE_BLOCK - 1), "topics": [V0_MINT_TOPIC, None, None, "0x" + word(0)]}],
+    )
+    pre_mints = [decode_mint_log(log) for log in pre_logs]
+    pre_mints.sort(key=lambda m: (m["block_number"], m["log_index"]))
+    last_pre = pre_mints[-1]
+    last_pre_tx, _ = transaction_facts(package, "squiggle-last-mint-before-pause", last_pre["transaction_hash"])
+    out["last_mint_before_pause"] = {
+        "mint_event": last_pre,
+        "mint_events_source": pre_logs_path,
+        "transaction": last_pre_tx,
+        "buyer_is_project_artist_address": last_pre_tx["from"] == paused_states[str(PAUSE_BLOCK)]["artist_address"],
+    }
+
+    # Census from the pause block to the evidence block: project 0 Mint events and Transfer events
+    # of token 9999 (and, by the shared topic filter, of token 0, which are ignored).
+    result = census(package, "census", V0, [[V0_MINT_TOPIC, TRANSFER_TOPIC], None, None, ["0x" + word(0), "0x" + word(9999)]], PAUSE_BLOCK, finalized)
+    mints = [decode_mint_log(log) | {"response_path": log["_response_path"]} for log in result["logs"] if log["topics"][0] == V0_MINT_TOPIC and int(log["topics"][3], 16) == 0]
+    transfers_9999 = [decode_transfer_log(log) | {"response_path": log["_response_path"]} for log in result["logs"] if log["topics"][0] == TRANSFER_TOPIC and int(log["topics"][3], 16) == 9999]
+    token_ids = [m["token_id"] for m in mints]
+    if token_ids != list(range(paused_states[str(PAUSE_BLOCK)]["invocations"], max_invocations)):
+        raise EvidenceError(f"post-pause mints are not the contiguous tokens up to the maximum: {token_ids[:3]}..{token_ids[-3:]}")
+
+    # Transactions of every post-pause mint, in batches.
+    hashes = sorted({m["transaction_hash"] for m in mints}, key=lambda h: min((m["block_number"], m["log_index"]) for m in mints if m["transaction_hash"] == h))
+    txs: dict[str, Any] = {}
+    batch_sources = []
+    for index in range(0, len(hashes), TX_BATCH):
+        chunk = hashes[index : index + TX_BATCH]
+        by_id, path = package.rpc_batch(
+            f"reserved-mint-transactions-{index // TX_BATCH + 1:02d}",
+            [(f"t{index + offset:04d}", "eth_getTransactionByHash", [h]) for offset, h in enumerate(chunk)],
+        )
+        batch_sources.append(path)
+        for offset, h in enumerate(chunk):
+            tx = by_id[f"t{index + offset:04d}"]
+            if str(tx["hash"]).lower() != h:
+                raise EvidenceError(f"batch answer for {h} carries another hash")
+            txs[h] = tx
+    rows = []
+    for m in mints:
+        tx = txs[m["transaction_hash"]]
+        rows.append(
+            {
+                "token_id": m["token_id"],
+                "block_number": m["block_number"],
+                "block_time": m.get("block_time") or (iso_from_unix(hex_int(tx["blockTimestamp"], "tx")) if "blockTimestamp" in tx else None),
+                "log_index": m["log_index"],
+                "transaction_hash": m["transaction_hash"],
+                "transaction_from": str(tx["from"]).lower(),
+                "transaction_to": str(tx["to"]).lower(),
+                "input_function": SELECTORS.get(str(tx["input"])[:10], str(tx["input"])[:10]),
+                "transaction_value_wei": str(hex_int(tx["value"], "tx")),
+                "mint_event_value_wei": m["value_wei"],
+                "recipient": m["to"],
+                "log_source": m["response_path"],
+            }
+        )
+    first_reserved, last_reserved = rows[0], rows[-1]
+
+    def project_state(label: str, block: int) -> dict[str, Any]:
+        info, info_path = eth_call(package, f"squiggle-script-info-{label}", V0, "projectScriptInfo(uint256)", 0, block=block, endpoint=ARCHIVE_RPC_URL)
+        tinfo, tinfo_path = eth_call(package, f"squiggle-token-info-{label}", V0, "projectTokenInfo(uint256)", 0, block=block, endpoint=ARCHIVE_RPC_URL)
+        decoded = decode(tinfo, ["address", "uint256", "uint256", "uint256", "bool", "address", "uint256"])
+        return {
+            "state_at_block": block,
+            "paused": decode(info, ["string", "uint256", "uint256", "string", "bool", "bool"])[5],
+            "artist_address": decoded[0],
+            "price_per_token_in_wei": str(decoded[1]),
+            "invocations": decoded[2],
+            "sources": {"projectScriptInfo(0)": info_path, "projectTokenInfo(0)": tinfo_path},
+        }
+
+    # Group the reserved mints by the contract each transaction called, and read the project's
+    # artist address and pause flag at the block before the first and the last transaction of each
+    # group.
+    groups: dict[str, list[dict[str, Any]]] = {}
+    for row in rows:
+        groups.setdefault(row["transaction_to"], []).append(row)
+    routes = []
+    for target, members in sorted(groups.items(), key=lambda item: item[1][0]["block_number"]):
+        tx_rows: dict[str, dict[str, Any]] = {}
+        for row in members:
+            tx_rows.setdefault(row["transaction_hash"], row)
+        first_tx, last_tx = members[0], members[-1]
+        checks = {"first_transaction": project_state(f"before-{first_tx['block_number']}", first_tx["block_number"] - 1)}
+        if last_tx["transaction_hash"] != first_tx["transaction_hash"]:
+            checks["last_transaction"] = project_state(f"before-{last_tx['block_number']}", last_tx["block_number"] - 1)
+        routes.append(
+            {
+                "transaction_to": target,
+                "called_contract_is_core": target == V0,
+                "token_count": len(members),
+                "token_ids": [members[0]["token_id"], members[-1]["token_id"]],
+                "token_ids_contiguous": [m["token_id"] for m in members] == list(range(members[0]["token_id"], members[-1]["token_id"] + 1)),
+                "transaction_count": len(tx_rows),
+                "first": {k: first_tx[k] for k in ("token_id", "block_number", "block_time", "transaction_hash")},
+                "last": {k: last_tx[k] for k in ("token_id", "block_number", "block_time", "transaction_hash")},
+                "transactions_by_sender": dict(Counter(row["transaction_from"] for row in tx_rows.values())),
+                "transactions_by_function": dict(Counter(row["input_function"] for row in tx_rows.values())),
+                "mint_event_values_wei": dict(Counter(row["mint_event_value_wei"] for row in members)),
+                "distinct_recipients": len({row["recipient"] for row in members}),
+                "project_state_before": checks,
+                "called_contract_was_artist_address": all(check["artist_address"] == target for check in checks.values()),
+                "sender_was_artist_address": all({r["transaction_from"] for r in tx_rows.values()} == {check["artist_address"]} for check in checks.values()),
+            }
+        )
+
+    # The rule that lets the artist address mint while the project is paused, shown by simulation at
+    # the block before the first mint through the second route (price 0 at that time).
+    rule_block = routes[1]["first"]["block_number"] - 1 if len(routes) > 1 else first_reserved["block_number"] - 1
+    rule_state = project_state(f"rule-{rule_block}", rule_block)
+    rule = {"block": rule_block, "state": rule_state}
+    for label, caller in (("neutral-caller", NEUTRAL_CALLER), ("artist-address", rule_state["artist_address"])):
+        sim_result, sim_path = eth_call(package, f"sim-purchase-{label}-{rule_block}", V0, "purchase(uint256)", 0, block=rule_block, endpoint=ARCHIVE_RPC_URL, caller=caller, allow_error=True)
+        reverted = isinstance(sim_result, dict)
+        rule[label] = {
+            "call": "purchase(0)",
+            "caller": caller,
+            "reverted": reverted,
+            "revert_reason": revert_reason(sim_result["error"]) if reverted else None,
+            "returned_token_id": None if reverted else decode(sim_result, ["uint256"])[0],
+            "source": sim_path,
+        }
+
+    out["reserved_mints"] = {
+        "token_range": [first_reserved["token_id"], last_reserved["token_id"]],
+        "count": len(rows),
+        "transaction_count": len(hashes),
+        "first": {k: first_reserved[k] for k in ("token_id", "block_number", "block_time", "transaction_hash")},
+        "last": {k: last_reserved[k] for k in ("token_id", "block_number", "block_time", "transaction_hash")},
+        "routes": routes,
+        "mint_event_values_wei": dict(Counter(row["mint_event_value_wei"] for row in rows)),
+        "distinct_recipients": len({row["recipient"] for row in rows}),
+        "minted_by_year": dict(Counter(row["block_time"][:4] for row in rows if row["block_time"])),
+        "pause_rule_simulation": rule,
+        "transaction_sources": batch_sources,
+        "table": "derived/squiggle-reserved-mints.json",
+    }
+    out["census"] = result["meta"]
+
+    # Chromie Squiggle #9999: its mint and every Transfer since.
+    mint_9999 = next(row for row in rows if row["token_id"] == 9999)
+    transfers_9999.sort(key=lambda t: (t["block_number"], t["log_index"]))
+    transfer_facts = []
+    for index, transfer in enumerate(transfers_9999):
+        facts, _ = transaction_facts(package, f"squiggle-9999-transfer-{index + 1}", transfer["transaction_hash"])
+        transfer_facts.append({**transfer, "transaction": facts})
+    owner_raw, owner_path = eth_call(package, "squiggle-9999-owner", V0, "ownerOf(uint256)", 9999, block=finalized)
+    owner = decode(owner_raw, ["address"])[0]
+    if transfers_9999[0]["from"] != ZERO_ADDRESS or transfers_9999[-1]["to"] != owner:
+        raise EvidenceError("token 9999 Transfer census does not run from its mint to its owner")
+    out["token_9999"] = {
+        "caip19": f"eip155:1/erc721:{V0}/9999",
+        "mint": mint_9999,
+        "transfers": transfer_facts,
+        "transfer_count": len(transfer_facts),
+        "owner_at_evidence_block": owner,
+        "owner_source": owner_path,
+        "census": "census",
+    }
+    package.write("derived/squiggle-reserved-mints.json", pretty_json({"rows": rows, "columns_note": "One row per Mint event of project 0 from the pause block to the evidence block; transaction fields come from the batched eth_getTransactionByHash responses listed in summary.json."}), "application/json")
+    return out
+
+
+def acquire_launch(package: Package) -> dict[str, Any]:
+    out: dict[str, Any] = {}
+    creation_tx, creation_raw = transaction_facts(package, "v0-creation", V0_CREATION_TX)
+    if str(creation_raw["receipt"].get("contractAddress", "")).lower() != V0:
+        raise EvidenceError("creation receipt does not name the core contract")
+    out["contract_creation"] = {**creation_tx, "contract_address": V0}
+    adds = {}
+    for project_id, (block, tx_hash) in PROJECT_ADDS.items():
+        before, before_path = eth_call(package, f"next-project-id-{block - 1}", V0, "nextProjectId()", block=block - 1, endpoint=ARCHIVE_RPC_URL)
+        after, after_path = eth_call(package, f"next-project-id-{block}", V0, "nextProjectId()", block=block, endpoint=ARCHIVE_RPC_URL)
+        if decode(before, ["uint256"])[0] != project_id or decode(after, ["uint256"])[0] != project_id + 1:
+            raise EvidenceError(f"nextProjectId does not step from {project_id} at block {block}")
+        tx, raw = transaction_facts(package, f"add-project-{project_id}", tx_hash)
+        if tx["block_number"] != block or tx["input_function"] != "addProject(uint256,bool)" or tx["to"] != V0:
+            raise EvidenceError(f"project {project_id} add transaction is not addProject on the core")
+        price, dynamic = decode("0x" + str(raw["tx"]["input"])[10:], ["uint256", "bool"])
+        adds[str(project_id)] = {
+            **tx,
+            "argument_price_per_token_in_wei": str(price),
+            "argument_dynamic": dynamic,
+            "next_project_id_before": project_id,
+            "next_project_id_after": project_id + 1,
+            "next_project_id_sources": [before_path, after_path],
+            "endpoint_for_state": ARCHIVE_RPC_URL,
+        }
+    out["project_adds"] = adds
+    token_topics = ["0x" + word(0), "0x" + word(1_000_000), "0x" + word(2_000_000)]
+    found = []
+    window_sources = []
+    for first, last in LAUNCH_WINDOWS:
+        logs, path = package.rpc(f"launch-token-zero-mints-{first}", "eth_getLogs", [{"address": V0, "fromBlock": hex(first), "toBlock": hex(last), "topics": [V0_MINT_TOPIC, None, token_topics]}])
+        window_sources.append(path)
+        found.extend(decode_mint_log(log) | {"response_path": path} for log in logs)
+    found.sort(key=lambda m: (m["block_number"], m["log_index"]))
+    if sorted(m["token_id"] for m in found) != [0, 1_000_000, 2_000_000]:
+        raise EvidenceError(f"launch windows do not hold exactly the three token-zero mints: {found}")
+    mints = []
+    for order, mint in enumerate(found, start=1):
+        tx, _ = transaction_facts(package, f"launch-mint-{mint['token_id']}", mint["transaction_hash"])
+        mints.append({"order": order, **mint, "transaction": tx})
+    out["token_zero_mints"] = mints
+    out["token_zero_mint_order"] = [m["token_id"] for m in mints]
+    out["log_windows"] = [{"from_block": a, "to_block": b, "source": p} for (a, b), p in zip(LAUNCH_WINDOWS, window_sources)]
+    return out
+
+
+def acquire_platform(package: Package) -> dict[str, Any]:
+    out: dict[str, Any] = {"token_api": {}}
+    for record_id, _, contract, token_id in WORKS:
+        url = f"{TOKEN_API}/{contract}/{token_id}"
+        data, record = package.http_get(f"raw/http/token-{contract[2:10]}-{token_id}.json", url)
+        out["token_api"][record_id] = {
+            "observation": record,
+            "fields": {key: data.get(key) for key in ("name", "artist", "platform", "series", "project_id", "contract_address", "tokenID", "collection_name", "minted", "license", "website")},
+        }
+
+    project_ids = sorted({f"{contract}-{token_id // 1_000_000}" for _, _, contract, token_id in WORKS} | {f"{V0}-1", f"{V0}-2"})
+    project_query = (
+        "query($ids:[String!]){ projects_metadata(where:{id:{_in:$ids}}, order_by:{id:asc}){ id contract_address project_id "
+        "name artist_name index series_id curation_status curation_status_display curation_status_override heritage_curation_status "
+        "vertical_name vertical { name display_name category_name } is_artblocks tags { tag_name } start_datetime activated_at "
+        "first_token_minted_at completed_at complete invocations max_invocations paused active locked } }"
+    )
+    projects, projects_record = package.graphql_query("projects", project_query, {"ids": project_ids})
+    contract_query = (
+        "query($addresses:[String!]){ contracts_metadata(where:{address:{_in:$addresses}}, order_by:{address:asc}){ address name "
+        "contract_type core_version bucket_name default_vertical { name } partner { id name } } }"
+    )
+    contracts, contracts_record = package.graphql_query("contracts", contract_query, {"addresses": list(CONTRACTS)})
+    verticals, verticals_record = package.graphql_query("verticals", "{ project_verticals(order_by:{name:asc}) { name display_name category_name active } }")
+    heritage_tags, heritage_record = package.graphql_query(
+        "heritage-tags",
+        "{ tags(where:{grouping_name:{_eq:heritage}}, order_by:{name:asc}) { name display_name type grouping_name status description tagline entity_tags_aggregate { aggregate { count } } } }",
+    )
+    ab500, ab500_record = package.graphql_query(
+        "ab500-projects",
+        "{ entity_tags(where:{tag_name:{_eq:\"ab500\"}}, order_by:{id:asc}) { tag_name project_id project_chain_id project { id contract_address project_id name "
+        "vertical_name heritage_curation_status is_artblocks start_datetime first_token_minted_at } } }",
+    )
+    outside, outside_record = package.graphql_query(
+        "is-artblocks-outside-ab500",
+        "{ total: projects_metadata_aggregate(where:{is_artblocks:{_eq:true}}) { aggregate { count } } "
+        "untagged: projects_metadata(where:{is_artblocks:{_eq:true}, _not:{tags:{tag_name:{_eq:\"ab500\"}}}}, order_by:{id:asc}) "
+        "{ id name vertical_name first_token_minted_at } }",
+    )
+
+    rows = [row["project"] for row in ab500["entity_tags"] if row["project"]]
+    first_mints = sorted(row["first_token_minted_at"] for row in rows if row["first_token_minted_at"])
+    starts = sorted(row["start_datetime"] for row in rows if row["start_datetime"])
+    out["graphql"] = {
+        "projects": {row["id"]: row for row in projects["projects_metadata"]},
+        "projects_source": projects_record,
+        "contracts": {row["address"]: row for row in contracts["contracts_metadata"]},
+        "contracts_source": contracts_record,
+        "verticals": verticals["project_verticals"],
+        "verticals_source": verticals_record,
+        "heritage_tags": heritage_tags["tags"],
+        "heritage_tags_source": heritage_record,
+    }
+    out["ab500"] = {
+        "tag_name": "ab500",
+        "tag_row": next(tag for tag in heritage_tags["tags"] if tag["name"] == "ab500"),
+        "tagged_project_count": len(rows),
+        "by_contract": dict(Counter(row["contract_address"] for row in rows)),
+        "by_vertical_name": dict(Counter(row["vertical_name"] for row in rows)),
+        "by_heritage_curation_status": dict(Counter(row["heritage_curation_status"] for row in rows)),
+        "is_artblocks_true": sum(1 for row in rows if row["is_artblocks"]),
+        "is_artblocks_false": [row["id"] for row in rows if not row["is_artblocks"]],
+        "first_token_minted_at_earliest": first_mints[0],
+        "first_token_minted_at_latest": first_mints[-1],
+        "start_datetime_earliest": starts[0],
+        "start_datetime_latest": starts[-1],
+        "projects_without_first_token_minted_at": [row["id"] for row in rows if not row["first_token_minted_at"]],
+        "is_artblocks_project_total": outside["total"]["aggregate"]["count"],
+        "is_artblocks_projects_without_tag": outside["untagged"],
+        "sources": [ab500_record, outside_record, heritage_record],
+    }
+    return out
+
+
+# ---------------------------------------------------------------------------------------------
+# Claims tested.  Each verdict is computed from the facts above: "true" when the facts match the
+# claim as written, "false" when they contradict it, "more_exact" when the claim holds in part or
+# the facts state it more exactly, and "not_shown_by_chain" for parts no read here can settle.
+
+
+def eth(wei: str | int) -> str:
+    value = int(wei)
+    whole, frac = divmod(value, 10**18)
+    return f"{whole}.{frac:018d}".rstrip("0").rstrip(".") + " ETH"
+
+
+def build_claims(summary: dict[str, Any]) -> list[dict[str, Any]]:
+    works = summary["works"]
+    squiggle = summary["squiggle"]
+    launch = summary["launch"]
+    ab500 = summary["ab500"]
+    claims: list[dict[str, Any]] = []
+
+    def add(claim_id: str, claim: str, verdict: str, finding: str, sources: list[str]) -> None:
+        if verdict not in {"true", "false", "more_exact", "not_shown_by_chain"}:
+            raise EvidenceError(f"{claim_id}: unknown verdict {verdict}")
+        claims.append({"id": claim_id, "claim": claim, "verdict": verdict, "finding": finding, "sources": sources})
+
+    # 1a. Chromie Squiggle #6529 mint.
+    mint = squiggle["token_6529_mint"]
+    state = mint["project_state_at_previous_block"]
+    ok = (
+        mint["block_time"].startswith("2021-01-15")
+        and int(mint["value_wei"]) == 35 * 10**15
+        and int(state["price_per_token_in_wei"]) == 35 * 10**15
+        and not state["paused"]
+        and state["active"]
+        and not mint["buyer_is_project_artist_address"]
+    )
+    add(
+        "1a",
+        "Chromie Squiggle #6529 was minted on 15 January 2021, during the public mint, for 0.035 ETH.",
+        "true" if ok else "more_exact",
+        f"Minted in transaction {mint['transaction_hash']}, block {mint['block_number']}, {mint['block_time']}, "
+        f"by a call to {mint['minted_by_core_contract_function']} on the original Art Blocks contract {V0} itself, sending "
+        f"{eth(mint['value_wei'])}. That contract sells tokens directly; no separate minter contract took part. At block "
+        f"{state['block']} the project price was {eth(state['price_per_token_in_wei'])}, the project was active and not paused, "
+        f"and {state['invocations']} of {state['max_invocations']} tokens existed. The buyer was not the project's artist address.",
+        [mint["transaction_source"], mint["receipt_source"], mint["block_source"], *state["sources"].values()],
+    )
+
+    # 1b. The pause and the reserved tokens.
+    pause = squiggle["pause"]
+    before = pause["state_before_and_after"][str(PAUSE_BLOCK - 1)]
+    last_public = squiggle["last_mint_before_pause"]
+    reserved = squiggle["reserved_mints"]
+    sims = squiggle["simulations_at_evidence_block"]
+    rule = reserved["pause_rule_simulation"]
+    description = squiggle["project_description_on_chain"]["text"]
+    if "permanently paused" not in description or "reserved for manual distribution" not in description:
+        raise EvidenceError("the on-chain Squiggle description no longer carries the pause text")
+    toggle_open = not sims["sim-toggle-paused-artist"]["reverted"]
+
+    def route_text(route: dict[str, Any]) -> str:
+        checks = route["project_state_before"]
+        artists = sorted({check["artist_address"] for check in checks.values()})
+        if route["called_contract_was_artist_address"]:
+            role = f"{route['transaction_to']} was the project artist address at the blocks checked"
+        elif route["sender_was_artist_address"]:
+            role = f"the sender was the project artist address at the blocks checked"
+        else:
+            role = f"the project artist address at the blocks checked was {', '.join(artists)}"
+        functions = ", ".join(f"{name} x{count}" for name, count in route["transactions_by_function"].items())
+        senders = ", ".join(f"{address} x{count}" for address, count in route["transactions_by_sender"].items())
+        values = ", ".join(f"{eth(value)} x{count}" for value, count in route["mint_event_values_wei"].items())
+        target = "the core contract" if route["called_contract_is_core"] else f"contract {route['transaction_to']}"
+        if route["token_count"] == 1:
+            tokens = f"token #{route['token_ids'][0]}"
+        elif route["token_ids_contiguous"]:
+            tokens = f"{route['token_count']} tokens, #{route['token_ids'][0]} to #{route['token_ids'][1]},"
+        else:
+            tokens = f"{route['token_count']} tokens between #{route['token_ids'][0]} and #{route['token_ids'][1]}"
+        if route["transaction_count"] == 1:
+            when = f"in 1 transaction at {route['first']['block_time']}"
+        else:
+            when = f"in {route['transaction_count']} transactions from {route['first']['block_time']} to {route['last']['block_time']}"
+        return f"{tokens} {when}, calling {target} ({functions}), sent by {senders}, with Mint event values {values}; {role}"
+
+    add(
+        "1b",
+        "Public minting was later permanently paused, and the remaining Squiggles were reserved for Snowfro to give out by hand.",
+        "more_exact",
+        "The project description stored on chain (projectDetails(0)) says: \"Public minting of the Chromie Squiggle is permanently "
+        "paused. They are now reserved for manual distribution to collectors and community members over a longer period of time.\" "
+        "It does not say who distributes them. "
+        f"The project artist address {pause['transaction']['from']} paused the project with toggleProjectIsPaused(0) in transaction "
+        f"{pause['transaction']['transaction_hash']}, block {pause['transaction']['block_number']}, {pause['transaction']['block_time']}, "
+        f"when {before['invocations']} tokens (#0 to #{before['invocations'] - 1}) existed. The last mint before the pause was "
+        f"#{last_public['mint_event']['token_id']}, block {last_public['mint_event']['block_number']}, {last_public['transaction']['block_time']}, "
+        f"bought for {eth(last_public['transaction']['value_wei'])} by an address that was not the artist address. "
+        f"The remaining {reserved['count']} tokens, #{reserved['token_range'][0]} to #{reserved['token_range'][1]}, were minted after the "
+        f"pause in {reserved['transaction_count']} transactions, from {reserved['first']['block_time']} to {reserved['last']['block_time']}, "
+        f"to {reserved['distinct_recipients']} distinct recipient addresses: "
+        + "; ".join(route_text(route) for route in reserved["routes"])
+        + f". While the project is paused the contract accepts a purchase only from its artist address: at block {rule['block']} "
+        f"(paused {str(rule['state']['paused']).lower()}, price {eth(rule['state']['price_per_token_in_wei'])}), a simulated purchase(0) "
+        f"from an address with no Art Blocks role reverts with \"{rule['neutral-caller']['revert_reason']}\", and the same call from the "
+        f"artist address {rule['state']['artist_address']} returns token {rule['artist-address']['returned_token_id']}. "
+        "The contract names the artist of project 0 \"Snowfro\"; the chain does not show who controls the artist addresses. "
+        "\"Permanently\" is the description's word, not a contract rule: at the evidence block a simulated toggleProjectIsPaused(0) "
+        f"from the artist address {'succeeds, so the pause flag can still be switched' if toggle_open else 'reverts'}. Minting is closed "
+        f"for another reason: invocations equal the maximum ({squiggle['state_now']['invocations']} of {squiggle['state_now']['max_invocations']}), "
+        f"a simulated purchase(0) reverts with \"{sims['sim-purchase-neutral-caller']['revert_reason']}\", and a simulated rise of the "
+        f"maximum by the artist address reverts with \"{sims['sim-raise-max-invocations-artist']['revert_reason']}\".",
+        [
+            squiggle["project_description_on_chain"]["source"],
+            pause["transaction"]["transaction_source"],
+            *before["sources"].values(),
+            *pause["state_before_and_after"][str(PAUSE_BLOCK)]["sources"].values(),
+            last_public["mint_events_source"],
+            last_public["transaction"]["transaction_source"],
+            *reserved["transaction_sources"],
+            *(source for route in reserved["routes"] for check in route["project_state_before"].values() for source in check["sources"].values()),
+            *rule["state"]["sources"].values(),
+            rule["neutral-caller"]["source"],
+            rule["artist-address"]["source"],
+            *(sim["source"] for sim in sims.values()),
+            reserved["table"],
+        ],
+    )
+
+    # 1c. Chromie Squiggle #9999.
+    t9999 = squiggle["token_9999"]
+    mint9999 = t9999["mint"]
+    route9999 = next(route for route in reserved["routes"] if route["transaction_to"] == mint9999["transaction_to"])
+    later = t9999["transfers"][1:]
+    add(
+        "1c",
+        "LACMA's Chromie Squiggle #9999 was a gift of the artist in 2024.",
+        "not_shown_by_chain",
+        f"Token #9999 was minted in transaction {mint9999['transaction_hash']}, block {mint9999['block_number']}, {mint9999['block_time']}: "
+        f"{mint9999['transaction_from']} called contract {mint9999['transaction_to']} (selector {mint9999['input_function']}), "
+        f"{'which was the project artist address at the block before' if route9999['called_contract_was_artist_address'] else 'which was not the project artist address'}, "
+        f"sending {eth(mint9999['transaction_value_wei'])}, and the token was minted to {mint9999['recipient']}. "
+        + " ".join(
+            f"On {t['block_time']} (block {t['block_number']}, transaction {t['transaction_hash']}) {t['from']} transferred it to {t['to']} "
+            f"with {t['transaction']['input_function'] or t['transaction']['input_selector']}."
+            for t in later
+        )
+        + f" The census finds {t9999['transfer_count']} Transfer events for the token in all, and ownerOf(9999) at the evidence block is "
+        f"{t9999['owner_at_evidence_block']}. Both events fall in 2024. The chain cannot show who controls these addresses, whether the "
+        "holder is LACMA, or whether either step was a gift, a sale or a loan.",
+        [mint9999["log_source"], *reserved["transaction_sources"], t9999["owner_source"], *(t["transaction"]["transaction_source"] for t in t9999["transfers"]), *(t["response_path"] for t in t9999["transfers"])],
+    )
+
+    # 1d. Invocations.
+    now = squiggle["state_now"]
+    add(
+        "1d",
+        "Chromie Squiggle maximum invocations and the invocation count now.",
+        "true",
+        f"projectTokenInfo(0) at block {now['evidence_block']}: maxInvocations {now['max_invocations']}, invocations {now['invocations']}; "
+        f"projectScriptInfo(0): paused {str(now['paused']).lower()}, locked {str(now['locked']).lower()}.",
+        list(now["sources"].values()),
+    )
+
+    # 2. Project numbers and categories.
+    def category(rid: str) -> str:
+        work = works[rid]
+        project = work["art_blocks"]["graphql_project"]
+        token = work["art_blocks"]["token_api"]["fields"]
+        vertical = project["vertical"] or {}
+        return (
+            f"{work['preferred_label']}: contract {work['contract']} (name() \"{work['chain']['contract_name']}\", symbol() "
+            f"\"{work['chain']['contract_symbol']}\"), token {work['token_id']}, tokenIdToProjectId {work['chain']['project_id']}, "
+            f"projectDetails name \"{work['chain']['project_details']['project_name']}\", artist \"{work['chain']['project_details']['artist']}\". "
+            f"Token API platform \"{token['platform']}\", series {json.dumps(token['series'])}. GraphQL curation_status "
+            f"\"{project['curation_status']}\", curation_status_display \"{project['curation_status_display']}\", vertical_name "
+            f"\"{project['vertical_name']}\" (display_name \"{vertical.get('display_name')}\", category_name \"{vertical.get('category_name')}\"), "
+            f"heritage_curation_status {json.dumps(project['heritage_curation_status'])}, is_artblocks {str(project['is_artblocks']).lower()}."
+        )
+
+    def sources(rid: str) -> list[str]:
+        work = works[rid]
+        return [work["chain"]["project_id_source"], work["chain"]["project_details"]["source"], *work["art_blocks"]["sources"]]
+
+    for claim_id, rid, label, status, number in (
+        ("2a", "6529NM-W-0060", "Chromie Squiggle is Curated, project 0.", "curated", 0),
+        ("2b", "6529NM-W-0001", "CENTURY is Curated, project 100.", "curated", 100),
+        ("2c", "6529NM-W-0005", "Phototaxis is Playground, project 164.", "playground", 164),
+        ("2d", "6529NM-W-0004", "Pre-Process is Curated, project 383.", "curated", 383),
+    ):
+        project = works[rid]["art_blocks"]["graphql_project"]
+        number_ok = works[rid]["chain"]["project_id"] == number
+        if number_ok and project["curation_status"] == status and project["vertical_name"] == status:
+            verdict = "true"
+        elif number_ok and (project["vertical_name"] == status or project["curation_status_display"] == status):
+            verdict = "more_exact"
+        else:
+            verdict = "false"
+        note = ""
+        if verdict == "more_exact":
+            note = (
+                f" Art Blocks presents the project as {status} (vertical_name, curation_status_display and the token API platform), "
+                f"while its curation_status field reads \"{project['curation_status']}\"."
+            )
+        add(claim_id, label, verdict, category(rid) + note, sources(rid))
+
+    rooms = works["6529NM-W-0006"]
+    add(
+        "2e",
+        "923 EMPTY ROOMS is \"Art Blocks x Bright Moments\".",
+        "true" if rooms["chain"]["contract_name"] == "Art Blocks x Bright Moments" else "more_exact",
+        category("6529NM-W-0006"),
+        sources("6529NM-W-0006") + [summary["contracts"][ABXBM]["name_source"]],
+    )
+
+    tv = works["6529NM-W-0029"]
+    contract_row = tv["art_blocks"]["graphql_contract"] or {}
+    add(
+        "2f",
+        "Themes and Variations #210 is on Sotheby's Gen Art contract 0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d, \"powered by Art Blocks\".",
+        "more_exact",
+        category("6529NM-W-0029")
+        + f" The contract's coreType() is \"{tv['chain']['core_type']}\" and coreVersion() \"{tv['chain']['core_version']}\", an Art Blocks "
+        f"Engine core. Art Blocks' GraphQL lists the contract as name \"{contract_row.get('name')}\", contract_type "
+        f"\"{contract_row.get('contract_type')}\", partner {json.dumps(contract_row.get('partner'), ensure_ascii=False)}. The words "
+        "\"powered by Art Blocks\" appear in neither source, and the name stored on chain has no apostrophe.",
+        sources("6529NM-W-0029") + [summary["contracts"][SOTHEBYS]["name_source"], summary["contracts"][SOTHEBYS]["core_type_source"]],
+    )
+
+    nihilo = works["6529NM-W-0007"]
+    nproject = nihilo["art_blocks"]["graphql_project"]
+    add(
+        "2g",
+        "Ex Nihilo (Cosmos) #248 is from 2026.",
+        "true" if nihilo["chain"]["mint"]["block_time"].startswith("2026") else "false",
+        f"Token #248 was minted in transaction {nihilo['chain']['mint']['transaction_hash']}, block {nihilo['chain']['mint']['block_number']}, "
+        f"{nihilo['chain']['mint']['block_time']}, on contract {nihilo['contract']} (name() \"{nihilo['chain']['contract_name']}\", "
+        f"project {nihilo['chain']['project_id']}). Art Blocks' GraphQL gives the project first_token_minted_at "
+        f"{nproject['first_token_minted_at']}, start_datetime {nproject['start_datetime']} and completed_at {nproject['completed_at']}.",
+        [nihilo["chain"]["mint"]["transaction_source"], nihilo["chain"]["mint"]["block_source"], *sources("6529NM-W-0007")],
+    )
+
+    first_five = ("6529NM-W-0060", "6529NM-W-0001", "6529NM-W-0005", "6529NM-W-0004", "6529NM-W-0006")
+    tagged = {rid: works[rid]["art_blocks"]["ab500_tagged"] for rid in first_five}
+    untagged = ab500["is_artblocks_projects_without_tag"]
+    tag = ab500["tag_row"]
+    add(
+        "2h",
+        "The first five (Chromie Squiggle, CENTURY, Phototaxis, Pre-Process, 923 EMPTY ROOMS) belong to Art Blocks' first 500, the set the platform itself marks, from November 2020 to December 2025.",
+        "more_exact" if all(tagged.values()) else "false",
+        f"Art Blocks' GraphQL marks the set with the project tag name \"ab500\" (display_name \"{tag['display_name']}\", grouping_name "
+        f"\"{tag['grouping_name']}\", status \"{tag['status']}\", description {json.dumps(tag['description'])}), held by "
+        f"{ab500['tagged_project_count']} projects on {len(ab500['by_contract'])} contracts. Those projects' heritage_curation_status is "
+        "\"ab500\" or, for Curated Series members, \"curated series 1\" to \"curated series 8\". "
+        f"{'All five projects carry the tag' if all(tagged.values()) else 'Not all five projects carry the tag'}; Ex Nihilo (Cosmos) and "
+        "Themes and Variations do not. The set is not the first 500 project numbers: it includes "
+        f"{len(ab500['is_artblocks_false'])} projects that GraphQL gives is_artblocks false (on the Art Blocks x Pace, Art Blocks x "
+        f"Bright Moments and Explorations contracts) and leaves out {len(untagged)} of the {ab500['is_artblocks_project_total']} "
+        f"is_artblocks projects ({', '.join(row['name'] for row in untagged)}). Its projects' first_token_minted_at runs from "
+        f"{ab500['first_token_minted_at_earliest']} to {ab500['first_token_minted_at_latest']}, and their start_datetime from "
+        f"{ab500['start_datetime_earliest']} to {ab500['start_datetime_latest']}.",
+        [source["response_path"] for source in ab500["sources"]] + [works[rid]["art_blocks"]["sources"][0] for rid in first_five[:1]],
+    )
+
+    # 3. The launch.
+    adds = launch["project_adds"]
+    order = launch["token_zero_mints"]
+    names = {0: "Chromie Squiggle #0", 1_000_000: "Genesis #0", 2_000_000: "Construction Token #0"}
+    same_day = all(a["block_time"].startswith("2020-11-27") for a in adds.values()) and all(
+        m["transaction"]["block_time"].startswith("2020-11-27") for m in order
+    )
+    add(
+        "3a",
+        "Chromie Squiggle (project 0), Genesis (project 1) and Construction Token (project 2) were all released on 27 November 2020.",
+        "true" if same_day else "more_exact",
+        "On the original Art Blocks contract, created in transaction "
+        f"{launch['contract_creation']['transaction_hash']}, block {launch['contract_creation']['block_number']}, "
+        f"{launch['contract_creation']['block_time']}, addProject(uint256,bool) added "
+        + "; ".join(
+            f"project {pid} in block {a['block_number']}, {a['block_time']}, transaction {a['transaction_hash']}, price "
+            f"{eth(a['argument_price_per_token_in_wei'])}"
+            for pid, a in sorted(adds.items())
+        )
+        + ". Each project's token 0 was minted later the same UTC day (claim 3b). The chain records no separate release event.",
+        [launch["contract_creation"]["receipt_source"], *(a["transaction_source"] for a in adds.values()), *(p for a in adds.values() for p in a["next_project_id_sources"])],
+    )
+    add(
+        "3b",
+        "Construction Token #0 was minted before Genesis #0 and Chromie Squiggle #0.",
+        "true" if launch["token_zero_mint_order"][0] == 2_000_000 else "false",
+        "Token-0 mints in block and log order: "
+        + "; ".join(
+            f"{names[m['token_id']]} in block {m['block_number']}, log {m['log_index']}, {m['transaction']['block_time']}, transaction "
+            f"{m['transaction_hash']}, sent from {m['transaction']['from']} with {eth(m['transaction']['value_wei'])}"
+            for m in order
+        )
+        + ".",
+        [*(w["source"] for w in launch["log_windows"]), *(m["transaction"]["transaction_source"] for m in order), *(m["transaction"]["block_source"] for m in order)],
+    )
+    return claims
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--replace", action="store_true", help="remove this package's earlier outputs first")
+    args = parser.parse_args()
+    outputs = [PACKAGE / name for name in ("raw", "derived", "summary.json", "manifest.json")]
+    if any(path.exists() for path in outputs):
+        if not args.replace:
+            raise EvidenceError("earlier outputs exist; pass --replace to remove raw/, derived/, summary.json and manifest.json")
+        for path in outputs:
+            if path.is_dir():
+                shutil.rmtree(path)
+            elif path.exists():
+                path.unlink()
+
+    package = Package(PACKAGE)
+    observed_at = utc_now()
+    chain_id, _ = package.rpc("chain-id", "eth_chainId", [])
+    if chain_id != "0x1":
+        raise EvidenceError("primary endpoint is not Ethereum mainnet")
+    archive_chain_id, _ = package.rpc("archive-chain-id", "eth_chainId", [], endpoint=ARCHIVE_RPC_URL)
+    if archive_chain_id != "0x1":
+        raise EvidenceError("archive endpoint is not Ethereum mainnet")
+    finalized_block, finalized_path = package.rpc("finalized-block", "eth_getBlockByNumber", ["finalized", False])
+    finalized = hex_int(finalized_block["number"], "finalized")
+    evidence_block = {
+        "block_number": finalized,
+        "block_hash": str(finalized_block["hash"]).lower(),
+        "block_time": iso_from_unix(hex_int(finalized_block["timestamp"], "finalized")),
+        "tag": "finalized",
+        "source": finalized_path,
+    }
+
+    records = read_records()
+    works_part, extra = acquire_works(package, finalized, records)
+    squiggle = acquire_squiggle(
+        package,
+        finalized,
+        ({k: v for k, v in works_part["works"]["6529NM-W-0060"]["chain"]["mint"].items() if k not in ("transfer_log", "minted_through_separate_contract")}, extra["mint_receipts"]["6529NM-W-0060"]),
+    )
+    squiggle["project_description_on_chain"] = {
+        "text": extra["squiggle_description"],
+        "read": "projectDetails(0) on the original Art Blocks contract",
+        "source": works_part["works"]["6529NM-W-0060"]["chain"]["project_details"]["source"],
+        "evidence_block": finalized,
+    }
+    launch = acquire_launch(package)
+    platform = acquire_platform(package)
+
+    for record_id, work in works_part["works"].items():
+        project_key = f"{work['contract']}-{work['chain']['project_id']}"
+        project = platform["graphql"]["projects"].get(project_key)
+        if project is None:
+            raise EvidenceError(f"GraphQL has no project {project_key}")
+        work["art_blocks"] = {
+            "token_api": platform["token_api"][record_id],
+            "graphql_project": {
+                key: project.get(key)
+                for key in (
+                    "id", "name", "artist_name", "curation_status", "curation_status_display", "curation_status_override",
+                    "heritage_curation_status", "vertical_name", "vertical", "is_artblocks", "tags", "start_datetime",
+                    "first_token_minted_at", "completed_at", "invocations", "max_invocations",
+                )
+            },
+            "graphql_contract": platform["graphql"]["contracts"].get(work["contract"]),
+            "ab500_tagged": any(tag["tag_name"] == "ab500" for tag in project.get("tags") or []),
+            "sources": [platform["graphql"]["projects_source"]["response_path"], platform["graphql"]["contracts_source"]["response_path"], platform["token_api"][record_id]["observation"]["path"]],
+        }
+
+    summary = {
+        "package": "artblocks-project-facts",
+        "observed_at": observed_at,
+        "endpoints": {
+            "primary_rpc": PRIMARY_RPC_URL,
+            "archive_rpc": ARCHIVE_RPC_URL,
+            "token_api": TOKEN_API,
+            "graphql": GRAPHQL_URL,
+            "primary_rpc_note": "Current state, blocks, transactions, receipts and logs. The endpoint keeps no state older than recent blocks, so historical eth_call reads go to the archive endpoint.",
+        },
+        "chain_id": 1,
+        "evidence_block": evidence_block,
+        "contracts": works_part["contracts"],
+        "works": works_part["works"],
+        "squiggle": squiggle,
+        "launch": launch,
+        "ab500": platform["ab500"],
+        "art_blocks_verticals": platform["graphql"]["verticals"],
+        "art_blocks_heritage_tags": platform["graphql"]["heritage_tags"],
+        "calls": package.calls,
+        "http": package.http,
+        "graphql": package.graphql,
+        "non_claims": [
+            "Event lineage and custody are not a legal title chain.",
+            "No person or organization is inferred from any address. Where this summary names an artist, it repeats the name a contract or Art Blocks stores.",
+            "Art Blocks token API and GraphQL responses are mutable platform data, observed at the recorded times.",
+            "A Transfer or Mint event does not show whether a transfer was a gift, a sale or a loan.",
+        ],
+    }
+    summary["claims_tested"] = build_claims(summary)
+    package.finish(summary)
+    print(f"wrote {len(package.entries)} files; evidence block {finalized}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

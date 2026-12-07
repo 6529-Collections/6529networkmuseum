@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xe04f3ca201d4ca31d1adf5435daa275a5bd5758fdb74a984f9148b69c8e322af"
+      "digest": "0xb78bb86609093b732fdc8ac1d1da4b985294a4bbb2c71fb22d33a703413f5f01"
     },
-    "effectiveAt": 1785652200,
+    "effectiveAt": 1796601540,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/works/6529NM-W-0001",
     "constructor": {
-      "id": "codex-task:magnum-completed-accession-correction-2026-08-12",
-      "observed_at": "2026-08-12T23:15:00Z",
+      "id": "claude-code-task:artblocks-project-facts-2026-12-06",
+      "observed_at": "2026-12-06T23:59:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-12T23:15:00Z",
-    "effective_at": "2026-08-02T06:30:00Z",
+    "created_at": "2026-12-06T23:59:00Z",
+    "effective_at": "2026-12-06T23:59:00Z",
     "entity_id": "6529NM-W-0001",
     "entity_status": "review_pending",
     "entity_type": "WORK",
@@ -50,9 +50,9 @@
       "6529NM-MED-0001",
       "6529NM-MED-0002"
     ],
-    "observed_at": "2026-08-02T06:30:00Z",
+    "observed_at": "2026-12-06T23:59:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:0aa842df2cb39960e3ccb8da138576954cd79b76fa39288b1bc5957a750978c4",
+    "payload_sha256": "sha256:9e4555cbc4b126337baa2bd49dab12e26f74d6a763aeb4232b3088cb84bd647f",
     "preferred_label": "CENTURY #31",
     "profile": {
       "accession_entity_ids": [
@@ -214,6 +214,37 @@
         "notes": "The existing Work Description carries the token identity; minting remains a separate fact from accession.",
         "status": "verified"
       },
+      "platform_project": {
+        "art_blocks": {
+          "ab500": true,
+          "curation_status": "curated",
+          "heritage_curation_status": "curated series 3",
+          "vertical_category_name": "collections",
+          "vertical_display_name": "curated",
+          "vertical_name": "curated"
+        },
+        "as_of": "2026-12-06T23:12:23Z",
+        "contract": "eip155:1:0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270",
+        "contract_name": "Art Blocks",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Contract name() and project ID at finalized Ethereum block 26574371",
+            "observed_at": "2026-12-06T23:12:23Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Art Blocks project fields from the Art Blocks GraphQL API",
+            "observed_at": "2026-12-06T23:50:04.434Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+          }
+        ],
+        "notes": "The contract's name() and the project ID (tokenIdToProjectId of each Work's token) were read from Ethereum at finalized block 26574371. The art_blocks values are Art Blocks' own project fields, copied as its GraphQL API returned them on 6 December 2026; ab500 is true when the project carries Art Blocks' ab500 tag.",
+        "platform": "Art Blocks",
+        "project_id": 100,
+        "status": "verified"
+      },
       "profile_type": "WORK",
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
@@ -228,7 +259,7 @@
     "record_id": "6529NM-W-0001",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ACC-2026-001",
       "6529NM-ACC-ENT-0001",
@@ -273,7 +304,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.001/media-presentation-amendment-2026-08-09.json"
         }
       ],
-      "observed_at": "2026-08-02T06:30:00Z",
+      "observed_at": "2026-12-06T23:59:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-W-0001",

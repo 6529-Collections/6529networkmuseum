@@ -126,6 +126,7 @@
         "component_references": {"type": "array", "uniqueItems": true, "items": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/typedReference"}},
         "manifestation_references": {"type": "array", "uniqueItems": true, "items": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/typedReference"}},
         "identity_boundary": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/nonEmpty"},
+        "platform_project": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/platformProject"},
         "evidence_refs": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/evidenceRefs"}
       },
       "required": ["profile_type", "creator_entity_ids", "title", "creation_date", "medium", "work_lifecycle_status", "current_museum_relation", "mint_fact", "collection_membership", "project_or_series_entity_ids", "acquisition_entity_ids", "program_entity_ids", "accession_entity_ids", "lifecycle_observations", "component_references", "manifestation_references", "identity_boundary", "evidence_refs"],
@@ -142,6 +143,7 @@
         "work_entity_ids": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/nonEmptyEntityIds"},
         "ownership_boundary": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/nonEmpty"},
         "source_record_ids": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/sourceRecordIds"},
+        "platform_project": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/platformProject"},
         "evidence_refs": {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/evidenceRefs"}
       },
       "required": ["profile_type", "project_type", "project_relation_basis", "scope_statement", "agent_entity_ids", "work_entity_ids", "ownership_boundary", "source_record_ids", "evidence_refs"],

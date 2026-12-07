@@ -16,6 +16,7 @@ from typing import Any
 
 from Crypto.Hash import keccak
 
+import art_blocks_project_facts
 import artist_public_collections
 from canonical import canonicalize
 import salgado_public_entities
@@ -1032,7 +1033,10 @@ def media_profile(role: str, locator_uri: str | None, repository_path: str | Non
 # appends its own records through ``add_records`` and names its constructor in
 # ``ACTOR``. Its review state is replayed separately, so an added scope never
 # changes an earlier review binding. A new scope adds one import and one entry.
-SCOPED_EXTENSIONS = (assembly_artists_b01, assembly_artists_b07, assembly_artists_b09, assembly_objects_o1_entities, assembly_objects_o2_public_entities)
+# The Assembly modules among them run in ASSEMBLY_MODULES order;
+# art_blocks_project_facts runs last, because it amends Works and series that
+# earlier steps build and extend.
+SCOPED_EXTENSIONS = (assembly_artists_b01, assembly_artists_b07, assembly_artists_b09, assembly_objects_o1_entities, assembly_objects_o2_public_entities, art_blocks_project_facts)
 
 
 def scoped_extension_modules() -> list[Any]:
@@ -1882,16 +1886,38 @@ def build_records(
     squiggle_artist_holdings = [
         artist_public_collections.holding_evidence(item)
         for item in (
+            # The museum's page answered 404 on 6 December 2026; the record is
+            # read in an Internet Archive capture
+            # (evidence/chromie-squiggle-series-community/summary.json).
+            artist_public_collections.holding("Institute of Contemporary Art, Miami", None, "Chromie Squiggle #3650",
+                                              "accessioned 2024; Internet Archive capture of 10 April 2026 of the collection object page, which answered 404 on 6 December 2026",
+                                              "https://web.archive.org/web/20260410124938/https://icamiami.org/artwork/erick-calderon-snowfro-chromie-squiggle-3650/", "2026-12-06T23:01:41.843Z"),
             artist_public_collections.holding("Los Angeles County Museum of Art", None, "Chromie Squiggle 9,999", "M.2024.109",
                                               "https://collections.lacma.org/object/278760", "2026-11-29T13:55:25Z"),
+            # moma.org answered 403 to the Museum's requests; MoMA's published
+            # collection dataset holds the eight rows
+            # (evidence/chromie-squiggle-series-sources/summary.json).
+            artist_public_collections.holding("The Museum of Modern Art", "New York", "Chromie Squiggle #9681",
+                                              "412–419.2025; read from MoMA's published collection data",
+                                              "https://www.moma.org/collection/works/503617", "2026-12-06T23:00:31.902Z"),
             artist_public_collections.holding("Toledo Museum of Art", None, "Chromie Squiggle #1458", "2025.18; page of the exhibition Infinite Images: The Art of Algorithms",
                                               "https://infiniteimages.toledomuseum.org/?p=297", "2026-11-29T13:55:25Z"),
         )
+    ]
+    # The launch of Art Blocks on 27 November 2020, the pause of Chromie Squiggle's
+    # public mint and the mints through the project's artist address are read from
+    # Ethereum; the names and artists of projects 1 and 2 from Art Blocks' API.
+    squiggle_launch_evidence = [
+        evidence("Art Blocks launch, Chromie Squiggle pause and reserved mints, read from Ethereum",
+                 art_blocks_project_facts.EVIDENCE_PATH, art_blocks_project_facts.AS_OF, "A"),
+        evidence("Names and artists of Art Blocks projects 0, 1 and 2 from the Art Blocks GraphQL API",
+                 art_blocks_project_facts.EVIDENCE_PATH, art_blocks_project_facts.ART_BLOCKS_API_AT, "B"),
     ]
     squiggle_project_evidence = [
         squiggle_evidence("Chromie Squiggle project study", squiggle_paths["project"], "E"),
         squiggle_evidence("On-chain project script", SQUIGGLE_SCRIPT_PATH, "A"),
         squiggle_evidence("On-chain project and token state", SQUIGGLE_TECHNICAL_SUMMARY_PATH, "A"),
+        *squiggle_launch_evidence,
     ]
     squiggle_work_evidence = [
         squiggle_evidence("Chromie Squiggle #6529 object entry", squiggle_paths["object_entry"], "E"),
@@ -1909,9 +1935,9 @@ def build_records(
         "profile_type": "ARTIST",
         "authority": {"authority_status": "established", "authority_record_ids": [], "evidence_refs": squiggle_artist_evidence},
         "practice": {
-            "summary": "Snowfro, the artist Erick Calderon, born in Mexico City in 1981 and working in Houston, wrote Chromie Squiggle, a short p5.js program that draws a coloured line from a token's hash, and built Art Blocks, the platform on which it was released as project 0 in November 2020 and on which a collector's mint supplies the hash. Squiggles are in the collections of the Los Angeles County Museum of Art and the Toledo Museum of Art.",
+            "summary": "Snowfro, the artist Erick Calderon, born in Mexico City in 1981 and working in Houston, wrote Chromie Squiggle, a short p5.js program that draws a coloured line from a token's hash, and built Art Blocks, the platform on which a collector's mint supplies the hash. Art Blocks opened on 27 November 2020 with three projects on its first contract: Chromie Squiggle as project 0, Genesis by DCA as project 1 and Construction Token by Jeff Davis as project 2. Squiggles are in the collections of the Los Angeles County Museum of Art, the Institute of Contemporary Art, Miami, the Toledo Museum of Art and the Museum of Modern Art.",
             "areas": ["generative art", "creative coding", "on-chain software", "platform building"],
-            "evidence_refs": [*squiggle_artist_evidence, *squiggle_artist_holdings],
+            "evidence_refs": [*squiggle_artist_evidence, *squiggle_launch_evidence, *squiggle_artist_holdings],
         },
         "name_variants": names("Snowfro", "museum_record", [SQUIGGLE_OBJECT_ID], SQUIGGLE_AT) + names("Erick Calderon", "museum_record", [SQUIGGLE_OBJECT_ID], SQUIGGLE_AT),
     }, [SQUIGGLE_OBJECT_ID], squiggle_artist_evidence)
@@ -1919,7 +1945,7 @@ def build_records(
         "profile_type": "PROJECT_OR_SERIES",
         "project_type": "project",
         "project_relation_basis": "source_project_record",
-        "scope_statement": "Chromie Squiggle is Art Blocks project 0, released on 27 November 2020: one p5.js script, stored and locked on the original Art Blocks contract, that draws each of its 10,000 outputs from a token hash. Minting is paused and every output exists.",
+        "scope_statement": "Chromie Squiggle is one p5.js script, stored and locked on the original Art Blocks contract, that draws each of its 10,000 outputs from a token hash. Art Blocks entered it as project 0 on 27 November 2020, with Genesis (project 1) and Construction Token (project 2). Public minting ran until 16 January 2021, when the project's artist address paused it with 9,037 outputs minted; the other 963 were minted through the project's artist address up to August 2024, for distribution by hand.",
         "agent_entity_ids": [squiggle_artist],
         "work_entity_ids": [squiggle_work],
         "ownership_boundary": "The project is the artist's release on the Art Blocks platform. The Museum holds one of its tokens through a separate purchase accession.",
@@ -2988,6 +3014,11 @@ def build_records(
     # Sourced public-collection holdings amend existing ARTIST records in their
     # own review scope, leaving every earlier review binding unchanged.
     artist_public_collections.add_records(sys.modules[__name__], records, public_collections_review_arguments)
+    # Art Blocks project facts amend the Art Blocks Works and their series in a
+    # review scope of their own, after every other step has built them.
+    art_blocks_project_facts.add_records(
+        sys.modules[__name__], records, (scoped_review_arguments or {}).get(art_blocks_project_facts.ACTOR)
+    )
 
     if used_relation_keys != set(relation_indexes):
         raise ValueError(f"relation identity inventory mismatch: missing={sorted(set(relation_indexes) - used_relation_keys)}, unused={sorted(used_relation_keys - set(relation_indexes))}")

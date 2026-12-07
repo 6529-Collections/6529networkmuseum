@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xdd8323ce65bcbfa566ca91bc4e8ce56bb0d83e7775a7ca8036a3d0c914854273"
+      "digest": "0xaf386e76907906f634ddd9ffd36050f570597892be354f87f5b696177d8d3ff6"
     },
-    "effectiveAt": 1787478417,
+    "effectiveAt": 1796601540,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/works/6529NM-W-0029",
     "constructor": {
-      "id": "codex-task:vera-molnar-accession-2026-08-23",
-      "observed_at": "2026-08-23T09:46:57.326Z",
+      "id": "claude-code-task:artblocks-project-facts-2026-12-06",
+      "observed_at": "2026-12-06T23:59:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-23T09:46:57.326Z",
-    "effective_at": "2026-08-23T09:46:57.326Z",
+    "created_at": "2026-12-06T23:59:00Z",
+    "effective_at": "2026-12-06T23:59:00Z",
     "entity_id": "6529NM-W-0029",
     "entity_status": "review_pending",
     "entity_type": "WORK",
@@ -60,9 +60,9 @@
       "6529NM-MED-0052",
       "6529NM-MED-0053"
     ],
-    "observed_at": "2026-08-23T09:46:57.326Z",
+    "observed_at": "2026-12-06T23:59:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:893e4a4c857c303eac76cd48c5581bc14cc0b8621470564937d5cf023aa235e6",
+    "payload_sha256": "sha256:1603826cb3bc105b690055bd330029d0b9f3f1a15b50fe9112064842c853a3cb",
     "preferred_label": "Vera Molnár and Martin Grasser, Themes and Variations #210",
     "profile": {
       "accession_entity_ids": [
@@ -221,6 +221,37 @@
         "notes": "The token was minted before the Museum received it; minting and donation are separate facts.",
         "status": "verified"
       },
+      "platform_project": {
+        "art_blocks": {
+          "ab500": false,
+          "curation_status": "factory",
+          "heritage_curation_status": null,
+          "vertical_category_name": "engine",
+          "vertical_display_name": "flex",
+          "vertical_name": "flex"
+        },
+        "as_of": "2026-12-06T23:12:23Z",
+        "contract": "eip155:1:0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d",
+        "contract_name": "Sothebys Gen Art",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Contract name() and project ID at finalized Ethereum block 26574371",
+            "observed_at": "2026-12-06T23:12:23Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Art Blocks project fields from the Art Blocks GraphQL API",
+            "observed_at": "2026-12-06T23:50:04.434Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+          }
+        ],
+        "notes": "The contract's name() and the project ID (tokenIdToProjectId of each Work's token) were read from Ethereum at finalized block 26574371. The art_blocks values are Art Blocks' own project fields, copied as its GraphQL API returned them on 6 December 2026; ab500 is true when the project carries Art Blocks' ab500 tag.",
+        "platform": "Art Blocks",
+        "project_id": 0,
+        "status": "verified"
+      },
       "profile_type": "WORK",
       "program_entity_ids": [
         "6529NM-AP-ENT-0001"
@@ -235,7 +266,7 @@
     "record_id": "6529NM-W-0029",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ACC-2026-003",
       "6529NM-ACC-ENT-0003",
@@ -294,7 +325,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/vera-molnar-210-technical/summary.json"
         }
       ],
-      "observed_at": "2026-08-23T09:46:57.326Z",
+      "observed_at": "2026-12-06T23:59:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-W-0029",

@@ -8,7 +8,7 @@ Accession 6529NM.2026.006, object 6529NM.2026.006.01. Times are UTC.
 |---|---|---|
 | Artist | Snowfro (Erick Calderon) | contract `projectDetails(0)` (A) |
 | Work | *Chromie Squiggle #6529* | token metadata (B) |
-| Project | *Chromie Squiggle*, Art Blocks project 0; 10,000 of 10,000 outputs minted; minting paused; script locked | contract `projectTokenInfo(0)` and `projectScriptInfo(0)` (A) |
+| Project | *Chromie Squiggle*, Art Blocks project 0; 10,000 of 10,000 outputs minted; public minting paused by the artist on 16 January 2021 with 9,037 minted, the other 963 minted through the artist's address up to 21 August 2024; script locked | contract `projectTokenInfo(0)` and `projectScriptInfo(0)`; paused flag and mint logs (A) |
 | Contract and token | `0x059edd72cd353df5106d2b9cc5ab83a52287ac3a`, token `6529`, ERC-721, the original Art Blocks contract | contract (A) |
 | CAIP-19 | `eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529` | |
 | Token hash | `0xa26445775f4debf15cab60ab2ef32ddb926e21464e72e8360555e801a24bcaf3` | contract `showTokenHashes(6529)` (A); equals the metadata's `token_hash` (B) |
@@ -24,8 +24,9 @@ Evidence classes: A, read from the Ethereum chain; B, published by the issuer or
 
 | Date | Event | Source and class |
 |---|---|---|
-| 27 November 2020 | Art Blocks opens with *Chromie Squiggle* as project 0 | [Art Blocks project page](https://www.artblocks.io/collection/chromie-squiggle-by-snowfro) (B) |
+| 27 November 2020 | Art Blocks opens with three projects on its first contract: *Chromie Squiggle* (project 0), *Genesis* by DCA (project 1) and *Construction Token* by Jeff Davis (project 2). *Construction Token* #0 is the first token minted, at 15:58 UTC; *Squiggle* #0 follows at 16:12 | the contract's `addProject` transactions and first mints (A); [Art Blocks project page](https://www.artblocks.io/collection/chromie-squiggle-by-snowfro) (B) |
 | 15 January 2021, 09:50:07 | #6529 minted for 0.035 ETH by the address that held it until 2026; transaction `0x321dd57f1ac6f1ba32c997fe153bbc05523cc41b6f019f41fefe7ef33c850853`, block 11,658,972, log 178 | custody package (A) |
+| 16 January 2021, 21:13:03 | The artist's address pauses public minting of project 0 at block 11,668,635, with 9,037 Squiggles minted; the other 963 are minted through the artist's address up to 21 August 2024 | paused flag and mint logs (A) |
 | 2 June 2026 | punk6529 in the Museum's discussion on 6529.io: "if someone wants to get together with others and buy a squiggle or whatever … they know that we are happy to have a squiggle" | Museum Wave serials 1053383 and 1053385 (B) |
 | 6 September 2026, 15:29 | RegularDad submits "Chromie Squiggle Museum Acquisition" to the Main Stage: "All ETH for 6529 Museum acquisition. See image for details (Art TBD)". The image states the terms: all ETH to the Museum to buy a Chromie Squiggle; 19 cards to the winning artist and one to the coordinator; any remainder for future Museum purposes; the placeholder art replaced by a later vote; the network to vote on the Squiggle, with the coordinator choosing if consensus cannot be reached | Main Stage drop `21864547-9df2-46f0-9ef9-c6bf13814b5c`, serial 1400081, and its retained text (B) |
 | 11 September 2026 | lapislight asks whether a Meme Card is the right way to fund a Museum purchase; RegularDad replies that he submitted it this way "to separate the idea from the art" | Main Stage serials 1424463 and 1424560 (B) |
@@ -88,8 +89,8 @@ The holder's identity, the holder's reasons for selling, and any terms between t
 - Derek Edwards, ["On Chromie Squiggle"](https://www.artblocks.io/articles/on-chromie-squiggle), Art Blocks, 8 August 2025 (byline: Derek Edws).
 - Art Blocks, [token metadata](https://token.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529), [live generator](https://generator.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529), [storage documentation](https://docs.artblocks.io/protocol/on-chain-storage/).
 - Squiggle Foundation, [Chromie Squiggles NFT License](https://www.squigglefoundation.org/squigglelicense).
-- RegularDad, manuscript in [PR #75](https://github.com/6529-Collections/6529networkmuseum/pull/75), 21 October 2026; SonOfLasG, contributor package in [PR #76](https://github.com/6529-Collections/6529networkmuseum/pull/76), 6 November 2026, with RegularDad's correction of "Derek Edws" to "Derek Edwards".
+- RegularDad, manuscript submitted to the Museum's records as pull request 75, 21 October 2026; SonOfLasG, contributor package, pull request 76, 6 November 2026, with RegularDad's correction of "Derek Edws" to "Derek Edwards".
 
 ## Publication details
 
-Published by the 6529 Network Museum, version 1, 29 November 2026; version 2, of the same day, adds MadaCollects's statement of gift and the transaction that sent the 0.5 ETH. Research to 29 November 2026. Version 3, 5 December 2026, adds RegularDad's statement of the purchasing agent. The chronology extends SonOfLasG's chronology of 6 November 2026 and draws on RegularDad's manuscript of 21 October 2026, adding the Main Stage thread, the purchase and art discussions, the funding transactions and the token's full transfer history.
+Published by the 6529 Network Museum, version 1, 29 November 2026; version 2, of the same day, adds MadaCollects's statement of gift and the transaction that sent the 0.5 ETH. Research to 29 November 2026. Version 3, 5 December 2026, adds RegularDad's statement of the purchasing agent. The chronology extends SonOfLasG's chronology of 6 November 2026 and draws on RegularDad's manuscript of 21 October 2026, adding the Main Stage thread, the purchase and art discussions, the funding transactions and the token's full transfer history. Version 4, 7 December 2026, gives the launch-day projects and the pause of public minting.

@@ -1,0 +1,1 @@
+{"query":"{ tags(where:{grouping_name:{_eq:heritage}}, order_by:{name:asc}) { name display_name type grouping_name status description tagline entity_tags_aggregate { aggregate { count } } } }"}

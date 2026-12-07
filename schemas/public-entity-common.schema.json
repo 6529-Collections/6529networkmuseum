@@ -152,6 +152,35 @@
       "required": ["status", "as_of", "evidence_refs", "notes"],
       "unevaluatedProperties": false
     },
+    "platformProject": {
+      "description": "The platform project a Work was issued in, or that a series is: the contract as a lower-case CAIP-10 account ID, the contract's name() and the project ID as read from the chain, and the platform's own fields for the project, copied verbatim.",
+      "type": "object",
+      "properties": {
+        "platform": {"const": "Art Blocks"},
+        "contract": {"type": "string", "pattern": "^eip155:[1-9][0-9]*:0x[0-9a-f]{40}$"},
+        "contract_name": {"$ref": "#/$defs/nonEmpty"},
+        "project_id": {"type": "integer", "minimum": 0},
+        "art_blocks": {
+          "type": "object",
+          "properties": {
+            "vertical_name": {"$ref": "#/$defs/nonEmpty"},
+            "vertical_display_name": {"$ref": "#/$defs/nonEmpty"},
+            "vertical_category_name": {"$ref": "#/$defs/nonEmpty"},
+            "curation_status": {"$ref": "#/$defs/nonEmpty"},
+            "heritage_curation_status": {"type": ["string", "null"], "minLength": 1},
+            "ab500": {"type": "boolean"}
+          },
+          "required": ["vertical_name", "vertical_display_name", "vertical_category_name", "curation_status", "heritage_curation_status", "ab500"],
+          "unevaluatedProperties": false
+        },
+        "status": {"$ref": "#/$defs/independentFact/properties/status"},
+        "as_of": {"$ref": "#/$defs/dateTime"},
+        "evidence_refs": {"$ref": "#/$defs/evidenceRefs"},
+        "notes": {"$ref": "#/$defs/nonEmpty"}
+      },
+      "required": ["platform", "contract", "contract_name", "project_id", "art_blocks", "status", "as_of", "evidence_refs", "notes"],
+      "unevaluatedProperties": false
+    },
     "independentAcquisitionFacts": {
       "type": "object",
       "properties": {
