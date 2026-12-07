@@ -32,7 +32,7 @@ The point is not only that a network can buy art. It is that a network can run a
 
 The works are held at the Museum's own address on Ethereum. The Museum keeps what it accessions: it does not sell works for financial return, it is not an investment, and no member owns a share of the Collection.
 
-Works come in and do not go out: like a public collection, the Museum accessions one way, and it holds the Collection for the network and the public commons. Its own acquisition programs default to CC0, so the culture they collect stays free for anyone to use.
+Works come in and do not go out: like a public collection, the Museum accessions one way, and it holds the Collection for the network and the public commons. The founding policy allows one exception: in rare cases the network may vote to exchange or transfer a work, solely to advance the Collection's curatorial mission, and no such action is allowed during the Safe's initial signing period. Its own acquisition programs default to CC0, so the culture they collect stays free for anyone to use.
 
 The Louvre is the museum of France. This is the cultural heritage of the network.
 
