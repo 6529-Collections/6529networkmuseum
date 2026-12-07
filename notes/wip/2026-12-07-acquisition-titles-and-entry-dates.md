@@ -33,7 +33,7 @@ earlier title.
 | `6529NM-PG-2026-001/.../essays/acquisition-narrative.md` | Acquisition narrative: *Conflict at Its Edges* | *Conflict at Its Edges*: five photographs from Magnum Photos 75 |
 | `6529NM.2026.003/public/gift-and-acquisition.md` | A Gift of *Themes and Variations* #210 | Vera Molnár and Martin Grasser, *Themes and Variations* #210 |
 | `6529NM.2026.004/public/community-funded-acquisition.md` | *MAX PAIN* #4188/7394: A Community-Funded Acquisition | XCOPY, *MAX PAIN* #4188/7394 |
-| `6529NM.2026.005/public/acquisition-narrative.md` | A gift of six *Amazônia* photographs | Sebastião Salgado, *Amazônia: Forest, Water, and Community* |
+| `6529NM.2026.005/public/acquisition-narrative.md` | A gift of six *Amazônia* photographs | *Amazônia: Forest, Water, and Community*: six photographs by Sebastião Salgado |
 | `6529NM.2026.006/public/community-funded-acquisition.md` | The purchase of Chromie Squiggle #6529 | Snowfro, Chromie Squiggle #6529 |
 | `6529NM.2026.007/public/gift-and-acquisition.md` | A Gift of the Assembly Collection | The Assembly Collection: 160 photographic works |
 

@@ -12,7 +12,7 @@ All six come from Salgado's 2022 *Amazônia* digital edition.
 - [Six photographs from *Amazônia*](forest-water-and-community.md)
 - [Sebastião Salgado](sebastiao-salgado.md)
 - [*Amazônia* and its 2022 edition](amazonia-project.md)
-- [Sebastião Salgado, *Amazônia: Forest, Water, and Community*](acquisition-narrative.md)
+- [*Amazônia: Forest, Water, and Community*: six photographs by Sebastião Salgado](acquisition-narrative.md)
 
 | Object | Photograph | Token |
 | --- | --- | ---: |

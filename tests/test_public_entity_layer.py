@@ -1270,7 +1270,7 @@ class PublicEntityLayerTests(unittest.TestCase):
             "6529NM-CA-2026-004": "Themes and Variations #210",
             "6529NM-CA-2026-006": "MAX PAIN #4188/7394",
             "6529NM-CA-2026-008": "Chromie Squiggle #6529",
-            "6529NM-ACC-ENT-0004": "Amazônia: Forest, Water, and Community",
+            "6529NM-ACC-ENT-0004": "Accession of Amazônia: Forest, Water, and Community",
         }
         self.assertEqual(set(expected), set(acquisition_titles_and_entry_dates.RETITLED))
         for entity_id, title in expected.items():
