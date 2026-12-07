@@ -1,0 +1,22 @@
+{
+  "record_type": "WAVE_VOTE_TALLY_REVIEW",
+  "package": "evidence/wave-vote-tallies-2026-12-06",
+  "constructor": "claude-code-task:wave-vote-tallies-2026-12-06",
+  "reviewer": "claude-reviewer:wave-vote-tallies-2026-12-06",
+  "reviewed_commit": "40dfbc2111d1672a82118b72a258164d8e82a4c6",
+  "reviewed_at": "2026-12-06T21:44:37Z",
+  "manifest_sha256": "bdf4de40ef1164e239c591fc3be157096ecd8def6f6cfbecc9bb127c0bad3110",
+  "outcome": "approved",
+  "checks": [
+    "Live API, 6 December 2026 21:35 UTC, 8 answers: GOV-943899 voters pages 1 and 2 and its drop, Keys and Gates OUT-007 voters and logs, GOV-1052437 voters, GOV-1336667 logs, GOV-1052714 voters. 6 are byte-identical; GOV-943899 page 1 differs only in profile values that change over time, and the drop only in the Wave's live stats.",
+    "Completeness: every voters sequence ends with next false and its count equals the distinct voters; every logs sequence ends with a short page; no repeated voter or log ID; no log after a decision; no voter with a nonzero last vote is unlisted.",
+    "Derivation: the 6 unit tests pass and the tallies derive byte for byte from raw/. An independent recompute of all 36 tallies reproduces every counted weight, for, against, voter count, decision time and change list. The 24-hour time-locked mean, rounded down, reproduces all 1,327 decided weights; truncation would miss 4.",
+    "Directions: 1,306 for, 14 against, 27 withdrawn. Every withdrawn voter has counted 0 and cast 0, with the last change to 0 before the time lock began; every against voter cast a negative vote; every for voter a positive one.",
+    "Coverage: the 36 tallies are the 20 GOV records (the governance register included) and the 16 Keys and Gates outcomes, and exactly the decisions decided by tdh_vote in the full build.",
+    "Record shape: tally effective_at equals observed_to; integers only; no nulls; depth 7 at most; largest 46,966 bytes. Decisions keep kind, effective_at and earlier evidence, and gain body.vote (35 decided) and one vote_tally item. wave_status stays on .API-01.",
+    "Builder change 22: applies cleanly to release 9's builder. The gate passes only with outcome approved, a bare-hex manifest hash, and a reviewer other than the constructor.",
+    "Docs, README, note, ledger and INDEX: every number checked against the data and found true.",
+    "Privacy: unauthenticated reads; no credentials, tokens, email addresses or private fields in raw/.",
+    "Release condition: the site's current reader (6529seize-frontend 924afdb7) would list each Keys and Gates tally as a decision of its own (16 entries). Publish release 10 to 0xD21b24aE64D82685B0752db11Fe6af473999A55C after the frontend change that reads tallies is live, or publish only the GOV tallies until then."
+  ]
+}

@@ -4991,3 +4991,15 @@ resampling at 200 percent zoom; its scripts and figures are in `evidence/xcopy-m
 Museum set the cap at 448, the largest tested width under 25 percent on every reading. The generator, the display
 record, the object page and the alt text say 448, and the review is recorded on the manifest. The Squiggle object page and display record say the page runs the live work first, a work-specific exception to
 §7.4 of the experience standard, and the lot's manifest gains `items[].live_view` with the how-to text.
+
+### 2026-12-06 - Wave vote tallies
+
+From `main` `d84a3b65`
+([note](2026-12-06-wave-vote-tallies.md)). `scripts/acquire_wave_vote_tallies.py`
+read the 6529 API for the 36 decisions taken by a Wave vote and keeps its 119
+answers in `evidence/wave-vote-tallies-2026-12-06/`, with one tally per decision
+derived from them: every voter's profile ID, handle, primary wallet, direction,
+counted weight, vote as cast and vote changes. All 1,327 counted weights of the
+35 decided votes recompute from the vote changes. Release builder change 22
+publishes each tally as `<decision>.TALLY-01` and gives the decision `body.vote`.
+Open: `6529NM-GOV-1282091.API-01` on the registry gives the rating as 0.
