@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xa8a6880458761cf39f01433d1df229517bcc99b211a238b81b814d1a7987a80d"
+      "digest": "0x8d4bf23adad0d1191f2e323048d6c315e26fb52865eecef68285fcbf2e194eed"
     },
-    "effectiveAt": 1787478417,
+    "effectiveAt": 1796601540,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/projects/themes-and-variations",
     "constructor": {
-      "id": "codex-task:vera-molnar-accession-2026-08-23",
-      "observed_at": "2026-08-23T09:46:57.326Z",
+      "id": "claude-code-task:artblocks-project-facts-2026-12-06",
+      "observed_at": "2026-12-06T23:59:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-23T09:46:57.326Z",
-    "effective_at": "2026-08-23T09:46:57.326Z",
+    "created_at": "2026-12-06T23:59:00Z",
+    "effective_at": "2026-12-06T23:59:00Z",
     "entity_id": "6529NM-PRJ-0007",
     "entity_status": "review_pending",
     "entity_type": "PROJECT_OR_SERIES",
@@ -44,9 +44,9 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/vera-molnar-210-technical/summary.json"
       }
     ],
-    "observed_at": "2026-08-23T09:46:57.326Z",
+    "observed_at": "2026-12-06T23:59:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:b3a160f57b2d63291b3c150d4f1f00fb0e001f5ff221fc598d2477795a771ac0",
+    "payload_sha256": "sha256:089004667eed64fc0d292ccda37f9fe827f35c5797fe75ca7dab2cb248f9699e",
     "preferred_label": "Themes and Variations",
     "profile": {
       "agent_entity_ids": [
@@ -74,6 +74,37 @@
         }
       ],
       "ownership_boundary": "The project is the artists' work and its publishing context. The Museum holds one tokenized output through a separate gift accession.",
+      "platform_project": {
+        "art_blocks": {
+          "ab500": false,
+          "curation_status": "factory",
+          "heritage_curation_status": null,
+          "vertical_category_name": "engine",
+          "vertical_display_name": "flex",
+          "vertical_name": "flex"
+        },
+        "as_of": "2026-12-06T23:12:23Z",
+        "contract": "eip155:1:0xe034bb2b1b9471e11cf1a0a9199a156fb227aa5d",
+        "contract_name": "Sothebys Gen Art",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Contract name() and project ID at finalized Ethereum block 26574371",
+            "observed_at": "2026-12-06T23:12:23Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Art Blocks project fields from the Art Blocks GraphQL API",
+            "observed_at": "2026-12-06T23:50:04.434Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+          }
+        ],
+        "notes": "The contract's name() and the project ID (tokenIdToProjectId of each Work's token) were read from Ethereum at finalized block 26574371. The art_blocks values are Art Blocks' own project fields, copied as its GraphQL API returned them on 6 December 2026; ab500 is true when the project carries Art Blocks' ab500 tag.",
+        "platform": "Art Blocks",
+        "project_id": 0,
+        "status": "verified"
+      },
       "profile_type": "PROJECT_OR_SERIES",
       "project_relation_basis": "source_project_record",
       "project_type": "project",
@@ -91,7 +122,7 @@
     "record_id": "6529NM-PRJ-0007",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ART-0022",
       "6529NM-ART-0023",
@@ -126,7 +157,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/vera-molnar-210-technical/summary.json"
         }
       ],
-      "observed_at": "2026-08-23T09:46:57.326Z",
+      "observed_at": "2026-12-06T23:59:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-PRJ-0007",

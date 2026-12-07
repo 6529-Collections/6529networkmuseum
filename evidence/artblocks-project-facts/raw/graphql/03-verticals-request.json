@@ -1,0 +1,1 @@
+{"query":"{ project_verticals(order_by:{name:asc}) { name display_name category_name active } }"}

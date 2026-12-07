@@ -1,0 +1,1864 @@
+{
+  "chain": {
+    "contract": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+    "evidence_class": "A",
+    "method": "ownerOf(tokenId) read at the finalized block, then a binary search over historical eth_call ownerOf readings from block 11,338,000 for the block at which each owner received the token, walking back through the sender of each Transfer log found at that block to the mint. This finds the last arrival of each owner; it is not a full log scan, so a token that left an owner and came back inside one searched interval would show one hop where there were more. The rpc1.6529.io node now prunes history before block 26,564,241, so the readings use the public endpoint named in each call.",
+    "tokens": [
+      {
+        "caip19": "eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/3650",
+        "calls": [
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "chain-id",
+            "method": "eth_chainId",
+            "observed_at": "2026-12-06T23:04:49.131Z",
+            "request_path": "raw/rpc/squiggle-3650/0001-chain-id-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0001-chain-id-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "finalized-block",
+            "method": "eth_getBlockByNumber",
+            "observed_at": "2026-12-06T23:04:49.494Z",
+            "request_path": "raw/rpc/squiggle-3650/0002-finalized-block-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0002-finalized-block-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "owner-at-finalized",
+            "method": "eth_call",
+            "observed_at": "2026-12-06T23:04:49.831Z",
+            "request_path": "raw/rpc/squiggle-3650/0003-owner-at-finalized-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0003-owner-at-finalized-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop00-transfer-logs",
+            "method": "eth_getLogs",
+            "observed_at": "2026-12-06T23:05:00.765Z",
+            "request_path": "raw/rpc/squiggle-3650/0004-hop00-transfer-logs-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0004-hop00-transfer-logs-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop00-block",
+            "method": "eth_getBlockByNumber",
+            "observed_at": "2026-12-06T23:05:01.106Z",
+            "request_path": "raw/rpc/squiggle-3650/0005-hop00-block-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0005-hop00-block-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop00-transaction",
+            "method": "eth_getTransactionByHash",
+            "observed_at": "2026-12-06T23:05:01.454Z",
+            "request_path": "raw/rpc/squiggle-3650/0006-hop00-transaction-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0006-hop00-transaction-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop00-receipt",
+            "method": "eth_getTransactionReceipt",
+            "observed_at": "2026-12-06T23:05:01.811Z",
+            "request_path": "raw/rpc/squiggle-3650/0007-hop00-receipt-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0007-hop00-receipt-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop01-transfer-logs",
+            "method": "eth_getLogs",
+            "observed_at": "2026-12-06T23:05:16.787Z",
+            "request_path": "raw/rpc/squiggle-3650/0008-hop01-transfer-logs-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0008-hop01-transfer-logs-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop01-block",
+            "method": "eth_getBlockByNumber",
+            "observed_at": "2026-12-06T23:05:17.130Z",
+            "request_path": "raw/rpc/squiggle-3650/0009-hop01-block-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0009-hop01-block-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop01-transaction",
+            "method": "eth_getTransactionByHash",
+            "observed_at": "2026-12-06T23:05:17.473Z",
+            "request_path": "raw/rpc/squiggle-3650/0010-hop01-transaction-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0010-hop01-transaction-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop01-receipt",
+            "method": "eth_getTransactionReceipt",
+            "observed_at": "2026-12-06T23:05:17.827Z",
+            "request_path": "raw/rpc/squiggle-3650/0011-hop01-receipt-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0011-hop01-receipt-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop02-transfer-logs",
+            "method": "eth_getLogs",
+            "observed_at": "2026-12-06T23:05:25.104Z",
+            "request_path": "raw/rpc/squiggle-3650/0012-hop02-transfer-logs-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0012-hop02-transfer-logs-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop02-block",
+            "method": "eth_getBlockByNumber",
+            "observed_at": "2026-12-06T23:05:25.446Z",
+            "request_path": "raw/rpc/squiggle-3650/0013-hop02-block-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0013-hop02-block-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop02-transaction",
+            "method": "eth_getTransactionByHash",
+            "observed_at": "2026-12-06T23:05:25.785Z",
+            "request_path": "raw/rpc/squiggle-3650/0014-hop02-transaction-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0014-hop02-transaction-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop02-receipt",
+            "method": "eth_getTransactionReceipt",
+            "observed_at": "2026-12-06T23:05:26.151Z",
+            "request_path": "raw/rpc/squiggle-3650/0015-hop02-receipt-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0015-hop02-receipt-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop03-transfer-logs",
+            "method": "eth_getLogs",
+            "observed_at": "2026-12-06T23:05:33.677Z",
+            "request_path": "raw/rpc/squiggle-3650/0016-hop03-transfer-logs-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0016-hop03-transfer-logs-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop03-block",
+            "method": "eth_getBlockByNumber",
+            "observed_at": "2026-12-06T23:05:34.013Z",
+            "request_path": "raw/rpc/squiggle-3650/0017-hop03-block-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0017-hop03-block-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop03-transaction",
+            "method": "eth_getTransactionByHash",
+            "observed_at": "2026-12-06T23:05:34.355Z",
+            "request_path": "raw/rpc/squiggle-3650/0018-hop03-transaction-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0018-hop03-transaction-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop03-receipt",
+            "method": "eth_getTransactionReceipt",
+            "observed_at": "2026-12-06T23:05:34.714Z",
+            "request_path": "raw/rpc/squiggle-3650/0019-hop03-receipt-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0019-hop03-receipt-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "ens-reverse-resolver-587337bd",
+            "method": "eth_call",
+            "observed_at": "2026-12-06T23:06:16.682Z",
+            "request_path": "raw/rpc/squiggle-3650/0020-ens-reverse-resolver-587337bd-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0020-ens-reverse-resolver-587337bd-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "code-587337bd",
+            "method": "eth_getCode",
+            "observed_at": "2026-12-06T23:06:17.040Z",
+            "request_path": "raw/rpc/squiggle-3650/0021-code-587337bd-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0021-code-587337bd-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "ens-reverse-resolver-56fcb471",
+            "method": "eth_call",
+            "observed_at": "2026-12-06T23:06:17.369Z",
+            "request_path": "raw/rpc/squiggle-3650/0022-ens-reverse-resolver-56fcb471-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0022-ens-reverse-resolver-56fcb471-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "code-56fcb471",
+            "method": "eth_getCode",
+            "observed_at": "2026-12-06T23:06:17.706Z",
+            "request_path": "raw/rpc/squiggle-3650/0023-code-56fcb471-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0023-code-56fcb471-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "ens-forward-resolver-squiggledao-eth",
+            "method": "eth_call",
+            "observed_at": "2026-12-06T23:06:26.984Z",
+            "request_path": "raw/rpc/squiggle-3650/0024-ens-forward-resolver-squiggledao-eth-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0024-ens-forward-resolver-squiggledao-eth-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "ens-forward-addr-squiggledao-eth",
+            "method": "eth_call",
+            "observed_at": "2026-12-06T23:06:27.351Z",
+            "request_path": "raw/rpc/squiggle-3650/0025-ens-forward-addr-squiggledao-eth-request.json",
+            "response_path": "raw/rpc/squiggle-3650/0025-ens-forward-addr-squiggledao-eth-response.json"
+          }
+        ],
+        "ens": {
+          "reverse_records": {
+            "0x56fcb471a9dde74045830439ad6612c9aad53c19": {
+              "code_bytes": 170,
+              "resolver": "0x0000000000000000000000000000000000000000",
+              "reverse_name": null,
+              "reverse_node": "0x2f021aa7737519c81989e66515fb5b778f600f0284fe80490532131fcf9701cb"
+            },
+            "0x587337bdf38189278b3a3e0f5a931df9781e4a0a": {
+              "code_bytes": 0,
+              "resolver": "0x0000000000000000000000000000000000000000",
+              "reverse_name": null,
+              "reverse_node": "0x1e65467c72fe39cd97257b9b35c4298b2b95602bb305e6fc111dda5eea6a02cd"
+            }
+          },
+          "squiggledao.eth_forward_addr": "0x56fcb471a9dde74045830439ad6612c9aad53c19"
+        },
+        "reading": [
+          "Minted 10 Dec 2020 (block 11,426,403) for 0.035 ETH to 0xee402489d83e2b22d496910f8c810d35a3ad7b25.",
+          "Sold on 14 Mar 2021 (block 12,037,242) to 0x4a8002c48c0ce508f1f7cf4297380acb7a97c50e through exchange contract 0x7be8076f4ea4a4ad08075c2508e481d6c946d12b; the buyer paid 0.3 WETH.",
+          "On 11 Apr 2021 (block 12,218,358) that holder sent ten Squiggles in one transaction to 0x56fcb471a9dde74045830439ad6612c9aad53c19, the Safe that squiggledao.eth resolves to: #1405, #1510, #2706, #3650, #3656, #3659, #4118, #5130, #8130, #8511.",
+          "On 15 Jul 2024 at 18:33:47 UTC (block 20,313,727) the SquiggleDAO Safe executed a transaction that sent #3650 to 0x587337bdf38189278b3a3e0f5a931df9781e4a0a, an externally owned address with no ENS reverse record, which still held it at block 26,574,243.",
+          "No source read here names the owner of 0x587337bdf38189278b3a3e0f5a931df9781e4a0a."
+        ],
+        "walk": {
+          "endpoint": "https://eth-mainnet.public.blastapi.io",
+          "finalized_block": 26574243,
+          "finalized_hash": "0x5039477702d6090f35ab1ac5f8b7dcbb3f09778e88772939e9c3fd5855660b37",
+          "hops": [
+            {
+              "arrival_block": 20313727,
+              "block_hash": "0xb96e8f2e57bec3b93913de9839e118ba1a109eb7e390d81adcd9c016489b8c88",
+              "block_time": "2024-07-15T18:33:47Z",
+              "owner": "0x587337bdf38189278b3a3e0f5a931df9781e4a0a",
+              "transfers": [
+                {
+                  "from": "0x56fcb471a9dde74045830439ad6612c9aad53c19",
+                  "input_selector": "0x6a761202",
+                  "to": "0x587337bdf38189278b3a3e0f5a931df9781e4a0a",
+                  "tx": "0x809b231c33d39eccf0ceb452b3dafa955573380edfa22a0cbf946bf2311be3e4",
+                  "tx_from": "0x437dd87845a5efc629a50b1210f17ce142923af5",
+                  "tx_to": "0x56fcb471a9dde74045830439ad6612c9aad53c19",
+                  "value": "0x0"
+                }
+              ]
+            },
+            {
+              "arrival_block": 12218358,
+              "block_hash": "0x8206b67e92e8aeb3d4895d6052009e32bd2e305e68575ce73e67dd4817f410e7",
+              "block_time": "2021-04-11T11:29:40Z",
+              "owner": "0x56fcb471a9dde74045830439ad6612c9aad53c19",
+              "transfers": [
+                {
+                  "from": "0x4a8002c48c0ce508f1f7cf4297380acb7a97c50e",
+                  "input_selector": "0x3f801f91",
+                  "to": "0x56fcb471a9dde74045830439ad6612c9aad53c19",
+                  "tx": "0x6e3f28e4949f973e5d61a57a48d0275d8bd6b94543d80995894aa913a2a1fe84",
+                  "tx_from": "0x4a8002c48c0ce508f1f7cf4297380acb7a97c50e",
+                  "tx_to": "0xeb7a4d53913c4d5b32e4d68f04e94eab107d4377",
+                  "value": "0x0"
+                }
+              ]
+            },
+            {
+              "arrival_block": 12037242,
+              "block_hash": "0x0b88c331122936c07599bab5cbfa51e3759667edce183dbf35da895c7bd48d51",
+              "block_time": "2021-03-14T14:32:38Z",
+              "owner": "0x4a8002c48c0ce508f1f7cf4297380acb7a97c50e",
+              "transfers": [
+                {
+                  "from": "0xee402489d83e2b22d496910f8c810d35a3ad7b25",
+                  "input_selector": "0xab834bab",
+                  "to": "0x4a8002c48c0ce508f1f7cf4297380acb7a97c50e",
+                  "tx": "0xf5f8ea2b586f6545b6a753c7abdb4f1e1146dfebaa451b2606cf00028f0077c1",
+                  "tx_from": "0xee402489d83e2b22d496910f8c810d35a3ad7b25",
+                  "tx_to": "0x7be8076f4ea4a4ad08075c2508e481d6c946d12b",
+                  "value": "0x0"
+                }
+              ]
+            },
+            {
+              "arrival_block": 11426403,
+              "block_hash": "0xc21cb06347e89f5bd410d737c850b3348ff664a20d4488c09593ab0d89f60902",
+              "block_time": "2020-12-10T17:00:40Z",
+              "owner": "0xee402489d83e2b22d496910f8c810d35a3ad7b25",
+              "transfers": [
+                {
+                  "from": "0x0000000000000000000000000000000000000000",
+                  "input_selector": "0xefef39a1",
+                  "to": "0xee402489d83e2b22d496910f8c810d35a3ad7b25",
+                  "tx": "0x1dd5fb0d06f87797cb65f33bf8be2324d26543182901d4b834022a697fe1bb08",
+                  "tx_from": "0xee402489d83e2b22d496910f8c810d35a3ad7b25",
+                  "tx_to": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+                  "value": "0x7c585087238000"
+                }
+              ]
+            }
+          ],
+          "owner_at_finalized": "0x587337bdf38189278b3a3e0f5a931df9781e4a0a",
+          "token_id": 3650
+        }
+      },
+      {
+        "caip19": "eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/9681",
+        "calls": [
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "chain-id",
+            "method": "eth_chainId",
+            "observed_at": "2026-12-06T23:07:04.852Z",
+            "request_path": "raw/rpc/squiggle-9681/0001-chain-id-request.json",
+            "response_path": "raw/rpc/squiggle-9681/0001-chain-id-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "finalized-block",
+            "method": "eth_getBlockByNumber",
+            "observed_at": "2026-12-06T23:07:05.223Z",
+            "request_path": "raw/rpc/squiggle-9681/0002-finalized-block-request.json",
+            "response_path": "raw/rpc/squiggle-9681/0002-finalized-block-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "owner-at-finalized",
+            "method": "eth_call",
+            "observed_at": "2026-12-06T23:07:05.566Z",
+            "request_path": "raw/rpc/squiggle-9681/0003-owner-at-finalized-request.json",
+            "response_path": "raw/rpc/squiggle-9681/0003-owner-at-finalized-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop00-transfer-logs",
+            "method": "eth_getLogs",
+            "observed_at": "2026-12-06T23:07:16.583Z",
+            "request_path": "raw/rpc/squiggle-9681/0004-hop00-transfer-logs-request.json",
+            "response_path": "raw/rpc/squiggle-9681/0004-hop00-transfer-logs-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop00-block",
+            "method": "eth_getBlockByNumber",
+            "observed_at": "2026-12-06T23:07:16.934Z",
+            "request_path": "raw/rpc/squiggle-9681/0005-hop00-block-request.json",
+            "response_path": "raw/rpc/squiggle-9681/0005-hop00-block-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop00-transaction",
+            "method": "eth_getTransactionByHash",
+            "observed_at": "2026-12-06T23:07:17.276Z",
+            "request_path": "raw/rpc/squiggle-9681/0006-hop00-transaction-request.json",
+            "response_path": "raw/rpc/squiggle-9681/0006-hop00-transaction-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop00-receipt",
+            "method": "eth_getTransactionReceipt",
+            "observed_at": "2026-12-06T23:07:17.637Z",
+            "request_path": "raw/rpc/squiggle-9681/0007-hop00-receipt-request.json",
+            "response_path": "raw/rpc/squiggle-9681/0007-hop00-receipt-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop01-transfer-logs",
+            "method": "eth_getLogs",
+            "observed_at": "2026-12-06T23:07:28.659Z",
+            "request_path": "raw/rpc/squiggle-9681/0008-hop01-transfer-logs-request.json",
+            "response_path": "raw/rpc/squiggle-9681/0008-hop01-transfer-logs-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop01-block",
+            "method": "eth_getBlockByNumber",
+            "observed_at": "2026-12-06T23:07:28.994Z",
+            "request_path": "raw/rpc/squiggle-9681/0009-hop01-block-request.json",
+            "response_path": "raw/rpc/squiggle-9681/0009-hop01-block-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop01-transaction",
+            "method": "eth_getTransactionByHash",
+            "observed_at": "2026-12-06T23:07:29.342Z",
+            "request_path": "raw/rpc/squiggle-9681/0010-hop01-transaction-request.json",
+            "response_path": "raw/rpc/squiggle-9681/0010-hop01-transaction-response.json"
+          },
+          {
+            "endpoint": "https://eth-mainnet.public.blastapi.io",
+            "label": "hop01-receipt",
+            "method": "eth_getTransactionReceipt",
+            "observed_at": "2026-12-06T23:07:29.695Z",
+            "request_path": "raw/rpc/squiggle-9681/0011-hop01-receipt-request.json",
+            "response_path": "raw/rpc/squiggle-9681/0011-hop01-receipt-response.json"
+          }
+        ],
+        "reading": [
+          "Minted on 28 Oct 2022 (block 15,847,979) directly to the SquiggleDAO Safe, in a transaction sent through another Safe, 0xb998a2520907ed1fc0f9f457b2219fb2720466cd.",
+          "Sent by the SquiggleDAO Safe on 16 Jan 2026 (block 24,248,662) to 0xd8d63e6b1ecc791395e8bd9334d49b1b58eabe29, which held it at block 26,574,275. SquiggleDAO lists #9681 among MoMA's Squiggles; the recipient address is not identified by any source read here."
+        ],
+        "walk": {
+          "endpoint": "https://eth-mainnet.public.blastapi.io",
+          "finalized_block": 26574275,
+          "finalized_hash": "0x748a09517a7c4f52e83b4f6035286d07c44665d6adeadb5165940856b4a33cd9",
+          "hops": [
+            {
+              "arrival_block": 24248662,
+              "block_hash": "0xd34cef365fe1c6860d7a0c4dfe017354d345630b4260a6a6ca7f3d2f9d530313",
+              "block_time": "2026-01-16T17:03:59Z",
+              "owner": "0xd8d63e6b1ecc791395e8bd9334d49b1b58eabe29",
+              "transfers": [
+                {
+                  "from": "0x56fcb471a9dde74045830439ad6612c9aad53c19",
+                  "input_selector": "0x6a761202",
+                  "to": "0xd8d63e6b1ecc791395e8bd9334d49b1b58eabe29",
+                  "tx": "0x3401e6dc2119bbd616b1e23b49a18eb13bc1244d19d770d3078d2433decdbeed",
+                  "tx_from": "0x38c06b2aec873a44e25892f062c26d2eac443a5d",
+                  "tx_to": "0x56fcb471a9dde74045830439ad6612c9aad53c19",
+                  "value": "0x0"
+                }
+              ]
+            },
+            {
+              "arrival_block": 15847979,
+              "block_hash": "0x6b55ce65cb8697a570cc6532e34dcf8981e56976c482d8d32fde518de7a1b872",
+              "block_time": "2022-10-28T17:13:35Z",
+              "owner": "0x56fcb471a9dde74045830439ad6612c9aad53c19",
+              "transfers": [
+                {
+                  "from": "0x0000000000000000000000000000000000000000",
+                  "input_selector": "0x6a761202",
+                  "to": "0x56fcb471a9dde74045830439ad6612c9aad53c19",
+                  "tx": "0x5d7d0175c08f6a2f399b9c1f2c0f200e2edd1edce6430314ca355363c967692e",
+                  "tx_from": "0xf3860788d1597cecf938424baabe976fac87dc26",
+                  "tx_to": "0xb998a2520907ed1fc0f9f457b2219fb2720466cd",
+                  "value": "0x0"
+                }
+              ]
+            }
+          ],
+          "owner_at_finalized": "0xd8d63e6b1ecc791395e8bd9334d49b1b58eabe29",
+          "token_id": 9681
+        }
+      }
+    ]
+  },
+  "evidence_class_note": "SquiggleDAO, Squiggle Foundation and SquiggleDAO Times pages are community sources (D): they record what the community says, not chain state. Marketplace prices in them are D. Museum collection records are B for the museum's own accession. Chain readings are A.",
+  "non_claims": [
+    "Transcripts are Museum derivations; each page is the source.",
+    "No transcript is a statement by the Museum; counts and prices are as the sources gave them on the date read.",
+    "Excerpt files keep only the passages the Museum cites, quoted exactly, each at most 40 words and each with its line number in the full transcript; the full pages and full transcripts are not retained. Each excerpt header gives the response sha256, so a page can be checked against an archived copy."
+  ],
+  "observed_on": "2026-12-06",
+  "package": "chromie-squiggle-series-community",
+  "purpose": "Community sources on SquiggleDAO and the Chromie Squiggle community for the Museum's Chromie Squiggle series essay, with chain readings that test the DAO's museum-gift claim.",
+  "sources": [
+    {
+      "evidence_class": "D",
+      "final_url": "https://paragraph.com/",
+      "media_type": "text/html",
+      "notes": [
+        "The Mirror URL answers 301 to https://paragraph.com (the Paragraph homepage, not the post). The post is read from its Arweave record and from a Wayback capture, below."
+      ],
+      "observed_at": "2026-12-06T23:11:38.188Z",
+      "published": "2023-01-18",
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 1,
+      "response_byte_length": 681437,
+      "response_sha256": "sha256:187d5ce9abd17623d6c172b0618c0abcafc1d5905b7e1a226f453024144c4899",
+      "source_id": "squiggledao-mirror-curated-traits-live",
+      "source_role": "community",
+      "status": 200,
+      "supports": [],
+      "title": "SquiggleDAO Curated Traits (Mirror URL as given)",
+      "transcript_method": null,
+      "transcript_path": null,
+      "transcript_sha256": null,
+      "url": "https://squiggledao.mirror.xyz/KXA6pv3M84Q_dQ5EtK7lRyOtr74kp3cK9Hgnreg_IbE"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "A Perfect-Spectrum has 256 color hues while a Full-Spectrum has 256 +/- 1%."
+        },
+        {
+          "found_verbatim": true,
+          "text": "Chromie Squiggles #0-541 are considered Day-Zero Squiggles"
+        },
+        {
+          "found_verbatim": true,
+          "text": "leading Snowfro to add these details to the Metadata afterward"
+        }
+      ],
+      "final_url": "https://vguij7kd26ovg4vcvv2cl7ogak3kwuojjfrlyoszagq4ofhwhppa.arweave.net/qaiE_UPXnVNyoq10Jf3GArarUclJYrw6WQGhxxT2O94",
+      "media_type": "multipart/form-data; boundary=\"fudjkkb7AZgibFsKqTPA9cmsyiiZ2Rf3ZV8qaNvMpic\"",
+      "notes": [],
+      "observed_at": "2026-12-06T22:56:36.879Z",
+      "published": "2023-01-18",
+      "publisher": "SquiggleDAO (Mirror publication; contributor address 0x627841b158a982660C0557e671946E795Ccb5533)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 1,
+      "response_byte_length": 6026,
+      "response_sha256": "sha256:99618267ee057c6353384e0637100f2dff2f62b1e69d3bc5910edcbe8186dc27",
+      "source_id": "squiggledao-mirror-curated-traits-arweave",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "The post introduces hidden subtraits: traits visible in a Squiggle but not in its metadata.",
+        "Day-Zero Squiggles are #0-541, the 542 minted on 27 November 2020; Double-Digit Squiggles are #10-99.",
+        "Credits Von Mises with identifying Full Spectrum and Perfect Spectrum: Perfect has 256 colour hues, Full has 256 +/- 1%; Snowfro added them to the metadata afterwards.",
+        "Counted 42 Full Spectrum and 22 Perfect Spectrum at the time; Tall is height value 4 (44 Squiggles).",
+        "The post is an introduction; it names no further trait families. Their definitions are in the Trait Explorer source."
+      ],
+      "title": "SquiggleDAO Curated Traits",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: the JSON part of the Arweave transaction response (multipart/form-data): content.title, content.timestamp, authorship.contributor, digest and content.body (Markdown) as stored; trailing spaces removed per line; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-mirror-curated-traits-arweave-excerpts.txt",
+      "transcript_sha256": "sha256:a1abcddc28cf1e86c08ed19f83cafada1930dc6e5738a09ab97e26cd780c786a",
+      "url": "https://arweave.net/qaiE_UPXnVNyoq10Jf3GArarUclJYrw6WQGhxxT2O94"
+    },
+    {
+      "evidence_class": "D",
+      "final_url": "http://web.archive.org/web/20240422085511id_/https://squiggledao.mirror.xyz/KXA6pv3M84Q_dQ5EtK7lRyOtr74kp3cK9Hgnreg_IbE",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [
+        "Same text as the Arweave record; the embedded entry data gives publishedAtTimestamp 1674084466 (2023-01-18T23:27:46Z) and Arweave transaction qaiE_UPXnVNyoq10Jf3GArarUclJYrw6WQGhxxT2O94. No transcript kept, to avoid a duplicate."
+      ],
+      "observed_at": "2026-12-06T22:54:13.608Z",
+      "published": "2023-01-18",
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 61546,
+      "response_sha256": "sha256:dde0cfd37db21ebad257edcd45fe2da2234efd4fcae5f2f34cc59ac6ea811c35",
+      "source_id": "squiggledao-mirror-curated-traits-wayback",
+      "source_role": "community",
+      "status": 200,
+      "supports": [],
+      "title": "SquiggleDAO Curated Traits (Wayback capture 20240422085511)",
+      "transcript_method": null,
+      "transcript_path": null,
+      "transcript_sha256": null,
+      "url": "http://web.archive.org/web/20240422085511id_/https://squiggledao.mirror.xyz/KXA6pv3M84Q_dQ5EtK7lRyOtr74kp3cK9Hgnreg_IbE"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "Squiggledao.eth ([0x56fcb471A9DdE74045830439AD6612C9aad53C19](https://opensea.io/accounts/0x56fcb471a9dde74045830439ad6612c9aad53c19))"
+        },
+        {
+          "found_verbatim": true,
+          "text": "232 Squiggles"
+        },
+        {
+          "found_verbatim": true,
+          "text": "the brilliant initial Art Blocks offering"
+        }
+      ],
+      "final_url": "http://web.archive.org/web/20230529180059id_/https://squiggledao.mirror.xyz/",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [
+        "Fetched on 6 December 2026 with curl from the Wayback Machine (id_ mode, nearest capture to 2024 resolved to 20230529180059); the fetch time was not recorded to the second."
+      ],
+      "observed_at": null,
+      "published": null,
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": null,
+      "response_byte_length": 120143,
+      "response_sha256": "sha256:2207e2ba08898751e7d1db0c0ecd8d87f7a29107ae4f296fc1ed61b419852370",
+      "source_id": "squiggledao-mirror-homepage-wayback",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Nine SquiggleDAO Mirror entries, 12 Nov 2021 to 18 Jan 2023.",
+        "Contribution Round 3 names the DAO treasury as squiggledao.eth, 0x56fcb471A9DdE74045830439AD6612C9aad53C19.",
+        "Calls the Chromie Squiggle \"the brilliant initial Art Blocks offering\"; 629 SQUIG holders and 232 Squiggles at that time."
+      ],
+      "title": "SquiggleDAO on Mirror: entries, with the Contribution Round 3 post",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: entries (publishedAtTimestamp, title, digest) and the Contribution Round 3 body (Markdown) read from the page's embedded __NEXT_DATA__ JSON; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-mirror-homepage-wayback-excerpts.txt",
+      "transcript_sha256": "sha256:b01735db11dc65fc76efc14e74e457d196bbd854ac7e3637043a980a0ef13496",
+      "url": "https://squiggledao.mirror.xyz/"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "the 3rd mint was one of the most rare Squiggles, a Hyperbold Squiggle #9139"
+        },
+        {
+          "found_verbatim": true,
+          "text": "Every piece of art was donated to the DAO in exchange for voting rights."
+        },
+        {
+          "found_verbatim": true,
+          "text": "Over three contribution rounds, SquiggleDAO members contributed 232 Chrome Squiggles"
+        },
+        {
+          "found_verbatim": true,
+          "text": "To foster cultural longevity for the Chromie Squiggle art series"
+        }
+      ],
+      "final_url": "http://web.archive.org/web/20230329095812id_/https://squiggledao.mirror.xyz/s5qbSYLsAfgfzn4xA2nNfiAXhsliYt7PNZuUADY2LAM",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:56:53.278Z",
+      "published": "2021-11-22",
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 80013,
+      "response_sha256": "sha256:714ea5976936fc7e085bc3441e10a28a6e2471253458dde660e7b58085fef906",
+      "source_id": "squiggledao-mirror-treasury-diversification-plan",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "SquiggleDAO states it was born on an April morning in 2021, with the aims of a large community-owned Squiggle collection and the cultural longevity of the series.",
+        "Snowfro live-minted 4 Squiggles into the DAO treasury; the third was Hyper Bold #9139.",
+        "Members contributed 232 Squiggles over three rounds, including 5 Full Spectrums and 2 Hypers; the DAO raised no money to buy art.",
+        "SQUIG was airdropped to members who entered before 11 April 2021; 658 addresses held it at the time."
+      ],
+      "title": "Announcing the SquiggleDAO Treasury Diversification Plan (Wayback capture 20230329095812)",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-mirror-treasury-diversification-plan-excerpts.txt",
+      "transcript_sha256": "sha256:5758a28a51e02376f703ff54d010015eabf6bb95615f646c312142f201a44ae3",
+      "url": "http://web.archive.org/web/20230329095812id_/https://squiggledao.mirror.xyz/s5qbSYLsAfgfzn4xA2nNfiAXhsliYt7PNZuUADY2LAM"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "being a collectorDAO yet wanting to promote and evolve like an artist"
+        },
+        {
+          "found_verbatim": true,
+          "text": "community-curated traits"
+        }
+      ],
+      "final_url": "http://web.archive.org/web/20230329101540id_/https://squiggledao.mirror.xyz/V_ni-GOV8gkGJA5GUqK_f1bMWqrdaG9dPjnrOMoY-jo",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:56:45.381Z",
+      "published": "2022-07-26",
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 76101,
+      "response_sha256": "sha256:27a5461176d09c9b7f71ceaf37df5368e1d040414c4b82ce3560ff1501c4e491",
+      "source_id": "squiggledao-mirror-future-of-squiggledao",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Describes SquiggleDAO as a collector DAO without royalty or sales revenue, aiming to be a top-3 Squiggle collector.",
+        "Plans community-curated traits and squiggledao.com as the centre of all things Squiggle."
+      ],
+      "title": "The Future of SquiggleDAO (Wayback capture 20230329101540)",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-mirror-future-of-squiggledao-excerpts.txt",
+      "transcript_sha256": "sha256:9c9998853ed94772dd38ad289342a1357a8e6de28ffeab7ec3065a3e2966be0e",
+      "url": "http://web.archive.org/web/20230329101540id_/https://squiggledao.mirror.xyz/V_ni-GOV8gkGJA5GUqK_f1bMWqrdaG9dPjnrOMoY-jo"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "it is actually a variant of these 6, with the Spectrum attribute set to Hyper instead of Normal"
+        },
+        {
+          "found_verbatim": true,
+          "text": "Only 127 Squiggles have this attribute"
+        }
+      ],
+      "final_url": "http://web.archive.org/web/20231210070113id_/https://squiggledao.mirror.xyz/z_dgOz5DSaEQ4qlw1G_GC5qEuHcr2_Wk_bL3LIx-MX8",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:56:49.074Z",
+      "published": "2022-12-06",
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 78501,
+      "response_sha256": "sha256:fee72b0b8721611d5040bd1816b74efa24ac2b9d05bcc97c3c3b0769af5d181c",
+      "source_id": "squiggledao-mirror-squiggle-sets",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Defines the Enthusiast Set (Normal, Slinky, Fuzzy, Ribbed), Collector Set (adds Bold and Pipe), Full Set (adds any Hyper) and Hyper Set.",
+        "States that Hyper is a variant of the six types with the Spectrum attribute set to Hyper, with colour spread 0.5; 127 Squiggles had it in December 2022."
+      ],
+      "title": "Introducing Squiggle Sets (Wayback capture 20231210070113)",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-mirror-squiggle-sets-excerpts.txt",
+      "transcript_sha256": "sha256:dd84b39ecb35a89591979ce93fbf9950b292a97c4c2f27f5a431fcac0bfdf29a",
+      "url": "http://web.archive.org/web/20231210070113id_/https://squiggledao.mirror.xyz/z_dgOz5DSaEQ4qlw1G_GC5qEuHcr2_Wk_bL3LIx-MX8"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "Institute of Contemporary Art (ICA Miami) [https://icamiami.org/], Miami, Florida | #3650"
+        },
+        {
+          "found_verbatim": true,
+          "text": "Squiggles are the first long form generative on-chain art."
+        }
+      ],
+      "final_url": "https://www.squiggledao.com/en",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [
+        "The museum table is SquiggleDAO's claim; only the ICA Miami entry was checked against a museum record here."
+      ],
+      "observed_at": "2026-12-06T23:09:34.844Z",
+      "published": null,
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 44055,
+      "response_sha256": "sha256:d254eadda4aaf9962563b263437532c67e1951228e8fb1193f51b2f9a3aab960",
+      "source_id": "squiggledao-com-home",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Lists 12 museums and the Squiggles each holds, including ICA Miami #3650, LACMA #9999 and eight at MoMA (#9681, #6887, #2022, #8107, #4436, #1047, #292, #5465).",
+        "Calls Squiggles the first long-form generative on-chain art and the first major 10k on-chain generative project to use a hash."
+      ],
+      "title": "SquiggleDAO homepage, \"Squiggles in Museums\"",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: text of the page as rendered in a Chromium browser pane (document text read after the page loaded), with site navigation omitted and the table rows joined with \" | \"; the capture time was not instrumented beyond the date; the HTTP response recorded here was fetched separately within the same hour; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-com-home-excerpts.txt",
+      "transcript_sha256": "sha256:0664b97a98a3e07693d924e4491e22f81bea4cd799b115dc7a9b7921500c6825",
+      "url": "https://www.squiggledao.com/en"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "resulting in 231 donations"
+        },
+        {
+          "found_verbatim": true,
+          "text": "In 2024, SquiggleDAO became the first DAO in history to donate an art piece to a museum"
+        },
+        {
+          "found_verbatim": true,
+          "text": "including our prized Hyper Bold #9139"
+        }
+      ],
+      "final_url": "https://www.squiggledao.com/en/about",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T23:09:34.020Z",
+      "published": null,
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 44330,
+      "response_sha256": "sha256:d6043e3485ab6e43fb8002c08dbe4241f5e1e7ac2e7841acacbfe419a85a5063",
+      "source_id": "squiggledao-com-about",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Mission: elevating the Chromie Squiggle \"to its rightful place in culture\".",
+        "Began in March 2021 with community donations of Squiggles (231 donations); raised $8M in December 2021.",
+        "Claims that in 2024 SquiggleDAO became the first DAO in history to donate an art piece to a museum.",
+        "Treasury of over 330 Squiggles, some minted for the DAO by Snowfro, including Hyper Bold #9139.",
+        "Lists SquiggleDAO museum placements: MoMA, ICA Miami, Toledo Museum of Art."
+      ],
+      "title": "About SquiggleDAO",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: text of the page as rendered in a Chromium browser pane (document text read after the page loaded), with site navigation omitted and the table rows joined with \" | \"; the capture time was not instrumented beyond the date; the HTTP response recorded here was fetched separately within the same hour; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-com-about-excerpts.txt",
+      "transcript_sha256": "sha256:042f2519dfbfa8fc3f6742b927cfd8e9f47402e35a017ba69d44105b705d156f",
+      "url": "https://www.squiggledao.com/en/about"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "(segments*steps between)/color spread + 1 = total color hues"
+        },
+        {
+          "found_verbatim": true,
+          "text": "(14*200)/11 = 254.55 (rounding to 255)"
+        },
+        {
+          "found_verbatim": true,
+          "text": "including the zombie that he still uses for his profile picture"
+        }
+      ],
+      "final_url": "https://www.squiggledao.com/en/learn",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T23:09:34.466Z",
+      "published": null,
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 44239,
+      "response_sha256": "sha256:1ac7562cdbc5c5dc6725dd962ad7aeb09cd8f56015ad88171f9c8f3b88bbd5cd",
+      "source_id": "squiggledao-com-learn",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Tells the origin of Art Blocks from claiming CryptoPunks: a contract that hands each claimer a random output.",
+        "Von Mises's total-hue formula: (segments*steps between)/color spread + 1 = total color hues; #463 (14 segments, 200 steps, spread 11) is Perfect.",
+        "Only one combination of colour spread, segments and steps gives a Perfect Spectrum; two give a Full Spectrum."
+      ],
+      "title": "Learn: The Chromie Squiggle",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: text of the page as rendered in a Chromium browser pane (document text read after the page loaded), with site navigation omitted and the table rows joined with \" | \"; the capture time was not instrumented beyond the date; the HTTP response recorded here was fetched separately within the same hour; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-com-learn-excerpts.txt",
+      "transcript_sha256": "sha256:a81d8b01a55b9b2bb9507d6a86b05b10692f4ad64eba4430d352ac4fe9a8b832",
+      "url": "https://www.squiggledao.com/en/learn"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "Community traits have been added by the community and the DAO. They are not part of the metadata but are celebrated in the culture."
+        },
+        {
+          "found_verbatim": true,
+          "text": "* Hypers are squiggles with the HyperRainbow spectrum attribute. They come in different distinct types."
+        },
+        {
+          "found_verbatim": true,
+          "text": "* Full Spectrums and Perfect Spectrums were not in the original metadata but were added shortly after the release and are now considered official."
+        }
+      ],
+      "final_url": "https://www.squiggledao.com/en/traits-list",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [
+        "Marketplace columns are class D market data and are not chain state."
+      ],
+      "observed_at": "2026-12-06T22:58:45.500Z",
+      "published": null,
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 44820,
+      "response_sha256": "sha256:00f642285668e4e04f25cfbb5c763a70b117c51bf3b1192a1e4baa0fbcf4d34e",
+      "source_id": "squiggledao-trait-explorer",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Two modes: Artist traits (in the metadata) and Community traits (added by the community and the DAO, not in the metadata).",
+        "Artist mode counts: Normal 6331, Slinky 1158, Fuzzy 1086, Ribbed 785, Bold 455, Pipe 185; Hypers 128 in six types; Full Spectrum 43, Perfect Spectrum 23.",
+        "Community mode groups SquiggleDAO Curated traits (DAO Curated Spectrums, Fuzzies, Monochromes & Rainbows, Other Curated) and Community Curated traits.",
+        "The LAST SALE and FLOOR columns are marketplace data."
+      ],
+      "title": "Trait Explorer",
+      "transcript_method": "text of the page as rendered in a Chromium browser pane (document text read after the page loaded), with site navigation omitted and the table rows joined with \" | \"; the capture time was not instrumented beyond the date; the HTTP response recorded here was fetched separately within the same hour; both trait modes were captured, the Community mode after clicking its button",
+      "transcript_path": "derived/squiggledao-trait-explorer.txt",
+      "transcript_sha256": "sha256:eef7c613a3894d473ec03b143851e4cc4c7e1ddefdf0e4d4d3c415ba0841b863",
+      "url": "https://www.squiggledao.com/en/traits-list"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "A Perfect Spectrum is a Squiggle with 200 steps that has each of the 256 colors displayed exactly once (i.e. 256 color hues)."
+        },
+        {
+          "found_verbatim": true,
+          "text": "Hypers have a color spread of just 0.5, while Normals have color spread that ranges from 5 to 50."
+        },
+        {
+          "found_verbatim": true,
+          "text": "Day zeros go from #0 to #541"
+        },
+        {
+          "found_verbatim": true,
+          "text": "Ghosts are Ribbed Squiggles with a segment color between 252 and 255, both included."
+        }
+      ],
+      "final_url": "https://www.squiggledao.com/_next/static/immutable/chunks/0hl7bb0lqi35o.js",
+      "media_type": "application/javascript; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:58:45.151Z",
+      "published": null,
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 39730,
+      "response_sha256": "sha256:b192f5dbda1ca49da8d701d516bb2b28a5786515429bd62808d4e0684a20be39",
+      "source_id": "squiggledao-trait-definitions",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Definitions of 56 named traits in 12 categories, from Types and Spectrums to Community Traits.",
+        "Ties the community traits to the script's values: steps (50, 200 or 1,000 by type), segments (12-20), colour spread (5-50; Hyper 0.5), height (3 or 4), start and end colour, segment colour and the background presets."
+      ],
+      "title": "Trait Explorer definitions (the site's trait dictionary)",
+      "transcript_method": "excerpts of the trait dictionary: only the definitions the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: the trait dictionary object in the site's JavaScript chunk, parsed per entry into key, name, category, order, visibility, description and intro paragraphs; template-literal whitespace collapsed; JSX element and class-name tokens dropped. The same text appears on each trait page at https://www.squiggledao.com/traits/<key> (checked for doubleSpectrum in the browser); its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-trait-definitions.txt",
+      "transcript_sha256": "sha256:44c896bee366a2adc9d9e46802b0663ead8c95eb344d957b6195ec0f6a499604",
+      "url": "https://www.squiggledao.com/_next/static/immutable/chunks/0hl7bb0lqi35o.js"
+    },
+    {
+      "evidence_class": "D",
+      "final_url": "https://www.squiggledao.com/api/traits/perfectSpectrum",
+      "media_type": "application/json; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:57:50.381Z",
+      "published": null,
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "The JSON lists holder addresses and marketplace prices; it is not retained. Only its digest is kept.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 15528,
+      "response_sha256": "sha256:3362e98b072fbe111ad3a7c3a8dc7302a531992a12e29d862a6c02f0903a4175",
+      "source_id": "squiggledao-trait-api-perfect-spectrum",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "The site serves per-token fields used by the definitions (type, height, segments, spectrum, startColor, endColor, colorSpread, stepsBetween, colorDirection, segmentColor, tokenHash) and reports squiggle_count 23 for Perfect Spectrum."
+      ],
+      "title": "Trait Explorer data endpoint for Perfect Spectrum",
+      "transcript_method": null,
+      "transcript_path": null,
+      "transcript_sha256": null,
+      "url": "https://www.squiggledao.com/api/traits/perfectSpectrum"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "S2E8 - Snowfro Founder of Art Blocks and Creator of the Chromie Squiggle"
+        },
+        {
+          "found_verbatim": true,
+          "text": "how claiming CryptoPunks led to the creation of Art Blocks"
+        },
+        {
+          "found_verbatim": true,
+          "text": "S1E1 - VonMises The Minter of 100's of Squiggles"
+        }
+      ],
+      "final_url": "https://rss.buzzsprout.com/2244679.rss",
+      "media_type": "text/xml; charset=utf-8",
+      "notes": [
+        "The podcast page https://www.squiggledao.com/en/podcast links each episode to Buzzsprout show 2244679; the feed is https://feeds.buzzsprout.com/2244679.rss. Audio was not transcribed."
+      ],
+      "observed_at": "2026-12-06T22:58:56.573Z",
+      "published": null,
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 1,
+      "response_byte_length": 109948,
+      "response_sha256": "sha256:3a440d8b2d2c953117ee954afc8310f9a187c9cb2120f1b570aad5df434a9ec9",
+      "source_id": "squiggledao-podcast-rss",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "18 episodes, Season 1 (8, Sep 2023 to Feb 2024) and Season 2 (10, Mar 2024 to Feb 2025), hosted by Nifty Fifty and Jared Poz.",
+        "S2E8 (23 Sep 2024) features Snowfro: the now-complete collection, colour and light, his family's art, how claiming CryptoPunks led to Art Blocks.",
+        "S1E1 (8 Sep 2023) features VonMises, \"The Minter of 100's of Squiggles\"."
+      ],
+      "title": "SquiggleDAO Podcast (RSS feed)",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: RSS 2.0 parsed with xml.etree: channel title, link, author and description; each item's title, pubDate, iTunes season and episode, link and duration, and the description with HTML tags removed and entities decoded; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-podcast-rss-excerpts.txt",
+      "transcript_sha256": "sha256:efd9f8c2341f13d1693ce5da4dcd26d7c7d35fded29f9f6ab825e31c563167c5",
+      "url": "https://feeds.buzzsprout.com/2244679.rss"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [],
+      "final_url": "https://squiggledao1.substack.com/sitemap.xml",
+      "media_type": "application/xml; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:17.951Z",
+      "published": null,
+      "publisher": "SquiggleDAO",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 4714,
+      "response_sha256": "sha256:4b36d3802588cae4aab5109f4b2e32685e1890b194ec21d48be4bbe4d71590c1",
+      "source_id": "squiggledao-times-index",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "29 posts from February 2023 to 2025; issues 010, 014 and 26 are not in the sitemap."
+      ],
+      "title": "SquiggleDAO Times: list of posts",
+      "transcript_method": "post URLs and lastmod dates read from the sitemap XML",
+      "transcript_path": "derived/squiggledao-times-index.txt",
+      "transcript_sha256": "sha256:1153897b5e72bd7f67a5227f3dde255787f41a47c3d8711424ad6cf96eee86a6",
+      "url": "https://squiggledao1.substack.com/sitemap.xml"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "SquiggleDAO Curated Traits #1 - Doubles, Triples and Rainbows"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/copy-the-squiggledao-times-test3",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:38.096Z",
+      "published": "2023-02-06",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 227999,
+      "response_sha256": "sha256:da2bf705c08ffbebe8abb009ab2fbf4503785ba6cf8e9ee33cdd43cde835986c",
+      "source_id": "squiggledao-times-000",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "First issue: announces the Curated Traits series, #1 \"Doubles, Triples and Rainbows\"."
+      ],
+      "title": "The SquiggleDAO Times - 000",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-000-excerpts.txt",
+      "transcript_sha256": "sha256:0028aa5d8f46e8ac5ee4bebbb5d033a4b1c6081beece9eb80c1a0ff9c0a42f11",
+      "url": "https://squiggledao1.substack.com/p/copy-the-squiggledao-times-test3"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "Snowfro will be donating final Chromie Squiggle #9999 to LACMA (Los Angeles County Museum of Art)."
+        },
+        {
+          "found_verbatim": true,
+          "text": "SquiggleDAO Curated Traits #2: Full, Double, and Triple Fuzzies - Watch Recap"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-001",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:37.650Z",
+      "published": "2023-02-15",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 225746,
+      "response_sha256": "sha256:838c42f0cbadeeaaea0185ea66306d60f16e7a73c8d93033b62160dded5b0b63",
+      "source_id": "squiggledao-times-001",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Curated Traits revealed every other Tuesday; #1 Doubles, Triples and Rainbows; #2 Full, Double and Triple Fuzzies.",
+        "Reports that Snowfro will donate the final Squiggle, #9999, to LACMA."
+      ],
+      "title": "The SquiggleDAO Times - 001",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-001-excerpts.txt",
+      "transcript_sha256": "sha256:d8e486abd4a619924d1fdda877cb7a41d0753610e31306c57f30c07a92eb8fdb",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-001"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "SquiggleDAO Curated Traits #3: Monochromes and Rainbows - Watch Recap"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-002",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:37.055Z",
+      "published": "2023-02-28",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 203270,
+      "response_sha256": "sha256:e3b4fa5ffdb801e9a5a7a661f10a2a6ea64aab5efcd9e3f2aaf5f1fbb9965ec3",
+      "source_id": "squiggledao-times-002",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Curated Traits #3: Monochromes and Rainbows; Artacle adds SquiggleDAO Curated Traits filtering."
+      ],
+      "title": "The SquiggleDAO Times - 002",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-002-excerpts.txt",
+      "transcript_sha256": "sha256:2790c342d5bf8348a0da13c4ee16595cd847d9f9fc5ff12137d7d3203f3d7746",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-002"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "Curated Traits #4: Rainbows, Shorties, XL’s, 2-3-5% and Talls - Watch Recap"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-003",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:36.515Z",
+      "published": "2023-03-14",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 237298,
+      "response_sha256": "sha256:a6252b3ab87d1c7708de2c9cd58f60877585de1dc0b7b1dbdbf65c6eb7de3e2f",
+      "source_id": "squiggledao-times-003",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Curated Traits #4: Rainbows, Shorties, XLs, 2-3-5% and Talls; #5: Twins announced."
+      ],
+      "title": "The SquiggleDAO Times - 003",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-003-excerpts.txt",
+      "transcript_sha256": "sha256:229d1832552a8ae7c1ab158532dd41f8cc0fc3f9403dbcc18fd517e83e759991",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-003"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "All Curated Traits have been added to the Trait Explorer"
+        },
+        {
+          "found_verbatim": true,
+          "text": "Someone asked me how I originally chose my pfp"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-004",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:35.953Z",
+      "published": "2023-03-28",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 272417,
+      "response_sha256": "sha256:4b65dae073f6ef0d8b2672f68d40907ef1cf697c45d53aac69979d8e2c89f5ce",
+      "source_id": "squiggledao-times-004",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "All Curated Traits added to the Trait Explorer.",
+        "Reproduces a collector's post on choosing a Squiggle as a profile picture."
+      ],
+      "title": "The SquiggleDAO Times - 004",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-004-excerpts.txt",
+      "transcript_sha256": "sha256:8f9f4d3322d1ec690dc6dc822f5df14cda718ee3acda6c1a774198289faa5f2f",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-004"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "This leaves #9999, the last Squiggle mint, which we have known for months now is going to LACMA."
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-011",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:32.600Z",
+      "published": "2023-09-12",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 233255,
+      "response_sha256": "sha256:48b142a17413026dc624117e995136377c66fd93e754fecec76ad40d1b93ad7c",
+      "source_id": "squiggledao-times-011",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "#9998 to go to a commemorative project; #9999, the last mint, known for months to be going to LACMA."
+      ],
+      "title": "The SquiggleDAO Times - 011",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-011-excerpts.txt",
+      "transcript_sha256": "sha256:4856c7237745f710a880386530a40b312bb27137eebb63c1cd714044f15f1da8",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-011"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "There are 2 trait modes to explore: Artist & Community."
+        },
+        {
+          "found_verbatim": true,
+          "text": "Special thanks to Snowfro and Derek Edwards for your input and guidance"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-015",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:30.954Z",
+      "published": "2024-02-13",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 234003,
+      "response_sha256": "sha256:808b6536b35cddd5400863722a0d9effd754f15e9243997ae206ba5b60d28ceb",
+      "source_id": "squiggledao-times-015",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Adds a \"Squiggles in Museums\" section to squiggledao.com; splits the Trait Explorer into Artist and Community modes with input from Snowfro and Derek Edwards."
+      ],
+      "title": "The SquiggleDAO Times - 015",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-015-excerpts.txt",
+      "transcript_sha256": "sha256:633f96bb7f91a20ad36bfc606325e550eaa2a7e58446eed1967a31aaa8ee721f",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-015"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "the Chromie Squiggle, Art Blocks project zero"
+        },
+        {
+          "found_verbatim": true,
+          "text": "Chromie Squiggles: the first major 10k on-chain generative art project that used a hash to generate the variables that determine the art."
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/squiggledao-and-zharta-make-history",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:29.781Z",
+      "published": "2024-03-26",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 170261,
+      "response_sha256": "sha256:b75f8d4c55253a98a741546a281dc03093f9838617f601f4efab51bf78cb3cfa",
+      "source_id": "squiggledao-zharta-make-history",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Calls the Chromie Squiggle \"Art Blocks project zero\" and places it after CryptoPunks and Autoglyphs as a landmark of on-chain generative art.",
+        "First Squiggle-backed loan on 20 March 2021 (#7236)."
+      ],
+      "title": "SquiggleDAO and Zharta Make History",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-zharta-make-history-excerpts.txt",
+      "transcript_sha256": "sha256:62d5583daeabd7a77d2e346bf69020873d63143093e0007b5d80cd3cbf4b5093",
+      "url": "https://squiggledao1.substack.com/p/squiggledao-and-zharta-make-history"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "Chromie Squiggle #9999 has been officially minted to the Los Angeles County Museum of Art (LACMA) permanent collection."
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-22",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:26.546Z",
+      "published": "2024-09-10",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 205082,
+      "response_sha256": "sha256:4feb03fb51f218e6725d6d9522d2cce312eae8206a77b1858c76886a0700c47f",
+      "source_id": "squiggledao-times-22",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "#9999 minted to LACMA's permanent collection, to be shown in an exhibition from 24 Nov 2024 to 13 Jul 2025.",
+        "#4584 shown at the Francisco Carolinum, Linz, in Art of Punk, curated by SquiggleDAO."
+      ],
+      "title": "The SquiggleDAO Times - 22",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-22-excerpts.txt",
+      "transcript_sha256": "sha256:0fd765ad5490a5be33bbed21d4d2dcb9c5c7348e41b3b86fb5a7e4fe305069fe",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-22"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "SquiggleDAO to become the first DAO to ever donate an art piece to a Museum!"
+        },
+        {
+          "found_verbatim": true,
+          "text": "The ICA Miami is the fourth publicly announced museum to add a Squiggle to its permanent collection"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-special-museum",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:26.091Z",
+      "published": "2024-09-30",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 140413,
+      "response_sha256": "sha256:e95ae7f7622303759d397be0507b70ba46f5e828ad5779091ab9ea471f3e275c",
+      "source_id": "squiggledao-times-special-museum",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Announces SquiggleDAO's gift to ICA Miami as the first by a DAO to a museum; the museum initiative began in 2023; ICA Miami is the fourth publicly announced museum with a Squiggle. The token is not named."
+      ],
+      "title": "The SquiggleDAO Times - Special Museum Edition",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-special-museum-excerpts.txt",
+      "transcript_sha256": "sha256:517518ce9da41bef17ee1eee981771e44a67c1e667cc3f32e62bbb30371e565c",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-special-museum"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "SquiggleDAO became the first DAO to donate a Squiggle to a Museum, in this case the ICA Miami!"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-23",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:25.550Z",
+      "published": "2024-10-08",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 189495,
+      "response_sha256": "sha256:5bfeeb3d72315698a04570fb9112d2ca87588bc01437f9cf1bf80675c7554419",
+      "source_id": "squiggledao-times-23",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Repeats: first DAO to donate a Squiggle to a museum, ICA Miami."
+      ],
+      "title": "The SquiggleDAO Times - 23",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-23-excerpts.txt",
+      "transcript_sha256": "sha256:2f0531e8215a0490640218117260cde8aa97204e1a3f3b641dceb266e3ef2ff9",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-23"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "We took a lap in the 6529 Museum to a admire their collection"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-24",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:25.026Z",
+      "published": "2024-11-07",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 202494,
+      "response_sha256": "sha256:d033348e4e1b2e23fd9e3966360a381bb61990738308e73f14cc26b4f4cb8795",
+      "source_id": "squiggledao-times-24",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "#9999 on view at LACMA; SquiggleDAO visits the 6529 Museum in the metaverse and admires its Squiggles."
+      ],
+      "title": "The SquiggleDAO Times - 24",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-24-excerpts.txt",
+      "transcript_sha256": "sha256:3d183aef47db400f9617fb1d022cb86fc29c0a73bbe693485fd7ef036f4c836a",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-24"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "SquiggleDAO is proud to announce the placement of Chromie Squiggle #4584 to The Francisco Carolinum"
+        },
+        {
+          "found_verbatim": true,
+          "text": "the first international placement by the DAO"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-27",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:23.967Z",
+      "published": "2025-01-30",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 192557,
+      "response_sha256": "sha256:22aef9a1002149aa389c7d3a5188431d6ffffc9c046f1b6b1a1443ec6b3cada0",
+      "source_id": "squiggledao-times-27",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Announces the placement of a Squiggle with the Francisco Carolinum, the DAO's first international placement; the issue gives the token as #4584 in its heading and #4585 in its text."
+      ],
+      "title": "The SquiggleDAO Times - 27",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-27-excerpts.txt",
+      "transcript_sha256": "sha256:71d513627b8adad68628a13ef4ce8b5f5fe8ffede50a97d58a0adf0b47ceeb24",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-27"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "to visit Squiggle #9999, currently on display at LACMA!"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-28",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:23.441Z",
+      "published": "2025-02-28",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 192470,
+      "response_sha256": "sha256:4303cc07daf610ee12b915e6e99596fbf4e2c46326f7b8e66fec6ffe9edcab0e",
+      "source_id": "squiggledao-times-28",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "SquiggleDAO and OpenSea host a community visit, with Snowfro, to #9999 at LACMA."
+      ],
+      "title": "The SquiggleDAO Times - 28",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-28-excerpts.txt",
+      "transcript_sha256": "sha256:2844ca71475d3a558912ca2f0abd5c2e063f27aa9e9165b24827253319a8a58d",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-28"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "We had an amazing event at the LACMA along with Snowfro to see Squiggle #9999 displayed!"
+        }
+      ],
+      "final_url": "https://squiggledao1.substack.com/p/the-squiggledao-times-29",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T22:59:22.895Z",
+      "published": "2025-03-28",
+      "publisher": "SquiggleDAO (SquiggleDAO Times newsletter)",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 252024,
+      "response_sha256": "sha256:c422fc1817082daead78128611649bfa4bc8a013216dd32f4d8cb8f4910abff4",
+      "source_id": "squiggledao-times-29",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Announces a placement with Nxt Museum, Amsterdam; reports the LACMA community tour with Snowfro."
+      ],
+      "title": "The SquiggleDAO Times - 29",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggledao-times-29-excerpts.txt",
+      "transcript_sha256": "sha256:8d6b32dfd26d2364970497a5385d024a5044d48a70c66b1d3e93a50bd6412523",
+      "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-29"
+    },
+    {
+      "evidence_class": "B",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "In 2024, SquiggleDAO became the first DAO in history to donate an artwork to a museum."
+        },
+        {
+          "found_verbatim": true,
+          "text": "grew into a $8M VC-backed DAO holding over 330 Squiggles"
+        }
+      ],
+      "final_url": "https://www.artblocks.io/partners/squiggledao",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [
+        "Class B covers Art Blocks' own partnership and release; its statements about SquiggleDAO's history carry no more weight than SquiggleDAO's own (D)."
+      ],
+      "observed_at": "2026-12-06T22:54:18.443Z",
+      "published": null,
+      "publisher": "Art Blocks",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 867501,
+      "response_sha256": "sha256:cadaeefc852848d63dad2c72346a8316f9a9a5a0ec775481b9fd23df0bca93bc",
+      "source_id": "artblocks-partner-squiggledao",
+      "source_role": "platform",
+      "status": 200,
+      "supports": [
+        "Art Blocks lists SquiggleDAO as a partner and its generative release Elevate Heart by Daniel Calderon Arenas.",
+        "Art Blocks repeats SquiggleDAO's account: grassroots start in March 2021, $8M VC-backed, over 330 Squiggles, and first DAO to donate an artwork to a museum in 2024."
+      ],
+      "title": "SquiggleDAO | Art Blocks (partner page)",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/artblocks-partner-squiggledao-excerpts.txt",
+      "transcript_sha256": "sha256:8fa1a681cb8213f0037f3613d4dc904d958365d2dae35fd05de705ebf88d8ddd",
+      "url": "https://www.artblocks.io/partners/squiggledao"
+    },
+    {
+      "evidence_class": "B",
+      "final_url": "https://icamiami.org/artwork/erick-calderon-snowfro-chromie-squiggle-3650/",
+      "media_type": "text/html; charset=UTF-8",
+      "notes": [
+        "The live page answered 404 on 6 December 2026. The record is read from Wayback captures below."
+      ],
+      "observed_at": "2026-12-06T23:01:41.430Z",
+      "published": null,
+      "publisher": "Institute of Contemporary Art, Miami",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 32199,
+      "response_sha256": "sha256:7e18eaac58f026a81255469f4e3ea4ecd786be1ad766c187273c8aec8f5f4f89",
+      "source_id": "ica-miami-artwork-3650-live",
+      "source_role": "museum",
+      "status": 404,
+      "supports": [],
+      "title": "ICA Miami collection page for Chromie Squiggle #3650 (live)",
+      "transcript_method": null,
+      "transcript_path": null,
+      "transcript_sha256": null,
+      "url": "https://icamiami.org/artwork/erick-calderon-snowfro-chromie-squiggle-3650/"
+    },
+    {
+      "evidence_class": "B",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "Chromie Squiggle #3650"
+        },
+        {
+          "found_verbatim": true,
+          "text": "Year of Accession"
+        },
+        {
+          "found_verbatim": true,
+          "text": "Gift of Squiggle Foundation"
+        },
+        {
+          "found_verbatim": true,
+          "text": "NFT, digital token"
+        }
+      ],
+      "final_url": "http://web.archive.org/web/20260410124938id_/https://icamiami.org/artwork/erick-calderon-snowfro-chromie-squiggle-3650/",
+      "media_type": "text/html; charset=UTF-8",
+      "notes": [
+        "The museum is authoritative for its own accession; the page is read through the Internet Archive because the live page is gone."
+      ],
+      "observed_at": "2026-12-06T23:01:41.843Z",
+      "published": null,
+      "publisher": "Institute of Contemporary Art, Miami",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 106853,
+      "response_sha256": "sha256:09f2c64d0cdaab485ddaeeb0ca303f75f6edca985bc624b8fddcae65241cebe1",
+      "source_id": "ica-miami-artwork-3650-wayback-20260410",
+      "source_role": "museum",
+      "status": 200,
+      "supports": [
+        "ICA Miami's collection record: Chromie Squiggle #3650, 2020, NFT, digital token; Year of Accession 2024; Accession Details \"Gift of Squiggle Foundation\"."
+      ],
+      "title": "Erick Calderon (Snowfro) Chromie Squiggle #3650 (Wayback capture 20260410124938)",
+      "transcript_method": "visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed",
+      "transcript_path": "derived/ica-miami-artwork-3650-wayback-20260410.txt",
+      "transcript_sha256": "sha256:58178fdea7b58b1d30cee6076baaa7b9b8585577cee41afa34682ed8d19b3a7e",
+      "url": "http://web.archive.org/web/20260410124938id_/https://icamiami.org/artwork/erick-calderon-snowfro-chromie-squiggle-3650/"
+    },
+    {
+      "evidence_class": "B",
+      "final_url": "http://web.archive.org/web/20250808235452id_/https://icamiami.org/artwork/erick-calderon-snowfro-chromie-squiggle-3650/",
+      "media_type": "text/html; charset=UTF-8",
+      "notes": [
+        "Earliest capture found; its record block (artist, title, year, materials, dimensions, year of accession 2024, \"Gift of Squiggle Foundation\") is identical to the April 2026 capture. A capture of 9 November 2025 showed the same fields. No transcript kept, to avoid a duplicate."
+      ],
+      "observed_at": "2026-12-06T23:12:04.869Z",
+      "published": null,
+      "publisher": "Institute of Contemporary Art, Miami",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 109076,
+      "response_sha256": "sha256:0371660d0e34c4e7ae9968cd763a0787143446c161747addddea907deebb4f3e",
+      "source_id": "ica-miami-artwork-3650-wayback-20250808",
+      "source_role": "museum",
+      "status": 200,
+      "supports": [],
+      "title": "Erick Calderon (Snowfro) Chromie Squiggle #3650 (Wayback capture 20250808235452)",
+      "transcript_method": null,
+      "transcript_path": null,
+      "transcript_sha256": null,
+      "url": "http://web.archive.org/web/20250808235452id_/https://icamiami.org/artwork/erick-calderon-snowfro-chromie-squiggle-3650/"
+    },
+    {
+      "evidence_class": "B",
+      "final_url": "https://icamiami.org/artist/erick-calderon-snowfro/",
+      "media_type": "text/html; charset=UTF-8",
+      "notes": [
+        "The page reads \"Browse works by Erick Calderon (Snowfro) in ICA Miami's permanent collection.\" but its work list, loaded from admin-ajax.php, returned no works on 6 December 2026."
+      ],
+      "observed_at": "2026-12-06T23:00:00.844Z",
+      "published": null,
+      "publisher": "Institute of Contemporary Art, Miami",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 123725,
+      "response_sha256": "sha256:b5b04fb20d8b19b87ce5a242a74b336f285fed706de07c8a18d95e8cbb1672da",
+      "source_id": "ica-miami-artist-snowfro-live",
+      "source_role": "museum",
+      "status": 200,
+      "supports": [],
+      "title": "Erick Calderon (Snowfro), ICA Miami artist page (live)",
+      "transcript_method": null,
+      "transcript_path": null,
+      "transcript_sha256": null,
+      "url": "https://icamiami.org/artist/erick-calderon-snowfro/"
+    },
+    {
+      "evidence_class": "B",
+      "final_url": "https://icamiami.org/wp-admin/admin-ajax.php?action=ica_artworks_sort&data_filter=&data_secondary_filter=all&data_sort_type=rand&data_sort=ASC&data_page=1&data_term=Erick%20Calderon%20(Snowfro)&data_update_page=true&data_total_artwoks=0",
+      "media_type": "text/html; charset=UTF-8",
+      "notes": [],
+      "observed_at": "2026-12-06T23:00:16.403Z",
+      "published": null,
+      "publisher": "Institute of Contemporary Art, Miami",
+      "raw_response": {
+        "path": "raw/http/ica-miami-artworks-ajax.json",
+        "retained": true
+      },
+      "redirect_count": 0,
+      "response_byte_length": 142,
+      "response_sha256": "sha256:39a1f74aa063f9023881e55854aabd3fe1656fc331e4985ad1bd403b4fc872cf",
+      "source_id": "ica-miami-artist-works-ajax",
+      "source_role": "museum",
+      "status": 200,
+      "supports": [
+        "The listing returned found_posts 0 on 6 December 2026."
+      ],
+      "title": "ICA Miami collection listing request for Erick Calderon (Snowfro)",
+      "transcript_method": null,
+      "transcript_path": null,
+      "transcript_sha256": null,
+      "url": "https://icamiami.org/wp-admin/admin-ajax.php?action=ica_artworks_sort&data_filter=&data_secondary_filter=all&data_sort_type=rand&data_sort=ASC&data_page=1&data_term=Erick%20Calderon%20(Snowfro)&data_update_page=true&data_total_artwoks=0"
+    },
+    {
+      "evidence_class": "B",
+      "final_url": "https://icamiami.org/wp-json/wp/v2/icam_artist/194299",
+      "media_type": "application/json; charset=UTF-8",
+      "notes": [],
+      "observed_at": "2026-12-06T23:11:41.785Z",
+      "published": null,
+      "publisher": "Institute of Contemporary Art, Miami",
+      "raw_response": {
+        "path": "raw/http/ica-miami-artist-snowfro-api.json",
+        "retained": true
+      },
+      "redirect_count": 0,
+      "response_byte_length": 984,
+      "response_sha256": "sha256:87dbd7b886738f4596408ea5fd55c3c310bc851605f66056de0b3ddaf2a4307c",
+      "source_id": "ica-miami-artist-snowfro-api",
+      "source_role": "museum",
+      "status": 200,
+      "supports": [
+        "The artist record icam_artist 194299 was created 2024-12-28 and modified 2026-10-09."
+      ],
+      "title": "ICA Miami WordPress record for the artist Erick Calderon (Snowfro)",
+      "transcript_method": null,
+      "transcript_path": null,
+      "transcript_sha256": null,
+      "url": "https://icamiami.org/wp-json/wp/v2/icam_artist/194299"
+    },
+    {
+      "evidence_class": "D",
+      "expected_phrases": [
+        {
+          "found_verbatim": true,
+          "text": "Squiggle Foundation"
+        },
+        {
+          "found_verbatim": true,
+          "text": "Squiggles in Museums"
+        }
+      ],
+      "final_url": "https://www.squigglefoundation.org/",
+      "media_type": "text/html; charset=utf-8",
+      "notes": [],
+      "observed_at": "2026-12-06T23:06:31.458Z",
+      "published": null,
+      "publisher": "Squiggle Foundation",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 77067,
+      "response_sha256": "sha256:f3743e9487243196f1e6c4235a7753bc43e2f2de4ff99546bb483fb71b4281b2",
+      "source_id": "squiggle-foundation-home",
+      "source_role": "community",
+      "status": 200,
+      "supports": [
+        "Carries the same museum table as squiggledao.com, including ICA Miami #3650.",
+        "Its Discord, X, Substack and OpenSea links point to SquiggleDAO's accounts; the page does not state how the Foundation and the DAO are related."
+      ],
+      "title": "Squiggle Foundation homepage",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_path": "derived/squiggle-foundation-home-excerpts.txt",
+      "transcript_sha256": "sha256:0ffea4a588da5e4d5fb33e2126c286b2d4b6e7d211389971056947a25c604c40",
+      "url": "https://www.squigglefoundation.org/"
+    },
+    {
+      "evidence_class": "B",
+      "final_url": "https://www.moma.org/collection/works/503617",
+      "media_type": "text/html; charset=UTF-8",
+      "notes": [
+        "Not readable: 403 to a plain request and a bot-verification page in a browser; no Wayback capture. Its credit line is unverified here."
+      ],
+      "observed_at": "2026-12-06T23:00:01.501Z",
+      "published": null,
+      "publisher": "The Museum of Modern Art",
+      "raw_response": {
+        "reason": "Raw HTML or JavaScript embeds executable script, which the public evidence validator rejects; the derived text is retained.",
+        "retained": false
+      },
+      "redirect_count": 0,
+      "response_byte_length": 5205,
+      "response_sha256": "sha256:f57833fa012434823847cc15cb31ff956a2d29681f3fddc9eb07559389a3bdc1",
+      "source_id": "moma-9681",
+      "source_role": "museum",
+      "status": 403,
+      "supports": [],
+      "title": "MoMA collection page, Chromie Squiggle #9681",
+      "transcript_method": null,
+      "transcript_path": null,
+      "transcript_sha256": null,
+      "url": "https://www.moma.org/collection/works/503617"
+    }
+  ]
+}

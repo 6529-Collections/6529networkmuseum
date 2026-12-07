@@ -1,0 +1,27 @@
+Excerpts of a third-party page: SquiggleDAO's trait dictionary as served in the site's JavaScript; only the definitions the Museum cites, quoted exactly. The full dictionary and the full transcript are not retained.
+Title: Trait Explorer definitions (the site's trait dictionary)
+Publisher: SquiggleDAO
+URL: https://www.squiggledao.com/_next/static/immutable/chunks/0hl7bb0lqi35o.js
+Final URL: https://www.squiggledao.com/_next/static/immutable/chunks/0hl7bb0lqi35o.js
+Trait pages: https://www.squiggledao.com/traits/<key>
+Observed at: 2026-12-06T22:58:45.151Z
+Response sha256: sha256:b192f5dbda1ca49da8d701d516bb2b28a5786515429bd62808d4e0684a20be39
+Full transcript (not retained): 423 lines, sha256:db061fcbb6cabbe063975c112f454a8daaf88221aaace0cba4c304d532ba8de6
+Each passage starts with its line number in the full transcript and the trait entry that holds it; the transcript method is in summary.json.
+
+[line 91; trait "Rainbow Spectrum" at line 83] 2) Steps = 200. This will include just Normals, Ribbeds and Bolds. Slinkies and Pipes have 50 and Fuzzies 1,000 steps.
+[line 57; trait "Hyper Rainbow" at line 51] Hypers have a color spread of just 0.5, while Normals have color spread that ranges from 5 to 50. Hyper is a Squiggle with Spectrum = HyperRainbow, easily identifiable as the most colorful in the collection.
+[line 72; trait "Perfect Spectrum" at line 67] A Perfect Spectrum is a Squiggle with 200 steps that has each of the 256 colors displayed exactly once (i.e. 256 color hues).
+[line 63; trait "Full Spectrum" at line 59] A Full Spectrum is a Squiggle within 1% of perfect. That is, within 1% of having 256 color hues.
+[line 78; trait "Double Spectrum" at line 74] A Double Spectrum is a Squiggle with 200 steps that is within 1% of having each of the 256 colors displayed exactly twice (i.e. within 1% of Double Perfect or within 1% of 512 color hues)
+[line 99; trait "Triple Spectrum" at line 95] A Triple Full Spectrum is a Squiggle with 200 steps that is within 1% of having each of the 256 colors displayed exactly three times (i.e. within 1% of Triple Perfect or within 1% of 768 color hues)
+[line 328; trait "Day Zero" at line 323] Day zeros go from #0 to #541
+[line 329; trait "Day Zero" at line 323] These were the Squiggles minted before midnight UTC the day Squiggles launched on November 27th, 2020.
+[line 337; trait "Harmonic" at line 332] A harmonic is a ribbed where the rib color matches one of the preset background colors (those are: 0, 25, 50, 75, 100, 125, 150, 175, 200, 225, and 255). …
+[line 344; trait "Ghost" at line 339] Ghosts are Ribbed Squiggles with a segment color between 252 and 255, both included. They are called Ghosts because they are almost invisible. …
+[line 351; trait "Midnight Ghost" at line 346] Midnight ghosts are ribbed squiggles with a segment color between 0 and 3. …
+[line 292; trait "Twin" at line 287] Squiggles with the same DNA (i.e. same starting and ending color, same color spread, same number of segments, etc) and only different shape. Twins have only 1 other Squiggle that shares their attributes, creating a pair.
+[line 299; trait "Triplet" at line 294] Squiggles with the same DNA (i.e. same starting and ending color, same color spread, same number of segments, etc) and only different shape. Only two sets of Triplets exist.
+[line 388; trait "Worm" at line 383] Worms are Squiggles that look like worms.
+[line 395; trait "Loch Ness Monster" at line 390] Loch Ness Monsters are Squiggles that resemble the silhouette of the Loch Ness Monster
+[line 402; trait "M" at line 397] Ms are Squiggles that look like an M (or contain one)

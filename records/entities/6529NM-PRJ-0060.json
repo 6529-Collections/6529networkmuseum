@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0xcb871352ead5b15906b28132891427113f517644b0c495c2ebee2020b4737fe1"
+      "digest": "0x20f71cf799e1347249f3910d1616c381df897af630e01bfdaa8fa585837bb448"
     },
-    "effectiveAt": 1795964400,
+    "effectiveAt": 1796601540,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/projects/chromie-squiggle",
     "constructor": {
-      "id": "claude-code-task:chromie-squiggle-6529-accession-2026-11-29",
-      "observed_at": "2026-11-29T15:00:00Z",
+      "id": "claude-code-task:artblocks-project-facts-2026-12-06",
+      "observed_at": "2026-12-06T23:59:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-29T15:00:00Z",
-    "effective_at": "2026-11-29T15:00:00Z",
+    "created_at": "2026-12-06T23:59:00Z",
+    "effective_at": "2026-12-06T23:59:00Z",
     "entity_id": "6529NM-PRJ-0060",
     "entity_status": "review_pending",
     "entity_type": "PROJECT_OR_SERIES",
@@ -48,11 +48,23 @@
         "label": "On-chain project and token state",
         "observed_at": "2026-11-29T15:00:00Z",
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+      },
+      {
+        "evidence_class": "A",
+        "label": "Art Blocks launch, Chromie Squiggle pause and reserved mints, read from Ethereum",
+        "observed_at": "2026-12-06T23:12:23Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Names and artists of Art Blocks projects 0, 1 and 2 from the Art Blocks GraphQL API",
+        "observed_at": "2026-12-06T23:50:04.434Z",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
       }
     ],
-    "observed_at": "2026-11-29T15:00:00Z",
+    "observed_at": "2026-12-06T23:59:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:7f9782e1aee927a8e2b963d59129ba9fbde464c8f7ccd1999f7648ccbeaad237",
+    "payload_sha256": "sha256:bfa8e4dcc1e08ae387086796fa673487d91cca8fb17f3a67b19ba31934d6e5ad",
     "preferred_label": "Chromie Squiggle",
     "profile": {
       "agent_entity_ids": [
@@ -76,13 +88,56 @@
           "label": "On-chain project and token state",
           "observed_at": "2026-11-29T15:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Art Blocks launch, Chromie Squiggle pause and reserved mints, read from Ethereum",
+          "observed_at": "2026-12-06T23:12:23Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Names and artists of Art Blocks projects 0, 1 and 2 from the Art Blocks GraphQL API",
+          "observed_at": "2026-12-06T23:50:04.434Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
         }
       ],
       "ownership_boundary": "The project is the artist's release on the Art Blocks platform. The Museum holds one of its tokens through a separate purchase accession.",
+      "platform_project": {
+        "art_blocks": {
+          "ab500": true,
+          "curation_status": "curated",
+          "heritage_curation_status": "curated series 1",
+          "vertical_category_name": "collections",
+          "vertical_display_name": "curated",
+          "vertical_name": "curated"
+        },
+        "as_of": "2026-12-06T23:12:23Z",
+        "contract": "eip155:1:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+        "contract_name": "Art Blocks",
+        "evidence_refs": [
+          {
+            "evidence_class": "A",
+            "label": "Contract name() and project ID at finalized Ethereum block 26574371",
+            "observed_at": "2026-12-06T23:12:23Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+          },
+          {
+            "evidence_class": "B",
+            "label": "Art Blocks project fields from the Art Blocks GraphQL API",
+            "observed_at": "2026-12-06T23:50:04.434Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+          }
+        ],
+        "notes": "The contract's name() and the project ID (tokenIdToProjectId of each Work's token) were read from Ethereum at finalized block 26574371. The art_blocks values are Art Blocks' own project fields, copied as its GraphQL API returned them on 6 December 2026; ab500 is true when the project carries Art Blocks' ab500 tag.",
+        "platform": "Art Blocks",
+        "project_id": 0,
+        "status": "verified"
+      },
       "profile_type": "PROJECT_OR_SERIES",
       "project_relation_basis": "source_project_record",
       "project_type": "project",
-      "scope_statement": "Chromie Squiggle is Art Blocks project 0, released on 27 November 2020: one p5.js script, stored and locked on the original Art Blocks contract, that draws each of its 10,000 outputs from a token hash. Minting is paused and every output exists.",
+      "scope_statement": "Chromie Squiggle is one p5.js script, stored and locked on the original Art Blocks contract, that draws each of its 10,000 outputs from a token hash. Art Blocks entered it as project 0 on 27 November 2020, with Genesis (project 1) and Construction Token (project 2). Public minting ran until 16 January 2021, when the project's artist address paused it with 9,037 outputs minted; the other 963 were minted through the project's artist address up to August 2024, for distribution by hand.",
       "source_record_ids": [
         "6529NM.2026.006.01",
         "6529NM.2026.006.COND.01"
@@ -95,7 +150,7 @@
     "record_id": "6529NM-PRJ-0060",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ART-0060",
       "6529NM-W-0060",
@@ -130,9 +185,21 @@
           "label": "On-chain project and token state",
           "observed_at": "2026-11-29T15:00:00Z",
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/chromie-squiggle-6529-technical/summary.json"
+        },
+        {
+          "evidence_class": "A",
+          "label": "Art Blocks launch, Chromie Squiggle pause and reserved mints, read from Ethereum",
+          "observed_at": "2026-12-06T23:12:23Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
+        },
+        {
+          "evidence_class": "B",
+          "label": "Names and artists of Art Blocks projects 0, 1 and 2 from the Art Blocks GraphQL API",
+          "observed_at": "2026-12-06T23:50:04.434Z",
+          "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/artblocks-project-facts/summary.json"
         }
       ],
-      "observed_at": "2026-11-29T15:00:00Z",
+      "observed_at": "2026-12-06T23:59:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-PRJ-0060",

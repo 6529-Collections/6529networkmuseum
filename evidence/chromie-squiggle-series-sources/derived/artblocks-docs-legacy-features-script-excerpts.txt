@@ -1,0 +1,12 @@
+Excerpts of a third-party page: only the passages the Museum cites, quoted exactly. The full page is not retained.
+Title: Legacy: Features Script
+Publisher: Art Blocks Docs
+URL: https://docs.artblocks.io/legacy/features-script.md
+Final URL: https://docs.artblocks.io/legacy/features-script.md
+Observed at: 2026-12-06T22:55:25.366Z
+Response sha256: sha256:6a11fe52147e6a82abbc222c53b14a7f52c42493d2b5973be55fab7d16b8659e
+Full response (not retained): Markdown, 61 lines, 2722 bytes
+Each passage starts with its line number in the response body; the transcript method is in summary.json.
+
+[line 13] Artists defined a `calculateFeatures(tokenData)` function in their script. Art Blocks' infrastructure called this function after the script executed, passing in `tokenData`, and used the return value to index token traits.
+[line 32] - The function was called by Art Blocks' server-side infrastructure, not the browser

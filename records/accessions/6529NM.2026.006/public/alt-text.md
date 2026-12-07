@@ -12,6 +12,6 @@ A white field, wider than it is tall, three to two. Across its middle runs one t
 
 ## Motion note
 
-The work does not move until a visitor clicks it. When set moving, the colours of the arcs shift steadily along the line while the shape stays fixed; the change is gradual and does not flash. The space bar steps the background through twenty greys from white to black and back, one step per key press.
+The work does not move until a visitor clicks it. When set moving, the colours of the arcs shift steadily along the line while the shape stays fixed; the change is gradual and does not flash. The space bar steps the background through eleven greys, from white to black and back, one step per key press.
 
 Sources: the Museum's observation of the official still and of the live generator, 29 November 2026, and the project script.

@@ -463,6 +463,18 @@ The proposed crosswalk is typed:
 | Artist/Organization/Agent profiles | LIDO actor/name/role mapping; typed Artist and Organization identities are not collapsed into a generic Agent |
 | Accession and Collection relations | PREMIS event/rights/custody evidence plus LIDO collection/object relations; membership requires an actual accession relation |
 
+A `WORK` or `PROJECT_OR_SERIES` profile can carry `platform_project`: the
+Art Blocks contract as a CAIP-10 account ID, the contract's `name()`, the
+project ID, and Art Blocks' own fields for the project
+([ontology](public-entity-ontology.md#closed-entity-profiles)). Stream has no
+matching field at the pinned commit: its contracts, interfaces and record
+definitions have no field for an external platform's contract, project ID or
+classification of a project. The field stays in
+the Museum payload, and a Stream `CollectionRecord` carries it only through
+`contentHash`, the commitment to that payload. A Stream field for an external
+platform's project would need its own field-by-field review before the Museum
+maps this field to it.
+
 Any future PREMIS or LIDO exporter must preserve the Museum ID, source alias,
 evidence URI/path, source observation time, rights status, and independent
 lifecycle facts in both directions. A historical Wave proposal presentation image maps to a public

@@ -15,6 +15,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import art_blocks_project_facts  # noqa: E402
 import artist_public_collections  # noqa: E402
 import migrate_public_entities as migration  # noqa: E402
 from migrate_public_entities import (  # noqa: E402
@@ -86,6 +87,18 @@ ASSEMBLY_ADDED_ENTITY_TYPES = Counter(
     }
 )
 ASSEMBLY_ADDED_RELATION_COUNT = 1084
+# The nine Works minted on Art Blocks contracts and their seven series, which
+# carry platform_project (scripts/art_blocks_project_facts.py).
+ART_BLOCKS_PROJECT_ENTITY_IDS = frozenset(
+    {
+        *(f"6529NM-W-{index:04d}" for index in range(1, 8)),
+        "6529NM-W-0029",
+        "6529NM-W-0060",
+        *(f"6529NM-PRJ-{index:04d}" for index in range(1, 6)),
+        "6529NM-PRJ-0007",
+        "6529NM-PRJ-0060",
+    }
+)
 
 
 def _assembly_record_ids() -> frozenset[str]:
@@ -373,8 +386,9 @@ class PublicEntityLayerTests(unittest.TestCase):
         # stays pending unless that scope is reviewed.
         import artist_public_collections
 
+        # The Art Blocks project facts are a review scope of their own as well.
         amended = {path for path, record in records.items()
-                   if record["payload"]["constructor"]["id"] == artist_public_collections.ACTOR}
+                   if record["payload"]["constructor"]["id"] in {artist_public_collections.ACTOR, art_blocks_project_facts.ACTOR}}
         # The Assembly Collection records (and the shared records they last
         # amended) are their own review scopes too.
         earlier = {
@@ -1158,6 +1172,112 @@ class PublicEntityLayerTests(unittest.TestCase):
             {relation["target_entity_id"] for relation in relations if relation["relation_type"] == "ORGANIZATION_ORIGINATES_PROJECT"},
             {"6529NM-PRJ-0006", "6529NM-PRJ-0204", "6529NM-PRJ-0206", "6529NM-PRJ-0238"},
         )
+
+    def platform_project_issues(self, value: dict) -> list[str]:
+        schema = {"$ref": "https://6529networkmuseum.org/schemas/public-entity-common-v1.json#/$defs/platformProject"}
+        validator = validator_for(schema, self.schema_store)
+        return [error.message for error in validator.iter_errors(value)]
+
+    def test_platform_project_validates(self) -> None:
+        entities = self.entities()
+        entity_schema = "https://6529networkmuseum.org/schemas/public-entity-v1.json"
+        for entity_id in ART_BLOCKS_PROJECT_ENTITY_IDS:
+            payload = entities[entity_id]
+            self.assertEqual(self.platform_project_issues(payload["profile"]["platform_project"]), [], entity_id)
+            self.assertEqual(self.schema_issues(payload, entity_schema), [], entity_id)
+        # The field is optional: a Work and a series outside Art Blocks validate without it.
+        for entity_id in ("6529NM-W-0036", "6529NM-PRJ-0006"):
+            self.assertNotIn("platform_project", entities[entity_id]["profile"])
+            self.assertEqual(self.schema_issues(entities[entity_id], entity_schema), [], entity_id)
+        valid = entities["6529NM-W-0007"]["profile"]["platform_project"]
+        self.assertIsNone(valid["art_blocks"]["heritage_curation_status"])
+        for mutate in (
+            lambda value: value.update(extra=True),
+            lambda value: value["art_blocks"].update(extra=True),
+            lambda value: value["art_blocks"].pop("ab500"),
+            lambda value: value["art_blocks"].update(ab500="yes"),
+            lambda value: value["art_blocks"].update(heritage_curation_status=""),
+            lambda value: value.update(project_id=-1),
+            lambda value: value.update(project_id="0"),
+            lambda value: value.update(platform="Another platform"),
+            lambda value: value.update(contract_name=""),
+            lambda value: value.update(evidence_refs=[]),
+            lambda value: value.pop("as_of"),
+        ):
+            mutated = copy.deepcopy(valid)
+            mutate(mutated)
+            self.assertTrue(self.platform_project_issues(mutated), mutated)
+
+    def test_art_blocks_works_and_series_carry_platform_project(self) -> None:
+        entities = self.entities()
+        carriers = {entity_id for entity_id, payload in entities.items() if "platform_project" in payload.get("profile", {})}
+        self.assertEqual(carriers, ART_BLOCKS_PROJECT_ENTITY_IDS)
+        self.assertEqual(sum(entities[entity_id]["entity_type"] == "WORK" for entity_id in carriers), 9)
+        self.assertEqual(sum(entities[entity_id]["entity_type"] == "PROJECT_OR_SERIES" for entity_id in carriers), 7)
+        summary = load_json(ROOT / art_blocks_project_facts.EVIDENCE_PATH)
+        raw_projects = {
+            row["id"]: row
+            for row in load_json(ROOT / "evidence/artblocks-project-facts/raw/graphql/01-projects-response.json")["data"]["projects_metadata"]
+        }
+        self.assertEqual(set(summary["works"]), {entity_id for entity_id in carriers if entities[entity_id]["entity_type"] == "WORK"})
+        for work_id, observed in summary["works"].items():
+            work = entities[work_id]
+            fact = work["profile"]["platform_project"]
+            series_id, = work["profile"]["project_or_series_entity_ids"]
+            self.assertIn(work_id, entities[series_id]["profile"]["work_entity_ids"])
+            self.assertEqual(entities[series_id]["profile"]["platform_project"], fact, work_id)
+            chain = observed["chain"]
+            self.assertEqual(fact["platform"], "Art Blocks")
+            self.assertEqual(fact["contract"], f"eip155:1:{chain['contract']}")
+            self.assertEqual(fact["contract_name"], chain["contract_name"])
+            self.assertEqual(fact["contract_name"], summary["contracts"][chain["contract"]]["name"])
+            self.assertEqual(fact["project_id"], chain["project_id"])
+            # The token in the accession object record is on the same contract.
+            lot = observed["object_id"].rsplit(".", 1)[0]
+            object_text = (ROOT / f"records/accessions/{lot}/objects/{observed['object_id']}.json").read_text(encoding="utf-8")
+            self.assertIn(f"eip155:1/erc721:{chain['contract']}/{observed['token_id']}", object_text)
+            row = raw_projects[f"{chain['contract']}-{chain['project_id']}"]
+            self.assertEqual(
+                fact["art_blocks"],
+                {
+                    "vertical_name": row["vertical_name"],
+                    "vertical_display_name": row["vertical"]["display_name"],
+                    "vertical_category_name": row["vertical"]["category_name"],
+                    "curation_status": row["curation_status"],
+                    "heritage_curation_status": row["heritage_curation_status"],
+                    "ab500": any(tag["tag_name"] == "ab500" for tag in row["tags"]),
+                },
+                work_id,
+            )
+            self.assertEqual(fact["art_blocks"]["vertical_name"], row["vertical"]["name"])
+            self.assertEqual(fact["as_of"], summary["evidence_block"]["block_time"])
+            self.assertEqual({ref["evidence_class"] for ref in fact["evidence_refs"]}, {"A", "B"})
+            self.assertTrue(all(ref["uri"].endswith(art_blocks_project_facts.EVIDENCE_PATH) for ref in fact["evidence_refs"]))
+        # The amended records form their own review scope, at the new record version.
+        for entity_id in (*ART_BLOCKS_PROJECT_ENTITY_IDS, "6529NM-ART-0060"):
+            payload = entities[entity_id]
+            self.assertEqual(payload["constructor"]["id"], art_blocks_project_facts.ACTOR, entity_id)
+            self.assertEqual(payload["record_version"], art_blocks_project_facts.RECORD_VERSION, entity_id)
+            self.assertEqual(payload["record_status"], "review_pending", entity_id)
+            self.assertIsNone(payload["reviewer"], entity_id)
+
+    def test_platform_project_rejects_a_bad_contract(self) -> None:
+        payload = copy.deepcopy(self.entities()["6529NM-W-0060"])
+        good = payload["profile"]["platform_project"]["contract"]
+        self.assertEqual(good, "eip155:1:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a")
+        for contract in (
+            "eip155:1:0x059EDD72CD353DF5106D2B9CC5AB83A52287AC3A",
+            "eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+            "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+            "eip155:01:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+            "eip155::0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+            "eip155:1:0x059edd72cd353df5106d2b9cc5ab83a52287ac3",
+            "eip155:1:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a ",
+            "solana:1:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+        ):
+            payload["profile"]["platform_project"]["contract"] = contract
+            self.assertTrue(self.platform_project_issues(payload["profile"]["platform_project"]), contract)
+            self.assertTrue(self.schema_issues(payload, "https://6529networkmuseum.org/schemas/public-entity-v1.json"), contract)
 
     def test_project_agents_have_source_backed_bidirectional_role_relations(self) -> None:
         entities = self.entities()
