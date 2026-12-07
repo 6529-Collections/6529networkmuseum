@@ -1,0 +1,613 @@
+{
+ "record_type": "WAVE_VOTE_TALLY_SUMMARY",
+ "decisions": [
+  {
+   "decision": "6529NM-GOV-1052148",
+   "drop_type": "WINNER",
+   "decision_time": "2026-06-05T02:10:15.875Z",
+   "voters_listed": 25,
+   "voter_count": 25,
+   "for": 90581683,
+   "against": 250000,
+   "vote_total": 90331683,
+   "list_minus_vote_total": 0,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 25,
+    "matching": 25
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1052156",
+   "drop_type": "WINNER",
+   "decision_time": "2026-06-05T05:25:15.304Z",
+   "voters_listed": 25,
+   "voter_count": 21,
+   "for": 73698446,
+   "against": 0,
+   "vote_total": 73698446,
+   "list_minus_vote_total": 0,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 25,
+    "matching": 25
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1052401",
+   "drop_type": "WINNER",
+   "decision_time": "2026-06-04T15:44:15.789Z",
+   "voters_listed": 23,
+   "voter_count": 22,
+   "for": 74715733,
+   "against": 0,
+   "vote_total": 74715713,
+   "list_minus_vote_total": 20,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 23,
+    "matching": 23
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1052437",
+   "drop_type": "WINNER",
+   "decision_time": "2026-06-04T11:50:19.818Z",
+   "voters_listed": 24,
+   "voter_count": 24,
+   "for": 89341833,
+   "against": 144997,
+   "vote_total": 85650475,
+   "list_minus_vote_total": 3546361,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 24,
+    "matching": 24
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1052604",
+   "drop_type": "WINNER",
+   "decision_time": "2026-06-05T02:46:14.156Z",
+   "voters_listed": 26,
+   "voter_count": 26,
+   "for": 89724242,
+   "against": 0,
+   "vote_total": 89724244,
+   "list_minus_vote_total": -2,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 26,
+    "matching": 26
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1052714",
+   "drop_type": "ACTIVE",
+   "decision_time": null,
+   "voters_listed": 20,
+   "voter_count": 20,
+   "for": 11837051,
+   "against": 9029269,
+   "vote_total": 2807782,
+   "list_minus_vote_total": 0,
+   "recompute": null,
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1052812",
+   "drop_type": "WINNER",
+   "decision_time": "2026-06-05T03:56:15.259Z",
+   "voters_listed": 21,
+   "voter_count": 21,
+   "for": 87077478,
+   "against": 0,
+   "vote_total": 87077479,
+   "list_minus_vote_total": -1,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 21,
+    "matching": 21
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1069256",
+   "drop_type": "WINNER",
+   "decision_time": "2026-08-10T03:30:07.380Z",
+   "voters_listed": 27,
+   "voter_count": 27,
+   "for": 95805565,
+   "against": 2132421,
+   "vote_total": 93673163,
+   "list_minus_vote_total": -19,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 27,
+    "matching": 27
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1276093",
+   "drop_type": "WINNER",
+   "decision_time": "2026-08-08T09:51:10.179Z",
+   "voters_listed": 29,
+   "voter_count": 29,
+   "for": 121603201,
+   "against": 0,
+   "vote_total": 121603214,
+   "list_minus_vote_total": -13,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 29,
+    "matching": 29
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1282091",
+   "drop_type": "WINNER",
+   "decision_time": "2026-08-10T09:55:07.644Z",
+   "voters_listed": 21,
+   "voter_count": 21,
+   "for": 110941309,
+   "against": 1924251,
+   "vote_total": 109017036,
+   "list_minus_vote_total": 22,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 21,
+    "matching": 21
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1282949",
+   "drop_type": "WINNER",
+   "decision_time": "2026-08-11T09:03:09.156Z",
+   "voters_listed": 18,
+   "voter_count": 18,
+   "for": 89052667,
+   "against": 0,
+   "vote_total": 89052682,
+   "list_minus_vote_total": -15,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 18,
+    "matching": 18
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1296797",
+   "drop_type": "WINNER",
+   "decision_time": "2026-08-15T09:40:04.359Z",
+   "voters_listed": 23,
+   "voter_count": 23,
+   "for": 140257867,
+   "against": 0,
+   "vote_total": 140257872,
+   "list_minus_vote_total": -5,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 23,
+    "matching": 23
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1310268",
+   "drop_type": "WINNER",
+   "decision_time": "2026-08-21T21:42:09.935Z",
+   "voters_listed": 15,
+   "voter_count": 15,
+   "for": 74868028,
+   "against": 0,
+   "vote_total": 74868028,
+   "list_minus_vote_total": 0,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 15,
+    "matching": 15
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1336667",
+   "drop_type": "WINNER",
+   "decision_time": "2026-08-27T18:30:18.491Z",
+   "voters_listed": 25,
+   "voter_count": 25,
+   "for": 97358432,
+   "against": 0,
+   "vote_total": 97358417,
+   "list_minus_vote_total": 15,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 25,
+    "matching": 25
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1344468",
+   "drop_type": "WINNER",
+   "decision_time": "2026-08-30T14:50:07.040Z",
+   "voters_listed": 15,
+   "voter_count": 15,
+   "for": 73600740,
+   "against": 0,
+   "vote_total": 73600740,
+   "list_minus_vote_total": 0,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 15,
+    "matching": 15
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1400081",
+   "drop_type": "WINNER",
+   "decision_time": "2026-09-16T16:00:00.000Z",
+   "voters_listed": 81,
+   "voter_count": 81,
+   "for": 60979200,
+   "against": 0,
+   "vote_total": 60979208,
+   "list_minus_vote_total": -8,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 81,
+    "matching": 81
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1430698",
+   "drop_type": "WINNER",
+   "decision_time": "2026-09-18T16:00:00.000Z",
+   "voters_listed": 105,
+   "voter_count": 105,
+   "for": 81479840,
+   "against": 1421,
+   "vote_total": 81478471,
+   "list_minus_vote_total": -52,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 105,
+    "matching": 105
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1623969",
+   "drop_type": "WINNER",
+   "decision_time": "2026-11-06T11:21:57.560Z",
+   "voters_listed": 45,
+   "voter_count": 45,
+   "for": 160881473,
+   "against": 0,
+   "vote_total": 160881473,
+   "list_minus_vote_total": 0,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 45,
+    "matching": 45
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-1661405",
+   "drop_type": "WINNER",
+   "decision_time": "2026-11-16T17:44:57.534Z",
+   "voters_listed": 17,
+   "voter_count": 17,
+   "for": 72534451,
+   "against": 0,
+   "vote_total": 72534451,
+   "list_minus_vote_total": 0,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 17,
+    "matching": 17
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-GOV-943899",
+   "drop_type": "WINNER",
+   "decision_time": "2026-05-06T16:00:00.000Z",
+   "voters_listed": 133,
+   "voter_count": 132,
+   "for": 132542995,
+   "against": 0,
+   "vote_total": 132542952,
+   "list_minus_vote_total": 43,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 133,
+    "matching": 133
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-001",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 63,
+   "voter_count": 62,
+   "for": 18739373,
+   "against": 0,
+   "vote_total": 18739379,
+   "list_minus_vote_total": -6,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 63,
+    "matching": 63
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-002",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 35,
+   "voter_count": 35,
+   "for": 12319728,
+   "against": 0,
+   "vote_total": 12319732,
+   "list_minus_vote_total": -4,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 35,
+    "matching": 35
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-003",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 57,
+   "voter_count": 55,
+   "for": 12280513,
+   "against": 0,
+   "vote_total": 12280514,
+   "list_minus_vote_total": -1,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 57,
+    "matching": 57
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-004",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 39,
+   "voter_count": 39,
+   "for": 10999438,
+   "against": 0,
+   "vote_total": 10999442,
+   "list_minus_vote_total": -4,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 39,
+    "matching": 39
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-005",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 40,
+   "voter_count": 36,
+   "for": 10838598,
+   "against": 0,
+   "vote_total": 10838602,
+   "list_minus_vote_total": -4,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 40,
+    "matching": 40
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-006",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 35,
+   "voter_count": 35,
+   "for": 10805414,
+   "against": 0,
+   "vote_total": 10805417,
+   "list_minus_vote_total": -3,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 35,
+    "matching": 35
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-007",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 28,
+   "voter_count": 28,
+   "for": 10786249,
+   "against": 61710,
+   "vote_total": 10724554,
+   "list_minus_vote_total": -15,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 28,
+    "matching": 28
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-008",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 69,
+   "voter_count": 59,
+   "for": 9845249,
+   "against": 0,
+   "vote_total": 9845249,
+   "list_minus_vote_total": 0,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 69,
+    "matching": 69
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-009",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 33,
+   "voter_count": 32,
+   "for": 9689646,
+   "against": 0,
+   "vote_total": 9689643,
+   "list_minus_vote_total": 3,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 33,
+    "matching": 33
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-010",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 44,
+   "voter_count": 43,
+   "for": 9499449,
+   "against": 0,
+   "vote_total": 9499454,
+   "list_minus_vote_total": -5,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 44,
+    "matching": 44
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-011",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 32,
+   "voter_count": 32,
+   "for": 9489770,
+   "against": 0,
+   "vote_total": 9489775,
+   "list_minus_vote_total": -5,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 32,
+    "matching": 32
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-012",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 23,
+   "voter_count": 23,
+   "for": 9154041,
+   "against": 0,
+   "vote_total": 9154040,
+   "list_minus_vote_total": 1,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 23,
+    "matching": 23
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-013",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 45,
+   "voter_count": 44,
+   "for": 9139811,
+   "against": 0,
+   "vote_total": 9139810,
+   "list_minus_vote_total": 1,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 45,
+    "matching": 45
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-014",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 34,
+   "voter_count": 33,
+   "for": 9130080,
+   "against": 0,
+   "vote_total": 9130092,
+   "list_minus_vote_total": -12,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 34,
+    "matching": 34
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-015",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 19,
+   "voter_count": 18,
+   "for": 9130073,
+   "against": 0,
+   "vote_total": 9130087,
+   "list_minus_vote_total": -14,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 19,
+    "matching": 19
+   },
+   "nonzero_voters_equal_voter_count": true
+  },
+  {
+   "decision": "6529NM-AP-01-OUT-016",
+   "drop_type": "WINNER",
+   "decision_time": "2026-07-09T12:00:00.000Z",
+   "voters_listed": 33,
+   "voter_count": 32,
+   "for": 9131629,
+   "against": 1691,
+   "vote_total": 9129940,
+   "list_minus_vote_total": -2,
+   "recompute": {
+    "method": "time_lock_mean",
+    "checked": 33,
+    "matching": 33
+   },
+   "nonzero_voters_equal_voter_count": true
+  }
+ ]
+}

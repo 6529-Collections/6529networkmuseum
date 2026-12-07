@@ -18,6 +18,9 @@ evidence/salgado-amazonia-*/** binary
 # Signed title instruments: the signature covers the exact message bytes.
 evidence/title-instruments/** binary
 
+# Wave vote tallies: the 6529 API's answers, kept byte for byte.
+evidence/wave-vote-tallies-*/raw/** binary
+
 # Signed statements by funders and purchasing agents, with the chain readings
 # that check them: the signature covers the exact message bytes.
 evidence/signed-statements/** binary
