@@ -5424,8 +5424,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.006/public/projects/chromie-squiggle.md",
-      "sha256": "sha256:324bdd4ab7823305a1cb472a6411f32f5c1391106bc3dd67bc2cb54faa74621a",
-      "size": 30401
+      "sha256": "sha256:525144e218870e8826c3ed94a04e0f5aa10e393ba5422a29843d5d1768606203",
+      "size": 30737
     },
     {
       "byte_mode": "lf-normalized",
@@ -22286,11 +22286,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xa92a0f2f9ea82b06b639b282692772b78229ae3e27c856efb97a2799ff799562"
+        "digest": "0x94f15c2af24aa1ca3f2f24391617ed2f3037b983f9c664b3a1450eb4587d0842"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:994d133a7ef1f3814bab8a7a412ed154f3f212a655707b53103d7abce507b938",
-      "size": 18169291
+      "sha256": "sha256:073eb4ded473e886a94619587f4e27d79c3f843bca133057fe7c8e224231f3cd",
+      "size": 18169627
     },
     {
       "byte_mode": "lf-normalized",
@@ -39612,9 +39612,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x9b54225eb8ff525a6c086e06a949e7367f4ce83ad3772802948e3a76844ee8a0"
+    "digest": "0x2e99fe730ade51344fe0bd6f46e87a8e00f0442dcb2b876dc80c2336f4c7f3a6"
   },
-  "manifest_sha256": "sha256:72ebabf281dc1fe4f9da5d20b9cc4f71fbbd0b6217a33ca0982646397d12592f",
+  "manifest_sha256": "sha256:d48bf92da238659ca5e36505a25e818bb62efdff1767edf578945586bd998468",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
