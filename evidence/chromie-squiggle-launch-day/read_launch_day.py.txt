@@ -1,0 +1,56 @@
+"""Day 0 on the original Art Blocks contract: every Mint event (all projects) and the three addProject
+transactions, with block times. Raw responses saved beside this script."""
+import json, urllib.request, pathlib
+from Crypto.Hash import keccak
+RPC = "https://rpc1.6529.io"
+V0 = "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a"
+def k(s):
+    h = keccak.new(digest_bits=256); h.update(s.encode()); return "0x" + h.hexdigest()
+MINT = k("Mint(address,uint256,uint256,uint256,uint256)")
+n = 0
+def rpc(label, method, params):
+    global n
+    n += 1
+    body = json.dumps({"jsonrpc": "2.0", "id": label, "method": method, "params": params}, separators=(",", ":")).encode()
+    resp = urllib.request.urlopen(urllib.request.Request(RPC, data=body, headers={"content-type": "application/json", "user-agent": "6529-network-museum-evidence"}), timeout=120).read()
+    pathlib.Path(f"raw/{n:04d}-{label}-request.json").write_bytes(body)
+    pathlib.Path(f"raw/{n:04d}-{label}-response.json").write_bytes(resp)
+    out = json.loads(resp)
+    if "result" not in out: raise SystemExit(f"{label}: {out}")
+    return out["result"]
+pathlib.Path("raw").mkdir(exist_ok=True)
+logs = []
+for a, b in ((11_338_811, 11_340_810), (11_340_811, 11_342_810), (11_342_811, 11_343_700)):
+    logs += rpc(f"mint-logs-{a}", "eth_getLogs", [{"address": V0, "fromBlock": hex(a), "toBlock": hex(b), "topics": [MINT]}])
+rows = []
+for L in logs:
+    d = L["data"][2:]
+    rows.append({"block": int(L["blockNumber"], 16), "tx_index": int(L["transactionIndex"], 16), "log_index": int(L["logIndex"], 16),
+                 "tx": L["transactionHash"], "to": "0x" + L["topics"][1][-40:], "token_id": int(L["topics"][2], 16),
+                 "project_id": int(L["topics"][3], 16), "invocations": int(d[:64], 16), "value_wei": str(int(d[64:128], 16)),
+                 "unix": int(L["blockTimestamp"], 16) if "blockTimestamp" in L else None})
+rows.sort(key=lambda r: (r["block"], r["log_index"]))
+adds = {0: "0xe750f55179ac4a7093d1583709929f7f19d3640c620b263061727c56a2fad3e9", 1: "0x4e5677fd05fc1b45b85310c0d079607e9da2327d91a876d7026fb6530a72cf6c", 2: "0x7ae45045a6dfa98b826f3fcab5a2b40346598a2816510a7e85d24ae566667d2d"}
+add_rows = {}
+for p, tx in adds.items():
+    t = rpc(f"add-project-{p}", "eth_getTransactionByHash", [tx])
+    add_rows[p] = {"tx": tx, "block": int(t["blockNumber"], 16), "tx_index": int(t["transactionIndex"], 16), "from": t["from"], "input": t["input"][:10]}
+blocks = sorted({r["block"] for r in rows if r["unix"] is None} | {a["block"] for a in add_rows.values()})
+times = {}
+for b in blocks:
+    blk = rpc(f"block-{b}", "eth_getBlockByNumber", [hex(b), False]); times[b] = int(blk["timestamp"], 16)
+for r in rows:
+    if r["unix"] is None: r["unix"] = times[r["block"]]
+for a in add_rows.values(): a["unix"] = times[a["block"]]
+json.dump({"mints": rows, "adds": add_rows}, open("day0.json", "w"), indent=1)
+import datetime
+day0_end = int(datetime.datetime(2020,11,28,tzinfo=datetime.timezone.utc).timestamp())
+print("adds:", {p: (a["block"], datetime.datetime.utcfromtimestamp(a["unix"]).isoformat()) for p, a in add_rows.items()})
+from collections import Counter
+print("mints in windows:", len(rows), Counter(r["project_id"] for r in rows))
+print("on 27 Nov UTC:", Counter(r["project_id"] for r in rows if r["unix"] < day0_end))
+for r in rows[:12]:
+    print(r["block"], r["tx_index"], r["log_index"], "project", r["project_id"], "token", r["token_id"], datetime.datetime.utcfromtimestamp(r["unix"]).strftime("%H:%M:%S"), r["to"][:10], int(r["value_wei"])/1e18)
+for p in (0,1,2):
+    pr=[r for r in rows if r["project_id"]==p]
+    print("project",p,"first",pr[0]["token_id"],pr[0]["block"],"last in window",pr[-1]["token_id"], "prices", Counter(int(r["value_wei"]) for r in pr))

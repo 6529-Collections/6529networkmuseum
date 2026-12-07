@@ -1,0 +1,50 @@
+{
+  "package": "chromie-squiggle-launch-day",
+  "chain": "eip155:1",
+  "endpoint": "https://rpc1.6529.io",
+  "observed": "2026-12-06",
+  "contract": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+  "day": "2020-11-27",
+  "reads": "eth_getLogs for every Mint event on the contract in blocks 11,338,811 to 11,343,700 (three windows); eth_getTransactionByHash for the three addProject transactions; eth_getBlockByNumber for their blocks; projectDetails and projectTokenInfo for projects 0 to 2 at the finalized block",
+  "projects": [
+    {
+      "project_id": 0,
+      "name": "Chromie Squiggle",
+      "artist": "Snowfro",
+      "added": {
+        "block": 11338904,
+        "unix": 1606458058,
+        "transaction": "0xe750f55179ac4a7093d1583709929f7f19d3640c620b263061727c56a2fad3e9"
+      },
+      "max_invocations": 10000
+    },
+    {
+      "project_id": 1,
+      "name": "Genesis",
+      "artist": "DCA",
+      "added": {
+        "block": 11339069,
+        "unix": 1606460285,
+        "transaction": "0x4e5677fd05fc1b45b85310c0d079607e9da2327d91a876d7026fb6530a72cf6c"
+      },
+      "max_invocations": 512
+    },
+    {
+      "project_id": 2,
+      "name": "Construction Token",
+      "artist": "Jeff Davis",
+      "added": {
+        "block": 11339167,
+        "unix": 1606461550,
+        "transaction": "0x7ae45045a6dfa98b826f3fcab5a2b40346598a2816510a7e85d24ae566667d2d"
+      },
+      "max_invocations": 500
+    }
+  ],
+  "mint_count_in_windows": 1568,
+  "derived": "derived/day-zero.json",
+  "readers": [
+    "read_launch_day.py.txt",
+    "read_launch_projects.py.txt"
+  ]
+}

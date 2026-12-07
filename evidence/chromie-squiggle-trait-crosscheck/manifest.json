@@ -1,0 +1,22 @@
+{
+  "accession_id": "6529NM.2026.006",
+  "byte_mode": "raw",
+  "entries": [
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "derived/artblocks-features.json",
+      "sha256": "f7670507997c7deac3e7a1b95876c9c5fa9c767d2ecdfc4534dc94a4c0d8457a",
+      "size": 1208335
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "application/json",
+      "path": "summary.json",
+      "sha256": "077f7ea7b604baf7ef0d132b13e31ec6e075fb32f6e356469a2aa11bd37ca30e",
+      "size": 4571
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "summary_sha256": "077f7ea7b604baf7ef0d132b13e31ec6e075fb32f6e356469a2aa11bd37ca30e"
+}

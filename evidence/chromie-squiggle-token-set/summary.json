@@ -1,0 +1,3238 @@
+{
+  "calls": [
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "chain-id",
+      "method": "eth_chainId",
+      "observed_at": "2026-12-06T23:59:04.500Z",
+      "request_path": "raw/rpc/0001-chain-id-request.json",
+      "response_path": "raw/rpc/0001-chain-id-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "finalized-block",
+      "method": "eth_getBlockByNumber",
+      "observed_at": "2026-12-06T23:59:04.820Z",
+      "request_path": "raw/rpc/0002-finalized-block-request.json",
+      "response_path": "raw/rpc/0002-finalized-block-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "creation-transaction",
+      "method": "eth_getTransactionByHash",
+      "observed_at": "2026-12-06T23:59:05.157Z",
+      "request_path": "raw/rpc/0003-creation-transaction-request.json",
+      "response_path": "raw/rpc/0003-creation-transaction-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "creation-receipt",
+      "method": "eth_getTransactionReceipt",
+      "observed_at": "2026-12-06T23:59:05.484Z",
+      "request_path": "raw/rpc/0004-creation-receipt-request.json",
+      "response_path": "raw/rpc/0004-creation-receipt-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "creation-block",
+      "method": "eth_getBlockByNumber",
+      "observed_at": "2026-12-06T23:59:05.816Z",
+      "request_path": "raw/rpc/0005-creation-block-request.json",
+      "response_path": "raw/rpc/0005-creation-block-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "project-0-script-0",
+      "method": "eth_call",
+      "observed_at": "2026-12-06T23:59:06.169Z",
+      "request_path": "raw/rpc/0006-project-0-script-0-request.json",
+      "response_path": "raw/rpc/0006-project-0-script-0-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "project-0-script-info",
+      "method": "eth_call",
+      "observed_at": "2026-12-06T23:59:06.492Z",
+      "request_path": "raw/rpc/0007-project-0-script-info-request.json",
+      "response_path": "raw/rpc/0007-project-0-script-info-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "project-0-token-info",
+      "method": "eth_call",
+      "observed_at": "2026-12-06T23:59:06.825Z",
+      "request_path": "raw/rpc/0008-project-0-token-info-request.json",
+      "response_path": "raw/rpc/0008-project-0-token-info-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "project-0-details",
+      "method": "eth_call",
+      "observed_at": "2026-12-06T23:59:07.170Z",
+      "request_path": "raw/rpc/0009-project-0-details-request.json",
+      "response_path": "raw/rpc/0009-project-0-details-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "project-0-uri-info",
+      "method": "eth_call",
+      "observed_at": "2026-12-06T23:59:07.477Z",
+      "request_path": "raw/rpc/0010-project-0-uri-info-request.json",
+      "response_path": "raw/rpc/0010-project-0-uri-info-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-id-to-hash-6529",
+      "method": "eth_call",
+      "observed_at": "2026-12-06T23:59:07.824Z",
+      "request_path": "raw/rpc/0011-token-id-to-hash-6529-request.json",
+      "response_path": "raw/rpc/0011-token-id-to-hash-6529-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "show-token-hashes-6529",
+      "method": "eth_call",
+      "observed_at": "2026-12-06T23:59:08.170Z",
+      "request_path": "raw/rpc/0012-show-token-hashes-6529-request.json",
+      "response_path": "raw/rpc/0012-show-token-hashes-6529-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "hash-to-token-id-6529",
+      "method": "eth_call",
+      "observed_at": "2026-12-06T23:59:08.497Z",
+      "request_path": "raw/rpc/0013-hash-to-token-id-6529-request.json",
+      "response_path": "raw/rpc/0013-hash-to-token-id-6529-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-0000-0099",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:08.845Z",
+      "request_path": "raw/rpc/0014-token-hashes-0000-0099-request.json",
+      "response_path": "raw/rpc/0014-token-hashes-0000-0099-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-0100-0199",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:11.384Z",
+      "request_path": "raw/rpc/0015-token-hashes-0100-0199-request.json",
+      "response_path": "raw/rpc/0015-token-hashes-0100-0199-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-0200-0299",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:13.891Z",
+      "request_path": "raw/rpc/0016-token-hashes-0200-0299-request.json",
+      "response_path": "raw/rpc/0016-token-hashes-0200-0299-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-0300-0399",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:16.413Z",
+      "request_path": "raw/rpc/0017-token-hashes-0300-0399-request.json",
+      "response_path": "raw/rpc/0017-token-hashes-0300-0399-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-0400-0499",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:18.881Z",
+      "request_path": "raw/rpc/0018-token-hashes-0400-0499-request.json",
+      "response_path": "raw/rpc/0018-token-hashes-0400-0499-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-0500-0599",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:21.401Z",
+      "request_path": "raw/rpc/0019-token-hashes-0500-0599-request.json",
+      "response_path": "raw/rpc/0019-token-hashes-0500-0599-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-0600-0699",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:23.869Z",
+      "request_path": "raw/rpc/0020-token-hashes-0600-0699-request.json",
+      "response_path": "raw/rpc/0020-token-hashes-0600-0699-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-0700-0799",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:26.391Z",
+      "request_path": "raw/rpc/0021-token-hashes-0700-0799-request.json",
+      "response_path": "raw/rpc/0021-token-hashes-0700-0799-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-0800-0899",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:28.907Z",
+      "request_path": "raw/rpc/0022-token-hashes-0800-0899-request.json",
+      "response_path": "raw/rpc/0022-token-hashes-0800-0899-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-0900-0999",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:31.372Z",
+      "request_path": "raw/rpc/0023-token-hashes-0900-0999-request.json",
+      "response_path": "raw/rpc/0023-token-hashes-0900-0999-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-1000-1099",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:33.885Z",
+      "request_path": "raw/rpc/0024-token-hashes-1000-1099-request.json",
+      "response_path": "raw/rpc/0024-token-hashes-1000-1099-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-1100-1199",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:36.370Z",
+      "request_path": "raw/rpc/0025-token-hashes-1100-1199-request.json",
+      "response_path": "raw/rpc/0025-token-hashes-1100-1199-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-1200-1299",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:38.874Z",
+      "request_path": "raw/rpc/0026-token-hashes-1200-1299-request.json",
+      "response_path": "raw/rpc/0026-token-hashes-1200-1299-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-1300-1399",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:41.395Z",
+      "request_path": "raw/rpc/0027-token-hashes-1300-1399-request.json",
+      "response_path": "raw/rpc/0027-token-hashes-1300-1399-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-1400-1499",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:43.345Z",
+      "request_path": "raw/rpc/0028-token-hashes-1400-1499-request.json",
+      "response_path": "raw/rpc/0028-token-hashes-1400-1499-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-1500-1599",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:45.379Z",
+      "request_path": "raw/rpc/0029-token-hashes-1500-1599-request.json",
+      "response_path": "raw/rpc/0029-token-hashes-1500-1599-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-1600-1699",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:47.379Z",
+      "request_path": "raw/rpc/0030-token-hashes-1600-1699-request.json",
+      "response_path": "raw/rpc/0030-token-hashes-1600-1699-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-1700-1799",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:49.358Z",
+      "request_path": "raw/rpc/0031-token-hashes-1700-1799-request.json",
+      "response_path": "raw/rpc/0031-token-hashes-1700-1799-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-1800-1899",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:51.361Z",
+      "request_path": "raw/rpc/0032-token-hashes-1800-1899-request.json",
+      "response_path": "raw/rpc/0032-token-hashes-1800-1899-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-1900-1999",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:08.451Z",
+      "request_path": "raw/rpc/0033-token-hashes-1900-1999-request.json",
+      "response_path": "raw/rpc/0033-token-hashes-1900-1999-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-2000-2099",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:55.392Z",
+      "request_path": "raw/rpc/0034-token-hashes-2000-2099-request.json",
+      "response_path": "raw/rpc/0034-token-hashes-2000-2099-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-2100-2199",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:57.349Z",
+      "request_path": "raw/rpc/0035-token-hashes-2100-2199-request.json",
+      "response_path": "raw/rpc/0035-token-hashes-2100-2199-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-2200-2299",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-06T23:59:59.395Z",
+      "request_path": "raw/rpc/0036-token-hashes-2200-2299-request.json",
+      "response_path": "raw/rpc/0036-token-hashes-2200-2299-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-2300-2399",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:12.406Z",
+      "request_path": "raw/rpc/0037-token-hashes-2300-2399-request.json",
+      "response_path": "raw/rpc/0037-token-hashes-2300-2399-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-2400-2499",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:16.450Z",
+      "request_path": "raw/rpc/0038-token-hashes-2400-2499-request.json",
+      "response_path": "raw/rpc/0038-token-hashes-2400-2499-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-2500-2599",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:20.397Z",
+      "request_path": "raw/rpc/0039-token-hashes-2500-2599-request.json",
+      "response_path": "raw/rpc/0039-token-hashes-2500-2599-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-2600-2699",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:24.398Z",
+      "request_path": "raw/rpc/0040-token-hashes-2600-2699-request.json",
+      "response_path": "raw/rpc/0040-token-hashes-2600-2699-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-2700-2799",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:28.387Z",
+      "request_path": "raw/rpc/0041-token-hashes-2700-2799-request.json",
+      "response_path": "raw/rpc/0041-token-hashes-2700-2799-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-2800-2899",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:32.393Z",
+      "request_path": "raw/rpc/0042-token-hashes-2800-2899-request.json",
+      "response_path": "raw/rpc/0042-token-hashes-2800-2899-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-2900-2999",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:36.391Z",
+      "request_path": "raw/rpc/0043-token-hashes-2900-2999-request.json",
+      "response_path": "raw/rpc/0043-token-hashes-2900-2999-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-3000-3099",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:40.454Z",
+      "request_path": "raw/rpc/0044-token-hashes-3000-3099-request.json",
+      "response_path": "raw/rpc/0044-token-hashes-3000-3099-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-3100-3199",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:44.403Z",
+      "request_path": "raw/rpc/0045-token-hashes-3100-3199-request.json",
+      "response_path": "raw/rpc/0045-token-hashes-3100-3199-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-3200-3299",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:48.380Z",
+      "request_path": "raw/rpc/0046-token-hashes-3200-3299-request.json",
+      "response_path": "raw/rpc/0046-token-hashes-3200-3299-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-3300-3399",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:51.586Z",
+      "request_path": "raw/rpc/0047-token-hashes-3300-3399-request.json",
+      "response_path": "raw/rpc/0047-token-hashes-3300-3399-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-3400-3499",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:54.800Z",
+      "request_path": "raw/rpc/0048-token-hashes-3400-3499-request.json",
+      "response_path": "raw/rpc/0048-token-hashes-3400-3499-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-3500-3599",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:00:57.996Z",
+      "request_path": "raw/rpc/0049-token-hashes-3500-3599-request.json",
+      "response_path": "raw/rpc/0049-token-hashes-3500-3599-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-3600-3699",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:01.210Z",
+      "request_path": "raw/rpc/0050-token-hashes-3600-3699-request.json",
+      "response_path": "raw/rpc/0050-token-hashes-3600-3699-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-3700-3799",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:04.378Z",
+      "request_path": "raw/rpc/0051-token-hashes-3700-3799-request.json",
+      "response_path": "raw/rpc/0051-token-hashes-3700-3799-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-3800-3899",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:07.583Z",
+      "request_path": "raw/rpc/0052-token-hashes-3800-3899-request.json",
+      "response_path": "raw/rpc/0052-token-hashes-3800-3899-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-3900-3999",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:10.818Z",
+      "request_path": "raw/rpc/0053-token-hashes-3900-3999-request.json",
+      "response_path": "raw/rpc/0053-token-hashes-3900-3999-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-4000-4099",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:14.001Z",
+      "request_path": "raw/rpc/0054-token-hashes-4000-4099-request.json",
+      "response_path": "raw/rpc/0054-token-hashes-4000-4099-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-4100-4199",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:32.244Z",
+      "request_path": "raw/rpc/0055-token-hashes-4100-4199-request.json",
+      "response_path": "raw/rpc/0055-token-hashes-4100-4199-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-4200-4299",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:20.404Z",
+      "request_path": "raw/rpc/0056-token-hashes-4200-4299-request.json",
+      "response_path": "raw/rpc/0056-token-hashes-4200-4299-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-4300-4399",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:22.962Z",
+      "request_path": "raw/rpc/0057-token-hashes-4300-4399-request.json",
+      "response_path": "raw/rpc/0057-token-hashes-4300-4399-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-4400-4499",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:25.513Z",
+      "request_path": "raw/rpc/0058-token-hashes-4400-4499-request.json",
+      "response_path": "raw/rpc/0058-token-hashes-4400-4499-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-4500-4599",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:37.373Z",
+      "request_path": "raw/rpc/0059-token-hashes-4500-4599-request.json",
+      "response_path": "raw/rpc/0059-token-hashes-4500-4599-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-4600-4699",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:42.488Z",
+      "request_path": "raw/rpc/0060-token-hashes-4600-4699-request.json",
+      "response_path": "raw/rpc/0060-token-hashes-4600-4699-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-4700-4799",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:47.613Z",
+      "request_path": "raw/rpc/0061-token-hashes-4700-4799-request.json",
+      "response_path": "raw/rpc/0061-token-hashes-4700-4799-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-4800-4899",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:52.706Z",
+      "request_path": "raw/rpc/0062-token-hashes-4800-4899-request.json",
+      "response_path": "raw/rpc/0062-token-hashes-4800-4899-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-4900-4999",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:01:57.840Z",
+      "request_path": "raw/rpc/0063-token-hashes-4900-4999-request.json",
+      "response_path": "raw/rpc/0063-token-hashes-4900-4999-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-5000-5099",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:03.004Z",
+      "request_path": "raw/rpc/0064-token-hashes-5000-5099-request.json",
+      "response_path": "raw/rpc/0064-token-hashes-5000-5099-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-5100-5199",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:08.078Z",
+      "request_path": "raw/rpc/0065-token-hashes-5100-5199-request.json",
+      "response_path": "raw/rpc/0065-token-hashes-5100-5199-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-5200-5299",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:13.233Z",
+      "request_path": "raw/rpc/0066-token-hashes-5200-5299-request.json",
+      "response_path": "raw/rpc/0066-token-hashes-5200-5299-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-5300-5399",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:18.325Z",
+      "request_path": "raw/rpc/0067-token-hashes-5300-5399-request.json",
+      "response_path": "raw/rpc/0067-token-hashes-5300-5399-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-5400-5499",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:23.492Z",
+      "request_path": "raw/rpc/0068-token-hashes-5400-5499-request.json",
+      "response_path": "raw/rpc/0068-token-hashes-5400-5499-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-5500-5599",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:27.549Z",
+      "request_path": "raw/rpc/0069-token-hashes-5500-5599-request.json",
+      "response_path": "raw/rpc/0069-token-hashes-5500-5599-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-5600-5699",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:31.613Z",
+      "request_path": "raw/rpc/0070-token-hashes-5600-5699-request.json",
+      "response_path": "raw/rpc/0070-token-hashes-5600-5699-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-5700-5799",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:35.741Z",
+      "request_path": "raw/rpc/0071-token-hashes-5700-5799-request.json",
+      "response_path": "raw/rpc/0071-token-hashes-5700-5799-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-5800-5899",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:39.823Z",
+      "request_path": "raw/rpc/0072-token-hashes-5800-5899-request.json",
+      "response_path": "raw/rpc/0072-token-hashes-5800-5899-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-5900-5999",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:43.923Z",
+      "request_path": "raw/rpc/0073-token-hashes-5900-5999-request.json",
+      "response_path": "raw/rpc/0073-token-hashes-5900-5999-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-6000-6099",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:48.001Z",
+      "request_path": "raw/rpc/0074-token-hashes-6000-6099-request.json",
+      "response_path": "raw/rpc/0074-token-hashes-6000-6099-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-6100-6199",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:52.159Z",
+      "request_path": "raw/rpc/0075-token-hashes-6100-6199-request.json",
+      "response_path": "raw/rpc/0075-token-hashes-6100-6199-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-6200-6299",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:02:56.217Z",
+      "request_path": "raw/rpc/0076-token-hashes-6200-6299-request.json",
+      "response_path": "raw/rpc/0076-token-hashes-6200-6299-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-6300-6399",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:00.282Z",
+      "request_path": "raw/rpc/0077-token-hashes-6300-6399-request.json",
+      "response_path": "raw/rpc/0077-token-hashes-6300-6399-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-6400-6499",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:04.442Z",
+      "request_path": "raw/rpc/0078-token-hashes-6400-6499-request.json",
+      "response_path": "raw/rpc/0078-token-hashes-6400-6499-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-6500-6599",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:07.722Z",
+      "request_path": "raw/rpc/0079-token-hashes-6500-6599-request.json",
+      "response_path": "raw/rpc/0079-token-hashes-6500-6599-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-6600-6699",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:10.956Z",
+      "request_path": "raw/rpc/0080-token-hashes-6600-6699-request.json",
+      "response_path": "raw/rpc/0080-token-hashes-6600-6699-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-6700-6799",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:14.237Z",
+      "request_path": "raw/rpc/0081-token-hashes-6700-6799-request.json",
+      "response_path": "raw/rpc/0081-token-hashes-6700-6799-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-6800-6899",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:17.495Z",
+      "request_path": "raw/rpc/0082-token-hashes-6800-6899-request.json",
+      "response_path": "raw/rpc/0082-token-hashes-6800-6899-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-6900-6999",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:20.786Z",
+      "request_path": "raw/rpc/0083-token-hashes-6900-6999-request.json",
+      "response_path": "raw/rpc/0083-token-hashes-6900-6999-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-7000-7099",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:24.067Z",
+      "request_path": "raw/rpc/0084-token-hashes-7000-7099-request.json",
+      "response_path": "raw/rpc/0084-token-hashes-7000-7099-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-7100-7199",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:42.396Z",
+      "request_path": "raw/rpc/0085-token-hashes-7100-7199-request.json",
+      "response_path": "raw/rpc/0085-token-hashes-7100-7199-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-7200-7299",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:30.626Z",
+      "request_path": "raw/rpc/0086-token-hashes-7200-7299-request.json",
+      "response_path": "raw/rpc/0086-token-hashes-7200-7299-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-7300-7399",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:33.896Z",
+      "request_path": "raw/rpc/0087-token-hashes-7300-7399-request.json",
+      "response_path": "raw/rpc/0087-token-hashes-7300-7399-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-7400-7499",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:37.193Z",
+      "request_path": "raw/rpc/0088-token-hashes-7400-7499-request.json",
+      "response_path": "raw/rpc/0088-token-hashes-7400-7499-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-7500-7599",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:47.635Z",
+      "request_path": "raw/rpc/0089-token-hashes-7500-7599-request.json",
+      "response_path": "raw/rpc/0089-token-hashes-7500-7599-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-7600-7699",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:52.870Z",
+      "request_path": "raw/rpc/0090-token-hashes-7600-7699-request.json",
+      "response_path": "raw/rpc/0090-token-hashes-7600-7699-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-7700-7799",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:03:58.121Z",
+      "request_path": "raw/rpc/0091-token-hashes-7700-7799-request.json",
+      "response_path": "raw/rpc/0091-token-hashes-7700-7799-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-7800-7899",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:03.390Z",
+      "request_path": "raw/rpc/0092-token-hashes-7800-7899-request.json",
+      "response_path": "raw/rpc/0092-token-hashes-7800-7899-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-7900-7999",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:08.622Z",
+      "request_path": "raw/rpc/0093-token-hashes-7900-7999-request.json",
+      "response_path": "raw/rpc/0093-token-hashes-7900-7999-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-8000-8099",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:13.827Z",
+      "request_path": "raw/rpc/0094-token-hashes-8000-8099-request.json",
+      "response_path": "raw/rpc/0094-token-hashes-8000-8099-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-8100-8199",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:19.083Z",
+      "request_path": "raw/rpc/0095-token-hashes-8100-8199-request.json",
+      "response_path": "raw/rpc/0095-token-hashes-8100-8199-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-8200-8299",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:24.325Z",
+      "request_path": "raw/rpc/0096-token-hashes-8200-8299-request.json",
+      "response_path": "raw/rpc/0096-token-hashes-8200-8299-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-8300-8399",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:29.575Z",
+      "request_path": "raw/rpc/0097-token-hashes-8300-8399-request.json",
+      "response_path": "raw/rpc/0097-token-hashes-8300-8399-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-8400-8499",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:34.809Z",
+      "request_path": "raw/rpc/0098-token-hashes-8400-8499-request.json",
+      "response_path": "raw/rpc/0098-token-hashes-8400-8499-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-8500-8599",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:39.046Z",
+      "request_path": "raw/rpc/0099-token-hashes-8500-8599-request.json",
+      "response_path": "raw/rpc/0099-token-hashes-8500-8599-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-8600-8699",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:43.198Z",
+      "request_path": "raw/rpc/0100-token-hashes-8600-8699-request.json",
+      "response_path": "raw/rpc/0100-token-hashes-8600-8699-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-8700-8799",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:47.399Z",
+      "request_path": "raw/rpc/0101-token-hashes-8700-8799-request.json",
+      "response_path": "raw/rpc/0101-token-hashes-8700-8799-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-8800-8899",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:51.625Z",
+      "request_path": "raw/rpc/0102-token-hashes-8800-8899-request.json",
+      "response_path": "raw/rpc/0102-token-hashes-8800-8899-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-8900-8999",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:55.774Z",
+      "request_path": "raw/rpc/0103-token-hashes-8900-8999-request.json",
+      "response_path": "raw/rpc/0103-token-hashes-8900-8999-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-9000-9099",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:04:59.973Z",
+      "request_path": "raw/rpc/0104-token-hashes-9000-9099-request.json",
+      "response_path": "raw/rpc/0104-token-hashes-9000-9099-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-9100-9199",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:05:04.165Z",
+      "request_path": "raw/rpc/0105-token-hashes-9100-9199-request.json",
+      "response_path": "raw/rpc/0105-token-hashes-9100-9199-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-9200-9299",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:05:08.378Z",
+      "request_path": "raw/rpc/0106-token-hashes-9200-9299-request.json",
+      "response_path": "raw/rpc/0106-token-hashes-9200-9299-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-9300-9399",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:05:12.609Z",
+      "request_path": "raw/rpc/0107-token-hashes-9300-9399-request.json",
+      "response_path": "raw/rpc/0107-token-hashes-9300-9399-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-9400-9499",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:05:16.735Z",
+      "request_path": "raw/rpc/0108-token-hashes-9400-9499-request.json",
+      "response_path": "raw/rpc/0108-token-hashes-9400-9499-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-9500-9599",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:05:20.111Z",
+      "request_path": "raw/rpc/0109-token-hashes-9500-9599-request.json",
+      "response_path": "raw/rpc/0109-token-hashes-9500-9599-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-9600-9699",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:05:23.464Z",
+      "request_path": "raw/rpc/0110-token-hashes-9600-9699-request.json",
+      "response_path": "raw/rpc/0110-token-hashes-9600-9699-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-9700-9799",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:05:26.851Z",
+      "request_path": "raw/rpc/0111-token-hashes-9700-9799-request.json",
+      "response_path": "raw/rpc/0111-token-hashes-9700-9799-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-9800-9899",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:05:30.171Z",
+      "request_path": "raw/rpc/0112-token-hashes-9800-9899-request.json",
+      "response_path": "raw/rpc/0112-token-hashes-9800-9899-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "token-hashes-9900-9999",
+      "method": "batch:eth_call",
+      "observed_at": "2026-12-07T00:05:33.526Z",
+      "request_path": "raw/rpc/0113-token-hashes-9900-9999-request.json",
+      "response_path": "raw/rpc/0113-token-hashes-9900-9999-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "pause-transaction",
+      "method": "eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:06.610Z",
+      "request_path": "raw/rpc/0274-pause-transaction-request.json",
+      "response_path": "raw/rpc/0274-pause-transaction-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "pause-receipt",
+      "method": "eth_getTransactionReceipt",
+      "observed_at": "2026-12-07T00:16:06.928Z",
+      "request_path": "raw/rpc/0275-pause-receipt-request.json",
+      "response_path": "raw/rpc/0275-pause-receipt-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "pause-block",
+      "method": "eth_getBlockByNumber",
+      "observed_at": "2026-12-07T00:16:07.274Z",
+      "request_path": "raw/rpc/0276-pause-block-request.json",
+      "response_path": "raw/rpc/0276-pause-block-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-001",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:07.786Z",
+      "request_path": "raw/rpc/0277-mint-transactions-001-request.json",
+      "response_path": "raw/rpc/0277-mint-transactions-001-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-002",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:09.002Z",
+      "request_path": "raw/rpc/0278-mint-transactions-002-request.json",
+      "response_path": "raw/rpc/0278-mint-transactions-002-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-003",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:25.349Z",
+      "request_path": "raw/rpc/0279-mint-transactions-003-request.json",
+      "response_path": "raw/rpc/0279-mint-transactions-003-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-004",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:11.528Z",
+      "request_path": "raw/rpc/0280-mint-transactions-004-request.json",
+      "response_path": "raw/rpc/0280-mint-transactions-004-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-005",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:12.769Z",
+      "request_path": "raw/rpc/0281-mint-transactions-005-request.json",
+      "response_path": "raw/rpc/0281-mint-transactions-005-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-006",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:32.801Z",
+      "request_path": "raw/rpc/0282-mint-transactions-006-request.json",
+      "response_path": "raw/rpc/0282-mint-transactions-006-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-007",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:27.844Z",
+      "request_path": "raw/rpc/0283-mint-transactions-007-request.json",
+      "response_path": "raw/rpc/0283-mint-transactions-007-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-008",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:30.303Z",
+      "request_path": "raw/rpc/0284-mint-transactions-008-request.json",
+      "response_path": "raw/rpc/0284-mint-transactions-008-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-009",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:05.327Z",
+      "request_path": "raw/rpc/0285-mint-transactions-009-request.json",
+      "response_path": "raw/rpc/0285-mint-transactions-009-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-010",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:37.783Z",
+      "request_path": "raw/rpc/0286-mint-transactions-010-request.json",
+      "response_path": "raw/rpc/0286-mint-transactions-010-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-011",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:40.319Z",
+      "request_path": "raw/rpc/0287-mint-transactions-011-request.json",
+      "response_path": "raw/rpc/0287-mint-transactions-011-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-012",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:16:42.800Z",
+      "request_path": "raw/rpc/0288-mint-transactions-012-request.json",
+      "response_path": "raw/rpc/0288-mint-transactions-012-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-013",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:10.404Z",
+      "request_path": "raw/rpc/0289-mint-transactions-013-request.json",
+      "response_path": "raw/rpc/0289-mint-transactions-013-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-014",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:15.383Z",
+      "request_path": "raw/rpc/0290-mint-transactions-014-request.json",
+      "response_path": "raw/rpc/0290-mint-transactions-014-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-015",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:20.378Z",
+      "request_path": "raw/rpc/0291-mint-transactions-015-request.json",
+      "response_path": "raw/rpc/0291-mint-transactions-015-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-016",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:25.383Z",
+      "request_path": "raw/rpc/0292-mint-transactions-016-request.json",
+      "response_path": "raw/rpc/0292-mint-transactions-016-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-017",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:30.356Z",
+      "request_path": "raw/rpc/0293-mint-transactions-017-request.json",
+      "response_path": "raw/rpc/0293-mint-transactions-017-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-018",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:35.377Z",
+      "request_path": "raw/rpc/0294-mint-transactions-018-request.json",
+      "response_path": "raw/rpc/0294-mint-transactions-018-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-019",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:40.377Z",
+      "request_path": "raw/rpc/0295-mint-transactions-019-request.json",
+      "response_path": "raw/rpc/0295-mint-transactions-019-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-020",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:45.352Z",
+      "request_path": "raw/rpc/0296-mint-transactions-020-request.json",
+      "response_path": "raw/rpc/0296-mint-transactions-020-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-021",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:50.308Z",
+      "request_path": "raw/rpc/0297-mint-transactions-021-request.json",
+      "response_path": "raw/rpc/0297-mint-transactions-021-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-022",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:55.371Z",
+      "request_path": "raw/rpc/0298-mint-transactions-022-request.json",
+      "response_path": "raw/rpc/0298-mint-transactions-022-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-023",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:17:59.361Z",
+      "request_path": "raw/rpc/0299-mint-transactions-023-request.json",
+      "response_path": "raw/rpc/0299-mint-transactions-023-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-024",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:03.332Z",
+      "request_path": "raw/rpc/0300-mint-transactions-024-request.json",
+      "response_path": "raw/rpc/0300-mint-transactions-024-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-025",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:07.359Z",
+      "request_path": "raw/rpc/0301-mint-transactions-025-request.json",
+      "response_path": "raw/rpc/0301-mint-transactions-025-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-026",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:11.353Z",
+      "request_path": "raw/rpc/0302-mint-transactions-026-request.json",
+      "response_path": "raw/rpc/0302-mint-transactions-026-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-027",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:15.311Z",
+      "request_path": "raw/rpc/0303-mint-transactions-027-request.json",
+      "response_path": "raw/rpc/0303-mint-transactions-027-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-028",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:19.367Z",
+      "request_path": "raw/rpc/0304-mint-transactions-028-request.json",
+      "response_path": "raw/rpc/0304-mint-transactions-028-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-029",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:23.320Z",
+      "request_path": "raw/rpc/0305-mint-transactions-029-request.json",
+      "response_path": "raw/rpc/0305-mint-transactions-029-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-030",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:27.388Z",
+      "request_path": "raw/rpc/0306-mint-transactions-030-request.json",
+      "response_path": "raw/rpc/0306-mint-transactions-030-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-031",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:31.322Z",
+      "request_path": "raw/rpc/0307-mint-transactions-031-request.json",
+      "response_path": "raw/rpc/0307-mint-transactions-031-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-032",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:35.364Z",
+      "request_path": "raw/rpc/0308-mint-transactions-032-request.json",
+      "response_path": "raw/rpc/0308-mint-transactions-032-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-033",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:38.557Z",
+      "request_path": "raw/rpc/0309-mint-transactions-033-request.json",
+      "response_path": "raw/rpc/0309-mint-transactions-033-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-034",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:41.756Z",
+      "request_path": "raw/rpc/0310-mint-transactions-034-request.json",
+      "response_path": "raw/rpc/0310-mint-transactions-034-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-035",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:44.964Z",
+      "request_path": "raw/rpc/0311-mint-transactions-035-request.json",
+      "response_path": "raw/rpc/0311-mint-transactions-035-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-036",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:48.122Z",
+      "request_path": "raw/rpc/0312-mint-transactions-036-request.json",
+      "response_path": "raw/rpc/0312-mint-transactions-036-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-037",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:51.327Z",
+      "request_path": "raw/rpc/0313-mint-transactions-037-request.json",
+      "response_path": "raw/rpc/0313-mint-transactions-037-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-038",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:54.575Z",
+      "request_path": "raw/rpc/0314-mint-transactions-038-request.json",
+      "response_path": "raw/rpc/0314-mint-transactions-038-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-039",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:18:57.783Z",
+      "request_path": "raw/rpc/0315-mint-transactions-039-request.json",
+      "response_path": "raw/rpc/0315-mint-transactions-039-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-040",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:00.955Z",
+      "request_path": "raw/rpc/0316-mint-transactions-040-request.json",
+      "response_path": "raw/rpc/0316-mint-transactions-040-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-041",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:04.173Z",
+      "request_path": "raw/rpc/0317-mint-transactions-041-request.json",
+      "response_path": "raw/rpc/0317-mint-transactions-041-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-042",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:07.347Z",
+      "request_path": "raw/rpc/0318-mint-transactions-042-request.json",
+      "response_path": "raw/rpc/0318-mint-transactions-042-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-043",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:09.916Z",
+      "request_path": "raw/rpc/0319-mint-transactions-043-request.json",
+      "response_path": "raw/rpc/0319-mint-transactions-043-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-044",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:12.448Z",
+      "request_path": "raw/rpc/0320-mint-transactions-044-request.json",
+      "response_path": "raw/rpc/0320-mint-transactions-044-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-045",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:15.043Z",
+      "request_path": "raw/rpc/0321-mint-transactions-045-request.json",
+      "response_path": "raw/rpc/0321-mint-transactions-045-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-046",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:17.593Z",
+      "request_path": "raw/rpc/0322-mint-transactions-046-request.json",
+      "response_path": "raw/rpc/0322-mint-transactions-046-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-047",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:20.161Z",
+      "request_path": "raw/rpc/0323-mint-transactions-047-request.json",
+      "response_path": "raw/rpc/0323-mint-transactions-047-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-048",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:22.693Z",
+      "request_path": "raw/rpc/0324-mint-transactions-048-request.json",
+      "response_path": "raw/rpc/0324-mint-transactions-048-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-049",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:25.217Z",
+      "request_path": "raw/rpc/0325-mint-transactions-049-request.json",
+      "response_path": "raw/rpc/0325-mint-transactions-049-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-050",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:42.844Z",
+      "request_path": "raw/rpc/0326-mint-transactions-050-request.json",
+      "response_path": "raw/rpc/0326-mint-transactions-050-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-051",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:30.371Z",
+      "request_path": "raw/rpc/0327-mint-transactions-051-request.json",
+      "response_path": "raw/rpc/0327-mint-transactions-051-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-052",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:32.921Z",
+      "request_path": "raw/rpc/0328-mint-transactions-052-request.json",
+      "response_path": "raw/rpc/0328-mint-transactions-052-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-053",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:55.177Z",
+      "request_path": "raw/rpc/0329-mint-transactions-053-request.json",
+      "response_path": "raw/rpc/0329-mint-transactions-053-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-054",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:46.938Z",
+      "request_path": "raw/rpc/0330-mint-transactions-054-request.json",
+      "response_path": "raw/rpc/0330-mint-transactions-054-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-055",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:51.038Z",
+      "request_path": "raw/rpc/0331-mint-transactions-055-request.json",
+      "response_path": "raw/rpc/0331-mint-transactions-055-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-056",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:19:59.276Z",
+      "request_path": "raw/rpc/0332-mint-transactions-056-request.json",
+      "response_path": "raw/rpc/0332-mint-transactions-056-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-057",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:03.363Z",
+      "request_path": "raw/rpc/0333-mint-transactions-057-request.json",
+      "response_path": "raw/rpc/0333-mint-transactions-057-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-058",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:07.443Z",
+      "request_path": "raw/rpc/0334-mint-transactions-058-request.json",
+      "response_path": "raw/rpc/0334-mint-transactions-058-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-059",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:11.525Z",
+      "request_path": "raw/rpc/0335-mint-transactions-059-request.json",
+      "response_path": "raw/rpc/0335-mint-transactions-059-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-060",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:15.658Z",
+      "request_path": "raw/rpc/0336-mint-transactions-060-request.json",
+      "response_path": "raw/rpc/0336-mint-transactions-060-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-061",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:19.718Z",
+      "request_path": "raw/rpc/0337-mint-transactions-061-request.json",
+      "response_path": "raw/rpc/0337-mint-transactions-061-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-062",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:23.839Z",
+      "request_path": "raw/rpc/0338-mint-transactions-062-request.json",
+      "response_path": "raw/rpc/0338-mint-transactions-062-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-063",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:27.908Z",
+      "request_path": "raw/rpc/0339-mint-transactions-063-request.json",
+      "response_path": "raw/rpc/0339-mint-transactions-063-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-064",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:32.026Z",
+      "request_path": "raw/rpc/0340-mint-transactions-064-request.json",
+      "response_path": "raw/rpc/0340-mint-transactions-064-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-065",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:36.082Z",
+      "request_path": "raw/rpc/0341-mint-transactions-065-request.json",
+      "response_path": "raw/rpc/0341-mint-transactions-065-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-066",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:39.373Z",
+      "request_path": "raw/rpc/0342-mint-transactions-066-request.json",
+      "response_path": "raw/rpc/0342-mint-transactions-066-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-067",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:42.649Z",
+      "request_path": "raw/rpc/0343-mint-transactions-067-request.json",
+      "response_path": "raw/rpc/0343-mint-transactions-067-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-068",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:45.905Z",
+      "request_path": "raw/rpc/0344-mint-transactions-068-request.json",
+      "response_path": "raw/rpc/0344-mint-transactions-068-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-069",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:49.192Z",
+      "request_path": "raw/rpc/0345-mint-transactions-069-request.json",
+      "response_path": "raw/rpc/0345-mint-transactions-069-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-070",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:52.478Z",
+      "request_path": "raw/rpc/0346-mint-transactions-070-request.json",
+      "response_path": "raw/rpc/0346-mint-transactions-070-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-071",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:55.752Z",
+      "request_path": "raw/rpc/0347-mint-transactions-071-request.json",
+      "response_path": "raw/rpc/0347-mint-transactions-071-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-072",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:20:59.021Z",
+      "request_path": "raw/rpc/0348-mint-transactions-072-request.json",
+      "response_path": "raw/rpc/0348-mint-transactions-072-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-073",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:02.285Z",
+      "request_path": "raw/rpc/0349-mint-transactions-073-request.json",
+      "response_path": "raw/rpc/0349-mint-transactions-073-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-074",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:05.570Z",
+      "request_path": "raw/rpc/0350-mint-transactions-074-request.json",
+      "response_path": "raw/rpc/0350-mint-transactions-074-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-075",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:08.835Z",
+      "request_path": "raw/rpc/0351-mint-transactions-075-request.json",
+      "response_path": "raw/rpc/0351-mint-transactions-075-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-076",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:11.485Z",
+      "request_path": "raw/rpc/0352-mint-transactions-076-request.json",
+      "response_path": "raw/rpc/0352-mint-transactions-076-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-077",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:14.088Z",
+      "request_path": "raw/rpc/0353-mint-transactions-077-request.json",
+      "response_path": "raw/rpc/0353-mint-transactions-077-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-078",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:16.716Z",
+      "request_path": "raw/rpc/0354-mint-transactions-078-request.json",
+      "response_path": "raw/rpc/0354-mint-transactions-078-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-079",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:19.323Z",
+      "request_path": "raw/rpc/0355-mint-transactions-079-request.json",
+      "response_path": "raw/rpc/0355-mint-transactions-079-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-080",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:21.997Z",
+      "request_path": "raw/rpc/0356-mint-transactions-080-request.json",
+      "response_path": "raw/rpc/0356-mint-transactions-080-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-081",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:24.589Z",
+      "request_path": "raw/rpc/0357-mint-transactions-081-request.json",
+      "response_path": "raw/rpc/0357-mint-transactions-081-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-082",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:27.220Z",
+      "request_path": "raw/rpc/0358-mint-transactions-082-request.json",
+      "response_path": "raw/rpc/0358-mint-transactions-082-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-083",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:29.840Z",
+      "request_path": "raw/rpc/0359-mint-transactions-083-request.json",
+      "response_path": "raw/rpc/0359-mint-transactions-083-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-084",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:32.464Z",
+      "request_path": "raw/rpc/0360-mint-transactions-084-request.json",
+      "response_path": "raw/rpc/0360-mint-transactions-084-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-085",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:35.062Z",
+      "request_path": "raw/rpc/0361-mint-transactions-085-request.json",
+      "response_path": "raw/rpc/0361-mint-transactions-085-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-086",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:37.158Z",
+      "request_path": "raw/rpc/0362-mint-transactions-086-request.json",
+      "response_path": "raw/rpc/0362-mint-transactions-086-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-087",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:39.239Z",
+      "request_path": "raw/rpc/0363-mint-transactions-087-request.json",
+      "response_path": "raw/rpc/0363-mint-transactions-087-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-088",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:41.340Z",
+      "request_path": "raw/rpc/0364-mint-transactions-088-request.json",
+      "response_path": "raw/rpc/0364-mint-transactions-088-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-089",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:43.420Z",
+      "request_path": "raw/rpc/0365-mint-transactions-089-request.json",
+      "response_path": "raw/rpc/0365-mint-transactions-089-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-090",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:45.526Z",
+      "request_path": "raw/rpc/0366-mint-transactions-090-request.json",
+      "response_path": "raw/rpc/0366-mint-transactions-090-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-091",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:47.679Z",
+      "request_path": "raw/rpc/0367-mint-transactions-091-request.json",
+      "response_path": "raw/rpc/0367-mint-transactions-091-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-092",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:49.869Z",
+      "request_path": "raw/rpc/0368-mint-transactions-092-request.json",
+      "response_path": "raw/rpc/0368-mint-transactions-092-response.json"
+    },
+    {
+      "endpoint": "https://rpc1.6529.io",
+      "label": "mint-transactions-093",
+      "method": "batch:eth_getTransactionByHash",
+      "observed_at": "2026-12-07T00:21:51.861Z",
+      "request_path": "raw/rpc/0369-mint-transactions-093-request.json",
+      "response_path": "raw/rpc/0369-mint-transactions-093-response.json"
+    }
+  ],
+  "census": {
+    "mint": {
+      "batch_count": 387,
+      "contract": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+      "endpoint": "https://rpc1.6529.io",
+      "from_block": 11338000,
+      "label": "mint-census",
+      "log_count": 10000,
+      "logs_carry_block_timestamp": true,
+      "method": "eth_getLogs",
+      "planned_window_count": 7619,
+      "queried_window_count": 7619,
+      "responses_digest": "sha256:197daa05e6dfd100c5a66eea75abf641aeb1a18428a6ae05dfb4ee7ed5d0653d",
+      "responses_digest_method": "sha256 over, for each answered batch in block order, the ASCII text '<first block>-<last block>:' followed by the 32-byte sha256 of the batch's exact response bytes; batches that returned a log are retained as raw request/response pairs",
+      "retained_batches": [
+        {
+          "from_block": 11338000,
+          "log_count": 790,
+          "response_path": "raw/rpc/0114-mint-census-11338000-response.json",
+          "to_block": 11347999,
+          "windows": 5
+        },
+        {
+          "from_block": 11348000,
+          "log_count": 938,
+          "response_path": "raw/rpc/0115-mint-census-11348000-response.json",
+          "to_block": 11357999,
+          "windows": 5
+        },
+        {
+          "from_block": 11358000,
+          "log_count": 372,
+          "response_path": "raw/rpc/0116-mint-census-11358000-response.json",
+          "to_block": 11377999,
+          "windows": 10
+        },
+        {
+          "from_block": 11378000,
+          "log_count": 1306,
+          "response_path": "raw/rpc/0117-mint-census-11378000-response.json",
+          "to_block": 11417999,
+          "windows": 20
+        },
+        {
+          "from_block": 11418000,
+          "log_count": 581,
+          "response_path": "raw/rpc/0118-mint-census-11418000-response.json",
+          "to_block": 11457999,
+          "windows": 20
+        },
+        {
+          "from_block": 11458000,
+          "log_count": 304,
+          "response_path": "raw/rpc/0119-mint-census-11458000-response.json",
+          "to_block": 11497999,
+          "windows": 20
+        },
+        {
+          "from_block": 11498000,
+          "log_count": 740,
+          "response_path": "raw/rpc/0120-mint-census-11498000-response.json",
+          "to_block": 11537999,
+          "windows": 20
+        },
+        {
+          "from_block": 11538000,
+          "log_count": 441,
+          "response_path": "raw/rpc/0121-mint-census-11538000-response.json",
+          "to_block": 11577999,
+          "windows": 20
+        },
+        {
+          "from_block": 11578000,
+          "log_count": 47,
+          "response_path": "raw/rpc/0122-mint-census-11578000-response.json",
+          "to_block": 11617999,
+          "windows": 20
+        },
+        {
+          "from_block": 11618000,
+          "log_count": 950,
+          "response_path": "raw/rpc/0123-mint-census-11618000-response.json",
+          "to_block": 11657999,
+          "windows": 20
+        },
+        {
+          "from_block": 11658000,
+          "log_count": 377,
+          "response_path": "raw/rpc/0124-mint-census-11658000-response.json",
+          "to_block": 11661999,
+          "windows": 2
+        },
+        {
+          "from_block": 11662000,
+          "log_count": 394,
+          "response_path": "raw/rpc/0125-mint-census-11662000-response.json",
+          "to_block": 11663999,
+          "windows": 1
+        },
+        {
+          "from_block": 11664000,
+          "log_count": 1155,
+          "response_path": "raw/rpc/0126-mint-census-11664000-response.json",
+          "to_block": 11667999,
+          "windows": 2
+        },
+        {
+          "from_block": 11668000,
+          "log_count": 649,
+          "response_path": "raw/rpc/0127-mint-census-11668000-response.json",
+          "to_block": 11677999,
+          "windows": 5
+        },
+        {
+          "from_block": 11678000,
+          "log_count": 4,
+          "response_path": "raw/rpc/0128-mint-census-11678000-response.json",
+          "to_block": 11697999,
+          "windows": 10
+        },
+        {
+          "from_block": 11698000,
+          "log_count": 19,
+          "response_path": "raw/rpc/0129-mint-census-11698000-response.json",
+          "to_block": 11737999,
+          "windows": 20
+        },
+        {
+          "from_block": 11738000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0130-mint-census-11738000-response.json",
+          "to_block": 11777999,
+          "windows": 20
+        },
+        {
+          "from_block": 11778000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0131-mint-census-11778000-response.json",
+          "to_block": 11817999,
+          "windows": 20
+        },
+        {
+          "from_block": 11818000,
+          "log_count": 15,
+          "response_path": "raw/rpc/0132-mint-census-11818000-response.json",
+          "to_block": 11857999,
+          "windows": 20
+        },
+        {
+          "from_block": 11858000,
+          "log_count": 6,
+          "response_path": "raw/rpc/0133-mint-census-11858000-response.json",
+          "to_block": 11897999,
+          "windows": 20
+        },
+        {
+          "from_block": 11898000,
+          "log_count": 13,
+          "response_path": "raw/rpc/0134-mint-census-11898000-response.json",
+          "to_block": 11937999,
+          "windows": 20
+        },
+        {
+          "from_block": 11938000,
+          "log_count": 4,
+          "response_path": "raw/rpc/0135-mint-census-11938000-response.json",
+          "to_block": 11977999,
+          "windows": 20
+        },
+        {
+          "from_block": 11978000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0136-mint-census-11978000-response.json",
+          "to_block": 12017999,
+          "windows": 20
+        },
+        {
+          "from_block": 12058000,
+          "log_count": 5,
+          "response_path": "raw/rpc/0137-mint-census-12058000-response.json",
+          "to_block": 12097999,
+          "windows": 20
+        },
+        {
+          "from_block": 12098000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0138-mint-census-12098000-response.json",
+          "to_block": 12137999,
+          "windows": 20
+        },
+        {
+          "from_block": 12138000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0139-mint-census-12138000-response.json",
+          "to_block": 12177999,
+          "windows": 20
+        },
+        {
+          "from_block": 12178000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0140-mint-census-12178000-response.json",
+          "to_block": 12217999,
+          "windows": 20
+        },
+        {
+          "from_block": 12218000,
+          "log_count": 9,
+          "response_path": "raw/rpc/0141-mint-census-12218000-response.json",
+          "to_block": 12257999,
+          "windows": 20
+        },
+        {
+          "from_block": 12258000,
+          "log_count": 9,
+          "response_path": "raw/rpc/0142-mint-census-12258000-response.json",
+          "to_block": 12297999,
+          "windows": 20
+        },
+        {
+          "from_block": 12298000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0143-mint-census-12298000-response.json",
+          "to_block": 12337999,
+          "windows": 20
+        },
+        {
+          "from_block": 12338000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0144-mint-census-12338000-response.json",
+          "to_block": 12377999,
+          "windows": 20
+        },
+        {
+          "from_block": 12378000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0145-mint-census-12378000-response.json",
+          "to_block": 12417999,
+          "windows": 20
+        },
+        {
+          "from_block": 12418000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0146-mint-census-12418000-response.json",
+          "to_block": 12457999,
+          "windows": 20
+        },
+        {
+          "from_block": 12458000,
+          "log_count": 4,
+          "response_path": "raw/rpc/0147-mint-census-12458000-response.json",
+          "to_block": 12497999,
+          "windows": 20
+        },
+        {
+          "from_block": 12538000,
+          "log_count": 12,
+          "response_path": "raw/rpc/0148-mint-census-12538000-response.json",
+          "to_block": 12577999,
+          "windows": 20
+        },
+        {
+          "from_block": 12578000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0149-mint-census-12578000-response.json",
+          "to_block": 12617999,
+          "windows": 20
+        },
+        {
+          "from_block": 12618000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0150-mint-census-12618000-response.json",
+          "to_block": 12657999,
+          "windows": 20
+        },
+        {
+          "from_block": 12658000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0151-mint-census-12658000-response.json",
+          "to_block": 12697999,
+          "windows": 20
+        },
+        {
+          "from_block": 12698000,
+          "log_count": 5,
+          "response_path": "raw/rpc/0152-mint-census-12698000-response.json",
+          "to_block": 12737999,
+          "windows": 20
+        },
+        {
+          "from_block": 12738000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0153-mint-census-12738000-response.json",
+          "to_block": 12777999,
+          "windows": 20
+        },
+        {
+          "from_block": 12778000,
+          "log_count": 6,
+          "response_path": "raw/rpc/0154-mint-census-12778000-response.json",
+          "to_block": 12817999,
+          "windows": 20
+        },
+        {
+          "from_block": 12818000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0155-mint-census-12818000-response.json",
+          "to_block": 12857999,
+          "windows": 20
+        },
+        {
+          "from_block": 12898000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0156-mint-census-12898000-response.json",
+          "to_block": 12937999,
+          "windows": 20
+        },
+        {
+          "from_block": 12938000,
+          "log_count": 6,
+          "response_path": "raw/rpc/0157-mint-census-12938000-response.json",
+          "to_block": 12977999,
+          "windows": 20
+        },
+        {
+          "from_block": 12978000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0158-mint-census-12978000-response.json",
+          "to_block": 13017999,
+          "windows": 20
+        },
+        {
+          "from_block": 13018000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0159-mint-census-13018000-response.json",
+          "to_block": 13057999,
+          "windows": 20
+        },
+        {
+          "from_block": 13058000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0160-mint-census-13058000-response.json",
+          "to_block": 13097999,
+          "windows": 20
+        },
+        {
+          "from_block": 13098000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0161-mint-census-13098000-response.json",
+          "to_block": 13137999,
+          "windows": 20
+        },
+        {
+          "from_block": 13138000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0162-mint-census-13138000-response.json",
+          "to_block": 13177999,
+          "windows": 20
+        },
+        {
+          "from_block": 13178000,
+          "log_count": 8,
+          "response_path": "raw/rpc/0163-mint-census-13178000-response.json",
+          "to_block": 13217999,
+          "windows": 20
+        },
+        {
+          "from_block": 13258000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0164-mint-census-13258000-response.json",
+          "to_block": 13297999,
+          "windows": 20
+        },
+        {
+          "from_block": 13298000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0165-mint-census-13298000-response.json",
+          "to_block": 13337999,
+          "windows": 20
+        },
+        {
+          "from_block": 13338000,
+          "log_count": 5,
+          "response_path": "raw/rpc/0166-mint-census-13338000-response.json",
+          "to_block": 13377999,
+          "windows": 20
+        },
+        {
+          "from_block": 13378000,
+          "log_count": 4,
+          "response_path": "raw/rpc/0167-mint-census-13378000-response.json",
+          "to_block": 13417999,
+          "windows": 20
+        },
+        {
+          "from_block": 13458000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0168-mint-census-13458000-response.json",
+          "to_block": 13497999,
+          "windows": 20
+        },
+        {
+          "from_block": 13538000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0169-mint-census-13538000-response.json",
+          "to_block": 13577999,
+          "windows": 20
+        },
+        {
+          "from_block": 13578000,
+          "log_count": 7,
+          "response_path": "raw/rpc/0170-mint-census-13578000-response.json",
+          "to_block": 13617999,
+          "windows": 20
+        },
+        {
+          "from_block": 13618000,
+          "log_count": 6,
+          "response_path": "raw/rpc/0171-mint-census-13618000-response.json",
+          "to_block": 13657999,
+          "windows": 20
+        },
+        {
+          "from_block": 13698000,
+          "log_count": 12,
+          "response_path": "raw/rpc/0172-mint-census-13698000-response.json",
+          "to_block": 13737999,
+          "windows": 20
+        },
+        {
+          "from_block": 13818000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0173-mint-census-13818000-response.json",
+          "to_block": 13857999,
+          "windows": 20
+        },
+        {
+          "from_block": 13938000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0174-mint-census-13938000-response.json",
+          "to_block": 13977999,
+          "windows": 20
+        },
+        {
+          "from_block": 14018000,
+          "log_count": 14,
+          "response_path": "raw/rpc/0175-mint-census-14018000-response.json",
+          "to_block": 14057999,
+          "windows": 20
+        },
+        {
+          "from_block": 14178000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0176-mint-census-14178000-response.json",
+          "to_block": 14217999,
+          "windows": 20
+        },
+        {
+          "from_block": 14458000,
+          "log_count": 24,
+          "response_path": "raw/rpc/0177-mint-census-14458000-response.json",
+          "to_block": 14497999,
+          "windows": 20
+        },
+        {
+          "from_block": 14738000,
+          "log_count": 310,
+          "response_path": "raw/rpc/0178-mint-census-14738000-response.json",
+          "to_block": 14777999,
+          "windows": 20
+        },
+        {
+          "from_block": 14778000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0179-mint-census-14778000-response.json",
+          "to_block": 14817999,
+          "windows": 20
+        },
+        {
+          "from_block": 15058000,
+          "log_count": 50,
+          "response_path": "raw/rpc/0180-mint-census-15058000-response.json",
+          "to_block": 15097999,
+          "windows": 20
+        },
+        {
+          "from_block": 15818000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0181-mint-census-15818000-response.json",
+          "to_block": 15857999,
+          "windows": 20
+        },
+        {
+          "from_block": 15978000,
+          "log_count": 15,
+          "response_path": "raw/rpc/0182-mint-census-15978000-response.json",
+          "to_block": 16017999,
+          "windows": 20
+        },
+        {
+          "from_block": 16178000,
+          "log_count": 17,
+          "response_path": "raw/rpc/0183-mint-census-16178000-response.json",
+          "to_block": 16217999,
+          "windows": 20
+        },
+        {
+          "from_block": 16218000,
+          "log_count": 17,
+          "response_path": "raw/rpc/0184-mint-census-16218000-response.json",
+          "to_block": 16257999,
+          "windows": 20
+        },
+        {
+          "from_block": 16978000,
+          "log_count": 30,
+          "response_path": "raw/rpc/0185-mint-census-16978000-response.json",
+          "to_block": 17017999,
+          "windows": 20
+        },
+        {
+          "from_block": 17298000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0186-mint-census-17298000-response.json",
+          "to_block": 17337999,
+          "windows": 20
+        },
+        {
+          "from_block": 17418000,
+          "log_count": 17,
+          "response_path": "raw/rpc/0187-mint-census-17418000-response.json",
+          "to_block": 17457999,
+          "windows": 20
+        },
+        {
+          "from_block": 17658000,
+          "log_count": 81,
+          "response_path": "raw/rpc/0188-mint-census-17658000-response.json",
+          "to_block": 17697999,
+          "windows": 20
+        },
+        {
+          "from_block": 17698000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0189-mint-census-17698000-response.json",
+          "to_block": 17737999,
+          "windows": 20
+        },
+        {
+          "from_block": 17778000,
+          "log_count": 50,
+          "response_path": "raw/rpc/0190-mint-census-17778000-response.json",
+          "to_block": 17817999,
+          "windows": 20
+        },
+        {
+          "from_block": 18018000,
+          "log_count": 66,
+          "response_path": "raw/rpc/0191-mint-census-18018000-response.json",
+          "to_block": 18057999,
+          "windows": 20
+        },
+        {
+          "from_block": 20338000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0192-mint-census-20338000-response.json",
+          "to_block": 20377999,
+          "windows": 20
+        },
+        {
+          "from_block": 20578000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0193-mint-census-20578000-response.json",
+          "to_block": 20617999,
+          "windows": 20
+        }
+      ],
+      "to_block": 26574531,
+      "topics": [
+        "0x94c792774c59479f7bd68442f3af3691c02123a5aabee8b6f9116d8af8aa6669",
+        null,
+        null,
+        "0x0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "window_blocks": 2000,
+      "windows_per_batch": 20
+    },
+    "transfer_from_zero": {
+      "batch_count": 387,
+      "contract": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+      "endpoint": "https://rpc1.6529.io",
+      "from_block": 11338000,
+      "label": "transfer-census",
+      "log_count": 11012,
+      "logs_carry_block_timestamp": true,
+      "method": "eth_getLogs",
+      "planned_window_count": 7619,
+      "queried_window_count": 7619,
+      "responses_digest": "sha256:a39e84b40261c6671f0e13a21988e2003e6e0dcc8754f2516175717a78776487",
+      "responses_digest_method": "sha256 over, for each answered batch in block order, the ASCII text '<first block>-<last block>:' followed by the 32-byte sha256 of the batch's exact response bytes; batches that returned a log are retained as raw request/response pairs",
+      "retained_batches": [
+        {
+          "from_block": 11338000,
+          "log_count": 694,
+          "response_path": "raw/rpc/0194-transfer-census-11338000-response.json",
+          "to_block": 11341999,
+          "windows": 2
+        },
+        {
+          "from_block": 11342000,
+          "log_count": 1108,
+          "response_path": "raw/rpc/0195-transfer-census-11342000-response.json",
+          "to_block": 11347999,
+          "windows": 3
+        },
+        {
+          "from_block": 11348000,
+          "log_count": 938,
+          "response_path": "raw/rpc/0196-transfer-census-11348000-response.json",
+          "to_block": 11357999,
+          "windows": 5
+        },
+        {
+          "from_block": 11358000,
+          "log_count": 372,
+          "response_path": "raw/rpc/0197-transfer-census-11358000-response.json",
+          "to_block": 11377999,
+          "windows": 10
+        },
+        {
+          "from_block": 11378000,
+          "log_count": 1306,
+          "response_path": "raw/rpc/0198-transfer-census-11378000-response.json",
+          "to_block": 11417999,
+          "windows": 20
+        },
+        {
+          "from_block": 11418000,
+          "log_count": 581,
+          "response_path": "raw/rpc/0199-transfer-census-11418000-response.json",
+          "to_block": 11457999,
+          "windows": 20
+        },
+        {
+          "from_block": 11458000,
+          "log_count": 304,
+          "response_path": "raw/rpc/0200-transfer-census-11458000-response.json",
+          "to_block": 11497999,
+          "windows": 20
+        },
+        {
+          "from_block": 11498000,
+          "log_count": 740,
+          "response_path": "raw/rpc/0201-transfer-census-11498000-response.json",
+          "to_block": 11537999,
+          "windows": 20
+        },
+        {
+          "from_block": 11538000,
+          "log_count": 441,
+          "response_path": "raw/rpc/0202-transfer-census-11538000-response.json",
+          "to_block": 11577999,
+          "windows": 20
+        },
+        {
+          "from_block": 11578000,
+          "log_count": 47,
+          "response_path": "raw/rpc/0203-transfer-census-11578000-response.json",
+          "to_block": 11617999,
+          "windows": 20
+        },
+        {
+          "from_block": 11618000,
+          "log_count": 950,
+          "response_path": "raw/rpc/0204-transfer-census-11618000-response.json",
+          "to_block": 11657999,
+          "windows": 20
+        },
+        {
+          "from_block": 11658000,
+          "log_count": 377,
+          "response_path": "raw/rpc/0205-transfer-census-11658000-response.json",
+          "to_block": 11661999,
+          "windows": 2
+        },
+        {
+          "from_block": 11662000,
+          "log_count": 1549,
+          "response_path": "raw/rpc/0206-transfer-census-11662000-response.json",
+          "to_block": 11667999,
+          "windows": 3
+        },
+        {
+          "from_block": 11668000,
+          "log_count": 649,
+          "response_path": "raw/rpc/0207-transfer-census-11668000-response.json",
+          "to_block": 11677999,
+          "windows": 5
+        },
+        {
+          "from_block": 11678000,
+          "log_count": 4,
+          "response_path": "raw/rpc/0208-transfer-census-11678000-response.json",
+          "to_block": 11697999,
+          "windows": 10
+        },
+        {
+          "from_block": 11698000,
+          "log_count": 19,
+          "response_path": "raw/rpc/0209-transfer-census-11698000-response.json",
+          "to_block": 11737999,
+          "windows": 20
+        },
+        {
+          "from_block": 11738000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0210-transfer-census-11738000-response.json",
+          "to_block": 11777999,
+          "windows": 20
+        },
+        {
+          "from_block": 11778000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0211-transfer-census-11778000-response.json",
+          "to_block": 11817999,
+          "windows": 20
+        },
+        {
+          "from_block": 11818000,
+          "log_count": 15,
+          "response_path": "raw/rpc/0212-transfer-census-11818000-response.json",
+          "to_block": 11857999,
+          "windows": 20
+        },
+        {
+          "from_block": 11858000,
+          "log_count": 6,
+          "response_path": "raw/rpc/0213-transfer-census-11858000-response.json",
+          "to_block": 11897999,
+          "windows": 20
+        },
+        {
+          "from_block": 11898000,
+          "log_count": 13,
+          "response_path": "raw/rpc/0214-transfer-census-11898000-response.json",
+          "to_block": 11937999,
+          "windows": 20
+        },
+        {
+          "from_block": 11938000,
+          "log_count": 4,
+          "response_path": "raw/rpc/0215-transfer-census-11938000-response.json",
+          "to_block": 11977999,
+          "windows": 20
+        },
+        {
+          "from_block": 11978000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0216-transfer-census-11978000-response.json",
+          "to_block": 12017999,
+          "windows": 20
+        },
+        {
+          "from_block": 12058000,
+          "log_count": 5,
+          "response_path": "raw/rpc/0217-transfer-census-12058000-response.json",
+          "to_block": 12097999,
+          "windows": 20
+        },
+        {
+          "from_block": 12098000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0218-transfer-census-12098000-response.json",
+          "to_block": 12137999,
+          "windows": 20
+        },
+        {
+          "from_block": 12138000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0219-transfer-census-12138000-response.json",
+          "to_block": 12177999,
+          "windows": 20
+        },
+        {
+          "from_block": 12178000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0220-transfer-census-12178000-response.json",
+          "to_block": 12217999,
+          "windows": 20
+        },
+        {
+          "from_block": 12218000,
+          "log_count": 9,
+          "response_path": "raw/rpc/0221-transfer-census-12218000-response.json",
+          "to_block": 12257999,
+          "windows": 20
+        },
+        {
+          "from_block": 12258000,
+          "log_count": 9,
+          "response_path": "raw/rpc/0222-transfer-census-12258000-response.json",
+          "to_block": 12297999,
+          "windows": 20
+        },
+        {
+          "from_block": 12298000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0223-transfer-census-12298000-response.json",
+          "to_block": 12337999,
+          "windows": 20
+        },
+        {
+          "from_block": 12338000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0224-transfer-census-12338000-response.json",
+          "to_block": 12377999,
+          "windows": 20
+        },
+        {
+          "from_block": 12378000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0225-transfer-census-12378000-response.json",
+          "to_block": 12417999,
+          "windows": 20
+        },
+        {
+          "from_block": 12418000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0226-transfer-census-12418000-response.json",
+          "to_block": 12457999,
+          "windows": 20
+        },
+        {
+          "from_block": 12458000,
+          "log_count": 4,
+          "response_path": "raw/rpc/0227-transfer-census-12458000-response.json",
+          "to_block": 12497999,
+          "windows": 20
+        },
+        {
+          "from_block": 12538000,
+          "log_count": 12,
+          "response_path": "raw/rpc/0228-transfer-census-12538000-response.json",
+          "to_block": 12577999,
+          "windows": 20
+        },
+        {
+          "from_block": 12578000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0229-transfer-census-12578000-response.json",
+          "to_block": 12617999,
+          "windows": 20
+        },
+        {
+          "from_block": 12618000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0230-transfer-census-12618000-response.json",
+          "to_block": 12657999,
+          "windows": 20
+        },
+        {
+          "from_block": 12658000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0231-transfer-census-12658000-response.json",
+          "to_block": 12697999,
+          "windows": 20
+        },
+        {
+          "from_block": 12698000,
+          "log_count": 5,
+          "response_path": "raw/rpc/0232-transfer-census-12698000-response.json",
+          "to_block": 12737999,
+          "windows": 20
+        },
+        {
+          "from_block": 12738000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0233-transfer-census-12738000-response.json",
+          "to_block": 12777999,
+          "windows": 20
+        },
+        {
+          "from_block": 12778000,
+          "log_count": 6,
+          "response_path": "raw/rpc/0234-transfer-census-12778000-response.json",
+          "to_block": 12817999,
+          "windows": 20
+        },
+        {
+          "from_block": 12818000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0235-transfer-census-12818000-response.json",
+          "to_block": 12857999,
+          "windows": 20
+        },
+        {
+          "from_block": 12898000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0236-transfer-census-12898000-response.json",
+          "to_block": 12937999,
+          "windows": 20
+        },
+        {
+          "from_block": 12938000,
+          "log_count": 6,
+          "response_path": "raw/rpc/0237-transfer-census-12938000-response.json",
+          "to_block": 12977999,
+          "windows": 20
+        },
+        {
+          "from_block": 12978000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0238-transfer-census-12978000-response.json",
+          "to_block": 13017999,
+          "windows": 20
+        },
+        {
+          "from_block": 13018000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0239-transfer-census-13018000-response.json",
+          "to_block": 13057999,
+          "windows": 20
+        },
+        {
+          "from_block": 13058000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0240-transfer-census-13058000-response.json",
+          "to_block": 13097999,
+          "windows": 20
+        },
+        {
+          "from_block": 13098000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0241-transfer-census-13098000-response.json",
+          "to_block": 13137999,
+          "windows": 20
+        },
+        {
+          "from_block": 13138000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0242-transfer-census-13138000-response.json",
+          "to_block": 13177999,
+          "windows": 20
+        },
+        {
+          "from_block": 13178000,
+          "log_count": 8,
+          "response_path": "raw/rpc/0243-transfer-census-13178000-response.json",
+          "to_block": 13217999,
+          "windows": 20
+        },
+        {
+          "from_block": 13258000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0244-transfer-census-13258000-response.json",
+          "to_block": 13297999,
+          "windows": 20
+        },
+        {
+          "from_block": 13298000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0245-transfer-census-13298000-response.json",
+          "to_block": 13337999,
+          "windows": 20
+        },
+        {
+          "from_block": 13338000,
+          "log_count": 5,
+          "response_path": "raw/rpc/0246-transfer-census-13338000-response.json",
+          "to_block": 13377999,
+          "windows": 20
+        },
+        {
+          "from_block": 13378000,
+          "log_count": 4,
+          "response_path": "raw/rpc/0247-transfer-census-13378000-response.json",
+          "to_block": 13417999,
+          "windows": 20
+        },
+        {
+          "from_block": 13458000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0248-transfer-census-13458000-response.json",
+          "to_block": 13497999,
+          "windows": 20
+        },
+        {
+          "from_block": 13538000,
+          "log_count": 2,
+          "response_path": "raw/rpc/0249-transfer-census-13538000-response.json",
+          "to_block": 13577999,
+          "windows": 20
+        },
+        {
+          "from_block": 13578000,
+          "log_count": 7,
+          "response_path": "raw/rpc/0250-transfer-census-13578000-response.json",
+          "to_block": 13617999,
+          "windows": 20
+        },
+        {
+          "from_block": 13618000,
+          "log_count": 6,
+          "response_path": "raw/rpc/0251-transfer-census-13618000-response.json",
+          "to_block": 13657999,
+          "windows": 20
+        },
+        {
+          "from_block": 13698000,
+          "log_count": 12,
+          "response_path": "raw/rpc/0252-transfer-census-13698000-response.json",
+          "to_block": 13737999,
+          "windows": 20
+        },
+        {
+          "from_block": 13818000,
+          "log_count": 3,
+          "response_path": "raw/rpc/0253-transfer-census-13818000-response.json",
+          "to_block": 13857999,
+          "windows": 20
+        },
+        {
+          "from_block": 13938000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0254-transfer-census-13938000-response.json",
+          "to_block": 13977999,
+          "windows": 20
+        },
+        {
+          "from_block": 14018000,
+          "log_count": 14,
+          "response_path": "raw/rpc/0255-transfer-census-14018000-response.json",
+          "to_block": 14057999,
+          "windows": 20
+        },
+        {
+          "from_block": 14178000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0256-transfer-census-14178000-response.json",
+          "to_block": 14217999,
+          "windows": 20
+        },
+        {
+          "from_block": 14458000,
+          "log_count": 24,
+          "response_path": "raw/rpc/0257-transfer-census-14458000-response.json",
+          "to_block": 14497999,
+          "windows": 20
+        },
+        {
+          "from_block": 14738000,
+          "log_count": 310,
+          "response_path": "raw/rpc/0258-transfer-census-14738000-response.json",
+          "to_block": 14777999,
+          "windows": 20
+        },
+        {
+          "from_block": 14778000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0259-transfer-census-14778000-response.json",
+          "to_block": 14817999,
+          "windows": 20
+        },
+        {
+          "from_block": 15058000,
+          "log_count": 50,
+          "response_path": "raw/rpc/0260-transfer-census-15058000-response.json",
+          "to_block": 15097999,
+          "windows": 20
+        },
+        {
+          "from_block": 15818000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0261-transfer-census-15818000-response.json",
+          "to_block": 15857999,
+          "windows": 20
+        },
+        {
+          "from_block": 15978000,
+          "log_count": 15,
+          "response_path": "raw/rpc/0262-transfer-census-15978000-response.json",
+          "to_block": 16017999,
+          "windows": 20
+        },
+        {
+          "from_block": 16178000,
+          "log_count": 17,
+          "response_path": "raw/rpc/0263-transfer-census-16178000-response.json",
+          "to_block": 16217999,
+          "windows": 20
+        },
+        {
+          "from_block": 16218000,
+          "log_count": 17,
+          "response_path": "raw/rpc/0264-transfer-census-16218000-response.json",
+          "to_block": 16257999,
+          "windows": 20
+        },
+        {
+          "from_block": 16978000,
+          "log_count": 30,
+          "response_path": "raw/rpc/0265-transfer-census-16978000-response.json",
+          "to_block": 17017999,
+          "windows": 20
+        },
+        {
+          "from_block": 17298000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0266-transfer-census-17298000-response.json",
+          "to_block": 17337999,
+          "windows": 20
+        },
+        {
+          "from_block": 17418000,
+          "log_count": 17,
+          "response_path": "raw/rpc/0267-transfer-census-17418000-response.json",
+          "to_block": 17457999,
+          "windows": 20
+        },
+        {
+          "from_block": 17658000,
+          "log_count": 81,
+          "response_path": "raw/rpc/0268-transfer-census-17658000-response.json",
+          "to_block": 17697999,
+          "windows": 20
+        },
+        {
+          "from_block": 17698000,
+          "log_count": 10,
+          "response_path": "raw/rpc/0269-transfer-census-17698000-response.json",
+          "to_block": 17737999,
+          "windows": 20
+        },
+        {
+          "from_block": 17778000,
+          "log_count": 50,
+          "response_path": "raw/rpc/0270-transfer-census-17778000-response.json",
+          "to_block": 17817999,
+          "windows": 20
+        },
+        {
+          "from_block": 18018000,
+          "log_count": 66,
+          "response_path": "raw/rpc/0271-transfer-census-18018000-response.json",
+          "to_block": 18057999,
+          "windows": 20
+        },
+        {
+          "from_block": 20338000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0272-transfer-census-20338000-response.json",
+          "to_block": 20377999,
+          "windows": 20
+        },
+        {
+          "from_block": 20578000,
+          "log_count": 1,
+          "response_path": "raw/rpc/0273-transfer-census-20578000-response.json",
+          "to_block": 20617999,
+          "windows": 20
+        }
+      ],
+      "to_block": 26574531,
+      "topics": [
+        "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+        "0x0000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "window_blocks": 2000,
+      "windows_per_batch": 20
+    }
+  },
+  "chain_id": 1,
+  "checks": [
+    {
+      "detail": "0x1",
+      "id": "chain",
+      "passed": true,
+      "statement": "the endpoint reports Ethereum mainnet (chain id 1)"
+    },
+    {
+      "detail": {
+        "blockNumber": "0xad043b",
+        "contractAddress": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a"
+      },
+      "id": "creation",
+      "passed": true,
+      "statement": "the creation receipt names the contract, succeeded, and sits in the pinned block, which the census start precedes"
+    },
+    {
+      "detail": {
+        "invocations": 10000,
+        "max_invocations": 10000
+      },
+      "id": "invocations",
+      "passed": true,
+      "statement": "projectTokenInfo(0) reports 10,000 invocations at the evidence block"
+    },
+    {
+      "detail": {
+        "hashToTokenId": {
+          "reverted": false,
+          "source": "raw/rpc/0013-hash-to-token-id-6529-response.json",
+          "token_id": 6529
+        },
+        "showTokenHashes": {
+          "hash": "0xa26445775f4debf15cab60ab2ef32ddb926e21464e72e8360555e801a24bcaf3",
+          "source": "raw/rpc/0012-show-token-hashes-6529-response.json"
+        },
+        "tokenIdToHash": {
+          "reverted": true,
+          "source": "raw/rpc/0011-token-id-to-hash-6529-response.json"
+        },
+        "token_id": 6529
+      },
+      "id": "hash-getters",
+      "passed": true,
+      "statement": "on token 6529, tokenIdToHash(6529) and hashToTokenId(showTokenHashes(6529)[0]), where the contract has them, agree with showTokenHashes"
+    },
+    {
+      "detail": {
+        "distinct_hashes": 10000,
+        "tokens_read": 10000
+      },
+      "id": "hashes",
+      "passed": true,
+      "statement": "showTokenHashes returns one hash for each token 0 to 9,999; every hash is non-zero and no two are equal"
+    },
+    {
+      "detail": "0xa26445775f4debf15cab60ab2ef32ddb926e21464e72e8360555e801a24bcaf3",
+      "id": "hash-6529-batch",
+      "passed": true,
+      "statement": "the batched hash of token 6529 equals the single read"
+    },
+    {
+      "detail": {
+        "distinct_tokens": 10000,
+        "mint_logs": 10000,
+        "outside_range": []
+      },
+      "id": "one-mint-per-token",
+      "passed": true,
+      "statement": "the Mint census for project 0 holds exactly one Mint event for each token 0 to 9,999 and none for any other token"
+    },
+    {
+      "id": "invocations-consistent",
+      "passed": true,
+      "statement": "in chain order (block, log index) the Mint events run token 0 to 9,999 in turn, each reporting invocations = token ID + 1"
+    },
+    {
+      "detail": {
+        "project_0_transfers_from_zero": 10000,
+        "transfers_from_zero_all_projects": 11012
+      },
+      "id": "one-transfer-from-zero-per-token",
+      "passed": true,
+      "statement": "the Transfer census holds exactly one Transfer from the zero address for each token 0 to 9,999 and none for any other project 0 token"
+    },
+    {
+      "detail": [],
+      "id": "mint-matches-transfer",
+      "passed": true,
+      "statement": "each Mint matches a Transfer from the zero address of the same token to the same recipient in the same transaction"
+    },
+    {
+      "id": "log-times-agree",
+      "passed": true,
+      "statement": "each Mint log and its Transfer log carry the same blockTimestamp"
+    },
+    {
+      "detail": {
+        "argument_project_id": 0,
+        "block": 11668635,
+        "from": "0xf3860788d1597cecf938424baabe976fac87dc26",
+        "receipt_status": "0x1",
+        "selector": "0xa11ec70a",
+        "to": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+        "transaction_index": 95
+      },
+      "id": "pause",
+      "passed": true,
+      "statement": "the pause transaction is a successful toggleProjectIsPaused(0) on the contract, sent by the pinned address, at block 11,668,635, index 0x5f"
+    },
+    {
+      "detail": [],
+      "id": "transactions",
+      "passed": true,
+      "statement": "each mint transaction's block number, block hash and transaction index match its Mint log"
+    },
+    {
+      "detail": [],
+      "id": "block-headers",
+      "passed": true,
+      "statement": "each mint block header's hash matches the Mint log, and its timestamp matches the log's blockTimestamp where the log carries one"
+    },
+    {
+      "detail": {
+        "hash": "0xa26445775f4debf15cab60ab2ef32ddb926e21464e72e8360555e801a24bcaf3",
+        "mint": {
+          "block": 11658972,
+          "log_index": 179,
+          "method": "purchase",
+          "recipient": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+          "selector": "0xefef39a1",
+          "sender": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+          "time": "2021-01-15T09:50:07Z",
+          "transaction": "0x321dd57f1ac6f1ba32c997fe153bbc05523cc41b6f019f41fefe7ef33c850853",
+          "transaction_index": 59,
+          "unix": 1610704207,
+          "value_wei": "35000000000000000"
+        },
+        "phase": "public",
+        "sources": [
+          264,
+          262,
+          263,
+          265,
+          266
+        ],
+        "token_id": 6529
+      },
+      "id": "token-6529",
+      "passed": true,
+      "statement": "token 6529: hash, block 11,658,972, transaction 0x321dd57f..., 0.035 ETH, minted 2021-01-15T09:50:07Z"
+    },
+    {
+      "detail": {
+        "public": 9037,
+        "reserved": 963
+      },
+      "id": "phases-contiguous",
+      "passed": true,
+      "statement": "every public mint precedes every reserved mint, so the pause splits the token range in two"
+    }
+  ],
+  "contract": "eip155:1/erc721:0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+  "contract_creation": {
+    "block": 11338811,
+    "sources": {
+      "block": "raw/rpc/0005-creation-block-response.json",
+      "receipt": "raw/rpc/0004-creation-receipt-response.json",
+      "transaction": "raw/rpc/0003-creation-transaction-response.json"
+    },
+    "time": "2020-11-27T05:59:43Z",
+    "transaction": "0xc2cb7e17e6d75d8606815f0e78048ba7b4597b22342a095b9da4a7ba526b9cd5"
+  },
+  "derived": {
+    "mint_blocks": "derived/mint-blocks.json",
+    "mint_blocks_bytes": 963270,
+    "mint_blocks_sha256": "sha256:016bfad2956f5959267bc5da5f1992d9df0a09a50b9a9f870e6f59ce73e23735",
+    "script": "derived/project-0-script.js.txt",
+    "token_set": "derived/token-set.json",
+    "token_set_bytes": 5283068,
+    "token_set_sha256": "sha256:613f89c350f1aa5990c64475cf7ad0fba1d74a3d58b60aace9236adbbb432f18"
+  },
+  "endpoint": "https://rpc1.6529.io",
+  "endpoint_note": "Every read went to this endpoint. State reads are eth_call at the evidence block; no historical state was read.",
+  "evidence_block": {
+    "hash": "0x2458d295eedff2913e3cccddf019fb66acfd1ae257122651beb0a733a22cbec4",
+    "number": 26574531,
+    "source": "raw/rpc/0002-finalized-block-response.json",
+    "tag": "finalized",
+    "time": "2026-12-06T23:44:23Z",
+    "unix": 1796600663
+  },
+  "files_with_cr_bytes": [],
+  "generator": {
+    "path": "scripts/acquire_chromie_squiggle_token_set.py",
+    "revision": "Acquired on 2026-12-06 by the revision of this script with sha256 d7e04aa07231d29abf06fb1f7cd1e58c2e54e1c69f3e41f8af11ded3ab5697df, which kept the 145 mint block batches as raw request and response files (290 files, 71,717,329 bytes). On 2026-12-07 those files were replaced by derived/mint-blocks.json, built from them, without new reads, by the rule this revision applies when it acquires the package.",
+    "sha256": "sha256:14faa36a49a96e76e61725b71d594c94b9f393fd575c377c913e7e10ca5a139c"
+  },
+  "hash_getters_on_token_6529": {
+    "hashToTokenId": {
+      "reverted": false,
+      "source": "raw/rpc/0013-hash-to-token-id-6529-response.json",
+      "token_id": 6529
+    },
+    "showTokenHashes": {
+      "hash": "0xa26445775f4debf15cab60ab2ef32ddb926e21464e72e8360555e801a24bcaf3",
+      "source": "raw/rpc/0012-show-token-hashes-6529-response.json"
+    },
+    "tokenIdToHash": {
+      "reverted": true,
+      "source": "raw/rpc/0011-token-id-to-hash-6529-response.json"
+    },
+    "token_id": 6529
+  },
+  "logs_carry_block_timestamp": true,
+  "methods_by_phase": {
+    "public": {
+      "purchase": 8388,
+      "purchaseTo": 649
+    },
+    "reserved": {
+      "other": 810,
+      "purchase": 3,
+      "purchaseTo": 150
+    }
+  },
+  "mint_block_headers": {
+    "agreement": "All 5,789 mint block headers agreed with the Mint logs: each header's hash equals the logs' blockHash and its timestamp equals their blockTimestamp (check block-headers).",
+    "batch_count": 145,
+    "count": 5789,
+    "path": "derived/mint-blocks.json",
+    "raw_retained": false,
+    "request_bytes": 550110,
+    "response_bytes": 71167219,
+    "why_not_retained": "The full block objects are not retained. Each carries the block's whole transaction-hash list, so together they would be most of the package's bytes, while the Mint logs already carry each block's hash and timestamp (blockHash, blockTimestamp) and are the primary source. The headers are a cross-check: every one agreed with the Mint logs on hash and timestamp. This file keeps, for each block, the number, hash and timestamp exactly as the block object gave them, and, for each batch, the sha256 and size of the exact request and response bytes and the time of the read."
+  },
+  "mint_blocks": 5789,
+  "mint_minus_transfer_log_index": {
+    "1": 10000
+  },
+  "mint_transactions": 9240,
+  "mints_per_transaction": {
+    "1": 9210,
+    "10": 6,
+    "12": 1,
+    "14": 1,
+    "15": 1,
+    "17": 3,
+    "24": 1,
+    "30": 1,
+    "35": 1,
+    "4": 2,
+    "46": 1,
+    "50": 7,
+    "6": 2,
+    "60": 1,
+    "66": 1,
+    "7": 1
+  },
+  "non_claims": [
+    "Event lineage and custody are not a legal title chain.",
+    "No person or organization is inferred from any address.",
+    "A Mint event does not show whether the recipient paid, received a gift, or acted for someone else.",
+    "The phase is the chain order of each mint relative to the pause transaction; it states nothing about who could mint or why.",
+    "No visual trait is computed here."
+  ],
+  "observed_at": "2026-12-06T23:59:04.445Z",
+  "package": "chromie-squiggle-token-set",
+  "pause": {
+    "argument_project_id": 0,
+    "block": 11668635,
+    "block_hash": "0x7c9454f2843274952547ac916f6163c45ea47ae28ce2dd380d444ebf5edacaa0",
+    "from": "0xf3860788d1597cecf938424baabe976fac87dc26",
+    "function": "toggleProjectIsPaused(uint256)",
+    "receipt_status": "0x1",
+    "selector": "0xa11ec70a",
+    "sender_is_artist_address_at_evidence_block": true,
+    "sources": {
+      "block": "raw/rpc/0276-pause-block-response.json",
+      "receipt": "raw/rpc/0275-pause-receipt-response.json",
+      "transaction": "raw/rpc/0274-pause-transaction-response.json"
+    },
+    "time": "2021-01-16T21:13:03Z",
+    "to": "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a",
+    "transaction": "0x5f3d2c1ac204805048f21ad621c2151ed9bbbd9c566299ae54afb678e8e5ec7d",
+    "transaction_index": 95,
+    "unix": 1610831583
+  },
+  "phase_counts": {
+    "public": 9037,
+    "reserved": 963
+  },
+  "project": {
+    "block": 26574531,
+    "details": {
+      "artist": "Snowfro",
+      "description": "Simple and easily identifiable, each squiggle embodies the soul of the Art Blocks platform. Consider each my personal signature as an artist, developer, and tinkerer. Public minting of the Chromie Squiggle is permanently paused. They are now reserved for manual distribution to collectors and community members over a longer period of time. Please visit OpenSea to explore Squiggles available on the secondary market. ",
+      "dynamic": true,
+      "license": "NFT License",
+      "name": "Chromie Squiggle",
+      "read": "projectDetails(0)",
+      "source": "raw/rpc/0009-project-0-details-response.json",
+      "website": "https://www.twitter.com/artonblockchain"
+    },
+    "script": {
+      "carries_cr_bytes": false,
+      "characters": 5519,
+      "file_note": "The script's exact UTF-8 bytes. The file name ends in .txt because the Museum's evidence validator admits only text suffixes.",
+      "path": "derived/project-0-script.js.txt",
+      "read": "projectScriptByIndex(0, 0)",
+      "sha256": "sha256:d6e475f342854bcc8424867a97965e1bca31b79971c71a21456d8c1a9b230390",
+      "source": "raw/rpc/0006-project-0-script-0-response.json",
+      "utf8_bytes": 5519
+    },
+    "script_info": {
+      "hashes_per_token": 1,
+      "ipfs_hash": "",
+      "locked": true,
+      "paused": true,
+      "read": "projectScriptInfo(0)",
+      "script_count": 1,
+      "script_json": {
+        "aspectRatio": "1.5",
+        "curation_status": "curated",
+        "instructions": "click to animate | space bar changes background color",
+        "interactive": "true",
+        "type": "p5js",
+        "version": "1.0.0"
+      },
+      "source": "raw/rpc/0007-project-0-script-info-response.json"
+    },
+    "token_info": {
+      "active": true,
+      "additional_payee": "0x2c5d5d383b43c9a75ec0221113264fd329f4ca0a",
+      "additional_payee_percentage": 100,
+      "artist_address": "0xf3860788d1597cecf938424baabe976fac87dc26",
+      "invocations": 10000,
+      "max_invocations": 10000,
+      "price_per_token_in_wei": "0",
+      "read": "projectTokenInfo(0)",
+      "source": "raw/rpc/0008-project-0-token-info-response.json"
+    },
+    "uri_info": {
+      "project_base_ipfs_uri": "",
+      "project_base_uri": "https://api.artblocks.io/token/",
+      "read": "projectURIInfo(0)",
+      "reverted": false,
+      "source": "raw/rpc/0010-project-0-uri-info-response.json",
+      "use_ipfs": false
+    }
+  },
+  "project_id": 0,
+  "token_6529": {
+    "hash": "0xa26445775f4debf15cab60ab2ef32ddb926e21464e72e8360555e801a24bcaf3",
+    "mint": {
+      "block": 11658972,
+      "log_index": 179,
+      "method": "purchase",
+      "recipient": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+      "selector": "0xefef39a1",
+      "sender": "0x11a15784a229ec5a5001c67b8bf76cb2c88f03b6",
+      "time": "2021-01-15T09:50:07Z",
+      "transaction": "0x321dd57f1ac6f1ba32c997fe153bbc05523cc41b6f019f41fefe7ef33c850853",
+      "transaction_index": 59,
+      "unix": 1610704207,
+      "value_wei": "35000000000000000"
+    },
+    "phase": "public",
+    "sources": [
+      154,
+      152,
+      153,
+      155,
+      4
+    ],
+    "token_id": 6529
+  },
+  "token_count": 10000,
+  "transaction_targets": {
+    "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a": 9190,
+    "0x40a2accbd92bca938b02010e17a5b8929b49130d": 1,
+    "0x9b917686dd68b68a780cb8bf70af46617a7b3f80": 1,
+    "0xb998a2520907ed1fc0f9f457b2219fb2720466cd": 48
+  },
+  "value_check": {
+    "mismatch_count": 0,
+    "mismatches": [],
+    "rule": "for a transaction that mints one token, the Mint event's _value is compared with the transaction value",
+    "single_mint_direct": 9190,
+    "single_mint_direct_equal": 9190
+  }
+}
