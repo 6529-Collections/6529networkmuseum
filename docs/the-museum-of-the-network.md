@@ -60,7 +60,7 @@ Today the registry runs on Sepolia, Ethereum's test network, and the Museum is p
 
 - **Gift.** An artist or a collector offers works, and the 6529 Network votes on the gift. The Museum accepts the works once they arrive and pass its title, rights and custody checks. Before 10 August 2026, a gift from a collection the network had approved in advance needed no vote of its own.
 - **Community purchase.** Members of the network pool funds, and the work is bought with them for the Museum.
-- **Meme Card purchase.** The proceeds of a Meme Card pay for an existing work or for a whole acquisition program.
+- **Meme Card purchase.** The proceeds of a Meme Card pay for an existing work.
 - **Open call.** Artists answer a call for work, and the network chooses from what they submit.
 
 ## Take part

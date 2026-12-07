@@ -424,8 +424,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/the-museum-of-the-network.md",
-      "sha256": "sha256:1c5184e83b2e2fe2c1206350685f16c56ae97367fd0a9db41197470fbd2adf60",
-      "size": 7350
+      "sha256": "sha256:a66884d4c11fb181a84fd7f759d6961ea950e5f60cd76696ca3cd6f4777fda88",
+      "size": 7315
     },
     {
       "byte_mode": "lf-normalized",
@@ -22339,11 +22339,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x90e32a60c36da271fcdaed18eb8a7d5c0d40ebbe0c2511abe7db7494d00897cc"
+        "digest": "0xc59b7f1f16f684a4870aa3061c11dc85f357e042589ee6df155e1386ba200b1b"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:29426a05de788f32e6e7df93f7aefb1c22ad6d0b07ce31d80d73a0dc05f2a98a",
-      "size": 18183200
+      "sha256": "sha256:8652d6cee3d6053bca2a1c9c17cac2e467fa135f96f991075d257f833eadb934",
+      "size": 18183165
     },
     {
       "byte_mode": "lf-normalized",
@@ -39701,9 +39701,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x379cbac74d072600786dfd1934dd03c7ad1436c68f629a4f1173cfbe426cb68c"
+    "digest": "0x094e108cb3846f81f129b83b9749e6b59142350f25ad1020eb0a037c498936f9"
   },
-  "manifest_sha256": "sha256:c27a6059ffcdb51d01d33a6b97d2768a5421219d7febfc26ba2183287166ed2b",
+  "manifest_sha256": "sha256:798f105c10cfa4adba3fad4f29505032346f7dd2322fc5022e97466f9792cdef",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
