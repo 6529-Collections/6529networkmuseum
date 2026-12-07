@@ -1,4 +1,4 @@
-# *MAX PAIN* #4188/7394: A Community-Funded Acquisition
+# XCOPY, *MAX PAIN* #4188/7394
 
 A rounded teal head fills a black square. A broad hot-pink band clamps across the middle of the face, and on it sit two large black eyes, each crowned by a curling mint-green flame. Below, rows of teal blocks form a grille-like mouth, and thin black-and-white checkered streaks run down through the face. The animation is eight frames long and lasts four tenths of a second. On every frame the band switches between hot pink and magenta, the streaks flicker, and the flames are redrawn.[^looking]
 
@@ -69,6 +69,6 @@ The Museum received edition 4188 in its wallet, networkmuseum.6529.eth, on 2 Sep
 
 ## Publication details
 
-By SonOfLasG. Edited by the 6529 Network Museum, which wrote the Museum note and checked the notes. Version 1, 18 October 2026. Research cutoff: 18 October 2026. On 29 November 2026 the Museum added Shelby's signed statement. Revised from the contributor's [text of 18 September 2026](https://github.com/6529-Collections/6529networkmuseum/pull/72), which the organizer approved on 26 September 2026.
+By SonOfLasG. Edited by the 6529 Network Museum, which wrote the Museum note and checked the notes. Version 1, 18 October 2026. Research cutoff: 18 October 2026. On 29 November 2026 the Museum added Shelby's signed statement. Revised from the contributor's [text of 18 September 2026](https://github.com/6529-Collections/6529networkmuseum/pull/72), which the organizer approved on 26 September 2026. The Museum retitled the text on 7 December 2026; its earlier title was "*MAX PAIN* #4188/7394: A Community-Funded Acquisition."
 
-Suggested citation: SonOfLasG, "*MAX PAIN* #4188/7394: A Community-Funded Acquisition," 6529 Network Museum, version 1, 18 October 2026.
+Suggested citation: SonOfLasG, "XCOPY, *MAX PAIN* #4188/7394," 6529 Network Museum, version 1, 18 October 2026.

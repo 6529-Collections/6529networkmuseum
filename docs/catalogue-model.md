@@ -30,6 +30,9 @@ the ten kinds knows where anything is.
   object number within it.
 - Works and acquisitions carry one of three public status words: **In the Collection**, **Coming** and
   **Proposed**. Decisions carry **Adopted**, **Not adopted** or **Open**. No other status reaches a page.
+- An acquisition's title names what was acquired: a single work's own title, or a group's curatorial
+  name. Its path appears in its label, as one of the four path names below, and in its credit line, not
+  in its title.
 
 ### One home for every text
 
@@ -98,7 +101,7 @@ Every acquisition names its path into the Museum and the people and decisions be
 | --- | --- | --- |
 | Gift | A holder offers works, and the Network accepts them | The Casey Reas gift, `6529NM.2026.001` |
 | Community purchase | A member proposes a purchase, and those who vote for it share the price | MAX PAIN #4188, bought by 25 contributors |
-| Meme Card funding | A Meme Card's proceeds pay for a chosen work | Chromie Squiggle #6529 |
+| Meme Card purchase | A Meme Card's proceeds pay for a chosen work | Chromie Squiggle #6529 |
 | Open call | A Meme Card funds a call, a Wave selects the works, and the artists are paid | Keys and Gates |
 
 The path, the funders, the voters' decision and the payments are records, so the site can draw each
@@ -123,6 +126,11 @@ A step that is marked reviewed needs a review by an identified reviewer who is n
 - **Coming:** the acquisition is authorized and not yet accessioned. Works selected and paid for but not
   yet minted are Coming, as are works received and awaiting accession.
 - **In the Collection:** the work is accessioned.
+
+An acquisition that is In the Collection shows the day its works entered the Museum's custody. One that
+is Coming shows the date of the decision that selected or authorized them, labelled as the decision date.
+Both dates come from the acquisition's `collection_entry`
+([ontology](public-entity-ontology.md#closed-entity-profiles)).
 
 A status word on a page is computed from the records. A page never states a status its records do not
 establish.

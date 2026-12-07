@@ -236,7 +236,7 @@ def add_records(m, records, relation_indexes, used_relation_keys, identity_inven
                          'COLLECTION_CONTAINS_WORK': {'collection_membership_status': 'permanent_collection'},
                          'ENTITY_HAS_MEDIA': {'media_context': 'primary'}}.get(predicate, {})
             relation(predicate, source_id, target, [ce, oe], qualifier)
-    entity(ACCESSION, 'ACCESSION', 'Gift of six photographs by Sebastião Salgado, 2026', None, None,
+    entity(ACCESSION, 'ACCESSION', f'Accession of {TITLE}', None, None,
         {'profile_type': 'ACCESSION', 'accession_number': LOT, 'accession_status': 'complete', 'admitted_work_entity_ids': WORKS, 'source_accession_record_id': LOT, 'evidence_refs': [ce]}, references + WORKS, [ce])
     entity(GROUP, 'CURATED_ACQUISITION', TITLE, 'forest-water-and-community', '/museum/network/acquisitions/forest-water-and-community',
         {'profile_type': 'CURATED_ACQUISITION', 'title': TITLE, 'thesis': 'Six photographs by Sebastião Salgado from Amazônia, made between 2016 and 2019 in Amazonas, Roraima and Acre, given by punk6529 in 2026.',

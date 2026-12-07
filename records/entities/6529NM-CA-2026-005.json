@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x610667365fc98610375a1c52d28799d1adf5770747425b55cdd412e5e1713959"
+      "digest": "0x680f7d0ba17b88b47743800c6f43f0314e398fcfd4d125643a50cde48d7f21b7"
     },
-    "effectiveAt": 1789339283,
+    "effectiveAt": 1796644800,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/acquisitions/forest-water-and-community",
     "constructor": {
-      "id": "codex-task:01a087a1-5e64-7280-b5f8-82d0df4ec066",
-      "observed_at": "2026-11-05T09:08:50Z",
+      "id": "claude-code-task:acquisition-titles-dates-2026-12-07",
+      "observed_at": "2026-12-07T12:00:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-11-05T09:08:50Z",
-    "effective_at": "2026-09-13T22:41:23.205Z",
+    "created_at": "2026-12-07T12:00:00Z",
+    "effective_at": "2026-12-07T12:00:00Z",
     "entity_id": "6529NM-CA-2026-005",
     "entity_status": "review_pending",
     "entity_type": "CURATED_ACQUISITION",
@@ -51,13 +51,34 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
       }
     ],
-    "observed_at": "2026-11-05T09:08:50Z",
+    "observed_at": "2026-12-07T12:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:74938b717e1ba369438e5376ae687ae73baa5743738fd5825cb23929896104e8",
+    "payload_sha256": "sha256:b1ae7bd1188e9d67809ed3bb1c7d228de24a72934b1cf615523324682b8d651c",
     "preferred_label": "Amazônia: Forest, Water, and Community",
     "profile": {
       "acquisition_method": "donation",
       "collection_effect": "permanent_collection",
+      "collection_entry": {
+        "as_of": "2026-09-13T20:15:35Z",
+        "decided_on": null,
+        "entered_on": "2026-09-13",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Custody receipt in the authorization record",
+            "observed_at": "2026-09-13T22:41:23.205Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Transfers to the Museum read from Ethereum",
+            "observed_at": "2026-09-13T21:05:46.153Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/salgado-amazonia-custody/summary.json"
+          }
+        ],
+        "notes": "The six works reached the Museum's address in transaction 0xd1c9986c1e885a5c29b03eb15ef5194ae890678ebf6d0ab84d607af8affc3808, block 25970845, at 20:15:35 UTC.",
+        "status": "entered"
+      },
       "evidence_refs": [
         {
           "evidence_class": "E",
@@ -258,7 +279,7 @@
     "record_id": "6529NM-CA-2026-005",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.1.1",
+    "record_version": "1.2.0",
     "references": [
       "6529NM-ACC-2026-005",
       "6529NM-ACC-ENT-0004",
@@ -310,7 +331,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.005/gift-acceptance-authorization.json"
         }
       ],
-      "observed_at": "2026-11-05T09:08:50Z",
+      "observed_at": "2026-12-07T12:00:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-CA-2026-005",

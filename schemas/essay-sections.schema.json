@@ -17,6 +17,47 @@
     "$comment": {
       "type": "string"
     },
+    "amendment_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "revision",
+          "superseded_at",
+          "supersedes",
+          "prior_payload_sha256",
+          "prior_source_commit",
+          "reason"
+        ],
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "superseded_at": {
+            "type": "string",
+            "minLength": 20
+          },
+          "supersedes": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          },
+          "prior_payload_sha256": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          },
+          "prior_source_commit": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
     "essays": {
       "type": "object",
       "minProperties": 1,

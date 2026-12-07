@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x642202471b5fa5b12c03a087b9ae2db82b27c970008c26bf9427ab112265c29b"
+      "digest": "0xb8c419c1fd21c6353c8ae056d3d0fd9d0f1e34e90e85e43e1a252996733284d9"
     },
-    "effectiveAt": 1787478417,
+    "effectiveAt": 1796644800,
     "recordType": "PUBLIC_ENTITY",
     "schemaId": "0xd8aef6592fe156c4c3c10e59de540f5cdf8b130eedca322e0e22b30764bee1a9",
     "signatureHash": {
@@ -21,12 +21,12 @@
   "payload": {
     "canonical_route": "/museum/network/acquisitions/a-gift-of-themes-and-variations-210",
     "constructor": {
-      "id": "codex-task:vera-molnar-accession-2026-08-23",
-      "observed_at": "2026-08-23T09:46:57.326Z",
+      "id": "claude-code-task:acquisition-titles-dates-2026-12-07",
+      "observed_at": "2026-12-07T12:00:00Z",
       "role": "constructor"
     },
-    "created_at": "2026-08-23T09:46:57.326Z",
-    "effective_at": "2026-08-23T09:46:57.326Z",
+    "created_at": "2026-12-07T12:00:00Z",
+    "effective_at": "2026-12-07T12:00:00Z",
     "entity_id": "6529NM-CA-2026-004",
     "entity_status": "review_pending",
     "entity_type": "CURATED_ACQUISITION",
@@ -50,13 +50,34 @@
         "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.003/accession-certificate.json"
       }
     ],
-    "observed_at": "2026-08-23T09:46:57.326Z",
+    "observed_at": "2026-12-07T12:00:00Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d343c22d11790c6067541e659de9085901b0a1d198f795a6fb347a347d7b24fb",
-    "preferred_label": "A Gift of Themes and Variations #210",
+    "payload_sha256": "sha256:a683fb9594dd834aef888da07b48a8e63afabbc2ff68303876bae4363efd15b3",
+    "preferred_label": "Themes and Variations #210",
     "profile": {
       "acquisition_method": "donation",
       "collection_effect": "permanent_collection",
+      "collection_entry": {
+        "as_of": "2026-08-23T09:27:59Z",
+        "decided_on": null,
+        "entered_on": "2026-08-23",
+        "evidence_refs": [
+          {
+            "evidence_class": "B",
+            "label": "Custody receipt in the authorization record",
+            "observed_at": "2026-08-23T09:46:57.326Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.003/gift-acceptance-authorization.json"
+          },
+          {
+            "evidence_class": "A",
+            "label": "Transfers to the Museum read from Ethereum",
+            "observed_at": "2026-08-23T09:46:57.326Z",
+            "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/vera-molnar-210-custody/summary.json"
+          }
+        ],
+        "notes": "The work reached the Museum's address in transaction 0x618603d9f21dc09a4a7b2d6b6b242cc337127e8052116d0ee28c6c25f012a5cd, block 25816958, at 09:27:59 UTC.",
+        "status": "entered"
+      },
       "evidence_refs": [
         {
           "evidence_class": "E",
@@ -262,7 +283,7 @@
         "6529NM.2026.003.01"
       ],
       "thesis": "The Museum accepted Themes and Variations #210, one unique output from the project's fixed edition of 500. The accession records the work as a visual composition and a live, browser-rendered generative program.",
-      "title": "A Gift of Themes and Variations #210",
+      "title": "Themes and Variations #210",
       "work_entity_ids": [
         "6529NM-W-0029"
       ]
@@ -271,7 +292,7 @@
     "record_id": "6529NM-CA-2026-004",
     "record_status": "review_pending",
     "record_type": "PUBLIC_ENTITY",
-    "record_version": "1.0.0",
+    "record_version": "1.1.0",
     "references": [
       "6529NM-ACC-2026-003",
       "6529NM-ACC-ENT-0003",
@@ -312,7 +333,7 @@
           "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/accessions/6529NM.2026.003/accession-certificate.json"
         }
       ],
-      "observed_at": "2026-08-23T09:46:57.326Z",
+      "observed_at": "2026-12-07T12:00:00Z",
       "status_label": "review_pending"
     },
     "subject_id": "6529NM-CA-2026-004",

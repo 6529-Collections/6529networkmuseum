@@ -1,24 +1,30 @@
 {
   "$schema": "../../schemas/essay-sections.schema.json",
   "record_control": {
-    "revision": 1,
+    "revision": 2,
     "record_status": "constructed",
     "constructor": {
-      "actor_id": "claude-task:museum-release-6-2026-12-06",
+      "actor_id": "claude-code-task:acquisition-titles-dates-2026-12-07",
       "role": "constructor",
-      "constructed_at": "2026-12-06T11:45:00Z"
+      "constructed_at": "2026-12-07T12:00:00Z"
     },
     "review": null
   },
-  "$comment": "The Essays page's three sections and a one-line summary of each essay-like text. The release builder copies each entry into its document record as ext.6529networkmuseum.essay_section and ext.6529networkmuseum.summary. Sections: collection (essays about the Museum's acquisitions), guide (guides to rights and to the Museum's standards), research (the A field of practice study and its institutional profiles).",
+  "$comment": "The Essays page's three sections and a one-line summary of each essay-like text. The release builder copies each entry into its document record as ext.6529networkmuseum.essay_section and ext.6529networkmuseum.summary. Sections: collection (essays about the works in the Collection), guide (guides to rights and to the Museum's standards), research (the A field of practice study and its institutional profiles).",
+  "amendment_history": [
+    {
+      "revision": 1,
+      "superseded_at": "2026-12-07T12:00:00Z",
+      "supersedes": "sha256:390cb9a964babb752df4e740606a4d89918afc832262077879e201cafe593554",
+      "prior_payload_sha256": "sha256:390cb9a964babb752df4e740606a4d89918afc832262077879e201cafe593554",
+      "prior_source_commit": "2cdd78adbf16668ece4699b126800b55332ec503",
+      "reason": "The five accounts of how an acquisition came about leave the collection section; the section keeps the four essays about the works."
+    }
+  ],
   "essays": {
     "records/accessions/6529NM.2026.001/public/casey-reas-collection-essay.md": {
       "section": "collection",
       "summary": "Seven works by Casey Reas, made between 2021 and 2026 and given by punk6529 in August 2026, and how the three CENTURY works and four other systems differ."
-    },
-    "records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/essays/acquisition-narrative.md": {
-      "section": "collection",
-      "summary": "How punk6529's offer of five Magnum Photos 75 photographs became the gift Conflict at Its Edges, accessioned as lot 6529NM.2026.002."
     },
     "records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/essays/conflict-at-its-edges.md": {
       "section": "collection",
@@ -28,25 +34,9 @@
       "section": "collection",
       "summary": "The sixteen photographs selected for Keys and Gates in 2026, read in four groups: apertures and exits, managed movement, residual infrastructures, and bodies and interfaces."
     },
-    "records/accessions/6529NM.2026.004/public/community-funded-acquisition.md": {
-      "section": "collection",
-      "summary": "How twenty-five members of the 6529 Network funded XCOPY's MAX PAIN #4188/7394, which Shelby bought for the Museum on 2 September 2026."
-    },
     "records/accessions/6529NM.2026.005/public/forest-water-and-community.md": {
       "section": "collection",
       "summary": "Six photographs Sebastião Salgado made in the Amazon between 2016 and 2019, from palm forest and river to the communities of Maronal and Nova Esperança."
-    },
-    "records/accessions/6529NM.2026.005/public/acquisition-narrative.md": {
-      "section": "collection",
-      "summary": "How punk6529 gave six of Sebastião Salgado's Amazônia photographs, which the Museum Wave adopted on 30 August 2026 and the Museum accessioned on 13 September."
-    },
-    "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md": {
-      "section": "collection",
-      "summary": "How the Museum bought Chromie Squiggle #6529 for 3.01 ETH in October 2026 with Meme Card #550's proceeds and a collector's 0.5 ETH, and how Snowfro's Squiggles are made."
-    },
-    "records/accessions/6529NM.2026.007/public/gift-and-acquisition.md": {
-      "section": "collection",
-      "summary": "The Assembly Collection: 160 photographic works by more than seventy artists, bought together by punk6529 and given whole on 29 November 2026."
     },
     "records/institutional-practice/rights-for-artists.md": {
       "section": "guide",

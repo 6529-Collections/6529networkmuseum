@@ -475,6 +475,15 @@ the Museum payload, and a Stream `CollectionRecord` carries it only through
 platform's project would need its own field-by-field review before the Museum
 maps this field to it.
 
+A `CURATED_ACQUISITION` profile carries `collection_entry`: the UTC date of
+the lot's last custody receipt, or, for works the Museum does not hold yet,
+the date of the decision that selected or authorized them
+([ontology](public-entity-ontology.md#closed-entity-profiles)). At the pinned
+commit, Stream's `STREAM_ACCESSION_V1` schema requires an accession
+identifier, the acquiring institution and the title binding, and names no
+date of custody receipt. The field stays in the Museum payload, and a Stream
+`CollectionRecord` carries it only through `contentHash`.
+
 Any future PREMIS or LIDO exporter must preserve the Museum ID, source alias,
 evidence URI/path, source observation time, rights status, and independent
 lifecycle facts in both directions. A historical Wave proposal presentation image maps to a public

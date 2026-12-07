@@ -61,3 +61,6 @@ visitor publication bundle.
   catalogue essay with a direct statement of the four evidentiary layers the
   interpretation keeps separate; no object, attribution, rights, accession,
   or source claim changed.
+- **1.0.4, 7 December 2026:** Retitled the acquisition narrative, earlier
+  “Acquisition narrative: *Conflict at Its Edges*”, as “*Conflict at Its
+  Edges*: five photographs from Magnum Photos 75”. Its text is unchanged.

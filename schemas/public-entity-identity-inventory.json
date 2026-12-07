@@ -1,6 +1,6 @@
 {
   "$schema": "https://6529networkmuseum.org/schemas/public-entity-identity-inventory-v1.json",
-  "inventory_version": "1.8.1",
+  "inventory_version": "1.9.0",
   "identity_policy": "Museum entity identity is independent of acquisition, program, accession, artist, chain, wallet, title, and public route key. Source aliases remain typed references and never replace the canonical entity identifier. Component and manifestation targets are either explicit authoritative records or entries in the governed typed-reference registry.",
   "entity_id_patterns": {
     "INSTITUTION": "^6529NM-I-[0-9]{4}$",
@@ -47,18 +47,18 @@
     },
     {
       "entity_id": "6529NM-CA-2026-004",
-      "preferred_label": "A Gift of Themes and Variations #210",
+      "preferred_label": "Themes and Variations #210",
       "public_slug": "a-gift-of-themes-and-variations-210",
       "source_aliases": ["6529NM-PG-2026-002", "d09d3c3b-d354-4e39-9e1f-1e676e3cb62e", "6529NM.2026.003", "6529NM-ACC-2026-003"]
     },
     {
       "entity_id": "6529NM-CA-2026-006",
-      "preferred_label": "A Community-Funded Acquisition of MAX PAIN #4188/7394",
+      "preferred_label": "MAX PAIN #4188/7394",
       "public_slug": "a-community-funded-acquisition-of-max-pain-4188",
       "source_aliases": ["6529NM-PA-2026-001", "87e1fc3a-deef-4d1d-bf36-b2a44507f17b", "6529NM.2026.004", "6529NM-ACC-2026-004"]
     },
     {"entity_id": "6529NM-CA-2026-007", "preferred_label": "The Assembly Collection", "public_slug": "the-assembly-collection", "source_aliases": ["6529NM-PG-2026-004", "6529NM.2026.007", "6529NM-ACC-2026-007"]},
-    {"entity_id": "6529NM-CA-2026-008", "preferred_label": "The purchase of Chromie Squiggle #6529", "public_slug": "the-purchase-of-chromie-squiggle-6529", "source_aliases": ["6529NM-GOV-1400081", "21864547-9df2-46f0-9ef9-c6bf13814b5c", "6529NM.2026.006", "6529NM-ACC-2026-006"]},
+    {"entity_id": "6529NM-CA-2026-008", "preferred_label": "Chromie Squiggle #6529", "public_slug": "the-purchase-of-chromie-squiggle-6529", "source_aliases": ["6529NM-GOV-1400081", "21864547-9df2-46f0-9ef9-c6bf13814b5c", "6529NM.2026.006", "6529NM-ACC-2026-006"]},
     {"entity_id": "6529NM-CA-2026-005", "preferred_label": "Amazônia: Forest, Water, and Community", "public_slug": "forest-water-and-community", "source_aliases": ["6529NM.2026.005", "6529NM-ACC-2026-005"]}
   ],
   "acquisition_aliases": [

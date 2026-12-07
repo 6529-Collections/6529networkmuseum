@@ -591,7 +591,7 @@ def add_records(m: Any, records: dict[str, dict[str, Any]], relation_indexes: di
     ke = m.evidence("Delivery of the 160 works to the Museum, and its holding of them, 29 November 2026", CUSTODY_PATH, ACCEPTED_AT, "A")
     de = m.evidence("Deed of Gift, signed by the donor", DEED_PATH, ACCESSIONED_AT, "B")
     essay = m.evidence("The Assembly Collection, acquisition essay", COLLECTION_ESSAY, CONSTRUCTED_AT, "E")
-    gift_essay = m.evidence("A Gift of the Assembly Collection, gift narrative", GIFT_ESSAY, CONSTRUCTED_AT, "E")
+    gift_essay = m.evidence("The Assembly Collection: 160 photographic works, acquisition narrative", GIFT_ESSAY, CONSTRUCTED_AT, "E")
     lot_refs = [LOT, CERT, GAA]
 
     def finish(relative: str, payload: dict[str, Any]) -> None:

@@ -2402,6 +2402,39 @@ def validate_media_description_amendment(payload: dict[str, Any], repository_roo
     return issues
 
 
+def collection_entry_issues(entry: Any, facts: Any, lifecycle: Any) -> list[str]:
+    """Check a Curated Acquisition's collection_entry against its custody fact and lifecycle.
+
+    An acquisition the Museum holds gives the UTC date of its last custody receipt in
+    entered_on; one it does not hold gives the decision date in decided_on. The date is
+    the UTC date of as_of.
+    """
+
+    if not isinstance(entry, dict):
+        return ["public entity: Curated Acquisition requires collection_entry"]
+    issues: list[str] = []
+    status = entry.get("status")
+    custody = facts.get("custody", {}).get("status") if isinstance(facts, dict) and isinstance(facts.get("custody"), dict) else None
+    held = custody in {"verified", "verified_with_conditions"}
+    date_field = {"entered": "entered_on", "not_entered": "decided_on"}.get(status)
+    if date_field is None:
+        return [f"public entity: collection_entry status must be entered or not_entered, not {status!r}"]
+    other_field = "decided_on" if date_field == "entered_on" else "entered_on"
+    if entry.get(other_field) is not None:
+        issues.append(f"public entity: collection_entry with status {status} must give {other_field} as null")
+    try:
+        as_of = datetime.fromisoformat(str(entry.get("as_of")).replace("Z", "+00:00"))
+    except ValueError:
+        as_of = None
+    if as_of is None or as_of.tzinfo is None or entry.get(date_field) != as_of.astimezone(timezone.utc).date().isoformat():
+        issues.append(f"public entity: collection_entry {date_field} must be the UTC date of as_of")
+    if status == "entered" and not held:
+        issues.append("public entity: collection_entry entered requires a verified custody fact")
+    if status == "not_entered" and (held or lifecycle == "accessioned_into_permanent_collection"):
+        issues.append("public entity: collection_entry not_entered contradicts verified custody or accession")
+    return issues
+
+
 def validate_public_payload(payload: dict[str, Any], vocabularies: dict[str, Any], identity_inventory: dict[str, Any] | None = None) -> list[str]:
     issues: list[str] = []
     record_type = payload.get("record_type")
@@ -2488,6 +2521,7 @@ def validate_public_payload(payload: dict[str, Any], vocabularies: dict[str, Any
                 issues.append("public entity: accessioned Curated Acquisition must have permanent_collection effect")
             if lifecycle in {"proposed_in_museum_wave", "selected_by_museum_wave_acquisition_review_in_progress", "selected_through_acquisition_program_acquisition_pending"} and collection_effect == "permanent_collection":
                 issues.append("public entity: proposed/selected Curated Acquisition cannot have permanent_collection effect")
+            issues.extend(collection_entry_issues(profile.get("collection_entry"), facts, lifecycle))
             observations = profile.get("lifecycle_observations")
             if isinstance(observations, list) and observations:
                 for observation in observations:

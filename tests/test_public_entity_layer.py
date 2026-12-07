@@ -15,6 +15,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import acquisition_titles_and_entry_dates  # noqa: E402
 import art_blocks_project_facts  # noqa: E402
 import artist_public_collections  # noqa: E402
 import migrate_public_entities as migration  # noqa: E402
@@ -79,7 +80,8 @@ ASSEMBLY_ADDED_ENTITY_TYPES = Counter(
         "ACCESSION": 1,
         "AGENT": 69,
         "ARTIST": 69,
-        "CURATED_ACQUISITION": 1,
+        # CA-2026-007 is built by the Assembly curatorial module and last amended by
+        # acquisition_titles_and_entry_dates, so it counts with the earlier graph.
         "MEDIA_REFERENCE": 166,
         "ORGANIZATION": 10,
         "PROJECT_OR_SERIES": 64,
@@ -386,9 +388,10 @@ class PublicEntityLayerTests(unittest.TestCase):
         # stays pending unless that scope is reviewed.
         import artist_public_collections
 
-        # The Art Blocks project facts are a review scope of their own as well.
+        # The Art Blocks project facts and the acquisition titles and entry dates
+        # are review scopes of their own as well.
         amended = {path for path, record in records.items()
-                   if record["payload"]["constructor"]["id"] in {artist_public_collections.ACTOR, art_blocks_project_facts.ACTOR}}
+                   if record["payload"]["constructor"]["id"] in {artist_public_collections.ACTOR, art_blocks_project_facts.ACTOR, acquisition_titles_and_entry_dates.ACTOR}}
         # The Assembly Collection records (and the shared records they last
         # amended) are their own review scopes too.
         earlier = {
@@ -1261,6 +1264,94 @@ class PublicEntityLayerTests(unittest.TestCase):
             self.assertEqual(payload["record_status"], "review_pending", entity_id)
             self.assertIsNone(payload["reviewer"], entity_id)
 
+    def test_acquisition_titles_name_what_was_acquired(self) -> None:
+        entities = self.entities()
+        expected = {
+            "6529NM-CA-2026-004": "Themes and Variations #210",
+            "6529NM-CA-2026-006": "MAX PAIN #4188/7394",
+            "6529NM-CA-2026-008": "Chromie Squiggle #6529",
+            "6529NM-ACC-ENT-0004": "Accession of Amazônia: Forest, Water, and Community",
+        }
+        self.assertEqual(set(expected), set(acquisition_titles_and_entry_dates.RETITLED))
+        for entity_id, title in expected.items():
+            payload = entities[entity_id]
+            self.assertEqual(payload["preferred_label"], title, entity_id)
+            if payload["entity_type"] == "CURATED_ACQUISITION":
+                self.assertEqual(payload["profile"]["title"], title, entity_id)
+        rows = {row["entity_id"]: row for row in self.inventory["required_bootstrap_curated_acquisitions"]}
+        method = re.compile(r"\b(gift|purchase|purchased|acquisition|community-funded|donation)\b", re.IGNORECASE)
+        for entity_id, payload in entities.items():
+            if payload["entity_type"] not in {"CURATED_ACQUISITION", "ACCESSION"}:
+                continue
+            self.assertIsNone(method.search(payload["preferred_label"]), (entity_id, payload["preferred_label"]))
+            if payload["entity_type"] == "CURATED_ACQUISITION":
+                self.assertEqual(payload["profile"]["title"], payload["preferred_label"], entity_id)
+                self.assertEqual(rows[entity_id]["preferred_label"], payload["preferred_label"], entity_id)
+
+    def test_every_curated_acquisition_carries_its_collection_entry(self) -> None:
+        entities = self.entities()
+        acquisitions = {entity_id for entity_id, payload in entities.items() if payload["entity_type"] == "CURATED_ACQUISITION"}
+        self.assertEqual(acquisitions, {f"6529NM-CA-2026-00{index}" for index in range(1, 9)})
+        expected = {
+            "6529NM-CA-2026-001": "2026-08-01",
+            "6529NM-CA-2026-003": "2026-08-12",
+            "6529NM-CA-2026-004": "2026-08-23",
+            "6529NM-CA-2026-005": "2026-09-13",
+            "6529NM-CA-2026-006": "2026-09-02",
+            "6529NM-CA-2026-007": "2026-11-29",
+            "6529NM-CA-2026-008": "2026-10-19",
+        }
+        for entity_id, lot, authorization, custody in acquisition_titles_and_entry_dates.HELD:
+            entry = entities[entity_id]["profile"]["collection_entry"]
+            self.assertEqual((entry["status"], entry["entered_on"], entry["decided_on"]), ("entered", expected[entity_id], None), entity_id)
+            # The date is the block time of the last custody receipt in the authorization record.
+            source = load_json(ROOT / f"records/accessions/{lot}/{authorization}")["payload"]
+            receipts = source.get("custody_receipts") or [source["custody_receipt"]]
+            self.assertEqual(entry["as_of"], max(receipts, key=lambda row: row["block_number"])["block_time"], entity_id)
+            self.assertEqual(entry["as_of"][:10], entry["entered_on"], entity_id)
+            self.assertTrue(entry["evidence_refs"][0]["uri"].endswith(f"/records/accessions/{lot}/{authorization}"), entity_id)
+            if custody:
+                # The finalized custody package read the same transfer time from Ethereum.
+                self.assertIn(entry["as_of"], (ROOT / custody).read_text(encoding="utf-8"), entity_id)
+                self.assertEqual(entry["evidence_refs"][1]["evidence_class"], "A", entity_id)
+        keys_and_gates = entities["6529NM-CA-2026-002"]["profile"]["collection_entry"]
+        self.assertEqual(
+            (keys_and_gates["status"], keys_and_gates["entered_on"], keys_and_gates["decided_on"], keys_and_gates["as_of"]),
+            ("not_entered", None, "2026-07-09", "2026-07-09T12:00:00Z"),
+        )
+        for entity_id in acquisition_titles_and_entry_dates.amended_record_ids():
+            payload = entities[entity_id]
+            self.assertEqual(payload["constructor"]["id"], acquisition_titles_and_entry_dates.ACTOR, entity_id)
+            self.assertEqual(payload["effective_at"], acquisition_titles_and_entry_dates.CONSTRUCTED_AT, entity_id)
+            self.assertNotEqual(payload["record_version"], "1.0.0", entity_id)
+            self.assertEqual(payload["record_status"], "review_pending", entity_id)
+            self.assertIsNone(payload["reviewer"], entity_id)
+
+    def test_collection_entry_must_agree_with_custody_and_its_date(self) -> None:
+        entities = self.entities()
+        held = entities["6529NM-CA-2026-008"]
+        coming = entities["6529NM-CA-2026-002"]
+        for payload in (held, coming):
+            issues = validate_public_payload(payload, self.vocabularies, self.inventory)
+            self.assertFalse([issue for issue in issues if "collection_entry" in issue], payload["entity_id"])
+        entity_schema = "https://6529networkmuseum.org/schemas/public-entity-v1.json"
+        for payload, mutate, schema_rejects in (
+            (held, lambda entry: entry.update(entered_on="2026-11-29"), False),
+            (held, lambda entry: entry.update(decided_on="2026-09-16"), True),
+            (held, lambda entry: entry.update(status="not_entered"), True),
+            (held, lambda entry: entry.update(entered_on="19 October 2026"), True),
+            (coming, lambda entry: entry.update(status="entered", entered_on="2026-07-09", decided_on=None), False),
+        ):
+            mutated = copy.deepcopy(payload)
+            mutate(mutated["profile"]["collection_entry"])
+            issues = validate_public_payload(mutated, self.vocabularies, self.inventory)
+            self.assertTrue([issue for issue in issues if "collection_entry" in issue], mutated["profile"]["collection_entry"])
+            self.assertEqual(bool(self.schema_issues(mutated, entity_schema)), schema_rejects, mutated["profile"]["collection_entry"])
+        missing = copy.deepcopy(held)
+        missing["profile"].pop("collection_entry")
+        self.assertTrue(self.schema_issues(missing, entity_schema))
+        self.assertIn("public entity: Curated Acquisition requires collection_entry", validate_public_payload(missing, self.vocabularies, self.inventory))
+
     def test_platform_project_rejects_a_bad_contract(self) -> None:
         payload = copy.deepcopy(self.entities()["6529NM-W-0060"])
         good = payload["profile"]["platform_project"]["contract"]
@@ -1444,7 +1535,8 @@ class PublicEntityLayerTests(unittest.TestCase):
     def test_review_pending_candidate_state_is_not_archived_and_cannot_be_final(self) -> None:
         candidate = build_records()
         candidate_entities = [record["payload"] for record in candidate.values() if record["payload"].get("record_type") == "PUBLIC_ENTITY"]
-        self.assertEqual(len(candidate_entities), 167 + assembly_count())
+        # 168: the earlier graph's 167 and CA-2026-007, which the Assembly count leaves out.
+        self.assertEqual(len(candidate_entities), 168 + assembly_count())
         self.assertTrue(all(payload["entity_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["record_status"] == "review_pending" for payload in candidate_entities))
         self.assertTrue(all(payload["reviewer"] is None for payload in candidate_entities))

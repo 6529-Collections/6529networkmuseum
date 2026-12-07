@@ -1,4 +1,4 @@
-# A Gift of the Assembly Collection
+# The Assembly Collection: 160 photographic works
 
 The Assembly Collection came to the Museum whole: 160 photographic works by more than seventy artists, bought together by punk6529 and given as one gift on 29 November 2026. Kept intact, it holds Gregory Crewdson's Polaroid and contact-print studies with his finished picture, four photographs from Alec Soth's *Dog Days, Bogotá*, and Alejandro Cartagena's twenty-five found snapshots as one archive.
 
@@ -20,6 +20,6 @@ Accession `6529NM.2026.007`; Museum Wave proposal 1623969.
 
 ## Publication details
 
-Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026.
+Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026. The Museum retitled the text on 7 December 2026; its earlier title was “A Gift of the Assembly Collection.”
 
-Suggested citation: 6529 Network Museum, “A Gift of the Assembly Collection,” 29 November 2026.
+Suggested citation: 6529 Network Museum, “The Assembly Collection: 160 photographic works,” 29 November 2026.

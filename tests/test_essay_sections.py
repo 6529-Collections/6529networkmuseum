@@ -25,6 +25,30 @@ class EssaySectionsTest(unittest.TestCase):
             self.assertTrue(summary.endswith("."), path)
             self.assertLessEqual(len(summary.split()), 30, path)
 
+    def test_acquisition_stories_are_not_essays(self) -> None:
+        # The accounts of how each acquisition came about sit on the acquisition's
+        # page; the collection section holds the essays about the works.
+        for path in (
+            "records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/essays/acquisition-narrative.md",
+            "records/accessions/6529NM.2026.003/public/gift-and-acquisition.md",
+            "records/accessions/6529NM.2026.004/public/community-funded-acquisition.md",
+            "records/accessions/6529NM.2026.005/public/acquisition-narrative.md",
+            "records/accessions/6529NM.2026.006/public/community-funded-acquisition.md",
+            "records/accessions/6529NM.2026.007/public/gift-and-acquisition.md",
+        ):
+            self.assertTrue((ROOT / path).is_file(), path)
+            self.assertNotIn(path, self.essays)
+        collection = sorted(path for path, entry in self.essays.items() if entry["section"] == "collection")
+        self.assertEqual(
+            collection,
+            [
+                "records/accessions/6529NM.2026.001/public/casey-reas-collection-essay.md",
+                "records/accessions/6529NM.2026.005/public/forest-water-and-community.md",
+                "records/programs/6529NM-AP-01/public/curatorial-essay.md",
+                "records/proposed-gifts/6529NM-PG-2026-001/public/scholarship/essays/conflict-at-its-edges.md",
+            ],
+        )
+
     def test_the_research_profiles_are_all_listed(self) -> None:
         profiles = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "records/institutional-practice/profiles").glob("*.md"))
         for path in profiles:
