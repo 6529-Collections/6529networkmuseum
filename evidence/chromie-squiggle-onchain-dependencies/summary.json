@@ -1,0 +1,36 @@
+{
+  "package": "chromie-squiggle-onchain-dependencies",
+  "chain": "eip155:1",
+  "endpoint": "https://rpc1.6529.io",
+  "evidence_block": 26574467,
+  "p5js": {
+    "registry": "0x37861f95882ACDba2cCD84F5bFc4598e2ECDDdAF",
+    "name": "p5@1.0.0",
+    "chunks": 10,
+    "chunk_sources": [
+      "raw/rpc/0003-p5-chunk-0-response.json",
+      "raw/rpc/0004-p5-chunk-1-response.json",
+      "raw/rpc/0005-p5-chunk-2-response.json",
+      "raw/rpc/0006-p5-chunk-3-response.json",
+      "raw/rpc/0007-p5-chunk-4-response.json",
+      "raw/rpc/0008-p5-chunk-5-response.json",
+      "raw/rpc/0009-p5-chunk-6-response.json",
+      "raw/rpc/0010-p5-chunk-7-response.json",
+      "raw/rpc/0011-p5-chunk-8-response.json",
+      "raw/rpc/0012-p5-chunk-9-response.json"
+    ],
+    "base64_bytes": 217080,
+    "base64_sha256": "b6de8f63c1bc8b25ff708fc1f97ad60475a7b0bef19c2d94295c124773125dc6",
+    "gzip_bytes": 162810,
+    "gzip_sha256": "6941837838b513e014e15b63aad2bf3e65cc3de1c496b42a7085aaf5aa9f96f4",
+    "javascript_bytes": 623012,
+    "javascript_sha256": "74ba48f46284804fff0b4d602adbb7154891d02a879c82ca39e757f8f66c17a0"
+  },
+  "generator_page_6529": {
+    "generator": "0x953D288708bB771F969FCfD9BA0819eF506Ac718",
+    "call": "getTokenHtml(0x059edd72cd353df5106d2b9cc5ab83a52287ac3a, 6529)",
+    "source": "raw/rpc/0013-generator-token-html-6529-response.json",
+    "bytes": 229398,
+    "sha256": "c3497515673550c31e2bcde210b0d4151a4a60c2561c9fc08517897c1722936a"
+  }
+}

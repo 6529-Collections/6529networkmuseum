@@ -1,0 +1,63 @@
+"""Reads from Ethereum mainnet what Art Blocks keeps on chain for Chromie Squiggle beyond the script: p5.js 1.0.0
+in the DependencyRegistry and the page the on-chain generator returns for #6529. Writes request/response pairs,
+a manifest and a summary into evidence/chromie-squiggle-onchain-dependencies/."""
+import base64, gzip, hashlib, json, pathlib, sys, urllib.request
+from Crypto.Hash import keccak
+PKG = pathlib.Path(sys.argv[1])
+RPC = "https://rpc1.6529.io"
+REGISTRY = "0x37861f95882ACDba2cCD84F5bFc4598e2ECDDdAF"
+GENERATOR = "0x953D288708bB771F969FCfD9BA0819eF506Ac718"
+CORE = "0x059edd72cd353df5106d2b9cc5ab83a52287ac3a"
+def sel(sig):
+    h = keccak.new(digest_bits=256); h.update(sig.encode()); return h.hexdigest()[:8]
+n = 0
+def call(label, to, data, block):
+    global n; n += 1
+    body = json.dumps({"jsonrpc": "2.0", "id": label, "method": "eth_call", "params": [{"to": to, "data": data}, block]}, separators=(",", ":")).encode()
+    resp = urllib.request.urlopen(urllib.request.Request(RPC, data=body, headers={"content-type": "application/json", "user-agent": "6529-network-museum-evidence"}), timeout=120).read()
+    (PKG / "raw/rpc" / f"{n:04d}-{label}-request.json").write_bytes(body)
+    (PKG / "raw/rpc" / f"{n:04d}-{label}-response.json").write_bytes(resp)
+    out = json.loads(resp)
+    if "result" not in out: raise SystemExit(f"{label}: {out}")
+    return bytes.fromhex(out["result"][2:]), f"raw/rpc/{n:04d}-{label}-response.json"
+def rpc(label, method, params):
+    global n; n += 1
+    body = json.dumps({"jsonrpc": "2.0", "id": label, "method": method, "params": params}, separators=(",", ":")).encode()
+    resp = urllib.request.urlopen(urllib.request.Request(RPC, data=body, headers={"content-type": "application/json", "user-agent": "6529-network-museum-evidence"}), timeout=60).read()
+    (PKG / "raw/rpc" / f"{n:04d}-{label}-request.json").write_bytes(body)
+    (PKG / "raw/rpc" / f"{n:04d}-{label}-response.json").write_bytes(resp)
+    return json.loads(resp)["result"]
+def string(b):
+    off = int.from_bytes(b[:32], "big"); ln = int.from_bytes(b[off:off+32], "big"); return b[off+32:off+32+ln]
+block_hex = rpc("finalized-block", "eth_getBlockByNumber", ["finalized", False])
+block = block_hex["number"]
+name = b"p5@1.0.0".ljust(32, b"\0").hex()
+count_raw, count_src = call("p5-chunk-count", REGISTRY, "0x" + sel("getDependencyScriptCount(bytes32)") + name, block)
+count = int.from_bytes(count_raw[:32], "big")
+chunks, sources = [], []
+for i in range(count):
+    raw, src = call(f"p5-chunk-{i}", REGISTRY, "0x" + sel("getDependencyScript(bytes32,uint256)") + name + f"{i:064x}", block)
+    chunks.append(string(raw)); sources.append(src)
+b64 = b"".join(chunks)
+gz = base64.b64decode(b64)
+js = gzip.decompress(gz)
+page_raw, page_src = call("generator-token-html-6529", GENERATOR, "0x" + sel("getTokenHtml(address,uint256)") + CORE[2:].rjust(64, "0") + f"{6529:064x}", block)
+page = string(page_raw)
+sha = lambda b: hashlib.sha256(b).hexdigest()
+summary = {
+    "package": "chromie-squiggle-onchain-dependencies",
+    "chain": "eip155:1", "endpoint": RPC, "evidence_block": int(block, 16),
+    "p5js": {"registry": REGISTRY, "name": "p5@1.0.0", "chunks": count, "chunk_sources": sources,
+             "base64_bytes": len(b64), "base64_sha256": sha(b64), "gzip_bytes": len(gz), "gzip_sha256": sha(gz),
+             "javascript_bytes": len(js), "javascript_sha256": sha(js)},
+    "generator_page_6529": {"generator": GENERATOR, "call": f"getTokenHtml({CORE}, 6529)", "source": page_src,
+                             "bytes": len(page), "sha256": sha(page)},
+}
+(PKG / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+entries = []
+for f in sorted(PKG.rglob("*")):
+    if f.is_file() and f.name != "manifest.json":
+        b = f.read_bytes()
+        entries.append({"path": f.relative_to(PKG).as_posix(), "sha256": sha(b), "size": len(b), "media_type": "application/json", "byte_mode": "raw"})
+(PKG / "manifest.json").write_text(json.dumps({"package": summary["package"], "byte_mode": "raw", "entries": entries}, indent=2) + "\n", encoding="utf-8")
+print(json.dumps({k: v for k, v in summary.items() if k != "p5js"} | {"p5": {k: summary["p5js"][k] for k in ("chunks", "javascript_bytes", "javascript_sha256")}}, indent=1))

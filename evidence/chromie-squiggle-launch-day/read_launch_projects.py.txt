@@ -1,0 +1,24 @@
+import json, urllib.request, pathlib
+from Crypto.Hash import keccak
+RPC="https://rpc1.6529.io"; V0="0x059edd72cd353df5106d2b9cc5ab83a52287ac3a"
+def sel(s):
+    h=keccak.new(digest_bits=256); h.update(s.encode()); return h.hexdigest()[:8]
+def call(label, data):
+    body=json.dumps({"jsonrpc":"2.0","id":label,"method":"eth_call","params":[{"to":V0,"data":data},"finalized"]},separators=(",",":")).encode()
+    resp=urllib.request.urlopen(urllib.request.Request(RPC,data=body,headers={"content-type":"application/json","user-agent":"6529-network-museum-evidence"}),timeout=60).read()
+    pathlib.Path(f"raw/9{label}-request.json").write_bytes(body); pathlib.Path(f"raw/9{label}-response.json").write_bytes(resp)
+    return bytes.fromhex(json.loads(resp)["result"][2:])
+def strings(b, n):
+    out=[]
+    for i in range(n):
+        off=int.from_bytes(b[32*i:32*i+32],"big"); ln=int.from_bytes(b[off:off+32],"big"); out.append(b[off+32:off+32+ln].decode())
+    return out
+res={}
+for p in (0,1,2):
+    b=call(f"10{p}-project-details-{p}", "0x"+sel("projectDetails(uint256)")+f"{p:064x}")
+    name, artist, desc, website, license_ = strings(b,5)
+    t=call(f"11{p}-project-token-info-{p}", "0x"+sel("projectTokenInfo(uint256)")+f"{p:064x}")
+    words=[int.from_bytes(t[32*i:32*i+32],"big") for i in range(7)]
+    res[p]={"name":name,"artist":artist,"website":website,"license":license_,"description":desc,"price_wei":str(words[1]),"invocations":words[2],"max_invocations":words[3]}
+json.dump(res, open("projects.json","w"), indent=1)
+for p,r in res.items(): print(p, r["name"], "|", r["artist"], "|", r["price_wei"], r["invocations"], r["max_invocations"], "|", r["description"][:160])

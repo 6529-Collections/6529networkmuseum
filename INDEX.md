@@ -240,6 +240,7 @@ Status vocabulary:
 
 | File | Status | Contents |
 |---|---|---|
+| [`notes/wip/2026-12-06-wave-vote-tallies.md`](notes/wip/2026-12-06-wave-vote-tallies.md) | active publication note | The full tally of each Wave-vote decision: every voter, the weight counted, the vote changes, the Wave's rules and totals, from the 6529 API on 6 December 2026 |
 | [`notes/wip/2026-12-06-flash-review-and-squiggle-display.md`](notes/wip/2026-12-06-flash-review-and-squiggle-display.md) | active correction note | The independent flash review of *MAX PAIN*, which sets the animation's cap at 480 CSS pixels, and the Squiggle page's live-work-first display with its how-to text |
 | [`notes/wip/2026-12-06-about-classes-and-links.md`](notes/wip/2026-12-06-about-classes-and-links.md) | active publication note | Each About text's class, adopted outside standards apart from the Museum's own, and links in the Museum's statement |
 | [`notes/wip/2026-12-06-review-round6-docs.md`](notes/wip/2026-12-06-review-round6-docs.md) | active correction note | Docs fixed after the 6 December review: Python 3.12, the Stream test switch, who reviews a record and what reviewer IDs mean, record versions, the 6529 Provenance status, the manifest format, the README tables and the standards essay |

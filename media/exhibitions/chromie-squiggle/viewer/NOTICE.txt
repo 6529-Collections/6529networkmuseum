@@ -1,0 +1,22 @@
+Chromie Squiggle viewer, kept by the 6529 Network Museum
+
+squiggle.js
+  Chromie Squiggle by Snowfro (Erick Calderon), Art Blocks project 0: the project script exactly as the
+  original Art Blocks contract 0x059edd72cd353df5106d2b9cc5ab83a52287ac3a stores it, projectScriptByIndex(0, 0).
+  The contract names its licence as "NFT License", the Chromie Squiggles NFT License. The Museum holds
+  Chromie Squiggle #6529 and runs the script to display the work, unaltered, under that licence.
+
+p5.min.js
+  p5.js 1.0.0 (https://p5js.org), as Art Blocks' DependencyRegistry 0x37861f95882ACDba2cCD84F5bFc4598e2ECDDdAF
+  stores it on Ethereum as "p5@1.0.0", unzipped and unmodified. p5.js is free software under the GNU Lesser
+  General Public License, version 2.1; the licence is in p5.js-LICENSE.txt beside this file. Its complete
+  corresponding source is published with the release, for example as the npm package p5@1.0.0
+  (https://www.npmjs.com/package/p5/v/1.0.0) and at https://github.com/processing/p5.js/tree/v1.0.0.
+
+ethereum/chromie-squiggle-6529.html
+  The page Art Blocks' on-chain generator 0x953D288708bB771F969FCfD9BA0819eF506Ac718 returns for
+  getTokenHtml(0x059edd72cd353df5106d2b9cc5ab83a52287ac3a, 6529), byte for byte. It contains the script above
+  and p5.js 1.0.0 (gzipped, base64), under the same terms.
+
+index.html, token.js
+  Written by the 6529 Network Museum; they load the files above for the token and hash given in the address.

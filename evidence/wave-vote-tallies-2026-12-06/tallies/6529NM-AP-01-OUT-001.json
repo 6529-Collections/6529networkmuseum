@@ -1,0 +1,1324 @@
+{
+ "record_type": "WAVE_VOTE_TALLY",
+ "decision": "6529NM-AP-01-OUT-001",
+ "decision_record": "records/programs/6529NM-AP-01/outcomes/OUT-001.json",
+ "read_from": "2026-12-06T20:55:44Z",
+ "read_to": "2026-12-06T20:55:57Z",
+ "result": {
+  "wave_serial": "1085874",
+  "drop_id": "c3283930-101e-4e3a-b921-57d81649ca81",
+  "drop_type": "WINNER",
+  "place": 1,
+  "wave": {
+   "id": "4ff022b3-aa17-4a0a-ba78-58f64ff1d427",
+   "name": "Keys and Gates",
+   "type": "RANK",
+   "credit": "TDH",
+   "time_lock_ms": 86400000,
+   "negative_votes": true
+  },
+  "proposed_at": "2026-06-12T19:16:47.872Z",
+  "decision_time": "2026-07-09T12:00:00.000Z",
+  "voting_open": false,
+  "vote_total": 18739379,
+  "voter_count": 62,
+  "for": 18739373,
+  "against": 0,
+  "voters_listed": 63,
+  "list_minus_vote_total": -6,
+  "recompute": {
+   "method": "time_lock_mean",
+   "checked": 63,
+   "matching": 63
+  },
+  "voters": [
+   {
+    "profile_id": "e1a423bc-237e-4925-938b-758c9b243665",
+    "handle": "Thor",
+    "primary_wallet": "0xa711818b11bdd5797042ade80e3a59687558a4e1",
+    "direction": "for",
+    "counted": 8652929,
+    "cast": 8652929,
+    "last_voted_at": "2026-07-06T03:38:32.000Z",
+    "changes": [
+     {
+      "at": "2026-06-16T13:02:27.000Z",
+      "from": 0,
+      "to": 4006529
+     },
+     {
+      "at": "2026-06-27T03:20:16.000Z",
+      "from": 4006529,
+      "to": 5006529
+     },
+     {
+      "at": "2026-07-01T12:26:00.000Z",
+      "from": 5006529,
+      "to": 5652929
+     },
+     {
+      "at": "2026-07-06T03:38:32.000Z",
+      "from": 5652929,
+      "to": 8652929
+     }
+    ]
+   },
+   {
+    "profile_id": "1fe3a035-1725-4d89-bf82-1cc00f665936",
+    "handle": "MVY",
+    "primary_wallet": "0xd249478a72535d50668af5d9d966eb9525e73192",
+    "direction": "for",
+    "counted": 3000000,
+    "cast": 3000000,
+    "last_voted_at": "2026-07-06T21:41:36.000Z",
+    "changes": [
+     {
+      "at": "2026-07-02T11:04:27.000Z",
+      "from": 0,
+      "to": 500000
+     },
+     {
+      "at": "2026-07-06T21:41:36.000Z",
+      "from": 500000,
+      "to": 3000000
+     }
+    ]
+   },
+   {
+    "profile_id": "c81d8785-477b-4fe1-a9a6-048720dc1fc9",
+    "handle": "DGMD",
+    "primary_wallet": "0xd1f6e5592361257aef68b96df42aef064080c5cc",
+    "direction": "for",
+    "counted": 2000000,
+    "cast": 2000000,
+    "last_voted_at": "2026-07-06T16:34:44.000Z",
+    "changes": [
+     {
+      "at": "2026-07-06T16:34:44.000Z",
+      "from": 0,
+      "to": 2000000
+     }
+    ]
+   },
+   {
+    "profile_id": "6d9db2c9-8c1b-4e51-a9ec-3a60ffa51c0a",
+    "handle": "gpebbles",
+    "primary_wallet": "0x86ae37857534a842ac56a4eaeaaf83d02f46d1f8",
+    "direction": "for",
+    "counted": 1006390,
+    "cast": 1006529,
+    "last_voted_at": "2026-07-08T12:30:29.000Z",
+    "changes": [
+     {
+      "at": "2026-07-06T00:13:36.000Z",
+      "from": 0,
+      "to": 1000000
+     },
+     {
+      "at": "2026-07-08T12:30:29.000Z",
+      "from": 1000000,
+      "to": 1006529
+     }
+    ]
+   },
+   {
+    "profile_id": "a7c747d7-e411-4ace-831e-66809537c57d",
+    "handle": "Suparno67",
+    "primary_wallet": "0x89d53e8612e8416bf960dc9444ce0e2a0878a582",
+    "direction": "for",
+    "counted": 700000,
+    "cast": 700000,
+    "last_voted_at": "2026-06-23T21:51:39.000Z",
+    "changes": [
+     {
+      "at": "2026-06-23T21:51:39.000Z",
+      "from": 0,
+      "to": 700000
+     }
+    ]
+   },
+   {
+    "profile_id": "0f82ebf4-87b4-11ee-9d82-029a0e4b6159",
+    "handle": "diegorst",
+    "primary_wallet": "0x6f566a6672f615c2975f6c48224c46153e12ffcf",
+    "direction": "for",
+    "counted": 500000,
+    "cast": 500000,
+    "last_voted_at": "2026-07-06T23:10:36.000Z",
+    "changes": [
+     {
+      "at": "2026-07-06T23:10:36.000Z",
+      "from": 0,
+      "to": 500000
+     }
+    ]
+   },
+   {
+    "profile_id": "ad3597ac-7fc4-4f8a-b15c-aef6b089a8e6",
+    "handle": "david",
+    "primary_wallet": "0xfb47b2ca7df248d36cf0e4f63bfd0503c25debd4",
+    "direction": "for",
+    "counted": 466114,
+    "cast": 466114,
+    "last_voted_at": "2026-06-30T04:44:27.000Z",
+    "changes": [
+     {
+      "at": "2026-06-30T04:44:27.000Z",
+      "from": 0,
+      "to": 466114
+     }
+    ]
+   },
+   {
+    "profile_id": "0f82fd0d-87b4-11ee-9d82-029a0e4b6159",
+    "handle": "lapislight",
+    "primary_wallet": "0x97d2b1b4a249ec77d56fd1576546996d14f7db1a",
+    "direction": "for",
+    "counted": 420690,
+    "cast": 420690,
+    "last_voted_at": "2026-07-07T03:31:55.000Z",
+    "changes": [
+     {
+      "at": "2026-06-15T10:27:13.000Z",
+      "from": 0,
+      "to": 6529
+     },
+     {
+      "at": "2026-06-15T10:59:56.000Z",
+      "from": 6529,
+      "to": 652900
+     },
+     {
+      "at": "2026-07-07T03:31:55.000Z",
+      "from": 652900,
+      "to": 420690
+     }
+    ]
+   },
+   {
+    "profile_id": "19ec60c2-5aa8-4024-855a-d65b6e4ee6af",
+    "handle": "Angol",
+    "primary_wallet": "0x0220e0b5a23bf2419e643de74649a01bf77960ee",
+    "direction": "for",
+    "counted": 397064,
+    "cast": 397064,
+    "last_voted_at": "2026-06-23T10:08:44.000Z",
+    "changes": [
+     {
+      "at": "2026-06-23T10:08:44.000Z",
+      "from": 0,
+      "to": 397064
+     }
+    ]
+   },
+   {
+    "profile_id": "2f435dfe-38ed-4818-830a-dd0833cb6bf4",
+    "handle": "MrRichi",
+    "primary_wallet": "0x4762b5ac03fc097a500b48cfefffc027e8b37227",
+    "direction": "for",
+    "counted": 223562,
+    "cast": 223562,
+    "last_voted_at": "2026-06-17T19:02:24.000Z",
+    "changes": [
+     {
+      "at": "2026-06-17T19:02:24.000Z",
+      "from": 0,
+      "to": 223562
+     }
+    ]
+   },
+   {
+    "profile_id": "5edef420-5bdf-4fbd-b2b1-872b2eda9414",
+    "handle": "100series",
+    "primary_wallet": "0xb099a3c3043b262518d9b6cd4d5c9f589b15e2ad",
+    "direction": "for",
+    "counted": 169420,
+    "cast": 169420,
+    "last_voted_at": "2026-06-12T19:47:25.000Z",
+    "changes": [
+     {
+      "at": "2026-06-12T19:47:25.000Z",
+      "from": 0,
+      "to": 169420
+     }
+    ]
+   },
+   {
+    "profile_id": "3940d33a-702f-47be-8b00-0c3fa518d22a",
+    "handle": "Jaen",
+    "primary_wallet": "0x2918ceda641716fd6bda3ccf691c3b54d4c87b6e",
+    "direction": "for",
+    "counted": 166646,
+    "cast": 166646,
+    "last_voted_at": "2026-06-27T07:52:23.000Z",
+    "changes": [
+     {
+      "at": "2026-06-27T07:52:23.000Z",
+      "from": 0,
+      "to": 166646
+     }
+    ]
+   },
+   {
+    "profile_id": "bd106ab8-8df6-4e49-968f-0cb4c0532a78",
+    "handle": "Cologne_Dude",
+    "primary_wallet": "0x360873a5f94496cd51b9d806fa5d95f85110dd47",
+    "direction": "for",
+    "counted": 118599,
+    "cast": 118599,
+    "last_voted_at": "2026-06-24T06:03:08.000Z",
+    "changes": [
+     {
+      "at": "2026-06-24T06:03:08.000Z",
+      "from": 0,
+      "to": 118599
+     }
+    ]
+   },
+   {
+    "profile_id": "0f82fded-87b4-11ee-9d82-029a0e4b6159",
+    "handle": "lmar33",
+    "primary_wallet": "0xb4128bd437953b6639e03fa4bd63e44fda625c55",
+    "direction": "for",
+    "counted": 114000,
+    "cast": 114000,
+    "last_voted_at": "2026-06-27T01:09:08.000Z",
+    "changes": [
+     {
+      "at": "2026-06-27T01:09:08.000Z",
+      "from": 0,
+      "to": 114000
+     }
+    ]
+   },
+   {
+    "profile_id": "0f82f87f-87b4-11ee-9d82-029a0e4b6159",
+    "handle": "johndoe8891",
+    "primary_wallet": "0xf1f476f144df01480297dca47efca565e8b0c9f1",
+    "direction": "for",
+    "counted": 106083,
+    "cast": 6529,
+    "last_voted_at": "2026-07-08T14:24:18.000Z",
+    "changes": [
+     {
+      "at": "2026-06-16T12:45:14.000Z",
+      "from": 0,
+      "to": 100000
+     },
+     {
+      "at": "2026-07-01T17:53:39.000Z",
+      "from": 100000,
+      "to": 1000000
+     },
+     {
+      "at": "2026-07-08T14:24:18.000Z",
+      "from": 1000000,
+      "to": 6529
+     }
+    ]
+   },
+   {
+    "profile_id": "cb5feeec-fbac-4ac9-964f-5f3da2c100fb",
+    "handle": "HasanGoktepe",
+    "primary_wallet": "0x6e977c8155d914e7aa99331169939978a4d1b102",
+    "direction": "for",
+    "counted": 105873,
+    "cast": 106127,
+    "last_voted_at": "2026-07-08T12:03:30.000Z",
+    "changes": [
+     {
+      "at": "2026-07-07T21:26:16.000Z",
+      "from": 0,
+      "to": 2000
+     },
+     {
+      "at": "2026-07-08T12:03:30.000Z",
+      "from": 2000,
+      "to": 106127
+     }
+    ]
+   },
+   {
+    "profile_id": "936d38da-a88b-4be2-8ab3-163e36ac9157",
+    "handle": "Filthy",
+    "primary_wallet": "0xd7e32b8a326ffd9e784a1ee1eea37684a7512171",
+    "direction": "for",
+    "counted": 100000,
+    "cast": 100000,
+    "last_voted_at": "2026-06-17T20:53:08.000Z",
+    "changes": [
+     {
+      "at": "2026-06-17T20:53:08.000Z",
+      "from": 0,
+      "to": 100000
+     }
+    ]
+   },
+   {
+    "profile_id": "e053efab-3eb4-11ef-9d82-029a0e4b6159",
+    "handle": "BatSoupYum",
+    "primary_wallet": "0xcc6c1d21e8474b3578e69eb036c712ab08ffdfbb",
+    "direction": "for",
+    "counted": 55295,
+    "cast": 55295,
+    "last_voted_at": "2026-06-16T21:07:46.000Z",
+    "changes": [
+     {
+      "at": "2026-06-16T21:07:46.000Z",
+      "from": 0,
+      "to": 55295
+     }
+    ]
+   },
+   {
+    "profile_id": "81db552b-0cd8-4c22-9803-cc21e3319234",
+    "handle": "osmankbt",
+    "primary_wallet": "0x8d6c558ac0a85c69bbe90b5f7f28e0830c26f1b9",
+    "direction": "for",
+    "counted": 50000,
+    "cast": 50000,
+    "last_voted_at": "2026-07-06T16:08:54.000Z",
+    "changes": [
+     {
+      "at": "2026-06-14T20:18:21.000Z",
+      "from": 0,
+      "to": 6529
+     },
+     {
+      "at": "2026-07-06T16:08:54.000Z",
+      "from": 6529,
+      "to": 50000
+     }
+    ]
+   },
+   {
+    "profile_id": "e4a925ba-2820-4a54-9553-f213b0b0c5a8",
+    "handle": "OdysseyHeart",
+    "primary_wallet": "0xff13f9b23a16a82c3ccdd29ece6af667eeb15834",
+    "direction": "for",
+    "counted": 44815,
+    "cast": 44815,
+    "last_voted_at": "2026-06-30T13:09:53.000Z",
+    "changes": [
+     {
+      "at": "2026-06-30T07:03:19.000Z",
+      "from": 0,
+      "to": 131
+     },
+     {
+      "at": "2026-06-30T13:09:53.000Z",
+      "from": 131,
+      "to": 44815
+     }
+    ]
+   },
+   {
+    "profile_id": "e082e4a7-3eb4-11ef-9d82-029a0e4b6159",
+    "handle": "kruuul",
+    "primary_wallet": "0x6ce42d8b2a202e206051bc09dbaafd1fed24d044",
+    "direction": "for",
+    "counted": 30000,
+    "cast": 30000,
+    "last_voted_at": "2026-07-01T18:55:59.000Z",
+    "changes": [
+     {
+      "at": "2026-07-01T18:55:59.000Z",
+      "from": 0,
+      "to": 30000
+     }
+    ]
+   },
+   {
+    "profile_id": "b623c2e0-4bf2-42fa-ab16-871953fc7834",
+    "handle": "ricardotakamura",
+    "primary_wallet": "0x13c39b3e6e6159bc233fad90825f1f9f84fcb102",
+    "direction": "for",
+    "counted": 26840,
+    "cast": 26840,
+    "last_voted_at": "2026-07-07T04:49:41.000Z",
+    "changes": [
+     {
+      "at": "2026-06-22T04:21:37.000Z",
+      "from": 0,
+      "to": 10000
+     },
+     {
+      "at": "2026-07-07T04:49:41.000Z",
+      "from": 10000,
+      "to": 26840
+     }
+    ]
+   },
+   {
+    "profile_id": "777898fe-0f06-4117-b31b-80b43a91691e",
+    "handle": "PePeSB",
+    "primary_wallet": "0x8d3538d60a2b93fcec3754bf20a52f94a6c67469",
+    "direction": "for",
+    "counted": 25000,
+    "cast": 25000,
+    "last_voted_at": "2026-06-13T05:23:22.000Z",
+    "changes": [
+     {
+      "at": "2026-06-13T05:23:22.000Z",
+      "from": 0,
+      "to": 25000
+     }
+    ]
+   },
+   {
+    "profile_id": "9f9ef8ff-a8c4-40a8-98bb-e03327168983",
+    "handle": "probablyevvi",
+    "primary_wallet": "0xa33e5e1ccf57c0caf78ae399061f270dd24ffcdf",
+    "direction": "for",
+    "counted": 23398,
+    "cast": 23398,
+    "last_voted_at": "2026-06-23T03:47:26.000Z",
+    "changes": [
+     {
+      "at": "2026-06-23T03:47:26.000Z",
+      "from": 0,
+      "to": 23398
+     }
+    ]
+   },
+   {
+    "profile_id": "12c321b4-38e3-4184-be8f-617f9a5c0756",
+    "handle": "DarrenSRS",
+    "primary_wallet": "0x8889ebb11295f456541901f50bcb5f382047caac",
+    "direction": "for",
+    "counted": 20555,
+    "cast": 39282,
+    "last_voted_at": "2026-07-08T23:26:29.000Z",
+    "changes": [
+     {
+      "at": "2026-07-08T23:26:29.000Z",
+      "from": 0,
+      "to": 39282
+     }
+    ]
+   },
+   {
+    "profile_id": "d259ae73-913b-43e3-aae3-6ffcdd6ace43",
+    "handle": "Arthr",
+    "primary_wallet": "0x4c9b3b18a54e59b23a75250425670e6a7467d225",
+    "direction": "for",
+    "counted": 20393,
+    "cast": 20393,
+    "last_voted_at": "2026-07-08T11:52:31.000Z",
+    "changes": [
+     {
+      "at": "2026-07-08T11:52:31.000Z",
+      "from": 0,
+      "to": 20393
+     }
+    ]
+   },
+   {
+    "profile_id": "52c129f5-8e45-4e63-a5dc-bd13e261c9b1",
+    "handle": "stardust",
+    "primary_wallet": "0xbecf64aab1c6813a526ce63483cb8cadb2988c07",
+    "direction": "for",
+    "counted": 20300,
+    "cast": 20300,
+    "last_voted_at": "2026-06-13T08:07:17.000Z",
+    "changes": [
+     {
+      "at": "2026-06-13T08:07:17.000Z",
+      "from": 0,
+      "to": 20300
+     }
+    ]
+   },
+   {
+    "profile_id": "3fe1377b-57ca-4f92-bf04-316c9c17a1a1",
+    "handle": "AEZY",
+    "primary_wallet": "0x437c3056e488b3ad705039770a8c9d7446258de6",
+    "direction": "for",
+    "counted": 17706,
+    "cast": 20000,
+    "last_voted_at": "2026-07-08T14:45:07.000Z",
+    "changes": [
+     {
+      "at": "2026-07-08T14:45:07.000Z",
+      "from": 0,
+      "to": 20000
+     }
+    ]
+   },
+   {
+    "profile_id": "8d68e250-a7bb-469d-9bb0-86850a54a926",
+    "handle": "PaulArt99",
+    "primary_wallet": "0x0d13897d4123e3ed5861d2855c11f1b1e45e2b6a",
+    "direction": "for",
+    "counted": 17300,
+    "cast": 17300,
+    "last_voted_at": "2026-07-06T08:33:28.000Z",
+    "changes": [
+     {
+      "at": "2026-06-12T19:31:28.000Z",
+      "from": 0,
+      "to": 1000
+     },
+     {
+      "at": "2026-06-13T08:17:20.000Z",
+      "from": 1000,
+      "to": 16000
+     },
+     {
+      "at": "2026-06-19T07:19:07.000Z",
+      "from": 16000,
+      "to": 16296
+     },
+     {
+      "at": "2026-06-19T07:21:12.000Z",
+      "from": 16296,
+      "to": 16372
+     },
+     {
+      "at": "2026-06-19T07:24:17.000Z",
+      "from": 16372,
+      "to": 16294
+     },
+     {
+      "at": "2026-06-19T07:27:02.000Z",
+      "from": 16294,
+      "to": 16296
+     },
+     {
+      "at": "2026-06-30T17:12:04.000Z",
+      "from": 16296,
+      "to": 17000
+     },
+     {
+      "at": "2026-07-06T08:28:45.000Z",
+      "from": 17000,
+      "to": 17250
+     },
+     {
+      "at": "2026-07-06T08:33:28.000Z",
+      "from": 17250,
+      "to": 17300
+     }
+    ]
+   },
+   {
+    "profile_id": "b794cc91-a6e0-4434-807e-137973f2d095",
+    "handle": "pandelic",
+    "primary_wallet": "0xe9b5a2529ad21454cb5e4d172dcb4bc501789463",
+    "direction": "for",
+    "counted": 16529,
+    "cast": 16529,
+    "last_voted_at": "2026-07-08T10:03:26.000Z",
+    "changes": [
+     {
+      "at": "2026-07-08T10:03:26.000Z",
+      "from": 0,
+      "to": 16529
+     }
+    ]
+   },
+   {
+    "profile_id": "ba12cc5a-5856-44f6-b50f-3aed56a02795",
+    "handle": "BrynnAlise",
+    "primary_wallet": "0x42b46951ae492fde820016ad6432c1360a227dd1",
+    "direction": "for",
+    "counted": 15614,
+    "cast": 15614,
+    "last_voted_at": "2026-07-06T22:23:04.000Z",
+    "changes": [
+     {
+      "at": "2026-07-06T22:23:04.000Z",
+      "from": 0,
+      "to": 15614
+     }
+    ]
+   },
+   {
+    "profile_id": "e057ad2b-3eb4-11ef-9d82-029a0e4b6159",
+    "handle": "A5ht4r",
+    "primary_wallet": "0x1e299dc52eb9fdab6a6849f9731a948d8d72e474",
+    "direction": "for",
+    "counted": 10187,
+    "cast": 10187,
+    "last_voted_at": "2026-06-20T21:23:20.000Z",
+    "changes": [
+     {
+      "at": "2026-06-20T21:23:20.000Z",
+      "from": 0,
+      "to": 10187
+     }
+    ]
+   },
+   {
+    "profile_id": "0f8338a1-87b4-11ee-9d82-029a0e4b6159",
+    "handle": "Tharwin",
+    "primary_wallet": "0x3839a6c85a38de97abd0ecc092ef3311a7f1311e",
+    "direction": "for",
+    "counted": 10000,
+    "cast": 10000,
+    "last_voted_at": "2026-06-14T09:59:24.000Z",
+    "changes": [
+     {
+      "at": "2026-06-14T09:59:24.000Z",
+      "from": 0,
+      "to": 10000
+     }
+    ]
+   },
+   {
+    "profile_id": "33d995f6-861f-45b5-ae05-578fc817c830",
+    "handle": "eddie",
+    "primary_wallet": "0xe330b0ab6d18e3f523890403a9df284feb4ba2b8",
+    "direction": "for",
+    "counted": 10000,
+    "cast": 10000,
+    "last_voted_at": "2026-06-12T21:16:53.000Z",
+    "changes": [
+     {
+      "at": "2026-06-12T21:16:53.000Z",
+      "from": 0,
+      "to": 10000
+     }
+    ]
+   },
+   {
+    "profile_id": "bf01de80-29e2-46d3-9abf-1b630055a8cc",
+    "handle": "MikeKarolos",
+    "primary_wallet": "0xdc184b91eba750a4fb62c4d8e642e9ead9b6cb55",
+    "direction": "for",
+    "counted": 10000,
+    "cast": 10000,
+    "last_voted_at": "2026-06-17T13:33:42.000Z",
+    "changes": [
+     {
+      "at": "2026-06-17T13:33:42.000Z",
+      "from": 0,
+      "to": 10000
+     }
+    ]
+   },
+   {
+    "profile_id": "61b48317-f46c-45b3-beed-cfd9054326d8",
+    "handle": "GulYildiz",
+    "primary_wallet": "0xd735db175fb7cc284ed04f220d21d0cafa7ba1ef",
+    "direction": "for",
+    "counted": 9999,
+    "cast": 9999,
+    "last_voted_at": "2026-06-20T19:55:43.000Z",
+    "changes": [
+     {
+      "at": "2026-06-12T19:56:47.000Z",
+      "from": 0,
+      "to": 1
+     },
+     {
+      "at": "2026-06-13T14:44:29.000Z",
+      "from": 1,
+      "to": 6529
+     },
+     {
+      "at": "2026-06-20T19:55:43.000Z",
+      "from": 6529,
+      "to": 9999
+     }
+    ]
+   },
+   {
+    "profile_id": "caa10b81-aff4-4a03-8e84-fa5ea45bad43",
+    "handle": "Paradigmstories",
+    "primary_wallet": "0x3d4568c59adfe6a045ac68f00df27e19a61c2a5f",
+    "direction": "for",
+    "counted": 8747,
+    "cast": 8747,
+    "last_voted_at": "2026-06-24T18:01:22.000Z",
+    "changes": [
+     {
+      "at": "2026-06-24T18:01:22.000Z",
+      "from": 0,
+      "to": 8747
+     }
+    ]
+   },
+   {
+    "profile_id": "d6f30857-115d-4c2d-8d10-15e0e28b4ba1",
+    "handle": "id-0xa88e4a192f3ff5e46dcc96efefb38dfec7bb250c",
+    "primary_wallet": "0xa88e4a192f3ff5e46dcc96efefb38dfec7bb250c",
+    "direction": "for",
+    "counted": 7974,
+    "cast": 7974,
+    "last_voted_at": "2026-07-08T02:06:22.000Z",
+    "changes": [
+     {
+      "at": "2026-07-08T02:01:15.000Z",
+      "from": 0,
+      "to": 1292
+     },
+     {
+      "at": "2026-07-08T02:06:22.000Z",
+      "from": 1292,
+      "to": 7974
+     }
+    ]
+   },
+   {
+    "profile_id": "2971bc36-0995-4c47-bb03-d7448870e563",
+    "handle": "Jmkcapital",
+    "primary_wallet": "0x730a2f3421b2967ce8e9ae1f839839944626812c",
+    "direction": "for",
+    "counted": 6529,
+    "cast": 6529,
+    "last_voted_at": "2026-06-18T02:40:48.000Z",
+    "changes": [
+     {
+      "at": "2026-06-18T02:40:48.000Z",
+      "from": 0,
+      "to": 6529
+     }
+    ]
+   },
+   {
+    "profile_id": "746dccd5-fdc4-4243-a54d-c981ff5ba461",
+    "handle": "JasonOPhoto",
+    "primary_wallet": "0xb6c4ce4eae85066f8fc45093d12444c8b89a6aa9",
+    "direction": "for",
+    "counted": 6529,
+    "cast": 6529,
+    "last_voted_at": "2026-06-29T09:36:28.000Z",
+    "changes": [
+     {
+      "at": "2026-06-29T09:36:28.000Z",
+      "from": 0,
+      "to": 6529
+     }
+    ]
+   },
+   {
+    "profile_id": "76995883-f3f3-42ec-8446-71f35a6708d1",
+    "handle": "Jedi69",
+    "primary_wallet": "0x62f409a9ba3cfdaab034e97fb9c86bf5b21fa2d1",
+    "direction": "for",
+    "counted": 5647,
+    "cast": 5647,
+    "last_voted_at": "2026-07-05T23:33:40.000Z",
+    "changes": [
+     {
+      "at": "2026-07-05T23:33:40.000Z",
+      "from": 0,
+      "to": 5647
+     }
+    ]
+   },
+   {
+    "profile_id": "0f83047c-87b4-11ee-9d82-029a0e4b6159",
+    "handle": "mememaxis",
+    "primary_wallet": "0xeadd2d51e75a8b42302adc2aff0157a4bf626adb",
+    "direction": "for",
+    "counted": 4200,
+    "cast": 4200,
+    "last_voted_at": "2026-06-13T15:19:36.000Z",
+    "changes": [
+     {
+      "at": "2026-06-13T15:19:36.000Z",
+      "from": 0,
+      "to": 4200
+     }
+    ]
+   },
+   {
+    "profile_id": "c4da50c9-dbc3-40fe-b482-c05552b9c410",
+    "handle": "Dark",
+    "primary_wallet": "0x66104a8ade280c1fac0e6c1177a67e8a548510be",
+    "direction": "for",
+    "counted": 4185,
+    "cast": 4185,
+    "last_voted_at": "2026-07-04T16:42:32.000Z",
+    "changes": [
+     {
+      "at": "2026-06-13T06:56:36.000Z",
+      "from": 0,
+      "to": 3236
+     },
+     {
+      "at": "2026-07-04T16:42:32.000Z",
+      "from": 3236,
+      "to": 4185
+     }
+    ]
+   },
+   {
+    "profile_id": "0f830f86-87b4-11ee-9d82-029a0e4b6159",
+    "handle": "pinkapewife",
+    "primary_wallet": "0xe72dcf20abaeb8f7a834811bebb14cb3f7232558",
+    "direction": "for",
+    "counted": 3690,
+    "cast": 3690,
+    "last_voted_at": "2026-06-15T17:33:54.000Z",
+    "changes": [
+     {
+      "at": "2026-06-12T19:20:17.000Z",
+      "from": 0,
+      "to": 3069
+     },
+     {
+      "at": "2026-06-15T17:33:54.000Z",
+      "from": 3069,
+      "to": 3690
+     }
+    ]
+   },
+   {
+    "profile_id": "161ef6da-1453-4cbc-a64e-75192c93d638",
+    "handle": "grub",
+    "primary_wallet": "0x40a312cd679158c3df37f7324dd09cbf87efa6d2",
+    "direction": "for",
+    "counted": 3049,
+    "cast": 2910,
+    "last_voted_at": "2026-07-08T12:55:33.000Z",
+    "changes": [
+     {
+      "at": "2026-06-13T06:02:28.000Z",
+      "from": 0,
+      "to": 25420
+     },
+     {
+      "at": "2026-06-21T08:46:38.000Z",
+      "from": 25420,
+      "to": 26529
+     },
+     {
+      "at": "2026-06-30T10:34:17.000Z",
+      "from": 26529,
+      "to": 20420
+     },
+     {
+      "at": "2026-07-01T22:14:26.000Z",
+      "from": 20420,
+      "to": 6529
+     },
+     {
+      "at": "2026-07-08T12:55:33.000Z",
+      "from": 6529,
+      "to": 2910
+     }
+    ]
+   },
+   {
+    "profile_id": "7242d050-5559-4863-af9e-504fa799112b",
+    "handle": "Sariraa",
+    "primary_wallet": "0x17b7108490dd5c006259ef9b32366eb68085e7b8",
+    "direction": "for",
+    "counted": 3000,
+    "cast": 3000,
+    "last_voted_at": "2026-06-25T15:08:25.000Z",
+    "changes": [
+     {
+      "at": "2026-06-25T15:08:25.000Z",
+      "from": 0,
+      "to": 3000
+     }
+    ]
+   },
+   {
+    "profile_id": "c73338e8-286e-4308-a499-9d1c3891dcec",
+    "handle": "firoozehsolati",
+    "primary_wallet": "0x78ad5cb388c1b564cddf713a2891ab8559fa5c49",
+    "direction": "for",
+    "counted": 1111,
+    "cast": 1111,
+    "last_voted_at": "2026-06-26T12:03:47.000Z",
+    "changes": [
+     {
+      "at": "2026-06-26T12:03:47.000Z",
+      "from": 0,
+      "to": 1111
+     }
+    ]
+   },
+   {
+    "profile_id": "3fd20722-0fa8-4dc1-b152-5489282d93ae",
+    "handle": "Saed",
+    "primary_wallet": "0x68d1112d2a96294afb6758e228d4959ac46fcd9b",
+    "direction": "for",
+    "counted": 1069,
+    "cast": 1069,
+    "last_voted_at": "2026-06-18T13:35:50.000Z",
+    "changes": [
+     {
+      "at": "2026-06-18T13:35:50.000Z",
+      "from": 0,
+      "to": 1069
+     }
+    ]
+   },
+   {
+    "profile_id": "7a6f3700-2c7f-44f8-b7b5-699ecdcf0e67",
+    "handle": "ToneAce",
+    "primary_wallet": "0xcf3f09bedff573b16cce2cdaf64154fe146f02c7",
+    "direction": "for",
+    "counted": 449,
+    "cast": 449,
+    "last_voted_at": "2026-07-07T22:44:06.000Z",
+    "changes": [
+     {
+      "at": "2026-07-07T22:44:06.000Z",
+      "from": 0,
+      "to": 449
+     }
+    ]
+   },
+   {
+    "profile_id": "62bfe971-27c0-488b-bf35-ee713c58765e",
+    "handle": "Singhvi",
+    "primary_wallet": "0x19e3775d47d63e1802577aec70189e7e3d6ac17b",
+    "direction": "for",
+    "counted": 420,
+    "cast": 420,
+    "last_voted_at": "2026-06-14T05:42:55.000Z",
+    "changes": [
+     {
+      "at": "2026-06-14T05:42:55.000Z",
+      "from": 0,
+      "to": 420
+     }
+    ]
+   },
+   {
+    "profile_id": "c23597fc-74c7-41e0-8395-bea4c162918f",
+    "handle": "Michael_Buda",
+    "primary_wallet": "0x173820fc6e6f8d4f85a7a7e186e5852e1b4a968d",
+    "direction": "for",
+    "counted": 277,
+    "cast": 277,
+    "last_voted_at": "2026-06-29T22:33:28.000Z",
+    "changes": [
+     {
+      "at": "2026-06-29T22:33:28.000Z",
+      "from": 0,
+      "to": 277
+     }
+    ]
+   },
+   {
+    "profile_id": "7ed881ec-b42d-4921-a668-d4edb30c71a4",
+    "handle": "resetnft",
+    "primary_wallet": "0x2cb3338f518b2d61470b4d1d503bdc84c1a04ecd",
+    "direction": "for",
+    "counted": 232,
+    "cast": 232,
+    "last_voted_at": "2026-06-27T06:17:56.000Z",
+    "changes": [
+     {
+      "at": "2026-06-27T06:17:56.000Z",
+      "from": 0,
+      "to": 232
+     }
+    ]
+   },
+   {
+    "profile_id": "b0c4be70-59b2-4f39-a6fe-f03f90256f21",
+    "handle": "dougfriesen",
+    "primary_wallet": "0x62ebc6375df0ff1bfcaa81185c1b113c1fd5483c",
+    "direction": "for",
+    "counted": 200,
+    "cast": 200,
+    "last_voted_at": "2026-07-06T17:01:20.000Z",
+    "changes": [
+     {
+      "at": "2026-07-06T17:01:20.000Z",
+      "from": 0,
+      "to": 200
+     }
+    ]
+   },
+   {
+    "profile_id": "05b0a6b4-bdb9-41e0-a3d3-c6f1d7e0f7b6",
+    "handle": "Rocketgirl",
+    "primary_wallet": "0x3e0914fc2b3b67a476142020b7d6990d01ad234e",
+    "direction": "for",
+    "counted": 152,
+    "cast": 152,
+    "last_voted_at": "2026-07-08T00:10:32.000Z",
+    "changes": [
+     {
+      "at": "2026-07-02T13:53:12.000Z",
+      "from": 0,
+      "to": 250
+     },
+     {
+      "at": "2026-07-08T00:10:32.000Z",
+      "from": 250,
+      "to": 152
+     }
+    ]
+   },
+   {
+    "profile_id": "9575723d-e0ac-47fc-ba3d-1d80c337273e",
+    "handle": "iammirauqib",
+    "primary_wallet": "0xd919845cdd095eb3094c0cf18aed1153c48c747d",
+    "direction": "for",
+    "counted": 133,
+    "cast": 133,
+    "last_voted_at": "2026-07-06T07:25:40.000Z",
+    "changes": [
+     {
+      "at": "2026-07-06T07:25:40.000Z",
+      "from": 0,
+      "to": 133
+     }
+    ]
+   },
+   {
+    "profile_id": "ad532040-78ef-47e1-a822-1901f7f8cc4c",
+    "handle": "pelingenc",
+    "primary_wallet": "0xfc6b57802266ff0994c915dca3d632d7fedb65d0",
+    "direction": "for",
+    "counted": 100,
+    "cast": 100,
+    "last_voted_at": "2026-07-04T08:44:20.000Z",
+    "changes": [
+     {
+      "at": "2026-07-04T08:44:20.000Z",
+      "from": 0,
+      "to": 100
+     }
+    ]
+   },
+   {
+    "profile_id": "7f9896b7-ff52-4eec-bb5e-12a5e5bd3370",
+    "handle": "senemhappy",
+    "primary_wallet": "0xebfe1ab93d1122e065adcafd8c3174261e8e726f",
+    "direction": "for",
+    "counted": 88,
+    "cast": 95,
+    "last_voted_at": "2026-07-09T07:38:00.000Z",
+    "changes": [
+     {
+      "at": "2026-06-13T06:09:37.000Z",
+      "from": 0,
+      "to": 7
+     },
+     {
+      "at": "2026-06-19T15:17:47.000Z",
+      "from": 7,
+      "to": 15
+     },
+     {
+      "at": "2026-06-22T08:26:48.000Z",
+      "from": 15,
+      "to": 17
+     },
+     {
+      "at": "2026-06-23T06:46:37.000Z",
+      "from": 17,
+      "to": 18
+     },
+     {
+      "at": "2026-06-24T06:19:44.000Z",
+      "from": 18,
+      "to": 20
+     },
+     {
+      "at": "2026-06-25T11:58:43.000Z",
+      "from": 20,
+      "to": 25
+     },
+     {
+      "at": "2026-06-26T07:08:29.000Z",
+      "from": 25,
+      "to": 33
+     },
+     {
+      "at": "2026-06-27T06:30:24.000Z",
+      "from": 33,
+      "to": 40
+     },
+     {
+      "at": "2026-06-28T07:06:04.000Z",
+      "from": 40,
+      "to": 45
+     },
+     {
+      "at": "2026-06-30T07:56:46.000Z",
+      "from": 45,
+      "to": 50
+     },
+     {
+      "at": "2026-07-01T08:01:42.000Z",
+      "from": 50,
+      "to": 60
+     },
+     {
+      "at": "2026-07-01T17:46:21.000Z",
+      "from": 60,
+      "to": 65
+     },
+     {
+      "at": "2026-07-02T07:07:55.000Z",
+      "from": 65,
+      "to": 68
+     },
+     {
+      "at": "2026-07-04T03:57:17.000Z",
+      "from": 68,
+      "to": 75
+     },
+     {
+      "at": "2026-07-05T06:40:57.000Z",
+      "from": 75,
+      "to": 80
+     },
+     {
+      "at": "2026-07-07T08:03:07.000Z",
+      "from": 80,
+      "to": 85
+     },
+     {
+      "at": "2026-07-08T06:15:44.000Z",
+      "from": 85,
+      "to": 87
+     },
+     {
+      "at": "2026-07-09T07:38:00.000Z",
+      "from": 87,
+      "to": 95
+     }
+    ]
+   },
+   {
+    "profile_id": "0f8321c5-87b4-11ee-9d82-029a0e4b6159",
+    "handle": "RegularDad",
+    "primary_wallet": "0x4220132c9df1ab7bd2913f0fd03297c90e7cc6fe",
+    "direction": "for",
+    "counted": 69,
+    "cast": 69,
+    "last_voted_at": "2026-07-08T03:41:49.000Z",
+    "changes": [
+     {
+      "at": "2026-06-28T23:20:41.000Z",
+      "from": 0,
+      "to": 6529
+     },
+     {
+      "at": "2026-07-08T03:41:49.000Z",
+      "from": 6529,
+      "to": 69
+     }
+    ]
+   },
+   {
+    "profile_id": "2b92399c-790c-4be9-90f8-efdd565d98fe",
+    "handle": "blocknoob",
+    "primary_wallet": "0x3df7131fbd4f6b27be8317c69e41817498e1bc0c",
+    "direction": "for",
+    "counted": 69,
+    "cast": 69,
+    "last_voted_at": "2026-07-08T03:16:59.000Z",
+    "changes": [
+     {
+      "at": "2026-07-04T03:51:42.000Z",
+      "from": 0,
+      "to": 250000
+     },
+     {
+      "at": "2026-07-08T03:16:59.000Z",
+      "from": 250000,
+      "to": 69
+     }
+    ]
+   },
+   {
+    "profile_id": "688421f0-dda9-4ba2-a3a5-b5def176560b",
+    "handle": "Cuttle",
+    "primary_wallet": "0x53006f95def268f88dc1b8216654ab56f3afd052",
+    "direction": "for",
+    "counted": 69,
+    "cast": 69,
+    "last_voted_at": "2026-07-03T19:16:18.000Z",
+    "changes": [
+     {
+      "at": "2026-07-03T19:16:18.000Z",
+      "from": 0,
+      "to": 69
+     }
+    ]
+   },
+   {
+    "profile_id": "e0978398-3eb4-11ef-9d82-029a0e4b6159",
+    "handle": "Redacted",
+    "primary_wallet": "0x94c175ab2cc479d79b9b1016e46505370f75141b",
+    "direction": "for",
+    "counted": 69,
+    "cast": 69,
+    "last_voted_at": "2026-06-16T15:52:35.000Z",
+    "changes": [
+     {
+      "at": "2026-06-16T15:52:35.000Z",
+      "from": 0,
+      "to": 69
+     }
+    ]
+   },
+   {
+    "profile_id": "90bb8b3b-8780-47d6-b7cd-714139a36946",
+    "handle": "Zoku",
+    "primary_wallet": "0x9c31993be9e616139a4f07092a3e1ff523a85f3c",
+    "direction": "for",
+    "counted": 15,
+    "cast": 15,
+    "last_voted_at": "2026-06-29T13:06:34.000Z",
+    "changes": [
+     {
+      "at": "2026-06-29T12:02:43.000Z",
+      "from": 0,
+      "to": 160
+     },
+     {
+      "at": "2026-06-29T13:06:34.000Z",
+      "from": 160,
+      "to": 15
+     }
+    ]
+   },
+   {
+    "profile_id": "0f82f1bb-87b4-11ee-9d82-029a0e4b6159",
+    "handle": "GelatoGenesis",
+    "primary_wallet": "0xb986cf96d32716bd8cbb22b0063c35d2768f64d9",
+    "direction": "for",
+    "counted": 0,
+    "cast": 1,
+    "last_voted_at": "2026-07-08T14:17:35.000Z",
+    "changes": [
+     {
+      "at": "2026-07-08T14:17:35.000Z",
+      "from": 0,
+      "to": 1
+     }
+    ]
+   }
+  ]
+ },
+ "checks": {
+  "nonzero_voters_equal_voter_count": true,
+  "voters_without_changes": [],
+  "changes_after_decision": 0,
+  "voters_with_changes_not_listed": []
+ },
+ "sources": {
+  "wave": "raw/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427.json",
+  "drop": "raw/drops/c3283930-101e-4e3a-b921-57d81649ca81.json",
+  "voters": [
+   "raw/voters/c3283930-101e-4e3a-b921-57d81649ca81-p1.json"
+  ],
+  "changes": [
+   "raw/logs/c3283930-101e-4e3a-b921-57d81649ca81-o0.json",
+   "raw/logs/c3283930-101e-4e3a-b921-57d81649ca81-o100.json"
+  ]
+ },
+ "notes": [
+  "The counted weights are the Wave's record of each voter's vote at its decision, which the API keeps unchanged for a winning drop. vote_total is the final vote the Wave stored when it decided, kept apart from the per-voter list; list_minus_vote_total gives the difference.",
+  "The Wave counts each vote as its mean over the 24 hours before the decision, so a vote changed in that window counts in proportion to how long it stood. recompute gives how many counted weights the vote changes reproduce.",
+  "A voter with counted 0 and a vote cast set it too late in the lock window for a whole unit of weight to count; the Wave's voter_count leaves them out.",
+  "Handles and primary wallets are the API's values at the read, not at the vote."
+ ],
+ "recorded_decision_at": "2026-07-09T12:00:00Z"
+}

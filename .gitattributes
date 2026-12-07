@@ -18,6 +18,9 @@ evidence/salgado-amazonia-*/** binary
 # Signed title instruments: the signature covers the exact message bytes.
 evidence/title-instruments/** binary
 
+# Wave vote tallies: the 6529 API's answers, kept byte for byte.
+evidence/wave-vote-tallies-*/raw/** binary
+
 # Signed statements by funders and purchasing agents, with the chain readings
 # that check them: the signature covers the exact message bytes.
 evidence/signed-statements/** binary
@@ -31,3 +34,6 @@ evidence/waves/museum-wave-governance-*/parts/** binary
 # fixity commitments (raw API JSON, extracted transcripts and the source GIF).
 evidence/xcopy-max-pain-4188-*/** binary
 *.gif binary
+
+# The Chromie Squiggle exhibition's files are pinned on IPFS; their CIDs cover the exact bytes.
+media/exhibitions/chromie-squiggle/** binary
