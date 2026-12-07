@@ -7,6 +7,9 @@ the copies that made release 6 on the Sepolia test registry `0xD21b24aE64D82685B
 `2cdd78adbf16668ece4699b126800b55332ec503`. Values that belonged to the machine that ran them are now settings;
 [Changes](#changes) lists each edit.
 
+A [community review of these copies](review-2026-12-06.md) on 6 December 2026 raised 33 items. None made a record
+on the registry wrong, and the scripts that build release 10 fix each one.
+
 ## Release 6 as sent
 
 - 65 records, sequences 4,479 to 4,543: 63 new versions with reason `update` and 2 new subjects with reason
