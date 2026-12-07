@@ -39,7 +39,7 @@
     "Class D interviews carry the artist's words as the outlet published them; the outlet, not the Museum, made the transcription.",
     "Platform features are Art Blocks classifications computed off-chain, not on-chain state and not curatorial judgements.",
     "No institutional holding listed here is inferred from wallet custody; each rests on the institution's own published record.",
-    "Excerpt files keep only the passages the Museum cites, quoted exactly, each with its line number in the full transcript; the full pages and full transcripts are not retained. Each excerpt header gives the response sha256, so a page can be checked against an archived copy."
+    "Excerpt files keep only the passages the Museum cites, quoted exactly, each at most 40 words and each with its line number in the full transcript; the full pages and full transcripts are not retained. Each excerpt header gives the response sha256, so a page can be checked against an archived copy."
   ],
   "observed_window": {
     "end": "2026-12-06T23:08:39.161Z",
@@ -67,7 +67,7 @@
       "source_id": "artblocks-about",
       "status": 200,
       "title": "About Art Blocks",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/artblocks-about-excerpts.txt",
       "transcript_sha256": "sha256:1995c2cabc2a6b4223c06604404536bda2019ae7b7d14d632ca2cf4307d9b1dd",
       "url": "https://www.artblocks.io/articles/about-art-blocks"
@@ -92,7 +92,7 @@
       "source_id": "artblocks-collection-chromie-squiggle",
       "status": 200,
       "title": "Chromie Squiggle by Snowfro (collection page)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/artblocks-collection-chromie-squiggle-excerpts.txt",
       "transcript_sha256": "sha256:132f8996ccc40e6abc9f09e756e4f4137e35a1383f4cfc4e6bcb30ee60295e1d",
       "url": "https://www.artblocks.io/collection/chromie-squiggle-by-snowfro"
@@ -109,14 +109,16 @@
       "observed_at": "2026-12-06T22:55:25.366Z",
       "published": null,
       "publisher": "Art Blocks Docs",
-      "raw_path": "raw/artblocks-docs-legacy-features-script.md",
-      "raw_retained": true,
+      "raw_retained": false,
       "readable": true,
       "response_byte_length": 2722,
       "response_sha256": "sha256:6a11fe52147e6a82abbc222c53b14a7f52c42493d2b5973be55fab7d16b8659e",
       "source_id": "artblocks-docs-legacy-features-script",
       "status": 200,
       "title": "Legacy: Features Script",
+      "transcript_method": "excerpts of the Markdown response: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to lines of the response body, which response_sha256 fixes; its line count and byte length are in the excerpt header",
+      "transcript_path": "derived/artblocks-docs-legacy-features-script-excerpts.txt",
+      "transcript_sha256": "sha256:1a2dd8d0f5013851c8002b15e37ddbf73d4a5f433bac02a169fd744777eda96d",
       "url": "https://docs.artblocks.io/legacy/features-script.md"
     },
     {
@@ -132,14 +134,16 @@
       "observed_at": "2026-12-06T22:55:18.175Z",
       "published": null,
       "publisher": "Art Blocks Docs",
-      "raw_path": "raw/artblocks-docs-token-and-generator-apis.md",
-      "raw_retained": true,
+      "raw_retained": false,
       "readable": true,
       "response_byte_length": 5492,
       "response_sha256": "sha256:5ad0965c3735b5cfbedad3f48c1218a0f5cbb9a69913b28e6017fa59e9b9a1e9",
       "source_id": "artblocks-docs-token-and-generator-apis",
       "status": 200,
       "title": "Token & Generator APIs",
+      "transcript_method": "excerpts of the Markdown response: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to lines of the response body, which response_sha256 fixes; its line count and byte length are in the excerpt header",
+      "transcript_path": "derived/artblocks-docs-token-and-generator-apis-excerpts.txt",
+      "transcript_sha256": "sha256:e01976a90343e32e9545a0fb00506adeb154b59060994f0724e647f36c6c0e5a",
       "url": "https://docs.artblocks.io/developer/token-and-generator-apis.md"
     },
     {
@@ -161,7 +165,7 @@
       "source_id": "artblocks-final-three-2025",
       "status": 200,
       "title": "The Final Three: AB500 Comes Full Circle",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/artblocks-final-three-2025-excerpts.txt",
       "transcript_sha256": "sha256:269c2c0de2051ce350f12f91d355ba41f278b18bd3e7c4f895de75db365ac1c2",
       "url": "https://www.artblocks.io/articles/the-final-three-ab500-comes-full-circle"
@@ -186,7 +190,7 @@
       "source_id": "artblocks-first-generation-film-2025",
       "status": 200,
       "title": "We Had to Make a Film About The Chromie Squiggle",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/artblocks-first-generation-film-2025-excerpts.txt",
       "transcript_sha256": "sha256:9be0b3f248e9cba842fa8221cf3e3dfdd98c12f1c9841a6fa10aeca8f9801b24",
       "url": "https://www.artblocks.io/articles/we-had-to-make-a-film-about-chromie-squiggle"
@@ -262,7 +266,7 @@
       "source_id": "artblocks-inside-the-algorithm-niftyfifty-2025",
       "status": 200,
       "title": "Inside the Algorithm: A Journey Through Squiggle Metadata",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/artblocks-inside-the-algorithm-niftyfifty-2025-excerpts.txt",
       "transcript_sha256": "sha256:ea22ff8dd8ad96e07f897a3753c391075c9f099473f384d9f28ca0ccf6ba1c99",
       "url": "https://www.artblocks.io/articles/chromie-squiggle-algorithm-guide"
@@ -288,7 +292,7 @@
       "source_id": "artblocks-introducing-ab500-calderon-2025",
       "status": 200,
       "title": "Introducing Art Blocks 500",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/artblocks-introducing-ab500-calderon-2025-excerpts.txt",
       "transcript_sha256": "sha256:214f3bf1d3df7129abe2511930380b8efac8b211b3a3a6d7cdf4fa011105a911",
       "url": "https://www.artblocks.io/articles/art-blocks-500-complete-collection"
@@ -313,7 +317,7 @@
       "source_id": "artblocks-on-chromie-squiggle-2025",
       "status": 200,
       "title": "On Chromie Squiggle",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/artblocks-on-chromie-squiggle-2025-excerpts.txt",
       "transcript_sha256": "sha256:8aabe17536ecfbe95b6aadc41d9119a16fd5f32da7ec92a15e46ed5bb2322a17",
       "url": "https://www.artblocks.io/articles/on-chromie-squiggle"
@@ -340,9 +344,9 @@
       "source_id": "artblocks-the-link-a-home-for-generative-art-2021",
       "status": 200,
       "title": "A Home for Generative Art",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/artblocks-the-link-a-home-for-generative-art-2021-excerpts.txt",
-      "transcript_sha256": "sha256:1725e9e8b70b69259764ca197185d627334a902c355766b4947f62db5ea50c6e",
+      "transcript_sha256": "sha256:5ecc418ddf1df3181a811648264f42a733b883014a8857bd4e80a2ccd9193ac4",
       "url": "https://web.archive.org/web/20220326174302id_/https://medium.com/the-link-art-blocks/a-home-for-generative-art-f5e224e4b11"
     },
     {
@@ -367,9 +371,9 @@
       "source_id": "artblocks-three-year-qa-snowfro-2023",
       "status": 200,
       "title": "Art Blocks 3-Year Anniversary Q&A with Snowfro",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/artblocks-three-year-qa-snowfro-2023-excerpts.txt",
-      "transcript_sha256": "sha256:539bd23f9d6892cc56e83b4d7a91417055e3046e900884acbc87204af9c3f85a",
+      "transcript_sha256": "sha256:ad41c32ef3bd93e6c11ba60c511822fba89d3b8ed6723ab53773ac19c44a0c53",
       "url": "https://web.archive.org/web/20240301194124id_/https://www.artblocks.io/info/spectrum/art-blocks-3-year-anniversary-q-a-with-snowfro"
     },
     {
@@ -392,7 +396,7 @@
       "source_id": "artblocks-timeline",
       "status": 200,
       "title": "Art Blocks Timeline: From Code to Community",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the page as rendered in a browser (main element innerText), read after the page's scripts ran; the server HTML does not carry this text, so response_sha256 fixes the server HTML at fetch time, not the rendered text; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the page as rendered in a browser (main element innerText), read after the page's scripts ran; the server HTML does not carry this text, so response_sha256 fixes the server HTML at fetch time, not the rendered text; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/artblocks-timeline-excerpts.txt",
       "transcript_sha256": "sha256:45a31981d634be4e38c0c485b47a9e9ff9fd66bf73e83a51fb50df24bb49c0fe",
       "url": "https://www.artblocks.io/timeline"
@@ -497,9 +501,9 @@
       "source_id": "bright-moments-quarterly-snowfro-2022",
       "status": 200,
       "title": "100 Untitled Spaces by Snowfro (interview)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/bright-moments-quarterly-snowfro-2022-excerpts.txt",
-      "transcript_sha256": "sha256:7d5f645b0eb3d2c02bf52fd938de9985dc83940a1831d625c7dc9bd18753858d",
+      "transcript_sha256": "sha256:4f7830ac0ed1c6a23dbeefdced210d6e61121d4cf2154eec7206a1bb4c1e2729",
       "url": "https://www.brightmoments.io/quarterly/snowfro"
     },
     {
@@ -540,7 +544,7 @@
       "source_id": "coindesk-81-recipients-2023",
       "status": 200,
       "title": "Who Are the 81 Recipients of Snowfro's Latest Squiggle Mint?",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/coindesk-81-recipients-2023-excerpts.txt",
       "transcript_sha256": "sha256:d0e237f9f6eb77dca1abc12d4463e835e534136b2f6bf337f4cfbe6e489e9f8c",
       "url": "https://ca.finance.yahoo.com/news/81-recipients-snowfro-latest-squiggle-205712502.html"
@@ -576,7 +580,7 @@
       "source_id": "decrypt-calderon-origin-story-2022",
       "status": 200,
       "title": "From Ceramic Tiles to Generative NFTs: Art Blocks Founder's Origin Story",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/decrypt-calderon-origin-story-2022-excerpts.txt",
       "transcript_sha256": "sha256:c2b2d97129a38dce17ed8a6e25d59dd4cb05c2e805912e2aa2b40b07eff1f13f",
       "url": "https://decrypt.co/106659/from-ceramic-tiles-to-generative-nfts-art-blocks-founders-origin-story"
@@ -604,7 +608,7 @@
       "source_id": "decrypt-calderon-printing-squiggle-2024",
       "status": 200,
       "title": "How Art Blocks Founder Erick Calderon Approached Printing 'Chromie Squiggle'",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/decrypt-calderon-printing-squiggle-2024-excerpts.txt",
       "transcript_sha256": "sha256:555bfb05d1a98dfad73a38fdcb4322d16aa2f3881a88068d5b910b2b5e4cdc62",
       "url": "https://decrypt.co/212814/how-art-blocks-founder-erick-calderon-approached-printing-ch"
@@ -657,9 +661,9 @@
       "source_id": "lacma-unframed-calderon-9999-2024",
       "status": 200,
       "title": "Erick Calderon's Chromie Squiggle 9,999",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/lacma-unframed-calderon-9999-2024-excerpts.txt",
-      "transcript_sha256": "sha256:f910f8797fe32a486282a347a3f3d774927167b05be86b6c3ec72a91ecbf0ebc",
+      "transcript_sha256": "sha256:04762a538459518fe8395980f56b5ed5476b5345c949fca67333c13f5b5de01b",
       "url": "https://unframed.lacma.org/2024/08/21/erick-calderon%E2%80%99s-chromie-squiggle-9999"
     },
     {
@@ -694,7 +698,7 @@
       "source_id": "metaversalist-last-squiggles-2023",
       "status": 200,
       "title": "Erick Calderon (Snowfro) mints last Chromie Squiggles",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/metaversalist-last-squiggles-2023-excerpts.txt",
       "transcript_sha256": "sha256:e44ccc5ed0c3d163218bd3f196d1280a7101454fc302d8a56bba048dbf2c3df9",
       "url": "https://themetaversalist.beehiiv.com/p/erick-calderon-snowfro-mints-last-chromie-squiggles"
@@ -824,7 +828,7 @@
       "source_id": "nftculture-final-squiggles-2023",
       "status": 200,
       "title": "SnowFro Concludes an Era with the Final Chromie Squiggles Minting",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/nftculture-final-squiggles-2023-excerpts.txt",
       "transcript_sha256": "sha256:de7f4e8c0f6e3b084e570cff326d9ef1090f86a2605a8ceb3eb00c04e0fa23c5",
       "url": "https://www.nftculture.com/?p=17859"
@@ -852,7 +856,7 @@
       "source_id": "nftevening-snowfro-speaks-2022",
       "status": 200,
       "title": "Snowfro Speaks: The Art Blocks Founder on His Journey as a Web3 Artist",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/nftevening-snowfro-speaks-2022-excerpts.txt",
       "transcript_sha256": "sha256:951e8705039eaf8d3188628e293df4367d34d487b871c9e0829c4362ddfd1bd4",
       "url": "https://nftevening.com/snowfro-speaks-the-art-blocks-founder-on-his-journey-as-a-web3-artist/"
@@ -917,7 +921,7 @@
       "source_id": "outland-blake-finucane-2022",
       "status": 200,
       "title": "Blake Finucane (collector conversation)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/outland-blake-finucane-2022-excerpts.txt",
       "transcript_sha256": "sha256:66e507a15967fefd8e17b30669afc118f48ae9434986b413831f751cc4b6841c",
       "url": "https://web.archive.org/web/20230321112356id_/https://outland.art/blake-finucane/"
@@ -953,7 +957,7 @@
       "source_id": "right-click-save-acquisitions-2025",
       "status": 200,
       "title": "MoMA, the Whitney, and Centre Pompidou among institutions acquiring and commissioning works",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/right-click-save-acquisitions-2025-excerpts.txt",
       "transcript_sha256": "sha256:dd6fb71c0c1a82c3f1b9725a4a5131007b1454dae3a89bfa08c3a9ad542170b4",
       "url": "https://www.rightclicksave.com/article/digital-art-acquisitions-in-2025-moma-whitney-centre-pompidou"
@@ -979,7 +983,7 @@
       "source_id": "right-click-save-interview-snowfro-2022",
       "status": 200,
       "title": "An Interview with Snowfro",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/right-click-save-interview-snowfro-2022-excerpts.txt",
       "transcript_sha256": "sha256:eabad8e135ea51473060b1ae282c917e748357f7a6c559c3b211a0692395a76b",
       "url": "https://www.rightclicksave.com/article/an-interview-with-snowfro"
@@ -1004,7 +1008,7 @@
       "source_id": "sothebys-lot-chromie-squiggle-8376-2025",
       "status": 200,
       "title": "Chromie Squiggle #8376 (lot essay, Digital Art Day Auction)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/sothebys-lot-chromie-squiggle-8376-2025-excerpts.txt",
       "transcript_sha256": "sha256:95b1d2d279e6c7897652ce778c3753720daff850f4f6df54752aa31a1cdda507",
       "url": "https://www.sothebys.com/buy/13ba89e4-d706-4b15-9739-d81591a9344a/lots/97f25ef8-51e0-4390-bd37-615153e8b12b"
@@ -1028,7 +1032,7 @@
       "source_id": "sothebys-what-is-generative-art-2023",
       "status": 200,
       "title": "What Is Generative Art? A Quintessentially Modern Art Form",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/sothebys-what-is-generative-art-2023-excerpts.txt",
       "transcript_sha256": "sha256:d07999161eefb71c7b965669bcc7759a50a14fd19cbee386ea3f6d5d636adf33",
       "url": "https://www.sothebys.com/en/articles/generative-art-a-quintessentially-modern-art-form?locale=en"
@@ -1058,9 +1062,9 @@
       "source_id": "squiggledao-podcast-s2e8-snowfro-2024",
       "status": 200,
       "title": "S2E8 - Snowfro Founder of Art Blocks and Creator of the Chromie Squiggle",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-podcast-s2e8-snowfro-2024-excerpts.txt",
-      "transcript_sha256": "sha256:7078edf0107f3819b2091c4dcab097ca7fd4b048d131a90e606bdce584fa5c9b",
+      "transcript_sha256": "sha256:c4dfdb4a303b6d2ebe5db65e3cc8fd3d707912b7baf675eb16ab01a5b7600a10",
       "url": "https://www.buzzsprout.com/2244679/15791550"
     },
     {
@@ -1092,7 +1096,7 @@
       "source_id": "toledo-infinite-images-chromie-squiggle",
       "status": 200,
       "title": "Infinite Images: The Art of Algorithms, collection page Chromie Squiggle",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/toledo-infinite-images-chromie-squiggle-excerpts.txt",
       "transcript_sha256": "sha256:fb54e209d5db9dae0c752b037d00c1f356a1fa4e23346a6a058d7419a53650e9",
       "url": "https://infiniteimages.toledomuseum.org/collection/chromie-squiggle"
@@ -1117,7 +1121,7 @@
       "source_id": "toledo-infinite-images-chromie-squiggle-1458",
       "status": 200,
       "title": "Snowfro (Erick Calderon), Chromie Squiggle #1458 (exhibition label page)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/toledo-infinite-images-chromie-squiggle-1458-excerpts.txt",
       "transcript_sha256": "sha256:801d09bef75f4f661bf352b7f69464cf017991cbf285abbbf19e45a2c3087e12",
       "url": "https://infiniteimages.toledomuseum.org/artwork/chromie-squiggle-1458"
@@ -1142,7 +1146,7 @@
       "source_id": "toledo-infinite-images-chromie-squiggle-1698",
       "status": 200,
       "title": "Snowfro (Erick Calderon), Chromie Squiggle #1698 (exhibition label page)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/toledo-infinite-images-chromie-squiggle-1698-excerpts.txt",
       "transcript_sha256": "sha256:dfad87ca569b952d8ee8bff1b0857b897e447822c5022209218c8b0ca48e72e5",
       "url": "https://infiniteimages.toledomuseum.org/artwork/chromie-squiggle-1698"
@@ -1167,7 +1171,7 @@
       "source_id": "toledo-infinite-images-chromie-squiggle-2394",
       "status": 200,
       "title": "Snowfro (Erick Calderon), Chromie Squiggle #2394 (exhibition label page)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/toledo-infinite-images-chromie-squiggle-2394-excerpts.txt",
       "transcript_sha256": "sha256:685c725934b27f1cb04dcb82cd015a2daccaf09b20f3551f8693aa269a9e6c90",
       "url": "https://infiniteimages.toledomuseum.org/artwork/chromie-squiggle-2394"
@@ -1193,7 +1197,7 @@
       "source_id": "toledo-infinite-images-chromie-squiggle-2557",
       "status": 200,
       "title": "Snowfro (Erick Calderon), Chromie Squiggle #2557 (exhibition label page)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/toledo-infinite-images-chromie-squiggle-2557-excerpts.txt",
       "transcript_sha256": "sha256:c2873bace50a8adac38c9a3978ff65508ea8bcc1ae3799f0de8e714ff1043690",
       "url": "https://infiniteimages.toledomuseum.org/?p=273"
@@ -1218,7 +1222,7 @@
       "source_id": "toledo-infinite-images-chromie-squiggle-2685",
       "status": 200,
       "title": "Snowfro (Erick Calderon), Chromie Squiggle #2685 (exhibition label page)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/toledo-infinite-images-chromie-squiggle-2685-excerpts.txt",
       "transcript_sha256": "sha256:14224314e3b5ff36f5876080dbb5bb483ce7a1c5fb679403655ac81363afd44a",
       "url": "https://infiniteimages.toledomuseum.org/artwork/chromie-squiggle-2685"
@@ -1243,7 +1247,7 @@
       "source_id": "toledo-infinite-images-chromie-squiggle-4697",
       "status": 200,
       "title": "Snowfro (Erick Calderon), Chromie Squiggle #4697 (exhibition label page)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/toledo-infinite-images-chromie-squiggle-4697-excerpts.txt",
       "transcript_sha256": "sha256:2a8e02bbbedc82d3b10b6bcb449d339345161cdb6de61aa551eb5d2a4f0275c0",
       "url": "https://infiniteimages.toledomuseum.org/artwork/chromie-squiggle-4697"
@@ -1269,7 +1273,7 @@
       "source_id": "toledo-infinite-images-chromie-squiggle-7583",
       "status": 200,
       "title": "Snowfro (Erick Calderon), Chromie Squiggle #7583 (exhibition label page)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/toledo-infinite-images-chromie-squiggle-7583-excerpts.txt",
       "transcript_sha256": "sha256:9ff37b21f7dddb16754ae001af8ecea4178965bf5757c1018dadb2b26403c297",
       "url": "https://infiniteimages.toledomuseum.org/?p=169"
@@ -1294,7 +1298,7 @@
       "source_id": "toledo-infinite-images-chromie-squiggle-8064",
       "status": 200,
       "title": "Snowfro (Erick Calderon), Chromie Squiggle #8064 (exhibition label page)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/toledo-infinite-images-chromie-squiggle-8064-excerpts.txt",
       "transcript_sha256": "sha256:8bfbb0850678558704eda90e7bf98d98d799f6bf36cc074e6ffb0ddff1ed98b7",
       "url": "https://infiniteimages.toledomuseum.org/?p=265"
@@ -1319,7 +1323,7 @@
       "source_id": "toledo-infinite-images-chromie-squiggle-8929",
       "status": 200,
       "title": "Snowfro (Erick Calderon), Chromie Squiggle #8929 (exhibition label page)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/toledo-infinite-images-chromie-squiggle-8929-excerpts.txt",
       "transcript_sha256": "sha256:f660805f0f2ad6c124d2515a4526dfde48c755f7e36aae8dbaa061a15008e0aa",
       "url": "https://infiniteimages.toledomuseum.org/artwork/chromie-squiggle-8929"
@@ -1345,7 +1349,7 @@
       "source_id": "venus-over-manhattan-schloss-on-snowfro",
       "status": 200,
       "title": "Collecting Digital: Derek Schloss on Snowfro",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text via Python html.parser; script, style, noscript, template, svg and head content omitted; whitespace collapsed per line; e-mail addresses replaced; the HTML bytes are not retained because the page carries scripts; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/venus-over-manhattan-schloss-on-snowfro-excerpts.txt",
       "transcript_sha256": "sha256:e777632f6f41ac2e4c2a06fd4d56886c7a41e05d7adcfed5df26b0a9985088de",
       "url": "https://venusovermanhattan.com/digital-items/collecting-digital-derek-schloss-on-snowfro1"

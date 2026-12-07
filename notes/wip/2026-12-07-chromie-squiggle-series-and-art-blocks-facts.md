@@ -1,6 +1,6 @@
 # Chromie Squiggle series essay and Art Blocks project facts (7 December 2026)
 
-Status: active change note for branch `claude/artblocks-project-facts`.
+Status: active change note.
 
 ## What this change does
 
@@ -47,20 +47,19 @@ Third-party prose is kept as short excerpts only, quoted exactly, with each page
 
 ## Dependencies
 
-The essay rests on the Chromie Squiggle exhibition's data branch (`claude/squiggle-exhibition-data`) for four
-figures:
+The essay rests on the Chromie Squiggle exhibition's data change (PR #135) for four figures:
 - the sell-out times;
 - the 72 launch-day addresses;
 - the trait cross-check: 90,000 feature values and 37 SquiggleDAO counts;
 - the token set.
 
-The essay names that evidence in plain words. **Do not publish the essay until that branch is on main and these
+The essay names that evidence in plain words. **Do not publish the essay until that change is on main and these
 figures are checked against it.**
 
 ## Reviews
 
 - An independent fact review checked about 105 claims; its findings are applied.
-- The Museum language judge passed the essay at 9 and the other texts at 8.
+- The texts went through the Museum's language review, and its replacements are applied.
 
 ## Open
 

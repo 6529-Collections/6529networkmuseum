@@ -456,7 +456,7 @@
   "non_claims": [
     "Transcripts are Museum derivations; each page is the source.",
     "No transcript is a statement by the Museum; counts and prices are as the sources gave them on the date read.",
-    "Excerpt files keep only the passages the Museum cites, quoted exactly, each with its line number in the full transcript; the full pages and full transcripts are not retained. Each excerpt header gives the response sha256, so a page can be checked against an archived copy."
+    "Excerpt files keep only the passages the Museum cites, quoted exactly, each at most 40 words and each with its line number in the full transcript; the full pages and full transcripts are not retained. Each excerpt header gives the response sha256, so a page can be checked against an archived copy."
   ],
   "observed_on": "2026-12-06",
   "package": "chromie-squiggle-series-community",
@@ -529,7 +529,7 @@
         "The post is an introduction; it names no further trait families. Their definitions are in the Trait Explorer source."
       ],
       "title": "SquiggleDAO Curated Traits",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: the JSON part of the Arweave transaction response (multipart/form-data): content.title, content.timestamp, authorship.contributor, digest and content.body (Markdown) as stored; trailing spaces removed per line; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: the JSON part of the Arweave transaction response (multipart/form-data): content.title, content.timestamp, authorship.contributor, digest and content.body (Markdown) as stored; trailing spaces removed per line; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-mirror-curated-traits-arweave-excerpts.txt",
       "transcript_sha256": "sha256:a1abcddc28cf1e86c08ed19f83cafada1930dc6e5738a09ab97e26cd780c786a",
       "url": "https://arweave.net/qaiE_UPXnVNyoq10Jf3GArarUclJYrw6WQGhxxT2O94"
@@ -601,7 +601,7 @@
         "Calls the Chromie Squiggle \"the brilliant initial Art Blocks offering\"; 629 SQUIG holders and 232 Squiggles at that time."
       ],
       "title": "SquiggleDAO on Mirror: entries, with the Contribution Round 3 post",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: entries (publishedAtTimestamp, title, digest) and the Contribution Round 3 body (Markdown) read from the page's embedded __NEXT_DATA__ JSON; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: entries (publishedAtTimestamp, title, digest) and the Contribution Round 3 body (Markdown) read from the page's embedded __NEXT_DATA__ JSON; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-mirror-homepage-wayback-excerpts.txt",
       "transcript_sha256": "sha256:b01735db11dc65fc76efc14e74e457d196bbd854ac7e3637043a980a0ef13496",
       "url": "https://squiggledao.mirror.xyz/"
@@ -649,7 +649,7 @@
         "SQUIG was airdropped to members who entered before 11 April 2021; 658 addresses held it at the time."
       ],
       "title": "Announcing the SquiggleDAO Treasury Diversification Plan (Wayback capture 20230329095812)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-mirror-treasury-diversification-plan-excerpts.txt",
       "transcript_sha256": "sha256:5758a28a51e02376f703ff54d010015eabf6bb95615f646c312142f201a44ae3",
       "url": "http://web.archive.org/web/20230329095812id_/https://squiggledao.mirror.xyz/s5qbSYLsAfgfzn4xA2nNfiAXhsliYt7PNZuUADY2LAM"
@@ -687,7 +687,7 @@
         "Plans community-curated traits and squiggledao.com as the centre of all things Squiggle."
       ],
       "title": "The Future of SquiggleDAO (Wayback capture 20230329101540)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-mirror-future-of-squiggledao-excerpts.txt",
       "transcript_sha256": "sha256:9c9998853ed94772dd38ad289342a1357a8e6de28ffeab7ec3065a3e2966be0e",
       "url": "http://web.archive.org/web/20230329101540id_/https://squiggledao.mirror.xyz/V_ni-GOV8gkGJA5GUqK_f1bMWqrdaG9dPjnrOMoY-jo"
@@ -725,7 +725,7 @@
         "States that Hyper is a variant of the six types with the Spectrum attribute set to Hyper, with colour spread 0.5; 127 Squiggles had it in December 2022."
       ],
       "title": "Introducing Squiggle Sets (Wayback capture 20231210070113)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-mirror-squiggle-sets-excerpts.txt",
       "transcript_sha256": "sha256:dd84b39ecb35a89591979ce93fbf9950b292a97c4c2f27f5a431fcac0bfdf29a",
       "url": "http://web.archive.org/web/20231210070113id_/https://squiggledao.mirror.xyz/z_dgOz5DSaEQ4qlw1G_GC5qEuHcr2_Wk_bL3LIx-MX8"
@@ -765,7 +765,7 @@
         "Calls Squiggles the first long-form generative on-chain art and the first major 10k on-chain generative project to use a hash."
       ],
       "title": "SquiggleDAO homepage, \"Squiggles in Museums\"",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: text of the page as rendered in a Chromium browser pane (document text read after the page loaded), with site navigation omitted and the table rows joined with \" | \"; the capture time was not instrumented beyond the date; the HTTP response recorded here was fetched separately within the same hour; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: text of the page as rendered in a Chromium browser pane (document text read after the page loaded), with site navigation omitted and the table rows joined with \" | \"; the capture time was not instrumented beyond the date; the HTTP response recorded here was fetched separately within the same hour; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-com-home-excerpts.txt",
       "transcript_sha256": "sha256:0664b97a98a3e07693d924e4491e22f81bea4cd799b115dc7a9b7921500c6825",
       "url": "https://www.squiggledao.com/en"
@@ -810,7 +810,7 @@
         "Lists SquiggleDAO museum placements: MoMA, ICA Miami, Toledo Museum of Art."
       ],
       "title": "About SquiggleDAO",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: text of the page as rendered in a Chromium browser pane (document text read after the page loaded), with site navigation omitted and the table rows joined with \" | \"; the capture time was not instrumented beyond the date; the HTTP response recorded here was fetched separately within the same hour; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: text of the page as rendered in a Chromium browser pane (document text read after the page loaded), with site navigation omitted and the table rows joined with \" | \"; the capture time was not instrumented beyond the date; the HTTP response recorded here was fetched separately within the same hour; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-com-about-excerpts.txt",
       "transcript_sha256": "sha256:042f2519dfbfa8fc3f6742b927cfd8e9f47402e35a017ba69d44105b705d156f",
       "url": "https://www.squiggledao.com/en/about"
@@ -853,7 +853,7 @@
         "Only one combination of colour spread, segments and steps gives a Perfect Spectrum; two give a Full Spectrum."
       ],
       "title": "Learn: The Chromie Squiggle",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: text of the page as rendered in a Chromium browser pane (document text read after the page loaded), with site navigation omitted and the table rows joined with \" | \"; the capture time was not instrumented beyond the date; the HTTP response recorded here was fetched separately within the same hour; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: text of the page as rendered in a Chromium browser pane (document text read after the page loaded), with site navigation omitted and the table rows joined with \" | \"; the capture time was not instrumented beyond the date; the HTTP response recorded here was fetched separately within the same hour; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-com-learn-excerpts.txt",
       "transcript_sha256": "sha256:a81d8b01a55b9b2bb9507d6a86b05b10692f4ad64eba4430d352ac4fe9a8b832",
       "url": "https://www.squiggledao.com/en/learn"
@@ -945,9 +945,9 @@
         "Ties the community traits to the script's values: steps (50, 200 or 1,000 by type), segments (12-20), colour spread (5-50; Hyper 0.5), height (3 or 4), start and end colour, segment colour and the background presets."
       ],
       "title": "Trait Explorer definitions (the site's trait dictionary)",
-      "transcript_method": "the trait dictionary object in the site's JavaScript chunk, parsed per entry into key, name, category, order, visibility, description and intro paragraphs; template-literal whitespace collapsed; JSX element and class-name tokens dropped. The same text appears on each trait page at https://www.squiggledao.com/traits/<key> (checked for doubleSpectrum in the browser)",
+      "transcript_method": "excerpts of the trait dictionary: only the definitions the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: the trait dictionary object in the site's JavaScript chunk, parsed per entry into key, name, category, order, visibility, description and intro paragraphs; template-literal whitespace collapsed; JSX element and class-name tokens dropped. The same text appears on each trait page at https://www.squiggledao.com/traits/<key> (checked for doubleSpectrum in the browser); its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-trait-definitions.txt",
-      "transcript_sha256": "sha256:db061fcbb6cabbe063975c112f454a8daaf88221aaace0cba4c304d532ba8de6",
+      "transcript_sha256": "sha256:44c896bee366a2adc9d9e46802b0663ead8c95eb344d957b6195ec0f6a499604",
       "url": "https://www.squiggledao.com/_next/static/immutable/chunks/0hl7bb0lqi35o.js"
     },
     {
@@ -1017,7 +1017,7 @@
         "S1E1 (8 Sep 2023) features VonMises, \"The Minter of 100's of Squiggles\"."
       ],
       "title": "SquiggleDAO Podcast (RSS feed)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: RSS 2.0 parsed with xml.etree: channel title, link, author and description; each item's title, pubDate, iTunes season and episode, link and duration, and the description with HTML tags removed and entities decoded; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: RSS 2.0 parsed with xml.etree: channel title, link, author and description; each item's title, pubDate, iTunes season and episode, link and duration, and the description with HTML tags removed and entities decoded; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-podcast-rss-excerpts.txt",
       "transcript_sha256": "sha256:efd9f8c2341f13d1693ce5da4dcd26d7c7d35fded29f9f6ab825e31c563167c5",
       "url": "https://feeds.buzzsprout.com/2244679.rss"
@@ -1078,7 +1078,7 @@
         "First issue: announces the Curated Traits series, #1 \"Doubles, Triples and Rainbows\"."
       ],
       "title": "The SquiggleDAO Times - 000",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-000-excerpts.txt",
       "transcript_sha256": "sha256:0028aa5d8f46e8ac5ee4bebbb5d033a4b1c6081beece9eb80c1a0ff9c0a42f11",
       "url": "https://squiggledao1.substack.com/p/copy-the-squiggledao-times-test3"
@@ -1116,7 +1116,7 @@
         "Reports that Snowfro will donate the final Squiggle, #9999, to LACMA."
       ],
       "title": "The SquiggleDAO Times - 001",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-001-excerpts.txt",
       "transcript_sha256": "sha256:d8e486abd4a619924d1fdda877cb7a41d0753610e31306c57f30c07a92eb8fdb",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-001"
@@ -1149,7 +1149,7 @@
         "Curated Traits #3: Monochromes and Rainbows; Artacle adds SquiggleDAO Curated Traits filtering."
       ],
       "title": "The SquiggleDAO Times - 002",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-002-excerpts.txt",
       "transcript_sha256": "sha256:2790c342d5bf8348a0da13c4ee16595cd847d9f9fc5ff12137d7d3203f3d7746",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-002"
@@ -1182,7 +1182,7 @@
         "Curated Traits #4: Rainbows, Shorties, XLs, 2-3-5% and Talls; #5: Twins announced."
       ],
       "title": "The SquiggleDAO Times - 003",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-003-excerpts.txt",
       "transcript_sha256": "sha256:229d1832552a8ae7c1ab158532dd41f8cc0fc3f9403dbcc18fd517e83e759991",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-003"
@@ -1220,7 +1220,7 @@
         "Reproduces a collector's post on choosing a Squiggle as a profile picture."
       ],
       "title": "The SquiggleDAO Times - 004",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-004-excerpts.txt",
       "transcript_sha256": "sha256:8f9f4d3322d1ec690dc6dc822f5df14cda718ee3acda6c1a774198289faa5f2f",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-004"
@@ -1253,7 +1253,7 @@
         "#9998 to go to a commemorative project; #9999, the last mint, known for months to be going to LACMA."
       ],
       "title": "The SquiggleDAO Times - 011",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-011-excerpts.txt",
       "transcript_sha256": "sha256:4856c7237745f710a880386530a40b312bb27137eebb63c1cd714044f15f1da8",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-011"
@@ -1290,7 +1290,7 @@
         "Adds a \"Squiggles in Museums\" section to squiggledao.com; splits the Trait Explorer into Artist and Community modes with input from Snowfro and Derek Edwards."
       ],
       "title": "The SquiggleDAO Times - 015",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-015-excerpts.txt",
       "transcript_sha256": "sha256:633f96bb7f91a20ad36bfc606325e550eaa2a7e58446eed1967a31aaa8ee721f",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-015"
@@ -1328,7 +1328,7 @@
         "First Squiggle-backed loan on 20 March 2021 (#7236)."
       ],
       "title": "SquiggleDAO and Zharta Make History",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-zharta-make-history-excerpts.txt",
       "transcript_sha256": "sha256:62d5583daeabd7a77d2e346bf69020873d63143093e0007b5d80cd3cbf4b5093",
       "url": "https://squiggledao1.substack.com/p/squiggledao-and-zharta-make-history"
@@ -1362,9 +1362,9 @@
         "#4584 shown at the Francisco Carolinum, Linz, in Art of Punk, curated by SquiggleDAO."
       ],
       "title": "The SquiggleDAO Times - 22",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-22-excerpts.txt",
-      "transcript_sha256": "sha256:8fc0407ba66b9cc17d8e44e7ea741c8565754a16d2de26a09c219c0ae60a2f17",
+      "transcript_sha256": "sha256:0fd765ad5490a5be33bbed21d4d2dcb9c5c7348e41b3b86fb5a7e4fe305069fe",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-22"
     },
     {
@@ -1399,7 +1399,7 @@
         "Announces SquiggleDAO's gift to ICA Miami as the first by a DAO to a museum; the museum initiative began in 2023; ICA Miami is the fourth publicly announced museum with a Squiggle. The token is not named."
       ],
       "title": "The SquiggleDAO Times - Special Museum Edition",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-special-museum-excerpts.txt",
       "transcript_sha256": "sha256:517518ce9da41bef17ee1eee981771e44a67c1e667cc3f32e62bbb30371e565c",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-special-museum"
@@ -1432,7 +1432,7 @@
         "Repeats: first DAO to donate a Squiggle to a museum, ICA Miami."
       ],
       "title": "The SquiggleDAO Times - 23",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-23-excerpts.txt",
       "transcript_sha256": "sha256:2f0531e8215a0490640218117260cde8aa97204e1a3f3b641dceb266e3ef2ff9",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-23"
@@ -1465,7 +1465,7 @@
         "#9999 on view at LACMA; SquiggleDAO visits the 6529 Museum in the metaverse and admires its Squiggles."
       ],
       "title": "The SquiggleDAO Times - 24",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-24-excerpts.txt",
       "transcript_sha256": "sha256:3d183aef47db400f9617fb1d022cb86fc29c0a73bbe693485fd7ef036f4c836a",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-24"
@@ -1502,7 +1502,7 @@
         "Announces the placement of a Squiggle with the Francisco Carolinum, the DAO's first international placement; the issue gives the token as #4584 in its heading and #4585 in its text."
       ],
       "title": "The SquiggleDAO Times - 27",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-27-excerpts.txt",
       "transcript_sha256": "sha256:71d513627b8adad68628a13ef4ce8b5f5fe8ffede50a97d58a0adf0b47ceeb24",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-27"
@@ -1535,7 +1535,7 @@
         "SquiggleDAO and OpenSea host a community visit, with Snowfro, to #9999 at LACMA."
       ],
       "title": "The SquiggleDAO Times - 28",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-28-excerpts.txt",
       "transcript_sha256": "sha256:2844ca71475d3a558912ca2f0abd5c2e063f27aa9e9165b24827253319a8a58d",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-28"
@@ -1568,7 +1568,7 @@
         "Announces a placement with Nxt Museum, Amsterdam; reports the LACMA community tour with Snowfro."
       ],
       "title": "The SquiggleDAO Times - 29",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggledao-times-29-excerpts.txt",
       "transcript_sha256": "sha256:8d6b32dfd26d2364970497a5385d024a5044d48a70c66b1d3e93a50bd6412523",
       "url": "https://squiggledao1.substack.com/p/the-squiggledao-times-29"
@@ -1608,7 +1608,7 @@
         "Art Blocks repeats SquiggleDAO's account: grassroots start in March 2021, $8M VC-backed, over 330 Squiggles, and first DAO to donate an artwork to a museum in 2024."
       ],
       "title": "SquiggleDAO | Art Blocks (partner page)",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/artblocks-partner-squiggledao-excerpts.txt",
       "transcript_sha256": "sha256:8fa1a681cb8213f0037f3613d4dc904d958365d2dae35fd05de705ebf88d8ddd",
       "url": "https://www.artblocks.io/partners/squiggledao"
@@ -1828,7 +1828,7 @@
         "Its Discord, X, Substack and OpenSea links point to SquiggleDAO's accounts; the page does not state how the Foundation and the DAO are related."
       ],
       "title": "Squiggle Foundation homepage",
-      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
+      "transcript_method": "excerpts of the visible text: only the passages the Museum cites, quoted exactly, each at most 40 words; the full page is not retained. Line numbers refer to the full transcript, made as follows: visible text of the HTML response via Python html.parser; script, style, noscript, template and svg content omitted; image alt text kept as [image: ...]; whitespace collapsed per line; blank-line runs collapsed; its line count and sha256 are in the excerpt header",
       "transcript_path": "derived/squiggle-foundation-home-excerpts.txt",
       "transcript_sha256": "sha256:0ffea4a588da5e4d5fb33e2126c286b2d4b6e7d211389971056947a25c604c40",
       "url": "https://www.squigglefoundation.org/"

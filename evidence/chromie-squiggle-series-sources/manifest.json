@@ -19,6 +19,20 @@
     {
       "byte_mode": "raw",
       "media_type": "text/plain; charset=utf-8",
+      "path": "derived/artblocks-docs-legacy-features-script-excerpts.txt",
+      "sha256": "1a2dd8d0f5013851c8002b15e37ddbf73d4a5f433bac02a169fd744777eda96d",
+      "size": 915
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
+      "path": "derived/artblocks-docs-token-and-generator-apis-excerpts.txt",
+      "sha256": "e01976a90343e32e9545a0fb00506adeb154b59060994f0724e647f36c6c0e5a",
+      "size": 1019
+    },
+    {
+      "byte_mode": "raw",
+      "media_type": "text/plain; charset=utf-8",
       "path": "derived/artblocks-final-three-2025-excerpts.txt",
       "sha256": "269c2c0de2051ce350f12f91d355ba41f278b18bd3e7c4f895de75db365ac1c2",
       "size": 1120
@@ -55,15 +69,15 @@
       "byte_mode": "raw",
       "media_type": "text/plain; charset=utf-8",
       "path": "derived/artblocks-the-link-a-home-for-generative-art-2021-excerpts.txt",
-      "sha256": "1725e9e8b70b69259764ca197185d627334a902c355766b4947f62db5ea50c6e",
-      "size": 2280
+      "sha256": "5ecc418ddf1df3181a811648264f42a733b883014a8857bd4e80a2ccd9193ac4",
+      "size": 1868
     },
     {
       "byte_mode": "raw",
       "media_type": "text/plain; charset=utf-8",
       "path": "derived/artblocks-three-year-qa-snowfro-2023-excerpts.txt",
-      "sha256": "539bd23f9d6892cc56e83b4d7a91417055e3046e900884acbc87204af9c3f85a",
-      "size": 1339
+      "sha256": "ad41c32ef3bd93e6c11ba60c511822fba89d3b8ed6723ab53773ac19c44a0c53",
+      "size": 1066
     },
     {
       "byte_mode": "raw",
@@ -76,8 +90,8 @@
       "byte_mode": "raw",
       "media_type": "text/plain; charset=utf-8",
       "path": "derived/bright-moments-quarterly-snowfro-2022-excerpts.txt",
-      "sha256": "7d5f645b0eb3d2c02bf52fd938de9985dc83940a1831d625c7dc9bd18753858d",
-      "size": 1982
+      "sha256": "4f7830ac0ed1c6a23dbeefdced210d6e61121d4cf2154eec7206a1bb4c1e2729",
+      "size": 1428
     },
     {
       "byte_mode": "raw",
@@ -111,8 +125,8 @@
       "byte_mode": "raw",
       "media_type": "text/plain; charset=utf-8",
       "path": "derived/lacma-unframed-calderon-9999-2024-excerpts.txt",
-      "sha256": "f910f8797fe32a486282a347a3f3d774927167b05be86b6c3ec72a91ecbf0ebc",
-      "size": 2368
+      "sha256": "04762a538459518fe8395980f56b5ed5476b5345c949fca67333c13f5b5de01b",
+      "size": 2012
     },
     {
       "byte_mode": "raw",
@@ -181,8 +195,8 @@
       "byte_mode": "raw",
       "media_type": "text/plain; charset=utf-8",
       "path": "derived/squiggledao-podcast-s2e8-snowfro-2024-excerpts.txt",
-      "sha256": "7078edf0107f3819b2091c4dcab097ca7fd4b048d131a90e606bdce584fa5c9b",
-      "size": 3844
+      "sha256": "c4dfdb4a303b6d2ebe5db65e3cc8fd3d707912b7baf675eb16ab01a5b7600a10",
+      "size": 2806
     },
     {
       "byte_mode": "raw",
@@ -270,20 +284,6 @@
     },
     {
       "byte_mode": "raw",
-      "media_type": "text/markdown; charset=utf-8",
-      "path": "raw/artblocks-docs-legacy-features-script.md",
-      "sha256": "6a11fe52147e6a82abbc222c53b14a7f52c42493d2b5973be55fab7d16b8659e",
-      "size": 2722
-    },
-    {
-      "byte_mode": "raw",
-      "media_type": "text/markdown; charset=utf-8",
-      "path": "raw/artblocks-docs-token-and-generator-apis.md",
-      "sha256": "5ad0965c3735b5cfbedad3f48c1218a0f5cbb9a69913b28e6017fa59e9b9a1e9",
-      "size": 5492
-    },
-    {
-      "byte_mode": "raw",
       "media_type": "application/json",
       "path": "raw/artblocks-graphql-held-tokens-request.json",
       "sha256": "d4fb576b4fb1f758002849c6ab764bfd9bc83ba755ef8fce0b711d9a6430ebec",
@@ -333,5 +333,5 @@
     }
   ],
   "hash_algorithm": "sha256",
-  "summary_sha256": "sha256:b1d08a9abcc312dc8080835f2c9d49717b776722092c88c6d03877b60fd3f870"
+  "summary_sha256": "sha256:4f565bf8118de2cf5d859fd7ec872a5de24822e882c49185d9d497f614dd7908"
 }

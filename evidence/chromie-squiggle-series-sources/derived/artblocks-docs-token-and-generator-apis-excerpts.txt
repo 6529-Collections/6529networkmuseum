@@ -1,0 +1,13 @@
+Excerpts of a third-party page: only the passages the Museum cites, quoted exactly. The full page is not retained.
+Title: Token & Generator APIs
+Publisher: Art Blocks Docs
+URL: https://docs.artblocks.io/developer/token-and-generator-apis.md
+Final URL: https://docs.artblocks.io/developer/token-and-generator-apis.md
+Observed at: 2026-12-06T22:55:18.175Z
+Response sha256: sha256:5ad0965c3735b5cfbedad3f48c1218a0f5cbb9a69913b28e6017fa59e9b9a1e9
+Full response (not retained): Markdown, 121 lines, 5492 bytes
+Each passage starts with its line number in the response body; the transcript method is in summary.json.
+
+[line 11] | Ethereum     | `1`      |
+[line 19] Returns the ERC-721 token metadata for a given Art Blocks token, conforming to the OpenSea metadata standard.
+[line 25] | `https://token.artblocks.io/{chainID}/{contractAddress}/{tokenID}` | [https://token.artblocks.io/1/0x99a9b7c1116f9ceeb1652de04d5969cce509b069/385000000](https://token.artblocks.io/1/0x99a9b7c1116f9ceeb1652de04d5969cce509b069/385000000) |
