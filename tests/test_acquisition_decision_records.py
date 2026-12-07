@@ -49,6 +49,13 @@ RECORD_IDS = {
     "1052714": "6529NM-GOV-1052714-STATUS",
     "1052812": "6529NM-GOV-1052812-ADOPTION",
 }
+# A record whose status rests on a later read than its package's: serial -> (package, projection).
+LATER_READS = {
+    "1052714": (
+        "evidence/waves/museum-wave-governance-2026-12-07-complaint-cards",
+        "projections/drop-d91dc46f-68f3-4879-bb78-bf369ae52046.json",
+    ),
+}
 REGISTER = ROOT / "records/governance/decisions.json"
 DROP_ID = "00000000-0000-4000-8000-000000000001"
 
@@ -77,6 +84,10 @@ class AcquisitionDecisionRecordTests(unittest.TestCase):
                     payload = record["payload"]
                     self.assertEqual(payload["record_id"], record_id)
                     self.assertEqual(payload["decision_id"], f"6529NM-GOV-{serial}")
+                    if serial in LATER_READS:
+                        self.assertEqual(payload["source"]["drop_id"], row["drop_id"])
+                        self.assertEqual(payload["proposal_text_sha256"], row["part_content"]["sha256"])
+                        continue
                     self.assertEqual(payload["source"]["status"], row["drop_type"])
                     if row["drop_type"] == "WINNER":
                         self.assertEqual(payload["decision_status"], "adopted")
@@ -122,6 +133,27 @@ class WaveScopeTests(unittest.TestCase):
             "winning_context": {"place": 1, "decision_time": 1778083200000},
             "created_at": 1777718769376,
         }
+
+    def test_open_vote_rests_on_its_later_read(self) -> None:
+        for serial, (package, projection_rel) in LATER_READS.items():
+            with self.subTest(serial=serial):
+                record_id = RECORD_IDS.get(serial, f"6529NM-GOV-{serial}")
+                payload = json.loads((ROOT / f"records/governance/{record_id}.json").read_text(encoding="utf-8"))["payload"]
+                projection_path = ROOT / package / projection_rel
+                projection = json.loads(projection_path.read_text(encoding="utf-8"))
+                self.assertEqual(projection["payload_sha256"], canonical_sha256(projection["payload"]))
+                voting = projection["payload"]["submission_context"]
+                self.assertEqual(voting["status"], "ACTIVE")
+                self.assertTrue(voting["voting"]["is_open"])
+                self.assertIsNone(projection["payload"]["winning_context"])
+                self.assertEqual(payload["decision_status"], "open")
+                self.assertEqual(payload["source"]["status"], "OPEN")
+                self.assertEqual(payload["effective_at"], projection["observed_at"])
+                self.assertEqual(payload["source"]["status_observed_at"], projection["observed_at"])
+                self.assertEqual(payload["source"]["status_evidence_uri"], projection["source_url"])
+                self.assertEqual(projection["payload"]["content_sha256"], payload["proposal_text_sha256"])
+                refs = {ref["uri"]: ref["sha256"] for ref in payload["evidence_refs"]}
+                self.assertEqual(refs[BLOB + f"{package}/{projection_rel}"], sha256_file(projection_path))
 
     def test_main_stage_drop_needs_the_main_stage_wave(self) -> None:
         row = decision_summary(DROP_ID, None, self.drop, wave_id=MAIN_STAGE_WAVE_ID)
