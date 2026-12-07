@@ -1,0 +1,41 @@
+{
+  "canonicalization": "Hash the payload object only as UTF-8 JSON with recursively lexicographically sorted object keys, source-order arrays, compact separators, preserved Unicode, and no trailing newline.",
+  "evidence_type": "WAVE_DROP_PUBLIC_SAFE_PROJECTION",
+  "exclusion_note": "Public-safe projection of a live v2 drops-API read. The retained payload keeps only the drop identity, Wave, submission status, voting totals, place and the content digest. It excludes the author, Wave creator and all profile fields, wallet addresses, media and every other field. The raw response bytes are not retained; raw_response records their SHA-256 and size.",
+  "observed_at": "2026-12-07T22:05:34.254Z",
+  "package_id": "museum-wave-governance-2026-12-07-complaint-cards",
+  "payload": {
+    "content_sha256": "sha256:32f702895b306f063186b117197d6e633438f3b6561a89865ffbfb889580bacb",
+    "content_utf8_bytes": 3202,
+    "created_at": "2026-06-02T15:21:49.459Z",
+    "created_at_api_value": 1780413709459,
+    "drop_id": "d91dc46f-68f3-4879-bb78-bf369ae52046",
+    "drop_type": "SUBMISSION",
+    "is_signed": true,
+    "serial_no": 1052714,
+    "submission_context": {
+      "status": "ACTIVE",
+      "voting": {
+        "current_calculated_vote": 2807782,
+        "is_open": true,
+        "place": 6,
+        "predicted_final_vote": 2807782,
+        "total_votes_given": 2807782,
+        "voters_count": 20
+      }
+    },
+    "wave_id": "5f207393-5418-4a75-8738-e40edb44a94d",
+    "wave_name": "6529 Network Museum",
+    "winning_context": null
+  },
+  "payload_sha256": "sha256:8556e22e69130eebaf257bab4ce82695c5f4e04f43603da2ff6be4a4bb7c170c",
+  "raw_response": {
+    "http_status": 200,
+    "media_type": "application/json",
+    "reason": "The response contains profile objects with wallet addresses.",
+    "retention": "not_retained",
+    "sha256": "sha256:fc7210cabc8a54ef7afa2b21d4dfba92264b5d1b81892f6b5f58a465331d1b0c",
+    "size": 8826
+  },
+  "source_url": "https://api.6529.io/api/v2/drops/d91dc46f-68f3-4879-bb78-bf369ae52046"
+}

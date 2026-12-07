@@ -117,7 +117,7 @@
     "reviewer"
   ],
   "governance_source_statuses": ["WINNER", "PARTICIPATORY", "OPEN", "CLOSED", "UNKNOWN"],
-  "decision_statuses": ["adopted", "not_adopted", "active", "superseded", "observed"],
+  "decision_statuses": ["adopted", "not_adopted", "open", "active", "superseded", "observed"],
   "program_statuses": ["draft", "active", "open_call", "selection_complete", "acquisition_in_progress", "complete", "closed"],
   "outcome_statuses": ["selected", "not_selected", "withdrawn", "pending_verification"],
   "acquisition_methods": ["donation", "purchase", "bequest", "exchange", "transfer"],

@@ -4,9 +4,9 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9a677b0cd753c7517b166833786fc274bf3aa7d76582d13f07ba524a859bf50f"
+      "digest": "0x92ba8062501931c322d092378a8af3dfbefbe3b200789f883884fa18e4ab48a6"
     },
-    "effectiveAt": 1795975071,
+    "effectiveAt": 1796681134,
     "recordType": "GOVERNANCE_DECISION",
     "schemaId": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
     "signatureHash": {
@@ -19,7 +19,7 @@
     "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/records/governance/6529NM-GOV-1052714-STATUS.json"
   },
   "payload": {
-    "authority_effect": "On 2 June 2026 a proposal in the Museum's Wave asked the 6529 Network to bring The Complaint Cards (not) by 6529 within the Collection's scope and to accept gifts of them, from 6529complaints.eth or others, without a further vote on the collection. The Network has not adopted it. When the 6529 API was read on 29 November 2026, the proposal had no decision; 20 people had voted on it.",
+    "authority_effect": "On 2 June 2026 a proposal in the Museum's Wave asked the 6529 Network to bring The Complaint Cards (not) by 6529 within the Collection's scope and to accept gifts of them, from 6529complaints.eth or others, without a further vote on the collection. The vote is open. When the 6529 API was read on 7 December 2026, twenty voters had taken part, and the TDH for the proposal, less the TDH against it, stood at 2,807,782. To be adopted, it must reach 69,000,000 TDH and stay at or above that for twenty-four hours.",
     "constructor": {
       "id": "claude-code-task:museum-register-catch-up-2026-11-29",
       "observed_at": "2026-11-29T18:15:00Z",
@@ -27,16 +27,24 @@
     },
     "created_at": "2026-11-29T18:15:00Z",
     "decision_id": "6529NM-GOV-1052714",
-    "decision_status": "not_adopted",
-    "effective_at": "2026-11-29T17:57:51.156Z",
+    "decision_status": "open",
+    "effective_at": "2026-12-07T22:05:34.254Z",
     "evidence_refs": [
       {
         "evidence_class": "B",
-        "label": "Vote result from the Museum's Wave, read from the 6529 API on 29 November 2026; profiles and wallet addresses removed",
-        "notes": "20 voters; no decision. At the reading, 17:57 UTC, the API gave the proposal's status as participatory. The Museum's register, a snapshot of 1 August 2026, records the proposal as participatory, with no adopted effect at the snapshot, and keeps that entry as recorded.",
-        "observed_at": "2026-11-29T17:57:51.156Z",
-        "sha256": "sha256:34c9920ca527f3bf35d5f517685cae9799c404b1396870a7bbabf2443902688c",
-        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-11-29-june-decisions/projections/drop-d91dc46f-68f3-4879-bb78-bf369ae52046.json"
+        "label": "Vote status from the Museum's Wave, read from the 6529 API on 7 December 2026; profiles and wallet addresses removed",
+        "notes": "Twenty voters; no decision yet. At the reading, 22:05 UTC, the API gave the proposal's status as “ACTIVE”, with voting open. The TDH for it, less the TDH against, was 2,807,782, sixth in the Wave. The Wave's threshold is 69,000,000 TDH, held for twenty-four hours.",
+        "observed_at": "2026-12-07T22:05:34.254Z",
+        "sha256": "sha256:fbee1d414e920440bdb2290dceb2fe52aacf086083cd3931a1bfee6cdce22fff",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/waves/museum-wave-governance-2026-12-07-complaint-cards/projections/drop-d91dc46f-68f3-4879-bb78-bf369ae52046.json"
+      },
+      {
+        "evidence_class": "B",
+        "label": "Vote tally from the 6529 API, read on 6 December 2026: every voter, while voting was open",
+        "notes": "The tally gives the proposal's status as “ACTIVE”, with voting open: twenty voters, 11,837,051 TDH for and 9,029,269 against.",
+        "observed_at": "2026-12-06T20:55:48Z",
+        "sha256": "sha256:5486f0f22356b92196024e7d5a6bc55612ce324724f03b5ea6a06d5e45ebaf35",
+        "uri": "https://github.com/6529-Collections/6529networkmuseum/blob/main/evidence/wave-vote-tallies-2026-12-06/tallies/6529NM-GOV-1052714.json"
       },
       {
         "evidence_class": "B",
@@ -47,8 +55,8 @@
         "notes": "Its SHA-256 matches the one the governance register holds for this proposal."
       }
     ],
-    "observed_at": "2026-11-29T17:57:51.156Z",
-    "payload_sha256": "sha256:8374a935dfaf2abe06c216e15fa2f1e7a7e69c6bfa0ed400b099b1af74ff9f77",
+    "observed_at": "2026-12-07T22:05:34.254Z",
+    "payload_sha256": "sha256:5cf3533324f2b83691aca52ee6a38f2d920807e0342959910dc234b23bd415ab",
     "proposal_text_sha256": "sha256:32f702895b306f063186b117197d6e633438f3b6561a89865ffbfb889580bacb",
     "record_id": "6529NM-GOV-1052714-STATUS",
     "record_status": "review_pending",
@@ -63,9 +71,9 @@
     "schema_id": "0x827c7884fb3f81237d80446e7185c5f4c019eb2a559e8a7727b7230e1e069206",
     "source": {
       "drop_id": "d91dc46f-68f3-4879-bb78-bf369ae52046",
-      "status": "PARTICIPATORY",
-      "status_evidence_uri": "https://api.6529.io/api/drops/d91dc46f-68f3-4879-bb78-bf369ae52046",
-      "status_observed_at": "2026-11-29T17:57:51.156Z",
+      "status": "OPEN",
+      "status_evidence_uri": "https://api.6529.io/api/v2/drops/d91dc46f-68f3-4879-bb78-bf369ae52046",
+      "status_observed_at": "2026-12-07T22:05:34.254Z",
       "uri": "https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=d91dc46f-68f3-4879-bb78-bf369ae52046",
       "wave_serial": "1052714"
     },
