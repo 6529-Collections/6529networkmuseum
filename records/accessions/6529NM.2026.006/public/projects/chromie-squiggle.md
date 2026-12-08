@@ -149,7 +149,7 @@ The Squiggle began as a demonstration, and it still demonstrates. Each token sho
 ## Revision note
 
 - **1.0.0, 7 December 2026:** Initial series essay. It adds project-level context to the [study of the script](../chromie-squiggle-project.md) and the [object entry](../6529NM.2026.006.01.md), and does not supersede them or the accession records.
-- **1.1.0, 7 December 2026:** VonMises is spelt as MoMA’s credit line spells it. The public-mint sentence sets the 9,037 tokens the contract records before the pause beside Art Blocks’ nine thousand. The thirty-seven SquiggleDAO names now include rules on the token number and the mint date as well as the hash. The sentences on the order of the first mints and on the still image are reworded. Quotation marks and apostrophes are typographic, and multi-signature is hyphenated.
+- **1.1.0, 7 December 2026:** VonMises is spelt as MoMA’s credit line spells it. The public-mint sentence sets the 9,037 tokens the contract records before the pause beside Art Blocks’ nine thousand. The thirty-seven SquiggleDAO names now include rules on the token number and the mint date as well as the hash. The sentences on the order of the first mints and on the still image are reworded, and a sentence on the ribbing is cut. Quotation marks and apostrophes are typographic, and multi-signature is hyphenated.
 
 ---
 
