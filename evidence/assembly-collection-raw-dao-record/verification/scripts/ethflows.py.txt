@@ -1,0 +1,33 @@
+"""Decode plain ETH flows of a tx: direct value, Safe execTransaction (incl. MultiSend), Disperse."""
+from eth_abi import decode
+EXEC = "6a761202"; MULTI = "8d80ff0a"; DISP = "e63d38ed"
+SUCCESS = "0x442e715f626346e8c54381002da614f62bee8d27386535b2521ec8540898556e"
+def _inner(frm, to, value, data, op, out):
+    data = data or b""
+    if value: out.append((frm, to.lower(), value))
+    sel = data[:4].hex()
+    if sel == MULTI:
+        (packed,) = decode(["bytes"], data[4:])
+        i = 0
+        while i < len(packed):
+            o = packed[i]; t = "0x" + packed[i+1:i+21].hex(); v = int.from_bytes(packed[i+21:i+53], "big"); n = int.from_bytes(packed[i+53:i+85], "big"); d = packed[i+85:i+85+n]
+            _inner(frm, t, v, d, o, out); i += 85 + n
+    elif sel == DISP:
+        rec, vals = decode(["address[]", "uint256[]"], data[4:])
+        for a, v in zip(rec, vals): out.append((to.lower(), a.lower(), v))
+def flows(tx, receipt):
+    """Return list of (from, to, wei)."""
+    out = []
+    if receipt.get("status") != "0x1": return out
+    data = bytes.fromhex(tx["input"][2:]); frm = tx["from"].lower(); to = (tx["to"] or "").lower(); val = int(tx["value"], 16)
+    if data[:4].hex() == EXEC:
+        args = decode(["address", "uint256", "bytes", "uint8", "uint256", "uint256", "uint256", "address", "address", "bytes"], data[4:])
+        ok = any(lg["topics"] and lg["topics"][0] == SUCCESS and lg["address"].lower() == to for lg in receipt["logs"])
+        if val: out.append((frm, to, val))
+        if ok: _inner(to, args[0], args[1], args[2], args[3], out)
+    elif data[:4].hex() == DISP:
+        rec, vals = decode(["address[]", "uint256[]"], data[4:])
+        for a, v in zip(rec, vals): out.append((to, a.lower(), v))
+    else:
+        if val: out.append((frm, to, val))
+    return out

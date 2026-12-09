@@ -32,7 +32,7 @@ The ten *WHO WE ARE* portraits, by eight photographers among them Josip Artukovi
 
 ## Provenance
 
-HugoFaz, who took part in the curation, wrote in the Museum Wave on 5 November 2026 that RAW DAO acquired most of the works in 2021 and 2022, and that the catalogue corresponds to the RAW DAO collection; the attribution rests on his account. Assembly held the group later. When Assembly was winding down, punk6529 bought all 160 tokens from it to keep the collection together and gave them to the Museum as one unrestricted gift. The Museum keeps the name Assembly Collection for the group.
+The chain shows that 130 of the 160 works passed through the vault of RAW DAO, a DAO of collectors and photographers. Of these, 128 entered it in 2021 and 2022. HugoFaz, who took part in RAW's curation, wrote in the Museum Wave on 5 November 2026 that RAW had acquired most of the works, and his record of RAW gives each work's route. RAW's curation committees and its members' Community Curation rounds chose 91, by the record's inference from dates, payments and the forum's nominations for all but one. By RAW's own posts, it bought 25 outside the rounds and five at its founding. Seven came as deposits, airdrops or a gift, and two by routes unknown. The Museum checked the chain, and did not check RAW's posts or its forum. RAW voted to dissolve in 2023 and sold the works in January 2025 to the address from which they later came to punk6529, inferred to be Assembly's. The other thirty works reached that address by other routes. When Assembly was winding down, punk6529 bought all 160 tokens from it to keep the collection together and gave them to the Museum as one unrestricted gift. The Museum keeps the name Assembly Collection for the group. The [account of the gift](gift-and-acquisition.md) gives RAW DAO's history, from Hugo Faz's record and the Museum's check of it against the chain.
 
 ## Comparisons
 
@@ -42,7 +42,7 @@ De Middel staged *The Afronauts* to look like reportage, and the Magnum photogra
 
 Other collectors chose these works, and one photograph shows little of a photographer with a long career. Many of the pictures were published in books and exhibited as prints, and other institutions already study them. The gift cost the Museum nothing, but each of the 160 works needs a catalogue record. Fifty-two of the tokens sit on OpenSea's shared storefront contract, whose metadata OpenSea serves from its own API; their condition depends on that service.
 
-What the Museum can add is each photograph's history as an NFT: who issued the token, when, and who held it before punk6529 gave it. The earlier owners are not yet traced. That history is the Museum's subject, here and across the Collection: how photographers issued their work on Ethereum and found collectors for it.
+What the Museum can add is each photograph's history as an NFT: who issued the token, when, and who held it before punk6529 gave it. Each work's entry now traces it, from the token's first owner to the Museum. That history is the Museum's subject, here and across the Collection: how photographers issued their work on Ethereum and found collectors for it.
 
 ## Photography in the Collection
 
@@ -50,6 +50,6 @@ The Assembly Collection is the largest gift the Museum has received; before it, 
 
 ## Publication details
 
-Published by the 6529 Network Museum on 29 November 2026. Research to 29 November 2026. The account draws on the works, on Museum Wave proposal 1623969 with its case, countercase and response, and on the Wave discussion that followed.
+Published by the 6529 Network Museum, version 1, 29 November 2026; version 2, 9 December 2026, gives RAW DAO's part from the chain, Snapshot and Hugo Faz's record and traces each work's earlier owners. Research to 29 November 2026, and 9 December 2026 for version 2. The account draws on the works, on Museum Wave proposal 1623969 with its case, countercase and response, on the Wave discussion that followed, and on Hugo Faz's record of RAW DAO.
 
-Suggested citation: 6529 Network Museum, “The Assembly Collection,” version 1, 29 November 2026.
+Suggested citation: 6529 Network Museum, “The Assembly Collection,” version 2, 9 December 2026.

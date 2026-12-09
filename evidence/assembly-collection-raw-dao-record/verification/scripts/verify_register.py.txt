@@ -1,0 +1,84 @@
+import sys, csv, json, re, collections, os
+from chain import rpc_batch, parse_nft_transfers, parse_erc20, RECORD, RESULTS
+
+VAULT = "0xf9ff406304e9075d93a2328ce4550b87e0757a10"
+FEAE = "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f"
+OPER = "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4"
+SOCIAL = "0x6daa633c23615a29471defafae351727867e7dad1".replace("defafae", "deafae")
+MUSEUM = "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+rows = list(csv.DictReader(open(os.path.join(RECORD, "data", "register-by-work.csv"), encoding="utf-8")))
+txs = set()
+for r in rows:
+    for k in ("entry_tx", "exit_tx", "museum_delivery_tx", "sale_tx"):
+        for h in re.findall(r"0x[0-9a-fA-F]{64}", r[k]):
+            txs.add(h.lower())
+    for h in re.findall(r"0x[0-9a-fA-F]{64}", r["onward_path"]):
+        txs.add(h.lower())
+txs = sorted(txs)
+rec = dict(zip(txs, rpc_batch([("eth_getTransactionReceipt", [h]) for h in txs])))
+txo = dict(zip(txs, rpc_batch([("eth_getTransactionByHash", [h]) for h in txs])))
+blocks = sorted({int(r["blockNumber"], 16) for r in rec.values() if r and "blockNumber" in r})
+bts = dict(zip(blocks, rpc_batch([("eth_getBlockByNumber", [hex(b), False]) for b in blocks])))
+import datetime
+def tdate(h):
+    b = int(rec[h]["blockNumber"], 16)
+    return datetime.datetime.fromtimestamp(int(bts[b]["timestamp"], 16), datetime.timezone.utc)
+print("txs", len(txs), "receipts missing", sum(1 for h in txs if not rec[h] or "__error__" in (rec[h] or {})))
+def moves(h):
+    r = rec.get(h)
+    if not r or "logs" not in r: return []
+    return parse_nft_transfers(r["logs"])
+def find(h, contract, tid, frm=None, to=None):
+    for m in moves(h):
+        if m["contract"] == contract.lower() and m["token_id"] == tid and (frm is None or m["from"] == frm.lower()) and (to is None or m["to"] == to.lower()):
+            return m
+    return None
+results = []
+counts = collections.Counter()
+for r in rows:
+    c = r["contract"]; tid = int(r["token_id"]) if r["token_id"] else None
+    rid = r["row_id"]; res = {"row_id": rid, "title": r["title"], "artist": r["artist"], "museum": r["museum_object_id"], "checks": {}}
+    if tid is None:
+        res["checks"]["entry"] = "no token id"; results.append(res); continue
+    # entry
+    h = r["entry_tx"].lower()
+    to_expect = VAULT if r["group"] == "RAW Main Vault" else FEAE
+    m = find(h, c, tid, to=to_expect)
+    if m and m["from"] == r["from_address"].lower():
+        d = tdate(h).strftime("%Y-%m-%d %H:%M:%S UTC")
+        res["checks"]["entry"] = "ok" if d == r["date_in_utc"] else f"ok-token/date {d} vs {r['date_in_utc']}"
+    elif m:
+        res["checks"]["entry"] = f"FROM DIFF chain {m['from']} vs {r['from_address']}"
+    else:
+        alt = [x for x in moves(h) if x["contract"] == c.lower() and x["token_id"] == tid]
+        res["checks"]["entry"] = f"NOT FOUND to {to_expect[:8]}; moves of token in tx: {[(x['from'][:8], x['to'][:8]) for x in alt]}"
+    # exit
+    if r["exit_tx"]:
+        h = r["exit_tx"].lower()
+        m = find(h, c, tid, frm=VAULT, to=r["exit_recipient"])
+        if m:
+            d = tdate(h).strftime("%Y-%m-%d")
+            res["checks"]["exit"] = "ok" if d == r["exit_date"] else f"ok-token/date {d} vs {r['exit_date']}"
+        else:
+            alt = [x for x in moves(h) if x["contract"] == c.lower() and x["token_id"] == tid]
+            res["checks"]["exit"] = f"NOT FOUND vault->{r['exit_recipient'][:8]}; {[(x['from'][:8], x['to'][:8]) for x in alt]}"
+    # delivery
+    if r["museum_delivery_tx"]:
+        h = r["museum_delivery_tx"].lower()
+        m = find(h, c, tid, frm=SOCIAL, to=MUSEUM)
+        res["checks"]["delivery"] = "ok" if m else "NOT FOUND social->museum"
+    # onward path hops with explicit tx
+    for hop in re.findall(r"(0x[0-9a-fA-F]{8,40})>(0x[0-9a-fA-F]{8,40})[^|]*?tx (0x[0-9a-fA-F]{64})", r["onward_path"]):
+        frm, to, h = hop
+        mm = [x for x in moves(h.lower()) if x["contract"] == c.lower() and x["token_id"] == tid and x["from"].startswith(frm.lower()[:10]) and x["to"].startswith(to.lower()[:10])]
+        res["checks"].setdefault("onward_tx_hops", []).append("ok" if mm else f"NOT FOUND {frm[:8]}>{to[:8]} {h[:10]}")
+    for k, v in res["checks"].items():
+        vals = v if isinstance(v, list) else [v]
+        for x in vals:
+            counts[(k, x.split(" ")[0])] += 1
+    results.append(res)
+for k, v in sorted(counts.items()): print(k, v)
+for res in results:
+    bad = {k: v for k, v in res["checks"].items() if (isinstance(v, str) and v != "ok") or (isinstance(v, list) and any(x != "ok" for x in v))}
+    if bad: print(res["row_id"], res["title"][:40], bad)
+json.dump(results, open(os.path.join(RESULTS, "register-tx-check.json"), "w", encoding="utf-8"), indent=1)

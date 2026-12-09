@@ -1,0 +1,728 @@
+{
+ "byte_mode": "raw",
+ "hash_algorithm": "sha256",
+ "record_type": "6529NM_ASSEMBLY_RAW_DAO_RECORD_EVIDENCE",
+ "method": {
+  "record": {
+   "repository": "hugofaz-art/assembly-collection-record",
+   "commit": "843ff9b96da5ffe8810002bc3a1a538b6d2c4284",
+   "read": "GitHub REST API, git trees and git blobs at the commit; each file's git blob SHA-1 recomputed from the bytes",
+   "read_at": "2026-12-09T19:48:25Z/2026-12-09T19:48:34Z"
+  },
+  "wave": {
+   "api": "https://api.6529.io/api/v2/drops/",
+   "authentication": "none; the public, unauthenticated API"
+  },
+  "verification": "verification/verification.md"
+ },
+ "entries": [
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/README.md",
+   "sha256": "9ca95a2758c5cbeb254ea0e83aa35328a405fd512ae3bb791bfba5ea7170a372",
+   "size": 1952,
+   "source_path": "README.md",
+   "git_blob_sha1": "035d6a60596a02e9c576628944e31a282bb9d9ee",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/035d6a60596a02e9c576628944e31a282bb9d9ee"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/appendix-a-votes.md",
+   "sha256": "100b09487e68b039b9dc2263f4d60415e6b2c4e2b4feea3cb0eb640fe31d9068",
+   "size": 45046,
+   "source_path": "appendix-a-votes.md",
+   "git_blob_sha1": "89dfe86aaa42f30c5bb2f5ce24d85bdc710aa2d2",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/89dfe86aaa42f30c5bb2f5ce24d85bdc710aa2d2"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/appendix-b-register.md",
+   "sha256": "ef4f3c769b6806a62e09ebacf5b773630e0268fc0e06f9272e9d6fddbcc210b2",
+   "size": 229707,
+   "source_path": "appendix-b-register.md",
+   "git_blob_sha1": "5232a40bf05d6e87b1c01755fc4118a5c60741c1",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/5232a40bf05d6e87b1c01755fc4118a5c60741c1"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/csv; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/data/register-by-work.csv",
+   "sha256": "8d1c7a61293ccbb857461ca670ce9f5e6c0dc736798cb7ebf4fd556382c02566",
+   "size": 454595,
+   "source_path": "data/register-by-work.csv",
+   "git_blob_sha1": "ed35f53cc208ae7533aa06bd739013a4f62417ce",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/ed35f53cc208ae7533aa06bd739013a4f62417ce"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/csv; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/data/spam-airdrops.csv",
+   "sha256": "4177acdc3513aa464a33d8a5fa14bb70f4203590d35a17f3a3ff4f873686d9a9",
+   "size": 3141,
+   "source_path": "data/spam-airdrops.csv",
+   "git_blob_sha1": "73fe46a9d6116fdf7b956ab71cf7e6fb76bbc226",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/73fe46a9d6116fdf7b956ab71cf7e6fb76bbc226"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/csv; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/data/votes-all.csv",
+   "sha256": "116fdba852dcb07cec1ba63249636e8de96c2b3c822c68bdd9481bd942347149",
+   "size": 194005,
+   "source_path": "data/votes-all.csv",
+   "git_blob_sha1": "0e9fb326e8e8e48dcf2cc3c0de4a55c6083eb2a4",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/0e9fb326e8e8e48dcf2cc3c0de4a55c6083eb2a4"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/essay.md",
+   "sha256": "46ead975ff9f43fdeb7b79a49284ed02d0fc66ab379b7626747fce3ddcff6472",
+   "size": 49839,
+   "source_path": "essay.md",
+   "git_blob_sha1": "55f45e2130a157b59074494801248f2d4d16ceab",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/55f45e2130a157b59074494801248f2d4d16ceab"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/METHOD.md",
+   "sha256": "84034d09ebd37dec1d1169b26ee537d4fec1bed6ed5c8fb06c827bc915188c0e",
+   "size": 18513,
+   "source_path": "method/METHOD.md",
+   "git_blob_sha1": "b89cfb9c3a963f822e429adfa6b1d77872adc2e1",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/b89cfb9c3a963f822e429adfa6b1d77872adc2e1"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/base.py.txt",
+   "sha256": "3996a2c43a2347d9bf3d0f26caae03dd96c22cc54c2602d990e24c33a37613c2",
+   "size": 1698,
+   "source_path": "method/scripts/base.py",
+   "git_blob_sha1": "9d91b0de53f9e42a576bedf7c00be3911e8510b1",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/9d91b0de53f9e42a576bedf7c00be3911e8510b1"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/build_register.py.txt",
+   "sha256": "4ab7e222efdba61e911e3662fca7ca79e9b95cc47eab8753cb16819438cdee23",
+   "size": 19580,
+   "source_path": "method/scripts/build_register.py",
+   "git_blob_sha1": "fc131b9ac37590b4f046eeb09d58b0cabaac3b92",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/fc131b9ac37590b4f046eeb09d58b0cabaac3b92"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/curation.py.txt",
+   "sha256": "f8cf15719a77d312fc70943e9ad143f7b3ff672e086d873f7ec5c86c1b7101ea",
+   "size": 19542,
+   "source_path": "method/scripts/curation.py",
+   "git_blob_sha1": "42029eb9fb6f8d276463cf178ed3ebd7197cd059",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/42029eb9fb6f8d276463cf178ed3ebd7197cd059"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/engine.py.txt",
+   "sha256": "2ac918ee337740e081a2b182bd1a8829cae30c0e70cd507c6bee2f63fba1d2f1",
+   "size": 1459,
+   "source_path": "method/scripts/engine.py",
+   "git_blob_sha1": "7292225f52fe7ccc997fe867bf29a8d68f54d00f",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/7292225f52fe7ccc997fe867bf29a8d68f54d00f"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/fetch.py.txt",
+   "sha256": "74f0a23ead8b0db88beb9a018ba47ddff2f8e4619a38d2bfd88501da77b8fa01",
+   "size": 1099,
+   "source_path": "method/scripts/fetch.py",
+   "git_blob_sha1": "b1e9aaf7bc2daf7dc4262776381b9ee46344a807",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/b1e9aaf7bc2daf7dc4262776381b9ee46344a807"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/gen_votacoes.py.txt",
+   "sha256": "e1913ff8fd47f1787bb4fe354f73f2e8fcc8d323c105ce740ecef3a9ff05407a",
+   "size": 5713,
+   "source_path": "method/scripts/gen_votacoes.py",
+   "git_blob_sha1": "b6f264772ccd05b60c1a1265355931794822b89c",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/b6f264772ccd05b60c1a1265355931794822b89c"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/payments.py.txt",
+   "sha256": "c1884d60acffffb3527dd65ad77bbd3e713f70fb39d3551f15368caae585bb9d",
+   "size": 1933,
+   "source_path": "method/scripts/payments.py",
+   "git_blob_sha1": "7614a8f8d4efa518ee313d24424d5f3bb8f1314d",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/7614a8f8d4efa518ee313d24424d5f3bb8f1314d"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/pull_addr.py.txt",
+   "sha256": "1883dd6346680528f872895367cdfa378d8395be15634dac3b0510e16b3136a2",
+   "size": 937,
+   "source_path": "method/scripts/pull_addr.py",
+   "git_blob_sha1": "b2f19365ca4a6b0028d28de2397bb5bfc4f4e1e3",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/b2f19365ca4a6b0028d28de2397bb5bfc4f4e1e3"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/pull_addrs.py.txt",
+   "sha256": "8f2baa5201d2dec1a815e9a0a0b88e976f54685ce10854a1e2933fa83dd226dc",
+   "size": 470,
+   "source_path": "method/scripts/pull_addrs.py",
+   "git_blob_sha1": "dbe14398ef0c0d415a58345c32d7d0f14bad636e",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/dbe14398ef0c0d415a58345c32d7d0f14bad636e"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/pull_entries.py.txt",
+   "sha256": "5ffa9c61e732c33e13cc4970e615de7845d60d4de3c6954a75f4b05fd85f6310",
+   "size": 358,
+   "source_path": "method/scripts/pull_entries.py",
+   "git_blob_sha1": "f33990dffac647e439a77fd08af7d5bea151ef15",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/f33990dffac647e439a77fd08af7d5bea151ef15"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/pull_inst.py.txt",
+   "sha256": "832a51c33eb9428c53a6997da5107806e60ff13cf5ebef3282644febc043e261",
+   "size": 1057,
+   "source_path": "method/scripts/pull_inst.py",
+   "git_blob_sha1": "014ffe8fbe8fee33bbd7e2da6c7e6112d821c34d",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/014ffe8fbe8fee33bbd7e2da6c7e6112d821c34d"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/snap.py.txt",
+   "sha256": "5f1da54f99ae36afb29ec3b7b7bb6fd487c867a82132c2373d551bfd71c6b05b",
+   "size": 1667,
+   "source_path": "method/scripts/snap.py",
+   "git_blob_sha1": "858508a3d902ddf2b9e170a164ade69743f24516",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/858508a3d902ddf2b9e170a164ade69743f24516"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/scripts/write_md.py.txt",
+   "sha256": "7e751e5ec2ea5612cb63073bd9486a7e067a23dd9ec0b99af2868f19c1b6b85b",
+   "size": 4402,
+   "source_path": "method/scripts/write_md.py",
+   "git_blob_sha1": "7b23e3d69b8e83b029471ce1244b0d5227c8601b",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/7b23e3d69b8e83b029471ce1244b0d5227c8601b"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/843ff9b96da5ffe8810002bc3a1a538b6d2c4284/method/votacoes-pt.md",
+   "sha256": "b68ad5fcd822cca72339c3654a1f72742a62a89d0b2141d9f6eaa76124cbb569",
+   "size": 67144,
+   "source_path": "method/votacoes-pt.md",
+   "git_blob_sha1": "0cb6731d25ce6449ee47ed6aaf8d9810bfbbbe30",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/0cb6731d25ce6449ee47ed6aaf8d9810bfbbbe30"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/raw/chain/scan-all.ndjson",
+   "sha256": "056ebf1b8b8c5e5c878f12ddd01509273f5af9539631be9beeda97b1fbdd015b",
+   "size": 532787
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/github/tree-843ff9b96da5ffe8810002bc3a1a538b6d2c4284.json",
+   "sha256": "843f15361be92b36ecf2df5fb03ab0d4b88e5d42c7e72aa0185a1e8a0c40b00e",
+   "size": 6454
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/proposals-fingerprints.eth.json",
+   "sha256": "2b236437c74c60c68b0fd0f3ab95bc9de4f704f72572e81c4717f84a075eb3d5",
+   "size": 17513
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/proposals-rawdao.eth.json",
+   "sha256": "3d8bce735baa2433bb76f55220d46c0c8e03069030d681d7efdb3ae73e047545",
+   "size": 77313
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/queries.json",
+   "sha256": "b7c0c274a3e7e361b9e04c574b3ba2a3fc75ec01889f4bbea93768442a07bc9e",
+   "size": 672
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x0b7e56a939ec50a9a1e6a52dd06521b8c1f5caebb33dc11582340c3fe7922bec.json",
+   "sha256": "528fc3836ed8e715f5d58a7cf7dea5d91e9218ae906b93776c5180d78c0945a3",
+   "size": 8056
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x12e284f4598f60cf37667c9a69b8930d12ac5f88b45b95c66b2537ec540de628.json",
+   "sha256": "46b72385beffc0befcd754410a0c84cd9a651457089fe377566f913974d680a8",
+   "size": 4280
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x13889ea2cdcff745440aac8a7491b74bdab76be23ffa6e7ba0ac1e17abc07e43.json",
+   "sha256": "3538ad36a351f3d23f0aef0f06cd7c489d24dfcec4416e67fee2115d4f895cef",
+   "size": 8216
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x33b97e3cbc26478ec169157154b7373b0377b156076c6613fdb8dbc0b7973466.json",
+   "sha256": "a470659b92469bf164732ca6f26245cbe7e989551d1c29aa6ff1975c8d97da03",
+   "size": 7503
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x446a3f7ca4820a2f608f5df8795a1ce459c9c734d5c83771380bea240344c97f.json",
+   "sha256": "5cdd195e06f8c357f3267b8e16ec3b170f62de97cb0b85aa9b98dee9b65b920b",
+   "size": 2740
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x45e6586aee8183ef584d96000577f283ec1f0552c21389ece3a30314f7fe42c8.json",
+   "sha256": "99623ce837d9131b1578b4a95720ff84ec62f6ccdb2c1caaf7abab8c30f645d5",
+   "size": 4496
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x4eb7766e68116f0d184e6a5bcbc18bc7ffba74fdc5050928ffb6cd089cfd4507.json",
+   "sha256": "e561c1d9f4eaaa5e763a1f6a389c78912473e98b1fe6078aa5b602b25583d6fb",
+   "size": 4858
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x59e0a450f59ed564d147f24be7fbd9e403ebcd5b9b0944ba3bb7c4dfdb40635e.json",
+   "sha256": "1a13bffb263152805fd2e8fc8d3fff87bc6b1e9957d7677bebd483f0e6d1e35b",
+   "size": 5722
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x62c3af8af914a4b848c816478338ca6f820570522964484ec7fad9d8bc652b21.json",
+   "sha256": "1723cd0f761234c870820944b011d32061db9ba3c2c1e85134bc15cb4af8e107",
+   "size": 1662
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x6605e5e45e20a7d47f92581bfeee9e00a5edcb658e1082f9d1dba7028aa46d2f.json",
+   "sha256": "81ca49e75fa4a8b38c1697e1b24ea47d941ff6bd2259f3427dd178750dde5f22",
+   "size": 3811
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x6bdebced6131f23211c303ba711fab411db8536146b7c4d381262d9e95880e9c.json",
+   "sha256": "b9d2d8245ab9615621ff43d6f421020dd90bb452b912a84e9514adee700fa088",
+   "size": 5377
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x7557361395ae034c5446d995a680d4ce3e4aea136b18e34ff92337cff512d7a4.json",
+   "sha256": "b184b26c5077bd658f99aecd103f321b5f094b24742769142199055a0c6a76b1",
+   "size": 4021
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x8241d6010c1c7c1429b6ccf04df1a3561a1b6fbde335b9d854947e4737980b04.json",
+   "sha256": "303b48982a249df262710ab75ce3602c1ba4d8a6e877f44044fc9c55fc999ef7",
+   "size": 4836
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x824d5acba039bffe7e522006a0b5b5d1417bf178116a844e5b6fdbe36587a783.json",
+   "sha256": "453c7f5ee70f6d92f19ce14a9fbed369e79a9d9e14e4b2319daf341394293a9a",
+   "size": 3677
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x852d76a54c244f219359e737e37d46bb64ee260b88c33a36260a012ca19d2c5a.json",
+   "sha256": "8afb57723315ea192ffb7338a7923bff51a204c6c1cd0f8c20b56ac566deb23e",
+   "size": 6331
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0x88971baa0eb7e29fafe152d9f63a602fa865962dc9559bd3ee68db9ff93afa31.json",
+   "sha256": "b597b9afdcd18f317dfd9be5eeddd4e1012795b2f6e537b133db1fca786c79ec",
+   "size": 10459
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0xb84372008b9a1a57bcf94d82c1c2f5ab88b83a81f9009ea0d9cfab4cd0f4f491.json",
+   "sha256": "8d2362b20f0d165ef257974a096815a86f1d82b25edcd9ad6aea7573f2517fb7",
+   "size": 3343
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0xbd4db353bdb0456223780fd34936edaf5fd1a0a1dc91f132ad6ca9e4c7598ef0.json",
+   "sha256": "e4a5f600af73a0295022f21965115ee6d3094be58341f45cf442d74fd6101aa9",
+   "size": 6109
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0xc441dfe46337f1ba02c2cfdc2063e3ce868fe11234411a280cf8e711bbfe60ff.json",
+   "sha256": "2cc8a40da6d9656689b4b5c919b4795a6face0081a1115dcfa081ac1c989536d",
+   "size": 6588
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0xc904fea99acc810ea199b2a2357e24cf74fd9541fa92717b8db17159628665d2.json",
+   "sha256": "ad8adcae4b53d9638462969376318e041a57f91a67c6e317a25e575464290d0c",
+   "size": 11457
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0xd0645b0dc95f7f10186a83346498f347edcd5d2ed104315642bf228fa91cc672.json",
+   "sha256": "af72b9950e001d273cafae07e74c8171d697c2c75d2337d821d3c746ece3c361",
+   "size": 5037
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0xd13b9e8022b85262cf515c925f36792ce17054e6f68844318dceebdecade497a.json",
+   "sha256": "99ceb99423bd3ceef1ebb17225c033333926e7ff3720d4dc8b41b7b48560cc6d",
+   "size": 9650
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0xe6edac623adb7d5548b5e755f4cb53e1a4e4b300771b976b507c5b523ba38659.json",
+   "sha256": "d162adfab307e51736329f678160ecda11d6bff052f7442ed5eb4f3db8c6990a",
+   "size": 9274
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0xef1d58e2aa72eb0b62be952754142bed42682e7c60421de9560c12a3795218b3.json",
+   "sha256": "e0f2c2082908ec5c7b798eaa8255eaad539672e8471273b8e09624421d0cb776",
+   "size": 2010
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0xf8910665c86bb473d3048506b91dcc100bd91eed4eea38d074fd2a2befeb663d.json",
+   "sha256": "e3c76ffdbaf8ac19b95cc0a25b45cdafac12b2176d9ea1099ed3b4a02a3a3155",
+   "size": 1847
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0xf980545e9e1f4b8a3e98f7eb70926e6c12ab18a916cde7820c39d726c94c3061.json",
+   "sha256": "8b0f6b23ac08a4f6b52346d8f8c683f28c879275ad2492567fa8c9fdc4c6d318",
+   "size": 10778
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-0xfbed7f33da1f473265d282a0a38d9f0734d65e5d1df9a1cc9dda7c3446806c59.json",
+   "sha256": "078d338b60281b18e0cdea16a15d2acdfd75f04fa08afccc6d81bc6a2c3cdc77",
+   "size": 13220
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-QmPjqdJMGBUAVG9khaXjmt17kMfJTUEguFrhj2yz3Rh3jk.json",
+   "sha256": "094e1bb9e4c6a1439f63e1988e8342470a28f5d27a45c2d22d0c95fd00f0f2c7",
+   "size": 7755
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-QmS4ZwcBKQwskL9e4et1qBSzd5JSJfU97u2K1HEoQ5eHSw.json",
+   "sha256": "cc464ce21350072786d062cca926aa3d44b009d9ecfdf83a03ef59d7cb5a0cdb",
+   "size": 7110
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/votes-QmTsdUfB6f3unx89Ph1uZq2pez6k6LPwYSAqeHNXYLNvC5.json",
+   "sha256": "2d0eb27d2fabc33166268024ba023e8fdc4da4ff9273d4cb03f39679bd726a20",
+   "size": 3771
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/discrepancy-checks.json",
+   "sha256": "dd903c09a36592579cafe93c181e9377ac2de7f7c7d3fdbeb64e58a0493fddd7",
+   "size": 263490
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/legs.json",
+   "sha256": "31239b7769345b5b6e4f2140e6239a53783ecfd2e5217ad08eba30c6c405f81b",
+   "size": 68032
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/liquidation-check.json",
+   "sha256": "0ae3abd04ac47a7508e5c2d6fd623e66862ea770f268181d649f2ae4130b0874",
+   "size": 14586
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/nonraw-paths.json",
+   "sha256": "9bef6235fca1a7a4dd3ef0cf986586ab4d5ffb1c0aae0a8ddbe250429f2b11c3",
+   "size": 51866
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/path-check.json",
+   "sha256": "230b519dae34bcbf307613c19f2660e4cbe96447864c3d3270c901975e065ed8",
+   "size": 13270
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/payments-check.json",
+   "sha256": "cce372214b7f79365a8723d841384ac7afff88bb448b05f5b428895cb627d90d",
+   "size": 389
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/raw-custody.json",
+   "sha256": "c85226ba44cc334deb99c2cdd020266fe6032513848f996b12472696c3032189",
+   "size": 270791
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/raw-paths.json",
+   "sha256": "2b2217202e8d7b60d924f73784a2d45b7b63830d93b8d1e223a4bf8570d92f8e",
+   "size": 356308
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/register-tx-check.json",
+   "sha256": "98c93997433d0fbe2554af7ec2c8b7827ef0fc5dd3183eccd8b3aa1e8fddf8d9",
+   "size": 37457
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/scan-analysis.json",
+   "sha256": "36844144faba30c2a03950084baba48f5cd5634e5308b1a84419791e0be2e659",
+   "size": 699
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/votes-compare.json",
+   "sha256": "f595515b2a13508568a1b8348650ed863c0ac3351092d368b845dc0bfb45d8bb",
+   "size": 14275
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/analyze_scan.py.txt",
+   "sha256": "40dfa4123e84a724396cddce1d1107cc2dbc4937f492feedfb77b53c3b5fd8ff",
+   "size": 5502
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/blockscout_txs.py.txt",
+   "sha256": "dd10ad855c9ae9ca53b82bcb6464de3d8e6fa078c7b2afeece032f68447486cb",
+   "size": 457
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/chain.py.txt",
+   "sha256": "f76e58407c939b9f5cdba06b4e7bf2bd261a05c96e7a3b6332f1f2409ddc6d38",
+   "size": 5880
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/compare_raw_custody.py.txt",
+   "sha256": "c445214bf537df62623e27d4d34672c579e43be29ce986e197b2bb6d7e4c209b",
+   "size": 3194
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/compare_votes.py.txt",
+   "sha256": "800a4b55c9e669393d06f97c28d1b9d898bd8ecb35e6b7ff102fd0f292fb96c5",
+   "size": 3868
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/discrepancy_checks.py.txt",
+   "sha256": "687eb534f46b86c5b91b5de81a5d631888966180a2fe1a2dcea341a6f568bc5f",
+   "size": 5662
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/ethflows.py.txt",
+   "sha256": "220e866f6d805c63f32b57ca10313b9f5a4ba22877d637c7af2f53b89bf0585f",
+   "size": 1803
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/findblock.py.txt",
+   "sha256": "01c3b47f61c4d6166de9fa51444de1dc603ba3b02d0b915684845b8994a2606c",
+   "size": 480
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/legs.py.txt",
+   "sha256": "7a677e63ae05d1a8e82dd8b8bfa9fc42a9a71cff95ca0d93771123c7afc8f530",
+   "size": 2627
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/scan_logs.py.txt",
+   "sha256": "84a2983952e72179542b5dbbd07e3cc8dd7030e0b26cd15431fbe143d1fd432a",
+   "size": 1662
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/snapshot.py.txt",
+   "sha256": "f8cfba507404a6ef87e0fce02ce417292f9111b76e87bbb0dc61530abd96646d",
+   "size": 2570
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/verify_liquidation.py.txt",
+   "sha256": "848bef552262c2585f9b6a5d9c90dc363c333a6d93ec1c7c3a1a1ed30bed93da",
+   "size": 7368
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/verify_nonraw.py.txt",
+   "sha256": "bc6caa1a2abd7c522bbbdcee1c5797668c01d4301b76d3ff5f63a5bb2b3e5e39",
+   "size": 1937
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/verify_path.py.txt",
+   "sha256": "b5e31e68ce4b573f19627328e0f7208a0664139e9bdd56e57990ef3e28efe420",
+   "size": 3468
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/verify_payments.py.txt",
+   "sha256": "e4134351166d7588f6458744b4e423ae59f616ba90af1dd772c2c91a79ce6c09",
+   "size": 3260
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/verify_register.py.txt",
+   "sha256": "0fc9c275d35696138adb77b3254597c9907bab442cabd2c29a84e5818d3f52ca",
+   "size": 4703
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/vote_claims.py.txt",
+   "sha256": "16ecbcd23f00df0ec13e1f706553f4c863d89b61f6a3bc6c822c850082e1826f",
+   "size": 909
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "verification/verification.md",
+   "sha256": "f75045773e14bda10ee73e2512b484b25d1cae46bfc1fd087ba22985c1a536b7",
+   "size": 17066
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "wave/drops/625bf9ea-0c03-d302-8c1e-1af057403c39.json",
+   "sha256": "2fff26bc8607bf9c078d4de5bd04b5cdf61f3587354d8c0ee09fb475531fd858",
+   "size": 4742,
+   "url": "https://api.6529.io/api/v2/drops/625bf9ea-0c03-d302-8c1e-1af057403c39",
+   "read_at": "2026-12-09T19:50:02Z",
+   "status": 200
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "wave/drops/695610bd-1910-40f5-3e35-f24ad71aaf79.json",
+   "sha256": "08242bc1f39963656d45c2e0a967d9bb3a4e30f32a061e6ed9d78fbd3b172dc0",
+   "size": 4464,
+   "url": "https://api.6529.io/api/v2/drops/695610bd-1910-40f5-3e35-f24ad71aaf79",
+   "read_at": "2026-12-09T19:49:59Z",
+   "status": 200
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "wave/drops/97a13acf-c66b-bbc4-cfda-f99390e12d9c.json",
+   "sha256": "cb4d56639b35639084ae562faef78fa794251e27472c5c5f9405af14ec5046d8",
+   "size": 4193,
+   "url": "https://api.6529.io/api/v2/drops/97a13acf-c66b-bbc4-cfda-f99390e12d9c",
+   "read_at": "2026-12-09T19:50:00Z",
+   "status": 200
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "wave/drops/9b205254-1329-963e-6938-580c7ceb2590.json",
+   "sha256": "c5c3f5517b580a0a6ac974d8d9676d58e99c040443a9ee7f665920ecfd93909d",
+   "size": 4391,
+   "url": "https://api.6529.io/api/v2/drops/9b205254-1329-963e-6938-580c7ceb2590",
+   "read_at": "2026-12-09T19:50:03Z",
+   "status": 200
+  }
+ ]
+}

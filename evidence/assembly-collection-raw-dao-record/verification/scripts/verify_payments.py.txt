@@ -1,0 +1,53 @@
+import sys, csv, json, re, collections, os
+from chain import rpc_batch, RECORD, RESULTS
+from ethflows import flows
+rows = list(csv.DictReader(open(os.path.join(RECORD, "data", "register-by-work.csv"), encoding="utf-8")))
+hs = set()
+for r in rows:
+    for k in ("payment_tx", "return_tx", "payment_path", "sale_tx"):
+        hs |= {h.lower() for h in re.findall(r"0x[0-9a-fA-F]{64}", r[k])}
+hs = sorted(hs)
+T = dict(zip(hs, rpc_batch([("eth_getTransactionByHash", [h]) for h in hs])))
+R = dict(zip(hs, rpc_batch([("eth_getTransactionReceipt", [h]) for h in hs])))
+F = {h: flows(T[h], R[h]) for h in hs}
+VAULT = "0xf9ff406304e9075d93a2328ce4550b87e0757a10"
+groups = {}
+for r in rows:
+    if not r["payment_tx"]: continue
+    k = (r["from_address"].lower(), r["payment_tx"].lower(), r["return_tx"].lower())
+    groups.setdefault(k, []).append(r)
+ok = 0; issues = []
+for (seller, ptx, rtx), rs in groups.items():
+    r0 = rs[0]
+    gross = float(r0["eth_gross_group"]); ret = float(r0["eth_returned_group"] or 0); net = float(r0["eth_net_group"]); gs = int(r0["group_size"])
+    paid = sum(v for f, t, v in F[ptx] if t == seller) / 1e18
+    m = re.search(r"agent wallet (0x[0-9a-f]{40})", r0["payment_path"])
+    payer_ok = all(f in (VAULT, (m.group(1) if m else VAULT)) for f, t, v in F[ptx] if t == seller)
+    back = 0.0
+    if rtx:
+        back = sum(v for f, t, v in F[rtx] if f == seller) / 1e18
+    note = []
+    if abs(paid - gross) > 0.00006: note.append(f"paid {paid:.4f} vs gross {gross}")
+    if not payer_ok: note.append("payer not vault/agent")
+    if rtx and abs(back - ret) > 0.00006: note.append(f"returned {back:.4f} vs {ret}")
+    if abs(gross - ret - net) > 0.00011: note.append("net != gross-returned")
+    if gs != len(rs): note.append(f"group_size {gs} vs rows {len(rs)}")
+    if abs(net / gs - float(r0["eth_net_per_token"])) > 0.00006: note.append("per-token split")
+    if note: issues.append(((seller[:10], ptx[:10]), [x["row_id"] for x in rs], note))
+    else: ok += 1
+print("payment groups:", len(groups), "consistent with chain:", ok, "issues:", len(issues))
+for i in issues: print(" ", i)
+# agent funding legs in payment_path
+legs = set(re.findall(r"\(([\d\.]+) ETH on (\S+) tx (0x[0-9a-f]{64})", " ".join(r["payment_path"] for r in rows)))
+legs |= set(re.findall(r"([\d\.]+) ETH on (\S+) tx (0x[0-9a-f]{64})", " ".join(r["payment_path"] for r in rows)))
+lok = 0
+for amt, d, h in legs:
+    v = sum(x[2] for x in F[h] if x[0] == VAULT) / 1e18
+    if abs(v - float(amt)) < 0.00006: lok += 1
+    else: print(" funding leg diff", amt, d, h[:12], v, F[h][:3])
+print("agent funding legs:", len(legs), "ok:", lok)
+tot_gross = sum(float(rs[0]["eth_gross_group"]) for rs in groups.values()); tot_net = sum(float(rs[0]["eth_net_group"]) for rs in groups.values())
+print("register totals gross %.4f net %.4f rows %d sellers %d" % (tot_gross, tot_net, sum(len(v) for v in groups.values()), len({k[0] for k in groups})))
+mus = [r for r in rows if r["in_museum_160"] == "yes" and r["eth_net_per_token"]]
+print("museum rows with net per token:", len(mus), "sum %.4f" % sum(float(r["eth_net_per_token"]) for r in mus))
+json.dump({"groups": len(groups), "ok": ok, "issues": issues}, open(os.path.join(RESULTS, "payments-check.json"), "w"), indent=1)

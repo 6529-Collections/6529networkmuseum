@@ -1,0 +1,71 @@
+"""Reproduce the values behind the discrepancies, from the RPC endpoint (Blockscout only to list the operator's txs)."""
+import sys, json, datetime, collections, os
+sys.stdout.reconfigure(encoding="utf-8")
+from chain import rpc_batch, parse_nft_transfers, parse_erc20, addr_topic, TRANSFER, RESULTS, WORK
+from ethflows import flows
+from eth_hash.auto import keccak
+OP = "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4"; V = "0xf9ff406304e9075d93a2328ce4550b87e0757a10"
+FE = "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f"; FP = "0xbc49de68bcbd164574847a7ced47e7475179c76b"
+out = {}
+ts = lambda b: datetime.datetime.fromtimestamp(int(b["timestamp"], 16), datetime.timezone.utc)
+# --- 1. February 2025 payouts: every ETH transfer the operator sent, 1 to 10 Feb 2025, re-read via RPC
+ops = json.load(open(os.path.join(WORK, "operator-txs.json"), encoding="utf-8"))
+cand = [x["hash"] for x in ops if x["from"]["hash"].lower() == OP and x["timestamp"][:10] >= "2025-02-01" and x["timestamp"][:10] <= "2025-02-10"]
+T = rpc_batch([("eth_getTransactionByHash", [h]) for h in cand]); R = rpc_batch([("eth_getTransactionReceipt", [h]) for h in cand])
+bl = sorted({int(r["blockNumber"], 16) for r in R}); B = dict(zip(bl, rpc_batch([("eth_getBlockByNumber", [hex(b), False]) for b in bl])))
+pays = []
+for t, r in zip(T, R):
+    if r["status"] != "0x1" or int(t["value"], 16) == 0 or t["input"] not in ("0x", ""): continue
+    pays.append({"tx": t["hash"], "to": t["to"].lower(), "eth": int(t["value"], 16) / 1e18, "time": ts(B[int(r["blockNumber"], 16)])})
+pays.sort(key=lambda p: p["time"])
+rounds = []; cur = []
+for p in pays:
+    if cur and (p["time"] - cur[-1]["time"]).total_seconds() > 3 * 3600: rounds.append(cur); cur = []
+    cur.append(p)
+if cur: rounds.append(cur)
+out["payout_rounds"] = []
+for rd in rounds:
+    o = {"first": rd[0]["time"].isoformat(), "last": rd[-1]["time"].isoformat(), "txs": len(rd), "wallets": len({p["to"] for p in rd}),
+         "eth": round(sum(p["eth"] for p in rd), 6), "to_fingerprints_safe": round(sum(p["eth"] for p in rd if p["to"] == FP), 6)}
+    o["transfers"] = [{"tx": p["tx"], "to": p["to"], "eth": p["eth"], "time": p["time"].isoformat()} for p in rd]
+    out["payout_rounds"].append(o); print("payout round", {k: v for k, v in o.items() if k != "transfers"})
+other = [(t["hash"], t["to"], int(t["value"], 16) / 1e18, t["input"][:10]) for t, r in zip(T, R) if not (r["status"] == "0x1" and int(t["value"], 16) > 0 and t["input"] in ("0x", ""))]
+out["payout_window_other_txs"] = other; print("other operator txs 1-10 Feb:", other)
+# --- 2. Incoming ETH to the operator, January 2025 (plain transfers listed by Blockscout, re-read)
+inc = [x["hash"] for x in ops if x["to"] and x["to"]["hash"].lower() == OP and x["timestamp"][:7] == "2025-01"]
+TI = rpc_batch([("eth_getTransactionByHash", [h]) for h in inc]); RI = rpc_batch([("eth_getTransactionReceipt", [h]) for h in inc])
+out["operator_eth_in_jan2025"] = [{"tx": t["hash"], "from": t["from"], "eth": int(t["value"], 16) / 1e18} for t, r in zip(TI, RI) if r["status"] == "0x1" and int(t["value"], 16) > 0]
+print("operator plain ETH in, Jan 2025:", out["operator_eth_in_jan2025"])
+# --- 3. 19 January 2023: USDC back to ETH
+h = "0x69e2b5abfddc6468eccdb930428e922afe3565323ade68d000b5e080f59aa351"
+t, r = rpc_batch([("eth_getTransactionByHash", [h]), ("eth_getTransactionReceipt", [h])])
+fl = flows(t, r); out["eth300back"] = {"flows": fl, "erc20": [(e["token"], e["from"], e["to"], e["value"]) for e in parse_erc20(r["logs"])]} if isinstance(fl, (list, dict)) else str(fl)
+print("19 Jan 2023 tx flows:", fl); print("  erc20:", out["eth300back"]["erc20"] if isinstance(out["eth300back"], dict) else "")
+# --- 4. PartyBid contributors and $FLAMES recipients
+PB = "0x2e213d57f5ff7209dec3c522aa01779596d08f19"; FL = "0x6a59972c7c0ac4f75a8fdc13652c38f7f95a59e6"
+CONTRIB = "0x" + keccak(b"Contributed(address,uint256,uint256,uint256)").hex()
+CLAIM = "0x" + keccak(b"Claimed(address,uint256,uint256,uint256)").hex()
+start, end = 13580000, 13900000
+calls = []
+for s in range(start, end, 2000):
+    e = min(s + 1999, end)
+    calls.append(("eth_getLogs", [{"fromBlock": hex(s), "toBlock": hex(e), "address": PB}]))
+    calls.append(("eth_getLogs", [{"fromBlock": hex(s), "toBlock": hex(e), "address": FL, "topics": [TRANSFER, addr_topic(PB)]}]))
+res = rpc_batch(calls)
+assert not any(isinstance(x, dict) and "__error__" in x for x in res)
+pbl = [lg for x in res[0::2] for lg in x]; fll = [lg for x in res[1::2] for lg in x]
+contributors = {("0x" + lg["topics"][1][-40:]) for lg in pbl if lg["topics"][0] == CONTRIB}
+topic_counts = collections.Counter(lg["topics"][0] for lg in pbl)
+bnums = sorted({int(lg["blockNumber"], 16) for lg in fll})
+BB = dict(zip(bnums, rpc_batch([("eth_getBlockByNumber", [hex(b), False]) for b in bnums])))
+rec_by_day = collections.defaultdict(set)
+for lg in fll:
+    rec_by_day[ts(BB[int(lg["blockNumber"], 16)]).date().isoformat()].add("0x" + lg["topics"][2][-40:])
+cum = set(); days = []
+for d in sorted(rec_by_day):
+    cum |= rec_by_day[d]; days.append((d, len(rec_by_day[d]), len(cum)))
+out["partybid"] = {"contributed_event_topic": CONTRIB, "event_topic_counts": dict(topic_counts), "distinct_contributors": len(contributors),
+                   "flames_from_partybid_by_day": days, "flames_recipients_total": len(cum), "blocks": [start, end]}
+print("PartyBid distinct contributors:", len(contributors), dict(topic_counts))
+print("$FLAMES from PartyBid by day (day, recipients, cumulative):", days[:6], "...", days[-1:] if days else None)
+json.dump(out, open(os.path.join(RESULTS, "discrepancy-checks.json"), "w", encoding="utf-8"), indent=1, default=str)

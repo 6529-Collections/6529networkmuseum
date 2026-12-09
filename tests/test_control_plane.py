@@ -723,6 +723,47 @@ class ControlPlaneTests(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 bootstrap_validate.check_public_record_safety()
 
+    def test_drive_paths_fail_closed_in_records_and_evidence(self) -> None:
+        drive_paths = {
+            "drive letter": ("note.md", 'sys.path.insert(0, r"E:\\data\\verify\\scripts")\n'),
+            "drive letter, forward slashes": ("note.md", "open('E:/data/register.csv')\n"),
+            "drive letter, escaped": ("note.md", 'ROOT = "E:\\\\data\\\\verify"\n'),
+            "msys drive": ("note.md", "cd /e/data/verify && python scan.py\n"),
+            "msys drive, no later slash": ("note.md", "cd /e/data && python scan.py\n"),
+            "msys drive, a file": ("note.md", "python /e/scan.py\n"),
+            "msys drive, upper case": ("note.md", "cd /E/data\n"),
+            "wsl mount": ("note.md", "cd /mnt/e/data\n"),
+            "json, escaped in a string": ("note.json", '{"default": "E:\\\\data\\\\verify"}\n'),
+        }
+        for directory in ("records", "evidence"):
+            for case, (name, text) in drive_paths.items():
+                with self.subTest(directory=directory, case=case):
+                    temporary = tempfile.TemporaryDirectory(prefix="museum-drive-path-")
+                    self.addCleanup(temporary.cleanup)
+                    root = Path(temporary.name)
+                    (root / directory).mkdir()
+                    (root / directory / name).write_text(text, encoding="utf-8")
+                    with patch.object(bootstrap_validate, "ROOT", root):
+                        with self.assertRaises(SystemExit):
+                            bootstrap_validate.check_public_record_safety()
+
+        # URLs, repository-relative paths, Markdown escapes, Reddit names and fractions are not drive paths, and
+        # neither is a JSON escape after a one-letter label.
+        temporary = tempfile.TemporaryDirectory(prefix="museum-drive-path-")
+        self.addCleanup(temporary.cleanup)
+        root = Path(temporary.name)
+        text = (
+            "https://rpc1.6529.io/a/b, ipfs://bafy/a/b, ./a/b/c, ../d/e/f, and/or, **Result:\\*\\* 3 of 3, "
+            "/u/name/, /r/photography, A/B, w/o\n"
+        )
+        labels = '{"label": "Option A:\\nSell", "note": "I:\\u00a0x"}\n'
+        for directory in ("records", "evidence"):
+            (root / directory).mkdir()
+            (root / directory / "note.md").write_text(text, encoding="utf-8")
+            (root / directory / "labels.json").write_text(labels, encoding="utf-8")
+        with patch.object(bootstrap_validate, "ROOT", root):
+            bootstrap_validate.check_public_record_safety()
+
     def test_amendment_history_is_complete_timezone_aware_and_chronological(self) -> None:
         temporary = tempfile.TemporaryDirectory(prefix="museum-amendment-chronology-")
         self.addCleanup(temporary.cleanup)
@@ -863,6 +904,53 @@ class ControlPlaneTests(unittest.TestCase):
         with patch.object(bootstrap_validate, "ROOT", root):
             with self.assertRaises(SystemExit):
                 bootstrap_validate.check_public_record_safety()
+
+    def test_drive_paths_in_png_text_chunks_fail_closed(self) -> None:
+        temporary = tempfile.TemporaryDirectory(prefix="museum-png-text-")
+        self.addCleanup(temporary.cleanup)
+        root = Path(temporary.name)
+        (root / "evidence").mkdir()
+        manifest = root / "evidence" / "manifest.json"
+
+        def chunk(kind: bytes, data: bytes) -> bytes:
+            return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data) & 0xFFFFFFFF)
+
+        def png(kind: bytes, data: bytes) -> bytes:
+            header = chunk(b"IHDR", struct.pack(">IIBBBBB", 1, 1, 8, 2, 0, 0, 0))
+            pixels = chunk(b"IDAT", zlib.compress(b"\x00\xff\xff\xff"))
+            return b"\x89PNG\r\n\x1a\n" + header + chunk(kind, data) + pixels + chunk(b"IEND", b"")
+
+        def admit(payload: bytes) -> None:
+            (root / "evidence" / "scan.png").write_bytes(payload)
+            entry = {"path": "scan.png", "byte_mode": "raw", "media_type": "image/png", "size": len(payload), "sha256": hashlib.sha256(payload).hexdigest()}
+            manifest.write_text(json.dumps({"hash_algorithm": "sha256", "byte_mode": "raw", "entries": [entry]}), encoding="utf-8")
+            with patch.object(bootstrap_validate, "ROOT", root):
+                entries = bootstrap_validate.check_evidence_manifests({manifest: json.loads(manifest.read_text(encoding="utf-8"))})
+                bootstrap_validate.check_public_record_safety(entries)
+
+        path = b"E:\\data\\scans\\print.tif"
+        rejected = {
+            "tEXt": (b"tEXt", b"Source\x00" + path),
+            "tEXt forward slashes": (b"tEXt", b"Source\x00E:/data/scans/print.tif"),
+            "tEXt msys": (b"tEXt", b"Source\x00/e/data/scans/print.tif"),
+            "zTXt": (b"zTXt", b"Source\x00\x00" + zlib.compress(path)),
+            "iTXt": (b"iTXt", b"Source\x00\x00\x00en\x00\x00" + path),
+            "iTXt compressed": (b"iTXt", b"Source\x00\x01\x00en\x00\x00" + zlib.compress(path)),
+            "iTXt UTF-16": (b"iTXt", b"Source\x00\x00\x00en\x00\x00" + path.decode().encode("utf-16-le")),
+            "zTXt not zlib": (b"zTXt", b"Source\x00\x00not zlib data"),
+            "zTXt past the limit": (b"zTXt", b"Source\x00\x00" + zlib.compress(b"x" * (bootstrap_validate.PNG_TEXT_LIMIT + 1))),
+        }
+        for name, (kind, data) in rejected.items():
+            with self.subTest(name=name), self.assertRaises(SystemExit):
+                admit(png(kind, data))
+        for kind, data in (
+            (b"tEXt", b"Software\x00Adobe ImageReady"),
+            (b"tEXt", b"Comment\x00Option A: https://example.org/a/b and w/o a path"),
+            (b"zTXt", b"Comment\x00\x00" + zlib.compress(b"Scanned at 1200 dpi")),
+            (b"iTXt", b"XML:com.adobe.xmp\x00\x01\x00\x00\x00" + zlib.compress(b"<x:xmpmeta xmlns:x='adobe:ns:meta/'/>")),
+        ):
+            with self.subTest(text=data[:12]):
+                admit(png(kind, data))
 
     def test_declared_nontext_binary_media_fails_closed_before_text_fallback(self) -> None:
         temporary = tempfile.TemporaryDirectory(prefix="museum-nontext-evidence-")

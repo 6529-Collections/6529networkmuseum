@@ -37,3 +37,9 @@ evidence/xcopy-max-pain-4188-*/** binary
 
 # The Chromie Squiggle exhibition's files are pinned on IPFS; their CIDs cover the exact bytes.
 media/exhibitions/chromie-squiggle/** binary
+
+# Hugo Faz's record of The Assembly Collection, kept byte for byte with the Wave
+# answers and the chain, git and Snapshot readings of the Museum's verification.
+evidence/assembly-collection-raw-dao-record/record/** binary
+evidence/assembly-collection-raw-dao-record/wave/** binary
+evidence/assembly-collection-raw-dao-record/verification/raw/** binary

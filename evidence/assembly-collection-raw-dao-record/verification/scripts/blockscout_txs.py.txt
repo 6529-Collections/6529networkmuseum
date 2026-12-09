@@ -1,0 +1,13 @@
+import sys, json
+from chain import get_json
+addr = sys.argv[1]; out = sys.argv[2]
+url = f"https://eth.blockscout.com/api/v2/addresses/{addr}/transactions"
+items = []; params = ""
+while True:
+    d = get_json(url + params)
+    items += d["items"]
+    np = d.get("next_page_params")
+    if not np: break
+    params = "?" + "&".join(f"{k}={v}" for k, v in np.items() if v is not None)
+json.dump(items, open(out, "w", encoding="utf-8"))
+print(addr, len(items))

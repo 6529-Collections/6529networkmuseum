@@ -1,0 +1,41 @@
+"""Scan Transfer / TransferSingle / TransferBatch logs touching the given addresses, in 2000-block windows."""
+import sys, json, os
+from chain import rpc_batch, rpc, addr_topic, TRANSFER, T_SINGLE, T_BATCH
+
+ADDRS = {
+    "vault": "0xF9FF406304e9075d93A2328cE4550b87e0757A10",
+    "feae88": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "operator": "0x0371A2B84eC5718617D83FC434F4cF0f90F421e4",
+}
+start = int(sys.argv[1]); end = int(sys.argv[2]) if len(sys.argv) > 2 else int(rpc("eth_blockNumber", []), 16)
+out_path = sys.argv[3]
+A = [addr_topic(a) for a in ADDRS.values()]
+sets = [
+    [TRANSFER, A],
+    [TRANSFER, None, A],
+    [[T_SINGLE, T_BATCH], None, A],
+    [[T_SINGLE, T_BATCH], None, None, A],
+]
+calls = []
+for s in range(start, end + 1, 2000):
+    e = min(s + 1999, end)
+    for tp in sets:
+        calls.append(("eth_getLogs", [{"fromBlock": hex(s), "toBlock": hex(e), "topics": tp}]))
+print("calls", len(calls), flush=True)
+seen = set(); n = 0; errs = 0
+with open(out_path, "w", encoding="utf-8") as fh:
+    from concurrent.futures import ThreadPoolExecutor
+    chunks = [calls[i:i + 40] for i in range(0, len(calls), 40)]
+    with ThreadPoolExecutor(4) as ex:
+        allres = list(ex.map(lambda c: rpc_batch(c, chunk=40), chunks))
+    for i, res in enumerate(allres):
+        for r in res:
+            if isinstance(r, dict) and "__error__" in r:
+                errs += 1; continue
+            for lg in r:
+                k = (lg["transactionHash"], lg["logIndex"])
+                if k in seen: continue
+                seen.add(k); n += 1
+                fh.write(json.dumps(lg) + "\n")
+        pass
+print("done logs", n, "errors", errs)

@@ -1,0 +1,680 @@
+{
+ "proposals": [
+  {
+   "label": "A01",
+   "id": "0x88971baa0eb7e29fafe152d9f63a602fa865962dc9559bd3ee68db9ff93afa31",
+   "space": "rawdao.eth",
+   "title": "RAW \u2014 Organizational Design",
+   "voters": 59,
+   "scores": [
+    66610.5,
+    0,
+    500
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1639062000,
+   "end": 1639321200,
+   "author": "0x22aF33c98967DF7d7c83ED246AD59b9E47e079Bc",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A02",
+   "id": "0xf980545e9e1f4b8a3e98f7eb70926e6c12ab18a916cde7820c39d726c94c3061",
+   "space": "rawdao.eth",
+   "title": "RAW \u2014 Provisional Compensation Budget for December/21",
+   "voters": 61,
+   "scores": [
+    58160.5,
+    0,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1639062000,
+   "end": 1639321200,
+   "author": "0x22aF33c98967DF7d7c83ED246AD59b9E47e079Bc",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A03",
+   "id": "0xd13b9e8022b85262cf515c925f36792ce17054e6f68844318dceebdecade497a",
+   "space": "rawdao.eth",
+   "title": "2022 Budget Proposal",
+   "voters": 54,
+   "scores": [
+    86350.46549999999,
+    0,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1639494000,
+   "end": 1639753200,
+   "author": "0x22aF33c98967DF7d7c83ED246AD59b9E47e079Bc",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A04",
+   "id": "0xfbed7f33da1f473265d282a0a38d9f0734d65e5d1df9a1cc9dda7c3446806c59",
+   "space": "rawdao.eth",
+   "title": "Liquidity Pool for $RAW",
+   "voters": 75,
+   "scores": [
+    95757.46550000002,
+    500,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1639666800,
+   "end": 1639926000,
+   "author": "0x22aF33c98967DF7d7c83ED246AD59b9E47e079Bc",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A05",
+   "id": "QmS4ZwcBKQwskL9e4et1qBSzd5JSJfU97u2K1HEoQ5eHSw",
+   "space": "rawdao.eth",
+   "title": "Metaverse acquisitions and development",
+   "voters": 40,
+   "scores": [
+    14641.43556118296,
+    25311.5
+   ],
+   "choices": [
+    "YES",
+    "NO"
+   ],
+   "start": 1641254400,
+   "end": 1641423540,
+   "author": "0x0A7e30E870E0ca3B1Dd0fb0F20B45ef4Be67E832",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A06",
+   "id": "0x6bdebced6131f23211c303ba711fab411db8536146b7c4d381262d9e95880e9c",
+   "space": "rawdao.eth",
+   "title": "Creation of OPEX Vault",
+   "voters": 30,
+   "scores": [
+    31712.4655,
+    0,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1642086000,
+   "end": 1642431600,
+   "author": "0x22aF33c98967DF7d7c83ED246AD59b9E47e079Bc",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A07",
+   "id": "0x33b97e3cbc26478ec169157154b7373b0377b156076c6613fdb8dbc0b7973466",
+   "space": "rawdao.eth",
+   "title": "PRINTS Purchase Proposal",
+   "voters": 42,
+   "scores": [
+    48839.93428125702,
+    0
+   ],
+   "choices": [
+    "Approve",
+    "Reject"
+   ],
+   "start": 1642538100,
+   "end": 1642820400,
+   "author": "0x14df40586e0F2Ca5CA222DB0dAc8Df2f4C5b1AAb",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A08",
+   "id": "0x0b7e56a939ec50a9a1e6a52dd06521b8c1f5caebb33dc11582340c3fe7922bec",
+   "space": "rawdao.eth",
+   "title": "Curation Committee Internal Regiment Proposal",
+   "voters": 45,
+   "scores": [
+    42942.49872007406,
+    9750.9655,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1642604400,
+   "end": 1643036400,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A09",
+   "id": "0x13889ea2cdcff745440aac8a7491b74bdab76be23ffa6e7ba0ac1e17abc07e43",
+   "space": "rawdao.eth",
+   "title": "Curation Comittee Formation Proposal \u2014 2022-01",
+   "voters": 46,
+   "scores": [
+    22917.498720074054,
+    9000.9655,
+    21255
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1642604400,
+   "end": 1643036400,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A10",
+   "id": "0xe6edac623adb7d5548b5e755f4cb53e1a4e4b300771b976b507c5b523ba38659",
+   "space": "rawdao.eth",
+   "title": "Community Curation Proposal",
+   "voters": 52,
+   "scores": [
+    51511.4402418829,
+    750,
+    500
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1643641200,
+   "end": 1643986800,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A11",
+   "id": "0x45e6586aee8183ef584d96000577f283ec1f0552c21389ece3a30314f7fe42c8",
+   "space": "rawdao.eth",
+   "title": "RAW \u2014 Strategic Plan 1.0",
+   "voters": 25,
+   "scores": [
+    32348.834623386418,
+    0,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1647277112,
+   "end": 1647536312,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A12",
+   "id": "0x8241d6010c1c7c1429b6ccf04df1a3561a1b6fbde335b9d854947e4737980b04",
+   "space": "rawdao.eth",
+   "title": "RAW \u2014 Organizational Design 2.0",
+   "voters": 27,
+   "scores": [
+    33598.834623386414,
+    0,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1647294670,
+   "end": 1647553870,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A13",
+   "id": "0x12e284f4598f60cf37667c9a69b8930d12ac5f88b45b95c66b2537ec540de628",
+   "space": "rawdao.eth",
+   "title": "RAW \u2014 Compensation Model 1.0",
+   "voters": 24,
+   "scores": [
+    29404.434281257018,
+    525,
+    500
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1647295004,
+   "end": 1647554204,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A14",
+   "id": "0x852d76a54c244f219359e737e37d46bb64ee260b88c33a36260a012ca19d2c5a",
+   "space": "rawdao.eth",
+   "title": "Vote to receive gift of dt luiz part 1",
+   "voters": 35,
+   "scores": [
+    39450.43461127889,
+    0
+   ],
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "start": 1648406333,
+   "end": 1648720800,
+   "author": "0x31880B3343Fcc7891D9C7e018eaa2F4816861214",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A15",
+   "id": "0xbd4db353bdb0456223780fd34936edaf5fd1a0a1dc91f132ad6ca9e4c7598ef0",
+   "space": "rawdao.eth",
+   "title": "Vote to receive gift of dt luiz part 2",
+   "voters": 34,
+   "scores": [
+    36700.43461127889,
+    0
+   ],
+   "choices": [
+    "yes",
+    "no"
+   ],
+   "start": 1648406546,
+   "end": 1648720800,
+   "author": "0x31880B3343Fcc7891D9C7e018eaa2F4816861214",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A16",
+   "id": "0x4eb7766e68116f0d184e6a5bcbc18bc7ffba74fdc5050928ffb6cd089cfd4507",
+   "space": "rawdao.eth",
+   "title": "Update to the Community Curation System",
+   "voters": 27,
+   "scores": [
+    32192.909746569905,
+    1000,
+    500
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1649353345,
+   "end": 1649948400,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A17",
+   "id": "0xf8910665c86bb473d3048506b91dcc100bd91eed4eea38d074fd2a2befeb663d",
+   "space": "rawdao.eth",
+   "title": "RAW Collection Artist Pass",
+   "voters": 10,
+   "scores": [
+    9958.343307734234,
+    0,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1650718122,
+   "end": 1651075200,
+   "author": "0x975c8b41b9b89c0a62a332e14819C185aE51b911",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A18",
+   "id": "0xd0645b0dc95f7f10186a83346498f347edcd5d2ed104315642bf228fa91cc672",
+   "space": "rawdao.eth",
+   "title": "Treasury Management Proposal",
+   "voters": 28,
+   "scores": [
+    14125,
+    4100,
+    4809.818443025246
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1653434021,
+   "end": 1654009200,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A19",
+   "id": "0x59e0a450f59ed564d147f24be7fbd9e403ebcd5b9b0944ba3bb7c4dfdb40635e",
+   "space": "rawdao.eth",
+   "title": "Update to the Curation System Proposal",
+   "voters": 32,
+   "scores": [
+    26867.19343756971,
+    0,
+    1500
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1655386914,
+   "end": 1656000000,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A20",
+   "id": "0x6605e5e45e20a7d47f92581bfeee9e00a5edcb658e1082f9d1dba7028aa46d2f",
+   "space": "rawdao.eth",
+   "title": "Update to the Compensation Model Proposal",
+   "voters": 21,
+   "scores": [
+    14852.308443025246,
+    3725.8501298354745,
+    2200
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1657567816,
+   "end": 1658070000,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A21",
+   "id": "0xc441dfe46337f1ba02c2cfdc2063e3ce868fe11234411a280cf8e711bbfe60ff",
+   "space": "rawdao.eth",
+   "title": "Update to the Curation and Compensation Systems",
+   "voters": 36,
+   "scores": [
+    134525.49690429185,
+    27764.48249374568,
+    1000
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1665345511,
+   "end": 1665932400,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A22",
+   "id": "0x7557361395ae034c5446d995a680d4ce3e4aea136b18e34ff92337cff512d7a4",
+   "space": "rawdao.eth",
+   "title": "Vote for 70 eth budget for Light Years by Dimitri Cherniak",
+   "voters": 22,
+   "scores": [
+    31335.744792747104,
+    3250,
+    760
+   ],
+   "choices": [
+    "yes",
+    "no",
+    "abstain"
+   ],
+   "start": 1668538390,
+   "end": 1669201200,
+   "author": "0x31880B3343Fcc7891D9C7e018eaa2F4816861214",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A23",
+   "id": "0x62c3af8af914a4b848c816478338ca6f820570522964484ec7fad9d8bc652b21",
+   "space": "rawdao.eth",
+   "title": "Update to Treasury Management Proposal",
+   "voters": 9,
+   "scores": [
+    90815.01877929184,
+    0,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1673706784,
+   "end": 1673964000,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A24",
+   "id": "0xc904fea99acc810ea199b2a2357e24cf74fd9541fa92717b8db17159628665d2",
+   "space": "rawdao.eth",
+   "title": "RAW DAO Dissolution Proposal",
+   "voters": 63,
+   "scores": [
+    1116665.5,
+    37966.87668487978,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1678473593,
+   "end": 1679662800,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A25",
+   "id": "0xb84372008b9a1a57bcf94d82c1c2f5ab88b83a81f9009ea0d9cfab4cd0f4f491",
+   "space": "rawdao.eth",
+   "title": "RAW DAO Dissolution Part 2 Proposal",
+   "voters": 18,
+   "scores": [
+    17750,
+    0,
+    18498.004495523055,
+    1000,
+    500,
+    0
+   ],
+   "choices": [
+    "Option A",
+    "Option B",
+    "Option C",
+    "Option D",
+    "Option E",
+    "Abstain"
+   ],
+   "start": 1683903153,
+   "end": 1684506600,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A26",
+   "id": "0x446a3f7ca4820a2f608f5df8795a1ce459c9c734d5c83771380bea240344c97f",
+   "space": "rawdao.eth",
+   "title": "RAW DAO Dissolution Part 2 Proposal",
+   "voters": 15,
+   "scores": [
+    431500,
+    592000,
+    750,
+    1000,
+    0,
+    0
+   ],
+   "choices": [
+    "Option A",
+    "Option B",
+    "Option C",
+    "Option D",
+    "Option E",
+    "Abstain"
+   ],
+   "start": 1684756800,
+   "end": 1686587400,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "A27",
+   "id": "0xef1d58e2aa72eb0b62be952754142bed42682e7c60421de9560c12a3795218b3",
+   "space": "rawdao.eth",
+   "title": "Proposal for Liquidation Procedure of RAW DAO\u2019s Collection",
+   "voters": 11,
+   "scores": [
+    586005,
+    6250,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain"
+   ],
+   "start": 1698769144,
+   "end": 1699977540,
+   "author": "0x586Bc43937C2eC42348cc83Acf44CED42Fe3d5f7",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "B01",
+   "id": "QmPjqdJMGBUAVG9khaXjmt17kMfJTUEguFrhj2yz3Rh3jk",
+   "space": "fingerprints.eth",
+   "title": "RAW DAO Incubation Proposal",
+   "voters": 45,
+   "scores": [
+    0,
+    25002.2705119,
+    1227895.8241535495,
+    35000,
+    1770566.67
+   ],
+   "choices": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4",
+    "Option 5"
+   ],
+   "start": 1633618800,
+   "end": 1633960800,
+   "author": "0x22aF33c98967DF7d7c83ED246AD59b9E47e079Bc",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "B02",
+   "id": "QmTsdUfB6f3unx89Ph1uZq2pez6k6LPwYSAqeHNXYLNvC5",
+   "space": "fingerprints.eth",
+   "title": "RAW DAO Bridge Proposal",
+   "voters": 22,
+   "scores": [
+    333096.46377888025,
+    0,
+    15000,
+    0,
+    78361
+   ],
+   "choices": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4",
+    "Option 5"
+   ],
+   "start": 1634655600,
+   "end": 1634914800,
+   "author": "0x22aF33c98967DF7d7c83ED246AD59b9E47e079Bc",
+   "state": "closed",
+   "issues": []
+  },
+  {
+   "label": "B03",
+   "id": "0x824d5acba039bffe7e522006a0b5b5d1417bf178116a844e5b6fdbe36587a783",
+   "space": "fingerprints.eth",
+   "title": "Proxy Vote \u2014 RAW DAO Dissolution",
+   "voters": 20,
+   "scores": [
+    2247033.1943365694,
+    0,
+    0,
+    0
+   ],
+   "choices": [
+    "For",
+    "Against",
+    "Abstain (Fingerprints abstains)",
+    "Abstain (\"I abstain\")"
+   ],
+   "start": 1678474371,
+   "end": 1679662800,
+   "author": "0x22aF33c98967DF7d7c83ED246AD59b9E47e079Bc",
+   "state": "closed",
+   "issues": []
+  }
+ ],
+ "vote_row_diffs": [],
+ "snapshot_only": []
+}

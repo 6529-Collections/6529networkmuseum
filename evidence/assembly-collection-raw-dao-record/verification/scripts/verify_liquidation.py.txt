@@ -1,0 +1,101 @@
+"""The essay's liquidation and other chain facts: each transaction they rest on, and the state of RAW's two Safes,
+fingerprints.eth and the Twin Flames #49 token at block 26,594,754 (9 December 2026, 19:36:11 UTC). Writes
+results/liquidation-check.json."""
+import sys, json, datetime, collections, os
+from chain import rpc, rpc_batch, parse_nft_transfers, parse_erc20, RECORD, RESULTS
+from ethflows import flows
+from eth_hash.auto import keccak
+sys.stdout.reconfigure(encoding="utf-8")
+V = "0xf9ff406304e9075d93a2328ce4550b87e0757a10"; OP = "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4"; FE = "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f"
+FP = "0xbc49de68bcbd164574847a7ced47e7475179c76b"; P267 = "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0"
+OPEX = "0xbfa8502b56e7732d9bc201d6576d1a3a31c0f7f1"; ENS = "0x00000000000c2e074ec69a0dfb2997ba6c7d2e1e"
+TWIN_FLAMES = "0x3c28de567d1412b06f43b15e9f75129625fa6e8c"
+BLOCK = 26594754   # the last block of the log scan, the head on 9 December 2026
+H = {
+ "pay2a": "0xd2b9d78cc77d7f5ea789e5f4041e8d7f4692d180e8d3ba67eb3afc2abd773ccb",
+ "pay2b": "0xdef98c9f745459f0342c83f55a8c31f195d27fb780803ca33aab727209c8f515",
+ "pay1": "0x6ef60b336d51915814c9d663b52b929fb03b6e831e6ce6820a05f182a90556ab",
+ "op1": "0xe01edec9ee976661cc811d348507ab7c49328d0af6acc5c5f60f53243fb3daff",
+ "op2": "0x7f530c8e0233aa1b920987b48c735b17136a09f2ad47931612325a78fd0f3ef6",
+ "op3": "0xde0eac7d8a6f6edff8546ce6fb71cfd1b310f994c4ebea1d48c65a91bdd99836",
+ "op4": "0x32e8f644fc6ba0e3b544a75cbc48b6c35a89695e3829fe8bb2e86ffed886e314",
+ "v8jan": "0x0bafbead696905c27c77ac3a673e20334cf09b28cb6485820f99a7328555fae9",
+ "v13jan": "0x3ce8ec7416630b1097331617d20d57d0e51567090588f8ab843e6107613ac2f0",
+ "v19jan": "0x348d08f358d3cfdf06059ae913163416a5a2d923659b8efe51705a082570fe46",
+ "v28jan_nft": "0x2ab6c52cf707cead539ad7e44e386e50e21f9090f00cfc4d528459734c841a7d",
+ "v28jan_eth": "0x35aca7c0ba9a6139e36926f9ea09a53faa18c71a398854112a6afa0d685046ce",
+ "payout2023": "0x73bd78360f341125b1629cbd3b59430fae0821f203b1e5d545dd9221ad11d971",
+ "unwrap": "0xd30f86adba2a071f763b9ae9df4c4e57b727c10a21944bef23ccfb16df25b0d9",
+ "vans": "0x72aaa0ca2069821f067ec927d4d90c756633a12abc570e903dfd066e76415a6f",
+ "partybid": "0x7f383850dfb2c5f32832a60913d28cbabfa00134f9f48b925e4470c8e529b049",
+ "tw850": "0xd528bb98125e4020d1ec9d19f8a8f7d8ae5c5c426f1863684b0b19dd1825a3e4",
+ "prints80": "0x92c9776691252ee8ffa2d62d42db441c6f4dbd19cc0b23dd8e699c6cc69e9366",
+ "usdc294": "0x8763a23153a60deda69de0ca404e8ad6c6e85f9121cb729b7b07e1ecc8a49061",
+ "eth300back": "0x69e2b5abfddc6468eccdb930428e922afe3565323ade68d000b5e080f59aa351",
+ "tf49deposit": "0x5fa65f2177db9b8167fced1b60af76cfa685fb8c8687f768c960e673aa101bb0",
+ "zora": "0x9b4e0e5b2d6ff8ce329fbbb386919dde3cf8445c3f88efa5aad6add7cdbe09a4",
+ "prints_to_op": "0x621f8400c8c161dd4bd86a128b9cb63b7ef2e1a1d3e7b386800dafc308d963b7",
+ "prints_out": "0xe62bed505d49651c119485ceda766c2f99f644ba86c6afb4303b8414d03949af",
+ "weth_in": "0x2d5c99b0c8209be38a68d4b74bdc7f26932bc8bf47b03584ed7e25a60eb75a65",
+ "fund_aug2025": "0xb5116344a69633c1e33af1a0f08585ee2bd49522f4c7d0ead2f4acbef4b5b52b",
+}
+hs = list(H.values())
+T = dict(zip(hs, rpc_batch([("eth_getTransactionByHash", [h]) for h in hs])))
+R = dict(zip(hs, rpc_batch([("eth_getTransactionReceipt", [h]) for h in hs])))
+bl = sorted({int(R[h]["blockNumber"], 16) for h in hs} | {BLOCK})
+B = dict(zip(bl, rpc_batch([("eth_getBlockByNumber", [hex(b), False]) for b in bl])))
+def ts(b): return datetime.datetime.fromtimestamp(int(B[b]["timestamp"], 16), datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+def t(h): return ts(int(R[h]["blockNumber"], 16))
+out = {"block": BLOCK, "block_time_utc": ts(BLOCK), "transactions": {}, "state": {}}
+for k, h in H.items():
+    fl = flows(T[h], R[h]); nft = parse_nft_transfers(R[h]["logs"]); e20 = parse_erc20(R[h]["logs"])
+    s = f"{k:12s} {t(h)} status={R[h]['status']} from={T[h]['from'][:10]} to={(T[h]['to'] or '')[:10]}"
+    rec_out = {"tx": h, "block": int(R[h]["blockNumber"], 16), "time_utc": t(h), "status": int(R[h]["status"], 16),
+               "from": T[h]["from"].lower(), "to": (T[h]["to"] or "").lower()}
+    if fl:
+        tot = sum(v for _, _, v in fl) / 1e18
+        rec = collections.Counter(b for _, b, _ in fl)
+        s += f" ETH flows n={len(fl)} recipients={len(rec)} total={tot:.6f}"
+        rec_out["eth_flows"] = {"count": len(fl), "recipients": len(rec), "total_eth": round(tot, 6)}
+        if len(fl) <= 3:
+            s += " " + str([(a[:8], b[:8], v / 1e18) for a, b, v in fl])
+            rec_out["eth_flows"]["flows"] = [[a, b, v / 1e18] for a, b, v in fl]
+        if FP in rec:
+            s += f" FP={sum(v for _, b, v in fl if b == FP)/1e18:.4f}"
+            rec_out["eth_flows"]["to_0xbc49de68"] = round(sum(v for _, b, v in fl if b == FP) / 1e18, 6)
+    if nft:
+        c = collections.Counter((m["from"][:8], m["to"][:8]) for m in nft)
+        s += f" NFT moves {dict(c)}"
+        rec_out["nft_moves"] = [[a, b, n] for (a, b), n in sorted(collections.Counter((m["from"].lower(), m["to"].lower()) for m in nft).items())]
+        if k == "v28jan_nft":
+            s += " " + str([(m["contract"][:10], m["token_id"]) for m in nft])
+            rec_out["nft_tokens"] = [[m["contract"].lower(), str(m["token_id"])] for m in nft]
+    if e20:
+        s += " ERC20 " + str([(x["contract"][:8], x["from"][:8], x["to"][:8], x["value"] / 1e18) for x in e20][:4])
+        rec_out["erc20"] = [[x["contract"].lower(), x["from"].lower(), x["to"].lower(), x["value"] / 1e18] for x in e20]
+    out["transactions"][k] = rec_out
+    print(s)
+# State at BLOCK: the two Safes' owners and thresholds, fingerprints.eth, and the owner of token 0 of the Twin Flames
+# contract. Each owner of RAW's vault is looked up in the record's essay.
+def call(to, data): return rpc("eth_call", [{"to": to, "data": data}, hex(BLOCK)])
+def owners(safe):
+    w = call(safe, "0xa0e67e2b")[2:]   # getOwners()
+    n = int(w[64:128], 16)
+    return ["0x" + w[128 + 64 * i + 24:128 + 64 * (i + 1)] for i in range(n)]
+def namehash(name):
+    node = b"\0" * 32
+    for label in reversed(name.split(".")): node = keccak(node + keccak(label.encode()))
+    return node.hex()
+essay = open(os.path.join(RECORD, "essay.md"), encoding="utf-8").read().lower()
+for label, safe in (("raw_main_vault", V), ("raw_opex_safe", OPEX)):
+    ow = owners(safe)
+    out["state"][label] = {"address": safe, "threshold": int(call(safe, "0xe75235b8"), 16), "owners": ow}   # getThreshold()
+    if safe == V:   # the essay writes an address as its first eight and last four hex digits: 0xc2Fe2CFf…A006
+        out["state"][label]["owners_named_in_essay"] = [a for a in ow if f"{a[:10]}…{a[-4:]}" in essay]
+    print(label, out["state"][label])
+node = namehash("fingerprints.eth")
+resolver = "0x" + call(ENS, "0x0178b8bf" + node)[-40:]   # resolver(bytes32)
+out["state"]["fingerprints_eth"] = {"resolver": resolver, "addr": "0x" + call(resolver, "0x3b3b57de" + node)[-40:]}   # addr(bytes32)
+out["state"]["twin_flames_token_0_owner"] = "0x" + call(TWIN_FLAMES, "0x6352211e" + "0" * 64)[-40:]   # ownerOf(0)
+print("fingerprints.eth", out["state"]["fingerprints_eth"], "| token 0 of", TWIN_FLAMES[:10], "owned by", out["state"]["twin_flames_token_0_owner"])
+json.dump(out, open(os.path.join(RESULTS, "liquidation-check.json"), "w", encoding="utf-8"), indent=1, sort_keys=True)

@@ -27,6 +27,7 @@ from Crypto.Hash import keccak
 
 from canonical import canonicalize
 import assembly_objects_o1_catalogue as catalogue
+from assembly_provenance import cite, provenance_line
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -459,7 +460,8 @@ def object_entry(work: dict[str, object], oid: str, check: dict[str, object], me
         f"**Image description:** {work['alt']}  ",
         f"**Token:** {token}  ",
         f"**Artist:** [{work['creator']}](/museum/network/artists/{slug})  ",
-        "**Sources:** " + "; ".join(f"[{label}]({url})" for label, url in sources) + ".",
+        f"{provenance_line(oid)}  ",
+        cite("**Sources:** " + "; ".join(f"[{label}]({url})" for label, url in sources) + "."),
     ]
     return ("\n".join(lines) + "\n").encode("utf-8")
 

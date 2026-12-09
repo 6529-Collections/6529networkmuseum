@@ -1,0 +1,36 @@
+"""Per-token legs for the 160 Museum works: RAW entry/exit (register, verified), operator->feae88, feae88->social, social->museum."""
+import sys, csv, json, datetime, collections, os
+from chain import rpc_batch, parse_nft_transfers, addr_topic, TRANSFER, T_SINGLE, T_BATCH, RECORD, RESULTS
+FE = "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f"; OP = "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4"
+SO = "0x6daa633c23615a29471deafae351727867e7dad1"; MU = "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"; V = "0xf9ff406304e9075d93a2328ce4550b87e0757a10"
+def scan(start, end, frm, to):
+    calls = []
+    for s in range(start, end + 1, 2000):
+        e = min(s + 1999, end)
+        calls.append(("eth_getLogs", [{"fromBlock": hex(s), "toBlock": hex(e), "topics": [TRANSFER, addr_topic(frm), addr_topic(to)]}]))
+        calls.append(("eth_getLogs", [{"fromBlock": hex(s), "toBlock": hex(e), "topics": [[T_SINGLE, T_BATCH], None, addr_topic(frm), addr_topic(to)]}]))
+    out = []
+    for r in rpc_batch(calls):
+        assert not (isinstance(r, dict) and "__error__" in r)
+        for lg in r:
+            for m in parse_nft_transfers([lg]):
+                m["tx"] = lg["transactionHash"]; m["ts"] = int(lg["blockTimestamp"], 16); out.append(m)
+    return out
+def iso(ts): return datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+op_fe = {(m["contract"], m["token_id"]): m for m in scan(21525891, 21747950, OP, FE)}
+v_fe = {(m["contract"], m["token_id"]): m for m in scan(21525891, 21747950, V, FE)}
+fe_so = {(m["contract"], m["token_id"]): m for m in scan(26337723, 26344899, FE, SO)}
+rows = list(csv.DictReader(open(os.path.join(RECORD, "data", "register-by-work.csv"), encoding="utf-8")))
+out = {}
+for r in rows:
+    if r["in_museum_160"] != "yes": continue
+    k = (r["contract"].lower(), int(r["token_id"]))
+    o = {"object_id": r["museum_object_id"], "row_id": r["row_id"], "raw": r["group"] == "RAW Main Vault"}
+    if k in op_fe: o["to_feae"] = {"from": OP, "tx": op_fe[k]["tx"], "time": iso(op_fe[k]["ts"])}
+    elif k in v_fe: o["to_feae"] = {"from": V, "tx": v_fe[k]["tx"], "time": iso(v_fe[k]["ts"])}
+    else: o["to_feae"] = {"from": r["from_address"].lower(), "tx": r["entry_tx"].lower(), "time": r["date_in_utc"].replace(" UTC", "")}
+    m = fe_so[k]; o["to_social"] = {"tx": m["tx"], "time": iso(m["ts"])}
+    out[r["museum_object_id"]] = o
+json.dump(out, open(os.path.join(RESULTS, "legs.json"), "w"), indent=1, sort_keys=True)
+print(len(out), collections.Counter(v["to_feae"]["from"][:10] for v in out.values()))
+print("4 Nov txs", len({v["to_social"]["tx"] for v in out.values()}))

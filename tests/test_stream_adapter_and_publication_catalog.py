@@ -126,7 +126,8 @@ class StreamAdapterTests(unittest.TestCase):
         # 6529Stream repository; the workflow reports the skip as a warning.
         if os.environ.get("STREAM_SOURCE_UNAVAILABLE") == "1":
             self.skipTest(f"pinned 6529Stream source {STREAM_SOURCE_COMMIT} is not readable in this run")
-        stream_source_root = Path(os.environ.get("STREAM_SOURCE_ROOT", r"D:\repos\6529Stream"))
+        # Without STREAM_SOURCE_ROOT, a clone named 6529Stream beside this repository's folder.
+        stream_source_root = Path(os.environ.get("STREAM_SOURCE_ROOT") or ROOT.parent / "6529Stream")
         resolved_source_commit = subprocess.check_output(
             ["git", "-C", str(stream_source_root), "rev-parse", f"{STREAM_SOURCE_COMMIT}^{{commit}}"], text=True
         ).strip()

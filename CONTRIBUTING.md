@@ -137,7 +137,8 @@ One unit test,
 `test_exact_pinned_stream_v2_source_and_authorization_caveat` in
 `tests/test_stream_adapter_and_publication_catalog.py`, reads a pinned commit
 of 6529Stream, a private repository, from a clone at `STREAM_SOURCE_ROOT`
-(default `D:\repos\6529Stream`). Without that clone the test errors. If you
+(default: a folder named `6529Stream` beside this repository's folder).
+Without that clone the test errors. If you
 cannot read 6529Stream, set `STREAM_SOURCE_UNAVAILABLE=1` before running the
 unit tests, as CI does when it has no read credential, and the test is
 skipped:

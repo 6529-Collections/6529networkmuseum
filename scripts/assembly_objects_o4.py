@@ -40,6 +40,7 @@ from typing import Any
 
 from canonical import canonicalize
 from assembly_objects_o4_catalogue import CREDIT_BASIS, WORKS
+from assembly_provenance import cite, provenance_line
 
 ROOT = Path(__file__).resolve().parents[1]
 GITHUB = "https://github.com/6529-Collections/6529networkmuseum/blob/main/"
@@ -829,6 +830,7 @@ def entry_markdown(n: int, lot: Lot) -> str:
             links.append(f"[licence]({gateway(licence[0])})")
         token = ", ".join(links)
     record.append(f"**Token:** {token}")
+    record.append(provenance_line(oid))
     documentation = (
         f"[object record](../objects/{oid}.json), [technical and condition record](../technical/{oid}.json), "
         f"[rights record](../rights/{LOT_ID}.RIGHTS.{n:03d}.json)"
@@ -839,7 +841,7 @@ def entry_markdown(n: int, lot: Lot) -> str:
     record.append(f"**Documentation:** {documentation}")
     # A source may carry a note printed after its link, as (label, url, class, note).
     outside = [f"[{source[0]}]({source[1]})" + (f", {source[3]}" if len(source) > 3 else "") for source in entry["sources"]]
-    record.append("**Sources:** the token metadata" + ("; " + "; ".join(outside) if outside else "") + ".")
+    record.append(cite("**Sources:** the token metadata" + ("; " + "; ".join(outside) if outside else "") + "."))
     lines.append("  \n".join(record))
     return "\n".join(lines) + "\n"
 

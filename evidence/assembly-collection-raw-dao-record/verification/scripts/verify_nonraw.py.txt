@@ -1,0 +1,31 @@
+import sys, csv, json, datetime, os
+sys.stdout.reconfigure(encoding="utf-8")
+from chain import get_json, RECORD, RESULTS
+rows = list(csv.DictReader(open(os.path.join(RECORD, "data", "register-by-work.csv"), encoding="utf-8")))
+# no argument: the 30 works that never entered the vault; "raw": the 130 that did
+raw = sys.argv[1:2] == ["raw"]
+if len(sys.argv) > 1 and not raw: raise SystemExit("usage: verify_nonraw.py [raw OUTPUT.json]")
+m = [r for r in rows if r["in_museum_160"] == "yes" and ((r["group"] == "RAW Main Vault") == raw)]
+out = []
+for r in m:
+    c, t = r["contract"], r["token_id"]
+    items = []; params = ""
+    while True:
+        d = get_json(f"https://eth.blockscout.com/api/v2/tokens/{c}/instances/{t}/transfers{params}")
+        items += d.get("items", [])
+        nxt = d.get("next_page_params")
+        if not nxt: break
+        params = "?" + "&".join(f"{k}={v}" for k, v in nxt.items())
+    hops = []
+    for it in sorted(items, key=lambda x: (x["block_number"], x.get("log_index", 0))):
+        hops.append({"date": it["timestamp"][:10], "from": it["from"]["hash"], "to": it["to"]["hash"], "tx": it["transaction_hash"], "block": it["block_number"]})
+    chain_path = " -> ".join(f'{h["date"]} {h["from"][:8]}>{h["to"][:8]}' for h in hops)
+    claim = r["onward_path"]
+    norm = lambda s: s.replace("0x000000", "0x000000").lower()
+    ok = norm(chain_path) == norm(claim)
+    out.append({"row_id": r["row_id"], "object": r["museum_object_id"], "title": r["title"], "contract": c, "token_id": t, "claim": claim, "chain": chain_path, "match": ok, "hops": hops})
+    print(r["row_id"], r["museum_object_id"], "MATCH" if ok else "DIFF", len(hops))
+    if not ok:
+        print("  claim:", claim); print("  chain:", chain_path)
+json.dump(out, open(os.path.join(RESULTS, sys.argv[2] if len(sys.argv) > 2 else "nonraw-paths.json"), "w", encoding="utf-8"), indent=1)
+print(sum(o["match"] for o in out), "of", len(out))

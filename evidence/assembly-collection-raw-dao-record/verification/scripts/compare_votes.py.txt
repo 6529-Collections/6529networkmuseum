@@ -1,0 +1,65 @@
+import sys, json, re, csv, datetime, os
+from chain import RECORD, RESULTS, WORK
+snap = json.load(open(os.path.join(WORK, "snapshot.json"), encoding="utf-8"))
+src = open(os.path.join(RECORD, "appendix-a-votes.md"), encoding="utf-8").read()
+blocks = re.split(r"\n### ", src)[1:]
+byid = {}
+for sp, props in snap.items():
+    for p in props:
+        byid[p["id"]] = (sp, p)
+res = []
+ok = bad = 0
+for b in blocks:
+    label = b.split(".")[0]
+    pid = re.search(r"Id: `([^`]+)`", b).group(1)
+    m = re.search(r"\*\*Result:\*\* (.*?) \(total ([\d,\.]+)\) · \*\*(\d+) voters\*\*", b)
+    parts = [x.strip() for x in m.group(1).split(";")]
+    vals = [float(x.rsplit(":", 1)[1].replace(",", "")) for x in parts]
+    names = [x.rsplit(":", 1)[0] for x in parts]
+    voters = int(m.group(3)); total = float(m.group(2).replace(",", ""))
+    sp, p = byid[pid]
+    sc = p["scores"]
+    issues = []
+    if len(sc) != len(vals): issues.append(f"choice count {len(vals)} vs {len(sc)}")
+    for i, (v, s) in enumerate(zip(vals, sc)):
+        if abs(v - s) > 0.006: issues.append(f"{names[i]} {v} vs {s:.4f}")
+    if names and [n.strip() for n in names][:len(p['choices'])] != p["choices"][:len(names)]:
+        issues.append(f"labels {names} vs {p['choices']}")
+    if voters != p["votes"] or voters != len(p["_votes"]): issues.append(f"voters {voters} vs {p['votes']}/{len(p['_votes'])}")
+    if abs(total - p["scores_total"]) > 0.006: issues.append(f"total {total} vs {p['scores_total']}")
+    # voting window
+    w = re.search(r"Voting: (\S+ \S+) → (\S+ \S+) UTC", b)
+    if w:
+        st = datetime.datetime.fromtimestamp(p["start"], datetime.timezone.utc).strftime("%Y-%m-%d %H:%M")
+        en = datetime.datetime.fromtimestamp(p["end"], datetime.timezone.utc).strftime("%Y-%m-%d %H:%M")
+        if (w.group(1), w.group(2)) != (st, en): issues.append(f"window {w.group(1)}–{w.group(2)} vs {st}–{en}")
+    au = re.search(r"Author: `([^`]+)`", b)
+    if au and au.group(1).lower() != p["author"].lower(): issues.append(f"author {au.group(1)} vs {p['author']}")
+    res.append({"label": label, "id": pid, "space": sp, "title": p["title"], "voters": p["votes"], "scores": sc, "choices": p["choices"], "start": p["start"], "end": p["end"], "author": p["author"], "state": p["state"], "issues": issues})
+    if issues: bad += 1; print("DIFF", label, issues)
+    else: ok += 1
+print("appendix A proposals matched:", ok, "differ:", bad, "of", len(blocks))
+# per-vote check
+rows = list(csv.DictReader(open(os.path.join(RECORD, "data", "votes-all.csv"), encoding="utf-8")))
+snapvotes = {}
+for sp, props in snap.items():
+    for p in props:
+        for v in p["_votes"]:
+            ch = v["choice"]
+            if isinstance(ch, int): lab = p["choices"][ch - 1]
+            else: lab = json.dumps(ch, sort_keys=True)
+            snapvotes[(p["id"], v["voter"].lower())] = (v["vp"], ch, lab, v["created"])
+seen = set(); vdiff = []
+for r in rows:
+    k = (r["proposal_id"], r["voter"].lower())
+    seen.add(k)
+    s = snapvotes.get(k)
+    if not s: vdiff.append(("missing in snapshot", k)); continue
+    if abs(float(r["voting_power"]) - s[0]) > 0.006: vdiff.append(("vp", k, r["voting_power"], s[0]))
+    ts = datetime.datetime.fromtimestamp(s[3], datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    if ts != r["voted_at"]: vdiff.append(("time", k, r["voted_at"], ts))
+    if isinstance(s[1], int) and r["choice"] != s[2]: vdiff.append(("choice", k, r["choice"], s[2]))
+extra = [k for k in snapvotes if k not in seen]
+print("votes-all.csv rows:", len(rows), "snapshot votes:", len(snapvotes), "row diffs:", len(vdiff), "snapshot votes absent from csv:", len(extra))
+for d in vdiff[:30]: print(" ", d)
+json.dump({"proposals": res, "vote_row_diffs": vdiff, "snapshot_only": extra}, open(os.path.join(RESULTS, "votes-compare.json"), "w", encoding="utf-8"), indent=1, default=str)

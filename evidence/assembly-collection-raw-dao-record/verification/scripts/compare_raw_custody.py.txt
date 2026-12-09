@@ -1,0 +1,45 @@
+import sys, csv, json, re, os
+from chain import RECORD, RESULTS
+sys.stdout.reconfigure(encoding="utf-8")
+V = "0xf9ff406304e9075d93a2328ce4550b87e0757a10"; F = "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f"
+S = "0x6daa633c23615a29471deafae351727867e7dad1"; M = "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+Z = "0x0000000000000000000000000000000000000000"
+rows = {r["row_id"]: r for r in csv.DictReader(open(os.path.join(RECORD, "data", "register-by-work.csv"), encoding="utf-8"))}
+paths = json.load(open(os.path.join(RESULTS, "raw-paths.json"), encoding="utf-8"))
+res = []; bad = 0
+for p in paths:
+    r = rows[p["row_id"]]; hops = p["hops"]; issues = []
+    # Follow custody backwards from the Museum delivery. verify_nonraw.py wrote the hops in block and log order, so a
+    # hop's place in the list orders two in one block. Every hop must be on the chain, unless the token ID is an
+    # edition minted more than once; then no other copy's hop may touch a holder on the chain.
+    if any(a["block"] > b["block"] for a, b in zip(hops, hops[1:])): issues.append("hops not in block order")
+    on = []; cur = M
+    for i in range(len(hops) - 1, -1, -1):
+        if hops[i]["to"].lower() == cur:
+            on.append(i); cur = hops[i]["from"].lower()
+            if cur == Z: break
+    on.reverse(); chain = [hops[i] for i in on]
+    holders = {h["to"].lower() for h in chain}
+    off = [h for i, h in enumerate(hops) if i not in on]
+    if off and sum(h["from"].lower() == Z for h in hops) < 2: issues.append("%d of %d hops off the chain" % (len(off), len(hops)))
+    if any(h["from"].lower() in holders or h["to"].lower() in holders for h in off): issues.append("another copy moved through a holder on the chain")
+    into_v = [h for h in chain if h["to"].lower() == V]
+    out_v = [h for h in chain if h["from"].lower() == V]
+    if not into_v or into_v[-1]["tx"].lower() != r["entry_tx"].lower(): issues.append("entry_tx")
+    else:
+        if into_v[-1]["date"] != r["date_in_utc"][:10]: issues.append("entry_date")
+        if into_v[-1]["from"].lower() != r["from_address"].lower(): issues.append("entry_from %s vs %s" % (into_v[-1]["from"], r["from_address"]))
+    if not out_v or out_v[-1]["tx"].lower() != r["exit_tx"].lower(): issues.append("exit_tx")
+    else:
+        if out_v[-1]["date"] != r["exit_date"][:10]: issues.append("exit_date")
+        if out_v[-1]["to"].lower() != r["exit_recipient"].lower(): issues.append("exit_to")
+    after = chain[chain.index(out_v[-1]) + 1:] if out_v else []
+    legs = [(m.group(1), m.group(2).lower()) for m in re.finditer(r"(\d{4}-\d\d-\d\d) -> (0x[0-9a-fA-F]{40})", r["onward_path"])]
+    got = [(h["date"], h["to"].lower()) for h in after]
+    if got != legs: issues.append("onward %s vs %s" % (got, legs))
+    pre = chain[: chain.index(into_v[-1])] if into_v else []
+    res.append({"row_id": p["row_id"], "object": p["object"], "title": p["title"], "custody": chain, "issues": issues})
+    if issues:
+        bad += 1; print(p["row_id"], p["object"], p["title"], issues)
+json.dump(res, open(os.path.join(RESULTS, "raw-custody.json"), "w", encoding="utf-8"), indent=1)
+print("RAW custody chains consistent:", len(res) - bad, "of", len(res))

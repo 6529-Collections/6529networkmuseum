@@ -1,0 +1,525 @@
+{
+ "block": 26594754,
+ "block_time_utc": "2026-12-09 19:36:11",
+ "state": {
+  "fingerprints_eth": {
+   "addr": "0x0872ab8f55b6e66767a67c443bf5b3ae0852c9d5",
+   "resolver": "0x231b0ee14048e9dccd1d247744d114a4eb5e8e63"
+  },
+  "raw_main_vault": {
+   "address": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "owners": [
+    "0xc2fe2cff0d155389dd351c47114916b5262ca006",
+    "0x509a83fd4cec887c95f1c892b5956b69b1d77bb4",
+    "0x0bd7aba6d71556e335eecd1804553882283e0cb2",
+    "0xdba7dcbcc5b2eb79fd01f9fb7c89810bbf31ce19",
+    "0x22af33c98967df7d7c83ed246ad59b9e47e079bc"
+   ],
+   "owners_named_in_essay": [
+    "0xc2fe2cff0d155389dd351c47114916b5262ca006",
+    "0x509a83fd4cec887c95f1c892b5956b69b1d77bb4",
+    "0x0bd7aba6d71556e335eecd1804553882283e0cb2",
+    "0xdba7dcbcc5b2eb79fd01f9fb7c89810bbf31ce19",
+    "0x22af33c98967df7d7c83ed246ad59b9e47e079bc"
+   ],
+   "threshold": 2
+  },
+  "raw_opex_safe": {
+   "address": "0xbfa8502b56e7732d9bc201d6576d1a3a31c0f7f1",
+   "owners": [
+    "0x95f1e11b9b7192381df78cda8a20efe33953f905",
+    "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+    "0xe67927b63709c88452365d4532ff2c03bb58d6f8",
+    "0x815883a8dd67b03177ec49f9f68c3834d034c483",
+    "0x5c2a00d4051455f05829d818dac18e438124e79c"
+   ],
+   "threshold": 2
+  },
+  "twin_flames_token_0_owner": "0x6a59972c7c0ac4f75a8fdc13652c38f7f95a59e6"
+ },
+ "transactions": {
+  "eth300back": {
+   "block": 16443351,
+   "eth_flows": {
+    "count": 1,
+    "flows": [
+     [
+      "0xc2428eb30a09e1f32da0240747b1931f2ce35b19",
+      "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+      300.62403
+     ]
+    ],
+    "recipients": 1,
+    "total_eth": 300.62403
+   },
+   "from": "0xc2fe2cff0d155389dd351c47114916b5262ca006",
+   "status": 1,
+   "time_utc": "2023-01-19 20:51:35",
+   "to": "0xc2428eb30a09e1f32da0240747b1931f2ce35b19",
+   "tx": "0x69e2b5abfddc6468eccdb930428e922afe3565323ade68d000b5e080f59aa351"
+  },
+  "fund_aug2025": {
+   "block": 23054323,
+   "eth_flows": {
+    "count": 1,
+    "flows": [
+     [
+      "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
+      "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f",
+      0.15
+     ]
+    ],
+    "recipients": 1,
+    "total_eth": 0.15
+   },
+   "from": "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
+   "status": 1,
+   "time_utc": "2025-08-02 15:39:11",
+   "to": "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f",
+   "tx": "0xb5116344a69633c1e33af1a0f08585ee2bd49522f4c7d0ead2f4acbef4b5b52b"
+  },
+  "op1": {
+   "block": 21682730,
+   "from": "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+   "nft_moves": [
+    [
+     "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+     "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f",
+     50
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2025-01-22 21:31:35",
+   "to": "0x0000000000c2d145a2526bd8c716263bfebe1a72",
+   "tx": "0xe01edec9ee976661cc811d348507ab7c49328d0af6acc5c5f60f53243fb3daff"
+  },
+  "op2": {
+   "block": 21682806,
+   "from": "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+   "nft_moves": [
+    [
+     "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+     "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f",
+     50
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2025-01-22 21:46:47",
+   "to": "0x0000000000c2d145a2526bd8c716263bfebe1a72",
+   "tx": "0x7f530c8e0233aa1b920987b48c735b17136a09f2ad47931612325a78fd0f3ef6"
+  },
+  "op3": {
+   "block": 21682850,
+   "from": "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+   "nft_moves": [
+    [
+     "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+     "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f",
+     32
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2025-01-22 21:55:35",
+   "to": "0x0000000000c2d145a2526bd8c716263bfebe1a72",
+   "tx": "0xde0eac7d8a6f6edff8546ce6fb71cfd1b310f994c4ebea1d48c65a91bdd99836"
+  },
+  "op4": {
+   "block": 21682910,
+   "from": "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+   "nft_moves": [
+    [
+     "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+     "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f",
+     11
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2025-01-22 22:07:35",
+   "to": "0x0000000000c2d145a2526bd8c716263bfebe1a72",
+   "tx": "0x32e8f644fc6ba0e3b544a75cbc48b6c35a89695e3829fe8bb2e86ffed886e314"
+  },
+  "partybid": {
+   "block": 13672738,
+   "erc20": [
+    [
+     "0x6a59972c7c0ac4f75a8fdc13652c38f7f95a59e6",
+     "0x0000000000000000000000000000000000000000",
+     "0x2e213d57f5ff7209dec3c522aa01779596d08f19",
+     894031.282051282
+    ],
+    [
+     "0x6a59972c7c0ac4f75a8fdc13652c38f7f95a59e6",
+     "0x2e213d57f5ff7209dec3c522aa01779596d08f19",
+     "0xf7f52dd34bc21eda08c0b804c7c1dbc48375820f",
+     22350.78205128205
+    ]
+   ],
+   "from": "0x8a333a18b924554d6e83ef9e9944de6260f61d3b",
+   "nft_moves": [
+    [
+     "0x2e213d57f5ff7209dec3c522aa01779596d08f19",
+     "0x6a59972c7c0ac4f75a8fdc13652c38f7f95a59e6",
+     1
+    ],
+    [
+     "0xe468ce99444174bd3bbbed09209577d25d1ad673",
+     "0x2e213d57f5ff7209dec3c522aa01779596d08f19",
+     1
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2021-11-23 19:40:47",
+   "to": "0x2e213d57f5ff7209dec3c522aa01779596d08f19",
+   "tx": "0x7f383850dfb2c5f32832a60913d28cbabfa00134f9f48b925e4470c8e529b049"
+  },
+  "pay1": {
+   "block": 21682828,
+   "eth_flows": {
+    "count": 1,
+    "flows": [
+     [
+      "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
+      "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+      1.0
+     ]
+    ],
+    "recipients": 1,
+    "total_eth": 1.0
+   },
+   "from": "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
+   "status": 1,
+   "time_utc": "2025-01-22 21:51:11",
+   "to": "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+   "tx": "0x6ef60b336d51915814c9d663b52b929fb03b6e831e6ce6820a05f182a90556ab"
+  },
+  "pay2a": {
+   "block": 21682360,
+   "eth_flows": {
+    "count": 1,
+    "flows": [
+     [
+      "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
+      "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+      2.0
+     ]
+    ],
+    "recipients": 1,
+    "total_eth": 2.0
+   },
+   "from": "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
+   "status": 1,
+   "time_utc": "2025-01-22 20:16:59",
+   "to": "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+   "tx": "0xd2b9d78cc77d7f5ea789e5f4041e8d7f4692d180e8d3ba67eb3afc2abd773ccb"
+  },
+  "pay2b": {
+   "block": 21682782,
+   "eth_flows": {
+    "count": 1,
+    "flows": [
+     [
+      "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
+      "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+      2.0
+     ]
+    ],
+    "recipients": 1,
+    "total_eth": 2.0
+   },
+   "from": "0x267be1c1d684f78cb4f6a176c4911b741e4ffdc0",
+   "status": 1,
+   "time_utc": "2025-01-22 21:41:59",
+   "to": "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+   "tx": "0xdef98c9f745459f0342c83f55a8c31f195d27fb780803ca33aab727209c8f515"
+  },
+  "payout2023": {
+   "block": 16950840,
+   "eth_flows": {
+    "count": 669,
+    "recipients": 669,
+    "to_0xbc49de68": 172.92473,
+    "total_eth": 407.956
+   },
+   "from": "0xc2fe2cff0d155389dd351c47114916b5262ca006",
+   "status": 1,
+   "time_utc": "2023-04-01 00:47:47",
+   "to": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "tx": "0x73bd78360f341125b1629cbd3b59430fae0821f203b1e5d545dd9221ad11d971"
+  },
+  "prints80": {
+   "block": 14069816,
+   "eth_flows": {
+    "count": 1,
+    "flows": [
+     [
+      "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+      "0xc2428eb30a09e1f32da0240747b1931f2ce35b19",
+      80.0
+     ]
+    ],
+    "recipients": 1,
+    "total_eth": 80.0
+   },
+   "from": "0xc2fe2cff0d155389dd351c47114916b5262ca006",
+   "status": 1,
+   "time_utc": "2022-01-24 17:56:16",
+   "to": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "tx": "0x92c9776691252ee8ffa2d62d42db441c6f4dbd19cc0b23dd8e699c6cc69e9366"
+  },
+  "prints_out": {
+   "block": 21733018,
+   "erc20": [
+    [
+     "0x4dd28568d05f09b02220b09c2cb307bfd837cb95",
+     "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+     "0xbc49de68bcbd164574847a7ced47e7475179c76b",
+     31800.000000000004
+    ]
+   ],
+   "from": "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+   "status": 1,
+   "time_utc": "2025-01-29 21:57:35",
+   "to": "0x4dd28568d05f09b02220b09c2cb307bfd837cb95",
+   "tx": "0xe62bed505d49651c119485ceda766c2f99f644ba86c6afb4303b8414d03949af"
+  },
+  "prints_to_op": {
+   "block": 19358202,
+   "erc20": [
+    [
+     "0x4dd28568d05f09b02220b09c2cb307bfd837cb95",
+     "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+     "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+     31800.000000000004
+    ]
+   ],
+   "eth_flows": {
+    "count": 1,
+    "flows": [
+     [
+      "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+      "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+      0.9817978487009952
+     ]
+    ],
+    "recipients": 1,
+    "total_eth": 0.981798
+   },
+   "from": "0x22af33c98967df7d7c83ed246ad59b9e47e079bc",
+   "status": 1,
+   "time_utc": "2024-03-04 00:24:35",
+   "to": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "tx": "0x621f8400c8c161dd4bd86a128b9cb63b7ef2e1a1d3e7b386800dafc308d963b7"
+  },
+  "tf49deposit": {
+   "block": 13419078,
+   "from": "0xdba7dcbcc5b2eb79fd01f9fb7c89810bbf31ce19",
+   "nft_moves": [
+    [
+     "0xdba7dcbcc5b2eb79fd01f9fb7c89810bbf31ce19",
+     "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+     1
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2021-10-14 22:49:43",
+   "to": "0x3c28de567d1412b06f43b15e9f75129625fa6e8c",
+   "tx": "0x5fa65f2177db9b8167fced1b60af76cfa685fb8c8687f768c960e673aa101bb0"
+  },
+  "tw850": {
+   "block": 13673185,
+   "eth_flows": {
+    "count": 1,
+    "flows": [
+     [
+      "0x87a41f37f4195f8313751180151e56fa5ea5cf0c",
+      "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+      850.42
+     ]
+    ],
+    "recipients": 1,
+    "total_eth": 850.42
+   },
+   "from": "0x87a41f37f4195f8313751180151e56fa5ea5cf0c",
+   "status": 1,
+   "time_utc": "2021-11-23 21:23:59",
+   "to": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "tx": "0xd528bb98125e4020d1ec9d19f8a8f7d8ae5c5c426f1863684b0b19dd1825a3e4"
+  },
+  "unwrap": {
+   "block": 21733027,
+   "from": "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+   "status": 1,
+   "time_utc": "2025-01-29 21:59:35",
+   "to": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "tx": "0xd30f86adba2a071f763b9ae9df4c4e57b727c10a21944bef23ccfb16df25b0d9"
+  },
+  "usdc294": {
+   "block": 14886624,
+   "eth_flows": {
+    "count": 1,
+    "flows": [
+     [
+      "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+      "0xc2428eb30a09e1f32da0240747b1931f2ce35b19",
+      294.0
+     ]
+    ],
+    "recipients": 1,
+    "total_eth": 294.0
+   },
+   "from": "0xc2fe2cff0d155389dd351c47114916b5262ca006",
+   "status": 1,
+   "time_utc": "2022-06-01 19:34:10",
+   "to": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "tx": "0x8763a23153a60deda69de0ca404e8ad6c6e85f9121cb729b7b07e1ecc8a49061"
+  },
+  "v13jan": {
+   "block": 21618753,
+   "from": "0x0bd7aba6d71556e335eecd1804553882283e0cb2",
+   "nft_moves": [
+    [
+     "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+     "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+     21
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2025-01-13 23:09:23",
+   "to": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "tx": "0x3ce8ec7416630b1097331617d20d57d0e51567090588f8ab843e6107613ac2f0"
+  },
+  "v19jan": {
+   "block": 21661847,
+   "from": "0x0bd7aba6d71556e335eecd1804553882283e0cb2",
+   "nft_moves": [
+    [
+     "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+     "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+     9
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2025-01-19 23:34:35",
+   "to": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "tx": "0x348d08f358d3cfdf06059ae913163416a5a2d923659b8efe51705a082570fe46"
+  },
+  "v28jan_eth": {
+   "block": 21722275,
+   "eth_flows": {
+    "count": 1,
+    "flows": [
+     [
+      "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+      "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+      7.046496714172635
+     ]
+    ],
+    "recipients": 1,
+    "total_eth": 7.046497
+   },
+   "from": "0x0bd7aba6d71556e335eecd1804553882283e0cb2",
+   "status": 1,
+   "time_utc": "2025-01-28 09:57:59",
+   "to": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "tx": "0x35aca7c0ba9a6139e36926f9ea09a53faa18c71a398854112a6afa0d685046ce"
+  },
+  "v28jan_nft": {
+   "block": 21722281,
+   "from": "0x0bd7aba6d71556e335eecd1804553882283e0cb2",
+   "nft_moves": [
+    [
+     "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+     "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f",
+     2
+    ]
+   ],
+   "nft_tokens": [
+    [
+     "0x5755ab845ddeab27e1cfce00cd629b2e135acc3d",
+     "1383"
+    ],
+    [
+     "0x65946acd2c19e9d392e53144a9ab9cf68efcc86c",
+     "26"
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2025-01-28 09:59:11",
+   "to": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "tx": "0x2ab6c52cf707cead539ad7e44e386e50e21f9090f00cfc4d528459734c841a7d"
+  },
+  "v8jan": {
+   "block": 21580467,
+   "from": "0x0bd7aba6d71556e335eecd1804553882283e0cb2",
+   "nft_moves": [
+    [
+     "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+     "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+     109
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2025-01-08 14:50:59",
+   "to": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "tx": "0x0bafbead696905c27c77ac3a673e20334cf09b28cb6485820f99a7328555fae9"
+  },
+  "vans": {
+   "block": 20077324,
+   "eth_flows": {
+    "count": 1,
+    "flows": [
+     [
+      "0x205a46012bc3c1a2583fdd426679dff276fb257e",
+      "0x0000000000000068f116a894984e2db1123eb395",
+      7.4888
+     ]
+    ],
+    "recipients": 1,
+    "total_eth": 7.4888
+   },
+   "from": "0x205a46012bc3c1a2583fdd426679dff276fb257e",
+   "nft_moves": [
+    [
+     "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+     "0x205a46012bc3c1a2583fdd426679dff276fb257e",
+     1
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2024-06-12 17:45:11",
+   "to": "0x0000000000000068f116a894984e2db1123eb395",
+   "tx": "0x72aaa0ca2069821f067ec927d4d90c756633a12abc570e903dfd066e76415a6f"
+  },
+  "weth_in": {
+   "block": 21733024,
+   "erc20": [
+    [
+     "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+     "0x0872ab8f55b6e66767a67c443bf5b3ae0852c9d5",
+     "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4",
+     9.54
+    ]
+   ],
+   "from": "0x0872ab8f55b6e66767a67c443bf5b3ae0852c9d5",
+   "status": 1,
+   "time_utc": "2025-01-29 21:58:59",
+   "to": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "tx": "0x2d5c99b0c8209be38a68d4b74bdc7f26932bc8bf47b03584ed7e25a60eb75a65"
+  },
+  "zora": {
+   "block": 13620481,
+   "from": "0xdba7dcbcc5b2eb79fd01f9fb7c89810bbf31ce19",
+   "nft_moves": [
+    [
+     "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+     "0x87a41f37f4195f8313751180151e56fa5ea5cf0c",
+     1
+    ]
+   ],
+   "status": 1,
+   "time_utc": "2021-11-15 13:06:25",
+   "to": "0xf9ff406304e9075d93a2328ce4550b87e0757a10",
+   "tx": "0x9b4e0e5b2d6ff8ce329fbbb386919dde3cf8445c3f88efa5aad6add7cdbe09a4"
+  }
+ }
+}

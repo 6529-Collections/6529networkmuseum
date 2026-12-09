@@ -5013,3 +5013,15 @@ not corrections; six acquisition texts take new headings. The Essays register dr
 acquisition stories. Every Curated Acquisition gains `collection_entry`: the UTC date of its lot's last
 custody receipt, or, for Keys and Gates, `decided_on` 9 July 2026. Open: the frontend change that reads
 `ext.6529networkmuseum.profile.collection_entry`, and review of the new scope.
+
+### 2026-12-09 - Hugo Faz's record of RAW DAO
+
+Branch `claude/assembly-raw-record` from `main` `12601380`
+([package](../../evidence/assembly-collection-raw-dao-record/README.md)). Hugo Faz's record of RAW DAO at
+commit `843ff9b9…` is kept byte for byte with the Museum's verification: the register's 506 transaction
+references, 1,028 votes, the amounts of 50 seller payments and all 160 paths match; eight figures in its essay
+differ from the chain, and the pages use the chain's. The gift page's version 2 adds RAW DAO's history, and
+`scripts/assembly_provenance.py` derives each object entry's provenance line and adds the package to its
+Sources. `bootstrap_validate.py` rejects drive paths, reading JSON as decoded strings; the Stream test's
+default clone moves beside the repository. Open: Assembly's confirmation of the receiving address, and the
+owners of the selling and paying addresses.

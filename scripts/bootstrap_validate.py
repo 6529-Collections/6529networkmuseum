@@ -9,6 +9,8 @@ import re
 import struct
 import sys
 import binascii
+import zlib
+from collections.abc import Iterable, Iterator
 from datetime import UTC, datetime
 from pathlib import Path, PurePosixPath
 
@@ -28,6 +30,16 @@ DERIVED_PUBLICATION_ARTIFACTS = {
 }
 LINK = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 LOCAL_PATH = re.compile(r"(?:[A-Za-z]:[\\/](?:Users|repos)[\\/]|\\\\[A-Za-z0-9][A-Za-z0-9_.-]*[\\/][A-Za-z0-9][A-Za-z0-9_.-]*[\\/]|/(?:home|Users|root)/)")
+# A path on one machine's drive: a drive letter (E:\data\..., E:/data/..., or E:\\data\\... as JSON and source code
+# escape it), the same drive as MSYS and Git Bash write it (/e/data, /E/data) or as WSL mounts it (/mnt/e/data).
+# /r/ and /u/ are left out, since prose names a Reddit forum or user that way. JSON is searched in its decoded keys and
+# strings, so that an escape such as "Option A:\nSell" is read as the characters it stands for. Public text, the
+# Museum's own evidence included, names files by their place in the repository. Raw binary evidence is not searched
+# for it: four bytes such as "x:/y" occur by chance in compressed image data.
+DRIVE_PATH = re.compile(
+    r"(?<![A-Za-z0-9])[A-Za-z]:(?:\\\\|[\\/])(?=[A-Za-z0-9_.$~-])"
+    r"|(?<![A-Za-z0-9_.~:/\\-])/(?:mnt/)?(?![ru]/)[A-Za-z]/(?=[A-Za-z0-9_.$~-])"
+)
 SECRET_PATTERNS = (
     re.compile(r"gh[opsu]_[A-Za-z0-9]{30,}"),
     re.compile(r"-----BEGIN (?:[A-Z0-9]+ )?PRIVATE KEY(?: BLOCK)?-----"),
@@ -216,6 +228,7 @@ def validate_binary_evidence(path: Path, entry: dict[str, object]) -> None:
     cursor = len(PNG_SIGNATURE)
     saw_ihdr = False
     saw_iend = False
+    texts: list[bytes] = []
     while cursor < len(payload):
         if cursor + 12 > len(payload):
             fail(f"PNG has truncated chunk framing: {path.relative_to(ROOT)}")
@@ -237,6 +250,11 @@ def validate_binary_evidence(path: Path, entry: dict[str, object]) -> None:
             if not width or not height or bit_depth not in {1, 2, 4, 8, 16} or color_type not in {0, 2, 3, 4, 6} or compression != 0 or filter_method != 0 or interlace not in {0, 1}:
                 fail(f"PNG IHDR profile is not admitted: {path.relative_to(ROOT)}")
             saw_ihdr = True
+        if chunk_type in (b"tEXt", b"zTXt", b"iTXt"):
+            try:
+                texts.append(png_text(chunk_type, chunk_data))
+            except zlib.error:
+                fail(f"PNG text chunk does not decompress: {path.relative_to(ROOT)}")
         if chunk_type == b"IEND":
             if length != 0 or saw_iend or end != len(payload):
                 fail(f"PNG has trailing or malformed data after IEND: {path.relative_to(ROOT)}")
@@ -246,6 +264,7 @@ def validate_binary_evidence(path: Path, entry: dict[str, object]) -> None:
         cursor = end
     if not saw_ihdr or not saw_iend:
         fail(f"PNG has no complete IHDR/IEND structure: {path.relative_to(ROOT)}")
+    check_media_text(path, texts)
 
 
 def validate_gif_structure(path: Path, payload: bytes) -> None:
@@ -257,9 +276,46 @@ def validate_gif_structure(path: Path, payload: bytes) -> None:
     # only reviewed extension types, and rejects any byte after the 0x3B
     # trailer, which is the relevant GIF/polyglot boundary.
     try:
-        parse_gif(payload)
+        parsed = parse_gif(payload)
     except GifStructureError as exc:
         fail(f"GIF structure is not admitted ({exc}): {path.relative_to(ROOT)}")
+    check_media_text(path, parsed.text_blocks)
+
+
+PNG_TEXT_LIMIT = 1 << 20
+
+
+def inflate_text(data: bytes) -> bytes:
+    """Decompress a PNG text chunk's zlib data, failing rather than expanding past PNG_TEXT_LIMIT."""
+    inflater = zlib.decompressobj()
+    text = inflater.decompress(data, PNG_TEXT_LIMIT)
+    if inflater.unconsumed_tail:
+        raise zlib.error(f"text expands past {PNG_TEXT_LIMIT} bytes")
+    return text
+
+
+def png_text(chunk_type: bytes, data: bytes) -> bytes:
+    """The keyword and text of a PNG tEXt, zTXt or iTXt chunk, decompressed where the chunk is compressed."""
+    keyword, _, rest = data.partition(b"\x00")
+    if chunk_type == b"zTXt":
+        rest = inflate_text(rest[1:])   # a method byte, then zlib data
+    elif chunk_type == b"iTXt":
+        compressed = rest[:1] == b"\x01"   # a compression flag and a method byte
+        language, _, rest = rest[2:].partition(b"\x00")
+        translated, _, rest = rest.partition(b"\x00")
+        rest = language + b"\n" + translated + b"\n" + (inflate_text(rest) if compressed else rest)
+    return keyword + b"\n" + rest
+
+
+def check_media_text(path: Path, blocks: Iterable[bytes]) -> None:
+    """An image's text chunks and comments are text, unlike its compressed pixels, and are searched for drive paths."""
+    for block in blocks:
+        texts = [block.decode("latin-1")]
+        if b"\x00" in block:
+            # UTF-16 text may start at either byte alignment within the block.
+            texts += [block[start:].decode(encoding, errors="replace") for encoding in ("utf-16-le", "utf-16-be") for start in (0, 1)]
+        if any(DRIVE_PATH.search(text) for text in texts):
+            fail(f"machine-local drive path in the text of raw public evidence: {path.relative_to(ROOT)}")
 
 
 def declared_governed_binary_assets(loaded: dict[Path, object]) -> set[Path]:
@@ -288,6 +344,29 @@ def declared_governed_binary_assets(loaded: dict[Path, object]) -> set[Path]:
     return assets
 
 
+def json_strings(value: object) -> Iterator[str]:
+    """Every key and string in a parsed JSON document."""
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for key, item in value.items():
+            yield str(key)
+            yield from json_strings(item)
+    elif isinstance(value, list):
+        for item in value:
+            yield from json_strings(item)
+
+
+def path_search_text(path: Path, text: str) -> str:
+    """The text the drive-path search reads: a JSON file's decoded keys and strings, one to a line, or the text."""
+    if path.suffix.lower() == ".json":
+        try:
+            return "\n".join(json_strings(json.loads(text)))
+        except ValueError:
+            pass
+    return text
+
+
 def check_public_record_safety(
     evidence_entries: dict[Path, dict[str, object]] | None = None,
     governed_binary_assets: set[Path] | None = None,
@@ -306,14 +385,15 @@ def check_public_record_safety(
                 text = path.read_bytes().decode("utf-8")
             except UnicodeDecodeError as exc:
                 fail(f"undecodable governed file: {path.relative_to(ROOT)}: {exc}")
-            if LOCAL_PATH.search(text):
+            decoded = path_search_text(path, text)
+            if LOCAL_PATH.search(text) or LOCAL_PATH.search(decoded) or DRIVE_PATH.search(decoded):
                 fail(f"machine-local absolute path in governed record: {path.relative_to(ROOT)}")
             for pattern in SECRET_PATTERNS:
                 if pattern.search(text):
                     fail(f"credential-shaped content in governed record: {path.relative_to(ROOT)}")
 
-    # Evidence is public source material and may legitimately contain local-path
-    # prose or hashes, but it must never admit credential-shaped material.
+    # Evidence is public source material. It must never admit credential-shaped
+    # material, or a drive path from the machine that assembled it.
     evidence_root = ROOT / "evidence"
     if evidence_root.exists():
         for path in sorted(p for p in evidence_root.rglob("*") if p.is_file()):
@@ -332,6 +412,8 @@ def check_public_record_safety(
             for pattern in SECRET_PATTERNS:
                 if pattern.search(text):
                     fail(f"credential-shaped content in public evidence: {path.relative_to(ROOT)}")
+            if DRIVE_PATH.search(path_search_text(path, text)):
+                fail(f"machine-local drive path in public evidence: {path.relative_to(ROOT)}")
 
 
 def schema_registry(loaded: dict[Path, object]) -> Registry:

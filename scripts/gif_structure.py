@@ -92,6 +92,8 @@ class GifStructure:
     plain_text_extension_count: int
     trailer_offset: int
     byte_length: int
+    # The bytes of each Comment and Plain Text Extension, for the public-record scan; not part of to_dict().
+    text_blocks: tuple[bytes, ...] = ()
 
     @property
     def frame_count(self) -> int:
@@ -131,6 +133,21 @@ def _colour_table_entries(packed: int) -> int:
 def _require(payload: bytes, cursor: int, length: int, label: str) -> None:
     if cursor < 0 or length < 0 or cursor + length > len(payload):
         raise GifStructureError(f"truncated {label} at byte {cursor}")
+
+
+def _read_sub_blocks(payload: bytes, cursor: int, label: str) -> tuple[int, bytes]:
+    """Return (next cursor, the data of every sub-block joined) after a terminator."""
+
+    data = bytearray()
+    while True:
+        _require(payload, cursor, 1, f"{label} sub-block length")
+        size = payload[cursor]
+        cursor += 1
+        if size == 0:
+            return cursor, bytes(data)
+        _require(payload, cursor, size, f"{label} sub-block data")
+        data += payload[cursor : cursor + size]
+        cursor += size
 
 
 def _skip_sub_blocks(payload: bytes, cursor: int, label: str) -> tuple[int, int, bytes]:
@@ -179,6 +196,7 @@ def parse_gif(payload: bytes) -> GifStructure:
     application_extensions: list[str] = []
     comment_count = 0
     plain_text_count = 0
+    text_blocks: list[bytes] = []
     loop_count: int | None = None
     pending_control: tuple[int, int, int | None, bool] | None = None
 
@@ -209,6 +227,7 @@ def parse_gif(payload: bytes) -> GifStructure:
                 plain_text_extension_count=plain_text_count,
                 trailer_offset=cursor,
                 byte_length=len(payload),
+                text_blocks=tuple(text_blocks),
             )
         if introducer == EXTENSION_INTRODUCER:
             if version == "GIF87a":
@@ -255,13 +274,15 @@ def parse_gif(payload: bytes) -> GifStructure:
                     loop_count = struct.unpack("<H", first[1:3])[0]
                 application_extensions.append(identifier.decode("ascii"))
             elif label == COMMENT_LABEL:
-                cursor, _, _ = _skip_sub_blocks(payload, cursor, "Comment Extension")
+                cursor, text = _read_sub_blocks(payload, cursor, "Comment Extension")
+                text_blocks.append(text)
                 comment_count += 1
             elif label == PLAIN_TEXT_LABEL:
                 _require(payload, cursor, 13, "Plain Text Extension header")
                 if payload[cursor] != 12:
                     raise GifStructureError("GIF Plain Text Extension block size is not 12")
-                cursor, _, _ = _skip_sub_blocks(payload, cursor + 13, "Plain Text Extension")
+                cursor, text = _read_sub_blocks(payload, cursor + 13, "Plain Text Extension")
+                text_blocks.append(text)
                 plain_text_count += 1
                 pending_control = None
             else:
