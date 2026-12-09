@@ -1,0 +1,6 @@
+{
+ "endpoint": "https://hub.snapshot.org/graphql",
+ "proposals_query": "query($space:String!){proposals(first:100, where:{space:$space}, orderBy:\"created\", orderDirection:asc){id title author created start end state choices scores scores_total votes type snapshot body}}",
+ "fingerprints_query": "query($space:String!){proposals(first:1000, where:{space:$space}, orderBy:\"created\", orderDirection:asc){id title author created start end state choices scores scores_total votes type snapshot}}",
+ "votes_query": "query($p:String!,$skip:Int!){votes(first:1000, skip:$skip, where:{proposal:$p}, orderBy:\"created\", orderDirection:asc){id voter vp choice created}}"
+}

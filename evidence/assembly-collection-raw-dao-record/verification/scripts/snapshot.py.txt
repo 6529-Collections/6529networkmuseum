@@ -1,0 +1,45 @@
+import sys, json
+import urllib.request, time, os, hashlib
+from chain import CACHE, WORK
+HUB = "https://hub.snapshot.org/graphql"
+def gql(q, v):
+    key = hashlib.sha256(json.dumps([q, v], sort_keys=True).encode()).hexdigest()
+    f = os.path.join(CACHE, "snap-" + key + ".json")
+    if os.path.exists(f):
+        return json.load(open(f, encoding="utf-8"))
+    body = json.dumps({"query": q, "variables": v}).encode()
+    for i in range(6):
+        try:
+            req = urllib.request.Request(HUB, data=body, headers={"content-type": "application/json", "user-agent": "museum-verify/1"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                d = json.loads(r.read())
+            if "errors" in d: raise RuntimeError(d["errors"])
+            json.dump(d, open(f, "w", encoding="utf-8"))
+            time.sleep(0.5)
+            return d
+        except Exception as e:
+            print("retry", e, file=sys.stderr); time.sleep(5 * (i + 1))
+    raise RuntimeError("snapshot failed")
+PQ = """query($space:String!){proposals(first:100, where:{space:$space}, orderBy:"created", orderDirection:asc){id title author created start end state choices scores scores_total votes type snapshot body}}"""
+VQ = """query($p:String!,$skip:Int!){votes(first:1000, skip:$skip, where:{proposal:$p}, orderBy:"created", orderDirection:asc){id voter vp choice created}}"""
+out = {}
+for space in ["rawdao.eth"]:
+    out[space] = gql(PQ, {"space": space})["data"]["proposals"]
+fp_ids = ["QmPjqdJMGBUAVG9khaXjmt17kMfJTUEguFrhj2yz3Rh3jk", "QmTsdUfB6f3unx89Ph1uZq2pez6k6LPwYSAqeHNXYLNvC5"]
+FPQ = """query($space:String!){proposals(first:1000, where:{space:$space}, orderBy:"created", orderDirection:asc){id title author created start end state choices scores scores_total votes type snapshot}}"""
+fp = gql(FPQ, {"space": "fingerprints.eth"})["data"]["proposals"]
+out["fingerprints.eth"] = [p for p in fp if "RAW" in p["title"].upper() or p["id"] in fp_ids]
+for space, props in out.items():
+    for p in props:
+        votes = []; skip = 0
+        while True:
+            vs = gql(VQ, {"p": p["id"], "skip": skip})["data"]["votes"]
+            votes += vs
+            if len(vs) < 1000: break
+            skip += 1000
+        p["_votes"] = votes
+json.dump(out, open(os.path.join(WORK, "snapshot.json"), "w", encoding="utf-8"), indent=1)
+for space, props in out.items():
+    print(space, len(props), sum(len(p["_votes"]) for p in props))
+    for p in props:
+        print(" ", p["id"][:12], p["title"][:60], p["votes"], len(p["_votes"]), [round(s, 2) for s in p["scores"]])

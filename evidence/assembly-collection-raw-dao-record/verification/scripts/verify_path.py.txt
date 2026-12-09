@@ -1,0 +1,46 @@
+import sys, csv, json, collections, datetime, os
+from chain import rpc_batch, parse_nft_transfers, addr_topic, TRANSFER, T_SINGLE, T_BATCH, RECORD, RESULTS
+FEAE = "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f"; OPER = "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4"
+SOCIAL = "0x6daa633c23615a29471deafae351727867e7dad1"; VAULT = "0xf9ff406304e9075d93a2328ce4550b87e0757a10"
+def scan(start, end, frm, to):
+    calls = []
+    for s in range(start, end + 1, 2000):
+        e = min(s + 1999, end)
+        calls.append(("eth_getLogs", [{"fromBlock": hex(s), "toBlock": hex(e), "topics": [TRANSFER, addr_topic(frm), addr_topic(to)]}]))
+        calls.append(("eth_getLogs", [{"fromBlock": hex(s), "toBlock": hex(e), "topics": [[T_SINGLE, T_BATCH], None, addr_topic(frm), addr_topic(to)]}]))
+    logs = []
+    for r in rpc_batch(calls):
+        assert not (isinstance(r, dict) and "__error__" in r), r
+        logs += r
+    return logs
+rows = list(csv.DictReader(open(os.path.join(RECORD, "data", "register-by-work.csv"), encoding="utf-8")))
+museum = [r for r in rows if r["in_museum_160"] == "yes"]
+key = lambda c, t: (c.lower(), int(t))
+want = {key(r["contract"], r["token_id"]): r for r in museum}
+# 4 Nov 2026: feae88 -> social
+nov = parse_nft_transfers(scan(26337723, 26344899, FEAE, SOCIAL))
+got = collections.Counter(); txs4 = set(); blk = set()
+for m in nov:
+    got[(m["contract"], m["token_id"])] += m["value"]
+for lg in scan(26337723, 26344899, FEAE, SOCIAL):
+    txs4.add(lg["transactionHash"]); blk.add(int(lg["blockNumber"], 16))
+print("4 Nov feae88->social token moves:", len(got), "units", sum(got.values()), "txs", len(txs4), "blocks", min(blk), max(blk))
+print("  museum 160 all present:", all(k in got for k in want), "extra:", [k for k in got if k not in want][:5])
+ts = rpc_batch([("eth_getBlockByNumber", [hex(min(blk)), False]), ("eth_getBlockByNumber", [hex(max(blk)), False])])
+print("  time span", [datetime.datetime.fromtimestamp(int(b["timestamp"], 16), datetime.timezone.utc).isoformat() for b in ts])
+# Jan 2025: operator -> feae88 and vault -> feae88
+jan_op = parse_nft_transfers(scan(21525891, 21747950, OPER, FEAE))
+jan_v = parse_nft_transfers(scan(21525891, 21747950, VAULT, FEAE))
+opk = {(m["contract"], m["token_id"]) for m in jan_op}; vk = {(m["contract"], m["token_id"]) for m in jan_v}
+print("Jan 2025 operator->feae88 tokens:", len(opk), "vault->feae88 tokens:", len(vk), "total", len(opk | vk))
+oplogs = scan(21525891, 21747950, OPER, FEAE)
+optx = collections.Counter(lg["transactionHash"] for lg in oplogs)
+print("  operator->feae88 txs:", len(optx), dict(optx) if len(optx) < 10 else "")
+raw_m = [r for r in museum if r["group"] == "RAW Main Vault"]
+print("museum rows from RAW vault per register:", len(raw_m))
+miss = [r["row_id"] for r in raw_m if key(r["contract"], r["token_id"]) not in (opk | vk)]
+print("  of those, not seen arriving at feae88 from operator/vault in Jan 2025:", miss)
+regfeae = [r for r in rows if r["group"] == "RAW Main Vault" and "0xfEaE88".lower() in r["onward_path"].lower()]
+print("register RAW rows whose path includes feae88:", len(regfeae))
+print("  chain set minus register set:", [k for k in (opk | vk) if not any(key(r["contract"], r["token_id"]) == k for r in regfeae)])
+json.dump({"nov4_tokens": len(got), "nov4_txs": sorted(txs4), "jan_operator_to_feae": sorted(map(list, opk)), "jan_vault_to_feae": sorted(map(list, vk))}, open(os.path.join(RESULTS, "path-check.json"), "w"), indent=1, default=str)

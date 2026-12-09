@@ -1,0 +1,145 @@
+"""Small JSON-RPC and Blockscout helpers with an on-disk cache (verification only)."""
+import hashlib
+import json
+import os
+import time
+import urllib.request
+import urllib.error
+
+RPC_URL = "https://rpc1.6529.io"
+CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "cache")
+os.makedirs(CACHE, exist_ok=True)
+
+# The evidence package's folders, from this file's place in it (verification/scripts/).
+VERIFICATION = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RECORD = os.path.join(os.path.dirname(VERIFICATION), "record", "843ff9b96da5ffe8810002bc3a1a538b6d2c4284")
+RESULTS = os.path.join(VERIFICATION, "results")   # each check's result, kept in the package
+WORK = os.path.join(VERIFICATION, "work")         # files a later script reads, not kept in the package
+os.makedirs(WORK, exist_ok=True)
+
+TRANSFER = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+T_SINGLE = "0xc3d58168c5ae7397731d063d5bbf3d657854427343f4c083240f7aacaa2d0f62"
+T_BATCH = "0x4a39dc06d4c0dbc64b70af90fd698a233a518aa5d07e595d983b8c0526c8f7fb"
+
+
+def _key(obj):
+    return hashlib.sha256(json.dumps(obj, sort_keys=True).encode()).hexdigest()
+
+
+def _post(url, payload, tries=12):
+    body = json.dumps(payload).encode()
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, data=body, headers={"content-type": "application/json", "user-agent": "museum-verify/1"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.loads(r.read())
+        except Exception as e:  # noqa
+            if i == tries - 1:
+                raise
+            time.sleep((6 if '429' in str(e) else 2) * (i + 1))
+
+
+def rpc_batch(calls, chunk=40):
+    """calls: list of (method, params). Returns list of results (or {'error':...})."""
+    out = [None] * len(calls)
+    todo = []
+    for i, (m, p) in enumerate(calls):
+        k = _key([m, p])
+        f = os.path.join(CACHE, "rpc-" + k + ".json")
+        if os.path.exists(f):
+            with open(f, encoding="utf-8") as fh:
+                out[i] = json.load(fh)
+        else:
+            todo.append((i, m, p, f))
+    for s in range(0, len(todo), chunk):
+        part = todo[s:s + chunk]
+        payload = [{"jsonrpc": "2.0", "id": j, "method": m, "params": p} for j, (_, m, p, _) in enumerate(part)]
+        for attempt in range(6):
+            resp = _post(RPC_URL, payload)
+            if isinstance(resp, dict):
+                resp = [resp]
+            byid = {r.get("id"): r for r in resp}
+            bad = [j for j in range(len(part)) if j not in byid or "error" in byid[j]]
+            if not bad:
+                break
+            time.sleep(2 * (attempt + 1))
+        for j, (i, m, p, f) in enumerate(part):
+            r = byid.get(j)
+            if r is None or "error" in r:
+                out[i] = {"__error__": (r or {}).get("error", "missing")}
+                continue
+            out[i] = r["result"]
+            with open(f, "w", encoding="utf-8") as fh:
+                json.dump(r["result"], fh)
+    return out
+
+
+def rpc(method, params):
+    return rpc_batch([(method, params)])[0]
+
+
+def get_json(url, tries=6):
+    k = _key(url)
+    f = os.path.join(CACHE, "get-" + k + ".json")
+    if os.path.exists(f):
+        with open(f, encoding="utf-8") as fh:
+            return json.load(fh)
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"user-agent": "museum-verify/1", "accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                data = json.loads(r.read())
+            with open(f, "w", encoding="utf-8") as fh:
+                json.dump(data, fh)
+            return data
+        except urllib.error.HTTPError as e:
+            if e.code in (404,):
+                raise
+            time.sleep(3 * (i + 1))
+        except Exception:
+            if i == tries - 1:
+                raise
+            time.sleep(3 * (i + 1))
+    raise RuntimeError("unreachable " + url)
+
+
+def addr_topic(a):
+    return "0x" + "0" * 24 + a.lower()[2:]
+
+
+def topic_addr(t):
+    return "0x" + t[-40:]
+
+
+def parse_nft_transfers(logs):
+    """Return list of dicts {contract, token_id, from, to, value, standard, log_index} for NFT moves."""
+    out = []
+    for lg in logs:
+        t = lg["topics"]
+        c = lg["address"].lower()
+        if t and t[0] == TRANSFER and len(t) == 4:
+            out.append({"contract": c, "token_id": int(t[3], 16), "from": topic_addr(t[1]), "to": topic_addr(t[2]), "value": 1, "standard": "ERC-721", "log_index": int(lg["logIndex"], 16)})
+        elif t and t[0] == T_SINGLE and len(t) == 4:
+            d = lg["data"][2:]
+            out.append({"contract": c, "token_id": int(d[0:64], 16), "from": topic_addr(t[2]), "to": topic_addr(t[3]), "value": int(d[64:128], 16), "standard": "ERC-1155", "log_index": int(lg["logIndex"], 16)})
+        elif t and t[0] == T_BATCH and len(t) == 4:
+            d = bytes.fromhex(lg["data"][2:])
+            def word(o):
+                return int.from_bytes(d[o:o + 32], "big")
+            ids_off, vals_off = word(0), word(32)
+            n = word(ids_off)
+            ids = [word(ids_off + 32 + 32 * k) for k in range(n)]
+            m = word(vals_off)
+            vals = [word(vals_off + 32 + 32 * k) for k in range(m)]
+            for tid, v in zip(ids, vals):
+                out.append({"contract": c, "token_id": tid, "from": topic_addr(t[2]), "to": topic_addr(t[3]), "value": v, "standard": "ERC-1155", "log_index": int(lg["logIndex"], 16)})
+    return out
+
+
+def parse_erc20(logs):
+    out = []
+    for lg in logs:
+        t = lg["topics"]
+        if t and t[0] == TRANSFER and len(t) == 3:
+            out.append({"contract": lg["address"].lower(), "from": topic_addr(t[1]), "to": topic_addr(t[2]), "value": int(lg["data"], 16) if lg["data"] != "0x" else 0})
+    return out

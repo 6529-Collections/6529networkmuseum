@@ -1,0 +1,14 @@
+import json, os
+from chain import WORK
+snap = json.load(open(os.path.join(WORK, "snapshot.json"), encoding="utf-8"))
+P = {p["id"][:10]: p for sp in snap.values() for p in sp}
+def top(pid, n=6):
+    p = P[pid]
+    vs = sorted(p["_votes"], key=lambda v: -v["vp"])[:n]
+    return [(v["voter"][:10], round(v["vp"], 2), p["choices"][v["choice"]-1] if isinstance(v["choice"], int) else v["choice"]) for v in vs]
+for pid, lab in [("0xc441dfe4", "A21"), ("0xc904fea9", "A24"), ("0xb8437200", "A25"), ("0x446a3f7c", "A26"), ("0xef1d58e2", "A27"), ("0x824d5acb", "B03")]:
+    print(lab, P[pid]["author"][:10], top(pid, 7))
+a25 = {v["voter"].lower() for v in P["0xb8437200"]["_votes"]}
+for v in P["0x446a3f7c"]["_votes"]:
+    if v["vp"] >= 400000: print("A26 big voter in A25?", v["voter"], v["voter"].lower() in a25)
+print("A25 C voters", [(v["voter"], v["vp"]) for v in P["0xb8437200"]["_votes"] if v["choice"] == 3])

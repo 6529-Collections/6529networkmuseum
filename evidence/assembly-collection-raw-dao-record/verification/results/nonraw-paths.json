@@ -1,0 +1,1293 @@
+[
+ {
+  "row_id": "N005",
+  "object": "6529NM.2026.007.005",
+  "title": "49/23 (#003)",
+  "contract": "0x18b9dcf27425da53b83848cfa2c760c9156aaa0b",
+  "token_id": "2",
+  "claim": "2025-01-02 0x000000>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2025-01-02 0x000000>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2025-01-02",
+    "from": "0x0000000000000000000000000000000000000000",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb41b8d35aeb54f2aad608da39e6e503359a634d4cffa2b734543865b48f55669",
+    "block": 21539009
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x586963577007a543c4e26cf609c8d2cd8184362dda5ba8a29509a6960ec95405",
+    "block": 26343338
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0x101003e333d31f48065fabd6bf2413356ebaa4e0c1fe36a8be07f6bd8404f55e",
+    "block": 26520392
+   }
+  ]
+ },
+ {
+  "row_id": "N006",
+  "object": "6529NM.2026.007.006",
+  "title": "49/23 (#002)",
+  "contract": "0x18b9dcf27425da53b83848cfa2c760c9156aaa0b",
+  "token_id": "1",
+  "claim": "2025-01-02 0x000000>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2025-01-02 0x000000>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2025-01-02",
+    "from": "0x0000000000000000000000000000000000000000",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb41b8d35aeb54f2aad608da39e6e503359a634d4cffa2b734543865b48f55669",
+    "block": 21539009
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x586963577007a543c4e26cf609c8d2cd8184362dda5ba8a29509a6960ec95405",
+    "block": 26343338
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0x7e7f2851f15a080b4cfc5e1294885417e46c20d0c3b8a57e47544fd8cd740327",
+    "block": 26520453
+   }
+  ]
+ },
+ {
+  "row_id": "N007",
+  "object": "6529NM.2026.007.007",
+  "title": "49/23 (#001)",
+  "contract": "0x18b9dcf27425da53b83848cfa2c760c9156aaa0b",
+  "token_id": "0",
+  "claim": "2025-01-02 0x000000>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2025-01-02 0x000000>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2025-01-02",
+    "from": "0x0000000000000000000000000000000000000000",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb41b8d35aeb54f2aad608da39e6e503359a634d4cffa2b734543865b48f55669",
+    "block": 21539009
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x586963577007a543c4e26cf609c8d2cd8184362dda5ba8a29509a6960ec95405",
+    "block": 26343338
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0x101003e333d31f48065fabd6bf2413356ebaa4e0c1fe36a8be07f6bd8404f55e",
+    "block": 26520392
+   }
+  ]
+ },
+ {
+  "row_id": "N023",
+  "object": "6529NM.2026.007.023",
+  "title": "water makes us wet",
+  "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+  "token_id": "33877",
+  "claim": "2021-05-04 0x000000>0x229ED2 -> 2021-05-07 0x229ED2>0xcDA720 -> 2021-07-31 0xcDA720>0x7bC748 -> 2021-08-10 0x7bC748>0xEF5245 -> 2022-05-31 0xEF5245>0xcDA720 -> 2023-07-11 0xcDA720>0xEF5245 -> 2023-07-11 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-05-04 0x000000>0x229ED2 -> 2021-05-07 0x229ED2>0xcDA720 -> 2021-07-31 0xcDA720>0x7bC748 -> 2021-08-10 0x7bC748>0xEF5245 -> 2022-05-31 0xEF5245>0xcDA720 -> 2023-07-11 0xcDA720>0xEF5245 -> 2023-07-11 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-05-04",
+    "from": "0x0000000000000000000000000000000000000000",
+    "to": "0x229ED2B7E22522E65C26AF8960f57302f825867a",
+    "tx": "0x0520b680ef92b4f5e3a2bc826a7354b4c365c9741e051eccdd44024179392c56",
+    "block": 12367640
+   },
+   {
+    "date": "2021-05-07",
+    "from": "0x229ED2B7E22522E65C26AF8960f57302f825867a",
+    "to": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "tx": "0x2ca90de3e885c4cae5bef6b975706a984a58a7ea71a2d17fd147c8c719202c6f",
+    "block": 12386577
+   },
+   {
+    "date": "2021-07-31",
+    "from": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "to": "0x7bC7481751d7Fcb76d08f596B03Ba1e42378ea27",
+    "tx": "0x10890b2938e3ee7c80c981ea1070323ff75694b264752c5e278e13c479a02928",
+    "block": 12934014
+   },
+   {
+    "date": "2021-08-10",
+    "from": "0x7bC7481751d7Fcb76d08f596B03Ba1e42378ea27",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x672dd16fb4d5e5ae37c404753c4dfd115062da1c8502a90a12eb8fdca133260b",
+    "block": 13000239
+   },
+   {
+    "date": "2022-05-31",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "tx": "0x69c545de39261cc370b5edf7ead156d0b0903244e9a6a5d2b88d96e29be90a4c",
+    "block": 14879845
+   },
+   {
+    "date": "2023-07-11",
+    "from": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x23644e2d9e2bdbe4283e767ae5c1bd9ff1f4552c700645dc87a158dcb79ebb99",
+    "block": 17671070
+   },
+   {
+    "date": "2023-07-11",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0x301b4d65b736d3436d24f0b92b7924d978954c2d091b93961fb3f944305bf237",
+    "block": 17671075
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x36d9b5d0b659e97d7ab9063694c99d8e79747305b96996d287f8ab013ff375f2",
+    "block": 26343359
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba",
+    "block": 26520173
+   }
+  ]
+ },
+ {
+  "row_id": "N024",
+  "object": "6529NM.2026.007.024",
+  "title": "Crystal Scum",
+  "contract": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+  "token_id": "24006",
+  "claim": "2021-04-13 0x000000>0x27Af2b -> 2021-04-15 0x27Af2b>0xcDA720 -> 2021-04-16 0xcDA720>0x1507A7 -> 2021-05-07 0x1507A7>0xcDA720 -> 2021-05-28 0xcDA720>0x1507A7 -> 2021-05-28 0x1507A7>0xcDA720 -> 2021-07-31 0xcDA720>0x7bC748 -> 2021-08-10 0x7bC748>0xEF5245 -> 2022-01-06 0xEF5245>0xcDA720 -> 2023-07-11 0xcDA720>0xEF5245 -> 2023-07-11 0xEF5245>0xfEaE88 -> 2023-07-11 0xfEaE88>0xcDA720 -> 2025-01-22 0xcDA720>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-04-13 0x000000>0x27Af2b -> 2021-04-15 0x27Af2b>0xcDA720 -> 2021-04-16 0xcDA720>0x1507A7 -> 2021-05-07 0x1507A7>0xcDA720 -> 2021-05-28 0xcDA720>0x1507A7 -> 2021-05-28 0x1507A7>0xcDA720 -> 2021-07-31 0xcDA720>0x7bC748 -> 2021-08-10 0x7bC748>0xEF5245 -> 2022-01-06 0xEF5245>0xcDA720 -> 2023-07-11 0xcDA720>0xEF5245 -> 2023-07-11 0xEF5245>0xfEaE88 -> 2023-07-11 0xfEaE88>0xcDA720 -> 2025-01-22 0xcDA720>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-04-13",
+    "from": "0x0000000000000000000000000000000000000000",
+    "to": "0x27Af2b4C00b8dB10A0A7025DeDBD31d2B83EB813",
+    "tx": "0xee10edcef3fb46337dab6459b815e472978349b1d7d1a581b2ccb052782e2063",
+    "block": 12234842
+   },
+   {
+    "date": "2021-04-15",
+    "from": "0x27Af2b4C00b8dB10A0A7025DeDBD31d2B83EB813",
+    "to": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "tx": "0x06b9508e4748aaaf7ddbf292d2a2fa29796927131bd91c8923f20238d66d8a71",
+    "block": 12246747
+   },
+   {
+    "date": "2021-04-16",
+    "from": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "to": "0x1507A7c4d3b8D9AAd7D10cDce52a0CaF7905505d",
+    "tx": "0xe25e6d8b05e1b9eeb39abb6aadc772353b4a98117a21000572b9e304bcb95750",
+    "block": 12254158
+   },
+   {
+    "date": "2021-05-07",
+    "from": "0x1507A7c4d3b8D9AAd7D10cDce52a0CaF7905505d",
+    "to": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "tx": "0x91130440dc4e5397737c0695b1b0876e96c4ad33039b49de44ce8d2989b2a30a",
+    "block": 12388079
+   },
+   {
+    "date": "2021-05-28",
+    "from": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "to": "0x1507A7c4d3b8D9AAd7D10cDce52a0CaF7905505d",
+    "tx": "0xb959bbb823d30afb3f289a27a7de146be155667fdfdfb23f09a03eb2c409b1bc",
+    "block": 12523590
+   },
+   {
+    "date": "2021-05-28",
+    "from": "0x1507A7c4d3b8D9AAd7D10cDce52a0CaF7905505d",
+    "to": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "tx": "0xc233e53f7000bd52402109227dbeed7b1d18a8ff6e61caa9108be92bbdf0a528",
+    "block": 12523608
+   },
+   {
+    "date": "2021-07-31",
+    "from": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "to": "0x7bC7481751d7Fcb76d08f596B03Ba1e42378ea27",
+    "tx": "0xbf3ae3a568915e06ba16571949132f25cd975d238541d0a889c26d5fe3e3d722",
+    "block": 12934144
+   },
+   {
+    "date": "2021-08-10",
+    "from": "0x7bC7481751d7Fcb76d08f596B03Ba1e42378ea27",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x0caa971b339a2c59982eb36f8a495ce7fb03629e1aefbf5e0fdf4509c861f531",
+    "block": 13000239
+   },
+   {
+    "date": "2022-01-06",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "tx": "0x2aa00127fc892e464ddc0b261cdaa8d131eaa1b599bca91b3bbf8f943e5bcd6a",
+    "block": 13951016
+   },
+   {
+    "date": "2023-07-11",
+    "from": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x2bedeadd00675a470e3df69eb3a34e7f8706b652f16af3eaa45c5d67709cc230",
+    "block": 17671062
+   },
+   {
+    "date": "2023-07-11",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xeba3f535dfbf7bcded78861239a3f24a2a0a00881fc3e6930ca09e4bab664fdb",
+    "block": 17671067
+   },
+   {
+    "date": "2023-07-11",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "tx": "0x9b8efc640ca564a1ac373664b7d137e6c43e9d8160f8a1075a991644e64ae586",
+    "block": 17671368
+   },
+   {
+    "date": "2025-01-22",
+    "from": "0xcDA72070E455bb31C7690a170224Ce43623d0B6f",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0x069e6531e5c76e5d5c7e3e9dcd2e21e0df137a5298040119a986a27a0ec58b02",
+    "block": 21682651
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x36d9b5d0b659e97d7ab9063694c99d8e79747305b96996d287f8ab013ff375f2",
+    "block": 26343359
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0x4063167e7e2b75075fea6eeb7721059ef4a74339001c8e734d27995921e82eba",
+    "block": 26520173
+   }
+  ]
+ },
+ {
+  "row_id": "N111",
+  "object": "6529NM.2026.007.111",
+  "title": "Siblings #14, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487833127273365505",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x3b31f49d9d47e4a99fbf3e39d7b8aad1aa8d65b1163bcadaf85528bbc1d2598b",
+    "block": 13082592
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N112",
+  "object": "6529NM.2026.007.112",
+  "title": "Group of friends #79, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487810037529182209",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x2dec6507315e4957eed3f1ea29d2ec16b9f2f59c55824e70800bef4b9586baa7",
+    "block": 13082579
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N113",
+  "object": "6529NM.2026.007.113",
+  "title": "Group of friends #61, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487790246319882241",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x86733a66086ad66298ec0958a2b5e5e2960c49f9b627437b2caeacfb3afcc3d9",
+    "block": 13082283
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N114",
+  "object": "6529NM.2026.007.114",
+  "title": "Group of friends #59, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487788047296626689",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0xff5611e70232d8454227fcbd26477b8b9858f9091ec51d18e522850a370c5832",
+    "block": 13082565
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N115",
+  "object": "6529NM.2026.007.115",
+  "title": "Group of friends #58, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487786947784998913",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0xa9a5f620e8e75f1e1a60d052ac265c69ea8350cf9049439c767652a699353ee2",
+    "block": 13082228
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N116",
+  "object": "6529NM.2026.007.116",
+  "title": "Group of friends #52, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487780350715232257",
+  "claim": "2021-08-20 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-20 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-20",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x36ccd9ba9a32a3c389ec03171048d9468273d709aab38f45e2dd8f8f4d720d7d",
+    "block": 13063840
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb30d773e76ac3ad99d0a7fee2dd2ea7010907ed9c7de0e14600dd97882e3610e",
+    "block": 15999753
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N117",
+  "object": "6529NM.2026.007.117",
+  "title": "Portraits of Women #81, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487766057064071169",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x1030e4289950aedc2b30ff741f5ce79cec54203ef9b458564546e02aaca93007",
+    "block": 13082222
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N118",
+  "object": "6529NM.2026.007.118",
+  "title": "Portraits of Women #75, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487759459994304513",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0xca725df60fd0e83f88281401e0110f4ff7c57fd6379f7b2103882395b9a3217e",
+    "block": 13082082
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N119",
+  "object": "6529NM.2026.007.119",
+  "title": "Portraits of Women #68, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487751763412910081",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0xcbb70cf25c96816efc8acb2eca545cab5cb2cae831d5cc0fc618e19d798ed249",
+    "block": 13082201
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N120",
+  "object": "6529NM.2026.007.120",
+  "title": "Portraits of Women #56, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487738569273376769",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0xc8bae2d5283f6e04cf98f814a86be11a553b85dcf813bc1a4df6b2572f21303b",
+    "block": 13082210
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N121",
+  "object": "6529NM.2026.007.121",
+  "title": "Portraits of Men #61, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487719877575704577",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x16ca612692ef5d9c0a5502a9618bcef7fffee0ecab401828ec0a70222a6817f4",
+    "block": 13082599
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N122",
+  "object": "6529NM.2026.007.122",
+  "title": "Portraits of Men #60, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487718778064076801",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x2a3e1650de18afc199f2fa006cee19c69179953b50a49c12d128ac8ecc6d39d3",
+    "block": 13082651
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N123",
+  "object": "6529NM.2026.007.123",
+  "title": "Group of friends #42, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487704484412915713",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x9584791d30744cf8e1562daff80ff9f34444ec968b0fb78e5038123b288f21c5",
+    "block": 13082590
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N124",
+  "object": "6529NM.2026.007.124",
+  "title": "Group of friends #39, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487701185878032385",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0xcdc5bbef0340c5502a2fbc0d58fe3b05873059adc5dde4433cc6a29e373575b6",
+    "block": 13082234
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0x3dd3551454e8c1417f8933d49112bac2230e5dad52d0ca0dc91f0c143fd4cd3d",
+    "block": 26520415
+   }
+  ]
+ },
+ {
+  "row_id": "N125",
+  "object": "6529NM.2026.007.125",
+  "title": "Group of friends #30, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487691290273382401",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0xf64f91aefbad531da27dad45ff9bc11c22ad1b8acf3bc54b711b45ebaa69dccc",
+    "block": 13082566
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N126",
+  "object": "6529NM.2026.007.126",
+  "title": "Group of friends #26, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487686892226871297",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x092a6e69311b3f935fb5a49bf67a3814385d97b7c58babd30912f1743f43bf09",
+    "block": 13082590
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N127",
+  "object": "6529NM.2026.007.127",
+  "title": "Group of friends #24, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487684693203615745",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x2adfb0a91595be29ba7b062b2da0379e53196734704b32208ed5af289bee20f6",
+    "block": 13082579
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N128",
+  "object": "6529NM.2026.007.128",
+  "title": "Group of friends #22, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487682494180360193",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0xeced38f86360e991934643a67468ce563142697b6aa67697a7708e2b477b2812",
+    "block": 13082232
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N129",
+  "object": "6529NM.2026.007.129",
+  "title": "Portraits of Men #34, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487631916645482497",
+  "claim": "2021-08-20 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-20 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-20",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0xff39bf61d127eb23c639eca9367411aa3a54d34fa353e84803e9acbf1f5b0bf9",
+    "block": 13063610
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb30d773e76ac3ad99d0a7fee2dd2ea7010907ed9c7de0e14600dd97882e3610e",
+    "block": 15999753
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N130",
+  "object": "6529NM.2026.007.130",
+  "title": "Babies #9, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487581339110604801",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0xb56489040c0709583cae4ec16209361d1673d1f783b79439098d7611d98a87f5",
+    "block": 13082643
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N131",
+  "object": "6529NM.2026.007.131",
+  "title": "Landscapes #5, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487542856203632641",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x2600baa77a4fd6f45fdcf46321e2faac279b1e52b9cce1e57b06d406d17f3e85",
+    "block": 13082056
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb30d773e76ac3ad99d0a7fee2dd2ea7010907ed9c7de0e14600dd97882e3610e",
+    "block": 15999753
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N132",
+  "object": "6529NM.2026.007.132",
+  "title": "Religion #3, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487532960598982657",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x83b59da3816758dd704c49f105f633193600646ea3ad29c8c96679658a81a096",
+    "block": 13082046
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb30d773e76ac3ad99d0a7fee2dd2ea7010907ed9c7de0e14600dd97882e3610e",
+    "block": 15999753
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N133",
+  "object": "6529NM.2026.007.133",
+  "title": "Portraits of Women #23, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487486781110616065",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x18bbe41451942ead9515f9f533a2611074bf96a890274740abd72cd4f448cc06",
+    "block": 13082067
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb30d773e76ac3ad99d0a7fee2dd2ea7010907ed9c7de0e14600dd97882e3610e",
+    "block": 15999753
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N134",
+  "object": "6529NM.2026.007.134",
+  "title": "Portraits of Women #44, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487480184040849409",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x399680b81730e54cfd07e819746776638162c66498f673580e35a0e6e823f528",
+    "block": 13082062
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb30d773e76ac3ad99d0a7fee2dd2ea7010907ed9c7de0e14600dd97882e3610e",
+    "block": 15999753
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ },
+ {
+  "row_id": "N135",
+  "object": "6529NM.2026.007.135",
+  "title": "Portraits of Women #17, from The Alejandro Cartagena Archive",
+  "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
+  "token_id": "85404198489486396724060314394832428214923176451789289033749487473586971082753",
+  "claim": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "chain": "2021-08-23 0xBCD110>0xEF5245 -> 2022-11-18 0xEF5245>0xfEaE88 -> 2026-11-04 0xfEaE88>0x6DAA63 -> 2026-11-29 0x6DAA63>0xbECfa2",
+  "match": true,
+  "hops": [
+   {
+    "date": "2021-08-23",
+    "from": "0xBCD11037513c18cC56F22B1DA6263d344A237b1A",
+    "to": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "tx": "0x4a25e64f6b413ef7a65d6005105fa0b15195da8b758be14a57d6d9aef98158c9",
+    "block": 13082649
+   },
+   {
+    "date": "2022-11-18",
+    "from": "0xEF5245d9685CD918a2Bf0d216c2e7091446AcFF6",
+    "to": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "tx": "0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8",
+    "block": 15999745
+   },
+   {
+    "date": "2026-11-04",
+    "from": "0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F",
+    "to": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "tx": "0x0577630b146313074acad0078e694071955350f1bc7b9270e3d530cbe8eab862",
+    "block": 26343053
+   },
+   {
+    "date": "2026-11-29",
+    "from": "0x6DAA633C23615a29471dEaFae351727867E7dAD1",
+    "to": "0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c",
+    "tx": "0xf87eeb65013183a84147a9e3d37f058495ce550a2e46c1d5cd05114c7e0a6eb6",
+    "block": 26520378
+   }
+  ]
+ }
+]

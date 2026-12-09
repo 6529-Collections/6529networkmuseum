@@ -227,6 +227,30 @@ class GifRawEvidenceAdmissionTests(unittest.TestCase):
         self.write(make_gif(blocks=xmp))
         self.assert_rejected()
 
+    def test_drive_paths_in_comments_and_plain_text_are_rejected(self) -> None:
+        def plain_text(text: bytes) -> bytes:
+            return b"\x21\x01\x0c" + struct.pack("<HHHHBBBB", 0, 0, 4, 4, 4, 4, 0, 1) + sub_blocks(text)
+
+        # A path split across two sub-blocks is still one comment.
+        split = b"\x21\xfe\x05E:\\da\x0cta\\print.tif\x00"
+        for name, blocks in {
+            "comment": comment(b"Source: E:\\data\\scans\\print.tif"),
+            "comment, forward slashes": comment(b"Source: E:/data/scans/print.tif"),
+            "comment, msys": comment(b"Source: /e/data/scans/print.tif"),
+            "comment, UTF-16": comment("Source: E:\\data\\print.tif".encode("utf-16-le")),
+            "comment across sub-blocks": split,
+            "plain text": plain_text(b"E:\\data\\scans\\print.tif"),
+        }.items():
+            with self.subTest(name=name):
+                payload = make_gif(blocks=blocks + graphic_control() + image_block())
+                self.assertEqual(1, len(gif_structure.parse_gif(payload).text_blocks))
+                self.write(payload)
+                self.assert_rejected()
+        for text in (b"Made with GIMP", b"Option A: https://example.org/a/b", b"w/o colour"):
+            with self.subTest(text=text):
+                self.write(make_gif(blocks=comment(text) + graphic_control() + image_block()))
+                self.admit()
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -34,6 +34,7 @@ from typing import Any
 from canonical import canonicalize
 from validate import keccak256
 import assembly_objects_o2_catalogue as catalogue
+from assembly_provenance import cite, provenance_line
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -582,7 +583,8 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
         "",
         f"**Token:** `{reading['caip19']}`  ",
         *([f"**Token name:** {token_name}  "] if title != reading["metadata"]["name"] else []),
-        "**Sources:** " + ", ".join(sources) + ".",
+        f"{provenance_line(object_id)}  ",
+        cite("**Sources:** " + ", ".join(sources) + "."),
         "",
     ]
 

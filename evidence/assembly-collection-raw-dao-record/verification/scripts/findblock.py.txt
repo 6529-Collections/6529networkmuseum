@@ -1,0 +1,15 @@
+import sys, datetime
+from chain import rpc
+def ts(n):
+    b = rpc("eth_getBlockByNumber", [hex(n), False])
+    return int(b["timestamp"], 16)
+def block_at(t):
+    lo, hi = 1, int(rpc("eth_blockNumber", []), 16)
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if ts(mid) < t: lo = mid + 1
+        else: hi = mid
+    return lo
+for s in sys.argv[1:]:
+    t = int(datetime.datetime.fromisoformat(s).replace(tzinfo=datetime.timezone.utc).timestamp())
+    print(s, block_at(t))

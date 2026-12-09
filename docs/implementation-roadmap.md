@@ -253,9 +253,8 @@ experience direction, not a frontend implementation or public-release claim.
 
 ## 2026-08-04 - Inside the System frontend implementation candidate
 
-The complete five-project experience is now implemented for local review in
-the isolated frontend worktree `C:\w\museum-inside-system-fe` on branch
-`codex/museum-inside-system`, based on `origin/main` commit
+The complete five-project experience is now implemented for local review on
+branch `codex/museum-inside-system`, based on `origin/main` commit
 `aa77ddf836c3c83cc680054e40247f7e4a78a18d`. Every relevant project page now
 opens an art-first **Inside the System** study; object pages locate their exact
 accession in that study; and the Casey gift and Stories pages expose the five
@@ -1059,3 +1058,17 @@ change, outside a reviewed B. The
 [note](../notes/wip/2026-12-06-max-pain-and-squiggle-stills.md) also gives the
 release-builder change that would name lot `.001`'s acquisition in the `about`
 of the Art Blocks vote `6529NM-GOV-1052156`.
+
+## 2026-12-09: RAW DAO and the provenance of The Assembly Collection
+
+RAW DAO held 130 of the 160 Assembly works before they reached Assembly. The
+Museum keeps Hugo Faz's record of RAW byte for byte in
+[`evidence/assembly-collection-raw-dao-record/`](../evidence/assembly-collection-raw-dao-record/README.md),
+with its own check of the record against the chain and Snapshot. The
+[account of the gift](../records/accessions/6529NM.2026.007/public/gift-and-acquisition.md)
+gains RAW DAO's history as its version 2, an update, and each object entry's
+provenance line is derived from the package by `scripts/assembly_provenance.py`.
+The chain documents each unmarked step; a decision route from RAW's own posts,
+which the Museum did not check, says so, and an inferred one says inferred.
+`bootstrap_validate.py` now rejects a drive path in public text and evidence,
+with JSON read as its decoded strings.

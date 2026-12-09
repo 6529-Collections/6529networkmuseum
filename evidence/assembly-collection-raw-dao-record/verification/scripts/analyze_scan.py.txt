@@ -1,0 +1,73 @@
+import sys, json, csv, collections, datetime, os
+from chain import parse_nft_transfers, parse_erc20, rpc_batch, RECORD, RESULTS, VERIFICATION
+sys.stdout.reconfigure(encoding="utf-8")
+V = "0xf9ff406304e9075d93a2328ce4550b87e0757a10"; OP = "0x0371a2b84ec5718617d83fc434f4cf0f90f421e4"; FE = "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f"
+SO = "0x6daa633c23615a29471deafae351727867e7dad1"; MU = "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+logs = [json.loads(l) for l in open(os.path.join(VERIFICATION, "raw", "chain", "scan-all.ndjson"), encoding="utf-8")]
+def ts(lg): return datetime.datetime.fromtimestamp(int(lg["blockTimestamp"], 16), datetime.timezone.utc)
+nft = []
+for lg in logs:
+    for m in parse_nft_transfers([lg]):
+        m.update(tx=lg["transactionHash"], block=int(lg["blockNumber"], 16), time=ts(lg), li=int(lg["logIndex"], 16)); nft.append(m)
+nft.sort(key=lambda m: (m["block"], m["li"]))
+e20 = []
+for lg in logs:
+    for x in parse_erc20([lg]):
+        x.update(tx=lg["transactionHash"], time=ts(lg)); e20.append(x)
+rows = list(csv.DictReader(open(os.path.join(RECORD, "data", "register-by-work.csv"), encoding="utf-8")))
+spam = list(csv.DictReader(open(os.path.join(RECORD, "data", "spam-airdrops.csv"), encoding="utf-8")))
+K = lambda c, t: (c.lower(), int(t))
+reg = {K(r["contract"], r["token_id"]): r for r in rows if r["token_id"]}
+spamk = {K(s["contract"], s["token_id"]) for s in spam}
+out = {}
+# 1. vault entries
+vin = [m for m in nft if m["to"] == V]; vout = [m for m in nft if m["from"] == V]
+vin_tokens = collections.OrderedDict()
+for m in vin: vin_tokens.setdefault((m["contract"], m["token_id"]), m)
+regraw = {k for k, r in reg.items() if r["group"] == "RAW Main Vault"}
+print("vault: NFT in-moves", len(vin), "distinct tokens in", len(vin_tokens), "out-moves", len(vout))
+print("  register RAW rows", len(regraw), "spam", len(spamk), "union", len(regraw | spamk))
+miss_reg = [k for k in vin_tokens if k not in regraw and k not in spamk]
+print("  tokens into vault not in register or spam:", [(k[0][:10], k[1] if k[1] < 10**12 else str(k[1])[:12] + "…", vin_tokens[k]["time"].date().isoformat(), vin_tokens[k]["from"][:10]) for k in miss_reg])
+miss_chain = [k for k in regraw | spamk if k not in vin_tokens]
+print("  register/spam tokens never seen entering vault:", miss_chain)
+# 2. vault -> operator
+vo = [m for m in vout if m["to"] == OP]
+print("vault->operator moves", len(vo), "by date", dict(collections.Counter(m["time"].date().isoformat() for m in vo)))
+print("vault out by recipient", dict(collections.Counter(m["to"][:10] for m in vout)))
+# 3. operator received (all sources) and sent
+oin = [m for m in nft if m["to"] == OP]; oout = [m for m in nft if m["from"] == OP]
+print("operator NFT in by source", dict(collections.Counter(m["from"][:10] for m in oin)))
+print("operator NFT out by dest", dict(collections.Counter((m["to"][:10], m["time"].date().isoformat()) for m in oout)))
+fire = ("0xa3c81f1f2598d5fb5447d95aa03f31bba7f1dd21", 18380)
+print("Fire #18380 moves:", [(m["from"][:10], m["to"][:10], m["time"].isoformat(), m["tx"][:12]) for m in nft if (m["contract"], m["token_id"]) == fire])
+# 4. feae88 continuity for museum 160
+mus = [k for k, r in reg.items() if r["in_museum_160"] == "yes"]
+bad = []
+for k in mus:
+    mv = [m for m in nft if (m["contract"], m["token_id"]) == k and (m["to"] == FE or m["from"] == FE)]
+    ins = [m for m in mv if m["to"] == FE]; outs = [m for m in mv if m["from"] == FE]
+    if len(ins) != 1 or len(outs) != 1 or outs[0]["to"] != SO or outs[0]["time"].date().isoformat() != "2026-11-04":
+        bad.append((k[0][:10], [(m["from"][:8], m["to"][:8], m["time"].date().isoformat()) for m in mv]))
+print("museum tokens with feae88 history other than one arrival + one 4 Nov 2026 exit to social:", len(bad))
+for b in bad[:12]: print("   ", b)
+# feae88 arrivals of the museum tokens by date/source
+arr = collections.Counter()
+for k in mus:
+    ins = [m for m in nft if (m["contract"], m["token_id"]) == k and m["to"] == FE]
+    if ins: arr[(ins[0]["from"][:10], ins[0]["time"].date().isoformat())] += 1
+print("museum tokens' arrival at feae88:", dict(arr))
+# 5. non-RAW museum tokens never touched vault
+nonraw = [k for k, r in reg.items() if r["group"] != "RAW Main Vault"]
+touch = [k for k in nonraw if any((m["contract"], m["token_id"]) == k and (m["to"] == V or m["from"] == V) for m in nft)]
+print("non-RAW museum tokens touching vault:", touch, "of", len(nonraw))
+# feae88 outflows of ex-RAW (not museum)
+fo = [m for m in nft if m["from"] == FE and m["time"].year in (2025, 2026) and (m["contract"], m["token_id"]) in regraw and (m["contract"], m["token_id"]) not in set(mus)]
+print("ex-RAW tokens feae88 sent on (not to museum):", [(reg[(m['contract'], m['token_id'])]["title"][:30], m["to"][:10], m["time"].date().isoformat()) for m in fo])
+# 6. ERC20 to operator Jan 2025
+for x in e20:
+    if x["to"] == OP and x["time"].year == 2025:
+        print("ERC20 in operator", x["contract"][:10], x["from"][:10], x["value"] / 1e18, x["time"].isoformat(), x["tx"][:12])
+    if x["from"] == OP and x["time"].year == 2025:
+        print("ERC20 out operator", x["contract"][:10], x["to"][:10], x["value"] / 1e18, x["time"].isoformat(), x["tx"][:12])
+json.dump({"vault_in_moves": len(vin), "vault_tokens_in": len(vin_tokens), "not_in_register": [list(map(str, k)) for k in miss_reg], "vault_to_operator": len(vo), "museum_feae_continuity_issues": bad}, open(os.path.join(RESULTS, "scan-analysis.json"), "w"), indent=1, default=str)
