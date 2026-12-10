@@ -2025,8 +2025,8 @@ changed in this study.
 
 ## 2026-08-04 Inside the System implementation checkpoint
 
-The five Casey project studies are implemented for local review in
-`C:\w\museum-inside-system-fe` on branch `codex/museum-inside-system`, based on
+The five Casey project studies are implemented for local review in a separate
+frontend checkout on branch `codex/museum-inside-system`, based on
 remote-main commit `aa77ddf836c3c83cc680054e40247f7e4a78a18d`. The build adds
 the canonical project child route, art-first study pages, reusable typed study
 definitions, a narrow interactive possibility-space island, object-page
@@ -2052,7 +2052,7 @@ later acquisition can enter the live publication safely.
 
 ## 2026-08-04 Inside the System comparison instrument checkpoint
 
-The frontend review candidate in `C:\w\museum-inside-system-fe` now keeps the
+The frontend review candidate on branch `codex/museum-inside-system` now keeps the
 Museum accession fixed at left and lets visitors place any minted project work,
 a trait-filtered/random minted work, or a project-specific analytical
 counterfactual/session manifestation at right. Piece-specific SVG renderers are
@@ -5025,3 +5025,12 @@ differ from the chain, and the pages use the chain's. The gift page's version 2 
 Sources. `bootstrap_validate.py` rejects drive paths, reading JSON as decoded strings; the Stream test's
 default clone moves beside the repository. Open: Assembly's confirmation of the receiving address, and the
 owners of the selling and paying addresses.
+
+### 2026-12-10 - Local paths in notes
+
+Branch `claude/notes-local-paths` from `main` `3bf8301f`. Four lines in two notes named a local frontend checkout,
+and the NextGen rarity note named two local repository folders; they now name the branch or the repository.
+`bootstrap_validate.py` searches `notes/` for drive paths, home folders, network shares and credentials. Notes do
+not join the governed directories: a pinned review receipt there names its reviewer task as `/root/…`, which the
+governed check reads as a home folder, so the notes search leaves out `/root/` alone. INDEX gives the provenance
+test's nine pinned lines.

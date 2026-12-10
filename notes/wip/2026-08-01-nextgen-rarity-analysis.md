@@ -5,10 +5,10 @@ a working standard in [`docs/generative-trait-analysis.md`](../../docs/generativ
 
 ## Findings
 
-- `D:\repos\nextgen` is the 6529-Collections NextGen contract repository at
-  local commit `73c09d1c07e405ddb9ccdd462283ab98ea68f903`.
+- The 6529-Collections NextGen contract repository, `nextgen`, was read at
+  commit `73c09d1c07e405ddb9ccdd462283ab98ea68f903`.
 - The exact internal prevalence and rarity calculations are in
-  `D:\repos\6529seize-backend\src\nextgen\nextgen_tokens.ts`, matching
+  `src/nextgen/nextgen_tokens.ts` of `6529seize-backend`, matching
   authoritative backend commit `902557e9274f03b9851e97ef7ffac4b3c310b8a0`.
 - `MINT_TYPE_TRAIT` is `Mint Type`; its rows remain auditable but receive `-1`
   per-trait scores and are omitted from token score aggregation.

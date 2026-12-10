@@ -24,12 +24,20 @@ from proposed_gifts import proposed_gift_issues
 
 ROOT = Path(__file__).resolve().parents[1]
 GOVERNED_DIRS = ("policies", "records", "docs", "governance", "schemas", "specs")
+# Working notes are public, but they are not governed records. Pinned review receipts there carry reviewer task
+# identities such as "/root/<task>", which LOCAL_PATH reads as a home folder. Notes are searched for every other
+# local path (NOTE_LOCAL_PATH), for drive paths and for credentials.
+NOTES_DIRS = ("notes",)
 OFFCHAIN_ENVELOPE_SCHEMA = "https://6529networkmuseum.org/schemas/record-envelope-v1.json"
 DERIVED_PUBLICATION_ARTIFACTS = {
     Path("records/publication/visitor-corpus-bundle-v1.json")
 }
 LINK = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 LOCAL_PATH = re.compile(r"(?:[A-Za-z]:[\\/](?:Users|repos)[\\/]|\\\\[A-Za-z0-9][A-Za-z0-9_.-]*[\\/][A-Za-z0-9][A-Za-z0-9_.-]*[\\/]|/(?:home|Users|root)/)")
+# LOCAL_PATH without "/root/", for notes: a home folder, a network share, or a drive's Users or repos folder.
+NOTE_LOCAL_PATH = re.compile(LOCAL_PATH.pattern.replace("|root)/", ")/"))
+if NOTE_LOCAL_PATH.pattern == LOCAL_PATH.pattern or "root" in NOTE_LOCAL_PATH.pattern:
+    raise RuntimeError("NOTE_LOCAL_PATH must be LOCAL_PATH without its /root/ alternative")
 # A path on one machine's drive: a drive letter (E:\data\..., E:/data/..., or E:\\data\\... as JSON and source code
 # escape it), the same drive as MSYS and Git Bash write it (/e/data, /E/data) or as WSL mounts it (/mnt/e/data).
 # /r/ and /u/ are left out, since prose names a Reddit forum or user that way. JSON is searched in its decoded keys and
@@ -391,6 +399,22 @@ def check_public_record_safety(
             for pattern in SECRET_PATTERNS:
                 if pattern.search(text):
                     fail(f"credential-shaped content in governed record: {path.relative_to(ROOT)}")
+
+    for directory in NOTES_DIRS:
+        root = ROOT / directory
+        if not root.exists():
+            continue
+        for path in sorted(p for p in root.rglob("*") if p.is_file()):
+            try:
+                text = path.read_bytes().decode("utf-8")
+            except UnicodeDecodeError as exc:
+                fail(f"undecodable public note: {path.relative_to(ROOT)}: {exc}")
+            decoded = path_search_text(path, text)
+            if NOTE_LOCAL_PATH.search(text) or NOTE_LOCAL_PATH.search(decoded) or DRIVE_PATH.search(decoded):
+                fail(f"machine-local path in a public note: {path.relative_to(ROOT)}")
+            for pattern in SECRET_PATTERNS:
+                if pattern.search(text):
+                    fail(f"credential-shaped content in a public note: {path.relative_to(ROOT)}")
 
     # Evidence is public source material. It must never admit credential-shaped
     # material, or a drive path from the machine that assembled it.

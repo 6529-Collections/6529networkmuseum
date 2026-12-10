@@ -735,7 +735,7 @@ class ControlPlaneTests(unittest.TestCase):
             "wsl mount": ("note.md", "cd /mnt/e/data\n"),
             "json, escaped in a string": ("note.json", '{"default": "E:\\\\data\\\\verify"}\n'),
         }
-        for directory in ("records", "evidence"):
+        for directory in ("records", "evidence", "notes"):
             for case, (name, text) in drive_paths.items():
                 with self.subTest(directory=directory, case=case):
                     temporary = tempfile.TemporaryDirectory(prefix="museum-drive-path-")
@@ -757,12 +757,57 @@ class ControlPlaneTests(unittest.TestCase):
             "/u/name/, /r/photography, A/B, w/o\n"
         )
         labels = '{"label": "Option A:\\nSell", "note": "I:\\u00a0x"}\n'
-        for directory in ("records", "evidence"):
+        for directory in ("records", "evidence", "notes"):
             (root / directory).mkdir()
             (root / directory / "note.md").write_text(text, encoding="utf-8")
             (root / directory / "labels.json").write_text(labels, encoding="utf-8")
         with patch.object(bootstrap_validate, "ROOT", root):
             bootstrap_validate.check_public_record_safety()
+
+    def test_notes_admit_root_task_identities_and_reject_other_local_paths(self) -> None:
+        # A pinned review receipt names its reviewer task as "/root/<task>": a home folder to LOCAL_PATH, which
+        # governed records may not carry. Notes may; every other local path in LOCAL_PATH still fails there.
+        identities = (
+            ("receipt.json", '{"canonical_task_identity": "/root/independent_review"}\n'),
+            ("ledger.md", "The review ran as `/root/independent_review`.\n"),
+        )
+        for directory, admitted in (("notes", True), ("records", False)):
+            for name, text in identities:
+                with self.subTest(directory=directory, note=name):
+                    temporary = tempfile.TemporaryDirectory(prefix="museum-notes-")
+                    self.addCleanup(temporary.cleanup)
+                    root = Path(temporary.name)
+                    (root / directory).mkdir()
+                    (root / directory / name).write_text(text, encoding="utf-8")
+                    with patch.object(bootstrap_validate, "ROOT", root):
+                        if admitted:
+                            bootstrap_validate.check_public_record_safety()
+                        else:
+                            with self.assertRaises(SystemExit):
+                                bootstrap_validate.check_public_record_safety()
+        # Every other local path in LOCAL_PATH: the home folders and network shares are not drive paths, so only the
+        # notes search's own pattern rejects them; a share in JSON is found in its decoded string.
+        rejected = (
+            ("home.md", "cd /home/alice/museum\n"),
+            ("users.md", "open /Users/alice/museum/register.csv\n"),
+            ("share.md", "copy \\\\fileserver\\museum\\register.csv\n"),
+            ("share.json", '{"source": "\\\\\\\\fileserver\\\\museum\\\\register.csv"}\n'),
+            ("key.md", "api_key=synthetic-secret-value\n"),
+            ("bytes.md", b"\xff\xfe"),
+        )
+        for name, payload in rejected:
+            with self.subTest(note=name):
+                temporary = tempfile.TemporaryDirectory(prefix="museum-notes-")
+                self.addCleanup(temporary.cleanup)
+                root = Path(temporary.name)
+                (root / "notes").mkdir()
+                if isinstance(payload, bytes):
+                    (root / "notes" / name).write_bytes(payload)
+                else:
+                    (root / "notes" / name).write_text(payload, encoding="utf-8")
+                with patch.object(bootstrap_validate, "ROOT", root):
+                    with self.assertRaises(SystemExit):
+                        bootstrap_validate.check_public_record_safety()
 
     def test_amendment_history_is_complete_timezone_aware_and_chronological(self) -> None:
         temporary = tempfile.TemporaryDirectory(prefix="museum-amendment-chronology-")
