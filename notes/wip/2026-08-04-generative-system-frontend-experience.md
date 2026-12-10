@@ -336,7 +336,7 @@ chapter and source layer, not in the visitor’s opening encounter.
 
 ## Implementation checkpoint
 
-The complete review candidate now exists in `C:\w\museum-inside-system-fe` on
+The complete review candidate now exists in a separate frontend checkout on
 branch `codex/museum-inside-system`, based on frontend `origin/main` commit
 `aa77ddf836c3c83cc680054e40247f7e4a78a18d`. It implements the project route,
 all five Casey study pages, four reusable possibility-space map types, exact
@@ -403,8 +403,8 @@ minted, as in *Pre-Process* and *923 EMPTY ROOMS*, the controls are labeled as
 a new session or presentation manifestation and do not imply that an unminted
 composition exists.
 
-The implementation remains a local review candidate in
-`C:\w\museum-inside-system-fe`. It is uncommitted, unpushed, unmerged,
+The implementation remains a local review candidate in a separate frontend
+checkout. It is uncommitted, unpushed, unmerged,
 undeployed, and not artist-approved or Museum-adopted. The principal remaining
 publication gate is to move the pinned project indexes and study definitions
 behind the Museum's governed optional atomic project-study envelope rather than

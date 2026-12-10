@@ -1048,8 +1048,8 @@
       {
         "path": "scripts/bootstrap_validate.py",
         "role": "executable-or-test-source",
-        "sha256": "sha256:e3bb1625d1889941e5dc784ac9a57ebd5b641f4a8ab0e63e7eca149d08ecb13f",
-        "size": 37120
+        "sha256": "sha256:7f06b8de24777f9f6cf6c36ae64581441dae4a0a58cd72e0e458957071b8015e",
+        "size": 38622
       },
       {
         "path": "scripts/build_casey_package_manifest.py",
@@ -1126,8 +1126,8 @@
       {
         "path": "tests/test_control_plane.py",
         "role": "executable-or-test-source",
-        "sha256": "sha256:1aaf335d520283794ee03c38d1eb03286b5b604e3d6934336975987b4ea70156",
-        "size": 74683
+        "sha256": "sha256:4eebf6f6f202e95a6465287937fc6f471c905c033d66dc9d6128acb433d189ed",
+        "size": 77415
       }
     ]
   },
