@@ -141,6 +141,10 @@ class Config:
         self.max_fee_gwei: float = c.get("maxFeeGwei", 3.0)
         self.tip_gwei: float = c.get("tipGwei", 0.05)
         self.target_gas: int = c.get("targetGas", 15_000_000)
+        # How release 1 relates to the Sepolia registry: "migration" (each record moved from it, which the
+        # declaration names as predecessor) or "fresh" (each record initial; no predecessor named).
+        self.lineage: str = c.get("lineage", "migration")
+        need(self.lineage in ("migration", "fresh"), f"lineage {self.lineage}: migration or fresh")
 
     @property
     def caip_registry(self) -> str:

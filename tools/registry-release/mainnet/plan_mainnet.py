@@ -4,9 +4,9 @@ Sends nothing, pins nothing, signs nothing.
 
     python plan_mainnet.py --config mainnet.json
 
-The manifest has the Sepolia releases' format and members (kind, registry, predecessor, profile, catalog,
-museum_commit, root_cid, records), each row with its local ID, record type, subject ID, version, digest and CID,
-and the V1.3 `tokens` member from the toolkit's buildTokenIndex. Its bytes are RFC 8785. A manifest or file index
+The manifest has the Sepolia releases' format and members (kind, registry, predecessor unless the lineage is
+"fresh", profile, catalog, museum_commit, root_cid, records), each row with its local ID, record type, subject ID,
+version, digest and CID, and the V1.3 `tokens` member from the toolkit's buildTokenIndex. Its bytes are RFC 8785. A manifest or file index
 over 1 MiB takes the CID of its UnixFS layout (CIDv1, raw leaves, 1 MiB chunks), as the 6529 IPFS add endpoint
 makes it; the release header names that CID.
 
@@ -122,10 +122,13 @@ def main():
                        capture_output=True, text=True)
     print(t.stdout.strip() or t.stderr.strip())
     need(t.returncode == 0, "the token map did not build")
+    need(src.get("lineage", "migration") == cfg.lineage, "the build was made with another lineage: build again")
     manifest = {"kind": "6529-provenance release manifest v1", "registry": cfg.caip_registry,
                 "predecessor": SEPOLIA_REGISTRY, "profile": "PRV_PROFILE_V1.3", "catalog": src["catalogId"],
                 "museum_commit": commit, "root_cid": cid_text(root_cid), "records": rows,
                 "tokens": load_json(tok_file)}
+    if cfg.lineage == "fresh":
+        del manifest["predecessor"]    # the registry names no predecessor
     mjcs = rfc8785.dumps(manifest)
     (plan_dir / "manifest.json").write_bytes(mjcs)
     m_cid = unixfs.file_node(mjcs)[0]     # raw CIDv1 up to 1 MiB, the dag-pb root of 1 MiB raw leaves above

@@ -14,12 +14,14 @@ Input (paths in mainnet.json):
 
 What changes from the Sepolia payload, and nothing else:
 - `profile` becomes PRV_PROFILE_V1.3, and the record's schema `<record_type>_V1.3`.
-- `revision` becomes {reason: migration, summary}, the reason profile docs/core.md gives for a subject carried into
-  a successor registry (it keeps its ns, so its subject ID, and starts at version 1). The summary names the version
-  on the predecessor. A Sepolia `corrects` pin goes: a version 1 corrects nothing on its own registry.
+- `revision`, by mainnet.json's lineage. With "migration" (the default) it becomes {reason: migration, summary},
+  the reason profile docs/core.md gives for a subject carried into a successor registry (it keeps its ns, so its
+  subject ID, and starts at version 1); the summary names the version on the predecessor. With "fresh" it becomes
+  {reason: initial}. Either way a Sepolia `corrects` pin goes: a version 1 corrects nothing on its own registry.
 - the registry declaration is the new registry's own (`initial`): `body.registry` and `about` name the mainnet
-  registry, `body.predecessor` the Sepolia registry, `body.profile_version` PRV_PROFILE_V1.3, the name drops
-  "(Sepolia test)", and `effective_at` is 00:00:00 UTC on the deployment day (deployDay).
+  registry, `body.profile_version` PRV_PROFILE_V1.3, the name drops "(Sepolia test)", and `effective_at` is
+  00:00:00 UTC on the deployment day (deployDay). With "migration", `body.predecessor` is the Sepolia registry; with
+  "fresh", the declaration has no predecessor.
 
 Gates (exit 1 on any failure; the output folder is replaced only when every gate passes):
 - every source payload's bytes hash to the digest and raw CID its version holds on Sepolia (or the overlay names);
@@ -28,7 +30,8 @@ Gates (exit 1 on any failure; the output folder is replaced only when every gate
 - every payload passes the toolkit's profile checker under its V1.3 envelope on the mainnet registry;
 - each payload equals its source except the fields above; status, kind, body, about, evidence, ext and effective_at
   are kept (the declaration's effective_at excepted);
-- the Sepolia registry's address only in the declaration's predecessor; no GitHub address of the Museum repository;
+- the Sepolia registry's address only in the declaration's predecessor ("migration") or nowhere ("fresh"); no
+  GitHub address of the Museum repository;
 - every subject reference {record_type, local_id} resolves to a subject of the build;
 - labels within 256 bytes (contract v1.0.0); effective_at between 1 and 2^40 - 1.
 
@@ -67,7 +70,9 @@ def migration_summary(version: int) -> str:
             f"with its profile changed from V1.2 to V1.3.")
 
 
-def declaration_summary() -> str:
+def declaration_summary(lineage: str) -> str:
+    if lineage == "fresh":
+        return "Declares the 6529 Network Museum catalog registry on Ethereum, contract v1.0.0."
     return ("Declares the 6529 Network Museum catalog registry on Ethereum, contract v1.0.0. It takes the catalog "
             "over from the predecessor registry on Sepolia, whose releases stay readable there.")
 
@@ -194,15 +199,19 @@ def main():
         if lid == "declaration":
             body = p["body"]
             body["registry"] = new_reg
-            body["predecessor"] = SEPOLIA_REGISTRY
+            if cfg.lineage == "migration":
+                body["predecessor"] = SEPOLIA_REGISTRY
+            else:
+                body.pop("predecessor", None)
             body["profile_version"] = NEW_PROFILE
             body["name"] = {**body["name"], "en": DECLARATION_NAME}
             p["about"] = [{"ref": new_reg, "role": "primary"}]
             p["effective_at"] = deploy_at
-            p["revision"] = {"reason": "initial", "summary": declaration_summary()}
+            p["revision"] = {"reason": "initial", "summary": declaration_summary(cfg.lineage)}
             label = "Registry declaration"
         else:
-            p["revision"] = {"reason": "migration", "summary": migration_summary(s["version"])}
+            p["revision"] = ({"reason": "migration", "summary": migration_summary(s["version"])}
+                             if cfg.lineage == "migration" else {"reason": "initial"})
             label = s["label"]
         nb = rfc8785.dumps(p)
         # Only the fields this build changes differ from the source.
@@ -215,7 +224,8 @@ def main():
         if diff - allowed:
             fails.append(f"{lid}: differs from its Sepolia version at {sorted(diff - allowed)[:5]}")
         for kpath, v in fn.items():
-            if isinstance(v, str) and SEPOLIA_HEX in v.lower() and not (lid == "declaration" and kpath == "body.predecessor"):
+            if isinstance(v, str) and SEPOLIA_HEX in v.lower() and not (
+                    cfg.lineage == "migration" and lid == "declaration" and kpath == "body.predecessor"):
                 fails.append(f"{lid}: names the Sepolia registry at {kpath}")
         if GH_ANY.search(nb.decode("utf8")):
             fails.append(f"{lid}: names the Museum repository on GitHub")
@@ -262,14 +272,15 @@ def main():
     write_json(stage / "records.json", {
         "$comment": "Release 1 of the 6529 Network Museum catalog on the Ethereum mainnet registry: every subject of "
                     "the Sepolia registry at its current version, as version 1 under profile V1.3 (build_mainnet.py).",
-        "chainId": cfg.chain_id, "registry": new_reg, "predecessor": SEPOLIA_REGISTRY, "profile": NEW_PROFILE,
+        "chainId": cfg.chain_id, "registry": new_reg, "lineage": cfg.lineage,
+        "predecessor": SEPOLIA_REGISTRY if cfg.lineage == "migration" else None, "profile": NEW_PROFILE,
         "museumCommit": commit, "catalogId": catalog, "sepoliaBlock": state["block"], "release": 1,
         "declarationAt": deploy_at, "records": records})
     write_json(stage / "build-gates.json", gates)
     put_in_place(stage, out_dir)
     total = sum(r["bytes"] for r in records)
     by_reason = {x: sum(r["reason"] == x for r in records) for x in ("initial", "migration")}
-    print(f"build: {len(records)} records for {new_reg} (Museum {commit[:8]}, Sepolia block {state['block']}"
+    print(f"build ({cfg.lineage}): {len(records)} records for {new_reg} (Museum {commit[:8]}, Sepolia block {state['block']}"
           f"{', overlay ' + cfg.overlay.name if cfg.overlay else ''}); {by_reason}; payloads {total:,} bytes; "
           f"V1.3 checker 0 errors; gates passed")
 

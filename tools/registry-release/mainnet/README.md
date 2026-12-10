@@ -58,15 +58,19 @@ toolkit's `buildTokenIndex`. `unixfs.py` computes CIDs as the 6529 IPFS add endp
 | `filesBuild`, `museumRepo` | Optional: the Sepolia build whose `files.json` lists the index's files (default `overlayBuild`), and a Museum clone holding every commit it names (default: the one its `records.json` names; `git fetch <repository URL> <commit>` adds a commit a clone lacks). Only the local gateway reads them |
 | `maxFeeGwei`, `tipGwei` | The highest fee the script pays per gas, and its priority fee |
 | `targetGas` | The gas a publish transaction aims under; the cap per transaction is 16,777,216 |
+| `lineage` | `migration` (the default) or `fresh`: how release 1 relates to the Sepolia registry, below |
 
 ## How release 1 is built
 
 - Every subject is published once, at version 1, with `expectedVersion` 0. Its payload is the Sepolia payload of its
-  current version with two changes: `profile` becomes `PRV_PROFILE_V1.3`, and `revision` becomes
-  `{reason: migration, summary}`, the reason the profile gives for a subject carried into a successor registry.
-  The summary names the version the subject has on Sepolia. `build_mainnet.py` stops if any other field differs.
-- The registry declaration is the new registry's own, with reason `initial`. Its `predecessor` is the Sepolia
-  registry, whose releases stay readable there.
+  current version with two changes: `profile` becomes `PRV_PROFILE_V1.3`, and `revision` follows `lineage`.
+  `build_mainnet.py` stops if any other field differs.
+- With `lineage` `migration`, `revision` becomes `{reason: migration, summary}`, the reason the profile gives for a
+  subject carried into a successor registry, and the summary names the version the subject has on Sepolia. The
+  registry declaration names the Sepolia registry as its `predecessor`, and so does the manifest.
+- With `lineage` `fresh`, `revision` becomes `{reason: initial}`. The declaration and the manifest name no
+  predecessor, and no payload names the Sepolia registry.
+- Either way the registry declaration is the new registry's own, with reason `initial`.
 - Subject IDs do not change: each derives from the namespace, the record type and the local ID, not the registry.
 - The manifest is over 1 MiB, so its CID is that of its UnixFS layout with 1 MiB raw leaves. The toolkit's
   verifier accepts that layout.
@@ -89,47 +93,47 @@ finds the receipt of any transaction an earlier run sent and did not see mined.
 ## Rehearsal
 
 `rehearse_fork.py` runs every step on a local Anvil fork of Ethereum mainnet under Osaka rules, with a throwaway
-keystore made for the run as the publisher. On 10 December 2026 it ran from a fork of block 26,601,361 with a new
-1-of-1 Safe 1.4.1 on the fork as the owner. The publisher was stopped after its fifth publish receipt and started
-again. Its second start found the receipt the first had not logged, and went on from the registry's state.
+keystore made for the run as the publisher. With `--safe` it uses the owner Safe as the fork holds it and
+impersonates its owner on the fork.
 
-| Step | Transactions | Gas |
-| --- | --- | --- |
-| Deployment | 1 | 5,237,447 |
-| The Safe transaction (22 calls) | 1 | 3,079,364 |
-| `openRelease` | 1 | 382,157 |
-| `publish`, 3,676 records | 47 | 674,131,814 |
-| `sealRelease` | 1 | 68,508 |
-| Total | 51 | 682,899,290 |
+On 10 December 2026 it ran once for each lineage, from the Sepolia registry's state at its finalized block
+12,310,661 (16 sealed releases, 3,676 subjects, every version's payload matching the chain byte for byte). The
+owner was the Safe `0x10edE0205ce1b09271a269cD562722c513CB1e6F`, Safe 1.5.0 with threshold 1. The registry went to
+`0x03412407fB9B9c38fFBA1046712a6d8cd9D52707`, the address `prepare_mainnet.py` predicted. Each publisher was stopped
+after its 15th publish receipt and started again; the second start found the receipt the first had not logged and
+went on from the registry's state.
 
-The largest publish transaction used 14,764,780 gas, under the 16,777,216 cap. Records cost 183,387 gas each on
-average. The 51 transactions cost 0.169 ETH at that day's base fee of 0.197 gwei and a tip of 0.05 gwei, and
-0.683 ETH at 1 gwei. The Safe transaction's share is 0.0008 ETH and 0.003 ETH. A batch sent a second time was
-refused (`ReleaseNotOpen`). After 70 more blocks,
-`verify-release.mjs --files` from toolkit v0.7.3, reading the release's bytes from `gateway_mainnet.mjs`, found:
+| Step | Transactions | Gas, `migration` | Gas, `fresh` |
+| --- | --- | --- | --- |
+| Deployment | 1 | 5,237,447 | 5,237,447 |
+| The Safe transaction (22 calls, MultiSendCallOnly 1.5.0) | 1 | 3,079,191 | 3,079,191 |
+| `openRelease` | 1 | 382,169 | 382,157 |
+| `publish`, 3,676 records | 47 | 674,131,814 | 674,132,918 |
+| `sealRelease` | 1 | 68,508 | 68,508 |
+| Total | 51 | 682,899,129 | 682,900,221 |
+
+The largest publish transaction used 14,764,780 gas, under the 16,777,216 cap. At 1 gwei the 51 transactions cost
+0.683 ETH; at the base fee of 0.156 gwei and a tip of 0.05 gwei during the first run, 0.141 ETH. The Safe's own
+`getTransactionHash` gave the hash `prepare_mainnet.py` printed. A batch sent a second time was refused
+(`ReleaseNotOpen`). After 70 more blocks, `verify-release.mjs --files` from toolkit v0.7.3, reading the release's
+bytes from `gateway_mainnet.mjs`, found for each lineage:
 
 - 3,676 of 3,676 versions matching their digest, canonical form and CID;
 - the manifest committed, matching the header's CID, with 3,676 rows and no problems;
 - the file index as a UnixFS file with 1 MiB raw leaves, and 6,804 of 6,804 files matching their size, SHA-256
   and CID (420,052,886 bytes).
 
-A second run the same day, from a fork of block 26,601,520, used the owner Safe
-`0x10edE0205ce1b09271a269cD562722c513CB1e6F` as the fork held it: Safe 1.5.0, threshold 1, with its owner
-impersonated on the fork. The registry went to `0x03412407fB9B9c38fFBA1046712a6d8cd9D52707`, the address
-`prepare_mainnet.py` predicted. The Safe's own `getTransactionHash` gave the hash `prepare_mainnet.py` printed, and
-the batch ran through MultiSendCallOnly 1.5.0 in 3,079,191 gas. The publisher was stopped after its 20th publish
-receipt and started again. The gas of every other step matched the first run within 12 gas, and
-`verify-release.mjs --files` again found every version and every file matching.
-
 ## Pins
 
 `pins_mainnet.py` lists what release 1 needs on 6529 IPFS that no pin record of the Sepolia releases covers. For
-the build above:
+the builds above, each lineage needs its 3,676 payloads and its manifest; every payload is new, since each names
+profile V1.3 and the mainnet registry:
 
-- the 3,676 payloads (17,236,001 bytes), all new: each names profile V1.3 and the mainnet registry;
-- the manifest, 1,168,578 bytes, pinned as UnixFS with 1 MiB raw leaves to give its CID;
-- the file index and 308 files it lists (22,748,915 bytes). They belong to Sepolia release 16, which had no pin
-  record on 10 December 2026. Once release 16's pins are recorded, they leave this list.
+| Lineage | Payloads | Manifest |
+| --- | --- | --- |
+| `migration` | 17,236,001 bytes | `bafybeibswkeq6gix2fapiqixcnosuhgmur35vc6bggmdo7dwqftb2el5ya`, 1,168,578 bytes |
+| `fresh` | 16,721,322 bytes | `bafybeid4bolqw4zzfdabq526sebl7irmlt6py6nngore4lyaf2q7pyvguy`, 1,168,503 bytes |
 
-The 12 documents the registrations name by CID, the 9 profile V1.3 schemas and the 3 canonicalization pages, were
-served by media.6529.io.
+A manifest over 1 MiB is pinned as UnixFS with 1 MiB raw leaves to give its CID. The file index and its files are
+release 16's, which its pins cover. The 12 documents the registrations name by CID, the 9 profile V1.3 schemas and
+the 3 canonicalization pages, were served by media.6529.io.
