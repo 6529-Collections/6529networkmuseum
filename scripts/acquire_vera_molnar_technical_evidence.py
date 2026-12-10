@@ -67,9 +67,10 @@ SCRIPT_STORAGE_ADDRESSES = (
 TRANSFER_TOPIC = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
 USER_AGENT = "6529-Network-Museum/vera-molnar-210-technical-evidence-v1"
 PUBLIC_RPC_URL = "https://eth-mainnet.public.blastapi.io"
-ALCHEMY_ENV_FILES = (
-    Path(r"D:\\repos\\6529seize-backend\\.env.local"),
-    Path(r"D:\\repos\\6529seize-backend\\src\\api-serverless\\.env.local"),
+# Env files to read ALCHEMY_API_KEY from when the variable itself is unset: the paths in ALCHEMY_ENV_FILES,
+# separated by os.pathsep. Without either, the script reads the public RPC.
+ALCHEMY_ENV_FILES = tuple(
+    Path(part.strip()) for part in os.environ.get("ALCHEMY_ENV_FILES", "").split(os.pathsep) if part.strip()
 )
 
 

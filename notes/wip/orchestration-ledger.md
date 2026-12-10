@@ -5034,3 +5034,15 @@ and the NextGen rarity note named two local repository folders; they now name th
 not join the governed directories: a pinned review receipt there names its reviewer task as `/root/…`, which the
 governed check reads as a home folder, so the notes search leaves out `/root/` alone. INDEX gives the provenance
 test's nine pinned lines.
+
+### 2026-12-10 - Quoted credential keys, deeper root paths in notes, env files by variable
+
+Branch `claude/validator-secret-keys` from `main` `3c412490`. The credential-assignment pattern of
+`bootstrap_validate.py` admits a closing quote, escaped or not, between the key and its separator. So
+`"api_key": "..."` in JSON, and the same key in JSON kept inside a JSON string, fail in governed records, evidence
+and notes, as `api_key=...` already did. The binary evidence pattern, which reads raw bytes, matches them too. It
+names only its own keys: a `token` key is a token ID in the NFT evidence. The notes search rejects a path deeper
+under `/root/` or with an empty segment there. It still admits one segment, the form a pinned review receipt uses,
+also in compact JSON. The Magnum custody and Vera Molnar technical acquisition scripts take their env files from
+`ALCHEMY_ENV_FILES` and name no machine path. Release 15's IPFS copies, listed in its file index, and the GitHub
+history keep the earlier script text.

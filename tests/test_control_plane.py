@@ -770,6 +770,8 @@ class ControlPlaneTests(unittest.TestCase):
         identities = (
             ("receipt.json", '{"canonical_task_identity": "/root/independent_review"}\n'),
             ("ledger.md", "The review ran as `/root/independent_review`.\n"),
+            ("ellipsis.md", "The receipt names its reviewer task as `/root/…`.\n"),
+            ("compact.json", '{"canonical_task_identity":"/root/independent_review","paths":["scripts/a.py"]}\n'),
         )
         for directory, admitted in (("notes", True), ("records", False)):
             for name, text in identities:
@@ -785,13 +787,17 @@ class ControlPlaneTests(unittest.TestCase):
                         else:
                             with self.assertRaises(SystemExit):
                                 bootstrap_validate.check_public_record_safety()
-        # Every other local path in LOCAL_PATH: the home folders and network shares are not drive paths, so only the
-        # notes search's own pattern rejects them; a share in JSON is found in its decoded string.
+        # Every other local path in LOCAL_PATH, and a path deeper under /root/: these are not drive paths, so only the
+        # notes search's own pattern rejects them; a path in JSON is found in its decoded string.
         rejected = (
             ("home.md", "cd /home/alice/museum\n"),
             ("users.md", "open /Users/alice/museum/register.csv\n"),
             ("share.md", "copy \\\\fileserver\\museum\\register.csv\n"),
             ("share.json", '{"source": "\\\\\\\\fileserver\\\\museum\\\\register.csv"}\n'),
+            ("root-deeper.md", "python /root/museum/scan.py\n"),
+            ("root-deeper.json", '{"key": "/root/.ssh/id_ed25519"}\n'),
+            ("root-empty.md", "python /root//museum/scan.py\n"),
+            ("key.json", '{"api_key": "synthetic-secret-value"}\n'),
             ("key.md", "api_key=synthetic-secret-value\n"),
             ("bytes.md", b"\xff\xfe"),
         )
@@ -808,6 +814,46 @@ class ControlPlaneTests(unittest.TestCase):
                 with patch.object(bootstrap_validate, "ROOT", root):
                     with self.assertRaises(SystemExit):
                         bootstrap_validate.check_public_record_safety()
+
+    def test_quoted_credential_keys_fail_in_records_evidence_and_notes(self) -> None:
+        # JSON and YAML quote a key, so its closing quote stands between the key and the separator. JSON inside a JSON
+        # string escapes those quotes.
+        credentials = (
+            ("api.json", '{"api_key": "synthetic-secret-value"}\n'),
+            ("secret.json", '{"settings": {"client_secret": "synthetic-secret-value"}}\n'),
+            ("password.json", '{"password" : "synthetic-secret-value"}\n'),
+            ("camel.json", '{"privateKey": "0xsyntheticsyntheticsynthetic"}\n'),
+            ("yaml.md", "'mnemonic': 'synthetic-secret-value'\n"),
+            ("escaped.json", '{"body": "{\\"api_key\\": \\"synthetic-secret-value\\"}"}\n'),
+        )
+        for name, text in credentials:
+            if name.endswith(".json"):
+                json.loads(text)  # each case fails for its key, not for a parse error
+        for directory in ("records", "evidence", "notes"):
+            for name, text in credentials:
+                with self.subTest(directory=directory, case=name):
+                    temporary = tempfile.TemporaryDirectory(prefix="museum-quoted-key-")
+                    self.addCleanup(temporary.cleanup)
+                    root = Path(temporary.name)
+                    (root / directory).mkdir()
+                    (root / directory / name).write_text(text, encoding="utf-8")
+                    with patch.object(bootstrap_validate, "ROOT", root):
+                        with self.assertRaises(SystemExit):
+                            bootstrap_validate.check_public_record_safety()
+
+        # A token ID, and a key that only begins with a credential's name, are not credentials.
+        benign = (
+            '{"token": "synthetic-token-value", "token_id": "123456789012", '
+            '"password_policy": "synthetic-policy-value", "api_key_required": "synthetic-flag-value"}\n'
+        )
+        temporary = tempfile.TemporaryDirectory(prefix="museum-quoted-key-")
+        self.addCleanup(temporary.cleanup)
+        root = Path(temporary.name)
+        for directory in ("records", "evidence", "notes"):
+            (root / directory).mkdir()
+            (root / directory / "benign.json").write_text(benign, encoding="utf-8")
+        with patch.object(bootstrap_validate, "ROOT", root):
+            bootstrap_validate.check_public_record_safety()
 
     def test_amendment_history_is_complete_timezone_aware_and_chronological(self) -> None:
         temporary = tempfile.TemporaryDirectory(prefix="museum-amendment-chronology-")
@@ -896,6 +942,8 @@ class ControlPlaneTests(unittest.TestCase):
 
         credential_shapes = (
             b"api_key=synthetic-secret-value",
+            b'{"api_key": "synthetic-secret-value"}',
+            b'{\\"api_key\\": \\"synthetic-secret-value\\"}',
             b"ghp_" + b"a" * 36,
             b"AKIA" + b"A" * 16,
             b"private_key=0x" + b"b" * 64,

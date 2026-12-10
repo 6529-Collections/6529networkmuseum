@@ -34,10 +34,13 @@ DERIVED_PUBLICATION_ARTIFACTS = {
 }
 LINK = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 LOCAL_PATH = re.compile(r"(?:[A-Za-z]:[\\/](?:Users|repos)[\\/]|\\\\[A-Za-z0-9][A-Za-z0-9_.-]*[\\/][A-Za-z0-9][A-Za-z0-9_.-]*[\\/]|/(?:home|Users|root)/)")
-# LOCAL_PATH without "/root/", for notes: a home folder, a network share, or a drive's Users or repos folder.
-NOTE_LOCAL_PATH = re.compile(LOCAL_PATH.pattern.replace("|root)/", ")/"))
-if NOTE_LOCAL_PATH.pattern == LOCAL_PATH.pattern or "root" in NOTE_LOCAL_PATH.pattern:
-    raise RuntimeError("NOTE_LOCAL_PATH must be LOCAL_PATH without its /root/ alternative")
+# LOCAL_PATH for notes: a home folder, a network share, or a drive's Users or repos folder. Under "/root/" only a
+# deeper path fails ("/root/museum/scan.py", "/root//museum"); one segment, such as a review receipt's task, does
+# not. The segment ends at a quote, backtick or table pipe, so compact JSON such as
+# {"task":"/root/x","paths":["a/b"]} keeps its one segment.
+NOTE_LOCAL_PATH = re.compile(LOCAL_PATH.pattern.replace("|root)/", ")/") + r"|/root/[^/\s\"'`|]*/")
+if "|root)/" not in LOCAL_PATH.pattern or NOTE_LOCAL_PATH.pattern.count("root") != 1:
+    raise RuntimeError("NOTE_LOCAL_PATH must be LOCAL_PATH with /root/ narrowed to deeper paths")
 # A path on one machine's drive: a drive letter (E:\data\..., E:/data/..., or E:\\data\\... as JSON and source code
 # escape it), the same drive as MSYS and Git Bash write it (/e/data, /E/data) or as WSL mounts it (/mnt/e/data).
 # /r/ and /u/ are left out, since prose names a Reddit forum or user that way. JSON is searched in its decoded keys and
@@ -48,6 +51,9 @@ DRIVE_PATH = re.compile(
     r"(?<![A-Za-z0-9])[A-Za-z]:(?:\\\\|[\\/])(?=[A-Za-z0-9_.$~-])"
     r"|(?<![A-Za-z0-9_.~:/\\-])/(?:mnt/)?(?![ru]/)[A-Za-z]/(?=[A-Za-z0-9_.$~-])"
 )
+# The last pattern is a credential assignment. A closing quote may stand between the key and its separator, as JSON
+# and YAML write it ("api_key": "..."), and the quote may be escaped, as JSON writes JSON inside a string
+# (\"api_key\": \"...\"). It names only these keys: a "token" key is a token ID throughout the Museum's NFT evidence.
 SECRET_PATTERNS = (
     re.compile(r"gh[opsu]_[A-Za-z0-9]{30,}"),
     re.compile(r"-----BEGIN (?:[A-Z0-9]+ )?PRIVATE KEY(?: BLOCK)?-----"),
@@ -55,7 +61,7 @@ SECRET_PATTERNS = (
     re.compile(r"\beyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\b"),
     re.compile(
         r"(?i)(?:api[_ -]?key|client[_ -]?secret|private[_ -]?key|seed[_ -]?phrase|mnemonic|password)"
-        r"\s*[:=]\s*['\"]?[A-Za-z0-9_./+\-=]{8,}"
+        r"(?:\\?['\"])?\s*[:=]\s*(?:\\?['\"])?[A-Za-z0-9_./+\-=]{8,}"
     ),
 )
 
@@ -145,7 +151,10 @@ BINARY_SECRET_PATTERNS = (
     re.compile(rb"-----BEGIN (?:[A-Z0-9]+ )?PRIVATE KEY(?: BLOCK)?-----"),
     re.compile(rb"\bAKIA[0-9A-Z]{16}\b"),
     re.compile(rb"\beyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\b"),
-    re.compile(rb"(?i)(?:api[_ -]?key|client[_ -]?secret|private[_ -]?key|seed[_ -]?phrase|mnemonic|password)\s*[:=]\s*['\"]?[A-Za-z0-9_./+\-=]{8,}"),
+    re.compile(
+        rb"(?i)(?:api[_ -]?key|client[_ -]?secret|private[_ -]?key|seed[_ -]?phrase|mnemonic|password)"
+        rb"(?:\\?['\"])?\s*[:=]\s*(?:\\?['\"])?[A-Za-z0-9_./+\-=]{8,}"
+    ),
 )
 BINARY_LOCAL_PATH = re.compile(rb"(?:[A-Za-z]:[\\/](?:Users|repos)[\\/]|\\\\[A-Za-z0-9][A-Za-z0-9_.-]*[\\/][A-Za-z0-9][A-Za-z0-9_.-]*[\\/]|/(?:home|Users|root)/)")
 BINARY_TEXT_MARKERS = ("api", "client", "secret", "private", "seed", "mnemonic", "password", "token", "ghp_", "AKIA", "eyJ", "-----BEGIN", "C:\\", "/Users/", "/home/", "/root/")
