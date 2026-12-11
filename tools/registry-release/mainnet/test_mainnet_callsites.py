@@ -579,6 +579,81 @@ class Verify(unittest.TestCase):
         self.assertEqual(node, [])
 
 
+class Gateway(unittest.TestCase):
+    """gateway_mainnet.mjs with a stand-in toolkit whose CIDs are SHA-256 hashes spelled in letters: raw ones for
+    1 MiB or less, dag ones above, as the toolkit's rawCidV1 and unixfsFileCidV1 lay files out."""
+
+    TOOLKIT = """import { createHash } from "node:crypto";
+const letters = (b) => createHash("sha256").update(b).digest("hex").replace(/[0-9a-f]/g, (c) => "abcdefghijklmnop"[parseInt(c, 16)]);
+export const rawCidV1 = (b) => "raw" + letters(b);
+export const unixfsFileCidV1 = (b) => "dag" + letters(b);
+export const cidToString = (c) => c;
+"""
+
+    @staticmethod
+    def cid(b: bytes) -> str:
+        h = hashlib.sha256(b).hexdigest()
+        return ("raw" if len(b) <= 1 << 20 else "dag") + "".join("abcdefghijklmnop"[int(c, 16)] for c in h)
+
+    def setUp(self):
+        import shutil
+        if not shutil.which("node"):
+            self.skipTest("node is not installed")
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.dir = d = pathlib.Path(tmp.name)
+        (d / "toolkit" / "dist").mkdir(parents=True)
+        (d / "toolkit" / "dist" / "index.js").write_text(self.TOOLKIT, encoding="utf8")
+        for sub in ("work/build/payloads", "work/plan", "files/extra"):
+            (d / sub).mkdir(parents=True)
+        self.payload = b'{"record": 1}'
+        (d / "work" / "build" / "payloads" / "P-1.json").write_bytes(self.payload)
+        manifest = b'{"manifest": 1}'
+        (d / "work" / "plan" / "manifest.json").write_bytes(manifest)
+        self.files = {}
+
+    def add_file(self, path: str, b: bytes, cid: str | None = None):
+        (self.dir / "files" / "extra" / path).write_bytes(b)
+        self.files[path] = {"cid": cid or self.cid(b), "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest()}
+
+    def start(self) -> str:
+        """Starts the gateway on a free port; its URL."""
+        import socket
+        d = self.dir
+        index = json.dumps({"files": self.files}).encode()
+        (d / "work" / "build" / "file-index.local.json").write_bytes(index)
+        manifest = (d / "work" / "plan" / "manifest.json").read_bytes()
+        cm.write_json(d / "work" / "plan" / "plan.json", {"manifestCid": self.cid(manifest), "rootCid": self.cid(index),
+                                                       "rootSha256": hashlib.sha256(index).hexdigest()})
+        cm.write_json(d / "files" / "files.json", {p: {"origin": "extra"} for p in self.files})
+        cm.write_json(d / "files" / "records.json", {"museumRepo": "", "museumCommit": ""})
+        with socket.socket() as so:
+            so.bind(("127.0.0.1", 0))
+            port = so.getsockname()[1]
+        gw = subprocess.Popen(["node", str(HERE / "gateway_mainnet.mjs"), str(port), str(d / "work"), str(d / "toolkit"),
+                               str(d / "files")], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        self.addCleanup(gw.wait)
+        self.addCleanup(gw.kill)
+        line = gw.stdout.readline()
+        self.assertIn("gateway on", line, gw.stderr.read() if not line else line)
+        return f"http://127.0.0.1:{port}"
+
+    @staticmethod
+    def get(url: str) -> tuple[int, bytes]:
+        import urllib.error
+        import urllib.request
+        try:
+            with urllib.request.urlopen(url, timeout=10) as r:
+                return r.status, r.read()
+        except urllib.error.HTTPError as e:
+            return e.code, b""
+
+    def test_a_payload_is_served_as_it_was_checked(self):
+        url = self.start()
+        (self.dir / "work" / "build" / "payloads" / "P-1.json").write_bytes(b'{"record": 2}')   # changed after the start
+        self.assertEqual(self.get(f"{url}/ipfs/{self.cid(self.payload)}"), (200, self.payload))
+
+
 class LeakCheck(unittest.TestCase):
     def test_url_secrets(self):
         import rehearse_fork as rf

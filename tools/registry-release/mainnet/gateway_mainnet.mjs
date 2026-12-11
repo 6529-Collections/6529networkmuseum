@@ -3,6 +3,8 @@
 // It serves the build's payloads (WORK/build/payloads, raw CIDs), the manifest (WORK/plan/manifest.json under
 // plan.json's manifestCid), the file index (WORK/build/file-index.local.json under plan.json's rootCid) and every
 // file the index lists, read from the Museum clone at the commit FILES_BUILD/files.json names, or FILES_BUILD/extra.
+// The payloads, the manifest and the index are read once, at the start: the bytes that gave the CID are the bytes
+// served.
 // Each item is served only when its bytes give the CID it is asked for (the manifest and the index by the toolkit's
 // rawCidV1 or unixfsFileCidV1, as the 6529 IPFS add endpoint lays them out), and a listed file only when its bytes have
 // the index entry's size and SHA-256. The verifier checks every byte against the chain and the CIDs anyway.
@@ -24,8 +26,8 @@ const sha256 = (b) => createHash("sha256").update(b).digest("hex");
 const plan = JSON.parse(readFileSync(join(WORK, "plan", "plan.json"), "utf8"));
 const byCid = new Map();
 for (const f of readdirSync(join(WORK, "build", "payloads"))) {
-  const p = join(WORK, "build", "payloads", f);
-  byCid.set(rawCid(readFileSync(p)), () => readFileSync(p));
+  const b = readFileSync(join(WORK, "build", "payloads", f));   // kept: what is served is what gave the CID
+  byCid.set(rawCid(b), () => b);
 }
 const manifest = readFileSync(join(WORK, "plan", "manifest.json"));
 if (fileCid(manifest) !== plan.manifestCid) throw new Error("manifest.json does not give plan.json's manifestCid");
