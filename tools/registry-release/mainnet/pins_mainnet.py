@@ -68,7 +68,8 @@ def payload_items(build: pathlib.Path, recs: list[dict], plan: dict, known: set)
     """Each payload of the build with its raw CID, which must be the CID plan.json gives its record: the list is of what
     the release sends, so a payload changed after the plan stops it."""
     planned = {r["path"]: r["cid"] for r in plan["records"]}
-    need(sorted(planned) == sorted(r["local_id"] for r in recs), "the build and plan.json list other records: plan again")
+    need(sorted(planned) == sorted(r["local_id"] for r in recs),
+         "the build and plan.json list other records: plan again")
     out = []
     for r in recs:
         b = (build / r["payload"]).read_bytes()
@@ -189,7 +190,8 @@ def main():
     to_pin = (len(pays) - out["payloads"]["pinnedBefore"]) + (not out["manifest"]["pinnedBefore"]) \
         + (not out["fileIndex"]["pinnedBefore"]) + len(new_files) + len(new_folders) + len(new_regdocs)
     tot = out["payloads"]["bytes"] + len(mb) * (not out["manifest"]["pinnedBefore"]) \
-        + len(ib) * (not out["fileIndex"]["pinnedBefore"]) + out["files"]["bytes"] + sum(d["bytes"] for d in new_regdocs)
+        + len(ib) * (not out["fileIndex"]["pinnedBefore"]) + out["files"]["bytes"] \
+        + sum(d["bytes"] for d in new_regdocs)
     out["toPin"] = {"items": to_pin, "bytes": tot, "note": "payloads, the manifest, the file index, files, folders and "
                                                            "registration documents no pin record covers; the folders' "
                                                            "bytes are their files'"}

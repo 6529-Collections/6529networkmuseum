@@ -453,7 +453,8 @@ class DayLineageToolkit(unittest.TestCase):
         self.plan = {"address": self.cfg.registry, "owner": self.cfg.owner, "publisher": self.cfg.publisher,
                      "registry": self.cfg.caip_registry, "lineage": "fresh", "deployDay": "2026-12-11",
                      "declarationAt": "2026-12-11T00:00:00Z", "toolkit": recs["toolkit"], "records": [],
-                     "manifestSha256": hashlib.sha256(b"{}").hexdigest(), "rootSha256": hashlib.sha256(index).hexdigest()}
+                     "manifestSha256": hashlib.sha256(b"{}").hexdigest(),
+                     "rootSha256": hashlib.sha256(index).hexdigest()}
         self.write_plan()
         (self.work / "safe-tx-builder.json").write_bytes(b"{}")
         self.prep = {"registry": self.cfg.registry, "lineage": "fresh", "deployDay": "2026-12-11", "preview": False,

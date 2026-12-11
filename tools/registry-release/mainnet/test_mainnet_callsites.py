@@ -193,7 +193,8 @@ class Pipeline:
                          mock.patch.object(prm, "registry_build", lambda cfg: rb),
                          mock.patch.object(prm, "registration_calls", lambda cfg: self.regs),
                          mock.patch.object(prm, "Rpc", lambda url: rpc or self.rpc),
-                         mock.patch.object(prm, "datetime", clock_at(lambda: TODAY)),   # TODAY, however long the tests run
+                         # TODAY, however long the tests run
+                         mock.patch.object(prm, "datetime", clock_at(lambda: TODAY)),
                          mock.patch.object(prm, "SAFE_SINGLETONS",
                                            {"1.5.0": {SINGLETON: cm.hx(cm.k256(CODE[SINGLETON.lower()]))}}),
                          mock.patch.object(prm, "MULTI_SEND_BY_VERSION",
@@ -295,7 +296,8 @@ class Prepare(unittest.TestCase):
         self.assertEqual(self.p.plan()[0], 0)
         code, out = self.p.prepare()
         self.assertEqual(code, 0, out)
-        self.assertIn("none names the repository on GitHub (lineage migration: the scan does not look for Sepolia)", out)
+        self.assertIn("none names the repository on GitHub (lineage migration: the scan does not look for Sepolia)",
+                      out)
         self.assertNotIn("none names Sepolia", out)
 
     def test_skip_build_with_another_deploy_day(self):
@@ -681,7 +683,8 @@ class Gateway(unittest.TestCase):
     1 MiB or less, dag ones above, as the toolkit's rawCidV1 and unixfsFileCidV1 lay files out."""
 
     TOOLKIT = """import { createHash } from "node:crypto";
-const letters = (b) => createHash("sha256").update(b).digest("hex").replace(/[0-9a-f]/g, (c) => "abcdefghijklmnop"[parseInt(c, 16)]);
+const letters = (b) => createHash("sha256").update(b).digest("hex")
+  .replace(/[0-9a-f]/g, (c) => "abcdefghijklmnop"[parseInt(c, 16)]);
 export const rawCidV1 = (b) => "raw" + letters(b);
 export const unixfsFileCidV1 = (b) => "dag" + letters(b);
 export const cidToString = (c) => c;
@@ -727,8 +730,9 @@ export const cidToString = (c) => c;
         with socket.socket() as so:
             so.bind(("127.0.0.1", 0))
             port = so.getsockname()[1]
-        gw = subprocess.Popen(["node", str(HERE / "gateway_mainnet.mjs"), str(port), str(d / "work"), str(d / "toolkit"),
-                               str(d / "files")], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        gw = subprocess.Popen(["node", str(HERE / "gateway_mainnet.mjs"), str(port), str(d / "work"),
+                               str(d / "toolkit"), str(d / "files")],
+                              stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
         self.addCleanup(gw.wait)
         self.addCleanup(gw.kill)
         line = gw.stdout.readline()
@@ -747,7 +751,8 @@ export const cidToString = (c) => c;
 
     def test_a_payload_is_served_as_it_was_checked(self):
         url = self.start()
-        (self.dir / "work" / "build" / "payloads" / "P-1.json").write_bytes(b'{"record": 2}')   # changed after the start
+        # changed after the gateway started
+        (self.dir / "work" / "build" / "payloads" / "P-1.json").write_bytes(b'{"record": 2}')
         self.assertEqual(self.get(f"{url}/ipfs/{self.cid(self.payload)}"), (200, self.payload))
 
     def test_a_listed_file_over_1_mib_is_served_only_under_its_own_cid(self):
@@ -781,7 +786,8 @@ class Pins(unittest.TestCase):
         (tk / "profile" / "docs").mkdir(exist_ok=True)
         for s in prof["schemas"]:
             schema = {"title": s["literal"], "type": "object"}
-            (tk / "profile" / "schemas" / f"{s['literal']}.json").write_text(json.dumps(schema, indent=2), encoding="utf8")
+            (tk / "profile" / "schemas" / f"{s['literal']}.json").write_text(json.dumps(schema, indent=2),
+                                                                             encoding="utf8")
             s.update(file=f"schemas/{s['literal']}.json", documentCid=unixfs.cid_text(unixfs.raw_cid(g.jcs(schema))))
         (tk / "profile" / "docs" / "jcs.md").write_bytes(b"# JCS" + bytes([10]))
         prof["canonicalizations"] = [{"literal": "RFC8785_JCS", "spec": "docs/jcs.md",
@@ -811,8 +817,18 @@ class Pins(unittest.TestCase):
         self.assertEqual(pathlib.Path(jcs["file"]).read_bytes(),
                          g.jcs({"title": "PRV_ENTITY_V1.3", "type": "object"}))   # the RFC 8785 bytes, not the file's
         (self.p.f.dir / "S" / "pin-catalog").mkdir(parents=True)
-        cm.write_json(self.p.f.dir / "S" / "pin-catalog" / "pinned.json", {"jcs": prof["canonicalizations"][0]["specCid"]})
+        cm.write_json(self.p.f.dir / "S" / "pin-catalog" / "pinned.json",
+                      {"jcs": prof["canonicalizations"][0]["specCid"]})
         self.assertEqual(self.pins()["toPin"]["items"], n + 2)
+
+    def test_a_registration_document_whose_bytes_do_not_give_its_cid(self):
+        import pins_mainnet as pins
+        prof = self.toolkit_documents()
+        prof["canonicalizations"][0]["specCid"] = prof["schemas"][0]["documentCid"]
+        with self.assertRaises(SystemExit) as e:
+            pins.registration_documents(self.p.f.dir / "toolkit", prof, set(), g.jcs,
+                                        self.p.work / "pins" / "registration")
+        self.assertIn("RFC8785_JCS: the toolkit's bytes do not give", str(e.exception.code))
 
     def test_cited_folders_are_not_listed_as_uncovered(self):
         self.toolkit_documents()
