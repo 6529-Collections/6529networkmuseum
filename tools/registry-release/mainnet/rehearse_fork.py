@@ -7,8 +7,9 @@ owner Safe as the fork holds it, its first owner impersonated on the fork (its t
     python rehearse_fork.py --config rehearsal.json --fork-url URL [--safe 0x...] [--interrupt-after N] [--port 8575]
 
 rehearsal.json is a mainnet.json whose owner, publisher and rpc this script fills in. --interrupt-after N stops the
-publisher after its Nth publish receipt and starts it again, to show that a run resumes from the chain's state.
-After the run it also checks that the registry refuses a batch sent a second time (PUB-5).
+publisher after its Nth publish receipt and starts it again, to show that a run resumes from the chain's state; while
+it is stopped, the script checks that the registry refuses the first batch sent again by its expected version, with
+release 1 still open (VersionMismatch). After the seal it checks that the registry refuses that batch again (PUB-5).
 The rehearsal's output folder, work, must be a folder of its own: the script empties it only if an earlier rehearsal
 made it (its .rehearsal-work file), and stops if it is the config's folder or holds an input.
 
@@ -275,7 +276,7 @@ def main():
             return p
 
         pub = start_publisher(1)
-        safe_done, restarted, exec_info = False, False, None
+        safe_done, restarted, exec_info, open_replay = False, False, None, None
         while True:
             if not safe_done and rpc.code(cfg.registry):
                 time.sleep(2)
@@ -294,6 +295,17 @@ def main():
                     pub.kill()
                     pub.wait()
                     say(f"publisher stopped after {a.interrupt_after} publish receipts; starting it again")
+                    # While release 1 is open, a batch already on the registry is refused by its expected version.
+                    first = load_json(work / "plan" / "plan.json")["batches"][0]["data"]
+                    try:
+                        rpc.estimate(publisher, cfg.registry, first)
+                        open_replay = "accepted"
+                    except RpcError as e:
+                        open_replay = explain_revert(e.data) if e.data else str(e)
+                    need(open_replay.startswith("VersionMismatch"),
+                         f"the first batch sent again while release 1 is open was not refused by its version: "
+                         f"{open_replay}")
+                    say(f"the first batch sent again while release 1 is open is refused: {open_replay[:90]}")
                     restarted = True
                     pub = start_publisher(2)
             if pub.poll() is not None:
@@ -309,7 +321,7 @@ def main():
             replay = explain_revert(e.data) if e.data else str(e)
         need(replay.startswith("ReleaseNotOpen") or replay.startswith("VersionMismatch"),
              f"a replayed batch was not refused as expected: {replay}")
-        say(f"the first batch sent again is refused: {replay[:90]}")
+        say(f"after the seal, the first batch sent again is refused: {replay[:90]}")
         st = subprocess.run(py + [str(HERE / "publish_mainnet.py"), "--config", str(cfg_path), "status"],
                             capture_output=True, text=True)
         status = json.loads(st.stdout)
@@ -349,7 +361,8 @@ def main():
             "totalGas": total, "byStep": by_step,
             "largestPublishGas": max(x["gasUsed"] for x in rc if x["step"].startswith("publish")),
             "gasPerRecord": round(by_step["publish"]["gas"] / by_step["publish"]["records"]),
-            "interruptedAndResumed": restarted, "replayRefused": replay, "status": status,
+            "interruptedAndResumed": restarted, "openReplayRefused": open_replay, "replayRefused": replay,
+            "status": status,
             "verifyRelease": "OK" if verify_ok else "NOT OK", "verifyTail": v.stdout.strip().splitlines()[-3:],
             "mainnetBaseFeeGwei": base / 1e9, "tipGwei": tip / 1e9,
             "costEthAtBaseFee": total * (base + tip) / 1e18,
