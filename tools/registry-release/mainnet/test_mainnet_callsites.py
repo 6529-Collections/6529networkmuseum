@@ -158,12 +158,12 @@ class Pipeline:
             except SystemExit as e:
                 return (1 if e.code else 0), out.getvalue() + str(e.code)
 
-    def plan(self) -> tuple[int, str]:
+    def plan(self, tokens: str = "{}") -> tuple[int, str]:
         real = subprocess.run
 
-        def run(cmd, *a, **k):   # the toolkit's token index: an empty map
+        def run(cmd, *a, **k):   # the toolkit's token index: an empty map unless tokens says otherwise
             if cmd[0] == "node":
-                pathlib.Path(cmd[-1]).write_text("{}", encoding="utf8")
+                pathlib.Path(cmd[-1]).write_text(tokens, encoding="utf8")
                 return subprocess.CompletedProcess(cmd, 0, "tokens: stand-in", "")
             return real(cmd, *a, **k)
         return self.call(plm.main, ["plan_mainnet.py", "--config", str(self.f.cfg_path)],
@@ -221,6 +221,11 @@ class Plan(unittest.TestCase):
         idx.write_bytes(idx.read_bytes().replace(b'"files"', b'"note":"from Sepolia","files"'))
         stops(self, self.p.plan(), "the file index names Sepolia")
         self.assertEqual((self.p.work / "plan" / "manifest.json").read_bytes(), manifest)
+
+    def test_a_manifest_that_names_sepolia(self):
+        # Only the manifest holds the token map: the label, plan.json and the file index do not name Sepolia here.
+        stops(self, self.p.plan(tokens='{"note": "from Sepolia"}'), "manifest.json names Sepolia")
+        self.assertFalse((self.p.work / "plan" / "plan.json").exists())
 
     def test_a_file_index_that_names_sepolia(self):
         idx = self.p.work / "build" / "file-index.local.json"
