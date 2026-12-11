@@ -13,8 +13,10 @@ import copy
 import hashlib
 import io
 import json
+import os
 import pathlib
 import shutil
+import stat
 import subprocess
 import sys
 import tempfile
@@ -34,10 +36,24 @@ TOOLKIT_JCS = ('import json\n\n\ndef dumps(v):\n'
                '    return json.dumps(v, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf8")\n')
 TOOLKIT_CHECK = ('import types\nROOT = None\n\n\ndef check_record(record, profile, root):\n'
                  '    return types.SimpleNamespace(errors=[])\n')
+# The stand-in toolkit's profile: its record types and V1.3 schemas, each ID the keccak256 of its literal.
+PROFILE = {"recordTypes": [{"literal": x, "id": cm.hx(cm.k256(x.encode()))} for x in ("PRV_ENTITY", "PRV_REGISTRY")],
+           "schemas": [{"literal": x, "id": cm.hx(cm.k256(x.encode()))}
+                       for x in ("PRV_ENTITY_V1.3", "PRV_REGISTRY_V1.3")]}
+PNPM_LOCK = b"lockfileVersion: '9.0'\n"
+REGISTRATIONS_DIGEST = "0x" + "c6" * 32
 
 
 def jcs(v) -> bytes:
     return json.dumps(v, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf8")
+
+
+def remove(path: pathlib.Path):
+    """Removes a test folder, git's read-only object files included."""
+    def writable(func, p, exc):
+        os.chmod(p, stat.S_IWRITE)
+        func(p)
+    shutil.rmtree(path, onexc=writable)
 
 
 def git(repo: pathlib.Path, *a) -> str:
@@ -135,17 +151,27 @@ def base_subjects() -> dict:
 
 
 class Fixture:
-    """A folder with a stand-in toolkit (a git checkout at a tag, dist/ ignored), the Museum source records and a
-    mainnet.json; write_state puts a Sepolia state with its payloads beside them."""
+    """A folder with a stand-in toolkit (a git checkout at a tag, with dist/ and node_modules/ ignored), the Museum
+    source records and a mainnet.json; write_state puts a Sepolia state with its payloads beside them. While it lives,
+    common.TOOLKIT_PIN pins the stand-in toolkit."""
 
     def __init__(self):
         self.dir = pathlib.Path(tempfile.mkdtemp(prefix="mainnet-gates-"))
         tk = self.dir / "toolkit"
-        self.toolkit_commit = new_repo(tk, {".gitignore": b"dist/\n", "profile/tools/rfc8785.py": TOOLKIT_JCS.encode(),
-                                            "profile/tools/check.py": TOOLKIT_CHECK.encode()})
+        self.toolkit_commit = new_repo(tk, {".gitignore": b"dist/\nnode_modules/\n",
+                                            "profile/tools/rfc8785.py": TOOLKIT_JCS.encode(),
+                                            "profile/tools/check.py": TOOLKIT_CHECK.encode(),
+                                            "profile/profile.json": json.dumps(PROFILE).encode(),
+                                            "pnpm-lock.yaml": PNPM_LOCK})
         git(tk, "tag", "v9.9.9")
         (tk / "dist").mkdir()
         (tk / "dist" / "index.js").write_bytes(b"export {};\n")
+        (tk / "node_modules" / ".pnpm").mkdir(parents=True)
+        (tk / "node_modules" / ".pnpm" / "lock.yaml").write_bytes(PNPM_LOCK)
+        self.pin = mock.patch.dict(cm.TOOLKIT_PIN, {"tag": "v9.9.9", "commit": self.toolkit_commit,
+                                                    "distSha256": cm.toolkit_info(tk)["distSha256"],
+                                                    "registrationsDigest": REGISTRATIONS_DIGEST}, clear=True)
+        self.pin.start()
         self.museum_commit = new_repo(self.dir / "museum", SOURCES)
         self.cfg_path = self.dir / "mainnet.json"
         self.raw = {"chainId": 1, "rpc": "http://127.0.0.1:9", "owner": "0x" + "11" * 20,
@@ -191,7 +217,8 @@ class Fixture:
                 return (1 if e.code else 0), out.getvalue() + str(e.code)
 
     def close(self):
-        shutil.rmtree(self.dir, ignore_errors=True)
+        self.pin.stop()
+        remove(self.dir)
 
 
 class BuildGates(unittest.TestCase):
@@ -352,6 +379,13 @@ class PublishedText(unittest.TestCase):
                      "0xd21b24ae64d82685b0752db11fe6af473999a55c", "0x87bd1be4fbdef9251c318b4870542217aa2adb68"):
             self.assertIsNotNone(cm.published_problem(text), text)
 
+    def test_full_width_zero_width_and_percent_encoded(self):
+        for text in ("\uff33\uff45\uff50\uff4f\uff4c\uff49\uff41", "Sep\u200bolia", "Se\u00adpolia",
+                     "%53epolia", "eip155:%31%31%31%35%35%31%31%31:0x01",
+                     "github.com/6529-Collections/6529network\u200dmuseum"):
+            self.assertIsNotNone(cm.published_problem(text), repr(text))
+        self.assertIsNone(cm.published_problem("100% of the 6529 records, 50%25 off"))
+
     def test_hex_with_the_chain_id_inside_is_not_a_match(self):
         for text in ("0x" + "ab" * 10 + "11155111" + "cd" * 10, "0x00aa36a7ff", "a11155111"):
             self.assertIsNone(cm.TESTNET.search(text), text)
@@ -388,7 +422,7 @@ class PublishedText(unittest.TestCase):
             self.assertEqual(scan["hits"], [{"item": "label of a", "problem": "names Sepolia (Sepolia)"}])
             self.assertEqual(scan["missing"], ["safe-tx-builder.json"])
         finally:
-            shutil.rmtree(work, ignore_errors=True)
+            remove(work)
 
 
 class DayLineageToolkit(unittest.TestCase):
@@ -406,8 +440,10 @@ class DayLineageToolkit(unittest.TestCase):
                      "registry": self.cfg.caip_registry, "lineage": "fresh", "deployDay": "2026-12-11",
                      "declarationAt": "2026-12-11T00:00:00Z", "toolkit": recs["toolkit"], "records": []}
         self.write_plan()
+        (self.work / "safe-tx-builder.json").write_bytes(b"{}")
         self.prep = {"registry": self.cfg.registry, "lineage": "fresh", "deployDay": "2026-12-11", "preview": False,
-                     "toolkit": cm.toolkit_check(self.cfg), "planSha256": self.plan_sha}
+                     "toolkit": cm.toolkit_check(self.cfg), "planSha256": self.plan_sha,
+                     "safeTxBuilderSha256": hashlib.sha256(b"{}").hexdigest()}
         cm.write_json(self.work / "prepare.json", self.prep)
 
     def tearDown(self):
@@ -455,10 +491,42 @@ class DayLineageToolkit(unittest.TestCase):
         with self.assertRaises(SystemExit):
             pm.Run(self.cfg, None)
         (self.f.dir / "toolkit" / "dist" / "index.js").write_bytes(b"export {};\n")
+        (self.f.dir / "toolkit" / "node_modules" / ".pnpm" / "lock.yaml").write_bytes(b"lockfileVersion: '6.0'\n")
+        with self.assertRaises(SystemExit) as e:
+            cm.toolkit_check(self.cfg)
+        self.assertIn("not installed from its pnpm-lock.yaml", str(e.exception.code))
+        (self.f.dir / "toolkit" / "node_modules" / ".pnpm" / "lock.yaml").write_bytes(PNPM_LOCK)
+        cm.toolkit_check(self.cfg)
         (self.f.dir / "toolkit" / "profile" / "tools" / "check.py").write_bytes(b"ROOT = 1\n")
         with self.assertRaises(SystemExit) as e:
             cm.toolkit_check(self.cfg)
         self.assertIn("has changes", str(e.exception.code))
+
+    def test_the_committed_pin(self):
+        with mock.patch.dict(cm.TOOLKIT_PIN, {"commit": "0" * 40}):
+            with self.assertRaises(SystemExit) as e:
+                cm.toolkit_check(self.cfg)
+            self.assertIn("the pin is " + "0" * 40, str(e.exception.code))
+        self.f.write_config(toolkitDistSha256="0" * 64)
+        with self.assertRaises(SystemExit) as e:
+            cm.toolkit_check(cm.Config(str(self.f.cfg_path)))
+        self.assertIn("the pin committed in common.TOOLKIT_PIN", str(e.exception.code))
+
+    def test_a_toolkit_with_changes_in_the_build_or_plan(self):
+        recs = cm.load_json(self.work / "build" / "records.json")
+        recs["toolkit"]["clean"] = False
+        cm.write_json(self.work / "build" / "records.json", recs)
+        self.write_plan(toolkit={**self.plan["toolkit"], "clean": False})
+        self.prep["planSha256"] = self.plan_sha
+        out = self.problems()
+        self.assertIn("build/records.json was made from a toolkit checkout with changes", out)
+        self.assertIn("plan/plan.json was made from a toolkit checkout with changes", out)
+
+    def test_safe_file_that_prepare_did_not_name(self):
+        (self.work / "safe-tx-builder.json").write_bytes(b'{"changed": 1}')
+        with self.assertRaises(SystemExit) as e:
+            pm.Run(self.cfg, None)
+        self.assertIn("safe-tx-builder.json is not the file prepare.json names", str(e.exception.code))
 
     def test_publish_day_gate(self):
         run = pm.Run(self.cfg, None)
@@ -477,6 +545,43 @@ class DayLineageToolkit(unittest.TestCase):
         self.f.write_config(salt="0x" + "00" * 31)
         with self.assertRaises(SystemExit):
             cm.Config(str(self.f.cfg_path))
+
+
+class UnderRoot(unittest.TestCase):
+    """scan_under_root reports, and stops on nothing, which files the index lists name Sepolia or the repository."""
+
+    def test_report(self):
+        f = Fixture()
+        try:
+            fb = f.dir / "files-build"
+            (fb / "extra" / "media").mkdir(parents=True)
+            files = {"README.md": b"On a test registry on Sepolia.\r\n", "docs/a.md": b"Plain text.\n",
+                     "links.json": b'{"src": "https://github.com/6529-Collections/6529networkmuseum/blob/x"}'}
+            commit = new_repo(f.dir / "catalog", files)
+            png = b"\x89PNG\r\n\x1a\n" + bytes(range(256)) + b"0xaa36a7"
+            (fb / "extra" / "media" / "a.png").write_bytes(png)
+            lf = {k: v.replace(b"\r\n", b"\n") for k, v in files.items()}
+            entry = {k: {"bytes": len(v), "cid": cm.cid_text(cm.raw_cid(v)), "sha256": hashlib.sha256(v).hexdigest()}
+                     for k, v in {**lf, "media/a.png": png, "gone.md": b"x"}.items()}
+            entry["docs/a.md"]["sha256"] = "0" * 64         # bytes that are not the index entry's: not read
+            meta = {k: {"origin": "museum", "commit": commit} for k in files} | {
+                "media/a.png": {"origin": "release-3"}, "gone.md": {"origin": "museum", "commit": "ff" * 20}}
+            cm.write_json(fb / "files.json", meta)
+            cm.write_json(fb / "records.json", {"museumRepo": str(f.dir / "catalog"), "museumCommit": commit})
+            (f.dir / "work" / "build").mkdir(parents=True)
+            cm.write_json(f.dir / "work" / "build" / "file-index.local.json", {"files": entry})
+            f.write_config(filesBuild="files-build", museumRepo="catalog")
+            out = cm.scan_under_root(cm.Config(str(f.cfg_path)))
+            self.assertEqual((out["files"], out["read"]), (5, 3))
+            self.assertEqual(out["unread"], ["docs/a.md", "gone.md"])
+            self.assertEqual([(x["path"], x["match"]) for x in out["sepolia"]],
+                             [("README.md", "Sepolia"), ("media/a.png", "0xaa36a7")])
+            self.assertEqual(out["github"], ["links.json"])
+            f.write_config(filesBuild=None, overlayBuild=None)
+            out = cm.scan_under_root(cm.Config(str(f.cfg_path)))
+            self.assertEqual((out["read"], len(out["unread"])), (0, 5))
+        finally:
+            f.close()
 
 
 class Cid(unittest.TestCase):

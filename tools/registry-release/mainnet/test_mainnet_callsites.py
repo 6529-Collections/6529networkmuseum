@@ -1,0 +1,415 @@
+"""Tests for where plan_mainnet.py, prepare_mainnet.py and publish_mainnet.py call the gates. Each check below,
+removed from its script, fails a test here:
+
+- plan: the build's deploy day and toolkit, and the scan of the label, manifest, plan.json and file index;
+- prepare: the tie between mainnet.json and a build it did not make (--skip-build), the plan's toolkit and address,
+  the registrations digest, the Safe batch scan, the last scan, the chain, and the owner Safe's singleton; and that
+  it reads the chain before it writes the Safe file, and leaves no prepare.json when it stops;
+- publish: chain 1, a preview, every batch against plan.json's call data, the scan before the password, and the
+  deploy day before the password, for the deployment and for openRelease, and again after the password and after
+  the wait for the Safe.
+
+The chain is a stub (StubRpc) that answers the reads these scripts make. The provenance build, the toolkit's
+bootstrap.py and its token index are stand-ins, and the stand-in toolkit is test_mainnet_gates.Fixture's.
+
+    python -m unittest discover -s tools/registry-release/mainnet -p "test_*.py"
+"""
+from __future__ import annotations
+
+import contextlib
+import datetime
+import hashlib
+import io
+import json
+import pathlib
+import subprocess
+import sys
+import types
+import unittest
+from unittest import mock
+
+HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import common as cm  # noqa: E402
+import plan_mainnet as plm  # noqa: E402
+import prepare_mainnet as prm  # noqa: E402
+import publish_mainnet as pm  # noqa: E402
+import test_mainnet_gates as g  # noqa: E402
+from eth_abi import encode  # noqa: E402
+
+TODAY = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+LATER = "2099-01-01"
+CREATION = bytes.fromhex("600a600c600039600a6000f3") + b"\x00" * 10   # stands in for the registry's creation code
+RUNTIME = bytes.fromhex("60006000fd")
+SINGLETON = cm.checksum("0x" + "5a" * 20)
+MULTISEND = cm.checksum("0x" + "5b" * 20)
+CODE = {SINGLETON.lower(): b"singleton code", MULTISEND.lower(): b"multisend code",
+        cm.CREATE2_DEPLOYER.lower(): b"deployer code"}
+
+
+def reg_calls(text: str = "") -> list[dict]:
+    """21 stand-ins for the toolkit's registration calls; text goes ABI-encoded into the last one's data."""
+    out = []
+    for i in range(21):
+        args = encode(["bytes32", "string"], [bytes([i]) * 32, text if i == 20 else f"literal {i}"])
+        out.append({"call": "registerSchema(bytes32,string)", "literal": f"L{i}_V1.3", "id": cm.hx(bytes([i]) * 32),
+                    "data": cm.hx(cm.sel("registerSchema(bytes32,string)") + args)})
+    return out
+
+
+def digest(calls: list[dict]) -> str:
+    return cm.hx(cm.k256(b"".join(cm.unhex(c["data"]) for c in calls)))
+
+
+class StubRpc:
+    """The chain as prepare and publish read it."""
+
+    def __init__(self, owner: str, chain: int = 1, anvil: bool = False, singleton: str = SINGLETON):
+        self.chain, self.anvil, self.owner, self.singleton = chain, anvil, owner.lower(), singleton
+        self.codes = {**CODE, self.owner: b"proxy code"}
+
+    def chain_id(self) -> int:
+        return self.chain
+
+    def is_anvil(self) -> bool:
+        return self.anvil
+
+    def client_version(self) -> str:
+        return "anvil/v1.7.1" if self.anvil else "Geth/v1.16"
+
+    def code(self, addr: str, block="latest") -> bytes:
+        return self.codes.get(addr.lower(), b"")
+
+    def storage(self, addr: str, slot: int, block="latest") -> bytes:
+        return bytes(12) + cm.unhex(self.singleton) if addr.lower() == self.owner and slot == 0 else bytes(32)
+
+    def call(self, to: str, data: str, frm: str | None = None, block="latest") -> bytes:
+        s = data[:10]
+        if s == cm.hx(cm.sel("VERSION()")):
+            return encode(["string"], ["1.5.0"])
+        if s == cm.hx(cm.sel("nonce()")):
+            return encode(["uint256"], [0])
+        if s == cm.hx(cm.sel("getThreshold()")):
+            return encode(["uint256"], [1])
+        raise AssertionError(f"the stub chain has no answer for {s} to {to}")
+
+
+class Pipeline:
+    """A build, a plan and a prepare.json for the stand-in registry, made the way the scripts make them."""
+
+    def __init__(self):
+        self.f = g.Fixture()
+        self.f.write_state(g.base_subjects())
+        cfg = cm.Config(str(self.f.cfg_path))
+        self.f.raw.update(registry=cm.predict(cfg.owner, cfg.salt, CREATION)[0], deployDay=TODAY,
+                          creationCodeHash=cm.hx(cm.k256(CREATION)), runtimeCodeHash=cm.hx(cm.k256(RUNTIME)))
+        self.f.write_config()
+        self.work = self.f.dir / "work"
+        self.regs = reg_calls()
+        cm.TOOLKIT_PIN["registrationsDigest"] = digest(self.regs)   # Fixture's pin, restored by close()
+        self.rpc = StubRpc(cfg.owner)
+
+    def cfg(self) -> cm.Config:
+        return cm.Config(str(self.f.cfg_path))
+
+    def make(self):
+        code, out = self.f.build()
+        assert code == 0, out
+        code, out = self.plan()
+        assert code == 0, out
+        code, out = self.prepare()
+        assert code == 0, out
+        return self
+
+    @staticmethod
+    def call(fn, argv: list[str], *patches) -> tuple[int, str]:
+        out = io.StringIO()
+        with contextlib.ExitStack() as st:
+            for p in patches:
+                st.enter_context(p)
+            st.enter_context(mock.patch.object(sys, "argv", argv))
+            st.enter_context(contextlib.redirect_stdout(out))
+            try:
+                fn()
+                return 0, out.getvalue()
+            except SystemExit as e:
+                return (1 if e.code else 0), out.getvalue() + str(e.code)
+
+    def plan(self) -> tuple[int, str]:
+        real = subprocess.run
+
+        def run(cmd, *a, **k):   # the toolkit's token index: an empty map
+            if cmd[0] == "node":
+                pathlib.Path(cmd[-1]).write_text("{}", encoding="utf8")
+                return subprocess.CompletedProcess(cmd, 0, "tokens: stand-in", "")
+            return real(cmd, *a, **k)
+        return self.call(plm.main, ["plan_mainnet.py", "--config", str(self.f.cfg_path)],
+                         mock.patch.object(plm.subprocess, "run", run))
+
+    def prepare(self, *args: str, rpc: StubRpc | None = None) -> tuple[int, str]:
+        rb = {"tag": "v1.0.0", "commit": "c0" * 20, "creation": CREATION, "runtimeBytes": len(RUNTIME)}
+        return self.call(prm.main, ["prepare_mainnet.py", "--config", str(self.f.cfg_path), "--skip-build", *args],
+                         mock.patch.object(prm, "registry_build", lambda cfg: rb),
+                         mock.patch.object(prm, "registration_calls", lambda cfg: self.regs),
+                         mock.patch.object(prm, "Rpc", lambda url: rpc or self.rpc),
+                         mock.patch.object(prm, "SAFE_SINGLETONS",
+                                           {"1.5.0": {SINGLETON: cm.hx(cm.k256(CODE[SINGLETON.lower()]))}}),
+                         mock.patch.object(prm, "MULTI_SEND_BY_VERSION",
+                                           {"1.5.0": (MULTISEND, cm.hx(cm.k256(CODE[MULTISEND.lower()])))}))
+
+    def close(self):
+        self.f.close()
+
+
+def stops(test: unittest.TestCase, result: tuple[int, str], *expect: str):
+    code, out = result
+    test.assertEqual(code, 1, out)
+    for e in expect:
+        test.assertIn(e, out)
+
+
+class Plan(unittest.TestCase):
+    def setUp(self):
+        self.p = Pipeline()
+        code, out = self.p.f.build()
+        self.assertEqual(code, 0, out)
+
+    def tearDown(self):
+        self.p.close()
+
+    def test_a_good_plan(self):
+        code, out = self.p.plan()
+        self.assertEqual(code, 0, out)
+        plan = cm.load_json(self.p.work / "plan" / "plan.json")
+        self.assertEqual((plan["deployDay"], plan["lineage"], plan["toolkit"]["clean"]), (TODAY, "fresh", True))
+
+    def test_a_build_for_another_day(self):
+        self.p.f.write_config(deployDay=LATER)
+        stops(self, self.p.plan(), f"the build is for deployDay {TODAY}, not mainnet.json's {LATER}")
+
+    def test_a_build_from_another_toolkit(self):
+        (self.p.f.dir / "toolkit" / "dist" / "index.js").write_bytes(b"export const other = 1;\n")
+        stops(self, self.p.plan(), "the build was made with another toolkit")
+
+    def test_a_file_index_that_names_sepolia(self):
+        idx = self.p.work / "build" / "file-index.local.json"
+        idx.write_bytes(idx.read_bytes().replace(b'"files"', b'"note":"from Sepolia","files"'))
+        stops(self, self.p.plan(), "the file index names Sepolia")
+        self.assertFalse((self.p.work / "plan" / "plan.json").exists())
+
+
+class Prepare(unittest.TestCase):
+    def setUp(self):
+        self.p = Pipeline().make()
+        self.prep = cm.load_json(self.p.work / "prepare.json")
+        self.safe_file = (self.p.work / "safe-tx-builder.json").read_bytes()
+
+    def tearDown(self):
+        self.p.close()
+
+    def stops_and_leaves(self, result, *expect: str):
+        """The run stopped with expect, left no prepare.json and did not write the Safe file."""
+        stops(self, result, *expect)
+        self.assertFalse((self.p.work / "prepare.json").exists(), "a stopped prepare left a prepare.json")
+        self.assertEqual((self.p.work / "safe-tx-builder.json").read_bytes(), self.safe_file)
+
+    def test_a_good_prepare(self):
+        self.assertEqual(self.prep["registrationsDigest"], digest(self.p.regs))
+        self.assertEqual(self.prep["safe"]["singleton"], SINGLETON)
+        self.assertEqual((self.prep["preview"], self.prep["deployDay"]), (False, TODAY))
+        self.assertEqual(self.prep["underRoot"]["read"], 0)
+        self.assertIn("python", self.prep["runtime"])
+        scan = cm.load_json(self.p.work / "published-scan.json")
+        self.assertEqual((scan["hits"], scan["missing"]), ([], []))
+        self.assertIn("no file was read", scan["underRoot"]["note"])
+
+    def test_skip_build_with_another_deploy_day(self):
+        self.p.f.write_config(deployDay=LATER)
+        self.stops_and_leaves(self.p.prepare("--not-today"), "mainnet.json gives", ": run without --skip-build")
+
+    def test_a_plan_from_a_toolkit_other_than_the_pinned_one(self):
+        dist = self.p.f.dir / "toolkit" / "dist" / "index.js"
+        dist.write_bytes(b"export const other = 1;\n")
+        new = cm.toolkit_info(self.p.f.dir / "toolkit")["distSha256"]
+        cm.TOOLKIT_PIN["distSha256"] = new
+        self.p.f.write_config(toolkitDistSha256=new)
+        self.stops_and_leaves(self.p.prepare(), "plan/plan.json was made with another toolkit than the pinned one")
+
+    def test_a_plan_for_another_address(self):
+        pp = self.p.work / "plan" / "plan.json"
+        plan = json.loads(pp.read_bytes())
+        plan["address"] = cm.checksum("0x" + "44" * 20)
+        pp.write_bytes(json.dumps(plan, indent=1).encode())
+        self.stops_and_leaves(self.p.prepare(), f"plan/plan.json is for {plan['address']}")
+
+    def test_registrations_other_than_the_pinned_ones(self):
+        self.p.regs = reg_calls("another literal")
+        self.stops_and_leaves(self.p.prepare(), "the 21 registrations give")
+
+    def test_a_safe_batch_that_names_sepolia(self):
+        self.p.regs = reg_calls("registered on Sepolia")
+        cm.TOOLKIT_PIN["registrationsDigest"] = digest(self.p.regs)
+        self.stops_and_leaves(self.p.prepare(), "the Safe batch names Sepolia")
+
+    def test_the_last_scan(self):
+        p = self.p.work / "build" / "payloads" / "T-ENT-1.json"
+        p.write_bytes(p.read_bytes().replace(b"Entity T-ENT-1", b"Entity T-ENT-1 (Sepolia)"))
+        code, out = self.p.prepare()
+        self.assertEqual(code, 1, out)
+        self.assertIn("'item': 'payload T-ENT-1', 'problem': 'names Sepolia (Sepolia)'", out)
+        self.assertFalse((self.p.work / "prepare.json").exists())
+
+    def test_a_singleton_that_is_not_canonical(self):
+        other = cm.checksum("0x" + "66" * 20)
+        rpc = StubRpc(self.p.cfg().owner, singleton=other)
+        rpc.codes[other.lower()] = CODE[SINGLETON.lower()]
+        self.stops_and_leaves(self.p.prepare(rpc=rpc), f"singleton {other} is not a canonical Safe 1.5.0 singleton")
+        rpc = StubRpc(self.p.cfg().owner)
+        rpc.codes[SINGLETON.lower()] = b"other code"
+        self.stops_and_leaves(self.p.prepare(rpc=rpc), "is not a canonical Safe 1.5.0 singleton with its code")
+
+    def test_an_endpoint_on_another_chain(self):
+        self.stops_and_leaves(self.p.prepare(rpc=StubRpc(self.p.cfg().owner, chain=5)), "the endpoint is not chain 1")
+
+    def test_a_chain_other_than_mainnet(self):
+        self.p.f.write_config(chainId=5)
+        self.p.f.raw["chainId"] = 5
+        self.assertEqual(self.p.f.build()[0], 0)
+        self.assertEqual(self.p.plan()[0], 0)
+        stops(self, self.p.prepare(rpc=StubRpc(self.p.cfg().owner, chain=5)),
+              "chainId 5: release 1 goes to Ethereum mainnet, chain 1")
+        self.assertFalse((self.p.work / "prepare.json").exists())
+        code, out = self.p.prepare(rpc=StubRpc(self.p.cfg().owner, chain=5, anvil=True))
+        self.assertEqual(code, 0, out)
+
+
+class Unlocked(Exception):
+    """Raised where publish would ask for the password: every check before the key passed."""
+
+
+class Publish(unittest.TestCase):
+    def setUp(self):
+        self.p = Pipeline().make()
+        self.clock = {"today": TODAY}
+        clock = self.clock
+
+        class Clock(datetime.datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return datetime.datetime.fromisoformat(clock["today"] + "T12:00:00+00:00")
+        self.patches = [mock.patch.object(pm, "datetime", types.SimpleNamespace(datetime=Clock,
+                                                                                timezone=datetime.timezone)),
+                        mock.patch.object(pm, "CREATE2_DEPLOYER_CODEHASH", cm.hx(cm.k256(CODE[cm.CREATE2_DEPLOYER.lower()]))),
+                        mock.patch.object(pm.Run, "creation_code", lambda self: CREATION),
+                        mock.patch.object(pm.Run, "wait_funds", lambda self, st: None)]
+        for x in self.patches:
+            x.start()
+        self.unlock = mock.Mock(side_effect=Unlocked)
+        mock.patch.object(pm.Run, "unlock", self.unlock).start()
+        self.addCleanup(mock.patch.stopall)
+
+    def tearDown(self):
+        self.p.close()
+
+    def run_with(self, state: dict, rpc: StubRpc | None = None, today: str | None = None, chain: int | None = None):
+        run = pm.Run(self.p.cfg(), rpc or self.p.rpc)
+        if chain:
+            run.cfg.chain_id = chain   # after the checks of the build, which name chain 1
+        with mock.patch.object(pm.Run, "registry_state", lambda self: dict(state)), \
+                contextlib.redirect_stdout(io.StringIO()):
+            run.run(pathlib.Path("unused-keystore"), False, today)
+
+    def test_a_good_run_reaches_the_password(self):
+        with self.assertRaises(Unlocked):
+            self.run_with({"deployed": False})
+
+    def test_no_deployment_on_another_day_and_no_password(self):
+        with self.assertRaises(SystemExit) as e:
+            self.run_with({"deployed": False}, today=LATER)
+        self.assertIn(f"the deployment: the build is for deployDay {TODAY}", str(e.exception.code))
+        self.unlock.assert_not_called()
+
+    def test_no_open_release_on_another_day_and_no_password(self):
+        with self.assertRaises(SystemExit) as e:
+            self.run_with({"deployed": True, "releaseCount": 0}, today=LATER)
+        self.assertIn("openRelease: the build is for deployDay", str(e.exception.code))
+        self.unlock.assert_not_called()
+
+    def test_a_run_after_open_release_goes_on_another_day(self):
+        with self.assertRaises(Unlocked):
+            self.run_with({"deployed": True, "releaseCount": 1, "sealed": False}, today=LATER)
+
+    def test_open_release_checks_the_day_again_after_the_safe_wait(self):
+        def unlock(keystore, from_stdin):
+            self.clock["today"] = LATER   # the wait for the owner's signature passed midnight
+        self.unlock.side_effect = unlock
+        estimate = mock.Mock()
+        with mock.patch.object(pm.Run, "estimate", estimate), self.assertRaises(SystemExit) as e:
+            self.run_with({"deployed": True, "registrationsComplete": True, "publisher": True, "releaseCount": 0})
+        self.assertIn(f"openRelease: the build is for deployDay {TODAY} and today in UTC is {LATER}",
+                      str(e.exception.code))
+        estimate.assert_not_called()
+
+    def test_the_deployment_checks_the_day_again_after_the_password(self):
+        def unlock(keystore, from_stdin):
+            self.clock["today"] = LATER   # the password prompt stayed open past midnight
+        self.unlock.side_effect = unlock
+        estimate = mock.Mock()
+        with mock.patch.object(pm.Run, "estimate", estimate), self.assertRaises(SystemExit) as e:
+            self.run_with({"deployed": False})
+        self.assertIn(f"the deployment: the build is for deployDay {TODAY} and today in UTC is {LATER}",
+                      str(e.exception.code))
+        estimate.assert_not_called()
+
+    def test_a_preview_off_a_fork(self):
+        pp = self.p.work / "prepare.json"
+        prep = cm.load_json(pp)
+        cm.write_json(pp, {**prep, "preview": True})
+        for state in ({"deployed": False}, {"deployed": True, "releaseCount": 1, "sealed": False}):
+            with self.assertRaises(SystemExit) as e:
+                self.run_with(state)
+            self.assertIn("prepare.json is a preview", str(e.exception.code))
+        self.unlock.assert_not_called()
+
+    def test_a_batch_that_is_not_plan_json_s_call_data(self):
+        pp = self.p.work / "plan" / "plan.json"
+        plan = json.loads(pp.read_bytes())
+        plan["batches"][0]["data"] = plan["batches"][0]["data"][:-2] + "ff"
+        pp.write_bytes(json.dumps(plan, indent=1).encode())
+        prep = cm.load_json(self.p.work / "prepare.json")
+        cm.write_json(self.p.work / "prepare.json", {**prep, "planSha256": hashlib.sha256(pp.read_bytes()).hexdigest()})
+        with self.assertRaises(SystemExit) as e:
+            self.run_with({"deployed": False})
+        self.assertIn("batch 1: its records do not encode to plan.json's call data", str(e.exception.code))
+        self.unlock.assert_not_called()
+
+    def test_the_scan_before_the_password(self):
+        p = self.p.work / "build" / "payloads" / "T-ENT-1.json"
+        p.write_bytes(p.read_bytes().replace(b"Entity T-ENT-1", b"Entity T-ENT-1 (Sepolia)"))
+        with self.assertRaises(SystemExit) as e:
+            self.run_with({"deployed": False})
+        self.assertIn("the published files", str(e.exception.code))
+        self.unlock.assert_not_called()
+
+    def test_chain_1_or_anvil(self):
+        owner = self.p.cfg().owner
+        with self.assertRaises(SystemExit) as e:
+            self.run_with({"deployed": False}, rpc=StubRpc(owner, chain=5), chain=5)
+        self.assertIn("chain 5: release 1 goes to Ethereum mainnet, chain 1", str(e.exception.code))
+        self.unlock.assert_not_called()
+        with self.assertRaises(Unlocked):
+            self.run_with({"deployed": False}, rpc=StubRpc(owner, chain=5, anvil=True), chain=5)
+
+
+class LeakCheck(unittest.TestCase):
+    def test_url_secrets(self):
+        import rehearse_fork as rf
+        self.assertEqual(rf.url_secrets("https://eth.example.org"), [])
+        s = rf.url_secrets("https://user:pw-1234567@eth.example.org/v2/KEY0123456789?apikey=QUERYKEY99&x=1")
+        for part in ("KEY0123456789", "QUERYKEY99", "pw-1234567"):
+            self.assertIn(part, s)
+        self.assertNotIn("v2", s)
+
+
+if __name__ == "__main__":
+    unittest.main()
