@@ -26,6 +26,7 @@ import json
 import pathlib
 import subprocess
 import sys
+import tempfile
 import types
 import unittest
 from unittest import mock
@@ -481,6 +482,47 @@ class LeakCheck(unittest.TestCase):
         for part in ("KEY0123456789", "QUERYKEY99", "pw-1234567"):
             self.assertIn(part, s)
         self.assertNotIn("v2", s)
+
+
+class RehearsalWork(unittest.TestCase):
+    """rehearse_fork.py empties only an output folder of its own that an earlier rehearsal made."""
+
+    def setUp(self):
+        import rehearse_fork as rf
+        self.rf = rf
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.dir = pathlib.Path(tmp.name)
+        self.cfg = self.dir / "rehearsal.json"
+        self.cfg.write_text("{}", encoding="utf8")
+        (self.dir / "inputs" / "toolkit").mkdir(parents=True)
+
+    def reset(self, work: str) -> pathlib.Path:
+        return self.rf.reset_work(self.cfg, {"work": work, "toolkit": "inputs/toolkit"})
+
+    def test_the_config_s_folder_or_one_that_holds_an_input(self):
+        for work in (".", "inputs"):
+            with self.assertRaises(SystemExit) as e:
+                self.reset(work)
+            self.assertIn("name a folder of its own", str(e.exception.code))
+        self.assertTrue(self.cfg.is_file())
+        self.assertTrue((self.dir / "inputs" / "toolkit").is_dir())
+
+    def test_a_folder_no_rehearsal_made(self):
+        other = self.dir / "out"
+        other.mkdir()
+        (other / "keep.txt").write_text("kept", encoding="utf8")
+        with self.assertRaises(SystemExit) as e:
+            self.reset("out")
+        self.assertIn("has no .rehearsal-work file", str(e.exception.code))
+        self.assertEqual((other / "keep.txt").read_text(encoding="utf8"), "kept")
+
+    def test_a_folder_an_earlier_rehearsal_made_is_emptied(self):
+        work = self.reset("out")
+        (work / "logs" / "old.log").write_text("old", encoding="utf8")
+        self.assertEqual(self.reset("out"), work)
+        self.assertEqual(sorted(p.name for p in work.iterdir()), [".rehearsal-work", "logs"])
+        self.assertEqual(list((work / "logs").iterdir()), [])
 
 
 if __name__ == "__main__":

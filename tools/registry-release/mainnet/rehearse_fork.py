@@ -9,6 +9,8 @@ owner Safe as the fork holds it, its first owner impersonated on the fork (its t
 rehearsal.json is a mainnet.json whose owner, publisher and rpc this script fills in. --interrupt-after N stops the
 publisher after its Nth publish receipt and starts it again, to show that a run resumes from the chain's state.
 After the run it also checks that the registry refuses a batch sent a second time (PUB-5).
+The rehearsal's output folder, work, must be a folder of its own: the script empties it only if an earlier rehearsal
+made it (its .rehearsal-work file), and stops if it is the config's folder or holds an input.
 
 Writes <work>/rehearsal-report.json: every transaction with its gas, the totals, the cost at the live mainnet base
 fee read from --fork-url when the report is written, the commit of these tools with a clean-tree flag, the toolkit
@@ -170,6 +172,28 @@ def exec_batch(rpc: Rpc, safe: str, owner: str, batch_file: pathlib.Path, chain_
             "calls": len(calls), "block": int(rc["blockNumber"], 16)}
 
 
+WORK_MARK = ".rehearsal-work"
+INPUTS = ("toolkit", "provenanceRepo", "sepoliaState", "fileIndex", "filesBuild", "overlayBuild", "museumRepo")
+
+
+def reset_work(cfg_path: pathlib.Path, raw: dict) -> pathlib.Path:
+    """The rehearsal's output folder, made empty. It may not be the config's folder or hold the config or an input
+    the config names, and a folder that exists already must carry the mark this function leaves, so the reset
+    deletes only a folder an earlier rehearsal made."""
+    base = cfg_path.parent
+    work = (base / raw["work"]).resolve()
+    inputs = [cfg_path] + [(base / raw[k]).resolve() for k in INPUTS if raw.get(k)]
+    held = [str(x) for x in inputs if x == work or work in x.parents]
+    need(not held, f"work {work} holds {held[0] if held else ''}: name a folder of its own for the rehearsal's output")
+    if work.exists():
+        need((work / WORK_MARK).is_file(), f"{work} exists and has no {WORK_MARK} file, so no rehearsal made it: "
+                                           f"remove it or name another folder")
+        shutil.rmtree(work)
+    (work / "logs").mkdir(parents=True)
+    (work / WORK_MARK).write_text("made by rehearse_fork.py; the next rehearsal empties this folder\n", encoding="utf8")
+    return work
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--config", required=True)
@@ -180,10 +204,7 @@ def main():
     a = ap.parse_args()
     cfg_path = pathlib.Path(a.config).resolve()
     raw = load_json(cfg_path)
-    work = (cfg_path.parent / raw["work"]).resolve()
-    if work.exists():
-        shutil.rmtree(work)
-    (work / "logs").mkdir(parents=True)
+    work = reset_work(cfg_path, raw)
     anvil = start_anvil(a.fork_url, a.port, work / "logs" / "anvil.log")
     rpc = Rpc(f"http://127.0.0.1:{a.port}")
     t_start = time.time()
