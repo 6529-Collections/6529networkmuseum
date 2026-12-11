@@ -13,9 +13,235 @@
    "api": "https://api.6529.io/api/v2/drops/",
    "authentication": "none; the public, unauthenticated API"
   },
-  "verification": "verification/verification.md"
+  "verification": "verification/verification.md",
+  "corrected_record": {
+   "repository": "hugofaz-art/assembly-collection-record",
+   "commit": "32b9f324db21ab1a94378c4a1226cbb1c641518e",
+   "read": "GitHub REST API, git trees and git blobs at the commit; each file's git blob SHA-1 recomputed from the bytes",
+   "read_at": "2026-12-11T00:04:37Z/2026-12-11T00:04:44Z"
+  }
  },
  "entries": [
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/README.md",
+   "sha256": "8659ba5df8e779f122b351a0fc6256969ab295bf613fbe501ab8a56442a57283",
+   "size": 2015,
+   "source_path": "README.md",
+   "git_blob_sha1": "125e0196f7757af5867f90b5de661d7f835c21c0",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/125e0196f7757af5867f90b5de661d7f835c21c0"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/appendix-a-votes.md",
+   "sha256": "100b09487e68b039b9dc2263f4d60415e6b2c4e2b4feea3cb0eb640fe31d9068",
+   "size": 45046,
+   "source_path": "appendix-a-votes.md",
+   "git_blob_sha1": "89dfe86aaa42f30c5bb2f5ce24d85bdc710aa2d2",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/89dfe86aaa42f30c5bb2f5ce24d85bdc710aa2d2"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/appendix-b-register.md",
+   "sha256": "ef4f3c769b6806a62e09ebacf5b773630e0268fc0e06f9272e9d6fddbcc210b2",
+   "size": 229707,
+   "source_path": "appendix-b-register.md",
+   "git_blob_sha1": "5232a40bf05d6e87b1c01755fc4118a5c60741c1",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/5232a40bf05d6e87b1c01755fc4118a5c60741c1"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/csv; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/data/register-by-work.csv",
+   "sha256": "8d1c7a61293ccbb857461ca670ce9f5e6c0dc736798cb7ebf4fd556382c02566",
+   "size": 454595,
+   "source_path": "data/register-by-work.csv",
+   "git_blob_sha1": "ed35f53cc208ae7533aa06bd739013a4f62417ce",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/ed35f53cc208ae7533aa06bd739013a4f62417ce"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/csv; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/data/spam-airdrops.csv",
+   "sha256": "1a188af9419020bacca63a6d12e1989c1161d295502c83c6428edab997f90ad6",
+   "size": 4913,
+   "source_path": "data/spam-airdrops.csv",
+   "git_blob_sha1": "134a816429054bab26421be13b1bd7f312ab3b18",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/134a816429054bab26421be13b1bd7f312ab3b18"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/csv; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/data/votes-all.csv",
+   "sha256": "116fdba852dcb07cec1ba63249636e8de96c2b3c822c68bdd9481bd942347149",
+   "size": 194005,
+   "source_path": "data/votes-all.csv",
+   "git_blob_sha1": "0e9fb326e8e8e48dcf2cc3c0de4a55c6083eb2a4",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/0e9fb326e8e8e48dcf2cc3c0de4a55c6083eb2a4"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/essay.md",
+   "sha256": "5a4a8b9e5b588270f756fbdbb1cec0521e9f2977ce7f7a40a74b831f92d12248",
+   "size": 52365,
+   "source_path": "essay.md",
+   "git_blob_sha1": "dd3ee5275fe0d7e2ad0c787edff064002cdcf5f2",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/dd3ee5275fe0d7e2ad0c787edff064002cdcf5f2"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/METHOD.md",
+   "sha256": "c4e8ea854d02f4027a3ca13774314eae833eef3d1d13fffc006714aeacdfea47",
+   "size": 18694,
+   "source_path": "method/METHOD.md",
+   "git_blob_sha1": "645ff974a79f6b0fa8712e0d8aea092a5f9f319d",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/645ff974a79f6b0fa8712e0d8aea092a5f9f319d"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/base.py.txt",
+   "sha256": "3996a2c43a2347d9bf3d0f26caae03dd96c22cc54c2602d990e24c33a37613c2",
+   "size": 1698,
+   "source_path": "method/scripts/base.py",
+   "git_blob_sha1": "9d91b0de53f9e42a576bedf7c00be3911e8510b1",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/9d91b0de53f9e42a576bedf7c00be3911e8510b1"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/build_register.py.txt",
+   "sha256": "4ab7e222efdba61e911e3662fca7ca79e9b95cc47eab8753cb16819438cdee23",
+   "size": 19580,
+   "source_path": "method/scripts/build_register.py",
+   "git_blob_sha1": "fc131b9ac37590b4f046eeb09d58b0cabaac3b92",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/fc131b9ac37590b4f046eeb09d58b0cabaac3b92"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/curation.py.txt",
+   "sha256": "f8cf15719a77d312fc70943e9ad143f7b3ff672e086d873f7ec5c86c1b7101ea",
+   "size": 19542,
+   "source_path": "method/scripts/curation.py",
+   "git_blob_sha1": "42029eb9fb6f8d276463cf178ed3ebd7197cd059",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/42029eb9fb6f8d276463cf178ed3ebd7197cd059"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/engine.py.txt",
+   "sha256": "2ac918ee337740e081a2b182bd1a8829cae30c0e70cd507c6bee2f63fba1d2f1",
+   "size": 1459,
+   "source_path": "method/scripts/engine.py",
+   "git_blob_sha1": "7292225f52fe7ccc997fe867bf29a8d68f54d00f",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/7292225f52fe7ccc997fe867bf29a8d68f54d00f"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/fetch.py.txt",
+   "sha256": "74f0a23ead8b0db88beb9a018ba47ddff2f8e4619a38d2bfd88501da77b8fa01",
+   "size": 1099,
+   "source_path": "method/scripts/fetch.py",
+   "git_blob_sha1": "b1e9aaf7bc2daf7dc4262776381b9ee46344a807",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/b1e9aaf7bc2daf7dc4262776381b9ee46344a807"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/gen_votacoes.py.txt",
+   "sha256": "e1913ff8fd47f1787bb4fe354f73f2e8fcc8d323c105ce740ecef3a9ff05407a",
+   "size": 5713,
+   "source_path": "method/scripts/gen_votacoes.py",
+   "git_blob_sha1": "b6f264772ccd05b60c1a1265355931794822b89c",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/b6f264772ccd05b60c1a1265355931794822b89c"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/payments.py.txt",
+   "sha256": "c1884d60acffffb3527dd65ad77bbd3e713f70fb39d3551f15368caae585bb9d",
+   "size": 1933,
+   "source_path": "method/scripts/payments.py",
+   "git_blob_sha1": "7614a8f8d4efa518ee313d24424d5f3bb8f1314d",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/7614a8f8d4efa518ee313d24424d5f3bb8f1314d"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/pull_addr.py.txt",
+   "sha256": "1883dd6346680528f872895367cdfa378d8395be15634dac3b0510e16b3136a2",
+   "size": 937,
+   "source_path": "method/scripts/pull_addr.py",
+   "git_blob_sha1": "b2f19365ca4a6b0028d28de2397bb5bfc4f4e1e3",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/b2f19365ca4a6b0028d28de2397bb5bfc4f4e1e3"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/pull_addrs.py.txt",
+   "sha256": "8f2baa5201d2dec1a815e9a0a0b88e976f54685ce10854a1e2933fa83dd226dc",
+   "size": 470,
+   "source_path": "method/scripts/pull_addrs.py",
+   "git_blob_sha1": "dbe14398ef0c0d415a58345c32d7d0f14bad636e",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/dbe14398ef0c0d415a58345c32d7d0f14bad636e"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/pull_entries.py.txt",
+   "sha256": "5ffa9c61e732c33e13cc4970e615de7845d60d4de3c6954a75f4b05fd85f6310",
+   "size": 358,
+   "source_path": "method/scripts/pull_entries.py",
+   "git_blob_sha1": "f33990dffac647e439a77fd08af7d5bea151ef15",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/f33990dffac647e439a77fd08af7d5bea151ef15"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/pull_inst.py.txt",
+   "sha256": "832a51c33eb9428c53a6997da5107806e60ff13cf5ebef3282644febc043e261",
+   "size": 1057,
+   "source_path": "method/scripts/pull_inst.py",
+   "git_blob_sha1": "014ffe8fbe8fee33bbd7e2da6c7e6112d821c34d",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/014ffe8fbe8fee33bbd7e2da6c7e6112d821c34d"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/snap.py.txt",
+   "sha256": "5f1da54f99ae36afb29ec3b7b7bb6fd487c867a82132c2373d551bfd71c6b05b",
+   "size": 1667,
+   "source_path": "method/scripts/snap.py",
+   "git_blob_sha1": "858508a3d902ddf2b9e170a164ade69743f24516",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/858508a3d902ddf2b9e170a164ade69743f24516"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/scripts/write_md.py.txt",
+   "sha256": "7e751e5ec2ea5612cb63073bd9486a7e067a23dd9ec0b99af2868f19c1b6b85b",
+   "size": 4402,
+   "source_path": "method/scripts/write_md.py",
+   "git_blob_sha1": "7b23e3d69b8e83b029471ce1244b0d5227c8601b",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/7b23e3d69b8e83b029471ce1244b0d5227c8601b"
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/markdown; charset=utf-8",
+   "path": "record/32b9f324db21ab1a94378c4a1226cbb1c641518e/method/votacoes-pt.md",
+   "sha256": "b68ad5fcd822cca72339c3654a1f72742a62a89d0b2141d9f6eaa76124cbb569",
+   "size": 67144,
+   "source_path": "method/votacoes-pt.md",
+   "git_blob_sha1": "0cb6731d25ce6449ee47ed6aaf8d9810bfbbbe30",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/0cb6731d25ce6449ee47ed6aaf8d9810bfbbbe30"
+  },
   {
    "byte_mode": "raw",
    "media_type": "text/markdown; charset=utf-8",
@@ -246,9 +472,23 @@
   {
    "byte_mode": "raw",
    "media_type": "application/json",
+   "path": "verification/raw/github/tree-32b9f324db21ab1a94378c4a1226cbb1c641518e.json",
+   "sha256": "c9b6147ed0903f2b3e19e366027e20498f17c9305f76dba09f9cab43d88ac2b7",
+   "size": 9396
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
    "path": "verification/raw/github/tree-843ff9b96da5ffe8810002bc3a1a538b6d2c4284.json",
    "sha256": "843f15361be92b36ecf2df5fb03ab0d4b88e5d42c7e72aa0185a1e8a0c40b00e",
    "size": 6454
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/proposals-fingerprints.eth-raw-dao-texts.json",
+   "sha256": "3296fabcb5fa77e8f2e282af4e51eae5afb1fa4697b6295f2efb978310eba79c",
+   "size": 4447
   },
   {
    "byte_mode": "raw",
@@ -270,6 +510,13 @@
    "path": "verification/raw/snapshot/queries.json",
    "sha256": "b7c0c274a3e7e361b9e04c574b3ba2a3fc75ec01889f4bbea93768442a07bc9e",
    "size": 672
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/raw/snapshot/space-fingerprints.eth.json",
+   "sha256": "fa1fa314eb11550fd300a5633ae021dd7eda8238f9049cc23d16c0e005fb1578",
+   "size": 269
   },
   {
    "byte_mode": "raw",
@@ -484,6 +731,20 @@
   {
    "byte_mode": "raw",
    "media_type": "application/json",
+   "path": "verification/raw/web/fingerprintsdao.xyz.json",
+   "sha256": "e44d01a3be95bbea304eb4fa1562e260fd80a1416f2110ccefe07ec65f8736a3",
+   "size": 818
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "verification/results/corrections-check.json",
+   "sha256": "5f4b7c7ce8195f75ce843894f9958f56aa99d4e86aed36ad0b693b3a6fd29671",
+   "size": 25869
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
    "path": "verification/results/discrepancy-checks.json",
    "sha256": "dd903c09a36592579cafe93c181e9377ac2de7f7c7d3fdbeb64e58a0493fddd7",
    "size": 263490
@@ -582,6 +843,13 @@
   {
    "byte_mode": "raw",
    "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/check_corrections.py.txt",
+   "sha256": "3651bd4d6adc30ef2b0d2bc506c3c3cbdf9eabcb752d3164c742f7957b47ead1",
+   "size": 23358
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
    "path": "verification/scripts/compare_raw_custody.py.txt",
    "sha256": "c445214bf537df62623e27d4d34672c579e43be29ce986e197b2bb6d7e4c209b",
    "size": 3194
@@ -620,6 +888,13 @@
    "path": "verification/scripts/legs.py.txt",
    "sha256": "7a677e63ae05d1a8e82dd8b8bfa9fc42a9a71cff95ca0d93771123c7afc8f530",
    "size": 2627
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "text/plain; charset=utf-8",
+   "path": "verification/scripts/read_sources.py.txt",
+   "sha256": "2d3fcfa7ab0ca05332b9718df10daa5d795a2d31e5a2935e0b7f86c6ec98f3db",
+   "size": 3402
   },
   {
    "byte_mode": "raw",
@@ -681,8 +956,8 @@
    "byte_mode": "raw",
    "media_type": "text/markdown; charset=utf-8",
    "path": "verification/verification.md",
-   "sha256": "f75045773e14bda10ee73e2512b484b25d1cae46bfc1fd087ba22985c1a536b7",
-   "size": 17066
+   "sha256": "5405cdcdadd29e167579069e9d29c3f8c57714cab3a674f36a54033aaeaf0d88",
+   "size": 24792
   },
   {
    "byte_mode": "raw",
@@ -717,11 +992,31 @@
   {
    "byte_mode": "raw",
    "media_type": "application/json",
+   "path": "wave/drops/9903616e-9fc4-41a2-900b-6f21d3a8021c.json",
+   "sha256": "4e0f8681f228415a398c983cc5342629f914d79a3b67894ca15fcf6166ed6b6a",
+   "size": 6470,
+   "url": "https://api.6529.io/api/v2/drops/9903616e-9fc4-41a2-900b-6f21d3a8021c",
+   "read_at": "2026-12-11T00:04:44Z",
+   "status": 200
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
    "path": "wave/drops/9b205254-1329-963e-6938-580c7ceb2590.json",
    "sha256": "c5c3f5517b580a0a6ac974d8d9676d58e99c040443a9ee7f665920ecfd93909d",
    "size": 4391,
    "url": "https://api.6529.io/api/v2/drops/9b205254-1329-963e-6938-580c7ceb2590",
    "read_at": "2026-12-09T19:50:03Z",
+   "status": 200
+  },
+  {
+   "byte_mode": "raw",
+   "media_type": "application/json",
+   "path": "wave/drops/e3348344-4c44-ebe5-a223-d13892eb6609.json",
+   "sha256": "de2debd6a3699913f2a0704fbcb80c6295cfd182d97086b3721ebef36424db9c",
+   "size": 8306,
+   "url": "https://api.6529.io/api/v2/drops/e3348344-4c44-ebe5-a223-d13892eb6609",
+   "read_at": "2026-12-11T00:04:44Z",
    "status": 200
   }
  ]
