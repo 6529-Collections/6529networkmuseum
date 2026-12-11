@@ -8,8 +8,8 @@ Ethereum chain, Snapshot and dated public texts. He delivered it in the Museum W
 10 December the record was corrected at commit `32b9f324…` in the places the Museum's verification listed, though
 one sentence of its summary still gives the earlier count of contributors.
 
-The package keeps the record byte for byte as delivered and as corrected, the Wave drops that delivered, answered and
-corrected it, and the Museum's verification of both against the chain, Snapshot and Fingerprints DAO's website.
+The package keeps the record byte for byte as delivered and as corrected, with the Wave drops that delivered, answered
+and corrected it. It adds the Museum's verification of both against the chain, Snapshot and Fingerprints DAO's website.
 
 ## Files
 
@@ -92,12 +92,13 @@ The scripts changed after the first run in five ways:
 - `check_corrections.py`: it ran five times on 11 December 2026, each time over the logs from block 13,400,000 to the
   head block, of 00:26, 00:34, 00:44, 00:55 and 02:20 UTC in turn. The first run looked for the treasury's
   `ExecutionSuccess` in each transaction it read by hash, so it gave the vault's $RAW transfer of 14 October 2021 as
-  failed; from the second, it reads that event from the Safe the transaction calls, and only for `execTransaction`. The
-  third run added the treasury's executions, and the fourth their gas refunds. The fifth keeps each call that sent ETH,
-  adds RAW's Finance Safe `0xc2428eb3…`, checks the destinations of that ETH against the senders of ETH to the vault and
-  the Finance Safe, and no longer reads the ENS names of the treasury's owners. Apart from the first run's reading of
-  that transfer, each run gave the same values as the runs before it for what they both read. The package keeps the last
-  script and its result. `read_sources.py` ran once, at 00:19:15 UTC, as kept.
+  failed. From the second run on, it reads that event from the Safe the transaction calls, and only for
+  `execTransaction`. The third run added the treasury's executions, and the fourth their gas refunds. The fifth keeps
+  each call that sent ETH and adds RAW's Finance Safe `0xc2428eb3…`. It checks the destinations of that ETH against the
+  senders of ETH to the vault and the Finance Safe, and no longer reads the ENS names of the treasury's owners. Each run
+  made its ENS reads at the latest block, in its first seconds, not at its head block. Apart from the first run's
+  reading of that transfer, each run gave the same values as the runs before it for what they both read. The package
+  keeps the last script and its result. `read_sources.py` ran once, at 00:19:15 UTC, as kept.
 
 A run in this order from a copy of the package outside the repository, on 9 December 2026 at 21:49 UTC, used the first
 run's cache; `verify_liquidation.py`'s new readings came from the network. It wrote the ten results the first run
@@ -107,12 +108,15 @@ transfer of one of the 160 tokens, or a later transaction of `0x0371A2B8…`, ad
 
 ## Result
 
-The register's 506 transaction references, the 1,028 votes, the amounts of the 50 seller payments behind the prices,
-and the path of each of the 160 works from mint to the Museum all match. 130 of the 160 works left the RAW Main Vault,
-and the other 30 never entered it. Where a figure in the record's essay as delivered differs from the chain or
-Snapshot, `verification/verification.md` lists it. Commit `32b9f324…` corrects those places, and the corrected figures
-match the chain and Snapshot. One sentence of the essay's summary still gives some 190 contributors, where the chain
-gives 635 wallets; the verification notes it.
+The register's 506 transaction references, the 1,028 votes, the amounts of the 50 seller payments behind the prices, and
+the path of each of the 160 works from mint to the Museum all match. 130 of the 160 works left the RAW Main Vault, and
+the other 30 never entered it. Where a figure in the record's essay as delivered differs from the chain or Snapshot,
+`verification/verification.md` lists it. Commit `32b9f324…` corrects those places, and the corrected figures match the
+chain and Snapshot. One sentence of the essay's summary still gives some 190 contributors, where the chain gives 635
+wallets; the verification notes it. It also lists three errors in the record's own text, which the Museum keeps as
+published. Appendix A's tables of the largest voters leave out each vote's largest. The essay's summary says
+Fingerprints DAO voted its whole position in RAW's dissolution vote, which that vote's totals rule out. The links to two
+votes are cut short.
 
 The record marks each statement **Proven**, **Inferred** or **Unknown**. In the Museum's object entries a step the
 chain documents carries no mark. Every price is marked: the chain shows a payment to a seller, not what it bought,

@@ -5057,4 +5057,6 @@ Fingerprints DAO's home page, and two new scripts, `read_sources.py` and `check_
 `check_corrections.py` keeps each call of the treasury that sent ETH and checks RAW's Finance Safe too. The gift page's
 version 3 names the treasury and its share and gives the chain's facts of 14 and 15 October 2021 on the 253 ETH, which
 stays open. The chronology gains rows for 14 October 2021 and 10 and 11 December 2026. Open: Assembly's answer on the
-receiving address, and whether and how Fingerprints DAO paid the 253 ETH.
+receiving address, and whether and how Fingerprints DAO paid the 253 ETH. The verification also lists three errors in
+the record's own text, kept as published. Appendix A's tables leave out each vote's largest voter, the essay says
+Fingerprints DAO voted its whole position in RAW's dissolution vote, and two vote links are cut short.
