@@ -202,12 +202,12 @@ third-party source material remain subject to their own stated rights.
 
 Museum records are written and reviewed here, on GitHub. The Museum publishes
 them to [6529 Provenance](https://github.com/6529-Collections/6529-provenance),
-a `ProvenanceRegistry` contract. The record is on a test registry on Sepolia,
-`0xD21b24aE64D82685B0752db11Fe6af473999A55C`, and no registry runs on Ethereum
-mainnet. Each release names the Museum commit it was built from. The records
-are stored on IPFS, and the registry holds each record's digest and IPFS
-address. A record that changes is published as a new version of the same
-subject ([record versions](docs/catalogue-model.md#record-versions)).
+a `ProvenanceRegistry` contract on Ethereum mainnet, at
+`0x03412407fB9B9c38fFBA1046712a6d8cd9D52707`. Each release names the Museum
+commit it was built from. The records are stored on IPFS, and the registry
+holds each record's digest and IPFS address. A record that changes is
+published as a new version of the same subject
+([record versions](docs/catalogue-model.md#record-versions)).
 
 Git commits and pull-request discussions stay in this repository as the record
 of how each published record was made.

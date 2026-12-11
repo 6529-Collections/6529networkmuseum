@@ -25,14 +25,11 @@ attributable and gives the network a direct way to improve the Museum. Start wit
 
 The Museum publishes its record to
 [6529 Provenance](https://github.com/6529-Collections/6529-provenance), a
-`ProvenanceRegistry` contract. The record is on a test registry on Sepolia,
-Ethereum's public test network, at
-[`0xD21b24aE64D82685B0752db11Fe6af473999A55C`](https://eth-sepolia.blockscout.com/address/0xD21b24aE64D82685B0752db11Fe6af473999A55C).
-No registry runs on Ethereum mainnet. The registry holds each record's digest
-and IPFS address, and 6529 Provenance's
-[deployments page](https://github.com/6529-Collections/6529-provenance/blob/main/docs/deployments.md)
-lists each release. The [catalogue model](docs/catalogue-model.md#mapping-to-6529-provenance)
-maps the repository's records to the registry's.
+`ProvenanceRegistry` contract on Ethereum mainnet, at
+[`0x03412407fB9B9c38fFBA1046712a6d8cd9D52707`](https://eth.blockscout.com/address/0x03412407fB9B9c38fFBA1046712a6d8cd9D52707).
+The registry holds each record's digest and IPFS address. The
+[catalogue model](docs/catalogue-model.md#mapping-to-6529-provenance) maps the
+repository's records to the registry's.
 
 ## Canonical areas
 
