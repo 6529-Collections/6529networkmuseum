@@ -42,6 +42,7 @@ import datetime
 import getpass
 import hashlib
 import json
+import os
 import pathlib
 import subprocess
 import sys
@@ -75,10 +76,11 @@ def say(msg: str):
 class Run:
     def __init__(self, cfg: Config, rpc: Rpc):
         self.cfg, self.rpc = cfg, rpc
-        # plan.json read once: the plan the run sends is the one whose SHA-256 it checks against prepare.json.
-        plan_bytes = (cfg.work / "plan" / "plan.json").read_bytes()
-        self.plan = json.loads(plan_bytes.decode("utf8"))
-        self.plan_sha = hashlib.sha256(plan_bytes).hexdigest()
+        # plan.json read once: the checks, the scan and the transactions all use this read, and its SHA-256 is the one
+        # checked against prepare.json.
+        self.plan_bytes = (cfg.work / "plan" / "plan.json").read_bytes()
+        self.plan = json.loads(self.plan_bytes.decode("utf8"))
+        self.plan_sha = hashlib.sha256(self.plan_bytes).hexdigest()
         self.prep = load_json(cfg.work / "prepare.json")
         need(self.plan_sha == self.prep.get("planSha256"),
              f"plan/plan.json (sha256 {self.plan_sha}) is not the plan prepare.json was made from: run "
@@ -90,7 +92,7 @@ class Run:
         need(self.plan["address"] == self.reg and self.plan["owner"] == cfg.owner and self.plan["publisher"] == cfg.publisher
              and self.prep["registry"] == self.reg, "plan.json, prepare.json and mainnet.json name different registries "
                                                      "or keys: run prepare_mainnet.py again")
-        problems = build_problems(cfg, cfg.work, self.prep)
+        problems = build_problems(cfg, cfg.work, self.prep, self.plan_bytes)
         need(not problems, "; ".join(problems) + ": run prepare_mainnet.py again")
         sb = cfg.work / "safe-tx-builder.json"
         need(sb.is_file() and hashlib.sha256(sb.read_bytes()).hexdigest() == self.prep.get("safeTxBuilderSha256"),
@@ -202,7 +204,7 @@ class Run:
         except ValueError:
             with open(p.with_name("receipts-torn.txt"), "ab") as f:
                 f.write(tail + b"\n")
-            p.write_bytes(b[:cut])
+            os.truncate(p, cut)   # cut in place: the rows before it are never rewritten
             say(f"receipts.jsonl: its last line was an unfinished append; moved to receipts-torn.txt: {tail[:80]!r}")
             return
         if not b.endswith(b"\n"):
@@ -437,7 +439,7 @@ class Run:
                  f"batch {b['part']}: its records do not encode to plan.json's call data")
         # The last gate before the key: what the release writes itself names no Sepolia and not the repository on
         # GitHub.
-        scan = scan_published(self.cfg.work, self.prep.get("lineage") == "fresh")
+        scan = scan_published(self.cfg.work, self.prep.get("lineage") == "fresh", self.plan_bytes)
         need(not scan["hits"] and not scan["missing"], f"the published files: {scan['hits'][:3]} {scan['missing']}")
         say(f"{scan['items']:,} published items read again: {scan_summary(self.prep.get('lineage') == 'fresh')}")
         self.settle()

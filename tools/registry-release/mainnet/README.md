@@ -164,8 +164,8 @@ toolkit needs a new rehearsal and a change to `common.TOOLKIT_PIN`.
   `prepare_mainnet.py --skip-build` stops unless the existing build and plan agree with `mainnet.json` and the
   toolkit. `prepare_mainnet.py` and `publish_mainnet.py` also stop unless `plan/manifest.json` and
   `build/file-index.local.json` have the SHA-256 that `plan.json` records for them, and unless each payload in the
-  build gives the CID that `plan.json` names for its record. `publish_mainnet.py` reads `plan.json` once, and
-  checks and sends the plan it read.
+  build gives the CID that `plan.json` names for its record. `publish_mainnet.py` reads `plan.json` once: its
+  checks, its scan and its transactions all use that read.
 - `plan_mainnet.py` writes `manifest.json` and `plan.json` only after all its checks pass, so a plan that stops
   leaves the earlier pair as it was.
 - `prepare_mainnet.py` removes an earlier `prepare.json` before its first check, reads the chain before it writes
@@ -199,7 +199,7 @@ the line moves to `receipts-torn.txt` before the next row is written.
 
 A run that resumes does not replace a transaction an earlier run sent. It waits nine minutes for that transaction,
 then stops with "still pending". If the base fee has risen above the transaction's max fee (`maxFeeGwei` in its
-`sent` row in `receipts.jsonl`), the transaction stays pending until the base fee falls below that max fee. Run
+last `sent` row in `receipts.jsonl`), the transaction stays pending until the base fee falls below that max fee. Run
 again then: the run finds the receipt and goes on. If the node drops the transaction, its nonce is free again, and
 the next run goes on from what the chain holds. Send nothing else from the key in the meantime.
 
@@ -293,8 +293,8 @@ zero-width spaces, bidi isolates and variation selectors, and such text in UTF-8
 `deployDay`, toolkit, toolkit pin or plan that does not agree, a build from a toolkit other than the pinned one, and
 a toolkit checkout whose `git status` fails. A payload changed after the plan has its own case. The rest cover the
 report on the files under the root, and `publish_mainnet.py`'s preview, lineage and deploy-day checks. Two more
-cover the one read of `plan.json` that the run both checks and sends, and a `receipts.jsonl` whose last line a
-stopped run left unfinished.
+cover the `plan.json` the run hashes against `prepare.json`, which is the one it sends, and a `receipts.jsonl`
+whose last line a stopped run left unfinished.
 
 `test_mainnet_callsites.py` runs `plan_mainnet.py`, `prepare_mainnet.py`, `publish_mainnet.py` and
 `pins_mainnet.py` on that build, with a stub for the chain and stand-ins for the provenance build and the toolkit's
@@ -312,6 +312,7 @@ stopped run left unfinished.
   the init code hash against `prepare.json`;
 - in publish: a preview, a manifest or file index other than the plan's, the batches against `plan.json`, and the
   scan;
+- in publish: a `plan.json` that changes after the run reads it, which no check reads again;
 - in publish, the deploy day: before the password, after it, before `openRelease` after the wait for the Safe
   transaction, and before each signature after the wait for fees, with no second broadcast after midnight;
 - in publish: the row each transaction gets before its broadcast, which the next run finds, a password prompt

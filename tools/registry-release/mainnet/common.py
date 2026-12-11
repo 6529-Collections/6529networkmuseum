@@ -211,11 +211,12 @@ def published_problem(text: str, fresh: bool = True) -> str | None:
 TEST_WORD = re.compile(r"\btest\w*", re.I)
 
 
-def scan_published(work: pathlib.Path, fresh: bool = True) -> dict:
+def scan_published(work: pathlib.Path, fresh: bool = True, plan_bytes: bytes | None = None) -> dict:
     """published_problem over what release 1 writes itself: each payload, each record label (on chain in its publish
     call), the manifest, plan.json (the release label and every call's data), the file index's own text and the Safe
     batch. The files the index lists are not read here (scan_under_root reports on them), nor are the texts the
-    payloads cite by CID. Words that start with "test" are counted for a reader to check, and stop nothing."""
+    payloads cite by CID. Words that start with "test" are counted for a reader to check, and stop nothing.
+    plan_bytes, when given, is the caller's read of plan.json, and the scan reads that in place of the file."""
     build, plan = work / "build", work / "plan"
     recs = load_json(build / "records.json")["records"]
     items = [(f"payload {r['local_id']}", (build / r["payload"]).read_bytes().decode("utf8")) for r in recs]
@@ -223,10 +224,14 @@ def scan_published(work: pathlib.Path, fresh: bool = True) -> dict:
     missing = []
     for name, p in (("manifest.json", plan / "manifest.json"), ("plan.json", plan / "plan.json"),
                     ("the file index", build / "file-index.local.json"), ("safe-tx-builder.json", work / "safe-tx-builder.json")):
-        if p.exists():
-            items.append((name, p.read_bytes().decode("utf8")))
+        if name == "plan.json" and plan_bytes is not None:
+            b = plan_bytes
+        elif p.exists():
+            b = p.read_bytes()
         else:
             missing.append(name)
+            continue
+        items.append((name, b.decode("utf8")))
     hits = [{"item": name, "problem": prob} for name, text in items if (prob := published_problem(text, fresh))]
     words = collections.Counter(m.group(0).lower() for _, text in items for m in TEST_WORD.finditer(text))
     return {"items": len(items), "payloads": len(recs), "labels": len(recs), "missing": missing, "hits": hits,
@@ -364,14 +369,18 @@ def scan_summary(fresh: bool) -> str:
             "none names the repository on GitHub (lineage migration: the scan does not look for Sepolia)")
 
 
-def build_problems(cfg: "Config", work: pathlib.Path, prep: dict | None = None) -> list[str]:
+def build_problems(cfg: "Config", work: pathlib.Path, prep: dict | None = None,
+                   plan_bytes: bytes | None = None) -> list[str]:
     """Where build/records.json, plan/plan.json, mainnet.json and prepare.json (when given) disagree on the registry,
     the lineage, the deploy day or the toolkit, where plan/manifest.json or build/file-index.local.json is not the
     file plan.json names by its SHA-256, and where a payload in the build does not give the CID plan.json names for
-    its record."""
+    its record. plan_bytes, when given, is the caller's read of plan.json, and every check here uses it in place of
+    the file."""
     out = []
     recs = load_json(work / "build" / "records.json")
-    plan = load_json(work / "plan" / "plan.json")
+    if plan_bytes is None:
+        plan_bytes = (work / "plan" / "plan.json").read_bytes()
+    plan = json.loads(plan_bytes.decode("utf8"))
     day = f"{cfg.deploy_day}T00:00:00Z"
     want = {"registry": cfg.caip_registry, "lineage": cfg.lineage, "declarationAt": day}
     for name, d in (("build/records.json", recs), ("plan/plan.json", plan)):
@@ -404,7 +413,7 @@ def build_problems(cfg: "Config", work: pathlib.Path, prep: dict | None = None) 
         for k in ("commit", "distSha256"):
             if (prep.get("toolkit") or {}).get(k) != (plan.get("toolkit") or {}).get(k):
                 out.append(f"prepare.json and plan/plan.json name another toolkit {k}")
-        if prep.get("planSha256") != hashlib.sha256((work / "plan" / "plan.json").read_bytes()).hexdigest():
+        if prep.get("planSha256") != hashlib.sha256(plan_bytes).hexdigest():
             out.append("plan/plan.json is not the plan prepare.json was made from")
     return out
 

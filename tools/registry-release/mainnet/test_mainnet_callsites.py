@@ -624,6 +624,26 @@ class Publish(unittest.TestCase):
         self.assertIn("batch 1: its records do not encode to plan.json's call data", str(e.exception.code))
         self.unlock.assert_not_called()
 
+    def test_one_read_of_plan_json(self):
+        # The run's read of plan.json is the plan prepare.json names. Right after that read, the file becomes a plan
+        # that build_problems and the scan would each stop: another lineage, and a note that names Sepolia. The run
+        # reaches the password only if nothing reads the file again, by any means.
+        pp = self.p.work / "plan" / "plan.json"
+        plan = json.loads(pp.read_bytes())
+        later = json.dumps({**plan, "lineage": "migration", "note": "Sepolia"}, indent=1).encode()
+        real, reads = pathlib.Path.read_bytes, []
+
+        def read_bytes(p):
+            b = real(p)
+            if p.name == "plan.json":
+                reads.append(p)
+                p.write_bytes(later)
+            return b
+        with mock.patch.object(pathlib.Path, "read_bytes", read_bytes), self.assertRaises(Unlocked):
+            self.run_with({"deployed": False})
+        self.assertEqual(len(reads), 1)
+        self.assertEqual(pp.read_bytes(), later)
+
     def test_a_manifest_or_file_index_that_is_not_plan_json_s(self):
         for rel, key in (("plan/manifest.json", "manifestSha256"), ("build/file-index.local.json", "rootSha256")):
             f = self.p.work / rel
