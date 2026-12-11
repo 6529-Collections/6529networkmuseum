@@ -14,9 +14,9 @@ Writes <work>/rehearsal-report.json: every transaction with its gas, the totals,
 fee read from --fork-url when the report is written, the commit of these tools with a clean-tree flag, the toolkit
 pin and plan.json's SHA-256. The report and Anvil's log name the fork endpoint by scheme and host only, since a
 provider URL can hold a key (Anvil's command line carries the whole URL while it runs). The throwaway password goes
-to cast in the environment (CAST_PASSWORD), not on the command line. At the end the script reads every file under
-<work> but the keystore, and rehearsal.json, for the throwaway key, its password and the whole fork URL, and stops if
-it finds one."""
+to cast in the environment (CAST_PASSWORD), not on the command line. At the end, whether or not the run ended well,
+the script reads every file under <work> but the keystore, and rehearsal.json, for the throwaway key, its password,
+the fork URL and each of its path segments and query values of 8 characters or more, and stops if it finds one."""
 from __future__ import annotations
 
 import argparse
@@ -103,10 +103,32 @@ def tools_commit() -> dict:
     return {"commit": git("rev-parse", "HEAD"), "clean": git("status", "--porcelain") == ""}
 
 
+def url_secrets(url: str) -> list[str]:
+    """The parts of an endpoint URL that can hold a key: the URL itself (unless it is only a scheme and host), each
+    path segment and query value of 8 characters or more, and a password in it."""
+    u = urllib.parse.urlsplit(url)
+    out = [url, url.rstrip("/")] if url.rstrip("/") != endpoint_host(url) else []
+    out += [x for x in u.path.split("/") if len(x) >= 8]
+    out += [v for _, v in urllib.parse.parse_qsl(u.query) if len(v) >= 8]
+    return out + ([u.password] if u.password else [])
+
+
 def leak_check(paths: list[pathlib.Path], secret_values: list[str]) -> list[str]:
     """The files among paths that hold any of secret_values."""
     needles = [x.encode() for x in secret_values if x]
     return [str(f) for f in paths if f.is_file() and any(n in f.read_bytes() for n in needles)]
+
+
+def leaks_after(work: pathlib.Path, cfg_path: pathlib.Path, kdir: pathlib.Path, pw: str, fork_url: str) -> tuple:
+    """The files the run wrote that hold the throwaway key, its password or a key-bearing part of the fork URL, and
+    how many were read. Runs whether or not the rehearsal ended well."""
+    from eth_account import Account
+    key = ""
+    ks = kdir / "rehearsal-publisher"
+    if pw and ks.is_file():
+        key = Account.decrypt(json.loads(ks.read_text(encoding="utf8")), pw).hex().removeprefix("0x")
+    files = [f for f in work.rglob("*") if "keystore" not in f.relative_to(work).parts] + [cfg_path]
+    return leak_check(files, [key, pw] + url_secrets(fork_url)), len(files)
 
 
 def new_safe(rpc: Rpc, owner: str) -> str:
@@ -165,6 +187,7 @@ def main():
     anvil = start_anvil(a.fork_url, a.port, work / "logs" / "anvil.log")
     rpc = Rpc(f"http://127.0.0.1:{a.port}")
     t_start = time.time()
+    kdir, pw = work / "keystore", ""
     try:
         fork_block = int(rpc.block()["number"], 16)
         need(rpc.chain_id() == 1, "the fork is not of chain 1")
@@ -311,15 +334,13 @@ def main():
             anvil.wait(20)
         except subprocess.TimeoutExpired:
             anvil.kill()
-    # No file the run wrote holds the throwaway key, its password or the whole fork URL.
-    from eth_account import Account
-    key = Account.decrypt(json.loads((kdir / "rehearsal-publisher").read_text(encoding="utf8")), pw).hex()
-    key = key.removeprefix("0x")
-    files = [f for f in work.rglob("*") if "keystore" not in f.relative_to(work).parts] + [cfg_path]
-    url = a.fork_url if a.fork_url.rstrip("/") != endpoint_host(a.fork_url) else ""
-    leaks = leak_check(files, [key, pw, url])
-    need(not leaks, f"{len(leaks)} files hold the throwaway key, its password or the fork URL: {leaks[:5]}")
-    say(f"{len(files):,} files read: none holds the throwaway key, its password or the fork URL")
+        # No file the run wrote holds the throwaway key, its password or a key-bearing part of the fork URL, whether
+        # or not the rehearsal ended well.
+        leaks, nfiles = leaks_after(work, cfg_path, kdir, pw, a.fork_url)
+        say(f"{nfiles:,} files read: " + (f"{len(leaks)} hold the throwaway key, its password or part of the fork "
+                                          f"URL: {leaks[:5]}" if leaks else "none holds the throwaway key, its "
+                                                                            "password or part of the fork URL"))
+    need(not leaks, f"{len(leaks)} files hold the throwaway key, its password or part of the fork URL")
 
 
 if __name__ == "__main__":

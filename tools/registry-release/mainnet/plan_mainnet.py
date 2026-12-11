@@ -17,8 +17,9 @@ publish_mainnet.py estimates every batch on the chain before sending it and spli
 so the model only sets the starting sizes.
 
 It stops unless the build is for mainnet.json's lineage and deployDay and was made with the toolkit as it is now,
-and, with lineage "fresh", unless the release label, the manifest, plan.json and the file index name no Sepolia
-(common.TESTNET); none may name the Museum repository on GitHub.
+and, with lineage "fresh", unless the release label, the manifest, plan.json and the file index's own text name no
+Sepolia (common.TESTNET); none may name the Museum repository on GitHub. The files the index lists are not read here
+(prepare_mainnet.py reports on them).
 
 Writes <work>/plan/: manifest.json (the bytes to pin), plan.json (header, records, batches, calldata, the lineage,
 deployDay, declarationAt and the toolkit's commit and dist hash), and prints plan.json's SHA-256, which
@@ -161,7 +162,7 @@ def main():
             "openRelease": open_release, "seal": seal_data(len(records)), "recordCount": len(records),
             "targetGas": cfg.target_gas, "records": records, "batches": batches}
     pb = json.dumps(plan, indent=1).encode()
-    # What goes on chain and to IPFS names neither Sepolia (lineage fresh) nor the Museum repository on GitHub.
+    # What the release writes itself names neither Sepolia (lineage fresh) nor the Museum repository on GitHub.
     for name, text in (("the release label", label), ("manifest.json", mjcs.decode("utf8")),
                        ("plan.json", pb.decode("utf8")), ("the file index", root_bytes.decode("utf8"))):
         why = published_problem(text, cfg.lineage == "fresh")

@@ -28,11 +28,12 @@ Every transaction and receipt goes to <work>/logs/receipts.jsonl. A run first lo
 transaction an earlier run sent and did not see mined, and logs it. On a local Anvil fork only, --password-stdin
 reads the password from standard input, for the rehearsal; the script refuses it on any other node.
 
-Every subcommand first checks that build/records.json, plan.json, prepare.json, mainnet.json and the pinned toolkit
-agree (common.build_problems, common.toolkit_check). Off an Anvil fork, `run` refuses a prepare.json that is a
-preview or has no "preview" field, and a lineage other than fresh, and it deploys and opens release 1 only on
-deployDay in UTC. Before it asks for the password, it checks that every batch's records encode to plan.json's call
-data and reads everything release 1 publishes again (common.scan_published)."""
+Every subcommand first checks that build/records.json, plan.json, prepare.json, safe-tx-builder.json, mainnet.json
+and the pinned toolkit agree (common.build_problems, common.toolkit_check). Off an Anvil fork, `run` refuses a
+prepare.json that is a preview or has no "preview" field, and a lineage other than fresh, and it deploys and opens
+release 1 only on deployDay in UTC: it checks the day before each, and refuses a run that has either still to do on
+another day before it asks for the password. Before the password it also checks that every batch's records
+encode to plan.json's call data, and reads again what release 1 writes itself (common.scan_published)."""
 from __future__ import annotations
 
 import argparse
@@ -83,6 +84,9 @@ class Run:
                                                      "or keys: run prepare_mainnet.py again")
         problems = build_problems(cfg, cfg.work, self.prep)
         need(not problems, "; ".join(problems) + ": run prepare_mainnet.py again")
+        sb = cfg.work / "safe-tx-builder.json"
+        need(sb.is_file() and hashlib.sha256(sb.read_bytes()).hexdigest() == self.prep.get("safeTxBuilderSha256"),
+             "safe-tx-builder.json is not the file prepare.json names: run prepare_mainnet.py again")
         # The toolkit as pinned, and as prepare.json recorded it: it made the registrations and the token index.
         self.toolkit = toolkit_check(cfg)
         need({k: self.toolkit[k] for k in ("commit", "distSha256")}
@@ -329,10 +333,21 @@ class Run:
              f"prepare.json has lineage {self.prep.get('lineage')!r}: release 1 is fresh")
         return self.prep.get("deployDay") != today and not anvil
 
-    def run(self, keystore: pathlib.Path, from_stdin: bool):
+    def run(self, keystore: pathlib.Path, from_stdin: bool, today: str | None = None):
+        """today, for a test only, stands in for today's date in UTC."""
         creation = self.check_chain()
-        today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
-        late = self.day_gate(self.rpc.is_anvil(), today)
+        anvil = self.rpc.is_anvil()
+
+        def day() -> str:
+            return today or datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+
+        def on_day(step: str):
+            need(not self.day_gate(anvil, day()),
+                 f"{step}: the build is for deployDay {self.prep.get('deployDay')} and today in UTC is {day()}: run "
+                 f"prepare_mainnet.py again today (the registry's address and the Safe transaction stay the same), "
+                 f"then this again")
+
+        self.day_gate(anvil, day())
         say(f"chain {self.cfg.chain_id}; registry {self.reg}; owner Safe {self.cfg.owner}; publisher {self.cfg.publisher}")
         say(f"plan.json sha256 {self.plan_sha}: {self.plan['recordCount']} records in {len(self.plan['batches'])} batches")
         # What is sent is what plan.json holds: every batch encodes to plan.json's call data.
@@ -340,7 +355,8 @@ class Run:
         for b in self.plan["batches"]:
             need(publish_data([self.by_path[p] for p in b["paths"]]) == b["data"],
                  f"batch {b['part']}: its records do not encode to plan.json's call data")
-        # The last gate before the key: nothing the release publishes names Sepolia or the repository on GitHub.
+        # The last gate before the key: what the release writes itself names no Sepolia and not the repository on
+        # GitHub.
         scan = scan_published(self.cfg.work, self.prep.get("lineage") == "fresh")
         need(not scan["hits"] and not scan["missing"], f"the published files: {scan['hits'][:3]} {scan['missing']}")
         say(f"{scan['items']:,} published items read again: none names Sepolia or the repository on GitHub")
@@ -349,13 +365,12 @@ class Run:
         if st.get("sealed"):
             say("release 1 is already sealed; nothing to send")
             return self.summary()
+        if not st.get("releaseCount"):
+            on_day("the deployment" if not st["deployed"] else "openRelease")   # before the password
         self.unlock(keystore, from_stdin)
         self.wait_funds(st)
-        stale = (f"the build is for deployDay {self.prep.get('deployDay')} and today in UTC is {today}: run "
-                 f"prepare_mainnet.py again today (the registry's address and the Safe transaction stay the same), "
-                 f"then this again")
         if not st["deployed"]:
-            need(not late, stale)
+            on_day("the deployment")
             data = hx(unhex(self.cfg.salt) + creation + encode(["address"], [self.cfg.owner]))
             est = self.estimate(CREATE2_DEPLOYER, data)
             self.send("deploy", CREATE2_DEPLOYER, data, min(TX_GAS_CAP, est + est // 5))
@@ -381,7 +396,7 @@ class Run:
                 st = self.registry_state()
             say("the Safe transaction is in: 21 registrations, and the key is a publisher")
         if not st["releaseCount"]:
-            need(not late, stale)
+            on_day("openRelease")   # again: the wait for the Safe transaction can pass midnight
             est = self.estimate(self.reg, self.plan["openRelease"])
             self.send("openRelease", self.reg, self.plan["openRelease"], min(TX_GAS_CAP, est + est // 5))
             st = self.registry_state()

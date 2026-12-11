@@ -14,7 +14,9 @@ import re
 import subprocess
 import sys
 import time
+import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 
 from Crypto.Hash import keccak
@@ -55,14 +57,22 @@ RELEASE_INPUT = f"(bytes,{HASHREF},bytes,bytes32,bytes20,string)"
 # openedBy, sealedBy, manifestCid, manifestHash, rootCid, arweaveId, sourceCommit, label
 RELEASE_T = f"(uint32,bool,uint40,uint40,uint32,uint32,address,address,bytes,{HASHREF},bytes,bytes32,bytes20,string)"
 SEPOLIA_REGISTRY = "eip155:11155111:0xd21b24ae64d82685b0752db11fe6af473999a55c"   # the predecessor
-# With lineage "fresh", nothing release 1 publishes names Sepolia: not the word, its chain ID in decimal or hex, the
-# Museum's three Sepolia registries (records 0xee91c45a…, then the catalog's 0x10e1c00d… and 0xd21b24ae…), or the
-# Sepolia test Safe. A chain ID counts only where no hex digit touches it, so the hex of a digest cannot match.
+# With lineage "fresh", what release 1 writes itself names no Sepolia: the payloads, the labels, the manifest, the
+# file index's own text, plan.json and the Safe batch (scan_published). That excludes the word, its chain ID in decimal
+# or hex, the Museum's three Sepolia registries (records 0xee91c45a…, then the catalog's 0x10e1c00d… and 0xd21b24ae…),
+# and the Sepolia test Safe. A chain ID counts only where no hex digit touches it, so the hex of a digest cannot match.
+# The files the index lists are the Museum's own, as they are at their commits; scan_under_root reports on them.
 TESTNET = re.compile(r"sepolia|(?<![0-9a-f])11155111(?![0-9a-f])|(?<![0-9a-f])0xaa36a7(?![0-9a-f])|"
                      r"ee91c45a1893fbb45ce8eea170ef05d8d85bb850|10e1c00d13c9281d9aed0c8581c41fea95c2bc03|"
                      r"d21b24ae64d82685b0752db11fe6af473999a55c|87bd1be4fbdef9251c318b4870542217aa2adb68", re.I)
-# Release 1 names the Museum's repository by IPFS CID, never by a GitHub address.
+# What release 1 writes itself names the Museum's repository by IPFS CID, never by a GitHub address.
 GH_ANY = re.compile(r"github(?:usercontent)?\.com/(?:repos/)?6529-Collections/6529networkmuseum", re.I)
+# The toolkit release 1 is built and checked with, as the fork rehearsal on the tools' commit ran it (README.md,
+# "The toolkit pin"): its tag and commit, the hash of its dist/ (toolkit_info), and the digest of the 21 registration
+# calls its bootstrap.py prints for profile V1.3. Another toolkit needs a new rehearsal and a change here.
+TOOLKIT_PIN = {"tag": "v0.7.3", "commit": "8a12a3cebc0807471a1e480d3f5e487f1a374791",
+               "distSha256": "9b5c45a15d266f5a6c1af2cb893bf81274c6b1a0d7381c85361aecdbefc98401",
+               "registrationsDigest": "0xc6d241e19e6151736727a3622789e3ea08e13f67affe3f65d37b59dedd5c9e12"}
 
 
 def k256(b: bytes) -> bytes:
@@ -133,25 +143,54 @@ def write_json(p, value, indent=1):
     pathlib.Path(p).write_text(json.dumps(value, indent=indent, ensure_ascii=False) + "\n", encoding="utf8")
 
 
-HEX_RUN = re.compile(r"0x((?:[0-9a-fA-F]{2})+)")
+# A hex run of 7 bytes or more: the shortest text TESTNET or GH_ANY matches is 7 characters ("sepolia").
+HEX_RUN = re.compile(r"0x((?:[0-9a-fA-F]{2}){7,})")
+PERCENT = re.compile(r"%[0-9a-fA-F]{2}")
 
 
-def published_problem(text: str, fresh: bool = True) -> str | None:
-    """Why text cannot go out in release 1: it names Sepolia (lineage fresh only) or the Museum repo on GitHub. It
-    reads the text as it is, as JSON with every \\u escape decoded when it parses, and each 0x hex run as bytes, so a
-    string ABI-encoded in call data is read too."""
+INVISIBLE = re.compile("[­᠎​-‏‪-‮⁠-⁤﻿]")
+
+
+def text_views(text: str) -> list[str]:
+    """The readings of text the scans match: as it is, as JSON with every \\u escape decoded when it parses, and each
+    0x hex run as bytes, so a string ABI-encoded in call data is read too. Each also NFKC-folded without invisible
+    characters (so full-width letters and zero-width joins read as plain text), and percent-decoded."""
     views = [text]
     try:
         views.append(json.dumps(json.loads(text), ensure_ascii=False))
     except ValueError:
         pass
     views += [bytes.fromhex(m.group(1)).decode("latin-1") for m in HEX_RUN.finditer(text)]
+    out = []
     for v in views:
-        m = TESTNET.search(v) if fresh else None
-        if m:
-            return f"names Sepolia ({m.group(0)})"
-        if GH_ANY.search(v):
-            return "names the Museum repository on GitHub"
+        out.append(v)
+        folded = v if v.isascii() else INVISIBLE.sub("", unicodedata.normalize("NFKC", v))
+        if folded != v:
+            out.append(folded)
+        if PERCENT.search(folded) and (u := urllib.parse.unquote(folded)) != folded:
+            out.append(u)
+    return out
+
+
+def names_in(text: str) -> dict:
+    """What text names in any of its readings: the first Sepolia match (or None), and whether it names the Museum
+    repository on GitHub."""
+    sep, gh = None, False
+    for v in text_views(text):
+        m = TESTNET.search(v)
+        sep = sep or (m.group(0) if m else None)
+        gh = gh or bool(GH_ANY.search(v))
+    return {"sepolia": sep, "github": gh}
+
+
+def published_problem(text: str, fresh: bool = True) -> str | None:
+    """Why text cannot go out in release 1: it names Sepolia (lineage fresh only) or the Museum repo on GitHub, in
+    any reading text_views gives."""
+    n = names_in(text)
+    if fresh and n["sepolia"]:
+        return f"names Sepolia ({n['sepolia']})"
+    if n["github"]:
+        return "names the Museum repository on GitHub"
     return None
 
 
@@ -179,6 +218,79 @@ def scan_published(work: pathlib.Path, fresh: bool = True) -> dict:
             "testWords": dict(words.most_common())}
 
 
+def git_objects(repo: str, names: list[str]) -> list[bytes | None]:
+    """The contents of each git object name (a blob id or <commit>:<path>) in the clone repo, None for one it lacks."""
+    if not names:
+        return []
+    r = subprocess.run(["git", "-C", repo, "cat-file", "--batch"], input="".join(n + "\n" for n in names).encode(),
+                       capture_output=True)
+    need(r.returncode == 0, f"git cat-file in {repo} failed: {r.stderr.decode(errors='replace')[-300:]}")
+    b, i, out = r.stdout, 0, []
+    for _ in names:
+        j = b.index(b"\n", i)
+        head = b[i:j].split()
+        if len(head) == 3 and head[1] in (b"blob", b"tree", b"commit", b"tag") and head[2].isdigit():
+            size = int(head[2])
+            out.append(b[j + 1:j + 1 + size])
+            i = j + 1 + size + 1
+        else:  # "<name> missing" or "<name> ambiguous"
+            out.append(None)
+            i = j + 1
+    return out
+
+
+def scan_under_root(cfg: "Config") -> dict:
+    """A report that stops nothing: which files the file index lists name Sepolia or the Museum repository on GitHub.
+    They are the Museum's own files, published under release 1's root as they are at their commits; scan_published
+    reads only the index's own text. Each file's bytes come from where gateway_mainnet.mjs reads them (filesBuild's
+    files.json, the Museum clone, filesBuild/extra), and a file counts as read only when they have the index entry's
+    size and sha256."""
+    index = load_json(cfg.work / "build" / "file-index.local.json")["files"]
+    out = {"files": len(index), "read": 0, "unread": [], "sepolia": [], "github": []}
+    if not cfg.files_build:
+        out["unread"] = sorted(index)
+        out["note"] = "mainnet.json names no filesBuild or overlayBuild: no file was read"
+        return out
+    files = load_json(cfg.files_build / "files.json")
+    meta = load_json(cfg.files_build / "records.json")
+    git_paths, names, local = [], [], {}
+    for path in sorted(index):
+        f = files.get(path)
+        if f is None:
+            out["unread"].append(path)
+        elif f.get("git_blob"):
+            git_paths.append(path)
+            names.append(f["git_blob"])
+        elif f.get("origin") in ("museum", "museum-media"):
+            git_paths.append(path)
+            names.append(f"{f.get('commit') or meta['museumCommit']}:{f.get('repo_path') or path}")
+        else:
+            local[path] = cfg.files_build / "extra" / path
+    got = dict(zip(git_paths, git_objects(cfg.museum_repo or meta["museumRepo"], names)))
+    for path, x in local.items():
+        got[path] = x.read_bytes() if x.is_file() else None
+    for path in sorted(got):
+        b, e = got[path], index[path]
+        if b is not None and path.endswith(".md") and not files[path].get("git_blob"):
+            b = b.replace(b"\r\n", b"\n")   # as the gateway serves a Markdown file
+        if b is None or len(b) != e["bytes"] or hashlib.sha256(b).hexdigest() != e["sha256"]:
+            out["unread"].append(path)
+            continue
+        out["read"] += 1
+        try:
+            n = names_in(b.decode("utf8"))
+        except UnicodeDecodeError:   # not text: its bytes as they are
+            t = b.decode("latin-1")
+            m = TESTNET.search(t)
+            n = {"sepolia": m.group(0) if m else None, "github": bool(GH_ANY.search(t))}
+        if n["sepolia"]:
+            out["sepolia"].append({"path": path, "cid": e["cid"], "match": n["sepolia"]})
+        if n["github"]:
+            out["github"].append(path)
+    out["unread"].sort()
+    return out
+
+
 def raw_cid_names(cid: str, sha256_hex: str) -> bool:
     """True when cid is a raw CIDv1 (sha2-256) whose digest is sha256_hex."""
     try:
@@ -189,8 +301,9 @@ def raw_cid_names(cid: str, sha256_hex: str) -> bool:
 
 
 def toolkit_info(toolkit: pathlib.Path) -> dict:
-    """The toolkit checkout as it is: HEAD, the tags at HEAD, a clean tree, and a hash of dist/ (path and sha256 of
-    every file, in path order), which git does not track."""
+    """The toolkit checkout as it is: HEAD, the tags at HEAD, a clean tree, a hash of dist/ (path and sha256 of every
+    file, in path order), which git does not track, and the sha256 of the pnpm lock file in the tree and of the one
+    pnpm wrote into node_modules when it installed (node_modules/.pnpm/lock.yaml)."""
     def git(*a):
         return subprocess.run(["git", "-C", str(toolkit), *a], capture_output=True, text=True).stdout.strip()
     dist = toolkit / "dist"
@@ -198,22 +311,34 @@ def toolkit_info(toolkit: pathlib.Path) -> dict:
     h = hashlib.sha256()
     for p in files:
         h.update(p.relative_to(dist).as_posix().encode() + b"\0" + hashlib.sha256(p.read_bytes()).digest())
+    def sha(p: pathlib.Path):
+        return hashlib.sha256(p.read_bytes()).hexdigest() if p.is_file() else None
     return {"commit": git("rev-parse", "HEAD"), "tags": sorted(git("tag", "--points-at", "HEAD").split()),
-            "clean": git("status", "--porcelain") == "", "distFiles": len(files), "distSha256": h.hexdigest()}
+            "clean": git("status", "--porcelain") == "", "distFiles": len(files), "distSha256": h.hexdigest(),
+            "pnpmLockSha256": sha(toolkit / "pnpm-lock.yaml"),
+            "installedLockSha256": sha(toolkit / "node_modules" / ".pnpm" / "lock.yaml")}
 
 
 def toolkit_check(cfg: "Config") -> dict:
-    """The toolkit mainnet.json pins: HEAD at toolkitTag, a clean tree, and dist/ with the hash toolkitDistSha256 (the
-    dist the rehearsal ran). It builds the payload checks, the token index, the 21 registrations and verify-release."""
-    need(cfg.toolkit_tag and cfg.toolkit_dist, "mainnet.json names no toolkitTag and toolkitDistSha256")
+    """The toolkit as TOOLKIT_PIN pins it, which mainnet.json's toolkitTag and toolkitDistSha256 must name: HEAD at the
+    pinned commit, which the tag names, a clean tree, dist/ with the pinned hash, and node_modules installed from the
+    tree's pnpm lock file. It builds the payload checks, the token index, the 21 registrations and verify-release."""
+    pin = TOOLKIT_PIN
+    need((cfg.toolkit_tag, cfg.toolkit_dist) == (pin["tag"], pin["distSha256"]),
+         f"mainnet.json's toolkitTag and toolkitDistSha256 are {cfg.toolkit_tag or 'missing'} and "
+         f"{cfg.toolkit_dist or 'missing'}; the pin committed in common.TOOLKIT_PIN is {pin['tag']} and {pin['distSha256']}")
     t = toolkit_info(cfg.toolkit)
-    tagc = subprocess.run(["git", "-C", str(cfg.toolkit), "rev-parse", f"{cfg.toolkit_tag}^{{commit}}"],
+    tagc = subprocess.run(["git", "-C", str(cfg.toolkit), "rev-parse", f"{pin['tag']}^{{commit}}"],
                           capture_output=True, text=True).stdout.strip()
-    need(t["commit"] and t["commit"] == tagc, f"the toolkit is at {t['commit'] or 'no commit'}, not {cfg.toolkit_tag}")
+    need(t["commit"] and t["commit"] == tagc == pin["commit"],
+         f"the toolkit is at {t['commit'] or 'no commit'} and its tag {pin['tag']} names {tagc or 'nothing'}; the pin is "
+         f"{pin['commit']}")
     need(t["clean"], f"the toolkit checkout {cfg.toolkit} has changes")
-    need(t["distSha256"] == cfg.toolkit_dist, f"the toolkit's dist/ hashes to {t['distSha256']}, not mainnet.json's "
-                                              f"toolkitDistSha256 {cfg.toolkit_dist}")
-    return {"tag": cfg.toolkit_tag, "commit": t["commit"], "distSha256": t["distSha256"]}
+    need(t["distSha256"] == pin["distSha256"], f"the toolkit's dist/ hashes to {t['distSha256']}, not the pinned "
+                                               f"{pin['distSha256']}")
+    need(t["installedLockSha256"] and t["installedLockSha256"] == t["pnpmLockSha256"],
+         "the toolkit's node_modules was not installed from its pnpm-lock.yaml: run pnpm install --frozen-lockfile")
+    return {"tag": pin["tag"], "commit": t["commit"], "distSha256": t["distSha256"]}
 
 
 def build_problems(cfg: "Config", work: pathlib.Path, prep: dict | None = None) -> list[str]:
@@ -231,6 +356,9 @@ def build_problems(cfg: "Config", work: pathlib.Path, prep: dict | None = None) 
     for k in ("commit", "distSha256"):
         if (recs.get("toolkit") or {}).get(k) != (plan.get("toolkit") or {}).get(k):
             out.append(f"build/records.json and plan/plan.json were made with another toolkit {k}")
+    for name, d in (("build/records.json", recs), ("plan/plan.json", plan)):
+        if (d.get("toolkit") or {}).get("clean") is not True:
+            out.append(f"{name} was made from a toolkit checkout with changes")
     if prep is not None:
         for k in ("lineage", "deployDay"):
             if prep.get(k) != (cfg.lineage if k == "lineage" else cfg.deploy_day):
