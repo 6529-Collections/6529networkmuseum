@@ -201,7 +201,7 @@ A run that resumes does not replace a transaction an earlier run sent. It waits 
 then stops with "still pending". If the base fee has risen above the transaction's max fee (`maxFeeGwei` in its
 `sent` row in `receipts.jsonl`), the transaction stays pending until the base fee falls below that max fee. Run
 again then: the run finds the receipt and goes on. If the node drops the transaction, its nonce is free again, and
-the next run goes on from what the chain holds. Nothing else may send from the key in the meantime.
+the next run goes on from what the chain holds. Send nothing else from the key in the meantime.
 
 ## Rehearsal
 
@@ -290,10 +290,11 @@ repository of source records. Each of these build cases stops and leaves the las
 The other cases cover the evidence gate (a changed class, label, supports or extra key) and the scan of what release
 1 writes itself. That includes full-width and percent-encoded text, characters that show nothing, such as
 zero-width spaces, bidi isolates and variation selectors, and such text in UTF-8 hex. They also cover a lineage,
-`deployDay`, toolkit, toolkit pin or plan that does not agree, a payload changed after the plan, a build from a
-toolkit other than the pinned one, and a toolkit checkout whose `git status` fails. The rest cover the report on the
-files under the root, `publish_mainnet.py`'s preview, lineage and deploy-day checks, the one read of `plan.json`
-that the run both checks and sends, and a `receipts.jsonl` whose last line a stopped run left unfinished.
+`deployDay`, toolkit, toolkit pin or plan that does not agree, a build from a toolkit other than the pinned one, and
+a toolkit checkout whose `git status` fails. A payload changed after the plan has its own case. The rest cover the
+report on the files under the root, and `publish_mainnet.py`'s preview, lineage and deploy-day checks. Two more
+cover the one read of `plan.json` that the run both checks and sends, and a `receipts.jsonl` whose last line a
+stopped run left unfinished.
 
 `test_mainnet_callsites.py` runs `plan_mainnet.py`, `prepare_mainnet.py`, `publish_mainnet.py` and
 `pins_mainnet.py` on that build, with a stub for the chain and stand-ins for the provenance build and the toolkit's
@@ -301,15 +302,16 @@ that the run both checks and sends, and a `receipts.jsonl` whose last line a sto
 
 - in the plan: the toolkit pin, before any toolkit code runs, then the deploy day, the build's toolkit, the scan,
   and the manifest alone naming Sepolia; a plan that stops leaves the earlier manifest;
-- in prepare: a build it did not make, a payload changed after the plan, a manifest or file index other than the
-  plan's, the plan's toolkit and address, the registrations digest, the Safe batch and the last scan. A prepare that
-  stops at its first check leaves no `prepare.json`;
+- in prepare: a build it did not make, a manifest or file index other than the plan's, the plan's toolkit and
+  address, the registrations digest, the Safe batch and the last scan. A prepare that stops at its first check
+  leaves no `prepare.json`;
+- in prepare and in publish: a payload changed after the plan;
 - in prepare, on the chain: the endpoint's chain ID and chain 1, the owner's code, its Safe version and singleton,
   and MultiSendCallOnly's code, all read before the Safe file is written;
 - in publish, on the chain: the endpoint's chain ID and chain 1, the CREATE2 deployer's code, the owner's code, and
   the init code hash against `prepare.json`;
-- in publish: a preview, a payload changed after the plan, a manifest or file index other than the plan's, the
-  batches against `plan.json`, and the scan;
+- in publish: a preview, a manifest or file index other than the plan's, the batches against `plan.json`, and the
+  scan;
 - in publish, the deploy day: before the password, after it, before `openRelease` after the wait for the Safe
   transaction, and before each signature after the wait for fees, with no second broadcast after midnight;
 - in publish: the row each transaction gets before its broadcast, which the next run finds, a password prompt
