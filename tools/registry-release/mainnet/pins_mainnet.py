@@ -12,8 +12,8 @@ Release 1's content is addressed by CID:
   canonicalization pages, written to <work>/pins/registration for the upload; those no pin record covers count with
   the release;
 - every CID a payload's evidence names (`ref` ipfs://<CID> or `content.cid`): the sources a record cites. Those no
-  earlier pin covers are the artists' media; they are listed for the owner and are not counted or pinned with the
-  release.
+  earlier pin covers, and that are no file or folder the release pins, are the artists' media; they are listed for
+  the owner and are not counted or pinned with the release.
 
 The pinned set is the one the Sepolia pipeline keeps in S (or a copy of it): every pinned.json of the Sepolia
 releases, and the file index of the newest release with a pinned.json. Read only. With --gateway-check, each item the pinned set does not cover, and the
@@ -143,7 +143,8 @@ def main():
     new_folders = [{"name": k, "cid": f["cid"], "commit": f["commit"], "path": f["path"]}
                    for k, f in sorted(folders.items()) if f["cid"] not in known_folders]
     # evidence: every CID a payload cites. Those no pin record covers are listed for the owner, apart from the
-    # release's own items: they are the artists' media, which the release does not pin.
+    # release's own files and folders and every folder pinned before: they are the artists' media, which the release
+    # does not pin.
     cited = {}
     for r in recs:
         for e in json.loads((build / r["payload"]).read_bytes()).get("evidence") or []:
@@ -152,7 +153,8 @@ def main():
                 if cid:
                     cited.setdefault(cid, {"cid": cid, "bytes": c.get("bytes") if c.get("cid") == cid else None,
                                            "citedBy": r["local_id"]})
-    new_cited = [v for k, v in sorted(cited.items()) if k not in known and k not in {f["cid"] for f in new_files}]
+    covered = known | known_folders | {f["cid"] for f in folders.values()} | {f["cid"] for f in new_files}
+    new_cited = [v for k, v in sorted(cited.items()) if k not in covered]
     # registration documents
     prof = load_json(cfg.toolkit / "profile" / "profile.json")
     sys.path.insert(0, str(cfg.toolkit / "profile" / "tools"))

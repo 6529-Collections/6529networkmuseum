@@ -772,6 +772,17 @@ class Pins(unittest.TestCase):
         cm.write_json(self.p.f.dir / "S" / "pin-catalog" / "pinned.json", {"jcs": prof["canonicalizations"][0]["specCid"]})
         self.assertEqual(self.pins()["toPin"]["items"], n + 2)
 
+    def test_cited_folders_are_not_listed_as_uncovered(self):
+        self.toolkit_documents()
+        self.assertIn(g.TEXT_CID, [x["cid"] for x in self.pins()["evidence"]["items"]])   # T-ENT-1 cites it
+        folders = self.p.f.dir / "files-build" / "folders.json"
+        cm.write_json(folders, {"text": {"cid": g.TEXT_CID, "commit": "c0" * 20, "path": "text"}})
+        self.assertNotIn(g.TEXT_CID, [x["cid"] for x in self.pins()["evidence"]["items"]])   # a folder of the release
+        folders.unlink()
+        (self.p.f.dir / "S" / "museum-b3-chain").mkdir(parents=True)
+        cm.write_json(self.p.f.dir / "S" / "museum-b3-chain" / "pinned.json", {"folder:" + g.TEXT_CID: "pinned"})
+        self.assertNotIn(g.TEXT_CID, [x["cid"] for x in self.pins()["evidence"]["items"]])   # a folder pinned before
+
     def test_the_payloads_are_the_plan_s(self):
         import pins_mainnet as pins
         items = pins.payload_items(self.build, self.recs, self.plan, set())
