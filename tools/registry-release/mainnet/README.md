@@ -20,6 +20,7 @@ Nothing here has run on mainnet. Each step below has run on a local Anvil fork o
 
 The scripts never read the password from a file, an argument or the environment, and never print, log or store the
 key. Only `--password-stdin` reads it from standard input, and the script refuses that flag on any node but Anvil.
+Where the prompt cannot hide what is typed, as without a terminal, `run` stops before it reads the password.
 
 ## On the deploy day
 
@@ -44,10 +45,11 @@ Whoever runs `prepare_mainnet.py` works from one checkout of these tools with no
 | `pins_mainnet.py` | What release 1 needs on 6529 IPFS that no earlier pin covers | nothing |
 | `rehearse_fork.py` | All of the above on an Anvil fork, with a throwaway key and a Safe on the fork | to the fork only |
 | `test_mainnet_gates.py` | Each gate below on small synthetic inputs, with a stand-in toolkit | nothing |
-| `test_mainnet_callsites.py` | Where `plan_mainnet.py`, `prepare_mainnet.py` and `publish_mainnet.py` call the gates, with a stub chain | nothing |
+| `test_mainnet_callsites.py` | Where `plan_mainnet.py`, `prepare_mainnet.py`, `publish_mainnet.py` and `pins_mainnet.py` call the gates, with a stub chain; the local gateway; the rehearsal's output folder | nothing |
 
 `gateway_mainnet.mjs` serves the release's bytes from local files under their CIDs, so `verify` can check the
-whole release before anything is pinned. `tokens_mainnet.mjs` builds the manifest's `tokens` member with the
+whole release before anything is pinned. It serves an item only when its bytes give the CID asked for, and serves the
+payloads, the manifest and the file index as it read them at its start. `tokens_mainnet.mjs` builds the manifest's `tokens` member with the
 toolkit's `buildTokenIndex`. `unixfs.py` computes CIDs as the 6529 IPFS add endpoint lays files out.
 
 ## `mainnet.json`
@@ -67,10 +69,12 @@ toolkit's `buildTokenIndex`. `unixfs.py` computes CIDs as the 6529 IPFS add endp
 | `sepoliaState` | The Sepolia registry's state as the release pipeline reads it |
 | `overlayBuild` | Optional: a Sepolia release build not yet on the chain, taken as its subjects' current versions |
 | `fileIndex` | The file index of the Museum commit the catalog was built at |
-| `filesBuild`, `museumRepo` | Optional: the Sepolia build whose `files.json` lists the index's files (default `overlayBuild`), and a Museum clone holding every commit it names (default: the one its `records.json` names; `git fetch <repository URL> <commit>` adds a commit a clone lacks). Only the local gateway reads them |
+| `filesBuild` | The Sepolia build whose `files.json` lists the index's files (default `overlayBuild`). The report on the files under the root, `pins_mainnet.py` and the local gateway read it |
+| `museumRepo` | A Museum clone with every commit `filesBuild` names (`git fetch <repository URL> <commit>` adds one). A `fresh` build needs it to cite source records by CID. The report and the gateway default to the clone in `filesBuild`'s `records.json` |
 | `maxFeeGwei`, `tipGwei` | The highest fee the script pays per gas, and its priority fee |
 | `targetGas` | The gas a publish transaction aims under; the cap per transaction is 16,777,216 |
 | `lineage` | `fresh` (the default) or `migration`: how release 1 relates to the Sepolia registry, below |
+| `work` | The folder the scripts write to, resolved against the folder `mainnet.json` is in: `build/`, `plan/`, `prepare.json`, `safe-tx-builder.json`, `published-scan.json`, `logs/` and `pins/` |
 
 ## How release 1 is built
 
@@ -96,7 +100,7 @@ toolkit's `buildTokenIndex`. `unixfs.py` computes CIDs as the 6529 IPFS add endp
   Safe batch. The pattern (`common.TESTNET`) is the word, its chain ID in decimal or hex (`0xaa36a7`), the Museum's three
   Sepolia registries (its records registry `0xee91c45a…` and the catalog's `0x10e1c00d…` and `0xd21b24ae…`) and the
   Sepolia test Safe `0x87BD1Be4…`. Each file is read as it is, as JSON with its escapes decoded, and each hex run as
-  bytes, so a label ABI-encoded in call data is read too. Each reading is also read NFKC-folded without invisible
+  bytes read as Latin-1 and as UTF-8, so a label ABI-encoded in call data is read too. Each reading is also read NFKC-folded without invisible
   characters, and percent-decoded. Under either lineage none of these names the Museum repository on GitHub.
   `build_mainnet.py` checks each payload and label, and `plan_mainnet.py` the release label, manifest, `plan.json`
   and file index. `prepare_mainnet.py` reads all of them again before it writes `prepare.json`, and
@@ -158,8 +162,11 @@ toolkit needs a new rehearsal and a change to `common.TOOLKIT_PIN`.
 - `prepare.json` records the same, the SHA-256 of `plan.json`, and the digest of the 21 registration calls alone
   (keccak256 of their call data, in order), which is the same on the fork and on mainnet.
   `prepare_mainnet.py --skip-build` stops unless the existing build and plan agree with `mainnet.json` and the
-  toolkit.
-- `prepare_mainnet.py` removes an earlier `prepare.json` before it writes anything, reads the chain before it writes
+  toolkit. `prepare_mainnet.py` and `publish_mainnet.py` also stop unless `plan/manifest.json` and
+  `build/file-index.local.json` have the SHA-256 that `plan.json` records for them.
+- `plan_mainnet.py` writes `manifest.json` and `plan.json` only after all its checks pass, so a plan that stops
+  leaves the earlier pair as it was.
+- `prepare_mainnet.py` removes an earlier `prepare.json` before its first check, reads the chain before it writes
   `safe-tx-builder.json`, and writes `prepare.json` last. A run that stops leaves no `prepare.json` beside files it
   did not check.
 - `publish_mainnet.py` stops unless the build, the plan, `prepare.json`, `safe-tx-builder.json`, `mainnet.json` and
@@ -167,8 +174,10 @@ toolkit needs a new rehearsal and a change to `common.TOOLKIT_PIN`.
 - Off an Anvil fork, `publish_mainnet.py run` refuses a `prepare.json` that is a preview or has no `preview` field,
   and a lineage other than `fresh`. It deploys and opens release 1 only on `deployDay` in UTC. On another day it
   refuses a run that has either still to do, before it asks for the password. It checks the day again before
-  `openRelease`, since the wait for the Safe transaction can pass midnight. A run that resumes after `openRelease`
-  goes on, on any day. If the deployment lands and the Safe transaction comes after midnight UTC,
+  `openRelease`, since the wait for the Safe transaction can pass midnight, and before it signs either transaction,
+  after any wait for the base fee. Once one of them is broadcast, it sends no replacement on a later day: that
+  transaction can still be mined, and the next run looks for it first. A run that resumes after `openRelease` goes
+  on, on any day. If the deployment lands and the Safe transaction comes after midnight UTC,
   `prepare_mainnet.py` is run again for the new day: the registry's address and the Safe transaction do not change.
 - `verify-release.mjs` reports the registry as "build v1.0.0-beta.3". That is the toolkit's name for this runtime
   code hash (`src/config/builds.ts`), after the release that first shipped the code. Release v1.0.0 has the same
@@ -192,8 +201,12 @@ keystore made for the run as the publisher. It builds for the day it runs. With 
 the fork holds it and impersonates its owner on the fork. Its report records the commit of these tools with a
 clean-tree flag, the toolkit pin and `plan.json`'s SHA-256, and names the fork endpoint by scheme and host only.
 The throwaway password reaches `cast` through `CAST_PASSWORD`. At the end, whether or not the run ended well, the
-script reads every file the run wrote. It stops if one holds the throwaway key, its password, the fork URL, or a path
-segment or query value of the URL of 8 characters or more.
+script ends the publisher and Anvil, waits for them, and reads every file the run wrote. It stops if one holds the
+throwaway key, its password, the fork URL, or a path segment or query value of the URL of 8 characters or more. Its
+output folder, `work`, must be a folder of its own. The script stops if it is the config's folder or holds an input,
+and empties it only when an earlier rehearsal made it (its `.rehearsal-work` file). With `--interrupt-after`, while
+the publisher is stopped, the script sends the first batch again and requires the registry to refuse it by its
+expected version (`VersionMismatch`).
 
 Each run below read the Sepolia registry's state at its finalized block 12,310,661 (16 sealed releases, 3,676
 subjects, every version's payload matching the chain byte for byte). The owner was the Safe
@@ -226,17 +239,21 @@ each run:
 ## Pins
 
 `pins_mainnet.py` lists what release 1 needs on 6529 IPFS that no pin record of the Sepolia releases covers. For
-the release 1 build of 11 December 2026 that is 3,677 items, 17,914,894 bytes:
+the release 1 build of 11 December 2026 that is 3,689 items, 18,015,197 bytes:
 
 - the 3,676 payloads, 16,746,391 bytes; every payload is new, since each names profile V1.3 and the mainnet
   registry;
 - the manifest, `bafybeihqr33odueftycbajjtq5o5wvngiiutqk4poepk3z5lbn2aq263qi`, 1,168,503 bytes, pinned as UnixFS
-  with 1 MiB raw leaves to give its CID.
+  with 1 MiB raw leaves to give its CID;
+- the 12 documents the registrations name by CID, 100,303 bytes: the 9 profile V1.3 schemas and the 3
+  canonicalization pages. A schema's CID is of its RFC 8785 bytes, not of the toolkit's indented file.
+  `pins_mainnet.py` writes all 12 to `pins/registration`, and no pin record of the Sepolia releases covers them.
 
 The file index and its files are release 16's, which its pins cover. Of the 3,859 CIDs the payloads cite as
-evidence, the pin records cover all but 12, which are artists' media named since the Sepolia releases. The script
-lists those 12 apart, for the owner, and does not count them in the release's items. They, the 9 profile V1.3
-schemas and the 3 canonicalization pages the registrations name were served by media.6529.io.
+evidence, the pin records cover all but 11, which are artists' media named since the Sepolia releases; a folder a
+pin record covers counts as covered. The script lists those 11 apart, for the owner, and does not count them in the
+release's items. They and the 12 registration documents were served by media.6529.io, which does not show that
+they are pinned.
 
 Only the registry declaration's payload depends on `deployDay`, through its `effective_at`, and with it the
 manifest, which names the declaration's digest. Built for 11 instead of 10 December 2026, the other 3,675 payloads
@@ -261,24 +278,35 @@ repository of source records. Each of these build cases stops and leaves the las
 - a label naming Sepolia, and the Museum repository's GitHub address.
 
 The other cases cover the evidence gate (a changed class, label, supports or extra key) and the scan of what release
-1 writes itself. That includes full-width and percent-encoded text, and characters that show nothing, such as
-zero-width spaces, bidi isolates and variation selectors. They also cover a lineage, `deployDay`, toolkit, toolkit
-pin or plan that does not agree, and a toolkit checkout whose `git status` fails. The rest cover the report on the
-files under the root, and `publish_mainnet.py`'s preview, lineage and deploy-day checks.
+1 writes itself. That includes full-width and percent-encoded text, characters that show nothing, such as
+zero-width spaces, bidi isolates and variation selectors, and such text in UTF-8 hex. They also cover a lineage,
+`deployDay`, toolkit, toolkit pin or plan that does not agree, a build from a toolkit other than the pinned one, and
+a toolkit checkout whose `git status` fails. The rest cover the report on the files under the root, and
+`publish_mainnet.py`'s preview, lineage and deploy-day checks.
 
-`test_mainnet_callsites.py` runs `plan_mainnet.py`, `prepare_mainnet.py` and `publish_mainnet.py` on that build,
-with a stub for the chain and stand-ins for the provenance build and the toolkit's `bootstrap.py` and token index.
-Each check where those scripts call a gate stops its case:
+`test_mainnet_callsites.py` runs `plan_mainnet.py`, `prepare_mainnet.py`, `publish_mainnet.py` and
+`pins_mainnet.py` on that build, with a stub for the chain and stand-ins for the provenance build and the toolkit's
+`bootstrap.py` and token index. Each check where those scripts call a gate stops its case:
 
-- in the plan: the deploy day, the toolkit and the scan;
-- in prepare: a build it did not make, the plan's toolkit and address, the registrations digest, the Safe batch and
-  the last scan;
+- in the plan: the deploy day, the toolkit, the scan, and the manifest alone naming Sepolia; a plan that stops
+  leaves the earlier manifest;
+- in prepare: a build it did not make, a manifest or file index other than the plan's, the plan's toolkit and
+  address, the registrations digest, the Safe batch and the last scan. A prepare that stops at its first check
+  leaves no `prepare.json`;
 - in prepare, on the chain: the endpoint's chain ID and chain 1, the owner's code, its Safe version and singleton,
   and MultiSendCallOnly's code, all read before the Safe file is written;
 - in publish, on the chain: the endpoint's chain ID and chain 1, the CREATE2 deployer's code, the owner's code, and
   the init code hash against `prepare.json`;
-- in publish: a preview, the batches against `plan.json`, the scan, and the deploy day before the password, after
-  it, and before `openRelease` after the wait for the Safe transaction.
+- in publish: a preview, a manifest or file index other than the plan's, the batches against `plan.json`, and the
+  scan;
+- in publish, the deploy day: before the password, after it, before `openRelease` after the wait for the Safe
+  transaction, and before each signature after the wait for fees, with no second broadcast after midnight;
+- in publish: the row each transaction gets before its broadcast, which the next run finds, a password prompt
+  without a terminal, and `verify` from a toolkit other than the pinned one;
+- in the pin list: payloads against `plan.json`, the registration documents no pin record covers, and cited folders.
+
+The local gateway's cases need Node: the gateway serves a payload as it read it at its start, and a listed file over
+1 MiB only under its own CID. The rehearsal's cases cover its output folder and how it ends the publisher and Anvil.
 
 The tests run on the deploy day, on the checkout in use ([On the deploy day](#on-the-deploy-day)). The repository's
 CI does not run them, since its Python packages do not include `eth_abi`.

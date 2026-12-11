@@ -1,15 +1,23 @@
-"""Tests for where plan_mainnet.py, prepare_mainnet.py and publish_mainnet.py call the gates. Each check below,
-removed from its script, fails a test here:
+"""Tests for where plan_mainnet.py, prepare_mainnet.py, publish_mainnet.py and pins_mainnet.py call the gates. Each
+check below, removed from its script, fails a test here:
 
-- plan: the build's deploy day and toolkit, and the scan of the label, manifest, plan.json and file index;
-- prepare: the tie between mainnet.json and a build it did not make (--skip-build), the plan's toolkit and address,
-  the registrations digest, the Safe batch scan, the last scan, the endpoint's chain and chain 1, and on the chain the
-  owner's code, its Safe version, its singleton and MultiSendCallOnly's code; and that it reads the chain before it
-  writes the Safe file, and leaves no prepare.json when it stops;
+- plan: the build's deploy day and toolkit, and the scan of the label, manifest, plan.json and file index; and that a
+  plan that stops leaves the earlier manifest;
+- prepare: the tie between mainnet.json and a build it did not make (--skip-build), the manifest and file index
+  against plan.json, the plan's toolkit and address, the registrations digest, the Safe batch scan, the last scan,
+  the endpoint's chain and chain 1, and on the chain the owner's code, its Safe version, its singleton and
+  MultiSendCallOnly's code; and that it reads the chain before it writes the Safe file, and leaves no prepare.json
+  when it stops, at its first check too;
 - publish: the endpoint's chain and chain 1, the CREATE2 deployer's code, the owner's code, the init code hash
-  against prepare.json, a preview, every batch against plan.json's call data, the scan before the password, and the
-  deploy day before the password, for the deployment and for openRelease, again after the password, and for
-  openRelease again after the wait for the Safe transaction.
+  against prepare.json, the manifest and file index against plan.json, a preview, every batch against plan.json's call
+  data, the scan before the password, and the deploy day before the password, for the deployment and for
+  openRelease, again after the password, for openRelease again after the wait for the Safe transaction, and before
+  each signature after the wait for fees; the row logged before each broadcast, which settle finds; the password
+  prompt without a terminal; and verify's toolkit pin;
+- pins: each payload against plan.json, the registration documents no pin record covers, and cited folders.
+
+The local gateway's cases run gateway_mainnet.mjs with Node and a stand-in toolkit; the rehearsal's cover its output
+folder and how it ends its processes.
 
 The chain is a stub (StubRpc) that answers the reads these scripts make. The provenance build, the toolkit's
 bootstrap.py and its token index are stand-ins, and the stand-in toolkit is test_mainnet_gates.Fixture's.
