@@ -10,8 +10,13 @@ rehearsal.json is a mainnet.json whose owner, publisher and rpc this script fill
 publisher after its Nth publish receipt and starts it again, to show that a run resumes from the chain's state.
 After the run it also checks that the registry refuses a batch sent a second time (PUB-5).
 
-Writes <work>/rehearsal-report.json: every transaction with its gas, the totals, and the cost at the live mainnet
-base fee read from --fork-url when the report is written."""
+Writes <work>/rehearsal-report.json: every transaction with its gas, the totals, the cost at the live mainnet base
+fee read from --fork-url when the report is written, the commit of these tools with a clean-tree flag, the toolkit
+pin and plan.json's SHA-256. The report and Anvil's log name the fork endpoint by scheme and host only, since a
+provider URL can hold a key (Anvil's command line carries the whole URL while it runs). The throwaway password goes
+to cast in the environment (CAST_PASSWORD), not on the command line. At the end the script reads every file under
+<work> but the keystore, and rehearsal.json, for the throwaway key, its password and the whole fork URL, and stops if
+it finds one."""
 from __future__ import annotations
 
 import argparse
@@ -24,7 +29,9 @@ import shutil
 import socket
 import subprocess
 import sys
+import threading
 import time
+import urllib.parse
 
 if not __debug__:
     sys.exit("run without -O")
@@ -57,12 +64,27 @@ def send_unlocked(rpc: Rpc, frm: str, to: str, data: str, gas: int = 16_000_000)
     raise RuntimeError(f"no receipt for {h}")
 
 
+def endpoint_host(url: str) -> str:
+    """The scheme and host of an endpoint URL, without its path, query or credentials."""
+    u = urllib.parse.urlsplit(url)
+    return f"{u.scheme}://{u.hostname}" + (f":{u.port}" if u.port else "")
+
+
 def start_anvil(fork_url: str, port: int, log: pathlib.Path) -> subprocess.Popen:
     with socket.socket() as so:
         need(so.connect_ex(("127.0.0.1", port)) != 0, f"port {port} is in use: stop what listens there first")
     p = subprocess.Popen(["anvil", "--fork-url", fork_url, "--hardfork", "osaka", "--port", str(port),
                           "--no-rate-limit", "--timeout", "120000", "--retries", "10"],
-                         stdout=open(log, "w"), stderr=subprocess.STDOUT)
+                         stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf8", errors="replace")
+    host = endpoint_host(fork_url)
+
+    def copy_log():
+        with open(log, "w", encoding="utf8") as out:
+            for line in p.stdout:
+                out.write(line.replace(fork_url, host).replace(fork_url.rstrip("/"), host))
+                out.flush()
+
+    threading.Thread(target=copy_log, daemon=True).start()
     rpc = Rpc(f"http://127.0.0.1:{port}")
     for _ in range(120):
         try:
@@ -72,6 +94,19 @@ def start_anvil(fork_url: str, port: int, log: pathlib.Path) -> subprocess.Popen
             time.sleep(1)
     p.kill()
     sys.exit("STOP: Anvil did not start")
+
+
+def tools_commit() -> dict:
+    """The commit these tools ran from, and whether its checkout had changes."""
+    def git(*a):
+        return subprocess.run(["git", "-C", str(HERE), *a], capture_output=True, text=True).stdout.strip()
+    return {"commit": git("rev-parse", "HEAD"), "clean": git("status", "--porcelain") == ""}
+
+
+def leak_check(paths: list[pathlib.Path], secret_values: list[str]) -> list[str]:
+    """The files among paths that hold any of secret_values."""
+    needles = [x.encode() for x in secret_values if x]
+    return [str(f) for f in paths if f.is_file() and any(n in f.read_bytes() for n in needles)]
 
 
 def new_safe(rpc: Rpc, owner: str) -> str:
@@ -157,8 +192,8 @@ def main():
         kdir = work / "keystore"
         kdir.mkdir()
         pw = secrets.token_urlsafe(24)
-        out = subprocess.run(["cast", "wallet", "new", str(kdir), "rehearsal-publisher", "--unsafe-password", pw],
-                             capture_output=True, text=True, env={k: v for k, v in os.environ.items() if k != "CAST_PASSWORD"})
+        out = subprocess.run(["cast", "wallet", "new", str(kdir), "rehearsal-publisher"],
+                             capture_output=True, text=True, env={**os.environ, "CAST_PASSWORD": pw})
         need(out.returncode == 0, "cast wallet new failed")
         publisher = checksum([x.split()[-1] for x in out.stdout.splitlines() if x.startswith("Address:")][0])
         rpc("anvil_setBalance", publisher, hex(2 * 10**18))
@@ -245,8 +280,11 @@ def main():
             s["transactions"] += 1
             s["gas"] += x["gasUsed"]
             s["records"] += x.get("records", 0)
+        prep = load_json(work / "prepare.json")
         report = {
-            "forkBlock": fork_block, "forkUrl": a.fork_url, "hardfork": "osaka", "registry": cfg.registry,
+            "tools": tools_commit(), "toolkit": prep.get("toolkit"), "planSha256": prep.get("planSha256"),
+            "lineage": prep.get("lineage"), "deployDay": prep.get("deployDay"),
+            "forkBlock": fork_block, "forkEndpoint": endpoint_host(a.fork_url), "hardfork": "osaka", "registry": cfg.registry,
             "safe": safe, "safeMode": "the owner Safe as the fork holds it, its owner impersonated" if a.safe
             else "new 1-of-1 Safe 1.4.1 on the fork",
             "publisher": publisher, "records": plan["recordCount"], "batchesPlanned": len(plan["batches"]),
@@ -264,7 +302,8 @@ def main():
         write_json(work / "rehearsal-report.json", report)
         say(f"{'GREEN' if verify_ok else 'NOT GREEN'}: {plan['recordCount']} records, {len(rc)} publisher transactions "
             f"+ 1 Safe transaction, {total:,} gas; {report['costEthAtBaseFee']:.4f} ETH at the live base fee "
-            f"{base / 1e9:.3f} gwei + tip {tip / 1e9} gwei, {report['costEthAt1Gwei']:.4f} ETH at 1 gwei")
+            f"{base / 1e9:.3f} gwei + tip {tip / 1e9} gwei, {report['costEthAt1Gwei']:.4f} ETH at 1 gwei; tools "
+            f"{report['tools']['commit'][:12]}{'' if report['tools']['clean'] else ' with changes'}")
         need(verify_ok, "verify-release did not end OK")
     finally:
         anvil.terminate()
@@ -272,6 +311,15 @@ def main():
             anvil.wait(20)
         except subprocess.TimeoutExpired:
             anvil.kill()
+    # No file the run wrote holds the throwaway key, its password or the whole fork URL.
+    from eth_account import Account
+    key = Account.decrypt(json.loads((kdir / "rehearsal-publisher").read_text(encoding="utf8")), pw).hex()
+    key = key.removeprefix("0x")
+    files = [f for f in work.rglob("*") if "keystore" not in f.relative_to(work).parts] + [cfg_path]
+    url = a.fork_url if a.fork_url.rstrip("/") != endpoint_host(a.fork_url) else ""
+    leaks = leak_check(files, [key, pw, url])
+    need(not leaks, f"{len(leaks)} files hold the throwaway key, its password or the fork URL: {leaks[:5]}")
+    say(f"{len(files):,} files read: none holds the throwaway key, its password or the fork URL")
 
 
 if __name__ == "__main__":

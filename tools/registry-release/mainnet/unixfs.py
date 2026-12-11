@@ -1,7 +1,8 @@
 """UnixFS CIDs as the 6529 IPFS add endpoint makes them (cid-version=1, raw-leaves=true, chunker=size-1048576):
 a file up to 1 MiB is a raw CIDv1 of its bytes; a larger file is a dag-pb root over raw 1 MiB leaves; a folder is
-a dag-pb directory node whose links name each entry, sorted by name. pin_r3.py checks every CID computed here
-against the CID the node returns, so a difference stops the pin."""
+a dag-pb directory node whose links name each entry, sorted by name. A byte copy of museum-b3r6/unixfs.py; the
+pin script of museum-b3r6-chain (pin_r6.py) checks each CID computed here against the CID the node returns, so a
+difference stops the pin."""
 from __future__ import annotations
 
 import base64

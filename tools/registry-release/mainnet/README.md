@@ -15,8 +15,8 @@ Nothing here has run on mainnet. Each step below has run on a local Anvil fork o
 2. Gives the address to whoever runs `prepare_mainnet.py`, and sends the key the ETH that `preflight` names.
 3. Runs `python publish_mainnet.py --config mainnet.json run --keystore <path>` and types the password once.
 4. When the script prints `NOW SIGN THE SAFE TRANSACTION`, drops `safe-tx-builder.json` into Safe{Wallet}'s
-   Transaction Builder, checks the Safe transaction hash against the one `prepare_mainnet.py` printed, signs and
-   executes it. The script sees it on the chain and carries on alone to the seal.
+   Transaction Builder, checks the Safe transaction hash against the one that line prints for the Safe's nonce at
+   that moment, signs and executes it. The script sees it on the chain and carries on alone to the seal.
 
 The scripts never read the password from a file, an argument or the environment, and never print, log or store the
 key. Only `--password-stdin` reads it from standard input, and the script refuses that flag on any node but Anvil.
@@ -25,7 +25,7 @@ key. Only `--password-stdin` reads it from standard input, and the script refuse
 
 | Script | What it does | Sends |
 | --- | --- | --- |
-| `prepare_mainnet.py` | Checks that the provenance checkout is at the tag and that its build gives the code hashes in `mainnet.json`. Predicts the registry address, runs the two below, and writes `safe-tx-builder.json` and `prepare.json` | nothing |
+| `prepare_mainnet.py` | Checks the provenance tag, the code hashes, the toolkit pin and the owner Safe. Runs the two below, checks what release 1 publishes, and writes `safe-tx-builder.json`, `published-scan.json` and `prepare.json` | nothing |
 | `build_mainnet.py` | Release 1's payloads: every subject the Sepolia registry holds, at its current version, as version 1 under profile V1.3 | nothing |
 | `plan_mainnet.py` | The manifest with its token map, the release header, and the publish batches | nothing |
 | `publish_mainnet.py preflight` | Checks the chain, simulates the deployment, runs `Deploy.s.sol` as a simulation, and prices the remaining work | nothing |
@@ -34,6 +34,7 @@ key. Only `--password-stdin` reads it from standard input, and the script refuse
 | `publish_mainnet.py verify` | The toolkit's `examples/verify-release.mjs --files` for release 1 at the finalized block | nothing |
 | `pins_mainnet.py` | What release 1 needs on 6529 IPFS that no earlier pin covers | nothing |
 | `rehearse_fork.py` | All of the above on an Anvil fork, with a throwaway key and a Safe on the fork | to the fork only |
+| `test_mainnet_gates.py` | Each gate below on small synthetic inputs, with a stand-in toolkit | nothing |
 
 `gateway_mainnet.mjs` serves the release's bytes from local files under their CIDs, so `verify` can check the
 whole release before anything is pinned. `tokens_mainnet.mjs` builds the manifest's `tokens` member with the
@@ -43,13 +44,14 @@ toolkit's `buildTokenIndex`. `unixfs.py` computes CIDs as the 6529 IPFS add endp
 
 | Field | Value |
 | --- | --- |
-| `chainId`, `rpc` | `1` and an Ethereum mainnet endpoint |
+| `chainId`, `rpc` | `1` and an Ethereum mainnet endpoint. The scripts refuse any other chain unless the node is Anvil |
 | `owner` | The Museum's Safe on mainnet. `prepare_mainnet.py` reads its version, which decides the MultiSendCallOnly Safe{Wallet} batches through (1.3.0, 1.4.1 or 1.5.0), and stops on any other |
 | `publisher` | The address `cast wallet new` printed |
-| `salt` | `keccak256("6529networkmuseum.mainnet.v1.0.0")` |
+| `salt` | `keccak256("6529networkmuseum.mainnet.v1.0.0")`; the scripts refuse a salt that is not 32 bytes |
 | `registry` | Filled in by `prepare_mainnet.py` from the owner, the salt and the creation code |
 | `deployDay` | The UTC date the registry declaration's `effective_at` names. `prepare_mainnet.py` refuses any date but today's in UTC; with `--not-today` it makes a preview, which `publish_mainnet.py` sends only to an Anvil fork |
 | `toolkit` | A checkout of the provenance toolkit with `dist` built |
+| `toolkitTag`, `toolkitDistSha256` | The toolkit pin: `v0.7.3` and the hash of the `dist/` the rehearsal ran, which `prepare_mainnet.py --show-toolkit` prints. The scripts stop unless the checkout is at the tag and clean, with that `dist/` |
 | `provenanceRepo`, `provenanceTag` | A checkout of 6529-provenance at the tag, built with `forge build` |
 | `runtimeCodeHash`, `creationCodeHash` | The tag's code hashes, which `prepare_mainnet.py` checks against the build and the tag's snapshot |
 | `sepoliaState` | The Sepolia registry's state as the release pipeline reads it |
@@ -66,14 +68,30 @@ toolkit's `buildTokenIndex`. `unixfs.py` computes CIDs as the 6529 IPFS add endp
   current version with two changes: `profile` becomes `PRV_PROFILE_V1.3`, and `revision` follows `lineage`.
   `build_mainnet.py` stops if any other field differs.
 - With `lineage` `fresh`, `revision` becomes `{reason: initial}`. The declaration and the manifest name no
-  predecessor, and no payload names Sepolia, its chain ID or any of its three catalog registries. Release 1 is
-  built this way.
-- Sepolia releases 1 and 2 left 493 evidence entries that cite a record on the Museum's records registry on
-  Sepolia, `0xee91c45a…`. With `lineage` `fresh`, each cites the same bytes by CID instead, in the form the
-  catalog's later records use: `ref` `ipfs://<CID>` and `content` with the bytes, sha256 and CID. A `source_record` entry (366) names
-  a Museum source record at commit `92966f28`, the commit those releases restated. That record carries the entry's
-  digest as its `contentHash`. A `content` entry (127) names the document's text, whose sha256 is the entry's digest and
-  the record's own `body.content`. The build stops if any digest does not match.
+  predecessor. Release 1 is built this way.
+- Sepolia releases 1 and 2 left 493 evidence entries whose `ref` is a record on the Museum's records registry on
+  Sepolia, `0xee91c45a…`, by subject, version and digest. With `lineage` `fresh`, each cites a file by CID instead,
+  in the form the catalog's later records use: `ref` `ipfs://<CID>` and `content` with the bytes, sha256 and CID.
+  Class, label and supports stay.
+  - A `source_record` entry (366) cites the Museum's source record file at commit `92966f28`, the commit those
+    releases restated. The file is `{envelope, payload}`: its envelope names the ref's subject, the label's record
+    type, and the ref's digest as keccak256 over RFC 8785, and its payload carries the label's record ID. The build
+    computes keccak256 over the RFC 8785 bytes of the payload and stops unless it is the ref's digest. The CID is
+    that of the whole file, which holds the record the ref named; it is not the CID of the canonical bytes alone.
+  - A `content` entry (127) cites the document's text, the record's own `body.content`: the ref's digest is its
+    sha256, and its CID is the raw CID of that sha256.
+  - An entry with any other `supports` stops the build.
+- With `lineage` `fresh`, nothing release 1 publishes names Sepolia. That covers each payload and record label,
+  the manifest, `plan.json` (the release label and every call's data), the file index and the Safe batch. The
+  pattern (`common.TESTNET`) is the word, its chain ID in decimal or hex (`0xaa36a7`), the Museum's three
+  Sepolia registries (its records registry `0xee91c45a…` and the catalog's `0x10e1c00d…` and `0xd21b24ae…`) and the
+  Sepolia test Safe `0x87BD1Be4…`. Each file is read as it is, as JSON with its escapes decoded, and each hex run as
+  bytes, so a label ABI-encoded in call data is read too. Under either lineage nothing names the Museum repository
+  on GitHub. `build_mainnet.py` checks each payload and label, and `plan_mainnet.py` the release label, manifest,
+  `plan.json` and file index. `prepare_mainnet.py` reads all of them again before it writes `prepare.json`, and
+  `publish_mainnet.py run` before it asks for the password. Words that start with "test" are counted in
+  `published-scan.json` for a reader, and stop nothing: the catalog uses the word in ordinary English and in file
+  paths.
 - With `lineage` `migration`, `revision` becomes `{reason: migration, summary}`, the reason the profile gives for a
   subject carried into a successor registry, and the summary names the version the subject has on Sepolia. The
   registry declaration names the Sepolia registry as its `predecessor`, and so does the manifest.
@@ -84,8 +102,30 @@ toolkit's `buildTokenIndex`. `unixfs.py` computes CIDs as the 6529 IPFS add endp
 - A call to an address without code succeeds and does nothing, so the Safe transaction is signed after the
   deployment. The script asks for it at that point.
 - Safe{Wallet} sends a Transaction Builder batch as one delegate call to the MultiSendCallOnly of the Safe's own
-  version. `prepare_mainnet.py` checks that contract's code hash against `safe-deployments` and prints the Safe
-  transaction hash at the Safe's current nonce, for the owner to compare before signing.
+  version. `prepare_mainnet.py` checks that contract's code hash against `safe-deployments`, and that the owner
+  Safe's singleton (its storage slot 0) is the canonical Safe or SafeL2 singleton of its version with that
+  singleton's code hash. It prints the Safe transaction hash at the Safe's current nonce, and `publish_mainnet.py
+  run` prints it again at the nonce when it asks for the signature.
+
+## What ties the steps together
+
+- `build/records.json` and `plan/plan.json` record the lineage, `deployDay`, the declaration's `effective_at` and
+  the toolkit's commit and `dist/` hash. `plan_mainnet.py` stops unless the build is for `mainnet.json`'s lineage
+  and day and was made with the toolkit as it is.
+- `prepare.json` records the same, the SHA-256 of `plan.json`, and the digest of the 21 registration calls alone
+  (keccak256 of their call data, in order), which is the same on the fork and on mainnet.
+  `prepare_mainnet.py --skip-build` stops unless the existing build and plan agree with `mainnet.json` and the
+  toolkit.
+- `publish_mainnet.py` stops unless the build, the plan, `prepare.json`, `mainnet.json` and the toolkit agree, and
+  unless every batch's records encode to the call data in `plan.json`, whose SHA-256 it shows.
+- Off an Anvil fork, `publish_mainnet.py run` refuses a `prepare.json` that is a preview or has no `preview` field,
+  and a lineage other than `fresh`. It deploys and opens release 1 only on `deployDay` in UTC. A run that resumes
+  after `openRelease` goes on, on any day. If the deployment lands and the Safe transaction comes after midnight
+  UTC, `prepare_mainnet.py` is run again for the new day: the registry's address and the Safe transaction do not
+  change.
+- `verify-release.mjs` reports the registry as "build v1.0.0-beta.3". That is the toolkit's name for this runtime
+  code hash (`src/config/builds.ts`), after the release that first shipped the code. Release v1.0.0 has the same
+  code, and the contract holds no version string.
 
 ## Sending
 
@@ -101,7 +141,10 @@ finds the receipt of any transaction an earlier run sent and did not see mined.
 
 `rehearse_fork.py` runs every step on a local Anvil fork of Ethereum mainnet under Osaka rules, with a throwaway
 keystore made for the run as the publisher. It builds for the day it runs. With `--safe` it uses the owner Safe as
-the fork holds it and impersonates its owner on the fork.
+the fork holds it and impersonates its owner on the fork. Its report records the commit of these tools with a
+clean-tree flag, the toolkit pin and `plan.json`'s SHA-256, and names the fork endpoint by scheme and host only.
+The throwaway password reaches `cast` through `CAST_PASSWORD`. At the end the script reads every file the run
+wrote for the throwaway key, its password and the whole fork URL, and stops if one holds any of them.
 
 Each run below read the Sepolia registry's state at its finalized block 12,310,661 (16 sealed releases, 3,676
 subjects, every version's payload matching the chain byte for byte). The owner was the Safe
@@ -142,11 +185,33 @@ the release 1 build of 11 December 2026 that is 3,677 items, 17,914,894 bytes:
   with 1 MiB raw leaves to give its CID.
 
 The file index and its files are release 16's, which its pins cover. Of the 3,859 CIDs the payloads cite as
-evidence, the pin records cover all but 12, which are artists' media named since the Sepolia releases. These 12,
-the 9 profile V1.3 schemas and the 3 canonicalization pages the registrations name were served by media.6529.io.
+evidence, the pin records cover all but 12, which are artists' media named since the Sepolia releases. The script
+lists those 12 apart, for the owner, and does not count them in the release's items. They, the 9 profile V1.3
+schemas and the 3 canonicalization pages the registrations name were served by media.6529.io.
 
 Only the registry declaration's payload depends on `deployDay`, through its `effective_at`, and with it the
 manifest, which names the declaration's digest. Built for 11 instead of 10 December 2026, the other 3,675 payloads
 and the file index stayed byte for byte the same, and the manifest's CID changed. The 3,675 payloads can be pinned
 before the deploy day; the declaration's payload and the manifest are pinned after `prepare_mainnet.py` runs on the
 day.
+
+## Tests
+
+```
+python -m unittest discover -s tools/registry-release/mainnet -p "test_*.py"
+```
+
+`test_mainnet_gates.py` runs the build on a few synthetic subjects with a stand-in toolkit and a small git
+repository of source records. Each of these build cases stops and leaves the last good build in place:
+
+- a citation whose digest is wrong, found only in a nested `contentHash`, not what the payload hashes to, or of
+  another algorithm or canonicalization;
+- a subject with no source record or with two, and a label naming another record;
+- a `supports` that is neither kind, and a content entry whose sha256 or CID differs;
+- Sepolia in a nested field, a key, upper case or `\u` escapes, its hex chain ID, and the test Safe;
+- a label naming Sepolia, and the Museum repository's GitHub address.
+
+The other cases cover the evidence gate (a changed class, label, supports or extra key) and the scan of what release
+1 publishes. They also cover a lineage, `deployDay`, toolkit or plan that does not agree, and `publish_mainnet.py`'s
+preview, lineage and deploy-day checks. The repository's CI does not run these tests, since its Python packages do
+not include `eth_abi`.

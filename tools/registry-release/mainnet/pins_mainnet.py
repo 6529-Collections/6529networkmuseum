@@ -9,7 +9,9 @@ Release 1's content is addressed by CID:
   endpoint makes with cid-version=1, raw-leaves=true, chunker=size-1048576);
 - the file index (plan.json's rootCid) and every file it lists, and every folder a payload names (folders.json);
 - the documents the registrations name by CID: the 9 profile V1.3 schemas and the 3 canonicalization pages;
-- every CID a payload's evidence names (`ref` ipfs://<CID> or `content.cid`): the sources a record cites.
+- every CID a payload's evidence names (`ref` ipfs://<CID> or `content.cid`): the sources a record cites. Those no
+  earlier pin covers are the artists' media; they are listed for the owner and are not counted or pinned with the
+  release.
 
 The pinned set is the one the Sepolia pipeline keeps in S (or a copy of it): every pinned.json of the Sepolia
 releases, and the file index of the newest release with a pinned.json. Read only. With --gateway-check, each item the pinned set does not cover, and the
@@ -111,7 +113,8 @@ def main():
     folders = load_json(fb / "folders.json") if (fb / "folders.json").exists() else {}
     new_folders = [{"name": k, "cid": f["cid"], "commit": f["commit"], "path": f["path"]}
                    for k, f in sorted(folders.items()) if f["cid"] not in known_folders]
-    # evidence: every CID a payload cites; those no pin record covers are pinned with the release
+    # evidence: every CID a payload cites. Those no pin record covers are listed for the owner, apart from the
+    # release's own items: they are the artists' media, which the release does not pin.
     cited = {}
     for r in recs:
         for e in json.loads((build / r["payload"]).read_bytes()).get("evidence") or []:
@@ -150,17 +153,20 @@ def main():
         out["fileIndex"]["gateway"] = res[plan["rootCid"]]
         out["manifest"]["gateway"] = res[plan["manifestCid"]]
     (cfg.work / "pins").mkdir(parents=True, exist_ok=True)
-    write_json(cfg.work / "pins" / "pin-list.json", out)
     to_pin = (len(pays) - out["payloads"]["pinnedBefore"]) + (not out["manifest"]["pinnedBefore"]) \
-        + (not out["fileIndex"]["pinnedBefore"]) + len(new_files) + len(new_cited)
+        + (not out["fileIndex"]["pinnedBefore"]) + len(new_files) + len(new_folders)
     tot = out["payloads"]["bytes"] + len(mb) * (not out["manifest"]["pinnedBefore"]) \
         + len(ib) * (not out["fileIndex"]["pinnedBefore"]) + out["files"]["bytes"]
-    print(f"to pin: {len(pays) - out['payloads']['pinnedBefore']} payloads ({out['payloads']['bytes']:,} bytes), the manifest "
-          f"{plan['manifestCid']} ({len(mb):,} bytes, {out['manifest']['layout']}), the file index "
+    out["toPin"] = {"items": to_pin, "bytes": tot, "note": "payloads, the manifest, the file index, files and folders "
+                                                           "no pin record covers; the folders' bytes are their files'"}
+    write_json(cfg.work / "pins" / "pin-list.json", out)
+    print(f"to pin with the release: {len(pays) - out['payloads']['pinnedBefore']} payloads ({out['payloads']['bytes']:,} "
+          f"bytes), the manifest {plan['manifestCid']} ({len(mb):,} bytes, {out['manifest']['layout']}), the file index "
           f"{'(pinned before)' if out['fileIndex']['pinnedBefore'] else plan['rootCid'] + f' ({len(ib):,} bytes)'}, "
-          f"{len(new_files)} files ({out['files']['bytes']:,} bytes), {len(new_folders)} folders and "
-          f"{len(new_cited)} of {len(cited):,} cited evidence CIDs no pin record covers: "
+          f"{len(new_files)} files ({out['files']['bytes']:,} bytes) and {len(new_folders)} folders: "
           f"{to_pin:,} items, {tot:,} bytes")
+    print(f"for the owner, not pinned with the release: {len(new_cited)} of {len(cited):,} cited evidence CIDs that no "
+          f"pin record covers (pin-list.json, evidence.items)")
     if a.gateway_check:
         bad = [d["literal"] for d in regdocs if d["gateway"] != "served"]
         print(f"registration documents served by media.6529.io: {12 - len(bad)} of 12{'; not served: ' + ', '.join(bad) if bad else ''}")
