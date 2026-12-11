@@ -181,14 +181,15 @@ def main():
     if a.show_toolkit:
         print(json.dumps(toolkit_info(cfg.toolkit), indent=1))
         return
+    # An earlier prepare.json goes before the first check, and a new one is written last: a run that stops, at any
+    # check, leaves none.
+    (cfg.work / "prepare.json").unlink(missing_ok=True)
     toolkit = toolkit_check(cfg)
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     preview = cfg.deploy_day != today
     need(not preview or a.not_today, f"deployDay {cfg.deploy_day} is not today's date in UTC, {today}: set deployDay to "
                                      f"{today}, or pass --not-today for a preview that is never sent to mainnet")
     rb = registry_build(cfg)
-    # From here on files are written: an earlier prepare.json goes first, and a new one is written last.
-    (cfg.work / "prepare.json").unlink(missing_ok=True)
     address, init_hash = predict(cfg.owner, cfg.salt, rb["creation"])
     if cfg.raw.get("registry") != address:
         cfg.raw["registry"] = address

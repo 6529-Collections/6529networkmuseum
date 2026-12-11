@@ -246,6 +246,11 @@ class Prepare(unittest.TestCase):
         self.assertEqual((scan["hits"], scan["missing"]), ([], []))
         self.assertIn("no file was read", scan["underRoot"]["note"])
 
+    def test_a_stop_at_the_first_checks_leaves_no_prepare_json(self):
+        self.p.f.write_config(deployDay=LATER)
+        stops(self, self.p.prepare(), f"deployDay {LATER} is not today's date in UTC")
+        self.assertFalse((self.p.work / "prepare.json").exists(), "a stopped prepare left the earlier prepare.json")
+
     def test_skip_build_with_another_deploy_day(self):
         self.p.f.write_config(deployDay=LATER)
         self.stops_and_leaves(self.p.prepare("--not-today"), "mainnet.json gives", ": run without --skip-build")
