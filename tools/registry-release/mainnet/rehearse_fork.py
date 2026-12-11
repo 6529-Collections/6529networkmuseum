@@ -194,6 +194,18 @@ def reset_work(cfg_path: pathlib.Path, raw: dict) -> pathlib.Path:
     return work
 
 
+def stop_process(proc: subprocess.Popen | None, wait: int = 20):
+    """Ends proc if it still runs and waits for it, after a kill too, so that it writes nothing more."""
+    if proc is None or proc.poll() is not None:
+        return
+    proc.terminate()
+    try:
+        proc.wait(wait)
+    except subprocess.TimeoutExpired:
+        proc.kill()
+        proc.wait()
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--config", required=True)
@@ -209,6 +221,7 @@ def main():
     rpc = Rpc(f"http://127.0.0.1:{a.port}")
     t_start = time.time()
     kdir, pw = work / "keystore", ""
+    pub = None
     try:
         fork_block = int(rpc.block()["number"], 16)
         need(rpc.chain_id() == 1, "the fork is not of chain 1")
@@ -350,11 +363,8 @@ def main():
             f"{report['tools']['commit'][:12]}{'' if report['tools']['clean'] else ' with changes'}")
         need(verify_ok, "verify-release did not end OK")
     finally:
-        anvil.terminate()
-        try:
-            anvil.wait(20)
-        except subprocess.TimeoutExpired:
-            anvil.kill()
+        stop_process(pub)
+        stop_process(anvil)
         # No file the run wrote holds the throwaway key, its password or a key-bearing part of the fork URL, whether
         # or not the rehearsal ended well.
         leaks, nfiles = leaks_after(work, cfg_path, kdir, pw, a.fork_url)

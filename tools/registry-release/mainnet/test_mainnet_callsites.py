@@ -828,6 +828,32 @@ class Pins(unittest.TestCase):
         self.assertIn(f"{self.recs[0]['local_id']}: the payload is not the one plan.json names", str(e.exception.code))
 
 
+class RehearsalStop(unittest.TestCase):
+    """The rehearsal ends the publisher and Anvil, and waits for them, before it reads the files they write."""
+
+    def test_a_process_is_waited_for_after_a_kill(self):
+        import rehearse_fork as rf
+        proc = mock.Mock()
+        proc.poll.return_value = None
+        proc.wait.side_effect = [subprocess.TimeoutExpired("publisher", 20), 0]
+        rf.stop_process(proc)
+        proc.terminate.assert_called_once()
+        proc.kill.assert_called_once()
+        self.assertEqual(proc.wait.call_count, 2)
+
+    def test_a_running_process_has_ended_on_return(self):
+        import rehearse_fork as rf
+        proc = subprocess.Popen([sys.executable, "-c", "import time; time.sleep(60)"])
+        self.addCleanup(proc.kill)
+        rf.stop_process(proc, wait=10)
+        self.assertIsNotNone(proc.poll())
+        ended = mock.Mock()
+        ended.poll.return_value = 0
+        rf.stop_process(ended)
+        rf.stop_process(None)
+        ended.terminate.assert_not_called()
+
+
 class LeakCheck(unittest.TestCase):
     def test_url_secrets(self):
         import rehearse_fork as rf
