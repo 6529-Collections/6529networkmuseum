@@ -95,10 +95,10 @@ The scripts changed after the first run in five ways:
   failed. From the second run on, it reads that event from the Safe the transaction calls, and only for
   `execTransaction`. The third run added the treasury's executions, and the fourth their gas refunds. The fifth keeps
   each call that sent ETH and adds RAW's Finance Safe `0xc2428eb3…`. It checks the destinations of that ETH against the
-  senders of ETH to the vault and the Finance Safe, and no longer reads the ENS names of the treasury's owners. Each run
-  made its ENS reads at the latest block, in its first seconds, not at its head block. Apart from the first run's
-  reading of that transfer, each run gave the same values as the runs before it for what they both read. The package
-  keeps the last script and its result. `read_sources.py` ran once, at 00:19:15 UTC, as kept.
+  senders of ETH to the vault and the Finance Safe, and no longer reads the ENS names of the treasury's owners. Each
+  run's ENS reads asked for the latest block rather than its head block by number, in the run's first seconds. Apart
+  from the first run's reading of that transfer, each run gave the same values as the runs before it for what they both
+  read. The package keeps the last script and its result. `read_sources.py` ran once, at 00:19:15 UTC, as kept.
 
 A run in this order from a copy of the package outside the repository, on 9 December 2026 at 21:49 UTC, used the first
 run's cache; `verify_liquidation.py`'s new readings came from the network. It wrote the ten results the first run
@@ -114,7 +114,7 @@ the other 30 never entered it. Where a figure in the record's essay as delivered
 `verification/verification.md` lists it. Commit `32b9f324…` corrects those places, and the corrected figures match the
 chain and Snapshot. One sentence of the essay's summary still gives some 190 contributors, where the chain gives 635
 wallets; the verification notes it. It also lists three errors in the record's own text, which the Museum keeps as
-published. Appendix A's tables of the largest voters leave out each vote's largest. The essay's summary says
+published. Appendix A's tables of the largest voters leave out each vote's largest voter. Line 213 of the essay says
 Fingerprints DAO voted its whole position in RAW's dissolution vote, which that vote's totals rule out. The links to two
 votes are cut short.
 

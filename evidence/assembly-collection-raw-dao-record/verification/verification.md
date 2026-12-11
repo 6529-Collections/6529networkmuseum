@@ -221,9 +221,9 @@ The corrected essay gives three sources for `0xbC49de68…`, and the Museum read
 
 At block 26,603,941 the address is a Safe, version 1.1.1, with six owners and a threshold of four. The owners include
 `0x22aF33c98967DF7d7c83ED246AD59b9E47e079Bc`, which wrote both of Fingerprints' RAW DAO proposals, and
-`0x600c33790DF27499f094b181124DF8358C4d41aA`. It holds 19 Autoglyphs and 122 Voxelglyphs. Read at the latest block
-moments later, `fingerprints.eth` resolves to `0x0872aB8F55b6e66767A67C443Bf5b3ae0852C9d5`, whose reverse record names
-`fingerprints.eth`. That address has no code at block 26,603,941.
+`0x600c33790DF27499f094b181124DF8358C4d41aA`. It holds 19 Autoglyphs and 122 Voxelglyphs. Read at the latest block in
+the run's first seconds, `fingerprints.eth` resolves to `0x0872aB8F55b6e66767A67C443Bf5b3ae0852C9d5`, whose reverse
+record names `fingerprints.eth`. That address has no code at block 26,603,941.
 
 No source of 2021 that the Museum read names `0xbC49de68…`; the three above are as they stand in 2026. The tie in 2021
 rests on two facts. Fingerprints DAO's Bridge Proposal, closed on 22 October 2021, has Fingerprints contributing 253 ETH
@@ -270,11 +270,11 @@ both copies, `843ff9b9…` and `32b9f324…`.
   `data/votes-all.csv`. In A24, RAW's dissolution vote, that is 500,000 For from
   `0x8eCb02329f35633E6Ff47e7f3d61d5eaC7BFb860`. The appendix's results include these votes. Its introduction names the
   file of votes `votos-todos.csv`; the record's file is `data/votes-all.csv`.
-- Line 213 of `essay.md` says that Fingerprints DAO "voted its whole position for dissolution after a unanimous
-  internal vote", and line 237 gives that position as 1,250,000 votes. A24 has 1,116,665.50 For and 37,966.88 Against
-  from 63 voters, the largest of them 500,000, and none of the record's 1,028 votes comes from `0xbC49de68…`. B03, in
-  which Fingerprints decided how to cast its votes, has 2,247,033.19 For and none against from 20 voters, and is
-  Fingerprints' own vote.
+- Line 213 of `essay.md` says that Fingerprints DAO "voted its whole position for dissolution after a unanimous internal
+  vote", and line 237 gives that position as 1,250,000 votes. A24's For total, 1,116,665.50, is less than those
+  1,250,000 votes. Its 63 voters also cast 37,966.88 Against, its largest vote is 500,000, and none of the record's
+  1,028 votes comes from `0xbC49de68…`. B03, in which Fingerprints decided how to cast its votes, has 2,247,033.19 For
+  and none against from 20 voters, and was held in Fingerprints' own Snapshot space.
 - The Snapshot links to A14 and A15 end in `0x852d76a54c...` and `0xbd4db353bd...`, in six entries of
   `appendix-b-register.md`, six rows of `data/register-by-work.csv` and `method/scripts/curation.py.txt`. Appendix A
   gives the full ids, `0x852d76a54c244f219359e737e37d46bb64ee260b88c33a36260a012ca19d2c5a` and
