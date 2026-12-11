@@ -157,9 +157,10 @@ INVISIBLE = re.compile("[\u00ad\u034f\u061c\u180e\u200b-\u200f\u202a-\u202e\u206
 
 def text_views(text: str) -> list[str]:
     """The readings of text the scans match: as it is, as JSON with every \\u escape decoded when it parses, and each
-    0x hex run as bytes, so a string ABI-encoded in call data is read too. Each also NFKC-folded without invisible
-    characters (so full-width letters and zero-width joins read as plain text), and percent-decoded, and the
-    percent-decoded reading folded again. NFKC does not fold letters of other scripts that look Latin."""
+    0x hex run as bytes read as Latin-1 and as UTF-8, so a string ABI-encoded in call data is read too. Each also
+    NFKC-folded without invisible characters (so full-width letters and zero-width joins read as plain text), and
+    percent-decoded, and the percent-decoded reading folded again. NFKC does not fold letters of other scripts that
+    look Latin."""
     def fold(v: str) -> str:
         return v if v.isascii() else INVISIBLE.sub("", unicodedata.normalize("NFKC", v))
     views = [text]
@@ -167,7 +168,11 @@ def text_views(text: str) -> list[str]:
         views.append(json.dumps(json.loads(text), ensure_ascii=False))
     except ValueError:
         pass
-    views += [bytes.fromhex(m.group(1)).decode("latin-1") for m in HEX_RUN.finditer(text)]
+    for m in HEX_RUN.finditer(text):
+        b = bytes.fromhex(m.group(1))
+        views.append(b.decode("latin-1"))
+        if (u := b.decode("utf-8", errors="replace")) != views[-1]:
+            views.append(u)   # UTF-8 text in hex: a zero-width space or a full-width letter is folded as text
     out = []
     for v in views:
         out.append(v)

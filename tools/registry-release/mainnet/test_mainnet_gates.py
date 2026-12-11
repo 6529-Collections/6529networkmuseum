@@ -393,6 +393,11 @@ class PublishedText(unittest.TestCase):
         # a full-width S, percent-encoded as UTF-8: decoded, then folded
         self.assertIsNotNone(cm.published_problem("%EF%BC%B3epolia"))
 
+    def test_hex_of_utf_8_text(self):
+        # A zero-width space or a full-width S inside, in UTF-8 hex: read as Latin-1 only, neither is folded.
+        for word in ("Sep" + chr(0x200B) + "olia", chr(0xFF33) + "epolia"):
+            self.assertIsNotNone(cm.published_problem("0x" + word.encode().hex()), repr(word))
+
     def test_hex_with_the_chain_id_inside_is_not_a_match(self):
         for text in ("0x" + "ab" * 10 + "11155111" + "cd" * 10, "0x00aa36a7ff", "a11155111"):
             self.assertIsNone(cm.TESTNET.search(text), text)
