@@ -23,7 +23,23 @@ so the build is made on the day of the deployment: the script refuses a deployDa
 --not-today allows one, for a preview; prepare.json then says so, and publish_mainnet.py refuses to send a preview
 anywhere but an Anvil fork.
 
-Writes <work>/safe-tx-builder.json and <work>/prepare.json (every value the owner and a second person check)."""
+The toolkit is pinned: its checkout is at mainnet.json's toolkitTag with a clean tree, and its dist/ hashes to
+toolkitDistSha256 (--show-toolkit prints both). prepare.json records the toolkit's commit and dist hash, and the
+digest of the 21 registration calls alone (keccak256 of their call data, in order), which is the same on the fork
+and on mainnet; the setPublisher call differs, since the rehearsal's publisher is a throwaway key.
+
+Before writing, it stops unless:
+- build/records.json and plan/plan.json are for mainnet.json's registry, lineage and deployDay, made with the
+  pinned toolkit; this holds with --skip-build too;
+- the owner Safe's singleton (storage slot 0) is a canonical Safe or SafeL2 singleton of its VERSION(), with that
+  singleton's code hash, and MultiSendCallOnly of that version holds its code;
+- the chain is 1, or the node is Anvil;
+- nothing release 1 publishes names Sepolia (lineage fresh) or the Museum repository on GitHub: every payload and
+  label, the manifest, plan.json, the file index and the Safe batch (common.scan_published, written to
+  <work>/published-scan.json).
+
+Writes <work>/safe-tx-builder.json, <work>/published-scan.json and <work>/prepare.json (every value the owner and a
+second person check)."""
 from __future__ import annotations
 
 import argparse
@@ -39,8 +55,9 @@ if not __debug__:
     sys.exit("run without -O")
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from common import (MULTI_SEND_BY_VERSION, Config, Rpc, call_data, checksum, hx, k256, load_json, need, predict,  # noqa: E402
-                    sel, unhex, write_json)
+from common import (MULTI_SEND_BY_VERSION, SAFE_SINGLETONS, Config, Rpc, build_problems, call_data,  # noqa: E402
+                    checksum, hx, k256, load_json, need, predict, published_problem, scan_published, sel,
+                    toolkit_check, toolkit_info, unhex, write_json)
 from eth_abi import decode, encode  # noqa: E402
 
 SAFE_TX_TYPEHASH = k256(b"SafeTx(address to,uint256 value,bytes data,uint8 operation,uint256 safeTxGas,uint256 baseGas,"
@@ -113,8 +130,13 @@ def main():
     ap.add_argument("--rpc", help="read the Safe's version and nonce here (default: mainnet.json's rpc)")
     ap.add_argument("--skip-build", action="store_true", help="only the address and the Safe file")
     ap.add_argument("--not-today", action="store_true", help="a preview: allow a deployDay other than today (UTC)")
+    ap.add_argument("--show-toolkit", action="store_true", help="print the toolkit's commit, tags and dist hash, and stop")
     a = ap.parse_args()
     cfg = Config(a.config)
+    if a.show_toolkit:
+        print(json.dumps(toolkit_info(cfg.toolkit), indent=1))
+        return
+    toolkit = toolkit_check(cfg)
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     preview = cfg.deploy_day != today
     need(not preview or a.not_today, f"deployDay {cfg.deploy_day} is not today's date in UTC, {today}: set deployDay to "
@@ -132,7 +154,16 @@ def main():
         for step in ("build_mainnet.py", "plan_mainnet.py"):
             r = subprocess.run([sys.executable, "-X", "utf8", str(HERE / step), "--config", str(cfg.path)])
             need(r.returncode == 0, f"{step} stopped")
+    # With or without a new build, the build and the plan must be the ones mainnet.json and this toolkit make.
+    problems = build_problems(cfg, cfg.work)
+    plan = load_json(cfg.work / "plan" / "plan.json")
+    if {k: plan.get("toolkit", {}).get(k) for k in ("commit", "distSha256")} != {k: toolkit[k] for k in ("commit", "distSha256")}:
+        problems.append("plan/plan.json was made with another toolkit than the pinned one")
+    if plan.get("address") != address:
+        problems.append(f"plan/plan.json is for {plan.get('address')}, not {address}")
+    need(not problems, "; ".join(problems) + ": run without --skip-build")
     regs = registration_calls(cfg)
+    registrations = hx(k256(b"".join(unhex(c["data"]) for c in regs)))
     set_pub = call_data("setPublisher(address,bool)", ["address", "bool"], [cfg.publisher, True])
     calls = [{"to": address, "value": "0", "data": c["data"]} for c in regs] + [{"to": address, "value": "0", "data": set_pub}]
     batch = {
@@ -146,10 +177,19 @@ def main():
     }
     batch["meta"]["checksum"] = tx_builder_checksum(batch)
     sb = json.dumps(batch, indent=2).encode()
+    why = published_problem(sb.decode("utf8"), cfg.lineage == "fresh")
+    need(not why, f"the Safe batch {why}")
     (cfg.work / "safe-tx-builder.json").write_bytes(sb)
+    # The last gate: everything the release puts on chain or on IPFS, read back from the files written.
+    scan = scan_published(cfg.work, cfg.lineage == "fresh")
+    write_json(cfg.work / "published-scan.json", scan)
+    need(not scan["hits"] and not scan["missing"], f"published-scan.json: {scan['hits'][:3]} {scan['missing']}")
     ms = multisend_data(calls)
     info = {"registry": address, "owner": cfg.owner, "publisher": cfg.publisher, "salt": cfg.salt,
             "lineage": cfg.lineage, "deployDay": cfg.deploy_day, "preparedOn": today, "preview": preview,
+            "toolkit": toolkit, "registrationsDigest": registrations,
+            "planSha256": hashlib.sha256((cfg.work / "plan" / "plan.json").read_bytes()).hexdigest(),
+            "publishedScan": {"items": scan["items"], "hits": 0},
             "initCodeHash": hx(init_hash), "creationCodeHash": cfg.creation_hash, "runtimeCodeHash": cfg.runtime_hash,
             "provenanceTag": rb["tag"], "provenanceCommit": rb["commit"], "chainId": cfg.chain_id,
             "safeTxBuilderFile": str(cfg.work / "safe-tx-builder.json"),
@@ -161,17 +201,25 @@ def main():
     # the Safe transaction hash the owner checks before signing.
     rpc = Rpc(a.rpc or cfg.rpc)
     need(rpc.chain_id() == cfg.chain_id, f"the endpoint is not chain {cfg.chain_id}")
+    need(cfg.chain_id == 1 or rpc.is_anvil(), f"chainId {cfg.chain_id}: release 1 goes to Ethereum mainnet, chain 1")
     need(rpc.code(cfg.owner), f"the owner {cfg.owner} holds no code on chain {cfg.chain_id}: not a Safe")
     version = decode(["string"], rpc.call(cfg.owner, hx(sel("VERSION()"))))[0]
     need(version in MULTI_SEND_BY_VERSION, f"the owner Safe is version {version}, which this script does not know")
+    singleton = checksum(hx(rpc.storage(cfg.owner, 0)[12:]))
+    need(singleton in SAFE_SINGLETONS[version] and hx(k256(rpc.code(singleton))) == SAFE_SINGLETONS[version][singleton],
+         f"the owner Safe's singleton {singleton} is not a canonical Safe {version} singleton with its code")
     ms_addr, ms_codehash = MULTI_SEND_BY_VERSION[version]
     need(hx(k256(rpc.code(ms_addr))) == ms_codehash,
          f"MultiSendCallOnly {version} at {ms_addr} does not hold the code safe-deployments names")
     nonce = decode(["uint256"], rpc.call(cfg.owner, hx(sel("nonce()"))))[0]
     threshold = decode(["uint256"], rpc.call(cfg.owner, hx(sel("getThreshold()"))))[0]
-    info["safe"] = {"version": version, "nonce": nonce, "threshold": threshold, "multiSendCallOnly": ms_addr,
-                    "safeTxHash": safe_tx_hash(cfg.chain_id, cfg.owner, ms_addr, ms, 1, nonce)}
+    info["safe"] = {"version": version, "singleton": singleton, "nonce": nonce, "threshold": threshold,
+                    "multiSendCallOnly": ms_addr, "safeTxHash": safe_tx_hash(cfg.chain_id, cfg.owner, ms_addr, ms, 1, nonce)}
     write_json(cfg.work / "prepare.json", info)
+    print(f"toolkit {toolkit['tag']} at {toolkit['commit'][:12]}, dist sha256 {toolkit['distSha256']}; the 21 "
+          f"registrations digest {registrations} (the same on the fork and on mainnet)")
+    print(f"published-scan.json: {scan['items']:,} items ({scan['payloads']:,} payloads, {scan['labels']:,} labels, the "
+          f"manifest, plan.json, the file index and the Safe batch), none names Sepolia or the repository on GitHub")
     print(f"Safe Transaction Builder file {cfg.work / 'safe-tx-builder.json'} (sha256 {info['safeTxBuilderSha256']}): "
           f"22 calls to {address}, the last setPublisher({cfg.publisher}, true)")
     s = info["safe"]

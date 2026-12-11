@@ -6,9 +6,12 @@ the toolkit. Every tool takes it with --config; see README.md."""
 from __future__ import annotations
 
 import base64
+import collections
 import hashlib
 import json
 import pathlib
+import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -30,6 +33,19 @@ MULTI_SEND_BY_VERSION = {
     "1.4.1": ("0x9641d764fc13c8B624c04430C7356C1C7C8102e2", "0xecd5bd14a08c5d2122379900b2f272bdf107a7e92423c10dd5fe3254386c9939"),
     "1.3.0": ("0x40A2aCCbd92BCA938b02010E17A5b8929b49130D", "0xa9865ac2d9c7a1591619b188c4d88167b50df6cc0c5327fcbd1c8c75f7c066ad"),
 }
+# The canonical Safe and SafeL2 singletons of each version on mainnet, with their code hashes (safe-deployments,
+# src/assets/v<version>/safe.json and safe_l2.json; gnosis_safe*.json for 1.3.0). A Safe proxy keeps its singleton
+# in storage slot 0.
+SAFE_SINGLETONS = {
+    "1.5.0": {"0xFf51A5898e281Db6DfC7855790607438dF2ca44b": "0xdda019cbd7c867a533a2a86e5c53434fdc50b13122b5a5ddb4a8df61b31c20f2",
+              "0xEdd160fEBBD92E350D4D398fb636302fccd67C7e": "0x180193227186ccb85316c94db1f0d156ed932b14712cfaac78901899178572dc"},
+    "1.4.1": {"0x41675C099F32341bf84BFc5382aF534df5C7461a": "0x1fe2df852ba3299d6534ef416eefa406e56ced995bca886ab7a553e6d0c5e1c4",
+              "0x29fcB43b46531BcA003ddC8FCB67FFE91900C762": "0xb1f926978a0f44a2c0ec8fe822418ae969bd8c3f18d61e5103100339894f81ff"},
+    "1.3.0": {"0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552": "0xbba688fbdb21ad2bb58bc320638b43d94e7d100f6f3ebaab0a4e4de6304b1c2e",
+              "0x69f4D1788e39c87893C980c06EdF4b7f686e2938": "0xbba688fbdb21ad2bb58bc320638b43d94e7d100f6f3ebaab0a4e4de6304b1c2e",
+              "0x3E5c63644E683549055b9Be8653de26E0B4CD36E": "0x21842597390c4c6e3c1239e434a682b054bd9548eee5e9b1d6a4482731023c0f",
+              "0xfb1bffC9d739B8D520DaF37dF666da4C687191EA": "0x21842597390c4c6e3c1239e434a682b054bd9548eee5e9b1d6a4482731023c0f"},
+}
 JCS_ID = bytes.fromhex("886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044")  # keccak256("RFC8785_JCS")
 TX_GAS_CAP = 1 << 24          # EIP-7825, mainnet since Fusaka
 HASHREF = "(uint16,bytes32,bytes32)"
@@ -39,6 +55,14 @@ RELEASE_INPUT = f"(bytes,{HASHREF},bytes,bytes32,bytes20,string)"
 # openedBy, sealedBy, manifestCid, manifestHash, rootCid, arweaveId, sourceCommit, label
 RELEASE_T = f"(uint32,bool,uint40,uint40,uint32,uint32,address,address,bytes,{HASHREF},bytes,bytes32,bytes20,string)"
 SEPOLIA_REGISTRY = "eip155:11155111:0xd21b24ae64d82685b0752db11fe6af473999a55c"   # the predecessor
+# With lineage "fresh", nothing release 1 publishes names Sepolia: not the word, its chain ID in decimal or hex, the
+# Museum's three Sepolia registries (records 0xee91c45a…, then the catalog's 0x10e1c00d… and 0xd21b24ae…), or the
+# Sepolia test Safe. A chain ID counts only where no hex digit touches it, so the hex of a digest cannot match.
+TESTNET = re.compile(r"sepolia|(?<![0-9a-f])11155111(?![0-9a-f])|(?<![0-9a-f])0xaa36a7(?![0-9a-f])|"
+                     r"ee91c45a1893fbb45ce8eea170ef05d8d85bb850|10e1c00d13c9281d9aed0c8581c41fea95c2bc03|"
+                     r"d21b24ae64d82685b0752db11fe6af473999a55c|87bd1be4fbdef9251c318b4870542217aa2adb68", re.I)
+# Release 1 names the Museum's repository by IPFS CID, never by a GitHub address.
+GH_ANY = re.compile(r"github(?:usercontent)?\.com/(?:repos/)?6529-Collections/6529networkmuseum", re.I)
 
 
 def k256(b: bytes) -> bytes:
@@ -109,6 +133,116 @@ def write_json(p, value, indent=1):
     pathlib.Path(p).write_text(json.dumps(value, indent=indent, ensure_ascii=False) + "\n", encoding="utf8")
 
 
+HEX_RUN = re.compile(r"0x((?:[0-9a-fA-F]{2})+)")
+
+
+def published_problem(text: str, fresh: bool = True) -> str | None:
+    """Why text cannot go out in release 1: it names Sepolia (lineage fresh only) or the Museum repo on GitHub. It
+    reads the text as it is, as JSON with every \\u escape decoded when it parses, and each 0x hex run as bytes, so a
+    string ABI-encoded in call data is read too."""
+    views = [text]
+    try:
+        views.append(json.dumps(json.loads(text), ensure_ascii=False))
+    except ValueError:
+        pass
+    views += [bytes.fromhex(m.group(1)).decode("latin-1") for m in HEX_RUN.finditer(text)]
+    for v in views:
+        m = TESTNET.search(v) if fresh else None
+        if m:
+            return f"names Sepolia ({m.group(0)})"
+        if GH_ANY.search(v):
+            return "names the Museum repository on GitHub"
+    return None
+
+
+TEST_WORD = re.compile(r"\btest\w*", re.I)
+
+
+def scan_published(work: pathlib.Path, fresh: bool = True) -> dict:
+    """published_problem over everything release 1 puts on chain or on IPFS: each payload, each record label (on chain
+    in its publish call), the manifest, plan.json (the release label and every call's data), the file index and the
+    Safe batch. Words that start with "test" are counted for a reader to check, and stop nothing."""
+    build, plan = work / "build", work / "plan"
+    recs = load_json(build / "records.json")["records"]
+    items = [(f"payload {r['local_id']}", (build / r["payload"]).read_bytes().decode("utf8")) for r in recs]
+    items += [(f"label of {r['local_id']}", r["label"]) for r in recs]
+    missing = []
+    for name, p in (("manifest.json", plan / "manifest.json"), ("plan.json", plan / "plan.json"),
+                    ("the file index", build / "file-index.local.json"), ("safe-tx-builder.json", work / "safe-tx-builder.json")):
+        if p.exists():
+            items.append((name, p.read_bytes().decode("utf8")))
+        else:
+            missing.append(name)
+    hits = [{"item": name, "problem": prob} for name, text in items if (prob := published_problem(text, fresh))]
+    words = collections.Counter(m.group(0).lower() for _, text in items for m in TEST_WORD.finditer(text))
+    return {"items": len(items), "payloads": len(recs), "labels": len(recs), "missing": missing, "hits": hits,
+            "testWords": dict(words.most_common())}
+
+
+def raw_cid_names(cid: str, sha256_hex: str) -> bool:
+    """True when cid is a raw CIDv1 (sha2-256) whose digest is sha256_hex."""
+    try:
+        b = cid_bytes(cid)
+    except ValueError:
+        return False
+    return b[:4] == bytes([0x01, 0x55, 0x12, 0x20]) and b[4:].hex() == sha256_hex.lower().removeprefix("0x")
+
+
+def toolkit_info(toolkit: pathlib.Path) -> dict:
+    """The toolkit checkout as it is: HEAD, the tags at HEAD, a clean tree, and a hash of dist/ (path and sha256 of
+    every file, in path order), which git does not track."""
+    def git(*a):
+        return subprocess.run(["git", "-C", str(toolkit), *a], capture_output=True, text=True).stdout.strip()
+    dist = toolkit / "dist"
+    files = sorted(p for p in dist.rglob("*") if p.is_file()) if dist.is_dir() else []
+    h = hashlib.sha256()
+    for p in files:
+        h.update(p.relative_to(dist).as_posix().encode() + b"\0" + hashlib.sha256(p.read_bytes()).digest())
+    return {"commit": git("rev-parse", "HEAD"), "tags": sorted(git("tag", "--points-at", "HEAD").split()),
+            "clean": git("status", "--porcelain") == "", "distFiles": len(files), "distSha256": h.hexdigest()}
+
+
+def toolkit_check(cfg: "Config") -> dict:
+    """The toolkit mainnet.json pins: HEAD at toolkitTag, a clean tree, and dist/ with the hash toolkitDistSha256 (the
+    dist the rehearsal ran). It builds the payload checks, the token index, the 21 registrations and verify-release."""
+    need(cfg.toolkit_tag and cfg.toolkit_dist, "mainnet.json names no toolkitTag and toolkitDistSha256")
+    t = toolkit_info(cfg.toolkit)
+    tagc = subprocess.run(["git", "-C", str(cfg.toolkit), "rev-parse", f"{cfg.toolkit_tag}^{{commit}}"],
+                          capture_output=True, text=True).stdout.strip()
+    need(t["commit"] and t["commit"] == tagc, f"the toolkit is at {t['commit'] or 'no commit'}, not {cfg.toolkit_tag}")
+    need(t["clean"], f"the toolkit checkout {cfg.toolkit} has changes")
+    need(t["distSha256"] == cfg.toolkit_dist, f"the toolkit's dist/ hashes to {t['distSha256']}, not mainnet.json's "
+                                              f"toolkitDistSha256 {cfg.toolkit_dist}")
+    return {"tag": cfg.toolkit_tag, "commit": t["commit"], "distSha256": t["distSha256"]}
+
+
+def build_problems(cfg: "Config", work: pathlib.Path, prep: dict | None = None) -> list[str]:
+    """Where build/records.json, plan/plan.json, mainnet.json and prepare.json (when given) disagree on the registry,
+    the lineage, the deploy day or the toolkit."""
+    out = []
+    recs = load_json(work / "build" / "records.json")
+    plan = load_json(work / "plan" / "plan.json")
+    day = f"{cfg.deploy_day}T00:00:00Z"
+    want = {"registry": cfg.caip_registry, "lineage": cfg.lineage, "declarationAt": day}
+    for name, d in (("build/records.json", recs), ("plan/plan.json", plan)):
+        for k, v in want.items():
+            if d.get(k) != v:
+                out.append(f"{name} has {k} {d.get(k)!r}; mainnet.json gives {v!r}")
+    for k in ("commit", "distSha256"):
+        if (recs.get("toolkit") or {}).get(k) != (plan.get("toolkit") or {}).get(k):
+            out.append(f"build/records.json and plan/plan.json were made with another toolkit {k}")
+    if prep is not None:
+        for k in ("lineage", "deployDay"):
+            if prep.get(k) != (cfg.lineage if k == "lineage" else cfg.deploy_day):
+                out.append(f"prepare.json has {k} {prep.get(k)!r}; mainnet.json gives another")
+        for k in ("commit", "distSha256"):
+            if (prep.get("toolkit") or {}).get(k) != (plan.get("toolkit") or {}).get(k):
+                out.append(f"prepare.json and plan/plan.json name another toolkit {k}")
+        if prep.get("planSha256") != hashlib.sha256((work / "plan" / "plan.json").read_bytes()).hexdigest():
+            out.append("plan/plan.json is not the plan prepare.json was made from")
+    return out
+
+
 class Config:
     """mainnet.json, with every path made absolute against the file's folder."""
 
@@ -122,10 +256,13 @@ class Config:
         self.owner: str = checksum(c["owner"])
         self.publisher: str = checksum(c["publisher"])
         self.salt: str = c["salt"]
+        need(re.fullmatch(r"0x[0-9a-fA-F]{64}", self.salt), f"salt {self.salt}: not 32 bytes of hex")
         self.registry: str = checksum(c["registry"]) if c.get("registry") else ""
         self.deploy_day: str = c["deployDay"]
         self.work = (base / c["work"]).resolve()
         self.toolkit = (base / c["toolkit"]).resolve()
+        self.toolkit_tag: str = c.get("toolkitTag", "")
+        self.toolkit_dist: str = c.get("toolkitDistSha256", "")
         self.provenance = (base / c["provenanceRepo"]).resolve()
         self.state = (base / c["sepoliaState"]).resolve()
         self.overlay = (base / c["overlayBuild"]).resolve() if c.get("overlayBuild") else None
@@ -191,6 +328,12 @@ class Rpc:
 
     def code(self, addr: str, block="latest") -> bytes:
         return unhex(self("eth_getCode", addr, block))
+
+    def storage(self, addr: str, slot: int, block="latest") -> bytes:
+        return unhex(self("eth_getStorageAt", addr, hex(slot), block)).rjust(32, b"\0")
+
+    def is_anvil(self) -> bool:
+        return "anvil" in self.client_version().lower()
 
     def balance(self, addr: str, block="latest") -> int:
         return int(self("eth_getBalance", addr, block), 16)

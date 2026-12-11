@@ -26,7 +26,13 @@ and while the key's balance is below what the remaining work needs at the curren
 
 Every transaction and receipt goes to <work>/logs/receipts.jsonl. A run first looks for the receipt of each
 transaction an earlier run sent and did not see mined, and logs it. On a local Anvil fork only, --password-stdin
-reads the password from standard input, for the rehearsal; the script refuses it on any other node."""
+reads the password from standard input, for the rehearsal; the script refuses it on any other node.
+
+Every subcommand first checks that build/records.json, plan.json, prepare.json, mainnet.json and the pinned toolkit
+agree (common.build_problems, common.toolkit_check). Off an Anvil fork, `run` refuses a prepare.json that is a
+preview or has no "preview" field, and a lineage other than fresh, and it deploys and opens release 1 only on
+deployDay in UTC. Before it asks for the password, it checks that every batch's records encode to plan.json's call
+data and reads everything release 1 publishes again (common.scan_published)."""
 from __future__ import annotations
 
 import argparse
@@ -44,8 +50,9 @@ if not __debug__:
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from common import (CREATE2_DEPLOYER, CREATE2_DEPLOYER_CODEHASH, TX_GAS_CAP, Config, Rpc, RpcError,  # noqa: E402
-                    call_data, checksum, explain_revert, hx, k256, load_json, need, predict, r_is_publisher,
-                    r_listed, r_owner, r_release, r_subjects, r_uint, sel, unhex)
+                    build_problems, call_data, checksum, explain_revert, hx, k256, load_json, need, predict,
+                    r_is_publisher, r_listed, r_owner, r_release, r_subjects, r_uint, scan_published, sel,
+                    toolkit_check, unhex)
 from eth_abi import encode  # noqa: E402
 
 GWEI = 10**9
@@ -74,6 +81,13 @@ class Run:
         need(self.plan["address"] == self.reg and self.plan["owner"] == cfg.owner and self.plan["publisher"] == cfg.publisher
              and self.prep["registry"] == self.reg, "plan.json, prepare.json and mainnet.json name different registries "
                                                      "or keys: run prepare_mainnet.py again")
+        problems = build_problems(cfg, cfg.work, self.prep)
+        need(not problems, "; ".join(problems) + ": run prepare_mainnet.py again")
+        # The toolkit as pinned, and as prepare.json recorded it: it made the registrations and the token index.
+        self.toolkit = toolkit_check(cfg)
+        need({k: self.toolkit[k] for k in ("commit", "distSha256")}
+             == {k: (self.prep.get("toolkit") or {}).get(k) for k in ("commit", "distSha256")},
+             "the toolkit is not the one prepare.json was made with: run prepare_mainnet.py again")
         self.by_path = {r["path"]: r for r in self.plan["records"]}
 
     # --- the checks that need no key
@@ -84,6 +98,7 @@ class Run:
     def check_chain(self):
         cid = self.rpc.chain_id()
         need(cid == self.cfg.chain_id, f"the endpoint serves chain {cid}, not {self.cfg.chain_id}")
+        need(cid == 1 or self.rpc.is_anvil(), f"chain {cid}: release 1 goes to Ethereum mainnet, chain 1")
         need(hx(k256(self.rpc.code(CREATE2_DEPLOYER))) == CREATE2_DEPLOYER_CODEHASH,
              "the CREATE2 deployer's code is not the canonical one")
         need(self.rpc.code(self.cfg.owner), f"the owner {self.cfg.owner} has no code: not a deployed Safe")
@@ -303,17 +318,32 @@ class Run:
                 warned = time.time()
             time.sleep(20)
 
+    def day_gate(self, anvil: bool, today: str) -> bool:
+        """Off an Anvil fork, stops on a preview (a prepare.json without "preview": false counts as one) and on a
+        lineage other than fresh. True when the deployment and openRelease must wait: off a fork, today in UTC is not
+        the deploy day the declaration names. A run that resumes after openRelease goes on."""
+        if self.prep.get("preview", True):
+            need(anvil, f"prepare.json is a preview for deployDay {self.prep.get('deployDay')}, made on "
+                        f"{self.prep.get('preparedOn')}: run prepare_mainnet.py again on the day of the deployment")
+        need(self.prep.get("lineage") == "fresh" or anvil,
+             f"prepare.json has lineage {self.prep.get('lineage')!r}: release 1 is fresh")
+        return self.prep.get("deployDay") != today and not anvil
+
     def run(self, keystore: pathlib.Path, from_stdin: bool):
         creation = self.check_chain()
         today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
-        if self.prep.get("preview"):
-            need("anvil" in self.rpc.client_version().lower(),
-                 f"prepare.json is a preview for deployDay {self.prep['deployDay']}, made on {self.prep['preparedOn']}: "
-                 f"run prepare_mainnet.py again on the day of the deployment")
-        if self.prep.get("deployDay", today) != today:
-            say(f"the registry declaration takes effect on {self.prep['deployDay']}; today in UTC is {today}")
+        late = self.day_gate(self.rpc.is_anvil(), today)
         say(f"chain {self.cfg.chain_id}; registry {self.reg}; owner Safe {self.cfg.owner}; publisher {self.cfg.publisher}")
         say(f"plan.json sha256 {self.plan_sha}: {self.plan['recordCount']} records in {len(self.plan['batches'])} batches")
+        # What is sent is what plan.json holds: every batch encodes to plan.json's call data.
+        from plan_mainnet import publish_data
+        for b in self.plan["batches"]:
+            need(publish_data([self.by_path[p] for p in b["paths"]]) == b["data"],
+                 f"batch {b['part']}: its records do not encode to plan.json's call data")
+        # The last gate before the key: nothing the release publishes names Sepolia or the repository on GitHub.
+        scan = scan_published(self.cfg.work, self.prep.get("lineage") == "fresh")
+        need(not scan["hits"] and not scan["missing"], f"the published files: {scan['hits'][:3]} {scan['missing']}")
+        say(f"{scan['items']:,} published items read again: none names Sepolia or the repository on GitHub")
         self.settle()
         st = self.registry_state()
         if st.get("sealed"):
@@ -321,7 +351,11 @@ class Run:
             return self.summary()
         self.unlock(keystore, from_stdin)
         self.wait_funds(st)
+        stale = (f"the build is for deployDay {self.prep.get('deployDay')} and today in UTC is {today}: run "
+                 f"prepare_mainnet.py again today (the registry's address and the Safe transaction stay the same), "
+                 f"then this again")
         if not st["deployed"]:
+            need(not late, stale)
             data = hx(unhex(self.cfg.salt) + creation + encode(["address"], [self.cfg.owner]))
             est = self.estimate(CREATE2_DEPLOYER, data)
             self.send("deploy", CREATE2_DEPLOYER, data, min(TX_GAS_CAP, est + est // 5))
@@ -331,7 +365,9 @@ class Run:
         if not (st["registrationsComplete"] and st["publisher"]):
             say("NOW SIGN THE SAFE TRANSACTION. In Safe{Wallet}, open the Safe " + self.cfg.owner
                 + ", Apps, Transaction Builder, and drop in the file " + str(self.cfg.work / "safe-tx-builder.json")
-                + ". It has 22 calls to " + self.reg + ". Sign and execute it. This window waits and goes on by itself.")
+                + ". It has 22 calls to " + self.reg + ". Before signing, check that Safe{Wallet} shows the Safe "
+                + "transaction hash " + self.safe_tx_hash_now() + ". Sign and execute it. This window waits and goes "
+                + "on by itself.")
             last = 0.0
             while not (st["registrationsComplete"] and st["publisher"]):
                 if st["publisher"] and not st["registrationsComplete"]:
@@ -345,6 +381,7 @@ class Run:
                 st = self.registry_state()
             say("the Safe transaction is in: 21 registrations, and the key is a publisher")
         if not st["releaseCount"]:
+            need(not late, stale)
             est = self.estimate(self.reg, self.plan["openRelease"])
             self.send("openRelease", self.reg, self.plan["openRelease"], min(TX_GAS_CAP, est + est // 5))
             st = self.registry_state()
@@ -364,6 +401,18 @@ class Run:
         need(st.get("sealed") and st["recordCount"] == self.plan["recordCount"], "release 1 is not sealed after the seal")
         say(f"release 1 sealed with {st['recordCount']} records")
         self.summary()
+
+    def safe_tx_hash_now(self) -> str:
+        """The hash of the Safe transaction in safe-tx-builder.json at the Safe's nonce now."""
+        from prepare_mainnet import multisend_data, safe_tx_hash
+        sb = (self.cfg.work / "safe-tx-builder.json").read_bytes()
+        need(hashlib.sha256(sb).hexdigest() == self.prep["safeTxBuilderSha256"],
+             "safe-tx-builder.json is not the file prepare.json names")
+        ms = multisend_data(json.loads(sb)["transactions"])
+        need(hx(k256(unhex(ms))) == self.prep["multiSendDataKeccak"], "the Safe batch does not encode as prepare.json's")
+        nonce = int.from_bytes(self.rpc.call(self.cfg.owner, hx(sel("nonce()")))[-32:], "big")
+        h = safe_tx_hash(self.cfg.chain_id, self.cfg.owner, self.prep["safe"]["multiSendCallOnly"], ms, 1, nonce)
+        return f"{h} (Safe nonce {nonce})"
 
     def publish(self, step: str, recs: list[dict]):
         from plan_mainnet import publish_data

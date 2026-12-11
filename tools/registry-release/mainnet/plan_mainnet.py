@@ -16,8 +16,13 @@ December 2026, each of the 47 batches used 1.3% to 2.4% less gas than the model 
 publish_mainnet.py estimates every batch on the chain before sending it and splits one that is over the target,
 so the model only sets the starting sizes.
 
-Writes <work>/plan/: manifest.json (the bytes to pin), plan.json (header, records, batches, calldata), and prints
-plan.json's SHA-256, which publish_mainnet.py shows before it asks for the password."""
+It stops unless the build is for mainnet.json's lineage and deployDay and was made with the toolkit as it is now,
+and, with lineage "fresh", unless the release label, the manifest, plan.json and the file index name no Sepolia
+(common.TESTNET); none may name the Museum repository on GitHub.
+
+Writes <work>/plan/: manifest.json (the bytes to pin), plan.json (header, records, batches, calldata, the lineage,
+deployDay, declarationAt and the toolkit's commit and dist hash), and prints plan.json's SHA-256, which
+publish_mainnet.py shows before it asks for the password."""
 from __future__ import annotations
 
 import argparse
@@ -33,7 +38,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import unixfs  # noqa: E402
 from common import (JCS_ID, RECORD, RELEASE_INPUT, SEPOLIA_REGISTRY, Config, call_data, cid_text, hx, k256,  # noqa: E402
-                    load_json, need, unhex, write_json)
+                    load_json, need, published_problem, toolkit_info, unhex, write_json)
 
 RELEASE = 1
 MAX_LABEL = 256
@@ -123,6 +128,11 @@ def main():
     print(t.stdout.strip() or t.stderr.strip())
     need(t.returncode == 0, "the token map did not build")
     need(src.get("lineage", "migration") == cfg.lineage, "the build was made with another lineage: build again")
+    need(src.get("declarationAt") == f"{cfg.deploy_day}T00:00:00Z" and src.get("deployDay") == cfg.deploy_day,
+         f"the build is for deployDay {src.get('deployDay')}, not mainnet.json's {cfg.deploy_day}: build again")
+    toolkit = toolkit_info(cfg.toolkit)
+    need({k: toolkit[k] for k in ("commit", "distSha256")} == {k: (src.get("toolkit") or {}).get(k) for k in ("commit", "distSha256")},
+         "the build was made with another toolkit: build again")
     manifest = {"kind": "6529-provenance release manifest v1", "registry": cfg.caip_registry,
                 "predecessor": SEPOLIA_REGISTRY, "profile": "PRV_PROFILE_V1.3", "catalog": src["catalogId"],
                 "museum_commit": commit, "root_cid": cid_text(root_cid), "records": rows,
@@ -143,13 +153,19 @@ def main():
         bt["calldataBytes"] = (len(bt["data"]) - 2) // 2
     plan = {"chainId": cfg.chain_id, "registry": cfg.caip_registry, "address": cfg.registry, "owner": cfg.owner,
             "publisher": cfg.publisher, "release": RELEASE, "firstSequence": 1, "museumCommit": commit,
-            "catalogId": src["catalogId"], "label": label,
+            "catalogId": src["catalogId"], "label": label, "lineage": cfg.lineage, "deployDay": cfg.deploy_day,
+            "declarationAt": src["declarationAt"], "toolkit": toolkit,
             "manifestDigest": hx(k256(mjcs)), "manifestCid": cid_text(m_cid), "manifestBytes": len(mjcs),
             "manifestSha256": hashlib.sha256(mjcs).hexdigest(),
             "rootCid": cid_text(root_cid), "rootBytes": len(root_bytes), "rootSha256": hashlib.sha256(root_bytes).hexdigest(),
             "openRelease": open_release, "seal": seal_data(len(records)), "recordCount": len(records),
             "targetGas": cfg.target_gas, "records": records, "batches": batches}
     pb = json.dumps(plan, indent=1).encode()
+    # What goes on chain and to IPFS names neither Sepolia (lineage fresh) nor the Museum repository on GitHub.
+    for name, text in (("the release label", label), ("manifest.json", mjcs.decode("utf8")),
+                       ("plan.json", pb.decode("utf8")), ("the file index", root_bytes.decode("utf8"))):
+        why = published_problem(text, cfg.lineage == "fresh")
+        need(not why, f"{name} {why}")
     (plan_dir / "plan.json").write_bytes(pb)
     sizes = [b["records"] for b in batches]
     print(f"plan: release {RELEASE} of {cfg.caip_registry}: {len(records)} records in {len(batches)} publish "
