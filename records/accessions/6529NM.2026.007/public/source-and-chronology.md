@@ -32,7 +32,7 @@
 | 8 December 2026, 12:13 UTC | HugoFaz delivers to the Museum Wave a record of RAW DAO and of the collection, built with Hugo Faz as witness, organiser and reviewer (serial 1746785). |
 | 9 December 2026, 14:41 UTC | Shane Lavalette, a co-founder of Assembly, writes in the Wave that much of the collection came from RAW's dissolution (serial 1750685). |
 | 9 December 2026 | The Museum checks Hugo Faz's record against the chain and Snapshot. |
-| 10 December 2026 | The record's repository corrects the essay at commit 32b9f32 in the places the Museum's check listed, though one sentence still gives the earlier count of contributors. A message in the Museum Wave announces the corrections at 22:37 UTC (serial 1756524). |
+| 10 December 2026 | The record is corrected at commit 32b9f324… in the places the Museum's check listed, though one sentence still gives the earlier count of contributors. A message in the Museum Wave announces the corrections at 22:37 UTC (serial 1756524). |
 | 11 December 2026 | The Museum checks the corrections against the chain and Snapshot. |
 
 ## Sources

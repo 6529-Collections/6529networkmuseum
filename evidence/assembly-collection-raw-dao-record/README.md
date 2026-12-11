@@ -5,8 +5,8 @@ accession 6529NM.2026.007. It gives each work's entry to RAW's vault, its price,
 its exit and its path to the Museum, and every RAW DAO Snapshot vote. Hugo Faz (HugoFaz in the 6529 network), a
 member of RAW DAO who took part in building the collection, made it as witness, organiser and reviewer, from the
 Ethereum chain, Snapshot and dated public texts. He delivered it in the Museum Wave on 8 December 2026. On
-10 December the record's repository corrected the essay at commit `32b9f32` in the places the Museum's verification
-listed, though one sentence of its summary still gives the earlier count of contributors.
+10 December the record was corrected at commit `32b9f324…` in the places the Museum's verification listed, though
+one sentence of its summary still gives the earlier count of contributors.
 
 The package keeps the record byte for byte as delivered and as corrected, the Wave drops that delivered, answered and
 corrected it, and the Museum's verification of both against the chain, Snapshot and Fingerprints DAO's website.
@@ -110,7 +110,7 @@ transfer of one of the 160 tokens, or a later transaction of `0x0371A2B8…`, ad
 The register's 506 transaction references, the 1,028 votes, the amounts of the 50 seller payments behind the prices,
 and the path of each of the 160 works from mint to the Museum all match. 130 of the 160 works left the RAW Main Vault,
 and the other 30 never entered it. Where a figure in the record's essay as delivered differs from the chain or
-Snapshot, `verification/verification.md` lists it. Commit `32b9f32` corrects those places, and the corrected figures
+Snapshot, `verification/verification.md` lists it. Commit `32b9f324…` corrects those places, and the corrected figures
 match the chain and Snapshot. One sentence of the essay's summary still gives some 190 contributors, where the chain
 gives 635 wallets; the verification notes it.
 

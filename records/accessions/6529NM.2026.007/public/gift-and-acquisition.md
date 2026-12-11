@@ -65,7 +65,7 @@ Each work's entry gives its own history, from its first owner to the Museum.
 
 This account rests on the chain, on Snapshot, and on a record of RAW DAO built from them and from RAW's public texts. Hugo Faz (HugoFaz), a member of RAW DAO who took part in building the collection, was its witness, organiser and reviewer, and delivered it in the Museum Wave on 8 December 2026. The Museum keeps a copy and checked it against the chain and Snapshot. Every transaction its register names, all 1,028 votes, the amounts of the fifty seller payments behind its prices and the path of each of the 160 works match. Three of those payments went through a Disperse contract called by the wallet the register names, and the verification gives them apart. Where the essay's figures differ from the chain, the Museum gives the chain's figure, and the [verification](../../../../evidence/assembly-collection-raw-dao-record/verification/verification.md) lists each place.
 
-In the record as delivered, the essay differed from the chain or Snapshot in eight places. The record's repository corrected them at commit 32b9f32 on 10 December 2026, though one sentence of its summary still gives some 190 contributors where the chain gives 635 addresses. It also gave the sources that tie the treasury's address to Fingerprints DAO. The Museum keeps the [corrected record](../../../../evidence/assembly-collection-raw-dao-record/record/32b9f324db21ab1a94378c4a1226cbb1c641518e/README.md) beside the first and checked each new figure against the chain and Snapshot.
+In the record as delivered, the essay differed from the chain or Snapshot in eight places. The record was corrected at commit 32b9f324… on 10 December 2026, though one sentence of its summary still gives some 190 contributors where the chain gives 635 addresses. The corrected essay also gives the sources that tie the treasury's address to Fingerprints DAO. The Museum keeps the [corrected record](../../../../evidence/assembly-collection-raw-dao-record/record/32b9f324db21ab1a94378c4a1226cbb1c641518e/README.md) beside the first and checked each new figure against the chain and Snapshot.
 
 Open points:
 
@@ -82,6 +82,6 @@ Record: RAW Main Vault `0xF9FF406304e9075d93A2328cE4550b87e0757A10`; selling add
 
 Published by the 6529 Network Museum, version 1, 29 November 2026. Version 2, 9 December 2026, adds the history of RAW DAO and of the sale to Assembly, from the chain, Snapshot and Hugo Faz's record. Research to 29 November 2026, and 9 December 2026 for version 2. The Museum retitled the text on 7 December 2026; its earlier title was “A Gift of the Assembly Collection.”
 
-Version 3, 11 December 2026, names Fingerprints DAO's treasury and its share of RAW's tokens and payouts, gives what the chain shows of the 253 ETH, and cites the record as corrected at commit 32b9f32. Research to 11 December 2026 for version 3.
+Version 3, 11 December 2026, names Fingerprints DAO's treasury and its share of RAW's tokens and payouts, gives what the chain shows of the 253 ETH, and cites the record at commit 32b9f324…, as corrected on 10 December 2026. Research to 11 December 2026 for version 3.
 
 Suggested citation: 6529 Network Museum, “The Assembly Collection: 160 photographic works,” version 3, 11 December 2026.

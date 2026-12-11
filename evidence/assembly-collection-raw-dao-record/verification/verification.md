@@ -201,8 +201,8 @@ proposal texts and Fingerprints' website at 00:19:15 to 00:19:16 UTC and kept th
 | 8. Twelve unsolicited tokens, rows S9 to S12 of `data/spam-airdrops.csv` | Confirmed: each row's transaction, contract, token and time. In S10 to S12 the `from` column gives the transfer's `from`, which is not the transaction's sender. |
 | The 0.524131 ETH of 29 January 2025 | Confirmed: `0x854be6cc…`, from `0x045792BB…` at 18:42:59 UTC. |
 
-One sentence of discrepancy 7 is unchanged at `32b9f324…`. The essay's summary, line 336 of `essay.md`, still says
-that the attempt "was funded by the fractional sale of a single photograph to some 190 contributors". Lines 40, 55
+One sentence that discrepancy 7 covers is unchanged at `32b9f324…`. The essay's summary, line 336 of `essay.md`, still
+says that the attempt "was funded by the fractional sale of a single photograph to some 190 contributors". Lines 40, 55
 and 100 give the PartyBid's 635 wallets, as the chain does.
 
 ### Fingerprints DAO's treasury
