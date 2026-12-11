@@ -37,7 +37,7 @@ if not __debug__:
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import unixfs  # noqa: E402
-from common import Config, hx, load_json, need, write_json  # noqa: E402
+from common import Config, hx, load_json, need, toolkit_check, write_json  # noqa: E402
 
 GATEWAY = "https://media.6529.io/ipfs/"
 
@@ -117,6 +117,7 @@ def main():
     ap.add_argument("--gateway-check", action="store_true")
     a = ap.parse_args()
     cfg = Config(a.config)
+    toolkit_check(cfg)   # the toolkit's profile.json and rfc8785 make the registration documents
     S = pathlib.Path(a.sepolia_folder)
     build, plan_dir = cfg.work / "build", cfg.work / "plan"
     plan = load_json(plan_dir / "plan.json")

@@ -14,7 +14,8 @@ check below, removed from its script, fails a test here:
   openRelease, again after the password, for openRelease again after the wait for the Safe transaction, and before
   each signature after the wait for fees; the row logged before each broadcast, which settle finds; the password
   prompt without a terminal; and verify's toolkit pin;
-- pins: each payload against plan.json, the registration documents no pin record covers, and cited folders.
+- pins: the toolkit pin, each payload against plan.json, the registration documents no pin record covers, and cited
+  folders.
 
 The local gateway's cases run gateway_mainnet.mjs with Node and a stand-in toolkit; the rehearsal's cover its output
 folder and how it ends its processes.
@@ -395,6 +396,14 @@ class Unlocked(Exception):
     """Raised where publish would ask for the password: every check before the key passed."""
 
 
+class Signed(Exception):
+    """Raised where publish would sign a transaction."""
+
+
+class PasswordUsed(Exception):
+    """Raised where publish would open the keystore with the password it read."""
+
+
 class Publish(unittest.TestCase):
     def setUp(self):
         self.p = Pipeline().make()
@@ -495,7 +504,8 @@ class Publish(unittest.TestCase):
         estimate.assert_not_called()
 
     def test_the_day_again_after_the_wait_for_fees(self):
-        self.unlock.side_effect = None   # the password is given on the deploy day
+        def unlock(run, keystore, from_stdin):   # the password is given on the deploy day
+            run.acct = types.SimpleNamespace(sign_transaction=mock.Mock(side_effect=Signed))
 
         def fees(run):
             self.clock["today"] = LATER   # the base fee stayed above maxFeeGwei past midnight
@@ -504,9 +514,13 @@ class Publish(unittest.TestCase):
                             ("openRelease", {"deployed": True, "registrationsComplete": True, "publisher": True,
                                              "releaseCount": 0})):
             self.clock["today"] = TODAY
-            with mock.patch.object(pm.Run, "estimate", lambda run, to, data: 100_000), \
+            with mock.patch.object(pm.Run, "unlock", unlock), \
+                    mock.patch.object(pm.Run, "estimate", lambda run, to, data: 100_000), \
                     mock.patch.object(pm.Run, "fees", fees), self.assertRaises(SystemExit) as e:
-                self.run_with(state)
+                try:
+                    self.run_with(state)
+                except Signed:
+                    self.fail(f"{step} was signed after midnight")
             self.assertIn(f"{step}: the build is for deployDay {TODAY} and today in UTC is {LATER}",
                           str(e.exception.code))
             self.assertIn("nothing was sent", str(e.exception.code))
@@ -650,9 +664,16 @@ class Unlock(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         ks = pathlib.Path(tmp.name) / "keystore.json"
         ks.write_text("{}", encoding="utf8")
-        with mock.patch.object(pm.getpass, "getpass", no_terminal), self.assertRaises(SystemExit) as e:
-            pm.Run.unlock(types.SimpleNamespace(), ks, False)
+        from eth_account import Account
+        with mock.patch.object(pm.getpass, "getpass", no_terminal), \
+                mock.patch.object(Account, "decrypt", mock.Mock(side_effect=PasswordUsed)) as decrypt, \
+                self.assertRaises(SystemExit) as e:
+            try:
+                pm.Run.unlock(types.SimpleNamespace(), ks, False)
+            except PasswordUsed:
+                self.fail("the echoed password was used")
         self.assertIn("run this in an interactive terminal", str(e.exception.code))
+        decrypt.assert_not_called()
 
 
 class Verify(unittest.TestCase):
@@ -793,18 +814,27 @@ class Pins(unittest.TestCase):
         prof["canonicalizations"] = [{"literal": "RFC8785_JCS", "spec": "docs/jcs.md",
                                       "specCid": unixfs.cid_text(unixfs.raw_cid(b"# JCS" + bytes([10])))}]
         (tk / "profile" / "profile.json").write_text(json.dumps(prof), encoding="utf8")
+        # committed and tagged as the pin, so the toolkit is still the pinned one
+        g.git(tk, "add", "-A")
+        g.git(tk, "commit", "-q", "-m", "documents")
+        g.git(tk, "tag", "-f", "v9.9.9")
+        cm.TOOLKIT_PIN["commit"] = g.git(tk, "rev-parse", "HEAD")   # the Fixture's pin, restored by close()
         return prof
 
-    def pins(self) -> dict:
-        """pins_mainnet.py on the fixture, with an empty files build and the pin records under S; its pin list."""
+    def run_pins(self) -> tuple[int, str]:
+        """pins_mainnet.py on the fixture, with an empty files build and the pin records under S."""
         import pins_mainnet as pins
         fb = self.p.f.dir / "files-build"
         fb.mkdir(exist_ok=True)
         cm.write_json(fb / "files.json", {})
         self.p.f.write_config(**{**self.p.f.raw, "filesBuild": "files-build"})
         (self.p.f.dir / "S").mkdir(exist_ok=True)
-        code, out = self.p.call(pins.main, ["pins_mainnet.py", "--config", str(self.p.f.cfg_path),
-                                            "--sepolia-folder", str(self.p.f.dir / "S")])
+        return self.p.call(pins.main, ["pins_mainnet.py", "--config", str(self.p.f.cfg_path),
+                                       "--sepolia-folder", str(self.p.f.dir / "S")])
+
+    def pins(self) -> dict:
+        """run_pins, which must end well; its pin list."""
+        code, out = self.run_pins()
         self.assertEqual(code, 0, out)
         return cm.load_json(self.p.work / "pins" / "pin-list.json")
 
@@ -829,6 +859,14 @@ class Pins(unittest.TestCase):
             pins.registration_documents(self.p.f.dir / "toolkit", prof, set(), g.jcs,
                                         self.p.work / "pins" / "registration")
         self.assertIn("RFC8785_JCS: the toolkit's bytes do not give", str(e.exception.code))
+
+    def test_a_pin_list_from_a_toolkit_other_than_the_pinned_one(self):
+        self.toolkit_documents()
+        (self.p.f.dir / "toolkit" / "dist" / "index.js").write_bytes(b"export const other = 1;" + bytes([10]))
+        code, out = self.run_pins()
+        self.assertEqual(code, 1, out)
+        self.assertIn("the toolkit's dist/ hashes to", out)
+        self.assertFalse((self.p.work / "pins" / "pin-list.json").exists())
 
     def test_cited_folders_are_not_listed_as_uncovered(self):
         self.toolkit_documents()

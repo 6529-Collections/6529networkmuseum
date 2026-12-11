@@ -238,8 +238,9 @@ each run:
 
 ## Pins
 
-`pins_mainnet.py` lists what release 1 needs on 6529 IPFS that no pin record of the Sepolia releases covers. For
-the release 1 build of 11 December 2026 that is 3,689 items, 18,015,197 bytes:
+`pins_mainnet.py` lists what release 1 needs on 6529 IPFS that no pin record of the Sepolia releases covers. It
+stops unless the toolkit is the pinned one, since the toolkit's profile makes the registration documents. For the
+release 1 build of 11 December 2026 that is 3,689 items, 18,015,197 bytes:
 
 - the 3,676 payloads, 16,746,391 bytes; every payload is new, since each names profile V1.3 and the mainnet
   registry;
@@ -303,7 +304,8 @@ a toolkit checkout whose `git status` fails. The rest cover the report on the fi
   transaction, and before each signature after the wait for fees, with no second broadcast after midnight;
 - in publish: the row each transaction gets before its broadcast, which the next run finds, a password prompt
   without a terminal, and `verify` from a toolkit other than the pinned one;
-- in the pin list: payloads against `plan.json`, the registration documents no pin record covers, and cited folders.
+- in the pin list: the toolkit pin, payloads against `plan.json`, the registration documents no pin record covers,
+  and cited folders.
 
 The local gateway's cases need Node: the gateway serves a payload as it read it at its start, and a listed file over
 1 MiB only under its own CID. The rehearsal's cases cover its output folder and how it ends the publisher and Anvil.
