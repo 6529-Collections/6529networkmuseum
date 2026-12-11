@@ -371,7 +371,7 @@ class EvidenceGate(unittest.TestCase):
 
 
 class PublishedText(unittest.TestCase):
-    """common.TESTNET and published_problem, and the scan of what release 1 publishes."""
+    """common.TESTNET and published_problem, and the scan of what release 1 writes itself."""
 
     def test_testnet_matches(self):
         for text in ("Sepolia", "on SEPOLIA", "eip155:11155111:0x01", '{"sepolia":1}', "chain 0xaa36a7",
@@ -385,6 +385,13 @@ class PublishedText(unittest.TestCase):
                      "github.com/6529-Collections/6529network\u200dmuseum"):
             self.assertIsNotNone(cm.published_problem(text), repr(text))
         self.assertIsNone(cm.published_problem("100% of the 6529 records, 50%25 off"))
+
+    def test_isolates_joiners_marks_and_variation_selectors(self):
+        # Code points by number: a literal invisible character in this file would be invisible in review too.
+        for cp in (0x2066, 0x2067, 0x2068, 0x2069, 0x034F, 0x061C, 0xFE00, 0xFE0F, 0xE0100, 0xE01EF):
+            self.assertIsNotNone(cm.published_problem("Sep" + chr(cp) + "olia"), hex(cp))
+        # a full-width S, percent-encoded as UTF-8: decoded, then folded
+        self.assertIsNotNone(cm.published_problem("%EF%BC%B3epolia"))
 
     def test_hex_with_the_chain_id_inside_is_not_a_match(self):
         for text in ("0x" + "ab" * 10 + "11155111" + "cd" * 10, "0x00aa36a7ff", "a11155111"):
@@ -500,6 +507,19 @@ class DayLineageToolkit(unittest.TestCase):
         (self.f.dir / "toolkit" / "profile" / "tools" / "check.py").write_bytes(b"ROOT = 1\n")
         with self.assertRaises(SystemExit) as e:
             cm.toolkit_check(self.cfg)
+        self.assertIn("has changes", str(e.exception.code))
+
+    def test_a_failing_git_status_is_not_a_clean_tree(self):
+        real = subprocess.run
+
+        def run(cmd, *a, **k):
+            if cmd[:1] == ["git"] and "status" in cmd:
+                return subprocess.CompletedProcess(cmd, 128, "", "fatal: a stand-in failure")
+            return real(cmd, *a, **k)
+        with mock.patch.object(cm.subprocess, "run", run):
+            self.assertFalse(cm.toolkit_info(self.f.dir / "toolkit")["clean"])
+            with self.assertRaises(SystemExit) as e:
+                cm.toolkit_check(self.cfg)
         self.assertIn("has changes", str(e.exception.code))
 
     def test_the_committed_pin(self):

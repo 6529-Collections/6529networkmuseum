@@ -3,11 +3,13 @@ removed from its script, fails a test here:
 
 - plan: the build's deploy day and toolkit, and the scan of the label, manifest, plan.json and file index;
 - prepare: the tie between mainnet.json and a build it did not make (--skip-build), the plan's toolkit and address,
-  the registrations digest, the Safe batch scan, the last scan, the chain, and the owner Safe's singleton; and that
-  it reads the chain before it writes the Safe file, and leaves no prepare.json when it stops;
-- publish: chain 1, a preview, every batch against plan.json's call data, the scan before the password, and the
-  deploy day before the password, for the deployment and for openRelease, and again after the password and after
-  the wait for the Safe.
+  the registrations digest, the Safe batch scan, the last scan, the endpoint's chain and chain 1, and on the chain the
+  owner's code, its Safe version, its singleton and MultiSendCallOnly's code; and that it reads the chain before it
+  writes the Safe file, and leaves no prepare.json when it stops;
+- publish: the endpoint's chain and chain 1, the CREATE2 deployer's code, the owner's code, the init code hash
+  against prepare.json, a preview, every batch against plan.json's call data, the scan before the password, and the
+  deploy day before the password, for the deployment and for openRelease, again after the password, and for
+  openRelease again after the wait for the Safe transaction.
 
 The chain is a stub (StubRpc) that answers the reads these scripts make. The provenance build, the toolkit's
 bootstrap.py and its token index are stand-ins, and the stand-in toolkit is test_mainnet_gates.Fixture's.
@@ -64,8 +66,10 @@ def digest(calls: list[dict]) -> str:
 class StubRpc:
     """The chain as prepare and publish read it."""
 
-    def __init__(self, owner: str, chain: int = 1, anvil: bool = False, singleton: str = SINGLETON):
+    def __init__(self, owner: str, chain: int = 1, anvil: bool = False, singleton: str = SINGLETON,
+                 version: str = "1.5.0"):
         self.chain, self.anvil, self.owner, self.singleton = chain, anvil, owner.lower(), singleton
+        self.version = version
         self.codes = {**CODE, self.owner: b"proxy code"}
 
     def chain_id(self) -> int:
@@ -86,7 +90,7 @@ class StubRpc:
     def call(self, to: str, data: str, frm: str | None = None, block="latest") -> bytes:
         s = data[:10]
         if s == cm.hx(cm.sel("VERSION()")):
-            return encode(["string"], ["1.5.0"])
+            return encode(["string"], [self.version])
         if s == cm.hx(cm.sel("nonce()")):
             return encode(["uint256"], [0])
         if s == cm.hx(cm.sel("getThreshold()")):
@@ -268,6 +272,23 @@ class Prepare(unittest.TestCase):
         rpc.codes[SINGLETON.lower()] = b"other code"
         self.stops_and_leaves(self.p.prepare(rpc=rpc), "is not a canonical Safe 1.5.0 singleton with its code")
 
+    def test_a_multisend_without_its_code(self):
+        # MultiSendCallOnly is the delegatecall target of the transaction the owner signs.
+        rpc = StubRpc(self.p.cfg().owner)
+        rpc.codes[MULTISEND.lower()] = b"other code"
+        self.stops_and_leaves(self.p.prepare(rpc=rpc),
+                              f"MultiSendCallOnly 1.5.0 at {MULTISEND} does not hold the code safe-deployments names")
+
+    def test_an_owner_without_code(self):
+        owner = self.p.cfg().owner
+        rpc = StubRpc(owner)
+        rpc.codes[owner.lower()] = b""
+        self.stops_and_leaves(self.p.prepare(rpc=rpc), f"the owner {owner} holds no code on chain 1: not a Safe")
+
+    def test_a_safe_version_the_script_does_not_know(self):
+        self.stops_and_leaves(self.p.prepare(rpc=StubRpc(self.p.cfg().owner, version="1.3.0")),
+                              "the owner Safe is version 1.3.0, which this script does not know")
+
     def test_an_endpoint_on_another_chain(self):
         self.stops_and_leaves(self.p.prepare(rpc=StubRpc(self.p.cfg().owner, chain=5)), "the endpoint is not chain 1")
 
@@ -311,13 +332,21 @@ class Publish(unittest.TestCase):
     def tearDown(self):
         self.p.close()
 
-    def run_with(self, state: dict, rpc: StubRpc | None = None, today: str | None = None, chain: int | None = None):
+    def run_with(self, state: dict, rpc: StubRpc | None = None, today: str | None = None, chain: int | None = None,
+                 prep: dict | None = None):
         run = pm.Run(self.p.cfg(), rpc or self.p.rpc)
         if chain:
             run.cfg.chain_id = chain   # after the checks of the build, which name chain 1
+        run.prep.update(prep or {})   # after the checks of prepare.json against the build and plan
         with mock.patch.object(pm.Run, "registry_state", lambda self: dict(state)), \
                 contextlib.redirect_stdout(io.StringIO()):
             run.run(pathlib.Path("unused-keystore"), False, today)
+
+    def stops_before_the_password(self, expect: str, **kw):
+        with self.assertRaises(SystemExit) as e:
+            self.run_with({"deployed": False}, **kw)
+        self.assertIn(expect, str(e.exception.code))
+        self.unlock.assert_not_called()
 
     def test_a_good_run_reaches_the_password(self):
         with self.assertRaises(Unlocked):
@@ -340,8 +369,32 @@ class Publish(unittest.TestCase):
             self.run_with({"deployed": True, "releaseCount": 1, "sealed": False}, today=LATER)
 
     def test_open_release_checks_the_day_again_after_the_safe_wait(self):
+        self.unlock.side_effect = None   # the password is given on the deploy day
+        states = iter([{"deployed": True, "registrationsComplete": False, "publisher": False, "registered": 0,
+                        "releaseCount": 0},
+                       {"deployed": True, "registrationsComplete": True, "publisher": True, "registered": 21,
+                        "releaseCount": 0}])
+
+        def state(run):
+            st = next(states)
+            if st["registrationsComplete"]:
+                self.clock["today"] = LATER   # the owner signed the Safe transaction after midnight
+            return st
+        estimate = mock.Mock()
+        run = pm.Run(self.p.cfg(), self.p.rpc)
+        with mock.patch.object(pm.Run, "registry_state", state), mock.patch.object(pm.Run, "estimate", estimate), \
+                mock.patch.object(pm.time, "sleep", lambda s: None), contextlib.redirect_stdout(io.StringIO()), \
+                self.assertRaises(SystemExit) as e:
+            run.run(pathlib.Path("unused-keystore"), False)
+        self.assertIn(f"openRelease: the build is for deployDay {TODAY} and today in UTC is {LATER}",
+                      str(e.exception.code))
+        self.unlock.assert_called_once()
+        estimate.assert_not_called()
+        self.assertRaises(StopIteration, next, states)   # the wait read the chain until the Safe transaction was in
+
+    def test_open_release_checks_the_day_again_after_the_password(self):
         def unlock(keystore, from_stdin):
-            self.clock["today"] = LATER   # the wait for the owner's signature passed midnight
+            self.clock["today"] = LATER   # the password prompt stayed open past midnight
         self.unlock.side_effect = unlock
         estimate = mock.Mock()
         with mock.patch.object(pm.Run, "estimate", estimate), self.assertRaises(SystemExit) as e:
@@ -390,6 +443,25 @@ class Publish(unittest.TestCase):
             self.run_with({"deployed": False})
         self.assertIn("the published files", str(e.exception.code))
         self.unlock.assert_not_called()
+
+    def test_an_endpoint_on_another_chain(self):
+        self.stops_before_the_password("the endpoint serves chain 5, not 1",
+                                       rpc=StubRpc(self.p.cfg().owner, chain=5))
+
+    def test_a_create2_deployer_with_other_code(self):
+        rpc = StubRpc(self.p.cfg().owner)
+        rpc.codes[cm.CREATE2_DEPLOYER.lower()] = b"other code"
+        self.stops_before_the_password("the CREATE2 deployer's code is not the canonical one", rpc=rpc)
+
+    def test_an_owner_without_code(self):
+        owner = self.p.cfg().owner
+        rpc = StubRpc(owner)
+        rpc.codes[owner.lower()] = b""
+        self.stops_before_the_password(f"the owner {owner} has no code: not a deployed Safe", rpc=rpc)
+
+    def test_an_init_code_hash_other_than_prepare_json_s(self):
+        self.stops_before_the_password("the init code hash is not prepare.json's",
+                                       prep={"initCodeHash": "0x" + "00" * 32})
 
     def test_chain_1_or_anvil(self):
         owner = self.p.cfg().owner

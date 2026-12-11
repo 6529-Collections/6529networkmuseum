@@ -260,9 +260,10 @@ repository of source records. Each of these build cases stops and leaves the las
 - a label naming Sepolia, and the Museum repository's GitHub address.
 
 The other cases cover the evidence gate (a changed class, label, supports or extra key) and the scan of what release
-1 writes itself, including full-width, zero-width and percent-encoded text. They also cover a lineage, `deployDay`,
-toolkit, toolkit pin or plan that does not agree, the report on the files under the root, and
-`publish_mainnet.py`'s preview, lineage and deploy-day checks.
+1 writes itself. That includes full-width and percent-encoded text, and characters that show nothing, such as
+zero-width spaces, bidi isolates and variation selectors. They also cover a lineage, `deployDay`, toolkit, toolkit
+pin or plan that does not agree, and a toolkit checkout whose `git status` fails. The rest cover the report on the
+files under the root, and `publish_mainnet.py`'s preview, lineage and deploy-day checks.
 
 `test_mainnet_callsites.py` runs `plan_mainnet.py`, `prepare_mainnet.py` and `publish_mainnet.py` on that build,
 with a stub for the chain and stand-ins for the provenance build and the toolkit's `bootstrap.py` and token index.
@@ -271,9 +272,12 @@ Each check where those scripts call a gate stops its case:
 - in the plan: the deploy day, the toolkit and the scan;
 - in prepare: a build it did not make, the plan's toolkit and address, the registrations digest, the Safe batch and
   the last scan;
-- in prepare, on the chain: the chain ID and the Safe singleton, read before the Safe file is written;
-- in publish: chain 1, a preview, the batches against `plan.json`, the scan, and the deploy day before the password
-  and again before `openRelease`.
+- in prepare, on the chain: the endpoint's chain ID and chain 1, the owner's code, its Safe version and singleton,
+  and MultiSendCallOnly's code, all read before the Safe file is written;
+- in publish, on the chain: the endpoint's chain ID and chain 1, the CREATE2 deployer's code, the owner's code, and
+  the init code hash against `prepare.json`;
+- in publish: a preview, the batches against `plan.json`, the scan, and the deploy day before the password, after
+  it, and before `openRelease` after the wait for the Safe transaction.
 
 The tests run on the deploy day, on the checkout in use ([On the deploy day](#on-the-deploy-day)). The repository's
 CI does not run them, since its Python packages do not include `eth_abi`.

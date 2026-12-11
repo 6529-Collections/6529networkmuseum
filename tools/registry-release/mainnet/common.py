@@ -148,13 +148,20 @@ HEX_RUN = re.compile(r"0x((?:[0-9a-fA-F]{2}){7,})")
 PERCENT = re.compile(r"%[0-9a-fA-F]{2}")
 
 
-INVISIBLE = re.compile("[­᠎​-‏‪-‮⁠-⁤﻿]")
+# Characters that show nothing or only steer how text is shown: soft hyphen, combining grapheme joiner, Arabic
+# letter mark, Mongolian vowel separator, zero-width space, joiners and marks, bidi embeddings and overrides, word
+# joiner and invisible operators, bidi isolates, variation selectors, and the byte order mark.
+INVISIBLE = re.compile("[\u00ad\u034f\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufe00-\ufe0f"
+                       "\ufeff\U000e0100-\U000e01ef]")
 
 
 def text_views(text: str) -> list[str]:
     """The readings of text the scans match: as it is, as JSON with every \\u escape decoded when it parses, and each
     0x hex run as bytes, so a string ABI-encoded in call data is read too. Each also NFKC-folded without invisible
-    characters (so full-width letters and zero-width joins read as plain text), and percent-decoded."""
+    characters (so full-width letters and zero-width joins read as plain text), and percent-decoded, and the
+    percent-decoded reading folded again. NFKC does not fold letters of other scripts that look Latin."""
+    def fold(v: str) -> str:
+        return v if v.isascii() else INVISIBLE.sub("", unicodedata.normalize("NFKC", v))
     views = [text]
     try:
         views.append(json.dumps(json.loads(text), ensure_ascii=False))
@@ -164,11 +171,13 @@ def text_views(text: str) -> list[str]:
     out = []
     for v in views:
         out.append(v)
-        folded = v if v.isascii() else INVISIBLE.sub("", unicodedata.normalize("NFKC", v))
+        folded = fold(v)
         if folded != v:
             out.append(folded)
         if PERCENT.search(folded) and (u := urllib.parse.unquote(folded)) != folded:
             out.append(u)
+            if (uf := fold(u)) != u:
+                out.append(uf)
     return out
 
 
@@ -198,9 +207,10 @@ TEST_WORD = re.compile(r"\btest\w*", re.I)
 
 
 def scan_published(work: pathlib.Path, fresh: bool = True) -> dict:
-    """published_problem over everything release 1 puts on chain or on IPFS: each payload, each record label (on chain
-    in its publish call), the manifest, plan.json (the release label and every call's data), the file index and the
-    Safe batch. Words that start with "test" are counted for a reader to check, and stop nothing."""
+    """published_problem over what release 1 writes itself: each payload, each record label (on chain in its publish
+    call), the manifest, plan.json (the release label and every call's data), the file index's own text and the Safe
+    batch. The files the index lists are not read here (scan_under_root reports on them), nor are the texts the
+    payloads cite by CID. Words that start with "test" are counted for a reader to check, and stop nothing."""
     build, plan = work / "build", work / "plan"
     recs = load_json(build / "records.json")["records"]
     items = [(f"payload {r['local_id']}", (build / r["payload"]).read_bytes().decode("utf8")) for r in recs]
@@ -304,8 +314,10 @@ def toolkit_info(toolkit: pathlib.Path) -> dict:
     """The toolkit checkout as it is: HEAD, the tags at HEAD, a clean tree, a hash of dist/ (path and sha256 of every
     file, in path order), which git does not track, and the sha256 of the pnpm lock file in the tree and of the one
     pnpm wrote into node_modules when it installed (node_modules/.pnpm/lock.yaml)."""
-    def git(*a):
-        return subprocess.run(["git", "-C", str(toolkit), *a], capture_output=True, text=True).stdout.strip()
+    def git(*a) -> str | None:
+        """git's output, or None when git fails: a failed `git status` must not read as a clean tree."""
+        r = subprocess.run(["git", "-C", str(toolkit), *a], capture_output=True, text=True)
+        return r.stdout.strip() if r.returncode == 0 else None
     dist = toolkit / "dist"
     files = sorted(p for p in dist.rglob("*") if p.is_file()) if dist.is_dir() else []
     h = hashlib.sha256()
@@ -313,7 +325,7 @@ def toolkit_info(toolkit: pathlib.Path) -> dict:
         h.update(p.relative_to(dist).as_posix().encode() + b"\0" + hashlib.sha256(p.read_bytes()).digest())
     def sha(p: pathlib.Path):
         return hashlib.sha256(p.read_bytes()).hexdigest() if p.is_file() else None
-    return {"commit": git("rev-parse", "HEAD"), "tags": sorted(git("tag", "--points-at", "HEAD").split()),
+    return {"commit": git("rev-parse", "HEAD"), "tags": sorted((git("tag", "--points-at", "HEAD") or "").split()),
             "clean": git("status", "--porcelain") == "", "distFiles": len(files), "distSha256": h.hexdigest(),
             "pnpmLockSha256": sha(toolkit / "pnpm-lock.yaml"),
             "installedLockSha256": sha(toolkit / "node_modules" / ".pnpm" / "lock.yaml")}
