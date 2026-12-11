@@ -1072,3 +1072,19 @@ The chain documents each unmarked step; a decision route from RAW's own posts,
 which the Museum did not check, says so, and an inferred one says inferred.
 `bootstrap_validate.py` now rejects a drive path in public text and evidence,
 with JSON read as its decoded strings.
+
+## 2026-12-11: The corrected record of RAW DAO and Fingerprints DAO's treasury
+
+The record of RAW DAO was corrected on 10 December 2026, at commit `32b9f324…`,
+in the places where the Museum's verification found its essay differed from the
+chain or Snapshot. One sentence of its summary still gives the earlier count of
+contributors. The [package](../evidence/assembly-collection-raw-dao-record/README.md)
+keeps that commit byte for byte beside `843ff9b9…`, and the
+[verification](../evidence/assembly-collection-raw-dao-record/verification/verification.md#the-corrected-record-of-10-december-2026)
+checks each new figure against the chain and Snapshot, and the sources that tie
+`0xbC49de68…` to Fingerprints DAO's treasury. The
+[account of the gift](../records/accessions/6529NM.2026.007/public/gift-and-acquisition.md)
+gains its version 3. It names the treasury, its 1,250,000 $RAW at RAW's
+founding and its 189.23 of the 446.28 ETH paid out. It adds the chain's facts of
+14 and 15 October 2021 to the open point on the 253 ETH. The object entries do not
+change: the register is the same at both commits.

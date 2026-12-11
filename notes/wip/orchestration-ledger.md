@@ -5046,3 +5046,17 @@ under `/root/` or with an empty segment there. It still admits one segment, the 
 also in compact JSON. The Magnum custody and Vera Molnar technical acquisition scripts take their env files from
 `ALCHEMY_ENV_FILES` and name no machine path. Release 15's IPFS copies, listed in its file index, and the GitHub
 history keep the earlier script text.
+
+### 2026-12-11 - The corrected RAW DAO record; Fingerprints DAO's treasury
+
+Branch `claude/raw-dao-record-corrections` from `main` `8058bd95`. The record's commit `32b9f324…` corrects the eight
+places and the 0.524131 ETH note the verification raised, except one sentence of the essay's summary that still gives
+some 190 contributors, and gives the sources that tie `0xbC49de68…` to Fingerprints DAO. The package keeps it byte for
+byte beside `843ff9b9…`, with the two Wave drops of 10 December, the Snapshot space and proposal texts, a record of
+Fingerprints DAO's home page, and two new scripts, `read_sources.py` and `check_corrections.py`. The fifth run of
+`check_corrections.py` keeps each call of the treasury that sent ETH and checks RAW's Finance Safe too. The gift page's
+version 3 names the treasury and its share and gives the chain's facts of 14 and 15 October 2021 on the 253 ETH, which
+stays open. The chronology gains rows for 14 October 2021 and 10 and 11 December 2026. Open: Assembly's answer on the
+receiving address, and whether and how Fingerprints DAO paid the 253 ETH. The verification also lists three errors in
+the record's own text, kept as published. Appendix A's tables leave out each vote's largest voter, the essay says
+Fingerprints DAO voted its whole position in RAW's dissolution vote, and two vote links are cut short.
