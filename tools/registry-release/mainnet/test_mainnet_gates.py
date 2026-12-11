@@ -443,9 +443,12 @@ class DayLineageToolkit(unittest.TestCase):
         self.work = self.f.dir / "work"
         recs = cm.load_json(self.work / "build" / "records.json")
         (self.work / "plan").mkdir()
+        (self.work / "plan" / "manifest.json").write_bytes(b"{}")
+        index = (self.work / "build" / "file-index.local.json").read_bytes()
         self.plan = {"address": self.cfg.registry, "owner": self.cfg.owner, "publisher": self.cfg.publisher,
                      "registry": self.cfg.caip_registry, "lineage": "fresh", "deployDay": "2026-12-11",
-                     "declarationAt": "2026-12-11T00:00:00Z", "toolkit": recs["toolkit"], "records": []}
+                     "declarationAt": "2026-12-11T00:00:00Z", "toolkit": recs["toolkit"], "records": [],
+                     "manifestSha256": hashlib.sha256(b"{}").hexdigest(), "rootSha256": hashlib.sha256(index).hexdigest()}
         self.write_plan()
         (self.work / "safe-tx-builder.json").write_bytes(b"{}")
         self.prep = {"registry": self.cfg.registry, "lineage": "fresh", "deployDay": "2026-12-11", "preview": False,

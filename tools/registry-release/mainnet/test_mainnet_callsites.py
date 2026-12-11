@@ -251,6 +251,15 @@ class Prepare(unittest.TestCase):
         self.p.regs = reg_calls("another literal")
         self.stops_and_leaves(self.p.prepare(), "the 21 registrations give")
 
+    def test_a_manifest_or_file_index_that_is_not_plan_json_s(self):
+        # With --skip-build, prepare reads a manifest and a file index that it did not make.
+        for rel, key in (("plan/manifest.json", "manifestSha256"), ("build/file-index.local.json", "rootSha256")):
+            f = self.p.work / rel
+            old = f.read_bytes()
+            f.write_bytes(json.dumps({"other": "valid JSON"}).encode())
+            self.stops_and_leaves(self.p.prepare(), f"{rel} is not the file plan/plan.json names ({key})")
+            f.write_bytes(old)
+
     def test_a_safe_batch_that_names_sepolia(self):
         self.p.regs = reg_calls("registered on Sepolia")
         cm.TOOLKIT_PIN["registrationsDigest"] = digest(self.p.regs)
@@ -436,6 +445,16 @@ class Publish(unittest.TestCase):
             self.run_with({"deployed": False})
         self.assertIn("batch 1: its records do not encode to plan.json's call data", str(e.exception.code))
         self.unlock.assert_not_called()
+
+    def test_a_manifest_or_file_index_that_is_not_plan_json_s(self):
+        for rel, key in (("plan/manifest.json", "manifestSha256"), ("build/file-index.local.json", "rootSha256")):
+            f = self.p.work / rel
+            old = f.read_bytes()
+            f.write_bytes(json.dumps({"other": "valid JSON"}).encode())
+            with self.assertRaises(SystemExit) as e:
+                pm.Run(self.p.cfg(), self.p.rpc)
+            self.assertIn(f"{rel} is not the file plan/plan.json names ({key})", str(e.exception.code))
+            f.write_bytes(old)
 
     def test_the_scan_before_the_password(self):
         p = self.p.work / "build" / "payloads" / "T-ENT-1.json"

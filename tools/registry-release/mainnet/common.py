@@ -355,7 +355,8 @@ def toolkit_check(cfg: "Config") -> dict:
 
 def build_problems(cfg: "Config", work: pathlib.Path, prep: dict | None = None) -> list[str]:
     """Where build/records.json, plan/plan.json, mainnet.json and prepare.json (when given) disagree on the registry,
-    the lineage, the deploy day or the toolkit."""
+    the lineage, the deploy day or the toolkit, and where plan/manifest.json or build/file-index.local.json is not
+    the file plan.json names by its SHA-256."""
     out = []
     recs = load_json(work / "build" / "records.json")
     plan = load_json(work / "plan" / "plan.json")
@@ -371,6 +372,11 @@ def build_problems(cfg: "Config", work: pathlib.Path, prep: dict | None = None) 
     for name, d in (("build/records.json", recs), ("plan/plan.json", plan)):
         if (d.get("toolkit") or {}).get("clean") is not True:
             out.append(f"{name} was made from a toolkit checkout with changes")
+    # The manifest and the file index the scans read and the pins upload are the ones plan.json names.
+    for name, f, key in (("plan/manifest.json", work / "plan" / "manifest.json", "manifestSha256"),
+                         ("build/file-index.local.json", work / "build" / "file-index.local.json", "rootSha256")):
+        if not f.is_file() or hashlib.sha256(f.read_bytes()).hexdigest() != plan.get(key):
+            out.append(f"{name} is not the file plan/plan.json names ({key})")
     if prep is not None:
         for k in ("lineage", "deployDay"):
             if prep.get(k) != (cfg.lineage if k == "lineage" else cfg.deploy_day):
