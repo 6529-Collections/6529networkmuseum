@@ -730,6 +730,48 @@ class Pins(unittest.TestCase):
         self.recs = cm.load_json(self.build / "records.json")["records"]
         self.plan = cm.load_json(self.p.work / "plan" / "plan.json")
 
+    def toolkit_documents(self):
+        """The stand-in toolkit's profile with its V1.3 schemas' files and one canonicalization page."""
+        import unixfs
+        tk = self.p.f.dir / "toolkit"
+        prof = json.loads((tk / "profile" / "profile.json").read_bytes())
+        (tk / "profile" / "schemas").mkdir(exist_ok=True)
+        (tk / "profile" / "docs").mkdir(exist_ok=True)
+        for s in prof["schemas"]:
+            schema = {"title": s["literal"], "type": "object"}
+            (tk / "profile" / "schemas" / f"{s['literal']}.json").write_text(json.dumps(schema, indent=2), encoding="utf8")
+            s.update(file=f"schemas/{s['literal']}.json", documentCid=unixfs.cid_text(unixfs.raw_cid(g.jcs(schema))))
+        (tk / "profile" / "docs" / "jcs.md").write_bytes(b"# JCS" + bytes([10]))
+        prof["canonicalizations"] = [{"literal": "RFC8785_JCS", "spec": "docs/jcs.md",
+                                      "specCid": unixfs.cid_text(unixfs.raw_cid(b"# JCS" + bytes([10])))}]
+        (tk / "profile" / "profile.json").write_text(json.dumps(prof), encoding="utf8")
+        return prof
+
+    def pins(self) -> dict:
+        """pins_mainnet.py on the fixture, with an empty files build and the pin records under S; its pin list."""
+        import pins_mainnet as pins
+        fb = self.p.f.dir / "files-build"
+        fb.mkdir(exist_ok=True)
+        cm.write_json(fb / "files.json", {})
+        self.p.f.write_config(**{**self.p.f.raw, "filesBuild": "files-build"})
+        (self.p.f.dir / "S").mkdir(exist_ok=True)
+        code, out = self.p.call(pins.main, ["pins_mainnet.py", "--config", str(self.p.f.cfg_path),
+                                            "--sepolia-folder", str(self.p.f.dir / "S")])
+        self.assertEqual(code, 0, out)
+        return cm.load_json(self.p.work / "pins" / "pin-list.json")
+
+    def test_registration_documents_no_pin_covers_are_counted(self):
+        prof = self.toolkit_documents()
+        n = len(self.recs) + 2   # the payloads, the manifest and the file index
+        docs = self.pins()
+        self.assertEqual(docs["toPin"]["items"], n + 3)   # 2 V1.3 schemas and 1 canonicalization page
+        jcs = next(d for d in docs["registrationDocuments"] if d["literal"] == "PRV_ENTITY_V1.3")
+        self.assertEqual(pathlib.Path(jcs["file"]).read_bytes(),
+                         g.jcs({"title": "PRV_ENTITY_V1.3", "type": "object"}))   # the RFC 8785 bytes, not the file's
+        (self.p.f.dir / "S" / "pin-catalog").mkdir(parents=True)
+        cm.write_json(self.p.f.dir / "S" / "pin-catalog" / "pinned.json", {"jcs": prof["canonicalizations"][0]["specCid"]})
+        self.assertEqual(self.pins()["toPin"]["items"], n + 2)
+
     def test_the_payloads_are_the_plan_s(self):
         import pins_mainnet as pins
         items = pins.payload_items(self.build, self.recs, self.plan, set())

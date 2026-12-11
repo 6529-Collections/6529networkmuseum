@@ -8,7 +8,9 @@ Release 1's content is addressed by CID:
 - the manifest (plan.json's manifestCid; over 1 MiB it is the UnixFS root of 1 MiB raw leaves, which the 6529 add
   endpoint makes with cid-version=1, raw-leaves=true, chunker=size-1048576);
 - the file index (plan.json's rootCid) and every file it lists, and every folder a payload names (folders.json);
-- the documents the registrations name by CID: the 9 profile V1.3 schemas and the 3 canonicalization pages;
+- the documents the registrations name by CID: the 9 profile V1.3 schemas, as their RFC 8785 bytes, and the 3
+  canonicalization pages, written to <work>/pins/registration for the upload; those no pin record covers count with
+  the release;
 - every CID a payload's evidence names (`ref` ipfs://<CID> or `content.cid`): the sources a record cites. Those no
   earlier pin covers are the artists' media; they are listed for the owner and are not counted or pinned with the
   release.
@@ -78,6 +80,24 @@ def payload_items(build: pathlib.Path, recs: list[dict], plan: dict, known: set)
     return out
 
 
+def registration_documents(toolkit: pathlib.Path, prof: dict, known: set, jcs, out: pathlib.Path) -> list[dict]:
+    """The documents the registrations name by CID: the profile's V1.3 schemas as their RFC 8785 bytes (jcs), and its
+    canonicalization pages. Each must give its CID. Their bytes are written to out for the upload, and pinnedBefore
+    says whether a pin record covers them."""
+    out.mkdir(parents=True, exist_ok=True)
+    docs = [(s["literal"], s["documentCid"], jcs(json.loads((toolkit / "profile" / s["file"]).read_bytes())), ".json")
+            for s in prof["schemas"] if s["literal"].endswith("_V1.3")]
+    docs += [(c["literal"], c["specCid"], (toolkit / "profile" / c["spec"]).read_bytes(), ".md")
+             for c in prof["canonicalizations"]]
+    items = []
+    for literal, cid, b, ext in docs:
+        need(unixfs.cid_text(unixfs.file_node(b)[0]) == cid, f"{literal}: the toolkit's bytes do not give {cid}")
+        f = out / (literal + ext)
+        f.write_bytes(b)
+        items.append({"literal": literal, "cid": cid, "bytes": len(b), "file": str(f), "pinnedBefore": cid in known})
+    return items
+
+
 def served(cid: str) -> str:
     req = urllib.request.Request(GATEWAY + cid, headers={"Range": "bytes=0-0", "user-agent": "6529-museum-release"})
     try:
@@ -135,8 +155,10 @@ def main():
     new_cited = [v for k, v in sorted(cited.items()) if k not in known and k not in {f["cid"] for f in new_files}]
     # registration documents
     prof = load_json(cfg.toolkit / "profile" / "profile.json")
-    regdocs = [{"literal": s["literal"], "cid": s["documentCid"]} for s in prof["schemas"] if s["literal"].endswith("_V1.3")]
-    regdocs += [{"literal": c["literal"], "cid": c["specCid"]} for c in prof["canonicalizations"]]
+    sys.path.insert(0, str(cfg.toolkit / "profile" / "tools"))
+    import rfc8785  # noqa: E402  (the toolkit's)
+    regdocs = registration_documents(cfg.toolkit, prof, known, rfc8785.dumps, cfg.work / "pins" / "registration")
+    new_regdocs = [d for d in regdocs if not d["pinnedBefore"]]
     out.update({"payloads": {"count": len(pays), "bytes": sum(p["bytes"] for p in pays),
                              "pinnedBefore": sum(p["pinnedBefore"] for p in pays),
                              "items": [p for p in pays]},
@@ -163,17 +185,19 @@ def main():
         out["manifest"]["gateway"] = res[plan["manifestCid"]]
     (cfg.work / "pins").mkdir(parents=True, exist_ok=True)
     to_pin = (len(pays) - out["payloads"]["pinnedBefore"]) + (not out["manifest"]["pinnedBefore"]) \
-        + (not out["fileIndex"]["pinnedBefore"]) + len(new_files) + len(new_folders)
+        + (not out["fileIndex"]["pinnedBefore"]) + len(new_files) + len(new_folders) + len(new_regdocs)
     tot = out["payloads"]["bytes"] + len(mb) * (not out["manifest"]["pinnedBefore"]) \
-        + len(ib) * (not out["fileIndex"]["pinnedBefore"]) + out["files"]["bytes"]
-    out["toPin"] = {"items": to_pin, "bytes": tot, "note": "payloads, the manifest, the file index, files and folders "
-                                                           "no pin record covers; the folders' bytes are their files'"}
+        + len(ib) * (not out["fileIndex"]["pinnedBefore"]) + out["files"]["bytes"] + sum(d["bytes"] for d in new_regdocs)
+    out["toPin"] = {"items": to_pin, "bytes": tot, "note": "payloads, the manifest, the file index, files, folders and "
+                                                           "registration documents no pin record covers; the folders' "
+                                                           "bytes are their files'"}
     write_json(cfg.work / "pins" / "pin-list.json", out)
     print(f"to pin with the release: {len(pays) - out['payloads']['pinnedBefore']} payloads ({out['payloads']['bytes']:,} "
           f"bytes), the manifest {plan['manifestCid']} ({len(mb):,} bytes, {out['manifest']['layout']}), the file index "
           f"{'(pinned before)' if out['fileIndex']['pinnedBefore'] else plan['rootCid'] + f' ({len(ib):,} bytes)'}, "
-          f"{len(new_files)} files ({out['files']['bytes']:,} bytes) and {len(new_folders)} folders: "
-          f"{to_pin:,} items, {tot:,} bytes")
+          f"{len(new_files)} files ({out['files']['bytes']:,} bytes), {len(new_folders)} folders and "
+          f"{len(new_regdocs)} registration documents ({sum(d['bytes'] for d in new_regdocs):,} bytes, in "
+          f"{cfg.work / 'pins' / 'registration'}): {to_pin:,} items, {tot:,} bytes")
     print(f"for the owner, not pinned with the release: {len(new_cited)} of {len(cited):,} cited evidence CIDs that no "
           f"pin record covers (pin-list.json, evidence.items)")
     if a.gateway_check:
