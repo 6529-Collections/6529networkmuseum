@@ -214,6 +214,14 @@ class Plan(unittest.TestCase):
         (self.p.f.dir / "toolkit" / "dist" / "index.js").write_bytes(b"export const other = 1;\n")
         stops(self, self.p.plan(), "the build was made with another toolkit")
 
+    def test_a_plan_that_stops_leaves_the_earlier_manifest(self):
+        self.assertEqual(self.p.plan()[0], 0)
+        manifest = (self.p.work / "plan" / "manifest.json").read_bytes()
+        idx = self.p.work / "build" / "file-index.local.json"
+        idx.write_bytes(idx.read_bytes().replace(b'"files"', b'"note":"from Sepolia","files"'))
+        stops(self, self.p.plan(), "the file index names Sepolia")
+        self.assertEqual((self.p.work / "plan" / "manifest.json").read_bytes(), manifest)
+
     def test_a_file_index_that_names_sepolia(self):
         idx = self.p.work / "build" / "file-index.local.json"
         idx.write_bytes(idx.read_bytes().replace(b'"files"', b'"note":"from Sepolia","files"'))

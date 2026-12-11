@@ -141,7 +141,6 @@ def main():
     if cfg.lineage == "fresh":
         del manifest["predecessor"]    # the registry names no predecessor
     mjcs = rfc8785.dumps(manifest)
-    (plan_dir / "manifest.json").write_bytes(mjcs)
     m_cid = unixfs.file_node(mjcs)[0]     # raw CIDv1 up to 1 MiB, the dag-pb root of 1 MiB raw leaves above
     label = f"6529 Network Museum catalog 6529NM-PUBCAT-{commit[:7]}, profile V1.3, release {RELEASE}"
     need(len(label.encode()) <= MAX_LABEL, "the release label is over 256 bytes")
@@ -167,6 +166,8 @@ def main():
                        ("plan.json", pb.decode("utf8")), ("the file index", root_bytes.decode("utf8"))):
         why = published_problem(text, cfg.lineage == "fresh")
         need(not why, f"{name} {why}")
+    # Written after every check, and the manifest first: a plan that stops leaves the earlier pair as it was.
+    (plan_dir / "manifest.json").write_bytes(mjcs)
     (plan_dir / "plan.json").write_bytes(pb)
     sizes = [b["records"] for b in batches]
     print(f"plan: release {RELEASE} of {cfg.caip_registry}: {len(records)} records in {len(batches)} publish "
