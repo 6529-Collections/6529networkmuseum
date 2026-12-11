@@ -337,6 +337,11 @@ class Prepare(unittest.TestCase):
         self.assertEqual(code, 0, out)
 
 
+# A stand-in for the unlocked key: its "signed transaction" is the nonce and the max fee.
+SIGNER = types.SimpleNamespace(sign_transaction=lambda tx: types.SimpleNamespace(
+    raw_transaction=bytes([tx["nonce"]]) + tx["maxFeePerGas"].to_bytes(8, "big")))
+
+
 class Unlocked(Exception):
     """Raised where publish would ask for the password: every check before the key passed."""
 
@@ -486,6 +491,31 @@ class Publish(unittest.TestCase):
                       str(e.exception.code))
         self.assertIn("openRelease was sent at nonce 0", str(e.exception.code))
         self.assertEqual(len(self.p.rpc.sent), 1)
+
+    def test_a_transaction_is_logged_before_its_broadcast(self):
+        run = pm.Run(self.p.cfg(), self.p.rpc)
+        run.acct = SIGNER
+
+        def on_send(raw):
+            raise ConnectionError("the endpoint went away during the broadcast")
+        self.p.rpc.on_send = on_send
+        with contextlib.redirect_stdout(io.StringIO()), self.assertRaises(ConnectionError):
+            run.send("sealRelease", run.reg, "0x", 100_000)
+        rows = run.rows()
+        self.assertEqual([(r["event"], r["nonce"]) for r in rows], [("signed", 0)])
+        self.assertEqual(rows[0]["hash"], cm.hx(cm.k256(cm.unhex(self.p.rpc.sent[0]))))
+
+    def test_settle_finds_a_transaction_logged_only_as_signed(self):
+        run = pm.Run(self.p.cfg(), self.p.rpc)
+        h = "0x" + "ab" * 32
+        run.log({"step": "publish 1 of 2", "event": "signed", "nonce": 0, "hash": h, "gas": 100_000,
+                 "maxFeeGwei": 2.0, "tipGwei": 0.1, "records": 3})
+        self.p.rpc.receipts[h] = {"blockNumber": "0x5", "status": "0x1", "gasUsed": hex(90_000),
+                                  "effectiveGasPrice": hex(10**9)}
+        with contextlib.redirect_stdout(io.StringIO()):
+            run.settle()
+        rc = [r for r in run.rows() if r["event"] == "receipt"]
+        self.assertEqual([(r["nonce"], r["hash"], r["recovered"], r["records"]) for r in rc], [(0, h, True, 3)])
 
     def test_a_preview_off_a_fork(self):
         pp = self.p.work / "prepare.json"

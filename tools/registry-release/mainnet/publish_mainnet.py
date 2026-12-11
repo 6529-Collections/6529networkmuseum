@@ -24,8 +24,9 @@ the next is sent, so one nonce is in flight at a time; one not mined in three mi
 nonce with fees raised by a quarter, within maxFeeGwei. The script waits while the base fee is above maxFeeGwei,
 and while the key's balance is below what the remaining work needs at the current fees.
 
-Every transaction and receipt goes to <work>/logs/receipts.jsonl. A run first looks for the receipt of each
-transaction an earlier run sent and did not see mined, and logs it. On a local Anvil fork only, --password-stdin
+Every transaction goes to <work>/logs/receipts.jsonl once signed, before it is broadcast, and again once sent, and
+every receipt goes there too. A run first looks for the receipt of each transaction an earlier run signed and did not
+see mined, and logs it. On a local Anvil fork only, --password-stdin
 reads the password from standard input, for the rehearsal; the script refuses it on any other node.
 
 Every subcommand first checks that build/records.json, plan.json, prepare.json, safe-tx-builder.json, mainnet.json
@@ -212,6 +213,9 @@ class Run:
                   "gas": gas, "maxFeePerGas": max_fee, "maxPriorityFeePerGas": tip}
             signed = self.acct.sign_transaction(tx)
             h = hx(k256(bytes(signed.raw_transaction)))
+            # Logged before the broadcast: a run stopped during it leaves the hash, and the next run looks for it.
+            self.log({"step": step, "event": "signed", "nonce": nonce, "hash": h, "gas": gas,
+                      "maxFeeGwei": max_fee / GWEI, "tipGwei": tip / GWEI, **(extra or {})})
             try:
                 self.rpc("eth_sendRawTransaction", hx(bytes(signed.raw_transaction)))
             except RpcError as e:
@@ -263,16 +267,19 @@ class Run:
         return [json.loads(x) for x in p.read_text(encoding="utf8").splitlines() if x.strip()] if p.exists() else []
 
     def settle(self):
-        """Transactions an earlier run sent and did not see mined (it was stopped): wait for each, log its receipt."""
+        """Transactions an earlier run signed or sent and did not see mined (it was stopped): wait for each, log its
+        receipt. A signed row comes before the broadcast, so a run stopped during the broadcast is found too."""
         rows = self.rows()
         done = {r["nonce"] for r in rows if r["event"] == "receipt"}
         open_ = {}
         for r in rows:
-            if r["event"] == "sent" and r["nonce"] not in done:
-                open_.setdefault(r["nonce"], []).append(r)
+            if r["event"] in ("signed", "sent") and r["nonce"] not in done:
+                same = open_.setdefault(r["nonce"], [])
+                if r["hash"] not in {x["hash"] for x in same}:
+                    same.append(r)
         me = self.cfg.publisher
         for n, sent in sorted(open_.items()):
-            say(f"an earlier run sent {sent[0]['step']} at nonce {n} and stopped before its receipt; looking for it")
+            say(f"an earlier run signed {sent[0]['step']} at nonce {n} and stopped before its receipt; looking for it")
             t0, misses = time.time(), 0
             while True:
                 found = None

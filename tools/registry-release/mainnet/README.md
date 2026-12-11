@@ -181,8 +181,9 @@ record already on the registry is not sent again, and the registry refuses one s
 on the chain immediately before it is sent, and one over `targetGas` is split in two. Before each batch the script
 checks that the key holds enough ETH for the rest at the current fees, and waits for more if it does not. One
 transaction is in flight at a time. One not mined in three minutes is sent again at the same nonce with fees raised
-by a quarter, up to `maxFeeGwei`. Each transaction and receipt goes to `<work>/logs/receipts.jsonl`. A new run first
-finds the receipt of any transaction an earlier run sent and did not see mined.
+by a quarter, up to `maxFeeGwei`. Each transaction goes to `<work>/logs/receipts.jsonl` once signed, before it is
+broadcast, and each receipt goes there too. A new run first finds the receipt of any transaction an earlier run signed
+and did not see mined.
 
 ## Rehearsal
 
