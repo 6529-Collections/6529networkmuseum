@@ -594,6 +594,23 @@ class Publish(unittest.TestCase):
             self.run_with({"deployed": False}, rpc=StubRpc(owner, chain=5, anvil=True), chain=5)
 
 
+class Unlock(unittest.TestCase):
+    def test_no_password_prompt_without_a_terminal(self):
+        import getpass
+        import warnings
+
+        def no_terminal(prompt="", stream=None):   # as getpass does when it cannot turn the echo off
+            warnings.warn("Can not control echo on the terminal.", getpass.GetPassWarning, stacklevel=2)
+            return "an echoed password"
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        ks = pathlib.Path(tmp.name) / "keystore.json"
+        ks.write_text("{}", encoding="utf8")
+        with mock.patch.object(pm.getpass, "getpass", no_terminal), self.assertRaises(SystemExit) as e:
+            pm.Run.unlock(types.SimpleNamespace(), ks, False)
+        self.assertIn("run this in an interactive terminal", str(e.exception.code))
+
+
 class Verify(unittest.TestCase):
     def setUp(self):
         self.p = Pipeline().make()

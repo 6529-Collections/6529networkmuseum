@@ -46,6 +46,7 @@ import pathlib
 import subprocess
 import sys
 import time
+import warnings
 from collections.abc import Callable
 
 if not __debug__:
@@ -314,7 +315,14 @@ class Run:
             need("anvil" in self.rpc.client_version().lower(), "--password-stdin is for the rehearsal on an Anvil fork")
             pw = sys.stdin.readline().rstrip("\r\n")
         else:
-            pw = getpass.getpass(f"Password for the publisher key {keystore.name}: ")
+            # Without a terminal, getpass warns and reads the password with its echo on: here that is a stop.
+            with warnings.catch_warnings():
+                warnings.simplefilter("error", getpass.GetPassWarning)
+                try:
+                    pw = getpass.getpass(f"Password for the publisher key {keystore.name}: ")
+                except getpass.GetPassWarning:
+                    sys.exit("STOP: the password prompt cannot turn its echo off here: run this in an interactive "
+                             "terminal; nothing was sent")
         try:
             acct = Account.from_key(Account.decrypt(ks, pw))
         except ValueError:
