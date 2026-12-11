@@ -70,7 +70,7 @@ if not __debug__:
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from common import (JCS_ID, Config, SEPOLIA_REGISTRY, cid_text, hx, k256, load_json, need,  # noqa: E402
-                    published_problem, raw_cid, raw_cid_names, subject_id, toolkit_info, write_json)
+                    published_problem, raw_cid, raw_cid_names, subject_id, toolkit_check, toolkit_info, write_json)
 
 NS = "6529networkmuseum"
 OLD_PROFILE, NEW_PROFILE = "PRV_PROFILE_V1.2", "PRV_PROFILE_V1.3"
@@ -242,6 +242,7 @@ def main():
     a = ap.parse_args()
     cfg = Config(a.config)
     need(cfg.registry, "mainnet.json names no registry address: run prepare_mainnet.py first")
+    toolkit_check(cfg)   # the pinned toolkit's checker and profile only; a stop leaves the last build as it was
     sys.path.insert(0, str(cfg.toolkit / "profile" / "tools"))
     import rfc8785  # noqa: E402
     import check  # noqa: E402  (the toolkit's profile checker)

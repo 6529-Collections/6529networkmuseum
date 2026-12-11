@@ -540,6 +540,14 @@ class DayLineageToolkit(unittest.TestCase):
             cm.toolkit_check(cm.Config(str(self.f.cfg_path)))
         self.assertIn("the pin committed in common.TOOLKIT_PIN", str(e.exception.code))
 
+    def test_a_build_from_a_toolkit_other_than_the_pinned_one(self):
+        recs = (self.work / "build" / "records.json").read_bytes()
+        (self.f.dir / "toolkit" / "dist" / "index.js").write_bytes(b"export const other = 1;" + bytes([10]))
+        code, out = self.f.build()
+        self.assertEqual(code, 1, out)
+        self.assertIn("the toolkit's dist/ hashes to", out)
+        self.assertEqual((self.work / "build" / "records.json").read_bytes(), recs)
+
     def test_a_toolkit_with_changes_in_the_build_or_plan(self):
         recs = cm.load_json(self.work / "build" / "records.json")
         recs["toolkit"]["clean"] = False
