@@ -718,6 +718,29 @@ export const cidToString = (c) => c;
         self.assertEqual(self.get(f"{url}/ipfs/{self.files['bad.bin']['cid']}")[0], 404)
 
 
+class Pins(unittest.TestCase):
+    """pins_mainnet.py's inventory of what release 1 needs pinned."""
+
+    def setUp(self):
+        self.p = Pipeline()
+        self.addCleanup(self.p.close)
+        self.assertEqual(self.p.f.build()[0], 0)
+        self.assertEqual(self.p.plan()[0], 0)
+        self.build = self.p.work / "build"
+        self.recs = cm.load_json(self.build / "records.json")["records"]
+        self.plan = cm.load_json(self.p.work / "plan" / "plan.json")
+
+    def test_the_payloads_are_the_plan_s(self):
+        import pins_mainnet as pins
+        items = pins.payload_items(self.build, self.recs, self.plan, set())
+        self.assertEqual([x["local_id"] for x in items], [r["local_id"] for r in self.recs])
+        p = self.build / self.recs[0]["payload"]
+        p.write_bytes(p.read_bytes() + b" ")   # changed after the plan
+        with self.assertRaises(SystemExit) as e:
+            pins.payload_items(self.build, self.recs, self.plan, set())
+        self.assertIn(f"{self.recs[0]['local_id']}: the payload is not the one plan.json names", str(e.exception.code))
+
+
 class LeakCheck(unittest.TestCase):
     def test_url_secrets(self):
         import rehearse_fork as rf

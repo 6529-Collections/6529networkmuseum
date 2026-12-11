@@ -4,7 +4,7 @@
 
 Release 1's content is addressed by CID:
 - the 3,676-odd payloads (raw CIDv1 of each payload's RFC 8785 bytes): new bytes, since every payload names profile
-  V1.3, so none can be pinned yet;
+  V1.3, so none can be pinned yet. Each payload's CID must be the one plan.json gives its record;
 - the manifest (plan.json's manifestCid; over 1 MiB it is the UnixFS root of 1 MiB raw leaves, which the 6529 add
   endpoint makes with cid-version=1, raw-leaves=true, chunker=size-1048576);
 - the file index (plan.json's rootCid) and every file it lists, and every folder a payload names (folders.json);
@@ -23,7 +23,6 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures
-import hashlib
 import json
 import pathlib
 import subprocess
@@ -36,7 +35,7 @@ if not __debug__:
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import unixfs  # noqa: E402
-from common import Config, load_json, need, write_json  # noqa: E402
+from common import Config, hx, load_json, need, write_json  # noqa: E402
 
 GATEWAY = "https://media.6529.io/ipfs/"
 
@@ -63,6 +62,22 @@ def pinned_sets(S: pathlib.Path) -> tuple[set, set, list[str]]:
     return cids, folders, read
 
 
+def payload_items(build: pathlib.Path, recs: list[dict], plan: dict, known: set) -> list[dict]:
+    """Each payload of the build with its raw CID, which must be the CID plan.json gives its record: the list is of what
+    the release sends, so a payload changed after the plan stops it."""
+    planned = {r["path"]: r["cid"] for r in plan["records"]}
+    need(sorted(planned) == sorted(r["local_id"] for r in recs), "the build and plan.json list other records: plan again")
+    out = []
+    for r in recs:
+        b = (build / r["payload"]).read_bytes()
+        raw = unixfs.raw_cid(b)
+        need(hx(raw) == planned[r["local_id"]],
+             f"{r['local_id']}: the payload is not the one plan.json names: build and plan again")
+        cid = unixfs.cid_text(raw)
+        out.append({"local_id": r["local_id"], "cid": cid, "bytes": len(b), "pinnedBefore": cid in known})
+    return out
+
+
 def served(cid: str) -> str:
     req = urllib.request.Request(GATEWAY + cid, headers={"Range": "bytes=0-0", "user-agent": "6529-museum-release"})
     try:
@@ -87,13 +102,7 @@ def main():
     recs = load_json(build / "records.json")["records"]
     known, known_folders, read = pinned_sets(S)
     out = {"pinnedSetsRead": read, "gateway": GATEWAY if a.gateway_check else None}
-    # payloads
-    pays = []
-    for r in recs:
-        b = (build / r["payload"]).read_bytes()
-        cid = unixfs.cid_text(unixfs.raw_cid(b))
-        need(hashlib.sha256(b).hexdigest() == cid_sha(cid), f"{r['local_id']}: bytes and CID disagree")
-        pays.append({"local_id": r["local_id"], "cid": cid, "bytes": len(b), "pinnedBefore": cid in known})
+    pays = payload_items(build, recs, plan, known)
     # manifest and index
     mb = (plan_dir / "manifest.json").read_bytes()
     need(unixfs.cid_text(unixfs.file_node(mb)[0]) == plan["manifestCid"], "manifest.json does not give plan.json's CID")
@@ -170,12 +179,6 @@ def main():
     if a.gateway_check:
         bad = [d["literal"] for d in regdocs if d["gateway"] != "served"]
         print(f"registration documents served by media.6529.io: {12 - len(bad)} of 12{'; not served: ' + ', '.join(bad) if bad else ''}")
-
-
-def cid_sha(cid: str) -> str:
-    s = cid[1:].upper()
-    import base64
-    return base64.b32decode(s + "=" * (-len(s) % 8))[4:].hex()
 
 
 if __name__ == "__main__":
