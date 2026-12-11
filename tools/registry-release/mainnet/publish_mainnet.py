@@ -56,7 +56,7 @@ sys.path.insert(0, str(HERE))
 from common import (CREATE2_DEPLOYER, CREATE2_DEPLOYER_CODEHASH, TX_GAS_CAP, Config, Rpc, RpcError,  # noqa: E402
                     build_problems, call_data, checksum, explain_revert, hx, k256, load_json, need, predict,
                     r_is_publisher, r_listed, r_owner, r_release, r_subjects, r_uint, scan_published, sel,
-                    toolkit_check, unhex)
+                    scan_summary, toolkit_check, unhex)
 from eth_abi import encode  # noqa: E402
 
 GWEI = 10**9
@@ -390,7 +390,7 @@ class Run:
         # GitHub.
         scan = scan_published(self.cfg.work, self.prep.get("lineage") == "fresh")
         need(not scan["hits"] and not scan["missing"], f"the published files: {scan['hits'][:3]} {scan['missing']}")
-        say(f"{scan['items']:,} published items read again: none names Sepolia or the repository on GitHub")
+        say(f"{scan['items']:,} published items read again: {scan_summary(self.prep.get('lineage') == 'fresh')}")
         self.settle()
         st = self.registry_state()
         if st.get("sealed"):

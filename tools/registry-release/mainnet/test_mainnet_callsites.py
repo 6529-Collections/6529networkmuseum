@@ -280,6 +280,16 @@ class Prepare(unittest.TestCase):
             code, out = self.p.prepare()
         self.assertEqual(code, 0, out)
 
+    def test_the_scan_summary_of_a_migration(self):
+        self.p.f.raw["lineage"] = "migration"
+        self.p.f.write_config()
+        self.assertEqual(self.p.f.build()[0], 0)
+        self.assertEqual(self.p.plan()[0], 0)
+        code, out = self.p.prepare()
+        self.assertEqual(code, 0, out)
+        self.assertIn("none names the repository on GitHub (lineage migration: the scan does not look for Sepolia)", out)
+        self.assertNotIn("none names Sepolia", out)
+
     def test_skip_build_with_another_deploy_day(self):
         self.p.f.write_config(deployDay=LATER)
         self.stops_and_leaves(self.p.prepare("--not-today"), "mainnet.json gives", ": run without --skip-build")
@@ -538,6 +548,16 @@ class Publish(unittest.TestCase):
             run.settle()
         rc = [r for r in run.rows() if r["event"] == "receipt"]
         self.assertEqual([(r["nonce"], r["hash"], r["recovered"], r["records"]) for r in rc], [(0, h, True, 3)])
+
+    def test_the_scan_summary_of_a_migration_on_a_fork(self):
+        out = io.StringIO()
+        run = pm.Run(self.p.cfg(), StubRpc(self.p.cfg().owner, anvil=True))
+        run.prep["lineage"] = "migration"   # after the checks of prepare.json against the build
+        with mock.patch.object(pm.Run, "registry_state", lambda run: {"deployed": False}), \
+                contextlib.redirect_stdout(out), self.assertRaises(Unlocked):
+            run.run(pathlib.Path("unused-keystore"), False)
+        self.assertIn("none names the repository on GitHub (lineage migration", out.getvalue())
+        self.assertNotIn("none names Sepolia", out.getvalue())
 
     def test_a_preview_off_a_fork(self):
         pp = self.p.work / "prepare.json"

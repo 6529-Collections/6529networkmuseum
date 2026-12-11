@@ -358,6 +358,12 @@ def toolkit_check(cfg: "Config") -> dict:
     return {"tag": pin["tag"], "commit": t["commit"], "distSha256": t["distSha256"]}
 
 
+def scan_summary(fresh: bool) -> str:
+    """What a clean scan of the published files shows, for the lineage: only lineage fresh is scanned for Sepolia."""
+    return ("none names Sepolia or the repository on GitHub" if fresh else
+            "none names the repository on GitHub (lineage migration: the scan does not look for Sepolia)")
+
+
 def build_problems(cfg: "Config", work: pathlib.Path, prep: dict | None = None) -> list[str]:
     """Where build/records.json, plan/plan.json, mainnet.json and prepare.json (when given) disagree on the registry,
     the lineage, the deploy day or the toolkit, and where plan/manifest.json or build/file-index.local.json is not

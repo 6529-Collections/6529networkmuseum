@@ -65,7 +65,7 @@ sys.path.insert(0, str(HERE))
 import common  # noqa: E402
 from common import (MULTI_SEND_BY_VERSION, SAFE_SINGLETONS, Config, Rpc, build_problems, call_data,  # noqa: E402
                     checksum, hx, k256, load_json, need, predict, published_problem, scan_published,
-                    scan_under_root, sel, toolkit_check, toolkit_info, unhex, write_json)
+                    scan_summary, scan_under_root, sel, toolkit_check, toolkit_info, unhex, write_json)
 from eth_abi import decode, encode  # noqa: E402
 
 SAFE_TX_TYPEHASH = k256(b"SafeTx(address to,uint256 value,bytes data,uint8 operation,uint256 safeTxGas,uint256 baseGas,"
@@ -258,7 +258,7 @@ def main():
     print(f"toolkit {toolkit['tag']} at {toolkit['commit'][:12]}, dist sha256 {toolkit['distSha256']}; the 21 "
           f"registrations digest {registrations} (the same on the fork and on mainnet)")
     print(f"published-scan.json: {scan['items']:,} items ({scan['payloads']:,} payloads, {scan['labels']:,} labels, the "
-          f"manifest, plan.json, the file index and the Safe batch), none names Sepolia or the repository on GitHub")
+          f"manifest, plan.json, the file index and the Safe batch), {scan_summary(cfg.lineage == 'fresh')}")
     print(f"under the root (report only): {under['read']:,} of {under['files']:,} listed files read; "
           f"{len(under['sepolia'])} name Sepolia ({', '.join(x['path'] for x in under['sepolia'][:12]) or 'none'}"
           f"{', …' if len(under['sepolia']) > 12 else ''}), {len(under['github']):,} name the repository on GitHub")
