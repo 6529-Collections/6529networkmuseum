@@ -305,6 +305,13 @@ class Run:
 
     def run(self, keystore: pathlib.Path, from_stdin: bool):
         creation = self.check_chain()
+        today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+        if self.prep.get("preview"):
+            need("anvil" in self.rpc.client_version().lower(),
+                 f"prepare.json is a preview for deployDay {self.prep['deployDay']}, made on {self.prep['preparedOn']}: "
+                 f"run prepare_mainnet.py again on the day of the deployment")
+        if self.prep.get("deployDay", today) != today:
+            say(f"the registry declaration takes effect on {self.prep['deployDay']}; today in UTC is {today}")
         say(f"chain {self.cfg.chain_id}; registry {self.reg}; owner Safe {self.cfg.owner}; publisher {self.cfg.publisher}")
         say(f"plan.json sha256 {self.plan_sha}: {self.plan['recordCount']} records in {len(self.plan['batches'])} batches")
         self.settle()

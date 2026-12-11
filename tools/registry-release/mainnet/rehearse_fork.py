@@ -163,7 +163,8 @@ def main():
         publisher = checksum([x.split()[-1] for x in out.stdout.splitlines() if x.startswith("Address:")][0])
         rpc("anvil_setBalance", publisher, hex(2 * 10**18))
         say(f"throwaway publisher {publisher}, funded with 2 ETH on the fork only")
-        raw.update({"rpc": f"http://127.0.0.1:{a.port}", "owner": safe, "publisher": publisher, "registry": ""})
+        raw.update({"rpc": f"http://127.0.0.1:{a.port}", "owner": safe, "publisher": publisher, "registry": "",
+                    "deployDay": datetime.datetime.now(datetime.timezone.utc).date().isoformat()})
         write_json(cfg_path, raw, indent=2)
         py = [sys.executable, "-X", "utf8"]
         r = subprocess.run(py + [str(HERE / "prepare_mainnet.py"), "--config", str(cfg_path)])

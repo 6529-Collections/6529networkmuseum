@@ -14,10 +14,17 @@ Input (paths in mainnet.json):
 
 What changes from the Sepolia payload, and nothing else:
 - `profile` becomes PRV_PROFILE_V1.3, and the record's schema `<record_type>_V1.3`.
-- `revision`, by mainnet.json's lineage. With "migration" (the default) it becomes {reason: migration, summary},
-  the reason profile docs/core.md gives for a subject carried into a successor registry (it keeps its ns, so its
-  subject ID, and starts at version 1); the summary names the version on the predecessor. With "fresh" it becomes
-  {reason: initial}. Either way a Sepolia `corrects` pin goes: a version 1 corrects nothing on its own registry.
+- `revision`, by mainnet.json's lineage. With "fresh" (the default, and release 1's) it becomes {reason: initial}.
+  With "migration" it becomes {reason: migration, summary}, the reason profile docs/core.md gives for a subject
+  carried into a successor registry (it keeps its ns, so its subject ID, and starts at version 1); the summary names
+  the version on the predecessor. Either way a Sepolia `corrects` pin goes: a version 1 corrects nothing on its own
+  registry.
+- `evidence`, with "fresh" only: an entry whose `ref` is a record on the Museum's records registry on Sepolia
+  (0xee91c45a…) cites the same bytes by CID instead, in the form the catalog's later records use: `ref`
+  ipfs://<CID> with `content` {bytes, canonicalization, cid, media_type, sha256}. Sepolia releases 1 and 2 cited 493
+  records' sources that way. A `source_record` names a Museum source record, whose file at RESTATED_COMMIT carries
+  that digest as its contentHash; a `content` entry names the document's text, whose sha256 is the record's own
+  `body.content`. Class, label and supports are kept.
 - the registry declaration is the new registry's own (`initial`): `body.registry` and `about` name the mainnet
   registry, `body.profile_version` PRV_PROFILE_V1.3, the name drops "(Sepolia test)", and `effective_at` is
   00:00:00 UTC on the deployment day (deployDay). With "migration", `body.predecessor` is the Sepolia registry; with
@@ -28,10 +35,12 @@ Gates (exit 1 on any failure; the output folder is replaced only when every gate
 - one version 1 per subject, every subject of the state and the overlay; subject IDs derive from ns, record type
   and local ID;
 - every payload passes the toolkit's profile checker under its V1.3 envelope on the mainnet registry;
-- each payload equals its source except the fields above; status, kind, body, about, evidence, ext and effective_at
-  are kept (the declaration's effective_at excepted);
-- the Sepolia registry's address only in the declaration's predecessor ("migration") or nowhere ("fresh"); no
-  GitHub address of the Museum repository;
+- each payload equals its source except the fields above; status, kind, body, about, ext and effective_at are kept
+  (the declaration's effective_at excepted), and so is evidence, but for the entries "fresh" cites by CID, each
+  with the bytes its digest names;
+- with "migration", the Sepolia registry's address only in the declaration's predecessor; with "fresh", no
+  payload names Sepolia, its chain ID or any of its three catalog registries; no GitHub address of the Museum
+  repository;
 - every subject reference {record_type, local_id} resolves to a subject of the build;
 - labels within 256 bytes (contract v1.0.0); effective_at between 1 and 2^40 - 1.
 
@@ -47,6 +56,7 @@ import json
 import pathlib
 import re
 import shutil
+import subprocess
 import sys
 
 if not __debug__:
@@ -60,6 +70,87 @@ from common import (Config, SEPOLIA_REGISTRY, cid_text, hx, k256, load_json, nee
 NS = "6529networkmuseum"
 OLD_PROFILE, NEW_PROFILE = "PRV_PROFILE_V1.2", "PRV_PROFILE_V1.3"
 SEPOLIA_HEX = SEPOLIA_REGISTRY.rsplit(":", 1)[1]
+SEPOLIA_CHAIN = "eip155:11155111:"
+# A fresh payload names none of these: Sepolia, its chain ID, and its catalog registries, oldest first.
+TESTNET = re.compile("sepolia|11155111|ee91c45a1893fbb45ce8eea170ef05d8d85bb850|"
+                     "10e1c00d13c9281d9aed0c8581c41fea95c2bc03|" + SEPOLIA_HEX, re.I)
+
+
+def on_sepolia(e: dict) -> bool:
+    """True for an evidence entry whose ref is a record on a Sepolia registry."""
+    r = e.get("ref")
+    return isinstance(r, dict) and str(r.get("registry", "")).startswith(SEPOLIA_CHAIN)
+
+
+# The Museum commit Sepolia releases 1 and 2 restate (build_r4.py's R1_COMMIT): their source records as cited.
+RESTATED_COMMIT = "92966f2836ebf2af06edfe0fe2cff25041307c92"
+
+
+def content_hash_digests(v, depth: int = 0) -> set:
+    """Every contentHash.digest in a Museum source record, to depth 3."""
+    out = set()
+    if isinstance(v, dict):
+        if isinstance(v.get("contentHash"), dict) and isinstance(v["contentHash"].get("digest"), str):
+            out.add(v["contentHash"]["digest"].lower())
+        if depth < 3:
+            for x in v.values():
+                out |= content_hash_digests(x, depth + 1)
+    return out
+
+
+class RestatedSources:
+    """The Museum's source records at RESTATED_COMMIT, by record_id, read from the Museum repository."""
+
+    def __init__(self, repo: pathlib.Path):
+        tree = subprocess.run(["git", "-C", str(repo), "ls-tree", "-r", RESTATED_COMMIT, "records/"],
+                              capture_output=True, text=True)
+        need(tree.returncode == 0, f"{repo} does not hold {RESTATED_COMMIT}: {tree.stderr.strip()}")
+        entries = [ln.split("\t", 1) for ln in tree.stdout.splitlines()]
+        entries = [(meta.split()[2], path) for meta, path in entries if path.endswith(".json")]
+        cat = subprocess.run(["git", "-C", str(repo), "cat-file", "--batch"], capture_output=True,
+                             input="".join(f"{sha}\n" for sha, _ in entries).encode())
+        need(cat.returncode == 0, "git cat-file failed")
+        out, i, self.blob = cat.stdout, 0, {}
+        for _, path in entries:
+            head_end = out.index(b"\n", i)
+            size = int(out[i:head_end].split()[2])
+            self.blob[path] = out[head_end + 1: head_end + 1 + size]
+            i = head_end + 1 + size + 1
+        self.by_id: dict[str, set] = {}
+        for path, b in self.blob.items():
+            try:
+                d = json.loads(b)
+            except ValueError:
+                continue
+            stack = [(d, 0)]
+            while stack:
+                v, depth = stack.pop()
+                if isinstance(v, dict):
+                    if isinstance(v.get("record_id"), str):
+                        self.by_id.setdefault(v["record_id"], set()).add(path)
+                    if depth < 2:
+                        stack += [(x, depth + 1) for x in v.values()]
+
+    def cite(self, e: dict, payload: dict) -> dict:
+        """The entry citing by CID the bytes e's digest names; ValueError when they cannot be found."""
+        digest = e["ref"].get("digest", "")
+        rest = {k: v for k, v in e.items() if k != "ref"}
+        if e.get("supports") == "content":
+            c = (payload.get("body") or {}).get("content") or {}
+            if not c.get("cid") or digest.lower() != "sha256:" + str(c.get("sha256", "")).lower():
+                raise ValueError(f"{e['label']}: the digest {digest} is not the sha256 of the record's body.content")
+            return {**rest, "content": copy.deepcopy(c), "ref": "ipfs://" + c["cid"]}
+        key = e["label"].split(" ", 1)[-1]
+        paths = sorted(self.by_id.get(key, ()))
+        if len(paths) != 1:
+            raise ValueError(f"{e['label']}: {len(paths)} source records at {RESTATED_COMMIT[:8]} carry record_id {key}")
+        b = self.blob[paths[0]]
+        if digest.split(":", 1)[-1].lower() not in content_hash_digests(json.loads(b)):
+            raise ValueError(f"{e['label']}: {paths[0]} at {RESTATED_COMMIT[:8]} does not carry the digest {digest}")
+        cid = cid_text(raw_cid(b))
+        return {**rest, "content": {"bytes": len(b), "canonicalization": "RAW_BYTES", "cid": cid,
+                                    "media_type": "application/json", "sha256": "0x" + hashlib.sha256(b).hexdigest()},
+                "ref": "ipfs://" + cid}
 MAX_LABEL = 256
 GH_ANY = re.compile(r"github(?:usercontent)?\.com/(?:repos/)?6529-Collections/6529networkmuseum", re.I)
 DECLARATION_NAME = "6529 Network Museum catalog registry"
@@ -176,6 +267,8 @@ def main():
         shutil.rmtree(stage)
     (stage / "payloads").mkdir(parents=True)
     records, payloads = [], {}
+    cited = {"source_record": 0, "content": 0, "records": 0, "commit": RESTATED_COMMIT}
+    sources = None
     order.remove("declaration")
     order.insert(0, "declaration")
     for lid in order:
@@ -213,6 +306,24 @@ def main():
             p["revision"] = ({"reason": "migration", "summary": migration_summary(s["version"])}
                              if cfg.lineage == "migration" else {"reason": "initial"})
             label = s["label"]
+        convert = cfg.lineage == "fresh" and any(on_sepolia(e) for e in old.get("evidence", []))
+        if convert:
+            if sources is None:
+                need(cfg.museum_repo, "lineage fresh needs museumRepo, to cite the source records by CID")
+                sources = RestatedSources(cfg.museum_repo)
+            cited["records"] += 1
+            evidence = []
+            for e in old["evidence"]:
+                if not on_sepolia(e):
+                    evidence.append(e)
+                    continue
+                try:
+                    evidence.append(sources.cite(e, old))
+                    cited[e["supports"] if e.get("supports") == "content" else "source_record"] += 1
+                except ValueError as x:
+                    fails.append(f"{lid}: {x}")
+                    evidence.append(e)
+            p["evidence"] = evidence
         nb = rfc8785.dumps(p)
         # Only the fields this build changes differ from the source.
         fo, fn = flatten(old), flatten(p)
@@ -221,8 +332,20 @@ def main():
         if lid == "declaration":
             allowed |= {k for k in diff if k in ("effective_at", "body.registry", "body.predecessor",
                                                  "body.profile_version", "body.name.en") or k.startswith("about")}
+        if convert:
+            allowed |= {k for k in diff if k.startswith("evidence[")}
+            pairs = list(zip(old["evidence"], p["evidence"]))
+            if len(pairs) != len(old["evidence"]) or any(
+                    a != b and not (on_sepolia(a) and {k: v for k, v in a.items() if k != "ref"}
+                                    == {k: v for k, v in b.items() if k not in ("ref", "content")})
+                    for a, b in pairs):
+                fails.append(f"{lid}: its evidence changed beyond the Sepolia records it cites")
         if diff - allowed:
             fails.append(f"{lid}: differs from its Sepolia version at {sorted(diff - allowed)[:5]}")
+        if cfg.lineage == "fresh":
+            m = TESTNET.search(nb.decode("utf8"))
+            if m:
+                fails.append(f"{lid}: names Sepolia ({m.group(0)})")
         for kpath, v in fn.items():
             if isinstance(v, str) and SEPOLIA_HEX in v.lower() and not (
                     cfg.lineage == "migration" and lid == "declaration" and kpath == "body.predecessor"):
@@ -275,13 +398,14 @@ def main():
         "chainId": cfg.chain_id, "registry": new_reg, "lineage": cfg.lineage,
         "predecessor": SEPOLIA_REGISTRY if cfg.lineage == "migration" else None, "profile": NEW_PROFILE,
         "museumCommit": commit, "catalogId": catalog, "sepoliaBlock": state["block"], "release": 1,
-        "declarationAt": deploy_at, "records": records})
+        "declarationAt": deploy_at, "citedByCid": cited if cfg.lineage == "fresh" else None, "records": records})
     write_json(stage / "build-gates.json", gates)
     put_in_place(stage, out_dir)
     total = sum(r["bytes"] for r in records)
     by_reason = {x: sum(r["reason"] == x for r in records) for x in ("initial", "migration")}
     print(f"build ({cfg.lineage}): {len(records)} records for {new_reg} (Museum {commit[:8]}, Sepolia block {state['block']}"
           f"{', overlay ' + cfg.overlay.name if cfg.overlay else ''}); {by_reason}; payloads {total:,} bytes; "
+          f"{'evidence cited by CID ' + json.dumps(cited) + '; ' if cfg.lineage == 'fresh' else ''}"
           f"V1.3 checker 0 errors; gates passed")
 
 

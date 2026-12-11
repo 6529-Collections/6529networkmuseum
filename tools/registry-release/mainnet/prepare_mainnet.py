@@ -1,7 +1,7 @@
 """Prepares everything the owner signs and the publisher sends, from mainnet.json. Sends nothing, pins nothing, signs
 nothing, and reads no key.
 
-    python prepare_mainnet.py --config mainnet.json [--rpc URL]
+    python prepare_mainnet.py --config mainnet.json [--rpc URL] [--not-today]
 
 1. The registry build: the provenance checkout named in mainnet.json is at the tag (provenanceTag), its build's
    creation and runtime code hashes equal mainnet.json's and the tag's test/snapshots/ProvenanceRegistry.code.json.
@@ -18,10 +18,16 @@ The registrations go to the registry's address, which holds code only after the 
 without code succeeds and does nothing, so the Safe transaction is signed after the deployment, when
 publish_mainnet.py asks for it.
 
+The registry declaration takes effect at 00:00 UTC on mainnet.json's deployDay, and the manifest names its digest,
+so the build is made on the day of the deployment: the script refuses a deployDay other than today's date in UTC.
+--not-today allows one, for a preview; prepare.json then says so, and publish_mainnet.py refuses to send a preview
+anywhere but an Anvil fork.
+
 Writes <work>/safe-tx-builder.json and <work>/prepare.json (every value the owner and a second person check)."""
 from __future__ import annotations
 
 import argparse
+import datetime
 import hashlib
 import json
 import pathlib
@@ -106,8 +112,13 @@ def main():
     ap.add_argument("--config", required=True)
     ap.add_argument("--rpc", help="read the Safe's version and nonce here (default: mainnet.json's rpc)")
     ap.add_argument("--skip-build", action="store_true", help="only the address and the Safe file")
+    ap.add_argument("--not-today", action="store_true", help="a preview: allow a deployDay other than today (UTC)")
     a = ap.parse_args()
     cfg = Config(a.config)
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    preview = cfg.deploy_day != today
+    need(not preview or a.not_today, f"deployDay {cfg.deploy_day} is not today's date in UTC, {today}: set deployDay to "
+                                     f"{today}, or pass --not-today for a preview that is never sent to mainnet")
     rb = registry_build(cfg)
     address, init_hash = predict(cfg.owner, cfg.salt, rb["creation"])
     if cfg.raw.get("registry") != address:
@@ -138,6 +149,7 @@ def main():
     (cfg.work / "safe-tx-builder.json").write_bytes(sb)
     ms = multisend_data(calls)
     info = {"registry": address, "owner": cfg.owner, "publisher": cfg.publisher, "salt": cfg.salt,
+            "lineage": cfg.lineage, "deployDay": cfg.deploy_day, "preparedOn": today, "preview": preview,
             "initCodeHash": hx(init_hash), "creationCodeHash": cfg.creation_hash, "runtimeCodeHash": cfg.runtime_hash,
             "provenanceTag": rb["tag"], "provenanceCommit": rb["commit"], "chainId": cfg.chain_id,
             "safeTxBuilderFile": str(cfg.work / "safe-tx-builder.json"),

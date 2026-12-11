@@ -8,7 +8,8 @@ Release 1's content is addressed by CID:
 - the manifest (plan.json's manifestCid; over 1 MiB it is the UnixFS root of 1 MiB raw leaves, which the 6529 add
   endpoint makes with cid-version=1, raw-leaves=true, chunker=size-1048576);
 - the file index (plan.json's rootCid) and every file it lists, and every folder a payload names (folders.json);
-- the documents the registrations name by CID: the 9 profile V1.3 schemas and the 3 canonicalization pages.
+- the documents the registrations name by CID: the 9 profile V1.3 schemas and the 3 canonicalization pages;
+- every CID a payload's evidence names (`ref` ipfs://<CID> or `content.cid`): the sources a record cites.
 
 The pinned set is the one the Sepolia pipeline keeps in S (or a copy of it): every pinned.json of the Sepolia
 releases, and the file index of the newest release with a pinned.json. Read only. With --gateway-check, each item the pinned set does not cover, and the
@@ -110,6 +111,16 @@ def main():
     folders = load_json(fb / "folders.json") if (fb / "folders.json").exists() else {}
     new_folders = [{"name": k, "cid": f["cid"], "commit": f["commit"], "path": f["path"]}
                    for k, f in sorted(folders.items()) if f["cid"] not in known_folders]
+    # evidence: every CID a payload cites; those no pin record covers are pinned with the release
+    cited = {}
+    for r in recs:
+        for e in json.loads((build / r["payload"]).read_bytes()).get("evidence") or []:
+            ref, c = e.get("ref"), e.get("content") if isinstance(e.get("content"), dict) else {}
+            for cid in {ref[len("ipfs://"):] if isinstance(ref, str) and ref.startswith("ipfs://") else None, c.get("cid")}:
+                if cid:
+                    cited.setdefault(cid, {"cid": cid, "bytes": c.get("bytes") if c.get("cid") == cid else None,
+                                           "citedBy": r["local_id"]})
+    new_cited = [v for k, v in sorted(cited.items()) if k not in known and k not in {f["cid"] for f in new_files}]
     # registration documents
     prof = load_json(cfg.toolkit / "profile" / "profile.json")
     regdocs = [{"literal": s["literal"], "cid": s["documentCid"]} for s in prof["schemas"] if s["literal"].endswith("_V1.3")]
@@ -120,10 +131,12 @@ def main():
                 "files": {"inIndex": len(index), "notPinnedBefore": len(new_files),
                           "bytes": sum(f["bytes"] for f in new_files), "items": new_files},
                 "folders": {"named": len(folders), "notPinnedBefore": len(new_folders), "items": new_folders},
+                "evidence": {"cited": len(cited), "notPinnedBefore": len(new_cited), "items": new_cited},
                 "registrationDocuments": regdocs})
     if a.gateway_check:
         items = ([("payload", p["cid"]) for p in pays[:3]] + [("manifest", plan["manifestCid"]), ("index", plan["rootCid"])]
                  + [("file", f["cid"]) for f in new_files] + [("folder", f["cid"]) for f in new_folders]
+                 + [("evidence", f["cid"]) for f in new_cited]
                  + [("registration", d["cid"]) for d in regdocs])
         with concurrent.futures.ThreadPoolExecutor(16) as ex:
             res = dict(zip([c for _, c in items], ex.map(served, [c for _, c in items])))
@@ -132,20 +145,21 @@ def main():
                                "results": {c: res[c] for _, c in items}}
         for d in regdocs:
             d["gateway"] = res[d["cid"]]
-        for f in new_files:
+        for f in new_files + new_cited:
             f["gateway"] = res[f["cid"]]
         out["fileIndex"]["gateway"] = res[plan["rootCid"]]
         out["manifest"]["gateway"] = res[plan["manifestCid"]]
     (cfg.work / "pins").mkdir(parents=True, exist_ok=True)
     write_json(cfg.work / "pins" / "pin-list.json", out)
     to_pin = (len(pays) - out["payloads"]["pinnedBefore"]) + (not out["manifest"]["pinnedBefore"]) \
-        + (not out["fileIndex"]["pinnedBefore"]) + len(new_files)
+        + (not out["fileIndex"]["pinnedBefore"]) + len(new_files) + len(new_cited)
     tot = out["payloads"]["bytes"] + len(mb) * (not out["manifest"]["pinnedBefore"]) \
         + len(ib) * (not out["fileIndex"]["pinnedBefore"]) + out["files"]["bytes"]
     print(f"to pin: {len(pays) - out['payloads']['pinnedBefore']} payloads ({out['payloads']['bytes']:,} bytes), the manifest "
           f"{plan['manifestCid']} ({len(mb):,} bytes, {out['manifest']['layout']}), the file index "
           f"{'(pinned before)' if out['fileIndex']['pinnedBefore'] else plan['rootCid'] + f' ({len(ib):,} bytes)'}, "
-          f"{len(new_files)} files ({out['files']['bytes']:,} bytes) and {len(new_folders)} folders no pin record covers: "
+          f"{len(new_files)} files ({out['files']['bytes']:,} bytes), {len(new_folders)} folders and "
+          f"{len(new_cited)} of {len(cited):,} cited evidence CIDs no pin record covers: "
           f"{to_pin:,} items, {tot:,} bytes")
     if a.gateway_check:
         bad = [d["literal"] for d in regdocs if d["gateway"] != "served"]
