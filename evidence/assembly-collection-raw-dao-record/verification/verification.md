@@ -268,8 +268,8 @@ both copies, `843ff9b9…` and `32b9f324…`.
 
 - Each of Appendix A's 30 tables of the largest voters starts at rank 2 and leaves out the proposal's largest vote in
   `data/votes-all.csv`. In A24, RAW's dissolution vote, that is 500,000 For from
-  `0x8eCb02329f35633E6Ff47e7f3d61d5eaC7BFb860`. The appendix's results include these votes. Its introduction names the
-  file of votes `votos-todos.csv`; the record's file is `data/votes-all.csv`.
+  `0x8eCb02329f35633E6Ff47e7f3d61d5eaC7BFb860`. The appendix's results include these votes, and the table below gives
+  all 30. Its introduction names the file of votes `votos-todos.csv`; the record's file is `data/votes-all.csv`.
 - Line 213 of `essay.md` says that Fingerprints DAO "voted its whole position for dissolution after a unanimous internal
   vote", and line 237 gives that position as 1,250,000 votes. A24's For total, 1,116,665.50, is less than those
   1,250,000 votes. Its 63 voters also cast 37,966.88 Against, its largest vote is 500,000, and none of the record's
@@ -279,3 +279,39 @@ both copies, `843ff9b9…` and `32b9f324…`.
   `appendix-b-register.md`, six rows of `data/register-by-work.csv` and `method/scripts/curation.py.txt`. Appendix A
   gives the full ids, `0x852d76a54c244f219359e737e37d46bb64ee260b88c33a36260a012ca19d2c5a` and
   `0xbd4db353bdb0456223780fd34936edaf5fd1a0a1dc91f132ad6ca9e4c7598ef0`.
+
+Appendix A leaves out these 30 votes, the largest of each proposal in `data/votes-all.csv`. Voting power is in $RAW for
+A01 to A27 and in the Fingerprints token for B01 to B03, as in the appendix.
+
+| Proposal | Voter | Voting power | Choice |
+| --- | --- | --- | --- |
+| A01 | `0x24D5918fb55606cCfa95ef37A409Ce1F604e686C` | 14,575.00 | For |
+| A02 | `0x24D5918fb55606cCfa95ef37A409Ce1F604e686C` | 14,575.00 | For |
+| A03 | `0x24D5918fb55606cCfa95ef37A409Ce1F604e686C` | 14,575.00 | For |
+| A04 | `0x24D5918fb55606cCfa95ef37A409Ce1F604e686C` | 14,575.00 | For |
+| A05 | `0x9bd2458909298ecB6B32eF9c2Fb0178de591E775` | 6,800.00 | NO |
+| A06 | `0x3d66c6Ba3cE3FDC988654D72ED83A478851fDe49` | 8,500.97 | For |
+| A07 | `0x62D5E41cF6Bd108B800863bff48b491c2D845716` | 10,000.00 | Approve |
+| A08 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A09 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | Abstain |
+| A10 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A11 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A12 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A13 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A14 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | yes |
+| A15 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | yes |
+| A16 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A17 | `0xC304Eef1023e0b6e644f8ED8f8c629fD0973c52d` | 2,593.01 | For |
+| A18 | `0xC304Eef1023e0b6e644f8ED8f8c629fD0973c52d` | 2,593.01 | Abstain |
+| A19 | `0xC304Eef1023e0b6e644f8ED8f8c629fD0973c52d` | 2,793.01 | For |
+| A20 | `0x8907fAE9148107978673922ff47aeEe71414c349` | 3,415.50 | For |
+| A21 | `0xD003115C2EE0375641277222641FF1D5c577a1B7` | 84,000.00 | For |
+| A22 | `0x6B796Cc1222e57875AAC57aD8c049137Ea898bb0` | 10,000.00 | yes |
+| A23 | `0xD003115C2EE0375641277222641FF1D5c577a1B7` | 72,000.00 | For |
+| A24 | `0x8eCb02329f35633E6Ff47e7f3d61d5eaC7BFb860` | 500,000.00 | For |
+| A25 | `0x6B796Cc1222e57875AAC57aD8c049137Ea898bb0` | 10,000.00 | Option A |
+| A26 | `0x8eCb02329f35633E6Ff47e7f3d61d5eaC7BFb860` | 500,000.00 | Option B |
+| A27 | `0x8eCb02329f35633E6Ff47e7f3d61d5eaC7BFb860` | 500,000.00 | For |
+| B01 | `0x237fD6248D615330F7aab678297dd9880A6Ee15C` | 748,000.00 | Option 3 |
+| B02 | `0x5C06e45082BBAFEf4Ae48669e43Cd5Ab86Ac1a5c` | 206,096.46 | Option 1 > Option 2 > Option 3 |
+| B03 | `0x237fD6248D615330F7aab678297dd9880A6Ee15C` | 750,233.48 | For |
