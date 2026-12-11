@@ -653,6 +653,15 @@ export const cidToString = (c) => c;
         (self.dir / "work" / "build" / "payloads" / "P-1.json").write_bytes(b'{"record": 2}')   # changed after the start
         self.assertEqual(self.get(f"{url}/ipfs/{self.cid(self.payload)}"), (200, self.payload))
 
+    def test_a_listed_file_over_1_mib_is_served_only_under_its_own_cid(self):
+        big = bytes(range(256)) * 4096 + b"x"   # 1 MiB and 1 byte
+        other = big[:-1] + b"y"
+        self.add_file("good.bin", big)
+        self.add_file("bad.bin", other, cid=self.cid(big[:-1] + b"z"))   # size and SHA-256 right, CID not its own
+        url = self.start()
+        self.assertEqual(self.get(f"{url}/ipfs/{self.cid(big)}"), (200, big))
+        self.assertEqual(self.get(f"{url}/ipfs/{self.files['bad.bin']['cid']}")[0], 404)
+
 
 class LeakCheck(unittest.TestCase):
     def test_url_secrets(self):

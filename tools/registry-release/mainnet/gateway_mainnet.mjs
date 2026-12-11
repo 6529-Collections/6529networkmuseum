@@ -5,9 +5,10 @@
 // file the index lists, read from the Museum clone at the commit FILES_BUILD/files.json names, or FILES_BUILD/extra.
 // The payloads, the manifest and the index are read once, at the start: the bytes that gave the CID are the bytes
 // served.
-// Each item is served only when its bytes give the CID it is asked for (the manifest and the index by the toolkit's
-// rawCidV1 or unixfsFileCidV1, as the 6529 IPFS add endpoint lays them out), and a listed file only when its bytes have
-// the index entry's size and SHA-256. The verifier checks every byte against the chain and the CIDs anyway.
+// Each item is served only when its bytes give the CID it is asked for: the payloads by the toolkit's rawCidV1, and
+// the manifest, the index and every listed file by rawCidV1 up to 1 MiB and unixfsFileCidV1 above, as the 6529 IPFS
+// add endpoint lays them out. A listed file also needs the index entry's size and SHA-256. The verifier checks every
+// byte against the chain and the CIDs anyway.
 // MUSEUM_REPO, when given, is the Museum clone to read instead of the one FILES_BUILD/records.json names.
 //   node gateway_mainnet.mjs PORT WORK TOOLKIT FILES_BUILD [MUSEUM_REPO]
 import { createServer } from "node:http";
@@ -56,7 +57,7 @@ for (const [path, e] of Object.entries(index.files)) {
   };
   byCid.set(e.cid, () => {
     const b = read();
-    if (b.length !== e.bytes || sha256(b) !== e.sha256 || (b.length <= 1 << 20 && rawCid(b) !== e.cid))
+    if (b.length !== e.bytes || sha256(b) !== e.sha256 || fileCid(b) !== e.cid)
       throw new Error(`${path}: the bytes are not the index entry's`);
     return b;
   });
