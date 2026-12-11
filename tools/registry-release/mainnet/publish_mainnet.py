@@ -45,6 +45,7 @@ import pathlib
 import subprocess
 import sys
 import time
+from collections.abc import Callable
 
 if not __debug__:
     sys.exit("run without -O")
@@ -187,7 +188,10 @@ class Run:
                     why = e2.data
             sys.exit(f"STOP: the chain refuses the transaction before it is sent: {explain_revert(why)} ({e})")
 
-    def send(self, step: str, to: str, data: str, gas: int, extra: dict | None = None) -> dict:
+    def send(self, step: str, to: str, data: str, gas: int, extra: dict | None = None,
+             day: Callable[[], str | None] | None = None) -> dict:
+        """day, for the deployment and openRelease, gives the reason they cannot go out today, or None. It is asked
+        before each signature, after the wait for fees and before each new broadcast at a higher fee."""
         need(gas <= TX_GAS_CAP, f"{step}: gas limit {gas:,} is over the cap")
         me = self.cfg.publisher
         latest, pending = self.rpc.nonce(me, "latest"), self.rpc.nonce(me, "pending")
@@ -197,6 +201,13 @@ class Run:
         hashes = []
         tries = 0
         while True:
+            why = day() if day else None
+            if why and hashes:
+                # A transaction already broadcast can still be mined: nothing replaces it, and the next run looks
+                # for it first (settle).
+                sys.exit(f"STOP: {why}. {step} was sent at nonce {nonce} ({hashes[-1]}) and is not mined yet; it can "
+                         f"still be mined, so no transaction at a higher fee replaces it")
+            need(not why, f"{why}; nothing was sent")
             tx = {"type": 2, "chainId": self.cfg.chain_id, "nonce": nonce, "to": to, "value": 0, "data": data,
                   "gas": gas, "maxFeePerGas": max_fee, "maxPriorityFeePerGas": tip}
             signed = self.acct.sign_transaction(tx)
@@ -341,11 +352,16 @@ class Run:
         def day() -> str:
             return today or datetime.datetime.now(datetime.timezone.utc).date().isoformat()
 
+        def off_day(step: str) -> str | None:
+            if not self.day_gate(anvil, day()):
+                return None
+            return (f"{step}: the build is for deployDay {self.prep.get('deployDay')} and today in UTC is {day()}: run "
+                    f"prepare_mainnet.py again today (the registry's address and the Safe transaction stay the same), "
+                    f"then this again")
+
         def on_day(step: str):
-            need(not self.day_gate(anvil, day()),
-                 f"{step}: the build is for deployDay {self.prep.get('deployDay')} and today in UTC is {day()}: run "
-                 f"prepare_mainnet.py again today (the registry's address and the Safe transaction stay the same), "
-                 f"then this again")
+            why = off_day(step)
+            need(not why, why)
 
         self.day_gate(anvil, day())
         say(f"chain {self.cfg.chain_id}; registry {self.reg}; owner Safe {self.cfg.owner}; publisher {self.cfg.publisher}")
@@ -373,7 +389,8 @@ class Run:
             on_day("the deployment")
             data = hx(unhex(self.cfg.salt) + creation + encode(["address"], [self.cfg.owner]))
             est = self.estimate(CREATE2_DEPLOYER, data)
-            self.send("deploy", CREATE2_DEPLOYER, data, min(TX_GAS_CAP, est + est // 5))
+            self.send("deploy", CREATE2_DEPLOYER, data, min(TX_GAS_CAP, est + est // 5),
+                      day=lambda: off_day("the deployment"))
             st = self.registry_state()
             need(st["deployed"], "the deployment transaction succeeded, but the address holds no code")
             say(f"registry deployed at {self.reg}: runtime code and owner checked")
@@ -398,7 +415,8 @@ class Run:
         if not st["releaseCount"]:
             on_day("openRelease")   # again: the wait for the Safe transaction can pass midnight
             est = self.estimate(self.reg, self.plan["openRelease"])
-            self.send("openRelease", self.reg, self.plan["openRelease"], min(TX_GAS_CAP, est + est // 5))
+            self.send("openRelease", self.reg, self.plan["openRelease"], min(TX_GAS_CAP, est + est // 5),
+                      day=lambda: off_day("openRelease"))
             st = self.registry_state()
         need(st["openReleaseId"] == 1 or st.get("sealed"), f"release 1 is not open (open release {st['openReleaseId']})")
         self.wait_funds(st)

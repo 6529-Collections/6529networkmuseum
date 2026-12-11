@@ -72,6 +72,7 @@ class StubRpc:
         self.chain, self.anvil, self.owner, self.singleton = chain, anvil, owner.lower(), singleton
         self.version = version
         self.codes = {**CODE, self.owner: b"proxy code"}
+        self.sent, self.receipts, self.on_send = [], {}, None   # what publish broadcasts, and the receipts it finds
 
     def chain_id(self) -> int:
         return self.chain
@@ -97,6 +98,23 @@ class StubRpc:
         if s == cm.hx(cm.sel("getThreshold()")):
             return encode(["uint256"], [1])
         raise AssertionError(f"the stub chain has no answer for {s} to {to}")
+
+    def nonce(self, addr: str, tag: str = "latest") -> int:
+        return 0
+
+    def block(self, tag: str = "latest") -> dict:
+        return {"number": "0x1", "baseFeePerGas": hex(10**9)}
+
+    def receipt(self, h: str) -> dict | None:
+        return self.receipts.get(h)
+
+    def __call__(self, method: str, *params):
+        if method == "eth_sendRawTransaction":
+            self.sent.append(params[0])
+            if self.on_send:
+                self.on_send(params[0])
+            return "0x"
+        raise AssertionError(f"the stub chain has no answer for {method}")
 
 
 class Pipeline:
@@ -423,6 +441,46 @@ class Publish(unittest.TestCase):
         self.assertIn(f"the deployment: the build is for deployDay {TODAY} and today in UTC is {LATER}",
                       str(e.exception.code))
         estimate.assert_not_called()
+
+    def test_the_day_again_after_the_wait_for_fees(self):
+        self.unlock.side_effect = None   # the password is given on the deploy day
+
+        def fees(run):
+            self.clock["today"] = LATER   # the base fee stayed above maxFeeGwei past midnight
+            return 10**9, 2 * 10**9, 10**8
+        for step, state in (("the deployment", {"deployed": False}),
+                            ("openRelease", {"deployed": True, "registrationsComplete": True, "publisher": True,
+                                             "releaseCount": 0})):
+            self.clock["today"] = TODAY
+            with mock.patch.object(pm.Run, "estimate", lambda run, to, data: 100_000), \
+                    mock.patch.object(pm.Run, "fees", fees), self.assertRaises(SystemExit) as e:
+                self.run_with(state)
+            self.assertIn(f"{step}: the build is for deployDay {TODAY} and today in UTC is {LATER}",
+                          str(e.exception.code))
+            self.assertIn("nothing was sent", str(e.exception.code))
+        self.assertEqual(self.p.rpc.sent, [])
+
+    def test_no_second_broadcast_of_open_release_after_midnight(self):
+        self.unlock.side_effect = None
+        run = pm.Run(self.p.cfg(), self.p.rpc)
+        run.acct = types.SimpleNamespace(sign_transaction=lambda tx: types.SimpleNamespace(
+            raw_transaction=bytes([tx["nonce"]]) + tx["maxFeePerGas"].to_bytes(8, "big")))
+
+        def on_send(raw):
+            self.clock["today"] = LATER   # not mined before midnight
+            if len(self.p.rpc.sent) > 1:
+                raise AssertionError("openRelease was sent again at a higher fee after midnight")
+        self.p.rpc.on_send = on_send
+        state = {"deployed": True, "registrationsComplete": True, "publisher": True, "releaseCount": 0}
+        with mock.patch.object(pm.Run, "registry_state", lambda run: dict(state)), \
+                mock.patch.object(pm.Run, "estimate", lambda run, to, data: 100_000), \
+                mock.patch.object(pm, "WAIT_RECEIPT", 0), contextlib.redirect_stdout(io.StringIO()), \
+                self.assertRaises(SystemExit) as e:
+            run.run(pathlib.Path("unused-keystore"), False)
+        self.assertIn(f"openRelease: the build is for deployDay {TODAY} and today in UTC is {LATER}",
+                      str(e.exception.code))
+        self.assertIn("openRelease was sent at nonce 0", str(e.exception.code))
+        self.assertEqual(len(self.p.rpc.sent), 1)
 
     def test_a_preview_off_a_fork(self):
         pp = self.p.work / "prepare.json"
