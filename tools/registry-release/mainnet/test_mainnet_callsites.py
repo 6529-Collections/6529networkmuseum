@@ -29,6 +29,7 @@ import sys
 import tempfile
 import types
 import unittest
+from collections.abc import Callable
 from unittest import mock
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -62,6 +63,15 @@ def reg_calls(text: str = "") -> list[dict]:
 
 def digest(calls: list[dict]) -> str:
     return cm.hx(cm.k256(b"".join(cm.unhex(c["data"]) for c in calls)))
+
+
+def clock_at(today: Callable[[], str]) -> types.SimpleNamespace:
+    """A stand-in for a script's datetime module whose now() is noon UTC on the day today() gives."""
+    class Clock(datetime.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return datetime.datetime.fromisoformat(today() + "T12:00:00+00:00")
+    return types.SimpleNamespace(datetime=Clock, timezone=datetime.timezone)
 
 
 class StubRpc:
@@ -175,6 +185,7 @@ class Pipeline:
                          mock.patch.object(prm, "registry_build", lambda cfg: rb),
                          mock.patch.object(prm, "registration_calls", lambda cfg: self.regs),
                          mock.patch.object(prm, "Rpc", lambda url: rpc or self.rpc),
+                         mock.patch.object(prm, "datetime", clock_at(lambda: TODAY)),   # TODAY, however long the tests run
                          mock.patch.object(prm, "SAFE_SINGLETONS",
                                            {"1.5.0": {SINGLETON: cm.hx(cm.k256(CODE[SINGLETON.lower()]))}}),
                          mock.patch.object(prm, "MULTI_SEND_BY_VERSION",
@@ -263,6 +274,11 @@ class Prepare(unittest.TestCase):
         self.p.f.write_config(deployDay=LATER)
         stops(self, self.p.prepare(), f"deployDay {LATER} is not today's date in UTC")
         self.assertFalse((self.p.work / "prepare.json").exists(), "a stopped prepare left the earlier prepare.json")
+
+    def test_the_fixture_s_prepare_keeps_its_day_past_midnight(self):
+        with mock.patch.object(prm, "datetime", clock_at(lambda: LATER)):   # the machine's clock passed midnight UTC
+            code, out = self.p.prepare()
+        self.assertEqual(code, 0, out)
 
     def test_skip_build_with_another_deploy_day(self):
         self.p.f.write_config(deployDay=LATER)
@@ -363,14 +379,7 @@ class Publish(unittest.TestCase):
     def setUp(self):
         self.p = Pipeline().make()
         self.clock = {"today": TODAY}
-        clock = self.clock
-
-        class Clock(datetime.datetime):
-            @classmethod
-            def now(cls, tz=None):
-                return datetime.datetime.fromisoformat(clock["today"] + "T12:00:00+00:00")
-        self.patches = [mock.patch.object(pm, "datetime", types.SimpleNamespace(datetime=Clock,
-                                                                                timezone=datetime.timezone)),
+        self.patches = [mock.patch.object(pm, "datetime", clock_at(lambda: self.clock["today"])),
                         mock.patch.object(pm, "CREATE2_DEPLOYER_CODEHASH", cm.hx(cm.k256(CODE[cm.CREATE2_DEPLOYER.lower()]))),
                         mock.patch.object(pm.Run, "creation_code", lambda self: CREATION),
                         mock.patch.object(pm.Run, "wait_funds", lambda self, st: None)]
