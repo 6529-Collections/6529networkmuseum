@@ -366,8 +366,9 @@ def scan_summary(fresh: bool) -> str:
 
 def build_problems(cfg: "Config", work: pathlib.Path, prep: dict | None = None) -> list[str]:
     """Where build/records.json, plan/plan.json, mainnet.json and prepare.json (when given) disagree on the registry,
-    the lineage, the deploy day or the toolkit, and where plan/manifest.json or build/file-index.local.json is not
-    the file plan.json names by its SHA-256."""
+    the lineage, the deploy day or the toolkit, where plan/manifest.json or build/file-index.local.json is not the
+    file plan.json names by its SHA-256, and where a payload in the build does not give the CID plan.json names for
+    its record."""
     out = []
     recs = load_json(work / "build" / "records.json")
     plan = load_json(work / "plan" / "plan.json")
@@ -388,6 +389,14 @@ def build_problems(cfg: "Config", work: pathlib.Path, prep: dict | None = None) 
                          ("build/file-index.local.json", work / "build" / "file-index.local.json", "rootSha256")):
         if not f.is_file() or hashlib.sha256(f.read_bytes()).hexdigest() != plan.get(key):
             out.append(f"{name} is not the file plan/plan.json names ({key})")
+    # Each payload the build holds is the one plan.json names: its raw CID is the record's CID in the plan.
+    planned = {r.get("path"): r.get("cid") for r in plan.get("records") or []}
+    if sorted(planned) != sorted(r.get("local_id") for r in recs.get("records") or []):
+        out.append("build/records.json and plan/plan.json list other records")
+    for r in recs.get("records") or []:
+        f = work / "build" / r["payload"]
+        if not f.is_file() or hx(raw_cid(f.read_bytes())) != planned.get(r["local_id"]):
+            out.append(f"{r['local_id']}: build/{r['payload']} is not the payload plan/plan.json names")
     if prep is not None:
         for k in ("lineage", "deployDay"):
             if prep.get(k) != (cfg.lineage if k == "lineage" else cfg.deploy_day):

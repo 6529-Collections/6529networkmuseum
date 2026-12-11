@@ -232,8 +232,18 @@ class Plan(unittest.TestCase):
         stops(self, self.p.plan(), f"the build is for deployDay {TODAY}, not mainnet.json's {LATER}")
 
     def test_a_build_from_another_toolkit(self):
-        (self.p.f.dir / "toolkit" / "dist" / "index.js").write_bytes(b"export const other = 1;\n")
+        # The toolkit as pinned, so the plan gets past the pin to the build's own toolkit.
+        dist = self.p.f.dir / "toolkit" / "dist" / "index.js"
+        dist.write_bytes(b"export const other = 1;\n")
+        new = cm.toolkit_info(self.p.f.dir / "toolkit")["distSha256"]
+        cm.TOOLKIT_PIN["distSha256"] = new   # the Fixture's pin, restored by close()
+        self.p.f.write_config(toolkitDistSha256=new)
         stops(self, self.p.plan(), "the build was made with another toolkit")
+
+    def test_the_toolkit_pin_before_any_toolkit_code(self):
+        self.p.f.write_config(toolkitTag="v0.0.0")
+        stops(self, self.p.plan(), "the pin committed in common.TOOLKIT_PIN")
+        self.assertFalse((self.p.work / "plan" / "tokens.json").exists(), "the token builder ran before the pin")
 
     def test_a_plan_that_stops_leaves_the_earlier_manifest(self):
         self.assertEqual(self.p.plan()[0], 0)
@@ -338,10 +348,19 @@ class Prepare(unittest.TestCase):
         cm.TOOLKIT_PIN["registrationsDigest"] = digest(self.p.regs)
         self.stops_and_leaves(self.p.prepare(), "the Safe batch names Sepolia")
 
+    def test_a_payload_changed_after_the_plan(self):
+        p = self.p.work / "build" / "payloads" / "T-ENT-1.json"
+        p.write_bytes(p.read_bytes() + b" ")   # still JSON, and it names nothing a scan looks for
+        self.stops_and_leaves(self.p.prepare(),
+                              "T-ENT-1: build/payloads/T-ENT-1.json is not the payload plan/plan.json names")
+
     def test_the_last_scan(self):
         p = self.p.work / "build" / "payloads" / "T-ENT-1.json"
         p.write_bytes(p.read_bytes().replace(b"Entity T-ENT-1", b"Entity T-ENT-1 (Sepolia)"))
-        code, out = self.p.prepare()
+        # The payload check of build_problems stops this first (test_a_payload_changed_after_the_plan): here, the
+        # scan on its own.
+        with mock.patch.object(prm, "build_problems", lambda *a, **k: []):
+            code, out = self.p.prepare()
         self.assertEqual(code, 1, out)
         self.assertIn("'item': 'payload T-ENT-1', 'problem': 'names Sepolia (Sepolia)'", out)
         self.assertFalse((self.p.work / "prepare.json").exists())
@@ -615,11 +634,19 @@ class Publish(unittest.TestCase):
             self.assertIn(f"{rel} is not the file plan/plan.json names ({key})", str(e.exception.code))
             f.write_bytes(old)
 
+    def test_a_payload_changed_after_the_plan(self):
+        p = self.p.work / "build" / "payloads" / "T-ENT-1.json"
+        p.write_bytes(p.read_bytes() + b" ")   # still JSON, and it names nothing a scan looks for
+        self.stops_before_the_password("T-ENT-1: build/payloads/T-ENT-1.json is not the payload plan/plan.json names")
+
     def test_the_scan_before_the_password(self):
         p = self.p.work / "build" / "payloads" / "T-ENT-1.json"
         p.write_bytes(p.read_bytes().replace(b"Entity T-ENT-1", b"Entity T-ENT-1 (Sepolia)"))
-        with self.assertRaises(SystemExit) as e:
-            self.run_with({"deployed": False})
+        # The payload check of build_problems stops this first (test_a_payload_changed_after_the_plan): here, the
+        # scan on its own.
+        with mock.patch.object(pm, "build_problems", lambda *a, **k: []):
+            with self.assertRaises(SystemExit) as e:
+                self.run_with({"deployed": False})
         self.assertIn("the published files", str(e.exception.code))
         self.unlock.assert_not_called()
 

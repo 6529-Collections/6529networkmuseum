@@ -75,9 +75,14 @@ def say(msg: str):
 class Run:
     def __init__(self, cfg: Config, rpc: Rpc):
         self.cfg, self.rpc = cfg, rpc
-        self.plan = load_json(cfg.work / "plan" / "plan.json")
-        self.plan_sha = hashlib.sha256((cfg.work / "plan" / "plan.json").read_bytes()).hexdigest()
+        # plan.json read once: the plan the run sends is the one whose SHA-256 it checks against prepare.json.
+        plan_bytes = (cfg.work / "plan" / "plan.json").read_bytes()
+        self.plan = json.loads(plan_bytes.decode("utf8"))
+        self.plan_sha = hashlib.sha256(plan_bytes).hexdigest()
         self.prep = load_json(cfg.work / "prepare.json")
+        need(self.plan_sha == self.prep.get("planSha256"),
+             f"plan/plan.json (sha256 {self.plan_sha}) is not the plan prepare.json was made from: run "
+             f"prepare_mainnet.py again")
         self.reg = cfg.registry
         self.logs = cfg.work / "logs"
         self.logs.mkdir(parents=True, exist_ok=True)
@@ -174,8 +179,35 @@ class Run:
             time.sleep(24)
 
     def log(self, row: dict):
-        with open(self.logs / "receipts.jsonl", "a", encoding="utf8") as f:
+        p = self.logs / "receipts.jsonl"
+        self.set_aside_torn(p)
+        with open(p, "a", encoding="utf8") as f:
             f.write(json.dumps({"time": now(), **row}) + "\n")
+
+    @staticmethod
+    def set_aside_torn(p: pathlib.Path):
+        """A run stopped while appending to receipts.jsonl can leave a last line that is not JSON. Before the next
+        row, that line moves to receipts-torn.txt beside it, so the next row starts a line of its own and the rows
+        before it stand. A last line that is whole but lacks its newline gets one."""
+        if not p.exists():
+            return
+        b = p.read_bytes()
+        body = b.rstrip()
+        if not body:
+            return
+        cut = body.rfind(b"\n") + 1
+        tail = body[cut:]
+        try:
+            json.loads(tail)
+        except ValueError:
+            with open(p.with_name("receipts-torn.txt"), "ab") as f:
+                f.write(tail + b"\n")
+            p.write_bytes(b[:cut])
+            say(f"receipts.jsonl: its last line was an unfinished append; moved to receipts-torn.txt: {tail[:80]!r}")
+            return
+        if not b.endswith(b"\n"):
+            with open(p, "ab") as f:
+                f.write(b"\n")
 
     # --- sending
     def estimate(self, to: str, data: str) -> int:
@@ -264,8 +296,25 @@ class Run:
         return row
 
     def rows(self) -> list[dict]:
+        """receipts.jsonl's rows. A last line that is not JSON is an append a stopped run did not finish: the rows
+        before it stand, and the line is named (log() moves it aside before the next row). A line that is not JSON
+        anywhere else stops the run."""
         p = self.logs / "receipts.jsonl"
-        return [json.loads(x) for x in p.read_text(encoding="utf8").splitlines() if x.strip()] if p.exists() else []
+        if not p.exists():
+            return []
+        lines = p.read_text(encoding="utf8").splitlines()
+        last = max((i for i, x in enumerate(lines) if x.strip()), default=-1)
+        out = []
+        for i, x in enumerate(lines):
+            if not x.strip():
+                continue
+            try:
+                out.append(json.loads(x))
+            except ValueError:
+                need(i == last, f"receipts.jsonl line {i + 1} is not JSON and is not the last line: read the log, "
+                                f"then run again")
+                say(f"receipts.jsonl: the last line, {i + 1}, is an unfinished append and is set aside: {x[:80]!r}")
+        return out
 
     def settle(self):
         """Transactions an earlier run signed or sent and did not see mined (it was stopped): wait for each, log its

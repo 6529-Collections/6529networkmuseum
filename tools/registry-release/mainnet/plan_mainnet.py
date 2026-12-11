@@ -39,7 +39,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import unixfs  # noqa: E402
 from common import (JCS_ID, RECORD, RELEASE_INPUT, SEPOLIA_REGISTRY, Config, call_data, cid_text, hx, k256,  # noqa: E402
-                    load_json, need, published_problem, toolkit_info, unhex, write_json)
+                    load_json, need, published_problem, toolkit_check, toolkit_info, unhex, write_json)
 
 RELEASE = 1
 MAX_LABEL = 256
@@ -94,6 +94,7 @@ def main():
     ap.add_argument("--config", required=True)
     a = ap.parse_args()
     cfg = Config(a.config)
+    toolkit_check(cfg)   # the toolkit as pinned, before any of its code is imported or run
     sys.path.insert(0, str(cfg.toolkit / "profile" / "tools"))
     import rfc8785  # noqa: E402
     build = cfg.work / "build"

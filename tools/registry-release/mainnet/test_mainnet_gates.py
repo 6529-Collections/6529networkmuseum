@@ -452,7 +452,8 @@ class DayLineageToolkit(unittest.TestCase):
         index = (self.work / "build" / "file-index.local.json").read_bytes()
         self.plan = {"address": self.cfg.registry, "owner": self.cfg.owner, "publisher": self.cfg.publisher,
                      "registry": self.cfg.caip_registry, "lineage": "fresh", "deployDay": "2026-12-11",
-                     "declarationAt": "2026-12-11T00:00:00Z", "toolkit": recs["toolkit"], "records": [],
+                     "declarationAt": "2026-12-11T00:00:00Z", "toolkit": recs["toolkit"],
+                     "records": [{"path": r["local_id"], "cid": r["rawCid"]} for r in recs["records"]],
                      "manifestSha256": hashlib.sha256(b"{}").hexdigest(),
                      "rootSha256": hashlib.sha256(index).hexdigest()}
         self.write_plan()
@@ -558,6 +559,60 @@ class DayLineageToolkit(unittest.TestCase):
         out = self.problems()
         self.assertIn("build/records.json was made from a toolkit checkout with changes", out)
         self.assertIn("plan/plan.json was made from a toolkit checkout with changes", out)
+
+    def test_a_payload_changed_after_the_plan(self):
+        rec = cm.load_json(self.work / "build" / "records.json")["records"][0]
+        f = self.work / "build" / rec["payload"]
+        f.write_bytes(f.read_bytes() + b" ")   # still JSON, and it names nothing a scan looks for
+        self.assertIn(f"{rec['local_id']}: build/{rec['payload']} is not the payload plan/plan.json names",
+                      self.problems())
+        with self.assertRaises(SystemExit):
+            pm.Run(self.cfg, None)
+
+    def test_the_plan_the_run_sends_is_the_plan_it_checks(self):
+        # prepare.json names a newer plan. The run's read of plan.json gets the older one, and any later read the
+        # newer: the run stops on the bytes it read.
+        old = (self.work / "plan" / "plan.json").read_bytes()
+        self.write_plan(note="a newer plan")
+        self.prep["planSha256"] = self.plan_sha
+        cm.write_json(self.work / "prepare.json", self.prep)
+        new = (self.work / "plan" / "plan.json").read_bytes()
+        real, reads = pathlib.Path.read_bytes, []
+
+        def read_bytes(p):
+            if p.name == "plan.json":
+                reads.append(p)
+                return old if len(reads) == 1 else new
+            return real(p)
+        with mock.patch.object(pathlib.Path, "read_bytes", read_bytes):
+            with self.assertRaises(SystemExit) as e:
+                pm.Run(self.cfg, None)
+        self.assertIn("is not the plan prepare.json was made from", str(e.exception.code))
+        pm.Run(self.cfg, None)
+
+    def test_a_receipts_log_with_an_unfinished_last_line(self):
+        run = pm.Run(self.cfg, None)
+        log = run.logs / "receipts.jsonl"
+        rows = [{"step": "deploy", "event": e, "nonce": 0, "hash": "0x" + "11" * 32} for e in ("signed", "sent")]
+        torn = '{"time": "2026-12-11 10:00:00 UTC", "step": "deploy", "ev'
+        log.write_text("".join(json.dumps(r) + "\n" for r in rows) + torn, encoding="utf8")
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(run.rows(), rows)
+        self.assertIn("the last line, 3, is an unfinished append and is set aside", out.getvalue())
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            run.log({"step": "deploy", "event": "receipt", "nonce": 0, "hash": "0x" + "11" * 32, "status": 1})
+        self.assertIn("moved to receipts-torn.txt", out.getvalue())
+        self.assertEqual([r["event"] for r in run.rows()], ["signed", "sent", "receipt"])
+        self.assertEqual((run.logs / "receipts-torn.txt").read_text(encoding="utf8"), torn + "\n")
+        # A last line that is whole but lacks its newline keeps its row.
+        log.write_text("".join(json.dumps(r) + "\n" for r in rows).rstrip("\n"), encoding="utf8")
+        run.log({"step": "deploy", "event": "receipt", "nonce": 0, "hash": "0x" + "11" * 32, "status": 1})
+        self.assertEqual([r["event"] for r in run.rows()], ["signed", "sent", "receipt"])
+        # A line that is not JSON before the last stops the run.
+        log.write_text(json.dumps(rows[0]) + "\nnot JSON\n" + json.dumps(rows[1]) + "\n", encoding="utf8")
+        with self.assertRaises(SystemExit) as e:
+            run.rows()
+        self.assertIn("receipts.jsonl line 2 is not JSON and is not the last line", str(e.exception.code))
 
     def test_safe_file_that_prepare_did_not_name(self):
         (self.work / "safe-tx-builder.json").write_bytes(b'{"changed": 1}')
