@@ -152,7 +152,9 @@ Two notes that are not errors:
 
 - The essay calls `0xbC49de68bCBD164574847A7ced47e7475179C76B` the Fingerprints DAO Safe. `fingerprints.eth` resolves
   to a different address, `0x0872ab8f55b6e66767a67c443bf5b3ae0852c9d5`, and the essay does not give the source that
-  ties `0xbC49de68…` to Fingerprints. The Museum's text does not name it as Fingerprints' Safe.
+  ties `0xbC49de68…` to Fingerprints. The Museum's text does not name it as Fingerprints' Safe. (Superseded on
+  11 December 2026: the corrected essay gives its sources, and the Museum's text now names the address as Fingerprints
+  DAO's treasury. See [the corrected record](#the-corrected-record-of-10-december-2026).)
 - On 29 January 2025 `0x045792BB…`, the wallet that made RAW's monthly Disperse payments, sent `0x0371A2B8…`
   0.524131 ETH (`0x854be6cc…`). The essay's sum of January 2025 inflows leaves it out; it was RAW's own money, not a
   sale.
@@ -168,4 +170,148 @@ Two notes that are not errors:
 - The sale prices of works that are not in the Museum (*Where My Vans Go #85*, *Twin Flames #57*, *September 20: Set
   1 #1*, the five *Carpoolers*). The *Where My Vans Go #85* sale transaction was read: the buyer paid 7.4888 ETH to
   Seaport; the amount the vault received was not isolated.
-- The vault's signers and threshold on the dates the essay gives; they were read at block 26,594,754 only.
+- The vault's signers and threshold on the dates the essay gives; they were read at block 26,594,754 only. (Read on
+  11 December 2026 from the vault's events: its setup and five owner and threshold changes, the last on
+  21 December 2021. See [the corrected record](#the-corrected-record-of-10-december-2026).)
+
+## The corrected record of 10 December 2026
+
+On 10 December 2026 at 17:10 UTC the discrepancies above were posted in the Museum Wave, with the question of what
+ties `0xbC49de68…` to Fingerprints (drop `9903616e-9fc4-41a2-900b-6f21d3a8021c`). At 17:23 UTC commit
+`32b9f324db21ab1a94378c4a1226cbb1c641518e` was made in `hugofaz-art/assembly-collection-record`, and at 22:37 UTC the
+record's author wrote in the Wave that each point was corrected (drop `e3348344-4c44-ebe5-a223-d13892eb6609`). The
+commit changes `README.md`, `essay.md`, `method/METHOD.md` and `data/spam-airdrops.csv`; the other 18 files keep their
+git blobs. The Museum keeps the commit byte for byte in `../record/32b9f324db21ab1a94378c4a1226cbb1c641518e/`, read
+through the GitHub API on 11 December 2026 from 00:04:37 to 00:04:44 UTC, with its git tree in `raw/github/`.
+
+Two scripts checked it, without running the record's scripts. On 11 December 2026 `check_corrections.py` read
+`https://rpc1.6529.io`: the logs from block 13,400,000 to block 26,603,941 (02:20:11 UTC), the transactions it names,
+and the state at that block. Its ENS reads, of the address of `fingerprints.eth` and of the reverse names of that
+address and of `0xbC49de68…`, asked for the latest block, not block 26,603,941. The run made them in its first seconds,
+after 02:20:17 UTC. It wrote `results/corrections-check.json`. `read_sources.py` read the Snapshot space and proposal
+texts and Fingerprints' website at 00:19:15 to 00:19:16 UTC and kept them in `raw/snapshot/` and `raw/web/`.
+
+| Correction at `32b9f324…` | Result |
+| --- | --- |
+| 1. The 25 works of *The Alejandro Cartagena Archive* reached `0xfEaE88…` from `0xEF5245d9…` on 18 November 2022; the three tokens minted to it on 2 January 2025 are *49/23* | Matches discrepancy 1, and the two transactions were read again: from `0xEF5245d9…`, at 22:00:47 and 22:02:23 UTC (`0xb0bb506c…`, `0xb30d773e…`). |
+| 2. A second round on 4 February 2025: 2.887429 ETH to 528 wallets, none to `0xbC49de68…`; 446.281582 ETH in all; that address's share 42.4 per cent | Matches discrepancy 2. |
+| 3. 143 works to `0x0371A2B8…` in January 2025, 150 with the seven of 5 May 2024 | Matches discrepancy 3. |
+| 4. Fire #18380 never entered the vault, so 144 of the 145 tokens were RAW's | Matches discrepancy 4. |
+| 5. A23: 300.62403 ETH | Matches discrepancy 5. |
+| 6. A26: the two votes of 10,000 | The essay now lists `0x6B796Cc1…` (A) and `0x96657983…` (B), as discrepancy 6 gives them. |
+| 7. The PartyBid: 677 contributions from 635 wallets, 888.66 ETH; 190 wallets claimed $FLAMES that evening, 533 in all | The figures match the chain: 677 `Contributed` logs from 635 wallets, 888.660569 ETH in all; 533 `Claimed` logs from 533 wallets, from 23 November 2021 to 19 October 2026. The 190 matches discrepancy 7. One sentence still gives the earlier figure, as the note below the table says. |
+| 8. Twelve unsolicited tokens, rows S9 to S12 of `data/spam-airdrops.csv` | Confirmed: each row's transaction, contract, token and time. In S10 to S12 the `from` column gives the transfer's `from`, which is not the transaction's sender. |
+| The 0.524131 ETH of 29 January 2025 | Confirmed: `0x854be6cc…`, from `0x045792BB…` at 18:42:59 UTC. |
+
+One sentence that discrepancy 7 covers is unchanged at `32b9f324…`. The essay's summary, line 336 of `essay.md`, still
+says that the attempt "was funded by the fractional sale of a single photograph to some 190 contributors". Lines 40, 55
+and 100 give the PartyBid's 635 wallets, as the chain does.
+
+### Fingerprints DAO's treasury
+
+The corrected essay gives three sources for `0xbC49de68…`, and the Museum read each:
+
+- The Snapshot space `fingerprints.eth`, named "Fingerprints DAO", gives `https://fingerprintsdao.xyz` as its website
+  (`raw/snapshot/space-fingerprints.eth.json`).
+- That site's home page links `https://opensea.io/0xbc49de68bcbd164574847a7ced47e7475179c76b`. It also links the
+  Snapshot space, the `twitter.com/FingerprintsDAO` account and a Discord invitation. `raw/web/fingerprintsdao.xyz.json`
+  records the response's SHA-256 and every link in it; the page carries scripts, so its bytes are not kept.
+- Etherscan labels the address "FingerprintsDAO: Treasury". The Museum read the label in a browser on 10 December 2026
+  at 23:59 UTC and kept no copy.
+
+At block 26,603,941 the address is a Safe, version 1.1.1, with six owners and a threshold of four. The owners include
+`0x22aF33c98967DF7d7c83ED246AD59b9E47e079Bc`, which wrote both of Fingerprints' RAW DAO proposals, and
+`0x600c33790DF27499f094b181124DF8358C4d41aA`. It holds 19 Autoglyphs and 122 Voxelglyphs. Read at the latest block in
+the run's first seconds, `fingerprints.eth` resolves to `0x0872aB8F55b6e66767A67C443Bf5b3ae0852C9d5`, whose reverse
+record names `fingerprints.eth`. That address has no code at block 26,603,941.
+
+No source of 2021 that the Museum read names `0xbC49de68…`; the three above are as they stand in 2026. The tie in 2021
+rests on two facts. Fingerprints DAO's Bridge Proposal, closed on 22 October 2021, has Fingerprints contributing 253 ETH
+for 12.5 per cent of RAW's tokens. On 14 October 2021 RAW's vault sent `0xbC49de68…` 1,250,000 $RAW, an eighth of the
+supply.
+
+### The 253 ETH
+
+Fingerprints DAO's RAW DAO Bridge Proposal, by `0x22aF33c9…`, closed on 22 October 2021. It says that Fingerprints
+contributing 253 ETH for 12.5 per cent of RAW's tokens "is confirmed and will take place". The Incubation Proposal,
+which closed on 11 October 2021, says that members of Fingerprints would contribute *Twin Flames #49*, "acquired for
+506ETH". Both texts are in `raw/snapshot/proposals-fingerprints.eth-raw-dao-texts.json`. The chain, from
+`results/corrections-check.json`:
+
+- 14 October 2021, 03:50:36 UTC: RAW's vault is set up with one owner, `0x22aF33c9…`, and a threshold of one
+  (`0x5549725d…`). At 22:13:57 UTC it adds `0xDbA7DcBcc5B2eB79Fd01f9fB7C89810Bbf31CE19` as an owner (`0x0ce48a6a…`),
+  and at 22:44:57 UTC `0x0bD7aBa6…` (`0xaff4ee8d…`). Its threshold becomes two on 23 November 2021, and it adds two
+  more owners in December 2021; no owner is removed.
+- 22:28:57 UTC: the vault sends 1,250,000 $RAW to `0xbC49de68…`, in a transaction sent by `0xDbA7Dc…` (`0xd996e8fc…`).
+- 22:49:43 UTC: `0xDbA7Dc…` transfers *Twin Flames #49*, token 0 of `0x3c28de56…`, to the vault (`0x5fa65f21…`).
+- 15 October 2021, 10:19:27 UTC: `0xbC49de68…` sends 256 ETH to `0xDbA7Dc…` (`0xc2de0678…`). This execution and
+  the treasury's execution of 69 seconds earlier, which sends 10 ETH to `0x7af805dc…` at 10:18:18 UTC
+  (`0x458b7fbf…`), were both submitted from `0x600c3379…`, one of the treasury's owners at block 26,603,941.
+  Submitting an execution does not show who signed it.
+- A Safe sends ETH only in an execution, signed by its owners or made by a module. From block 13,400,000 to block
+  26,603,941, `0xbC49de68…` made 83 executions, all through `execTransaction`, and no module executed for it. Decoded,
+  with each MultiSend batch split into its parts, they make 112 calls, 34 of them with ETH, 3,345.319958 ETH in all.
+  None goes to the vault, to RAW's operating Safe `0xbfa8502b…`, to its Finance Safe `0xc2428eb3…` or to the PartyBid,
+  and the one call to `0xDbA7Dc…` is the 256 ETH. None of the executions paid a gas refund. The result lists the 34
+  calls with ETH.
+- In the same blocks no WETH `Transfer` goes from `0xbC49de68…` to the vault or to the Finance Safe. Both are Safes
+  of version 1.3.0, which log a `SafeReceived` event for each plain ETH payment. The vault logs 62, 1,241.237295 ETH
+  in all, from 52 senders and from the vault itself, with 0 ETH. The Finance Safe logs 8, 776.624034 ETH in all,
+  from 4 senders. None comes from `0xbC49de68…`, and none from an address the treasury's executions sent ETH to.
+
+The chain does not show what the 256 ETH paid for. The account of the gift keeps the 253 ETH as an open point.
+
+### Errors found in the record
+
+The Museum keeps the record's bytes as published, and lists these three errors as found, not corrected. Each is in
+both copies, `843ff9b9…` and `32b9f324…`.
+
+- Each of Appendix A's 30 tables of the largest voters starts at rank 2 and leaves out the proposal's largest vote in
+  `data/votes-all.csv`. In A24, RAW's dissolution vote, that is 500,000 For from
+  `0x8eCb02329f35633E6Ff47e7f3d61d5eaC7BFb860`. The appendix's results include these votes, and the table below gives
+  all 30. Its introduction names the file of votes `votos-todos.csv`; the record's file is `data/votes-all.csv`.
+- Line 213 of `essay.md` says that Fingerprints DAO "voted its whole position for dissolution after a unanimous internal
+  vote", and line 237 gives that position as 1,250,000 votes. A24's For total, 1,116,665.50, is less than those
+  1,250,000 votes. Its 63 voters also cast 37,966.88 Against, its largest vote is 500,000, and none of the record's
+  1,028 votes comes from `0xbC49de68…`. B03, in which Fingerprints decided how to cast its votes, has 2,247,033.19 For
+  and none against from 20 voters, and was held in Fingerprints' own Snapshot space.
+- The Snapshot links to A14 and A15 end in `0x852d76a54c...` and `0xbd4db353bd...`, in six entries of
+  `appendix-b-register.md`, six rows of `data/register-by-work.csv` and `method/scripts/curation.py.txt`. Appendix A
+  gives the full ids, `0x852d76a54c244f219359e737e37d46bb64ee260b88c33a36260a012ca19d2c5a` and
+  `0xbd4db353bdb0456223780fd34936edaf5fd1a0a1dc91f132ad6ca9e4c7598ef0`.
+
+Appendix A leaves out these 30 votes, the largest of each proposal in `data/votes-all.csv`. Voting power is in $RAW for
+A01 to A27 and in the Fingerprints token for B01 to B03, as in the appendix.
+
+| Proposal | Voter | Voting power | Choice |
+| --- | --- | --- | --- |
+| A01 | `0x24D5918fb55606cCfa95ef37A409Ce1F604e686C` | 14,575.00 | For |
+| A02 | `0x24D5918fb55606cCfa95ef37A409Ce1F604e686C` | 14,575.00 | For |
+| A03 | `0x24D5918fb55606cCfa95ef37A409Ce1F604e686C` | 14,575.00 | For |
+| A04 | `0x24D5918fb55606cCfa95ef37A409Ce1F604e686C` | 14,575.00 | For |
+| A05 | `0x9bd2458909298ecB6B32eF9c2Fb0178de591E775` | 6,800.00 | NO |
+| A06 | `0x3d66c6Ba3cE3FDC988654D72ED83A478851fDe49` | 8,500.97 | For |
+| A07 | `0x62D5E41cF6Bd108B800863bff48b491c2D845716` | 10,000.00 | Approve |
+| A08 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A09 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | Abstain |
+| A10 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A11 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A12 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A13 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A14 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | yes |
+| A15 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | yes |
+| A16 | `0x6B67623ff56c10d9dcFc2152425f90285fC74DDD` | 11,000.00 | For |
+| A17 | `0xC304Eef1023e0b6e644f8ED8f8c629fD0973c52d` | 2,593.01 | For |
+| A18 | `0xC304Eef1023e0b6e644f8ED8f8c629fD0973c52d` | 2,593.01 | Abstain |
+| A19 | `0xC304Eef1023e0b6e644f8ED8f8c629fD0973c52d` | 2,793.01 | For |
+| A20 | `0x8907fAE9148107978673922ff47aeEe71414c349` | 3,415.50 | For |
+| A21 | `0xD003115C2EE0375641277222641FF1D5c577a1B7` | 84,000.00 | For |
+| A22 | `0x6B796Cc1222e57875AAC57aD8c049137Ea898bb0` | 10,000.00 | yes |
+| A23 | `0xD003115C2EE0375641277222641FF1D5c577a1B7` | 72,000.00 | For |
+| A24 | `0x8eCb02329f35633E6Ff47e7f3d61d5eaC7BFb860` | 500,000.00 | For |
+| A25 | `0x6B796Cc1222e57875AAC57aD8c049137Ea898bb0` | 10,000.00 | Option A |
+| A26 | `0x8eCb02329f35633E6Ff47e7f3d61d5eaC7BFb860` | 500,000.00 | Option B |
+| A27 | `0x8eCb02329f35633E6Ff47e7f3d61d5eaC7BFb860` | 500,000.00 | For |
+| B01 | `0x237fD6248D615330F7aab678297dd9880A6Ee15C` | 748,000.00 | Option 3 |
+| B02 | `0x5C06e45082BBAFEf4Ae48669e43Cd5Ab86Ac1a5c` | 206,096.46 | Option 1 > Option 2 > Option 3 |
+| B03 | `0x237fD6248D615330F7aab678297dd9880A6Ee15C` | 750,233.48 | For |

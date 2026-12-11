@@ -1,0 +1,417 @@
+"""Checks against Ethereum mainnet the figures that commit 32b9f324 of the Assembly record corrected or added, and the
+chain facts about Fingerprints DAO's treasury, 0xbC49de68bCBD164574847A7ced47e7475179C76B. Reads everything through
+the JSON-RPC endpoint https://rpc1.6529.io: state at the head, transactions and receipts by hash, and event logs from
+block 13,400,000 to the head in windows of 2,000 blocks, the endpoint's largest range. Writes
+../results/corrections-check.json. Python 3.12, standard library only; it sends no transaction and signs nothing."""
+import concurrent.futures
+import datetime
+import json
+import pathlib
+import struct
+import time
+import urllib.request
+
+HERE = pathlib.Path(__file__).resolve().parent
+OUT = HERE.parent / "results" / "corrections-check.json"
+RPC = "https://rpc1.6529.io"
+RAW_TOKEN = "0xb41f289d699c5e79a51cb29595c203cfae85f32a"
+OPEX = "0xbfa8502b56e7732d9bc201d6576d1a3a31c0f7f1"
+TWIN_FLAMES = "0x3c28de567d1412b06f43b15e9f75129625fa6e8c"
+FP = "0xbc49de68bcbd164574847a7ced47e7475179c76b"
+VAULT = "0xf9ff406304e9075d93a2328ce4550b87e0757a10"
+FINANCE = "0xc2428eb30a09e1f32da0240747b1931f2ce35b19"  # RAW's Finance Safe, as the record names it
+FEAE = "0xfeae88b979ec76ff83f96dfbb5cfca42b92b6a1f"
+PB = "0x2e213d57f5ff7209dec3c522aa01779596d08f19"
+AUTOGLYPHS = "0xd4e4078ca3495de5b1d4db434bebc5a986197782"
+VOXEL = "0xa94161fbe69e08ff5a36dfafa61bdf29dd2fb928"
+PRINTS = "0x4dd28568d05f09b02220b09c2cb307bfd837cb95"
+WETH = "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+ENS_REG = "0x00000000000c2e074ec69a0dfb2997ba6c7d2e1e"
+_id = 0
+
+
+def rpc(m, p):
+    global _id
+    _id += 1
+    for attempt in range(5):
+        try:
+            body = json.dumps({"jsonrpc": "2.0", "id": _id, "method": m, "params": p}).encode()
+            req = urllib.request.Request(RPC, data=body, headers={"content-type": "application/json", "user-agent": "museum-check"})
+            r = json.loads(urllib.request.urlopen(req, timeout=90).read())
+            if "error" in r:
+                raise RuntimeError(r["error"])
+            return r["result"]
+        except Exception:
+            if attempt == 4:
+                raise
+            time.sleep(2 + attempt * 3)
+
+
+def call(to, data, block="latest"):
+    return rpc("eth_call", [{"to": to, "data": data}, block])
+
+
+def ts(bn):
+    t = int(rpc("eth_getBlockByNumber", [hex(bn), False])["timestamp"], 16)
+    return datetime.datetime.fromtimestamp(t, datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+
+
+def pad(a):
+    return "0" * 24 + a[2:].lower()
+
+
+def keccak(b):
+    RC = [0x1, 0x8082, 0x800000000000808a, 0x8000000080008000, 0x808b, 0x80000001, 0x8000000080008081,
+          0x8000000000008009, 0x8a, 0x88, 0x80008009, 0x8000000a, 0x8000808b, 0x800000000000008b, 0x8000000000008089,
+          0x8000000000008003, 0x8000000000008002, 0x8000000000000080, 0x800a, 0x800000008000000a, 0x8000000080008081,
+          0x8000000000008080, 0x80000001, 0x8000000080008008]
+    ROT = [[0, 36, 3, 41, 18], [1, 44, 10, 45, 2], [62, 6, 43, 15, 61], [28, 55, 25, 21, 56], [27, 20, 39, 8, 14]]
+    M = (1 << 64) - 1
+    rate = 136
+    b = bytearray(b) + b"\x01"
+    while len(b) % rate:
+        b += b"\x00"
+    b[-1] |= 0x80
+    S = [[0] * 5 for _ in range(5)]
+    for off in range(0, len(b), rate):
+        blk = b[off:off + rate]
+        for i in range(rate // 8):
+            S[i % 5][i // 5] ^= struct.unpack_from("<Q", blk, i * 8)[0]
+        for rnd in range(24):
+            C = [S[x][0] ^ S[x][1] ^ S[x][2] ^ S[x][3] ^ S[x][4] for x in range(5)]
+            D = [C[(x - 1) % 5] ^ (((C[(x + 1) % 5] << 1) | (C[(x + 1) % 5] >> 63)) & M) for x in range(5)]
+            S = [[S[x][y] ^ D[x] for y in range(5)] for x in range(5)]
+            B = [[0] * 5 for _ in range(5)]
+            for x in range(5):
+                for y in range(5):
+                    r = ROT[x][y]
+                    v = S[x][y]
+                    B[y][(2 * x + 3 * y) % 5] = (((v << r) | (v >> (64 - r))) & M) if r else v
+            S = [[B[x][y] ^ ((~B[(x + 1) % 5][y]) & B[(x + 2) % 5][y]) for y in range(5)] for x in range(5)]
+            S[0][0] ^= RC[rnd]
+    return b"".join(struct.pack("<Q", S[i % 5][i // 5]) for i in range(4))
+
+
+assert keccak(b"").hex() == "c5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470"
+
+
+def topic(signature):
+    return "0x" + keccak(signature.encode()).hex()
+
+
+T_TRANSFER = topic("Transfer(address,address,uint256)")
+T_SINGLE = topic("TransferSingle(address,address,address,uint256,uint256)")
+T_CONTRIB = topic("Contributed(address,uint256,uint256,uint256)")  # PartyBid
+T_CLAIM = topic("Claimed(address,uint256,uint256,uint256)")  # PartyBid
+T_EXEC_OK = topic("ExecutionSuccess(bytes32,uint256)")  # Safe
+T_SETUP = topic("SafeSetup(address,address[],uint256,address,address)")  # Safe 1.3.0
+T_ADDED = topic("AddedOwner(address)")
+T_REMOVED = topic("RemovedOwner(address)")
+T_THRESHOLD = topic("ChangedThreshold(uint256)")
+T_RECEIVED = topic("SafeReceived(address,uint256)")  # Safe 1.3.0, emitted by receive() for each plain ETH payment
+T_EXEC_FAIL = topic("ExecutionFailure(bytes32,uint256)")  # Safe
+T_MODULE_OK = topic("ExecutionFromModuleSuccess(address)")  # Safe
+T_MODULE_FAIL = topic("ExecutionFromModuleFailure(address)")  # Safe
+T_ENABLED_MODULE = topic("EnabledModule(address)")  # Safe
+RAW_SIGNER = "0xdba7dcbcc5b2eb79fd01f9fb7c89810bbf31ce19"  # added as an owner of RAW's vault on 14 October 2021
+FIRST_BLOCK = 13400000  # 12 October 2021, before RAW's vault and the PartyBid were created
+WINDOW = 2000
+
+
+def namehash(name):
+    node = b"\x00" * 32
+    for label in reversed(name.split(".")):
+        node = keccak(node + keccak(label.encode()))
+    return node.hex()
+
+
+def resolve(name):
+    node = namehash(name)
+    res = "0x" + call(ENS_REG, "0x0178b8bf" + node)[-40:]
+    if int(res, 16) == 0:
+        return None
+    return "0x" + call(res, "0x3b3b57de" + node)[-40:]
+
+
+def ens_name(addr):
+    node = namehash(addr[2:].lower() + ".addr.reverse")
+    res = "0x" + call(ENS_REG, "0x0178b8bf" + node)[-40:]
+    if int(res, 16) == 0:
+        return None
+    raw = call(res, "0x691f3431" + node)[2:]
+    if len(raw) < 128:
+        return None
+    ln = int(raw[64:128], 16)
+    name = bytes.fromhex(raw[128:128 + ln * 2]).decode()
+    if not name:
+        return None
+    return {"name": name, "forward_matches": (resolve(name) or "").lower() == addr.lower()}
+
+
+def window_logs(filters, a, b, workers=6):
+    """Every log matching any of the filters from block a to block b, read in windows of WINDOW blocks."""
+    windows = [(x, min(x + WINDOW - 1, b)) for x in range(a, b + 1, WINDOW)]
+
+    def one(win):
+        got = []
+        for f in filters:
+            got += rpc("eth_getLogs", [dict(f, fromBlock=hex(win[0]), toBlock=hex(win[1]))])
+        return got
+
+    res = []
+    with concurrent.futures.ThreadPoolExecutor(workers) as pool:
+        for i, got in enumerate(pool.map(one, windows)):
+            res += got
+            if i % 1000 == 0:
+                print("  window", i, "of", len(windows), "logs so far", len(res), flush=True)
+    seen, kept = set(), []
+    for lg in res:
+        k = (lg["transactionHash"], lg["logIndex"])
+        if k not in seen and not lg.get("removed"):
+            seen.add(k)
+            kept.append(lg)
+    return sorted(kept, key=lambda lg: (int(lg["blockNumber"], 16), int(lg["logIndex"], 16))), len(windows)
+
+
+out = {"rpc": RPC}
+head = int(rpc("eth_blockNumber", []), 16)
+out["block"], out["block_time"] = head, ts(head)
+hb = hex(head)
+
+# 1. The Safe 0xbC49de68 and fingerprints.eth at the head
+w = call(FP, "0xa0e67e2b", hb)[2:]
+n = int(w[64:128], 16)
+owners = ["0x" + w[128 + 64 * i + 24:128 + 64 * (i + 1)] for i in range(n)]
+ver = call(FP, "0xffa1ad74", hb)[2:]
+out["fp_safe"] = {
+    "threshold": int(call(FP, "0xe75235b8", hb), 16), "owners": owners,
+    "version": bytes.fromhex(ver[128:128 + 2 * int(ver[64:128], 16)]).decode(),
+    "autoglyphs": int(call(AUTOGLYPHS, "0x70a08231" + pad(FP), hb), 16),
+    "voxelglyphs": int(call(VOXEL, "0x70a08231" + pad(FP), hb), 16),
+    "prints": int(call(PRINTS, "0x70a08231" + pad(FP), hb), 16) / 1e18,
+    "reverse_name": ens_name(FP)}
+fe = resolve("fingerprints.eth")
+out["fingerprints_eth"] = {"addr": fe, "code_bytes": (len(rpc("eth_getCode", [fe, hb])) - 2) // 2, "reverse": ens_name(fe)}
+print("safe", json.dumps(out["fp_safe"], indent=1))
+print("fingerprints.eth", out["fingerprints_eth"])
+
+# The scan: the PartyBid's contributions and claims, the vault's owner events and ETH receipts, the Finance Safe's
+# ETH receipts, WETH from the Safe to the vault and to the Finance Safe, and the Safe's executions and modules,
+# from FIRST_BLOCK to the head
+scan, n_windows = window_logs([
+    {"address": [PB, VAULT], "topics": [[T_CONTRIB, T_CLAIM, T_SETUP, T_ADDED, T_REMOVED, T_THRESHOLD, T_RECEIVED]]},
+    {"address": FINANCE, "topics": [T_RECEIVED]},
+    {"address": FP, "topics": [[T_EXEC_OK, T_EXEC_FAIL, T_MODULE_OK, T_MODULE_FAIL, T_ENABLED_MODULE]]},
+    {"address": WETH, "topics": [T_TRANSFER, "0x" + pad(FP), ["0x" + pad(VAULT), "0x" + pad(FINANCE)]]}], FIRST_BLOCK, head)
+out["scan"] = {"from_block": FIRST_BLOCK, "to_block": head, "windows": n_windows, "logs": len(scan)}
+print("scan", out["scan"], flush=True)
+
+
+def of(addr, *topics):
+    return [lg for lg in scan if lg["address"].lower() == addr and lg["topics"][0] in topics]
+
+
+# 2. PartyBid: contributions and claims
+contrib = of(PB, T_CONTRIB)
+claims = of(PB, T_CLAIM)
+words = [[int(lg["data"][2 + 64 * i:2 + 64 * (i + 1)], 16) for i in range((len(lg["data"]) - 2) // 64)] for lg in contrib]
+contribs = {("0x" + lg["topics"][1][-40:]) if len(lg["topics"]) > 1 else lg["data"][:66] for lg in contrib}
+claimers = {"0x" + lg["topics"][1][-40:] for lg in claims if len(lg["topics"]) > 1}
+cb = sorted(int(lg["blockNumber"], 16) for lg in claims)
+out["partybid"] = {
+    "contributed_logs": len(contrib), "distinct_contributors": len(contribs), "data_words": len(words[0]) if words else 0,
+    "sum_word0_eth": round(sum(x[0] for x in words) / 1e18, 6),
+    "last_word0_plus_word1_eth": round((words[-1][0] + words[-1][1]) / 1e18, 6) if words and len(words[-1]) > 1 else None,
+    "claimed_logs": len(claims), "distinct_claimers": len(claimers),
+    "first_claim": ts(cb[0]) if cb else None, "last_claim": ts(cb[-1]) if cb else None}
+print("partybid", out["partybid"], flush=True)
+
+# 3. The four unsolicited tokens and the 0.524131 ETH, by their transaction hashes
+spam = {"S9": ("0xd575024e77f39d6ead8a5e49d566949827ffccce02a3ad88780651a37184ce4a", "0x074b13adfd9e12e2b4e12d6e9cb998b10e3d1be8", 341, "0xef5f096283ee7c6a500f2b25fda1b818813d2f57"),
+        "S10": ("0x13885fa5fb3d4965a25fd42eaf9fc7651ba992965dead938310d80cd1976d87f", "0x065fcf16ee68957448b15c8e64c2f68adaeb7ff8", 0, "0xde0b295669a9fd93d5f28d9ec85e40f4cb697bae"),
+        "S11": ("0xf1b30acc0eec3b3944f11fb6ae1bc38da1ba616ad35551bd57d3411a5bb5c669", "0xd42bd47a737af5e63dfeb29ef4cb320fca2a7372", 0, "0xf53ad2c6851052a81b42133467480961b2321c09"),
+        "S12": ("0xe1c09ee4a2047a391d7b233932741f94ec1f2f881b1d9bd96ea86bb581a3b81d", "0xb4d374a96f1cb4ec7fb4accef3d212c506fe8e6c", 0, "0x0a4c79ce84202b03e95b7a692e5d728d83c44c76")}
+out["spam"] = {}
+for k, (tx, contract, tid, frm) in spam.items():
+    r = rpc("eth_getTransactionReceipt", [tx])
+    t = rpc("eth_getTransactionByHash", [tx])
+    hit = []
+    for lg in r["logs"]:
+        if lg["address"].lower() != contract:
+            continue
+        if lg["topics"][0] == T_SINGLE and lg["topics"][3][-40:] == VAULT[2:]:
+            hit.append({"id": int(lg["data"][2:66], 16), "operator": "0x" + lg["topics"][1][-40:], "from": "0x" + lg["topics"][2][-40:]})
+        if lg["topics"][0] == T_TRANSFER and len(lg["topics"]) == 4 and lg["topics"][2][-40:] == VAULT[2:]:
+            hit.append({"id": int(lg["topics"][3], 16), "from": "0x" + lg["topics"][1][-40:]})
+    out["spam"][k] = {"status": int(r["status"], 16), "time": ts(int(r["blockNumber"], 16)), "tx_from": t["from"],
+                      "csv_from": frm, "to_vault": hit, "csv_id": tid}
+    print(k, out["spam"][k])
+t = rpc("eth_getTransactionByHash", ["0x854be6ccfa924a597358ab50fbe0792766b4f0f49cb220136af49825610dab40"])
+out["eth_0_524131"] = {"from": t["from"], "to": t["to"], "eth": int(t["value"], 16) / 1e18, "time": ts(int(t["blockNumber"], 16))}
+print("0.524131", out["eth_0_524131"])
+
+# 4. The Cartagena arrival: the two transactions from 0xEF5245d9 to 0xfEaE88 on 18 Nov 2022
+out["cartagena"] = []
+for tx in ["0xb0bb506c3b951fee51e1417f9cbd4b739d47a1fe7f2746d22edb86d05df957c8", "0xb30d773e76ac3ad99d0a7fee2dd2ea7010907ed9c7de0e14600dd97882e3610e"]:
+    r = rpc("eth_getTransactionReceipt", [tx])
+    out["cartagena"].append({"tx": tx, "time": ts(int(r["blockNumber"], 16)), "from": r["from"], "logs": len(r["logs"])})
+print("cartagena", out["cartagena"])
+
+# 5. WETH from the Safe to RAW's vault and to its Finance Safe (for the 253 ETH open point)
+weth = of(WETH, T_TRANSFER)
+out["weth_fp_to_vault"] = [{"tx": lg["transactionHash"], "eth": int(lg["data"], 16) / 1e18, "time": ts(int(lg["blockNumber"], 16))}
+                           for lg in weth if lg["topics"][2][-40:] == VAULT[2:]]
+out["weth_fp_to_finance"] = [{"tx": lg["transactionHash"], "eth": int(lg["data"], 16) / 1e18, "time": ts(int(lg["blockNumber"], 16))}
+                             for lg in weth if lg["topics"][2][-40:] == FINANCE[2:]]
+print("weth fp->vault", out["weth_fp_to_vault"], "| fp->finance", out["weth_fp_to_finance"])
+# 6. 14 and 15 October 2021: the $RAW to the Safe, the deposit of Twin Flames #49, the Safe's 10 and 256 ETH
+out["oct2021"] = {}
+for k, tx in {"raw_to_safe": None, "twin_flames_deposit": "0x5fa65f2177db9b8167fced1b60af76cfa685fb8c8687f768c960e673aa101bb0",
+              "safe_10_eth": "0x458b7fbfef9ed8aca0f90b695d1f050d8d20f29acbbe7ed5364f303ec023007f",
+              "safe_256_eth": "0xc2de0678dfc4c10c7255f306342b9d4787071abc1a21e538b5974f080f4e4cdd"}.items():
+    if tx is None:
+        tx = "0xd996e8fc1e88fe6b1b4f0509f3e72f8a019ce1fba37d5672b9c3edd1b1a2eb7f"
+    r = rpc("eth_getTransactionReceipt", [tx]); t_ = rpc("eth_getTransactionByHash", [tx])
+    is_exec = t_["input"].startswith("0x6a761202")  # execTransaction on the Safe the transaction calls
+    ok = any(lg["address"].lower() == t_["to"].lower() and lg["topics"][0] == T_EXEC_OK for lg in r["logs"]) if is_exec else None
+    out["oct2021"][k] = {"tx": tx, "time": ts(int(r["blockNumber"], 16)), "status": int(r["status"], 16), "to": t_["to"], "from": t_["from"],
+                         "input_prefix": t_["input"][:10], "safe_execution_success": ok,
+                         "exec_to": ("0x" + t_["input"][10 + 24:10 + 64]) if t_["input"].startswith("0x6a761202") else None,
+                         "exec_value_eth": (int(t_["input"][10 + 64:10 + 128], 16) / 1e18) if t_["input"].startswith("0x6a761202") else None,
+                         "erc721_moves": [{"contract": lg["address"], "from": "0x" + lg["topics"][1][-40:], "to": "0x" + lg["topics"][2][-40:], "id": int(lg["topics"][3], 16)}
+                                          for lg in r["logs"] if lg["topics"][0] == T_TRANSFER and len(lg["topics"]) == 4],
+                         "erc20_moves": [{"contract": lg["address"], "from": "0x" + lg["topics"][1][-40:], "to": "0x" + lg["topics"][2][-40:], "amount": int(lg["data"], 16) / 1e18}
+                                         for lg in r["logs"] if lg["topics"][0] == T_TRANSFER and len(lg["topics"]) == 3]}
+print("oct2021 txs", json.dumps(out["oct2021"], indent=1), flush=True)
+# 7. ETH into the vault: every SafeReceived event, by sender. The vault is a Safe 1.3.0 (read below), whose receive()
+# emits SafeReceived for each plain ETH payment. ETH sent with a call to one of its payable functions, or by
+# selfdestruct, emits none.
+ver = call(VAULT, "0xffa1ad74", hb)[2:]
+received = of(VAULT, T_RECEIVED)
+by_sender = {}
+for lg in received:
+    s = "0x" + lg["topics"][1][-40:]
+    by_sender[s] = by_sender.get(s, 0) + int(lg["data"], 16)
+out["vault_eth_received"] = {
+    "vault_version": bytes.fromhex(ver[128:128 + 2 * int(ver[64:128], 16)]).decode(),
+    "events": len(received), "eth": round(sum(by_sender.values()) / 1e18, 6),
+    "by_sender_eth": {s: round(v / 1e18, 6) for s, v in sorted(by_sender.items(), key=lambda kv: -kv[1])},
+    "from_safe": [lg["transactionHash"] for lg in received if lg["topics"][1][-40:] == FP[2:]]}
+print("vault eth received", json.dumps(out["vault_eth_received"], indent=1), flush=True)
+# The Finance Safe: its version (a Safe logs SafeReceived from version 1.3.0) and its ETH receipts by sender
+fver = call(FINANCE, "0xffa1ad74", hb)[2:]
+freceived = of(FINANCE, T_RECEIVED)
+f_by_sender = {}
+for lg in freceived:
+    s = "0x" + lg["topics"][1][-40:]
+    f_by_sender[s] = f_by_sender.get(s, 0) + int(lg["data"], 16)
+out["finance_eth_received"] = {
+    "finance_version": bytes.fromhex(fver[128:128 + 2 * int(fver[64:128], 16)]).decode(),
+    "events": len(freceived), "eth": round(sum(f_by_sender.values()) / 1e18, 6),
+    "by_sender_eth": {s: round(v / 1e18, 6) for s, v in sorted(f_by_sender.items(), key=lambda kv: -kv[1])},
+    "from_safe": [lg["transactionHash"] for lg in freceived if lg["topics"][1][-40:] == FP[2:]]}
+print("finance eth received", json.dumps(out["finance_eth_received"], indent=1), flush=True)
+
+# 8. The vault's owners from its creation: the SafeSetup event and every owner added or removed since
+setup = of(VAULT, T_SETUP)
+changes = of(VAULT, T_ADDED, T_REMOVED, T_THRESHOLD)
+
+
+def setup_owners(lg):
+    w = [lg["data"][2 + 64 * i:2 + 64 * (i + 1)] for i in range((len(lg["data"]) - 2) // 64)]
+    start = int(w[0], 16) // 32
+    return {"owners": ["0x" + w[start + 1 + i][-40:] for i in range(int(w[start], 16))], "threshold": int(w[1], 16)}
+
+
+out["vault_owners"] = {
+    "setup": [{"tx": lg["transactionHash"], "time": ts(int(lg["blockNumber"], 16)), **setup_owners(lg)} for lg in setup],
+    "changes": [{"event": {T_ADDED: "AddedOwner", T_REMOVED: "RemovedOwner", T_THRESHOLD: "ChangedThreshold"}[lg["topics"][0]],
+                 "value": ("0x" + lg["data"][-40:]) if lg["topics"][0] != T_THRESHOLD else int(lg["data"], 16),
+                 "tx": lg["transactionHash"], "time": ts(int(lg["blockNumber"], 16))} for lg in changes]}
+print("vault owners", json.dumps(out["vault_owners"], indent=1), flush=True)
+
+# 9. Every execution of the Safe 0xbC49de68 from FIRST_BLOCK to the head. ETH leaves a Safe only through an
+# execution: execTransaction, signed by its owners, or a module's call. Each execTransaction sent to the Safe is
+# decoded: one call, or, for a delegatecall to MultiSend, each call in the batch. Anything else is listed as unparsed.
+EXEC_TX = "0x6a761202"  # execTransaction(address,uint256,bytes,uint8,uint256,uint256,uint256,address,address,bytes)
+MULTISEND = "0x8d80ff0a"  # multiSend(bytes)
+
+
+def abi_words(hexdata):
+    return [hexdata[64 * i:64 * (i + 1)] for i in range(len(hexdata) // 64)]
+
+
+def multisend_calls(data):
+    """The calls packed in multiSend(bytes): operation (1 byte), to (20), value (32), data length (32), data."""
+    body = data[10:]
+    n = int(body[64:128], 16)
+    b = bytes.fromhex(body[128:128 + 2 * n])
+    calls, i = [], 0
+    while i < len(b):
+        op, to, value, ln = b[i], "0x" + b[i + 1:i + 21].hex(), int.from_bytes(b[i + 21:i + 53], "big"), int.from_bytes(b[i + 53:i + 85], "big")
+        calls.append({"operation": op, "to": to, "value": value, "selector": "0x" + b[i + 85:i + 89].hex() if ln >= 4 else None})
+        i += 85 + ln
+    return calls
+
+
+exec_logs = of(FP, T_EXEC_OK, T_EXEC_FAIL)
+module_logs = of(FP, T_MODULE_OK, T_MODULE_FAIL, T_ENABLED_MODULE)
+fp_txs = sorted({lg["transactionHash"] for lg in exec_logs})
+with concurrent.futures.ThreadPoolExecutor(8) as pool:
+    fp_tx = dict(zip(fp_txs, pool.map(lambda h: rpc("eth_getTransactionByHash", [h]), fp_txs)))
+ok_txs = {lg["transactionHash"] for lg in exec_logs if lg["topics"][0] == T_EXEC_OK}
+calls, unparsed = [], []
+for h in fp_txs:
+    tx = fp_tx[h]
+    if tx["to"].lower() != FP or not tx["input"].startswith(EXEC_TX) or sum(1 for lg in exec_logs if lg["transactionHash"] == h) != 1:
+        unparsed.append({"tx": h, "to": tx["to"], "selector": tx["input"][:10]})
+        continue
+    w = abi_words(tx["input"][10:])
+    to, value, op = "0x" + w[0][-40:], int(w[1], 16), int(w[3], 16)
+    off = int(w[2], 16) // 32
+    data = "0x" + "".join(w[off + 1:])[:2 * int(w[off], 16)]
+    base = {"tx": h, "time": ts(int(tx["blockNumber"], 16)), "succeeded": h in ok_txs}
+    if op == 0:
+        calls.append(dict(base, to=to, value=value, selector=data[:10] if len(data) >= 10 else None))
+    elif data.startswith(MULTISEND):
+        for c in multisend_calls(data):
+            if c["operation"] != 0:
+                unparsed.append({"tx": h, "to": c["to"], "selector": "nested delegatecall"})
+            else:
+                calls.append(dict(base, to=c["to"], value=c["value"], selector=c["selector"], via="MultiSend"))
+    else:
+        unparsed.append({"tx": h, "to": to, "selector": "delegatecall " + data[:10]})
+sent = [c for c in calls if c["succeeded"] and c["value"] > 0]
+
+
+def show(c):
+    return {k: (round(v / 1e18, 6) if k == "value" else v) for k, v in c.items()}
+
+
+modules_at_head = call(FP, "0xb2494df3", hb)[2:]  # getModules()
+mw = abi_words(modules_at_head)
+out["fp_executions"] = {
+    "execution_logs": len(exec_logs), "transactions": len(fp_txs),
+    "succeeded": len(ok_txs), "failed": len(fp_txs) - len(ok_txs),
+    "module_logs": [{"tx": lg["transactionHash"], "topic": lg["topics"][0]} for lg in module_logs],
+    "modules_at_head": ["0x" + x[-40:] for x in mw[2:2 + int(mw[1], 16)]] if len(mw) >= 2 else [],
+    "execution_txs": fp_txs,
+    # ExecutionSuccess and ExecutionFailure carry the gas refund the execution paid, in ETH unless a gas token is set
+    "refunds_paid": sum(1 for lg in exec_logs if int(lg["data"][-64:], 16)),
+    "calls": len(calls), "calls_with_eth": len(sent), "eth_sent": round(sum(c["value"] for c in sent) / 1e18, 6),
+    "unparsed": unparsed,
+    "to_vault": [show(c) for c in calls if c["to"].lower() == VAULT],
+    "to_finance": [show(c) for c in calls if c["to"].lower() == FINANCE],
+    "to_raw_signer": [show(c) for c in calls if c["to"].lower() == RAW_SIGNER],
+    "to_partybid_or_opex": [show(c) for c in calls if c["to"].lower() in (PB, OPEX)],
+    # every call that sent ETH, and the ETH each of its destinations sent the vault or the Finance Safe: ETH that
+    # reached either through a contract or another address in between shows that address as the sender
+    "eth_calls": [show(c) for c in sent],
+    "eth_call_destinations_sending_to_vault": {d: by_sender[d] / 1e18 for d in sorted({c["to"].lower() for c in sent}) if d in by_sender},
+    "eth_call_destinations_sending_to_finance": {d: f_by_sender[d] / 1e18 for d in sorted({c["to"].lower() for c in sent}) if d in f_by_sender}}
+out["fp_partybid_contributions"] = [lg["transactionHash"] for lg in of(PB, T_CONTRIB) if len(lg["topics"]) > 1 and lg["topics"][1][-40:] == FP[2:]]
+print("fp executions", json.dumps(out["fp_executions"], indent=1), "| partybid", out["fp_partybid_contributions"], flush=True)
+
+OUT.parent.mkdir(parents=True, exist_ok=True)
+OUT.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8", newline="\n")
+print("wrote", OUT.name, "at block", head, out["block_time"])

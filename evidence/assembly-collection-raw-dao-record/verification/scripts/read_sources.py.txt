@@ -1,0 +1,63 @@
+"""Reads the public texts that tie 0xbC49de68bCBD164574847A7ced47e7475179C76B to Fingerprints DAO, and the texts of
+Fingerprints' two RAW DAO proposals, and keeps them in ../raw/: the Snapshot hub's answer for the space
+fingerprints.eth (its name and website), its answer for the two proposals with their bodies, and a record of the home
+page of that website: the response's status, size and SHA-256, and every http or https link in it. The page's bytes are
+not kept, because the page carries scripts. Prints the links and each proposal line that names 253 or 506 ETH.
+Python 3.12, standard library."""
+import datetime
+import hashlib
+import json
+import pathlib
+import re
+import urllib.request
+
+HERE = pathlib.Path(__file__).resolve().parent
+RAW = HERE.parent / "raw"
+SAFE = "0xbc49de68bcbd164574847a7ced47e7475179c76b"
+QUERY = '{ space(id: "fingerprints.eth") { id name about website twitter github members admins } }'
+PROPOSALS = ('{ proposals(where: {id_in: ["QmPjqdJMGBUAVG9khaXjmt17kMfJTUEguFrhj2yz3Rh3jk", '
+             '"QmTsdUfB6f3unx89Ph1uZq2pez6k6LPwYSAqeHNXYLNvC5"]}) { id title author start end state body } }')
+
+
+def now():
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def hub(query):
+    req = urllib.request.Request("https://hub.snapshot.org/graphql", data=json.dumps({"query": query}).encode(),
+                                 headers={"content-type": "application/json", "user-agent": "museum-check"})
+    return json.loads(urllib.request.urlopen(req, timeout=60).read())
+
+
+space = hub(QUERY)
+at = now()
+(RAW / "snapshot").mkdir(parents=True, exist_ok=True)
+(RAW / "snapshot" / "space-fingerprints.eth.json").write_text(json.dumps(space, indent=1) + "\n", encoding="utf-8", newline="\n")
+print("snapshot", at, QUERY)
+print(json.dumps(space["data"]["space"]))
+
+proposals = hub(PROPOSALS)
+at = now()
+(RAW / "snapshot" / "proposals-fingerprints.eth-raw-dao-texts.json").write_text(json.dumps(proposals, indent=1) + "\n", encoding="utf-8", newline="\n")
+print("proposals", at, PROPOSALS)
+for p in proposals["data"]["proposals"]:
+    print(" ", p["id"], p["title"], p["author"], p["start"], p["end"], p["state"])
+    for line in p["body"].splitlines():
+        if re.search(r"\b(253|506) ?ETH", line):
+            print("   >", line)
+
+site = space["data"]["space"]["website"]
+resp = urllib.request.urlopen(urllib.request.Request(site, headers={"user-agent": "Mozilla/5.0 museum-check"}), timeout=60)
+body = resp.read()
+at = now()
+links = sorted(set(link.decode() for link in re.findall(rb'href="(https?://[^"]+)"', body)))
+page = {"url": site, "final_url": resp.geturl(), "status": resp.status, "media_type": resp.headers.get("content-type"),
+        "observed_at": at, "response_byte_length": len(body), "response_sha256": "sha256:" + hashlib.sha256(body).hexdigest(),
+        "method": "every href in the HTML response that begins with http:// or https://, sorted; the HTML bytes are not "
+                  "kept because the page carries scripts", "links": links}
+(RAW / "web").mkdir(parents=True, exist_ok=True)
+(RAW / "web" / "fingerprintsdao.xyz.json").write_text(json.dumps(page, indent=1) + "\n", encoding="utf-8", newline="\n")
+print("site", at, resp.status, resp.geturl(), len(body), page["response_sha256"])
+for link in links:
+    print(" ", link)
+assert any(SAFE in link.lower() for link in links), "the page does not link the Safe"

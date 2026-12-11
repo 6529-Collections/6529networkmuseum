@@ -3,6 +3,7 @@
 | Date | Event |
 |---|---|
 | 11 October 2021 | A Snapshot vote of Fingerprints DAO, with forty-five voters, approves the terms for founding RAW DAO. |
+| 14 October 2021 | RAW DAO's vault sends 1,250,000 $RAW, an eighth of the supply, to Fingerprints DAO's treasury. A signer of the vault deposits Justin Aversano's *Twin Flames #49* in it. |
 | 29 October 2021 to 23 December 2023 | 130 of the 160 works enter RAW DAO's vault: twenty-two in 2021, 106 in 2022 and two in 2023. |
 | 23 November 2021 | A PartyBid, a collective bid by 635 addresses, wins Justin Aversano's *Twin Flames #49* from RAW DAO at auction for 850.42 WETH, which becomes RAW's treasury. |
 | 16 October 2022 | RAW DAO votes to halt acquisitions, with thirty-six voters. |
@@ -31,6 +32,8 @@
 | 8 December 2026, 12:13 UTC | HugoFaz delivers to the Museum Wave a record of RAW DAO and of the collection, built with Hugo Faz as witness, organiser and reviewer (serial 1746785). |
 | 9 December 2026, 14:41 UTC | Shane Lavalette, a co-founder of Assembly, writes in the Wave that much of the collection came from RAW's dissolution (serial 1750685). |
 | 9 December 2026 | The Museum checks Hugo Faz's record against the chain and Snapshot. |
+| 10 December 2026 | The record is corrected at commit 32b9f324… in the places the Museum's check listed, though one sentence still gives the earlier count of contributors. A message in the Museum Wave announces the corrections at 22:37 UTC (serial 1756524). |
+| 11 December 2026 | The Museum checks the corrections against the chain and Snapshot. |
 
 ## Sources
 
@@ -42,4 +45,6 @@ The Wave messages cited above are in the 6529 Network Museum Wave under the seri
 
 The Museum keeps Hugo Faz's record of RAW DAO with its own check of the record against the chain and Snapshot: [record and verification](../../../../evidence/assembly-collection-raw-dao-record/README.md). The rows from October 2021 to February 2025 rest on the chain and Snapshot. The Museum infers that the receiving address is Assembly's and that the 5 ETH was the price. The Museum added the rows from 11 October 2021 to 4 November 2026 at 17:17 UTC, and those of 8 and 9 December 2026, on 9 December 2026. They replace a row that gave RAW DAO's part on HugoFaz's account, which the chain now confirms.
 
-Record: proposed gift `6529NM-PG-2026-004`; content digest of the five parts `4309e5dee75be9e9d8f3bd417f0e84dd67606360cd7fae7108efe152e33c0a8a`; donor's address `0x6DAA633C23615a29471dEaFae351727867E7dAD1`; Museum's address `0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c`; deliveries in Ethereum blocks 26,519,876 to 26,520,524; custody at block 26,521,091; Deed of Gift `6529NM-DEED-2026-11-29-01`, message SHA-256 `0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038`, signature verified at 14:01:59 UTC; Museum Wave `5f207393-5418-4a75-8738-e40edb44a94d`; RAW Main Vault `0xF9FF406304e9075d93A2328cE4550b87e0757A10`; selling address `0x0371A2B84eC5718617D83FC434F4cF0f90F421e4`; paying address `0x267be1C1D684F78cb4F6a176C4911b741E4Ffdc0`; receiving address `0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F`; Hugo Faz's record at commit `843ff9b96da5ffe8810002bc3a1a538b6d2c4284`.
+The Museum added the rows of 14 October 2021, 10 December 2026 and 11 December 2026 on 11 December 2026.
+
+Record: proposed gift `6529NM-PG-2026-004`; content digest of the five parts `4309e5dee75be9e9d8f3bd417f0e84dd67606360cd7fae7108efe152e33c0a8a`; donor's address `0x6DAA633C23615a29471dEaFae351727867E7dAD1`; Museum's address `0xbECfa2bA5a782D11E1a0e821E8F2e30b6684178c`; deliveries in Ethereum blocks 26,519,876 to 26,520,524; custody at block 26,521,091; Deed of Gift `6529NM-DEED-2026-11-29-01`, message SHA-256 `0f65a5914ab1bbf19fdc4a355bcbb7e45d14fe3b9309dd0b34aec2617c435038`, signature verified at 14:01:59 UTC; Museum Wave `5f207393-5418-4a75-8738-e40edb44a94d`; RAW Main Vault `0xF9FF406304e9075d93A2328cE4550b87e0757A10`; selling address `0x0371A2B84eC5718617D83FC434F4cF0f90F421e4`; paying address `0x267be1C1D684F78cb4F6a176C4911b741E4Ffdc0`; receiving address `0xfEaE88b979ec76FF83F96dfBb5CFca42b92B6A1F`; the record of RAW DAO at commit `843ff9b96da5ffe8810002bc3a1a538b6d2c4284`, and as corrected at commit `32b9f324db21ab1a94378c4a1226cbb1c641518e`; Fingerprints DAO's treasury `0xbC49de68bCBD164574847A7ced47e7475179C76B`.

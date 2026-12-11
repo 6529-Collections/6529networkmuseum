@@ -1,0 +1,241 @@
+{
+ "commit": {
+  "sha": "32b9f324db21ab1a94378c4a1226cbb1c641518e",
+  "node_id": "C_kwDOWLZ4KNoAKDMyYjlmMzI0ZGIyMWFiMWE5NDM3OGM0YTEyMjZjYmIxYzY0MTUxOGU",
+  "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/commits/32b9f324db21ab1a94378c4a1226cbb1c641518e",
+  "html_url": "https://github.com/hugofaz-art/assembly-collection-record/commit/32b9f324db21ab1a94378c4a1226cbb1c641518e",
+  "author": {
+   "name": "Hugo Faz",
+   "email": "4108489+hugofaz-art@users.noreply.github.com",
+   "date": "2026-12-10T17:23:30Z"
+  },
+  "committer": {
+   "name": "Hugo Faz",
+   "email": "4108489+hugofaz-art@users.noreply.github.com",
+   "date": "2026-12-10T17:23:30Z"
+  },
+  "tree": {
+   "sha": "bb21b4be88d01f658c29a80b7b27eea50a848d94",
+   "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/trees/bb21b4be88d01f658c29a80b7b27eea50a848d94"
+  },
+  "message": "Corrections from the 6529 Network Museum's check against the chain: Cartagena Archive arrival (18 Nov 2022), second payout round (4 Feb 2025; Fingerprints 42.4%), 143 works in January, Fire #18380 never RAW's (144 RAW works to Assembly), A23 300.62403 ETH, A26 votes, 635 PartyBid wallets, 12 unsolicited tokens, the 0.524131 ETH inflow; the source tying 0xbC49de68 to Fingerprints\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+  "parents": [
+   {
+    "sha": "843ff9b96da5ffe8810002bc3a1a538b6d2c4284",
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/commits/843ff9b96da5ffe8810002bc3a1a538b6d2c4284",
+    "html_url": "https://github.com/hugofaz-art/assembly-collection-record/commit/843ff9b96da5ffe8810002bc3a1a538b6d2c4284"
+   }
+  ],
+  "verification": {
+   "verified": false,
+   "reason": "unsigned",
+   "signature": null,
+   "payload": null,
+   "verified_at": null
+  }
+ },
+ "tree": {
+  "sha": "bb21b4be88d01f658c29a80b7b27eea50a848d94",
+  "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/trees/bb21b4be88d01f658c29a80b7b27eea50a848d94",
+  "tree": [
+   {
+    "path": "README.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "125e0196f7757af5867f90b5de661d7f835c21c0",
+    "size": 2015,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/125e0196f7757af5867f90b5de661d7f835c21c0"
+   },
+   {
+    "path": "appendix-a-votes.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "89dfe86aaa42f30c5bb2f5ce24d85bdc710aa2d2",
+    "size": 45046,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/89dfe86aaa42f30c5bb2f5ce24d85bdc710aa2d2"
+   },
+   {
+    "path": "appendix-b-register.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "5232a40bf05d6e87b1c01755fc4118a5c60741c1",
+    "size": 229707,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/5232a40bf05d6e87b1c01755fc4118a5c60741c1"
+   },
+   {
+    "path": "data",
+    "mode": "040000",
+    "type": "tree",
+    "sha": "39b2df57c3e463b65c1ab99c19b86fe35e1785ef",
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/trees/39b2df57c3e463b65c1ab99c19b86fe35e1785ef"
+   },
+   {
+    "path": "data/register-by-work.csv",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "ed35f53cc208ae7533aa06bd739013a4f62417ce",
+    "size": 454595,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/ed35f53cc208ae7533aa06bd739013a4f62417ce"
+   },
+   {
+    "path": "data/spam-airdrops.csv",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "134a816429054bab26421be13b1bd7f312ab3b18",
+    "size": 4913,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/134a816429054bab26421be13b1bd7f312ab3b18"
+   },
+   {
+    "path": "data/votes-all.csv",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "0e9fb326e8e8e48dcf2cc3c0de4a55c6083eb2a4",
+    "size": 194005,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/0e9fb326e8e8e48dcf2cc3c0de4a55c6083eb2a4"
+   },
+   {
+    "path": "essay.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "dd3ee5275fe0d7e2ad0c787edff064002cdcf5f2",
+    "size": 52365,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/dd3ee5275fe0d7e2ad0c787edff064002cdcf5f2"
+   },
+   {
+    "path": "method",
+    "mode": "040000",
+    "type": "tree",
+    "sha": "992d20106321aad5f270229d25ad0f45da262c11",
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/trees/992d20106321aad5f270229d25ad0f45da262c11"
+   },
+   {
+    "path": "method/METHOD.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "645ff974a79f6b0fa8712e0d8aea092a5f9f319d",
+    "size": 18694,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/645ff974a79f6b0fa8712e0d8aea092a5f9f319d"
+   },
+   {
+    "path": "method/scripts",
+    "mode": "040000",
+    "type": "tree",
+    "sha": "9f7945b7ac6e31b7565fa3080e7350eda0edd4f3",
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/trees/9f7945b7ac6e31b7565fa3080e7350eda0edd4f3"
+   },
+   {
+    "path": "method/scripts/base.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "9d91b0de53f9e42a576bedf7c00be3911e8510b1",
+    "size": 1698,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/9d91b0de53f9e42a576bedf7c00be3911e8510b1"
+   },
+   {
+    "path": "method/scripts/build_register.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "fc131b9ac37590b4f046eeb09d58b0cabaac3b92",
+    "size": 19580,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/fc131b9ac37590b4f046eeb09d58b0cabaac3b92"
+   },
+   {
+    "path": "method/scripts/curation.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "42029eb9fb6f8d276463cf178ed3ebd7197cd059",
+    "size": 19542,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/42029eb9fb6f8d276463cf178ed3ebd7197cd059"
+   },
+   {
+    "path": "method/scripts/engine.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "7292225f52fe7ccc997fe867bf29a8d68f54d00f",
+    "size": 1459,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/7292225f52fe7ccc997fe867bf29a8d68f54d00f"
+   },
+   {
+    "path": "method/scripts/fetch.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "b1e9aaf7bc2daf7dc4262776381b9ee46344a807",
+    "size": 1099,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/b1e9aaf7bc2daf7dc4262776381b9ee46344a807"
+   },
+   {
+    "path": "method/scripts/gen_votacoes.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "b6f264772ccd05b60c1a1265355931794822b89c",
+    "size": 5713,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/b6f264772ccd05b60c1a1265355931794822b89c"
+   },
+   {
+    "path": "method/scripts/payments.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "7614a8f8d4efa518ee313d24424d5f3bb8f1314d",
+    "size": 1933,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/7614a8f8d4efa518ee313d24424d5f3bb8f1314d"
+   },
+   {
+    "path": "method/scripts/pull_addr.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "b2f19365ca4a6b0028d28de2397bb5bfc4f4e1e3",
+    "size": 937,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/b2f19365ca4a6b0028d28de2397bb5bfc4f4e1e3"
+   },
+   {
+    "path": "method/scripts/pull_addrs.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "dbe14398ef0c0d415a58345c32d7d0f14bad636e",
+    "size": 470,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/dbe14398ef0c0d415a58345c32d7d0f14bad636e"
+   },
+   {
+    "path": "method/scripts/pull_entries.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "f33990dffac647e439a77fd08af7d5bea151ef15",
+    "size": 358,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/f33990dffac647e439a77fd08af7d5bea151ef15"
+   },
+   {
+    "path": "method/scripts/pull_inst.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "014ffe8fbe8fee33bbd7e2da6c7e6112d821c34d",
+    "size": 1057,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/014ffe8fbe8fee33bbd7e2da6c7e6112d821c34d"
+   },
+   {
+    "path": "method/scripts/snap.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "858508a3d902ddf2b9e170a164ade69743f24516",
+    "size": 1667,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/858508a3d902ddf2b9e170a164ade69743f24516"
+   },
+   {
+    "path": "method/scripts/write_md.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "7b23e3d69b8e83b029471ce1244b0d5227c8601b",
+    "size": 4402,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/7b23e3d69b8e83b029471ce1244b0d5227c8601b"
+   },
+   {
+    "path": "method/votacoes-pt.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "0cb6731d25ce6449ee47ed6aaf8d9810bfbbbe30",
+    "size": 67144,
+    "url": "https://api.github.com/repos/hugofaz-art/assembly-collection-record/git/blobs/0cb6731d25ce6449ee47ed6aaf8d9810bfbbbe30"
+   }
+  ],
+  "truncated": false
+ }
+}
