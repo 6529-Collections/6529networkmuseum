@@ -493,6 +493,29 @@ class Publish(unittest.TestCase):
             self.run_with({"deployed": False}, rpc=StubRpc(owner, chain=5, anvil=True), chain=5)
 
 
+class Verify(unittest.TestCase):
+    def setUp(self):
+        self.p = Pipeline().make()
+
+    def tearDown(self):
+        self.p.close()
+
+    def test_verify_runs_from_the_pinned_toolkit_only(self):
+        (self.p.f.dir / "toolkit" / "dist" / "index.js").write_bytes(b"export const other = 1;\n")
+        real, node = subprocess.run, []
+
+        def run(cmd, *a, **k):   # verify-release.mjs and the gateway: recorded, not run
+            if cmd[0] == "node":
+                node.append(cmd)
+                return subprocess.CompletedProcess(cmd, 0, "", "")
+            return real(cmd, *a, **k)
+        with mock.patch.object(pm.subprocess, "run", run), contextlib.redirect_stdout(io.StringIO()), \
+                self.assertRaises(SystemExit) as e:
+            pm.verify(self.p.cfg(), self.p.rpc, None, False, "1")
+        self.assertIn("the toolkit's dist/ hashes to", str(e.exception.code))
+        self.assertEqual(node, [])
+
+
 class LeakCheck(unittest.TestCase):
     def test_url_secrets(self):
         import rehearse_fork as rf

@@ -493,9 +493,11 @@ def preflight(run: Run):
 
 
 def verify(cfg: Config, rpc: Rpc, gateway: str | None, local: bool, block: str | None):
-    """The toolkit's own examples/verify-release.mjs, unmodified, for release 1 with --files."""
+    """The toolkit's own examples/verify-release.mjs, unmodified, for release 1 with --files, from the pinned toolkit
+    only."""
     import os
     import socket
+    toolkit_check(cfg)
     env = {**os.environ, "CHAIN_ID": str(cfg.chain_id), "RPC_URL": cfg.rpc, "REGISTRY": cfg.registry, "RELEASE": "1"}
     if block:
         env["BLOCK"] = block
