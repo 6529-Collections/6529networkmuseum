@@ -128,8 +128,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/catalogue-model.md",
-      "sha256": "sha256:7c7184d9af962380795838f14854098986ac95f2ab9a095e188789c2e70f24ce",
-      "size": 19015
+      "sha256": "sha256:9fbe0cb51fecf1d925c303064f9ae835068bdc48d542d6d627194c2d98e7dd0b",
+      "size": 18974
     },
     {
       "byte_mode": "lf-normalized",
@@ -287,14 +287,14 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/onchain-design.md",
-      "sha256": "sha256:cb3918266509b99aaf2f1d041752dbfbfdb8ced22a8cd34822c785d9a07b0f4e",
-      "size": 4513
+      "sha256": "sha256:6c2fe2f6c400356938143da36bc58078537296121e9a267e5aa4684d70b9238b",
+      "size": 4552
     },
     {
       "byte_mode": "lf-normalized",
       "path": "docs/onchain-transition.md",
-      "sha256": "sha256:77c58a89c8155aa2c42c7e77ebc000a43acfc33fd07b2525a83698827b4dc0e3",
-      "size": 6756
+      "sha256": "sha256:11aa8062e61be044711850b588e7905cdac910f3c006f77b0792cd8cd31647b1",
+      "size": 6795
     },
     {
       "byte_mode": "lf-normalized",
@@ -424,8 +424,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/the-museum-of-the-network.md",
-      "sha256": "sha256:19745ee9ca2a1402306fce8f8c75cad9699f105fe551507fafd0b55d5ab6552c",
-      "size": 7551
+      "sha256": "sha256:03491f2e6a3a2ec68fbf478c8dcedffe38365a6683e0bc4653d7cbc428ddf135",
+      "size": 7498
     },
     {
       "byte_mode": "lf-normalized",
@@ -18304,10 +18304,10 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0xc6f539877a6df921bfd1e2458bba2c922919c52044f4150537687e432c4127b8"
+        "digest": "0xcdd644f7b4f793fb962cc81fed65f675f19d87586a3586fa7a5c0cdc6ba98a95"
       },
       "path": "records/entities/6529NM-RP-0005.json",
-      "sha256": "sha256:4da3ff0d2bb853d8c3e74502f6076522794f9beec3b7a0de2c39e7833d924c55",
+      "sha256": "sha256:c6ada9a0ee80b24de322fc620b9e802615ed7c3e0a3b5d5d1bfdd77a17e9334e",
       "size": 4171
     },
     {
@@ -20480,8 +20480,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/essays/public/the-collection-in-museum-standards.md",
-      "sha256": "sha256:51ea8d38205c1db3ae2028124caa049dfd3d9ad982d500672642b75678460c88",
-      "size": 20692
+      "sha256": "sha256:f3142379710623a9563d435c8109772d20a45375c03d6288ff05cfb16933125a",
+      "size": 21547
     },
     {
       "byte_mode": "lf-normalized",
@@ -22339,11 +22339,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x853b7e778795e1c31076fef4ba40585d100559bb8175b2981695c1957b68d872"
+        "digest": "0xdc5cad86df9a888a3f9e225f1997d09c6c8cc7c857ea769c1b0133bdd8c9dfa0"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:a995be4604be642e1103c7176ef6975fe7b41a9155e66b9d5f4ba25f14bd8425",
-      "size": 18299416
+      "sha256": "sha256:9f7e742d742fe6e061ad1d98aa841b704d73632225274af83517be77f99604b6",
+      "size": 18300302
     },
     {
       "byte_mode": "lf-normalized",
@@ -38754,7 +38754,7 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/migrate_public_entities.py",
-      "sha256": "sha256:aad6de3789e9ace79cb002851dc6a64712b2a3db3438e909d0d66d96ff277e85",
+      "sha256": "sha256:765d6643ece04abb754426371abaa8564a2d03a24ebcd107c5e2c36e8726c4f7",
       "size": 277757
     },
     {
@@ -38919,8 +38919,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "specs/onchain/contract-migration-v1.md",
-      "sha256": "sha256:f2936d5d3f459d57d2be0b729b96a4caf7e7b92e65091ad5734c55a6b146a95d",
-      "size": 257415
+      "sha256": "sha256:4e9958ecbfb3ba393fe65afabe9cee2ef8671d65d511256d95618c8cef081a0e",
+      "size": 257454
     },
     {
       "byte_mode": "lf-normalized",
@@ -39713,9 +39713,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xe63c12b1a3ca5e34c4ffdbd18ab9fbdd3cbab720f53ffd0e731e34f2adc0db57"
+    "digest": "0x368cbcffca28165c46bac582386436143aaa4124c273fff5b85761ac6f0e522f"
   },
-  "manifest_sha256": "sha256:a0a707194cb48a193935d0e337567d5df592841569aebc7ecf8bd669c8a35854",
+  "manifest_sha256": "sha256:3966861b1b5431bcaf282d058974cfe7c5e6317d1503e7c2fc954ccf239e6b7f",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
