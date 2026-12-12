@@ -1,10 +1,10 @@
 # Network Museum contract migration specification — V1 draft
 
-Status, 6 December 2026: the Museum publishes its record to
+Status, 12 December 2026: the Museum publishes its record to
 [6529 Provenance](https://github.com/6529-Collections/6529-provenance), a
-`ProvenanceRegistry` contract, on a Sepolia test registry,
-`0xD21b24aE64D82685B0752db11Fe6af473999A55C`. No registry runs on Ethereum
-mainnet. The V1 draft below sets out the August 2026 plan for a registry
+`ProvenanceRegistry` contract on Ethereum mainnet, at
+[`0x03412407fB9B9c38fFBA1046712a6d8cd9D52707`](https://eth.blockscout.com/address/0x03412407fB9B9c38fFBA1046712a6d8cd9D52707).
+The V1 draft below sets out the August 2026 plan for a registry
 contract of the Museum's own, which 6529 Provenance superseded. It was a
 working specification, never adopted as policy or deployed, and it is kept as
 written.

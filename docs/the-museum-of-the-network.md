@@ -44,7 +44,7 @@ A museum should not merely accumulate works. It should make their meaning legibl
 
 The Museum is not a website. Its catalogue, decisions, provenance and essays are records on 6529 Provenance, a registry on Ethereum, and its images and texts are stored on IPFS. Once a record is published, the network holds it. A correction adds a new version and never erases the old one.
 
-Today the registry runs on Sepolia, Ethereum's test network, and the Museum is preparing to move to Ethereum mainnet.
+The registry has run on Ethereum mainnet since 11 December 2026.
 
 ## Any front door
 
