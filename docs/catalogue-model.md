@@ -213,9 +213,9 @@ number, and the two numbers are independent.
   change. Its `record_version` changes only when the builder writes a new one, so a record can change and
   keep 1.0.0, the version most pending records carry.
 - The registry numbers the versions of each subject from 1, in the release that publishes them. Release 1
-  of the registry at `0x03412407fB9B9c38fFBA1046712a6d8cd9D52707` on Ethereum mainnet, sealed on 11 December 2026, carries every
-  subject the catalogue then held as version 1. Each later release adds the next version of each subject whose
-  record has changed, and version 1 of each new subject.
+  of the registry at `0x03412407fB9B9c38fFBA1046712a6d8cd9D52707` on Ethereum mainnet, sealed on
+  11 December 2026, carries every subject the catalogue then held as version 1. Each later release adds the next
+  version of each subject whose record has changed, and version 1 of each new subject.
 - The registry's declaration names no predecessor. The test registries the Museum published to before
   release 1 are not part of its record.
 

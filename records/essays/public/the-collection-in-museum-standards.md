@@ -204,8 +204,8 @@ belongs to the chain, and it stays the same whoever holds the token.
 The Museum publishes its record to 6529 Provenance, a registry contract on
 Ethereum mainnet, where its first release was sealed on 11 December 2026. The
 release of 29 November 2026, the source of the counts above, went to an earlier
-test registry. Each record enters as a numbered version. Among the fields the registry keeps for each version are a
-fingerprint of the record's exact bytes, its Keccak-256 digest, and the record's
+test registry. Each record enters as a numbered version. Among the fields the
+registry keeps for each version are a fingerprint of the record's exact bytes, its Keccak-256 digest, and the record's
 address on IPFS. A later version leaves the earlier ones in place, so a
 correction appears as a new version beside the statement it corrects, each dated
 by the transaction that published it.
