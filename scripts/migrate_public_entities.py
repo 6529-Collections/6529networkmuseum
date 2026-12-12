@@ -2688,7 +2688,7 @@ def build_records(
     standards_essay_subjects = [collection, "6529NM-W-0024", "6529NM-W-0001", "6529NM-ART-0017", casey_artist, magnum_org]
     standards_essay_evidence = [evidence("Published essay", STANDARDS_ESSAY_PATH, STANDARDS_ESSAY_AT, "E")]
     add_entity(standards_essay, "RESEARCH_PUBLICATION", STANDARDS_ESSAY_TITLE, STANDARDS_ESSAY_SLUG, f"/museum/network/research/{STANDARDS_ESSAY_SLUG}", STANDARDS_ESSAY_AT, {
-        "profile_type": "RESEARCH_PUBLICATION", "publication_kind": "collection_essay", "title": STANDARDS_ESSAY_TITLE, "publication_date": "2026-11-29", "version": "1.0.0",
+        "profile_type": "RESEARCH_PUBLICATION", "publication_kind": "collection_essay", "title": STANDARDS_ESSAY_TITLE, "publication_date": "2026-11-29", "version": "1.1.0",
         "author_entity_ids": [institution], "subject_entity_ids": standards_essay_subjects,
         "publication_document_uri": github_uri(STANDARDS_ESSAY_PATH), "evidence_refs": standards_essay_evidence,
     }, standards_essay_subjects, standards_essay_evidence)

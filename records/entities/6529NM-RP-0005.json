@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x9cfea441abcbbcfa8c69592cdb2bdbf69bf2c2ff137c7c9b1744ff88230b7393"
+      "digest": "0xe9c201d0e2c787ec39ead117bc74dd47564c95f1a06f3eaed0bcfa17e5cc42d6"
     },
     "effectiveAt": 1795979925,
     "recordType": "PUBLIC_ENTITY",
@@ -40,7 +40,7 @@
     ],
     "observed_at": "2026-11-29T19:18:45Z",
     "page_exposure": "canonical_page",
-    "payload_sha256": "sha256:d546a6ac66cbf3300dd516e5d616121345a72706df4761a0a172a0802d304d65",
+    "payload_sha256": "sha256:718a92e7f2f963d4cb0f9046cf6642063ebee345e49185619f1e2ed17d1c8ed1",
     "preferred_label": "The Collection in Museum Standards",
     "profile": {
       "author_entity_ids": [
@@ -67,7 +67,7 @@
         "6529NM-ORG-0002"
       ],
       "title": "The Collection in Museum Standards",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     "public_slug": "the-collection-in-museum-standards",
     "record_id": "6529NM-RP-0005",

@@ -48,9 +48,9 @@ classified as a photograph. Its production names David Seymour, whose own record
 points to his ULAN and Wikidata entries, and it carries the object number and
 the token as identifiers. Each document cites the registry record it came from,
 with that record's version and its address on IPFS, a network that finds a file
-by a code computed from its contents. The Museum's second release of its record
-to the chain, on 29 November 2026, produced 522 Linked Art documents, and all of
-them passed the official Linked Art schemas.[^la-export]
+by a code computed from its contents. The release of the Museum's record on
+29 November 2026 produced 522 Linked Art documents, and all of them passed the
+official Linked Art schemas.[^la-export]
 
 ## The Getty vocabularies
 
@@ -71,8 +71,8 @@ and gives his part in it two roles: 300025103, artists (visual artists), and
 runs in a web browser, is classified as 300266042, generative art, and
 300386810, digital art (visual works). A catalogue that files its own holdings
 under these numbers can set them beside the Museum's works without translating a
-word. In the Museum's second release, of 29 November 2026, AAT terms classify
-sixty records and thirty-three creators' roles.[^release-2]
+word. In the release of 29 November 2026, AAT terms classify sixty records and
+thirty-three creators' roles.[^release-2]
 
 ## Wikidata
 
@@ -87,7 +87,7 @@ to Wikipedia, the other Wikimedia projects and anyone else who wants
 it.[^wikidata] Each entry is numbered with a Q, and one of its properties, P245,
 holds an entry's ULAN number.[^p245]
 
-The Museum's second release gives Wikidata numbers for twelve artists and
+The release of 29 November 2026 gives Wikidata numbers for twelve artists and
 organizations, six of them with ULAN numbers as well. For Casey Reas, Q5006090,
 Wikidata is the only shared authority the record names. For Seymour, Wikidata's
 entry points to his ULAN number. For Magnum Photos it did not. On 29 November
@@ -112,9 +112,9 @@ Finland's Finna.[^lido-profiles]
 In LIDO the photograph is one record. It holds the title, the object number and
 the token's address, and it gives the kind of object, photographs, by its AAT
 number. Its production event names David Seymour by his ULAN and Wikidata
-numbers, states his roles and dates the photograph 1952. On 29 November 2026 the
-Museum's second release made twenty-nine LIDO records, one for each work in it,
-and all of them passed the LIDO 1.1 schema.[^lido-export]
+numbers, states his roles and dates the photograph 1952. The release of
+29 November 2026 made twenty-nine LIDO records, one for each work in it, and all
+of them passed the LIDO 1.1 schema.[^lido-export]
 
 ## IIIF
 
@@ -153,9 +153,9 @@ Museum's PREMIS record lists every version of every record and every file a
 release names, each with its digest, and records each publication as an event
 with the transaction that made it. For Seymour's photograph, a preservation
 system can recompute the digest of each version of its record on any copy it
-holds. The PREMIS record of the second release described 589 record versions and
-702 files in this way, and it passed the PREMIS 3.0 schema on 29 November
-2026.[^premis-export]
+holds. The PREMIS record of the release of 29 November 2026 described 589 record
+versions and 702 files in this way, and it passed the PREMIS 3.0 schema that
+day.[^premis-export]
 
 ## Spectrum
 
@@ -194,16 +194,17 @@ CAIP-19 names a token on any blockchain in one line of text. It comes from the
 Chain Agnostic Standards Alliance, a self-organized group of blockchain
 developers.[^caip] In Seymour's token address, eip155:1 is Ethereum's main
 network, erc721 the kind of token, 0xe628b59d34f42b16c53f4d697f1ffd4d8d987b91
-the contract that issued Magnum Photos 75, and 127 the token. The Museum's
-second release names twenty-one tokens this way. The record keeps the address
+the contract that issued Magnum Photos 75, and 127 the token. The release of
+29 November 2026 names twenty-one tokens this way. The record keeps the address
 beside the object number. The object number belongs to the Museum. The address
 belongs to the chain, and it stays the same whoever holds the token.
 
 ## The 6529 Provenance registry
 
-The Museum publishes its record to 6529 Provenance, a registry contract that
-runs on Sepolia, Ethereum's public test network. Each record enters as a
-numbered version. Among the fields the registry keeps for each version are a
+The Museum publishes its record to 6529 Provenance, a registry contract on
+Ethereum mainnet, where its first release was sealed on 11 December 2026. The
+release of 29 November 2026, the source of the counts above, went to an earlier
+test registry. Each record enters as a numbered version. Among the fields the registry keeps for each version are a
 fingerprint of the record's exact bytes, its Keccak-256 digest, and the record's
 address on IPFS. A later version leaves the earlier ones in place, so a
 correction appears as a new version beside the statement it corrects, each dated
@@ -238,7 +239,7 @@ description or a still.
 
 ## Notes and sources
 
-[^records]: Version 2 of the Museum's records, in release 2 of its registry on Sepolia, read from IPFS on 29 November 2026: the photograph, [6529NM-W-0024](https://media.6529.io/ipfs/bafkreicca2tgcnatsutwv7b7hlcujd2dkc7xynwdl3bahqudoyhpcydlre); David Seymour, [6529NM-ART-0017](https://media.6529.io/ipfs/bafkreihezk5aiqe7ovwij5h35zoz2by4eulnf3y3alddcgajr2d6tbwvqy); Magnum Photos, [6529NM-ORG-0002](https://media.6529.io/ipfs/bafkreicjmhshytk76bgzqwbtdwpfkmcdcl3lcjwbo7l5rd67j73eyg4kvm); *CENTURY #31*, [6529NM-W-0001](https://media.6529.io/ipfs/bafkreih7e3ihtfrmykpeh77jporh46u2fsfp22zqw2tg2jxdu2qptrehh4), and its token, [6529NM.2026.001.01](https://media.6529.io/ipfs/bafkreid3yzpsoirwq6amlvjeostfl6aqb64swd6ig4xwvdrfzzq2ibzzz4); Casey Reas, [6529NM-ART-0001](https://media.6529.io/ipfs/bafkreidjovy3u6rbzovgy24frfsygjtdaojgcvjfsjg6lydvdecjgmlx6m).
+[^records]: Version 1 of each record in release 1 of the Museum's registry on Ethereum mainnet, read from IPFS on 12 December 2026: the photograph, [6529NM-W-0024](https://media.6529.io/ipfs/bafkreibtgvgrqpojqyllngwuumgouilhbjiqd47z6eosylka3n76xy5g64); David Seymour, [6529NM-ART-0017](https://media.6529.io/ipfs/bafkreift7u76my3d64uv56phhl5yxkioljodvbmlum5esyifz2smwzxhuu); Magnum Photos, [6529NM-ORG-0002](https://media.6529.io/ipfs/bafkreias6klwwethuh4zhaeytkspdw3rgaw7zfa3qvpaudepa4f5byolqq); *CENTURY #31*, [6529NM-W-0001](https://media.6529.io/ipfs/bafkreigbrcxkamtx2tfn7aszf6743jg4zhnw5skelqx7cez5wtivdndsnu), and its token, [6529NM.2026.001.01](https://media.6529.io/ipfs/bafkreieiu3jeqygyvx6wko4femjfdsu2fjiaptx6s4aded253gmeoda5tq); Casey Reas, [6529NM-ART-0001](https://media.6529.io/ipfs/bafkreia25gcgkra7vpiwl34ay3hpylmnoaw3q4o2ct5rw3p4vrgnykt3py).
 [^crm]: CIDOC CRM, [home page](https://cidoc-crm.org/), read 29 November 2026.
 [^crm-members]: CIDOC CRM Special Interest Group, [list of members](https://cidoc-crm.org/sig-members-list), read 29 November 2026.
 [^la-model]: Linked Art, [About](https://linked.art/about/) and [Model](https://linked.art/model/), read 29 November 2026.
@@ -246,7 +247,7 @@ description or a still.
 [^la-export]: 6529 Provenance toolkit, [Linked Art export](https://github.com/6529-Collections/6529-provenance-app/blob/v0.4.2/docs/standards/linked-art.md), v0.4.2.
 [^getty-lists]: Getty Research Institute, [About the AAT](https://www.getty.edu/research/tools/vocabularies/aat/about.html), [About ULAN](https://www.getty.edu/research/tools/vocabularies/ulan/about.html) and [About TGN](https://www.getty.edu/research/tools/vocabularies/tgn/about.html), read 29 November 2026. TGN then held 3,020,110 place records.
 [^aat]: Getty Research Institute, [About the AAT](https://www.getty.edu/research/tools/vocabularies/aat/about.html).
-[^release-2]: 6529 Provenance, [Deployments](https://github.com/6529-Collections/6529-provenance/blob/main/docs/deployments.md). The terms were read on the Getty's pages for [300046300](https://vocab.getty.edu/page/aat/300046300), [300025103](https://vocab.getty.edu/page/aat/300025103), [300025687](https://vocab.getty.edu/page/aat/300025687), [300266042](https://vocab.getty.edu/page/aat/300266042), [300386810](https://vocab.getty.edu/page/aat/300386810) and [300444149](https://vocab.getty.edu/page/aat/300444149) on 29 November 2026.
+[^release-2]: The manifest of the release of 29 November 2026, [bafkreigf6ylp2egyomdgi5eaxbpj2mibo2s4u4zdhmu7fmnszgvyi2c3i4](https://media.6529.io/ipfs/bafkreigf6ylp2egyomdgi5eaxbpj2mibo2s4u4zdhmu7fmnszgvyi2c3i4), on IPFS. The terms were read on the Getty's pages for [300046300](https://vocab.getty.edu/page/aat/300046300), [300025103](https://vocab.getty.edu/page/aat/300025103), [300025687](https://vocab.getty.edu/page/aat/300025687), [300266042](https://vocab.getty.edu/page/aat/300266042), [300386810](https://vocab.getty.edu/page/aat/300386810) and [300444149](https://vocab.getty.edu/page/aat/300444149) on 29 November 2026.
 [^seymour]: Wikidata, [Q375282](https://www.wikidata.org/wiki/Q375282); Getty, [ULAN 500069009](https://vocab.getty.edu/page/ulan/500069009); both read 29 November 2026.
 [^wikidata]: Wikidata, [Introduction](https://www.wikidata.org/wiki/Wikidata:Introduction), read 29 November 2026.
 [^p245]: Wikidata, [Property P245, Union List of Artist Names ID](https://www.wikidata.org/wiki/Property:P245).
@@ -267,9 +268,14 @@ description or a still.
 [^edtf]: Library of Congress, [Extended Date/Time Format (EDTF)](https://www.loc.gov/standards/datetime/), read 29 November 2026.
 [^caip]: Chain Agnostic Standards Alliance, [home page](https://chainagnostic.org/) and [CAIP-19: Asset Type and Asset ID Specification](https://standards.chainagnostic.org/CAIPs/caip-19), read 29 November 2026.
 [^century]: 6529 Network Museum, [catalogue entry for *CENTURY #31*](../../accessions/6529NM.2026.001/public/6529NM.2026.001.01.md), citing Casey Reas, [“CENTURY”](https://reas.com/century).
-[^registry]: 6529 Provenance, [Deployments](https://github.com/6529-Collections/6529-provenance/blob/main/docs/deployments.md); the Museum's site is at [6529.io/museum/network](https://6529.io/museum/network).
-[^deployment]: 6529 Provenance, [Deployments](https://github.com/6529-Collections/6529-provenance/blob/main/docs/deployments.md).
+[^registry]: The registry, [0x03412407fB9B9c38fFBA1046712a6d8cd9D52707](https://eth.blockscout.com/address/0x03412407fB9B9c38fFBA1046712a6d8cd9D52707), on Ethereum mainnet; the Museum's site is at [6529.io/museum/network](https://6529.io/museum/network).
+[^deployment]: The file index of release 1, [bafybeidvdyo6hx6ddviruvncyygdq26lpxrpbfaobbogvwv4ccstwpeiha](https://media.6529.io/ipfs/bafybeidvdyo6hx6ddviruvncyygdq26lpxrpbfaobbogvwv4ccstwpeiha), served by 6529's IPFS node at media.6529.io. It gives each file's digest and IPFS address.
+
+## Revision note
+
+- **1.0.0, 29 November 2026:** First published. The description of the Museum's site was brought up to date on 6 December 2026.
+- **1.1.0, 12 December 2026:** The registry section names the registry on Ethereum mainnet. The counts are dated by the release of 29 November 2026 they come from, and the notes cite the records of release 1 on Ethereum mainnet and their files on IPFS.
 
 ---
 
-Published 29 November 2026 by the 6529 Network Museum. Research to 29 November 2026.
+Published 29 November 2026 by the 6529 Network Museum; version 1.1.0, 12 December 2026. Research to 29 November 2026, and for the registry to 12 December 2026.
