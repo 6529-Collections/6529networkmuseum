@@ -243,6 +243,7 @@ Status vocabulary:
 
 | File | Status | Contents |
 |---|---|---|
+| [`notes/wip/terraforms-binary-meadow-staging/README.md`](notes/wip/terraforms-binary-meadow-staging/README.md) | community acquisition publication submission | The Terraforms Binary and Meadow lot of eight parcels: acquisition essay, object schedule, sources and chronology, rights note, and the points left for the Museum to determine |
 | [`notes/wip/2026-12-06-wave-vote-tallies.md`](notes/wip/2026-12-06-wave-vote-tallies.md) | active publication note | The full tally of each Wave-vote decision: every voter, the weight counted, the vote changes, the Wave's rules and totals, from the 6529 API on 6 December 2026 |
 | [`notes/wip/2026-12-06-flash-review-and-squiggle-display.md`](notes/wip/2026-12-06-flash-review-and-squiggle-display.md) | active correction note | The independent flash review of *MAX PAIN*, which sets the animation's cap at 480 CSS pixels, and the Squiggle page's live-work-first display with its how-to text |
 | [`notes/wip/2026-12-06-about-classes-and-links.md`](notes/wip/2026-12-06-about-classes-and-links.md) | active publication note | Each About text's class, adopted outside standards apart from the Museum's own, and links in the Museum's statement |

@@ -2,6 +2,10 @@
 
 This append-oriented log preserves work state across task compaction and agent handoff. It is operational memory, not adopted policy.
 
+## 2026-12-13 — Terraforms Binary and Meadow acquisition lot contribution
+
+Contributor SonOfLasG submits eight Terraforms parcels for consideration as one acquisition lot under program 6529NM-AP-03, with the essay, object schedule, sources and chronology, and rights note under `notes/wip/terraforms-binary-meadow-staging/`. No accession identifier or completion gate is invented. Maintainers confirm accession placement and promote through the Museum publication pipeline; the substitution of #4287 for #2740, the second Antenna-on purchase and the upgradeable renderer are flagged for the Museum to determine, and the evidence capture is available on request.
+
 ## 2026-09-27 — MAX PAIN publication contribution
 
 Contributor reports Shelby's editorial approval and authorizes opening a PR. The approved scribe-pass essay and revised blurb/credits are submitted unchanged under `notes/wip/max-pain-4188-staging/`, with a source chronology and review handoff. No accession identifier or completion gate is invented. Maintainers must confirm accession placement and promote through the Museum publication pipeline; exact media and institutional review remain pending.
