@@ -202,13 +202,14 @@ belongs to the chain, and it stays the same whoever holds the token.
 ## The 6529 Provenance registry
 
 The Museum publishes its record to 6529 Provenance, a registry contract on
-Ethereum mainnet, where its first release was sealed on 11 December 2026. The
-release of 29 November 2026, the source of the counts above, went to an earlier
-test registry. Each record enters as a numbered version. Among the fields the
-registry keeps for each version are a fingerprint of the record's exact bytes, its Keccak-256 digest, and the record's
-address on IPFS. A later version leaves the earlier ones in place, so a
-correction appears as a new version beside the statement it corrects, each dated
-by the transaction that published it.
+Ethereum mainnet. The registry's first release was sealed there on
+11 December 2026. The release of 29 November 2026 went to an earlier test
+registry. Each record enters as a numbered version. For each version, the
+registry keeps the record's address on IPFS and a fingerprint of its exact
+bytes, among other fields. The fingerprint is the record's Keccak-256 digest. A
+later version leaves the earlier ones in place, so a correction appears as a new
+version beside the statement it corrects, each dated by the transaction that
+published it.
 
 A reader can check a record without the Museum's help, by fetching it from IPFS,
 computing its fingerprint and comparing it with the one the registry holds. If a
@@ -273,7 +274,7 @@ description or a still.
 
 ## Revision note
 
-- **1.0.0, 29 November 2026:** First published. The description of the Museum's site was brought up to date on 6 December 2026.
+- **1.0.0, 29 November 2026:** First published. On 6 December 2026 the description of the Museum's site was brought up to date and a count of the registry's records was removed.
 - **1.1.0, 12 December 2026:** The registry section names the registry on Ethereum mainnet. The counts are dated by the release of 29 November 2026 they come from, and the notes cite the records of release 1 on Ethereum mainnet and their files on IPFS.
 
 ---

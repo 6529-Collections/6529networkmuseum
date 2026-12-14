@@ -216,8 +216,8 @@ number, and the two numbers are independent.
   of the registry at `0x03412407fB9B9c38fFBA1046712a6d8cd9D52707` on Ethereum mainnet, sealed on
   11 December 2026, carries every subject the catalogue then held as version 1. Each later release adds the next
   version of each subject whose record has changed, and version 1 of each new subject.
-- The registry's declaration names no predecessor. The test registries the Museum published to before
-  release 1 are not part of its record.
+- The registry's declaration names no predecessor, so nothing in the registry points to the test registries the
+  Museum published to before release 1.
 
 One repository record can therefore stand behind several registry versions while its `record_version` stays
 the same. Each release header names the Museum commit it was built from (`sourceCommit`), so the repository

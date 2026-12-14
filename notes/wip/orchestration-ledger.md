@@ -5064,7 +5064,7 @@ Fingerprints DAO voted its whole position in RAW's dissolution vote, and two vot
 ### 2026-12-12 - The registry on Ethereum mainnet in the essay, the about page and the on-chain docs
 
 Branch `claude/launch-stale-sepolia-text` from `main` `f27c9870`, the commit release 1 on Ethereum mainnet was built
-from. Five texts still described the Sepolia test registry as the current one. The Collection in Museum Standards
+from. Six texts still described the Sepolia test registry as the current one. The Collection in Museum Standards
 1.1.0 names the registry on Ethereum mainnet, dates its counts by the release of 29 November 2026 they come from, and
 cites the six records of its identifier table in mainnet release 1, each checked to carry the same identifiers. The
 museum-of-the-network page, the status lines of the August 2026 plan's three pages and the catalogue model's record
