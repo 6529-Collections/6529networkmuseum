@@ -5060,3 +5060,16 @@ stays open. The chronology gains rows for 14 October 2021 and 10 and 11 December
 receiving address, and whether and how Fingerprints DAO paid the 253 ETH. The verification also lists three errors in
 the record's own text, kept as published. Appendix A's tables leave out each vote's largest voter, the essay says
 Fingerprints DAO voted its whole position in RAW's dissolution vote, and two vote links are cut short.
+
+### 2026-12-12 - The registry on Ethereum mainnet in the essay, the about page and the on-chain docs
+
+Branch `claude/launch-stale-sepolia-text` from `main` `f27c9870`, the commit release 1 on Ethereum mainnet was built
+from. Six texts still described the Sepolia test registry as the current one. The Collection in Museum Standards
+1.1.0 names the registry on Ethereum mainnet, dates its counts by the release of 29 November 2026 they come from, and
+cites the six records of its identifier table in mainnet release 1, each checked to carry the same identifiers. The
+museum-of-the-network page, the status lines of the August 2026 plan's three pages and the catalogue model's record
+versions name the mainnet registry. The essay's public entity gives version 1.1.0. The sweep finds Sepolia only in
+history: `notes/wip/`, the release 6 copies and the community review in `tools/registry-release/`, and the retained
+vote-tally review. Open: release 1 holds the old texts as `6529NM-DOC-0530`, `-0595`, `-0587` and `-0588`, and the
+essay's entity as `6529NM-RP-0005`. A release 2 publishes their corrected versions, and no tool publishes a mainnet
+release after release 1 yet.

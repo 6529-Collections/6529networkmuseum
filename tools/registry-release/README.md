@@ -1,5 +1,9 @@
 # Registry release pipeline
 
+The 6529 Network Museum catalog is published to the registry
+[`0x03412407fB9B9c38fFBA1046712a6d8cd9D52707`](https://eth.blockscout.com/address/0x03412407fB9B9c38fFBA1046712a6d8cd9D52707)
+on Ethereum mainnet, where its release 1 was sealed on 11 December 2026.
+
 These scripts build a release of the 6529 Network Museum catalog from the repository's records at one Museum
 commit. They publish it to a 6529 Provenance registry through a Safe and check what the registry then holds. They are
 the copies that made release 6 on the Sepolia test registry `0xD21b24aE64D82685B0752db11Fe6af473999A55C`
