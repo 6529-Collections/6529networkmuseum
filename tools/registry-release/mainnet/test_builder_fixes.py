@@ -374,6 +374,15 @@ class PromotionAfterAStop(unittest.TestCase):
         self.assertEqual(sorted(x.name for x in d.iterdir()), ["build"])
         self.assertEqual(sorted(x.name for x in out.iterdir()), ["new.json"])
 
+    def test_the_last_good_build_stays_when_the_stage_cannot_move(self):
+        d = pathlib.Path(tempfile.mkdtemp(dir=STAGE))
+        out = d / "build"
+        (d / "build.old").mkdir()
+        (d / "build.old" / "good.json").write_text("{}", encoding="utf8")
+        with self.assertRaises(OSError):
+            R.put_in_place(d / "build.new", out)        # no stage: its rename fails
+        self.assertTrue((out / "good.json").is_file())
+
     def test_the_same_code_in_build_b3(self):
         def body(s):
             i = s.index("def put_in_place")
@@ -382,17 +391,53 @@ class PromotionAfterAStop(unittest.TestCase):
                          body((BUILDER / "build_rel17.py").read_text(encoding="utf8")))
 
 
+def method(path: pathlib.Path, head: str) -> str:
+    """The text of the function or method that starts with head, up to the next one at its indent."""
+    s = path.read_text(encoding="utf8")
+    i = s.index(head)
+    indent = head[:len(head) - len(head.lstrip())]
+    j = s.find("\n" + indent + "def ", i + len(head))
+    return s[i:j if j > 0 else len(s)]
+
+
+class CallSites(unittest.TestCase):
+    """Three fixes live in helpers that the classes above test. These cases check that the builder calls each helper
+    where the old rule stood, so that a return to the old call fails here."""
+
+    def test_title_bases_compare_github_uris_through_ipfs_of_github(self):
+        s = method(BUILDER / "build_rel17.py", "def main(")
+        block = s[s.index('get("title_basis")'):s.index("title_basis[lid] = ")]
+        self.assertIn("want = ipfs_of_github(a_, repo, commit, b3_files, b3_folders)", block)
+        self.assertIn("diff = [k for k in fs.keys() | fg.keys() if leaf_differs(k)]", block)
+        self.assertNotIn('and not (k.endswith(".uri")', block)
+
+    def test_a_gone_path_reads_only_the_cited_commits_history(self):
+        s = method(BUILDER / "build_r4.py", "    def ipfs_for(")
+        self.assertEqual(s.count("self.holder("), 1)
+        self.assertIn("prev = self.holder(path, rev, history_only=True)", s)
+
+    def test_the_deed_reads_the_notes_copy_only_when_it_is_there(self):
+        s = method(BUILDER / "build_r4.py", "    def deed_of_gift(")
+        self.assertIn('notes_sig = json.loads((NOTES / sig_name).read_text(encoding="utf8")) '
+                      'if (NOTES / sig_name).exists() else None', s)
+        self.assertIn("sig, sig_problems = deed_signature(notes_sig, rs, msg)", s)
+
+
 class PlanOutputs(unittest.TestCase):
     """plan_r17.py writes manifest.json and plan.json so that an earlier plan never stands beside a new manifest."""
 
     def test_the_plan_goes_before_the_manifest_is_written(self):
-        s = (CHAIN / "plan_r17.py").read_text(encoding="utf8")
-        tail = s[s.index("plan_text = json.dumps(plan, indent=1)"):]
-        order = [tail.index('(HERE / "plan.json").unlink(missing_ok=True)'),
-                 tail.index('(HERE / "manifest.json").write_bytes(mjcs)'),
-                 tail.index('(HERE / "plan.json").write_text(plan_text)')]
-        self.assertEqual(order, sorted(order))
-        self.assertEqual(s.count('(HERE / "manifest.json").write_bytes'), 1)
+        lines = [x.strip() for x in (CHAIN / "plan_r17.py").read_text(encoding="utf8").splitlines()]
+        w = [i for i, x in enumerate(lines) if x.startswith('(HERE / "manifest.json").write_bytes')]
+        self.assertEqual(len(w), 1)
+        self.assertEqual(lines[w[0] - 1], '(HERE / "plan.json").unlink(missing_ok=True)')
+        self.assertTrue(any(x.startswith('(HERE / "plan.json").write_text') for x in lines[w[0] + 1:]))
+
+    def test_with_nothing_to_publish_the_manifest_goes_first(self):
+        lines = [x.strip() for x in (CHAIN / "plan_r17.py").read_text(encoding="utf8").splitlines()]
+        gone = lines.index('(HERE / "manifest.json").unlink(missing_ok=True)')
+        first = next(i for i, x in enumerate(lines) if x.startswith('(HERE / "plan.json").write_text'))
+        self.assertLess(gone, first)
 
 
 if __name__ == "__main__":

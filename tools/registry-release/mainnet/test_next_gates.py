@@ -377,6 +377,19 @@ class CopyBuilder(unittest.TestCase):
         self.assertFalse((self.d / "museum-m9-chain").exists())
         self.assertEqual(sorted(x.name for x in self.d.iterdir()), ["museum-b3r17"])
 
+    def test_no_folder_is_left_when_the_second_cannot_be_made(self):
+        argv = ["copy_builder.py", "--from", str(self.d / "museum-b3r17"), "--name", "museum-m9"]
+        make = pathlib.Path.mkdir
+
+        def mkdir(p, *a, **k):
+            if p.name == "museum-m9-chain":
+                raise PermissionError(13, "denied", str(p))
+            return make(p, *a, **k)
+        with mock.patch.object(sys, "argv", argv), mock.patch.object(pathlib.Path, "mkdir", mkdir), \
+                self.assertRaises(PermissionError):
+            cb.main()
+        self.assertEqual(sorted(x.name for x in self.d.iterdir()), ["museum-b3r17"])
+
 
 if __name__ == "__main__":
     unittest.main()

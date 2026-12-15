@@ -414,8 +414,9 @@ a second commit of their repository. Its cases cover:
 
 One more case checks that a build that stops leaves the last good one in place. Two more decode a publish record,
 whose last field is the expected prior version, and check the seal's call data and the release label. The last
-two check that `copy_builder.py` takes the scripts from the checkout, never from `--from`, and that it removes a
-copy that stops partway, so that the next run is not stopped by its folders.
+three cover `copy_builder.py`. It takes the scripts from the checkout, never from `--from`. It removes a copy that
+stops partway, even one that stops before its second folder is made, so that the next run is not stopped by its
+folders.
 
 `test_next_publish.py` plans that release 2 with `plan_next.py` and runs `publish_next.py` against a stub chain that
 answers the registry's read calls. A good run reaches the password; each case below stops before it, and nothing is
@@ -447,8 +448,9 @@ Three more cover `verify --local-gateway`: verify runs only after the gateway's 
 `test_builder_fixes.py` loads `build_r4.py`, `build_v12.py` and `build_rel17.py` from a stand-in folder, with a stub
 of the toolkit's profile tools and empty document ID tables. It checks each rule of
 [Fixes after mainnet release 2](../README.md#fixes-after-mainnet-release-2) on synthetic inputs. Two small git
-repositories serve the citation and title basis cases. Each finding of the review has a case that fails under the
-rule the scripts had before.
+repositories serve the citation and title basis cases. Three more cases check that the builder calls the title
+basis, citation and Deed of Gift helpers where the old rules stood. For each fix to a rule of these scripts, a case
+fails under the old code.
 
 The tests run on the deploy day, on the checkout in use ([On the deploy day](#on-the-deploy-day)). The repository's
 CI does not run them, since its Python packages do not include `eth_abi`.

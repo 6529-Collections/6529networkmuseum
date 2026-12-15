@@ -154,7 +154,9 @@ and `sha_check.py`. The edits:
 ### Fixes after mainnet release 2
 
 A code review of these scripts after they built mainnet release 2 found the defects below. The catalog's data
-reaches none of them. [`test_builder_fixes.py`](mainnet/test_builder_fixes.py) has a case for each rule.
+reaches none of them. For each fix to a rule of the Python scripts,
+[`test_builder_fixes.py`](mainnet/test_builder_fixes.py) has a case that fails under the old code. The fixes to
+`build_r17.sh` and the three Node scripts have no such case; the rebuild below ran each of them.
 Built again at Museum `82a1f2d0` with these fixes, the scripts give the same mainnet release 2: the same five
 records, byte for byte, from the same 3,676 catalog payloads. Change 28 still keeps the current version of the 182
 re-filed texts. The 21 agents and 3 sets it no longer keeps equal their current versions, so none of them comes out
@@ -177,7 +179,10 @@ The release 6 copies in `museum-b3r6/` keep the first, second, fourth and fifth 
   "Photography" no longer passes as a photograph.
 - `build_rel17.py`, change 28: a superseded subject keeps its current version only when its successor names it in
   `supersedes`, as a re-filed text's successor does. A merged agent or set keeps the build's payload, so a change to
-  it is published, and the equality gate compares the catalog with that payload.
+  it is published, and the equality gate compares the catalog with that payload. For a text that change 28 keeps,
+  the gate compares the catalog with the kept version, not with the build's payload from before change 28. At
+  `82a1f2d0`, 8 of the 182 kept texts have that payload built from the file that now holds their successor's text,
+  and such a gate would fail them.
 - `build_rel17.py`, title bases: a URI that names the Museum repository on GitHub must be the IPFS address the build
   gives that file. The comparison skipped such URIs.
 - `build_r4.py`, a citation of a path gone at its commit: the bytes come from the last commit in that commit's own

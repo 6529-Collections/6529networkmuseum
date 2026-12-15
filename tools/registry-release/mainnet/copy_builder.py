@@ -105,12 +105,13 @@ def main():
                 sys.exit(f"STOP: {src.name} holds {s.count(old)} of {old!r}, not {n}")
             s = s.replace(old, new)
         todo[folder / fname] = s
-    B.mkdir()
-    BC.mkdir()
     try:
+        B.mkdir()
+        BC.mkdir()
         origin = copy_into(A, B, BC, todo)
     except BaseException:
-        # a copy that stopped partway is removed, so that the next run is not stopped by its folders
+        # a copy that stopped partway is removed, so that the next run is not stopped by its folders; both were
+        # absent above, so each one that exists now is this run's
         shutil.rmtree(B, ignore_errors=True)
         shutil.rmtree(BC, ignore_errors=True)
         raise
