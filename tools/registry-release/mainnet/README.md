@@ -449,11 +449,11 @@ machine the tests run on.
 `test_builder_fixes.py` loads `build_r4.py`, `build_v12.py` and `build_rel17.py` from a stand-in folder, with a stub
 of the toolkit's profile tools and empty document ID tables. It checks each rule of
 [Fixes after mainnet release 2](../README.md#fixes-after-mainnet-release-2) on synthetic inputs. A small git
-repository serves the citation cases. Four more cases check that the builder calls the title basis, citation and
-Deed of Gift helpers where the old rules stood, and that it marks the relations it only carries forward. Bash runs
-the GitHub gate as `build_r17.sh` defines it. Node runs `registrations_r17.mjs` from a folder whose path holds a
-space and a `%`, with a stand-in toolkit that stops it before it reads a chain. For each fix to a rule of these
-scripts, a case fails under the old code.
+repository serves the citation cases. Five more cases check that the builder calls the title basis, citation and
+Deed of Gift helpers where the old rules stood. They also check that it marks the relations it only carries forward,
+and that it stops on a tombstoned relation a source still makes. Bash runs the GitHub gate as `build_r17.sh` defines
+it. Node runs `registrations_r17.mjs` from a folder whose path holds a space and a `%`, with a stand-in toolkit that
+stops it before it reads a chain. For each fix to a rule of these scripts, a case fails under the old code.
 
 The tests run on the deploy day, on the checkout in use ([On the deploy day](#on-the-deploy-day)). The repository's
 CI does not run them, since its Python packages do not include `eth_abi`.

@@ -389,6 +389,16 @@ def manifest_mismatches(entries: dict, items) -> list[str]:
     return [rel for rel, raw in items if entries.get(rel) != hashlib.sha256(raw).hexdigest()]
 
 
+def tombstone_conflict(rid: str, src: dict, commit: str) -> str | None:
+    """Review fix (release 2 on mainnet): a relation on the Museum's tombstone list that a source at the commit still
+    makes is a contradiction, and the build stops on it rather than retire the relation or keep it active. The
+    Museum's own migration refuses a tombstoned relation ID that an active binding reuses. A source left unchanged
+    emits no version, so neither the build's records nor D tell this case apart; the sources at the commit do."""
+    if rid not in src:
+        return None
+    return f"{rid}: on the Museum's tombstone list, yet {src[rid]['path']} at {commit[:7]} still makes it"
+
+
 def retire_applies(rid: str, D: dict, cur_rows, cur_payloads) -> bool:
     """5, review fix (release 2 on mainnet): whether a relation on the Museum's tombstone list gets a withdrawn or
     superseded version. Only a relation the registry holds as active, and only when no source at the commit makes
@@ -3581,6 +3591,10 @@ class Release4:
             inv = b.t.json(inv_path)
             for r in inv.get("retired_relation_ids") or []:
                 rid = r["relation_id"]
+                conflict = tombstone_conflict(rid, b.src, b.t.commit)
+                if conflict:
+                    self.fail(conflict)
+                    continue
                 if not retire_applies(rid, D, self.cur.rows, self.cur.payloads):
                     continue
                 q = copy.deepcopy(self.cur.payloads[rid])

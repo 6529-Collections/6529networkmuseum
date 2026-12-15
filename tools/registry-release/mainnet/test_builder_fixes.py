@@ -171,6 +171,22 @@ class RetiredRelation(unittest.TestCase):
         D = {"REL-1": {"origin": "build", "carried": True, "payload": {"status": "active"}}}
         self.assertTrue(B.retire_applies("REL-1", D, self.cur_rows, self.cur))
 
+    # A source left unchanged emits no version: D holds release 2's payload or a carried one, and retire_applies would
+    # retire the relation. The tombstone and the source contradict each other, and the build stops on it.
+    SOURCE = {"REL-1": {"path": "records/relations/REL-1.json"}}
+    STOP = "REL-1: on the Museum's tombstone list, yet records/relations/REL-1.json at ccccccc still makes it"
+
+    def test_a_source_that_still_makes_it_beside_release_2s_payload(self):
+        D = {"REL-1": {"origin": "release 2", "payload": {"status": "active"}}}
+        self.assertTrue(B.retire_applies("REL-1", D, self.cur_rows, self.cur))
+        self.assertEqual(B.tombstone_conflict("REL-1", self.SOURCE, "c" * 40), self.STOP)
+        self.assertIsNone(B.tombstone_conflict("REL-2", self.SOURCE, "c" * 40))
+
+    def test_a_source_that_still_makes_it_beside_a_carried_version(self):
+        D = {"REL-1": {"origin": "build", "carried": True, "payload": {"status": "active"}}}
+        self.assertTrue(B.retire_applies("REL-1", D, self.cur_rows, self.cur))
+        self.assertEqual(B.tombstone_conflict("REL-1", self.SOURCE, "c" * 40), self.STOP)
+
     def test_already_withdrawn_or_never_published(self):
         self.assertFalse(B.retire_applies("REL-2", {}, self.cur_rows, self.cur))
         self.assertFalse(B.retire_applies("REL-3", {}, self.cur_rows, self.cur))
@@ -426,6 +442,12 @@ class CallSites(unittest.TestCase):
         block = s[s.index('get("title_basis")'):s.index("title_basis[lid] = ")]
         self.assertIn("diff = title_basis_differs(tb, got, built_tb.get(lid))", block)
         self.assertNotIn("ipfs_of_github", block)
+
+    def test_a_tombstone_with_a_source_stops_the_build(self):
+        s = method(BUILDER / "build_r4.py", "    def desired(")
+        self.assertIn("conflict = tombstone_conflict(rid, b.src, b.t.commit)", s)
+        self.assertIn("self.fail(conflict)", s)
+        self.assertLess(s.index("tombstone_conflict("), s.index("retire_applies("))
 
     def test_carried_relations_are_marked_as_carried(self):
         for head in ("    def remap_relations(", "    def rewrite_all("):

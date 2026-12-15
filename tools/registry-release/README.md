@@ -175,7 +175,9 @@ The release 6 copies in `museum-b3r6/` keep the first, second, fourth and fifth 
 - `build_r4.py`, relations on the Museum's tombstone list: one is retired whenever the registry holds it as active
   and no source at the commit makes it. That holds even when the predecessor registry's release 2 payloads, which the
   build starts from, hold it. It holds as well when the build only carries the relation forward, in a new version
-  that points an edge at a merged subject's survivor or names its sources by IPFS CID.
+  that points an edge at a merged subject's survivor or names its sources by IPFS CID. A relation on the list that a
+  source at the commit still makes stops the build. The Museum's own migration refuses that state, and the builder
+  settles it neither way.
 - `build_r4.py`, a creator role an earlier version carried: the photographer term comes back only on a photograph
   its artist made, not on a found photograph.
 - `build_v12.py`: the release-1 medium wording matches as a whole word: photograph, photographs or photographic.
