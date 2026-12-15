@@ -12,7 +12,9 @@ the copies that made release 6 on the Sepolia test registry `0xD21b24aE64D82685B
 [Changes](#changes) lists each edit.
 
 A [community review of these copies](review-2026-12-06.md) on 6 December 2026 raised 33 items. None made a record
-on the registry wrong, and the scripts that build release 10 fix each one.
+on the registry wrong, and the scripts that build release 10 fix each one. Their successors in
+[`museum-b3r17/` and `museum-b3r17-chain/`](#the-release-17-builder) built release 17, and the tools in
+[`mainnet/`](mainnet/README.md) publish the catalog on Ethereum mainnet.
 
 ## Release 6 as sent
 
@@ -44,6 +46,110 @@ at block 12,282,300 (releases 1 to 5) and 12,283,045 (release 6):
 | 4 | 13 | 4,402 | `d5123a49` | `bafkreiap36w64wvbuxg32lwos3a4ayecj6w5iuxew4chb5fqytm7fvoptu` | `bafybeidhotmrmjxexgvpsgzm26mkqnt6e65twtvwnwsbm7m6fss2h7lq7i` |
 | 5 | 64 | 4,415 | `100bed74` | `bafkreihjyxjxeh5bqsuzxst62ifilif2dodome7ozbrb7u4z4wzxytkore` | `bafybeiholcetlt3rf6fs64t3czteouagnbzniagazkl7fs4yzv2nzollr4` |
 | 6 | 65 | 4,479 | `2cdd78ad` | `bafkreicvxbnvgmviaf36hg7to72eaysplvdpbil6nx2wwf3fvwrwdsvraa` | `bafybeictw6x4e4nmm3p3ufu6d324mgugt4auxus4yrxg4gckn2koxq3l24` |
+
+## The release 17 builder
+
+`museum-b3r17/` and `museum-b3r17-chain/` build the catalog at one Museum commit and compare each subject with its
+current version on the Sepolia registry. They descend from the scripts that built release 10, which carry the
+review's fixes. The fixes to the scripts that signed, pinned and sent the Sepolia releases (items 7, 8, 10 to 12,
+and item 13's fork simulation) are in those scripts, which are not here.
+
+On 11 December 2026 they built release 17 from Museum commit `f27c98700c154a17a06322733e4d49fc67d5b5e2`, against
+the registry's releases 1 to 16: 3 new versions, of `6529NM-CA-2026-007`, `6529NM-DOC-0462` and `6529NM-DOC-0529`.
+Release 17 was never sent. Mainnet release 1 took each subject's current version from releases 1 to 16 and that
+build ([How release 1 is built](mainnet/README.md#how-release-1-is-built)). Later mainnet releases build the
+catalog with a copy of these scripts ([Later releases](mainnet/README.md#later-releases)).
+
+From `museum-b3r17/` in Git Bash:
+
+```bash
+./build_r17.sh <commit> [<local repository holding the commit>]
+```
+
+It reads the chain and pins, uploads, signs and sends nothing. It stops with a non-zero exit at the first failed
+gate. In order:
+
+- It checks that the toolkit checkout is at `bec0b1dade9bee78d71edd5910e82e3b37371150` (tag `v0.7.2`), fetches
+  `main` into the bare clone `src/`, and resolves the commit. `needed_commits.py` checks that the clone holds every
+  commit an earlier release's file lists name.
+- `beta3_state.mjs` reads the registry at the finalized block, checks that it holds releases 1 to 16 exactly against
+  their payloads, and writes `beta3-state.json`. `chain_state.mjs` and `current.py` do the same for the
+  predecessor registry's releases 1 to 3.
+- `build_r4.py` builds the catalog at the commit into `r4/`, and `ipfs_fetch.py`, `sha_check.py` and
+  `review_checks.py` check it. `build_b3.py` turns that build into version 1 of every subject on the registry
+  (`b3/`). `build_rel17.py` compares each subject with its current version and writes the release into `build/`.
+  After each build the script stops if a payload names the Museum's GitHub repository.
+- `fileindex.mjs` writes the local file index and checks it with the toolkit's `verifyFileIndex`.
+- `plan_r17.py --draft` writes `manifest.json` and `plan.json` in `museum-b3r17-chain/`, and
+  `registrations_r17.mjs` lists any registration the release needs. `rel17_checks.py` runs the release's gates.
+
+`museum-b3r17/`:
+
+| File | What it does |
+| --- | --- |
+| `build_r17.sh` | Runs the steps above |
+| `needed_commits.py` | Checks the bare clone holds every commit the earlier releases' file lists name, and keeps each on a ref |
+| `current.py` | Compares the predecessor registry with the payloads of its releases 1 to 3; writes `current.json` |
+| `build_r4.py` | Builds the catalog at a commit, with every builder change and gate since the predecessor's release 3 |
+| `build_v12.py` | Authority IDs, Getty AAT terms, roles and media for works and agents; `build_r4.py` imports it |
+| `build_b3.py` | Turns `build_r4.py`'s output into version 1 of every subject on the registry |
+| `build_rel17.py` | Compares each subject with its current version on the registry and writes the release |
+| `check055.py` | Runs toolkit v0.7.2's profile checker in a process of its own |
+| `sha_check.py` | Checks every SHA-256 a payload gives beside a file reference against the bytes it names |
+| `ipfs_fetch.py` | Reads third-party IPFS files that the SHA-256 check left unresolved, and keeps only their SHA-256 |
+| `review_checks.py` | Checks dates, dropped fields, references, hashes, GitHub addresses and CIDs from the written files alone |
+| `rel17_checks.py` | The release's gates on the file index, GitHub addresses, the predecessor's address, the manifest and the plan |
+| `fileindex.mjs` | Writes the local file index and checks it with the toolkit's verifier |
+| `unixfs.py` | UnixFS CIDs as the 6529 IPFS add endpoint makes them (CIDv1, raw leaves, 1 MiB chunks) |
+| `aat_terms.json` | The Getty AAT terms the build uses, each checked on Getty's SPARQL endpoint |
+| `blocktimes.json`, `chainfacts.json` | Cached mainnet block times and transaction facts, so the build reads the chain only for new ones |
+| `reviewed-external-cids.json` | The third-party CIDs that pass unresolved, each with its reason |
+
+`museum-b3r17-chain/`:
+
+| File | What it does |
+| --- | --- |
+| `beta3_state.mjs` | Reads the registry and checks it holds releases 1 to 16 exactly; writes `beta3-state.json` |
+| `chain_state.mjs` | Reads the predecessor registry at a finalized block; writes `chain-state.json` |
+| `plan_r17.py` | Writes the manifest and one publish call per record with its expected prior version |
+| `registrations_r17.mjs` | Lists what the registry must register before the release opens; writes `registrations.json` |
+
+The scripts read the folders beside them as the release 6 copies do
+([What the scripts read beside this folder](#what-the-scripts-read-beside-this-folder)), with these differences:
+
+- releases 1 to 16 of the registry as built: `museum-b3/` and `museum-b3r2/` to `museum-b3r16/`, each with
+  `build/`, and the `manifest.json` of each in `museum-b3-chain/` and `museum-b3r2-chain/` to
+  `museum-b3r16-chain/`;
+- `museum-b3r16/r4/doc-ids.json`, release 16's document ID table, in place of release 5's;
+- `toolkit-0.7.2/`, tag `v0.7.2` (`bec0b1d`), built (`dist/`, `node_modules/`), in place of `toolkit-0.5.2/` and
+  `toolkit-0.5.5-r2/`.
+
+These scripts read eight of the release 6 copies' [settings](#settings), with the same defaults:
+
+- `MUSEUM_TMP` in `build_r17.sh`;
+- `MUSEUM_RPC` in `build_r17.sh`, `beta3_state.mjs` and `registrations_r17.mjs`;
+- `MUSEUM_ARCHIVE_RPC` in `chain_state.mjs`;
+- `MUSEUM_MAINNET_RPC`, `MUSEUM_MAINNET_RPC_ALT`, `MUSEUM_NOTES_DIR` and `MUSEUM_UNRESOLVED_SOURCE_PATHS` in
+  `build_r4.py`;
+- `MUSEUM_IPFS_GATEWAYS` in `ipfs_fetch.py`.
+
+Only machine-specific values and some comments changed from the copies that ran. Git stores each file with LF line
+endings, and five of them were CRLF files: `aat_terms.json`, `blocktimes.json`, `chainfacts.json`, `fileindex.mjs`
+and `sha_check.py`. The edits:
+
+- `build_r4.py`: the folder of inputs that held the signed Deed of Gift, a fixed folder on that machine, is
+  `MUSEUM_NOTES_DIR`. The list of unresolved source paths, a file in another folder there, is
+  `MUSEUM_UNRESOLVED_SOURCE_PATHS`. The two mainnet RPC URLs are `MUSEUM_MAINNET_RPC` and `MUSEUM_MAINNET_RPC_ALT`.
+  Adds `import os`. Its comments and messages name those folders by their variables, and one comment no longer
+  says who raised its list.
+- `build_v12.py`: two comments no longer point to a notes file that is not published.
+- `ipfs_fetch.py`: the gateway list is `MUSEUM_IPFS_GATEWAYS`, with the same four gateways in the same order. Adds
+  `import os`.
+- `build_r17.sh`: `MUSEUM_TMP`'s default, a fixed folder on that machine's D: drive, is the shell's own `TMP` and
+  `TEMP`.
+- `chain_state.mjs`: the default RPC reads `MUSEUM_ARCHIVE_RPC` first; the usage line says so.
+- `beta3_state.mjs`, `registrations_r17.mjs`: the default RPC reads `MUSEUM_RPC` first. An RPC given on the
+  command line still comes first.
 
 ## Repository records and registry versions
 

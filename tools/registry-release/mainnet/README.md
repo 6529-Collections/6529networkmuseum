@@ -1,12 +1,15 @@
-# Mainnet release 1
+# Mainnet releases
 
 These scripts deploy a 6529 Provenance registry, contract `v1.0.0`, on Ethereum mainnet and publish the 6529 Network
 Museum catalog to it as release 1. The registry's owner is the Museum's Safe. A publisher key that the Safe
 authorizes sends the deployment and every release transaction. The Safe signs one transaction: the 21 registrations
-of profile V1.3 and the publisher's authorization.
+of profile V1.3 and the publisher's authorization. [Later releases](#later-releases) need no Safe transaction.
 
-Nothing here has run on mainnet. Each step below has run on a local Anvil fork of mainnet, as
-[the rehearsal](#rehearsal) records.
+On 11 December 2026 they deployed the registry `0x03412407fB9B9c38fFBA1046712a6d8cd9D52707` and published release 1:
+3,676 records in 47 publish transactions, sealed in block 26,610,016. At block 26,610,022, toolkit v0.7.3's
+`verify-release.mjs --files` found all 3,676 versions matching their digest, canonical form and CID, and all 6,805
+files of the file index matching their size, SHA-256 and CID. Each step had run first on a local Anvil fork of
+mainnet, as [the rehearsal](#rehearsal) records.
 
 ## What the owner does
 
@@ -46,6 +49,13 @@ Whoever runs `prepare_mainnet.py` works from one checkout of these tools with no
 | `rehearse_fork.py` | All of the above on an Anvil fork, with a throwaway key and a Safe on the fork | to the fork only |
 | `test_mainnet_gates.py` | Each gate below on small synthetic inputs, with a stand-in toolkit | nothing |
 | `test_mainnet_callsites.py` | Where `plan_mainnet.py`, `prepare_mainnet.py`, `publish_mainnet.py` and `pins_mainnet.py` call the gates, with a stub chain; the local gateway; the rehearsal's output folder | nothing |
+| `copy_builder.py` | A copy of the release 17 builder for a later release's catalog build | nothing |
+| `build_next.py` | Release N's payloads: each subject of the catalog at the commit that differs from its current version, as its next version | nothing |
+| `plan_next.py` | Release N's manifest, header and publish batches, each record with its expected prior version | nothing |
+| `publish_next.py preflight`, `run`, `status`, `verify` | As for release 1, for release N: `run` opens the release, publishes every batch and seals | the publisher's transactions |
+| `pins_next.py` | What release N needs on 6529 IPFS, and the folder that announces it | nothing |
+| `rehearse_next.py` | Release N on an Anvil fork, with a throwaway publisher the owner Safe authorizes on the fork | to the fork only |
+| `test_next_gates.py` | `build_next.py`'s comparison and gates, and `plan_next.py`'s publish records, on synthetic inputs | nothing |
 
 `gateway_mainnet.mjs` serves the release's bytes from local files under their CIDs, so `verify` can check the
 whole release before anything is pinned. It serves an item only when its bytes give the CID asked for, and serves the
@@ -271,6 +281,62 @@ and the file index stayed byte for byte the same, and the manifest's CID changed
 before the deploy day; the declaration's payload and the manifest are pinned after `prepare_mainnet.py` runs on the
 day.
 
+## Later releases
+
+Release N, for N above 1, holds the next version of each subject whose payload at a new Museum commit differs from
+its current version on the registry, and version 1 of each new subject. The publisher key sends it alone:
+`openRelease`, the publish batches and `sealRelease`. The registrations it needs are in place since release 1, and
+the key stays authorized.
+
+1. `python copy_builder.py --from S/museum-b3r17 --name museum-m<N>` copies the release 17 builder
+   ([`museum-b3r17/`](../README.md#the-release-17-builder)) into `S/museum-m<N>/` and `S/museum-m<N>-chain/`, beside
+   the earlier Sepolia releases' folders (`S`). In the five scripts that name the builder's folders, the copy names
+   its own.
+2. From `S/museum-m<N>/` in Git Bash, `./build_r17.sh <commit> [<local repository holding the commit>]` builds
+   the catalog at the commit into `S/museum-m<N>/build/`. It checks the Sepolia registry's releases 1 to 16 as
+   release 17's build did, and sends nothing to Sepolia.
+3. `next.json` is `mainnet.json` with three more fields: `release` (N), `previous` (the work folders of releases 1
+   to N-1, in order) and `reasons`. `overlayBuild`, `filesBuild` and `fileIndex` name the build of step 2,
+   `sepoliaState` its `S/museum-m<N>-chain/beta3-state.json`, and `museumRepo` its `src/`. `work` is a new folder.
+   The reasons file gives each changed subject `{"reason": "update" | "correction", "summary": "..."}`.
+4. `python build_next.py --config next.json` builds the release; `python plan_next.py --config next.json` plans
+   it; `python pins_next.py --config next.json` lists what to pin and the folder that announces it.
+5. `python rehearse_next.py --config rehearsal.json --fork-url URL --compare-plan <work>/plan/plan.json` sends the
+   release on a fork, where the owner Safe authorizes a throwaway publisher, and verifies it with `--files`. The
+   fork endpoint must serve archive state: `verify-release.mjs` reads every version the registry holds through the
+   fork, which takes longer than an endpoint without archive state keeps the fork block's state.
+6. After the pins, the owner runs `python publish_next.py --config next.json run --keystore <path>` and types the
+   password once. `publish_next.py --config next.json verify --release N --files` checks the release at the
+   finalized block.
+
+### How release N is built
+
+`build_next.py` runs `build_mainnet.py`, unchanged, on the Sepolia state and the build of step 2. That gives the
+catalog at the commit as version 1 of every subject on this registry, converted as release 1 was, and runs release
+1's gates over the whole catalog. It then reads each subject's current version from the previous work folders. Each
+payload must hash to its manifest row's digest, and each manifest must be the one its `plan.json` names.
+
+A subject has changed when its payload differs from its current version once `revision` is set aside, or when its
+label differs. Two fields carry the commit the builder ran at, and differ at every commit with nothing else
+changed: `ext.6529networkmuseum.commit`, and `effective_at` on a record the builder dates at the commit. A
+difference in either counts only when the old value is not the current version's commit, or its time. That commit
+is the one the Sepolia release the version came from was built at, or release 1's commit for a version from
+release 17's build. A subject whose only difference is an earlier `effective_at` keeps its current version.
+
+Each changed subject's next version is the catalog's payload with `revision` from the reasons file. A correction
+also gets `corrects`: this registry, the subject, the current version and its digest. An `effective_at` before the
+current version's becomes the commit's time, or the current version's if that is later; an observation's stops the
+build. A changed subject without a reason stops the build, and so does a reason for a subject that did not change.
+The release's payloads, labels, manifest, `plan.json` and file index must name neither Sepolia nor the Museum
+repository on GitHub, as in release 1.
+
+Each publish record carries its expected prior version, the version the build compared with, or 0 for a new
+subject. The registry refuses a record whose subject is at another version (`VersionMismatch`). Before the password,
+`publish_next.py` checks that releases 1 to N-1 are sealed with the manifest digests, labels and record counts
+`plan.json` names. It also checks that each subject is at the version and digest the build compared with, or at
+this release's own from an earlier run, and that the sequence count agrees. The sending, the receipts log and the
+resume are `publish_mainnet.py`'s.
+
 ## Tests
 
 ```
@@ -322,6 +388,22 @@ whose last line a stopped run left unfinished.
 
 The local gateway's cases need Node: the gateway serves a payload as it read it at its start, and a listed file over
 1 MiB only under its own CID. The rehearsal's cases cover its output folder and how it ends the publisher and Anvil.
+
+`test_next_gates.py` builds release 1 with `build_mainnet.py` on the same synthetic subjects, then release 2 from
+a second commit of their repository. Its cases cover:
+
+- a correction, which pins the current version, and an update, which does not;
+- a catalog with no change, or with a change only to the commit stamps, which leaves nothing to release, and a stamp
+  change beside another change;
+- a missing reason, a reason for a subject with no change, reasons of the wrong shape, and a summary naming Sepolia;
+- a new subject, which takes version 1;
+- an `effective_at` earlier than the current version's, kept when nothing else changed and raised to the commit's
+  time when something did;
+- a subject the catalog drops, a pin of this registry outside `corrects`, a previous payload that does not hash to
+  its manifest row, and the wrong number of previous releases.
+
+One more case checks that a build that stops leaves the last good one in place. Two more decode a publish record,
+whose last field is the expected prior version, and check the seal's call data and the release label.
 
 The tests run on the deploy day, on the checkout in use ([On the deploy day](#on-the-deploy-day)). The repository's
 CI does not run them, since its Python packages do not include `eth_abi`.

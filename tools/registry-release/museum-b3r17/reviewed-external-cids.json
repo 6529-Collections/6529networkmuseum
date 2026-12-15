@@ -1,0 +1,5 @@
+{
+ "bafybeibpja2zzhpwab52ixs5oeol2mcmu3u4fgdlz7tht6ypyetku5f33a": "6529NM-MED-1139's token source (profile.media.token_source_locator), a third-party dag-pb CID the build does not hold. None of the gateways ipfs_fetch.py tries (ipfs.io, dweb.link, gateway.pinata.cloud, media.6529.io) served it in the release 2 to 9 runs; the last answered 404 or 504. Its token_source_fixity SHA-256 stays unchecked; report-only.",
+ "bafybeihaq4lrobllzant4xigrm4upzvj4juxlya52rfvew4elv2aqug7fu": "A third-party token metadata folder the Museum does not pin. Its 26.json is cited by 6529NM-ART-0136 (Stephan Gladieu) and the gift records 6529NM.2026.007.160, .COND.160 and .RIGHTS.160; the metadata_sha256 beside it is compared with gateway bytes only (sha_check.py rows labelled not checked against the CID).",
+ "bafkreiht5wkbqontiejvrh7fdz5zqteojdeer4jvewfj3qwmw3ndnoil2a": "The licence document the token metadata links, named in the text of 6529NM.2026.007.RIGHTS.160's rights_holder_reference. A third-party raw CID, cited and not pinned; no SHA-256 is paired with it."
+}
