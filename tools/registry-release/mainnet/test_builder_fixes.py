@@ -246,7 +246,8 @@ class TitleBasisUris(unittest.TestCase):
     Every other leaf is compared as it stands."""
 
     GH = "https://github.com/6529-Collections/6529networkmuseum/blob/"
-    C1, C2, C3 = "1" * 40, "2" * 40, "3" * 40       # a.md added, b.md added, a.md removed; C2 is the build's commit
+    # stand-ins: the rule reads no repository; each case names the URI form it covers
+    C1, C2, C3 = "1" * 40, "2" * 40, "3" * 40
 
     def differs(self, uri, got, built):
         tb = lambda u: None if u is None else {"sources": [{"uri": u, "note": "n"}]}
