@@ -2,11 +2,11 @@
 
 In 1952 David Seymour photographed an armed figure, seen from behind, above a
 rocky desert valley. The Museum knows the photograph as object
-6529NM.2026.002.01. Other institutions know it by other numbers. The Getty files
-its maker under one number and its kind of object under another, Wikidata gives
-the man a third, and on Ethereum the work is token 127 of the Magnum Photos 75
-contract. A record that carries all of these numbers can be read by each of
-those systems without asking the Museum.
+6529NM.2026.002.01. Other systems number the photograph, its maker and its kind
+of object. The Getty files its maker under one number and its kind of object
+under another, Wikidata gives the man a third, and on Ethereum the work is token
+127 of the Magnum Photos 75 contract. A record that carries all of these numbers
+can be read by each of those systems without asking the Museum.
 
 The 6529 Network Museum therefore writes each record in the standards that
 museums, libraries and archives already share, and names its artists and objects
@@ -80,12 +80,12 @@ Wikidata describes David Seymour as a Polish photographer, and ULAN describes
 him as an American one.[^seymour] A record that carries both numbers sends its
 reader to both descriptions.
 
-Wikidata is a free, collaborative, multilingual knowledge base. Volunteers and
-automated programs write it, and it is published under the Creative Commons
-public-domain dedication, with no rights reserved. It supplies structured data
-to Wikipedia, the other Wikimedia projects and anyone else who wants
-it.[^wikidata] Each entry is numbered with a Q, and one of its properties, P245,
-holds an entry's ULAN number.[^p245]
+Wikidata is a multilingual knowledge base. Volunteers and automated programs
+write it, and it is published under the Creative Commons public-domain
+dedication, with no rights reserved. It supplies structured data to Wikipedia,
+the other Wikimedia projects and anyone else who wants it.[^wikidata] Each entry
+is numbered with a Q, and one of its properties, P245, holds an entry's ULAN
+number.[^p245]
 
 The release of 29 November 2026 gives Wikidata numbers for twelve artists and
 organizations, six of them with ULAN numbers as well. For Casey Reas, Q5006090,
@@ -170,11 +170,11 @@ is a set of procedures with no file format of its own.
 The Museum's accessions follow Spectrum's acquisition and accessioning
 procedure, and each step ends in a dated record. For Seymour's photograph the
 first records show the transfer that brought the token to the Museum's address
-in Ethereum block 25,741,708, and the acceptance and accession of the gift on 12
-August 2026 under lot 6529NM.2026.002. A later record adds the deed of gift that
-punk6529 signed on 29 November 2026. A reader outside the Museum sees each step
-as a separate act with its own date and evidence. Valuation and insurance, which
-Spectrum also covers, stay out of the public record.
+in Ethereum block 25,741,708. They also show the acceptance and accession of the
+gift on 12 August 2026 under lot 6529NM.2026.002. A later record adds the deed
+of gift that punk6529 signed on 29 November 2026. A reader outside the Museum
+sees each step as a separate act with its own date and evidence. Valuation and
+insurance, which Spectrum also covers, stay out of the public record.
 
 ## Dates in EDTF
 
@@ -275,7 +275,7 @@ description or a still.
 ## Revision note
 
 - **1.0.0, 29 November 2026:** First published. On 6 December 2026 the description of the Museum's site was brought up to date and a count of the registry's records was removed.
-- **1.1.0, 12 December 2026:** The registry section names the registry on Ethereum mainnet. The counts are dated by the release of 29 November 2026 they come from, and the notes cite the records of release 1 on Ethereum mainnet and their files on IPFS.
+- **1.1.0, 12 December 2026:** The registry section names the registry on Ethereum mainnet. The counts are dated by the release of 29 November 2026 they come from, and the notes cite the records of release 1 on Ethereum mainnet and their files on IPFS. On 14 December 2026 the opening was corrected to say what other systems number, the description of Wikidata was shortened, and a long sentence about the photograph's first records was split in two.
 
 ---
 
