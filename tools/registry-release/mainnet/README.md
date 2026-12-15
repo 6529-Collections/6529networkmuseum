@@ -56,6 +56,7 @@ Whoever runs `prepare_mainnet.py` works from one checkout of these tools with no
 | `pins_next.py` | What release N needs on 6529 IPFS, and the folder that announces it | nothing |
 | `rehearse_next.py` | Release N on an Anvil fork, with a throwaway publisher the owner Safe authorizes on the fork | to the fork only |
 | `test_next_gates.py` | `build_next.py`'s comparison and gates, and `plan_next.py`'s publish records, on synthetic inputs | nothing |
+| `test_next_publish.py` | `publish_next.py`'s checks before the password and before each signature, with a stub chain, and `pins_next.py`'s file checks | nothing |
 
 `gateway_mainnet.mjs` serves the release's bytes from local files under their CIDs, so `verify` can check the
 whole release before anything is pinned. It serves an item only when its bytes give the CID asked for, and serves the
@@ -298,16 +299,20 @@ the key stays authorized.
 3. `next.json` is `mainnet.json` with three more fields: `release` (N), `previous` (the work folders of releases 1
    to N-1, in order) and `reasons`. `overlayBuild`, `filesBuild` and `fileIndex` name the build of step 2,
    `sepoliaState` its `S/museum-m<N>-chain/beta3-state.json`, and `museumRepo` its `src/`. `work` is a new folder.
-   The reasons file gives each changed subject `{"reason": "update" | "correction", "summary": "..."}`.
+   The reasons file gives each changed subject `{"reason": "update" | "correction", "summary": "..."}`. An optional
+   `maxTotalGas` caps the gas `publish_next.py` expects the remaining work to take, checked before the password.
 4. `python build_next.py --config next.json` builds the release; `python plan_next.py --config next.json` plans
    it; `python pins_next.py --config next.json` lists what to pin and the folder that announces it.
 5. `python rehearse_next.py --config rehearsal.json --fork-url URL --compare-plan <work>/plan/plan.json` sends the
    release on a fork, where the owner Safe authorizes a throwaway publisher, and verifies it with `--files`. The
    fork endpoint must serve archive state: `verify-release.mjs` reads every version the registry holds through the
    fork, which takes longer than an endpoint without archive state keeps the fork block's state.
-6. After the pins, the owner runs `python publish_next.py --config next.json run --keystore <path>` and types the
-   password once. `publish_next.py --config next.json verify --release N --files` checks the release at the
-   finalized block.
+6. After the pins, the owner runs `python publish_next.py --config next.json run --keystore <path> --plan-sha256
+   <SHA-256 of the reviewed plan.json>` and types the password once. Before the password, the run stops if plan.json
+   has another SHA-256 or if openRelease or the seal does not encode again from the files. It also stops there if the
+   openRelease estimate is over the per-transaction gas cap. A batch or the seal whose estimate is over the cap stops
+   the run before it is signed. `publish_next.py --config next.json verify --release N --files` checks the release
+   at the finalized block, and waits at most two hours for it.
 
 ### How release N is built
 
@@ -404,6 +409,30 @@ a second commit of their repository. Its cases cover:
 
 One more case checks that a build that stops leaves the last good one in place. Two more decode a publish record,
 whose last field is the expected prior version, and check the seal's call data and the release label.
+
+`test_next_publish.py` plans that release 2 with `plan_next.py` and runs `publish_next.py` against a stub chain that
+answers the registry's read calls. A good run reaches the password; each case below stops before it, and nothing is
+signed:
+
+- no `--plan-sha256` on chain 1, or another SHA-256;
+- plan.json and next.json naming another publisher;
+- a batch, openRelease or the seal that does not encode again from the files, another label, and earlier releases
+  other than 1 to N-1;
+- an endpoint on another chain, or a chain other than mainnet that is not Anvil;
+- a registry with other runtime code, another owner, frozen, without the key as a publisher, or without a
+  registration the release needs;
+- another release count, and release N-1 not sealed or sealed with another manifest, label or count;
+- another release open, and release N open with another manifest;
+- a sequence gap, a subject at an unexpected version, and records on the registry while the release is not open;
+- an openRelease estimate over the per-transaction gas cap, and remaining work over `maxTotalGas`.
+
+Release N already sealed ends with "nothing to send" and asks for no password. A publish estimate over the cap
+after the password stops the batch before it is signed. Three cases cover `pins_next.py`:
+
+- a new file whose bytes are not its index entry's;
+- a carried file whose earlier index gives another size or SHA-256;
+- mfs.tsv's rows: one path and CID each, in path order, with every file, the manifest, the file index and each
+  payload.
 
 The tests run on the deploy day, on the checkout in use ([On the deploy day](#on-the-deploy-day)). The repository's
 CI does not run them, since its Python packages do not include `eth_abi`.

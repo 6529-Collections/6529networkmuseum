@@ -1,7 +1,7 @@
 """Publishes a later release (N > 1) on the mainnet registry with the publisher key, after one password prompt.
 
-    python publish_next.py --config next.json preflight
-    python publish_next.py --config next.json run --keystore PATH
+    python publish_next.py --config next.json preflight [--plan-sha256 HEX]
+    python publish_next.py --config next.json run --keystore PATH --plan-sha256 HEX
     python publish_next.py --config next.json status
     python publish_next.py --config next.json verify [--local-gateway] [--gateway URL[,URL]] [--release N] [--files]
 
@@ -19,8 +19,14 @@ Before the password, every subcommand checks that:
   release is open;
 - each record's subject is at the version and digest the build compared with (its expected prior version), or
   already at the record's own version and digest from an earlier run of this script;
-- build/records.json, plan.json, manifest.json and the file index agree, every batch's records encode to
-  plan.json's call data, and what the release writes itself names neither Sepolia nor the Museum repository on GitHub.
+- build/records.json, plan.json, manifest.json and the file index agree; openRelease, every batch and the seal
+  encode again, from the manifest, the file index and the records, to plan.json's call data; and what the release
+  writes itself names neither Sepolia nor the Museum repository on GitHub;
+- plan.json's SHA-256 is the one --plan-sha256 gives (`run` requires it on chain 1; on an Anvil fork it is optional);
+- the openRelease estimate is within the per-transaction gas cap, and the remaining work within next.json's
+  optional `maxTotalGas`.
+
+A batch or seal whose estimate is over the per-transaction gas cap stops the run before it is signed.
 
 Every step is read from the chain before it is taken, so a run that stops starts again where the chain stands: a
 record already at its version is not sent again, and the registry refuses one sent twice (VersionMismatch). Each
@@ -42,15 +48,17 @@ if not __debug__:
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from build_next import NextConfig  # noqa: E402
-from common import (JCS_ID, TX_GAS_CAP, Rpc, RpcError, call_data, hx, k256, load_json, need,  # noqa: E402
-                    published_problem, r_is_publisher, r_listed, r_owner, r_release, r_uint, raw_cid, toolkit_check,
-                    toolkit_info)
+import unixfs  # noqa: E402
+from common import (JCS_ID, RELEASE_INPUT, TX_GAS_CAP, Rpc, RpcError, call_data, cid_text, hx, k256,  # noqa: E402
+                    load_json, need, published_problem, r_is_publisher, r_listed, r_owner, r_release, r_uint, raw_cid,
+                    toolkit_check, toolkit_info)
 from eth_abi import decode  # noqa: E402
-from plan_next import publish_data  # noqa: E402
+from plan_next import publish_data, release_label, seal_data  # noqa: E402
 from publish_mainnet import GWEI, Run, say  # noqa: E402
 
 VERSION_T = "(uint32,uint32,uint32,bytes32,(uint16,bytes32,bytes32),uint64,uint40,address,bool,uint32,bytes,bytes32,string)"
 OPEN_GAS_GUESS, SEAL_GAS_GUESS = 400_000, 100_000
+FINALITY_WAIT = 2 * 3600   # verify waits at most this long for the finalized block to reach the seal
 
 
 def r_latest(rpc: Rpc, reg: str, subject: str, block="latest") -> tuple[int, str] | None:
@@ -101,6 +109,41 @@ class NextRun(Run):
         for b in self.plan["batches"]:
             need(publish_data(self.N, [self.by_path[p] for p in b["paths"]]) == b["data"],
                  f"batch {b['part']}: its records do not encode to plan.json's call data")
+        need(sorted(p for b in self.plan["batches"] for p in b["paths"]) == sorted(self.by_path),
+             "plan.json's batches do not carry each record once")
+        self.check_header()
+
+    def check_header(self):
+        """openRelease and the seal, encoded again from the manifest, the file index, the commit and the record count
+        (problems() has checked the two files against plan.json's SHA-256), and the releases before this one."""
+        plan, N, work = self.plan, self.N, self.cfg.work
+        need([p["release"] for p in plan["previous"]] == list(range(1, N)),
+             f"plan.json names releases {[p['release'] for p in plan['previous']]} before release {N}, not 1 to {N - 1}")
+        need(plan["recordCount"] == len(plan["records"]) and seal_data(N, len(plan["records"])) == plan["seal"],
+             "plan.json's seal is not sealRelease of this release and its record count")
+        mb = (work / "plan" / "manifest.json").read_bytes()
+        rb = (work / "build" / "file-index.local.json").read_bytes()
+        m_cid, r_cid = unixfs.file_node(mb)[0], unixfs.file_node(rb)[0]
+        label = release_label(plan["museumCommit"], N)
+        need(plan["label"] == label and plan["manifestCid"] == cid_text(m_cid) and plan["rootCid"] == cid_text(r_cid)
+             and plan["manifestDigest"] == hx(k256(mb)),
+             "plan.json's label, manifest CID, manifest digest or file index CID is not the files'")
+        header = (m_cid, (1, k256(mb), JCS_ID), r_cid, b"\x00" * 32, bytes.fromhex(plan["museumCommit"]), label)
+        need(call_data(f"openRelease({RELEASE_INPUT})", [RELEASE_INPUT], [header]) == plan["openRelease"],
+             "plan.json's openRelease does not encode the manifest, the file index, the commit and the label")
+
+    def check_plan_sha(self, want: str | None):
+        """plan.json's SHA-256 against the reviewed value: required on chain 1, optional on an Anvil fork."""
+        if want is None:
+            need(self.rpc.is_anvil(), "pass --plan-sha256 with the reviewed plan.json's SHA-256")
+            return
+        need(want.lower() == self.plan_sha, f"plan.json's SHA-256 is {self.plan_sha}, not {want.lower()} "
+                                            f"(--plan-sha256)")
+
+    def gas_for(self, step: str, est: int, margin: int) -> int:
+        """The gas limit for a step whose estimate is est: refused over the per-transaction cap, never cut to it."""
+        need(est <= TX_GAS_CAP, f"{step}: the estimate {est:,} gas is over the per-transaction cap {TX_GAS_CAP:,}")
+        return min(TX_GAS_CAP, est + margin)
 
     def problems(self) -> list[str]:
         """Where build/records.json, plan.json, manifest.json, the file index and the toolkit disagree."""
@@ -192,27 +235,41 @@ class NextRun(Run):
             g += b["modelGas"] * len(todo) // b["records"]
         return g
 
+    def check_budget(self, st: dict):
+        """next.json's optional maxTotalGas against the remaining work, before the password."""
+        cap = self.cfg.raw.get("maxTotalGas")
+        if cap is not None:
+            g = self.remaining_gas(st)
+            need(isinstance(cap, int) and g <= cap, f"the remaining work is about {g:,} gas, over next.json's "
+                                                    f"maxTotalGas {cap!r}")
+
     def check_files(self):
         scan = scan_release(self.cfg.work, self.plan_bytes)
         need(not scan["hits"], f"what the release writes itself: {scan['hits'][:3]}")
         say(f"{scan['items']} published items read again: none names Sepolia or the repository on GitHub")
 
-    def run(self, keystore: pathlib.Path, from_stdin: bool, today: str | None = None):
+    def run(self, keystore: pathlib.Path, from_stdin: bool, today: str | None = None, plan_sha256: str | None = None):
         self.check_chain()
         say(f"chain {self.cfg.chain_id}; registry {self.reg}; publisher {self.cfg.publisher}; release {self.N}")
         say(f"plan.json sha256 {self.plan_sha}: {self.plan['recordCount']} records in {len(self.plan['batches'])} "
             f"batch{'es' if len(self.plan['batches']) > 1 else ''}; manifest {self.plan['manifestCid']}")
+        self.check_plan_sha(plan_sha256)
+        if plan_sha256:
+            say("plan.json is the one --plan-sha256 names")
         self.check_files()
         self.settle()
         st = self.registry_state()
         if st["sealed"]:
             say(f"release {self.N} is already sealed; nothing to send")
             return self.summary()
+        self.check_budget(st)
+        if not st["opened"]:   # the cap, before the password; the gas limit is set from a new estimate after it
+            self.gas_for("openRelease", self.estimate(self.reg, self.plan["openRelease"]), 0)
         self.unlock(keystore, from_stdin)
         self.wait_funds(st)
         if not st["opened"]:
             est = self.estimate(self.reg, self.plan["openRelease"])
-            self.send("openRelease", self.reg, self.plan["openRelease"], min(TX_GAS_CAP, est + est // 5))
+            self.send("openRelease", self.reg, self.plan["openRelease"], self.gas_for("openRelease", est, est // 5))
             st = self.registry_state()
         need(st["openReleaseId"] == self.N, f"release {self.N} is not open (open release {st['openReleaseId']})")
         for b in self.plan["batches"]:
@@ -224,7 +281,7 @@ class NextRun(Run):
         need(st["published"] == self.plan["recordCount"], f"{st['published']} of {self.plan['recordCount']} records on "
                                                           f"the registry after every batch")
         est = self.estimate(self.reg, self.plan["seal"])
-        self.send("sealRelease", self.reg, self.plan["seal"], min(TX_GAS_CAP, est + est // 2))
+        self.send("sealRelease", self.reg, self.plan["seal"], self.gas_for("sealRelease", est, est // 2))
         st = self.registry_state()
         need(st["sealed"] and st["recordCount"] == self.plan["recordCount"], f"release {self.N} is not sealed after "
                                                                              f"the seal")
@@ -240,7 +297,7 @@ class NextRun(Run):
             self.publish(step + "a", recs[:half])
             self.publish(step + "b", recs[half:])
             return
-        self.send(step, self.reg, data, min(TX_GAS_CAP, est + max(est // 20, 100_000)),
+        self.send(step, self.reg, data, self.gas_for(step, est, max(est // 20, 100_000)),
                   {"records": len(recs), "first": recs[0]["path"], "last": recs[-1]["path"], "estimate": est})
 
     def summary(self):
@@ -268,8 +325,11 @@ class NextRun(Run):
         return out
 
 
-def preflight(run: NextRun):
+def preflight(run: NextRun, plan_sha256: str | None = None):
     run.check_chain()
+    if plan_sha256:
+        run.check_plan_sha(plan_sha256)
+        say(f"plan.json sha256 {run.plan_sha}, the one --plan-sha256 names")
     run.check_files()
     st = run.registry_state()
     say(f"registry, owner, publisher, registrations and releases 1 to {run.N - 1} check out; release {run.N} "
@@ -277,7 +337,9 @@ def preflight(run: NextRun):
         f"registry, {len(st['todo'])} to send")
     if not st["opened"]:
         est = run.rpc.estimate(run.cfg.publisher, run.reg, run.plan["openRelease"])
+        run.gas_for("openRelease", est, 0)
         say(f"openRelease simulated from the publisher (eth_estimateGas): {est:,} gas")
+    run.check_budget(st)
     base = int(run.rpc.block()["baseFeePerGas"], 16)
     g = run.remaining_gas(st)
     tip = int(run.cfg.tip_gwei * GWEI)
@@ -301,14 +363,18 @@ def verify(cfg: NextConfig, rpc: Rpc, local: bool, gateways: str | None, release
         seal = [json.loads(x) for x in p.read_text(encoding="utf8").splitlines() if '"sealRelease"' in x] \
             if p.exists() else []
         seal = [r["block"] for r in seal if r["event"] == "receipt" and r["status"] == 1]
-        last = 0.0
+        last, t0 = 0.0, time.time()
         while seal and int(rpc("eth_getBlockByNumber", "finalized", False)["number"], 16) < seal[-1]:
+            need(time.time() - t0 < FINALITY_WAIT, f"the finalized block has not reached the seal's block {seal[-1]:,} "
+                                                   f"in {FINALITY_WAIT // 3600} hours; run verify again later")
             if time.time() - last > 120:
                 say(f"waiting for the finalized block to reach the seal in block {seal[-1]:,}")
                 last = time.time()
             time.sleep(30)
     gw, urls = None, []
     if local:
+        need(cfg.files_build and (cfg.files_build / "files.json").is_file(),
+             "--local-gateway needs next.json's filesBuild, with its files.json")
         port = 8598
         with socket.socket() as so:
             need(so.connect_ex(("127.0.0.1", port)) != 0, f"port {port} is in use")
@@ -341,10 +407,13 @@ def main():
     ap.add_argument("--config", required=True)
     ap.add_argument("--rpc", help="override next.json's endpoint")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("preflight")
+    pf = sub.add_parser("preflight")
+    pf.add_argument("--plan-sha256", help="the reviewed plan.json's SHA-256; the preflight stops if it differs")
     sub.add_parser("status")
     r = sub.add_parser("run")
     r.add_argument("--keystore", required=True, help="the publisher's encrypted keystore file")
+    r.add_argument("--plan-sha256", help="the reviewed plan.json's SHA-256: required on chain 1; the run stops "
+                                         "before the password if plan.json differs")
     r.add_argument("--password-stdin", action="store_true", help=argparse.SUPPRESS)
     v = sub.add_parser("verify")
     v.add_argument("--local-gateway", action="store_true")
@@ -361,13 +430,13 @@ def main():
         sys.exit(verify(cfg, rpc, a.local_gateway, a.gateway, a.release, a.files, a.block))
     run = NextRun(cfg, rpc)
     if a.cmd == "preflight":
-        preflight(run)
+        preflight(run, a.plan_sha256)
     elif a.cmd == "status":
         run.status()
     else:
         ks = pathlib.Path(a.keystore)
         need(ks.is_file(), f"no keystore file at {ks}")
-        run.run(ks, a.password_stdin)
+        run.run(ks, a.password_stdin, plan_sha256=a.plan_sha256)
         say(f"next: python publish_next.py --config {a.config} verify --release {cfg.release} --files")
 
 

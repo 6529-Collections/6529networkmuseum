@@ -149,13 +149,16 @@ def main():
             need(same, "the rehearsal's call data or manifest is not the real plan's")
             compared = {"plan": str(a.compare_plan), "callDigest": call_digest(real), "same": True}
             say(f"openRelease, every batch and the seal encode as in {a.compare_plan}")
-        r = subprocess.run(py + [str(HERE / "publish_next.py"), "--config", str(cfg_path), "preflight"])
+        plan_sha = hashlib.sha256((work / "plan" / "plan.json").read_bytes()).hexdigest()
+        r = subprocess.run(py + [str(HERE / "publish_next.py"), "--config", str(cfg_path), "preflight",
+                                 "--plan-sha256", plan_sha])
         need(r.returncode == 0, "preflight stopped")
 
         def start_publisher(n: int) -> subprocess.Popen:
             log = open(work / "logs" / f"publisher-{n}.log", "w", encoding="utf8")
             p = subprocess.Popen(py + [str(HERE / "publish_next.py"), "--config", str(cfg_path), "run",
-                                       "--keystore", str(kdir / "rehearsal-publisher"), "--password-stdin"],
+                                       "--keystore", str(kdir / "rehearsal-publisher"), "--plan-sha256", plan_sha,
+                                       "--password-stdin"],
                                  stdin=subprocess.PIPE, stdout=log, stderr=subprocess.STDOUT, text=True)
             p.stdin.write(pw + "\n")
             p.stdin.close()

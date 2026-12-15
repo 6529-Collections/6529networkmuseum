@@ -8,7 +8,8 @@ To pin with the release:
 - the manifest and the file index, under plan.json's manifestCid and rootCid (UnixFS with 1 MiB raw leaves above
   1 MiB, as the 6529 add endpoint makes them);
 - every file the index lists whose CID no earlier mainnet release's file index lists: the files that changed or
-  were added since. The others are pinned with the release that first listed them.
+  were added since. The others are pinned with the release that first listed them, and must have the size and
+  SHA-256 that release's index gave them.
 
 The evidence CIDs the release's payloads cite that no earlier release's payload cites, and that are no file of the
 index, are listed apart for the owner: the release does not pin them.
@@ -97,12 +98,19 @@ def main():
     need(unixfs.cid_text(unixfs.file_node(ib)[0]) == plan["rootCid"], "the file index does not give plan.json's rootCid")
     mfs["manifest.json"], mfs["file-index.json"] = plan["manifestCid"], plan["rootCid"]
     index = json.loads(ib)["files"]
-    earlier, earlier_cited = set(), set()
+    earlier, earlier_cited, last = {}, set(), {}
     for work in cfg.previous:
-        earlier |= {e["cid"] for e in load_json(work / "build" / "file-index.local.json")["files"].values()}
+        last = load_json(work / "build" / "file-index.local.json")["files"]
+        for e in last.values():
+            earlier.setdefault(e["cid"], (e["bytes"], e["sha256"]))
         for r in load_json(work / "build" / "records.json")["records"]:
             earlier_cited |= cited(json.loads((work / "build" / r["payload"]).read_bytes()))
+    for p, e in index.items():
+        need(e["cid"] not in earlier or earlier[e["cid"]] == (e["bytes"], e["sha256"]),
+             f"{p}: an earlier index gives its CID {e['cid']} another size or SHA-256")
     new_paths = sorted(p for p, e in index.items() if e["cid"] not in earlier)
+    moved = {"changed": sorted(p for p in index if p in last and last[p]["cid"] != index[p]["cid"]),
+             "added": sorted(p for p in index if p not in last), "removed": sorted(p for p in last if p not in index)}
     got = file_bytes(cfg, new_paths)
     new_files = []
     for p in new_paths:
@@ -137,6 +145,11 @@ def main():
           f"{plan['manifestCid']} ({len(mb):,} bytes), the file index {plan['rootCid']} ({len(ib):,} bytes) and "
           f"{len(new_files)} files no earlier index lists ({out['files']['bytes']:,} bytes): "
           f"{out['toPin']['items']} items, {total:,} bytes")
+    print(f"against release {N - 1}'s index: {len(moved['changed'])} paths with a new CID, {len(moved['added'])} added, "
+          f"{len(moved['removed'])} removed")
+    for k in ("changed", "added", "removed"):
+        for p in moved[k]:
+            print(f"  {k} {p}")
     for f in new_files:
         print(f"  {f['path']} {f['cid']} ({f['bytes']:,} bytes)")
     print(f"MFS folder {out['mfs']['folder']}: {len(mfs):,} entries (pins/mfs.tsv); evidence CIDs for the owner, not "
