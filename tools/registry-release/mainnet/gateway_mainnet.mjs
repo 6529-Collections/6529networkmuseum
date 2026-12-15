@@ -63,7 +63,7 @@ for (const [path, e] of Object.entries(index.files)) {
   });
 }
 let served = 0, missing = 0;
-createServer((req, res) => {
+const server = createServer((req, res) => {
   const m = /^\/ipfs\/([a-z2-7]+)$/.exec(req.url ?? "");
   const get = m && byCid.get(m[1]);
   if (!get) { missing++; res.writeHead(404); res.end(); return; }
@@ -72,5 +72,10 @@ createServer((req, res) => {
   served++;
   res.writeHead(200, { "content-type": "application/octet-stream", "content-length": b.length });
   res.end(b);
-}).listen(Number(PORT), "127.0.0.1", () => console.log(`gateway on http://127.0.0.1:${PORT}: ${byCid.size} CIDs`));
+});
+// Reading a file blocks the event loop (execFileSync). After a block longer than Node's 5 s keep-alive timeout, the
+// server would close the verifier's other sockets as their next requests arrive, and those fetches would fail. With
+// no timeout here, only the client closes an idle socket.
+server.keepAliveTimeout = 0;
+server.listen(Number(PORT), "127.0.0.1", () => console.log(`gateway on http://127.0.0.1:${PORT}: ${byCid.size} CIDs`));
 process.on("SIGTERM", () => { console.log(`served ${served}, not found ${missing}`); process.exit(0); });

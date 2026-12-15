@@ -16,7 +16,7 @@ const versions = records.map((r) => ({
 const tokens = buildTokenIndex(versions);
 const draft = {
   kind: "6529-provenance release manifest v1",
-  records: records.map((r) => ({ subject_id: r.subjectId, version: 1, digest: r.contentHash })),
+  records: records.map((r) => ({ subject_id: r.subjectId, version: r.version, digest: r.contentHash })),
   tokens,
 };
 const problems = tokenIndexProblems(draft, versions);
