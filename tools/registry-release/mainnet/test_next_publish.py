@@ -479,9 +479,23 @@ class LocalGateway(unittest.TestCase):
         self.addCleanup(patcher.stop)
 
     def verify(self):
-        with mock.patch.object(px.subprocess, "Popen", return_value=self.gw), \
+        # the port check finds the port free whatever this host runs: no test here starts a gateway
+        so = mock.MagicMock()
+        so.__enter__.return_value.connect_ex.return_value = 111
+        with mock.patch.object(px.socket, "socket", return_value=so) as sock, \
+                mock.patch.object(px.subprocess, "Popen", return_value=self.gw), \
                 mock.patch.object(px.subprocess, "run", self.run), contextlib.redirect_stdout(io.StringIO()):
-            return px.verify(self.cfg, None, True, None, 2, False, "123")
+            try:
+                return px.verify(self.cfg, None, True, None, 2, False, "123")
+            finally:
+                sock.assert_called_once_with()
+
+    def test_the_port_check_reads_no_host_port(self):
+        self.gw.stdout.readline.return_value = ""
+        self.gw.poll.return_value = 1
+        with mock.patch.object(px.socket.socket, "connect_ex", side_effect=AssertionError("a host port was read")), \
+                self.assertRaises(SystemExit):
+            self.verify()
 
     def test_a_gateway_that_does_not_start(self):
         self.gw.stdout.readline.return_value = ""

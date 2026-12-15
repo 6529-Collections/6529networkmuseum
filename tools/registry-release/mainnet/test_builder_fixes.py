@@ -167,6 +167,10 @@ class RetiredRelation(unittest.TestCase):
         D = {"REL-1": {"origin": "build", "payload": {"status": "active"}}}
         self.assertFalse(B.retire_applies("REL-1", D, self.cur_rows, self.cur))
 
+    def test_a_relation_the_build_only_carries_forward(self):
+        D = {"REL-1": {"origin": "build", "carried": True, "payload": {"status": "active"}}}
+        self.assertTrue(B.retire_applies("REL-1", D, self.cur_rows, self.cur))
+
     def test_already_withdrawn_or_never_published(self):
         self.assertFalse(B.retire_applies("REL-2", {}, self.cur_rows, self.cur))
         self.assertFalse(B.retire_applies("REL-3", {}, self.cur_rows, self.cur))
@@ -237,39 +241,49 @@ class KeptRefiled(unittest.TestCase):
 
 
 class TitleBasisUris(unittest.TestCase):
-    """A title basis URI that names the Museum repository on GitHub must be the IPFS address the build gives that
-    file, not skipped."""
+    """A title basis leaf that names the Museum repository on GitHub must carry the value the build's own rewrite gave
+    that leaf: an IPFS address with any #fragment, or a ni: hash. A GitHub address there, or no build value, differs.
+    Every other leaf is compared as it stands."""
 
-    @classmethod
-    def setUpClass(cls):
-        cls.repo = STAGE / "repo"
-        cls.repo.mkdir()
-        g = ["git", "-C", str(cls.repo), "-c", "user.name=t", "-c", "user.email=t@t", "-c", "commit.gpgsign=false"]
-        subprocess.run(g[:3] + ["init", "-q"], check=True)
-        (cls.repo / "a.md").write_text("a\n", encoding="utf8")
-        subprocess.run(g + ["add", "a.md"], check=True)
-        subprocess.run(g + ["commit", "-q", "-m", "a"], check=True)
-        cls.c1 = subprocess.run(g[:3] + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
-        (cls.repo / "b.md").write_text("b\n", encoding="utf8")
-        subprocess.run(g + ["add", "b.md"], check=True)
-        subprocess.run(g + ["commit", "-q", "-m", "b"], check=True)
-        cls.c2 = subprocess.run(g[:3] + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
+    GH = "https://github.com/6529-Collections/6529networkmuseum/blob/"
+    C1, C2, C3 = "1" * 40, "2" * 40, "3" * 40       # a.md added, b.md added, a.md removed; C2 is the build's commit
 
-    def test_at_the_build_commit_and_at_another(self):
-        files = {"b.md": {"cid": "bafyB"}, f"at/{self.c1}/a.md": {"cid": "bafyA"}}
-        gh = "https://github.com/6529-Collections/6529networkmuseum/blob/"
-        self.assertEqual(R.ipfs_of_github(gh + f"{self.c2}/b.md", str(self.repo), self.c2, files, {}), "ipfs://bafyB")
-        self.assertEqual(R.ipfs_of_github(gh + f"{self.c1}/a.md", str(self.repo), self.c2, files, {}), "ipfs://bafyA")
-        raw = "https://raw.githubusercontent.com/6529-Collections/6529networkmuseum/"
-        self.assertEqual(R.ipfs_of_github(raw + f"{self.c2}/b.md", str(self.repo), self.c2, files, {}), "ipfs://bafyB")
+    def differs(self, uri, got, built):
+        tb = lambda u: None if u is None else {"sources": [{"uri": u, "note": "n"}]}
+        return R.title_basis_differs(tb(uri), tb(got), tb(built))
 
-    def test_a_file_the_build_did_not_register(self):
-        gh = f"https://github.com/6529-Collections/6529networkmuseum/blob/{self.c2}/a.md"
-        self.assertIsNone(R.ipfs_of_github(gh, str(self.repo), self.c2, {}, {}))
+    def test_a_file_at_the_build_commit(self):
+        self.assertEqual(self.differs(self.GH + f"{self.C2}/b.md", "ipfs://bafyB", "ipfs://bafyB"), [])
 
-    def test_a_ref_the_clone_does_not_hold(self):
-        gh = "https://github.com/6529-Collections/6529networkmuseum/blob/no-such-branch/a.md"
-        self.assertIsNone(R.ipfs_of_github(gh, str(self.repo), self.c2, {"a.md": {"cid": "x"}}, {}))
+    def test_a_ref_of_main(self):
+        self.assertEqual(self.differs(self.GH + "main/b.md", "ipfs://bafyB", "ipfs://bafyB"), [])
+
+    def test_a_path_gone_at_its_commit(self):
+        self.assertEqual(self.differs(self.GH + f"{self.C3}/a.md", "ipfs://bafyA", "ipfs://bafyA"), [])
+
+    def test_a_fragment(self):
+        self.assertEqual(self.differs(self.GH + f"{self.C2}/b.md#part", "ipfs://bafyB#part", "ipfs://bafyB#part"), [])
+
+    def test_a_file_in_no_commit_named_by_its_hash(self):
+        self.assertEqual(self.differs(self.GH + f"{self.C2}/c.md", "ni:///sha-256;AAAA", "ni:///sha-256;AAAA"), [])
+
+    def test_a_current_value_that_is_not_the_builds(self):
+        self.assertEqual(self.differs(self.GH + f"{self.C2}/b.md", "ipfs://bafyX", "ipfs://bafyB"), ["sources[0].uri"])
+
+    def test_a_build_value_that_still_names_github(self):
+        uri = self.GH + f"{self.C2}/b.md"
+        self.assertEqual(self.differs(uri, uri, uri), ["sources[0].uri"])
+
+    def test_no_build_value(self):
+        self.assertEqual(self.differs(self.GH + f"{self.C2}/b.md", "ipfs://bafyB", None), ["sources[0].uri"])
+
+    def test_a_leaf_that_names_no_github_address(self):
+        self.assertEqual(R.title_basis_differs({"basis": "x"}, {"basis": "x"}, None), [])
+        self.assertEqual(R.title_basis_differs({"basis": "x"}, {"basis": "y"}, {"basis": "x"}), ["basis"])
+
+    def test_no_title_basis_in_the_current_payload(self):
+        self.assertEqual(self.differs(self.GH + f"{self.C2}/b.md", None, "ipfs://bafyB"),
+                         ["sources[0].note", "sources[0].uri"])
 
 
 class CitationHolder(unittest.TestCase):
@@ -401,15 +415,23 @@ def method(path: pathlib.Path, head: str) -> str:
 
 
 class CallSites(unittest.TestCase):
-    """Three fixes live in helpers that the classes above test. These cases check that the builder calls each helper
+    """Some fixes live in helpers that the classes above test. These cases check that the builder calls each helper
     where the old rule stood, so that a return to the old call fails here."""
 
-    def test_title_bases_compare_github_uris_through_ipfs_of_github(self):
+    def test_title_bases_compare_with_the_build_payload(self):
         s = method(BUILDER / "build_rel17.py", "def main(")
+        self.assertIn('built_tb = {lid: title_basis_of(x["payload"]) for lid, x in build.items()}', s)
+        self.assertLess(s.index("built_tb = "), s.index("refiled_now = {}"))       # before changes 27 and 28
         block = s[s.index('get("title_basis")'):s.index("title_basis[lid] = ")]
-        self.assertIn("want = ipfs_of_github(a_, repo, commit, b3_files, b3_folders)", block)
-        self.assertIn("diff = [k for k in fs.keys() | fg.keys() if leaf_differs(k)]", block)
-        self.assertNotIn('and not (k.endswith(".uri")', block)
+        self.assertIn("diff = title_basis_differs(tb, got, built_tb.get(lid))", block)
+        self.assertNotIn("ipfs_of_github", block)
+
+    def test_carried_relations_are_marked_as_carried(self):
+        for head in ("    def remap_relations(", "    def rewrite_all("):
+            self.assertEqual(method(BUILDER / "build_r4.py", head).count("carried=True"), 1, head)
+        self.assertIn('"carried": carried}', method(BUILDER / "build_r4.py", "    def emit("))
+        self.assertIn('"origin": "build", "carried": r.get("carried", False)}',
+                      method(BUILDER / "build_r4.py", "    def desired("))
 
     def test_a_gone_path_reads_only_the_cited_commits_history(self):
         s = method(BUILDER / "build_r4.py", "    def ipfs_for(")
@@ -421,6 +443,90 @@ class CallSites(unittest.TestCase):
         self.assertIn('notes_sig = json.loads((NOTES / sig_name).read_text(encoding="utf8")) '
                       'if (NOTES / sig_name).exists() else None', s)
         self.assertIn("sig, sig_problems = deed_signature(notes_sig, rs, msg)", s)
+
+
+class GitHubGate(unittest.TestCase):
+    """build_r17.sh's gate, as the script defines it: a path grep cannot read stops the build, as a GitHub address
+    does; a clean scan goes on."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.bash = shutil.which("bash")
+        if not cls.bash:
+            raise unittest.SkipTest("no bash")
+        s = (BUILDER / "build_r17.sh").read_text(encoding="utf8")
+        cls.gate = s[s.index("GH='"):s.index("\n}\n", s.index("gate() {")) + 3]
+
+    def scan(self, *paths):
+        d = pathlib.Path(tempfile.mkdtemp(prefix="gate-", dir=STAGE))
+        (d / "clean").mkdir()
+        (d / "clean" / "a.json").write_text('{"uri": "ipfs://bafy"}', encoding="utf8")
+        (d / "dirty").mkdir()
+        (d / "dirty" / "a.json").write_text('{"uri": "https://github.com/6529-Collections/6529networkmuseum/blob/'
+                                            'main/a.md"}', encoding="utf8")
+        script = self.gate + 'gate "$@"\necho "after the gate"\n'
+        return subprocess.run([self.bash, "-s", "--", *paths], input=script.encode(), cwd=d, capture_output=True)
+
+    def test_a_path_it_cannot_read(self):
+        r = self.scan("clean", "missing")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn(b"GATE: grep could not scan clean missing (exit 2)", r.stdout)
+        self.assertNotIn(b"after the gate", r.stdout)
+
+    def test_a_github_address(self):
+        r = self.scan("clean", "dirty")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn(b"GATE: GitHub addresses in clean dirty", r.stdout)
+
+    def test_a_clean_scan(self):
+        r = self.scan("clean")
+        self.assertEqual(r.returncode, 0)
+        self.assertIn(b"gate: no GitHub address in clean\nafter the gate", r.stdout.replace(b"\r", b""))
+
+
+class RegistrationsScript(unittest.TestCase):
+    """registrations_r17.mjs in a folder whose path holds a space and a %, with a stand-in toolkit whose findPin finds
+    no pin, so that the script stops before it reads a chain."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.node = shutil.which("node")
+        if not cls.node:
+            raise unittest.SkipTest("no node")
+
+    def setUp(self):
+        self.root = pathlib.Path(tempfile.mkdtemp(prefix="registrations-", dir=STAGE)) / "a b%c"
+        self.here = self.root / "museum-b3r17-chain"
+        self.here.mkdir(parents=True)
+        shutil.copy(CHAIN / "registrations_r17.mjs", self.here)
+        self.tk = self.root / "toolkit-0.7.2"
+        (self.tk / "dist").mkdir(parents=True)
+        (self.tk / "package.json").write_text('{"type": "module"}', encoding="utf8")
+        stub = "".join(f"export function {n}() {{ throw new Error('reads no chain'); }}\n" for n in
+                       ("makeClient", "readOverview", "readRegistrations", "buildGovernanceSafeTxs", "encodeAction",
+                        "literalId"))
+        (self.tk / "dist" / "index.js").write_text(stub + "export function findPin() { return null; }\n",
+                                                   encoding="utf8")
+        (self.here / "registrations.json").write_text('{"from": "an earlier run"}', encoding="utf8")
+
+    def run_script(self):
+        return subprocess.run([self.node, str(self.here / "registrations_r17.mjs")], cwd=self.here,
+                              capture_output=True, text=True, timeout=120)
+
+    def test_an_earlier_output_goes_when_a_read_fails(self):
+        r = self.run_script()                       # profile.json is missing
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("profile.json", r.stderr)
+        self.assertFalse((self.here / "registrations.json").exists())
+
+    def test_its_inputs_are_read_from_that_folder(self):
+        (self.tk / "profile").mkdir()
+        (self.tk / "profile" / "profile.json").write_text("{}", encoding="utf8")
+        (self.here / "plan.json").write_text('{"address": "0x' + "11" * 20 + '"}', encoding="utf8")
+        (self.here / "beta3-state.json").write_text('{"safeNonce": 0, "block": 1}', encoding="utf8")
+        r = self.run_script()
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("toolkit 0.7.2 has no pin for the beta.3 registry", r.stderr)
 
 
 class PlanOutputs(unittest.TestCase):

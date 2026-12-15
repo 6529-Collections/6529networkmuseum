@@ -391,11 +391,12 @@ def manifest_mismatches(entries: dict, items) -> list[str]:
 
 def retire_applies(rid: str, D: dict, cur_rows, cur_payloads) -> bool:
     """5, review fix (release 2 on mainnet): whether a relation on the Museum's tombstone list gets a withdrawn or
-    superseded version. Only a relation the registry holds as active, and only when the build itself no longer
-    makes it: release 2's payload, which D carries for every subject, does not keep it active."""
+    superseded version. Only a relation the registry holds as active, and only when no source at the commit makes
+    it: release 2's payload, which D carries for every subject, does not keep it active, and neither does a new
+    version that only carries it forward (remap_relations, rewrite_all)."""
     if rid not in cur_rows or cur_payloads[rid]["status"] != "active":
         return False
-    return rid not in D or D[rid].get("origin") == "release 2"
+    return rid not in D or D[rid].get("origin") == "release 2" or bool(D[rid].get("carried"))
 
 
 def keeps_role(t: str, basis, p: dict) -> bool:
@@ -498,7 +499,8 @@ class Build:
         return item
 
     def emit(self, p: dict, label: str, *, reason: str | None = None, summary: str | None = None,
-             corrects: dict | None = None, kind_area: str | None = None, sources=(), src_rev: str | None = None):
+             corrects: dict | None = None, kind_area: str | None = None, sources=(), src_rev: str | None = None,
+             carried: bool = False):
         lid = p["subject"]["local_id"]
         if lid in self.records:                  # the first entry stays
             self.build_failures.append(f"duplicate subject {lid}")
@@ -541,7 +543,7 @@ class Build:
             label = short_label(lid, rt, label)
         label = label.encode()[:128].decode("utf8", "ignore") or lid
         self.records[lid] = {"payload": p, "label": label, "sources": list(sources),
-                             "src_rev": src_rev or self.t.commit}
+                             "src_rev": src_rev or self.t.commit, "carried": carried}
         if kind_area:
             self.coverage[kind_area].append(lid)
 
@@ -2644,7 +2646,8 @@ class Build:
                 continue
             p["effective_at"] = self.update_time
             self.emit(p, pr["label"], summary="The edge now names the subject that replaces a superseded one: "
-                                              + "; ".join(moved) + ".", kind_area="links", sources=[], src_rev=R1_COMMIT)
+                                              + "; ".join(moved) + ".", kind_area="links", sources=[], src_rev=R1_COMMIT,
+                      carried=True)
 
     def payload_of(self, lid):
         r = self.records.get(lid)
@@ -3084,7 +3087,7 @@ class Build:
             self.records_ipfs_prior = True
             self.emit(q, pr["label"], summary="Names each source file by its IPFS CID instead of a GitHub address; "
                                               "the files and what the record says are unchanged.",
-                      kind_area="ipfs_sources", sources=[], src_rev=R1_COMMIT)
+                      kind_area="ipfs_sources", sources=[], src_rev=R1_COMMIT, carried=True)
             n += 1
         self.prior_rewritten = n
         left = [lid for lid, r in self.records.items()
@@ -3554,7 +3557,7 @@ class Release4:
              for lid, r in b.prior.rows.items()}
         for lid, r in b.records.items():
             D[lid] = {"payload": r["payload"], "label": r["label"], "sources": r["sources"], "src_rev": r["src_rev"],
-                      "origin": "build"}
+                      "origin": "build", "carried": r.get("carried", False)}
         for lid, row in self.cur.rows.items():
             if lid.startswith("6529NM-REVIEW-") and lid not in D:
                 D[lid] = {"payload": self.cur.payloads[lid], "label": row["label"], "sources": [], "src_rev": R3_COMMIT,

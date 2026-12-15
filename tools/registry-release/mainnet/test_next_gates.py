@@ -390,6 +390,22 @@ class CopyBuilder(unittest.TestCase):
             cb.main()
         self.assertEqual(sorted(x.name for x in self.d.iterdir()), ["museum-b3r17"])
 
+    def test_a_folder_another_run_made_stays(self):
+        # another run with the same name makes the first folder between the check and this run's mkdir
+        argv = ["copy_builder.py", "--from", str(self.d / "museum-b3r17"), "--name", "museum-m9"]
+        make = pathlib.Path.mkdir
+
+        def mkdir(p, *a, **k):
+            if p.name == "museum-m9" and not p.exists():
+                make(p)
+                (p / "theirs.txt").write_text("another run", encoding="utf8")
+            return make(p, *a, **k)
+        with mock.patch.object(sys, "argv", argv), mock.patch.object(pathlib.Path, "mkdir", mkdir), \
+                self.assertRaises(FileExistsError):
+            cb.main()
+        self.assertTrue((self.d / "museum-m9" / "theirs.txt").is_file())
+        self.assertFalse((self.d / "museum-m9-chain").exists())
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -75,7 +75,6 @@ import re
 import shutil
 import subprocess
 import sys
-import urllib.parse
 from collections import Counter, defaultdict
 
 if not __debug__:
@@ -290,24 +289,27 @@ def kept_as_refiled(lid: str, p: dict, cur: dict | None, D: dict, prior: dict, r
                 and ((D[to]["payload"].get("ext") or {}).get(NS) or {}).get("supersedes") == lid)
 
 
-GH_PATH = re.compile(r"(?:github\.com/6529-Collections/6529networkmuseum/(?:blob|tree|raw)"
-                     r"|raw\.githubusercontent\.com/6529-Collections/6529networkmuseum)/([^/?#]+)/([^?#]*)")
+def title_basis_of(p: dict):
+    """A payload's ext.6529networkmuseum.profile.title_basis, or None."""
+    return (((p.get("ext") or {}).get(NS) or {}).get("profile") or {}).get("title_basis")
 
 
-def ipfs_of_github(uri: str, repo: str, commit: str, files: dict, folders: dict) -> str | None:
-    """The ipfs:// URI the build gives a GitHub address of a Museum file or folder (build_r4.py's ipfs_for keys:
-    the path at the build's commit, at/<commit>/<path> at another), or None when the build registered none."""
-    m = GH_PATH.search(uri)
-    if not m:
-        return None
-    ref, path = m.group(1), urllib.parse.unquote(m.group(2)).strip("/")
-    r = subprocess.run(["git", "-C", repo, "rev-parse", "--verify", "-q", ref + "^{commit}"], capture_output=True, text=True)
-    if r.returncode:
-        return None
-    rev = r.stdout.strip()
-    key = path if rev == commit else f"at/{rev}/{path}"
-    ent = files.get(key) or folders.get(key)
-    return "ipfs://" + ent["cid"] if ent else None
+def title_basis_differs(tb, got, built) -> list[str]:
+    """Review fix (release 2 on mainnet): the leaves of a Museum record's title basis that its current payload does
+    not carry (got: the current payload's title basis, built: the build payload's). A leaf that names the Museum's
+    GitHub repository must carry the build's own value at that leaf, the IPFS address or ni: hash its rewrite gave
+    (build_r4.py rewrite_github: a ref of main, a path gone at its commit and a #fragment as the build reads them),
+    and that value must name no GitHub address."""
+    fs, fg = B.flatten(tb), B.flatten(got) if got is not None else {}
+    fb = B.flatten(built) if built is not None else {}
+
+    def differs(k):
+        a_, b_ = fs.get(k, MISSING), fg.get(k, MISSING)
+        if isinstance(a_, str) and B.GH_ANY.search(a_):
+            want = fb.get(k, MISSING)
+            return not isinstance(want, str) or bool(B.GH_ANY.search(want)) or b_ != want
+        return a_ != b_
+    return sorted(k for k in fs.keys() | fg.keys() if differs(k))
 
 
 def put_in_place(stage: pathlib.Path, out: pathlib.Path):
@@ -390,6 +392,7 @@ def main():
     for r in bmeta["records"]:
         b = (b3dir / r["payload"]).read_bytes()
         build[r["local_id"]] = {"row": r, "payload": json.loads(b), "bytes": b}
+    built_tb = {lid: title_basis_of(x["payload"]) for lid, x in build.items()}   # before changes 27 and 28
     if bmeta["registry"] != NEW or bmeta["declarationAt"] != r1meta["declarationAt"]:
         fails.append(f"the build is not for this registry or its declaration day differs from release 1's "
                      f"({bmeta['declarationAt']} vs {r1meta['declarationAt']})")
@@ -816,8 +819,6 @@ def main():
         fails.append(f"git grep finds no title_basis in records/entities at {commit[:7]}, but current payloads carry "
                      f"ext.{NS}.profile.title_basis: {tb_carriers[:5]}")
     title_basis = {}
-    b3_files = json.loads((b3dir / "files.json").read_text(encoding="utf8")) if tb_hits else {}
-    b3_folders = json.loads((b3dir / "folders.json").read_text(encoding="utf8")) if tb_hits else {}
     for hit in tb_hits:
         path = hit.split(":", 1)[1]
         rec = json.loads(subprocess.run(["git", "-C", repo, "show", f"{commit}:{path}"], capture_output=True,
@@ -827,16 +828,8 @@ def main():
         if tb is None:
             continue
         lid = src_p.get("entity_id") or pathlib.PurePosixPath(path).stem
-        got = (((cat.get(lid) or {}).get("payload") or {}).get("ext") or {}).get(NS, {}).get("profile", {}).get("title_basis")
-        fs, fg = B.flatten(tb), B.flatten(got) if got is not None else {}
-
-        def leaf_differs(k):
-            a_, b_ = fs.get(k, MISSING), fg.get(k, MISSING)
-            if k.endswith(".uri") and isinstance(a_, str) and B.GH_ANY.search(a_):
-                want = ipfs_of_github(a_, repo, commit, b3_files, b3_folders)   # review fix, release 2 on mainnet
-                return want is None or b_ != want
-            return a_ != b_
-        diff = [k for k in fs.keys() | fg.keys() if leaf_differs(k)]
+        got = title_basis_of((cat.get(lid) or {}).get("payload") or {})
+        diff = title_basis_differs(tb, got, built_tb.get(lid))
         title_basis[lid] = {"carried": got is not None and not diff, "release": (cat.get(lid) or {}).get("release"),
                             "version": (cat.get(lid) or {}).get("version"), "differs": diff[:4]}
         if got is None or diff:

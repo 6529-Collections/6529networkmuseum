@@ -105,15 +105,17 @@ def main():
                 sys.exit(f"STOP: {src.name} holds {s.count(old)} of {old!r}, not {n}")
             s = s.replace(old, new)
         todo[folder / fname] = s
+    made = []
     try:
-        B.mkdir()
-        BC.mkdir()
+        for folder in (B, BC):
+            folder.mkdir()          # FileExistsError if another run made it since the check above
+            made.append(folder)
         origin = copy_into(A, B, BC, todo)
     except BaseException:
-        # a copy that stopped partway is removed, so that the next run is not stopped by its folders; both were
-        # absent above, so each one that exists now is this run's
-        shutil.rmtree(B, ignore_errors=True)
-        shutil.rmtree(BC, ignore_errors=True)
+        # a copy that stopped partway is removed, so that the next run is not stopped by its folders; only the
+        # folders this run made (review fix, release 2 on mainnet: another run's are left as they are)
+        for folder in made:
+            shutil.rmtree(folder, ignore_errors=True)
         raise
     print(f"{B.name}/ and {BC.name}/: {len(BUILD_FILES)} and {len(CHAIN_FILES)} files from {CODE.parent}, the IPFS "
           f"cache, and src/ sharing {A.name}/src's objects (origin {origin})")
