@@ -22,9 +22,15 @@ TK="$HERE/../toolkit-0.7.2"
 RPC=${MUSEUM_RPC:-https://ethereum-sepolia-rpc.publicnode.com}
 export PYTHONIOENCODING=utf-8
 GH='github(usercontent)?\.com/(repos/)?6529-Collections/6529networkmuseum'
+# grep exits 0 on a match, 1 on none and 2 when it cannot read a file: only 1 is a clean scan (review fix)
 gate() {
-  if grep -rlE "$GH" "$@" >/dev/null 2>&1; then echo "GATE: GitHub addresses in $*"; exit 1; fi
-  echo "gate: no GitHub address in $*"
+  local rc=0
+  grep -rlE "$GH" "$@" >/dev/null || rc=$?
+  case $rc in
+    0) echo "GATE: GitHub addresses in $*"; exit 1 ;;
+    1) echo "gate: no GitHub address in $*" ;;
+    *) echo "GATE: grep could not scan $* (exit $rc)"; exit 1 ;;
+  esac
 }
 cd "$HERE"
 echo "== toolkit v0.7.2: $(git -C "$TK" rev-parse HEAD) ($(git -C "$TK" describe --tags))"
@@ -53,7 +59,7 @@ head -1 sha-r4.log
 python -X utf8 review_checks.py r4 > review-r4.log || { cat review-r4.log; exit 1; }
 head -6 review-r4.log
 echo "== the whole catalog at the commit as version 1 on beta.3, with release 1's declaration day"
-DECL_DAY=$(python -X utf8 -c "import json; print(json.load(open(r'$HERE/../museum-b3/build/records.json', encoding='utf8'))['declarationAt'][:10])")
+DECL_DAY=$(python -X utf8 -c "import json, sys; print(json.load(open(sys.argv[1], encoding='utf8'))['declarationAt'][:10])" "$HERE/../museum-b3/build/records.json")
 python -X utf8 build_b3.py --r4 r4 --out b3 --deploy-day "$DECL_DAY" --deployed > b3-build.log 2>&1 || { tail -40 b3-build.log; exit 1; }
 tail -4 b3-build.log
 gate b3/payloads
@@ -70,12 +76,12 @@ grep -q "verifyFileIndex: verified" fileindex.log
 gate build/file-index.local.json
 echo "== plan (draft)"
 (cd "$CHAIN" && rm -f manifest.json registrations.json plan.json && python -X utf8 plan_r17.py --draft | tee plan.log)
-if python -X utf8 -c "import json,sys; sys.exit(0 if json.load(open(r'$CHAIN/plan.json'))['records'] else 1)"; then :; else
+if python -X utf8 -c "import json, sys; sys.exit(0 if json.load(open(sys.argv[1]))['records'] else 1)" "$CHAIN/plan.json"; then :; else
   python -X utf8 rel17_checks.py
   echo "== nothing to publish at $SHA: the catalog equals what the registry holds; nothing pinned, signed or sent"
   exit 0
 fi
-NONCE=$(python -X utf8 -c "import json; print(json.load(open(r'$CHAIN/beta3-state.json', encoding='utf8'))['safeNonce'])")
+NONCE=$(python -X utf8 -c "import json, sys; print(json.load(open(sys.argv[1], encoding='utf8'))['safeNonce'])" "$CHAIN/beta3-state.json")
 (cd "$CHAIN" && node registrations_r17.mjs "$NONCE" "$RPC" | tee registrations.log)
 gate "$CHAIN/manifest.json" "$CHAIN/plan.json" "$CHAIN/registrations.json"
 python -X utf8 rel17_checks.py

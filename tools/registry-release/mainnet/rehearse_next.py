@@ -6,8 +6,9 @@ fork's copy of mainnet's.
 
     python rehearse_next.py --config rehearsal.json --fork-url URL [--port 8576] [--interrupt]
 
---fork-url must serve archive state: verify reads every version the registry holds through the fork, which takes
-longer than an endpoint without archive state keeps the fork block's state.
+--fork-url must serve archive state. Verify reads every version the registry holds through the fork, and that takes
+longer than an endpoint without archive state keeps the fork block's state. Once the endpoint drops it, the fork
+cannot read the registry's storage and verify stops.
 
 rehearsal.json is a next.json whose publisher and rpc this script fills in. It runs build_next.py, plan_next.py,
 publish_next.py preflight, run (with --interrupt, stopped after openRelease and started again, which goes on from

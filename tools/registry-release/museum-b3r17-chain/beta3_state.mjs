@@ -9,12 +9,14 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
-const HERE = new URL(".", import.meta.url).pathname.replace(/^\/([A-Z]:)/, "$1");
+// the folder as a file-system path, decoded (review fix, release 2 on mainnet: a path with a space or a %)
+const HERE = fileURLToPath(new URL(".", import.meta.url));
 const S = join(HERE, "..");
 const TK = join(S, "toolkit-0.7.2", "dist");
-const { makeClient, readOverview, readAllVersions, provenanceRegistryAbi, cidToString } = await import(`file:///${TK}/index.js`);
-const { keccak256 } = await import(`file:///${join(S, "toolkit-0.7.2", "node_modules", "viem", "_esm", "index.js")}`);
+const { makeClient, readOverview, readAllVersions, provenanceRegistryAbi, cidToString } = await import(pathToFileURL(join(TK, "index.js")).href);
+const { keccak256 } = await import(pathToFileURL(join(S, "toolkit-0.7.2", "node_modules", "viem", "_esm", "index.js")).href);
 
 const RPC = process.argv[2] ?? process.env.MUSEUM_RPC ?? "https://ethereum-sepolia-rpc.publicnode.com";
 const REGISTRY = "0xD21b24aE64D82685B0752db11Fe6af473999A55C";

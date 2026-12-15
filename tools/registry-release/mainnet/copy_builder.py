@@ -3,12 +3,14 @@ release leaves release 17's build folders as they are. Runs nothing on any netwo
 
     python copy_builder.py --from S/museum-b3r17 --name museum-m2
 
-The builder is the pair museum-b3r17/ and museum-b3r17-chain/ beside the earlier releases' folders (S), as
-../museum-b3r17/ and ../museum-b3r17-chain/ in tools/registry-release/ publish them. The copy is S/<name>/ and
-S/<name>-chain/: the scripts and their inputs, the IPFS cache, and src/ as a bare clone that shares the objects of
-museum-b3r17/src/. Build output and logs are not copied. Four scripts name the chain folder and one names the build
-folder; each such name moves to the copy, and every other line stays as release 17's build ran. The script stops
-if either folder exists, or if a text it replaces is not there as often as it expects.
+The scripts and their inputs come from this checkout: ../museum-b3r17/ and ../museum-b3r17-chain/, with the fixes
+made after mainnet release 2 (../README.md, Fixes after mainnet release 2). From the release 17 build folder beside
+the earlier releases' folders (S), --from, the copy takes only the IPFS cache and src/, as a bare clone that shares
+its objects. Code left in --from is never copied, so a builder folder without those fixes cannot be the template.
+The copy is S/<name>/ and S/<name>-chain/. Build output and logs are not copied. Four scripts name the chain folder
+and one names the build folder; each such name moves to the copy, and every other line stays as this checkout
+holds it. The script stops if either folder exists, or if a text it replaces is not there as often as it expects.
+A copy that stops partway is removed.
 
 Then, from S/<name>/ in Git Bash:
 
@@ -25,6 +27,8 @@ import shutil
 import subprocess
 import sys
 
+HERE = pathlib.Path(__file__).resolve().parent
+CODE, CODE_CHAIN = HERE.parent / "museum-b3r17", HERE.parent / "museum-b3r17-chain"   # the copy's scripts and inputs
 # The files build_r17.sh runs or reads, as ../museum-b3r17/ and ../museum-b3r17-chain/ publish them.
 BUILD_FILES = ["aat_terms.json", "blocktimes.json", "build_b3.py", "build_r17.sh", "build_r4.py", "build_rel17.py",
                "build_v12.py", "chainfacts.json", "check055.py", "current.py", "fileindex.mjs", "ipfs_fetch.py",
@@ -51,38 +55,13 @@ def edits(name: str) -> dict[str, list[tuple[str, str, int]]]:
     }
 
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--from", dest="src", required=True, help="the release 17 build folder, S/museum-b3r17")
-    ap.add_argument("--name", required=True, help="the copy's folder name, such as museum-m2")
-    a = ap.parse_args()
-    if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", a.name) or a.name.endswith("-chain"):
-        sys.exit(f"STOP: {a.name}: a folder name of lower-case letters, digits and hyphens, not ending in -chain")
-    A = pathlib.Path(a.src).resolve()
-    AC = A.with_name(A.name + "-chain")
-    B, BC = A.with_name(a.name), A.with_name(a.name + "-chain")
-    for p in [A / f for f in BUILD_FILES] + [AC / f for f in CHAIN_FILES] + [A / "src", A / "ipfs-cache"]:
-        if not p.exists():
-            sys.exit(f"STOP: {p} is missing: --from names no release 17 builder")
-    if B.exists() or BC.exists():
-        sys.exit(f"STOP: {B} or {BC} exists already")
-    # Every text is checked before anything is written.
-    todo = {}
-    for fname, reps in edits(a.name).items():
-        folder = BC if fname in CHAIN_FILES else B
-        src = (AC if folder == BC else A) / fname
-        s = src.read_bytes().decode("utf8")
-        for old, new, n in reps:
-            if s.count(old) != n:
-                sys.exit(f"STOP: {src.name} holds {s.count(old)} of {old!r}, not {n}")
-            s = s.replace(old, new)
-        todo[folder / fname] = s
-    B.mkdir()
-    BC.mkdir()
+def copy_into(A: pathlib.Path, B: pathlib.Path, BC: pathlib.Path, todo: dict) -> str:
+    """The copy itself, into the empty folders B and BC: the scripts and inputs from this checkout, the IPFS cache and
+    src/ from A. Returns src's origin. Stops (SystemExit) if a file of the copy still names release 17's folders."""
     for f in BUILD_FILES:
-        shutil.copy2(A / f, B / f)
+        shutil.copy2(CODE / f, B / f)
     for f in CHAIN_FILES:
-        shutil.copy2(AC / f, BC / f)
+        shutil.copy2(CODE_CHAIN / f, BC / f)
     for path, s in todo.items():
         path.write_bytes(s.encode("utf8"))
     shutil.copytree(A / "ipfs-cache", B / "ipfs-cache")
@@ -94,8 +73,49 @@ def main():
             + list(BC.glob("*")) if p.is_file() and "museum-b3r17" in p.read_bytes().decode("utf8", "replace")]
     if left:
         sys.exit(f"STOP: the copy still names release 17's folders in {left}")
-    print(f"{B.name}/ and {BC.name}/: {len(BUILD_FILES)} and {len(CHAIN_FILES)} files, the IPFS cache, and src/ "
-          f"sharing {A.name}/src's objects (origin {origin})")
+    return origin
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--from", dest="src", required=True,
+                    help="the release 17 build folder, S/museum-b3r17, for its IPFS cache and src/")
+    ap.add_argument("--name", required=True, help="the copy's folder name, such as museum-m2")
+    a = ap.parse_args()
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", a.name) or a.name.endswith("-chain"):
+        sys.exit(f"STOP: {a.name}: a folder name of lower-case letters, digits and hyphens, not ending in -chain")
+    A = pathlib.Path(a.src).resolve()
+    B, BC = A.with_name(a.name), A.with_name(a.name + "-chain")
+    for p in [CODE / f for f in BUILD_FILES] + [CODE_CHAIN / f for f in CHAIN_FILES]:
+        if not p.is_file():
+            sys.exit(f"STOP: {p} is missing: this checkout holds no release 17 builder")
+    for p in (A / "src", A / "ipfs-cache"):
+        if not p.is_dir():
+            sys.exit(f"STOP: {p} is missing: --from names no release 17 build folder")
+    if B.exists() or BC.exists():
+        sys.exit(f"STOP: {B} or {BC} exists already")
+    # Every text is checked before anything is written.
+    todo = {}
+    for fname, reps in edits(a.name).items():
+        folder = BC if fname in CHAIN_FILES else B
+        src = (CODE_CHAIN if folder == BC else CODE) / fname
+        s = src.read_bytes().decode("utf8")
+        for old, new, n in reps:
+            if s.count(old) != n:
+                sys.exit(f"STOP: {src.name} holds {s.count(old)} of {old!r}, not {n}")
+            s = s.replace(old, new)
+        todo[folder / fname] = s
+    B.mkdir()
+    BC.mkdir()
+    try:
+        origin = copy_into(A, B, BC, todo)
+    except BaseException:
+        # a copy that stopped partway is removed, so that the next run is not stopped by its folders
+        shutil.rmtree(B, ignore_errors=True)
+        shutil.rmtree(BC, ignore_errors=True)
+        raise
+    print(f"{B.name}/ and {BC.name}/: {len(BUILD_FILES)} and {len(CHAIN_FILES)} files from {CODE.parent}, the IPFS "
+          f"cache, and src/ sharing {A.name}/src's objects (origin {origin})")
     print(f"next, from {B} in Git Bash: ./build_r17.sh <commit> [<local repository holding it>]")
 
 

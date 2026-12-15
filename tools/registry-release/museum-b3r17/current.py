@@ -1,6 +1,7 @@
 """The current catalog before release 4: every subject's versions from the published payloads of releases 1
 to 3 (museum-v11, museum-v12, museum-r3/build), checked byte for byte against their content hashes, and
-compared with the registry read at a finalized block (../museum-r4-chain/chain-state.json, toolkit v0.4.4).
+compared with the registry read at a finalized block (chain-state.json in the chain folder beside this one, which
+chain_state.mjs writes with toolkit v0.7.2).
 Writes current.json: for each subject its newest version, the release that holds it, the payload file, and
 every earlier version's effective_at, only when the local payloads and the chain agree (a failed run leaves
 current.json as it was). Reads only local files.

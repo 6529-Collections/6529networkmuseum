@@ -4,10 +4,12 @@
 //   node chain_state.mjs [RPC]       default: MUSEUM_ARCHIVE_RPC, else the Tenderly public Sepolia gateway (keeps old state)
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
-const HERE = new URL(".", import.meta.url).pathname.replace(/^\/([A-Z]:)/, "$1");
+// the folder as a file-system path, decoded (review fix, release 2 on mainnet: a path with a space or a %)
+const HERE = fileURLToPath(new URL(".", import.meta.url));
 const TK = join(HERE, "..", "toolkit-0.7.2", "dist");   // toolkit v0.7.2 (bec0b1d)
-const { makeClient, readOverview, readAllVersions, provenanceRegistryAbi } = await import(`file:///${TK}/index.js`);
+const { makeClient, readOverview, readAllVersions, provenanceRegistryAbi } = await import(pathToFileURL(join(TK, "index.js")).href);
 
 const RPC = process.argv[2] ?? process.env.MUSEUM_ARCHIVE_RPC ?? "https://sepolia.gateway.tenderly.co";
 const REGISTRY = "0x10e1c00D13c9281d9aed0c8581C41fEA95C2bc03";

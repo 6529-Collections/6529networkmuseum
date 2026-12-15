@@ -78,6 +78,8 @@ def put_in_place(stage: pathlib.Path, out: pathlib.Path):
     """A build that passed every gate takes the place of the last one: out to out.old, the stage to out, then out.old
     goes. Two renames in one folder, since Windows cannot replace a folder that holds files."""
     old = out.with_name(out.name + ".old")
+    if old.exists() and not out.exists():
+        old.rename(out)     # a run that stopped between the two renames left the last build only in out.old
     if old.exists():
         shutil.rmtree(old)
     if out.exists():

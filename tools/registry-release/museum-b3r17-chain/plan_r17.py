@@ -70,8 +70,8 @@ commit = src["museumCommit"]
 if not src["records"]:
     plan = {"registry": REGISTRY, "address": ADDRESS, "release": RELEASE, "draft": True, "empty": True,
             "museumCommit": commit, "records": []}
-    (HERE / "plan.json").write_text(json.dumps(plan, indent=1))
     (HERE / "manifest.json").unlink(missing_ok=True)
+    (HERE / "plan.json").write_text(json.dumps(plan, indent=1))
     print(f"Museum {commit}: nothing to publish; release 17 would hold no record, so there is no release to open")
     sys.exit(0)
 root_bytes = (BUILD / "file-index.local.json").read_bytes()   # fileindex.mjs: every CID computed locally
@@ -104,7 +104,6 @@ manifest = {"kind": "6529-provenance release manifest v1", "registry": REGISTRY,
             "records": rows}
 mjcs = rfc8785.dumps(manifest)
 need(len(mjcs) <= 1 << 20, f"the manifest is {len(mjcs)} bytes, over 1 MiB: its CID must come from the UnixFS layout")
-(HERE / "manifest.json").write_bytes(mjcs)
 label = f"6529 Network Museum catalog 6529NM-PUBCAT-{commit[:7]}, profile V1.2, release {RELEASE}"
 need(len(label.encode()) <= MAX_LABEL, f"the release label is over {MAX_LABEL} bytes")
 header = (b"\x01\x55\x12\x20" + hashlib.sha256(mjcs).digest(), (1, k(mjcs), JCS_ID), root_hex, b"\x00" * 32,
@@ -121,7 +120,12 @@ plan = {"registry": REGISTRY, "address": ADDRESS, "release": RELEASE, "firstSequ
         "rootCid": root_cid, "rootBytes": len(root_bytes), "rootSha256": hashlib.sha256(root_bytes).hexdigest(),
         "museumCommit": commit, "label": label,
         "registryAtBlock": state["block"], "openRelease": open_release, "records": records}
-(HERE / "plan.json").write_text(json.dumps(plan, indent=1))
+# both outputs are encoded before either is written (review fix, release 2 on mainnet): the earlier plan goes
+# first, so that it never stands beside the new manifest, and the new plan comes last
+plan_text = json.dumps(plan, indent=1)
+(HERE / "plan.json").unlink(missing_ok=True)
+(HERE / "manifest.json").write_bytes(mjcs)
+(HERE / "plan.json").write_text(plan_text)
 print(f"release {RELEASE}: {len(records)} records ({sum(r['expectedVersion'] == 0 for r in records)} new subjects, "
       f"{sum(r['expectedVersion'] > 0 for r in records)} new versions); manifest {plan['manifestDigest']} "
       f"{plan['manifestCid']} ({len(mjcs):,} bytes); root {root_cid} ({len(root_bytes):,} bytes, draft, not pinned); "

@@ -134,7 +134,7 @@ print(f"1. CIDs named by the catalog after release 17: {len(named)}; in release 
 for c, v in other.items():
     print(f"     {c} named by {v}: {reviewed.get(c, 'NOT REVIEWED')[:100]}")
 print(f"2. GitHub: none in {', '.join(report['github'])}" if not any("GitHub" in f for f in fails) else "2. GitHub: FOUND")
-print(f"3. the predecessor's address: {'only in the manifest' if not olds else olds}")
+print(f"3. the predecessor's address: {'only where a release may name it (the manifest, a declaration predecessor)' if not olds else olds}")
 print(f"4. manifest: {len(rows)} rows" + (f", {report['manifest']['bytes']:,} bytes" if rows else " (no release)"))
 print(f"5. file index: {len(now)} files; against release 16's: {len(added)} added, {len(removed)} removed, "
       f"{len(changed)} changed, {len(new_cids)} CIDs not in release 16's index")

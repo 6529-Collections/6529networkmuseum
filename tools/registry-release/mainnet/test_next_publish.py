@@ -12,8 +12,11 @@ import hashlib
 import io
 import json
 import pathlib
+import shutil
 import subprocess
 import sys
+import tempfile
+import types
 import unittest
 from unittest import mock
 
@@ -456,6 +459,54 @@ class PinsNext(unittest.TestCase):
         code, out = self.pins(self.new_b)
         self.assertEqual(code, 1, out)
         self.assertIn("carried.md: an earlier index gives its CID", out)
+
+
+class LocalGateway(unittest.TestCase):
+    """publish_next.py verify --local-gateway: verify runs only once the gateway says it listens, and node ends
+    however the start goes."""
+
+    def setUp(self):
+        self.d = pathlib.Path(tempfile.mkdtemp(prefix="local-gateway-"))
+        self.addCleanup(shutil.rmtree, self.d, ignore_errors=True)
+        (self.d / "files.json").write_text("{}", encoding="utf8")
+        self.cfg = types.SimpleNamespace(chain_id=1, rpc="http://127.0.0.1:1", registry="0x" + "11" * 20,
+                                         files_build=self.d, toolkit=self.d / "toolkit", work=self.d / "work",
+                                         museum_repo=None)
+        self.gw = mock.Mock()
+        self.run = mock.Mock(side_effect=AssertionError("verify ran"))
+        patcher = mock.patch.object(px, "toolkit_check", lambda cfg: None)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def verify(self):
+        with mock.patch.object(px.subprocess, "Popen", return_value=self.gw), \
+                mock.patch.object(px.subprocess, "run", self.run), contextlib.redirect_stdout(io.StringIO()):
+            return px.verify(self.cfg, None, True, None, 2, False, "123")
+
+    def test_a_gateway_that_does_not_start(self):
+        self.gw.stdout.readline.return_value = ""
+        self.gw.poll.return_value = 1
+        with self.assertRaises(SystemExit) as e:
+            self.verify()
+        self.assertIn("the local gateway did not start (exit 1)", str(e.exception.code))
+        self.run.assert_not_called()
+        self.gw.terminate.assert_called_once()
+
+    def test_a_ctrl_c_while_it_starts(self):
+        self.gw.stdout.readline.side_effect = KeyboardInterrupt
+        with self.assertRaises(KeyboardInterrupt):
+            self.verify()
+        self.run.assert_not_called()
+        self.gw.terminate.assert_called_once()
+
+    def test_a_gateway_that_starts(self):
+        self.gw.stdout.readline.return_value = "gateway on http://127.0.0.1:8598: 3 CIDs\n"
+        self.gw.poll.return_value = None
+        self.run.side_effect = None
+        self.run.return_value = subprocess.CompletedProcess([], 0, "verified", "")
+        self.assertEqual(self.verify(), 0)
+        self.assertEqual(self.run.call_args.kwargs["env"]["IPFS_GATEWAYS"], "http://127.0.0.1:8598")
+        self.gw.terminate.assert_called_once()
 
 
 if __name__ == "__main__":

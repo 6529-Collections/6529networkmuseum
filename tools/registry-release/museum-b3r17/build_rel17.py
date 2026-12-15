@@ -75,6 +75,7 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.parse
 from collections import Counter, defaultdict
 
 if not __debug__:
@@ -278,10 +279,43 @@ def describe(lid, old, new, real, files_by_cid, commit, repins, repin_paths) -> 
     return (text + cites) or ["Updates the record."]
 
 
+def kept_as_refiled(lid: str, p: dict, cur: dict | None, D: dict, prior: dict, refiled_now: dict) -> bool:
+    """Change 28, review fix (release 2 on mainnet): whether a superseded subject keeps the version current now in
+    place of the build's. Only a text an earlier release re-filed, which its successor names in
+    ext.6529networkmuseum.supersedes. A merged agent or set an earlier release superseded keeps its build payload,
+    so a change to it is published, and the equality gate below compares the catalog with that payload."""
+    to = (p.get("superseded_by") or {}).get("local_id")
+    return bool(cur and lid not in refiled_now and p.get("status") == "superseded" and cur.get("status") == "superseded"
+                and (cur.get("superseded_by") or {}).get("local_id") == to and to in D and to in prior
+                and ((D[to]["payload"].get("ext") or {}).get(NS) or {}).get("supersedes") == lid)
+
+
+GH_PATH = re.compile(r"(?:github\.com/6529-Collections/6529networkmuseum/(?:blob|tree|raw)"
+                     r"|raw\.githubusercontent\.com/6529-Collections/6529networkmuseum)/([^/?#]+)/([^?#]*)")
+
+
+def ipfs_of_github(uri: str, repo: str, commit: str, files: dict, folders: dict) -> str | None:
+    """The ipfs:// URI the build gives a GitHub address of a Museum file or folder (build_r4.py's ipfs_for keys:
+    the path at the build's commit, at/<commit>/<path> at another), or None when the build registered none."""
+    m = GH_PATH.search(uri)
+    if not m:
+        return None
+    ref, path = m.group(1), urllib.parse.unquote(m.group(2)).strip("/")
+    r = subprocess.run(["git", "-C", repo, "rev-parse", "--verify", "-q", ref + "^{commit}"], capture_output=True, text=True)
+    if r.returncode:
+        return None
+    rev = r.stdout.strip()
+    key = path if rev == commit else f"at/{rev}/{path}"
+    ent = files.get(key) or folders.get(key)
+    return "ipfs://" + ent["cid"] if ent else None
+
+
 def put_in_place(stage: pathlib.Path, out: pathlib.Path):
     """A build that passed every gate takes the place of the last one: out to out.old, the stage to out, then out.old
     goes. Two renames in one folder, since Windows cannot replace a folder that holds files."""
     old = out.with_name(out.name + ".old")
+    if old.exists() and not out.exists():
+        old.rename(out)     # a run that stopped between the two renames left the last build only in out.old
     if old.exists():
         shutil.rmtree(old)
     if out.exists():
@@ -383,10 +417,8 @@ def main():
     # version (change 27), so the two would differ in fields that say nothing new.
     kept_refiled = []
     for lid, x in D.items():
-        p, cur = x["payload"], (prior.get(lid) or {}).get("payload")
-        to = (p.get("superseded_by") or {}).get("local_id")
-        if (cur and lid not in refiled_now and p.get("status") == "superseded" and cur.get("status") == "superseded"
-                and (cur.get("superseded_by") or {}).get("local_id") == to and to in D and to in prior):
+        cur = (prior.get(lid) or {}).get("payload")
+        if kept_as_refiled(lid, x["payload"], cur, D, prior, refiled_now):
             x["payload"], x["bytes"] = copy.deepcopy(cur), jcs(cur)
             x["row"] = {**x["row"], "label": prior[lid]["label"]}
             kept_refiled.append(lid)
@@ -582,10 +614,9 @@ def main():
         if lid in changed:
             old = prior[lid]["payload"]
             rp = sorted((t, version_after(t)) for t, _ in repins.get(lid, ()))
-            real = sorted(k for k in set(B.flatten(strip_rev(old))) | set(B.flatten(strip_rev(p)))
-                          if B.flatten(strip_rev(old)).get(k, MISSING) != B.flatten(strip_rev(p)).get(k, MISSING)
-                          and not is_stamp(k, B.flatten(strip_rev(old)).get(k), B.flatten(strip_rev(p)).get(k),
-                                           prior[lid]["release"]))
+            f_old, f_new = B.flatten(strip_rev(old)), B.flatten(strip_rev(p))
+            real = sorted(k for k in set(f_old) | set(f_new) if f_old.get(k, MISSING) != f_new.get(k, MISSING)
+                          and not is_stamp(k, f_old.get(k), f_new.get(k), prior[lid]["release"]))
             text = describe(lid, old, p, real, files_by_cid, commit, rp, [pp for _, pp in repins.get(lid, ())])
             lab = changed[lid].get("label")
             if lab:
@@ -785,6 +816,8 @@ def main():
         fails.append(f"git grep finds no title_basis in records/entities at {commit[:7]}, but current payloads carry "
                      f"ext.{NS}.profile.title_basis: {tb_carriers[:5]}")
     title_basis = {}
+    b3_files = json.loads((b3dir / "files.json").read_text(encoding="utf8")) if tb_hits else {}
+    b3_folders = json.loads((b3dir / "folders.json").read_text(encoding="utf8")) if tb_hits else {}
     for hit in tb_hits:
         path = hit.split(":", 1)[1]
         rec = json.loads(subprocess.run(["git", "-C", repo, "show", f"{commit}:{path}"], capture_output=True,
@@ -796,8 +829,14 @@ def main():
         lid = src_p.get("entity_id") or pathlib.PurePosixPath(path).stem
         got = (((cat.get(lid) or {}).get("payload") or {}).get("ext") or {}).get(NS, {}).get("profile", {}).get("title_basis")
         fs, fg = B.flatten(tb), B.flatten(got) if got is not None else {}
-        diff = [k for k in fs.keys() | fg.keys() if fs.get(k, MISSING) != fg.get(k, MISSING)
-                and not (k.endswith(".uri") and isinstance(fs.get(k), str) and B.GH_ANY.search(fs[k]))]
+
+        def leaf_differs(k):
+            a_, b_ = fs.get(k, MISSING), fg.get(k, MISSING)
+            if k.endswith(".uri") and isinstance(a_, str) and B.GH_ANY.search(a_):
+                want = ipfs_of_github(a_, repo, commit, b3_files, b3_folders)   # review fix, release 2 on mainnet
+                return want is None or b_ != want
+            return a_ != b_
+        diff = [k for k in fs.keys() | fg.keys() if leaf_differs(k)]
         title_basis[lid] = {"carried": got is not None and not diff, "release": (cat.get(lid) or {}).get("release"),
                             "version": (cat.get(lid) or {}).get("version"), "differs": diff[:4]}
         if got is None or diff:

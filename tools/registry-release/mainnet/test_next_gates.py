@@ -13,8 +13,10 @@ import io
 import json
 import os
 import pathlib
+import shutil
 import subprocess
 import sys
+import tempfile
 import unittest
 from unittest import mock
 
@@ -22,6 +24,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import build_mainnet as bm  # noqa: E402
 import build_next as bn  # noqa: E402
+import copy_builder as cb  # noqa: E402
 import common as cm  # noqa: E402
 import plan_next as pn  # noqa: E402
 import test_mainnet_gates as tg  # noqa: E402
@@ -218,6 +221,17 @@ class NextBuild(unittest.TestCase):
                 self.assertEqual(code, 1, out)
                 self.assertIn("--reasons T-ENT-1: needs reason update or correction", out)
 
+    def test_reasons_that_are_not_objects(self):
+        code, out = self.x.build(changed(self.x, **{"T-ENT-1": "Entity one"}),
+                                 [{"T-ENT-1": {"reason": "update", "summary": "Names it."}}])
+        self.assertEqual(code, 1, out)
+        self.assertIn("needs a JSON object of local_id -> {reason, summary}", out)
+        for bad in ("update", ["update", "Names it."], None):
+            with self.subTest(bad=bad):
+                code, out = self.x.build(changed(self.x, **{"T-ENT-1": "Entity one"}), {"T-ENT-1": bad})
+                self.assertEqual(code, 1, out)
+                self.assertIn("--reasons T-ENT-1: needs reason update or correction", out)
+
     def test_a_summary_that_names_sepolia(self):
         code, out = self.x.build(changed(self.x, **{"T-ENT-1": "Entity one"}),
                                  {"T-ENT-1": {"reason": "correction", "summary": "It was on Sepolia."}})
@@ -316,6 +330,52 @@ class PublishRecords(unittest.TestCase):
         self.assertEqual(decode(["uint32", "uint32"], bytes.fromhex(d[10:])), (2, 5))
         self.assertEqual(pn.release_label("ab" * 20, 2),
                          "6529 Network Museum catalog 6529NM-PUBCAT-abababa, profile V1.3, release 2")
+
+
+
+class CopyBuilder(unittest.TestCase):
+    """copy_builder.py takes the scripts from this checkout and only the IPFS cache and src/ from --from, and removes
+    a copy that stops partway."""
+
+    def setUp(self):
+        self.d = pathlib.Path(tempfile.mkdtemp(prefix="copy-builder-"))
+        self.addCleanup(shutil.rmtree, self.d, onexc=lambda fn, p, _e: (os.chmod(p, 0o600), fn(p)))
+        a = self.d / "museum-b3r17"
+        (a / "ipfs-cache").mkdir(parents=True)
+        (a / "ipfs-cache" / "bafy-cached").write_bytes(b"cached")
+        (a / "build_r4.py").write_text("# the release 17 code, before the fixes\n", encoding="utf8")
+        (a / "src").mkdir()      # not a repository yet: the copy stops at git remote get-url
+
+    def test_the_code_comes_from_this_checkout(self):
+        src = self.d / "museum-b3r17" / "src"
+        shutil.rmtree(src)
+        work = self.d / "work"
+        g = ["git", "-C", str(work), "-c", "user.name=t", "-c", "user.email=t@t", "-c", "commit.gpgsign=false"]
+        subprocess.run(["git", "init", "-q", str(work)], check=True)
+        subprocess.run(g + ["commit", "-q", "--allow-empty", "-m", "a commit"], check=True)
+        subprocess.run(["git", "clone", "-q", "--bare", str(work), str(src)], check=True)
+        subprocess.run(["git", "-C", str(src), "remote", "set-url", "origin", "https://example.org/museum.git"], check=True)
+        argv = ["copy_builder.py", "--from", str(self.d / "museum-b3r17"), "--name", "museum-m9"]
+        with mock.patch.object(sys, "argv", argv), contextlib.redirect_stdout(io.StringIO()):
+            cb.main()
+        b, bc = self.d / "museum-m9", self.d / "museum-m9-chain"
+        here = HERE.parent / "museum-b3r17"
+        self.assertEqual((b / "build_r4.py").read_bytes(), (here / "build_r4.py").read_bytes())
+        self.assertIn(b"def amendment_for", (b / "build_r4.py").read_bytes())
+        self.assertEqual((b / "ipfs-cache" / "bafy-cached").read_bytes(), b"cached")
+        self.assertIn('CHAIN="$HERE/../museum-m9-chain"', (b / "build_r17.sh").read_text(encoding="utf8"))
+        self.assertEqual(sorted(x.name for x in bc.iterdir()), sorted(cb.CHAIN_FILES))
+        self.assertEqual(subprocess.run(["git", "-C", str(b / "src"), "remote", "get-url", "origin"], capture_output=True,
+                                        text=True, check=True).stdout.strip(), "https://example.org/museum.git")
+
+    def test_a_copy_that_stops_partway_is_removed(self):
+        argv = ["copy_builder.py", "--from", str(self.d / "museum-b3r17"), "--name", "museum-m9"]
+        with mock.patch.object(sys, "argv", argv), self.assertRaises(subprocess.CalledProcessError), \
+                mock.patch.dict(os.environ, {"GIT_CEILING_DIRECTORIES": str(self.d)}):
+            cb.main()
+        self.assertFalse((self.d / "museum-m9").exists())
+        self.assertFalse((self.d / "museum-m9-chain").exists())
+        self.assertEqual(sorted(x.name for x in self.d.iterdir()), ["museum-b3r17"])
 
 
 if __name__ == "__main__":
