@@ -213,12 +213,11 @@ number, and the two numbers are independent.
   change. Its `record_version` changes only when the builder writes a new one, so a record can change and
   keep 1.0.0, the version most pending records carry.
 - The registry numbers the versions of each subject from 1, in the release that publishes them. Release 1
-  of the registry at `0xD21b24aE64D82685B0752db11Fe6af473999A55C` carries every subject the catalogue then
-  held as version 1. Each later release adds the next version of each subject whose record has changed, and
-  version 1 of each new subject.
-- The versions those subjects had before release 1, and the corrections between them, stay on the earlier
-  registry `0x10e1c00d13c9281d9aed0c8581c41fea95c2bc03`, which the current registry's declaration names as
-  its predecessor.
+  of the registry at `0x03412407fB9B9c38fFBA1046712a6d8cd9D52707` on Ethereum mainnet, sealed on
+  11 December 2026, carries every subject the catalogue then held as version 1. Each later release adds the next
+  version of each subject whose record has changed, and version 1 of each new subject.
+- The registry's declaration names no predecessor, so nothing in the registry points to the test registries the
+  Museum published to before release 1.
 
 One repository record can therefore stand behind several registry versions while its `record_version` stays
 the same. Each release header names the Museum commit it was built from (`sourceCommit`), so the repository
