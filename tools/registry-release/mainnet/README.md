@@ -57,6 +57,7 @@ Whoever runs `prepare_mainnet.py` works from one checkout of these tools with no
 | `rehearse_next.py` | Release N on an Anvil fork, with a throwaway publisher the owner Safe authorizes on the fork | to the fork only |
 | `test_next_gates.py` | `build_next.py`'s comparison and gates, and `plan_next.py`'s publish records, on synthetic inputs | nothing |
 | `test_next_publish.py` | `publish_next.py`'s checks before the password and before each signature, with a stub chain, and `pins_next.py`'s file checks | nothing |
+| `test_builder_fixes.py` | The fixes to the release 17 builder ([Fixes after mainnet release 2](../README.md#fixes-after-mainnet-release-2)), each on synthetic inputs | nothing |
 
 `gateway_mainnet.mjs` serves the release's bytes from local files under their CIDs, so `verify` can check the
 whole release before anything is pinned. It serves an item only when its bytes give the CID asked for, and serves the
@@ -291,7 +292,9 @@ the key stays authorized.
 
 1. `python copy_builder.py --from S/museum-b3r17 --name museum-m<N>` copies the release 17 builder
    ([`museum-b3r17/`](../README.md#the-release-17-builder)) into `S/museum-m<N>/` and `S/museum-m<N>-chain/`, beside
-   the earlier Sepolia releases' folders (`S`). In the five scripts that name the builder's folders, the copy names
+   the earlier Sepolia releases' folders (`S`). The scripts and their inputs come from this checkout, with the
+   [fixes made after mainnet release 2](../README.md#fixes-after-mainnet-release-2). From `S/museum-b3r17/` the
+   copy takes only the IPFS cache and `src/`. In the five scripts that name the builder's folders, the copy names
    its own.
 2. From `S/museum-m<N>/` in Git Bash, `./build_r17.sh <commit> [<local repository holding the commit>]` builds
    the catalog at the commit into `S/museum-m<N>/build/`. It checks the Sepolia registry's releases 1 to 16 as
@@ -305,8 +308,9 @@ the key stays authorized.
    it; `python pins_next.py --config next.json` lists what to pin and the folder that announces it.
 5. `python rehearse_next.py --config rehearsal.json --fork-url URL --compare-plan <work>/plan/plan.json` sends the
    release on a fork, where the owner Safe authorizes a throwaway publisher, and verifies it with `--files`. The
-   fork endpoint must serve archive state: `verify-release.mjs` reads every version the registry holds through the
-   fork, which takes longer than an endpoint without archive state keeps the fork block's state.
+   fork endpoint must serve archive state. `verify-release.mjs` reads every version the registry holds through the
+   fork, and that takes longer than an endpoint without archive state keeps the fork block's state. Once the
+   endpoint drops it, the fork cannot read the registry's storage and verify stops.
 6. After the pins, the owner runs `python publish_next.py --config next.json run --keystore <path> --plan-sha256
    <SHA-256 of the reviewed plan.json>` and types the password once. Before the password, the run stops if plan.json
    has another SHA-256 or if openRelease or the seal does not encode again from the files. It also stops there if the
@@ -400,7 +404,8 @@ a second commit of their repository. Its cases cover:
 - a correction, which pins the current version, and an update, which does not;
 - a catalog with no change, or with a change only to the commit stamps, which leaves nothing to release, and a stamp
   change beside another change;
-- a missing reason, a reason for a subject with no change, reasons of the wrong shape, and a summary naming Sepolia;
+- a missing reason, a reason for a subject with no change, reasons of the wrong shape, a reasons file or entry that
+  is not a JSON object, and a summary naming Sepolia;
 - a new subject, which takes version 1;
 - an `effective_at` earlier than the current version's, kept when nothing else changed and raised to the commit's
   time when something did;
@@ -408,7 +413,10 @@ a second commit of their repository. Its cases cover:
   its manifest row, and the wrong number of previous releases.
 
 One more case checks that a build that stops leaves the last good one in place. Two more decode a publish record,
-whose last field is the expected prior version, and check the seal's call data and the release label.
+whose last field is the expected prior version, and check the seal's call data and the release label. The last
+four cover `copy_builder.py`. It takes the scripts from the checkout, never from `--from`. It removes a copy that
+stops partway, even one that stops before its second folder is made, so that the next run is not stopped by its
+folders. It removes only the folders that run made: a folder another run made in the meantime stays.
 
 `test_next_publish.py` plans that release 2 with `plan_next.py` and runs `publish_next.py` against a stub chain that
 answers the registry's read calls. A good run reaches the password; each case below stops before it, and nothing is
@@ -433,6 +441,19 @@ after the password stops the batch before it is signed. Three cases cover `pins_
 - a carried file whose earlier index gives another size or SHA-256;
 - mfs.tsv's rows: one path and CID each, in path order, with every file, the manifest, the file index and each
   payload.
+
+Four more cover `verify --local-gateway`. Verify runs only after the gateway's first line says it listens, and
+`node` ends when the gateway does not start and when a Ctrl-C stops the start. The port check reads no port of the
+machine the tests run on.
+
+`test_builder_fixes.py` loads `build_r4.py`, `build_v12.py` and `build_rel17.py` from a stand-in folder, with a stub
+of the toolkit's profile tools and empty document ID tables. It checks each rule of
+[Fixes after mainnet release 2](../README.md#fixes-after-mainnet-release-2) on synthetic inputs. A small git
+repository serves the citation cases. Five more cases check that the builder calls the title basis, citation and
+Deed of Gift helpers where the old rules stood. They also check that it marks the relations it only carries forward,
+and that it stops on a tombstoned relation a source still makes. Bash runs the GitHub gate as `build_r17.sh` defines
+it. Node runs `registrations_r17.mjs` from a folder whose path holds a space and a `%`, with a stand-in toolkit that
+stops it before it reads a chain. For each fix to a rule of these scripts, a case fails under the old code.
 
 The tests run on the deploy day, on the checkout in use ([On the deploy day](#on-the-deploy-day)). The repository's
 CI does not run them, since its Python packages do not include `eth_abi`.

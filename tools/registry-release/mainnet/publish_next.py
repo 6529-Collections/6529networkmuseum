@@ -381,13 +381,19 @@ def verify(cfg: NextConfig, rpc: Rpc, local: bool, gateways: str | None, release
         gw = subprocess.Popen(["node", str(HERE / "gateway_mainnet.mjs"), str(port), str(cfg.work), str(cfg.toolkit),
                                str(cfg.files_build)] + ([cfg.museum_repo] if cfg.museum_repo else []),
                               stdout=subprocess.PIPE, text=True)
-        print(gw.stdout.readline().strip(), flush=True)
         urls.append(f"http://127.0.0.1:{port}")
     if gateways:
         urls += gateways.split(",")
     if urls:
         env["IPFS_GATEWAYS"] = ",".join(urls)
     try:
+        if gw:
+            # the gateway's first line says it listens (review fix, release 2 on mainnet): without it, verify would
+            # only report fetch failures. A stop or a Ctrl-C while it starts still ends node, in finally.
+            ready = gw.stdout.readline().strip()
+            need(bool(ready) and gw.poll() is None,
+                 f"the local gateway did not start (exit {gw.poll()}); node's error output, if any, is above")
+            print(ready, flush=True)
         v = subprocess.run(["node", str(cfg.toolkit / "examples" / "verify-release.mjs")] + (["--files"] if files else []),
                            env=env, capture_output=True, text=True, cwd=str(cfg.toolkit))
     finally:

@@ -100,7 +100,9 @@ def work_terms(p):
     medium = p.get("ext", {}).get("6529networkmuseum", {}).get("profile", {}).get("medium", "") or ""
     if "generative software" in medium or medium.startswith("Generative program ("):
         return GENERATIVE
-    if medium.startswith("photograph") or medium.startswith("Photograph; digital image ("):
+    # the release-1 wording as a whole word (review fix, release 2 on mainnet): "photograph", "photographs" and
+    # "photographic", never "photography" (as in "a photography magazine"), which photo_basis rejects
+    if re.match(r"photograph(?:s|ic)?\b", medium) or medium.startswith("Photograph; digital image ("):
         return PHOTOGRAPHS
     basis = photo_basis(medium)
     if basis:

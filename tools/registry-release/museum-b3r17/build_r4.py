@@ -357,6 +357,87 @@ class Prior:
 
 # ---- the build ---------------------------------------------------------------------------------
 
+def amendment_for(sig: dict, mpath: str, amendments, recorded) -> dict | None:
+    """11 (review fix, release 2 on mainnet): the amendment that records this statement. Its signed_statement names
+    this statement's ID and this statement's own bytes (mpath), with the SHA-256, signer and signature this
+    signature.json gives; recorded(st) checks that the tree holds those bytes and that signature. A statement ID
+    alone is not enough: two folders may carry the same ID."""
+    low = lambda d, k: (d.get(k) or "").lower()  # noqa: E731
+    for a in amendments:
+        st = a.get("signed_statement") or {}
+        if (st.get("reference") == sig.get("statement_id") and st.get("message_path") == mpath
+                and st.get("message_sha256") == sig.get("message_sha256")
+                and low(st, "signer_address") == low(sig, "signer_address") and low(st, "signature") == low(sig, "signature")
+                and recorded(st)):
+            return a
+    return None
+
+
+def fallback_transfer(signer: str, sender: str, label: str, sid: str) -> tuple[str, str, str]:
+    """A payment no event records yet becomes a funding transfer (review fix, release 2 on mainnet): the contributor
+    is the wallet the chain says sent it. (contributor, how the text names the sender, how it names the statement).
+    The signer is named as the sender only when the signer sent it; a linked amendment's payment can come from
+    another wallet."""
+    if sender.lower() == signer.lower():
+        return signer, f"{signer} ({label})", f"the sender's signed statement {sid}"
+    return sender, sender, f"signed statement {sid} by {signer} ({label})"
+
+
+def manifest_mismatches(entries: dict, items) -> list[str]:
+    """Builder change 22, review fix (release 2 on mainnet): each (path in the package, bytes) whose SHA-256 is not
+    the reviewed manifest's entry for that path, or that the manifest does not list."""
+    return [rel for rel, raw in items if entries.get(rel) != hashlib.sha256(raw).hexdigest()]
+
+
+def tombstone_conflict(rid: str, src: dict, commit: str) -> str | None:
+    """Review fix (release 2 on mainnet): a relation on the Museum's tombstone list that a source at the commit still
+    makes is a contradiction, and the build stops on it rather than retire the relation or keep it active. The
+    Museum's own migration refuses a tombstoned relation ID that an active binding reuses. A source left unchanged
+    emits no version, so neither the build's records nor D tell this case apart; the sources at the commit do."""
+    if rid not in src:
+        return None
+    return f"{rid}: on the Museum's tombstone list, yet {src[rid]['path']} at {commit[:7]} still makes it"
+
+
+def retire_applies(rid: str, D: dict, cur_rows, cur_payloads) -> bool:
+    """5, review fix (release 2 on mainnet): whether a relation on the Museum's tombstone list gets a withdrawn or
+    superseded version. Only a relation the registry holds as active, and only when no source at the commit makes
+    it: release 2's payload, which D carries for every subject, does not keep it active, and neither does a new
+    version that only carries it forward (remap_relations, rewrite_all)."""
+    if rid not in cur_rows or cur_payloads[rid]["status"] != "active":
+        return False
+    return rid not in D or D[rid].get("origin") == "release 2" or bool(D[rid].get("carried"))
+
+
+def keeps_role(t: str, basis, p: dict) -> bool:
+    """Fix 1, review fix (release 2 on mainnet): whether a creator role term an earlier version carried stays. The
+    photographer term stays only on a photograph whose artist made it, not on a found photograph."""
+    return t != build_v12.PHOTOGRAPHERS or (basis == build_v12.PHOTOGRAPHS and build_v12.photographer(p))
+
+
+def deed_signature(notes_sig: dict | None, rs: dict | None, msg: bytes) -> tuple[dict, list[str]]:
+    """The Deed of Gift's signature record, from the copy in MUSEUM_NOTES_DIR with the Museum tree's signature.json
+    on top (review fix, release 2 on mainnet). With no notes copy, a complete signature.json beside the signed bytes
+    in the tree is enough. (record, problems)."""
+    need = ("signature", "signer_address", "message_sha256", "signed_on", "lots", "published_verification")
+    if notes_sig is None:
+        if not isinstance(rs, dict) or any(not rs.get(k) for k in need):
+            raise SystemExit("the Deed of Gift needs MUSEUM_NOTES_DIR's deed-of-gift-signature.json, or a "
+                             "signature.json beside the signed bytes in the Museum tree with " + ", ".join(need))
+        sig = {"message_sha256": rs["message_sha256"], "message_utf8": msg.decode("utf8"), "signed_on": rs["signed_on"]}
+    else:
+        sig = dict(notes_sig)
+    problems = []
+    if rs is not None:
+        if notes_sig is not None and rs["signature"].lower() != notes_sig["signature"].lower():
+            problems.append("the tree's signature.json holds another signature than MUSEUM_NOTES_DIR's "
+                            "deed-of-gift-signature.json")
+        sig.update({"signature": rs["signature"], "signer_address": rs["signer_address"],
+                    "published": rs.get("published_verification") or sig.get("published"),
+                    "lots": rs.get("lots") or sig.get("lots")})
+    return sig, problems
+
+
 class Build:
     def __init__(self, tree: Tree, prior: Prior, out: pathlib.Path):
         self.t = tree
@@ -428,7 +509,8 @@ class Build:
         return item
 
     def emit(self, p: dict, label: str, *, reason: str | None = None, summary: str | None = None,
-             corrects: dict | None = None, kind_area: str | None = None, sources=(), src_rev: str | None = None):
+             corrects: dict | None = None, kind_area: str | None = None, sources=(), src_rev: str | None = None,
+             carried: bool = False):
         lid = p["subject"]["local_id"]
         if lid in self.records:                  # the first entry stays
             self.build_failures.append(f"duplicate subject {lid}")
@@ -471,7 +553,7 @@ class Build:
             label = short_label(lid, rt, label)
         label = label.encode()[:128].decode("utf8", "ignore") or lid
         self.records[lid] = {"payload": p, "label": label, "sources": list(sources),
-                             "src_rev": src_rev or self.t.commit}
+                             "src_rev": src_rev or self.t.commit, "carried": carried}
         if kind_area:
             self.coverage[kind_area].append(lid)
 
@@ -1823,7 +1905,7 @@ class Build:
         custody receipt of the lots it covers. PRV_ATTESTATION does not fit: its eip191 scheme signs the
         statement digest, and this signature is an EIP-191 personal_sign over the message bytes."""
         msg_name, sig_name = "deed-of-gift-signed-message.txt", "deed-of-gift-signature.json"
-        notes_sig = json.loads((NOTES / sig_name).read_text(encoding="utf8"))
+        notes_sig = json.loads((NOTES / sig_name).read_text(encoding="utf8")) if (NOTES / sig_name).exists() else None
         copies = sorted(p for p, (_, size) in self.t.files.items() if size == 1266 and p.startswith("evidence/")
                         and self.t.sha256(p) == self.DEED_SHA)
         if len(copies) > 1:
@@ -1833,16 +1915,12 @@ class Build:
         if copies:
             mpath = copies[-1]
             msg = self.t.read(mpath)
-            sig = dict(notes_sig)
             side = mpath.rsplit("/", 1)[0] + "/signature.json"
-            if side in self.t.files:
-                rs = self.t.json(side)
-                if rs["signature"].lower() != notes_sig["signature"].lower():
-                    problems.append(f"{side}'s signature is not the one in MUSEUM_NOTES_DIR's {sig_name}")
+            rs = self.t.json(side) if side in self.t.files else None
+            sig, sig_problems = deed_signature(notes_sig, rs, msg)
+            problems += [f"{side}: {x}" for x in sig_problems]
+            if rs is not None:
                 self.DEED_ID = rs.get("instrument_id") or self.DEED_ID
-                sig.update({"signature": rs["signature"], "signer_address": rs["signer_address"],
-                            "published": rs.get("published_verification") or sig.get("published"),
-                            "lots": rs.get("lots") or sig.get("lots")})
             origin = "museum"
         else:
             msg = (NOTES / msg_name).read_bytes()
@@ -1972,9 +2050,8 @@ class Build:
             msg = self.t.read(mpath)
             who = " ".join(str(sig.get(k) or "") for k in ("statement_id", "signatory", "signer_ens", "statement_type"))
             # 11: the amendment that records this statement, if any (same statement, bytes, signer and signature)
-            amd = next((r["payload"] for r in self.src.values() if r["rt"] == "SIGNED_STATEMENT_AMENDMENT"
-                        and (r["payload"].get("signed_statement") or {}).get("reference") == sig.get("statement_id")
-                        and self.recorded_statement(r["payload"]["signed_statement"])), None)
+            amd = amendment_for(sig, mpath, [r["payload"] for r in self.src.values()
+                                             if r["rt"] == "SIGNED_STATEMENT_AMENDMENT"], self.recorded_statement)
             if (EXCLUDED_STATEMENTS["name"] in (folder + " " + who).lower() or EXCLUDED_STATEMENTS["text"] in msg
                     or (sig.get("signer_address") or "").lower() in EXCLUDED_STATEMENTS["signers"]) and amd is None:
                 self.excluded_statements.append(spath)
@@ -2061,13 +2138,15 @@ class Build:
                     target = f"{key}.FUNDS.{n:02d}"
                     wei = int(facts["value_wei"])
                     to_role = "purchasing_agent" if facts["to"] != MUSEUM_ADDR else "museum_safe"
+                    sender, from_text, as_text = fallback_transfer(
+                        signer, facts["from"], sig.get('signer_ens') or sig.get('signatory') or 'the signer', sid)
                     self.event(target, "transfer", facts["time"], [ETH],
-                               [{"agent": caip10(signer), "role": "contributor"},
+                               [{"agent": caip10(sender), "role": "contributor"},
                                 {"agent": caip10(facts["to"]), "role": to_role}],
-                               f"{eth(wei)} transferred from {signer} ({sig.get('signer_ens') or sig.get('signatory') or 'the signer'}) "
+                               f"{eth(wei)} transferred from {from_text} "
                                f"to {facts['to']} in transaction {tx}, block {facts['block']}: "
-                               f"{(sig.get('statement_type') or 'a statement').lower()} toward lot {lot}, as the "
-                               f"sender's signed statement {sid} says.",
+                               f"{(sig.get('statement_type') or 'a statement').lower()} toward lot {lot}, as "
+                               f"{as_text} says.",
                                [self.chain_ev(tx, f"Transaction {tx}"),
                                 {"class": "B", "ref": sref(sid, "PRV_DOCUMENT"), "supports": "signed_statement",
                                  "label": f"Signed statement {sid}"}, sev],
@@ -2577,7 +2656,8 @@ class Build:
                 continue
             p["effective_at"] = self.update_time
             self.emit(p, pr["label"], summary="The edge now names the subject that replaces a superseded one: "
-                                              + "; ".join(moved) + ".", kind_area="links", sources=[], src_rev=R1_COMMIT)
+                                              + "; ".join(moved) + ".", kind_area="links", sources=[], src_rev=R1_COMMIT,
+                      carried=True)
 
     def payload_of(self, lid):
         r = self.records.get(lid)
@@ -2713,6 +2793,7 @@ class Build:
         paths = sorted((p for p in self.t.files if pat.fullmatch(p)), key=lambda p: (pat.fullmatch(p).group(1), p))
         count: dict[str, int] = {}
         reviews: dict[str, dict | None] = {}
+        entries: dict[str, dict] = {}
         for path in paths:
             folder = path.rsplit("/tallies/", 1)[0]
             if folder not in reviews:
@@ -2722,6 +2803,8 @@ class Build:
                       and rv.get("manifest_sha256") == man and rv.get("reviewer") and rv.get("constructor") and rv.get("reviewed_commit")
                       and rv["reviewer"] != rv["constructor"])
                 reviews[folder] = rv if ok else None
+                entries[folder] = {e.get("path"): e.get("sha256") for e in self.t.json(f"{folder}/manifest.json").get("entries")
+                                   or [] if isinstance(e, dict)} if ok else {}
                 if not ok:
                     self.build_failures.append(f"{folder}: no independent review approves manifest sha256 {man}")
             review = reviews[folder]
@@ -2737,6 +2820,17 @@ class Build:
             if not target or target["payload"]["record_type"] != "PRV_DECISION":
                 self.gap("vote_tallies", f"{path}: the build has no decision {dec}")
                 continue
+            src = j["sources"]
+            named = ([(src["wave"], "the Wave's voting rules"), (src["drop"], "the proposal and its status")]
+                     + [(f, "the voters and each voter's weight" + (f", page {i + 1}" if i else ""))
+                        for i, f in enumerate(src["voters"])]
+                     + [(f, "the vote changes" + (f", from change {100 * i + 1}" if i else ""))
+                        for i, f in enumerate(src["changes"])])
+            bad = manifest_mismatches(entries[folder], [(path[len(folder) + 1:], raw)]
+                                      + [(rel, self.t.read(f"{folder}/{rel}")) for rel, _ in named])
+            if bad:
+                self.build_failures.append(f"{path}: the bytes of {bad[:3]} are not the ones the reviewed manifest lists")
+                continue
             count[dec] = count.get(dec, 0) + 1
             lid = f"{dec}.TALLY-{count[dec]:02d}"
             r = j["result"]
@@ -2746,12 +2840,6 @@ class Build:
             c = self.content_ref(path, raw, "application/json")
             if c:
                 ev[0]["content"] = c
-            src = j["sources"]
-            named = ([(src["wave"], "the Wave's voting rules"), (src["drop"], "the proposal and its status")]
-                     + [(f, "the voters and each voter's weight" + (f", page {i + 1}" if i else ""))
-                        for i, f in enumerate(src["voters"])]
-                     + [(f, "the vote changes" + (f", from change {100 * i + 1}" if i else ""))
-                        for i, f in enumerate(src["changes"])])
             for rel, what in named:
                 fpath = f"{folder}/{rel}"
                 fraw = self.t.read(fpath)
@@ -2885,11 +2973,13 @@ class Build:
             return self.t.read(path)
         return self.t.git("show", f"{rev}:{path}")
 
-    def holder(self, path: str, rev: str | None = None) -> str | None:
+    def holder(self, path: str, rev: str | None = None, history_only: bool = False) -> str | None:
+        """The last commit that held path: in rev's history first, then (unless history_only) on any ref."""
         cands = []
         if rev:
             cands += self.t.git("rev-list", "--full-history", rev, "--", path).decode().split()
-        cands += self.t.git("log", "--all", "--full-history", "--format=%H", "--", path).decode().split()
+        if not (rev and history_only):
+            cands += self.t.git("log", "--all", "--full-history", "--format=%H", "--", path).decode().split()
         for c in cands:
             if path in self.rev_files(c):
                 return c
@@ -2940,8 +3030,9 @@ class Build:
                 self.folders[fk] = {"commit": rev, "path": path, "cid": cid, "files": len(contents),
                                     "bytes": sum(len(v) for v in contents.values())}
             return "ipfs://" + self.folders[fk]["cid"]
-        # gone at that commit: the bytes at the last commit that held the path
-        prev = self.holder(path, rev)
+        # gone at that commit: the bytes at the last commit in the cited commit's own history that held the path
+        # (review fix, release 2 on mainnet: never a commit outside that history)
+        prev = self.holder(path, rev, history_only=True)
         if prev:
             if path in self.rev_files(prev):
                 self.gap("github", f"{where}: {path} is not in {rev[:7]}; it points at the bytes of {prev[:7]}, "
@@ -3006,7 +3097,7 @@ class Build:
             self.records_ipfs_prior = True
             self.emit(q, pr["label"], summary="Names each source file by its IPFS CID instead of a GitHub address; "
                                               "the files and what the record says are unchanged.",
-                      kind_area="ipfs_sources", sources=[], src_rev=R1_COMMIT)
+                      kind_area="ipfs_sources", sources=[], src_rev=R1_COMMIT, carried=True)
             n += 1
         self.prior_rewritten = n
         left = [lid for lid, r in self.records.items()
@@ -3476,7 +3567,7 @@ class Release4:
              for lid, r in b.prior.rows.items()}
         for lid, r in b.records.items():
             D[lid] = {"payload": r["payload"], "label": r["label"], "sources": r["sources"], "src_rev": r["src_rev"],
-                      "origin": "build"}
+                      "origin": "build", "carried": r.get("carried", False)}
         for lid, row in self.cur.rows.items():
             if lid.startswith("6529NM-REVIEW-") and lid not in D:
                 D[lid] = {"payload": self.cur.payloads[lid], "label": row["label"], "sources": [], "src_rev": R3_COMMIT,
@@ -3500,7 +3591,11 @@ class Release4:
             inv = b.t.json(inv_path)
             for r in inv.get("retired_relation_ids") or []:
                 rid = r["relation_id"]
-                if rid in D or rid not in self.cur.rows or self.cur.payloads[rid]["status"] != "active":
+                conflict = tombstone_conflict(rid, b.src, b.t.commit)
+                if conflict:
+                    self.fail(conflict)
+                    continue
+                if not retire_applies(rid, D, self.cur.rows, self.cur.payloads):
                     continue
                 q = copy.deepcopy(self.cur.payloads[rid])
                 if r.get("superseded_by") and r["superseded_by"] in D:
@@ -3736,7 +3831,7 @@ class Release4:
                     agent = where[len("created_by:"):]
                     c = next((c for c in body.get("created_by") or []
                               if merged.get(agent_key(c.get("agent")), agent_key(c.get("agent"))) == agent), None)
-                    if c and (t != build_v12.PHOTOGRAPHERS or basis == build_v12.PHOTOGRAPHS):
+                    if c and keeps_role(t, basis, p):
                         c.setdefault("role_classified_as", []).append(t)
                         kept.append(t)
                     else:

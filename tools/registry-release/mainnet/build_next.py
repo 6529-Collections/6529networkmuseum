@@ -213,6 +213,7 @@ def main():
     t_new = commit_time(repo, commit)
     stamp_time = {c: commit_time(repo, c) for c in {x["stamp"] for x in current.values()}}
     overrides = load_json(cfg.reasons) if cfg.reasons else {}
+    need(isinstance(overrides, dict), f"--reasons {cfg.reasons}: needs a JSON object of local_id -> {{reason, summary}}")
     overrides.pop("$comment", None)
 
     fails: list[str] = []
@@ -260,7 +261,8 @@ def main():
         if k not in changed:
             fails.append(f"--reasons names {k}, which is not a subject this release changes"
                          + (" (a new subject is version 1, reason initial)" if k in new_subjects else ""))
-        elif ov.get("reason") not in ("update", "correction") or not isinstance(ov.get("summary"), str) \
+        elif not isinstance(ov, dict) or ov.get("reason") not in ("update", "correction") \
+                or not isinstance(ov.get("summary"), str) \
                 or not ov["summary"].strip() or len(ov["summary"]) > MAX_SUMMARY or set(ov) - {"reason", "summary"}:
             fails.append(f"--reasons {k}: needs reason update or correction and a summary of 1 to {MAX_SUMMARY} "
                          f"characters, and nothing else")
@@ -282,7 +284,7 @@ def main():
         cur = current.get(lid)
         version = cur["version"] + 1 if cur else 1
         if cur:
-            ov = overrides.get(lid) or {}
+            ov = overrides.get(lid) if isinstance(overrides.get(lid), dict) else {}   # a bad entry already failed
             p["revision"] = {"reason": ov.get("reason", "update"), "summary": ov.get("summary", "")}
             if ov.get("reason") == "correction":
                 p["revision"]["corrects"] = {"digest": "keccak256:" + cur["digest"], "registry": reg,

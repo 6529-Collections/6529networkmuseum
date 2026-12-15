@@ -278,10 +278,46 @@ def describe(lid, old, new, real, files_by_cid, commit, repins, repin_paths) -> 
     return (text + cites) or ["Updates the record."]
 
 
+def kept_as_refiled(lid: str, p: dict, cur: dict | None, D: dict, prior: dict, refiled_now: dict) -> bool:
+    """Change 28, review fix (release 2 on mainnet): whether a superseded subject keeps the version current now in
+    place of the build's. Only a text an earlier release re-filed, which its successor names in
+    ext.6529networkmuseum.supersedes. A merged agent or set an earlier release superseded keeps its build payload,
+    so a change to it is published, and the equality gate below compares the catalog with that payload."""
+    to = (p.get("superseded_by") or {}).get("local_id")
+    return bool(cur and lid not in refiled_now and p.get("status") == "superseded" and cur.get("status") == "superseded"
+                and (cur.get("superseded_by") or {}).get("local_id") == to and to in D and to in prior
+                and ((D[to]["payload"].get("ext") or {}).get(NS) or {}).get("supersedes") == lid)
+
+
+def title_basis_of(p: dict):
+    """A payload's ext.6529networkmuseum.profile.title_basis, or None."""
+    return (((p.get("ext") or {}).get(NS) or {}).get("profile") or {}).get("title_basis")
+
+
+def title_basis_differs(tb, got, built) -> list[str]:
+    """Review fix (release 2 on mainnet): the leaves of a Museum record's title basis that its current payload does
+    not carry (got: the current payload's title basis, built: the build payload's). A leaf that names the Museum's
+    GitHub repository must carry the build's own value at that leaf, the IPFS address or ni: hash its rewrite gave
+    (build_r4.py rewrite_github: a ref of main, a path gone at its commit and a #fragment as the build reads them),
+    and that value must name no GitHub address."""
+    fs, fg = B.flatten(tb), B.flatten(got) if got is not None else {}
+    fb = B.flatten(built) if built is not None else {}
+
+    def differs(k):
+        a_, b_ = fs.get(k, MISSING), fg.get(k, MISSING)
+        if isinstance(a_, str) and B.GH_ANY.search(a_):
+            want = fb.get(k, MISSING)
+            return not isinstance(want, str) or bool(B.GH_ANY.search(want)) or b_ != want
+        return a_ != b_
+    return sorted(k for k in fs.keys() | fg.keys() if differs(k))
+
+
 def put_in_place(stage: pathlib.Path, out: pathlib.Path):
     """A build that passed every gate takes the place of the last one: out to out.old, the stage to out, then out.old
     goes. Two renames in one folder, since Windows cannot replace a folder that holds files."""
     old = out.with_name(out.name + ".old")
+    if old.exists() and not out.exists():
+        old.rename(out)     # a run that stopped between the two renames left the last build only in out.old
     if old.exists():
         shutil.rmtree(old)
     if out.exists():
@@ -356,6 +392,7 @@ def main():
     for r in bmeta["records"]:
         b = (b3dir / r["payload"]).read_bytes()
         build[r["local_id"]] = {"row": r, "payload": json.loads(b), "bytes": b}
+    built_tb = {lid: title_basis_of(x["payload"]) for lid, x in build.items()}   # before changes 27 and 28
     if bmeta["registry"] != NEW or bmeta["declarationAt"] != r1meta["declarationAt"]:
         fails.append(f"the build is not for this registry or its declaration day differs from release 1's "
                      f"({bmeta['declarationAt']} vs {r1meta['declarationAt']})")
@@ -383,10 +420,8 @@ def main():
     # version (change 27), so the two would differ in fields that say nothing new.
     kept_refiled = []
     for lid, x in D.items():
-        p, cur = x["payload"], (prior.get(lid) or {}).get("payload")
-        to = (p.get("superseded_by") or {}).get("local_id")
-        if (cur and lid not in refiled_now and p.get("status") == "superseded" and cur.get("status") == "superseded"
-                and (cur.get("superseded_by") or {}).get("local_id") == to and to in D and to in prior):
+        cur = (prior.get(lid) or {}).get("payload")
+        if kept_as_refiled(lid, x["payload"], cur, D, prior, refiled_now):
             x["payload"], x["bytes"] = copy.deepcopy(cur), jcs(cur)
             x["row"] = {**x["row"], "label": prior[lid]["label"]}
             kept_refiled.append(lid)
@@ -582,10 +617,9 @@ def main():
         if lid in changed:
             old = prior[lid]["payload"]
             rp = sorted((t, version_after(t)) for t, _ in repins.get(lid, ()))
-            real = sorted(k for k in set(B.flatten(strip_rev(old))) | set(B.flatten(strip_rev(p)))
-                          if B.flatten(strip_rev(old)).get(k, MISSING) != B.flatten(strip_rev(p)).get(k, MISSING)
-                          and not is_stamp(k, B.flatten(strip_rev(old)).get(k), B.flatten(strip_rev(p)).get(k),
-                                           prior[lid]["release"]))
+            f_old, f_new = B.flatten(strip_rev(old)), B.flatten(strip_rev(p))
+            real = sorted(k for k in set(f_old) | set(f_new) if f_old.get(k, MISSING) != f_new.get(k, MISSING)
+                          and not is_stamp(k, f_old.get(k), f_new.get(k), prior[lid]["release"]))
             text = describe(lid, old, p, real, files_by_cid, commit, rp, [pp for _, pp in repins.get(lid, ())])
             lab = changed[lid].get("label")
             if lab:
@@ -794,10 +828,8 @@ def main():
         if tb is None:
             continue
         lid = src_p.get("entity_id") or pathlib.PurePosixPath(path).stem
-        got = (((cat.get(lid) or {}).get("payload") or {}).get("ext") or {}).get(NS, {}).get("profile", {}).get("title_basis")
-        fs, fg = B.flatten(tb), B.flatten(got) if got is not None else {}
-        diff = [k for k in fs.keys() | fg.keys() if fs.get(k, MISSING) != fg.get(k, MISSING)
-                and not (k.endswith(".uri") and isinstance(fs.get(k), str) and B.GH_ANY.search(fs[k]))]
+        got = title_basis_of((cat.get(lid) or {}).get("payload") or {})
+        diff = title_basis_differs(tb, got, built_tb.get(lid))
         title_basis[lid] = {"carried": got is not None and not diff, "release": (cat.get(lid) or {}).get("release"),
                             "version": (cat.get(lid) or {}).get("version"), "differs": diff[:4]}
         if got is None or diff:

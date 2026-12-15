@@ -8,12 +8,17 @@
 //   node registrations_r17.mjs SAFE_NONCE [RPC]
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
-const HERE = new URL(".", import.meta.url).pathname.replace(/^\/([A-Z]:)/, "$1");
+// the folder as a file-system path, decoded (review fix, release 2 on mainnet: a path with a space or a %)
+const HERE = fileURLToPath(new URL(".", import.meta.url));
+// an earlier registrations.json goes before the toolkit loads and before any read, so that it never stands for this
+// state (review fix, release 2 on mainnet: a load or read that fails would otherwise leave it in place)
+rmSync(join(HERE, "registrations.json"), { force: true });
 const S = join(HERE, "..");
 const TK = join(S, "toolkit-0.7.2");
 const { makeClient, readOverview, readRegistrations, buildGovernanceSafeTxs, findPin, encodeAction, literalId } = await import(
-  `file:///${TK}/dist/index.js`
+  pathToFileURL(join(TK, "dist", "index.js")).href
 );
 const prof = JSON.parse(readFileSync(join(TK, "profile", "profile.json"), "utf8"));
 const plan = JSON.parse(readFileSync(join(HERE, "plan.json"), "utf8"));

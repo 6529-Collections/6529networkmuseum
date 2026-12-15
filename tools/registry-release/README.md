@@ -151,6 +151,62 @@ and `sha_check.py`. The edits:
 - `beta3_state.mjs`, `registrations_r17.mjs`: the default RPC reads `MUSEUM_RPC` first. An RPC given on the
   command line still comes first.
 
+### Fixes after mainnet release 2
+
+A code review of these scripts after they built mainnet release 2 found the defects below. The catalog's data
+reaches none of them. For each fix to a rule of the Python scripts, to the GitHub gate in `build_r17.sh` and to
+`registrations_r17.mjs`, [`test_builder_fixes.py`](mainnet/test_builder_fixes.py) has a case that fails under the
+old code. The other fixes to `build_r17.sh`, and those to `beta3_state.mjs` and `chain_state.mjs`, have no such
+case. The rebuild below ran each of them on paths with no space, `%` or apostrophe: it shows that they still work,
+not that the fixed cases do.
+Built again at Museum `82a1f2d0` with these fixes, the scripts give the same mainnet release 2: the same five
+records, byte for byte, from the same 3,676 catalog payloads. Change 28 still keeps the current version of the 182
+re-filed texts. The 21 agents and 3 sets it no longer keeps equal their current versions, so none of them comes out
+as a new version.
+The release 6 copies in `museum-b3r6/` keep the first, second, fourth and fifth defects as release 6 ran.
+
+- `build_r4.py`, signed statements: the amendment that records a statement must name that statement's own signed
+  bytes, SHA-256, signer and signature. A statement ID alone matched the first amendment with that ID, and two
+  folders can share one.
+- `build_r4.py`, a payment no event records yet: the funding transfer names the wallet the chain says sent it. With
+  a linked amendment, that wallet can be another than the signer's.
+- `build_r4.py`, vote tallies: each tally, and each API answer it cites, must have the SHA-256 the reviewed manifest
+  lists for it. The review covered the manifest's own bytes.
+- `build_r4.py`, relations on the Museum's tombstone list: one is retired whenever the registry holds it as active
+  and no source at the commit makes it. That holds even when the predecessor registry's release 2 payloads, which the
+  build starts from, hold it. It holds as well when the build only carries the relation forward, in a new version
+  that points an edge at a merged subject's survivor or names its sources by IPFS CID. A relation on the list that a
+  source at the commit still makes stops the build. The Museum's own migration refuses that state, and the builder
+  neither retires the relation nor keeps it active.
+- `build_r4.py`, a creator role an earlier version carried: the photographer term comes back only on a photograph
+  its artist made, not on a found photograph.
+- `build_v12.py`: the release-1 medium wording matches as a whole word: photograph, photographs or photographic.
+  "Photography" no longer passes as a photograph.
+- `build_rel17.py`, change 28: a superseded subject keeps its current version only when its successor names it in
+  `supersedes`, as a re-filed text's successor does. A merged agent or set keeps the build's payload, so a change to
+  it is published, and the equality gate compares the catalog with that payload. For a text that change 28 keeps,
+  the gate compares the catalog with the kept version, not with the build's payload from before change 28. At
+  `82a1f2d0`, 8 of the 182 kept texts have that payload built from the file that now holds their successor's text,
+  and such a gate would fail them.
+- `build_rel17.py`, title bases: a leaf that names the Museum repository on GitHub must carry the value the build's
+  own rewrite gives it. That value is an IPFS address with any `#` fragment, or a `ni:` hash, and never a GitHub
+  address. The rewrite reads a `main` ref and a path gone at its commit as it does in the rest of the payload. The
+  comparison skipped such URIs.
+- `build_r4.py`, a citation of a path gone at its commit: the bytes come from the last commit in that commit's own
+  history that held the path, never from another branch.
+- `build_r4.py`, the Deed of Gift: the `MUSEUM_NOTES_DIR` copy of the signature record is needed only when the
+  Museum tree has no complete `signature.json` beside the signed bytes.
+- `build_b3.py`, `build_rel17.py`: a run that stopped between the two renames left the last good build only in
+  `out.old`. The next run puts it back before it moves anything.
+- `build_r17.sh`: the GitHub gate stops when grep cannot read a folder, where it read exit 2 as a clean scan. Three
+  Python one-liners take their paths as arguments, so a path with an apostrophe works.
+- `beta3_state.mjs`, `chain_state.mjs`, `registrations_r17.mjs`: Node's `url` module turns the folder and the
+  toolkit's modules into file paths and URLs, so a path with a space or `%` works. `registrations_r17.mjs` removes
+  an earlier `registrations.json` before it loads the toolkit or reads anything, so that a run that fails leaves
+  none.
+- `plan_r17.py`: an earlier `plan.json` goes before the new manifest is written.
+- `current.py`, `rel17_checks.py`: a docstring and a message now say what the code does.
+
 ## Repository records and registry versions
 
 A repository record's `record_version` and a subject's version number on the registry are independent; the
