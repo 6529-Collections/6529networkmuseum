@@ -156,7 +156,9 @@ and `sha_check.py`. The edits:
 A code review of these scripts after they built mainnet release 2 found the defects below. The catalog's data
 reaches none of them. For each fix to a rule of the Python scripts,
 [`test_builder_fixes.py`](mainnet/test_builder_fixes.py) has a case that fails under the old code. The fixes to
-`build_r17.sh` and the three Node scripts have no such case; the rebuild below ran each of them.
+`build_r17.sh` and the three Node scripts have no such case. The rebuild below ran each of them on paths with no
+space, `%` or apostrophe, and grep read every folder: it shows that they still work, not that the fixed
+cases do.
 Built again at Museum `82a1f2d0` with these fixes, the scripts give the same mainnet release 2: the same five
 records, byte for byte, from the same 3,676 catalog payloads. Change 28 still keeps the current version of the 182
 re-filed texts. The 21 agents and 3 sets it no longer keeps equal their current versions, so none of them comes out

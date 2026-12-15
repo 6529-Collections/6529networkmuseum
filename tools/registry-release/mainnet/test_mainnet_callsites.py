@@ -801,6 +801,8 @@ export const cidToString = (c) => c;
         gw = subprocess.Popen(["node", str(HERE / "gateway_mainnet.mjs"), str(port), str(d / "work"),
                                str(d / "toolkit"), str(d / "files")],
                               stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        self.addCleanup(gw.stderr.close)
+        self.addCleanup(gw.stdout.close)
         self.addCleanup(gw.wait)
         self.addCleanup(gw.kill)
         line = gw.stdout.readline()
