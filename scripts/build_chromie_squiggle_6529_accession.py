@@ -52,6 +52,8 @@ CAIP19 = f"eip155:1/erc721:{CONTRACT}/{TOKEN_ID}"
 TITLE = "Chromie Squiggle #6529"
 CREATOR = "Snowfro (Erick Calderon)"
 GENERATOR_URI = f"https://generator.artblocks.io/1/{CONTRACT}/{TOKEN_ID}"
+# Where the metadata bytes were fetched: the tokenURI below redirects here. chain_identity.metadata_uri keeps the
+# tokenURI string the contract returns, from the retained RPC readback.
 METADATA_URI = f"https://token.artblocks.io/1/{CONTRACT}/{TOKEN_ID}"
 CREDIT = "Purchased with the proceeds of Meme Card #550, proposed by RegularDad, and a contribution from MadaCollects, 2026"
 MEDIUM = (
@@ -666,7 +668,7 @@ def object_record(facts: Facts) -> dict[str, Any]:
                 "custody_verified_at": facts.custody["observed_at"],
                 "generator_uri": GENERATOR_URI,
                 "metadata_sha256": file_sha256(f"{TECHNICAL}/raw/http/token-metadata.json"),
-                "metadata_uri": METADATA_URI,
+                "metadata_uri": facts.token["token_uri"],
                 "mint_transaction": facts.mint["transaction_hash"],
                 "project_artist_address": facts.project["artist_address"],
                 "raw_art_blocks": {"engine_type": "original_genart721", "project_id": 0, "tokenID": 6529},
