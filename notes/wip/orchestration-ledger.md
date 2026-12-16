@@ -5073,3 +5073,14 @@ history: `notes/wip/`, the release 6 copies and the community review in `tools/r
 vote-tally review. Open: release 1 holds the old texts as `6529NM-DOC-0530`, `-0595`, `-0587` and `-0588`, and the
 essay's entity as `6529NM-RP-0005`. A release 2 publishes their corrected versions, and no tool publishes a mainnet
 release after release 1 yet.
+
+## 16 December 2026 • Combined second release
+
+The second release starts from the registry’s sealed first release. The earlier five-record package remains
+a candidate. Retain its four document corrections and essay update. Add the token URL for Chromie Squiggle
+#6529, the token names and title sources for three Magnum photographs and current Wave references for
+21 records. Keep the earlier Wave addresses and observations. Each correction cites the prior on-chain version.
+
+The index includes cited source files at their historical commits and the rules for verifying the records.
+Check the files against their hashes and the media copies against the public URLs. Review the new package
+independently and rehearse it before the publisher signs. Publication remains open.

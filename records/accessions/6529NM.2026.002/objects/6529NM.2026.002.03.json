@@ -5,7 +5,7 @@
     "subjectId": "0x2a8eb299515ccbb65392264ff77710d03e8246da33b13e5187f9293d238be508",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xcc7eb61e453c3e8a247d20c57c59e4c5ce3f3d39ca2fbdc9fc1994d847470428",
+      "digest": "0x32efc009c65517363cf9bc2334569478e12331e94e95e7f2996b5176d160a89e",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.002/objects/6529NM.2026.002.03.json",
@@ -42,11 +42,13 @@
       "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
       "custody_status": "verified",
       "custody_verified_at": "2026-08-12T22:24:36.387Z",
-      "custody_block": 25741809
+      "custody_block": 25741809,
+      "metadata_uri": "https://arweave.net/OOnuimyyLnY4ez3c7ZQA9vOZu_m9p06C3FO71Vo2wQY",
+      "metadata_sha256": "sha256:0c829f07bdae9dbf99dc7cf3ac78f699342852aa17f3837277fe7620541afdd3"
     },
     "claims": {
       "artist_statement": "The source record identifies the photograph as a work by Micha Bar-Am.",
-      "documented_fact": "The source record identifies the title, date, and place as Demonstration, Western Wall, Jerusalem, 1989, Jerusalem.",
+      "documented_fact": "The title is the one the Micha Bar-Am Archive and the International Center of Photography give the photograph. The token metadata's description gives no title, and the metadata names the token \"Magnum 75 #97 by Micha Bar-Am. Jerusalem. 1989\". The source record gives the date as 1989 and the place as Jerusalem.",
       "evidence_class": "B",
       "museum_interpretation": "The Museum presents this photograph within Conflict at Its Edges, a five-work group concerned with documentary evidence and its edges.",
       "technical_observation": "The ERC-721 identity, transfer receipt, and finalized ownerOf observation are recorded separately from interpretation."
@@ -126,7 +128,7 @@
     },
     "object_id": "6529NM.2026.002.03",
     "observed_at": "2026-08-12T22:24:36.387Z",
-    "payload_sha256": "sha256:a483f3b8f7859c42c4cd54edddb6d648eb034237b04aa23b9abc6a288ca5c139",
+    "payload_sha256": "sha256:31feca26b857cf7d5e186ee526d19eb198b95d55efbfa86b1a2d25dd8d368378",
     "preservation": {
       "status": "in_progress",
       "package_uri": "https://arweave.net/vRmOcFJRTK84ILXp2Tkjz5KoS4iXXbMqki7rxhTYlr4",
@@ -278,6 +280,15 @@
     ],
     "visibility": "public",
     "visual_observation_record": "6529NM.2026.002.VO-01",
-    "state_history_semantics": "The source proposal, token delivery, and Museum accession are recorded as separate historical states. The common finalized observation confirms current custody; it does not replace the institutional accession decision."
+    "state_history_semantics": "The source proposal, token delivery, and Museum accession are recorded as separate historical states. The common finalized observation confirms current custody; it does not replace the institutional accession decision.",
+    "metadata_snapshot": {
+      "fixity_scope": "The token's metadata document as served from Arweave, byte for byte.",
+      "keccak256": "0x3bee3729cb30e5ef00de3e7c1ba3f43e92d17f3f2ba95558fb76fa472f1b8186",
+      "metadata_token_name": "Magnum 75 #97 by Micha Bar-Am. Jerusalem. 1989",
+      "observed_at": "2026-12-15T11:31:58.494Z",
+      "raw_capture_path": "evidence/magnum-75-metadata/raw/metadata/sha256-0c829f07bdae9dbf99dc7cf3ac78f699342852aa17f3837277fe7620541afdd3.json",
+      "raw_capture_sha256": "sha256:0c829f07bdae9dbf99dc7cf3ac78f699342852aa17f3837277fe7620541afdd3",
+      "sha256": "sha256:0c829f07bdae9dbf99dc7cf3ac78f699342852aa17f3837277fe7620541afdd3"
+    }
   }
 }
