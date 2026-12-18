@@ -96,11 +96,11 @@ class ProgramMediaTests(unittest.TestCase):
         stack.enter_context(patch.object(media, "EXPECTED_OUTCOME_COUNT", 1))
         return stack
 
-    def generate(self) -> dict[str, object]:
+    def generate(self, constructed_at: str = "2026-08-04T00:00:01Z") -> dict[str, object]:
         return media.generate_manifest(
             self.source_root,
             "2026-08-04T00:00:00Z",
-            "2026-08-04T00:00:01Z",
+            constructed_at,
             "codex-task:test-constructor",
             "test:reviewed-display-authority",
         )
@@ -136,12 +136,19 @@ class ProgramMediaTests(unittest.TestCase):
             self.write_manifest(manifest)
             with self.assertRaisesRegex(media.ProgramMediaError, "its encoder"):
                 media.verify_manifest()
-            manifest["generated_at"] = "2026-08-11T22:44:52.647Z"
+
+    def test_historical_replay_requires_the_original_derivatives(self) -> None:
+        original = media.load_json(media.MANIFEST_PATH)
+        self.assertEqual("Pillow 12.3.0", media.encoder_for(original["generated_at"], original["items"]))
+        with self.patched_paths():
+            with self.assertRaisesRegex(media.ProgramMediaError, "August receipt"):
+                self.generate(media.ORIGINAL_GENERATION)
+            self.assertFalse(self.manifest_path.exists())
+            manifest = self.generate()
+            manifest["generated_at"] = media.ORIGINAL_GENERATION
+            manifest["transform"]["implementation"] = "Pillow 12.3.0"
             self.write_manifest(manifest)
-            media.verify_manifest()
-            manifest["transform"]["implementation"] = f"Pillow {Image.__version__}"
-            self.write_manifest(manifest)
-            with self.assertRaisesRegex(media.ProgramMediaError, "its encoder"):
+            with self.assertRaisesRegex(media.ProgramMediaError, "August receipt"):
                 media.verify_manifest()
 
     def test_unpinned_verifier_is_rejected(self) -> None:
