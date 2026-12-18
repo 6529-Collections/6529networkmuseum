@@ -46,7 +46,7 @@ TRANSFORM_PROFILE = "6529NM_WEB_PRESENTATION_WEBP_V2_Q82_M6_FIXED_ICC"
 CACHE_CONTROL = "public, max-age=31536000, immutable"
 RFC3339_UTC = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z$")
 GENERATED_AT = "2026-11-29T15:00:00Z"
-# Replay the original receipt only when the encoder reproduces all three files exactly.
+# This fixed November receipt cannot describe new bytes. Fail if any derivative changes.
 ORIGINAL_DERIVATIVES = {
     640: "sha256:245c02e4ba34e2ecc71d8524efb09798238943f27d6d9be671ce58244bc28de4",
     1280: "sha256:5747f0e5d49ff377a25e0bd458440c35d626b788feaa247e7da122714b32f9b1",

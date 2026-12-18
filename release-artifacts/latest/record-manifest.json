@@ -38652,8 +38652,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/generate_chromie_squiggle_6529_media.py",
-      "sha256": "sha256:09122012b49b703a99198a0fc1709521f823bb70eae979f50f3930d6c9cc7392",
-      "size": 13621
+      "sha256": "sha256:c23bd453623fdeed55f224cb8c936f060007a5d54338659c0f391e3f84f3296a",
+      "size": 13622
     },
     {
       "byte_mode": "lf-normalized",
@@ -38676,8 +38676,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/generate_program_media.py",
-      "sha256": "sha256:153abcaac5a086d402c8405a0fa8492969323051cd4d201e3da6cf4581f62a71",
-      "size": 33339
+      "sha256": "sha256:7a13b157eb0dfc012d449a52e010841b1ece4e1fc38fa37eba4ac6a4028d2d0d",
+      "size": 33633
     },
     {
       "byte_mode": "lf-normalized",
@@ -39576,8 +39576,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "tests/test_program_media.py",
-      "sha256": "sha256:68deaba3380a8a0d665a490122dfe621fdb9bf2a5c5aca167761adfe8a89576d",
-      "size": 11609
+      "sha256": "sha256:515da8302f74195aa05cf092af983b58be1c43c7b9c242d75281bf075e1be59c",
+      "size": 12740
     },
     {
       "byte_mode": "lf-normalized",
@@ -39713,9 +39713,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x0afbd079154e4c13a9d384061a528004786f5804bf8176f31b223927eb860f1b"
+    "digest": "0x52132b648819a733955de8cd359b16c82f1522cfb53e8198bf641ae95e4c9077"
   },
-  "manifest_sha256": "sha256:b3c6d5bb0d15186067f0d3b1656883aa4e680831714f9bfeec9cd9fdf557a8c2",
+  "manifest_sha256": "sha256:d9b40edc747ff8741747269c1d55475e20f606019b805bbe4fd6869e4774d9d4",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

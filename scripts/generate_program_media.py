@@ -17,7 +17,8 @@ from typing import Any
 from PIL import Image, ImageCms, ImageOps
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-VERIFIER_PINS = REPO_ROOT / "requirements-dev.in"
+VERIFIER_PINS = REPO_ROOT / "requirements-dev.txt"
+ORIGINAL_ENCODER = "Pillow 12.3.0"
 ORIGINAL_GENERATION = "2026-08-11T22:44:52.647Z"
 ORIGINAL_DERIVATIVES = "sha256:e359e88792751d3b45cb136a27d97299ccfb5b738a5db2eabac8c4ee1769ab42"
 PROGRAM_ID = "6529NM-AP-01"
@@ -366,9 +367,13 @@ def generate_item(
 
 
 def encoder_for(generated_at: str, items: list[dict[str, Any]]) -> str:
-    pins = VERIFIER_PINS.read_text(encoding="utf-8").splitlines()
-    if f"Pillow=={Image.__version__}" not in pins:
-        raise ProgramMediaError("the Pillow runtime does not match requirements-dev.in")
+    try:
+        lines = VERIFIER_PINS.read_text(encoding="utf-8").splitlines()
+    except (OSError, UnicodeError) as exc:
+        raise ProgramMediaError("cannot read the requirements-dev.txt lockfile") from exc
+    pins = [line.split()[0].casefold() for line in lines if line.casefold().startswith("pillow==")]
+    if pins != [f"pillow=={Image.__version__}".casefold()]:
+        raise ProgramMediaError("the Pillow runtime does not match requirements-dev.txt")
     if generated_at != ORIGINAL_GENERATION:
         return f"Pillow {Image.__version__}"
 
@@ -380,7 +385,7 @@ def encoder_for(generated_at: str, items: list[dict[str, Any]]) -> str:
     )
     if sha256_bytes(json.dumps(pairs, separators=(",", ":")).encode("utf-8")) != ORIGINAL_DERIVATIVES:
         raise ProgramMediaError("the derivatives differ from the August receipt")
-    return "Pillow 12.3.0"
+    return ORIGINAL_ENCODER
 
 
 def generate_manifest(

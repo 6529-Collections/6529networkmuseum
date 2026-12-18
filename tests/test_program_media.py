@@ -14,6 +14,7 @@ TESTS_DIR = Path(__file__).resolve().parent
 REPO_ROOT = TESTS_DIR.parent
 sys.path.append(str(REPO_ROOT / "scripts"))
 
+import generate_chromie_squiggle_6529_media as squiggle  # noqa: E402
 import generate_program_media as media  # noqa: E402
 
 
@@ -158,6 +159,11 @@ class ProgramMediaTests(unittest.TestCase):
                 with self.assertRaisesRegex(media.ProgramMediaError, "requirements-dev"):
                     media.verify_manifest()
 
+    def test_unavailable_runtime_lock_is_a_media_error(self) -> None:
+        with patch.object(media, "VERIFIER_PINS", self.root / "missing.txt"):
+            with self.assertRaisesRegex(media.ProgramMediaError, "cannot read.*lockfile"):
+                media.encoder_for("2026-08-04T00:00:01Z", [])
+
     def test_srgb_profile_is_fixed_and_hash_bound(self) -> None:
         first_profile, first_bytes = media.fixed_srgb_profile()
         second_profile, second_bytes = media.fixed_srgb_profile()
@@ -258,6 +264,20 @@ class ProgramMediaTests(unittest.TestCase):
                     media.ProgramMediaError, "public widths"
                 ):
                     self.generate()
+
+
+class SquiggleReceiptTests(unittest.TestCase):
+    def test_replay_matches_the_three_original_hashes(self) -> None:
+        manifest, files = squiggle.generate()
+        derivatives = manifest["items"][0]["presentation"]["derivatives"]
+        self.assertEqual(squiggle.ORIGINAL_DERIVATIVES, {row["width"]: row["sha256"] for row in derivatives})
+        for row in derivatives:
+            self.assertEqual(row["sha256"], media.sha256_bytes(files[row["repository_path"]]))
+
+    def test_changed_derivative_cannot_reuse_the_receipt(self) -> None:
+        with patch.dict(squiggle.ORIGINAL_DERIVATIVES, {640: "sha256:" + "0" * 64}):
+            with self.assertRaisesRegex(squiggle.SquiggleMediaError, "640px derivative"):
+                squiggle.generate()
 
 
 if __name__ == "__main__":
