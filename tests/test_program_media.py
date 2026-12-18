@@ -128,6 +128,29 @@ class ProgramMediaTests(unittest.TestCase):
         self.assertEqual(3, count)
         self.assertGreater(total_bytes, 0)
 
+    def test_encoder_is_bound_to_the_original_generation(self) -> None:
+        with self.patched_paths():
+            manifest = self.generate()
+            self.assertEqual(manifest["transform"]["implementation"], f"Pillow {Image.__version__}")
+            manifest["transform"]["implementation"] = "Pillow 12.3.0"
+            self.write_manifest(manifest)
+            with self.assertRaisesRegex(media.ProgramMediaError, "its encoder"):
+                media.verify_manifest()
+            manifest["generated_at"] = "2026-08-11T22:44:52.647Z"
+            self.write_manifest(manifest)
+            media.verify_manifest()
+            manifest["transform"]["implementation"] = f"Pillow {Image.__version__}"
+            self.write_manifest(manifest)
+            with self.assertRaisesRegex(media.ProgramMediaError, "its encoder"):
+                media.verify_manifest()
+
+    def test_unpinned_verifier_is_rejected(self) -> None:
+        with self.patched_paths():
+            self.write_manifest(self.generate())
+            with patch.object(Image, "__version__", "0.0.0"):
+                with self.assertRaisesRegex(media.ProgramMediaError, "requirements-dev"):
+                    media.verify_manifest()
+
     def test_srgb_profile_is_fixed_and_hash_bound(self) -> None:
         first_profile, first_bytes = media.fixed_srgb_profile()
         second_profile, second_bytes = media.fixed_srgb_profile()

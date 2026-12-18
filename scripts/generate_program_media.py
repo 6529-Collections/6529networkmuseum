@@ -17,6 +17,7 @@ from typing import Any
 from PIL import Image, ImageCms, ImageOps
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+VERIFIER_PINS = REPO_ROOT / "requirements-dev.in"
 PROGRAM_ID = "6529NM-AP-01"
 OUTCOME_ROOT = REPO_ROOT / "records" / "programs" / PROGRAM_ID / "outcomes"
 SELECTED_WORKS_PATH = REPO_ROOT / "records" / "programs" / PROGRAM_ID / "selected-works.json"
@@ -553,8 +554,15 @@ def verify_manifest() -> tuple[int, int]:
     transform = manifest.get("transform")
     if not isinstance(transform, dict) or transform.get("profile") != TRANSFORM_PROFILE:
         raise ProgramMediaError("media manifest transform profile does not match the implementation")
-    if transform.get("implementation") != f"Pillow {Image.__version__}":
-        raise ProgramMediaError("media manifest Pillow version does not match the pinned runtime")
+    pins = VERIFIER_PINS.read_text(encoding="utf-8").splitlines()
+    if f"Pillow=={Image.__version__}" not in pins:
+        raise ProgramMediaError("the Pillow runtime does not match requirements-dev.in")
+    # The August derivatives retain their original encoder across verifier updates.
+    encoder = f"Pillow {Image.__version__}"
+    if manifest.get("generated_at") == "2026-08-11T22:44:52.647Z":
+        encoder = "Pillow 12.3.0"
+    if transform.get("implementation") != encoder:
+        raise ProgramMediaError("media manifest Pillow version does not match its encoder")
     if transform.get("icc_profile_sha256") != SRGB_ICC_SHA256:
         raise ProgramMediaError("media manifest sRGB ICC profile hash does not match")
     delivery = manifest.get("delivery")
