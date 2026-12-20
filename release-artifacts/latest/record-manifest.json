@@ -14,14 +14,14 @@
     {
       "byte_mode": "lf-normalized",
       "path": ".github/6529bot.yml",
-      "sha256": "sha256:ba8e0f69f0fede1902f97555f5e68b8a0e3e6ce37569269e19f625b78c3b8ee6",
-      "size": 1762
+      "sha256": "sha256:ce49052c880f8417a22b02fffe5fb69113059ef43ec16e501254a81f4129f53d",
+      "size": 1757
     },
     {
       "byte_mode": "lf-normalized",
       "path": ".github/CODEOWNERS",
-      "sha256": "sha256:9ba643e6f2074245415d049e9f3be6611da8cb4307f76ae2306aac93f271e7c4",
-      "size": 169
+      "sha256": "sha256:512fce4bfd154925c93d2939a5cb4708d23adb45b20145512740a9873c7652b5",
+      "size": 159
     },
     {
       "byte_mode": "lf-normalized",
@@ -436,8 +436,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "governance/github-repository-governance.md",
-      "sha256": "sha256:7ae62386e6dec6bfe1ab6dbb06c46c6d2b12fc041c6ba925e88a09dc8f0e9c04",
-      "size": 4886
+      "sha256": "sha256:b3959a2e9eb0d71ddafb5537229d64081e75fda35020d923be787a4318086aef",
+      "size": 3648
     },
     {
       "byte_mode": "lf-normalized",
@@ -39713,9 +39713,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x06ace2821bf418b47a3d52787d548b2e2ca5a320f57be501eed4faf5980271c8"
+    "digest": "0xca38d14107ddcb3b5022631743c28dc0944c8c43c47ffab1497bf08a74d2be37"
   },
-  "manifest_sha256": "sha256:64cbc5b598a323df1b3f334cde06464a7089f24c0e85ab3a8a2304bb2ce4631d",
+  "manifest_sha256": "sha256:b2777c25be07120174b8bd8304fd833630a05ba434814a6054836876ca448e73",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
