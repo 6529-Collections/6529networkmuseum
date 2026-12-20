@@ -86,8 +86,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "AGENTS.md",
-      "sha256": "sha256:6770a39637be4c0c039b4658b2cbdd68bdbef2f251b9a5ef26dcdbccc1b13ab2",
-      "size": 4719
+      "sha256": "sha256:ca7959c8fabe3fc00fa2b5a00f8af5d3eb598d2e70819a2e3e0f3ef8a0cfba57",
+      "size": 4869
     },
     {
       "byte_mode": "lf-normalized",
@@ -39713,9 +39713,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x56fa70c43c8b0bf92d6fab1aa4f63e1bbeaab46c7c0e870ea36e6a2d9a2eceba"
+    "digest": "0x06ace2821bf418b47a3d52787d548b2e2ca5a320f57be501eed4faf5980271c8"
   },
-  "manifest_sha256": "sha256:7d9e48f1bbb60e2e3904f14ead698d4a45e0d447066cabb6a5324c347566ea1b",
+  "manifest_sha256": "sha256:64cbc5b598a323df1b3f334cde06464a7089f24c0e85ab3a8a2304bb2ce4631d",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
