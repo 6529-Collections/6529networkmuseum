@@ -5084,3 +5084,7 @@ a candidate. Retain its four document corrections and essay update. Add the toke
 The index includes cited source files at their historical commits and the rules for verifying the records.
 Check the files against their hashes and the media copies against the public URLs. Review the new package
 independently and rehearse it before the publisher signs. Publication remains open.
+
+## 22 December 2026 • Standalone Ethereum artworks
+
+The [draft profile](2026-12-22-contract-artworks.md) and test vectors cover a single work per contract. Namespace approval, interface review and production integration remain open.

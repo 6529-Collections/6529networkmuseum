@@ -1092,3 +1092,7 @@ change: the register is the same at both commits.
 ## 16 December 2026 • Registry publication
 
 Prepare a single second release against the first sealed catalogue. See the [publication ledger](../notes/wip/orchestration-ledger.md#16-december-2026--combined-second-release) for its scope and remaining checks.
+
+## 22 December 2026 • Standalone Ethereum artworks
+
+Review the [proposed contract identifier and gift rules](../notes/wip/2026-12-22-contract-artworks.md) before changing the live validators.

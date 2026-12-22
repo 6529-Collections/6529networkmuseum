@@ -98,8 +98,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:038946d8ed0624e19868f157cdee59d3b12e472ee129a92f2c5dd8015d5ab43b",
-      "size": 124389
+      "sha256": "sha256:478014c8072fe56d963fdf45ee86caacb611e9239880335e4224dee4e1277aef",
+      "size": 124566
     },
     {
       "byte_mode": "lf-normalized",
@@ -270,8 +270,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/implementation-roadmap.md",
-      "sha256": "sha256:f633bc798bda47c5b7b3f2f2f0d2a6ab75ad20565450e6e63bfdf279c075769f",
-      "size": 71127
+      "sha256": "sha256:48782d620f3556888108c9a7660d9a4cafc88af22bbd879f04e64edc5a87048d",
+      "size": 71322
     },
     {
       "byte_mode": "lf-normalized",
@@ -39491,6 +39491,12 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": "tests/test_contract_artwork_profile.py",
+      "sha256": "sha256:550d9099f47a0fe394e14fc2592871ee6ad6bfe4b080283d0f98f04edb9b1ab7",
+      "size": 9084
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": "tests/test_control_plane.py",
       "sha256": "sha256:e5848969b1e5708d1561237c49d73f1817facce4fb1e846e558c46ea74020a4f",
       "size": 80392
@@ -39713,9 +39719,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xca38d14107ddcb3b5022631743c28dc0944c8c43c47ffab1497bf08a74d2be37"
+    "digest": "0x196fb3e7382efb82ac3c02e8d84e1b80193f335ac3df230fadaf1c96c2338477"
   },
-  "manifest_sha256": "sha256:b2777c25be07120174b8bd8304fd833630a05ba434814a6054836876ca448e73",
+  "manifest_sha256": "sha256:91db3b5ff54c77d2cc8757fc15a664bade759aa1c7d950478ee895f65ed75936",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

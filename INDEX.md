@@ -229,6 +229,7 @@ Status vocabulary:
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | active contributor guide | Contribution types, evidence and correction rules, repository map, validation commands, review path, public/restricted boundary, and migration context |
 | [`RIGHTS.md`](RIGHTS.md) | active repository rights map | CC0 default for Museum-authored public material; display of every work the Museum holds (`6529NM-COLLECTION-DISPLAY-01`); exclusions for artworks, media, evidence, and other third-party material; contribution terms |
 | [`docs/onchain-design.md`](docs/onchain-design.md) | superseded, never deployed | Requirements of the August 2026 plan for a contract of the Museum's own |
+| [Standalone Ethereum artworks](notes/wip/2026-12-22-contract-artworks.md) | WIP analysis | Proposed identifier and evidence rules for direct gifts of single-work contracts. |
 | [`docs/external-works-registry.md`](docs/external-works-registry.md) | WIP analysis | Recommended on-chain registry for donations minted outside Stream |
 | [`specs/onchain/contract-migration-v1.md`](specs/onchain/contract-migration-v1.md) | superseded, never deployed | V1 registry migration design of the August 2026 plan, active-vector/ABI-selector conformance, Stream bilateral-convergence and release gates |
 | [`specs/onchain/dependency-runtime-nonproxy-v1.json`](specs/onchain/dependency-runtime-nonproxy-v1.json) | governed policy | Exact no-proxy/no-external-call runtime policy for bounded TargetRelease dependency rows; distinct from the direct governance executor |
