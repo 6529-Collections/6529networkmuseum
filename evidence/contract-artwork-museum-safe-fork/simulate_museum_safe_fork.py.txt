@@ -1,0 +1,294 @@
+"""Local-fork simulation of Museum Safe receipt and onward transfer of Face 0041.
+
+Not part of CI. Needs Foundry anvil, an archive Ethereum mainnet RPC and
+pycryptodome. Start the fork first, for example:
+
+    anvil --fork-url "$ARCHIVE_RPC" --fork-block-number 26692636 --port 8547
+
+Then run, from this folder:
+
+    ARCHIVE_RPC="$ARCHIVE_RPC" python simulate_museum_safe_fork.py
+    ARCHIVE_RPC="$ARCHIVE_RPC" python threshold_negative.py
+
+Both scripts talk only to the local fork at 127.0.0.1:8547, plus read-only
+mainnet calls that compare the fork block hash and confirm mainnet is unchanged.
+Transactions on the fork use anvil impersonation (eth_sendTransaction). Nothing
+is signed with a real key and nothing is broadcast to mainnet. Output records
+Safe owner counts only, never owner addresses. threshold_negative.py imports
+this module.
+"""
+import os
+import json
+import time
+import urllib.request
+from pathlib import Path
+
+from Crypto.Hash import keccak
+
+LOCAL = "http://127.0.0.1:8547"
+MAINNET = os.environ.get("ARCHIVE_RPC", "https://eth.drpc.org")
+FORK_BLOCK = 26692636
+FACE = "0x8e428672f169be2245c82d07ecfd312fcec40041"
+MUSEUM = "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+ONWARD = "0x000000000000000000000000000000000000dead"  # burn-style test recipient, fork only
+ZERO = "0x" + "0" * 40
+
+
+def rpc(method, params, url=LOCAL):
+    req = urllib.request.Request(url, data=json.dumps({"jsonrpc": "2.0", "id": 1, "method": method, "params": params}).encode(),
+                                 headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
+    r = json.load(urllib.request.urlopen(req, timeout=120))
+    if "error" in r:
+        raise RuntimeError(f"{method}: {r['error']}")
+    return r["result"]
+
+
+def k(s):
+    h = keccak.new(digest_bits=256)
+    h.update(s.encode() if isinstance(s, str) else s)
+    return h.hexdigest()
+
+
+def sel(s):
+    return k(s)[:8]
+
+
+EVENTS = {"0x" + k(s): s for s in [
+    "OwnershipTransferred(address,address)", "SaleCompleted(uint256,address,address)",
+    "ListedForSale(uint256,address)", "SaleCanceled(address)",
+    "ExecutionSuccess(bytes32,uint256)", "ExecutionFailure(bytes32,uint256)",
+    "ApproveHash(bytes32,address)", "SafeMultiSigTransaction(address,uint256,bytes,uint8,uint256,uint256,uint256,address,address,bytes,bytes)"]}
+
+
+def call(to, sig, args="", frm=None):
+    tx = {"to": to, "data": "0x" + sel(sig) + args}
+    if frm:
+        tx["from"] = frm
+    return rpc("eth_call", [tx, "latest"])
+
+
+def owner(face=FACE):
+    return "0x" + call(face, "owner()")[-40:]
+
+
+def offer(face=FACE):
+    raw = call(face, "currentOffer()")[2:]
+    return {"active": bool(int(raw[:64], 16)), "price_wei": int(raw[64:128], 16)}
+
+
+def pad_addr(a):
+    return a[2:].lower().rjust(64, "0")
+
+
+def pad_int(n):
+    return hex(n)[2:].rjust(64, "0")
+
+
+def send(frm, to, data, value=0):
+    rpc("anvil_impersonateAccount", [frm])
+    rpc("anvil_setBalance", [frm, hex(10**18)])
+    try:
+        h = rpc("eth_sendTransaction", [{"from": frm, "to": to, "data": data, "value": hex(value), "gas": hex(500000)}])
+    except RuntimeError as e:
+        rpc("anvil_stopImpersonatingAccount", [frm])
+        return {"sent": False, "error": str(e)}
+    rpc("anvil_stopImpersonatingAccount", [frm])
+    rc = None
+    for _ in range(40):
+        rc = rpc("eth_getTransactionReceipt", [h])
+        if rc is not None:
+            break
+        time.sleep(0.25)
+    if rc is None:
+        return {"sent": True, "tx": h, "status": "receipt not found"}
+    logs = [{"logIndex": int(l["logIndex"], 16), "emitter": l["address"].lower(),
+             "event": EVENTS.get(l["topics"][0], l["topics"][0]),
+             "args": ["0x" + t[-40:] for t in l["topics"][1:]], "data": l["data"]} for l in rc["logs"]]
+    return {"sent": True, "tx": h, "status": rc["status"], "block": int(rc["blockNumber"], 16), "logs": logs}
+
+
+def try_call(frm, to, data):
+    try:
+        return {"ok": True, "result": rpc("eth_call", [{"from": frm, "to": to, "data": data}, "latest"])}
+    except RuntimeError as e:
+        return {"ok": False, "error": str(e)[:300]}
+
+
+def encode_exec(to, value, data_hex, operation, safeTxGas, baseGas, gasPrice, gasToken, refundReceiver, signatures_hex):
+    data = bytes.fromhex(data_hex)
+    sigs = bytes.fromhex(signatures_hex)
+    head_len = 10 * 32
+    def dyn(b):
+        pad = (32 - len(b) % 32) % 32
+        return pad_int(len(b)) + b.hex() + "00" * pad
+    data_enc = dyn(data)
+    sig_enc = dyn(sigs)
+    off_data = head_len
+    off_sigs = head_len + len(data_enc) // 2
+    head = (pad_addr(to) + pad_int(value) + pad_int(off_data) + pad_int(operation) + pad_int(safeTxGas)
+            + pad_int(baseGas) + pad_int(gasPrice) + pad_addr(gasToken) + pad_addr(refundReceiver) + pad_int(off_sigs))
+    return "0x" + sel("execTransaction(address,uint256,bytes,uint8,uint256,uint256,uint256,address,address,bytes)") + head + data_enc + sig_enc
+
+
+def prevalidated(owners):
+    # v = 1: r = owner address, s = 0. Safe accepts it when that owner is msg.sender
+    # or has approved the hash. Owners must be sorted ascending.
+    return "".join(pad_addr(o) + "0" * 64 + "01" for o in sorted(owners, key=lambda x: int(x, 16)))
+
+
+def main():
+    out = {"local_endpoint": LOCAL}
+    assert rpc("eth_chainId", []) is not None
+    fork_block = rpc("eth_getBlockByNumber", [hex(FORK_BLOCK), False])
+    out["fork_block"] = {"number": int(fork_block["number"], 16), "hash": fork_block["hash"],
+                         "timestamp": int(fork_block["timestamp"], 16)}
+    main_same = rpc("eth_getBlockByNumber", [fork_block["number"], False], url=MAINNET)
+    out["fork_block"]["mainnet_hash_matches"] = main_same["hash"] == fork_block["hash"]
+    out["fork_chain_id"] = int(rpc("eth_chainId", []), 16)
+
+    # Museum Safe configuration on the fork (equals mainnet at the fork block)
+    owners_raw = call(MUSEUM, "getOwners()")[2:]
+    n = int(owners_raw[64:128], 16)
+    owners = ["0x" + owners_raw[128 + 64 * i + 24:128 + 64 * i + 64] for i in range(n)]
+    mods = call(MUSEUM, "getModulesPaginated(address,uint256)", "0" * 63 + "1" + pad_int(10))[2:]
+    mod_count = int(mods[128:192], 16)
+    cfg = {
+        "VERSION": bytes.fromhex(call(MUSEUM, "VERSION()")[2:])[64:].rstrip(b"\0").decode(),
+        "singleton_slot0": "0x" + rpc("eth_getStorageAt", [MUSEUM, "0x0", "latest"])[-40:],
+        "owner_count": n,
+        "threshold": int(call(MUSEUM, "getThreshold()"), 16),
+        "owners_with_code": sum(1 for o in owners if rpc("eth_getCode", [o, "latest"]) != "0x"),
+        "module_count": mod_count,
+        "modules_next": "0x" + mods[64 + 24:128],
+        "guard": "0x" + rpc("eth_getStorageAt", [MUSEUM, "0x" + k("guard_manager.guard.address"), "latest"])[-40:],
+        "fallback_handler": "0x" + rpc("eth_getStorageAt", [MUSEUM, "0x" + k("fallback_manager.handler.address"), "latest"])[-40:],
+        "nonce": int(call(MUSEUM, "nonce()"), 16),
+    }
+    out["museum_safe"] = cfg
+    threshold = cfg["threshold"]
+
+    start_owner = owner()
+    out["initial"] = {"owner_0041": start_owner, "offer": offer()}
+
+    # ---------- (a) receipt, no listing ----------
+    snap = rpc("evm_snapshot", [])
+    r_a = send(start_owner, FACE, "0x" + sel("transferOwnership(address)") + pad_addr(MUSEUM))
+    out["a_receipt"] = {"call": f"transferOwnership({MUSEUM}) from the current owner",
+                        "tx": r_a, "owner_after": owner(), "offer_after": offer(),
+                        "sale_completed_emitted": any(l["event"].startswith("SaleCompleted") for l in r_a.get("logs", [])),
+                        "ownership_transferred_emitted": any(l["event"].startswith("OwnershipTransferred") and l["emitter"] == FACE for l in r_a.get("logs", []))}
+
+    # Safe cannot be the sender of a direct call unless executed by the Safe; confirm owner-only rule:
+    stranger = "0x" + "11" * 20
+    out["a_receipt"]["non_owner_transfer_staticcall"] = try_call(stranger, FACE, "0x" + sel("transferOwnership(address)") + pad_addr(stranger))
+
+    # ---------- (b) onward transfer by the Museum Safe via execTransaction ----------
+    inner = sel("transferOwnership(address)") + pad_addr(ONWARD)
+    nonce = int(call(MUSEUM, "nonce()"), 16)
+    # getTransactionHash(to,value,data,operation,safeTxGas,baseGas,gasPrice,gasToken,refundReceiver,nonce)
+    data_bytes = bytes.fromhex(inner)
+    pad = (32 - len(data_bytes) % 32) % 32
+    args = (pad_addr(FACE) + pad_int(0) + pad_int(10 * 32) + pad_int(0) + pad_int(0) + pad_int(0) + pad_int(0)
+            + pad_addr(ZERO) + pad_addr(ZERO) + pad_int(nonce) + pad_int(len(data_bytes)) + data_bytes.hex() + "00" * pad)
+    safe_tx_hash = call(MUSEUM, "getTransactionHash(address,uint256,bytes,uint8,uint256,uint256,uint256,address,address,uint256)", args)
+    b = {"inner_call": f"Face 0041.transferOwnership({ONWARD})", "safe_nonce": nonce, "safeTxHash": safe_tx_hash,
+         "operation": "0 (CALL)", "safeTxGas": 0, "baseGas": 0, "gasPrice": 0, "gasToken": ZERO, "refundReceiver": ZERO}
+
+    approvers = owners[:threshold - 1]
+    executor = owners[threshold - 1]
+    signers = owners[:threshold]
+    non_signer = owners[threshold]
+
+    # Negative 1: only threshold-1 approvals, executor included -> should fail GS020
+    for o in approvers:
+        send(o, MUSEUM, "0x" + sel("approveHash(bytes32)") + safe_tx_hash[2:])
+    approved = sum(int(call(MUSEUM, "approvedHashes(address,bytes32)", pad_addr(o) + safe_tx_hash[2:]), 16) for o in owners)
+    neg_exec = encode_exec(FACE, 0, inner, 0, 0, 0, 0, ZERO, ZERO, prevalidated(approvers + [executor]))
+    b["negative_threshold_minus_one"] = {"approvedHashes_before": approved,
+                                         "approvals": f"{len(approvers)} owners called approveHash on the fork",
+                                         "signatures": f"{len(approvers) + 1} pre-validated (v=1) signatures incl. executor",
+                                         "staticcall": try_call(executor, MUSEUM, neg_exec)}
+    # revert the approvals of the negative test by snapshotting? approveHash is harmless; keep and add the last approval.
+    last = send(executor, MUSEUM, "0x" + sel("approveHash(bytes32)") + safe_tx_hash[2:])
+    b["approvals"] = {
+        "method": (f"{threshold} of {n} owners approved safeTxHash on the fork: {threshold - 1} via approveHash(bytes32) "
+                   f"transactions, and the executing owner via the pre-validated signature rule (v=1, msg.sender == owner). "
+                   "No private key was used; anvil impersonation only."),
+        "approveHash_count": len(approvers) + 1,
+        "last_approveHash_status": last.get("status"),
+        "approved_owner_count_after": sum(int(call(MUSEUM, "approvedHashes(address,bytes32)", pad_addr(o) + safe_tx_hash[2:]), 16) for o in owners),
+    }
+    # Negative 2: a non-owner submits with threshold pre-validated signatures that were NOT approved and are not msg.sender
+    # Use the non-approving owners' signatures? They have not approved. Build sigs from owners[threshold-1:]? executor approved.
+    unapproved = [o for o in owners if o not in signers]
+    # signatures: executor (approved), plus unapproved owners -> fewer than threshold valid? executor approved counts.
+    # Better: signatures of the two unapproved owners plus a third unapproved? only 2 unapproved. Use unapproved + non-owner.
+    b["negative_unapproved_presig_from_stranger"] = try_call(stranger, MUSEUM, encode_exec(FACE, 0, inner, 0, 0, 0, 0, ZERO, ZERO, prevalidated(unapproved + [non_signer])))
+
+    # Execute from a non-owner relayer: valid because the 3 owners approved the hash.
+    exec_data = encode_exec(FACE, 0, inner, 0, 0, 0, 0, ZERO, ZERO, prevalidated(signers))
+    owner_before_b = owner()
+    r_b = send(stranger, MUSEUM, exec_data)
+    b["execution"] = {"submitted_by": "non-owner relayer (anyone may submit once owners approved)",
+                      "signatures": f"{threshold} pre-validated signatures (v=1) of approved owners, sorted ascending",
+                      "owner_before": owner_before_b, "tx": r_b, "owner_after": owner(), "offer_after": offer(),
+                      "safe_nonce_after": int(call(MUSEUM, "nonce()"), 16),
+                      "execution_success_emitted": any(l["event"].startswith("ExecutionSuccess") for l in r_b.get("logs", [])),
+                      "execution_failure_emitted": any(l["event"].startswith("ExecutionFailure") for l in r_b.get("logs", [])),
+                      "sale_completed_emitted": any(l["event"].startswith("SaleCompleted") for l in r_b.get("logs", []))}
+    out["b_onward"] = b
+    rpc("evm_revert", [snap])
+
+    # ---------- (c) listing behaviour ----------
+    snap = rpc("evm_snapshot", [])
+    price = 5 * 10**16
+    lst = send(start_owner, FACE, "0x" + sel("listForSale(uint256)") + pad_int(price))
+    c = {"list_by_owner": {"tx_status": lst.get("status"), "offer": offer(),
+                           "logs": [(l["logIndex"], l["event"]) for l in lst.get("logs", [])]}}
+    r_c = send(start_owner, FACE, "0x" + sel("transferOwnership(address)") + pad_addr(MUSEUM))
+    c["receipt_while_listed"] = {"tx_status": r_c.get("status"), "owner_after": owner(), "offer_after": offer(),
+                                 "logs": [{"logIndex": l["logIndex"], "emitter": l["emitter"], "event": l["event"], "args": l["args"]} for l in r_c.get("logs", [])],
+                                 "sale_canceled_emitted": any(l["event"].startswith("SaleCanceled") for l in r_c.get("logs", [])),
+                                 "sale_completed_emitted": any(l["event"].startswith("SaleCompleted") for l in r_c.get("logs", []))}
+    # Museum lists, then onward transfer via Safe
+    nonce2 = int(call(MUSEUM, "nonce()"), 16)
+    list_inner = sel("listForSale(uint256)") + pad_int(price)
+
+    def safe_hash(inner_hex, nonce):
+        db = bytes.fromhex(inner_hex)
+        pd = (32 - len(db) % 32) % 32
+        a = (pad_addr(FACE) + pad_int(0) + pad_int(10 * 32) + pad_int(0) + pad_int(0) + pad_int(0) + pad_int(0)
+             + pad_addr(ZERO) + pad_addr(ZERO) + pad_int(nonce) + pad_int(len(db)) + db.hex() + "00" * pd)
+        return call(MUSEUM, "getTransactionHash(address,uint256,bytes,uint8,uint256,uint256,uint256,address,address,uint256)", a)
+
+    def safe_exec(inner_hex, nonce):
+        h = safe_hash(inner_hex, nonce)
+        for o in signers:
+            send(o, MUSEUM, "0x" + sel("approveHash(bytes32)") + h[2:])
+        return h, send(stranger, MUSEUM, encode_exec(FACE, 0, inner_hex, 0, 0, 0, 0, ZERO, ZERO, prevalidated(signers)))
+
+    h_list, r_list = safe_exec(list_inner, nonce2)
+    c["museum_lists"] = {"safeTxHash": h_list, "tx_status": r_list.get("status"), "offer": offer(),
+                         "execution_success": any(l["event"].startswith("ExecutionSuccess") for l in r_list.get("logs", [])),
+                         "logs": [(l["logIndex"], l["emitter"], l["event"]) for l in r_list.get("logs", [])]}
+    nonce3 = int(call(MUSEUM, "nonce()"), 16)
+    h_on, r_on = safe_exec(inner, nonce3)
+    c["museum_onward_while_listed"] = {"safeTxHash": h_on, "tx_status": r_on.get("status"), "owner_after": owner(), "offer_after": offer(),
+                                       "execution_success": any(l["event"].startswith("ExecutionSuccess") for l in r_on.get("logs", [])),
+                                       "logs": [{"logIndex": l["logIndex"], "emitter": l["emitter"], "event": l["event"], "args": l["args"]} for l in r_on.get("logs", [])],
+                                       "sale_canceled_emitted": any(l["event"].startswith("SaleCanceled") for l in r_on.get("logs", [])),
+                                       "sale_completed_emitted": any(l["event"].startswith("SaleCompleted") for l in r_on.get("logs", []))}
+    rpc("evm_revert", [snap])
+    out["c_listing"] = c
+    out["after_revert_owner"] = owner()
+
+    # mainnet untouched check
+    mn_owner = "0x" + rpc("eth_call", [{"to": FACE, "data": "0x" + sel("owner()")}, "latest"], url=MAINNET)[-40:]
+    mn_nonce = int(rpc("eth_call", [{"to": MUSEUM, "data": "0x" + sel("nonce()")}, "latest"], url=MAINNET), 16)
+    out["mainnet_after"] = {"owner_0041": mn_owner, "museum_safe_nonce": mn_nonce}
+    json.dump(out, open(Path(__file__).with_name("rerun_simulation.json"), "w"), indent=1)
+    print(json.dumps(out, indent=1))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,47 @@
+"""Negative threshold checks on the local fork, submitted by a non-owner relayer."""
+import json
+from pathlib import Path
+import simulate_museum_safe_fork as s
+
+owners_raw = s.call(s.MUSEUM, "getOwners()")[2:]
+n = int(owners_raw[64:128], 16)
+owners = ["0x" + owners_raw[128 + 64 * i + 24:128 + 64 * i + 64] for i in range(n)]
+threshold = int(s.call(s.MUSEUM, "getThreshold()"), 16)
+start = s.owner()
+snap = s.rpc("evm_snapshot", [])
+s.send(start, s.FACE, "0x" + s.sel("transferOwnership(address)") + s.pad_addr(s.MUSEUM))
+assert s.owner() == s.MUSEUM
+inner = s.sel("transferOwnership(address)") + s.pad_addr(s.ONWARD)
+nonce = int(s.call(s.MUSEUM, "nonce()"), 16)
+db = bytes.fromhex(inner)
+pd = (32 - len(db) % 32) % 32
+args = (s.pad_addr(s.FACE) + s.pad_int(0) + s.pad_int(10 * 32) + s.pad_int(0) * 4 + s.pad_addr(s.ZERO) * 2
+        + s.pad_int(nonce) + s.pad_int(len(db)) + db.hex() + "00" * pd)
+h = s.call(s.MUSEUM, "getTransactionHash(address,uint256,bytes,uint8,uint256,uint256,uint256,address,address,uint256)", args)
+relayer = "0x" + "11" * 20
+res = {"safeTxHash": h, "nonce": nonce, "threshold": threshold, "submitted_by": "non-owner relayer", "steps": []}
+for count in range(0, threshold + 1):
+    if count > 0:
+        s.send(owners[count - 1], s.MUSEUM, "0x" + s.sel("approveHash(bytes32)") + h[2:])
+    approved = sum(int(s.call(s.MUSEUM, "approvedHashes(address,bytes32)", s.pad_addr(o) + h[2:]), 16) for o in owners)
+    # signatures: the approved owners, padded with unapproved owners up to `threshold` signatures
+    sig_owners = owners[:max(count, 0)] + [o for o in owners[count:]][:max(threshold - count, 0)]
+    data = s.encode_exec(s.FACE, 0, inner, 0, 0, 0, 0, s.ZERO, s.ZERO, s.prevalidated(sig_owners))
+    static = s.try_call(relayer, s.MUSEUM, data)
+    step = {"approvals": count, "approved_owner_count": approved,
+            "signatures_supplied": len(sig_owners),
+            "staticcall_ok": static["ok"], "staticcall": static.get("result") or static.get("error")}
+    if count < threshold:
+        sent = s.send(relayer, s.MUSEUM, data)
+        step["sent_tx_status"] = sent.get("status")
+        step["owner_after_attempt"] = s.owner()
+    else:
+        sent = s.send(relayer, s.MUSEUM, data)
+        step["sent_tx_status"] = sent.get("status")
+        step["owner_after_attempt"] = s.owner()
+        step["execution_success_emitted"] = any(l["event"].startswith("ExecutionSuccess") for l in sent.get("logs", []))
+    res["steps"].append(step)
+    print(json.dumps(step))
+s.rpc("evm_revert", [snap])
+res["owner_after_revert"] = s.owner()
+json.dump(res, open(Path(__file__).with_name("rerun_threshold.json"), "w"), indent=1)
