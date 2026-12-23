@@ -98,8 +98,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:478014c8072fe56d963fdf45ee86caacb611e9239880335e4224dee4e1277aef",
-      "size": 124566
+      "sha256": "sha256:7ad2b0c93f842f115e996661903c55de187d49859019c48d129beeb3dd91e6b5",
+      "size": 124891
     },
     {
       "byte_mode": "lf-normalized",
@@ -39184,6 +39184,50 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0x68ad0874042ecebd8f05cb2413d0f31fd5a465c906c74dacbae23ab5b96bcf21"
+      },
+      "path": "tests/fixtures/contract-artwork-receipts/delegated-buynow-sale-0x8980fccb.json",
+      "sha256": "sha256:d6aab59f99840a6b99b45690b8934a73bcfe771dfdd92b75116f2899fa7bb720",
+      "size": 7453
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0xac757310034b9a26c84254b4ab85a692f0ea2045759010eb93da69d9e74fceee"
+      },
+      "path": "tests/fixtures/contract-artwork-receipts/direct-transfer-0xbba9a230.json",
+      "sha256": "sha256:cb19fa5174647c0862e9539942478e3b0153e4d5c742ea30fc2e917b6f46ef41",
+      "size": 2602
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0xf4209adf3024c00dfafb6eff40b25599bfa5e7804ed2e1f10fecbf9fe2ba50b1"
+      },
+      "path": "tests/fixtures/contract-artwork-receipts/face-0041-sale-0x60cdc00c.json",
+      "sha256": "sha256:5b91b74eae6d8847120101e3e5446f5e3d9e4efcb6eab1e8245cc59f67a33ec6",
+      "size": 3279
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "content_hash": {
+        "algorithm": 1,
+        "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
+        "digest": "0x511fa097a6d9a04208a6f5041b3bc97b08eba7fd817dac15d5c22764b206249f"
+      },
+      "path": "tests/fixtures/contract-artwork-receipts/face-439-batched-transfer-0x4c505d49.json",
+      "sha256": "sha256:285569fa88eca1d70e60984995cfdbd26a15796c2b53ba1841623a3dd004005d",
+      "size": 6790
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": "tests/fixtures/invalid/README.md",
       "sha256": "sha256:575c57e659ede3c72228afe93a7d0c4b8dbe783e09663092a15b3eec6180ca34",
       "size": 411
@@ -39492,8 +39536,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "tests/test_contract_artwork_profile.py",
-      "sha256": "sha256:550d9099f47a0fe394e14fc2592871ee6ad6bfe4b080283d0f98f04edb9b1ab7",
-      "size": 9084
+      "sha256": "sha256:7786586d1a94c665ee9773e9585e60921cebf14ef7584904d5b1d544f87c24ff",
+      "size": 20569
     },
     {
       "byte_mode": "lf-normalized",
@@ -39719,9 +39763,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x196fb3e7382efb82ac3c02e8d84e1b80193f335ac3df230fadaf1c96c2338477"
+    "digest": "0x260514502da16ab7e91f972d9a6e584703831ced5241b3d0a10927aa3f67b96f"
   },
-  "manifest_sha256": "sha256:91db3b5ff54c77d2cc8757fc15a664bade759aa1c7d950478ee895f65ed75936",
+  "manifest_sha256": "sha256:156143b4ff4b630544afce04c8295f8a6876febf2d12037322aa0f09e3d99ff9",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

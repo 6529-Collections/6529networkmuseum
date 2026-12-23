@@ -5088,3 +5088,7 @@ independently and rehearse it before the publisher signs. Publication remains op
 ## 22 December 2026 • Standalone Ethereum artworks
 
 The [draft profile](2026-12-22-contract-artworks.md) and test vectors cover a single work per contract. Namespace approval, interface review and production integration remain open.
+
+## 23 December 2026 • Standalone artwork gift evidence
+
+The [draft profile](2026-12-22-contract-artworks.md) now requires the Museum Safe fork simulation before a gift vote. It records a proposer simulation at block 26,692,636 in the [sanitized record](../../evidence/contract-artwork-museum-safe-fork/simulation.json). The profile tests now decode four retained mainnet receipts, including the 0041 sale. Namespace approval, adapter approval, artist clarification and the gift policy amendment remain open.

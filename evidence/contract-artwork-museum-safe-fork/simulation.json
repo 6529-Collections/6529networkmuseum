@@ -1,0 +1,223 @@
+{
+  "record_type": "CONTRACT_ARTWORK_MUSEUM_SAFE_FORK_SIMULATION",
+  "status": "proposer evidence for review; no Museum review, approval or receipt asserted",
+  "related_pull_request": "https://github.com/6529-Collections/6529networkmuseum/pull/161",
+  "method": {
+    "environment": "local anvil fork of Ethereum mainnet (Foundry anvil 1.11.0)",
+    "fork_chain_id": 31337,
+    "fork_block": 26692636,
+    "fork_block_hash": "0x8b49aa930546181b2ddfccbdc759d345ae905754f437b1194f702d976314e392",
+    "fork_block_hash_matches_mainnet": true,
+    "approvals": "anvil impersonation of Safe owners on the local fork (approveHash and pre-validated v=1 signatures); no private key was used and nothing was signed",
+    "broadcast": "none; no transaction was sent to Ethereum mainnet",
+    "onward_recipient": "0x000000000000000000000000000000000000dead, a test recipient on the fork only",
+    "script": "simulate_museum_safe_fork.py.txt in this folder; copy it and threshold_negative.py.txt to .py names before running; needs Foundry anvil, an archive Ethereum RPC and pycryptodome"
+  },
+  "work": {
+    "face": "0x8e428672f169be2245c82d07ecfd312fcec40041",
+    "proposed_key": "eip155:1/nmwork1:0x8e428672f169be2245c82d07ecfd312fcec40041"
+  },
+  "museum_safe": {
+    "address": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+    "version": "1.4.1",
+    "singleton": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "owner_count": 5,
+    "threshold": 3,
+    "owners_that_are_contracts": 0,
+    "module_count": 0,
+    "guard": "0x0000000000000000000000000000000000000000",
+    "fallback_handler": "0xfd0732dc9e303f09fcef3a7388ad10a83459ec99",
+    "nonce_at_fork_block": 29,
+    "owner_addresses": "omitted"
+  },
+  "initial_state": {
+    "owner_of_0041": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+    "offer": {
+      "active": false,
+      "price_wei": 0
+    }
+  },
+  "receipt_into_museum_safe": {
+    "call": "Face 0041.transferOwnership(Museum Safe), sent by the owner of 0041 at the fork block",
+    "status": "0x1",
+    "logs": [
+      {
+        "log_index": 0,
+        "emitter": "0x8e428672f169be2245c82d07ecfd312fcec40041",
+        "event": "OwnershipTransferred(address,address)",
+        "args": [
+          "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+          "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+        ]
+      }
+    ],
+    "owner_after": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+    "offer_after": {
+      "active": false,
+      "price_wei": 0
+    },
+    "sale_completed_emitted": false,
+    "non_owner_transfer_reverted": true
+  },
+  "onward_transfer_by_museum_safe": {
+    "inner_call": "Face 0041.transferOwnership(0x000000000000000000000000000000000000dead)",
+    "safe_nonce": 29,
+    "safe_tx_hash": "0xc750ceee64d6a2d21f7ef1c9fefbb62573feb1f3e61cfcdee1dd553d06335821",
+    "operation": "0 (CALL)",
+    "threshold_checks_from_non_owner_relayer": [
+      {
+        "approvals": 0,
+        "signatures_supplied": 3,
+        "staticcall_succeeded": false,
+        "revert": "GS025",
+        "sent_transaction_status": "0x0",
+        "owner_after_attempt": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+      },
+      {
+        "approvals": 1,
+        "signatures_supplied": 3,
+        "staticcall_succeeded": false,
+        "revert": "GS025",
+        "sent_transaction_status": "0x0",
+        "owner_after_attempt": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+      },
+      {
+        "approvals": 2,
+        "signatures_supplied": 3,
+        "staticcall_succeeded": false,
+        "revert": "GS025",
+        "sent_transaction_status": "0x0",
+        "owner_after_attempt": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+      },
+      {
+        "approvals": 3,
+        "signatures_supplied": 3,
+        "staticcall_succeeded": true,
+        "revert": null,
+        "sent_transaction_status": "0x1",
+        "owner_after_attempt": "0x000000000000000000000000000000000000dead"
+      }
+    ],
+    "execution_with_threshold_approvals": {
+      "submitted_by": "non-owner relayer",
+      "status": "0x1",
+      "logs": [
+        {
+          "log_index": 0,
+          "emitter": "0x8e428672f169be2245c82d07ecfd312fcec40041",
+          "event": "OwnershipTransferred(address,address)",
+          "args": [
+            "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+            "0x000000000000000000000000000000000000dead"
+          ]
+        },
+        {
+          "log_index": 1,
+          "emitter": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+          "event": "ExecutionSuccess(bytes32,uint256)",
+          "args": [
+            "0xfefbb62573feb1f3e61cfcdee1dd553d06335821"
+          ]
+        }
+      ],
+      "owner_after": "0x000000000000000000000000000000000000dead",
+      "safe_nonce_after": 30,
+      "execution_success_emitted": true
+    },
+    "unapproved_prevalidated_signatures_from_non_owner": {
+      "reverted": true,
+      "revert": "GS025"
+    },
+    "discarded_check": "An earlier negative check in the same run called execTransaction from a Safe owner with two approveHash approvals. That owner's own pre-validated signature counted because it was msg.sender, so the call succeeded. It did not test a two-approval case and is omitted here. The relayer checks above replace it."
+  },
+  "listing_behaviour": {
+    "owner_lists_0041": {
+      "status": "0x1",
+      "offer": {
+        "active": true,
+        "price_wei": 50000000000000000
+      }
+    },
+    "receipt_while_listed": {
+      "status": "0x1",
+      "owner_after": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+      "offer_after": {
+        "active": false,
+        "price_wei": 0
+      },
+      "logs": [
+        {
+          "log_index": 0,
+          "emitter": "0x8e428672f169be2245c82d07ecfd312fcec40041",
+          "event": "SaleCanceled(address)",
+          "args": [
+            "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f"
+          ]
+        },
+        {
+          "log_index": 1,
+          "emitter": "0x8e428672f169be2245c82d07ecfd312fcec40041",
+          "event": "OwnershipTransferred(address,address)",
+          "args": [
+            "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+            "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          ]
+        }
+      ],
+      "sale_canceled_emitted": true
+    },
+    "museum_safe_lists_0041": {
+      "status": "0x1",
+      "offer": {
+        "active": true,
+        "price_wei": 50000000000000000
+      },
+      "execution_success": true
+    },
+    "museum_safe_onward_transfer_while_listed": {
+      "status": "0x1",
+      "owner_after": "0x000000000000000000000000000000000000dead",
+      "offer_after": {
+        "active": false,
+        "price_wei": 0
+      },
+      "logs": [
+        {
+          "log_index": 0,
+          "emitter": "0x8e428672f169be2245c82d07ecfd312fcec40041",
+          "event": "SaleCanceled(address)",
+          "args": [
+            "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c"
+          ]
+        },
+        {
+          "log_index": 1,
+          "emitter": "0x8e428672f169be2245c82d07ecfd312fcec40041",
+          "event": "OwnershipTransferred(address,address)",
+          "args": [
+            "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+            "0x000000000000000000000000000000000000dead"
+          ]
+        },
+        {
+          "log_index": 2,
+          "emitter": "0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
+          "event": "ExecutionSuccess(bytes32,uint256)",
+          "args": [
+            "0xec8c4b04551f3ff40b6a85d2ef0224f615c086eb"
+          ]
+        }
+      ],
+      "sale_canceled_emitted": true
+    }
+  },
+  "mainnet_after_simulation": {
+    "owner_0041": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+    "museum_safe_nonce": 29
+  },
+  "limits": [
+    "A fork simulation shows that the calls can execute against the Safe configuration at the fork block. It is not a receipt, a gift or an approval.",
+    "Owner reads before and after each receipt, finality and later ownership changes are outside this simulation.",
+    "The Safe configuration can change. Repeat the simulation if the owners, threshold, modules or guard change before a gift vote."
+  ]
+}

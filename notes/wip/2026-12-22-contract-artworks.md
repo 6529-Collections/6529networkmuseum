@@ -72,15 +72,17 @@ decision.
    the owner at a finalized block. Distinguish an artist's retained work
    from one reacquired on the market. Document intervening transfers and
    the donor's authority to give the work. Record title terms separately.
+   Before a gift vote, simulate receipt and an onward transfer from the
+   intended Museum Safe on a fork, using that Safe's own configuration.
+   Record the calls, results and reviewer. Do not ask the Safe to sign a
+   live test. Defer the gift if any required operation is unavailable.
 2. **Before sending instructions.** Confirm the decision and its precise
    scope through the Museum's normal process. Verify the intended Safe,
    chain and sender independently. Review all ways ownership or output
    could change, including administrators, upgrades, delegates, recovery,
    forced sales and dependencies. Check outstanding listings and whether
    they survive transfer. Require cancellation and verify the result.
-   Simulate receipt and an onward transfer from the Safe on a fork.
-   Record the calls, results and reviewer. Do not ask the Safe to sign a
-   live test. Defer the gift if any required operation is unavailable.
+   Repeat the simulation if the Safe configuration changed after the vote.
 3. **At receipt.** Retain a successful finalized transaction and block
    hash. Match the exact emitter, decoded event, prior owner, recipient
    and log index against the approved schedule. Check the owner immediately
@@ -160,7 +162,63 @@ as owner after a [batched transfer](https://etherscan.io/tx/0x4c505d49d376c832a8
 containing `transferOwnership(address)`. Both that Safe and the
 [Museum Safe](https://etherscan.io/address/0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c)
 returned `1.4.1` from `VERSION()` and the same `masterCopy()` address.
-The Museum still needs to simulate receipt and onward transfer with its own configuration.
+That precedent shows a Safe can hold a Face. It does not test the Museum
+Safe. The next section records a simulation with the Museum Safe's own
+configuration.
+
+### Museum Safe fork simulation
+
+On 23 December 2026 the proposer simulated receipt and onward transfer of
+0041 on a local anvil fork of Ethereum mainnet at
+[block 26,692,636](https://etherscan.io/block/26692636), hash
+`0x8b49aa930546181b2ddfccbdc759d345ae905754f437b1194f702d976314e392`.
+The fork reproduced the [Museum Safe](https://etherscan.io/address/0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c)
+as Safe 1.4.1 with five owners and a threshold of three, no modules and no
+guard. Approvals used anvil impersonation of Safe owners on the fork. No
+private key was used, nothing was signed and no transaction reached
+mainnet. Afterwards mainnet still reported the artist as owner of 0041 and
+the Museum Safe nonce as 29.
+
+| Step on the fork | Result |
+| --- | --- |
+| Owner calls `transferOwnership(Museum Safe)` on 0041 | Succeeded. The Museum Safe became owner. `SaleCompleted` was not emitted. |
+| A non-owner calls `transferOwnership` on 0041 | Reverted. Only the owner can transfer. |
+| Museum Safe calls `transferOwnership` through `execTransaction` with 0, 1 or 2 approvals, submitted by a non-owner | Reverted with `GS025`. The Museum Safe remained owner. |
+| The same call with 3 approvals, submitted by a non-owner | Succeeded. `ExecutionSuccess` was emitted and the Safe nonce advanced from 29 to 30. |
+| Owner lists 0041, then transfers it to the Museum Safe | Succeeded. `SaleCanceled` was emitted and the offer became inactive. |
+| Museum Safe lists 0041, then transfers it onward | Succeeded. `SaleCanceled` was emitted and the offer became inactive. |
+
+The [sanitized record](../../evidence/contract-artwork-museum-safe-fork/simulation.json)
+gives the calls, statuses and logs. It records the owner count and
+threshold, not the owner addresses. The
+[simulation scripts](../../evidence/contract-artwork-museum-safe-fork/simulate_museum_safe_fork.py.txt)
+sit beside it. They are stored as `.py.txt` files, following the
+evidence convention for scripts. Copy them to `.py` to run them. They need
+Foundry anvil and an archive RPC, and they are not
+part of CI. This simulation is proposer evidence. It is not a Museum
+review, a receipt or an approval, and it should be repeated if the Safe
+configuration changes before a gift vote.
+
+### Raw receipt checks
+
+The [executable draft](../../tests/test_contract_artwork_profile.py) now
+also reads four retained mainnet receipts from
+[`tests/fixtures/contract-artwork-receipts/`](../../tests/fixtures/contract-artwork-receipts/).
+It decodes the raw logs itself and derives the sale flag from them, so CI
+needs no network.
+
+| Transaction | Work logs decoded | Result |
+| --- | --- | --- |
+| [0041 sale](https://etherscan.io/tx/0x60cdc00c10fcff6114047d79862dd01fb9c8b0e0d760cbfbfe912bb508642375) | `SaleCompleted` at log 187, `OwnershipTransferred` at log 188 | Rejected as a direct gift |
+| [Direct `transferOwnership`](https://etherscan.io/tx/0xbba9a23007a2b45073c4fc7761a9951769528e27524d462695cfa59cbcbc4ad7) | `OwnershipTransferred` at log 149 | Accepted |
+| [Face 439 batched transfer into a Safe](https://etherscan.io/tx/0x4c505d49d376c832a8d87197d90192b360fd1d52cc5643771942f2514ad01782) | `OwnershipTransferred` at log 33, inner `transferOwnership` located | Accepted |
+| [Delegated `buyNow` sale](https://etherscan.io/tx/0x8980fccbb738b5795117367766cc13f21e8cf7552ec97c9c36385d881510a9bc) | `SaleCompleted` at log 191, `OwnershipTransferred` at log 192 | Rejected as a direct gift |
+
+The earlier comparison takes decoded fields, including
+`sale_completed_by_work`, from the reviewer. Given the real `buyNow` call
+it rejects the 0041 sale. If a reviewer assumed `transferOwnership` and
+left the flag false, it would accept the sale. The raw check closes that
+gap by reading log 187.
 
 ## Artist clarification before acceptance
 
