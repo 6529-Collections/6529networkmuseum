@@ -7,6 +7,33 @@ Anyone may inspect this material and propose an improvement.
 Contributions range from a corrected date or stronger citation to new object
 research, visual analysis, preservation evidence, or tooling.
 
+## Contributing inference
+
+Start with [`docs/accession-standard.md`](docs/accession-standard.md).
+
+### Check one public record against its sources
+
+Choose one public object record and one claim, such as a date, edition size or credit.
+Ask an agent to map each occurrence of the claim to a public source. Open the sources
+yourself. Cite the page, section or catalog entry that supports the proposed reading.
+
+For a collection study, divide the records among contributors and use the same evidence
+table. Separate what the source states from your interpretation. Flag conflicting
+accounts and missing evidence. Keep restricted records and unpublished correspondence
+out of prompts and public reports. Preserve attribution and the rights information for
+each source.
+
+You can give an AI agent this starting prompt.
+
+> Check whether a reader can trace a published fact to its source. Identify the relevant
+> source and one counterexample to try. Give me a plan, the expected result and what
+> remains unverified. Use only public material. Do not post, push or take any live
+> action.
+
+Check each suggestion yourself. Share one reproducible example with the revision you
+checked and what you ruled out. Combine duplicate findings before submitting a report.
+Use [SECURITY.md](SECURITY.md) for sensitive reports.
+
 ## Ways to contribute
 
 We welcome pull requests that provide:
