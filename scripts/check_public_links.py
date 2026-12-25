@@ -28,11 +28,21 @@ def github_slug(heading: str) -> str:
 def anchors_for(path: Path) -> set[str]:
     text = without_fenced_code_blocks(path.read_text(encoding="utf-8"))
     anchors = set(ANCHOR_RE.findall(text))
+    # Explicit HTML anchors are independent of GitHub's generated heading IDs.
+    generated: set[str] = set()
+    next_suffix: dict[str, int] = {}
     for line in text.splitlines():
         match = HEADING_RE.match(line)
         if match:
-            anchors.add(github_slug(match.group(1)))
-    return anchors
+            slug = github_slug(match.group(1))
+            candidate = slug
+            suffix = next_suffix.get(slug, 1)
+            while candidate in generated:
+                candidate = f"{slug}-{suffix}"
+                suffix += 1
+            next_suffix[slug] = suffix
+            generated.add(candidate)
+    return anchors | generated
 
 
 def without_fenced_code_blocks(text: str) -> str:
