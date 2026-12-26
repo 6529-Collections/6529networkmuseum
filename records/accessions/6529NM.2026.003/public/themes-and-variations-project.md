@@ -1,6 +1,6 @@
 # *Themes and Variations*
 
-*Themes and Variations* is a 2023 generative project by Vera Molnár in collaboration with Martin Grasser. Its 500 unique outputs begin with the letters N, F, and T. Each token combines the project’s fixed script with its own hash to produce one arrangement of letters, blocks, lines, colour, and texture.
+*Themes and Variations* is a 2023 generative project by Vera Molnár in collaboration with Martin Grasser. Its 500 unique outputs begin with the letters N, F, and T. Each token selects a pre-stored row from a 500-entry table inside the project’s fixed script by token number (token ID modulo 500) to produce one arrangement of letters, blocks, lines, colour, and texture.
 
 ## From drawing to system
 
@@ -14,7 +14,7 @@ The six-by-six grid provides a visible measure. Some outputs hold their letters 
 
 The project’s colour logic also links one output to the next. Sotheby’s describes a rule in which one image’s background colour becomes the following image’s foreground, paired with a complementary colour. The edition can therefore be encountered as a sequence as well as a group of independent works.
 
-Art Blocks records a fixed edition of 500. The project script is stored in eleven on-chain segments. A browser renderer combines that script with each token’s hash to produce the corresponding output. Script, hash, renderer, and image occupy different parts of the work’s technical life and are recorded separately in the Museum’s accession package.
+Art Blocks records a fixed edition of 500. The project script is stored in eleven on-chain segments. Although the contract stores an on-chain token hash for each mint, the script never reads `tokenData.hash`; instead, a browser renderer indexes into a 500-entry lookup table stored in the script by token number (`parseInt(tokenData.tokenId) % 500`) and seeds its pseudorandom generator from that row’s 64-character hex string. Script, on-chain token record, renderer, and image occupy different parts of the work’s technical life and are recorded separately in the Museum’s accession package.
 
 The project was released through Sotheby’s Gen Art, powered by Art Blocks, on 26 July 2023. Sotheby’s showed generative test mints in New York before the release. Glitch Marfa presented the project in its *Every 30 Days* programme in 2024. The Toledo Museum of Art included four privately held outputs in *Infinite Images: The Art of Algorithms* in 2025. These exhibitions concern the project and other outputs; the Museum has found no verified earlier exhibition of #210.
 
