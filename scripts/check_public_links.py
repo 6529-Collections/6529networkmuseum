@@ -74,13 +74,14 @@ def check_links(root: Path = PUBLIC_ROOT) -> list[str]:
     for source in sorted(root.rglob("*.md")):
         text = without_fenced_code_blocks(source.read_text(encoding="utf-8"))
         for raw_target in LINK_RE.findall(text):
-            target = unquote(raw_target.strip("<>"))
+            target = raw_target.strip("<>")
             parsed = urlsplit(target)
             if parsed.scheme or parsed.netloc:
                 continue
             checked += 1
-            fragment = parsed.fragment
-            relative = parsed.path
+            # Decode each component after separating URL delimiters.
+            fragment = unquote(parsed.fragment)
+            relative = unquote(parsed.path)
             destination = source.parent / relative if relative else source
             try:
                 destination = destination.resolve().relative_to(ROOT).as_posix()
