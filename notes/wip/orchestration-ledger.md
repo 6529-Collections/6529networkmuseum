@@ -2,6 +2,10 @@
 
 This append-oriented log preserves work state across task compaction and agent handoff. It is operational memory, not adopted policy.
 
+## 2026-12-27: Mneme Foundation gift to LACMA
+
+Contributor maxand98 submits notes on the Mneme Foundation gift to LACMA announced on 30 November 2026 under `notes/wip/2026-12-27-mneme-lacma-gift-contribution/`. The announcement includes *Themes and Variations*, and the image caption on the Foundation's site names #443. It says Casey Reas is represented by works including works from his *CENTURY*, *Network* and *923 Empty Rooms* series, and names no edition numbers. The notes quote the current text of the *Themes and Variations* project page, the Vera Molnár and Martin Grasser artist studies, and the *CENTURY* and *923 EMPTY ROOMS* project essays, and suggest wording with sources. No Museum record is changed. Maintainers decide what, if anything, moves into the pages.
+
 ## 2026-09-27 — MAX PAIN publication contribution
 
 Contributor reports Shelby's editorial approval and authorizes opening a PR. The approved scribe-pass essay and revised blurb/credits are submitted unchanged under `notes/wip/max-pain-4188-staging/`, with a source chronology and review handoff. No accession identifier or completion gate is invented. Maintainers must confirm accession placement and promote through the Museum publication pipeline; exact media and institutional review remain pending.

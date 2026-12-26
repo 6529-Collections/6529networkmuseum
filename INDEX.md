@@ -243,6 +243,7 @@ Status vocabulary:
 
 | File | Status | Contents |
 |---|---|---|
+| [`notes/wip/2026-12-27-mneme-lacma-gift-contribution/README.md`](notes/wip/2026-12-27-mneme-lacma-gift-contribution/README.md) | community contribution for review | The Mneme Foundation gift to LACMA announced on 30 November 2026: *Themes and Variations* #443, named in the image caption, and Casey Reas works from *CENTURY* and *923 Empty Rooms*, named by series, for the project pages and artist studies |
 | [`notes/wip/2026-12-06-wave-vote-tallies.md`](notes/wip/2026-12-06-wave-vote-tallies.md) | active publication note | The full tally of each Wave-vote decision: every voter, the weight counted, the vote changes, the Wave's rules and totals, from the 6529 API on 6 December 2026 |
 | [`notes/wip/2026-12-06-flash-review-and-squiggle-display.md`](notes/wip/2026-12-06-flash-review-and-squiggle-display.md) | active correction note | The independent flash review of *MAX PAIN*, which sets the animation's cap at 480 CSS pixels, and the Squiggle page's live-work-first display with its how-to text |
 | [`notes/wip/2026-12-06-about-classes-and-links.md`](notes/wip/2026-12-06-about-classes-and-links.md) | active publication note | Each About text's class, adopted outside standards apart from the Museum's own, and links in the Museum's statement |
