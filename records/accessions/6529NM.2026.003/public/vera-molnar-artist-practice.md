@@ -24,7 +24,7 @@ The Museum of Modern Art and the National Gallery of Art hold works from Molnár
 
 *Themes and Variations* is a late project in Molnár’s practice. Drawn studies of the letters N, F, and T supplied its starting forms. The project credits Martin Grasser as collaborating artist and coder. Its system translates those studies into programmable relations among position, scale, weight, repetition, colour, and density.
 
-The project carries Molnár’s method into a browser-rendered generative system. Its fixed script and each token’s hash determine one output within an edition of 500. The edition and token history are recorded on Ethereum; the image appears through software. Across the series, letters remain legible, become geometric structures, dissolve into texture, and return as marks carrying an unstable memory of language.
+The project carries Molnár’s method into a browser-rendered generative system. Its fixed script maps each token number to a pre-stored row in a 500-entry table, seeding the generator from that row rather than from the on-chain token hash, to determine one output within an edition of 500. The edition and token history are recorded on Ethereum; the image appears through software. Across the series, letters remain legible, become geometric structures, dissolve into texture, and return as marks carrying an unstable memory of language.
 
 The 6529 Network Museum holds *Themes and Variations* #210. Its six-by-six field combines cobalt blue and warm white, repeated T forms, a small F, linear scaffolds, and a dense panel of marks. The work gives the Collection a late example of Molnár’s sustained inquiry into how rules generate difference.
 
