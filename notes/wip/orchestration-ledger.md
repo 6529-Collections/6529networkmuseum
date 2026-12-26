@@ -2,6 +2,10 @@
 
 This append-oriented log preserves work state across task compaction and agent handoff. It is operational memory, not adopted policy.
 
+## 2026-12-14: Chromie Squiggle script notes and display and custody projects
+
+Contributor maxand98 (ab5d.xyz) submits notes for the Chromie Squiggle study and series essay under `notes/wip/2026-12-14-chromie-squiggle-contribution/`: six script notes checked against the stored script and Art Blocks' features for all 10,000 tokens, SquiggleDAO's Display Station and Artist Box, a sourced chronology and a rights note. No Museum record is changed. Maintainers decide what, if anything, moves into the study or the essay; the comparison token #1739 is held by ab5d.xyz and is not offered to the Museum.
+
 ## 2026-09-27 — MAX PAIN publication contribution
 
 Contributor reports Shelby's editorial approval and authorizes opening a PR. The approved scribe-pass essay and revised blurb/credits are submitted unchanged under `notes/wip/max-pain-4188-staging/`, with a source chronology and review handoff. No accession identifier or completion gate is invented. Maintainers must confirm accession placement and promote through the Museum publication pipeline; exact media and institutional review remain pending.
