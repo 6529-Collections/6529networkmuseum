@@ -20480,8 +20480,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/essays/public/the-collection-in-museum-standards.md",
-      "sha256": "sha256:71643ddd0973fd11f6121b8042fe9748bb79ddcab7ec3f369e393f6e763e923e",
-      "size": 21807
+      "sha256": "sha256:86b9c15da6a58a17612a9d49f8a13896c6370060c5d1712aa35d129ac5af5c8e",
+      "size": 22383
     },
     {
       "byte_mode": "lf-normalized",
@@ -22339,11 +22339,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x280bb9dc1264a3be11e748dfa3d459c7a948ff3c5fa7f597fddd6aa8cc1d9f8d"
+        "digest": "0xbc1c16e0ea1ce467692d2a976f6ba5409584d022d9b04899e8742c54770dbff4"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:395fad6d42efec5752419a62f159d150a7ba7469c3b731b71d4769347eee03dd",
-      "size": 18300559
+      "sha256": "sha256:8e6366072e78a590c2c47f73d143eadd794f37ae772b368f6a358bcd9f93104b",
+      "size": 18301137
     },
     {
       "byte_mode": "lf-normalized",
@@ -39713,9 +39713,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xca38d14107ddcb3b5022631743c28dc0944c8c43c47ffab1497bf08a74d2be37"
+    "digest": "0xdadc955a368facdcc066056fa0b650a310b81b93af752acb5a5d03e6af447ef4"
   },
-  "manifest_sha256": "sha256:b2777c25be07120174b8bd8304fd833630a05ba434814a6054836876ca448e73",
+  "manifest_sha256": "sha256:2803e146a665d39656b3851b46aa2885fa2601fd1d9f230d514bc0ea27b91c5b",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
