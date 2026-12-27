@@ -1,6 +1,6 @@
 # Terraforms Binary and Meadow acquisition lot submission
 
-Status: documentation in progress, and the Museum has not yet reviewed it. SonOfLasG proposed the purchase, funded it from the artist proceeds of Meme Card #582, *Character Set*, wrote the essay and submits it, as the proposal's purchasing agent, on 13 December 2026.
+Status: submitted for Museum review. [david-6529](https://github.com/6529-Collections/6529networkmuseum/pull/149#issuecomment-8079479935) checked the metadata for all eight parcels at revision `b9416cf1`. SonOfLasG proposed the purchase, funded it from the artist proceeds of Meme Card #582, *Character Set*, wrote the essay and submits it, as the proposal's purchasing agent, on 13 December 2026.
 
 - [Acquisition essay](public/acquisition-essay.md)
 - [Object schedule](public/object-schedule.md)
@@ -15,6 +15,9 @@ Points for the Museum to determine:
 - The adopted proposal named one Antenna-on parcel as an optional addition; two were bought from the surplus. The Museum is asked to record how it treats the second.
 - #5013 and #3006 are drawn by an upgradeable version 2.0 renderer whose owner can change its implementation. The Museum is asked to record the renderer as it stood at accession and to decide whether to keep it.
 - #4287's Hyper chroma changes colour faster than three changes a second. A flash measurement is needed before it is shown large.
-- The version 2.0 token-URI contract, in the implementation examined on 11 December 2026, schedules a switch of the animation address of #5013 and #3006 at 17 December 2026, 19:04:09 UTC.
 
-All parcel readings are pinned to Ethereum block 26,606,736 (11 December 2026), with the surplus transfer and one re-read of #2740 on 12 December 2026. The essay is the contributor's interpretation and makes no Museum determination. The 453-file evidence capture, with a SHA-256 manifest, is not included in this pull request and is available on request. No media bytes are included.
+## Follow-up on 27 December 2026
+
+The [16 December upgrades and subsequent checks](public/source-and-chronology.md) explain why #5013 and #3006 still pointed to the Mathcastles website on 27 December. Version 2.1 moves the automatic change to embedded animation from December 2026 to December 2071. A separate upgrade moves renderer 1's automatic lock to 17 December 2031.
+
+The original parcel readings are pinned to Ethereum block 26,606,736 (11 December 2026), with the surplus transfer and one re-read of #2740 on 12 December 2026. The essay is the contributor's interpretation and makes no Museum determination. The 453-file evidence capture, with a SHA-256 manifest, is not included in this pull request and is available on request. No media bytes are included.
