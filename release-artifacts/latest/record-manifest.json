@@ -98,8 +98,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:038946d8ed0624e19868f157cdee59d3b12e472ee129a92f2c5dd8015d5ab43b",
-      "size": 124389
+      "sha256": "sha256:0552a1443f30dd2323f2b27b101f6053801dd0a801fabc34fca5b027fb55ddd1",
+      "size": 124769
     },
     {
       "byte_mode": "lf-normalized",
@@ -4778,8 +4778,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.003/public/6529NM.2026.003.01.md",
-      "sha256": "sha256:27d5da0389cc84a2a65414fb2787f02d886f38f3511ad2979db0ee773303b883",
-      "size": 2537
+      "sha256": "sha256:030cc7e7f9fa0c8f6e60166b9c511943dff6f8649a55fcfa70b50184b6e1e9f3",
+      "size": 2604
     },
     {
       "byte_mode": "lf-normalized",
@@ -4831,14 +4831,14 @@
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.003/public/themes-and-variations-project.md",
-      "sha256": "sha256:f32f2af308e9134d0e12fe3543755c0dd43e2c0b40f4fa5ad66f1213b733b5eb",
-      "size": 4387
+      "sha256": "sha256:810b15af9e57e7b44db689c47e29d51f9f839c42cd6f103a46ab68eb9ba13fe1",
+      "size": 5133
     },
     {
       "byte_mode": "lf-normalized",
       "path": "records/accessions/6529NM.2026.003/public/vera-molnar-artist-practice.md",
-      "sha256": "sha256:e63fb903f16073606edd1e499fa8db83d5c98412c2688e1a8349a764b2be0dba",
-      "size": 5333
+      "sha256": "sha256:0212a7f4ffe40abe3b09a78da6ea3f29d060648838122482b9ca0f86dbc2f7d7",
+      "size": 5455
     },
     {
       "byte_mode": "lf-normalized",
@@ -22339,11 +22339,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x280bb9dc1264a3be11e748dfa3d459c7a948ff3c5fa7f597fddd6aa8cc1d9f8d"
+        "digest": "0x48c82d2b01b699ccc8ed2d26622c1d3cc911d9b2e69437e8f4607259edcd3c40"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:395fad6d42efec5752419a62f159d150a7ba7469c3b731b71d4769347eee03dd",
-      "size": 18300559
+      "sha256": "sha256:f259374bae62d6441652e4e63d67065b91c3fef53f0c2f833991ee921eb077d2",
+      "size": 18301494
     },
     {
       "byte_mode": "lf-normalized",
@@ -39713,9 +39713,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x185f865dfcbf548335a0d01ffd09ea8120955df9666954de765bc08bc0aceaca"
+    "digest": "0x9db5ec1176716984c02910f163570e71e235d626931755e816cdb69351cd2422"
   },
-  "manifest_sha256": "sha256:0ba82077d38caefdccdce8e6bb6d50d27173584344692ae27f33b41e898e2be6",
+  "manifest_sha256": "sha256:1b3c28c87cb797910b187e2b217619f6788d52f22b5c2a75b0adb6c184bbd25a",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

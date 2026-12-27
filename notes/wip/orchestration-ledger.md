@@ -2,6 +2,10 @@
 
 This append-oriented log preserves work state across task compaction and agent handoff. It is operational memory, not adopted policy.
 
+## 2026-12-27: *Themes and Variations* #210 archived script notes and token-hash correction
+
+Contributor maxand98 submits `notes/wip/2026-12-27-themes-and-variations-script-notes/` documenting static and runtime verification of the 11-segment archived script (`evidence/vera-molnar-210-technical/derived/scripts/`, SHA-256 `d7799751c1017efe9de352cd73c969893fd7757fc9e58d468ebe9c2b1a9f3f42`) and surgical factual corrections to the three living accession public pages in `records/accessions/6529NM.2026.003/public/` that stated the token hash determines the output. Historical proposed-gift records in `records/proposed-gifts/6529NM-PG-2026-002/` are left untouched.
+
 ## 2026-09-27 — MAX PAIN publication contribution
 
 Contributor reports Shelby's editorial approval and authorizes opening a PR. The approved scribe-pass essay and revised blurb/credits are submitted unchanged under `notes/wip/max-pain-4188-staging/`, with a source chronology and review handoff. No accession identifier or completion gate is invented. Maintainers must confirm accession placement and promote through the Museum publication pipeline; exact media and institutional review remain pending.
