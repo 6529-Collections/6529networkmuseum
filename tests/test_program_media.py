@@ -14,6 +14,7 @@ TESTS_DIR = Path(__file__).resolve().parent
 REPO_ROOT = TESTS_DIR.parent
 sys.path.append(str(REPO_ROOT / "scripts"))
 
+import generate_chromie_squiggle_6529_media as squiggle  # noqa: E402
 import generate_program_media as media  # noqa: E402
 
 
@@ -96,11 +97,11 @@ class ProgramMediaTests(unittest.TestCase):
         stack.enter_context(patch.object(media, "EXPECTED_OUTCOME_COUNT", 1))
         return stack
 
-    def generate(self) -> dict[str, object]:
+    def generate(self, constructed_at: str = "2026-08-04T00:00:01Z") -> dict[str, object]:
         return media.generate_manifest(
             self.source_root,
             "2026-08-04T00:00:00Z",
-            "2026-08-04T00:00:01Z",
+            constructed_at,
             "codex-task:test-constructor",
             "test:reviewed-display-authority",
         )
@@ -127,6 +128,41 @@ class ProgramMediaTests(unittest.TestCase):
         self.assertEqual(first_bytes, second_bytes)
         self.assertEqual(3, count)
         self.assertGreater(total_bytes, 0)
+
+    def test_encoder_is_bound_to_the_original_generation(self) -> None:
+        with self.patched_paths():
+            manifest = self.generate()
+            self.assertEqual(manifest["transform"]["implementation"], f"Pillow {Image.__version__}")
+            manifest["transform"]["implementation"] = "Pillow 12.3.0"
+            self.write_manifest(manifest)
+            with self.assertRaisesRegex(media.ProgramMediaError, "its encoder"):
+                media.verify_manifest()
+
+    def test_historical_replay_requires_the_original_derivatives(self) -> None:
+        original = media.load_json(media.MANIFEST_PATH)
+        self.assertEqual("Pillow 12.3.0", media.encoder_for(original["generated_at"], original["items"]))
+        with self.patched_paths():
+            with self.assertRaisesRegex(media.ProgramMediaError, "August receipt"):
+                self.generate(media.ORIGINAL_GENERATION)
+            self.assertFalse(self.manifest_path.exists())
+            manifest = self.generate()
+            manifest["generated_at"] = media.ORIGINAL_GENERATION
+            manifest["transform"]["implementation"] = "Pillow 12.3.0"
+            self.write_manifest(manifest)
+            with self.assertRaisesRegex(media.ProgramMediaError, "August receipt"):
+                media.verify_manifest()
+
+    def test_unpinned_verifier_is_rejected(self) -> None:
+        with self.patched_paths():
+            self.write_manifest(self.generate())
+            with patch.object(Image, "__version__", "0.0.0"):
+                with self.assertRaisesRegex(media.ProgramMediaError, "requirements-dev"):
+                    media.verify_manifest()
+
+    def test_unavailable_runtime_lock_is_a_media_error(self) -> None:
+        with patch.object(media, "VERIFIER_PINS", self.root / "missing.txt"):
+            with self.assertRaisesRegex(media.ProgramMediaError, "cannot read.*lockfile"):
+                media.encoder_for("2026-08-04T00:00:01Z", [])
 
     def test_srgb_profile_is_fixed_and_hash_bound(self) -> None:
         first_profile, first_bytes = media.fixed_srgb_profile()
@@ -228,6 +264,20 @@ class ProgramMediaTests(unittest.TestCase):
                     media.ProgramMediaError, "public widths"
                 ):
                     self.generate()
+
+
+class SquiggleReceiptTests(unittest.TestCase):
+    def test_replay_matches_the_three_original_hashes(self) -> None:
+        manifest, files = squiggle.generate()
+        derivatives = manifest["items"][0]["presentation"]["derivatives"]
+        self.assertEqual(squiggle.ORIGINAL_DERIVATIVES, {row["width"]: row["sha256"] for row in derivatives})
+        for row in derivatives:
+            self.assertEqual(row["sha256"], media.sha256_bytes(files[row["repository_path"]]))
+
+    def test_changed_derivative_cannot_reuse_the_receipt(self) -> None:
+        with patch.dict(squiggle.ORIGINAL_DERIVATIVES, {640: "sha256:" + "0" * 64}):
+            with self.assertRaisesRegex(squiggle.SquiggleMediaError, "640px derivative"):
+                squiggle.generate()
 
 
 if __name__ == "__main__":

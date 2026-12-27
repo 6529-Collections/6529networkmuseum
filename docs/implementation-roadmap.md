@@ -1088,3 +1088,7 @@ gains its version 3. It names the treasury, its 1,250,000 $RAW at RAW's
 founding and its 189.23 of the 446.28 ETH paid out. It adds the chain's facts of
 14 and 15 October 2021 to the open point on the 253 ETH. The object entries do not
 change: the register is the same at both commits.
+
+## 16 December 2026 • Registry publication
+
+Prepare a single second release against the first sealed catalogue. See the [publication ledger](../notes/wip/orchestration-ledger.md#16-december-2026--combined-second-release) for its scope and remaining checks.

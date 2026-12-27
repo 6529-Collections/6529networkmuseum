@@ -17,6 +17,10 @@ from typing import Any
 from PIL import Image, ImageCms, ImageOps
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+VERIFIER_PINS = REPO_ROOT / "requirements-dev.txt"
+ORIGINAL_ENCODER = "Pillow 12.3.0"
+ORIGINAL_GENERATION = "2026-08-11T22:44:52.647Z"
+ORIGINAL_DERIVATIVES = "sha256:e359e88792751d3b45cb136a27d97299ccfb5b738a5db2eabac8c4ee1769ab42"
 PROGRAM_ID = "6529NM-AP-01"
 OUTCOME_ROOT = REPO_ROOT / "records" / "programs" / PROGRAM_ID / "outcomes"
 SELECTED_WORKS_PATH = REPO_ROOT / "records" / "programs" / PROGRAM_ID / "selected-works.json"
@@ -246,7 +250,9 @@ def webp_bytes(image: Image.Image, width: int, output_icc: bytes) -> tuple[bytes
     resized = image.resize(
         (width, height),
         resample=Image.Resampling.LANCZOS,
-        reducing_gap=3.0,
+        # Pillow 12 resized premultiplied alpha in one pass. Pillow 13 forwards
+        # reducing_gap on that path, changing the 640px MAX PAIN poster.
+        reducing_gap=None if image.mode in ("RGBA", "LA") else 3.0,
     )
     output = io.BytesIO()
     resized.save(
@@ -360,6 +366,28 @@ def generate_item(
     }
 
 
+def encoder_for(generated_at: str, items: list[dict[str, Any]]) -> str:
+    try:
+        lines = VERIFIER_PINS.read_text(encoding="utf-8").splitlines()
+    except (OSError, UnicodeError) as exc:
+        raise ProgramMediaError("cannot read the requirements-dev.txt lockfile") from exc
+    pins = [line.split()[0].casefold() for line in lines if line.casefold().startswith("pillow==")]
+    if pins != [f"pillow=={Image.__version__}".casefold()]:
+        raise ProgramMediaError("the Pillow runtime does not match requirements-dev.txt")
+    if generated_at != ORIGINAL_GENERATION:
+        return f"Pillow {Image.__version__}"
+
+    # Only an exact replay of the 44 August derivatives can retain the historical encoder.
+    pairs = sorted(
+        (derivative["repository_path"], derivative["sha256"])
+        for item in items
+        for derivative in item["presentation"]["derivatives"]
+    )
+    if sha256_bytes(json.dumps(pairs, separators=(",", ":")).encode("utf-8")) != ORIGINAL_DERIVATIVES:
+        raise ProgramMediaError("the derivatives differ from the August receipt")
+    return ORIGINAL_ENCODER
+
+
 def generate_manifest(
     source_dir: Path,
     source_observed_at: str,
@@ -406,7 +434,7 @@ def generate_manifest(
         "source_observed_at": source_observed_at,
         "transform": {
             "profile": TRANSFORM_PROFILE,
-            "implementation": f"Pillow {Image.__version__}",
+            "implementation": encoder_for(constructed_at, items),
             "format": "image/webp",
             "quality": QUALITY,
             "method": METHOD,
@@ -553,8 +581,6 @@ def verify_manifest() -> tuple[int, int]:
     transform = manifest.get("transform")
     if not isinstance(transform, dict) or transform.get("profile") != TRANSFORM_PROFILE:
         raise ProgramMediaError("media manifest transform profile does not match the implementation")
-    if transform.get("implementation") != f"Pillow {Image.__version__}":
-        raise ProgramMediaError("media manifest Pillow version does not match the pinned runtime")
     if transform.get("icc_profile_sha256") != SRGB_ICC_SHA256:
         raise ProgramMediaError("media manifest sRGB ICC profile hash does not match")
     delivery = manifest.get("delivery")
@@ -653,6 +679,9 @@ def verify_manifest() -> tuple[int, int]:
         missing = sorted(declared_paths - actual_paths)
         extra = sorted(actual_paths - declared_paths)
         raise ProgramMediaError(f"derivative inventory is not closed; missing={missing}, extra={extra}")
+    generated_at = require_string(manifest.get("generated_at"), "generated_at")
+    if transform.get("implementation") != encoder_for(generated_at, items):
+        raise ProgramMediaError("media manifest Pillow version does not match its encoder")
     verify_public_presentation(manifest)
     return len(declared_paths), total_bytes
 

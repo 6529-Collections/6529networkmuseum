@@ -1,0 +1,54 @@
+{
+ "terms": {
+  "300411308": {
+   "uri": "http://vocab.getty.edu/aat/300411308",
+   "label": "lots (object groupings)",
+   "broader": "<object groupings by general context>",
+   "scope_note": "Groupings into which items are divided to be sold or for another purpose.",
+   "wikidata": [],
+   "confirmed": true,
+   "checked_at": "2026-11-29T14:11:36Z",
+   "source": "http://vocab.getty.edu/sparql"
+  },
+  "300027349": {
+   "uri": "http://vocab.getty.edu/aat/300027349",
+   "label": "series (object groupings)",
+   "broader": "<object groupings by general context>",
+   "scope_note": "A conceptual grouping of visual arts works, literary works, or performance art created in succession by the same author, artist, or studio and intended by the creator(s) to be seen together or in succession as a cycle of works. Works in a series typically share the same or related subjects, the same or similar media, or other characteristics, but their defining characteristic is that they were intended to be conceptually related as a series. Individual items in a series may be cataloged separately and linked to the series. ",
+   "wikidata": [
+    {
+     "item": "http://www.wikidata.org/entity/Q3511132",
+     "label": "series"
+    }
+   ],
+   "confirmed": true,
+   "checked_at": "2026-11-29T14:11:37Z",
+   "source": "http://vocab.getty.edu/sparql"
+  },
+  "300417637": {
+   "uri": "http://vocab.getty.edu/aat/300417637",
+   "label": "gift (method of acquisition)",
+   "broader": "methods of acquisition",
+   "scope_note": "General term for the method of acquiring property through transference by one person or institution to another person or institution, voluntarily and without any payment required.",
+   "wikidata": [
+    {
+     "item": "http://www.wikidata.org/entity/Q184303",
+     "label": "gift"
+    }
+   ],
+   "confirmed": true,
+   "checked_at": "2026-11-29T14:11:37Z",
+   "source": "http://vocab.getty.edu/sparql"
+  },
+  "300417642": {
+   "uri": "http://vocab.getty.edu/aat/300417642",
+   "label": "purchase (method of acquisition)",
+   "broader": "methods of acquisition",
+   "scope_note": "Method of acquiring property by payment of funds.",
+   "wikidata": [],
+   "confirmed": true,
+   "checked_at": "2026-11-29T14:11:37Z",
+   "source": "http://vocab.getty.edu/sparql"
+  }
+ }
+}

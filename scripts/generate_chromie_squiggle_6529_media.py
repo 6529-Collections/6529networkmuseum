@@ -46,6 +46,12 @@ TRANSFORM_PROFILE = "6529NM_WEB_PRESENTATION_WEBP_V2_Q82_M6_FIXED_ICC"
 CACHE_CONTROL = "public, max-age=31536000, immutable"
 RFC3339_UTC = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z$")
 GENERATED_AT = "2026-11-29T15:00:00Z"
+# This fixed November receipt cannot describe new bytes. Fail if any derivative changes.
+ORIGINAL_DERIVATIVES = {
+    640: "sha256:245c02e4ba34e2ecc71d8524efb09798238943f27d6d9be671ce58244bc28de4",
+    1280: "sha256:5747f0e5d49ff377a25e0bd458440c35d626b788feaa247e7da122714b32f9b1",
+    2400: "sha256:48d5cca16f21250b5c8b61dfaf77c92867fe0b0215cf60db0b4d242eae2a8cb6",
+}
 ACTOR_ID = "claude-code-task:chromie-squiggle-6529-accession-2026-11-29"
 DISPLAY_AUTHORITY_ID = "6529NM.2026.006.DISPLAY-01"
 DISPLAY_AUTHORITY_PATH = "records/accessions/6529NM.2026.006/public/web-presentation-authority.md"
@@ -138,6 +144,9 @@ def generate() -> tuple[dict[str, Any], dict[str, bytes]]:
             raise SquiggleMediaError("official still geometry mismatch")
         for width in WIDTHS:
             payload, height = transform.webp_bytes(normalized, width, output_icc)
+            checksum = transform.sha256_bytes(payload)
+            if checksum != ORIGINAL_DERIVATIVES[width]:
+                raise SquiggleMediaError(f"the {width}px derivative differs from the November receipt")
             relative = derivative_relative(digest, width)
             files[relative] = payload
             derivatives.append(
@@ -145,7 +154,7 @@ def generate() -> tuple[dict[str, Any], dict[str, bytes]]:
                     "width": width,
                     "height": height,
                     "mime_type": "image/webp",
-                    "sha256": transform.sha256_bytes(payload),
+                    "sha256": checksum,
                     "byte_size": len(payload),
                     "repository_path": relative,
                     "url": f"{CDN_BASE}/{CDN_PREFIX}/{WORK_ENTITY_ID}/{digest}/{TRANSFORM_PATH}/{width}.webp",
@@ -166,7 +175,7 @@ def generate() -> tuple[dict[str, Any], dict[str, bytes]]:
         "generated_at": GENERATED_AT,
         "transform": {
             "profile": TRANSFORM_PROFILE,
-            "implementation": f"Pillow {Image.__version__}",
+            "implementation": "Pillow 12.3.0",
             "format": "image/webp",
             "quality": 82,
             "method": 6,

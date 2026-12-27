@@ -5,7 +5,7 @@
     "subjectId": "0x573b00c20260bf83f142dea180019bd3e9af2c23c6490c0016180347dfae6291",
     "contentHash": {
       "algorithm": 1,
-      "digest": "0xcd5c6d967df889a4954d7b3f5e55e34ce2be005ce95cb28fae95eae82a860a84",
+      "digest": "0xf2bfd6609cb81c94706e4f656acf435b9788f83458fc01133e5563fd1af95ac9",
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044"
     },
     "uri": "https://6529networkmuseum.org/records/accessions/6529NM.2026.002/objects/6529NM.2026.002.01.json",
@@ -42,11 +42,13 @@
       "custody_account": "eip155:1:0xbecfa2ba5a782d11e1a0e821e8f2e30b6684178c",
       "custody_status": "verified",
       "custody_verified_at": "2026-08-12T22:24:36.387Z",
-      "custody_block": 25741809
+      "custody_block": 25741809,
+      "metadata_uri": "https://arweave.net/fHJAhfhIB7wTpz0my7K9-b9mWDq-fpk5Yr57gqsf_pM",
+      "metadata_sha256": "sha256:b1c52d7cfa7ac198c08051d91a3a2e62d9260dbacbafdc7a4fd71cce0d311178"
     },
     "claims": {
       "artist_statement": "The source record identifies the photograph as a work by David Seymour.",
-      "documented_fact": "The source record identifies the title, date, and place as Patrolling the border between the Negev Desert and Jordan, 1952, Negev.",
+      "documented_fact": "The title is the caption in the token metadata's description, \"Patrolling the border between the Negev Desert and Jordan\". The metadata names the token \"Magnum 75 #127 by David Seymour. Israel. 1952\". The source record gives the date as 1952 and the place as Negev.",
       "evidence_class": "B",
       "museum_interpretation": "The Museum presents this photograph within Conflict at Its Edges, a five-work group concerned with documentary evidence and its edges.",
       "technical_observation": "The ERC-721 identity, transfer receipt, and finalized ownerOf observation are recorded separately from interpretation."
@@ -126,7 +128,7 @@
     },
     "object_id": "6529NM.2026.002.01",
     "observed_at": "2026-08-12T22:24:36.387Z",
-    "payload_sha256": "sha256:57e57af7ec175d8f3c28f73a7cb9d539b456be7ee63f48f99f2dd066b8e0f142",
+    "payload_sha256": "sha256:501bb40f50d0611eadb554106f05281c462ffe2b20923ca097016d8829de3714",
     "preservation": {
       "status": "in_progress",
       "package_uri": "https://arweave.net/VE0zO2N1zVTsbEUHdUFazEgvuMbmVOi6OfaWfQOWkaM",
@@ -278,6 +280,15 @@
     ],
     "visibility": "public",
     "visual_observation_record": "6529NM.2026.002.VO-01",
-    "state_history_semantics": "The source proposal, token delivery, and Museum accession are recorded as separate historical states. The common finalized observation confirms current custody; it does not replace the institutional accession decision."
+    "state_history_semantics": "The source proposal, token delivery, and Museum accession are recorded as separate historical states. The common finalized observation confirms current custody; it does not replace the institutional accession decision.",
+    "metadata_snapshot": {
+      "fixity_scope": "The token's metadata document as served from Arweave, byte for byte.",
+      "keccak256": "0x095f00ddd0e40055b972351b9363d5c278594a7e20be2c184b9b92245698c526",
+      "metadata_token_name": "Magnum 75 #127 by David Seymour. Israel. 1952",
+      "observed_at": "2026-12-15T11:31:42.640Z",
+      "raw_capture_path": "evidence/magnum-75-metadata/raw/metadata/sha256-b1c52d7cfa7ac198c08051d91a3a2e62d9260dbacbafdc7a4fd71cce0d311178.json",
+      "raw_capture_sha256": "sha256:b1c52d7cfa7ac198c08051d91a3a2e62d9260dbacbafdc7a4fd71cce0d311178",
+      "sha256": "sha256:b1c52d7cfa7ac198c08051d91a3a2e62d9260dbacbafdc7a4fd71cce0d311178"
+    }
   }
 }

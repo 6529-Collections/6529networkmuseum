@@ -5,7 +5,7 @@ reviewKinds:
   # App Runner production catalog eefe911e-202606222152 rejected
   # stream-contracts, so it stays out of this set until a reviewed change
   # restores it; Stream routing remains documented below. The deployed image
-  # d280fc6f (6529reviewbot #436) admits language.
+  # d280fc6f (6529-reviewbot #436) admits language.
   allowed: [general, followup, security, deploy-actions, media-external, privacy-evidence, glm-swarm, language]
   initial: [general, security, privacy-evidence, glm-swarm, language]
   followup: [followup]
@@ -24,7 +24,7 @@ admission:
   draftPrMode: allow
   trustedPermission: write
   trustedUsers: []
-  trustedTeams: [6529seize-maintainers]
+  trustedTeams: [6529-maintainers]
   trustedOrganizations: [6529-Collections]
   denyUsers: []
 

@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x73195bdc6fbd9cb792261a8761e3c822adcdecf8cb535a704cd748bacd6349ed"
+      "digest": "0xbf08cec0c59cf50e892bfc0fb374a47afec236d9fde4bd7ec606b56fb92558ed"
     },
     "effectiveAt": 1795964400,
     "recordType": "WORK_DESCRIPTION",
@@ -42,7 +42,7 @@
       "custody_verified_at": "2026-11-29T13:27:39.859Z",
       "generator_uri": "https://generator.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
       "metadata_sha256": "sha256:3119af011b109b502d1fb1f7d5976110ad2dab3f66c6255cda5c5a866ed04e3e",
-      "metadata_uri": "https://token.artblocks.io/1/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a/6529",
+      "metadata_uri": "https://api.artblocks.io/token/6529",
       "mint_transaction": "0x321dd57f1ac6f1ba32c997fe153bbc05523cc41b6f019f41fefe7ef33c850853",
       "project_artist_address": "0xf3860788d1597cecf938424baabe976fac87dc26",
       "raw_art_blocks": {
@@ -87,7 +87,7 @@
     "medium": "Interactive generative script (JavaScript with p5.js 1.0.0) and token hash, stored on Ethereum and drawn live in a browser; ERC-721 token",
     "object_id": "6529NM.2026.006.01",
     "observed_at": "2026-11-29T15:00:00Z",
-    "payload_sha256": "sha256:4c398cfe881824053c6b4c082a39ec22d360f1c39342af79bdd2fb38cbe1c8f0",
+    "payload_sha256": "sha256:7110375d066824f6cc89a849b83399739758592fc873fc04b24fa2bdc692a14b",
     "preservation": {
       "fixity_sha256": "sha256:7b061295306a2045d22885b0d20095d7867762d866d99e26bcd7b52719138113",
       "observed_at": "2026-11-29T15:00:00Z",

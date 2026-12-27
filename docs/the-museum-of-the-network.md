@@ -1,6 +1,6 @@
 # The museum of the network
 
-The 6529 Network Museum is a museum with no single point of failure. The 6529 Network chooses its works, pays for them and holds them, and the Museum lives on Ethereum, where any website or app can read it, show it and check it.
+The 6529 Network Museum is a museum with no single point of failure. The 6529 Network chooses its works, whether they are given or bought. The Museum holds them for the network and lives on Ethereum, where any website or app can read it, show it and check it.
 
 Every museum in history has had an owner. This one has a network.
 
@@ -28,7 +28,7 @@ The Museum takes gifts, as any museum does. It also buys what the network choose
 
 The point is not only that a network can buy art. It is that a network can run a transparent cultural machine: propose a curatorial frame, fund it through a Meme Card, invite artists, vote, acquire, document and preserve. Minters fund the acquisitions and keep an edition that records their patronage, artists sell on transparent terms, the Collection gains permanent works, and the public gains documented culture.
 
-## Held for the network, forever
+## Held for the network
 
 The works are held at the Museum's own address on Ethereum. The Museum keeps what it accessions: it does not sell works for financial return, it is not an investment, and no member owns a share of the Collection.
 
@@ -44,7 +44,7 @@ A museum should not merely accumulate works. It should make their meaning legibl
 
 The Museum is not a website. Its catalogue, decisions, provenance and essays are records on 6529 Provenance, a registry on Ethereum, and its images and texts are stored on IPFS. Once a record is published, the network holds it. A correction adds a new version and never erases the old one.
 
-Today the registry runs on Sepolia, Ethereum's test network, and the Museum is preparing to move to Ethereum mainnet.
+The Museum's record has been on Ethereum's main network since 11 December 2026.
 
 ## Any front door
 

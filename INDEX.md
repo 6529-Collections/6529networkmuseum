@@ -225,7 +225,7 @@ Status vocabulary:
 | [`docs/curatorial-publication-standard.md`](docs/curatorial-publication-standard.md) | active scholarship and editorial standard | Arguments, close looking, evidence, publication layers, digital-art research, attribution, technical case writing, publication genres, uncertainty states, notes, and acceptance tests; prose-style rules removed 2026-12-04 |
 | [`docs/digital-art-stewardship-standard.md`](docs/digital-art-stewardship-standard.md) | working standard | Evidence contract for digital-work identity, components, artist documentation, manifestations, technical events, preservation packages, reproducibility, service exit, and access tiers |
 | [`docs/open-museum.md`](docs/open-museum.md) | working public operating statement | Public, cloneable, group-editable repository phase; reviewed contribution model; separation of durable record and replaceable display |
-| [`docs/onchain-transition.md`](docs/onchain-transition.md) | superseded plan with a status note of 6 December 2026 | The August 2026 plan for a contract of the Museum's own, which 6529 Provenance superseded; the release manifest format as generated today |
+| [`docs/onchain-transition.md`](docs/onchain-transition.md) | superseded plan with a status note of 12 December 2026 | The August 2026 plan for a contract of the Museum's own, which 6529 Provenance superseded; the release manifest format as generated today |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | active contributor guide | Contribution types, evidence and correction rules, repository map, validation commands, review path, public/restricted boundary, and migration context |
 | [`RIGHTS.md`](RIGHTS.md) | active repository rights map | CC0 default for Museum-authored public material; display of every work the Museum holds (`6529NM-COLLECTION-DISPLAY-01`); exclusions for artworks, media, evidence, and other third-party material; contribution terms |
 | [`docs/onchain-design.md`](docs/onchain-design.md) | superseded, never deployed | Requirements of the August 2026 plan for a contract of the Museum's own |
@@ -459,3 +459,5 @@ Before ending a substantive design or research turn:
 
 - 5 November: Salgado copy approved and staging/production requested; additional catalogue metadata renewal awaits explicit approval. [Status](notes/wip/2026-11-05-salgado-normal-pages.md).
 - 29 November: Salgado lot renumbered 6529NM.2026.004 → 6529NM.2026.005 in order of custody receipt; custody re-observed, Wave decision time read back, title now also rests on the donor's deed of gift; second-person review open. [Record](notes/wip/2026-11-29-salgado-lot-renumbering.md).
+
+- 16 December 2026. [Combined second release of the Museum registry](notes/wip/orchestration-ledger.md#16-december-2026--combined-second-release).

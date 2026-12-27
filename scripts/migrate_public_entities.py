@@ -281,6 +281,10 @@ SQUIGGLE_LIVE_ALT = (
 # RESEARCH_PUBLICATION of its own. RP-0004 stays reserved by the Salgado module.
 STANDARDS_ESSAY_CONSTRUCTOR_ID = "claude-code-task:museum-standards-essay-2026-11-29"
 STANDARDS_ESSAY_AT = "2026-11-29T19:18:45Z"
+# Version 1.1.0 of the essay, committed at 1a187c03. The entity describes this
+# version, so its observation and evidence carry this time; its construction
+# and publication_date keep 29 November.
+STANDARDS_ESSAY_REVISED_AT = "2026-12-12T11:06:18Z"
 STANDARDS_ESSAY_SLUG = "the-collection-in-museum-standards"
 STANDARDS_ESSAY_TITLE = "The Collection in Museum Standards"
 STANDARDS_ESSAY_PATH = f"records/essays/public/{STANDARDS_ESSAY_SLUG}.md"
@@ -2686,9 +2690,9 @@ def build_records(
         relation_number += 1
     standards_essay = fixed_id("RESEARCH_PUBLICATION", STANDARDS_ESSAY_SLUG)
     standards_essay_subjects = [collection, "6529NM-W-0024", "6529NM-W-0001", "6529NM-ART-0017", casey_artist, magnum_org]
-    standards_essay_evidence = [evidence("Published essay", STANDARDS_ESSAY_PATH, STANDARDS_ESSAY_AT, "E")]
-    add_entity(standards_essay, "RESEARCH_PUBLICATION", STANDARDS_ESSAY_TITLE, STANDARDS_ESSAY_SLUG, f"/museum/network/research/{STANDARDS_ESSAY_SLUG}", STANDARDS_ESSAY_AT, {
-        "profile_type": "RESEARCH_PUBLICATION", "publication_kind": "collection_essay", "title": STANDARDS_ESSAY_TITLE, "publication_date": "2026-11-29", "version": "1.0.0",
+    standards_essay_evidence = [evidence("Published essay", STANDARDS_ESSAY_PATH, STANDARDS_ESSAY_REVISED_AT, "E")]
+    add_entity(standards_essay, "RESEARCH_PUBLICATION", STANDARDS_ESSAY_TITLE, STANDARDS_ESSAY_SLUG, f"/museum/network/research/{STANDARDS_ESSAY_SLUG}", STANDARDS_ESSAY_REVISED_AT, {
+        "profile_type": "RESEARCH_PUBLICATION", "publication_kind": "collection_essay", "title": STANDARDS_ESSAY_TITLE, "publication_date": "2026-11-29", "version": "1.1.0",
         "author_entity_ids": [institution], "subject_entity_ids": standards_essay_subjects,
         "publication_document_uri": github_uri(STANDARDS_ESSAY_PATH), "evidence_refs": standards_essay_evidence,
     }, standards_essay_subjects, standards_essay_evidence)
