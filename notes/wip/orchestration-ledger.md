@@ -2,6 +2,10 @@
 
 This append-oriented log preserves work state across task compaction and agent handoff. It is operational memory, not adopted policy.
 
+## 2026-12-18: Summer Wagner exhibitions, collections and film title
+
+Contributor maxand98 submits notes for the Summer Wagner artist study under `notes/wip/2026-12-18-summer-wagner-contribution/`: five sourced additions (Paris Photo 2026, the Mneme Foundation gift to LACMA, Arab Bank Switzerland's *Sacred Heart* (2022), the Los Angeles solo print exhibition of 29 August 2024, and the later title *Little Lantern*) and a wording question on her degree at Biola, each tied to the study's current text, with a sourced chronology. No Museum record is changed. Maintainers decide what, if anything, moves into the study.
+
 ## 2026-09-27 — MAX PAIN publication contribution
 
 Contributor reports Shelby's editorial approval and authorizes opening a PR. The approved scribe-pass essay and revised blurb/credits are submitted unchanged under `notes/wip/max-pain-4188-staging/`, with a source chronology and review handoff. No accession identifier or completion gate is invented. Maintainers must confirm accession placement and promote through the Museum publication pipeline; exact media and institutional review remain pending.

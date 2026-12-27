@@ -243,6 +243,7 @@ Status vocabulary:
 
 | File | Status | Contents |
 |---|---|---|
+| [`notes/wip/2026-12-18-summer-wagner-contribution/README.md`](notes/wip/2026-12-18-summer-wagner-contribution/README.md) | community contribution for review | Summer Wagner: Paris Photo 2026, the Mneme Foundation gift to LACMA, Arab Bank Switzerland's *Sacred Heart* (2022), the Los Angeles solo print exhibition of August 2024, the later title *Little Lantern*, and a question on her degree wording, for the artist study |
 | [`notes/wip/2026-12-06-wave-vote-tallies.md`](notes/wip/2026-12-06-wave-vote-tallies.md) | active publication note | The full tally of each Wave-vote decision: every voter, the weight counted, the vote changes, the Wave's rules and totals, from the 6529 API on 6 December 2026 |
 | [`notes/wip/2026-12-06-flash-review-and-squiggle-display.md`](notes/wip/2026-12-06-flash-review-and-squiggle-display.md) | active correction note | The independent flash review of *MAX PAIN*, which sets the animation's cap at 480 CSS pixels, and the Squiggle page's live-work-first display with its how-to text |
 | [`notes/wip/2026-12-06-about-classes-and-links.md`](notes/wip/2026-12-06-about-classes-and-links.md) | active publication note | Each About text's class, adopted outside standards apart from the Museum's own, and links in the Museum's statement |
