@@ -14,8 +14,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": ".github/6529bot.yml",
-      "sha256": "sha256:ce49052c880f8417a22b02fffe5fb69113059ef43ec16e501254a81f4129f53d",
-      "size": 1757
+      "sha256": "sha256:580844da329c82f771a5b9ff68ff16c5887f23e7bce5f7729e91692c4cf444bc",
+      "size": 1758
     },
     {
       "byte_mode": "lf-normalized",
@@ -39176,11 +39176,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x4778d828caf7291b070516cdf969a4ce515180a31fcd7fcb5782a9bdee39d34f"
+        "digest": "0x5b85caf6c4f34fdbd1ad3c07ad71594bd056f6cb8ff200db808455e761c79f37"
       },
       "path": "tests/fixtures/6529bot-production-catalog.json",
-      "sha256": "sha256:40968c0ef20f9d074c6701573305fa84ec2a7b1b9cc647175acf6fbb4cd8eb00",
-      "size": 722
+      "sha256": "sha256:14f07609cf4e66f5eb815b6accce7a895f45d0d2c6ba798378878604f82ad95b",
+      "size": 723
     },
     {
       "byte_mode": "lf-normalized",
@@ -39713,9 +39713,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xca38d14107ddcb3b5022631743c28dc0944c8c43c47ffab1497bf08a74d2be37"
+    "digest": "0x185f865dfcbf548335a0d01ffd09ea8120955df9666954de765bc08bc0aceaca"
   },
-  "manifest_sha256": "sha256:b2777c25be07120174b8bd8304fd833630a05ba434814a6054836876ca448e73",
+  "manifest_sha256": "sha256:0ba82077d38caefdccdce8e6bb6d50d27173584344692ae27f33b41e898e2be6",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
