@@ -2,6 +2,10 @@
 
 This append-oriented log preserves work state across task compaction and agent handoff. It is operational memory, not adopted policy.
 
+## 2026-12-27 Terraforms metadata follow-up
+
+SonOfLasG documents the two upgrades of 16 December and the animation URL checks for #3006 and #5013 in the [chronology](terraforms-binary-meadow-staging/public/source-and-chronology.md). The new dates supersede the schedules described at revision `b9416cf1`. The object schedule records the original 11 December capture. The Museum's decisions on the lot and its accession remain open.
+
 ## 2026-12-13 — Terraforms Binary and Meadow acquisition lot contribution
 
 Contributor SonOfLasG submits eight Terraforms parcels for consideration as one acquisition lot under program 6529NM-AP-03, with the essay, object schedule, sources and chronology, and rights note under `notes/wip/terraforms-binary-meadow-staging/`. No accession identifier or completion gate is invented. Maintainers confirm accession placement and promote through the Museum publication pipeline; the substitution of #4287 for #2740, the second Antenna-on purchase and the upgradeable renderer are flagged for the Museum to determine, and the evidence capture is available on request.
