@@ -38,6 +38,7 @@ INVENTORY_FILES = (
     "AGENTS.md",
     "CONTRIBUTING.md",
     "INDEX.md",
+    "LICENSE",
     "README.md",
     "RIGHTS.md",
     "requirements-dev.txt",

@@ -1231,6 +1231,7 @@ class ControlPlaneTests(unittest.TestCase):
                 "AGENTS.md",
                 "CONTRIBUTING.md",
                 "INDEX.md",
+                "LICENSE",
                 "README.md",
                 "RIGHTS.md",
                 "requirements-dev.txt",
@@ -1253,6 +1254,7 @@ class ControlPlaneTests(unittest.TestCase):
         self.assertIn("specs/README.md", paths)
         self.assertIn("README.md", paths)
         self.assertIn("CONTRIBUTING.md", paths)
+        self.assertIn("LICENSE", paths)
         self.assertIn("RIGHTS.md", paths)
         self.assertIn("docs/open-museum.md", paths)
         self.assertIn("docs/onchain-transition.md", paths)
