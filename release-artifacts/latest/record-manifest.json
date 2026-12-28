@@ -98,8 +98,14 @@
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:038946d8ed0624e19868f157cdee59d3b12e472ee129a92f2c5dd8015d5ab43b",
-      "size": 124389
+      "sha256": "sha256:ecb4d361292e89202c60166dd60a5bdb79eb7c670de94288d3a5fc2fc08b2a86",
+      "size": 124554
+    },
+    {
+      "byte_mode": "lf-normalized",
+      "path": "LICENSE",
+      "sha256": "sha256:a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "size": 7048
     },
     {
       "byte_mode": "lf-normalized",
@@ -38664,8 +38670,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "scripts/generate_manifest.py",
-      "sha256": "sha256:3fe55e9aa81b8662b2147898996cb93745e4f8cec4e2c87e0e384c8f40f94334",
-      "size": 8658
+      "sha256": "sha256:fbe10cfeeed195ad261c0eb00d42cd9179db0174e8b144e7c688ac8dc3fa8ade",
+      "size": 8673
     },
     {
       "byte_mode": "lf-normalized",
@@ -39492,8 +39498,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "tests/test_control_plane.py",
-      "sha256": "sha256:e5848969b1e5708d1561237c49d73f1817facce4fb1e846e558c46ea74020a4f",
-      "size": 80392
+      "sha256": "sha256:55c140c6ad4c5c54881f932dc9f79e84af06e8871d454fef443933d8a8269380",
+      "size": 80459
     },
     {
       "byte_mode": "lf-normalized",
@@ -39692,6 +39698,7 @@
     "AGENTS.md",
     "CONTRIBUTING.md",
     "INDEX.md",
+    "LICENSE",
     "README.md",
     "RIGHTS.md",
     "requirements-dev.txt"
@@ -39713,9 +39720,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x185f865dfcbf548335a0d01ffd09ea8120955df9666954de765bc08bc0aceaca"
+    "digest": "0xbf087fb883b90aa7782c0e22579e08a0210d3c7f2af4ef4a87e723b7d30830ec"
   },
-  "manifest_sha256": "sha256:0ba82077d38caefdccdce8e6bb6d50d27173584344692ae27f33b41e898e2be6",
+  "manifest_sha256": "sha256:416d0915ba49285f01b00eaaf43bbdeff7e76488ae217b323356d0d0088df5c8",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

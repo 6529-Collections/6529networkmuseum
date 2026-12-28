@@ -227,6 +227,7 @@ Status vocabulary:
 | [`docs/open-museum.md`](docs/open-museum.md) | working public operating statement | Public, cloneable, group-editable repository phase; reviewed contribution model; separation of durable record and replaceable display |
 | [`docs/onchain-transition.md`](docs/onchain-transition.md) | superseded plan with a status note of 12 December 2026 | The August 2026 plan for a contract of the Museum's own, which 6529 Provenance superseded; the release manifest format as generated today |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | active contributor guide | Contribution types, evidence and correction rules, repository map, validation commands, review path, public/restricted boundary, and migration context |
+| [LICENSE](LICENSE) | CC0 1.0 Universal | The [rights map](RIGHTS.md) defines which Museum records the dedication covers and which materials have separate terms. |
 | [`RIGHTS.md`](RIGHTS.md) | active repository rights map | CC0 default for Museum-authored public material; display of every work the Museum holds (`6529NM-COLLECTION-DISPLAY-01`); exclusions for artworks, media, evidence, and other third-party material; contribution terms |
 | [`docs/onchain-design.md`](docs/onchain-design.md) | superseded, never deployed | Requirements of the August 2026 plan for a contract of the Museum's own |
 | [`docs/external-works-registry.md`](docs/external-works-registry.md) | WIP analysis | Recommended on-chain registry for donations minted outside Stream |
