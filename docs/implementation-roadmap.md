@@ -1104,3 +1104,7 @@ The adjacent practice study now covers recovery of the AB5D reader and index. Th
 ## 29 December 2026 • Community research
 
 The Museum checked the script for *Themes and Variations* against the archived segments and added a dated count of addresses holding Squiggles. The working notes retain contributions from SonOfLasG and maxand98 on Terraforms, Chromie Squiggle, Summer Wagner and the Mneme gift. The Terraforms acquisition still needs reconciliation. The [standalone artwork motion](../notes/wip/2026-12-29-standalone-artwork-motion.md) offers an alternative to [proposal #1782477](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=e611f2fd-ebf0-4d68-bd7e-63695d362c3c). Existing gift rules remain in force.
+
+## 29 December 2026 • Token ranks in *923 Empty Rooms*
+
+The [trait analysis](generative-trait-analysis.md#how-token-scores-tie) documents the rounding effect reported in #178. Both statistical fields reproduce the published scores and ranks for all 924 tokens under the pinned method. The descriptor remains unchanged.
