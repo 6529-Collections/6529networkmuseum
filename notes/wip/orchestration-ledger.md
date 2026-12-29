@@ -5105,10 +5105,14 @@ The index includes cited source files at their historical commits and the rules 
 Check the files against their hashes and the media copies against the public URLs. Review the new package
 independently and rehearse it before the publisher signs. Publication remains open.
 
+## 29 December 2026. Release manifest conflicts
+
+Use [the maintainer procedure](../../INDEX.md#refresh-a-conflicted-release-manifest) for competing changes to the generated release digest. The helper leaves review, staging and any branch update to the maintainer.
+
 ## 29 December 2026 • Archive recovery and record verification
 
 Added maxand98’s AB5D example with david-6529’s retrieval evidence from #119. The reader’s operation and the recovery of individual artworks remain untested. Documented the unsigned envelope convention and the publication check for #163. The changes leave registry permissions and record schemas intact.
 
 ## 29 December 2026 • Community research
 
-The Museum checked the script for *Themes and Variations* against the archived segments and added a dated count of addresses holding Squiggles. The working notes retain contributions from SonOfLasG and maxand98 on Terraforms, Chromie Squiggle, Summer Wagner and the Mneme gift. The Terraforms acquisition still needs reconciliation. The [standalone artwork motion](../../notes/wip/2026-12-29-standalone-artwork-motion.md) awaits a vote. Existing gift rules remain in force.
+The Museum checked the script for *Themes and Variations* against the archived segments and added a dated count of addresses holding Squiggles. The working notes retain contributions from SonOfLasG and maxand98 on Terraforms, Chromie Squiggle, Summer Wagner and the Mneme gift. The Terraforms acquisition still needs reconciliation. The [standalone artwork motion](../../notes/wip/2026-12-29-standalone-artwork-motion.md) offers an alternative to [proposal #1782477](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=e611f2fd-ebf0-4d68-bd7e-63695d362c3c). Existing gift rules remain in force.

@@ -167,6 +167,8 @@ If your change intentionally alters the governed release inventory, regenerate
 the release manifest with `python scripts/generate_manifest.py`, inspect the
 diff, and rerun the manifest check.
 
+If your branch conflicts with main only on the generated manifest, follow the [manifest merge procedure](INDEX.md#refresh-a-conflicted-release-manifest).
+
 Contributors who cannot run the validation suite locally may open a pull
 request and identify the omitted checks. CI will report the results, and
 maintainers can help with schema and manifest mechanics.

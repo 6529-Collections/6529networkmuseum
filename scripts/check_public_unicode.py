@@ -58,8 +58,14 @@ MOJIBAKE_MARKERS = (
 
 
 def scan_public(root: Path = PUBLIC_ROOT) -> list[str]:
-    """Return validation errors for UTF-8 and known mojibake markers."""
+    """Return validation errors for UTF-8 and known mojibake markers.
 
+    Paths in diagnostics are relative to the repository for its own corpus
+    and relative to the supplied root for a separate corpus.
+    """
+
+    root = root.resolve()
+    label_base = ROOT if root.is_relative_to(ROOT) else root
     errors: list[str] = []
     markdown_files = sorted(root.rglob("*.md"))
     if not markdown_files:
@@ -70,14 +76,14 @@ def scan_public(root: Path = PUBLIC_ROOT) -> list[str]:
         try:
             text = path.read_text(encoding="utf-8")
         except UnicodeDecodeError as exc:
-            errors.append(f"{path.relative_to(ROOT)} is not strict UTF-8: {exc}")
+            errors.append(f"{path.relative_to(label_base).as_posix()} is not strict UTF-8: {exc}")
             continue
         decoded[path] = text
         for marker in MOJIBAKE_MARKERS:
             if marker in text:
                 offset = text.index(marker)
                 errors.append(
-                    f"{path.relative_to(ROOT)} contains {marker!r} at codepoint offset {offset}"
+                    f"{path.relative_to(label_base).as_posix()} contains {marker!r} at codepoint offset {offset}"
                 )
 
     acquisition = root / "curated-acquisition.md"
@@ -85,10 +91,10 @@ def scan_public(root: Path = PUBLIC_ROOT) -> list[str]:
     for path in (acquisition, work):
         text = decoded.get(path)
         if text is None:
-            errors.append(f"missing Unicode test target: {path.relative_to(ROOT)}")
+            errors.append(f"missing Unicode test target: {path.relative_to(label_base).as_posix()}")
             continue
         if EXPECTED_TITLE not in text:
-            errors.append(f"{path.relative_to(ROOT)} does not contain the exact UTF-8 title")
+            errors.append(f"{path.relative_to(label_base).as_posix()} does not contain the exact UTF-8 title")
 
     if acquisition in decoded:
         # The page states the Collection boundary in prose; internal status

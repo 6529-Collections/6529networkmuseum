@@ -1,6 +1,6 @@
 # Direct gifts of standalone Ethereum artworks
 
-Draft for a Museum vote. The existing policy applies until a vote adopts an amendment.
+Draft for a Museum vote. [SonOfLasG’s proposal #1782477](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=e611f2fd-ebf0-4d68-bd7e-63695d362c3c) would also approve the Face to Face adapter. This alternative reserves each adapter for a separate vote. The existing policy applies until a vote adopts an amendment.
 
 Some artists make one transferable work per smart contract. When the work has no token ID, our gift policy asks the donor for a number that does not exist. Inventing token zero could confuse the work with an actual token. The Museum can identify the work by its contract while retaining every curatorial and custody check.
 
