@@ -5084,3 +5084,7 @@ a candidate. Retain its four document corrections and essay update. Add the toke
 The index includes cited source files at their historical commits and the rules for verifying the records.
 Check the files against their hashes and the media copies against the public URLs. Review the new package
 independently and rehearse it before the publisher signs. Publication remains open.
+
+## 29 December 2026. Release manifest conflicts
+
+Use [the maintainer procedure](../../INDEX.md#refresh-a-conflicted-release-manifest) for competing changes to the generated release digest. The helper leaves review, staging and any branch update to the maintainer.

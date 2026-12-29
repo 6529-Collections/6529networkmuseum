@@ -53,6 +53,7 @@ Status vocabulary:
 | [`governance/pull-request-review-policy.md`](governance/pull-request-review-policy.md) | active operating control | Baseline 6529bot reviews, specialist routing matrix, follow-up procedure, and constructor/reviewer boundary |
 | [`.github/6529bot.yml`](.github/6529bot.yml) | active review policy | Five-kind automatic production baseline, including the advisory `language` review by 6529 Writer v0.10.0, plus bounded, maintainer-requested specialists; Stream review uses the documented central head-bound fallback until a reviewed change restores `stream-contracts` |
 | [`.github/workflows/museum-validation.yml`](.github/workflows/museum-validation.yml) | active CI | Required `Museum validation` foundation/full checks plus Ubuntu/Windows deterministic matrix on every PR and main push |
+| [`scripts/refresh_merge_manifest.py`](scripts/refresh_merge_manifest.py) | maintainer tool | Rebuild a conflicted release manifest with the generator from a trusted checkout. See [the merge procedure](#refresh-a-conflicted-release-manifest). |
 | [`.github/workflows/writing.yml`](.github/workflows/writing.yml) | active advisory CI | 6529 Writer v0.10.0 check of the lines each pull request changes; not a required check |
 | [`.6529-writer.json`](.6529-writer.json) | active writing configuration | 6529 Writer voices (curatorial public records and institutional-practice publications, developer agent and code-adjacent files, technical elsewhere), frozen paths, and checked JSON string fields |
 | [`.claude/skills/6529-writer/SKILL.md`](.claude/skills/6529-writer/SKILL.md) | vendored agent skill | 6529 Writer v0.10.0 skill for Claude Code, copied unchanged |
@@ -461,3 +462,17 @@ Before ending a substantive design or research turn:
 - 29 November: Salgado lot renumbered 6529NM.2026.004 → 6529NM.2026.005 in order of custody receipt; custody re-observed, Wave decision time read back, title now also rests on the donor's deed of gift; second-person review open. [Record](notes/wip/2026-11-29-salgado-lot-renumbering.md).
 
 - 16 December 2026. [Combined second release of the Museum registry](notes/wip/orchestration-ledger.md#16-december-2026--combined-second-release).
+
+## Refresh a conflicted release manifest
+
+Two contributions can change unrelated files and still conflict on the digest in `release-artifacts/latest/record-manifest.json`. Never choose one side of that conflict. The digest must cover the merged contents.
+
+1. Review the proposed changes and identify the exact head. Use a clean, separate checkout at that revision. In it, run `git merge --no-commit --no-ff origin/main` after fetching the latest main. Stop if any other file conflicts or the proposal changes how the generator or its dependencies work.
+2. From a clean, trusted checkout of that exact main commit with the pinned dependencies, run the following commands. Replace `PR_CHECKOUT` with the absolute path to the merge checkout. These commands read the proposed files as data and leave the Git index alone.
+
+   ```sh
+   python scripts/refresh_merge_manifest.py PR_CHECKOUT
+   python scripts/generate_manifest.py --check --root PR_CHECKOUT --output release-artifacts/latest/record-manifest.json
+   ```
+
+3. In the merge checkout, inspect the rebuilt file against both parents. Stage only the resolved manifest, review the full staged diff, finish the signed-off merge commit and update the contribution branch with permission. Review the new head and require the normal CI checks before merging into main.
