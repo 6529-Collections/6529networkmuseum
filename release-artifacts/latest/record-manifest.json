@@ -22345,11 +22345,11 @@
       "content_hash": {
         "algorithm": 1,
         "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-        "digest": "0x280bb9dc1264a3be11e748dfa3d459c7a948ff3c5fa7f597fddd6aa8cc1d9f8d"
+        "digest": "0xab5171e41ea7bc4445abbdc0268d10c57ded86048d52d9469d09d046ae0e9e6c"
       },
       "path": "records/publication/visitor-corpus-bundle-v1.json",
-      "sha256": "sha256:395fad6d42efec5752419a62f159d150a7ba7469c3b731b71d4769347eee03dd",
-      "size": 18300559
+      "sha256": "sha256:66b8ee9ee9f0dd7cf77a0290e77e6e7863a967858b7a9bfcdc55f6bce8f08897",
+      "size": 18300716
     },
     {
       "byte_mode": "lf-normalized",
@@ -39738,9 +39738,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0x6170131dbb0fa9198bb0492d700f0188cce717e1efb191c7e31fbc35e0e98174"
+    "digest": "0x8a2fad1eb79059021035fc94ed799d4e278ac13acab813057201763aaaacffd0"
   },
-  "manifest_sha256": "sha256:1703420e00ca12079e8d1417e8a70e72d81d582a5e4ad548721eebfabf18e3ec",
+  "manifest_sha256": "sha256:d6f8018817b4221ae3fdcc9a047772b30962a8e361e9c63e5189071ce0c7739a",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
